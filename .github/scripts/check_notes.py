@@ -72,7 +72,8 @@
   Subjects lists and Performance's categories. A placeholder ("any one craft", "chosen at creation") isn't checked,
   nor is an ability, a DC or a tag in brackets ("Bardic Lore (Ex)", "Monster Lore (major)"). Fails anywhere (BG 1.11).
   The Changelog is exempt, and so is unearthed-arcana/Alternate Crafting and Profession Rules, an optional variant of
-  the old skills kept as it is (Wilson, BG 4.2) (BACKGROUND).
+  the old skills kept as it is (Wilson, BG 4.2). Alchemy is a skill of its own, not a Background subject
+  (Alchemy Skill, AS 4, 2026-11-28), so alchemy isn't on the list and any Background (alchemy) fails (BACKGROUND).
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
