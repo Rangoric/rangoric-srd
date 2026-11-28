@@ -11,17 +11,15 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Intelligence, +2 Charisma, -2 Strength
+Racial Traits:
 
-- +2 Intelligence
-- +2 Charisma
-- -2 Strength
-- Ageless: Feeorin do not age like mortals, and cannot die from old age. Upon reaching physical maturity (roughly 20 human years), feeorin can halt their physical aging at any point.
-- Fey Blood: Feeorin have a +2 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/races/racial-traits/Fey Blood|fey blood]]).
 - Low-Light Vision: Feeorin have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- Fey Blood: Feeorin have a +2 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/races/racial-traits/Fey Blood|fey blood]]).
 - Weapon Familiarity: Feeorin are proficient with either the longsword or the rapier. They are also proficient with the shortbow, longbow, composite shortbow, or composite longbow.
-- Faerie Traits: At 3rd level, a feeorin may pick one ECL point’s worth of [[rangoric-srd/races/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every four levels after that, a feeorin can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
 - Spell-Like Abilities: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the feeorin’s character level).
+- Ageless: Feeorin do not age like mortals, and cannot die from old age. Upon reaching physical maturity (roughly 20 human years), feeorin can halt their physical aging at any point.
+- Faerie Traits: At 3rd level, a feeorin may pick one ECL point’s worth of [[rangoric-srd/races/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every four levels after that, a feeorin can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
 
 Languages:
 

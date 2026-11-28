@@ -12,19 +12,17 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Charisma, -2 Constitution
+Racial Traits:
 
-- +2 Dexterity
-- +2 Charisma
-- -2 Constitution
 - Darkvision: Drow can see in the dark up to 120 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Drow Immunities: Drow are immune to magic sleep effects and gain a +2 racial bonus on defenses against enchantment spells and effects.
-- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
 - Light Blindness: Drow have [[rangoric-srd/rules/Special Abilities and Conditions#Light Blindness|light blindness]].
-- Poison Use: Drow have [[rangoric-srd/races/racial-traits/Poison Use|poison use]].
+- Drow Immunities: Drow are immune to magic sleep effects and gain a +2 racial bonus on defenses against enchantment spells and effects.
 - Spell Resistance: Drow have [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to 6 plus their class levels.
-- Spell-Like Abilities: Drow can use _[[rangoric-srd/spells/Dancing Lights|dancing lights]]_, _[[rangoric-srd/spells/Darkness|darkness]]_, and _[[rangoric-srd/spells/Faerie Fire|faerie fire]]_ once each per day as spell-like abilities (caster level equal to the drow's character level).
+- Poison Use: Drow have [[rangoric-srd/races/racial-traits/Poison Use|poison use]].
 - Weapon Familiarity: Drow are proficient with the hand crossbow, rapier, and short sword.
+- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- Spell-Like Abilities: Drow can use _[[rangoric-srd/spells/Dancing Lights|dancing lights]]_, _[[rangoric-srd/spells/Darkness|darkness]]_, and _[[rangoric-srd/spells/Faerie Fire|faerie fire]]_ once each per day as spell-like abilities (caster level equal to the drow's character level).
 
 Languages:
 

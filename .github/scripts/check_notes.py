@@ -529,6 +529,17 @@ def old_affliction(rel, body):
             for m in OLD_AFFLICTION.finditer(text)]
 
 
+RACE_PERKS = re.compile(r'^Perks:\s*$', re.M)
+
+
+def race_perks(rel, data, body):
+    """A race note still listing "Perks:" (Racial Traits Grouped by Effect, Wilson 2026-11-28): its ability scores
+    are one "Ability Scores:" line and its traits a "Racial Traits:" list (Races Note Rules)."""
+    if not rel.startswith('races/') or data.get('srd-type') != 'race':
+        return []
+    return ['"Perks:" list (use Ability Scores and Racial Traits: Races Note Rules)'] if RACE_PERKS.search(body) else []
+
+
 ALIGNMENT = {'Chaotic': 'chaotic', 'Lawful': 'lawful', 'Good': 'good', 'Evil': 'evil'}
 
 
@@ -827,6 +838,7 @@ def rule_problems(rel, data, body):
     out += old_affliction(rel, body)
     out += alignment_tags(data)
     out += spell_list(rel, body)
+    out += race_perks(rel, data, body)
     if 'all' in README_RULES:
         apply_table(README_RULES['all']['keys'], data, out)
     if 'all' in folder:

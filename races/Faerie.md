@@ -11,16 +11,13 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
 Size: By the [[rangoric-srd/races/Faerie#Faerie Traits|faerie traits]] chosen (Medium without a size trait); most faeries are two to five feet tall
 Base Speed: 30ft for Medium and Large faeries, 20ft for Small and Tiny ones, unless a picked trait changes it
-Perks:
+Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom, -2 Strength
+Racial Traits:
 
-- +2 Dexterity
-- +2 Charisma
-- -2 Wisdom
-- -2 Strength
-- Ageless: Faeries do not age like mortals, and cannot die from old age. Upon reaching adulthood by roughly 20 human years, they gain the ability to halt their physical aging at any point. Since the appearances of faeries differ considerably, many halt their aging at a point where they feel most comfortable with their appearance.
-- Fey Blood: Faeries have a +1 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/races/racial-traits/Fey Blood|fey blood]]).
 - Low-Light Vision: Faeries have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- Fey Blood: Faeries have a +1 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/races/racial-traits/Fey Blood|fey blood]]).
 - Weapon Familiarity: Given their nature of sneaking about, faeries are adept at using weapons that do not interfere with stealth. Faeries are proficient with the short sword and the shortbow.
+- Ageless: Faeries do not age like mortals, and cannot die from old age. Upon reaching adulthood by roughly 20 human years, they gain the ability to halt their physical aging at any point. Since the appearances of faeries differ considerably, many halt their aging at a point where they feel most comfortable with their appearance.
 - Faerie Traits: At 3rd level, a faerie may pick one ECL point’s worth of [[rangoric-srd/races/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every three levels after that, a faerie can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
 
 Languages:

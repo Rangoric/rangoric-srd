@@ -12,14 +12,14 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 to one ability score of the player's choice, chosen at character creation.
+Racial Traits:
 
-- +2 to one ability score of the player's choice, chosen at character creation.
-- Adaptability: Half-elves receive [[rangoric-srd/feats/Skill Focus|Skill Focus]] as a bonus feat at 1st level.
-- Elf Blood: For all effects related to race, a half-elf is considered both an [[rangoric-srd/races/Elf|elf]] and a [[rangoric-srd/races/Human|human]]. ^half-elf-elven-blood
-- Elven Immunities: Half-elves have the [[rangoric-srd/races/Elf#^elf-elven-immunities|elf’s elven immunities]].
-- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
 - Low-Light Vision: Half-elves have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^half-elf-low-light-vision
+- Elven Immunities: Half-elves have the [[rangoric-srd/races/Elf#^elf-elven-immunities|elf’s elven immunities]].
+- Adaptability: Half-elves receive [[rangoric-srd/feats/Skill Focus|Skill Focus]] as a bonus feat at 1st level.
+- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
+- Elf Blood: For all effects related to race, a half-elf is considered both an [[rangoric-srd/races/Elf|elf]] and a [[rangoric-srd/races/Human|human]]. ^half-elf-elven-blood
 
 Languages:
 

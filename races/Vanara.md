@@ -11,13 +11,11 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vanara|vanara]])
 Size: Medium
 Base Speed: 30ft, climb 30ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Wisdom, -2 Charisma
+Racial Traits:
 
-- +2 Dexterity
-- +2 Wisdom
-- -2 Charisma
-- Climb Speed: Vanaras have a climb speed of 30 feet (along with the +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
 - Low-Light Vision: Vanaras have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- Climb Speed: Vanaras have a climb speed of 30 feet (along with the +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
 - Nimble: +2 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 - Prehensile Tail: Vanaras have a [[rangoric-srd/races/racial-traits/Prehensile Tail|prehensile tail]].
 

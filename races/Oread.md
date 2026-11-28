@@ -11,14 +11,12 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
 Size: Medium
 Base Speed: 20ft
-Perks:
+Ability Scores: +2 Strength, +2 Wisdom, -2 Charisma
+Racial Traits:
 
-- +2 Strength
-- +2 Wisdom
-- -2 Charisma
 - Darkvision: Oreads can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Spell-Like Ability: _[[rangoric-srd/spells/Magic Stone|Magic stone]]_ 1/day (caster level equal to the oread's character level).
 - Energy Resistance: Oreads have acid resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- Spell-Like Ability: _[[rangoric-srd/spells/Magic Stone|Magic stone]]_ 1/day (caster level equal to the oread's character level).
 - Earth Affinity: Oread [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (earth) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Oread spellcasters with the [[rangoric-srd/class-options/domains/Earth Domain|Earth domain]] use their domain powers and spells at +1 caster level.
 
 Languages:

@@ -11,18 +11,15 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
 Size: [[rangoric-srd/races/PC Races#Small Characters|Small]]
 Base Speed: 20ft, fly 40ft
-Perks:
+Ability Scores: +2 Dexterity, +1 Charisma, -2 Strength, -1 Intelligence
+Racial Traits:
 
-- +2 Dexterity
-- +1 Charisma
-- -2 Strength
-- -1 Intelligence
-- Ageless: Sprites do not age like mortals, and cannot die from old age. Sprites cease to age upon reaching physical maturity as young adults. Like half-fey, they have no control over this part of their physiology.
-- Fey Blood: Sprites have a +1 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/races/racial-traits/Fey Blood|fey blood]]).
 - Low-Light Vision: Sprites have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- Fey Blood: Sprites have a +1 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/races/racial-traits/Fey Blood|fey blood]]).
 - Magic Item Affinity: Sprites are magical creatures by nature, and have an uncanny supernatural ability to operate magic items: [[rangoric-srd/skills/Emulation|Emulation]] is always a class skill for them.
-- Faerie Traits: At 3rd level, a sprite may pick one ECL point’s worth of [[rangoric-srd/races/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every three levels after that, a sprite can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
 - Spell-Like Abilities: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time), _[[rangoric-srd/spells/Invisibility|invisibility]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the sprite’s character level).
+- Ageless: Sprites do not age like mortals, and cannot die from old age. Sprites cease to age upon reaching physical maturity as young adults. Like half-fey, they have no control over this part of their physiology.
+- Faerie Traits: At 3rd level, a sprite may pick one ECL point’s worth of [[rangoric-srd/races/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every three levels after that, a sprite can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
 
 Languages:
 

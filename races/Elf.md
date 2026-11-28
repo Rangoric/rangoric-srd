@@ -12,16 +12,14 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Intelligence, -2 Constitution
+Racial Traits:
 
-- +2 Dexterity
-- +2 Intelligence
-- -2 Constitution
-- Elven Immunities: Immunity to magic sleep effects, and a +2 racial bonus on defenses against enchantment spells or effects. ^elf-elven-immunities
-- Elven Magic: +2 racial bonus on caster level checks made to overcome spell resistance, and a +2 racial bonus on skill checks made to identify the properties of magic items.
-- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to an Investigation check to notice it as if she were actively looking for it.
 - Low-Light Vision: Elves have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^elf-low-light-vision
+- Elven Immunities: Immunity to magic sleep effects, and a +2 racial bonus on defenses against enchantment spells or effects. ^elf-elven-immunities
 - Weapon Familiarity: Elves are proficient with longbows (including composite longbows), longswords, rapiers, and shortbows (including composite shortbows), and treat any weapon with the word “elven” in its name as a martial weapon.
+- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to an Investigation check to notice it as if she were actively looking for it.
+- Elven Magic: +2 racial bonus on caster level checks made to overcome spell resistance, and a +2 racial bonus on skill checks made to identify the properties of magic items.
 
 Languages:
 

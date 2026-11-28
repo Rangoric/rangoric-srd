@@ -11,14 +11,12 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
+Racial Traits:
 
-- +2 Dexterity
-- +2 Charisma
-- -2 Wisdom
 - Darkvision: Ifrits can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Spell-Like Ability: _[[rangoric-srd/spells/Burning Hands|Burning hands]]_ 1/day (caster level equal to the ifrit's character level).
 - Energy Resistance: Ifrits have fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- Spell-Like Ability: _[[rangoric-srd/spells/Burning Hands|Burning hands]]_ 1/day (caster level equal to the ifrit's character level).
 - Fire Affinity: Ifrit [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (fire) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Ifrit spellcasters with the [[rangoric-srd/class-options/domains/Fire Domain|Fire domain]] use their domain powers and spells at +1 caster level.
 
 Languages:

@@ -12,9 +12,9 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 to one ability score of the player's choice, chosen at character creation.
+Racial Traits:
 
-- +2 to one ability score of the player's choice, chosen at character creation.
 - Bonus Feat: Humans select one extra feat at 1st level.
 - Skilled: Humans gain one extra [[rangoric-srd/skills/Skills Overview#^skill-points|skill point]] at 1st level and one more whenever they gain a level.
 

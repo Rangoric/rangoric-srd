@@ -12,14 +12,13 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Wisdom, +2 Charisma
+Racial Traits:
 
-- +2 Wisdom
-- +2 Charisma
 - Darkvision: Aasimars can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- Celestial Resistance: Aasimars have acid resistance 5, cold resistance 5, and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
 - Skilled: +2 racial bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Perception|Perception]] checks.
 - Spell-Like Ability: Aasimars can use _[[rangoric-srd/spells/Daylight|daylight]]_ once per day as a spell-like ability (caster level equal to the aasimar's character level).
-- Celestial Resistance: Aasimars have acid resistance 5, cold resistance 5, and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
 
 Languages:
 

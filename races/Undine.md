@@ -11,15 +11,13 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
 Size: Medium
 Base Speed: 30ft, swim 30ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Wisdom, -2 Strength
+Racial Traits:
 
-- +2 Dexterity
-- +2 Wisdom
-- -2 Strength
-- Swim Speed: Undines have a swim speed of 30 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], and [[rangoric-srd/skills/Athletics|Athletics]] is always a class skill for them.
 - Darkvision: Undines can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Spell-Like Ability: _[[rangoric-srd/spells/Hydraulic Push|Hydraulic push]]_ 1/day (caster level equal to the undine's character level).
 - Energy Resistance: Undines have cold resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- Swim Speed: Undines have a swim speed of 30 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], and [[rangoric-srd/skills/Athletics|Athletics]] is always a class skill for them.
+- Spell-Like Ability: _[[rangoric-srd/spells/Hydraulic Push|Hydraulic push]]_ 1/day (caster level equal to the undine's character level).
 - Water Affinity: Undine [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (water) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Undine spellcasters with the [[rangoric-srd/class-options/domains/Water Domain|Water domain]] use their domain powers and spells at +1 caster level.
 
 Languages:

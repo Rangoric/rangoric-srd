@@ -11,12 +11,11 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^gnoll|gnoll]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Strength, +2 Constitution
+Racial Traits:
 
-- +2 Strength
-- +2 Constitution
-- Natural Armor: Gnolls have a +1 natural armor bonus.
 - Darkvision: Gnolls can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- Natural Armor: Gnolls have a +1 natural armor bonus.
 
 Languages:
 

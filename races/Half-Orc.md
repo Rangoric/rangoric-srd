@@ -12,14 +12,14 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 to one ability score of the player's choice, chosen at character creation.
+Racial Traits:
 
-- +2 to one ability score of the player's choice, chosen at character creation.
 - Darkvision: Half-orcs (and orcs) can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works. ^half-orc-darkvision
-- Intimidating: +2 racial bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
-- Orc Blood: For all effects related to race, a half-orc is considered both a [[rangoric-srd/races/Human|human]] and an [[rangoric-srd/races/Orc|orc]]. ^half-orc-orc-blood
 - Orc Ferocity: Once per day, when a half-orc is brought below 0 hit points but not [[rangoric-srd/combat/Injury and Death#^death|killed]], he can fight on for one more round as if [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]]. At the end of his next turn, unless brought to above 0 hit points, he immediately falls [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] and begins [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]]. ^half-orc-orc-ferocity
 - Weapon Familiarity: Half-orcs are proficient with greataxes and falchions and treat any weapon with the word “orc” in its name as a martial weapon.
+- Intimidating: +2 racial bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
+- Orc Blood: For all effects related to race, a half-orc is considered both a [[rangoric-srd/races/Human|human]] and an [[rangoric-srd/races/Orc|orc]]. ^half-orc-orc-blood
 
 Languages:
 

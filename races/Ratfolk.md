@@ -11,15 +11,13 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ratfolk|ratfolk]])
 Size: [[rangoric-srd/races/PC Races#Small Characters|Small]]
 Base Speed: 20ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Intelligence, -2 Strength
+Racial Traits:
 
-- +2 Dexterity
-- +2 Intelligence
-- -2 Strength
 - Darkvision: Ratfolk can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Rodent Empathy: +4 racial bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks made to influence rodents.
 - Swarming: Ratfolk are used to living and fighting communally, and are adept at swarming foes for their own gain and their foes' detriment. Up to two ratfolk can share the same square at the same time. If two ratfolk in the same square attack the same foe, they are considered to be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanking]] that foe as if they were in two opposite squares.
 - Tinker: +2 racial bonus on [[rangoric-srd/skills/Background|Background]] (alchemy), [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Emulation|Emulation]] checks.
+- Rodent Empathy: +4 racial bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks made to influence rodents.
 
 Languages:
 
