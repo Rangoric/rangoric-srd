@@ -17,7 +17,7 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 
 ### Crafts
 
-- **alchemy**: mixing acids, fire, potions' mundane cousins and other alchemical items (needs alchemical equipment)
+- **alchemy**: (now its own skill, [[rangoric-srd/skills/Alchemy|Alchemy]])
 - **armorsmithing**: making armor and shields
 - **baking**: bread, pastries, cakes and pies
 - **basketweaving**: weaving baskets, mats and wicker
@@ -137,9 +137,6 @@ When you use a craft Background to make a particular sort of item, the DC for ch
 
 | Item                                                              | Subject        | Making DC         |
 | ----------------------------------------------------------------- | -------------- | ----------------- |
-| Acid                                                              | Alchemy (1)    | 15                |
-| Alchemist’s fire, smokestick, or tindertwig                       | Alchemy (1)    | 20                |
-| Sunrod, tanglefoot bag, or thunderstone                           | Alchemy (1)    | 25                |
 | Armor or shield                                                   | Armorsmithing  | 10 + AC bonus     |
 | Longbow or shortbow                                               | Bowmaking      | 12                |
 | Composite longbow or composite shortbow                           | Bowmaking      | 15                |
@@ -148,15 +145,13 @@ When you use a craft Background to make a particular sort of item, the DC for ch
 | Simple melee or thrown weapon                                     | Weaponsmithing | 12                |
 | Martial melee or thrown weapon                                    | Weaponsmithing | 15                |
 | Exotic melee or thrown weapon                                     | Weaponsmithing | 18                |
-| Mechanical trap                                                   | Trapmaking     | Varies (2)        |
+| Mechanical trap                                                   | Trapmaking     | Varies (1)        |
 | Very simple item (wooden spoon)                                   | Varies         | 5                 |
 | Typical item (iron pot)                                           | Varies         | 10                |
 | High-quality item (bell)                                          | Varies         | 15                |
 | Complex or superior item (lock)                                   | Varies         | 20                |
 
-1 _You must be a spellcaster to craft any of these items._
-
-2 _Traps have their own rules for construction._
+1 _Traps have their own rules for construction._
 
 **Action**: Does not apply. Background checks to make things are made by the day or week (see above).
 
@@ -166,13 +161,9 @@ When you use a craft Background to make a particular sort of item, the DC for ch
 
 Antitoxin and other remedies are made with [[rangoric-srd/skills/Medicine|Medicine]] instead.
 
-Gnomes are better at Background (alchemy) checks; see the [[rangoric-srd/races/Gnome|gnome]].
-
-Background (alchemy) is also the skill of the [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy|alchemy]] rules: their processes, analysis and identification, the [[rangoric-srd/rules/alchemy-and-herbalism/Alchemical and Herbal Items|alchemical and herbal items]], and [[rangoric-srd/rules/Gems#Disguising and Detecting a Gem’s Value|disguising and detecting a gem’s value]].
+Alchemical items are made with [[rangoric-srd/skills/Alchemy|Alchemy]] instead.
 
 You may voluntarily add +10 to the indicated DC to craft an item. This allows you to create the item more quickly (since you’ll be multiplying this higher DC by your Background check result to determine progress). You must decide whether to increase the DC before you make each weekly or daily check.
-
-To make an item using Background (alchemy), you must have alchemical equipment and be a spellcaster. If you are working in a city, you can buy what you need as part of the raw materials cost to make the item, but alchemical equipment is difficult or impossible to come by in some places. Purchasing and maintaining an [[rangoric-srd/equipment/gear/Alchemist's Lab|alchemist’s lab]] helps with Background (alchemy) checks because you have the perfect tools for the job, but it does not affect the cost of any items made using the skill.
 
 ### Advanced Uses
 
@@ -183,24 +174,6 @@ The character can craft items more quickly than normal.
 | Quick creation | +10 or more to DC |
 
 _Quick Creation_: A character can voluntarily increase the DC of crafting an item by any multiple of 10. This allows the character to create an item more quickly (since he or she will be multiplying this higher DC by his or her skill check result to determine progress). The character must decide the increase to the DC before making the check.
-
-_Quick Identification_: A character with Background (alchemy) can identify an alchemical substance or potion in the field as a full-round action, without an alchemical lab or any cost, with a DC 50 check. The character can’t retry this check (or take 20); if he or she fails, the character must identify the substance in an alchemical lab, as normal. (Mysticism identifies potions too.)
-
-| Task                       | DC (or DC Modifier) |
-| -------------------------- | ------------------- |
-| Create augmented substance | +20 or more to DC   |
-
-_Create Augmented Alchemical Item or Substance_: This requires the Augmented Alchemy feat, and allows a character to create alchemical items and substances of greater power than normal. To augment an alchemical substance, add +20 to the DC required to create the item and multiply the cost by 5. If the item or substance deals damage, double the damage dealt. If the item or substance doesn’t deal damage, double the duration of its effect. If the item or substance doesn’t deal damage and doesn’t have a specific listed duration (or has an instantaneous duration), double all dimensions of its area. If the item or substance doesn’t fit any of these categories, then it cannot be improved in this manner. A character can create an item with multiple degrees of augmentation. For every additional multiplier applied to damage, duration, or area, add an additional +20 to the DC and add an additional 5 to the cost multiplier.
-
-| Item             | Effect of Augmenting                         |
-| ---------------- | -------------------------------------------- |
-| Acid             | Direct hit 2d6, splash 2                     |
-| Alchemist's fire | Direct hit 2d6, splash 2                     |
-| Antitoxin        | Duration 2 hours                             |
-| Smokestick       | Smoke fills a 20-foot cube                   |
-| Sunrod           | Glows for 12 hours                           |
-| Tanglefoot bag   | Becomes brittle and fragile after 20 minutes |
-| Tindertwig       | No effect                                    |
 
 ## Working at a Profession
 

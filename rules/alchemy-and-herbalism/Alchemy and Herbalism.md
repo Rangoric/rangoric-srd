@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/overview]
 
 # Alchemy and Herbalism
 
-Alchemy and herbalism make special substances without magic, or alongside it. Alchemy works with matter: chymicals, acids, metals and the Five Stones. Herbalism works with plants: herbs, remedies, teas and living swathes. Anyone with ranks in [[rangoric-srd/skills/Background|Background]] (alchemy) or [[rangoric-srd/skills/Background|Background]] (herbalist) can make the basic items; the item creation feats and the prestige classes go much further. None of it requires, or is required by, the [[rangoric-srd/classes/Alchemist|alchemist]] class: they're separate ways of doing alchemy.
+Alchemy and herbalism make special substances without magic, or alongside it. Alchemy works with matter: chymicals, acids, metals and the Five Stones. Herbalism works with plants: herbs, remedies, teas and living swathes. Anyone with ranks in [[rangoric-srd/skills/Alchemy|Alchemy]] or [[rangoric-srd/skills/Background|Background]] (herbalist) can make the basic items; the item creation feats and the prestige classes go much further. None of it requires, or is required by, the [[rangoric-srd/classes/Alchemist|alchemist]] class: they're separate ways of doing alchemy.
 
 ## Who Knows What
 
@@ -23,14 +23,14 @@ A few final comparisons to our modern world might show the distinctions for thos
 
 ## The Skills
 
-- **[[rangoric-srd/skills/Background|Background]] (alchemy)** is alchemy. Its ranks count toward every alchemical item's creation check, and many items list a number of ranks as a prerequisite.
+- **[[rangoric-srd/skills/Alchemy|Alchemy]]** is the skill of alchemy. Its ranks count toward every alchemical item's creation check, and many items list a number of ranks as a prerequisite.
 - **[[rangoric-srd/skills/Background|Background]] (herbalist)** is herbalism, for all uses of plants. **[[rangoric-srd/skills/Background|Background]] (apothecary)** is the medicinal part of it: remedies and medicines, not poisons. Both are profession subjects (Flavor skills), and some items and feats need ranks in them.
 - **[[rangoric-srd/skills/Nature|Nature]]** knows plants: what they look like, where they grow, whether they're edible or poisonous. Using it instead of Background (herbalist) for herbal knowledge beyond identification adds +3 to the DC ([[rangoric-srd/rules/alchemy-and-herbalism/Herbalism#The Generic Herbalist|Herbalism]]).
 - **[[rangoric-srd/skills/Medicine|Medicine]]** also makes antitoxin and other remedies ([[rangoric-srd/skills/Medicine#Making Remedies|Making Remedies]]), and is the skill for diagnosing and treating the sick.
 
 ## What Belongs to Alchemy and Herbalism
 
-- **Rules**: [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy|Alchemy]] (the essentials, equipment, processes and what alchemists do), [[rangoric-srd/rules/alchemy-and-herbalism/Herbalism|Herbalism]] (growing, harvesting, preserving and preparing herbs, and what herbs cost), and [[rangoric-srd/rules/alchemy-and-herbalism/Alchemical and Herbal Items|Alchemical and Herbal Items]] (who makes what, creation times, the catalog's categories and treasure).
+- **Rules**: [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy (Rules)|Alchemy]] (the essentials, equipment, processes and what alchemists do), [[rangoric-srd/rules/alchemy-and-herbalism/Herbalism|Herbalism]] (growing, harvesting, preserving and preparing herbs, and what herbs cost), and [[rangoric-srd/rules/alchemy-and-herbalism/Alchemical and Herbal Items|Alchemical and Herbal Items]] (who makes what, creation times, the catalog's categories and treasure).
 - **Prestige classes**: the [[rangoric-srd/prestige-classes/Black Alchemist|Black Alchemist]] (matter and metals), the [[rangoric-srd/prestige-classes/White Alchemist|White Alchemist]] (living matter and healing) and the [[rangoric-srd/prestige-classes/Red Alchemist|Red Alchemist]] (both, and all five Stones).
 - **Herbalism prestige classes**: the [[rangoric-srd/prestige-classes/Herbalist|Herbalist]] (all uses of plants, swathes and erlcana) and the [[rangoric-srd/prestige-classes/Apothecary|Apothecary]] (medicines and healing).
 - **Herbs**: the [[rangoric-srd/equipment/herbs/Herbs|herbal catalog]], one note per herb in `equipment/herbs`.

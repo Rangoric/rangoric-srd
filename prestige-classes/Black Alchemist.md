@@ -20,7 +20,7 @@ Masters of all inanimate matter, the black alchemists have sacrificed much knowl
 
 Black alchemists—or eagles as they sometimes call themselves—are closest to the classic alchemists, as their ultimate goals do reach toward the purification of matter to gold. However, they do not stop with that but search for the perfect form in all matter. Because they must know materials to such a degree, it is mandatory that the prospective black alchemist already have some basic respect for and knowledge of a craft that works with the materials they hope to transmute.
 
-Black alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy|alchemy]] (see [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy and Herbalism|Alchemy and Herbalism]]).
+Black alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy (Rules)|alchemy]] (see [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy and Herbalism|Alchemy and Herbalism]]).
 
 **Hit Die**: d6.
 

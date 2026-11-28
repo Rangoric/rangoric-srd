@@ -10,6 +10,7 @@ tags: [rangoric, rangoric/overview]
 
 ## Trained Only
 
+- [[rangoric-srd/skills/Alchemy|Alchemy]]
 - [[rangoric-srd/skills/Emulation|Emulation]]
 - [[rangoric-srd/skills/Engineering|Engineering]]
 - [[rangoric-srd/skills/Medicine|Medicine]]
