@@ -111,7 +111,7 @@ Kobolds like to attack with overwhelming odds - at least two to one - or tricker
 
 They begin a fight by slinging bullets, closing only when they can see that their foes have been weakened. Whenever they can, kobolds set up ambushes near trapped areas.
 
-**Crafty (Ex)**: Background (trapmaking) and Stealth are always class skills for a kobold.
+**Crafty (Ex)**: Stealth is always a class skill for a kobold.
 
 ### Kobold Characters
 
