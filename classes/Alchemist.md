@@ -31,7 +31,7 @@ Whether secreted away in a smoky basement laboratory or gleefully experimenting 
 
 ###### Class Skills
 
-The alchemist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex).
+The alchemist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex).
 
 **Skill Points at Each Level**: 4 + Int modifier.
 
@@ -68,7 +68,7 @@ All of the following are class features of the alchemist.
 
 **Alchemy (Su)**: Alchemists are not only masters of creating mundane alchemical substances such as alchemist’s fire and smokesticks, but also of fashioning magical potion-like extracts in which they can store spell effects. In effect, an alchemist prepares his spells by mixing ingredients into a number of extracts, and then “casts” his spells by drinking the extract. When an alchemist creates an extract or bomb, he infuses the concoction with a tiny fraction of his own magical power—this enables the creation of powerful effects, but also binds the effects to the creator. ^alchemist-alchemy
 
-When using [[rangoric-srd/skills/Background|Background]] (alchemy) to create an alchemical item, an alchemist gains a competence bonus equal to his class level on the Background (alchemy) check. In addition, an alchemist can use Background (alchemy) to identify potions as if using _[[rangoric-srd/spells/Detect Magic|detect magic]]_. He must hold the potion for 1 round to make such a check. ^alchemist-alchemy-2
+When using [[rangoric-srd/skills/Alchemy|Alchemy]] to create an alchemical item, an alchemist gains a competence bonus equal to his class level on the Alchemy check. In addition, an alchemist can use Alchemy to identify potions as if using _[[rangoric-srd/spells/Detect Magic|detect magic]]_. He must hold the potion for 1 round to make such a check. ^alchemist-alchemy-2
 
 An alchemist can create three special types of magical items—extracts, bombs, and mutagens. Bombs are explosive splash weapons, and mutagens are transformative elixirs that the alchemist drinks to enhance his physical abilities—both of these are detailed in their own sections below. ^alchemist-alchemy-3
 
@@ -116,7 +116,7 @@ The discoveries are listed in [[rangoric-srd/class-options/discoveries/Discoveri
 
 **Persistent Mutagen (Su)**: At 14th level, the effects of a mutagen last for 1 hour per level. ^alchemist-persistent-mutagen
 
-**Instant Alchemy (Ex)**: At 18th level, an alchemist can create alchemical items with almost supernatural speed. He can create any alchemical item as a full-round action if he succeeds at the [[rangoric-srd/skills/Background|Background]] (alchemy) check and has the appropriate resources at hand to fund the creation. He can apply poison to a weapon as an immediate action. ^alchemist-instant-alchemy
+**Instant Alchemy (Ex)**: At 18th level, an alchemist can create alchemical items with almost supernatural speed. He can create any alchemical item as a full-round action if he succeeds at the [[rangoric-srd/skills/Alchemy|Alchemy]] check and has the appropriate resources at hand to fund the creation. He can apply poison to a weapon as an immediate action. ^alchemist-instant-alchemy
 
 **Grand Discovery (Su)**: At 20th level, the alchemist makes a grand discovery. He immediately learns two normal discoveries, but also learns a third discovery chosen from the list below, representing a truly astounding alchemical breakthrough of significant import. For many alchemists, the promise of one of these grand discoveries is the primary goal of their experiments and hard work. ^alchemist-grand-discovery
 

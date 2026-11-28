@@ -98,7 +98,7 @@ The core rules allows you to perform spell research, either to create a new spel
 
 If either or both spell research checks fail by 4 or less, you make no progress. For each check that fails by 5 or more, your research has led to poor results and you lose a day of progress toward completing the spell.
 
-If you're an alchemist, you can use this downtime option to research a new extract formula. Instead of the Mysticism check, attempt a [[rangoric-srd/skills/Background|Background]] (alchemy) check. Instead of the Arcana or Theology check, you may attempt a [[rangoric-srd/skills/Nature|Nature]] check.
+If you're an alchemist, you can use this downtime option to research a new extract formula. Instead of the Mysticism check, attempt an [[rangoric-srd/skills/Alchemy|Alchemy]] check. Instead of the Arcana or Theology check, you may attempt a [[rangoric-srd/skills/Nature|Nature]] check.
 
 ## Research Facts and Lore
 

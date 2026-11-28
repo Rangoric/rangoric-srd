@@ -46,6 +46,6 @@ Duration: Instantaneous
 Defense: None  
 Spell Resistance: No
 
-You determine whether a creature, object, or area has been poisoned or is poisonous. You can determine the exact type of poison with a DC 20 Wisdom check. A character with the [[rangoric-srd/skills/Background|Background]] (alchemy) skill may try a DC 20 Background (alchemy) check if the Wisdom check fails, or may try the Background (alchemy) check prior to the Wisdom check.
+You determine whether a creature, object, or area has been poisoned or is poisonous. You can determine the exact type of poison with a DC 20 Wisdom check. A character with the [[rangoric-srd/skills/Alchemy|Alchemy]] skill may try a DC 20 Alchemy check if the Wisdom check fails, or may try the Alchemy check prior to the Wisdom check.
 
 The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.

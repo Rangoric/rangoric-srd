@@ -32,15 +32,15 @@ Black alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy (Ru
 
 To qualify to become a black alchemist, a character must fulfill all the following criteria.
 
-**Skills**: [[rangoric-srd/skills/Background|Background]] (alchemy) 5 ranks; [[rangoric-srd/skills/Background|Background]] (any one of the following crafts: blacksmithing, carpentry, gemcutting, leatherworking, pottery, sculpting, stonemasonry) 1 rank. It is also highly recommended that characters put one or two skill points each level into their Background (alchemy) skill, in order to meet the prerequisites of many feats gained in this prestige class.
+**Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] 5 ranks; [[rangoric-srd/skills/Background|Background]] (any one of the following crafts: blacksmithing, carpentry, gemcutting, leatherworking, pottery, sculpting, stonemasonry) 1 rank. It is also highly recommended that characters put one or two skill points each level into their Alchemy skill, in order to meet the prerequisites of many feats gained in this prestige class.
 
-**Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Background (alchemy)).
+**Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Alchemy).
 
 **Spellcasting**: Ability to cast 2nd-level spells.
 
 ###### Class Skills
 
-The black alchemist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), and [[rangoric-srd/skills/Nature|Nature]] (Int).
+The black alchemist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), and [[rangoric-srd/skills/Nature|Nature]] (Int).
 
 **Skill Points at Each Level**: 4 + Int modifier.
 

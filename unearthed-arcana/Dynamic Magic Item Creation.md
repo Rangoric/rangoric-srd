@@ -516,7 +516,7 @@ You suddenly realize that you don't have enough stock of an important ingredient
 
 **Tasks**
 
-**Improvise a Substitution**: [[rangoric-srd/skills/Background|Background]] (alchemy) DC 30
+**Improvise a Substitution**: [[rangoric-srd/skills/Alchemy|Alchemy]] DC 30
 
 **Search for More**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] DC 25
 

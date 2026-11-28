@@ -28,13 +28,13 @@ The following prestige class opens the world of mirror magic to those who pursue
 
 To qualify to become a reflecting master, a character must fulfill all the following criteria.
 
-**Skills**: [[rangoric-srd/skills/Arcana|Arcana]] 7 ranks, [[rangoric-srd/skills/Background|Background (alchemy)]] 7 ranks, [[rangoric-srd/skills/Background|Background (mirrormaking)]] 7 ranks.
+**Skills**: [[rangoric-srd/skills/Arcana|Arcana]] 7 ranks, [[rangoric-srd/skills/Alchemy|Alchemy]] 7 ranks, [[rangoric-srd/skills/Background|Background (mirrormaking)]] 7 ranks.
 
 **Spellcasting**: Able to cast a divine or arcane spell of 4th level or higher.
 
 ###### Class Skills
 
-The reflecting master’s class skills (and the key ability for each) are [[rangoric-srd/skills/Arcana|Arcana]] (Int) and [[rangoric-srd/skills/Mysticism|Mysticism]] (Int).
+The reflecting master’s class skills (and the key ability for each) are [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Arcana|Arcana]] (Int), and [[rangoric-srd/skills/Mysticism|Mysticism]] (Int).
 
 **Skill Points at Each Level**: 3 + Int modifier.
 
