@@ -85,7 +85,7 @@ Janni characters possess the following racial traits.
 
 - Racial Hit Dice: A janni begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|outsider]], which provide 6d10 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +5, Ref +5, and Will +2.
 
-- Racial Skills: A janni’s outsider levels give it skill points equal to 6 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Background|Background]] (any craft), [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], and [[rangoric-srd/skills/Stealth|Stealth]].
+- Racial Skills: A janni’s outsider levels give it skill points equal to 6 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], and [[rangoric-srd/skills/Stealth|Stealth]].
 
 - Racial Feats: A janni’s outsider levels give it three feats. A janni receives [[rangoric-srd/feats/Improved Initiative|Improved Initiative]] as a bonus feat.
 

@@ -18,7 +18,7 @@ Perks:
 - -4 Strength
 - -2 Constitution
 - Armor: Kobolds have a +1 natural armor bonus.
-- Crafty: +2 racial bonus on [[rangoric-srd/skills/Background|Background]] (trapmaking), [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Background|Background]] (miner) checks. Background (trapmaking) and [[rangoric-srd/skills/Stealth|Stealth]] are always class skills for a kobold.
+- Crafty: +2 racial bonus on [[rangoric-srd/skills/Background|Background]] (trapmaking), [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Background|Background]] (miner) checks. [[rangoric-srd/skills/Stealth|Stealth]] is always a class skill for a kobold.
 - Darkvision: Kobolds can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Light Sensitivity: Kobolds have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
 

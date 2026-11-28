@@ -182,7 +182,7 @@ Psicrystal Personalities
 
 | Personality   | Benefit to Owner                                                                                                                             |
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Artiste       | +3 bonus on [[rangoric-srd/skills/Craft\|Craft]] checks                                                                                      |
+| Artiste       | +3 bonus on [[rangoric-srd/skills/Background#Making Things\|Background]] checks to make things                                               |
 | Bully         | +3 bonus on [[rangoric-srd/skills/Intimidation\|Intimidation]] checks                                                                        |
 | Coward        | +3 bonus on [[rangoric-srd/skills/Stealth\|Stealth]] checks                                                                                  |
 | Friendly      | +3 bonus on [[rangoric-srd/skills/Persuasion\|Persuasion]] checks                                                                            |

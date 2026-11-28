@@ -67,10 +67,12 @@
 - Letter lists: monsters/ has no hand-kept list "Monsters <letter>..." or "All Monsters" (Monster Letter Lists as
   Bases, LB 1, 2026-11-28; LETTER_LIST): Monsters Index.base lists every monster. Fails anywhere.
 - Background subjects: Craft, Profession and Lore are one flavor skill, Background, and Perform is Performance
-  (Background Skill, BG 1, 2026-11-28), so a changed note's text has no "Craft (x)", "Profession (x)", "Lore (x)" or
+  (Background Skill, BG 1, 2026-11-28), so no note's text has a "Craft (x)", "Profession (x)", "Lore (x)" or
   "Perform (x)" subject, and every Background (x) and Performance (x) subject is on its note's list: Background's
   Subjects lists and Performance's categories. A placeholder ("any one craft", "chosen at creation") isn't checked,
-  nor is an ability, a DC or a tag in brackets ("Bardic Lore (Ex)", "Monster Lore (major)"). The Changelog is exempt (BACKGROUND).
+  nor is an ability, a DC or a tag in brackets ("Bardic Lore (Ex)", "Monster Lore (major)"). Fails anywhere (BG 1.11).
+  The Changelog is exempt, and so is unearthed-arcana/Alternate Crafting and Profession Rules, an optional variant of
+  the old skills kept as it is (Wilson, BG 4.2) (BACKGROUND).
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -688,10 +690,13 @@ def background_lists():
             {m.lower() for m in re.findall(r'^- ([A-Z][a-z]+(?: instruments)?) \(', perf, re.M)})
 
 
+BACKGROUND_EXEMPT = {'Changelog.md', 'unearthed-arcana/Alternate Crafting and Profession Rules.md'}
+
+
 def background_subjects(rel, body):
     """Old Craft, Profession, Lore and Perform subjects, and Background and Performance subjects not on their note's
-    list (Background Skill, BG 1). The Changelog is exempt."""
-    if rel == 'Changelog.md' or not BACKGROUND_LISTS[0]:
+    list (Background Skill, BG 1). The Changelog and the alternate rules kept as they are (BG 4.2) are exempt."""
+    if rel in BACKGROUND_EXEMPT or not BACKGROUND_LISTS[0]:
         return []
     text = re.sub(r'<!--.*?-->|%%.*?%%', '', strip_code(body), flags=re.S)
     text = re.sub(r'\[\[[^\]|]*\\?\|', '[[', text)
@@ -883,7 +888,7 @@ for rel in sorted(f for f in files if f.endswith('.md')):
     links.extend(f'{rel}: {p}' for p in setting_names(rel, body))
     links.extend(f'{rel}: {p}' for p in two_skill_feat(rel, body))
     links.extend(f'{rel}: {p}' for p in languages(rel, body))
-    links.extend(f'{rel}: {p}' for p in background_subjects(rel, body))
+    problems.extend(f'{rel}: {p}' for p in background_subjects(rel, body))   # fails anywhere (BG 1.11)
     marked = data.get('sweep') == 'failing'
     listed = data.get('sweep-issues') or []
     listed = [str(x) for x in listed] if isinstance(listed, list) else [str(listed)]
