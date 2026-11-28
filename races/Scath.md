@@ -11,12 +11,9 @@ tags: [rangoric, rangoric/race]
 Type: As the mortal parent’s race (counts as [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] for all special abilities and effects)
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +1 Dexterity, +2 Wisdom, -1 Constitution, -2 Charisma
+Racial Traits:
 
-- +1 Dexterity
-- +2 Wisdom
-- -1 Constitution
-- -2 Charisma
 - Darkvision: Scath can see perfectly in darkness, even in magical darkness such as that created by _[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_ spells. They have [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to a range of 60 feet.
 - Light Sensitivity: Scath gain most of their sustenance from the darkness and are adversely affected by light. They have [[rangoric-srd/races/racial-traits/Light Sensitivity (Deep Fey Trait)|their own, harsher light sensitivity]]. Scath living near the surface world sometimes manufacture special protective eyewear and skin salves to counteract these penalties.
 - Spell Resistance: Scath have [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] 5 + character level.

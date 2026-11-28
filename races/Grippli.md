@@ -11,16 +11,14 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^grippli|grippli]])
 Size: [[rangoric-srd/races/PC Races#Small Characters|Small]]
 Base Speed: 30ft, climb 20ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Wisdom, -2 Strength
+Racial Traits:
 
-- +2 Dexterity
-- +2 Wisdom
-- -2 Strength
-- Climb Speed: Gripplis have a climb speed of 20 feet (along with the +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
 - Darkvision: Gripplis can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Camouflage: Gripplis receive a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in marshes and forested areas.
-- Swamp Stride: A grippli can move through difficult terrain at its normal speed while within a swamp. Magically altered terrain affects a grippli normally.
 - Weapon Familiarity: Gripplis are proficient with [[rangoric-srd/equipment/weapons/Net|nets]].
+- Climb Speed: Gripplis have a climb speed of 20 feet (along with the +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
+- Swamp Stride: A grippli can move through difficult terrain at its normal speed while within a swamp. Magically altered terrain affects a grippli normally.
+- Camouflage: Gripplis receive a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in marshes and forested areas.
 
 Languages:
 

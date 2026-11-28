@@ -12,15 +12,13 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Intelligence, -2 Charisma
+Racial Traits:
 
-- +2 Dexterity
-- +2 Intelligence
-- -2 Charisma
 - Darkvision: Tieflings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- Fiendish Resistance: Tieflings have cold resistance 5, electricity resistance 5, and fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
 - Skilled: +2 racial bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 - Spell-Like Ability: Tieflings can use _[[rangoric-srd/spells/Darkness|darkness]]_ once per day as a spell-like ability (caster level equal to the tiefling's character level).
-- Fiendish Resistance: Tieflings have cold resistance 5, electricity resistance 5, and fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
 - Fiendish Sorcery: Tiefling [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Abyssal Bloodline|Abyssal]] or [[rangoric-srd/class-options/bloodlines/Infernal Bloodline|Infernal]] bloodline treat their Charisma score as 2 points higher for all sorcerer class abilities.
 
 Languages:

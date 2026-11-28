@@ -12,17 +12,15 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^halfling|halfling]])
 Size: [[rangoric-srd/races/PC Races#Small Characters|Small]]
 Base Speed: 20ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Wisdom, -2 Strength
+Racial Traits:
 
-- +2 Dexterity
-- +2 Wisdom
-- -2 Strength
 - Fearless: +2 racial bonus on all defenses against fear. This bonus stacks with the bonus granted by halfling luck.
 - Halfling Luck: +1 racial bonus on all defenses.
-- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
-- Sure-Footed: +2 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 - +1 racial bonus on attack rolls with thrown weapons and slings.
 - Weapon Familiarity: Halflings are proficient with slings and treat any weapon with the word “halfling” in its name as a martial weapon.
+- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- Sure-Footed: +2 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 Languages:
 

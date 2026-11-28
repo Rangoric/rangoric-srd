@@ -12,13 +12,11 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoid]])
 Size: [[rangoric-srd/races/PC Races#Small Characters|Small]]
 Base Speed: 30ft
-Perks:
+Ability Scores: +4 Dexterity, -2 Strength, -2 Charisma
+Racial Traits:
 
-- +4 Dexterity
-- -2 Strength
-- -2 Charisma
-- Fast: Goblins are fast for their size, and have a base speed of 30 feet.
 - Darkvision: Goblins can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- Fast: Goblins are fast for their size, and have a base speed of 30 feet.
 - Skilled: +4 racial bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 Languages:

@@ -12,12 +12,9 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +4 Strength, -2 Intelligence, -2 Wisdom, -2 Charisma
+Racial Traits:
 
-- +4 Strength
-- -2 Intelligence
-- -2 Wisdom
-- -2 Charisma
 - Darkvision: Orcs can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Light Sensitivity: Orcs have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
 - Ferocity: Orcs have [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], so they stay conscious and keep fighting when their hit points fall below 0. ^orc-ferocity

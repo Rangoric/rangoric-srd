@@ -12,10 +12,9 @@ tags: [rangoric, rangoric/race]
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoid]])
 Size: Medium
 Base Speed: 30ft
-Perks:
+Ability Scores: +2 Dexterity, +2 Constitution
+Racial Traits:
 
-- +2 Dexterity
-- +2 Constitution
 - Darkvision: Hobgoblins can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Sneaky: +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
