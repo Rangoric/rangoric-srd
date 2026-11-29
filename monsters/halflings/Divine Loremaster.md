@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 18, Ref 17, Will 24 (+2 vs. fear)
 - **Abilities**: Str 6, Dex 14, Con 10, Int 17, Wis 16, Cha 15
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3 (–1 when jumping), [[rangoric-srd/skills/Arcana|Arcana]] +4, [[rangoric-srd/skills/Athletics|Athletics]] –1, [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +6, [[rangoric-srd/skills/Engineering|Engineering]] +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Nature|Nature]] +4, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +11, [[rangoric-srd/skills/Society|Society]] +9, [[rangoric-srd/skills/Theology|Theology]] +19
+- **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Empower Spell|Empower Spell]], [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Knowledge \[religion\])
 - **Environment**: Warm plains
 - **Organization**: Solitary, or with other halflings (see [[rangoric-srd/monsters/halflings/Halfling|Halfling]])

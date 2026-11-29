@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 19, Ref 14, Will 20
 - **Abilities**: Str 14, Dex 10, Con 14, Int 10, Wis 16, Cha 16
 - **Skills**: [[rangoric-srd/skills/Medicine|Medicine]] +15, [[rangoric-srd/skills/Mysticism|Mysticism]] +12, [[rangoric-srd/skills/Stealth|Stealth]] –2, [[rangoric-srd/skills/Theology|Theology]] +12
+- **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Armor Proficiency (Heavy)|Armor Proficiency (Heavy)]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Improved Channel|Improved Channel]], [[rangoric-srd/feats/Selective Channeling|Selective Channeling]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (morningstar)
 - **Environment**: Temperate hills
 - **Organization**: Solitary, or with other hobgoblins (see [[rangoric-srd/monsters/hobgoblins/Hobgoblin|Hobgoblin]])

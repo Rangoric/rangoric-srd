@@ -18,8 +18,8 @@ special-attacks: "Claws (2, 1d4+1 plus 1d6 electricity, treated as magic weapons
 special-qualities: "See invisibility, bloodline arcana (electricity spells deal +1 damage per die), resistance to electricity 10"
 defenses: "Fort 20, Ref 20, Will 19"
 abilities: "Str 12, Dex 14, Con 18, Int 10, Wis 8, Cha 21"
-skills: "Acrobatics +10, Arcana +7, Deception +12, Intimidation +20, Linguistics +1, Mysticism +7, Perception +11"
-skill-ranks: "Acrobatics 5, Arcana 4, Deception 4, Intimidation 12, Linguistics 1, Mysticism 4, Perception 9"
+skills: "Acrobatics +10, Arcana +7, Deception +12, Intimidation +20, Linguistics +13, Mysticism +7, Perception +11"
+skill-ranks: "Acrobatics 5, Arcana 4, Deception 4, Intimidation 12, Linguistics 13, Mysticism 4, Perception 9"
 feats: "Combat Casting, Dodge, Eschew Materials, Greater Spell Focus (evocation), Improved Initiative, Lightning Reflexes, Maximize Spell, Mobility, Quick Draw, Spell Focus (evocation), Toughness"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: _[[rangoric-srd/spells/See Invisibility|See invisibility]]_, [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|bloodline arcana]] (electricity spells deal +1 damage per die), [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 10
 - **Defenses**: Fort 20, Ref 20, Will 19
 - **Abilities**: Str 12, Dex 14, Con 18, Int 10, Wis 8, Cha 21
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Arcana|Arcana]] +7, [[rangoric-srd/skills/Deception|Deception]] +12, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Linguistics|Linguistics]] +1, [[rangoric-srd/skills/Mysticism|Mysticism]] +7, [[rangoric-srd/skills/Perception|Perception]] +11
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Arcana|Arcana]] +7, [[rangoric-srd/skills/Deception|Deception]] +12, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Linguistics|Linguistics]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +7, [[rangoric-srd/skills/Perception|Perception]] +11
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Greater Spell Focus|Greater Spell Focus]] (evocation), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Maximize Spell|Maximize Spell]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (evocation), [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 An azure bolt sorcerer is a [[rangoric-srd/monsters/humans/Human|human]] with 13 levels of [[rangoric-srd/classes/Sorcerer|sorcerer]]. An azure bolt sorcererbelieves she is smarter than she actually is, and spins wild schemes to make herself feel important.
 
-An azure bolt sorcerer speaks Common and Draconic.
+An azure bolt sorcerer speaks Common, Draconic, Goblin, Sahuagin, Aklo, Maenad, Xeph, Garuda, Boggard, Orc, Strix, Abyssal, Ignan, and Drow Sign Language.
 
 ### Combat
 

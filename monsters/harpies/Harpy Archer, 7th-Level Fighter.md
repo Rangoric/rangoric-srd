@@ -18,8 +18,8 @@ special-attacks: "Captivating song"
 special-qualities: "Darkvision 60 ft."
 defenses: "Fort 21, Ref 24, Will 21"
 abilities: "Str 12, Dex 20, Con 14, Int 6, Wis 11, Cha 19"
-skills: "Deception +15, Intimidation +8, Perception +13, Performance (oratory) +13"
-skill-ranks: "Deception 4, Intimidation 1, Perception 3, Performance (oratory) 6"
+skills: "Deception +15, Intimidation +8, Perception +13, Performance (oratory) +21"
+skill-ranks: "Deception 4, Intimidation 1, Perception 3, Performance (oratory) 14"
 feats: "Improved Critical (composite longbow), Improved Initiative, Iron Will, Manyshot, Point Blank Shot, Rapid Shot, Skill Focus (Perception), Weapon Focus (composite longbow), Weapon Specialization (composite longbow)"
 environment: "Temperate marshes"
 organization: "Solitary"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Darkvision 60 ft.
 - **Defenses**: Fort 21, Ref 24, Will 21
 - **Abilities**: Str 12, Dex 20, Con 14, Int 6, Wis 11, Cha 19
-- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Performance|Performance]] (oratory) +13
+- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Performance|Performance]] (oratory) +21
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Improved Critical|Improved Critical]] (composite longbow), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Manyshot|Manyshot]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (composite longbow), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (composite longbow)
 - **Environment**: Temperate marshes
 - **Organization**: Solitary

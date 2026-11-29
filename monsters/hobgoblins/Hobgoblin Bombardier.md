@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 19, Ref 20, Will 12
 - **Abilities**: Str 12, Dex 18, Con 16, Int 14, Wis 10, Cha 8
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +15, [[rangoric-srd/skills/Arcana|Arcana]] +11, [[rangoric-srd/skills/Emulation|Emulation]] +6, [[rangoric-srd/skills/Engineering|Engineering]] +8, [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Mysticism|Mysticism]] +13, [[rangoric-srd/skills/Nature|Nature]] +11, [[rangoric-srd/skills/Perception|Perception]] +16
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Throw Anything|Throw Anything]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bomb)
 - **Environment**: Temperate hills
 - **Organization**: Solitary, or with other hobgoblins (see [[rangoric-srd/monsters/hobgoblins/Hobgoblin|Hobgoblin]])

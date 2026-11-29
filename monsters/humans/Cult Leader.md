@@ -17,8 +17,8 @@ special-attacks: "Channel negative energy 5/day (+5 vs Will, 5d6), scythe of evi
 special-qualities: "Evasion, aura, healer's blessing, rogue talent (combat trick), trapfinding, finesse training"
 defenses: "Fort 20, Ref 19, Will 23"
 abilities: "Str 12, Dex 14, Con 14, Int 8, Wis 21, Cha 10"
-skills: "Deception +5, Linguistics +5, Medicine +10, Mysticism +10, Perception +10, Persuasion +5, Background (any one profession) +7, Sense Motive +10, Society +3, Theology +10"
-skill-ranks: "Deception 2, Linguistics 3, Medicine 2, Mysticism 8, Perception 2, Persuasion 2, Background (any one profession) 8, Sense Motive 2, Society 1, Theology 8"
+skills: "Deception +5, Linguistics +14, Medicine +10, Mysticism +10, Perception +10, Persuasion +5, Background (any one profession) +10, Sense Motive +10, Society +3, Theology +10"
+skill-ranks: "Deception 2, Linguistics 12, Medicine 2, Mysticism 8, Perception 2, Persuasion 2, Background (any one profession) 11, Sense Motive 2, Society 1, Theology 8"
 feats: "Channel Smite, Combat Casting, Command Undead, Craft Magic Arms and Armor, Craft Wondrous Item, Extra Channel, Forge Ring, Vital Strike"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Rogue#^rogue-evasion|Evasion]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/class-options/domains/Healing Domain|healer's blessing]], [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] ([[rangoric-srd/class-options/rogue-talents/Combat Trick (Rogue Talent)|combat trick]]), [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]], [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]]
 - **Defenses**: Fort 20, Ref 19, Will 23
 - **Abilities**: Str 12, Dex 14, Con 14, Int 8, Wis 21, Cha 10
-- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +5, [[rangoric-srd/skills/Linguistics|Linguistics]] +5, [[rangoric-srd/skills/Medicine|Medicine]] +10, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Persuasion|Persuasion]] +5, [[rangoric-srd/skills/Background|Background]] (any one profession) +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Society|Society]] +3, [[rangoric-srd/skills/Theology|Theology]] +10
+- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +5, [[rangoric-srd/skills/Linguistics|Linguistics]] +14, [[rangoric-srd/skills/Medicine|Medicine]] +10, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Persuasion|Persuasion]] +5, [[rangoric-srd/skills/Background|Background]] (any one profession) +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Society|Society]] +3, [[rangoric-srd/skills/Theology|Theology]] +10
 - **Feats**: [[rangoric-srd/feats/Channel Smite|Channel Smite]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], [[rangoric-srd/feats/Extra Channel|Extra Channel]], [[rangoric-srd/feats/Forge Ring|Forge Ring]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -60,7 +60,7 @@ tags: [rangoric, rangoric/monster]
 
 A cult leader is a [[rangoric-srd/monsters/humans/Human|human]] with 10 levels of [[rangoric-srd/classes/Cleric|cleric]] and 2 levels of [[rangoric-srd/classes/Rogue|rogue]].
 
-A cult leader speaks Abyssal, Common, Infernal, and Terran.
+A cult leader speaks Abyssal, Common, Infernal, Terran, Goblin, Aquan, Shadow, Garuda, Aklo, Vanaran, Yithian, Ignan, and Fae.
 
 ### Combat
 

@@ -18,8 +18,8 @@ special-attacks: "Rage (11 rounds/day), rage powers (superstition +3, surprise a
 special-qualities: "Trap sense +1, uncanny dodge, fast movement"
 defenses: "Fort 18, Ref 15, Will 15 (+3 vs. spells and spell-like or supernatural abilities, +2 vs. fear)"
 abilities: "Str 18, Dex 16, Con 17, Int 10, Wis 12, Cha 10"
-skills: "Acrobatics +11, Animal Handling +9, Fieldcraft +5, Perception +10, Stealth +12"
-skill-ranks: "Acrobatics 5, Animal Handling 3, Fieldcraft 1, Perception 6, Stealth 3"
+skills: "Acrobatics +11, Animal Handling +10, Fieldcraft +5, Perception +10, Stealth +12"
+skill-ranks: "Acrobatics 5, Animal Handling 4, Fieldcraft 1, Perception 6, Stealth 3"
 feats: "Deadly Aim, Weapon Focus (halfling sling staff)"
 environment: "Warm plains"
 organization: "Solitary, or with other halflings (see Halfling)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|Trap sense]] +1, [[rangoric-srd/classes/Barbarian#^barbarian-uncanny-dodge|uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]]
 - **Defenses**: Fort 18, Ref 15, Will 15 (+3 vs. spells and spell-like or supernatural abilities, +2 vs. fear)
 - **Abilities**: Str 18, Dex 16, Con 17, Int 10, Wis 12, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +9, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (halfling sling staff)
 - **Environment**: Warm plains
 - **Organization**: Solitary, or with other halflings (see [[rangoric-srd/monsters/halflings/Halfling|Halfling]])

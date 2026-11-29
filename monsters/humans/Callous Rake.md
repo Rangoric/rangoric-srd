@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 11, Will 12
 - **Abilities**: Str 17, Dex 12, Con 13, Int 8, Wis 10, Cha 14
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

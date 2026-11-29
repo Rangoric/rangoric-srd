@@ -18,8 +18,8 @@ special-attacks: "Bardic performance 24 rounds/day (move action; countersong, di
 special-qualities: "Misdirection, bardic knowledge +4, lore master 1/day, versatile performance (keyboard, oratory)"
 defenses: "Fort 13, Ref 17, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 8, Dex 12, Con 10, Int 14, Wis 14, Cha 18"
-skills: "Appraise +10, Arcana +15, Deception +14, Dungeoneering +10, Emulation +18, Engineering +10, Intimidation +10, Linguistics +8, Mysticism +14, Nature +10, Perception +9, Performance (keyboard instruments) +17, Performance (oratory) +24, Background (educator) +6, Sense Motive +9, Society +18, Stealth +13, Theology +13"
-skill-ranks: "Appraise 5, Arcana 10, Deception 7, Dungeoneering 5, Emulation 11, Engineering 5, Intimidation 3, Linguistics 3, Mysticism 9, Nature 5, Perception 4, Performance (keyboard instruments) 9, Performance (oratory) 16, Background (educator) 1, Sense Motive 4, Society 13, Stealth 9, Theology 8"
+skills: "Appraise +14, Arcana +15, Deception +14, Dungeoneering +10, Emulation +18, Engineering +10, Intimidation +10, Linguistics +13, Mysticism +14, Nature +10, Perception +9, Performance (keyboard instruments) +17, Performance (oratory) +24, Background (educator) +6, Sense Motive +9, Society +18, Stealth +13, Theology +13"
+skill-ranks: "Appraise 9, Arcana 10, Deception 7, Dungeoneering 5, Emulation 11, Engineering 5, Intimidation 3, Linguistics 8, Mysticism 9, Nature 5, Perception 4, Performance (keyboard instruments) 9, Performance (oratory) 16, Background (educator) 1, Sense Motive 4, Society 13, Stealth 9, Theology 8"
 feats: "Arcane Strike, Catch Off-Guard, Scribe Scroll, Silent Spell, Skill Focus (Performance [oratory]), Still Spell"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: _[[rangoric-srd/spells/Misdirection|Misdirection]]_, [[rangoric-srd/classes/Bard|bardic knowledge]] +4, [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (keyboard, oratory)
 - **Defenses**: Fort 13, Ref 17, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 8, Dex 12, Con 10, Int 14, Wis 14, Cha 18
-- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +10, [[rangoric-srd/skills/Arcana|Arcana]] +15, [[rangoric-srd/skills/Deception|Deception]] +14, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +10, [[rangoric-srd/skills/Emulation|Emulation]] +18, [[rangoric-srd/skills/Engineering|Engineering]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Linguistics|Linguistics]] +8, [[rangoric-srd/skills/Mysticism|Mysticism]] +14, [[rangoric-srd/skills/Nature|Nature]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Performance|Performance]] (keyboard instruments) +17, [[rangoric-srd/skills/Performance|Performance]] (oratory) +24, [[rangoric-srd/skills/Background|Background]] (educator) +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Society|Society]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +13, [[rangoric-srd/skills/Theology|Theology]] +13
+- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +14, [[rangoric-srd/skills/Arcana|Arcana]] +15, [[rangoric-srd/skills/Deception|Deception]] +14, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +10, [[rangoric-srd/skills/Emulation|Emulation]] +18, [[rangoric-srd/skills/Engineering|Engineering]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Linguistics|Linguistics]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +14, [[rangoric-srd/skills/Nature|Nature]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Performance|Performance]] (keyboard instruments) +17, [[rangoric-srd/skills/Performance|Performance]] (oratory) +24, [[rangoric-srd/skills/Background|Background]] (educator) +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Society|Society]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +13, [[rangoric-srd/skills/Theology|Theology]] +13
 - **Feats**: [[rangoric-srd/feats/Arcane Strike|Arcane Strike]], [[rangoric-srd/feats/Catch Off-Guard|Catch Off-Guard]], [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]], [[rangoric-srd/feats/Silent Spell|Silent Spell]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Performance \[oratory\]), [[rangoric-srd/feats/Still Spell|Still Spell]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -61,7 +61,7 @@ tags: [rangoric, rangoric/monster]
 
 A cruel instructor is a [[rangoric-srd/monsters/humans/Human|human]] with 9 levels of [[rangoric-srd/classes/Bard|bard]]. Cruel instructors teach great knowledge, but in the most belittling manner.
 
-A cruel instructor speaks Abyssal, Celestial, Common, Elven, Draconic, and Dwarven.
+A cruel instructor speaks Abyssal, Celestial, Common, Elven, Draconic, Dwarven, Goblin, Gnome, Sahuagin, Undercommon, and Vishkanya.
 
 ### Combat
 

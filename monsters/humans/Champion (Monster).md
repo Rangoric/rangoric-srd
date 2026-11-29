@@ -17,8 +17,8 @@ special-attacks: "Rage (14 rounds/day), rage powers (intimidating glare, strengt
 special-qualities: "Bravery +1, improved uncanny dodge, trap sense +1, armor training 1, fast movement"
 defenses: "Fort 22, Ref 14, Will 14 (+1 vs. fear)"
 abilities: "Str 22, Dex 14, Con 18, Int 8, Wis 10, Cha 12"
-skills: "Acrobatics +13, Animal Handling +5, Athletics +10 (+14 jumping), Fieldcraft +5, Intimidation +18 (+20 when raging), Perception +4"
-skill-ranks: "Acrobatics 8, Animal Handling 1, Athletics 1, Fieldcraft 2, Intimidation 14, Perception 1"
+skills: "Acrobatics +13, Animal Handling +14, Athletics +10 (+14 jumping), Fieldcraft +5, Intimidation +18 (+20 when raging), Perception +4"
+skill-ranks: "Acrobatics 8, Animal Handling 10, Athletics 1, Fieldcraft 2, Intimidation 14, Perception 1"
 feats: "Dazzling Display, Greater Sunder, Improved Critical (greatsword), Improved Sunder, Intimidating Prowess, Power Attack, Shatter Defenses, Weapon Focus (greatsword), Weapon Specialization (greatsword)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +1, [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]]
 - **Defenses**: Fort 22, Ref 14, Will 14 (+1 vs. fear)
 - **Abilities**: Str 22, Dex 14, Con 18, Int 8, Wis 10, Cha 12
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+14 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +18 (+20 when raging), [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+14 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +18 (+20 when raging), [[rangoric-srd/skills/Perception|Perception]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Greater Sunder|Greater Sunder]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (greatsword), [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Shatter Defenses|Shatter Defenses]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greatsword), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (greatsword)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

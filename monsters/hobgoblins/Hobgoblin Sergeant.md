@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., bravery +1, armor training 1"
 defenses: "Fort 16, Ref 13, Will 13 (+1 vs. fear)"
 abilities: "Str 15, Dex 14, Con 16, Int 13, Wis 10, Cha 8"
-skills: "Animal Handling +7, Athletics +7, Intimidation +4, Perception +2, Stealth +7"
-skill-ranks: "Animal Handling 2, Athletics 2, Intimidation 2, Perception 2, Stealth 2"
+skills: "Animal Handling +8, Athletics +7, Intimidation +4, Perception +2, Stealth +7"
+skill-ranks: "Animal Handling 3, Athletics 2, Intimidation 2, Perception 2, Stealth 2"
 feats: "Cleave, Iron Will, Motivated March, Power Attack"
 environment: "Temperate hills"
 organization: "Solitary, or with other hobgoblins (see Hobgoblin)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1
 - **Defenses**: Fort 16, Ref 13, Will 13 (+1 vs. fear)
 - **Abilities**: Str 15, Dex 14, Con 16, Int 13, Wis 10, Cha 8
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Motivated March|Motivated March]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate hills
 - **Organization**: Solitary, or with other hobgoblins (see [[rangoric-srd/monsters/hobgoblins/Hobgoblin|Hobgoblin]])

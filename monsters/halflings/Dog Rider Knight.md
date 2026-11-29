@@ -18,8 +18,8 @@ special-attacks: "Channel positive energy (+6 vs Will, 4d6), smite evil 3/day (+
 special-qualities: "Aura of courage (10 ft.), aura, code of conduct, divine bond (weapon +1, 1/day), lay on hands (3d6, 6/day), mercies (dazed, shaken), immunity to disease and fear, special mount, remove disease 1/week"
 defenses: "Fort 20, Ref 18, Will 18 (+2 vs. fear)"
 abilities: "Str 18, Dex 14, Con 13, Int 10, Wis 8, Cha 16"
-skills: "Acrobatics +0 (–4 when jumping), Animal Handling +8 (+10 to stay in the saddle), Athletics +2, Fieldcraft +1, Medicine +7, Perception +5"
-skill-ranks: "Acrobatics 0, Animal Handling 3, Athletics 0, Fieldcraft 2, Medicine 5, Perception 3"
+skills: "Acrobatics +0 (–4 when jumping), Animal Handling +12 (+14 to stay in the saddle), Athletics +2, Fieldcraft +1, Medicine +7, Perception +5"
+skill-ranks: "Acrobatics 0, Animal Handling 7, Athletics 0, Fieldcraft 2, Medicine 5, Perception 3"
 feats: "Mounted Combat, Ride-By Attack, Toughness, Weapon Focus (lance)"
 environment: "Warm plains"
 organization: "Solitary, or with other halflings (see Halfling)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] (10 ft.), [[rangoric-srd/classes/Paladin|aura]], [[rangoric-srd/classes/Paladin#^paladin-code-of-conudct|code of conduct]], [[rangoric-srd/classes/Paladin#^paladin-divine-bond|divine bond]] (weapon +1, 1/day), [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (3d6, 6/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercies]] ([[rangoric-srd/class-options/mercies/Dazed (Mercy)|dazed]], [[rangoric-srd/class-options/mercies/Shaken (Mercy)|shaken]]), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and fear, [[rangoric-srd/classes/Paladin#^paladin-special-mount|special mount]], [[rangoric-srd/classes/Paladin#^paladin-remove-disease|remove disease]] 1/week
 - **Defenses**: Fort 20, Ref 18, Will 18 (+2 vs. fear)
 - **Abilities**: Str 18, Dex 14, Con 13, Int 10, Wis 8, Cha 16
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +0 (–4 when jumping), [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8 (+10 to stay in the saddle), [[rangoric-srd/skills/Athletics|Athletics]] +2, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +1, [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +0 (–4 when jumping), [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12 (+14 to stay in the saddle), [[rangoric-srd/skills/Athletics|Athletics]] +2, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +1, [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (lance)
 - **Environment**: Warm plains
 - **Organization**: Solitary, or with other halflings (see [[rangoric-srd/monsters/halflings/Halfling|Halfling]])

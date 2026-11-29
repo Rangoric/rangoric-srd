@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 12, Will 9
 - **Abilities**: Str 13, Dex 14, Con 11, Int 10, Wis 8, Cha 9
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +2
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

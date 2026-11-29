@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "—"
 defenses: "Fort 10, Ref 11, Will 9"
 abilities: "Str 10, Dex 12, Con 11, Int 10, Wis 9, Cha 13"
-skills: "Perception +4, Performance (dance) +6, Background (barmaid) +5, Background (cook) +7, Sleight of Hand +2"
-skill-ranks: "Perception 2, Performance (dance) 3, Background (barmaid) 1, Background (cook) 3, Sleight of Hand 1"
+skills: "Perception +4, Performance (dance) +6, Background (barmaid) +6, Background (cook) +7, Sleight of Hand +2"
+skill-ranks: "Perception 2, Performance (dance) 3, Background (barmaid) 2, Background (cook) 3, Sleight of Hand 1"
 feats: "Catch Off-Guard, Throw Anything"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: —
 - **Defenses**: Fort 10, Ref 11, Will 9
 - **Abilities**: Str 10, Dex 12, Con 11, Int 10, Wis 9, Cha 13
-- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Performance|Performance]] (dance) +6, [[rangoric-srd/skills/Background|Background]] (barmaid) +5, [[rangoric-srd/skills/Background|Background]] (cook) +7, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +2
+- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Performance|Performance]] (dance) +6, [[rangoric-srd/skills/Background|Background]] (barmaid) +6, [[rangoric-srd/skills/Background|Background]] (cook) +7, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Catch Off-Guard|Catch Off-Guard]], [[rangoric-srd/feats/Throw Anything|Throw Anything]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

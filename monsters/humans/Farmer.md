@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 10, Will 13
 - **Abilities**: Str 11, Dex 10, Con 12, Int 10, Wis 13, Cha 9
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Background|Background]] (carpentry) +5, [[rangoric-srd/skills/Medicine|Medicine]] +5, [[rangoric-srd/skills/Nature|Nature]] +4, [[rangoric-srd/skills/Background|Background]] (farmer) +11, [[rangoric-srd/skills/Society|Society]] +4
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Animal Handling, Background \[farmer\])
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
