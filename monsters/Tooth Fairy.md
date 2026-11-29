@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 9, Ref 15, Will 15
 - **Abilities**: Str 5, Dex 14, Con 9, Int 8, Wis 15, Cha 14
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Athletics|Athletics]] –3 (–16 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Improved Steal|Improved Steal]], [[rangoric-srd/feats/Greater Steal|Greater Steal]]
 - **Environment**: Any urban or plains
 - **Organization**: Solitary, pair, or gang (3–12)

@@ -49,6 +49,7 @@ Special Qualities: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 200
 Defenses: Fort 29, Ref 39, Will 39      
 Abilities: Str 10, Dex 30, Con -, Int 14, Wis 30, Cha 30      
 Skills: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +76, [[rangoric-srd/skills/Perception|Perception]] +86, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +86, [[rangoric-srd/skills/Stealth|Stealth]] +86     
+Unassigned Flavor Skill Points: 57     
 Feats: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Sense Motive), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Skill Focus|Skill Focus]] ([[rangoric-srd/skills/Fieldcraft|Fieldcraft]]), [[rangoric-srd/feats/Track|Track]]     
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Epic Prowess|Epic Prowess]] (x3), [[rangoric-srd/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Perception|Perception]]), [[rangoric-srd/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Sense Motive|Sense Motive]]), [[rangoric-srd/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Stealth|Stealth]]), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x5), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]     
 Climate/Terrain: Any      

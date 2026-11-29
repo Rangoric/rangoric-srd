@@ -50,6 +50,7 @@ Full **Attack:** +4 melee touch (eat thoughts)   
 **Defenses:** Fort 11, Ref 15, Will 14     
 **Abilities:** Str 12, Dex 18, Con 11, Int 7, Wis 12, Cha 14     
 **Skills:** [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +12     
+**Unassigned Flavor Skill Points:** 3     
 **Feats:** [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)     
 **Environment:** Ethereal Plane     
 **Organization:** Solitary or group (1-3)     

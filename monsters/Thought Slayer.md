@@ -50,6 +50,7 @@ Full **Attack:** Bite +17 melee (3d6+12)   
 **Defenses:** Fort 21, Ref 15, Will 20     
 **Abilities:** Str 26, Dex 13, Con 21, Int 7, Wis 12, Cha 15     
 **Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +20 (+28 jumping), [[rangoric-srd/skills/Perception|Perception]] +12     
+**Unassigned Flavor Skill Points:** 14     
 **Feats:** [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)         
 **Environment:** Ethereal Plane     
 **Organization:** Solitary or pack (2-4)     

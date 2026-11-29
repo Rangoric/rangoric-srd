@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 11, Will 12
 - **Abilities**: Str 25, Dex 13, Con 18, Int 8, Wis 10, Cha 6
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Improved Grapple|Improved Grapple]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Tropical deserts
 - **Organization**: Solitary, band (2–8), or clan (9–20)

@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 12, Will 10
 - **Abilities**: Str 11, Dex 14, Con 12, Int 8, Wis 11, Cha 11
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +10 (+18 in vegetation)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any underground
 - **Organization**: Solitary, gang (2–6), or tribe (7–30 plus 1 chieftain)

@@ -49,6 +49,7 @@ Special Qualities: [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/ep
 Defenses: Fort 39, Ref 31, Will 48      
 Abilities: Str 34, Dex 25, Con 36, Int 14, Wis 40, Cha 44      
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +57 (+65 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +52, [[rangoric-srd/skills/Nature|Nature]] +37, [[rangoric-srd/skills/Perception|Perception]] +54, [[rangoric-srd/skills/Stealth|Stealth]] +36     
+Unassigned Flavor Skill Points: 42     
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]],  [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (pincers), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (sting), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]],  [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (pincers), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (sting)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]]     
 Climate/Terrain: Any      

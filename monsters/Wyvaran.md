@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 12, Will 15
 - **Abilities**: Str 10, Dex 14, Con 13, Int 6, Wis 17, Cha 14
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –6, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Theology|Theology]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (shortspear)
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, wing (2–8), or flight (4–12)

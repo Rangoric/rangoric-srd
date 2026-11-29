@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 22, Will 20
 - **Abilities**: Str 26, Dex 15, Con 21, Int 12, Wis 16, Cha 13
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Knowledge|Knowledge]] +10, [[rangoric-srd/skills/Perception|Perception]] +23
+- **Unassigned Flavor Skill Points**: 17
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Wind Stance|Wind Stance]]
 - **Environment**: Any land
 - **Organization**: Solitary or gang (2–5)

@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 13, Will 12
 - **Abilities**: Str 1, Dex 12, Con 6, Int 1, Wis 15, Cha 4
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +21
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Temperate and warm forests; temperate marshes
 - **Organization**: Solitary, pair, knot (3–100), or swarm (10–100)

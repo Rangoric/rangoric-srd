@@ -50,6 +50,7 @@ Defenses: Fort 41, Ref 48, Will 32    
 Abilities: Str 32, Dex 48, Con 34, Int 14, Wis 32, Cha 19      
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +48 (+76 jumping), [[rangoric-srd/skills/Perception|Perception]] +48, [[rangoric-srd/skills/Stealth|Stealth]] +44     
 **Unspent Skill Points**: 34
+**Unassigned Flavor Skill Points**: 34
 Feats: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]     
 Epic Feats: [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x2), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (bite), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]],     
 Climate/Terrain: Any temperate or cold land      

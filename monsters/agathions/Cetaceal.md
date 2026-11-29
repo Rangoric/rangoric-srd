@@ -18,8 +18,8 @@ special-attacks: "Shockwave, push (tail slap, 10 ft.), spell-like abilities"
 special-qualities: "Blindsense 60 ft., darkvision 60 ft., low-light vision, regeneration 5 (evil weapons and spells), protective aura (20 ft.), amphibious, lay on hands (8d6, 11/day, as a 17th-level paladin), damage reduction 10/evil and silver, immunity to cold, electricity and petrification, resistance to sonic 10, spell resistance 26"
 defenses: "Fort 27, Ref 26, Will 19"
 abilities: "Str 29, Dex 19, Con 24, Int 14, Wis 18, Cha 17"
-skills: "Animal Handling +14, Arcana +22, Athletics +17, Medicine +21, Nature +19, Perception +28, Persuasion +12, Sense Motive +24, Stealth +24, Theology +22"
-skill-ranks: "Animal Handling 8, Arcana 17, Athletics 5, Medicine 14, Nature 14, Perception 17, Persuasion 6, Sense Motive 17, Stealth 17, Theology 17"
+skills: "Animal Handling +23, Arcana +22, Athletics +17, Medicine +21, Nature +19, Perception +28, Persuasion +12, Sense Motive +24, Stealth +24, Theology +22"
+skill-ranks: "Animal Handling 17, Arcana 17, Athletics 5, Medicine 14, Nature 14, Perception 17, Persuasion 6, Sense Motive 17, Stealth 17, Theology 17"
 feats: "Combat Casting, Dodge, Improved Initiative, Lightning Reflexes, Mobility, Spell Penetration, Weapon Focus (shortspear, tail slap), Wind Stance"
 environment: "Any water (a neutral good-aligned plane: Nirvana)"
 organization: "Solitary, pair, or pod (3–6)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (evil weapons and spells), [[rangoric-srd/monsters/abilities/Protective Aura|protective aura]] (20 ft.), [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], lay on hands (8d6, 11/day, as a 17th-level paladin), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/evil and silver, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, electricity and petrification, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to sonic 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 26
 - **Defenses**: Fort 27, Ref 26, Will 19
 - **Abilities**: Str 29, Dex 19, Con 24, Int 14, Wis 18, Cha 17
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Arcana|Arcana]] +22, [[rangoric-srd/skills/Athletics|Athletics]] +17, [[rangoric-srd/skills/Medicine|Medicine]] +21, [[rangoric-srd/skills/Nature|Nature]] +19, [[rangoric-srd/skills/Perception|Perception]] +28, [[rangoric-srd/skills/Persuasion|Persuasion]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +24, [[rangoric-srd/skills/Stealth|Stealth]] +24, [[rangoric-srd/skills/Theology|Theology]] +22
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +23, [[rangoric-srd/skills/Arcana|Arcana]] +22, [[rangoric-srd/skills/Athletics|Athletics]] +17, [[rangoric-srd/skills/Medicine|Medicine]] +21, [[rangoric-srd/skills/Nature|Nature]] +19, [[rangoric-srd/skills/Perception|Perception]] +28, [[rangoric-srd/skills/Persuasion|Persuasion]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +24, [[rangoric-srd/skills/Stealth|Stealth]] +24, [[rangoric-srd/skills/Theology|Theology]] +22
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spell Penetration|Spell Penetration]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (shortspear, tail slap), [[rangoric-srd/feats/Wind Stance|Wind Stance]]
 - **Environment**: Any water (a neutral good-aligned plane: [[rangoric-srd/rules/planes/Nirvana|Nirvana]])
 - **Organization**: Solitary, pair, or pod (3–6)

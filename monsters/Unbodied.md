@@ -51,6 +51,7 @@ Full **Attack:** Incorporeal touch +5 melee (1d6)   
 **Defenses:** Fort 12, Ref 15, Will 16     
 **Abilities:** Str -, Dex 13, Con 12, Int 15, Wis 14, Cha 15     
 **Skills:** [[rangoric-srd/skills/Deception|Deception]] +13\*, [[rangoric-srd/skills/Imitation|Imitation]] +13\*, [[rangoric-srd/skills/Intimidation|Intimidation]] +9, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Persuasion|Persuasion]] +2, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +2     
+**Unassigned Flavor Skill Points:** 4     
 **Feats:** [[rangoric-srd/feats/Overchannel|Overchannel]], [[rangoric-srd/feats/Wild Talent|Wild Talent]]     
 **Environment:** Any     
 **Organization:** Solitary or illumination (3-6)     
