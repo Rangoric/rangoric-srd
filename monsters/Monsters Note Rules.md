@@ -52,6 +52,7 @@ Headings, in order:
 1. `# (name)`
 
 - Regeneration names what stops it, as [[rangoric-srd/monsters/abilities/Regeneration|Regeneration]] says: “regeneration 5 (acid or fire)”.
+- A mindless creature (Int —) has skills: exactly one skill with ranks, equal to its Hit Dice, as [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^mindless|mindless creatures]] get.
 
 ## monster-ability
 

@@ -771,7 +771,7 @@ _Constitution_: Any living creature has at least 1 point of Constitution. A crea
 
 _Intelligence_: Any creature that can think, learn, or remember has at least 1 point of Intelligence. A creature with no Intelligence score is mindless, an automaton operating on simple instincts or programmed instructions. It has immunity to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects) and automatically fails Intelligence checks.
 
-Mindless creatures do not gain feats, although they may have bonus feats. They gain 1 skill point per Hit Die, all in one skill based on an ability score they have (usually [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Acrobatics|Acrobatics]], or [[rangoric-srd/skills/Stealth|Stealth]]), and may have racial skill bonuses as well. ^mindless
+Mindless creatures do not gain feats, although they may have bonus feats. They gain 1 skill point per Hit Die, all in one skill based on an ability score they have (usually [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Acrobatics|Acrobatics]], or [[rangoric-srd/skills/Stealth|Stealth]]), which counts as a class skill for them whatever their type. They may have racial skill bonuses as well, but a racial bonus on the skill they have ranks in (including the +8 from a climb or swim speed) is reduced by their ranks + 3, to no less than +4; a bonus of +4 or less isn't reduced. ^mindless
 
 _Wisdom_: Any creature that can perceive its environment in any fashion has at least 1 point of Wisdom. Anything with no Wisdom score is an object, not a creature. Anything without a Wisdom score also has no Charisma score.
 
