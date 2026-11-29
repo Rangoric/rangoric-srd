@@ -36,7 +36,7 @@ _Evocation \[Fire\]_
 
 Through this spell, the caster is able to spray his blood in a flaming stream to strike one target. The material component of this spell is the caster’s own blood, which is spilled in copious quantities.
 
-When the spell is cast, the caster determines how much temporary Constitution damage he is willing to suffer. For 1 point of temporary ability damage, the spell causes 1d6 hit points of damage to the target per level of the caster and for 2 points, the spell causes 1d8 hit points of damage per level of the caster. This spell may cause no more than 15 dice of damage in either case. For every point of temporary Constitution damage after the second the character voluntarily suffers when casting this spell, he may add one of the following to the spell’s effect:
+When the spell is cast, the caster determines how much Constitution damage he is willing to suffer. For 1 point of ability damage, the spell causes 1d6 hit points of damage to the target per level of the caster and for 2 points, the spell causes 1d8 hit points of damage per level of the caster. This spell may cause no more than 15 dice of damage in either case. For every point of Constitution damage after the second the character voluntarily suffers when casting this spell, he may add one of the following to the spell’s effect:
 
 - Increase the attack bonus by 3.
 
@@ -44,4 +44,4 @@ When the spell is cast, the caster determines how much temporary Constitution da
 
 - Change the descriptor to one of the following: acid, cold, electricity, force, or sonic.
 
-Each of the above may be selected more than once provided the Constitution cost is paid for separately each time. The temporary Constitution damage heals at the rate of one point per hour and this cannot be magically increased.
+Each of the above may be selected more than once provided the Constitution cost is paid for separately each time. The Constitution damage heals at the rate of one point per hour and this cannot be magically increased.

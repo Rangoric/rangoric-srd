@@ -74,7 +74,7 @@ _Wielding a Weapon Two-Handed_: When you deal damage with a weapon that you are 
 
 _Exception_: Extra damage dice over and above a weapon’s normal damage are never multiplied.
 
-**Ability Damage**: Certain creatures and magical effects can cause temporary ability damage (a reduction to an ability score).
+**Ability Damage**: Certain creatures and magical effects can cause ability damage (a temporary reduction to an ability score).
 
 ##### Armor Class
 

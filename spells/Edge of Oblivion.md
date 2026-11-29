@@ -32,4 +32,4 @@ _Enchantment_
 - **Defense**: Will, Fortitude (see text)
 - **Spell Resistance**: Yes
 
-This spell assaults the mind and body of the subject. The spell attacks both the subject’s Will and its Fortitude. If it hits the subject’s Will, Edge of Oblivion deals 1d6 permanent ability damage to the target’s Intelligence, Wisdom or Charisma, determined randomly. If it hits the subject’s Fortitude, Edge of Oblivion deals 1d6 permanent ability damage to the target’s Strength, Dexterity or Constitution, determined randomly. The caster is stunned for one round following the casting of this spell.
+This spell assaults the mind and body of the subject. The spell attacks both the subject’s Will and its Fortitude. If it hits the subject’s Will, Edge of Oblivion deals 1d6 points of [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|ability drain]] to the target’s Intelligence, Wisdom or Charisma, determined randomly. If it hits the subject’s Fortitude, Edge of Oblivion deals 1d6 points of ability drain to the target’s Strength, Dexterity or Constitution, determined randomly. The caster is stunned for one round following the casting of this spell.

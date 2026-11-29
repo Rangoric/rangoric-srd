@@ -23,7 +23,7 @@ The available charge effects are:
 - **1 charge**: A touch attack that creates a _[[rangoric-srd/spells/Cause Fear|cause fear]]_ effect, as the spell. It also attacks the target’s Will, its attack bonus your Charisma bonus, and a miss negates the effect.
 - **1 charge**: Deliver either the negative energy or _cause fear_ effect as a 30-foot ranged touch attack.
 - **1 charge**: Increase the attack bonus against Will for a negative energy or _cause fear_ effect by 5.
-- **2 charges**: A touch attack dealing 1d4 points of temporary Strength [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]].
+- **2 charges**: A touch attack dealing 1d4 points of Strength [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]].
 - **2 charges**: Project the damage or _cause fear_ effect as a 20-foot cone.
 - **3 charges**: Project the damage or _cause fear_ effect as a 10-foot-radius burst centered on you.
 

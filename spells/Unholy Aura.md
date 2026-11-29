@@ -43,6 +43,6 @@ Second, a warded creature gains spell resistance 25 against good spells and spel
 
 Third, the abjuration blocks possession and mental influence, just as protection from good does.
 
-Finally, if a good creature succeeds on a melee attack against a warded creature, the offending attacker takes 1d6 points of temporary Strength damage (vs Fortitude).
+Finally, if a good creature succeeds on a melee attack against a warded creature, the offending attacker takes 1d6 points of Strength damage (vs Fortitude).
 
 _Focus_: A tiny reliquary containing some sacred relic, such as a piece of parchment from an unholy text. The reliquary costs at least 500 gp.

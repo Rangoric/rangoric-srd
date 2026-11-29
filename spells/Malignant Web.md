@@ -15,4 +15,4 @@ _Conjuration_
 
 - **Level**: Sor/Wiz 7
 
-As _[[rangoric-srd/spells/Sinister Web|sinister web]]_, except that paralyzed creatures take one point of temporary Dexterity damage each round they are paralyzed. The Dexterity damage is also a nonmagical poison effect.
+As _[[rangoric-srd/spells/Sinister Web|sinister web]]_, except that paralyzed creatures take one point of Dexterity damage each round they are paralyzed. The Dexterity damage is also a nonmagical poison effect.

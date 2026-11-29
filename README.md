@@ -50,3 +50,5 @@ property a view can filter on. A list of notes that share none may stay written.
 No two links run together (`]][[`) in a note's text; "Check notes" flags it in the notes a change touches.
 
 Light comes in four levels, bright, normal, dim light and darkness ([Vision and Light](rules/Carrying,%20Movement,%20and%20Exploration.md#vision-and-light)), so no note but `unearthed-arcana/` says "shadowy illumination", "shadowy light", "clearly illuminates", "clear illumination", "dim illumination", "dimly illuminates", "bright illumination" or "clearly lit".
+
+Ability damage is always temporary ([Ability Damaged](rules/Special%20Abilities%20and%20Conditions.md)), so no note says "temporary Strength damage" (or another ability's), "temporary ability damage" or "permanent ability damage": it is "Strength damage", "ability damage" and ability drain.
