@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 13, Will 11
 - **Abilities**: Str 12, Dex 16, Con 11, Int 10, Wis 8, Cha 17
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +1, [[rangoric-srd/skills/Arcana|Arcana]] +4, [[rangoric-srd/skills/Mysticism|Mysticism]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]]
 - **Environment**: Temperate forests or jungles
 - **Organization**: Solitary, flight (2–6), or grove (2–12)

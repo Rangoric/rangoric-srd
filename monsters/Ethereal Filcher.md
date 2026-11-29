@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 15, Will 15
 - **Abilities**: Str 10, Dex 18, Con 11, Int 7, Wis 12, Cha 10
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +12
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Underground
 - **Organization**: Solitary

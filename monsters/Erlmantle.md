@@ -47,6 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 11, Will 9
 - **Abilities**: Str 13, Dex 12, Con 14, Int 3, Wis 8, Cha 11
 - **Skills**: —
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: —
 - **Environment**: Any forest or land
 - **Organization**: Solitary

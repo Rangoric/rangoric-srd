@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 22, Will 25
 - **Abilities**: Str 32, Dex 20, Con —, Int 9, Wis 11, Cha 21
 - **Skills**: [[rangoric-srd/skills/Imitation|Imitation]] +30, [[rangoric-srd/skills/Perception|Perception]] +25, [[rangoric-srd/skills/Stealth|Stealth]] +26
+- **Unassigned Flavor Skill Points**: 22
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Blinding Critical|Blinding Critical]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Stand Still|Stand Still]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Any land
 - **Organization**: Solitary or gang (2–4)

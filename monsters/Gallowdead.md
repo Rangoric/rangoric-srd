@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 23, Ref 22, Will 27
 - **Abilities**: Str 24, Dex 19, Con —, Int 11, Wis 16, Cha 21
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +34, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +28, [[rangoric-srd/skills/Intimidation|Intimidation]] +32
+- **Unassigned Flavor Skill Points**: 24
 - **Feats**: [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (spiked chain), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Step Up|Step Up]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (spiked chain)
 - **Environment**: Any
 - **Organization**: Solitary, pair, or plague (3–18)

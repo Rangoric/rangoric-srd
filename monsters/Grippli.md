@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 15, Will 11
 - **Abilities**: Str 12, Dex 17, Con 13, Int 12, Wis 12, Cha 8
 - **Skills**: (+15 in forests or marshes) Survival +7, [[rangoric-srd/skills/Acrobatics|Acrobatics]] +4, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Medicine|Medicine]] +5, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Fieldcraft)
 - **Environment**: Warm forests or marshes
 - **Organization**: Solitary, gang (2–5), pack (6–11), or tribe (21–30 plus 1 cleric leader of 3rd level)

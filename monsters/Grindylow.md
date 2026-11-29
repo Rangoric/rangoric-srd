@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 12, Will 12
 - **Abilities**: Str 12, Dex 14, Con 13, Int 9, Wis 10, Cha 9
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +14
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any water
 - **Organization**: Solitary, pair, gang (3–9), warband (10–16 with 1–2 octopus minions), or tribe (17–40 plus 1 ranger sergeant of 1st–3rd level per 20 members, 1 cleric or barbarian leader of 4th–8th level, 2–8 octopus pets, and 1–2 devilfish guardians)

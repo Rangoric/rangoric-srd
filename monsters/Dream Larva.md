@@ -54,6 +54,7 @@ Defenses: Fort 41, Ref 35, Will 39    
 Abilities: Str 42, Dex 17, Con 29, Int 16, Wis 24, Cha 36      
 Skills: [[rangoric-srd/skills/Arcana|Arcana]] +46, [[rangoric-srd/skills/Athletics|Athletics]] +59 (+79 jumping), [[rangoric-srd/skills/Background|Background]] (dreamweaving) +46, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +46, [[rangoric-srd/skills/Investigation|Investigation]] +46, [[rangoric-srd/skills/Perception|Perception]] +50, [[rangoric-srd/skills/Persuasion|Persuasion]] +58, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +50, [[rangoric-srd/skills/Stealth|Stealth]] +46     
 **Unspent Skill Points**: 80
+**Unassigned Flavor Skill Points**: 40
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (pincers), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (gore), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)      
 Epic Feats: [[rangoric-srd/feats/Epic Toughness|Epic Toughness]], [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (pincers), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw)     
 Climate/Terrain: Any      

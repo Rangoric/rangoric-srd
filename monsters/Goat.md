@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 13, Will 10
 - **Abilities**: Str 12, Dex 13, Con 12, Int 2, Wis 11, Cha 5
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +1, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+9 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +0 (+4 to find food)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Nimble Moves|Nimble Moves]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or herd (3–12)

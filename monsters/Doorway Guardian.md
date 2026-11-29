@@ -17,8 +17,8 @@ special-attacks: "Summon lesser jabberwock"
 special-qualities: "Bad luck of the fey, incorporeal traits, telepathy 150 ft., guardian qualities"
 defenses: "Fort 17, Ref 21, Will 26"
 abilities: "Str —, Dex 18, Con 17, Int 19, Wis 24, Cha 20"
-skills: "Deception +13, Escape Artist +12, Fieldcraft +19, Intimidation +15, Linguistics +10, Nature +13, Perception +22, Persuasion +14, Sense Motive +22, Stealth +2"
-skill-ranks: "Deception 5, Escape Artist 5, Fieldcraft 6, Intimidation 7, Linguistics 3, Nature 6, Perception 9, Persuasion 6, Sense Motive 9, Stealth 7"
+skills: "Deception +13, Escape Artist +12, Fieldcraft +19, Intimidation +15, Linguistics +31, Nature +13, Perception +22, Persuasion +14, Sense Motive +22, Stealth +2"
+skill-ranks: "Deception 5, Escape Artist 5, Fieldcraft 6, Intimidation 7, Linguistics 24, Nature 6, Perception 9, Persuasion 6, Sense Motive 9, Stealth 7"
 feats: "Skill Focus (Perception), Dodge, Flyby Attack, Iron Will, Skill Focus (Sense Motive), Skill Focus (Fieldcraft)"
 environment: "Any"
 organization: "Solitary"
@@ -46,7 +46,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Bad luck of the fey, incorporeal traits, telepathy 150 ft., guardian qualities
 - **Defenses**: Fort 17, Ref 21, Will 26
 - **Abilities**: Str —, Dex 18, Con 17, Int 19, Wis 24, Cha 20
-- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +12, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +19, [[rangoric-srd/skills/Intimidation|Intimidation]] +15, [[rangoric-srd/skills/Linguistics|Linguistics]] +10, [[rangoric-srd/skills/Nature|Nature]] +13, [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Persuasion|Persuasion]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +22, [[rangoric-srd/skills/Stealth|Stealth]] +2
+- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +12, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +19, [[rangoric-srd/skills/Intimidation|Intimidation]] +15, [[rangoric-srd/skills/Linguistics|Linguistics]] +31, [[rangoric-srd/skills/Nature|Nature]] +13, [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Persuasion|Persuasion]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +22, [[rangoric-srd/skills/Stealth|Stealth]] +2
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Sense Motive), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Fieldcraft)
 - **Environment**: Any
 - **Organization**: Solitary
