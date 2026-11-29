@@ -52,6 +52,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 15, Ref 15, Will 11 | | Fort 18, Ref 14, Will 11 |
 | **Abilities:** | Str 9, Dex 19, Con 12, Int 10, Wis 10, Cha 9 | | Str 21, Dex 17, Con 18, Int 10, Wis 10, Cha 9 |
 | **Skills:** | [[rangoric-srd/skills/Athletics\|Athletics]] +1, [[rangoric-srd/skills/Engineering\|Engineering]] +11, [[rangoric-srd/skills/Perception\|Perception]] +7, [[rangoric-srd/skills/Sleight of Hand\|Sleight of Hand]] +11, [[rangoric-srd/skills/Stealth\|Stealth]] +15 | | [[rangoric-srd/skills/Athletics\|Athletics]] +7, [[rangoric-srd/skills/Engineering\|Engineering]] +10, [[rangoric-srd/skills/Perception\|Perception]] +7, [[rangoric-srd/skills/Sleight of Hand\|Sleight of Hand]] +10, [[rangoric-srd/skills/Stealth\|Stealth]] +6 |
+| **Unassigned Flavor Skill Points:** | 4 | | 4 |
 | **Feats:** | [[rangoric-srd/feats/Combat Reflexes\|Combat Reflexes]], [[rangoric-srd/feats/Weapon Focus\|Weapon Focus]] (morningstar) | | — |
 | **Environment:** | Any hills or forests | | Any hills or forests |
 | **Organization:** | Solitary, pair, or mob (3–12) | | Solitary, pair, or mob (3–12) |

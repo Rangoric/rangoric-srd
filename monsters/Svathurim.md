@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 21, Ref 22, Will 21
 - **Abilities**: Str 29, Dex 17, Con 20, Int 10, Wis 14, Cha 11
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Athletics|Athletics]] +20 (+28 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +14, [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Perception|Perception]] +19
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Charge Through|Charge Through]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Greater Overrun|Greater Overrun]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Overrun|Improved Overrun]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Cold hills, mountains, or plains
 - **Organization**: Solitary, pair, war band (3–6), or clan (1–4 svathurim plus 2–12 frost giants)

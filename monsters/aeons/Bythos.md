@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 28, Ref 22, Will 30
 - **Abilities**: Str 22, Dex 19, Con 21, Int 24, Wis 28, Cha 21
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Arcana|Arcana]] +33, [[rangoric-srd/skills/Deception|Deception]] +26, [[rangoric-srd/skills/Emulation|Emulation]] +23, [[rangoric-srd/skills/Intimidation|Intimidation]] +26, [[rangoric-srd/skills/Medicine|Medicine]] +30, [[rangoric-srd/skills/Mysticism|Mysticism]] +28, [[rangoric-srd/skills/Nature|Nature]] +33, [[rangoric-srd/skills/Perception|Perception]] +30, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +30, [[rangoric-srd/skills/Society|Society]] +36, [[rangoric-srd/skills/Stealth|Stealth]] +21, [[rangoric-srd/skills/Theology|Theology]] +36
+- **Unassigned Flavor Skill Points**: 18
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Hover|Hover]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any (Outer Planes)
 - **Organization**: Solitary, pair, or tribunal (3 bythos)

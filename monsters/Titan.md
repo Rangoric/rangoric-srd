@@ -51,6 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 36, Ref 23, Will 31
 - **Abilities**: Str 43, Dex 12, Con 39, Int 21, Wis 28, Cha 24
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Athletics|Athletics]] +39 (+43 jumping), [[rangoric-srd/skills/Background|Background]] (any one craft) +28, [[rangoric-srd/skills/Deception|Deception]] +30, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +32 (+34 following tracks), [[rangoric-srd/skills/Imitation|Imitation]] +28 (+30 acting), [[rangoric-srd/skills/Intimidation|Intimidation]] +30, [[rangoric-srd/skills/Investigation|Investigation]] +28, [[rangoric-srd/skills/Knowledge|Knowledge skill]] (any one) +28, [[rangoric-srd/skills/Mysticism|Mysticism]] +28, [[rangoric-srd/skills/Perception|Perception]] +32, [[rangoric-srd/skills/Performance|Performance]] (oratory) +30, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +32
+- **Unassigned Flavor Skill Points**: 20
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (chain lightning)
 - **Environment**: A chaotic good-aligned plane
 - **Organization**: Solitary or pair

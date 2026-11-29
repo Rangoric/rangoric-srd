@@ -50,6 +50,7 @@ Full **Attack:** 4 claws +6 melee (1d6+1) and bite +1 melee (1d8) and horn +1 me
 **Defenses:** Fort 14, Ref 15, Will 17     
 **Abilities:** Str 13, Dex 17, Con 14, Int 7, Wis 12, Cha 14     
 **Skills:** [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Perception|Perception]] +11     
+**Unassigned Flavor Skill Points:** 8     
 **Feats:** [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)     
 **Environment:** Any     
 **Organization:** Solitary     

@@ -17,8 +17,8 @@ special-attacks: "Force bolt, spell-like abilities"
 special-qualities: "Darkvision 60 ft., detect magic, absorb force, damage reduction 5/magic"
 defenses: "Fort 17, Ref 18, Will 19"
 abilities: "Str 16, Dex 15, Con 17, Int 18, Wis 13, Cha 20"
-skills: "Appraise +12, Arcana +12, Deception +13, Emulation +9, Intimidation +16, Perception +8, Persuasion +12, Sense Motive +5, Society +12, Theology +12"
-skill-ranks: "Appraise 5, Arcana 5, Deception 5, Emulation 1, Intimidation 10, Perception 4, Persuasion 3, Sense Motive 1, Society 5, Theology 5"
+skills: "Appraise +15, Arcana +12, Deception +13, Emulation +9, Intimidation +16, Perception +8, Persuasion +12, Sense Motive +5, Society +12, Theology +12"
+skill-ranks: "Appraise 8, Arcana 5, Deception 5, Emulation 1, Intimidation 10, Perception 4, Persuasion 3, Sense Motive 1, Society 5, Theology 5"
 feats: "Deflect Arrows, Great Fortitude, Improved Initiative, Iron Will, Skill Focus (Persuasion)"
 environment: "Any land"
 organization: "Solitary, entourage (1 witchwyrd and 2–5 humanoid guards), or enclave (2–5 witchwyrds and 11–20 humanoid guards)"
@@ -47,7 +47,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., detect magic, [[rangoric-srd/monsters/abilities/Absorb Force|absorb force]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/magic
 - **Defenses**: Fort 17, Ref 18, Will 19
 - **Abilities**: Str 16, Dex 15, Con 17, Int 18, Wis 13, Cha 20
-- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +12, [[rangoric-srd/skills/Arcana|Arcana]] +12, [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Emulation|Emulation]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Persuasion|Persuasion]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Society|Society]] +12, [[rangoric-srd/skills/Theology|Theology]] +12
+- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +15, [[rangoric-srd/skills/Arcana|Arcana]] +12, [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Emulation|Emulation]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Persuasion|Persuasion]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Society|Society]] +12, [[rangoric-srd/skills/Theology|Theology]] +12
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Deflect Arrows|Deflect Arrows]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion)
 - **Environment**: Any land
 - **Organization**: Solitary, entourage (1 witchwyrd and 2–5 humanoid guards), or enclave (2–5 witchwyrds and 11–20 humanoid guards)

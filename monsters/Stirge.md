@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 16, Will 11
 - **Abilities**: Str 3, Dex 19, Con 10, Int 1, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate and warm swamps; warm marshes
 - **Organization**: Solitary, colony (2–4), flock (5–8), storm (9–14), or swarm (15–40)

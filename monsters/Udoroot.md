@@ -50,6 +50,7 @@ Full **Attack:** -   
 **Defenses:** Fort 18, Ref 14, Will 15     
 **Abilities:** Str -, Dex -, Con 16, Int 4, Wis 13, Cha 14     
 **Skills:** [[rangoric-srd/skills/Perception|Perception]] +10     
+**Unassigned Flavor Skill Points:** 6     
 **Feats:** [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]     
 **Environment:** Temperate forest     
 **Organization:** Solitary or patch (2-4)     

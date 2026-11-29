@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 15, Will 12
 - **Abilities**: Str 16, Dex 16, Con —, Int 1, Wis 11, Cha 1
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +8
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword, shortsword)
 - **Environment**: Any
 - **Organization**: Solitary, troop (3–12), or army (13+)

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 31, Ref 32, Will 21
 - **Abilities**: Str 29, Dex 29, Con 31, Int 26, Wis 20, Cha 24
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +36, [[rangoric-srd/skills/Arcana|Arcana]] +26, [[rangoric-srd/skills/Deception|Deception]] +28, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +26, [[rangoric-srd/skills/Intimidation|Intimidation]] +28, [[rangoric-srd/skills/Mysticism|Mysticism]] +29, [[rangoric-srd/skills/Nature|Nature]] +26, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Persuasion|Persuasion]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Society|Society]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +26, [[rangoric-srd/skills/Theology|Theology]] +29
+- **Unassigned Flavor Skill Points**: 18
 - **Feats**: [[rangoric-srd/feats/Ability Focus|Ability Focus]] (howl), [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite, claws), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Tiring Critical|Tiring Critical]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion)
 - **Environment**: Any cold
 - **Organization**: Solitary
