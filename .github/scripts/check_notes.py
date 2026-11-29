@@ -458,6 +458,7 @@ def check_headings(rel, body, r, out):
                    if not any(same(w, h) for w in want))
 
 
+NOTE_CG = 'design-notes/Converting Material.md'   # the conversion guide names old words (CG 1.1)
 SAVE_WORDING = re.compile(
     r'\bsave DCs?\b'
     r'|\bDC \d+ (?:Fortitude|Reflex|Will|Fort|Ref)\.? sav(?:e|ing throw)s?\b(?! bonus)'
@@ -484,8 +485,9 @@ def own_check(rel, body):
 
 def save_wording(rel, body):
     """Save wording left in a note's text (Saving Throws as Defenses): rules/Saving Throws.md, which defines the old
-    words, and unearthed-arcana/, kept as printed, may have it."""
-    if rel == 'rules/Saving Throws.md' or rel.startswith('unearthed-arcana/'):
+    words, unearthed-arcana/, kept as printed, and design-notes/Converting Material, which converts them (CG 1.1), may
+    have it."""
+    if rel in ('rules/Saving Throws.md', NOTE_CG) or rel.startswith('unearthed-arcana/'):
         return []
     text = re.sub(r'<!--.*?-->', '', strip_code(body), flags=re.S)
     return [f'save wording: {" ".join(m.group(0).split())}' for m in SAVE_WORDING.finditer(text)]
@@ -537,7 +539,8 @@ def regeneration_unnamed(rel, data, body):
 OLD_AFFLICTION = re.compile(r'\b(?:initial|secondary)\s+damage\b|\bincubation\s+period\b'
                             r'|\b\d+(?:d\d+)?\s+(?:Str|Dex|Con|Int|Wis|Cha)\s*/\s*\d+(?:d\d+)?\s+(?:Str|Dex|Con|Int|Wis|Cha)\b',
                             re.I)
-NOT_AFFLICTIONS = {'class-options/discoveries/Sticky Bomb (Discovery).md', 'spells/Greater Iron Shards.md'}
+NOT_AFFLICTIONS = {'class-options/discoveries/Sticky Bomb (Discovery).md', 'spells/Greater Iron Shards.md',
+                   'design-notes/Converting Material.md'}   # it converts the old format (CG 1.1)
 
 
 def old_affliction(rel, body):
@@ -585,7 +588,9 @@ EDITION = re.compile(r"\((?:Pathfinder|3\.5|PF1)\)|\bPathfinder(?:’s|'s)?\b"
 
 def edition_names(rel, body):
     """Edition names in a note's text (Edition Labels on Main): what a reader sees, link targets dropped, rows of
-    numbers skipped. legal/, the Changelog, the Note Rules notes and Rangoric SRD's sources table are exempt."""
+    numbers skipped. legal/, the Changelog, the Note Rules notes and Rangoric SRD's sources table are exempt.
+    Converting Material may say "3.5 SRD", as what it converts from (Conversion Guide 0.1): only that phrase, and only
+    in that note; a bare 3.5 or Pathfinder there still counts."""
     if rel.startswith('legal/') or rel == 'Changelog.md' or rel.endswith(' Note Rules.md'):
         return []
     out, skip = [], False
@@ -596,6 +601,8 @@ def edition_names(rel, body):
             continue
         vis = re.sub(r'\[\[[^\]|]*\\?\|', '[[', line)
         vis = re.sub(r'\[\[[^\]|]*/([^\]|/]*)\]\]', r'[[\1]]', vis)
+        if rel == 'design-notes/Converting Material.md':
+            vis = vis.replace('3.5 SRD', 'SRD')   # Conversion Guide 0.1
         if vis.lstrip().startswith('|') and re.fullmatch(r'[|\s\w.*]+', vis) and not re.search('[A-Za-z]{3}', vis):
             continue   # a row of numbers
         out += [f'edition name: {m.group(0)} -- {vis.strip()[:80]}' for m in EDITION.finditer(vis)]
@@ -722,7 +729,8 @@ def background_lists():
             {m.lower() for m in re.findall(r'^- ([A-Z][a-z]+(?: instruments)?) \(', perf, re.M)})
 
 
-BACKGROUND_EXEMPT = {'Changelog.md', 'unearthed-arcana/Alternate Crafting and Profession Rules.md'}
+BACKGROUND_EXEMPT = {'Changelog.md', 'unearthed-arcana/Alternate Crafting and Profession Rules.md',
+                     'design-notes/Converting Material.md'}   # it converts the old skills (CG 1.1)
 
 
 def background_subjects(rel, body):
