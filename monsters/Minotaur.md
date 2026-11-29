@@ -89,7 +89,7 @@ Minotaur characters possess the following racial traits.
 
 - Darkvision out to 60 feet.
 
-- Racial Hit Dice: A minotaur begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
+- Racial Hit Dice: A minotaur begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 6d10 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
 
 - Racial Skills: A minotaur’s monstrous humanoid levels give it skill points equal to 6 x (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Perception|Perception]]. Minotaurs have a +4 racial bonus on Investigation and Perception checks.
 

@@ -87,7 +87,7 @@ Stone giant characters possess the following racial traits.
 
 - Darkvision out to 60 feet and low-light vision.
 
-- Racial Hit Dice: A stone giant begins with fourteen levels of giant, which provide 14d8 Hit Dice, a base attack bonus of +10, and base saving throw bonuses of Fort +9, Ref +4, and Will +4.
+- Racial Hit Dice: A stone giant begins with twelve levels of humanoid, which provide 12d8 Hit Dice, a base attack bonus of +9, and base saving throw bonuses of Fort +8, Ref +4, and Will +4.
 
 - Racial Skills: A stone giant’s giant levels give it skill points equal to 14 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. A stone giant has a +8 racial bonus on Stealth checks in rocky terrain.
 

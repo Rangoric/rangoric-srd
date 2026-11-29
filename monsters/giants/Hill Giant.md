@@ -85,7 +85,7 @@ Hill giant characters possess the following racial traits.
 
 - Low-light vision.
 
-- Racial Hit Dice: A hill giant begins with twelve levels of giant, which provide 12d8 Hit Dice, a base attack bonus of +8, and base saving throw bonuses of Fort +8, Ref +4, and Will +4.
+- Racial Hit Dice: A hill giant begins with ten levels of humanoid, which provide 10d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +7, Ref +3, and Will +3.
 
 - Racial Skills: A hill giant’s giant levels give it skill points equal to 12 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]] and [[rangoric-srd/skills/Perception|Perception]].
 
