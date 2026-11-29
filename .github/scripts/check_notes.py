@@ -39,6 +39,9 @@
   2026-11-29), so a note in monsters/ but monsters/abilities/ with an Int score and Hit Dice (one form) has Flavor
   skill ranks in `skill-ranks` (an entry naming several subjects counts once per subject) plus Unassigned Flavor
   Skill Points that come to at least its Hit Dice (FLAVOR_ENTRY, UNASSIGNED).
+- Mindless: a mindless creature gets 1 skill point per Hit Die, all in one skill (Mindless Racial Bonuses,
+  2026-11-29), so a note in monsters/ but monsters/abilities/ with Int — has a `skills` line other than "—", and
+  its `skill-ranks` has exactly one skill with ranks, equal to its Hit Dice (a fraction counts as 1; MINDLESS).
 - Tables of sources: SRD notes don't carry them (SRD Content Rules, "The SRD's text"; No Source Tables, 2026-11-27),
   so no note but legal/, the Changelog and Rangoric SRD has a table whose header has a cell that is exactly Source,
   Sources, Publisher, Source book or Book source (any case, emphasis ignored; SOURCE_HEADERS), outside code.
@@ -577,6 +580,30 @@ def flavor_points(rel, data, body):
     return [f'Flavor skill points short: {have} of {n} Hit Dice'] if have < n else []
 
 
+MINDLESS = re.compile(r'\bInt\s+[—-]')
+MINDLESS_HD = re.compile(r'\s*(\d+)(/\d+)?')
+
+
+def mindless(rel, data):
+    """A mindless creature gets 1 skill point per Hit Die, all in one skill (Monster Types, ^mindless; Mindless Racial
+    Bonuses): in monsters/ but monsters/abilities/, a note with Int — has skills, and its `skill-ranks` has exactly
+    one skill with ranks, equal to its Hit Dice (a fraction of a Hit Die counts as 1)."""
+    if not rel.startswith('monsters/') or rel.startswith('monsters/abilities/'):
+        return []
+    if not MINDLESS.search(str(data.get('abilities') or '')):
+        return []
+    if str(data.get('skills') or '—').strip() in ('—', '-', ''):
+        return ['mindless: no skills (1 rank per Hit Die in one skill)']
+    m = MINDLESS_HD.match(LINK_TEXT.sub(lambda x: x.group(1) or x.group(2), str(data.get('hit-dice') or '')))
+    hd = 1 if not m or m.group(2) else max(1, int(m.group(1)))
+    ranked = [e.strip() for e in re.split(r',\s*(?![^()]*\))', str(data.get('skill-ranks') or ''))
+              if re.search(r' [1-9]\d*$', e.strip())]
+    if len(ranked) != 1:
+        return [f'mindless: ranks in {len(ranked)} skills, not one']
+    n = int(ranked[0].rsplit(' ', 1)[1])
+    return [] if n == hd else [f'mindless: {n} ranks, not its {hd} Hit Dice']
+
+
 OLD_AFFLICTION = re.compile(r'\b(?:initial|secondary)\s+damage\b|\bincubation\s+period\b'
                             r'|\b\d+(?:d\d+)?\s+(?:Str|Dex|Con|Int|Wis|Cha)\s*/\s*\d+(?:d\d+)?\s+(?:Str|Dex|Con|Int|Wis|Cha)\b',
                             re.I)
@@ -918,6 +945,7 @@ def rule_problems(rel, data, body):
     data = {k: v for k, v in data.items() if k not in ('sweep', 'sweep-issues')}
     out += regeneration_unnamed(rel, data, body)
     out += flavor_points(rel, data, body)
+    out += mindless(rel, data)
     out += old_affliction(rel, body)
     out += alignment_tags(data)
     out += spell_list(rel, body)
