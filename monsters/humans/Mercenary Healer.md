@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 11, Will 14
 - **Abilities**: Str 8, Dex 12, Con 13, Int 10, Wis 14, Cha 17
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +4, [[rangoric-srd/skills/Mysticism|Mysticism]] +4, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Theology|Theology]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Selective Channeling|Selective Channeling]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (light crossbow)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

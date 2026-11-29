@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 13, Will 18
 - **Abilities**: Str 9, Dex 10, Con 8, Int 16, Wis 13, Cha 11
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +14, [[rangoric-srd/skills/Arcana|Arcana]] +18, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +7, [[rangoric-srd/skills/Emulation|Emulation]] +14, [[rangoric-srd/skills/Engineering|Engineering]] +7, [[rangoric-srd/skills/Linguistics|Linguistics]] +14, [[rangoric-srd/skills/Mysticism|Mysticism]] +16, [[rangoric-srd/skills/Nature|Nature]] +17, [[rangoric-srd/skills/Society|Society]] +14, [[rangoric-srd/skills/Theology|Theology]] +17
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Arcana, Knowledge \[arcana, Emulation, nature, planes\])
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

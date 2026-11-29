@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Immunity to detect thoughts, discern lies and alignment detection"
 defenses: "Fort 16, Ref 14, Will 16"
 abilities: "Str 9, Dex 8, Con 12, Int 12, Wis 12, Cha 14"
-skills: "Animal Handling +5, Deception +18, Linguistics +3, Perception +14, Persuasion +8, Sense Motive +12, Society +6"
-skill-ranks: "Animal Handling 3, Deception 13, Linguistics 2, Perception 10, Persuasion 3, Sense Motive 8, Society 2"
+skills: "Animal Handling +12, Deception +18, Linguistics +6, Perception +14, Persuasion +8, Sense Motive +12, Society +6"
+skill-ranks: "Animal Handling 10, Deception 13, Linguistics 5, Perception 10, Persuasion 3, Sense Motive 8, Society 2"
 feats: "Great Fortitude, Iron Will, Lightning Reflexes, Skill Focus (Deception, Sense Motive), Toughness"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Immunity|Immunity]] to detect thoughts, discern lies and alignment detection
 - **Defenses**: Fort 16, Ref 14, Will 16
 - **Abilities**: Str 9, Dex 8, Con 12, Int 12, Wis 12, Cha 14
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Deception|Deception]] +18, [[rangoric-srd/skills/Linguistics|Linguistics]] +3, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Society|Society]] +6
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Deception|Deception]] +18, [[rangoric-srd/skills/Linguistics|Linguistics]] +6, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Society|Society]] +6
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception, Sense Motive), [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -63,7 +63,7 @@ A traitor is a [[rangoric-srd/monsters/humans/Human|human]] with 10 levels of [[
 
 The traitor may have the village elder (commoner 8) under his thumb, or may keep several ruffians (commoners 7) at his beck and call. If allied with an evil cult, he may be able to get help from enforcers (adepts 5) or initiates (adepts 3) to enact his plans and keep a cultist (adept 10) on a short leash or at a safe distance.
 
-A traitor speaks Common, Dwarven, Elven, and Halfling.
+A traitor speaks Common, Dwarven, Elven, Halfling, Goblin, Terran, and Grippli.
 
 ### Combat
 

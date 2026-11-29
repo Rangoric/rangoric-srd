@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 11, Will 10
 - **Abilities**: Str 15, Dex 12, Con 11, Int 8, Wis 10, Cha 9
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (weaponsmithing) +3, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +1, [[rangoric-srd/skills/Background|Background]] (soldier) +6
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Step Up|Step Up]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

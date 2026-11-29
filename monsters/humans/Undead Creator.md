@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 16, Will 20
 - **Abilities**: Str 10, Dex 12, Con 16, Int 20, Wis 8, Cha 14
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Alchemy|Alchemy]] +19, [[rangoric-srd/skills/Arcana|Arcana]] +19, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +13, [[rangoric-srd/skills/Engineering|Engineering]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Medicine|Medicine]] +4, [[rangoric-srd/skills/Mysticism|Mysticism]] +19, [[rangoric-srd/skills/Nature|Nature]] +13, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Society|Society]] +13, [[rangoric-srd/skills/Theology|Theology]] +18
+- **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], [[rangoric-srd/feats/Greater Spell Focus|Greater Spell Focus]] (necromancy), [[rangoric-srd/feats/Improved Channel|Improved Channel]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (necromancy), [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

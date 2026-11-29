@@ -18,8 +18,8 @@ special-attacks: "Weapon mastery (falchion), weapon training (heavy blades +4, b
 special-qualities: "Bravery +5, no need to breathe, armor mastery, armor training 4, damage reduction 5/—"
 defenses: "Fort 34, Ref 29, Will 27 (+5 vs. fear)"
 abilities: "Str 26, Dex 17, Con 18, Int 8, Wis 12, Cha 10"
-skills: "Acrobatics +25, Intimidation +26, Linguistics +2, Perception +4"
-skill-ranks: "Acrobatics 19, Intimidation 23, Linguistics 3, Perception 3"
+skills: "Acrobatics +25, Intimidation +26, Linguistics +19, Perception +4"
+skill-ranks: "Acrobatics 19, Intimidation 23, Linguistics 20, Perception 3"
 feats: "Bleeding Critical, Blinding Critical, Cleave, Critical Focus, Critical Mastery, Exhausting Critical, Greater Penetrating Strike, Greater Weapon Focus (falchion), Greater Weapon Specialization (falchion), Improved Critical (falchion), Improved Initiative, Iron Will, Lightning Reflexes, Penetrating Strike, Power Attack, Staggering Critical, Step Up, Stunning Critical, Tiring Critical, Toughness, Weapon Focus (falchion), Weapon Specialization (falchion)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +5, no need to breathe, [[rangoric-srd/classes/Fighter#^fighter-armor-mastery|armor mastery]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/—
 - **Defenses**: Fort 34, Ref 29, Will 27 (+5 vs. fear)
 - **Abilities**: Str 26, Dex 17, Con 18, Int 8, Wis 12, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +25, [[rangoric-srd/skills/Intimidation|Intimidation]] +26, [[rangoric-srd/skills/Linguistics|Linguistics]] +2, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +25, [[rangoric-srd/skills/Intimidation|Intimidation]] +26, [[rangoric-srd/skills/Linguistics|Linguistics]] +19, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Blinding Critical|Blinding Critical]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Critical Mastery|Critical Mastery]], [[rangoric-srd/feats/Exhausting Critical|Exhausting Critical]], [[rangoric-srd/feats/Greater Penetrating Strike|Greater Penetrating Strike]], [[rangoric-srd/feats/Greater Weapon Focus|Greater Weapon Focus]] (falchion), [[rangoric-srd/feats/Greater Weapon Specialization|Greater Weapon Specialization]] (falchion), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (falchion), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Penetrating Strike|Penetrating Strike]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Step Up|Step Up]], [[rangoric-srd/feats/Stunning Critical|Stunning Critical]], [[rangoric-srd/feats/Tiring Critical|Tiring Critical]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (falchion), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (falchion)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 An infernal champion is a [[rangoric-srd/monsters/humans/Human|human]] with 20 levels of [[rangoric-srd/classes/Fighter|fighter]].
 
-An infernal champion speaks Common and Infernal.
+An infernal champion speaks Common, Infernal, Goblin, Vishkanya, Fae, Undercommon, Terran, Halfling, Giant, Orc, Sylvan, Sahuagin, Elven, Draconic, Yithian, Shadow, Grippli, Strix, and Maenad.
 
 ### Combat
 

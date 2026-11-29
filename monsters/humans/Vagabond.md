@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: ""
 defenses: "Fort 13, Ref 11, Will 9"
 abilities: "Str 13, Dex 13, Con 12, Int 10, Wis 8, Cha 9"
-skills: "Animal Handling +3, Athletics +3, Fieldcraft +1, Perception +8, Sense Motive +0, Society +1"
-skill-ranks: "Animal Handling 1, Athletics 2, Fieldcraft 2, Perception 5, Sense Motive 3, Society 1"
+skills: "Animal Handling +5, Athletics +3, Fieldcraft +1, Perception +8, Sense Motive +0, Society +1"
+skill-ranks: "Animal Handling 3, Athletics 2, Fieldcraft 2, Perception 5, Sense Motive 3, Society 1"
 feats: "Point Blank Shot, Rapid Shot, Skill Focus (Perception)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**:
 - **Defenses**: Fort 13, Ref 11, Will 9
 - **Abilities**: Str 13, Dex 13, Con 12, Int 10, Wis 8, Cha 9
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +3, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +1, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +0, [[rangoric-srd/skills/Society|Society]] +1
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +3, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +1, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +0, [[rangoric-srd/skills/Society|Society]] +1
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

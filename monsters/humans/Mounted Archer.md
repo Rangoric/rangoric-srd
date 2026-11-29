@@ -18,8 +18,8 @@ special-attacks: "Favored enemy (animals +2, humans +4)"
 special-qualities: "Favored terrain (desert +2), hunter's bond (companions), track +2, wild empathy +4, resistance to fire 10"
 defenses: "Fort 17, Ref 18, Will 13"
 abilities: "Str 15, Dex 16, Con 14, Int 10, Wis 12, Cha 8"
-skills: "Animal Handling +9, Fieldcraft +9, Medicine +9, Nature +8, Perception +9, Society +8, Stealth +9"
-skill-ranks: "Animal Handling 3, Fieldcraft 5, Medicine 5, Nature 5, Perception 5, Society 5, Stealth 3"
+skills: "Animal Handling +11, Fieldcraft +9, Medicine +9, Nature +8, Perception +9, Society +8, Stealth +9"
+skill-ranks: "Animal Handling 5, Fieldcraft 5, Medicine 5, Nature 5, Perception 5, Society 5, Stealth 3"
 feats: "Endurance, Improved Initiative, Mounted Archery, Mounted Combat, Point Blank Shot, Track, Weapon Focus (composite shortbow)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|Favored terrain]] (desert +2), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (companions), [[rangoric-srd/classes/Ranger#^ranger-track|track]] +2, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +4, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 10
 - **Defenses**: Fort 17, Ref 18, Will 13
 - **Abilities**: Str 15, Dex 16, Con 14, Int 10, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +9, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +9, [[rangoric-srd/skills/Medicine|Medicine]] +9, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Society|Society]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +9, [[rangoric-srd/skills/Medicine|Medicine]] +9, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Society|Society]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mounted Archery|Mounted Archery]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (composite shortbow)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

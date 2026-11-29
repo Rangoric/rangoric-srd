@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "—"
 defenses: "Fort 17, Ref 13, Will 13"
 abilities: "Str 14, Dex 10, Con 12, Int 9, Wis 11, Cha 8"
-skills: "Animal Handling +3, Athletics +0, Intimidation +6, Perception +4, Society +0"
-skill-ranks: "Animal Handling 1, Athletics 0, Intimidation 4, Perception 1, Society 1"
+skills: "Animal Handling +8, Athletics +0, Intimidation +6, Perception +4, Society +0"
+skill-ranks: "Animal Handling 6, Athletics 0, Intimidation 4, Perception 1, Society 1"
 feats: "Diehard, Endurance, Power Attack, Toughness"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: —
 - **Defenses**: Fort 17, Ref 13, Will 13
 - **Abilities**: Str 14, Dex 10, Con 12, Int 9, Wis 11, Cha 8
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +0, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Society|Society]] +0
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +0, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Society|Society]] +0
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

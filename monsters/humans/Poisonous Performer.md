@@ -18,8 +18,8 @@ special-attacks: "Flurry of blows, stunning fist (11/day, +8 vs Fortitude), pois
 special-qualities: "Improved evasion, diamond body, fast movement, high jump, ki pool (8 points, lawful, magic), maneuver training, purity of body, slow fall 50 ft., wholeness of body, immunity to disease and poison"
 defenses: "Fort 18, Ref 22, Will 21 (+2 vs. enchantments)"
 abilities: "Str 12, Dex 18, Con 10, Int 13, Wis 17, Cha 10"
-skills: "Acrobatics +17, Athletics +9 (+32 jumping), Deception +16, Linguistics +3, Perception +14, Performance (dance, percussion instruments) +8, Sense Motive +17, Sleight of Hand +9, Stealth +15"
-skill-ranks: "Acrobatics 10, Athletics 5, Deception 13, Linguistics 2, Perception 8, Performance (dance, percussion instruments) 4, Sense Motive 11, Sleight of Hand 2, Stealth 8"
+skills: "Acrobatics +17, Athletics +9 (+32 jumping), Deception +16, Linguistics +12, Perception +14, Performance (dance, percussion instruments) +9, Sense Motive +17, Sleight of Hand +9, Stealth +15"
+skill-ranks: "Acrobatics 10, Athletics 5, Deception 13, Linguistics 11, Perception 8, Performance (dance, percussion instruments) 5, Sense Motive 11, Sleight of Hand 2, Stealth 8"
 feats: "Combat Reflexes, Deadly Aim, Dodge, Improved Critical (unarmed strike), Improved Feint, Improved Initiative, Improved Trip, Improved Unarmed Strike, Point Blank Shot, Skill Focus (Deception), Stunning Fist, Vital Strike, Weapon Finesse"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/classes/Monk#^monk-diamond-body|diamond body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-high-jump|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (8 points, lawful, magic), [[rangoric-srd/classes/Monk#^monk-maneuver-training|maneuver training]], [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/classes/Monk#^monk-slow-fall|slow fall]] 50 ft., [[rangoric-srd/classes/Monk#^monk-wholeness-of-body|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
 - **Defenses**: Fort 18, Ref 22, Will 21 (+2 vs. enchantments)
 - **Abilities**: Str 12, Dex 18, Con 10, Int 13, Wis 17, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+32 jumping), [[rangoric-srd/skills/Deception|Deception]] +16, [[rangoric-srd/skills/Linguistics|Linguistics]] +3, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Performance|Performance]] (dance, percussion instruments) +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +17, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+32 jumping), [[rangoric-srd/skills/Deception|Deception]] +16, [[rangoric-srd/skills/Linguistics|Linguistics]] +12, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Performance|Performance]] (dance, percussion instruments) +9, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +17, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +15
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (unarmed strike), [[rangoric-srd/feats/Improved Feint|Improved Feint]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception), [[rangoric-srd/feats/Stunning Fist|Stunning Fist]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -61,7 +61,7 @@ tags: [rangoric, rangoric/monster]
 
 A poisonous performer is a [[rangoric-srd/monsters/humans/Human|human]] with 11 levels of [[rangoric-srd/classes/Monk|monk]]. The poisonous performer is a member of a monastery that seeks enlightenment in the perfection of murder and assassination. Such monks are poison users and masters of disguise, and often greatly feared in the lands around their monasteries. They are sometimes hunted by monks from other monasteries who believe their grim rites are a perversion of proper monastic practices.
 
-A poisonous performer speaks Common, Dwarven, Elven, and Gnome.
+A poisonous performer speaks Common, Dwarven, Elven, Gnome, Goblin, Celestial, Draconic, Cyclops, Aquan, Shadow, Xeph, Sahuagin, and Tengu.
 
 ### Combat
 

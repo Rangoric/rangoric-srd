@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Bravery +1"
 defenses: "Fort 16, Ref 12, Will 15 (+1 vs. fear)"
 abilities: "Str 18, Dex 13, Con 14, Int 8, Wis 12, Cha 10"
-skills: "Background (trapmaking) +4, Dungeoneering +3, Intimidation +14, Medicine +6, Perception +11, Persuasion +7, Background (torturer) +20, Sense Motive +11"
-skill-ranks: "Background (trapmaking) 2, Dungeoneering 1, Intimidation 13, Medicine 2, Perception 7, Persuasion 3, Background (torturer) 17, Sense Motive 7"
+skills: "Background (trapmaking) +9, Dungeoneering +3, Intimidation +14, Medicine +6, Perception +11, Persuasion +7, Background (torturer) +20, Sense Motive +11"
+skill-ranks: "Background (trapmaking) 7, Dungeoneering 1, Intimidation 13, Medicine 2, Perception 7, Persuasion 3, Background (torturer) 17, Sense Motive 7"
 feats: "Exotic Weapon Proficiency (whip), Improved Grapple, Improved Unarmed Strike, Intimidating Prowess, Scorpion Style, Skill Focus (Persuasion, Background [torturer])"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +1
 - **Defenses**: Fort 16, Ref 12, Will 15 (+1 vs. fear)
 - **Abilities**: Str 18, Dex 13, Con 14, Int 8, Wis 12, Cha 10
-- **Skills**: [[rangoric-srd/skills/Background|Background]] (trapmaking) +4, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +3, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Medicine|Medicine]] +6, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Background|Background]] (torturer) +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +11
+- **Skills**: [[rangoric-srd/skills/Background|Background]] (trapmaking) +9, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +3, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Medicine|Medicine]] +6, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Background|Background]] (torturer) +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +11
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (whip), [[rangoric-srd/feats/Improved Grapple|Improved Grapple]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Scorpion Style|Scorpion Style]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion, Background \[torturer\])
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

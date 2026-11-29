@@ -18,8 +18,8 @@ special-attacks: "Flurry of blows, stunning fist (12/day, +11 vs Fortitude)"
 special-qualities: "Improved evasion, abundant step, diamond body, fast movement, high jump, ki pool (13 points, lawful, magic), maneuver training, purity of body, slow fall 60 ft., wholeness of body, immunity to disease and poison"
 defenses: "Fort 20, Ref 21, Will 24 (+2 vs. enchantments)"
 abilities: "Str 16, Dex 15, Con 12, Int 10, Wis 20, Cha 8"
-skills: "Acrobatics +15, Athletics +11 (+39 jumping), Linguistics +3, Perception +20, Sense Motive +18, Society +6, Stealth +15, Theology +7"
-skill-ranks: "Acrobatics 10, Athletics 5, Linguistics 3, Perception 12, Sense Motive 10, Society 3, Stealth 10, Theology 4"
+skills: "Acrobatics +15, Athletics +11 (+39 jumping), Linguistics +12, Perception +20, Sense Motive +18, Society +6, Stealth +15, Theology +7"
+skill-ranks: "Acrobatics 10, Athletics 5, Linguistics 12, Perception 12, Sense Motive 10, Society 3, Stealth 10, Theology 4"
 feats: "Acrobatic Steps, Combat Reflexes, Deflect Arrows, Extra Ki, Gorgon's Fist, Improved Trip, Improved Unarmed Strike, Lunge, Nimble Moves, Power Attack, Scorpion Style, Spring Attack, Stunning Fist"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/classes/Monk#^monk-abundant-step|abundant step]], [[rangoric-srd/classes/Monk#^monk-diamond-body|diamond body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-high-jump|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (13 points, lawful, magic), [[rangoric-srd/classes/Monk#^monk-maneuver-training|maneuver training]], [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/classes/Monk#^monk-slow-fall|slow fall]] 60 ft., [[rangoric-srd/classes/Monk#^monk-wholeness-of-body|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
 - **Defenses**: Fort 20, Ref 21, Will 24 (+2 vs. enchantments)
 - **Abilities**: Str 16, Dex 15, Con 12, Int 10, Wis 20, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +11 (+39 jumping), [[rangoric-srd/skills/Linguistics|Linguistics]] +3, [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Society|Society]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +7
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +11 (+39 jumping), [[rangoric-srd/skills/Linguistics|Linguistics]] +12, [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Society|Society]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +7
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Acrobatic Steps|Acrobatic Steps]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deflect Arrows|Deflect Arrows]], [[rangoric-srd/feats/Extra Ki|Extra Ki]], [[rangoric-srd/feats/Gorgon's Fist|Gorgon's Fist]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Nimble Moves|Nimble Moves]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Scorpion Style|Scorpion Style]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Stunning Fist|Stunning Fist]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 A swift brawler is a [[rangoric-srd/monsters/humans/Human|human]] with 12 levels of [[rangoric-srd/classes/Monk|monk]]. Swift brawlers serve as the vanguard of many monasteries' forces. They use speed and agility to track down and neutralize enemy leaders and spellcasters.
 
-A swift brawler speaks Common, Dwarven, Elven, Gnome, and Orc.
+A swift brawler speaks Common, Dwarven, Elven, Gnome, Orc, Goblin, Maenad, Tengu, Celestial, Catfolk, Aboleth, Fae, Vanaran, and Garuda.
 
 ### Combat
 
