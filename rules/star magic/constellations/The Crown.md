@@ -40,4 +40,4 @@ _[[rangoric-srd/rules/star magic/Star Magic|Constellation]]_ \[Mind-Affecting\]
 - **Defense**: Will (see text)
 - **Spell Resistance**: Yes
 
-For the duration, you can use a standard action each round to start a contest of wills with a creature you can see within range. You must first overcome its spell resistance. You and the creature each roll 1d20 + your Will save bonus; if it loses, it obeys your unspoken commands without question until the constellation ends. A command that would get it killed outright starts another contest.
+For the duration, you can use a standard action each round to start a contest of wills with a creature you can see within range. You must first overcome its spell resistance. You roll 1d20 + your Will save bonus against its Will Defense; if you hit, it obeys your unspoken commands without question until the constellation ends. A command that would get it killed outright starts another contest.

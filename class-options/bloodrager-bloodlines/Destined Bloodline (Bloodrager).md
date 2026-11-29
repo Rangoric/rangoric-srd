@@ -28,7 +28,7 @@ Your future greatness grants you the might to strike your enemies with awe.
 
 **Certain Strike (Su)**: At 8th level, you may reroll an attack roll once during a bloodrage. You must decide to use this ability after the die is rolled, but before the GM reveals the results. You must take the second result, even if it’s worse.
 
-**Defy Death (Su)**: At 12th level, once per day when an attack or spell that deals damage would result in your death, you can attempt a DC 20 Fortitude check (1d20 + Fortitude save bonus). If you succeed, you are instead reduced to 1 hit point; if you succeed and already have less than 1 hit point, you instead take no damage.
+**Defy Death (Su)**: At 12th level, once per day when an attack or spell that deals damage would result in your death, you can have the GM roll an attack at +10 against your Fortitude Defense. On a miss, you are instead reduced to 1 hit point; if it misses and you already have less than 1 hit point, you instead take no damage.
 
 **Unstoppable (Su)**: At 16th level, any critical threats you score are automatically confirmed. Any critical threats made against you confirm only if the second roll results in a natural 20 (or is automatically confirmed).
 

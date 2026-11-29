@@ -295,7 +295,7 @@ The spells a [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-spells|sp
 | [[rangoric-srd/spells/Inflict Pain, Mass\|Inflict Pain, Mass]]:                   | As inflict pain, but affecting one creature per level.                                              |
 | [[rangoric-srd/spells/Mage’s Faithful Hound\|Mage’s Faithful Hound]]:             | Phantom dog can guard, attack.                                                                      |
 | [[rangoric-srd/spells/Mage’s Private Sanctum\|Mage’s Private Sanctum]]:           | Prevents anyone from viewing or scrying an area for 24 hours.                                       |
-| [[rangoric-srd/spells/Mind Fog\|Mind Fog]]:                                       | Subjects in fog get –10 to Wis and Will checks.                                                     |
+| [[rangoric-srd/spells/Mind Fog\|Mind Fog]]:                                       | Subjects in fog get –10 to Wis checks and Will Defense.                                             |
 | [[rangoric-srd/spells/Nightmare (Spell)\|Nightmare (Spell)]]:                     | Sends vision dealing 1d10 damage, fatigue.                                                          |
 | [[rangoric-srd/spells/Object Possession\|Object Possession]]:                     | As lesser object possession, but with a larger object.                                              |
 | [[rangoric-srd/spells/Overland Flight\|Overland Flight]]:                         | You fly at a speed of 40 ft. and can hustle over long distances.                                    |

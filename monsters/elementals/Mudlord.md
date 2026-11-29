@@ -75,6 +75,6 @@ Mudlords speak Terran.
 
 **[[rangoric-srd/monsters/abilities/Engulf|Engulf]] (Su)**: A mudlord can engulf no more than one Medium or two Small or smaller creatures at a time.
 
-**[[rangoric-srd/monsters/abilities/Mudball (Mudlord)|Mudball]] (Ex)**: A mudlord can throw a ball of sticky mud up to 30 feet at an opponent's face as a ranged touch attack. It if hits, the target is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. Each round on its turn, the target can attempt a DC 16 Reflex check (1d20 + Reflex save bonus) as a free action; if successful, the target shakes off the mud. The target or an adjacent creature can wipe off the mud as a standard action. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Mudball (Mudlord)|Mudball]] (Ex)**: A mudlord can throw a ball of sticky mud up to 30 feet at an opponent's face as a ranged touch attack. It if hits, the target is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. Each round on its turn, the target can try to shake off the mud as a free action: the mud attacks its Reflex again at +6, and on a miss the target shakes it off. The target or an adjacent creature can wipe off the mud as a standard action. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Vulnerable to Magic|Vulnerable to Magic]] (Ex)**: A transmute mud to rock spell deals 1d6 points of damage per caster level to any mudlord in the area and automatically staggers it for 2d6 rounds.

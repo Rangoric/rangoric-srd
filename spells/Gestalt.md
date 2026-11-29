@@ -33,7 +33,7 @@ _Transmutation_
 
 Casting _gestalt_ can be disorienting for a caster and her familiar, but the benefits are beyond question. The effect of this spell is to meld the two beings into one powerful form.
 
-Immediately upon casting the spell, the caster and the familiar must each make a Will check (1d20 + Will save bonus; DC 10 + this spell’s attack bonus). If both master and familiar fail their checks, the spell fails and they are stunned for 1d4 rounds. If one fails, the spell succeeds but the caster is stunned for 1 round. If both succeed, the spell succeeds without penalty.
+Immediately upon casting the spell, the GM rolls the spell’s attack against the Will Defense of the caster and of the familiar. If it hits both master and familiar, the spell fails and they are stunned for 1d4 rounds. If it hits one, the spell succeeds but the caster is stunned for 1 round. If it misses both, the spell succeeds without penalty.
 
 Once melded with her familiar, the caster gains the following bonuses:
 

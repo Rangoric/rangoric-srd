@@ -69,7 +69,7 @@ Stone giants prefer living in enormous caves in high-altitude, rocky peaks. They
 
 ### Combat
 
-**Improved Rock Catching (Ex)**: A stone giant gains a +4 racial bonus on its Reflex check when attempting to catch a thrown rock with rock catching. This ability otherwise works like the rock catching ability.
+**Improved Rock Catching (Ex)**: A stone giant gains a +4 racial bonus on its Reflex Defense against a thrown rock’s attack with rock catching. This ability otherwise works like the rock catching ability.
 
 ## Stone Giants as Characters
 

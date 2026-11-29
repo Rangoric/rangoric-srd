@@ -36,6 +36,6 @@ All magical effects and magic items within the radius of the spell, except for t
 
 You also have a 1% chance per caster level of destroying an antimagic field. If the antimagic field survives the disjunction, no items within it are disjoined.
 
-Even artifacts are subject to disjunction, though there is only a 1% chance per caster level of actually affecting such powerful items. Additionally, if an artifact is destroyed, you must succeed at a DC 25 Will check (1d20 + Will save bonus) or permanently lose all spellcasting abilities. (These abilities cannot be recovered by mortal magic, not even miracle or wish.)
+Even artifacts are subject to disjunction, though there is only a 1% chance per caster level of actually affecting such powerful items. Additionally, if an artifact is destroyed, the GM rolls an attack at +15 against your Will Defense, and on a hit you permanently lose all spellcasting abilities. (These abilities cannot be recovered by mortal magic, not even miracle or wish.)
 
 _Note_: Destroying artifacts is a dangerous business, and it is 95% likely to attract the attention of some powerful being who has an interest in or connection with the device.
