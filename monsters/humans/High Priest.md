@@ -17,8 +17,8 @@ special-attacks: "Channel positive energy 5/day (+8 vs Will, 7d6), turn undead, 
 special-qualities: "Unity (2/day)"
 defenses: "Fort 23, Ref 17, Will 28"
 abilities: "Str 8, Dex 10, Con 15, Int 12, Wis 24, Cha 14"
-skills: "Arcana +6, Linguistics +10, Medicine +11, Mysticism +16, Perception +15, Persuasion +13, Sense Motive +15, Society +10, Theology +16"
-skill-ranks: "Arcana 2, Linguistics 6, Medicine 1, Mysticism 12, Perception 5, Persuasion 6, Sense Motive 5, Society 6, Theology 12"
+skills: "Arcana +6, Linguistics +17, Medicine +11, Mysticism +16, Perception +15, Persuasion +13, Sense Motive +15, Society +10, Theology +16"
+skill-ranks: "Arcana 2, Linguistics 13, Medicine 1, Mysticism 12, Perception 5, Persuasion 6, Sense Motive 5, Society 6, Theology 12"
 feats: "Augment Summoning, Craft Rod, Craft Wand, Craft Wondrous Item, Leadership, Selective Channeling, Spell Focus (conjuration), Spell Penetration, Turn Undead"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/class-options/domains/Community Domain|Unity]] (2/day)
 - **Defenses**: Fort 23, Ref 17, Will 28
 - **Abilities**: Str 8, Dex 10, Con 15, Int 12, Wis 24, Cha 14
-- **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +6, [[rangoric-srd/skills/Linguistics|Linguistics]] +10, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Mysticism|Mysticism]] +16, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Persuasion|Persuasion]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +15, [[rangoric-srd/skills/Society|Society]] +10, [[rangoric-srd/skills/Theology|Theology]] +16
+- **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +6, [[rangoric-srd/skills/Linguistics|Linguistics]] +17, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Mysticism|Mysticism]] +16, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Persuasion|Persuasion]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +15, [[rangoric-srd/skills/Society|Society]] +10, [[rangoric-srd/skills/Theology|Theology]] +16
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Augment Summoning|Augment Summoning]], [[rangoric-srd/feats/Craft Rod|Craft Rod]], [[rangoric-srd/feats/Craft Wand|Craft Wand]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], [[rangoric-srd/feats/Leadership|Leadership]], [[rangoric-srd/feats/Selective Channeling|Selective Channeling]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (conjuration), [[rangoric-srd/feats/Spell Penetration|Spell Penetration]], [[rangoric-srd/feats/Turn Undead|Turn Undead]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -60,7 +61,7 @@ tags: [rangoric, rangoric/monster]
 
 A high priest is a [[rangoric-srd/monsters/humans/Human|human]] with 13 levels of [[rangoric-srd/classes/Cleric|cleric]].
 
-A high priest speaks Aquan, Auran, Celestial, Common, Ignan, Infernal, Sylvan, and Terran.
+A high priest speaks Aquan, Auran, Celestial, Common, Ignan, Infernal, Sylvan, Terran, Goblin, Boggard, Aboleth, Sahuagin, Cyclops, Gnome, and Grippli.
 
 ### Combat
 

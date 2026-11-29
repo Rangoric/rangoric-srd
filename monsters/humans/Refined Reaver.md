@@ -18,8 +18,8 @@ special-attacks: "Greater rage (40 rounds/day), rage powers (fearless rage, guar
 special-qualities: "50% chance to negate critical hits and sneak attacks, improved uncanny dodge, indomitable will, trap sense +6, fast movement, tireless rage, damage reduction 4/-, immunity to frightened, nauseated, shaken and sickened"
 defenses: "Fort 29, Ref 22, Will 22 (+6 vs. spells and spell-like and supernatural abilities, +4 vs. enchantments)"
 abilities: "Str 30, Dex 16, Con 20, Int 14, Wis 10, Cha 8"
-skills: "Acrobatics +21, Animal Handling +7, Athletics +20, Dungeoneering +10, Fieldcraft +20, Intimidation +20, Nature +20, Perception +21, Society +10"
-skill-ranks: "Acrobatics 15, Animal Handling 1, Athletics 7, Dungeoneering 5, Fieldcraft 17, Intimidation 18, Nature 15, Perception 18, Society 5"
+skills: "Acrobatics +21, Animal Handling +24, Athletics +20, Dungeoneering +10, Fieldcraft +20, Intimidation +20, Nature +20, Perception +21, Society +10"
+skill-ranks: "Acrobatics 15, Animal Handling 18, Athletics 7, Dungeoneering 5, Fieldcraft 17, Intimidation 18, Nature 15, Perception 18, Society 5"
 feats: "Combat Expertise, Combat Reflexes, Dodge, Greater Trip, Improved Trip, Lunge, Mobility, Power Attack, Spring Attack, Whirlwind Attack"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: 50% chance to negate critical hits and sneak attacks, [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-indomitable-will|indomitable will]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +6, [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/classes/Barbarian#^barbarian-tireless-rage|tireless rage]], [[rangoric-srd/classes/Barbarian#^barbarian-damage-reduction|damage reduction]] 4/-, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to frightened, nauseated, shaken and sickened
 - **Defenses**: Fort 29, Ref 22, Will 22 (+6 vs. spells and spell-like and supernatural abilities, +4 vs. enchantments)
 - **Abilities**: Str 30, Dex 16, Con 20, Int 14, Wis 10, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +20, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Nature|Nature]] +20, [[rangoric-srd/skills/Perception|Perception]] +21, [[rangoric-srd/skills/Society|Society]] +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +24, [[rangoric-srd/skills/Athletics|Athletics]] +20, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Nature|Nature]] +20, [[rangoric-srd/skills/Perception|Perception]] +21, [[rangoric-srd/skills/Society|Society]] +10
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Greater Trip|Greater Trip]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Whirlwind Attack|Whirlwind Attack]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

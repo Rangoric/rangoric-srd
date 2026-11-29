@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 11, Will 14 (+2 vs. good)
 - **Abilities**: Str 10, Dex 11, Con 12, Int 8, Wis 13, Cha 11
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +3, [[rangoric-srd/skills/Mysticism|Mysticism]] +5, [[rangoric-srd/skills/Society|Society]] +3, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

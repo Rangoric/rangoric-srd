@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: ""
 defenses: "Fort 13, Ref 11, Will 12"
 abilities: "Str 13, Dex 13, Con 12, Int 8, Wis 10, Cha 9"
-skills: "Acrobatics +5, Athletics +5, Background (shipmaking) +3, Fieldcraft +4, Perception +4, Background (fisherman) +6, Background (sailor) +10"
-skill-ranks: "Acrobatics 1, Athletics 1, Background (shipmaking) 1, Fieldcraft 1, Perception 1, Background (fisherman) 2, Background (sailor) 6"
+skills: "Acrobatics +5, Athletics +5, Background (shipmaking) +4, Fieldcraft +4, Perception +4, Background (fisherman) +6, Background (sailor) +10"
+skill-ranks: "Acrobatics 1, Athletics 1, Background (shipmaking) 2, Fieldcraft 1, Perception 1, Background (fisherman) 2, Background (sailor) 6"
 feats: "Dodge, Skill Focus (Background [sailor])"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**:
 - **Defenses**: Fort 13, Ref 11, Will 12
 - **Abilities**: Str 13, Dex 13, Con 12, Int 8, Wis 10, Cha 9
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Background|Background]] (shipmaking) +3, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Background|Background]] (fisherman) +6, [[rangoric-srd/skills/Background|Background]] (sailor) +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Background|Background]] (shipmaking) +4, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Background|Background]] (fisherman) +6, [[rangoric-srd/skills/Background|Background]] (sailor) +10
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Background \[sailor\])
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

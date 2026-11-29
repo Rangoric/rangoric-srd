@@ -17,8 +17,8 @@ special-attacks: "Favored enemy (humans +2)"
 special-qualities: "Bravery +1, track +1, wild empathy +1"
 defenses: "Fort 18, Ref 15, Will 11 (+1 vs. fear)"
 abilities: "Str 17, Dex 14, Con 14, Int 10, Wis 12, Cha 8"
-skills: "Animal Handling +7, Athletics +12, Fieldcraft +8 (+9 to follow tracks), Perception +8, Society +4, Stealth +9"
-skill-ranks: "Animal Handling 2, Athletics 6, Fieldcraft 4, Perception 4, Society 1, Stealth 4"
+skills: "Animal Handling +9, Athletics +12, Fieldcraft +8 (+9 to follow tracks), Perception +8, Society +4, Stealth +9"
+skill-ranks: "Animal Handling 4, Athletics 6, Fieldcraft 4, Perception 4, Society 1, Stealth 4"
 feats: "Combat Reflexes, Exotic Weapon Proficiency (bolas), Precise Shot, Step Up, Track, Weapon Focus (bolas), Weapon Focus (guisarme)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +1, [[rangoric-srd/classes/Ranger#^ranger-track|track]] +1, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +1
 - **Defenses**: Fort 18, Ref 15, Will 11 (+1 vs. fear)
 - **Abilities**: Str 17, Dex 14, Con 14, Int 10, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8 (+9 to follow tracks), [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Society|Society]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8 (+9 to follow tracks), [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Society|Society]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (bolas), [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Step Up|Step Up]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bolas), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (guisarme)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "—"
 defenses: "Fort 17, Ref 15, Will 20"
 abilities: "Str 12, Dex 10, Con 10, Int 14, Wis 10, Cha 17"
-skills: "Animal Handling +14, Deception +15, Intimidation +28, Linguistics +8, Perception +14, Performance (oratory) +25, Persuasion +28, Sense Motive +19, Society +15"
-skill-ranks: "Animal Handling 11, Deception 9, Intimidation 20, Linguistics 3, Perception 10, Performance (oratory) 17, Persuasion 26, Sense Motive 20, Society 10"
+skills: "Animal Handling +19, Deception +15, Intimidation +28, Linguistics +19, Perception +14, Performance (oratory) +25, Persuasion +28, Sense Motive +19, Society +15"
+skill-ranks: "Animal Handling 16, Deception 9, Intimidation 20, Linguistics 14, Perception 10, Performance (oratory) 17, Persuasion 26, Sense Motive 20, Society 10"
 feats: "Defensive Combat Training, Great Fortitude, Improved Great Fortitude, Improved Vital Strike, Mounted Combat, Skill Focus (Persuasion, Intimidation, Perception), Vital Strike"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: —
 - **Defenses**: Fort 17, Ref 15, Will 20
 - **Abilities**: Str 12, Dex 10, Con 10, Int 14, Wis 10, Cha 17
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Deception|Deception]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +28, [[rangoric-srd/skills/Linguistics|Linguistics]] +8, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Performance|Performance]] (oratory) +25, [[rangoric-srd/skills/Persuasion|Persuasion]] +28, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +19, [[rangoric-srd/skills/Society|Society]] +15
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +19, [[rangoric-srd/skills/Deception|Deception]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +28, [[rangoric-srd/skills/Linguistics|Linguistics]] +19, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Performance|Performance]] (oratory) +25, [[rangoric-srd/skills/Persuasion|Persuasion]] +28, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +19, [[rangoric-srd/skills/Society|Society]] +15
 - **Feats**: [[rangoric-srd/feats/Defensive Combat Training|Defensive Combat Training]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Great Fortitude|Improved Great Fortitude]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion, Intimidation, Perception), [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -64,4 +64,4 @@ A king can also be used as a high-ranking general or powerful warlord, or even a
 
 A king usually has a retinue of four knights (CR 15) but may travel with a dozen knights in times of war (CR 16). Kings may also be found in the company of a general, two noble advisors, and a high priest (CR 16). At court, a group of 10 nobles and a merchant prince might try to gain the favor of a king and his queen (CR 17). A king who fears for his safety while traveling in disguise might have two champions with him as bodyguards (CR 15).
 
-A king speaks Common, Dwarven, Elven, Gnome, Halfling, and Sylvan.
+A king speaks Common, Dwarven, Elven, Gnome, Halfling, Sylvan, Goblin, Protean, Kasatha, Abyssal, Auran, Infernal, Sphinx, Garuda, Ignan, Grimlock, and Yithian.

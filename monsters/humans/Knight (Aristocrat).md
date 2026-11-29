@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "—"
 defenses: "Fort 16, Ref 14, Will 15"
 abilities: "Str 20, Dex 12, Con 16, Int 10, Wis 8, Cha 9"
-skills: "Animal Handling +10, Intimidation +11, Perception +5, Persuasion +11, Sense Motive +5, Society +12"
-skill-ranks: "Animal Handling 6, Intimidation 9, Perception 3, Persuasion 9, Sense Motive 3, Society 9"
+skills: "Animal Handling +13, Intimidation +11, Perception +5, Persuasion +11, Sense Motive +5, Society +12"
+skill-ranks: "Animal Handling 9, Intimidation 9, Perception 3, Persuasion 9, Sense Motive 3, Society 9"
 feats: "Improved Bull Rush, Power Attack, Ride-By Attack, Skill Focus (Animal Handling), Spirited Charge, Unseat"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: —
 - **Defenses**: Fort 16, Ref 14, Will 15
 - **Abilities**: Str 20, Dex 12, Con 16, Int 10, Wis 8, Cha 9
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Society|Society]] +12
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Society|Society]] +12
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Animal Handling), [[rangoric-srd/feats/Spirited Charge|Spirited Charge]], [[rangoric-srd/feats/Unseat|Unseat]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

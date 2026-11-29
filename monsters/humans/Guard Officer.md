@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Bravery +1, armor training 1"
 defenses: "Fort 16, Ref 12, Will 11 (+1 vs. fear)"
 abilities: "Str 16, Dex 13, Con 14, Int 10, Wis 10, Cha 12"
-skills: "Animal Handling +2, Intimidation +11, Perception +3, Sense Motive +2"
-skill-ranks: "Animal Handling 1, Intimidation 7, Perception 3, Sense Motive 2"
+skills: "Animal Handling +5, Intimidation +11, Perception +3, Sense Motive +2"
+skill-ranks: "Animal Handling 4, Intimidation 7, Perception 3, Sense Motive 2"
 feats: "Combat Reflexes, Dazzling Display, Exotic Weapon Proficiency (net), Skill Focus (Intimidation), Weapon Focus (guisarme), Weapon Specialization (guisarme)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1
 - **Defenses**: Fort 16, Ref 12, Will 11 (+1 vs. fear)
 - **Abilities**: Str 16, Dex 13, Con 14, Int 10, Wis 10, Cha 12
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +2, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +2
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (net), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Intimidation), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (guisarme), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (guisarme)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

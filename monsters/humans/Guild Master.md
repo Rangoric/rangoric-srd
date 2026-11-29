@@ -17,8 +17,8 @@ special-attacks: "Sneak attack +6d6 plus 6 bleed, debilitating injury"
 special-qualities: "Evasion, improved uncanny dodge, danger sense +3, rogue talent (bleeding attack, combat trick, resiliency, slippery mind, trap spotter), trapfinding +5, finesse training (rapier, sap), rogue's edge (Engineering, Imitation)"
 defenses: "Fort 15, Ref 23, Will 18"
 abilities: "Str 8, Dex 20, Con 12, Int 10, Wis 14, Cha 14"
-skills: "Acrobatics +19, Deception +22, Engineering +30, Escape Artist +18, Imitation +18, Intimidation +10, Linguistics +5, Perception +15 (+20 to find traps), Persuasion +15, Sense Motive +15, Sleight of Hand +10, Society +10, Stealth +25"
-skill-ranks: "Acrobatics 11, Deception 15, Engineering 22, Escape Artist 14, Imitation 17, Intimidation 5, Linguistics 2, Perception 10, Persuasion 10, Sense Motive 10, Sleight of Hand 2, Society 7, Stealth 15"
+skills: "Acrobatics +19, Deception +22, Engineering +30, Escape Artist +18, Imitation +18, Intimidation +10, Linguistics +14, Perception +15 (+20 to find traps), Persuasion +15, Sense Motive +15, Sleight of Hand +10, Society +10, Stealth +25"
+skill-ranks: "Acrobatics 11, Deception 15, Engineering 22, Escape Artist 14, Imitation 17, Intimidation 5, Linguistics 11, Perception 10, Persuasion 10, Sense Motive 10, Sleight of Hand 2, Society 7, Stealth 15"
 feats: "Agile Maneuvers, Deadly Aim, Improved Initiative, Iron Will, Rapid Reload, Skill Focus (Deception, Stealth), Vital Strike, Weapon Focus (rapier)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Rogue#^rogue-evasion|Evasion]], [[rangoric-srd/classes/Rogue#^rogue-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Rogue#^rogue-trap-sense|danger sense]] +3, [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] ([[rangoric-srd/class-options/rogue-talents/Bleeding Attack (Rogue Talent)|bleeding attack]], combat trick, [[rangoric-srd/class-options/rogue-talents/Resiliency (Rogue Talent)|resiliency]], [[rangoric-srd/class-options/rogue-talents/Slippery Mind (Rogue Talent)|slippery mind]], [[rangoric-srd/class-options/rogue-talents/Trap Spotter (Rogue Talent)|trap spotter]]), [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]] +5, [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]] (rapier, sap), [[rangoric-srd/classes/Rogue#^rogue-edge|rogue’s edge]] ([[rangoric-srd/skills/Engineering|Engineering]], [[rangoric-srd/skills/Imitation|Imitation]])
 - **Defenses**: Fort 15, Ref 23, Will 18
 - **Abilities**: Str 8, Dex 20, Con 12, Int 10, Wis 14, Cha 14
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Deception|Deception]] +22, [[rangoric-srd/skills/Engineering|Engineering]] +30, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +18, [[rangoric-srd/skills/Imitation|Imitation]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Linguistics|Linguistics]] +5, [[rangoric-srd/skills/Perception|Perception]] +15 (+20 to find traps), [[rangoric-srd/skills/Persuasion|Persuasion]] +15, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +15, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +10, [[rangoric-srd/skills/Society|Society]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +25
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Deception|Deception]] +22, [[rangoric-srd/skills/Engineering|Engineering]] +30, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +18, [[rangoric-srd/skills/Imitation|Imitation]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Linguistics|Linguistics]] +14, [[rangoric-srd/skills/Perception|Perception]] +15 (+20 to find traps), [[rangoric-srd/skills/Persuasion|Persuasion]] +15, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +15, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +10, [[rangoric-srd/skills/Society|Society]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +25
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Rapid Reload|Rapid Reload]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception, Stealth), [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (rapier)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -62,4 +63,4 @@ A guild master is a [[rangoric-srd/monsters/humans/Human|human]] with 11 levels 
 
 A guild master often keeps a slayer or two as bodyguards and enforcers (CR 11 or 12), but some with more flamboyance prefer to keep a gladiatorial champion and sellsword (CR 12) or half a dozen sellswords (CR 13). A guild master may also be found in the company of a pair of nobles or merchant princes of uncertain morals (CR 11).
 
-A guild master speaks Common, Halfling, and Undercommon.
+A guild master speaks Common, Halfling, Undercommon, Goblin, Garuda, Shae, Dwarven, Sylvan, Drow Sign Language, Infernal, Aboleth, and Boggard.
