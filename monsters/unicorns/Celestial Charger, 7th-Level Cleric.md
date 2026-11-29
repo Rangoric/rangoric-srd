@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 26, Ref 22, Will 25
 - **Abilities**: Str 24, Dex 18, Con 20, Int 13, Wis 27, Cha 22
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +32 (+34 aboveground)\*, [[rangoric-srd/skills/Mysticism|Mysticism]] +13, [[rangoric-srd/skills/Nature|Nature]] +15, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Stealth|Stealth]] +11, [[rangoric-srd/skills/Theology|Theology]] +11
+- **Unassigned Flavor Skill Points**: 15
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Extra Channel|Extra Channel]], [[rangoric-srd/feats/Improved Turning|Improved Turning]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Fieldcraft)
 - **Environment**: A chaotic good plane
 - **Organization**: Solitary

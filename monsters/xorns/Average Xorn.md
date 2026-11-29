@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 18, Ref 12, Will 15
 - **Abilities**: Str 17, Dex 10, Con 17, Int 10, Wis 11, Cha 10
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Investigation|Investigation]] +4, [[rangoric-srd/skills/Knowledge|Knowledge]] +10, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any (Elemental Plane of Earth)
 - **Organization**: Solitary, pair, or cluster (3–6)

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 20, Will 14
 - **Abilities**: Str 22, Dex 17, Con 19, Int 8, Wis 11, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +14, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6 (+7 to identify or follow tracks), [[rangoric-srd/skills/Intimidation|Intimidation]] +5, [[rangoric-srd/skills/Nature|Nature]] +3, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (composite shortbow)
 - **Environment**: Any land (usually jungles or underground)
 - **Organization**: Solitary, or with other serpentfolk (see [[rangoric-srd/monsters/serpentfolk/Serpentfolk|Serpentfolk]])

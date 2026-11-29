@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 26, Ref 23, Will 21
 - **Abilities**: Str 20, Dex 16, Con 20, Int 13, Wis 12, Cha 10
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15 (+18 with personal mount), [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Society|Society]] +16
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Dreadful Carnage|Dreadful Carnage]], [[rangoric-srd/feats/Furious Focus|Furious Focus]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Lookout|Lookout]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Outflank|Outflank]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Spirited Charge|Spirited Charge]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate or warm ocean
 - **Organization**: Solitary, or with other sahuagin (see [[rangoric-srd/monsters/sahuagin/Sahuagin|Sahuagin]])

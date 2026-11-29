@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 10, Will 15
 - **Abilities**: Str 20, Dex 9, Con 12, Int 10, Wis 15, Cha 13
 - **Skills**: [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Mysticism|Mysticism]] +5, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +1 (+5 in rocky areas), [[rangoric-srd/skills/Theology|Theology]] +6
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Improved Channel|Improved Channel]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (spiked gauntlet)
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other troglodytes (see [[rangoric-srd/monsters/troglodytes/Troglodyte|Troglodyte]])

@@ -47,6 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 19, Will 15
 - **Abilities**: Str 35, Dex 13, Con 22, Int 2, Wis 12, Cha 6
 - **Skills**: Athletics +19 (+27 swimming), Perception +19\*
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: Diehard, Endurance, Skill Focus (Perception), Toughness (2)
 - **Environment**: Warm aquatic
 - **Organization**: Solitary

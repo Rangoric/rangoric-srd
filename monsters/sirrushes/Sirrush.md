@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 42, Dex 40, Con 44, Int 21, Wis 38, Cha 28
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +59 (+83 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +57, [[rangoric-srd/skills/Perception|Perception]] +57, [[rangoric-srd/skills/Stealth|Stealth]] +58
 - **Unspent Skill Points**: 120
+- **Unassigned Flavor Skill Points**: 40
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x4), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
 - **limate/Terrain**: Any

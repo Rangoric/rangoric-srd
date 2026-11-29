@@ -18,8 +18,8 @@ special-attacks: "Combat style (mounted combat), favored enemy (dwarves +2, huma
 special-qualities: "Darkvision 90 ft., stench (30 ft., +4 vs Fortitude, 10 rounds), favored terrain (underground +2), hunter's bond (companions), track +2, wild empathy +4"
 defenses: "Fort 20, Ref 16, Will 12"
 abilities: "Str 16, Dex 14, Con 16, Int 8, Wis 13, Cha 9"
-skills: "Animal Handling +11, Dungeoneering +5, Fieldcraft +7, Perception +10, Stealth +12 (+16 in rocky areas)"
-skill-ranks: "Animal Handling 6, Dungeoneering 3, Fieldcraft 3, Perception 6, Stealth 7"
+skills: "Animal Handling +12, Dungeoneering +5, Fieldcraft +7, Perception +10, Stealth +12 (+16 in rocky areas)"
+skill-ranks: "Animal Handling 7, Dungeoneering 3, Fieldcraft 3, Perception 6, Stealth 7"
 feats: "Deadly Aim, Endurance, Mounted Archery, Mounted Combat, Point Blank Shot, Quick Draw, Toughness, Track"
 environment: "Any underground"
 organization: "Solitary, or with other troglodytes (see Troglodyte)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 90 ft., [[rangoric-srd/monsters/abilities/Stench|stench]] (30 ft., +4 vs Fortitude, 10 rounds), [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (underground +2), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (companions), [[rangoric-srd/classes/Ranger|track]] +2, [[rangoric-srd/classes/Ranger|wild empathy]] +4
 - **Defenses**: Fort 20, Ref 16, Will 12
 - **Abilities**: Str 16, Dex 14, Con 16, Int 8, Wis 13, Cha 9
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +12 (+16 in rocky areas)
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +12 (+16 in rocky areas)
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Mounted Archery|Mounted Archery]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Track|Track]]
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other troglodytes (see [[rangoric-srd/monsters/troglodytes/Troglodyte|Troglodyte]])

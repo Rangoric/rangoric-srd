@@ -53,6 +53,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 15, Dex 10, Con 15, Int 10, Wis 11, Cha 10
 - **Skills**: [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6 (+8 following tracks or underground), [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Investigation|Investigation]] +10, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Unspent Skill Points**: 6
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Elemental Plane of Earth
 - **Organization**: Solitary, pair, or cluster (3–5)

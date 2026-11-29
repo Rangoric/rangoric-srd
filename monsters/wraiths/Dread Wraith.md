@@ -51,6 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 24, Will 24
 - **Abilities**: Str —, Dex 28, Con —, Int 17, Wis 18, Cha 24
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +23 (+25 following tracks), [[rangoric-srd/skills/Intimidation|Intimidation]] +26, [[rangoric-srd/skills/Investigation|Investigation]] +22, [[rangoric-srd/skills/Perception|Perception]] +29, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +23, [[rangoric-srd/skills/Stealth|Stealth]] +24, [[rangoric-srd/skills/Theology|Theology]] +22
+- **Unassigned Flavor Skill Points**: 16
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative (B)]], [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]] (incorporeal touch), [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception) (B), [[rangoric-srd/feats/Spring Attack|Spring Attack]]
 - **Environment**: Any
 - **Organization**: Solitary

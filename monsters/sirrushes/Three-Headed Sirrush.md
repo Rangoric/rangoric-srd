@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 47, Dex 45, Con 49, Int 26, Wis 43, Cha 33
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +65, [[rangoric-srd/skills/Athletics|Athletics]] +66 (+102 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +64, [[rangoric-srd/skills/Intimidation|Intimidation]] +59, [[rangoric-srd/skills/Investigation|Investigation]] +56, [[rangoric-srd/skills/Perception|Perception]] +64, [[rangoric-srd/skills/Stealth|Stealth]] +65
 - **Unspent Skill Points**: 135
+- **Unassigned Flavor Skill Points**: 45
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x6), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
 - **limate/Terrain**: Anye

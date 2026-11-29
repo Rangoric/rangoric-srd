@@ -18,8 +18,8 @@ special-attacks: "Blood frenzy, sneak attack +1d6"
 special-qualities: "Blindsense 30 ft., darkvision 60 ft., evasion, rogue talents (bleeding attack +1), trapfinding +1, light blindness, finesse training, speak with sharks"
 defenses: "Fort 13, Ref 19, Will 14"
 abilities: "Str 18, Dex 17, Con 16, Int 17, Wis 12, Cha 7"
-skills: "Acrobatics +10, Animal Handling +7, Athletics +12, Engineering +12, Escape Artist +10, Fieldcraft +7, Perception +8, Sense Motive +8, Society +7, Stealth +10"
-skill-ranks: "Acrobatics 4, Animal Handling 1, Athletics 5, Engineering 6, Escape Artist 4, Fieldcraft 3, Perception 4, Sense Motive 4, Society 1, Stealth 4"
+skills: "Acrobatics +10, Animal Handling +10, Athletics +12, Engineering +12, Escape Artist +10, Fieldcraft +7, Perception +8, Sense Motive +8, Society +7, Stealth +10"
+skill-ranks: "Acrobatics 4, Animal Handling 4, Athletics 5, Engineering 6, Escape Artist 4, Fieldcraft 3, Perception 4, Sense Motive 4, Society 1, Stealth 4"
 feats: "Combat Expertise, Rapid Reload (heavy crossbow), Weapon Finesse"
 environment: "Temperate or warm ocean"
 organization: "Solitary, or with other sahuagin (see Sahuagin)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/classes/Rogue#^rogue-evasion|evasion]], [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talents]] ([[rangoric-srd/class-options/rogue-talents/Bleeding Attack (Rogue Talent)|bleeding attack]] +1), [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]] +1, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]], [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]], [[rangoric-srd/monsters/sahuagin/Sahuagin|speak with sharks]]
 - **Defenses**: Fort 13, Ref 19, Will 14
 - **Abilities**: Str 18, Dex 17, Con 16, Int 17, Wis 12, Cha 7
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Engineering|Engineering]] +12, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +8, [[rangoric-srd/skills/Society|Society]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Engineering|Engineering]] +12, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +8, [[rangoric-srd/skills/Society|Society]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Rapid Reload|Rapid Reload]] (heavy crossbow), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate or warm ocean
 - **Organization**: Solitary, or with other sahuagin (see [[rangoric-srd/monsters/sahuagin/Sahuagin|Sahuagin]])
