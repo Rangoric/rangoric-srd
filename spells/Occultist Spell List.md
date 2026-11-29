@@ -675,15 +675,15 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 
 **Enchantment** ^occ5-enchantment
 
-| Spell Name                                                              | Brief Description                                      |
-| ----------------------------------------------------------------------- | ------------------------------------------------------ |
-| [[rangoric-srd/spells/Command, Greater\|Command, Greater]]:             | As command, but affects one subject/level.             |
-| [[rangoric-srd/spells/Dominate Person\|Dominate Person]]:               | Controls humanoid telepathically.                      |
-| [[rangoric-srd/spells/Forbid Action, Greater\|Forbid Action, Greater]]: | As forbid action, but 1 creature/level.                |
-| [[rangoric-srd/spells/Inflict Pain, Mass\|Inflict Pain, Mass]]:         | As inflict pain, but affecting one creature per level. |
-| [[rangoric-srd/spells/Mind Fog\|Mind Fog]]:                             | Subjects in fog get –10 to Wis and Will checks.        |
-| [[rangoric-srd/spells/Suggestion, Mass\|Suggestion, Mass]]:             | As suggestion, plus one subject/level.                 |
-| [[rangoric-srd/spells/Symbol of Stunning\|Symbol of Stunning]] (M):     | Triggered rune stuns nearby creatures.                 |
+| Spell Name                                                              | Brief Description                                       |
+| ----------------------------------------------------------------------- | ------------------------------------------------------- |
+| [[rangoric-srd/spells/Command, Greater\|Command, Greater]]:             | As command, but affects one subject/level.              |
+| [[rangoric-srd/spells/Dominate Person\|Dominate Person]]:               | Controls humanoid telepathically.                       |
+| [[rangoric-srd/spells/Forbid Action, Greater\|Forbid Action, Greater]]: | As forbid action, but 1 creature/level.                 |
+| [[rangoric-srd/spells/Inflict Pain, Mass\|Inflict Pain, Mass]]:         | As inflict pain, but affecting one creature per level.  |
+| [[rangoric-srd/spells/Mind Fog\|Mind Fog]]:                             | Subjects in fog get –10 to Wis checks and Will Defense. |
+| [[rangoric-srd/spells/Suggestion, Mass\|Suggestion, Mass]]:             | As suggestion, plus one subject/level.                  |
+| [[rangoric-srd/spells/Symbol of Stunning\|Symbol of Stunning]] (M):     | Triggered rune stuns nearby creatures.                  |
 
 **Evocation** ^occ5-evocation
 

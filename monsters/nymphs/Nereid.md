@@ -73,7 +73,7 @@ Nereids speak Aquan, Common and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Nereid Poison|Nereid Poison]]: contact; _attack_ +13 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con plus blindness; _cure_ 2 consecutive misses.
 
-**[[rangoric-srd/monsters/abilities/Shawl|Shawl]] (Ex)**: A nereid's shawl (hardness 2, hp 6) contains a portion of her life force. If the shawl is ever destroyed, the nereid takes 1d6 points of Constitution drain per hour until she dies. A nereid can craft a new shawl from water by making a DC 25 Will check (1d20 + Will save bonus), but each attempt takes 1d4 hours to complete. Attempts to destroy or steal a nereid's shawl require the sunder or disarm attempts.
+**[[rangoric-srd/monsters/abilities/Shawl|Shawl]] (Ex)**: A nereid's shawl (hardness 2, hp 6) contains a portion of her life force. If the shawl is ever destroyed, the nereid takes 1d6 points of Constitution drain per hour until she dies. A nereid can try to craft a new shawl from water: the GM rolls an attack at +15 against her Will Defense, and on a miss the shawl is made, but each attempt takes 1d4 hours to complete. Attempts to destroy or steal a nereid's shawl require the sunder or disarm attempts.
 
 **[[rangoric-srd/monsters/abilities/Transparency|Transparency]] (Su)**: When underwater, a nereid's body becomes transparent, effectively rendering her invisible. She can become visible or transparent at will as a free action.
 

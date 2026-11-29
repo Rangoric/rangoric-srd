@@ -36,7 +36,7 @@ _Transmutation_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-You awaken a tree or animal to humanlike sentience. To succeed, you must make a Will check (1d20 + your Will save bonus; DC 10 + the animal’s current HD, or the HD the tree will have once awakened).
+You awaken a tree or animal to humanlike sentience. To succeed, the GM rolls an attack against your Will Defense with an attack bonus of the animal’s current HD (or the HD the tree will have once awakened), and you succeed on a miss.
 
 The awakened animal or tree is friendly toward you. You have no special empathy or connection with a creature you awaken, although it serves you in specific tasks or endeavors if you communicate your desires to it.
 

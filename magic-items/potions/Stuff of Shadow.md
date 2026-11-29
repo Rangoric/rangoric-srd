@@ -14,6 +14,6 @@ tags: [rangoric, rangoric/magic-item]
 
 _A [[rangoric-srd/magic-items/potions/Strange Brew Potions|strange brew]]._
 
-This strange liquid is possessed of a weird colorless dimness and seems to lack weight and substantiality in some subtle fashion. It is in fact essence drawn from the Plane of Shadow. Ingesting it confers the ability to _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ as the spell (but for the user alone) for a 12 hour period. For each hour spent walking along the border of the Plane of Shadow, the user must make a Will check (DC 15). Failure means he is drawn into the Plane of Shadow and loses the path back to the Material Plane.
+This strange liquid is possessed of a weird colorless dimness and seems to lack weight and substantiality in some subtle fashion. It is in fact essence drawn from the Plane of Shadow. Ingesting it confers the ability to _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ as the spell (but for the user alone) for a 12 hour period. For each hour spent walking along the border of the Plane of Shadow, the GM rolls an attack at +5 against the user's Will Defense. A hit means he is drawn into the Plane of Shadow and loses the path back to the Material Plane.
 
 CL 13th; [[rangoric-srd/feats/Brew Potion|Brew Potion]], _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_; Price 6,825 gp.

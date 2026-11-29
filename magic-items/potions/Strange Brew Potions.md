@@ -38,13 +38,13 @@ Creating strange brews can be a simple process. Select a creature ability or spe
 
 You can get some ideas from the drawbacks of [[rangoric-srd/magic-items/Intelligent and Cursed Items and Artifact#Cursed Items|cursed items]], or adapt one of the following drawbacks for your new strange brew. Drawbacks may be combined to further balance especially powerful potions— addiction pairs well with any of the others, for example.
 
-**Addiction**: The potion is highly addictive. The user must make daily Will checks to fend off an overpowering craving for more. For every day after failing a check the character can’t satisfying his craving, he incurs a cumulative –1 penalty on all skill and ability checks. ^strange-brew-addiction
+**Addiction**: The potion is highly addictive. Each day the GM rolls an attack at +0 against the user's Will Defense, and on a hit an overpowering craving for more takes hold. For every day after a hit the character can’t satisfy his craving, he incurs a cumulative –1 penalty on all skill and ability checks. ^strange-brew-addiction
 
 **Burn Out**: The potion, while conferring a great temporary boost in an ability or skill, inflicts a long term or permanent decrease in the same ability or skill.
 
 **Curse of Hyde**: Repeated doses are required to avoid horrible side effects or mutations—and over time, more doses are required to stave off this fate. This is a death spiral with few escape routes, especially if you rule that only doses from the same batch of potion are effective in negating the side effects—a finite supply that grows smaller with every dose taken.
 
-**Insanity**: Using the potion has a destabilizing effect on the imbiber’s mental health, and repeated Will checks are required to maintain sanity while under the potion’s influence. Failure causes the character to enter a battle rage and attack everyone nearby, suffer from the effects of a _[[rangoric-srd/spells/Confusion|confusion]]_ spell, change alignment or exhibit some other abnormal mental behavior.
+**Insanity**: Using the potion has a destabilizing effect on the imbiber’s mental health, and while the imbiber is under the potion’s influence, the GM repeatedly rolls attacks at +0 against his Will Defense to see whether he keeps his sanity. A hit causes the character to enter a battle rage and attack everyone nearby, suffer from the effects of a _[[rangoric-srd/spells/Confusion|confusion]]_ spell, change alignment or exhibit some other abnormal mental behavior.
 
 **Mark of the Beast**: Repeated use of a potion conferring some ability attributed to an animal or unpleasant magical beast eventually causes the imbiber to mutate into that beast or gain some of its less pleasant physical features (giant ant eyes, the amphibious skin of a frog, a squid beak for a mouth, and the like).
 
