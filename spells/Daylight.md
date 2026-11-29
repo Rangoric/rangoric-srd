@@ -43,7 +43,7 @@ _Evocation \[Light\]_
 - **Defense**: None
 - **Spell Resistance**: No
 
-The object touched sheds light as bright as full daylight in a 60-foot radius, and dim light for an additional 60 feet beyond that. Creatures that take penalties in bright light also take them while within the radius of this magical light. Despite its name, this spell is not the equivalent of daylight for the purposes of creatures that are damaged or destroyed by bright light.
+The object touched sheds bright light in a 60-foot radius. This illumination increases the light level for an additional 60 feet by one step (darkness becomes dim light, dim light becomes normal light, and normal light becomes bright light). Creatures that take penalties in bright light take them while within the 60-foot radius of this magical light. Despite its name, this spell is not the equivalent of daylight for the purposes of creatures that are damaged or destroyed by bright light.
 
 If daylight is cast on a small object that is then placed inside or under a light- proof covering, the spell’s effects are blocked until the covering is removed.
 

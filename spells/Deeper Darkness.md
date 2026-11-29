@@ -23,7 +23,7 @@ _Evocation \[Darkness\]_
 - **Level**: Apl 3, Clr 3, Inq 3, Occ 3, Sha 3
 - **Duration**: One day/level (D)
 
-This spell functions like [[rangoric-srd/spells/Darkness|darkness]], except that the object radiates shadowy illumination in a 60-foot radius and the darkness lasts longer.
+This spell functions like [[rangoric-srd/spells/Darkness|darkness]], except that objects radiate darkness in a 60-foot radius and the light level is lowered by two steps. Bright light becomes dim light and normal light becomes darkness. Areas of dim light and darkness become supernaturally dark. This functions like darkness, but even creatures with darkvision cannot see within the spell’s confines.
 
 Daylight brought into an area of deeper darkness (or vice versa) is temporarily negated, so that the otherwise prevailing light conditions exist in the overlapping areas of effect.
 
