@@ -17,8 +17,8 @@ special-attacks: "Splintering"
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 5/adamantine, immunity to magic, construct traits, vulnerability to fire"
 defenses: "Fort 12, Ref 15, Will 15"
 abilities: "Str 18, Dex 17, Con —, Int —, Wis 17, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +15"
+skill-ranks: "Athletics 8"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Vulnerabilities|vulnerability to fire]]
 - **Defenses**: Fort 12, Ref 15, Will 15
 - **Abilities**: Str 18, Dex 17, Con —, Int —, Wis 17, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

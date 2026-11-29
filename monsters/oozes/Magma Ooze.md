@@ -18,8 +18,8 @@ special-attacks: "Burn (2d6, +9 vs Reflex), constrict (2d6+13 plus burn)"
 special-qualities: "Blindsight 60 ft., split (cold and slashing, 8 hp), lava body, immunity to fire, ooze traits, vulnerability to cold, vulnerability to water"
 defenses: "Fort 18, Ref 8, Will 8"
 abilities: "Str 28, Dex 1, Con 21, Int —, Wis 1, Cha 1"
-skills: "Athletics +17"
-skill-ranks: "Athletics 5"
+skills: "Athletics +21 (+25 climbing)"
+skill-ranks: "Athletics 9"
 feats: "—"
 environment: "Any volcano or underground"
 organization: "Solitary"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Split|split]] (cold and slashing, 8 hp), [[rangoric-srd/monsters/abilities/Lava Body|lava body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], vulnerability to cold, [[rangoric-srd/monsters/abilities/Vulnerable to Water|vulnerability to water]]
 - **Defenses**: Fort 18, Ref 8, Will 8
 - **Abilities**: Str 28, Dex 1, Con 21, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +17
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +21 (+25 climbing)
 - **Feats**: —
 - **Environment**: Any volcano or underground
 - **Organization**: Solitary

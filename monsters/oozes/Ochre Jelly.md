@@ -17,8 +17,8 @@ special-attacks: "Constrict (2d4+3 plus 1d4 acid)"
 special-qualities: "Blindsight 60 ft., split, immunity to electricity, mind-affecting effects and slashing and piercing damage, ooze traits"
 defenses: "Fort 18, Ref 7, Will 7"
 abilities: "Str 14, Dex 1, Con 22, Int —, Wis 1, Cha 1"
-skills: "Athletics +10"
-skill-ranks: "Athletics 5"
+skills: "Athletics +11 (+15 climbing)"
+skill-ranks: "Athletics 6"
 feats: "—"
 environment: "Temperate underground or marshes"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Split|split]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to electricity, mind-affecting effects and slashing and piercing damage, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]]
 - **Defenses**: Fort 18, Ref 7, Will 7
 - **Abilities**: Str 14, Dex 1, Con 22, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11 (+15 climbing)
 - **Feats**: —
 - **Environment**: Temperate underground or marshes
 - **Organization**: Solitary

@@ -20,7 +20,8 @@ special-attacks: "Breath weapon, fiery aura, splatter"
 special-qualities: "Construct traits, damage reduction 15/magic, darkvision 60 ft., death throes, immunity to magic, low-light vision"
 defenses: "Fort 16, Ref 15, Will 16"
 abilities: "Str 37, Dex 8, Con —, Int —, Wis 10, Cha 1"
-skills: "—"
+skills: "Athletics +36"
+skill-ranks: "Athletics 20"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -49,7 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/magic, darkvision 60 ft., death throes, immunity to magic, low-light vision
 - **Defenses**: Fort 16, Ref 15, Will 16
 - **Abilities**: Str 37, Dex 8, Con —, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +36
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

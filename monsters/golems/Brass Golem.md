@@ -17,8 +17,8 @@ special-attacks: "Breath weapon (+10 vs Reflex), heat (2d6 fire), spell-like abi
 special-qualities: "Darkvision 60 ft., low-light vision, see invisibility, death throes, brass falchion, damage reduction 15/adamantine, immunity to fire and magic, construct traits"
 defenses: "Fort 16, Ref 16, Will 17"
 abilities: "Str 32, Dex 11, Con —, Int —, Wis 13, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +34"
+skill-ranks: "Athletics 20"
 feats: "—"
 environment: "Any"
 organization: "Solitary or watch (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], see invisibility, death throes, [[rangoric-srd/monsters/abilities/Brass Falchion|brass falchion]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire and magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 16, Ref 16, Will 17
 - **Abilities**: Str 32, Dex 11, Con —, Int —, Wis 13, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +34
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or watch (2–4)

@@ -17,8 +17,8 @@ special-attacks: "Death throes, disease"
 special-qualities: "Blindsight 30 ft., ooze traits, resistance to acid 10"
 defenses: "Fort 13, Ref 5, Will 6"
 abilities: "Str 12, Dex 1, Con 17, Int —, Wis 2, Cha 1"
-skills: "Athletics +9"
-skill-ranks: "Athletics 5"
+skills: "Athletics +6 (+10 climbing)"
+skill-ranks: "Athletics 2"
 feats: "—"
 environment: "Any"
 organization: "Solitary or infestation (2–20)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 30 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10
 - **Defenses**: Fort 13, Ref 5, Will 6
 - **Abilities**: Str 12, Dex 1, Con 17, Int —, Wis 2, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 climbing)
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or infestation (2–20)

@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., staggered, damage reduction 5/slashing, undead traits"
 defenses: "Fort 10, Ref 10, Will 13"
 abilities: "Str 17, Dex 10, Con —, Int —, Wis 10, Cha 10"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +8"
+skill-ranks: "Athletics 2"
 feats: "Toughness"
 environment: "Any"
 organization: "Any"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., staggered, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/slashing, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
 - **Defenses**: Fort 10, Ref 10, Will 13
 - **Abilities**: Str 17, Dex 10, Con —, Int —, Wis 10, Cha 10
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Any

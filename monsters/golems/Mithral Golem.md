@@ -17,8 +17,8 @@ special-attacks: "Fluid form, quickness"
 special-qualities: "Darkvision 60 ft., low-light vision, evasion, damage reduction 15/adamantine, immunity to magic, construct traits"
 defenses: "Fort 18, Ref 25, Will 18"
 abilities: "Str 33, Dex 24, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +38"
+skill-ranks: "Athletics 24"
 feats: "Dodge, Mobility, Run, Spring Attack"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], evasion, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 18, Ref 25, Will 18
 - **Abilities**: Str 33, Dex 24, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +38
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Spring Attack|Spring Attack]]
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

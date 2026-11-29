@@ -18,8 +18,8 @@ special-attacks: "Distraction (+3 vs Fortitude), poison"
 special-qualities: "Darkvision 60 ft., swarm traits, vermin traits, immunity to weapon damage"
 defenses: "Fort 15, Ref 13, Will 13"
 abilities: "Str 1, Dex 13, Con 10, Int —, Wis 12, Cha 9"
-skills: "Acrobatics +11, Perception +9"
-skill-ranks: "Acrobatics 1, Perception 0"
+skills: "Acrobatics +15, Perception +9"
+skill-ranks: "Acrobatics 7, Perception 0"
 feats: "—"
 environment: "Temperate forests"
 organization: "Solitary, pair, fury (3–6 swarms), maelstrom (7–12 swarms)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|vermin traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to weapon damage
 - **Defenses**: Fort 15, Ref 13, Will 13
 - **Abilities**: Str 1, Dex 13, Con 10, Int —, Wis 12, Cha 9
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Perception|Perception]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Perception|Perception]] +9
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Solitary, pair, fury (3–6 swarms), maelstrom (7–12 swarms)

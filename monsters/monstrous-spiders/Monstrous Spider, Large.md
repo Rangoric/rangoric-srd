@@ -18,7 +18,7 @@ special-attacks: "Poison, web"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., vermin traits"
 defenses: "Fort 15, Ref 14, Will 11"
 abilities: "Str 15, Dex 17, Con 12, Int —, Wis 10, Cha 2"
-skills: "Athletics +10* (+18 climbing), Perception +4*, Stealth +3*"
+skills: "Athletics +10* (+14 climbing), Perception +4*, Stealth +3*"
 skill-ranks: "Athletics 4, Perception 0, Stealth 0"
 feats: "—"
 environment: "Temperate forests"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Darkvision 60 ft., tremorsense 60 ft., vermin traits
 - **Defenses**: Fort 15, Ref 14, Will 11
 - **Abilities**: Str 15, Dex 17, Con 12, Int —, Wis 10, Cha 2
-- **Skills**: Athletics +10\* (+18 climbing), Perception +4\*, Stealth +3\*
+- **Skills**: Athletics +10\* (+14 climbing), Perception +4\*, Stealth +3\*
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Solitary or colony (2–5)

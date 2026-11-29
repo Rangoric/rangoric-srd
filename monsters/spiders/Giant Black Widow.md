@@ -17,7 +17,7 @@ special-attacks: "Web (+4 ranged, DC 19, 5 hp), poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., strong webs, immunity to mind-affecting effects"
 defenses: "Fort 17, Ref 13, Will 11"
 abilities: "Str 19, Dex 15, Con 16, Int —, Wis 10, Cha 2"
-skills: "Athletics +20, Perception +4"
+skills: "Athletics +12 (+16 climbing), Perception +4"
 skill-ranks: "Athletics 5, Perception 0"
 feats: "—"
 environment: "Any land"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Strong Webs|strong webs]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 17, Ref 13, Will 11
 - **Abilities**: Str 19, Dex 15, Con 16, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +20, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12 (+16 climbing), [[rangoric-srd/skills/Perception|Perception]] +4
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or colony (3–8)

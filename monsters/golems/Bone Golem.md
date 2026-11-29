@@ -17,8 +17,8 @@ special-attacks: "Bone prison (ranged touch +12)"
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 5/adamantine and bludgeoning, immunity to magic, construct traits"
 defenses: "Fort 13, Ref 15, Will 13"
 abilities: "Str 18, Dex 15, Con —, Int —, Wis 10, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +18"
+skill-ranks: "Athletics 11"
 feats: "Improved Initiative"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine and bludgeoning, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 13, Ref 15, Will 13
 - **Abilities**: Str 18, Dex 15, Con —, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +18
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

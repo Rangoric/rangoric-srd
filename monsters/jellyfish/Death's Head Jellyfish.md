@@ -18,8 +18,8 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., amorphous, compression, damage reduction 5/piercing or slashing, immunity to mind-affecting effects"
 defenses: "Fort 16, Ref 13, Will 10"
 abilities: "Str 12, Dex 17, Con 16, Int —, Wis 10, Cha 1"
-skills: "Athletics +9"
-skill-ranks: "Athletics 5"
+skills: "Athletics +6 (+10 swimming)"
+skill-ranks: "Athletics 2"
 feats: "—"
 environment: "Any oceans"
 organization: "Solitary, pack (2–5), or bloom (6–13)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/piercing or slashing, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 16, Ref 13, Will 10
 - **Abilities**: Str 12, Dex 17, Con 16, Int —, Wis 10, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 swimming)
 - **Feats**: —
 - **Environment**: Any oceans
 - **Organization**: Solitary, pack (2–5), or bloom (6–13)

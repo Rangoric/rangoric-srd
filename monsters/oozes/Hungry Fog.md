@@ -17,8 +17,8 @@ special-attacks: "Enveloping mists (+7 vs Reflex, 3d6 negative energy and stagge
 special-qualities: "Blindsight 60 ft., bewitching brume (10 ft., −2 vs Will), gaseous, negative energy affinity, damage reduction 10/magic, immunity to acid, electricity and sonic, ooze traits, resistance to cold 10, vulnerable to wind"
 defenses: "Fort 16, Ref 9, Will 7"
 abilities: "Str —, Dex 4, Con 18, Int —, Wis 1, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +10"
+skill-ranks: "Athletics 7"
 feats: "—"
 environment: "Any temperate"
 organization: "Solitary, pair, or bank (3–10)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Bewitching Brume|bewitching brume]] (10 ft., −2 vs Will), [[rangoric-srd/monsters/abilities/Gaseous|gaseous]], [[rangoric-srd/monsters/abilities/Negative Energy Affinity|negative energy affinity]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, electricity and sonic, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10, [[rangoric-srd/monsters/abilities/Vulnerable to Wind|vulnerable to wind]]
 - **Defenses**: Fort 16, Ref 9, Will 7
 - **Abilities**: Str —, Dex 4, Con 18, Int —, Wis 1, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
 - **Feats**: —
 - **Environment**: Any temperate
 - **Organization**: Solitary, pair, or bank (3–10)

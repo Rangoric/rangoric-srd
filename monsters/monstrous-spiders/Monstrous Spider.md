@@ -56,4 +56,4 @@ A monstrous spider can move across its own web at its climb speed and can pinpoi
 
 **Skills**: Monstrous spiders have a +4 racial bonus on Stealth and Perception checks. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], a monstrous spider is better at climbing. Monstrous spiders use either their Strength or Dexterity modifier for Athletics checks to climb, whichever is higher.
 
-\*Hunting spiders have a +10 racial bonus on Athletics checks and a +8 racial bonus on Perception checks. Web-spinning spiders have a +8 racial bonus on Stealth checks when using their webs.
+\*Hunting spiders have a +10 racial bonus on Athletics checks, reduced as for any [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^mindless|mindless creature]], and a +8 racial bonus on Perception checks. Web-spinning spiders have a +8 racial bonus on Stealth checks when using their webs.

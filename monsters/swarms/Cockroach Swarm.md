@@ -18,8 +18,8 @@ special-attacks: "Distraction (+4 vs Fortitude)"
 special-qualities: "Darkvision 60 ft., tremorsense 30 ft., swarm traits, hold breath, immunity to weapon damage, light sensitivity"
 defenses: "Fort 16, Ref 13, Will 11"
 abilities: "Str 1, Dex 15, Con 14, Int —, Wis 10, Cha 2"
-skills: "Acrobatics +4, Athletics +10, Perception +4, Stealth +14"
-skill-ranks: "Acrobatics 0, Athletics 12, Perception 0, Stealth 0"
+skills: "Acrobatics +4, Athletics +6 (+10 climbing), Perception +4, Stealth +14"
+skill-ranks: "Acrobatics 0, Athletics 4, Perception 0, Stealth 0"
 feats: "—"
 environment: "Any temperate, warm, or urban"
 organization: "Solitary, pair, or intrusion (3–20 swarms)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 30 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to weapon damage, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 16, Ref 13, Will 11
 - **Abilities**: Str 1, Dex 15, Con 14, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +4, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +14
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +4, [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Feats**: —
 - **Environment**: Any temperate, warm, or urban
 - **Organization**: Solitary, pair, or intrusion (3–20 swarms)

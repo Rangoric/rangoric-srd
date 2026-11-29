@@ -18,8 +18,8 @@ special-attacks: "Devour, distraction (+2 vs Fortitude), voracious"
 special-qualities: "Darkvision 60 ft., swarm traits, immunity to mind-affecting effects"
 defenses: "Fort 14, Ref 13, Will 11"
 abilities: "Str 1, Dex 15, Con 10, Int —, Wis 11, Cha 2"
-skills: "Acrobatics +10, Athletics +3"
-skill-ranks: "Acrobatics 0, Athletics 5"
+skills: "Acrobatics +10, Athletics +2 (+6 climbing)"
+skill-ranks: "Acrobatics 0, Athletics 4"
 feats: "—"
 environment: "Temperate or warm deserts or plains"
 organization: "Solitary, pair, cloud (3–20), or plague (21–100 or more)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 14, Ref 13, Will 11
 - **Abilities**: Str 1, Dex 15, Con 10, Int —, Wis 11, Cha 2
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +3
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +2 (+6 climbing)
 - **Feats**: —
 - **Environment**: Temperate or warm deserts or plains
 - **Organization**: Solitary, pair, cloud (3–20), or plague (21–100 or more)

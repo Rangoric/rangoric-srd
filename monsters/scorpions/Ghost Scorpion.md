@@ -17,8 +17,8 @@ special-attacks: "Pounce, poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 15, Ref 10, Will 10"
 abilities: "Str 10, Dex 11, Con 14, Int —, Wis 10, Cha 2"
-skills: "Perception +4, Stealth +8"
-skill-ranks: "Perception 0, Stealth 0"
+skills: "Perception +4, Stealth +13"
+skill-ranks: "Perception 0, Stealth 2"
 feats: "—"
 environment: "Warm deserts or underground"
 organization: "Solitary, pair, nest (3–6)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 15, Ref 10, Will 10
 - **Abilities**: Str 10, Dex 11, Con 14, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +8
+- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +13
 - **Feats**: —
 - **Environment**: Warm deserts or underground
 - **Organization**: Solitary, pair, nest (3–6)

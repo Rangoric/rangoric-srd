@@ -18,8 +18,8 @@ special-attacks: "Constrict (2d6+7 plus 2d6 acid)"
 special-qualities: "Blindsight 60ft, compression, trap form, immunity to acid, ooze traits"
 defenses: "Fort 20, Ref 10, Will 9"
 abilities: "Str 20, Dex 3, Con 22, Int —, Wis 1, Cha 1"
-skills: "Athletics +13"
-skill-ranks: "Athletics 5"
+skills: "Athletics +20 (+24 climbing)"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Any underground"
 organization: "Solitary"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60ft, [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Trap Form|trap form]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]]
 - **Defenses**: Fort 20, Ref 10, Will 9
 - **Abilities**: Str 20, Dex 3, Con 22, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +13
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +20 (+24 climbing)
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Solitary

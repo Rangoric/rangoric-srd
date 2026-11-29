@@ -17,8 +17,8 @@ special-attacks: "Bleed (1d6), blood drain (1d2 Con), constrict (2d6+2 plus blee
 special-qualities: "Blindsight 60 ft., darkvision 60 ft., low-light vision, amorphous, clotted skin, compression, damage reduction 5/bludgeoning, immunity to magic, construct traits, vulnerable to bleed"
 defenses: "Fort 12, Ref 16, Will 14"
 abilities: "Str 14, Dex 19, Con —, Int —, Wis 14, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +13"
+skill-ranks: "Athletics 8"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Clotted Skin|clotted skin]], [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/bludgeoning, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Vulnerable to Bleed|vulnerable to bleed]]
 - **Defenses**: Fort 12, Ref 16, Will 14
 - **Abilities**: Str 14, Dex 19, Con —, Int —, Wis 14, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +13
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

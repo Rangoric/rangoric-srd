@@ -17,8 +17,8 @@ special-attacks: "Breath weapon, powerful blows"
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 15/adamantine, immunity to magic, construct traits"
 defenses: "Fort 16, Ref 15, Will 16"
 abilities: "Str 32, Dex 9, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +32"
+skill-ranks: "Athletics 18"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 16, Ref 15, Will 16
 - **Abilities**: Str 32, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +32
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

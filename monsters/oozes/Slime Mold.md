@@ -17,8 +17,8 @@ special-attacks: "Engulf (+4 vs Reflex, 1d6+4 bludgeoning plus disease)"
 special-qualities: "Freeze, ooze traits, resistance to fire 10"
 defenses: "Fort 16, Ref 10, Will 6"
 abilities: "Str 16, Dex 8, Con 21, Int —, Wis 1, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +9"
+skill-ranks: "Athletics 3"
 feats: "—"
 environment: "Temperate forests"
 organization: "Single or infestation (2–5)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Freeze|Freeze]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 10
 - **Defenses**: Fort 16, Ref 10, Will 6
 - **Abilities**: Str 16, Dex 8, Con 21, Int —, Wis 1, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Single or infestation (2–5)

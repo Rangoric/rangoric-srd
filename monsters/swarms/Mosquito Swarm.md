@@ -18,8 +18,8 @@ special-attacks: "Bleed (1d6), disease (malaria, +3 vs Fortitude), distraction (
 special-qualities: "Darkvision 60 ft., swarm traits, immunity to mind-affecting effects and weapon damage"
 defenses: "Fort 15, Ref 13, Will 13"
 abilities: "Str 1, Dex 13, Con 10, Int —, Wis 12, Cha 9"
-skills: "Acrobatics +11, Perception +9"
-skill-ranks: "Acrobatics 1, Perception 5"
+skills: "Acrobatics +15, Perception +9"
+skill-ranks: "Acrobatics 7, Perception 0"
 feats: "—"
 environment: "Tropical swamps"
 organization: "Solitary, pair, fury (3–6 swarms), or scourge (7–12 swarms)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects and weapon damage
 - **Defenses**: Fort 15, Ref 13, Will 13
 - **Abilities**: Str 1, Dex 13, Con 10, Int —, Wis 12, Cha 9
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Perception|Perception]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Perception|Perception]] +9
 - **Feats**: —
 - **Environment**: Tropical swamps
 - **Organization**: Solitary, pair, fury (3–6 swarms), or scourge (7–12 swarms)

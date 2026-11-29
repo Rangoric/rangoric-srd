@@ -17,8 +17,8 @@ special-attacks: "Constrict (2d8+19), rapid stinging, poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 29, Ref 18, Will 18"
 abilities: "Str 36, Dex 10, Con 20, Int —, Wis 10, Cha 2"
-skills: "Athletics +17, Perception +4, Stealth –12"
-skill-ranks: "Athletics 0, Perception 0, Stealth 0"
+skills: "Athletics +44, Perception +4, Stealth –12"
+skill-ranks: "Athletics 24, Perception 0, Stealth 0"
 feats: "—"
 environment: "Warm deserts"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 29, Ref 18, Will 18
 - **Abilities**: Str 36, Dex 10, Con 20, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +17, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –12
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +44, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –12
 - **Feats**: —
 - **Environment**: Warm deserts
 - **Organization**: Solitary

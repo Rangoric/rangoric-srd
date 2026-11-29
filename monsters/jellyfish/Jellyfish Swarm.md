@@ -18,8 +18,8 @@ special-attacks: "Distraction (+6 vs Fortitude), poison"
 special-qualities: "Darkvision 60 ft., immunity to weapon damage, swarm traits"
 defenses: "Fort 18, Ref 15, Will 14"
 abilities: "Str 1, Dex 13, Con 10, Int —, Wis 10, Cha 2"
-skills: "Athletics +9, Stealth +29"
-skill-ranks: "Athletics 11, Stealth 13"
+skills: "Athletics +1 (+9 swimming), Stealth +32"
+skill-ranks: "Athletics 0, Stealth 12"
 feats: "—"
 environment: "Any aquatic"
 organization: "Solitary or bloom (2–8)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to weapon damage, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]]
 - **Defenses**: Fort 18, Ref 15, Will 14
 - **Abilities**: Str 1, Dex 13, Con 10, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +29
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +1 (+9 swimming), [[rangoric-srd/skills/Stealth|Stealth]] +32
 - **Feats**: —
 - **Environment**: Any aquatic
 - **Organization**: Solitary or bloom (2–8)

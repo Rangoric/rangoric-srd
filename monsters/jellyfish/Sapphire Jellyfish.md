@@ -18,8 +18,8 @@ special-attacks: "Electricity blast, poison"
 special-qualities: "Blindsense 30 ft., darkvision 60 ft., amorphous, compression, damage reduction 10/piercing or slashing, immunity to electricity and mind-affecting effects"
 defenses: "Fort 25, Ref 18, Will 15"
 abilities: "Str 26, Dex 19, Con 24, Int —, Wis 12, Cha 1"
-skills: "Athletics +16"
-skill-ranks: "Athletics 5"
+skills: "Athletics +23 (+27 swimming)"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Warm or temperate oceans"
 organization: "Solitary, pack (2–3), or bloom (4–7)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/piercing or slashing, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to electricity and mind-affecting effects
 - **Defenses**: Fort 25, Ref 18, Will 15
 - **Abilities**: Str 26, Dex 19, Con 24, Int —, Wis 12, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +16
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +23 (+27 swimming)
 - **Feats**: —
 - **Environment**: Warm or temperate oceans
 - **Organization**: Solitary, pack (2–3), or bloom (4–7)

@@ -17,8 +17,8 @@ special-attacks: "Bleed (1d8), dazzling brightness"
 special-qualities: "Darkvision 60 ft., low-light vision, reflect spells, damage reduction 5/adamantine, immunity to magic, construct traits"
 defenses: "Fort 14, Ref 13, Will 14"
 abilities: "Str 20, Dex 9, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +20"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Any land"
 organization: "Solitary or gang (2–5)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Reflect Spells|reflect spells]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 14, Ref 13, Will 14
 - **Abilities**: Str 20, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +20
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary or gang (2–5)
@@ -62,7 +62,7 @@ A glass golem is a sizable guardian constructed by a powerful caster, usually in
 
 A typical glass golem is 10 feet tall and weighs 2,500 pounds.
 
-**Stained Glass Golems (+0 CR)**: Divine casters sometimes build glass golems that resemble the windowpanes commonly found in temples. Thin and agile, these colorful beings often act as spies, wielding powers of stealth that their other counterparts do not possess. A stained glass golem has a +8 racial bonus on Stealth checks.
+**Stained Glass Golems (+0 CR)**: Divine casters sometimes build glass golems that resemble the windowpanes commonly found in temples. Thin and agile, these colorful beings often act as spies, wielding powers of stealth that their other counterparts do not possess. A stained glass golem has a +4 racial bonus on Stealth checks.
 
 ### Combat
 

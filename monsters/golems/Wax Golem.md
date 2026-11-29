@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., low-light vision, conditional sentience, immunity to cold and magic, construct traits, vulnerable to fire"
 defenses: "Fort 11, Ref 10, Will 11"
 abilities: "Str 14, Dex 9, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +9"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Conditional Sentience|conditional sentience]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold and magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerable to fire
 - **Defenses**: Fort 11, Ref 10, Will 11
 - **Abilities**: Str 14, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

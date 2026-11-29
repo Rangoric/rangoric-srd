@@ -17,8 +17,8 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 12, Ref 15, Will 10"
 abilities: "Str 3, Dex 21, Con 10, Int —, Wis 10, Cha 2"
-skills: "Acrobatics +13, Athletics +21, Perception +4, Stealth +17"
-skill-ranks: "Acrobatics 0, Athletics 14, Perception 0, Stealth 0"
+skills: "Acrobatics +13, Athletics +13 (+21 climbing), Perception +4, Stealth +17"
+skill-ranks: "Acrobatics 0, Athletics 1, Perception 0, Stealth 0"
 feats: "Weapon Finesse"
 environment: "Any land"
 organization: "Solitary, pair, or colony (3–8)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 12, Ref 15, Will 10
 - **Abilities**: Str 3, Dex 21, Con 10, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Athletics|Athletics]] +21, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +17
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Athletics|Athletics]] +13 (+21 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +17
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or colony (3–8)

@@ -17,8 +17,8 @@ special-attacks: "Constrict (1d8+8), sudden strike, poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 22, Ref 15, Will 15"
 abilities: "Str 27, Dex 15, Con 20, Int —, Wis 14, Cha 2"
-skills: "Perception +6, Stealth +5 (+13 in forests)"
-skill-ranks: "Perception 0, Stealth 3"
+skills: "Perception +6, Stealth +11 (+19 in forests)"
+skill-ranks: "Perception 0, Stealth 10"
 feats: "Skill Focus (Stealth)"
 environment: "Temperate forests"
 organization: "Solitary or nest (2–5)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 22, Ref 15, Will 15
 - **Abilities**: Str 27, Dex 15, Con 20, Int —, Wis 14, Cha 2
-- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +5 (+13 in forests)
+- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +11 (+19 in forests)
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth)
 - **Environment**: Temperate forests
 - **Organization**: Solitary or nest (2–5)

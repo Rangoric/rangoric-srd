@@ -18,8 +18,8 @@ special-attacks: "Crystallize, entrap (+12 vs Fortitude, 1d10 rounds, hardness 1
 special-qualities: "Blindsight 120 ft., subsonic hum (60 ft., +12 vs Fortitude), freeze, split (critical hit from a bludgeoning or sonic attack, 15 hp), damage reduction 10/-, immunity to cold and electricity, ooze traits, resistance to fire 20, brittle, vulnerable to sonic"
 defenses: "Fort 19, Ref 10, Will 10"
 abilities: "Str 22, Dex 1, Con 18, Int —, Wis 1, Cha 1"
-skills: "Athletics +14, Stealth +0 (+5 in rocky environs)"
-skill-ranks: "Athletics 5, Stealth 0"
+skills: "Athletics +25 (+29 climbing), Stealth +0 (+5 in rocky environs)"
+skill-ranks: "Athletics 16, Stealth 0"
 feats: "—"
 environment: "Any underground (Plane of Earth)"
 organization: "Solitary, colony (2–4), or formation (5–10)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 120 ft., [[rangoric-srd/monsters/abilities/Subsonic Hum|subsonic hum]] (60 ft., +12 vs Fortitude), [[rangoric-srd/monsters/abilities/Freeze|freeze]], [[rangoric-srd/monsters/abilities/Split|split]] (critical hit from a bludgeoning or sonic attack, 15 hp), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/-, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold and electricity, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 20, [[rangoric-srd/monsters/abilities/Brittle|brittle]], vulnerable to sonic
 - **Defenses**: Fort 19, Ref 10, Will 10
 - **Abilities**: Str 22, Dex 1, Con 18, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+5 in rocky environs)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +25 (+29 climbing), [[rangoric-srd/skills/Stealth|Stealth]] +0 (+5 in rocky environs)
 - **Feats**: —
 - **Environment**: Any underground (Plane of Earth)
 - **Organization**: Solitary, colony (2–4), or formation (5–10)

@@ -18,7 +18,8 @@ special-attacks: "Spikes"
 special-qualities: "Closed environment, Construct traits, damage reduction 30/magic, heightened senses, magic immunity, synchronize"
 defenses: "Fort 14, Ref 19, Will 14"
 abilities: "Str 23, Dex 20, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
+skills: "Athletics +21 (+25 swimming)"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -47,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Closed environment, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 30/magic, heightened senses, magic immunity, synchronize
 - **Defenses**: Fort 14, Ref 19, Will 14
 - **Abilities**: Str 23, Dex 20, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +21 (+25 swimming)
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

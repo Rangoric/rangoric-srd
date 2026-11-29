@@ -17,8 +17,8 @@ special-attacks: "Ambush pit, constrict (2d6+11), poison, pounce"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., ferocity, immunity to mind-affecting effects"
 defenses: "Fort 24, Ref 16, Will 16"
 abilities: "Str 33, Dex 13, Con 20, Int —, Wis 12, Cha 2"
-skills: "Athletics +15, Perception +5, Stealth –3 (+1 in deserts)"
-skill-ranks: "Athletics 0, Perception 0, Stealth 0"
+skills: "Athletics +15, Perception +5, Stealth +11 (+15 in deserts)"
+skill-ranks: "Athletics 0, Perception 0, Stealth 15"
 feats: "—"
 environment: "Warm deserts"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 24, Ref 16, Will 16
 - **Abilities**: Str 33, Dex 13, Con 20, Int —, Wis 12, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] –3 (+1 in deserts)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +11 (+15 in deserts)
 - **Feats**: —
 - **Environment**: Warm deserts
 - **Organization**: Solitary
