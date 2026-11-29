@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 14, Will 10
 - **Abilities**: Str 2, Dex 14, Con 8, Int 2, Wis 13, Cha 11
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +14, [[rangoric-srd/skills/Perception|Perception]] +1 (+5 while underwater)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate or warm rivers
 - **Organization**: Solitary

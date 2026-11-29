@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 14, Will 13
 - **Abilities**: Str 8, Dex 15, Con 11, Int 2, Wis 16, Cha 5
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +3
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate forests
 - **Organization**: Solitary or gaze (2–4)

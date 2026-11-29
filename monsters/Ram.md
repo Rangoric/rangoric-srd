@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 15, Will 12
 - **Abilities**: Str 14, Dex 15, Con 13, Int 2, Wis 14, Cha 7
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Athletics|Athletics]] +2 (+6 jumping), [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Acrobatics)
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, pair, or herd (3–30)

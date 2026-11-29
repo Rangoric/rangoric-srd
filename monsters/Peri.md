@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 28, Will 27
 - **Abilities**: Str 22, Dex 24, Con 19, Int 21, Wis 19, Cha 26
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +33, [[rangoric-srd/skills/Medicine|Medicine]] +23, [[rangoric-srd/skills/Mysticism|Mysticism]] +27, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Performance|Performance]] (any one) +33, [[rangoric-srd/skills/Persuasion|Persuasion]] +30, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +29, [[rangoric-srd/skills/Theology|Theology]] +27
+- **Unassigned Flavor Skill Points**: 19
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Whirlwind Attack|Whirlwind Attack]]
 - **Environment**: Any good-aligned plane
 - **Organization**: Solitary or pair

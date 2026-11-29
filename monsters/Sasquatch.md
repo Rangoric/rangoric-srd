@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 15, Will 11
 - **Abilities**: Str 22, Dex 15, Con 16, Int 9, Wis 10, Cha 11
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +11, [[rangoric-srd/skills/Medicine|Medicine]] +0, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +10 (+14 in forested areas)
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Fieldcraft, Stealth)
 - **Environment**: Temperate or cold forests
 - **Organization**: Solitary, pair, or family (3–7)

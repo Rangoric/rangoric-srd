@@ -54,6 +54,7 @@ Defenses: Fort 58, Ref 52, Will 53    
 Abilities: Str 58, Dex 25, Con 36, Int 8, Wis 18, Cha 39      
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +89 (+125 jumping), [[rangoric-srd/skills/Background|Background]] (blacksmithing, stonemasonry) +64, [[rangoric-srd/skills/Investigation|Investigation]] +64, [[rangoric-srd/skills/Perception|Perception]] +75, [[rangoric-srd/skills/Society|Society]] +64, [[rangoric-srd/skills/Stealth|Stealth]] +60     
 **Unspent Skill Points**: 62
+**Unassigned Flavor Skill Points**: 62
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), Sunder, [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x5), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x3), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (slam), [[rangoric-srd/feats/Epic Will|Epic Will]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any      

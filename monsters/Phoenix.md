@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 27, Ref 29, Will 24
 - **Abilities**: Str 27, Dex 25, Con 20, Int 23, Wis 22, Cha 22
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +30, [[rangoric-srd/skills/Intimidation|Intimidation]] +26, [[rangoric-srd/skills/Knowledge|Knowledge]] skill (any one other) +26, [[rangoric-srd/skills/Nature|Nature]] +26, [[rangoric-srd/skills/Perception|Perception]] +37, [[rangoric-srd/skills/Persuasion|Persuasion]] +26, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26
+- **Unassigned Flavor Skill Points**: 20
 - **Feats**: [[rangoric-srd/feats/Blinding Critical|Blinding Critical]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (talon), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (wall of fire)
 - **Environment**: Warm desert and hills
 - **Organization**: Solitary

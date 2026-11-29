@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 11, Will 14
 - **Abilities**: Str 10, Dex 13, Con 14, Int 5, Wis 12, Cha 13
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any water (coastal)
 - **Organization**: Solitary, school (2–5), or harem (6–11)

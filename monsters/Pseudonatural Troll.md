@@ -51,6 +51,7 @@ Defenses: Fort 26, Ref 19, Will 18    
 Abilities: Str 45, Dex 24, Con 33, Int 6, Wis 19, Cha 6      
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +26 (+38 jumping), [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +16     
 **Unspent Skill Points**: 18
+**Unassigned Flavor Skill Points**: 6
 Feats: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Track|Track]]      
 Climate/Terrain: Any      
 Organization: Solitary or gang (2-4)      
