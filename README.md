@@ -38,7 +38,8 @@ Note Rules note lists it.
 Defenses replace saving throws ([Saving Throws](rules/Saving%20Throws.md)), so no note has the keys marked never, and no
 note says "save DC", "DC 15 Reflex save", "Reflex DC 15", "Reflex save for half" or "makes a saving throw": an
 effect attacks a defense instead. Saving Throws itself and `unearthed-arcana/` are excepted; base save progressions
-("good Fortitude saves") and a creature's own "Reflex check (1d20 + Reflex save bonus)" are fine.
+("good Fortitude saves") are fine. No note has a creature roll its own Reflex, Will or Fortitude check: what acts
+on it attacks its defense, or the GM rolls.
 
 Source books aren't named in an SRD note, in its text or its frontmatter. Source links are kept in the workshop, not
 in SRD notes. Legal, the Changelog and the sources table in Rangoric SRD are the exceptions.

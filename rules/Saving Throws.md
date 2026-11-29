@@ -52,3 +52,7 @@ An effect still written with a save DC has an attack bonus of the DC − 10: DC 
 **Voluntarily Lowering a Defense**: A creature can voluntarily lower a defense and willingly accept an effect’s result, as with a spell or power noted as harmless.
 
 **Items Harmed**: When an attack that can harm objects beats a creature’s defense by 10 or more, an exposed item is harmed, as [[rangoric-srd/spells/Magic Overview#Defense|Items Surviving after a Saving Throw]] says.
+
+**When Nothing Attacks**: When something a creature does or suffers has no attacker (a fall, a ritual, its own blade, a struggle within itself), the GM rolls the attack against its defense. A miss is the creature’s success.
+
+**At the Table**: A player may roll the defense instead: 1d20 + its save bonus against 10 + the attack bonus.
