@@ -12,12 +12,13 @@ tags: [rangoric, rangoric/overview]
 
 | Strength                                     | Dexterity                                                | Constitution | Intelligence                                         | Wisdom                                             | Charisma                                                 |
 | -------------------------------------------- | -------------------------------------------------------- | ------------ | ---------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------- |
-| [[rangoric-srd/skills/Athletics\|Athletics]] | [[rangoric-srd/skills/Acrobatics\|Acrobatics]]           |              | [[rangoric-srd/skills/Appraise\|Appraise]]           | [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]]     | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] |
-|                                              | [[rangoric-srd/skills/Escape Artist\|Escape Artist]]     |              | [[rangoric-srd/skills/Arcana\|Arcana]]               | [[rangoric-srd/skills/Meditation\|Meditation]]     | [[rangoric-srd/skills/Deception\|Deception]]             |
-|                                              | [[rangoric-srd/skills/Piloting\|Piloting]]               |              | [[rangoric-srd/skills/Background\|Background]]       | [[rangoric-srd/skills/Perception\|Perception]]     | [[rangoric-srd/skills/Emulation\|Emulation]]             |
-|                                              | [[rangoric-srd/skills/Sleight of Hand\|Sleight of Hand]] |              | [[rangoric-srd/skills/Computers\|Computers]]         | [[rangoric-srd/skills/Sense Motive\|Sense Motive]] | [[rangoric-srd/skills/Intimidation\|Intimidation]]       |
-|                                              | [[rangoric-srd/skills/Stealth\|Stealth]]                 |              | [[rangoric-srd/skills/Dungeoneering\|Dungeoneering]] |                                                    | [[rangoric-srd/skills/Performance\|Performance]]         |
-|                                              |                                                          |              | [[rangoric-srd/skills/Engineering\|Engineering]]     |                                                    | [[rangoric-srd/skills/Persuasion\|Persuasion]]           |
+| [[rangoric-srd/skills/Athletics\|Athletics]] | [[rangoric-srd/skills/Acrobatics\|Acrobatics]]           |              | [[rangoric-srd/skills/Alchemy\|Alchemy]]             | [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]]     | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] |
+|                                              | [[rangoric-srd/skills/Escape Artist\|Escape Artist]]     |              | [[rangoric-srd/skills/Appraise\|Appraise]]           | [[rangoric-srd/skills/Meditation\|Meditation]]     | [[rangoric-srd/skills/Deception\|Deception]]             |
+|                                              | [[rangoric-srd/skills/Piloting\|Piloting]]               |              | [[rangoric-srd/skills/Arcana\|Arcana]]               | [[rangoric-srd/skills/Perception\|Perception]]     | [[rangoric-srd/skills/Emulation\|Emulation]]             |
+|                                              | [[rangoric-srd/skills/Sleight of Hand\|Sleight of Hand]] |              | [[rangoric-srd/skills/Background\|Background]]       | [[rangoric-srd/skills/Sense Motive\|Sense Motive]] | [[rangoric-srd/skills/Intimidation\|Intimidation]]       |
+|                                              | [[rangoric-srd/skills/Stealth\|Stealth]]                 |              | [[rangoric-srd/skills/Computers\|Computers]]         |                                                    | [[rangoric-srd/skills/Performance\|Performance]]         |
+|                                              |                                                          |              | [[rangoric-srd/skills/Dungeoneering\|Dungeoneering]] |                                                    | [[rangoric-srd/skills/Persuasion\|Persuasion]]           |
+|                                              |                                                          |              | [[rangoric-srd/skills/Engineering\|Engineering]]     |                                                    |                                                          |
 |                                              |                                                          |              | [[rangoric-srd/skills/Imitation\|Imitation]]         |                                                    |                                                          |
 |                                              |                                                          |              | [[rangoric-srd/skills/Investigation\|Investigation]] |                                                    |                                                          |
 |                                              |                                                          |              | [[rangoric-srd/skills/Linguistics\|Linguistics]]     |                                                    |                                                          |
@@ -39,10 +40,11 @@ Every skill is a Core skill or a Flavor skill; its tag (_core_ or _flavor_) says
 | Core                                                     | Flavor                                                   |
 | -------------------------------------------------------- | -------------------------------------------------------- |
 | [[rangoric-srd/skills/Acrobatics\|Acrobatics]]           | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] |
-| [[rangoric-srd/skills/Arcana\|Arcana]]                   | [[rangoric-srd/skills/Appraise\|Appraise]]               |
-| [[rangoric-srd/skills/Athletics\|Athletics]]             | [[rangoric-srd/skills/Background\|Background]]           |
-| [[rangoric-srd/skills/Computers\|Computers]]             | [[rangoric-srd/skills/Linguistics\|Linguistics]]         |
-| [[rangoric-srd/skills/Deception\|Deception]]             | [[rangoric-srd/skills/Performance\|Performance]]         |
+| [[rangoric-srd/skills/Alchemy\|Alchemy]]                 | [[rangoric-srd/skills/Appraise\|Appraise]]               |
+| [[rangoric-srd/skills/Arcana\|Arcana]]                   | [[rangoric-srd/skills/Background\|Background]]           |
+| [[rangoric-srd/skills/Athletics\|Athletics]]             | [[rangoric-srd/skills/Linguistics\|Linguistics]]         |
+| [[rangoric-srd/skills/Computers\|Computers]]             | [[rangoric-srd/skills/Performance\|Performance]]         |
+| [[rangoric-srd/skills/Deception\|Deception]]             |                                                          |
 | [[rangoric-srd/skills/Dungeoneering\|Dungeoneering]]     |                                                          |
 | [[rangoric-srd/skills/Emulation\|Emulation]]             |                                                          |
 | [[rangoric-srd/skills/Engineering\|Engineering]]         |                                                          |
@@ -70,6 +72,7 @@ Every skill is a Core skill or a Flavor skill; its tag (_core_ or _flavor_) says
 ## In Alphabetical Order
 
 [[rangoric-srd/skills/Acrobatics|Acrobatics]]  
+[[rangoric-srd/skills/Alchemy|Alchemy]]  
 [[rangoric-srd/skills/Animal Handling|Animal Handling]]  
 [[rangoric-srd/skills/Appraise|Appraise]]  
 [[rangoric-srd/skills/Arcana|Arcana]]  
@@ -116,6 +119,7 @@ Every skill is a Core skill or a Flavor skill; its tag (_core_ or _flavor_) says
 [[rangoric-srd/skills/Theology|Theology]]
 
 - [[rangoric-srd/skills/Acrobatics|Acrobatics]]
+- [[rangoric-srd/skills/Alchemy|Alchemy]]
 - [[rangoric-srd/skills/Animal Handling|Animal Handling]]
 - [[rangoric-srd/skills/Appraise|Appraise]]
 - [[rangoric-srd/skills/Arcana|Arcana]]

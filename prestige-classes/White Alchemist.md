@@ -22,7 +22,7 @@ The bulk of what a White Alchemist learns to create and affect ties to biology, 
 
 Rumors and wild stories about White Alchemists can fuel the fires of either people seeking them out for aid or seeking to become a member. Tales of substances that enhance any and all abilities would be the most basic, leading to other tall tales of potions that render you invulnerable in battle or capable of godlike deeds. Lastly, from the commoners’ standpoints, simply thinking that they might be able to help farmers regrow lost limbs or restore the eyesight of the blind would be very common— and a potential role-playing nightmare if a town assumes a PC can cure their ills and their tainted water supply.
 
-White alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy|alchemy]] (see [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy and Herbalism|Alchemy and Herbalism]]).
+White alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy (Rules)|alchemy]] (see [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy and Herbalism|Alchemy and Herbalism]]).
 
 **Hit Die**: d6.
 

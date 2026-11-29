@@ -22,7 +22,7 @@ Some view this as a three-tiered class, similar to the way bards used to learn t
 
 While students of black and white alchemy see the other side as foolish and rarely see past their own rhetoric, the lions of red alchemy know how close the two quests truly are. The quest of red alchemy is the creation of all the Great Stones, and since their knowledge is not limited by types of matter or limiting dogma, red alchemists are the only alchemists capable of creating all Five Alchana Stones.
 
-Red alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy|alchemy]] (see [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy and Herbalism|Alchemy and Herbalism]]).
+Red alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy (Rules)|alchemy]] (see [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy and Herbalism|Alchemy and Herbalism]]).
 
 **Hit Die**: d6.
 

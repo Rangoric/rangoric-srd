@@ -10,6 +10,7 @@ tags: [rangoric, rangoric/overview]
 
 ## Intelligence-Based
 
+- [[rangoric-srd/skills/Alchemy|Alchemy]]
 - [[rangoric-srd/skills/Appraise|Appraise]]
 - [[rangoric-srd/skills/Arcana|Arcana]]
 - [[rangoric-srd/skills/Background|Background]]
