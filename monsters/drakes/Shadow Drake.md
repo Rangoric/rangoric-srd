@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 18, Will 14
 - **Abilities**: Str 9, Dex 20, Con 12, Int 11, Wis 12, Cha 16
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] –1 (–20 jumping), [[rangoric-srd/skills/Engineering|Engineering]] +8, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or rampage (3–5)

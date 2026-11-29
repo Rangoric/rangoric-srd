@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 16, Will 13 (+2 vs. fear); +2 vs. enchantment)
 - **Abilities**: Str 14, Dex 18, Con 11, Int 10, Wis 12, Cha 10
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (heavy repeating crossbow), [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (longsword)
 - **Environment**: Underground
 - **Organization**: Solitary, or with other drow (see [[rangoric-srd/monsters/drow/Drow, 1st-Level Warrior|Drow, 1st-Level Warrior]])

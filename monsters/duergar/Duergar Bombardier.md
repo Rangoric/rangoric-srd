@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 17, Will 10 (+2 vs. spells)
 - **Abilities**: Str 12, Dex 16, Con 15, Int 15, Wis 10, Cha 4
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +7, [[rangoric-srd/skills/Arcana|Arcana]] +7, [[rangoric-srd/skills/Engineering|Engineering]] +8, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Medicine|Medicine]] +4, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/feats/Extra Bombs|Extra Bombs]], [[rangoric-srd/feats/Throw Anything|Throw Anything]]
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other duergar (see [[rangoric-srd/monsters/duergar/Duergar, 1st-Level Warrior|Duergar, 1st-Level Warrior]])

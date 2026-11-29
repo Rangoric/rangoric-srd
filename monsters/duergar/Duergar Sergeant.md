@@ -18,8 +18,8 @@ special-attacks: "Spell-like abilities"
 special-qualities: "Darkvision 120 ft., bravery +1, slow and steady, stability, immunity to paralysis, phantasms and poison, light sensitivity"
 defenses: "Fort 16, Ref 10, Will 12 (+1 vs. fear); +2 vs. spells)"
 abilities: "Str 17, Dex 10, Con 16, Int 10, Wis 15, Cha 4"
-skills: "Animal Handling +1, Fieldcraft +6, Perception +2"
-skill-ranks: "Animal Handling 1, Fieldcraft 1, Perception 0"
+skills: "Animal Handling +2, Fieldcraft +6, Perception +2"
+skill-ranks: "Animal Handling 2, Fieldcraft 1, Perception 0"
 feats: "Cleave, Power Attack, Weapon Focus (dwarven waraxe)"
 environment: "Any underground"
 organization: "Solitary, or with other duergar (see Duergar, 1st-Level Warrior)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, slow and steady, stability, immunity to [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], phantasms and poison, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 16, Ref 10, Will 12 (+1 vs. fear); +2 vs. spells)
 - **Abilities**: Str 17, Dex 10, Con 16, Int 10, Wis 15, Cha 4
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +1, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +2
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +2, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (dwarven waraxe)
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other duergar (see [[rangoric-srd/monsters/duergar/Duergar, 1st-Level Warrior|Duergar, 1st-Level Warrior]])

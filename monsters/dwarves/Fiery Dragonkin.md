@@ -18,8 +18,8 @@ special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, breath
 special-qualities: "Darkvision 60 ft., defensive training (+4 dodge bonus to AC vs. giants), bloodline arcana (fire spells deal +1 damage per die), wings, damage reduction 10/adamantine (150 points), resistance to fire 10"
 defenses: "Fort 25, Ref 19, Will 24 (+2 vs. poison, spells, and spell-like abilities)"
 abilities: "Str 14, Dex 10, Con 18, Int 12, Wis 10, Cha 20"
-skills: "Acrobatics +6, Appraise +5 (+7 to assess nonmagical metals or gemstones), Arcana +13, Intimidation +18, Investigation +1 (+3 to notice unusual stonework), Linguistics +2, Mysticism +13, Perception +18"
-skill-ranks: "Acrobatics 3, Appraise 1, Arcana 9, Intimidation 10, Linguistics 1, Mysticism 9, Perception 15"
+skills: "Acrobatics +6, Appraise +21 (+23 to assess nonmagical metals or gemstones), Arcana +13, Intimidation +18, Investigation +1 (+3 to notice unusual stonework), Linguistics +3, Mysticism +13, Perception +18"
+skill-ranks: "Acrobatics 3, Appraise 17, Arcana 9, Intimidation 10, Linguistics 2, Mysticism 9, Perception 15"
 feats: "Arcane Armor Mastery, Arcane Armor Training, Armor Proficiency (Light), Armor Proficiency (Medium), Combat Casting, Eschew Materials, Great Fortitude, Greater Spell Focus (evocation), Improved Initiative, Maximize Spell, Quicken Spell, Spell Focus (evocation)"
 environment: "Temperate mountains"
 organization: "Solitary, or with other dwarves (see Dwarf)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|bloodline arcana]] (fire spells deal +1 damage per die), [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|wings]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine (150 points), [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 10
 - **Defenses**: Fort 25, Ref 19, Will 24 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 14, Dex 10, Con 18, Int 12, Wis 10, Cha 20
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Appraise|Appraise]] +5 (+7 to assess nonmagical metals or gemstones), [[rangoric-srd/skills/Arcana|Arcana]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +18, [[rangoric-srd/skills/Investigation|Investigation]] +1 (+3 to notice unusual stonework), [[rangoric-srd/skills/Linguistics|Linguistics]] +2, [[rangoric-srd/skills/Mysticism|Mysticism]] +13, [[rangoric-srd/skills/Perception|Perception]] +18
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Appraise|Appraise]] +21 (+23 to assess nonmagical metals or gemstones), [[rangoric-srd/skills/Arcana|Arcana]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +18, [[rangoric-srd/skills/Investigation|Investigation]] +1 (+3 to notice unusual stonework), [[rangoric-srd/skills/Linguistics|Linguistics]] +3, [[rangoric-srd/skills/Mysticism|Mysticism]] +13, [[rangoric-srd/skills/Perception|Perception]] +18
 - **Feats**: [[rangoric-srd/feats/Arcane Armor Mastery|Arcane Armor Mastery]], [[rangoric-srd/feats/Arcane Armor Training|Arcane Armor Training]], [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (Light)]], [[rangoric-srd/feats/Armor Proficiency (Medium)|Armor Proficiency (Medium)]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Greater Spell Focus|Greater Spell Focus]] (evocation), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Maximize Spell|Maximize Spell]], [[rangoric-srd/feats/Quicken Spell|Quicken Spell]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (evocation)
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other dwarves (see [[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]])
@@ -61,7 +61,7 @@ tags: [rangoric, rangoric/monster]
 
 A fiery dragonkin is a [[rangoric-srd/monsters/dwarves/Dwarf|dwarf]] with 17 levels of [[rangoric-srd/classes/Sorcerer|sorcerer]]. The fiery dragonkin embodies all the greedy, violent, and territorial impulses of red dragons. Heedless of the lives they crush in their rise to glory, the dragonkin sorcerers are born conquerors, and see in their noble draconic blood an undeniable right to rule over lesser beings.
 
-A fiery dragonkin speaks Common, Draconic, Dwarven, and Orc.
+A fiery dragonkin speaks Common, Draconic, Dwarven, Orc, and Goblin.
 
 ### Combat
 

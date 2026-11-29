@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 10, Will 10 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 13, Dex 11, Con 14, Int 10, Wis 10, Cha 7
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Investigation|Investigation]] +0 (+2 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +1
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (dwarven waraxe)
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other dwarves (see [[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]])

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 12, Will 9
 - **Abilities**: Str 11, Dex 15, Con 10, Int 10, Wis 9, Cha 10
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Underground
 - **Organization**: Pair, squad (3–4), patrol (5–8), or war party (10–40)

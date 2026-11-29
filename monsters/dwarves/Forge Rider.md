@@ -18,8 +18,8 @@ special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, channe
 special-qualities: "Aura of courage (10 ft.), aura of justice (10 ft.), aura of resolve (10 ft.), defensive training (+4 dodge bonus to AC vs. giants), aura, code of conduct, divine bond (weapon +3, 2/day), lay on hands (6d6, 6/day), mercies (dazed, fatigued, poisoned, stunned), immunity to charm, disease and fear, special mount, remove disease 3/week"
 defenses: "Fort 23, Ref 15, Will 21 (+2 vs. poison, spells, and spell-like abilities)"
 abilities: "Str 18, Dex 10, Con 18, Int 8, Wis 15, Cha 10"
-skills: "Animal Handling +3, Intimidation +2, Investigation –1 (+1 to notice unusual stonework), Perception +7"
-skill-ranks: "Animal Handling 3, Intimidation 2, Perception 2"
+skills: "Animal Handling +12, Intimidation +2, Investigation –1 (+1 to notice unusual stonework), Perception +7"
+skill-ranks: "Animal Handling 12, Intimidation 2, Perception 2"
 feats: "Improved Vital Strike, Mounted Combat, Power Attack, Toughness, Vital Strike, Weapon Focus (dwarven urgrosh)"
 environment: "Temperate mountains"
 organization: "Solitary, or with other dwarves (see Dwarf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-justice|aura of justice]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|aura of resolve]] (10 ft.), [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Paladin|aura]], [[rangoric-srd/classes/Paladin#^paladin-code-of-conudct|code of conduct]], [[rangoric-srd/classes/Paladin#^paladin-divine-bond|divine bond]] (weapon +3, 2/day), [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (6d6, 6/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercies]] ([[rangoric-srd/class-options/mercies/Dazed (Mercy)|dazed]], [[rangoric-srd/class-options/mercies/Fatigued (Mercy)|fatigued]], [[rangoric-srd/class-options/mercies/Poisoned (Mercy)|poisoned]], [[rangoric-srd/class-options/mercies/Stunned (Mercy)|stunned]]), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to charm, disease and fear, [[rangoric-srd/classes/Paladin#^paladin-special-mount|special mount]], [[rangoric-srd/classes/Paladin#^paladin-remove-disease|remove disease]] 3/week
 - **Defenses**: Fort 23, Ref 15, Will 21 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 18, Dex 10, Con 18, Int 8, Wis 15, Cha 10
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +3, [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Investigation|Investigation]] –1 (+1 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +7
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Investigation|Investigation]] –1 (+1 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +7
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (dwarven urgrosh)
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other dwarves (see [[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]])

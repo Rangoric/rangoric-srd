@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 14, Will 16
 - **Abilities**: Str 12, Dex 17, Con 12, Int 10, Wis 17, Cha 12
 - **Skills**: [[rangoric-srd/skills/Mysticism|Mysticism]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Theology|Theology]] +6
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Channel Smite|Channel Smite]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**:
 - **Organization**:

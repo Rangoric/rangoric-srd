@@ -18,8 +18,8 @@ special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, greate
 special-qualities: "Defensive training (+4 dodge bonus to AC vs. giants), improved uncanny dodge, trap sense +4, fast movement, damage reduction 2/—"
 defenses: "Fort 27, Ref 16, Will 20 (+2 vs. poison, spells, and spell-like abilities)"
 abilities: "Str 22, Dex 13, Con 26, Int 8, Wis 14, Cha 8"
-skills: "Athletics +10, Fieldcraft +10, Investigation –1 (+1 to notice unusual stonework), Linguistics +0, Medicine +5, Nature +5, Perception +17"
-skill-ranks: "Athletics 1, Fieldcraft 5, Linguistics 1, Medicine 3, Nature 3, Perception 12"
+skills: "Athletics +10, Fieldcraft +10, Investigation –1 (+1 to notice unusual stonework), Linguistics +11, Medicine +5, Nature +5, Perception +17"
+skill-ranks: "Athletics 1, Fieldcraft 5, Linguistics 12, Medicine 3, Nature 3, Perception 12"
 feats: "Armor Proficiency (Heavy), Dodge, Mobility, Power Attack, Spring Attack, Vital Strike"
 environment: "Temperate mountains"
 organization: "Solitary, or with other dwarves (see Dwarf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +4, [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/classes/Barbarian#^barbarian-damage-reduction|damage reduction]] 2/—
 - **Defenses**: Fort 27, Ref 16, Will 20 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 22, Dex 13, Con 26, Int 8, Wis 14, Cha 8
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Investigation|Investigation]] –1 (+1 to notice unusual stonework), [[rangoric-srd/skills/Linguistics|Linguistics]] +0, [[rangoric-srd/skills/Medicine|Medicine]] +5, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +17
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Investigation|Investigation]] –1 (+1 to notice unusual stonework), [[rangoric-srd/skills/Linguistics|Linguistics]] +11, [[rangoric-srd/skills/Medicine|Medicine]] +5, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +17
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Armor Proficiency (Heavy)|Armor Proficiency (Heavy)]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other dwarves (see [[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 A giant slayer is a [[rangoric-srd/monsters/dwarves/Dwarf|dwarf]] with 12 levels of [[rangoric-srd/classes/Barbarian|barbarian]]. Giant slayers seek out giants and cut them down. Raging with enmity for their prey, they allow no other creatures to get between them and their hated foes.
 
-A giant slayer speaks Common, Dwarven, and Giant.
+A giant slayer speaks Common, Dwarven, Giant, Goblin, Ignan, Grimlock, Drow Sign Language, Shadow, Shae, Vanaran, Celestial, Terran, Xeph, and Fae.
 
 ### Combat
 

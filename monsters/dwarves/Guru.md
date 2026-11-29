@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 12, Will 18 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 8, Dex 10, Con 12, Int 9, Wis 16, Cha 10
 - **Skills**: [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Theology|Theology]] +11
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Knowledge \[religion\])
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other dwarves (see [[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]])
