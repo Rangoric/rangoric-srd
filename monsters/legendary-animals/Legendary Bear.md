@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 29, Ref 24, Will 21
 - **Abilities**: Str 36, Dex 14, Con 24, Int 2, Wis 16, Cha 12
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +33 (+41 jumping), [[rangoric-srd/skills/Perception|Perception]] +18
+- **Unassigned Flavor Skill Points**: 20
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Athletics), [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Track|Track]]
 - **Climate/Terrain**: Any forest, hill, mountains, plains, and underground
 - **Organization**: Solitary or pair

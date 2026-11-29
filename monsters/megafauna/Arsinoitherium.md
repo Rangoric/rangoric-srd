@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 23, Ref 16, Will 14
 - **Abilities**: Str 28, Dex 10, Con 21, Int 2, Wis 13, Cha 3
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +13
+- **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Overrun|Improved Overrun]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate plains
 - **Organization**: Solitary, pair, or herd (3–12)

@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 21, Will 27
 - **Abilities**: Str 31, Dex 18, Con —, Int 18, Wis 21, Cha 21
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Arcana|Arcana]] +24, [[rangoric-srd/skills/Athletics|Athletics]] +27, [[rangoric-srd/skills/Mysticism|Mysticism]] +24, [[rangoric-srd/skills/Perception|Perception]] +25, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +25, [[rangoric-srd/skills/Stealth|Stealth]] +16 (+24 in darkness), [[rangoric-srd/skills/Theology|Theology]] +24
+- **Unassigned Flavor Skill Points**: 17
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Snatch|Snatch]]
 - **Environment**: Any (Negative Energy Plane or Plane of Shadow)
 - **Organization**: Solitary, pair, or flight (3–6)

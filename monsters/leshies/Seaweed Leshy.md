@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 12, Will 13
 - **Abilities**: Str 10, Dex 13, Con 14, Int 9, Wis 15, Cha 12
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +3 (+7 in water), [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +9 (+13 in water)
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Ability Focus|Ability Focus]] (water jet), [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any ocean or coastline
 - **Organization**: Solitary or patch (2–16)

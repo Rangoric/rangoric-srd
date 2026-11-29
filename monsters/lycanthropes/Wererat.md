@@ -55,6 +55,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 15, Ref 12, Will 14 | | Fort 16, Ref 15, Will 14 | | Fort 16, Ref 15, Will 14 |
 | **Abilities:** | Str 13, Dex 11, Con 12, Int 10, Wis 11, Cha 8 | | Str 13, Dex 17, Con 14, Int 10, Wis 11, Cha 8 | | Str 13, Dex 17, Con 14, Int 10, Wis 11, Cha 8 |
 | **Skills:** | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +4, [[rangoric-srd/skills/Athletics\|Athletics]] +9, [[rangoric-srd/skills/Perception\|Perception]] +8, [[rangoric-srd/skills/Stealth\|Stealth]] +4 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +4, Athletics +11 (+19 climbing), [[rangoric-srd/skills/Perception\|Perception]] +8, [[rangoric-srd/skills/Stealth\|Stealth]] +11 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +4, Athletics +9, [[rangoric-srd/skills/Perception\|Perception]] +8, [[rangoric-srd/skills/Stealth\|Stealth]] +8 |
+| **Unassigned Flavor Skill Points:** | 2 |
 | **Feats:** | [[rangoric-srd/feats/Dodge\|Dodge]], [[rangoric-srd/feats/Iron Will\|Iron Will (B)]], [[rangoric-srd/feats/Skill Focus\|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Finesse\|Weapon Finesse (B)]] | | (same as human form) | | (same as human form) |
 | **Environment:** | Any | | Any | | Any |
 | **Organization:** | Solitary, pair, pack (6–10), or troupe (2–5 plus 5–8 dire rats) | | (same as human form) | | (same as human form) |

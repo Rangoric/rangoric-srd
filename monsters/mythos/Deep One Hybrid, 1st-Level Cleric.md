@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 10, Will 15
 - **Abilities**: Str 13, Dex 10, Con 17, Int 10, Wis 16, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Theology|Theology]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any urban
 - **Organization**: Solitary, cult (2–12), or township (13+)

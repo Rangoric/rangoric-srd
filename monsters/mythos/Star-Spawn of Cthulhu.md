@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 28, Ref 19, Will 35
 - **Abilities**: Str 42, Dex 13, Con 30, Int 23, Wis 29, Cha 24
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +25, [[rangoric-srd/skills/Arcana|Arcana]] +31, [[rangoric-srd/skills/Athletics|Athletics]] +52, [[rangoric-srd/skills/Emulation|Emulation]] +32, [[rangoric-srd/skills/Intimidation|Intimidation]] +35, [[rangoric-srd/skills/Mysticism|Mysticism]] +34, [[rangoric-srd/skills/Perception|Perception]] +37, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +34, [[rangoric-srd/skills/Society|Society]] +31, [[rangoric-srd/skills/Theology|Theology]] +31
+- **Unassigned Flavor Skill Points**: 25
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (tentacle), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or cult (3–6)

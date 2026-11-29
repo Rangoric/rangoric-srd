@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 35, Ref 22, Will 32
 - **Abilities**: Str 31, Dex 13, Con 26, Int 14, Wis 21, Cha 20
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +30, [[rangoric-srd/skills/Arcana|Arcana]] +24, [[rangoric-srd/skills/Intimidation|Intimidation]] +30, [[rangoric-srd/skills/Mysticism|Mysticism]] +24, [[rangoric-srd/skills/Perception|Perception]] +34, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +30, [[rangoric-srd/skills/Society|Society]] +24, [[rangoric-srd/skills/Theology|Theology]] +27
+- **Unassigned Flavor Skill Points**: 22
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Greater Bull Rush|Greater Bull Rush]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any
 - **Organization**: Solitary

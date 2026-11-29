@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 11, Will 11
 - **Abilities**: Str 6, Dex 13, Con 12, Int 5, Wis 12, Cha 13
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –1, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +1 (+5 in forests and jungles), [[rangoric-srd/skills/Stealth|Stealth]] +5 (+9 in forests and jungles)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any forest or hill
 - **Organization**: Solitary or grove (2–16)

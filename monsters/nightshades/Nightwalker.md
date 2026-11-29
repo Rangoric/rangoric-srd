@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 21, Will 29
 - **Abilities**: Str 35, Dex 14, Con —, Int 20, Wis 21, Cha 21
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +29, [[rangoric-srd/skills/Athletics|Athletics]] +33, [[rangoric-srd/skills/Intimidation|Intimidation]] +29, [[rangoric-srd/skills/Mysticism|Mysticism]] +29, [[rangoric-srd/skills/Perception|Perception]] +29, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +29, [[rangoric-srd/skills/Stealth|Stealth]] +18 (+26 in darkness), [[rangoric-srd/skills/Theology|Theology]] +29
+- **Unassigned Flavor Skill Points**: 21
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Greater Sunder|Greater Sunder]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claws), [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (unholy blight), [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any (Negative Energy Plane or Plane of Shadow)
 - **Organization**: Solitary, pair, or gang (3–4)

@@ -53,6 +53,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 15, Ref 12, Will 13 | | Fort 16, Ref 12, Will 13 |
 | **Abilities:** | Str 17, Dex 12, Con 14, Int 8, Wis 15, Cha 8 | | Str 19, Dex 12, Con 16, Int 8, Wis 15, Cha 8 |
 | **Skills:** | [[rangoric-srd/skills/Athletics\|Athletics]] +10, [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] +8 | | [[rangoric-srd/skills/Athletics\|Athletics]] +11, [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] +8 |
+| **Unassigned Flavor Skill Points:** | 3 | | 3 |
 | **Feats:** | [[rangoric-srd/feats/Cleave\|Cleave]], [[rangoric-srd/feats/Great Cleave\|Great Cleave]], [[rangoric-srd/feats/Power Attack\|Power Attack]], [[rangoric-srd/feats/Toughness\|Toughness]], [[rangoric-srd/feats/Weapon Focus\|Weapon Focus]] (trident) | | [[rangoric-srd/feats/Cleave\|Cleave]], [[rangoric-srd/feats/Great Cleave\|Great Cleave]], [[rangoric-srd/feats/Power Attack\|Power Attack]], [[rangoric-srd/feats/Toughness\|Toughness]], [[rangoric-srd/feats/Weapon Focus\|Weapon Focus]] (trident) |
 | **Environment:** | Any oceans or coastlines | | Any oceans or coastlines |
 | **Organization:** | Solitary, pair, or shiver (3–6) | | Solitary, pair, or shiver (3–6) |

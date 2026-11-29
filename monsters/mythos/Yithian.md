@@ -17,8 +17,8 @@ special-attacks: "Amnesia, deadly pincers, mind swap, spell-like abilities"
 special-qualities: "All-around vision, blindsense 60 ft., darkvision 60 ft., fast healing 5, telepathy 100 ft., scholar, damage reduction 10/magic, resistance to acid 10, cold 10 and fire 10"
 defenses: "Fort 19, Ref 15, Will 25"
 abilities: "Str 22, Dex 13, Con 17, Int 24, Wis 19, Cha 18"
-skills: "Arcana +21, Athletics +14, Emulation +18, Engineering +21, Investigation +11, Linguistics +21, Medicine +18, Perception +27, Persuasion +18, Sense Motive +18, Society +21, Theology +24"
-skill-ranks: "Arcana 11, Athletics 5, Emulation 11, Engineering 11, Linguistics 11, Medicine 11, Perception 18, Persuasion 11, Sense Motive 15, Society 11, Theology 14"
+skills: "Arcana +21, Athletics +14, Emulation +18, Engineering +21, Investigation +11, Linguistics +24, Medicine +18, Perception +27, Persuasion +18, Sense Motive +18, Society +21, Theology +24"
+skill-ranks: "Arcana 11, Athletics 5, Emulation 11, Engineering 11, Linguistics 14, Medicine 11, Perception 18, Persuasion 11, Sense Motive 15, Society 11, Theology 14"
 feats: "Combat Expertise, Great Fortitude, Improved Great Fortitude, Improved Iron Will, Iron Will, Vital Strike, Skill Focus (Perception)"
 environment: "Any"
 organization: "Solitary, pair, band (3–9), or enclave (10–100)"
@@ -47,7 +47,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/All-Around Vision|All-around vision]], [[rangoric-srd/monsters/abilities/Blindsense|blindsense]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5, [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., scholar, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10, cold 10 and fire 10
 - **Defenses**: Fort 19, Ref 15, Will 25
 - **Abilities**: Str 22, Dex 13, Con 17, Int 24, Wis 19, Cha 18
-- **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +14, [[rangoric-srd/skills/Emulation|Emulation]] +18, [[rangoric-srd/skills/Engineering|Engineering]] +21, [[rangoric-srd/skills/Investigation|Investigation]] +11, [[rangoric-srd/skills/Linguistics|Linguistics]] +21, [[rangoric-srd/skills/Medicine|Medicine]] +18, [[rangoric-srd/skills/Perception|Perception]] +27, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Society|Society]] +21, [[rangoric-srd/skills/Theology|Theology]] +24
+- **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +14, [[rangoric-srd/skills/Emulation|Emulation]] +18, [[rangoric-srd/skills/Engineering|Engineering]] +21, [[rangoric-srd/skills/Investigation|Investigation]] +11, [[rangoric-srd/skills/Linguistics|Linguistics]] +24, [[rangoric-srd/skills/Medicine|Medicine]] +18, [[rangoric-srd/skills/Perception|Perception]] +27, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Society|Society]] +21, [[rangoric-srd/skills/Theology|Theology]] +24
+- **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Great Fortitude|Improved Great Fortitude]], [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any
 - **Organization**: Solitary, pair, band (3–9), or enclave (10–100)
@@ -61,7 +62,7 @@ Untold eons ago, the yithians inhabited a dying world. To escape their doomed pl
 
 When a yithian arrives upon a new world, it often swaps minds with the creatures it encounters there so as to experience that world as if it were a native. Those who spend time in a yithian's body rarely tell of the strange times they have experienced, for yithians guard themselves well, and leave those they use in this manner amnesiacs who remember the truth only as fragmentary nightmares.
 
-Yithians speak Aklo, Common, Yithian and 20 other languages.
+Yithians speak Aklo, Common, Yithian, Goblin, Celestial and Sylvan and 20 other languages.
 
 ### Combat
 
