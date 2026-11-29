@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/magic-item]
 
 # Charm Bracelet
 
-Magical _charm bracelets_ found in the fey realm are typically used to confer on the wearer the abilities of magical [[rangoric-srd/magic-items/charms/Charms|charms]] attached to them by fine chain or metal threads. The _charm bracelet_ has only the slightest weight to it, and is always made of a single elaborately carved loop of silver, gold, sculpted gemstone, precious wood, or bone. The _bracelet_ must have a value of no less than 75 gp. The _charm bracelet_ has an AC of 16, 5 hit points, and a break DC of 18. Some _bracelets_ are only equipped to carry smaller numbers of charms, while others can carry as many as eight.
+Magical _charm bracelets_ found in the fey realm are typically used to confer on the wearer the abilities of magical [[rangoric-srd/magic-items/charms/Charms|charms]] attached to them by fine chain or metal threads. The _charm bracelet_ has only the slightest weight to it, and is always made of a single elaborately carved loop of silver, gold, sculpted gemstone, precious wood, or bone. The _bracelet_ must have a value of no less than 75 gp. The _charm bracelet_ has an AC of 16, 5 hit points, and a break DC of 18. Some _bracelets_ are only equipped to carry smaller numbers of charms, while others can carry as many as eight. A _charm necklace_ works the same way, worn in the neck slot, and is made and priced as a _charm bracelet_ of the same capacity.
 
 [[rangoric-srd/feats/Craft Charms and Bracelets|Craft Charms and Bracelets]]; Price by capacity (see the table).
 
