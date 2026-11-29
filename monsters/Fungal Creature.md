@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 27, Will 26
 - **Abilities**: Str 14, Dex 19, Con 22, Int 16, Wis 17, Cha 25
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +11, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +15, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Medicine|Medicine]] +13, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Reciprocal Knowledge|Reciprocal Knowledge]] (Fieldcraft and Medicine), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any ruins or underground
 - **Organization**: Solitary

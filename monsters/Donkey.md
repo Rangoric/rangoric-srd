@@ -46,6 +46,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 14, Will 10
 - **Abilities**: Str 10, Dex 13, Con 12, Int 2, Wis 11, Cha 4
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, Perception +5
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: Endurance
 - **Environment**: Temperate deserts
 - **Organization**: Solitary

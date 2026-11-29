@@ -50,6 +50,7 @@ Defenses: Fort 27, Ref 42, Will 31    
 Abilities: Str 32, Dex 46, Con 29, Int 26, Wis 25, Cha 30      
 Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +46, [[rangoric-srd/skills/Athletics|Athletics]] +39, [[rangoric-srd/skills/Deception|Deception]] +38, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +35, [[rangoric-srd/skills/Intimidation|Intimidation]] +38, [[rangoric-srd/skills/Perception|Perception]] +35, [[rangoric-srd/skills/Stealth|Stealth]] +66     
 **Unspent Skill Points**: 75
+**Unassigned Flavor Skill Points**: 25
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (dagger), [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (dagger)      
 Epic Feats: [[rangoric-srd/feats/Sneak Attack of Opportunity|Sneak Attack of Opportunity]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any urban      

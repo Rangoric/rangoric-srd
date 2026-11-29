@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 16, Will 12
 - **Abilities**: Str 17, Dex 12, Con 16, Int 2, Wis 13, Cha 5
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (tail slap)
 - **Environment**: Temperate forests or plains
 - **Organization**: Solitary, pair, or prickle (3–6)

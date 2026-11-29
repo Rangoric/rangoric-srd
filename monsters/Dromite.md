@@ -51,6 +51,7 @@ Full **Attack:** Longsword +3 melee (1d6/19-20) or light crossbow +2 ranged (1d6
 **Defenses:** Fort 13, Ref 10, Will 8     
 **Abilities:** Str 11, Dex 11, Con 12, Int 10, Wis 7, Cha 10     
 **Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +4, [[rangoric-srd/skills/Perception|Perception]] +4     
+**Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword), [[rangoric-srd/feats/Blind-Fight|Blind-Fight (B)]]  
 **Environment:** Underground     
 **Organization:** Squad (2-4), company (11-20 plus 2 3rd-level sergeants and 1 leader of 3rd-6th level), or band (30-100 plus 100% noncombatants plus 1 3rdlevel sergeant per 20 adults, 5 5th-level lieutenants, 3 7th-level captains, 6-10 Giant beetles, and 2-5 riding Giant beetles)     

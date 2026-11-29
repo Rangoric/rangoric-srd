@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 17, Will 14
 - **Abilities**: Str 19, Dex 17, Con 14, Int 5, Wis 12, Cha 8
 - **Skills**: [[rangoric-srd/skills/Escape Artist|Escape Artist]] +5, [[rangoric-srd/skills/Perception|Perception]] +9
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Warm land
 - **Organization**: Solitary, pair, or family (2 adults and 1–2 calves with the [[rangoric-srd/monsters/simple-templates/Young Creature|young creature template]])

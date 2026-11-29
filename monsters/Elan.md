@@ -52,6 +52,7 @@ Full **Attack:** Warhammer +3 melee (1d8+1/x3) or longbow +1 ranged (1d8/x3)  
 **Abilities:** Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 6     
 **Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +5     
 **Unspent Skill Points**: 1
+**Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (warhammer)     
 **Environment:** Any     
 **Organization:** Congregate (2-4), squad (11-20 plus 2 3rdlevel sergeants and 1 leader of 3rd-6th level), or band (30-100 plus 150% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5thlevel lieutenants, and 3 7thlevel captains)     

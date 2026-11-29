@@ -48,6 +48,7 @@ Full **Attack:** Tongue +6 melee touch (liquefy crystal) and bite +1 melee (2d4)
 **Defenses:** Fort 14, Ref 14, Will 15     
 **Abilities:** Str 10, Dex 17, Con 17, Int 2, Wis 13, Cha 11     
 **Skills:** [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +7     
+**Unassigned Flavor Skill Points:** 4     
 **Feats:** [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]     
 **Environment:** Underground     
 **Organization:** Solitary or pair     

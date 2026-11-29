@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 10, Will 13
 - **Abilities**: Str 12, Dex 11, Con 14, Int 3, Wis 10, Cha 5
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +17, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (bite)
 - **Environment**: Any underground (except water)
 - **Organization**: Solitary, clutch (2–9), or infestation (10–20)

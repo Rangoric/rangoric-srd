@@ -18,8 +18,8 @@ special-attacks: "Channel destruction, devastating blast (6d6 acid, +9 vs Reflex
 special-qualities: "Darkvision 60 ft., sacrilegious aura (30 ft., DC 19), bravery +3, channel resistance +4, rejuvenation, armor training 2, phantom mount, ruinous revivification, damage reduction 10/magic, immunity to acid, cold and electricity, undead traits, spell resistance 22"
 defenses: "Fort 23, Ref 16, Will 16"
 abilities: "Str 27, Dex 12, Con —, Int 15, Wis 12, Cha 18"
-skills: "Animal Handling +19, Athletics +13, Intimidation +25, Perception +19, Society +12"
-skill-ranks: "Animal Handling 7, Athletics 2, Intimidation 10, Perception 7, Society 7"
+skills: "Animal Handling +22, Athletics +13, Intimidation +25, Perception +19, Society +12"
+skill-ranks: "Animal Handling 10, Athletics 2, Intimidation 10, Perception 7, Society 7"
 feats: "Cleave, Critical Focus, Dazzling Display, Greater Weapon Focus (greatsword), Improved Initiative, Mounted Combat, Power Attack, Ride-By Attack<sup>B</sup>, Shatter Defenses, Spirited Charge, Toughness, Trample, Unseat, Vital Strike, Weapon Focus (greatsword), Weapon Specialization (greatsword)"
 environment: "Any land"
 organization: "Solitary or troop (graveknight plus 12–24 skeletal champions)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/Graveknight#^sacrilegious-aura|sacrilegious aura]] (30 ft., DC 19), [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +3, [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/monsters/Graveknight#^rejuvenation|rejuvenation]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 2, [[rangoric-srd/monsters/Graveknight#^phantom-mount|phantom mount]], [[rangoric-srd/monsters/Graveknight#^ruinous-revivification|ruinous revivification]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, cold and electricity, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 22
 - **Defenses**: Fort 23, Ref 16, Will 16
 - **Abilities**: Str 27, Dex 12, Con —, Int 15, Wis 12, Cha 18
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +19, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Society|Society]] +12
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +22, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Society|Society]] +12
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Greater Weapon Focus|Greater Weapon Focus]] (greatsword), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Power Attack|Power Attack]], Ride-By Attack<sup>B</sup>, [[rangoric-srd/feats/Shatter Defenses|Shatter Defenses]], [[rangoric-srd/feats/Spirited Charge|Spirited Charge]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Trample|Trample]], [[rangoric-srd/feats/Unseat|Unseat]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greatsword), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (greatsword)
 - **Environment**: Any land
 - **Organization**: Solitary or troop (graveknight plus 12–24 skeletal champions)

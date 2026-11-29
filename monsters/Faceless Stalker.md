@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 14, Will 16
 - **Abilities**: Str 18, Dex 17, Con 18, Int 13, Wis 15, Cha 16
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +19, [[rangoric-srd/skills/Imitation|Imitation]] +12 (+24 when using change shape), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception)
 - **Environment**: Any swamps or underground
 - **Organization**: Solitary, pair, or gang (3–9)

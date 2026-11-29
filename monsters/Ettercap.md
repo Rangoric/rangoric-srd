@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 14, Will 16
 - **Abilities**: Str 14, Dex 17, Con 17, Int 6, Wis 15, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +14, [[rangoric-srd/skills/Background|Background]] (trapmaking) +8, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Temperate forests; warm forests
 - **Organization**: Solitary, pair, nest (3–6 plus 2–8 giant spiders), or troupe (1–2 plus 2–4 Medium monstrous spiders)

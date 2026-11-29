@@ -50,6 +50,7 @@ Defenses: Fort 31, Ref 31, Will 34    
 Abilities: Str 32, Dex 35, Con 27, Int 40, Wis 24, Cha 22      
 Skills: [[rangoric-srd/skills/Arcana|Arcana]] +45, [[rangoric-srd/skills/Athletics|Athletics]] +41 (+23 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +42, [[rangoric-srd/skills/Investigation|Investigation]] +45, Linguistics (any five), [[rangoric-srd/skills/Perception|Perception]] +37, [[rangoric-srd/skills/Stealth|Stealth]] +34     
 **Unspent Skill Points**: 297
+**Unassigned Flavor Skill Points**: 27
 Feats: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (eye ray), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)      
 Epic Feats: [[rangoric-srd/feats/Epic Fortitude|Epic Fortitude]], [[rangoric-srd/feats/Polyglot|Polyglot]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any land and underground     

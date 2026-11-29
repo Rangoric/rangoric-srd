@@ -18,8 +18,8 @@ special-attacks: "Superior two-weapon fighting"
 special-qualities: "Low-light vision"
 defenses: "Fort 19, Ref 12, Will 15"
 abilities: "Str 23, Dex 8, Con 15, Int 6, Wis 10, Cha 11"
-skills: "Animal Handling +8, Perception +12"
-skill-ranks: "Animal Handling 5, Perception 9"
+skills: "Animal Handling +13, Perception +12"
+skill-ranks: "Animal Handling 10, Perception 9"
 feats: "Cleave, Improved Initiative, Improved Overrun, Iron Will, Power Attack"
 environment: "Cold hills"
 organization: "Solitary, pair, gang (3–6), troupe (1–2 plus 1–2 brown bears), band (3–6 plus 1–2 brown bears), or colony (3–6 plus 1–2 brown bears and 7–12 orcs or 9–16 goblins)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]]
 - **Defenses**: Fort 19, Ref 12, Will 15
 - **Abilities**: Str 23, Dex 8, Con 15, Int 6, Wis 10, Cha 11
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Perception|Perception]] +12
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +13, [[rangoric-srd/skills/Perception|Perception]] +12
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Overrun|Improved Overrun]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Cold hills
 - **Organization**: Solitary, pair, gang (3–6), troupe (1–2 plus 1–2 brown bears), band (3–6 plus 1–2 brown bears), or colony (3–6 plus 1–2 brown bears and 7–12 orcs or 9–16 goblins)

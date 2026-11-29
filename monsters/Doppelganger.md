@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 15, Will 16
 - **Abilities**: Str 18, Dex 13, Con 12, Int 13, Wis 14, Cha 13
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +9 (+13 while using change shape ability), [[rangoric-srd/skills/Imitation|Imitation]] +9 (+29 while using change shape ability), [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Persuasion|Persuasion]] +4, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +5
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or gang (3–6)

@@ -48,6 +48,7 @@ Full **Attack:** Bite +15 melee (2d8+8) and 2 claws +10 melee (2d6+4)   
 **Defenses:** Fort 20, Ref 15, Will 17     
 **Abilities:** Str 27, Dex 9, Con 19, Int 2, Wis 15, Cha 20     
 **Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +15 (+19 jumping), [[rangoric-srd/skills/Perception|Perception]] +10     
+**Unassigned Flavor Skill Points:** 9     
 **Feats:** [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities|Closed Mind]], [[rangoric-srd/feats/Hostile Mind|Hostile Mind]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Psionic Hole|Psionic Hole]], [[rangoric-srd/feats/Track|Track (B)]]     
 **Environment:** Underground     
 **Organization:** Solitary, pair, or cluster (3-5)     
