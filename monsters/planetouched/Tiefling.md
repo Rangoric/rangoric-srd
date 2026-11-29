@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 15, Will 11
 - **Abilities**: Str 13, Dex 17, Con 14, Int 12, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Engineering|Engineering]] +6, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +8
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or gang (3–5)

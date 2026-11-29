@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 22, Will 17
 - **Abilities**: Str 16, Dex 21, Con 24, Int 9, Wis 19, Cha 16
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +22, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +18, [[rangoric-srd/skills/Theology|Theology]] +12
+- **Unassigned Flavor Skill Points**: 10
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any (a chaotic evil-aligned plane: the [[rangoric-srd/rules/planes/The Abyss|Abyss]])
 - **Organization**: Solitary or brood (2–8)

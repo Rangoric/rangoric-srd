@@ -18,8 +18,8 @@ special-attacks: "Greater rage (38 rounds/day), rage powers (clear mind, fearles
 special-qualities: "Darkvision 60 ft., improved uncanny dodge, indomitable will, orc ferocity, trap sense +5, fast movement, orc blood, weapon familiarity, damage reduction 4/-, immunity to frightened, nauseated, shaken and sickened"
 defenses: "Fort 29, Ref 18, Will 21 (+6 vs. spells and supernatural or spell-like abilities, +4 vs. enchantments)"
 abilities: "Str 26, Dex 12, Con 24, Int 14, Wis 12, Cha 8"
-skills: "Acrobatics +16, Animal Handling +1, Athletics +20 (+24 jumping), Fieldcraft +10, Intimidation +20, Perception +20, Stealth +11, Theology +15"
-skill-ranks: "Acrobatics 12, Animal Handling 0, Athletics 9, Fieldcraft 6, Intimidation 18, Perception 16, Stealth 7, Theology 10"
+skills: "Acrobatics +16, Animal Handling +20, Athletics +20 (+24 jumping), Fieldcraft +10, Intimidation +20, Perception +20, Stealth +11, Theology +15"
+skill-ranks: "Acrobatics 12, Animal Handling 16, Athletics 9, Fieldcraft 6, Intimidation 18, Perception 16, Stealth 7, Theology 10"
 feats: "Combat Expertise, Critical Focus, Exhausting Critical, Greater Trip, Improved Critical (heavy flail), Improved Trip, Tiring Critical, Weapon Focus (heavy flail)"
 environment: "Temperate hills, mountains, or underground"
 organization: "Solitary, or with other half-orcs (see Orc)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-indomitable-will|indomitable will]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +5, [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/classes/Barbarian#^barbarian-damage-reduction|damage reduction]] 4/-, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to frightened, nauseated, shaken and sickened
 - **Defenses**: Fort 29, Ref 18, Will 21 (+6 vs. spells and supernatural or spell-like abilities, +4 vs. enchantments)
 - **Abilities**: Str 26, Dex 12, Con 24, Int 14, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +1, [[rangoric-srd/skills/Athletics|Athletics]] +20 (+24 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +11, [[rangoric-srd/skills/Theology|Theology]] +15
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +20, [[rangoric-srd/skills/Athletics|Athletics]] +20 (+24 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +11, [[rangoric-srd/skills/Theology|Theology]] +15
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Exhausting Critical|Exhausting Critical]], [[rangoric-srd/feats/Greater Trip|Greater Trip]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (heavy flail), [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Tiring Critical|Tiring Critical]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (heavy flail)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

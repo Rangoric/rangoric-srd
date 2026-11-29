@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 21, Ref 9, Will 16
 - **Abilities**: Str 25, Dex 6, Con 19, Int 8, Wis 12, Cha 7
 - **Skills**: [[rangoric-srd/skills/Mysticism|Mysticism]] +4, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate or cold hills
 - **Organization**: Solitary, or with other ogres (see [[rangoric-srd/monsters/ogres/Ogre|Ogre]])

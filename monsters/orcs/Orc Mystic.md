@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 11, Will 15
 - **Abilities**: Str 17, Dex 8, Con 12, Int 8, Wis 13, Cha 12
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +4, [[rangoric-srd/skills/Theology|Theology]] +4
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

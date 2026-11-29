@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 10, Will 13
 - **Abilities**: Str 21, Dex 8, Con 15, Int 6, Wis 10, Cha 7
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate or cold hills; temperate hills (Merrow: Temperate aquatic)
 - **Organization**: Solitary, pair, gang (3–4), family (5–16), or band (5–8)

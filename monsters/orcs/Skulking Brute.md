@@ -18,8 +18,8 @@ special-attacks: "Sneak attack +1d6"
 special-qualities: "Darkvision 60 ft., evasion, orc ferocity, orc blood, rogue talents (bleeding attack +1), trapfinding +1, weapon familiarity, finesse training"
 defenses: "Fort 11, Ref 15, Will 11"
 abilities: "Str 17, Dex 14, Con 13, Int 8, Wis 12, Cha 10"
-skills: "Acrobatics +5, Animal Handling +2, Athletics +6, Intimidation +7, Perception +6, Sense Motive +6, Stealth +5"
-skill-ranks: "Acrobatics 3, Animal Handling 0, Athletics 3, Intimidation 4, Perception 2, Sense Motive 2, Stealth 3"
+skills: "Acrobatics +5, Animal Handling +7, Athletics +6, Intimidation +7, Perception +6, Sense Motive +6, Stealth +5"
+skill-ranks: "Acrobatics 3, Animal Handling 2, Athletics 3, Intimidation 4, Perception 2, Sense Motive 2, Stealth 3"
 feats: "Toughness"
 environment: "Temperate hills, mountains, or underground"
 organization: "Solitary, or with other half-orcs (see Orc)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Rogue#^rogue-evasion|evasion]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talents]] ([[rangoric-srd/class-options/rogue-talents/Bleeding Attack (Rogue Talent)|bleeding attack]] +1), [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]] +1, [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]]
 - **Defenses**: Fort 11, Ref 15, Will 11
 - **Abilities**: Str 17, Dex 14, Con 13, Int 8, Wis 12, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +5
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +5
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

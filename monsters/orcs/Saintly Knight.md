@@ -18,8 +18,8 @@ special-attacks: "Channel positive energy (+6 vs Will, 5d6), smite evil 3/day (+
 special-qualities: "Darkvision 60 ft., aura of courage (10 ft.), aura of resolve (10 ft.), orc ferocity, aura, code of conduct, divine bond (weapon +2, 2/day), lay on hands (4d6, 6/day), mercies (frightened, shaken, staggered), orc blood, weapon familiarity, immunity to charm, disease and fear, resistance to fire 10, special mount, remove disease 2/week"
 defenses: "Fort 20, Ref 15, Will 22"
 abilities: "Str 18, Dex 8, Con 12, Int 10, Wis 13, Cha 15"
-skills: "Animal Handling +6, Intimidation +4, Perception +9, Society +1, Theology +5"
-skill-ranks: "Animal Handling 1, Intimidation 2, Perception 5, Society 1, Theology 2"
+skills: "Animal Handling +14, Intimidation +4, Perception +9, Society +1, Theology +5"
+skill-ranks: "Animal Handling 9, Intimidation 2, Perception 5, Society 1, Theology 2"
 feats: "Iron Will, Mounted Combat, Ride-By Attack, Skill Focus (Perception), Spirited Charge"
 environment: "Temperate hills, mountains, or underground"
 organization: "Solitary, or with other half-orcs (see Orc)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|aura of courage]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|aura of resolve]] (10 ft.), [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Paladin|aura]], [[rangoric-srd/classes/Paladin#^paladin-code-of-conudct|code of conduct]], [[rangoric-srd/classes/Paladin#^paladin-divine-bond|divine bond]] (weapon +2, 2/day), [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (4d6, 6/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercies]] ([[rangoric-srd/class-options/mercies/Frightened (Mercy)|frightened]], [[rangoric-srd/class-options/mercies/Shaken (Mercy)|shaken]], [[rangoric-srd/class-options/mercies/Staggered (Mercy)|staggered]]), [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to charm, disease and fear, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 10, [[rangoric-srd/classes/Paladin#^paladin-special-mount|special mount]], [[rangoric-srd/classes/Paladin#^paladin-remove-disease|remove disease]] 2/week
 - **Defenses**: Fort 20, Ref 15, Will 22
 - **Abilities**: Str 18, Dex 8, Con 12, Int 10, Wis 13, Cha 15
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Society|Society]] +1, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Society|Society]] +1, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Spirited Charge|Spirited Charge]]
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

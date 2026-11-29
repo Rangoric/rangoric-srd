@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 15, Will 9
 - **Abilities**: Str 13, Dex 17, Con 14, Int 8, Wis 8, Cha 14
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +3, [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +3, [[rangoric-srd/skills/Society|Society]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +7, [[rangoric-srd/skills/Theology|Theology]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any (Plane of Shadow)
 - **Organization**: Solitary, pair, guild (3–12), or enclave (13–30 plus 1–4 2nd–4th level rogue spies, 1–4 2nd–4th level sorcerers, and 1 3rd–6th level fighter/rogue leader)

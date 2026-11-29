@@ -18,8 +18,8 @@ special-attacks: "Water telekinesis, spell-like abilities"
 special-qualities: "Darkvision 120 ft., low-light vision, tremorsense 30 ft. (in water only), fast healing 10 (in salt water only), waveglide, damage reduction 10/cold iron, immunity to acid, resistance to cold 30, vulnerable to fire, water dependency, water magic"
 defenses: "Fort 18, Ref 20, Will 20"
 abilities: "Str 14, Dex 19, Con 20, Int 14, Wis 19, Cha 21"
-skills: "Animal Handling +14, Athletics +22, Intimidation +14, Nature +14, Perception +16, Persuasion +17, Sense Motive +16, Stealth +16"
-skill-ranks: "Animal Handling 6, Athletics 17, Intimidation 6, Nature 9, Perception 9, Persuasion 9, Sense Motive 9, Stealth 9"
+skills: "Animal Handling +17, Athletics +22, Intimidation +14, Nature +14, Perception +16, Persuasion +17, Sense Motive +16, Stealth +16"
+skill-ranks: "Animal Handling 9, Athletics 17, Intimidation 6, Nature 9, Perception 9, Persuasion 9, Sense Motive 9, Stealth 9"
 feats: "Combat Casting, Defensive Combat Training, Dodge, Improved Initiative, Mobility"
 environment: "Any oceans"
 organization: "Solitary"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 30 ft. (in water only), [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10 (in salt water only), [[rangoric-srd/monsters/abilities/Waveglide|waveglide]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/cold iron, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 30, vulnerable to fire, [[rangoric-srd/monsters/abilities/Water Dependency (Oceanid)|water dependency]], [[rangoric-srd/monsters/abilities/Water Magic|water magic]]
 - **Defenses**: Fort 18, Ref 20, Will 20
 - **Abilities**: Str 14, Dex 19, Con 20, Int 14, Wis 19, Cha 21
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +22, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Persuasion|Persuasion]] +17, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +22, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Persuasion|Persuasion]] +17, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Defensive Combat Training|Defensive Combat Training]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]]
 - **Environment**: Any oceans
 - **Organization**: Solitary

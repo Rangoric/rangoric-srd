@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 11, Will 15
 - **Abilities**: Str 9, Dex 8, Con 12, Int 10, Wis 15, Cha 11
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Medicine|Medicine]] +9, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]]
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

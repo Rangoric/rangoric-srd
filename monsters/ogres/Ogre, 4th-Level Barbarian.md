@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 12, Will 12
 - **Abilities**: Str 26, Dex 11, Con 18, Int 8, Wis 10, Cha 4
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +17 (+21 jumping), [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] –6
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greatclub)
 - **Environment**: Temperate hills
 - **Organization**: Solitary, pair, gang (1 plus 1-3 ogres), or band (1 plus 4-7 ogres)

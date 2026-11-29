@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 19, Will 18 (+3 vs. fear)
 - **Abilities**: Str 18, Dex 15, Con 18, Int 10, Wis 8, Cha 12
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +21, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14
+- **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Disruptive|Disruptive]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (flail), [[rangoric-srd/feats/Improved Shield Bash|Improved Shield Bash]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Shield Focus|Shield Focus]], [[rangoric-srd/feats/Shield Master|Shield Master]], [[rangoric-srd/feats/Shield Slam|Shield Slam]], [[rangoric-srd/feats/Spellbreaker|Spellbreaker]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Step Up|Step Up]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (flail), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (flail)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])
