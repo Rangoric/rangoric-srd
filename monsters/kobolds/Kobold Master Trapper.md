@@ -59,7 +59,7 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A kobold master trapper is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 5 levels of [[rangoric-srd/classes/Rogue|rogue]], one of the kobold tricksters. Its danger sense includes the [[rangoric-srd/races/class-bonuses/Kobold Rogue (Class Bonus)|kobold rogue class bonus]]. Kobold tricksters are experts at crafting deadly traps—both magical and mundane—and at striking from concealment while their enemies are distracted by the traps' effects.
+A kobold master trapper is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 5 levels of [[rangoric-srd/classes/Rogue|rogue]], one of the kobold tricksters. Its danger sense includes the [[rangoric-srd/races/class-bonuses/Kobold Rogue (Class Bonus)|kobold rogue class bonus]]. Kobold tricksters are experts at crafting deadly traps—both magical and mundane—and at striking from concealment while their enemies are distracted by the traps' effects. The traps kobolds build are listed under the [[rangoric-srd/monsters/kobolds/Kobold#Combat|kobold]]'s Combat.
 
 A kobold master trapper speaks Draconic.
 

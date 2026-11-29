@@ -112,6 +112,16 @@ Kobolds like to attack with overwhelming odds - at least two to one - or tricker
 
 They begin a fight by slinging bullets, closing only when they can see that their foes have been weakened. Whenever they can, kobolds set up ambushes near trapped areas.
 
+Kobolds build these traps:
+
+- [[rangoric-srd/rules/traps/Dragonfire Trap|Dragonfire Trap]] (CR 1)
+- [[rangoric-srd/rules/traps/Ensnaring Dirt Trap|Ensnaring Dirt Trap]] (CR 1)
+- [[rangoric-srd/rules/traps/Acid Drop Trap|Acid Drop Trap]] (CR 2)
+- [[rangoric-srd/rules/traps/Dragon Dung Pit Trap|Dragon Dung Pit Trap]] (CR 2)
+- [[rangoric-srd/rules/traps/Falling Log Trap|Falling Log Trap]] (CR 3)
+- [[rangoric-srd/rules/traps/Snake Spear Trap|Snake Spear Trap]] (CR 3)
+- [[rangoric-srd/rules/traps/Rotting Badger Under a Falling Rock Trap|Rotting Badger Under a Falling Rock Trap]] (CR 4)
+
 **Crafty (Ex)**: Stealth is always a class skill for a kobold.
 
 ### Kobold Characters
