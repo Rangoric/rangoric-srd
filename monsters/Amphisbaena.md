@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 17, Will 13
 - **Abilities**: Str 14, Dex 15, Con 13, Int 2, Wis 13, Cha 4
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+6 jumping), [[rangoric-srd/skills/Investigation|Investigation]] +0, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)
 - **Environment**: Temperate hills or underground
 - **Organization**: Solitary or pack (2–5)

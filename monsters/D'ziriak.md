@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 16, Will 16
 - **Abilities**: Str 13, Dex 15, Con 12, Int 13, Wis 14, Cha 16
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Emulation|Emulation]] +8, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +9, [[rangoric-srd/skills/Theology|Theology]] +8
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Any land (Plane of Shadow)
 - **Organization**: Solitary, pair, swarm (3–20), or hive (21–100)

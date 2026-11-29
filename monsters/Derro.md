@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 13, Will 16
 - **Abilities**: Str 11, Dex 15, Con 18, Int 10, Wis 5, Cha 16
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +0, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any underground
 - **Organization**: Solitary, team (2–4), squad (5–8 plus 1 sorcerer of 3rd–5th level), or band (11–20 plus 30% noncombatants plus 3 sorcerers of 3rd–8th level)

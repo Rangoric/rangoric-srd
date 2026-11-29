@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 15, Will 10
 - **Abilities**: Str 14, Dex 17, Con 12, Int 8, Wis 11, Cha 12
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Nature|Nature]] +3, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +8
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longbow)
 - **Environment**: Any temperate or warm forest or plains, or urban
 - **Organization**: Solitary, pair, pride (3–12 plus 1 leader of 3rd level and 1–4 cheetahs or leopards), or tribe (13–60 plus 50% noncombatants and 1 subchief of 3rd level per 10 adults, and 1 chief of 6th level plus 6–12 cheetahs or leopards)

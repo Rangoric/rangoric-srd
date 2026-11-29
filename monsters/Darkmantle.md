@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 13, Will 10
 - **Abilities**: Str 11, Dex 15, Con 14, Int 2, Wis 11, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, clutch (3–12), or swarm (6–15)

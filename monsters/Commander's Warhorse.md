@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 20, Will 16
 - **Abilities**: Str 22, Dex 17, Con 17, Int 2, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +15
+- **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (Light)]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: —
 - **Organization**: —

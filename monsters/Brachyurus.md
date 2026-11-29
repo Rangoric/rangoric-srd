@@ -50,6 +50,7 @@ Defenses: Fort 51, Ref 45, Will 35    
 Abilities: Str 30, Dex 38, Con 47, Int 18, Wis 32, Cha 19      
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +51 (+71 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +52, [[rangoric-srd/skills/Perception|Perception]] +58, [[rangoric-srd/skills/Stealth|Stealth]] +55     
 **Unspent Skill Points**: 76
+**Unassigned Flavor Skill Points**: 38
 Feats: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x2)      
 Climate/Terrain: Any      

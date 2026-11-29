@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 14, Will 16
 - **Abilities**: Str 17, Dex 10, Con 15, Int 15, Wis 14, Cha 12
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Deception|Deception]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Ability Focus|Ability Focus]] (lure), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (shortspear)
 - **Environment**: Any saltwater
 - **Organization**: Solitary, mated individual, or clan (3–20)

@@ -18,8 +18,8 @@ special-attacks: "Consume thoughts, spell-like abilities"
 special-qualities: "Blindsense 60 ft., darkvision 60 ft., thoughtsense, telepathy 100 ft., premonition, psychic deflection, cooperative scrying, hive mind, immunity to visual effects"
 defenses: "Fort 16, Ref 18, Will 23"
 abilities: "Str 16, Dex 19, Con 16, Int 25, Wis 20, Cha 19"
-skills: "Acrobatics +12, Appraise +12, Deception +14, Emulation +9, Intimidation +14, Knowledge +14, Perception +15, Sense Motive +12, Stealth +11"
-skill-ranks: "Acrobatics 5, Appraise 2, Deception 7, Emulation 2, Intimidation 7, Knowledge 4, Perception 7, Sense Motive 4, Stealth 4"
+skills: "Acrobatics +12, Appraise +19, Deception +14, Emulation +9, Intimidation +14, Knowledge +14, Perception +15, Sense Motive +12, Stealth +11"
+skill-ranks: "Acrobatics 5, Appraise 9, Deception 7, Emulation 2, Intimidation 7, Knowledge 4, Perception 7, Sense Motive 4, Stealth 4"
 feats: "Combat Casting, Combat Expertise, Combat Reflexes, Iron Will, Weapon Focus (bite)"
 environment: "Any"
 organization: "Solitary, pair, or colony (3–12)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Thoughtsense (Caulborn)|thoughtsense]], [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., premonition, [[rangoric-srd/monsters/abilities/Psychic Deflection|psychic deflection]], [[rangoric-srd/monsters/abilities/Cooperative Scrying|cooperative scrying]], [[rangoric-srd/monsters/abilities/Hive Mind|hive mind]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to visual effects
 - **Defenses**: Fort 16, Ref 18, Will 23
 - **Abilities**: Str 16, Dex 19, Con 16, Int 25, Wis 20, Cha 19
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Appraise|Appraise]] +12, [[rangoric-srd/skills/Deception|Deception]] +14, [[rangoric-srd/skills/Emulation|Emulation]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Knowledge|Knowledge]] +14, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Appraise|Appraise]] +19, [[rangoric-srd/skills/Deception|Deception]] +14, [[rangoric-srd/skills/Emulation|Emulation]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Knowledge|Knowledge]] +14, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)
 - **Environment**: Any
 - **Organization**: Solitary, pair, or colony (3–12)

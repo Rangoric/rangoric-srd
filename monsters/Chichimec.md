@@ -54,6 +54,7 @@ Defenses: Fort 32, Ref 32, Will 27    
 Abilities: Str 34, Dex 25, Con 24, Int 12, Wis 14, Cha 30      
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +42 (+24 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +40, [[rangoric-srd/skills/Investigation|Investigation]] +31, [[rangoric-srd/skills/Perception|Perception]] +38, [[rangoric-srd/skills/Persuasion|Persuasion]] +40, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +32, [[rangoric-srd/skills/Stealth|Stealth]] +37, [[rangoric-srd/skills/Theology|Theology]] +31     
 **Unspent Skill Points**: 27
+**Unassigned Flavor Skill Points**: 27
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x 2), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]]     
 Climate/Terrain: Any      

@@ -50,6 +50,7 @@ Full **Attack:** Bite +5 melee (1d3-4)   
 **Defenses:** Fort 10, Ref 14, Will 12     
 **Abilities:** Str 2, Dex 14, Con 7, Int 2, Wis 14, Cha 11     
 **Skills:** [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +14     
+**Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse (B)]]  
 **Environment:** Temperate forest     
 **Organization:** Nest (3-8)     

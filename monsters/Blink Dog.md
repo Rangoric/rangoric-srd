@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 15, Will 14
 - **Abilities**: Str 12, Dex 15, Con 14, Int 10, Wis 13, Cha 11
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +2 (+6 scent tracking), [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Iron Will|Iron Will]]
 - **Environment**: Temperate plains or forests
 - **Organization**: Solitary, pair, or pack (3–14)

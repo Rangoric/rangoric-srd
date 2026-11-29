@@ -47,6 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 13, Will 10
 - **Abilities**: Str 9, Dex 16, Con —, Int 8, Wis 9, Cha 8 (at least; or half the creator’s scores)
 - **Skills**: —
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]] (innate)
 - **Environment**: Any land or underground
 - **Organization**: Solitary

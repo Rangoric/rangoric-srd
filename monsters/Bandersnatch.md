@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 31, Ref 30, Will 21
 - **Abilities**: Str 36, Dex 25, Con 27, Int 2, Wis 15, Cha 18
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Athletics|Athletics]] +21 (+33 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +3 (+23 tracking), [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +18 (+26 forests)
+- **Unassigned Flavor Skill Points**: 23
 - **Feats**: [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Critical Mastery|Critical Mastery]], [[rangoric-srd/feats/Exhausting Critical|Exhausting Critical]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claws), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (quills), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Tiring Critical|Tiring Critical]]
 - **Environment**: Any forests
 - **Organization**: Solitary

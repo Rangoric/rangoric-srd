@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 17, Will 15
 - **Abilities**: Str 16, Dex 17, Con 14, Int 10, Wis 13, Cha 13
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (spear)
 - **Environment**: Warm oceans
 - **Organization**: Solitary, hunting party (2–6), or tribe (7–12)

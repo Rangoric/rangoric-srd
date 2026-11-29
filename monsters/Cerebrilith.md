@@ -54,6 +54,7 @@ Full **Attack:** Bite +14 melee (1d8+6) and 2 claws +9 melee (1d6+3)   
 **Abilities:** Str 22, Dex 13, Con 25, Int 15, Wis 18, Cha 21     
 **Skills:** [[rangoric-srd/skills/Arcana|Arcana]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Investigation|Investigation]] +14, [[rangoric-srd/skills/Mysticism|Mysticism]] +14, [[rangoric-srd/skills/Perception|Perception]] +24, [[rangoric-srd/skills/Psionics (Skill)|Psionics]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +9, [[rangoric-srd/skills/Theology|Theology]] +14     
 **Unspent Skill Points**: 18
+**Unassigned Flavor Skill Points:** 9     
 **Feats:** [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quickened Focus|Quickened Focus]], [[rangoric-srd/feats/Psionic Fist (Feat)|Psionic Fist]], [[rangoric-srd/feats/Unavoidable Strike|Unavoidable Strike]], [[rangoric-srd/feats/Wild Talent|Wild Talent (B)]]     
 **Environment:** Chaotic Evil planes     
 **Organization:** Solitary or gang (2-4)     

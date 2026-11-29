@@ -17,8 +17,8 @@ special-attacks: "Constrict (1d6+4), engulf (+7 vs Reflex, 1d6 acid and paralysi
 special-qualities: "Blindsense 120 ft., darkvision 60 ft., regeneration 2 (acid), telepathy 100 ft., amorphous, adaptation, combine"
 defenses: "Fort 17, Ref 12, Will 19"
 abilities: "Str 19, Dex 11, Con 20, Int 12, Wis 14, Cha 11"
-skills: "Acrobatics +12, Animal Handling +7, Escape Artist +10, Perception +12, Stealth +6"
-skill-ranks: "Acrobatics 11, Animal Handling 4, Escape Artist 7, Perception 7, Stealth 7"
+skills: "Acrobatics +12, Animal Handling +10, Escape Artist +10, Perception +12, Stealth +6"
+skill-ranks: "Acrobatics 11, Animal Handling 7, Escape Artist 7, Perception 7, Stealth 7"
 feats: "Combat Reflexes, Iron Will, Power Attack, Weapon Focus (slam)"
 environment: "Any sky"
 organization: "Solitary, pair, or flotilla (3–8)"
@@ -47,7 +47,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 120 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 2 (acid), [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Adaptation|adaptation]], [[rangoric-srd/monsters/abilities/Combine|combine]]
 - **Defenses**: Fort 17, Ref 12, Will 19
 - **Abilities**: Str 19, Dex 11, Con 20, Int 12, Wis 14, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +6
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)
 - **Environment**: Any sky
 - **Organization**: Solitary, pair, or flotilla (3–8)

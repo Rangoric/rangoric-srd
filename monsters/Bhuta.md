@@ -18,8 +18,8 @@ special-attacks: "Bleed (1d8), blood drain (1d6 Constitution), spell-like abilit
 special-qualities: "Darkvision 60 ft., scent, incorporeal, channel resistance +4, undead traits, cold iron"
 defenses: "Fort 20, Ref 21, Will 20"
 abilities: "Str —, Dex 25, Con —, Int 11, Wis 8, Cha 22"
-skills: "Acrobatics +15, Animal Handling +15, Deception +16, Escape Artist +7, Nature +8, Perception +13, Sense Motive +13, Stealth +26"
-skill-ranks: "Acrobatics 5, Animal Handling 5, Deception 7, Escape Artist 2, Nature 5, Perception 11, Sense Motive 11, Stealth 14"
+skills: "Acrobatics +15, Animal Handling +24, Deception +16, Escape Artist +7, Nature +8, Perception +13, Sense Motive +13, Stealth +26"
+skill-ranks: "Acrobatics 5, Animal Handling 14, Deception 7, Escape Artist 2, Nature 5, Perception 11, Sense Motive 11, Stealth 14"
 feats: "Dodge, Flyby Attack, Iron Will, Lunge, Mobility, Skill Focus (Animal Handling, Stealth)"
 environment: "Any aboveground natural area"
 organization: "Solitary or with a group of animals"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Incorporeal|incorporeal]], [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], cold iron
 - **Defenses**: Fort 20, Ref 21, Will 20
 - **Abilities**: Str —, Dex 25, Con —, Int 11, Wis 8, Cha 22
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Deception|Deception]] +16, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +26
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +24, [[rangoric-srd/skills/Deception|Deception]] +16, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +26
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Animal Handling, Stealth)
 - **Environment**: Any aboveground natural area
 - **Organization**: Solitary or with a group of animals

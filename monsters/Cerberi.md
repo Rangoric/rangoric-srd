@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 18, Will 14
 - **Abilities**: Str 16, Dex 14, Con 19, Int 6, Wis 15, Cha 9
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Athletics|Athletics]] +3 (+7 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10 (+14 when tracking undead), [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Stand Still|Stand Still]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any (a lawful evil-aligned plane: [[rangoric-srd/rules/planes/Hell|Hell]])
 - **Organization**: Solitary, pair, or pack (3–9)

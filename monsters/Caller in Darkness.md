@@ -51,6 +51,7 @@ Full **Attack:** 4 incorporeal touches +7 melee (2d6)   
 **Defenses:** Fort 13, Ref 16, Will 19     
 **Abilities:** Str -, Dex 16, Con -, Int 14, Wis 14, Cha 15     
 **Skills:** [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Investigation|Investigation]] +16, [[rangoric-srd/skills/Mysticism|Mysticism]] +16, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Psionics (Skill)|Psionics]] +16, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +13     
+**Unassigned Flavor Skill Points:** 11     
 **Feats:** [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]  
 **Environment:** Underground     
 **Organization:** Solitary     
