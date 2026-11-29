@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Tremorsense 30 ft., immunity to acid, plant traits"
 defenses: "Fort 17, Ref 12, Will 12"
 abilities: "Str 5, Dex 10, Con 15, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +6"
+skill-ranks: "Athletics 6"
 feats: "—"
 environment: "Any underground"
 organization: "Solitary or infestation (2–8)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Tremorsense|Tremorsense]] 30 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]]
 - **Defenses**: Fort 17, Ref 12, Will 12
 - **Abilities**: Str 5, Dex 10, Con 15, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Solitary or infestation (2–8)

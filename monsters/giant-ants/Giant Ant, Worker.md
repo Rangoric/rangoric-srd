@@ -18,7 +18,7 @@ special-attacks: "Improved grab"
 special-qualities: "Scent, vermin traits"
 defenses: "Fort 13, Ref 10, Will 10"
 abilities: "Str 10, Dex 10, Con 10, Int —, Wis 11, Cha 9"
-skills: "Athletics +5 (+13 climbing)"
+skills: "Athletics +5 (+9 climbing)"
 skill-ranks: "Athletics 2"
 feats: "TrackB"
 environment: "Temperate plains"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Scent, vermin traits
 - **Defenses**: Fort 13, Ref 10, Will 10
 - **Abilities**: Str 10, Dex 10, Con 10, Int —, Wis 11, Cha 9
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +5 (+13 climbing)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +5 (+9 climbing)
 - **Feats**: TrackB
 - **Environment**: Temperate plains
 - **Organization**: Gang (2–6) or crew (6–11 plus 1 giant ant soldier)

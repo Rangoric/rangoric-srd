@@ -20,7 +20,8 @@ special-attacks: "Activation attack, constrict 2d10+12, improved grab, poison"
 special-qualities: "Construct traits, damage reduction 50/magic, haste, soul bind, spell resistance 30"
 defenses: "Fort 15, Ref 14, Will 15"
 abilities: "Str 22, Dex 8, Con —, Int —, Wis 10, Cha 1"
-skills: "—"
+skills: "Athletics +25"
+skill-ranks: "Athletics 16"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -49,7 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 50/magic, haste, soul bind, spell resistance 30
 - **Defenses**: Fort 15, Ref 14, Will 15
 - **Abilities**: Str 22, Dex 8, Con —, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +25
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

@@ -17,8 +17,8 @@ special-attacks: "Soul-powered, vicious trample (8d6+38 plus wounding, +20 vs Re
 special-qualities: "Darkvision 60 ft., low-light vision, fast healing 5, keyed domains (Death, War), shrine, damage reduction 10/adamantine, construct traits, spell resistance 22, faith-bound"
 defenses: "Fort 15, Ref 15, Will 19"
 abilities: "Str 36, Dex 11, Con —, Int —, Wis 18, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +31"
+skill-ranks: "Athletics 15"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5, keyed domains (Death, War), [[rangoric-srd/monsters/abilities/Shrine|shrine]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 22, faith-bound
 - **Defenses**: Fort 15, Ref 15, Will 19
 - **Abilities**: Str 36, Dex 11, Con —, Int —, Wis 18, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +31
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

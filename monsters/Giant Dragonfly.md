@@ -17,8 +17,8 @@ special-attacks: "Darting charge"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 17, Ref 14, Will 13"
 abilities: "Str 19, Dex 15, Con 14, Int —, Wis 12, Cha 9"
-skills: "Acrobatics +10"
-skill-ranks: "Acrobatics 5"
+skills: "Acrobatics +16"
+skill-ranks: "Acrobatics 7"
 feats: "Flyby Attack"
 environment: "Temperate or warm land"
 organization: "Solitary or flight (2–5)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 17, Ref 14, Will 13
 - **Abilities**: Str 19, Dex 15, Con 14, Int —, Wis 12, Cha 9
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]]
 - **Environment**: Temperate or warm land
 - **Organization**: Solitary or flight (2–5)

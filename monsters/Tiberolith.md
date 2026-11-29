@@ -17,8 +17,8 @@ special-attacks: "Corrosive strikes, shockwave"
 special-qualities: "Darkvision 60 ft., low-light vision, spell trap, damage reduction 10/adamantine and bludgeoning, immunity to acid, construct traits, resistance to electricity 30, spell resistance 24"
 defenses: "Fort 14, Ref 14, Will 14"
 abilities: "Str 26, Dex 11, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +24"
+skill-ranks: "Athletics 13"
 feats: "—"
 environment: "Any coastlines or water"
 organization: "Solitary, pair, or squad (3–4)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Spell Trap|spell trap]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine and bludgeoning, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 30, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 24
 - **Defenses**: Fort 14, Ref 14, Will 14
 - **Abilities**: Str 26, Dex 11, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +24
 - **Feats**: —
 - **Environment**: Any coastlines or water
 - **Organization**: Solitary, pair, or squad (3–4)

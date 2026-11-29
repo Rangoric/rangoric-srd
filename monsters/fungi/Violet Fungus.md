@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Low-light vision, plant traits"
 defenses: "Fort 17, Ref 10, Will 11"
 abilities: "Str 12, Dex 8, Con 16, Int —, Wis 11, Cha 9"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +8"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any underground"
 organization: "Solitary, pair, grove (3–12), patch (2–4), or mixed patch (2–4 violet fungi and 3–5 shriekers)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]]
 - **Defenses**: Fort 17, Ref 10, Will 11
 - **Abilities**: Str 12, Dex 8, Con 16, Int —, Wis 11, Cha 9
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, grove (3–12), patch (2–4), or mixed patch (2–4 violet fungi and 3–5 shriekers)

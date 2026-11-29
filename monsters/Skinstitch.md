@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., low-light vision, nest, repair, damage reduction 5/slashing, construct traits, resistance to cold 10 and electricity 10, vulnerable to fire"
 defenses: "Fort 11, Ref 11, Will 11"
 abilities: "Str 19, Dex 10, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +11"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any land"
 organization: "Solitary, hive (1 plus 1 swarm), or gang (2–4)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Nest|nest]], [[rangoric-srd/monsters/abilities/Repair|repair]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/slashing, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10 and electricity 10, vulnerable to fire
 - **Defenses**: Fort 11, Ref 11, Will 11
 - **Abilities**: Str 19, Dex 10, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary, hive (1 plus 1 swarm), or gang (2–4)

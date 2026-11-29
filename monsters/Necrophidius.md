@@ -18,7 +18,7 @@ special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 5/blud
 defenses: "Fort 11, Ref 14, Will 11"
 abilities: "Str 16, Dex 17, Con —, Int —, Wis 11, Cha 1"
 skills: "Stealth +15"
-skill-ranks: "Stealth 9"
+skill-ranks: "Stealth 3"
 feats: "—"
 environment: "Any"
 organization: "Solitary or coil (2–6)"

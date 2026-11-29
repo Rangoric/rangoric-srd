@@ -17,8 +17,8 @@ special-attacks: "Hallucination cloud, spores"
 special-qualities: "Low-light vision, tremorsense, immunity to cold, plant traits, cold lethargy"
 defenses: "Fort 18, Ref 13, Will 12"
 abilities: "Str 20, Dex 13, Con 16, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +15"
+skill-ranks: "Athletics 7"
 feats: "—"
 environment: "Any non-cold underground"
 organization: "Solitary, pair, or grove (3–8)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]], cold lethargy
 - **Defenses**: Fort 18, Ref 13, Will 12
 - **Abilities**: Str 20, Dex 13, Con 16, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15
 - **Feats**: —
 - **Environment**: Any non-cold underground
 - **Organization**: Solitary, pair, or grove (3–8)

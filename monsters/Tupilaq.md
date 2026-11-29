@@ -17,8 +17,8 @@ special-attacks: "Seek target, shearing jaws, spell-like abilities"
 special-qualities: "Darkvision 60 ft., low-light vision, scrimshaw magic, damage reduction 10/bludgeoning, construct traits"
 defenses: "Fort 13, Ref 17, Will 13"
 abilities: "Str 21, Dex 18, Con —, Int —, Wis 11, Cha 5"
-skills: "Athletics +13"
-skill-ranks: "Athletics 5"
+skills: "Athletics +17 (+21 swimming)"
+skill-ranks: "Athletics 9"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scrimshaw Magic|scrimshaw magic]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/bludgeoning, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 13, Ref 17, Will 13
 - **Abilities**: Str 21, Dex 18, Con —, Int —, Wis 11, Cha 5
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +13
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +17 (+21 swimming)
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

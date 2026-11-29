@@ -18,8 +18,8 @@ special-attacks: "Constrict (2d8+21)"
 special-qualities: "Darkvision 60 ft., powerful claws, immunity to mind-affecting effects"
 defenses: "Fort 28, Ref 17, Will 16"
 abilities: "Str 38, Dex 16, Con 28, Int —, Wis 14, Cha 5"
-skills: "Athletics +22, Perception +10"
-skill-ranks: "Athletics 5, Perception 0"
+skills: "Athletics +31 (+35 swimming), Perception +10"
+skill-ranks: "Athletics 14, Perception 0"
 feats: "—"
 environment: "Any water"
 organization: "Solitary or cast (2–12)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Powerful Claws|powerful claws]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 28, Ref 17, Will 16
 - **Abilities**: Str 38, Dex 16, Con 28, Int —, Wis 14, Cha 5
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +22, [[rangoric-srd/skills/Perception|Perception]] +10
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +31 (+35 swimming), [[rangoric-srd/skills/Perception|Perception]] +10
 - **Feats**: —
 - **Environment**: Any water
 - **Organization**: Solitary or cast (2–12)

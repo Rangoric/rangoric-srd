@@ -18,8 +18,8 @@ special-attacks: "Powerful kick, trample (1d6+7, +11 vs Reflex)"
 special-qualities: "Darkvision 60 ft., low-light vision, difficult to create, swift reactions, winding, construct traits, vulnerable to electricity"
 defenses: "Fort 12, Ref 15, Will 12"
 abilities: "Str 24, Dex 13, Con —, Int —, Wis 10, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +18"
+skill-ranks: "Athletics 8"
 feats: "Improved Initiative, Lightning Reflexes"
 environment: "Any land"
 organization: "Solitary"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], difficult to create, swift reactions, winding, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerable to electricity
 - **Defenses**: Fort 12, Ref 15, Will 12
 - **Abilities**: Str 24, Dex 13, Con —, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +18
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any land
 - **Organization**: Solitary

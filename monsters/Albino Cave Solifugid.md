@@ -17,8 +17,8 @@ special-attacks: "Pounce, rend (2 claws, 1d6+4)"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 18, Ref 13, Will 12"
 abilities: "Str 16, Dex 13, Con 17, Int —, Wis 11, Cha 2"
-skills: "Athletics +11, Perception +4, Stealth +5"
-skill-ranks: "Athletics 5, Perception 0, Stealth 0"
+skills: "Athletics +12 (+16 climbing), Perception +4, Stealth +5"
+skill-ranks: "Athletics 6, Perception 0, Stealth 0"
 feats: "—"
 environment: "Any underground"
 organization: "Solitary, pair, or colony (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 18, Ref 13, Will 12
 - **Abilities**: Str 16, Dex 13, Con 17, Int —, Wis 11, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +5
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12 (+16 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +5
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, or colony (3–6)

@@ -18,8 +18,8 @@ special-attacks: "Burn (1d6 fire, +7 vs Reflex), wicker cage"
 special-qualities: "Darkvision 60 ft., low-light vision, fast healing 1, fire healing, hardness 5, constant blaze, immunity to fire, construct traits, vulnerable to cold"
 defenses: "Fort 14, Ref 17, Will 14"
 abilities: "Str 37, Dex 16, Con —, Int —, Wis 10, Cha 7"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +30"
+skill-ranks: "Athletics 14"
 feats: "—"
 environment: "Any land"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 1, [[rangoric-srd/monsters/abilities/Fire Healing|fire healing]], hardness 5, [[rangoric-srd/monsters/abilities/Constant Blaze|constant blaze]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerable to cold
 - **Defenses**: Fort 14, Ref 17, Will 14
 - **Abilities**: Str 37, Dex 16, Con —, Int —, Wis 10, Cha 7
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +30
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary

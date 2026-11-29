@@ -19,8 +19,8 @@ space-reach: "10 ft./5 ft."
 special-qualities: "Construct traits, damage reduction 50/magic, flight, magic immunity, self repair"
 defenses: "Fort 13, Ref 14, Will 13"
 abilities: "Str 30, Dex 13, Con —, Int —, Wis 10, Cha 2"
-skills: "Perception +7"
-skill-ranks: "Perception 7"
+skills: "Perception +17"
+skill-ranks: "Perception 10"
 feats: "—"
 environment: "Any land"
 organization: "Solitary or herd (2–5)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 50/magic, flight, magic immunity, self repair
 - **Defenses**: Fort 13, Ref 14, Will 13
 - **Abilities**: Str 30, Dex 13, Con —, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +7
+- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +17
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary or herd (2–5)

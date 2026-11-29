@@ -17,8 +17,8 @@ special-attacks: "Poison, spores, trample (2d8+6, +7 vs Reflex)"
 special-qualities: "Tremorsense 60 ft., damage reduction 10/piercing, plant traits, resistance to electricity 10 and fire 10"
 defenses: "Fort 18, Ref 13, Will 12"
 abilities: "Str 18, Dex 13, Con 17, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +14"
+skill-ranks: "Athletics 7"
 feats: "Improved Overrun"
 environment: "Underground"
 organization: "Solitary or cluster (2–8)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Tremorsense|Tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/piercing, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 10 and fire 10
 - **Defenses**: Fort 18, Ref 13, Will 12
 - **Abilities**: Str 18, Dex 13, Con 17, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +14
 - **Feats**: [[rangoric-srd/feats/Improved Overrun|Improved Overrun]]
 - **Environment**: Underground
 - **Organization**: Solitary or cluster (2–8)

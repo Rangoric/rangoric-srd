@@ -17,8 +17,8 @@ special-attacks: "Lunge, mandibles, sudden strike"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 17, Ref 12, Will 13"
 abilities: "Str 16, Dex 13, Con 16, Int —, Wis 14, Cha 11"
-skills: "Acrobatics –5, Athletics +11, Perception +6, Stealth +1 (+13 in forests)"
-skill-ranks: "Acrobatics 0, Athletics 5, Perception 0, Stealth 0"
+skills: "Acrobatics –5, Athletics +10 (+14 climbing), Perception +6, Stealth +1 (+13 in forests)"
+skill-ranks: "Acrobatics 0, Athletics 4, Perception 0, Stealth 0"
 feats: "—"
 environment: "Temperate forests"
 organization: "Solitary"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 17, Ref 12, Will 13
 - **Abilities**: Str 16, Dex 13, Con 16, Int —, Wis 14, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –5, [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +1 (+13 in forests)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –5, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+14 climbing), [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +1 (+13 in forests)
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Solitary

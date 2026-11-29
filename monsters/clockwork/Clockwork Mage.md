@@ -18,8 +18,8 @@ special-attacks: "Wand magic"
 special-qualities: "Darkvision 60 ft., low-light vision, difficult to create, swift reactions, winding, damage reduction 5/adamantine, construct traits, spell resistance 20, vulnerable to electricity"
 defenses: "Fort 15, Ref 22, Will 17"
 abilities: "Str 16, Dex 21, Con —, Int —, Wis 14, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +21"
+skill-ranks: "Athletics 15"
 feats: "Improved Initiative, Lightning Reflexes"
 environment: "Any land"
 organization: "Solitary"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], difficult to create, swift reactions, winding, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 20, vulnerable to electricity
 - **Defenses**: Fort 15, Ref 22, Will 17
 - **Abilities**: Str 16, Dex 21, Con —, Int —, Wis 14, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +21
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any land
 - **Organization**: Solitary

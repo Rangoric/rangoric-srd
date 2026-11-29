@@ -17,8 +17,8 @@ special-attacks: "Create yellow musk zombie, pollen spray"
 special-qualities: "Tremorsense 30 ft., plant traits"
 defenses: "Fort 16, Ref 13, Will 11"
 abilities: "Str 17, Dex 15, Con 16, Int —, Wis 11, Cha 8"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +9"
+skill-ranks: "Athletics 3"
 feats: "—"
 environment: "Temperate or warm forests and underground"
 organization: "Patch (creeper plus 1–6 yellow musk zombies)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Tremorsense|Tremorsense]] 30 ft., [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]]
 - **Defenses**: Fort 16, Ref 13, Will 11
 - **Abilities**: Str 17, Dex 15, Con 16, Int —, Wis 11, Cha 8
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
 - **Feats**: —
 - **Environment**: Temperate or warm forests and underground
 - **Organization**: Patch (creeper plus 1–6 yellow musk zombies)

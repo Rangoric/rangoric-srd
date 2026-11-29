@@ -20,7 +20,8 @@ special-attacks: "Poison"
 special-qualities: "Construct traits, damage reduction 10/magic"
 defenses: "Fort 12, Ref 14, Will 12"
 abilities: "Str 10, Dex 15, Con —, Int —, Wis 10, Cha 1"
-skills: "—"
+skills: "Athletics +9"
+skill-ranks: "Athletics 6"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -49,7 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic
 - **Defenses**: Fort 12, Ref 14, Will 12
 - **Abilities**: Str 10, Dex 15, Con —, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

@@ -18,8 +18,8 @@ special-attacks: "Adamantine weapons, breath weapon (100-ft. line, 14d6 fire dam
 special-qualities: "Darkvision 60 ft., low-light vision, see invisibility, difficult to create, efficient winding, swift reactions, damage reduction 15/adamantine, construct traits, resistance to fire 20, spell resistance 27, vulnerable to electricity"
 defenses: "Fort 18, Ref 24, Will 18"
 abilities: "Str 34, Dex 19, Con —, Int —, Wis 11, Cha 1"
-skills: "Acrobatics +8, Athletics +20, Perception +8"
-skill-ranks: "Acrobatics 0, Athletics 5, Perception 0"
+skills: "Acrobatics +8, Athletics +40 (+44 swimming), Perception +8"
+skill-ranks: "Acrobatics 0, Athletics 25, Perception 0"
 feats: "Improved Initiative, Lightning Reflexes"
 environment: "Any land"
 organization: "Solitary"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], see invisibility, difficult to create, [[rangoric-srd/monsters/abilities/Efficient Winding (Clockwork Dragon)|efficient winding]], swift reactions, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/adamantine, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 20, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 27, vulnerable to electricity
 - **Defenses**: Fort 18, Ref 24, Will 18
 - **Abilities**: Str 34, Dex 19, Con —, Int —, Wis 11, Cha 1
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +20, [[rangoric-srd/skills/Perception|Perception]] +8
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +40 (+44 swimming), [[rangoric-srd/skills/Perception|Perception]] +8
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any land
 - **Organization**: Solitary

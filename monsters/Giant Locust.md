@@ -17,8 +17,8 @@ special-attacks: "Voracious"
 special-qualities: "Darkvision 60 ft., leap, immunity to mind-affecting effects, resistance to acid 5"
 defenses: "Fort 15, Ref 13, Will 11"
 abilities: "Str 16, Dex 15, Con 13, Int —, Wis 10, Cha 7"
-skills: "Acrobatics +2, Athletics +11 (+29 jumping)"
-skill-ranks: "Acrobatics 0, Athletics 5"
+skills: "Acrobatics +2, Athletics +10 (+36 jumping, +14 climbing)"
+skill-ranks: "Acrobatics 0, Athletics 4"
 feats: "—"
 environment: "Temperate or warm deserts or plains"
 organization: "Solitary, pair, gang (3–8), or colony (5–20)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Leap|leap]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 5
 - **Defenses**: Fort 15, Ref 13, Will 11
 - **Abilities**: Str 16, Dex 15, Con 13, Int —, Wis 10, Cha 7
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +11 (+29 jumping)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+36 jumping, +14 climbing)
 - **Feats**: —
 - **Environment**: Temperate or warm deserts or plains
 - **Organization**: Solitary, pair, gang (3–8), or colony (5–20)

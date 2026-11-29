@@ -17,8 +17,8 @@ special-attacks: "Poison"
 special-qualities: "Blindsight 30 ft., low-light vision, stench (+2 vs Fortitude, 1 minute), dig in, poisonous, camouflage, plant traits, languid whips"
 defenses: "Fort 14, Ref 14, Will 12"
 abilities: "Str 10, Dex 17, Con 12, Int —, Wis 13, Cha 5"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +6"
+skill-ranks: "Athletics 3"
 feats: "Improved Initiative, Weapon Finesse"
 environment: "Temperate or warm forests"
 organization: "Solitary, pair, or patch (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 30 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Stench|stench]] (+2 vs Fortitude, 1 minute), [[rangoric-srd/monsters/abilities/Dig In|dig in]], [[rangoric-srd/monsters/abilities/Poisonous|poisonous]], [[rangoric-srd/monsters/abilities/Camouflage|camouflage]], [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]], [[rangoric-srd/monsters/abilities/Languid Whips|languid whips]]
 - **Defenses**: Fort 14, Ref 14, Will 12
 - **Abilities**: Str 10, Dex 17, Con 12, Int —, Wis 13, Cha 5
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate or warm forests
 - **Organization**: Solitary, pair, or patch (3–6)

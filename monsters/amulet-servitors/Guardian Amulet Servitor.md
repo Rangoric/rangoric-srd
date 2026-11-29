@@ -17,7 +17,8 @@ space-reach: "5 ft./5 ft."
 special-qualities: "Construct traits, cure minor wounds, damage reduction 10/magic, guard"
 defenses: "Fort 12, Ref 13, Will 12"
 abilities: "Str 13, Dex 13, Con —, Int —, Wis 10, Cha 1"
-skills: "—"
+skills: "Athletics +10"
+skill-ranks: "Athletics 6"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -45,7 +46,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], cure minor wounds, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic, guard
 - **Defenses**: Fort 12, Ref 13, Will 12
 - **Abilities**: Str 13, Dex 13, Con —, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

@@ -18,8 +18,8 @@ special-attacks: "Swallow whole (1d6+1 bludgeoning damage, AC 11, 3 hp), poison"
 special-qualities: "Blindsight 30 ft., amorphous, anchored, sightless, immunity to gaze attacks, mind-affecting effects, poison and vision-based effects"
 defenses: "Fort 18, Ref 13, Will 11"
 abilities: "Str 12, Dex 15, Con 18, Int —, Wis 10, Cha 2"
-skills: "Stealth +6"
-skill-ranks: "Stealth 0"
+skills: "Stealth +9"
+skill-ranks: "Stealth 4"
 feats: "—"
 environment: "Any oceans or coastlines"
 organization: "Solitary, pair, or cluster (2–10)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 30 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Anchored|anchored]], [[rangoric-srd/monsters/abilities/Sightless|sightless]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to gaze attacks, mind-affecting effects, poison and vision-based effects
 - **Defenses**: Fort 18, Ref 13, Will 11
 - **Abilities**: Str 12, Dex 15, Con 18, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Stealth|Stealth]] +6
+- **Skills**: [[rangoric-srd/skills/Stealth|Stealth]] +9
 - **Feats**: —
 - **Environment**: Any oceans or coastlines
 - **Organization**: Solitary, pair, or cluster (2–10)

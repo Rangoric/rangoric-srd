@@ -17,8 +17,8 @@ special-attacks: "Disease"
 special-qualities: "Darkvision 60 ft., immunity to disease and mind-affecting effects"
 defenses: "Fort 16, Ref 13, Will 8"
 abilities: "Str 12, Dex 17, Con 16, Int —, Wis 7, Cha 2"
-skills: "Acrobatics +7, Athletics +9, Perception +2"
-skill-ranks: "Acrobatics 1, Athletics 5, Perception 0"
+skills: "Acrobatics +7, Athletics +6 (+10 climbing), Perception +2"
+skill-ranks: "Acrobatics 0, Athletics 2, Perception 0"
 feats: "—"
 environment: "Any temperate or tropical"
 organization: "Solitary, pair, or swarm (3–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and mind-affecting effects
 - **Defenses**: Fort 16, Ref 13, Will 8
 - **Abilities**: Str 12, Dex 17, Con 16, Int —, Wis 7, Cha 2
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Perception|Perception]] +2
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 climbing), [[rangoric-srd/skills/Perception|Perception]] +2
 - **Feats**: —
 - **Environment**: Any temperate or tropical
 - **Organization**: Solitary, pair, or swarm (3–12)

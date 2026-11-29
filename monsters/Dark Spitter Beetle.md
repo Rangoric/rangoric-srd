@@ -17,8 +17,8 @@ special-attacks: "Breath weapon (15-ft. cone, 2d4 acid damage, +4 vs Reflex; a m
 special-qualities: "Darkvision 60 ft., immunity to acid and mind-affecting effects, light sensitivity"
 defenses: "Fort 16, Ref 11, Will 11"
 abilities: "Str 18, Dex 11, Con 15, Int —, Wis 11, Cha 6"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +11"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any underground"
 organization: "Single, pair, or cluster (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid and mind-affecting effects, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 16, Ref 11, Will 11
 - **Abilities**: Str 18, Dex 11, Con 15, Int —, Wis 11, Cha 6
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Single, pair, or cluster (3–6)

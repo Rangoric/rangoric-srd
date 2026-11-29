@@ -17,8 +17,8 @@ special-attacks: "Dazing gaze"
 special-qualities: "Darkvision 60 ft., low-light vision, shatter weapon, statue form, construct traits, spell resistance 20"
 defenses: "Fort 14, Ref 16, Will 15"
 abilities: "Str 25, Dex 14, Con —, Int —, Wis 12, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +22"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Any"
 organization: "Solitary or pair"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Shatter Weapon|shatter weapon]], [[rangoric-srd/monsters/abilities/Statue Form|statue form]], [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 20
 - **Defenses**: Fort 14, Ref 16, Will 15
 - **Abilities**: Str 25, Dex 14, Con —, Int —, Wis 12, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +22
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or pair

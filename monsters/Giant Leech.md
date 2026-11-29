@@ -18,8 +18,8 @@ special-attacks: "Blood drain"
 special-qualities: "Blindsight 30 ft., scent, amphibious, immunity to mind-affecting effects, susceptible to salt"
 defenses: "Fort 15, Ref 12, Will 11"
 abilities: "Str 11, Dex 12, Con 14, Int —, Wis 10, Cha 1"
-skills: "Athletics +8, Stealth +1 (+9 in swamps)"
-skill-ranks: "Athletics 5, Stealth 0"
+skills: "Athletics +6 (+10 swimming), Stealth +1 (+9 in swamps)"
+skill-ranks: "Athletics 3, Stealth 0"
 feats: "—"
 environment: "Temperate or warm marshes"
 organization: "Cluster, pair, or brood (3–6)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 30 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects, [[rangoric-srd/monsters/abilities/Susceptible to Salt|susceptible to salt]]
 - **Defenses**: Fort 15, Ref 12, Will 11
 - **Abilities**: Str 11, Dex 12, Con 14, Int —, Wis 10, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +1 (+9 in swamps)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 swimming), [[rangoric-srd/skills/Stealth|Stealth]] +1 (+9 in swamps)
 - **Feats**: —
 - **Environment**: Temperate or warm marshes
 - **Organization**: Cluster, pair, or brood (3–6)

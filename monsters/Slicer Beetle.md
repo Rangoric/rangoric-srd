@@ -17,8 +17,8 @@ special-attacks: "Crippling bite"
 special-qualities: "Darkvision 60 ft., compression, immunity to mind-affecting effects"
 defenses: "Fort 17, Ref 12, Will 12"
 abilities: "Str 21, Dex 11, Con 15, Int —, Wis 10, Cha 6"
-skills: "Acrobatics –6"
-skill-ranks: "Acrobatics 0"
+skills: "Acrobatics –6, Athletics +14"
+skill-ranks: "Acrobatics 0, Athletics 6"
 feats: "—"
 environment: "Temperate forests"
 organization: "Solitary or cluster (2–5)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 17, Ref 12, Will 12
 - **Abilities**: Str 21, Dex 11, Con 15, Int —, Wis 10, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –6, [[rangoric-srd/skills/Athletics|Athletics]] +14
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Solitary or cluster (2–5)

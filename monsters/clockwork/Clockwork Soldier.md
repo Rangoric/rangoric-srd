@@ -18,8 +18,8 @@ special-attacks: "Latch"
 special-qualities: "Darkvision 60 ft., low-light vision, efficient winding, proficient, standby, swift reactions, damage reduction 5/adamantine, construct traits, vulnerable to electricity"
 defenses: "Fort 12, Ref 16, Will 12"
 abilities: "Str 28, Dex 15, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +20"
+skill-ranks: "Athletics 8"
 feats: "Improved Initiative, Lightning Reflexes"
 environment: "Any"
 organization: "Solitary, pair, trio, troop (3–8), or company (9–12 plus 1–4 clockwork servants)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Efficient Winding (Clockwork Soldier)|efficient winding]], [[rangoric-srd/monsters/abilities/Proficient|proficient]], [[rangoric-srd/monsters/abilities/Standby|standby]], swift reactions, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerable to electricity
 - **Defenses**: Fort 12, Ref 16, Will 12
 - **Abilities**: Str 28, Dex 15, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +20
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, trio, troop (3–8), or company (9–12 plus 1–4 clockwork servants)

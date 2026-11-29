@@ -17,8 +17,8 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects, vulnerable to smoke"
 defenses: "Fort 19, Ref 12, Will 13"
 abilities: "Str 19, Dex 11, Con 18, Int —, Wis 12, Cha 13"
-skills: "Acrobatics +2"
-skill-ranks: "Acrobatics 1"
+skills: "Acrobatics +12"
+skill-ranks: "Acrobatics 7"
 feats: "—"
 environment: "Temperate or warm plains"
 organization: "Solitary or colony (1 queen and 3–18 giant bees)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects, vulnerable to smoke
 - **Defenses**: Fort 19, Ref 12, Will 13
 - **Abilities**: Str 19, Dex 11, Con 18, Int —, Wis 12, Cha 13
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12
 - **Feats**: —
 - **Environment**: Temperate or warm plains
 - **Organization**: Solitary or colony (1 queen and 3–18 giant bees)
