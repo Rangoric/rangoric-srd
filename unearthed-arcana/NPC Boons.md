@@ -34,7 +34,7 @@ While users of divine magic are often regarded simply as healers, their wisdom a
 
 **Skill**: Favorable introductions to contacts in a local church, providing a PC a +2 bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] checks made to influence members of that specific church.
 
-**Skill**: Proves especially knowledgeable in mysterious alchemical techniques, granting a PC a +4 bonus on one [[rangoric-srd/skills/Background|Background]] (alchemy) check made to create an alchemical item.
+**Skill**: Proves especially knowledgeable in mysterious alchemical techniques, granting a PC a +4 bonus on one [[rangoric-srd/skills/Alchemy|Alchemy]] check made to create an alchemical item.
 
 **Unique**: Can brew 4 unique potions that instantly heal the disease filth fever.
 

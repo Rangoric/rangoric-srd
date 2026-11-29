@@ -34,15 +34,15 @@ White alchemists practise [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy (Ru
 
 To qualify to become a white alchemist, a character must fulfill all the following criteria.
 
-**Skills**: [[rangoric-srd/skills/Background|Background]] (alchemy) 5 ranks, [[rangoric-srd/skills/Medicine|Medicine]] 1 rank, [[rangoric-srd/skills/Background|Background]] (apothecary or herbalist) 5 ranks.
+**Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] 5 ranks, [[rangoric-srd/skills/Medicine|Medicine]] 1 rank, [[rangoric-srd/skills/Background|Background]] (apothecary or herbalist) 5 ranks.
 
-**Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Background (alchemy)).
+**Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Alchemy).
 
 **Spellcasting**: Ability to cast 2nd-level spells.
 
 ###### Class Skills
 
-The white alchemist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
+The white alchemist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
 
 **Skill Points at Each Level**: 4 + Int modifier.
 
