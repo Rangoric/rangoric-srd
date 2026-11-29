@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 12, Will 14
 - **Abilities**: Str 13, Dex 12, Con 13, Int 3, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Perception|Perception]] +1 (+5 in swamps), [[rangoric-srd/skills/Stealth|Stealth]] +9 (+17 in swamps)
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate swamps
 - **Organization**: Solitary, pair, or pack (3–6)

@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 28, Ref 27, Will 27
 - **Abilities**: Str 30, Dex 23, Con 35, Int 22, Wis 23, Cha 26
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +34, [[rangoric-srd/skills/Arcana|Arcana]] +25, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+5 jumping), [[rangoric-srd/skills/Deception|Deception]] +30, [[rangoric-srd/skills/Emulation|Emulation]] +27, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +25, [[rangoric-srd/skills/Intimidation|Intimidation]] +27, [[rangoric-srd/skills/Mysticism|Mysticism]] +25, [[rangoric-srd/skills/Perception|Perception]] +36, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +28, [[rangoric-srd/skills/Stealth|Stealth]] +24 (+32 in shadowy areas), [[rangoric-srd/skills/Theology|Theology]] +28
+- **Unassigned Flavor Skill Points**: 19
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (enervation), [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any (a chaotic evil-aligned plane: the Abyss)
 - **Organization**: Solitary

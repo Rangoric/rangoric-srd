@@ -47,6 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 31, Ref 28, Will 31
 - **Abilities**: Str 70, Dex 5, Con -, Int 7, Wis 10, Cha 1
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +97 (+101 jumping)
+- **Unassigned Flavor Skill Points**: 64
 - **Climate/Terrain**: Any
 - **Organization**: Solitary
 - **Challenge Rating**: 24

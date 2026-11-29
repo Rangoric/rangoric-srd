@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 16, Will 11
 - **Abilities**: Str 11, Dex 17, Con 14, Int 9, Wis 10, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Sleight of Hand), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, gang (3–6), or clan (20–80 plus 1 dark stalker per 20 dark creepers)

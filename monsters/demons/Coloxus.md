@@ -18,8 +18,8 @@ special-attacks: "Droning wings, siphon, sneak attack +4d6, spell-like abilities
 special-qualities: "Darkvision 60 ft., scent, telepathy 100 ft., damage reduction 10/good, immunity to electricity, disease and poison, resistance to acid 10, cold 10 and fire 10, spell resistance 23"
 defenses: "Fort 25, Ref 29, Will 19"
 abilities: "Str 19, Dex 28, Con 20, Int 17, Wis 18, Cha 23"
-skills: "Acrobatics +28, Appraise +14, Arcana +14, Deception +31, Imitation +17, Knowledge +14, Perception +31, Persuasion +14, Sleight of Hand +17, Society +14, Stealth +28, Theology +14"
-skill-ranks: "Acrobatics 16, Appraise 8, Arcana 8, Deception 20, Imitation 10, Knowledge 8, Perception 16, Persuasion 5, Sleight of Hand 5, Society 8, Stealth 16, Theology 8"
+skills: "Acrobatics +28, Appraise +22, Arcana +14, Deception +31, Imitation +17, Knowledge +14, Perception +31, Persuasion +14, Sleight of Hand +17, Society +14, Stealth +28, Theology +14"
+skill-ranks: "Acrobatics 16, Appraise 16, Arcana 8, Deception 20, Imitation 10, Knowledge 8, Perception 16, Persuasion 5, Sleight of Hand 5, Society 8, Stealth 16, Theology 8"
 feats: "Agile Maneuvers, Combat Reflexes, Flyby Attack, Hover, Improved Initiative, Quicken Spell-Like Ability (invisibility), Weapon Finesse, Skill Focus (Deception)"
 environment: "Urban (a chaotic evil-aligned plane: the Abyss)"
 organization: "Solitary, pair, or swarm (3–8)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/good, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to electricity, disease and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10, cold 10 and fire 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 23
 - **Defenses**: Fort 25, Ref 29, Will 19
 - **Abilities**: Str 19, Dex 28, Con 20, Int 17, Wis 18, Cha 23
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +28, [[rangoric-srd/skills/Appraise|Appraise]] +14, [[rangoric-srd/skills/Arcana|Arcana]] +14, [[rangoric-srd/skills/Deception|Deception]] +31, [[rangoric-srd/skills/Imitation|Imitation]] +17, [[rangoric-srd/skills/Knowledge|Knowledge]] +14, [[rangoric-srd/skills/Perception|Perception]] +31, [[rangoric-srd/skills/Persuasion|Persuasion]] +14, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +17, [[rangoric-srd/skills/Society|Society]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +28, [[rangoric-srd/skills/Theology|Theology]] +14
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +28, [[rangoric-srd/skills/Appraise|Appraise]] +22, [[rangoric-srd/skills/Arcana|Arcana]] +14, [[rangoric-srd/skills/Deception|Deception]] +31, [[rangoric-srd/skills/Imitation|Imitation]] +17, [[rangoric-srd/skills/Knowledge|Knowledge]] +14, [[rangoric-srd/skills/Perception|Perception]] +31, [[rangoric-srd/skills/Persuasion|Persuasion]] +14, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +17, [[rangoric-srd/skills/Society|Society]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +28, [[rangoric-srd/skills/Theology|Theology]] +14
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Hover|Hover]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (invisibility), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception)
 - **Environment**: Urban (a chaotic evil-aligned plane: the Abyss)
 - **Organization**: Solitary, pair, or swarm (3–8)

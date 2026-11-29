@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 18, Will 20
 - **Abilities**: Str 22, Dex 13, Con 24, Int 15, Wis 17, Cha 16
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Emulation|Emulation]] +16, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Perception|Perception]] +24, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +14, [[rangoric-srd/skills/Theology|Theology]] +15
+- **Unassigned Flavor Skill Points**: 10
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any (a chaotic evil-aligned plane: the Abyss)
 - **Organization**: Solitary, pair, or slaver gang (3–6 kalavakuses plus 10–20 slaves)

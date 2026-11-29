@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 28, Ref 14, Will 21
 - **Abilities**: Str 31, Dex 11, Con 31, Int 16, Wis 16, Cha 20
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +28, [[rangoric-srd/skills/Emulation|Emulation]] +17, [[rangoric-srd/skills/Intimidation|Intimidation]] +18, [[rangoric-srd/skills/Mysticism|Mysticism]] +18, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Persuasion|Persuasion]] +24, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Society|Society]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (pincer), [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion)
 - **Environment**: A chaotic evil-aligned plane
 - **Organization**: Solitary or troop (1 glabrezu, 1 succubus, and 2–5 vrocks)

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 17, Will 16
 - **Abilities**: Str 5, Dex 19, Con 12, Int 14, Wis 17, Cha 20
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Knowledge|Knowledge]] +8, [[rangoric-srd/skills/Mysticism|Mysticism]] +5, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Performance|Performance]] (any one) +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +18
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any (a chaotic good-aligned plane: [[rangoric-srd/rules/planes/Elysium|Elysium]])
 - **Organization**: Solitary, band (2–5), or company (6–24)

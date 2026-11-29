@@ -18,8 +18,8 @@ special-attacks: "Combat style (two-weapon), favored enemy (dragons +2, humans +
 special-qualities: "Darkvision 60 ft., low-light vision, favored terrain (swamp +2), hold breath, hunter's bond (companions), swamp stride, track +3, wild empathy +6, woodland stride"
 defenses: "Fort 22, Ref 18, Will 15"
 abilities: "Str 20, Dex 13, Con 16, Int 8, Wis 13, Cha 8"
-skills: "Acrobatics +5, Animal Handling +4, Athletics +17 (+33 jumping), Fieldcraft +14, Nature +5, Perception +18, Stealth +14 (+22 in swamps)"
-skill-ranks: "Acrobatics 1, Animal Handling 2, Athletics 9, Fieldcraft 10, Nature 3, Perception 14, Stealth 10"
+skills: "Acrobatics +5, Animal Handling +12, Athletics +17 (+33 jumping), Fieldcraft +14, Nature +5, Perception +18, Stealth +14 (+22 in swamps)"
+skill-ranks: "Acrobatics 1, Animal Handling 10, Athletics 9, Fieldcraft 10, Nature 3, Perception 14, Stealth 10"
 feats: "Double Slice, Endurance, Improved Critical (handaxe), Improved Initiative, Improved Two-Weapon Fighting, Toughness, Track, Two-Weapon Fighting, Weapon Focus (handaxe)"
 environment: "Temperate marshes"
 organization: "Solitary, or with other boggards (see Boggard)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (swamp +2), [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (companions), [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +3, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +6, [[rangoric-srd/classes/Ranger#^ranger-woodland-stride|woodland stride]]
 - **Defenses**: Fort 22, Ref 18, Will 15
 - **Abilities**: Str 20, Dex 13, Con 16, Int 8, Wis 13, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +4, [[rangoric-srd/skills/Athletics|Athletics]] +17 (+33 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +14, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +14 (+22 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Athletics|Athletics]] +17 (+33 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +14, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +14 (+22 in swamps)
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Double Slice|Double Slice]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (handaxe), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Two-Weapon Fighting|Improved Two-Weapon Fighting]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (handaxe)
 - **Environment**: Temperate marshes
 - **Organization**: Solitary, or with other boggards (see [[rangoric-srd/monsters/boggards/Boggard|Boggard]])

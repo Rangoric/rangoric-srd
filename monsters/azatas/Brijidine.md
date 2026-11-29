@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 32, Ref 25, Will 31
 - **Abilities**: Str 20, Dex 21, Con 24, Int 15, Wis 18, Cha 23
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Background|Background]] (any one craft) +24, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +27, [[rangoric-srd/skills/Medicine|Medicine]] +26, [[rangoric-srd/skills/Nature|Nature]] +24, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Performance|Performance]] (oratory) +28, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Theology|Theology]] +24
+- **Unassigned Flavor Skill Points**: 19
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any (a chaotic good-aligned plane: [[rangoric-srd/rules/planes/Elysium|Elysium]])
 - **Organization**: Solitary or team (2–5)

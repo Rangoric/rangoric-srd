@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 34, Ref 27, Will 24
 - **Abilities**: Str 47, Dex 8, Con 27, Int 3, Wis 16, Cha 14
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +30, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +18, [[rangoric-srd/skills/Perception|Perception]] +34, [[rangoric-srd/skills/Stealth|Stealth]] –13
+- **Unassigned Flavor Skill Points**: 29
 - **Feats**: [[rangoric-srd/feats/Ability Focus|Ability Focus]] (water jet), [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Greater Sunder|Greater Sunder]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite, water jet), [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any water
 - **Organization**: Solitary or pair

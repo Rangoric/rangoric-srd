@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 21, Will 21
 - **Abilities**: Str 20, Dex 12, Con 16, Int 12, Wis 8, Cha 15
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +26, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Unassigned Flavor Skill Points**: 15
 - **Feats**: Cruel Opportunist, [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Hurtful|Hurtful]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Pile On|Pile On]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Visceral Threat|Visceral Threat]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (falchion)
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other bugbears (see [[rangoric-srd/monsters/bugbears/Bugbear|Bugbear]])

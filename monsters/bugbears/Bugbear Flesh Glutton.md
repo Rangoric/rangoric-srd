@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 18, Will 15
 - **Abilities**: Str 26, Dex 17, Con 22, Int 10, Wis 10, Cha 10
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +23, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Hurtful|Hurtful]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Pile On|Pile On]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other bugbears (see [[rangoric-srd/monsters/bugbears/Bugbear|Bugbear]])

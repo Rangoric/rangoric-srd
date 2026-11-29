@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 18, Will 13
 - **Abilities**: Str 20, Dex 17, Con 15, Int 12, Wis 13, Cha 12
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] (battleaxe), [[rangoric-srd/feats/Nimble Moves|Nimble Moves]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Cold mountains
 - **Organization**: Solitary, pair, gang (3–6), or warband (7–12 plus 3 warriors of 1st level and 1 chieftain of 3rd–5th level)

@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 24, Will 22
 - **Abilities**: Str 23, Dex 21, Con 22, Int 25, Wis 22, Cha 20
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +22, [[rangoric-srd/skills/Deception|Deception]] +22, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +23, [[rangoric-srd/skills/Intimidation|Intimidation]] +19, [[rangoric-srd/skills/Knowledge|Knowledge skills]] (any three others) +21, [[rangoric-srd/skills/Mysticism|Mysticism]] +21, [[rangoric-srd/skills/Perception|Perception]] +29, [[rangoric-srd/skills/Persuasion|Persuasion]] +22, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +23, [[rangoric-srd/skills/Stealth|Stealth]] +18, [[rangoric-srd/skills/Theology|Theology]] +24
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (spear), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: A lawful evil-aligned plane
 - **Organization**: Solitary, team (2–3), council (4–10), contingent (1–3 ice devils, 2–6 horned devils, and 1–4 bone devils), squad (6–10), or troupe (1–2 ice devils, 7–12 bearded devils, and 1–4 bone devils)

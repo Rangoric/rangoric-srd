@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 10, Will 11
 - **Abilities**: Str 15, Dex 9, Con 14, Int 8, Wis 11, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+22 jumping), [[rangoric-srd/skills/Stealth|Stealth]] –1 (+7 in swamps)
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (morningstar)
 - **Environment**: Temperate marshes
 - **Organization**: Solitary, pair, or army (3–12)
