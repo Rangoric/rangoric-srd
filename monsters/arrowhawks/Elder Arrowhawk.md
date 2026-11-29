@@ -52,6 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 24, Will 20
 - **Abilities**: Str 22, Dex 21, Con 16, Int 10, Wis 13, Cha 13
 - **Skills**: [[rangoric-srd/skills/Escape Artist|Escape Artist]] +23, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +19 (+21 following tracks, +21 Plane of Air, +21 involving bindings), [[rangoric-srd/skills/Investigation|Investigation]] +18, [[rangoric-srd/skills/Perception|Perception]] +25, [[rangoric-srd/skills/Persuasion|Persuasion]] +19, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +19, [[rangoric-srd/skills/Stealth|Stealth]] +19, [[rangoric-srd/skills/Theology|Theology]] +18
+- **Unassigned Flavor Skill Points**: 15
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite) (B)
 - **Environment**: Elemental Plane of Air
 - **Organization**: Solitary or clutch (2–4)

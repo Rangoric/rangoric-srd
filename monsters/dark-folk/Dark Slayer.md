@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 18, Will 11
 - **Abilities**: Str 9, Dex 18, Con 12, Int 10, Wis 11, Cha 15
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +3, [[rangoric-srd/skills/Emulation|Emulation]] +12, [[rangoric-srd/skills/Mysticism|Mysticism]] +7, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Emulation), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any underground
 - **Organization**: Solitary, gang (1 dark slayer and 2–5 dark stalkers), or clan (20–80 dark creepers plus 1 dark stalker or dark slayer per 20 dark creepers)

@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 10, Will 13
 - **Abilities**: Str 12, Dex 10, Con 14, Int 5, Wis 11, Cha 11
 - **Skills**: [[rangoric-srd/skills/Escape Artist|Escape Artist]] +5, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: A chaotic evil-aligned plane
 - **Organization**: Solitary, pair, gang (3–5), crowd (6–12), or mob (13+)

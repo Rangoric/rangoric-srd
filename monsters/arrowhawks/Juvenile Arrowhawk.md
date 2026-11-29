@@ -52,6 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 18, Will 14
 - **Abilities**: Str 12, Dex 21, Con 12, Int 10, Wis 13, Cha 13
 - **Skills**: [[rangoric-srd/skills/Escape Artist|Escape Artist]] +11, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7 (+9 following tracks, +9 Plane of Air, +9 with bindings), [[rangoric-srd/skills/Investigation|Investigation]] +6, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +6
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Elemental Plane of Air
 - **Organization**: Solitary or clutch (2–4)

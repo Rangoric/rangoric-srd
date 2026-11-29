@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 39, Ref 28, Will 36
 - **Abilities**: Str 35, Dex 26, Con 37, Int 12, Wis 26, Cha 25
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +35, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +31, [[rangoric-srd/skills/Intimidation|Intimidation]] +30, [[rangoric-srd/skills/Perception|Perception]] +31, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +31, [[rangoric-srd/skills/Stealth|Stealth]] +19, [[rangoric-srd/skills/Theology|Theology]] +24
+- **Unassigned Flavor Skill Points**: 20
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (disintegrate)
 - **Environment**: Any (a neutral evil-aligned plane: Abaddon)
 - **Organization**: Solitary, pair, or apocalypse (3–5)

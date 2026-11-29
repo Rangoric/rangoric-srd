@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 26, Ref 19, Will 24
 - **Abilities**: Str 20, Dex 17, Con 25, Int 16, Wis 20, Cha 17
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +20, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +17, [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Performance|Performance]] (wind instruments) +20, [[rangoric-srd/skills/Persuasion|Persuasion]] +26, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +24, [[rangoric-srd/skills/Stealth|Stealth]] +20, [[rangoric-srd/skills/Theology|Theology]] +20
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion)
 - **Environment**: A lawful good-aligned plane
 - **Organization**: Solitary, pair, or squad (3–5)

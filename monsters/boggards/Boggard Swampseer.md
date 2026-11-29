@@ -18,8 +18,8 @@ special-attacks: "Icicle (1d6+1 cold damage, 5/day), terrifying croak (+4 vs Wil
 special-qualities: "Darkvision 60 ft., low-light vision, hold breath, nature bond (Swamp domain), nature sense, swamp stride, trackless step, wild empathy +4, woodland stride"
 defenses: "Fort 18, Ref 14, Will 17"
 abilities: "Str 15, Dex 13, Con 12, Int 10, Wis 15, Cha 12"
-skills: "Acrobatics +4, Animal Handling +7, Athletics +10 (+26 jumping), Fieldcraft +10, Medicine +8, Nature +8, Perception +12, Stealth +0 (+8 in swamps)"
-skill-ranks: "Acrobatics 3, Animal Handling 3, Athletics 5, Fieldcraft 5, Medicine 3, Nature 5, Perception 7, Stealth 0"
+skills: "Acrobatics +4, Animal Handling +10, Athletics +10 (+26 jumping), Fieldcraft +10, Medicine +8, Nature +8, Perception +12, Stealth +0 (+8 in swamps)"
+skill-ranks: "Acrobatics 3, Animal Handling 6, Athletics 5, Fieldcraft 5, Medicine 3, Nature 5, Perception 7, Stealth 0"
 feats: "Improved Initiative, Toughness, Weapon Focus (club)"
 environment: "Temperate marshes"
 organization: "Solitary, or with other boggards (see Boggard)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Swamp Domain|Swamp domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +4, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]]
 - **Defenses**: Fort 18, Ref 14, Will 17
 - **Abilities**: Str 15, Dex 13, Con 12, Int 10, Wis 15, Cha 12
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +4, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+26 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Medicine|Medicine]] +8, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +4, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+26 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Medicine|Medicine]] +8, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (club)
 - **Environment**: Temperate marshes
 - **Organization**: Solitary, or with other boggards (see [[rangoric-srd/monsters/boggards/Boggard|Boggard]])

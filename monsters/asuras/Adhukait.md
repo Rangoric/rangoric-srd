@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 21, Will 19
 - **Abilities**: Str 20, Dex 17, Con 17, Int 13, Wis 16, Cha 16
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+9 jumping), [[rangoric-srd/skills/Deception|Deception]] +15, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +21, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Investigation|Investigation]] +5, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Performance|Performance]] (dance) +17, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +9
+- **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Nimble Moves|Nimble Moves]]
 - **Environment**: Any (a lawful evil-aligned plane: [[rangoric-srd/rules/planes/Hell|Hell]])
 - **Organization**: Solitary, pair, or band (3–12)

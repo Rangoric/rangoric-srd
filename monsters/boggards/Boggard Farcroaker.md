@@ -18,8 +18,8 @@ special-attacks: "Bardic performance 8 rounds/day (countersong, distraction, fas
 special-qualities: "Darkvision 60 ft., low-light vision, bardic knowledge +1, hold breath, swamp stride, versatile performance (Performance (sing))"
 defenses: "Fort 15, Ref 14, Will 15 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 13, Dex 11, Con 14, Int 12, Wis 13, Cha 14"
-skills: "Acrobatics +6, Athletics +9 (+25 jumping), Linguistics +5, Nature +7, Perception +11, Performance (sing) +16, Persuasion +8, Society +7, Stealth +5 (+13 in swamps)"
-skill-ranks: "Acrobatics 3, Athletics 5, Linguistics 1, Nature 3, Perception 7, Performance (sing) 9, Persuasion 3, Society 3, Stealth 2"
+skills: "Acrobatics +6, Athletics +9 (+25 jumping), Linguistics +9, Nature +7, Perception +11, Performance (sing) +16, Persuasion +8, Society +7, Stealth +5 (+13 in swamps)"
+skill-ranks: "Acrobatics 3, Athletics 5, Linguistics 5, Nature 3, Perception 7, Performance (sing) 9, Persuasion 3, Society 3, Stealth 2"
 feats: "Skill Focus (Performance (sing)), Sonic Croak, Throat Pouch"
 environment: "Temperate marshes"
 organization: "Solitary, or with other boggards (see Boggard)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/classes/Bard#^bardic-knowledge|bardic knowledge]] +1, [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]], [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (Performance (sing))
 - **Defenses**: Fort 15, Ref 14, Will 15 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 13, Dex 11, Con 14, Int 12, Wis 13, Cha 14
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+25 jumping), [[rangoric-srd/skills/Linguistics|Linguistics]] +5, [[rangoric-srd/skills/Nature|Nature]] +7, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Performance|Performance]] (sing) +16, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Society|Society]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +5 (+13 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+25 jumping), [[rangoric-srd/skills/Linguistics|Linguistics]] +9, [[rangoric-srd/skills/Nature|Nature]] +7, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Performance|Performance]] (sing) +16, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Society|Society]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +5 (+13 in swamps)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Performance (sing)), [[rangoric-srd/feats/Sonic Croak|Sonic Croak]], [[rangoric-srd/feats/Throat Pouch|Throat Pouch]]
 - **Environment**: Temperate marshes
 - **Organization**: Solitary, or with other boggards (see [[rangoric-srd/monsters/boggards/Boggard|Boggard]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 A boggard farcroaker is a [[rangoric-srd/monsters/boggards/Boggard|boggard]] with 2 levels of [[rangoric-srd/classes/Bard|bard]], one of the boggard oddities. A few boggards serve their tribes in specialized roles.
 
-A boggard farcroaker speaks Boggard, Common, and Draconic.
+A boggard farcroaker speaks Boggard, Common, Draconic, Goblin, Aquan, Strix, and Celestial.
 
 ### Combat
 

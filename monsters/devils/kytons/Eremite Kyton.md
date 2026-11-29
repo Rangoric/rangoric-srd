@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 32, Ref 26, Will 29
 - **Abilities**: Str 30, Dex 27, Con 30, Int 22, Wis 21, Cha 33
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Arcana|Arcana]] +16, [[rangoric-srd/skills/Deception|Deception]] +34, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +16, [[rangoric-srd/skills/Emulation|Emulation]] +31, [[rangoric-srd/skills/Intimidation|Intimidation]] +34, [[rangoric-srd/skills/Medicine|Medicine]] +28, [[rangoric-srd/skills/Mysticism|Mysticism]] +29, [[rangoric-srd/skills/Nature|Nature]] +16, [[rangoric-srd/skills/Perception|Perception]] +34, [[rangoric-srd/skills/Persuasion|Persuasion]] +34, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +28, [[rangoric-srd/skills/Stealth|Stealth]] +31, [[rangoric-srd/skills/Theology|Theology]] +29
+- **Unassigned Flavor Skill Points**: 20
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claws), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Spell Penetration|Spell Penetration]]
 - **Environment**: Any (Plane of Shadow)
 - **Organization**: Solitary, pair, or cell (3–5)

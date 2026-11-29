@@ -52,6 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 31, Dex 26, Con 35 Int 6, Wis 15, Cha 12
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +32, [[rangoric-srd/skills/Athletics|Athletics]] +34 (+42 climbing, +46 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +24
 - **Unspent Skill Points**: 21
+- **Unassigned Flavor Skill Points**: 21
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]]
 - **Epic Feats**: [[rangoric-srd/feats/Epic Toughness|Epic Toughness]]
 - **Environment**: Warm forest and warm mountains
