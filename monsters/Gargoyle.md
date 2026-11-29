@@ -88,7 +88,7 @@ Gargoyle characters possess the following racial traits.
 
 - Darkvision out to 60 feet.
 
-- Racial Hit Dice: A gargoyle begins with four levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 4d8 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
+- Racial Hit Dice: A gargoyle begins with five levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 5d10 Hit Dice, a base attack bonus of +5, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
 
 - Racial Skills: A gargoyle’s monstrous humanoid levels give it skill points equal to 4 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]]. A gargoyle has a +2 racial bonus on Stealth and Perception checks, and an additional +8 bonus on Stealth checks when it is concealed against a background of stone.
 
