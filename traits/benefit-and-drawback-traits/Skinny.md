@@ -13,7 +13,7 @@ tags: [rangoric, rangoric/trait]
 
 You are very slender for your race.
 
-**Benefit:** You gain a +1 bonus on [[rangoric-srd/skills/Skills All|Escape Artist]] checks.
+**Benefit:** You gain a +1 bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks.
 
 **Drawback:** You take a -2 penalty to your [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] against [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] and [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]].
 

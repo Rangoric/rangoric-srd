@@ -42,3 +42,8 @@ effect attacks a defense instead. Saving Throws itself and `unearthed-arcana/` a
 
 Source books aren't named in an SRD note, in its text or its frontmatter. Source links are kept in the workshop, not
 in SRD notes. Legal, the Changelog and the sources table in Rangoric SRD are the exceptions.
+
+An overview lists notes by embedding a view of an Index base, not by a written list, when they share a tag or
+property a view can filter on. A list of notes that share none may stay written.
+
+No two links run together (`]][[`) in a note's text; "Check notes" flags it in the notes a change touches.

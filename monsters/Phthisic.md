@@ -36,7 +36,7 @@ tags: [rangoric, rangoric/monster]
 
 # Phthisic
 
-Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous]][[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Humanoid]] (Psionic)     
+Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Psionic)     
 **Hit Dice:** 6d8+30 (57 hp)     
 **Initiative:** +5     
 **Speed:** 30 ft. (6 squares)     

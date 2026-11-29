@@ -8,38 +8,9 @@ tags: [rangoric, rangoric/overview]
 
 ## Psionic Monsters
 
-[[rangoric-srd/monsters/Aboleth, Psionic|Aboleth, Psionic]]  
-[[rangoric-srd/monsters/astral-constructs/Astral Construct (Monster)|Astral Construct]]  
-[[rangoric-srd/monsters/Blue|Blue]]  
-[[rangoric-srd/monsters/Brain Mole|Brain Mole]]  
-[[rangoric-srd/monsters/Caller in Darkness|Caller in Darkness]]  
-[[rangoric-srd/monsters/Cerebrilith|Cerebrilith]]
+Every monster with the Psionic subtype, from the [[rangoric-srd/monsters/Monsters Index.base|Monsters Index]]:
 
-[[rangoric-srd/monsters/Couatl, Psionic|Couatl, Psionic]][[rangoric-srd/monsters/Crysmal, Psionic|Crysmal, Psionic]]  
-[[rangoric-srd/monsters/Dromite|Dromite]]  
-[[rangoric-srd/monsters/duergar/Duergar, Psionic|Duergar, Psionic]]  
-[[rangoric-srd/monsters/Elan|Elan]]  
-[[rangoric-srd/monsters/Folugub|Folugub]]
-
-[[rangoric-srd/monsters/Gray Glutton|Gray Glutton]]  
-[[rangoric-srd/monsters/Half-Giant|Half-Giant]]  
-[[rangoric-srd/monsters/Intellect Devourer, Psionic|Intellect Devourer, Psionic]]  
-[[rangoric-srd/monsters/Maenad, Psionic|Maenad, Psionic]]  
-[[rangoric-srd/monsters/Neothelid, Psionic|Neothelid, Psionic]]  
-[[rangoric-srd/monsters/Phrenic Creature|Phenric Creature]]
-
-[[rangoric-srd/monsters/Phthisic|Phthisic]]  
-[[rangoric-srd/monsters/Psicrystal|Psicrystal]]  
-[[rangoric-srd/monsters/Psion-Killer|Psion-Killer]]  
-[[rangoric-srd/monsters/Puppeteer|Puppeteer]]  
-[[rangoric-srd/monsters/Puppeteer, Flesh Harrower|Puppeteer, Flesh Harrower]]  
-[[rangoric-srd/monsters/Temporal Filcher|Temporal Filcher]]
-
-[[rangoric-srd/monsters/Thought Eater|Thought Eater]]  
-[[rangoric-srd/monsters/Thought Slayer|Thought Slayer]]  
-[[rangoric-srd/monsters/Udoroot|Udoroot]]  
-[[rangoric-srd/monsters/Unbodied|Unbodied]]  
-[[rangoric-srd/monsters/Xeph|Xeph]]
+![[rangoric-srd/monsters/Monsters Index.base#Psionic]]
 
 ##### Psionic Creatures
 
@@ -124,33 +95,3 @@ Powers that have increased effects due to augmentation include information about
 Powers that can’t be augmented, or that are manifested at their normal minimum level, do not contain any special notations. Resolve the effect of manifesting the power without augmentation at the creature’s given manifester level.
 
 Some creatures may have particular powers that are manifested at a higher or lower level than their normal manifester level. In such cases, the manifester level is given in the parenthetical information following the power name.
-
-- [[rangoric-srd/monsters/Aboleth, Psionic|Aboleth, Psionic]]
-- [[rangoric-srd/monsters/astral-constructs/Astral Construct (Monster)|Astral Construct (Monster)]]
-- [[rangoric-srd/monsters/Blue|Blue]]
-- [[rangoric-srd/monsters/Brain Mole|Brain Mole]]
-- [[rangoric-srd/monsters/Caller in Darkness|Caller in Darkness]]
-- [[rangoric-srd/monsters/Cerebrilith|Cerebrilith]]
-- [[rangoric-srd/monsters/Couatl, Psionic|Couatl, Psionic]]
-- [[rangoric-srd/monsters/Crysmal, Psionic|Crysmal, Psionic]]
-- [[rangoric-srd/monsters/Dromite|Dromite]]
-- [[rangoric-srd/monsters/duergar/Duergar, Psionic|Duergar, Psionic]]
-- [[rangoric-srd/monsters/Elan|Elan]]
-- [[rangoric-srd/monsters/Folugub|Folugub]]
-- [[rangoric-srd/monsters/Gray Glutton|Gray Glutton]]
-- [[rangoric-srd/monsters/Half-Giant|Half-Giant]]
-- [[rangoric-srd/monsters/Intellect Devourer, Psionic|Intellect Devourer, Psionic]]
-- [[rangoric-srd/monsters/Maenad, Psionic|Maenad, Psionic]]
-- [[rangoric-srd/monsters/Neothelid, Psionic|Neothelid, Psionic]]
-- [[rangoric-srd/monsters/Phrenic Creature|Phrenic Creature]]
-- [[rangoric-srd/monsters/Phthisic|Phthisic]]
-- [[rangoric-srd/monsters/Psicrystal|Psicrystal]]
-- [[rangoric-srd/monsters/Psion-Killer|Psion-Killer]]
-- [[rangoric-srd/monsters/Puppeteer|Puppeteer]]
-- [[rangoric-srd/monsters/Puppeteer, Flesh Harrower|Puppeteer, Flesh Harrower]]
-- [[rangoric-srd/monsters/Temporal Filcher|Temporal Filcher]]
-- [[rangoric-srd/monsters/Thought Eater|Thought Eater]]
-- [[rangoric-srd/monsters/Thought Slayer|Thought Slayer]]
-- [[rangoric-srd/monsters/Udoroot|Udoroot]]
-- [[rangoric-srd/monsters/Unbodied|Unbodied]]
-- [[rangoric-srd/monsters/Xeph|Xeph]]

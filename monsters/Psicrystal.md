@@ -43,7 +43,7 @@ Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilitie
 Full **Attack:** -     
 **Space/Reach:** 1 ft./0 ft.     
 **Special Attacks:** -     
-**Special Qualities:** [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]][[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|traits]], hardness 8, psicrystal granted abilities (improved evasion, personality, self-propulsion, share powers, sighted, telepathic link)     
+**Special Qualities:** [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct traits]], hardness 8, psicrystal granted abilities (improved evasion, personality, self-propulsion, share powers, sighted, telepathic link)     
 **Defenses:** As master’s defenses     
 **Abilities:** Str 1\*, Dex 15\*, Con -, Int 6, Wis 10, Cha 10     
 **Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +6\* (+14 climbing), [[rangoric-srd/skills/Investigation|Investigation]] +2, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +18     
