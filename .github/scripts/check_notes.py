@@ -94,6 +94,11 @@
   and the notes exempt from Note rules says 3.5's "shadowy illumination", "shadowy light", "clearly
   illuminat...", "clear illumination", "dim illumination", "dimly illuminat...", "bright illumination" or
   "clearly lit" (OLD_LIGHT). Plain description ("a dimly lit dimension") doesn't match.
+- Ability damage: ability damage is always temporary (Temporary Ability Damage, TAD 1, 2026-11-29;
+  Ability Damaged in rules/Special Abilities and Conditions), so no note under the README's Note rules
+  but design-notes/Converting Material says "temporary Strength damage" (or another ability's),
+  "temporary ability damage", "(temporary damage, ..." or "permanent ability damage"
+  (OLD_ABILITY_DAMAGE). Pathfinder's "temporary ability bonus" and "permanent ability drain" don't match.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -638,6 +643,20 @@ def old_light(rel, body):
     return [f"3.5's light term (use Vision and Light's levels): {m.group(0)}" for m in OLD_LIGHT.finditer(body)]
 
 
+OLD_ABILITY_DAMAGE = re.compile(
+    r'\b[Tt]emporary\s+(?:Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma|Str|Dex|Con|Int|Wis|Cha)\b'
+    r'|\b[Tt]emporary\s+ability\s+damage\b|\(temporary\s+damage,|\b[Pp]ermanent\s+ability\s+damage\b')
+
+
+def old_ability_damage(rel, body):
+    """3.5's "temporary" ability damage in a note (Temporary Ability Damage, TAD 1): ability damage is always
+    temporary (Ability Damaged), and permanent loss is drain. Converting Material names the old wording."""
+    if rel == NOTE_CG:
+        return []
+    return [f"3.5's temporary ability damage (write it as ability damage: Ability Damaged): {' '.join(m.group(0).split())}"
+            for m in OLD_ABILITY_DAMAGE.finditer(body)]
+
+
 RACE_PERKS = re.compile(r'^Perks:\s*$', re.M)
 
 
@@ -965,6 +984,7 @@ def rule_problems(rel, data, body):
     out += mindless(rel, data)
     out += old_affliction(rel, body)
     out += old_light(rel, body)
+    out += old_ability_damage(rel, body)
     out += alignment_tags(data)
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)
