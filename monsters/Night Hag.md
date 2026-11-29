@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 18, Will 21
 - **Abilities**: Str 21, Dex 19, Con 22, Int 18, Wis 16, Cha 17
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Arcana|Arcana]] +12, [[rangoric-srd/skills/Deception|Deception]] +17, [[rangoric-srd/skills/Imitation|Imitation]] +14, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Mysticism|Mysticism]] +15, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Theology|Theology]] +15
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception, Perception)
 - **Environment**: Any evil-aligned plane
 - **Organization**: Solitary, mounted (1 and 1 nightmare), coven (3 hags of any type), or covey (3, on nightmares)

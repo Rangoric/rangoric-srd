@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 15, Will 11
 - **Abilities**: Str 1, Dex 16, Con 6, Int 2, Wis 12, Cha 7
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Athletics)
 - **Environment**: Tropical or temperate forests
 - **Organization**: Solitary or pair

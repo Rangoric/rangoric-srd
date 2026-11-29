@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 16, Will 12
 - **Abilities**: Str 17, Dex 15, Con 16, Int 6, Wis 13, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Perception|Perception]] +6 (+10 when using blindsense), [[rangoric-srd/skills/Stealth|Stealth]] +5
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth)
 - **Environment**: Temperate or warm forests, hills, or underground
 - **Organization**: Solitary or colony (2–8)

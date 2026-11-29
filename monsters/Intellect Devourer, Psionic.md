@@ -51,6 +51,7 @@ Full **Attack:** 4 claws +6 melee (1d3+1)   
 **Defenses:** Fort 14, Ref 17, Will 16     
 **Abilities:** Str 13, Dex 21, Con 15, Int 12, Wis 12, Cha 14     
 **Skills:** [[rangoric-srd/skills/Deception|Deception]] +19, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +20     
+**Unassigned Flavor Skill Points:** 6     
 **Feats:** [[rangoric-srd/feats/Combat Manifestation|Combat Manifestation]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Up the Walls|Up the Walls]], [[rangoric-srd/feats/Wild Talent|Wild Talent (B)]]     
 **Environment:** Underground     
 **Organization:** Solitary or pod (2-4)     

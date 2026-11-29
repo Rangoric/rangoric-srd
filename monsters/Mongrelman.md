@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 14, Will 14
 - **Abilities**: Str 14, Dex 13, Con 15, Int 10, Wis 12, Cha 7
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth)
 - **Environment**: Any ruins or underground
 - **Organization**: Solitary, pair, gang (3–6), band (7–12), or tribe (21–30 plus 30% noncombatants, 2–4 rogues of 1st–3rd level, 1–2 oracles or witches of 2nd–4th level, 1 fighter or ranger chieftain of 3rd–6th level, 4–6 dire bats, and 3–20 dire rats)

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 31, Ref 22, Will 21
 - **Abilities**: Str 30, Dex 10, Con 29, Int 21, Wis 20, Cha 21
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +41, [[rangoric-srd/skills/Emulation|Emulation]] +25, [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Nature|Nature]] +25, [[rangoric-srd/skills/Perception|Perception]] +28, [[rangoric-srd/skills/Society|Society]] +25, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 20
 - **Feats**: [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (arm), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any ocean
 - **Organization**: Solitary

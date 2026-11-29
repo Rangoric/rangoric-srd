@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 26, Ref 15, Will 13
 - **Abilities**: Str 40, Dex 7, Con 24, Int 2, Wis 11, Cha 9
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +14 (+10 for sound–based checks)
+- **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Great Fortitude|Improved Great Fortitude]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Warm islands
 - **Organization**: Solitary

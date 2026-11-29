@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 36, Ref 21, Will 29
 - **Abilities**: Str 42, Dex 9, Con 29, Int 18, Wis 28, Cha 29
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +33, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +35, [[rangoric-srd/skills/Nature|Nature]] +35, [[rangoric-srd/skills/Perception|Perception]] +43, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +40, [[rangoric-srd/skills/Society|Society]] +35
+- **Unassigned Flavor Skill Points**: 31
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Greater Bull Rush|Greater Bull Rush]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (tentacles), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Lightning Reflexes|Improved Lightning Reflexes]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (tentacles)
 - **Environment**: Any
 - **Organization**: Solitary, pair, or polyp (3–7)

@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 18, Will 17
 - **Abilities**: Str 19, Dex 17, Con 14, Int 12, Wis 14, Cha 19
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +17, [[rangoric-srd/skills/Emulation|Emulation]] +14, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +13, [[rangoric-srd/skills/Imitation|Imitation]] +14, [[rangoric-srd/skills/Nature|Nature]] +11, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception)
 - **Environment**: Cold forests or mountains
 - **Organization**: Solitary, pair, or family (3–9)

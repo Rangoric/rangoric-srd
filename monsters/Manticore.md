@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 19, Ref 17, Will 13
 - **Abilities**: Str 20, Dex 15, Con 18, Int 7, Wis 12, Cha 9
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –3, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4 (+8 tracking), [[rangoric-srd/skills/Perception|Perception]] +9
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Hover|Hover]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (spikes)
 - **Environment**: Warm hills and marshes
 - **Organization**: Solitary, pair, or pride (3–6)

@@ -49,6 +49,7 @@ Defenses: Fort 27, Ref 32, Will 32    
 Abilities: Str 27, Dex 38, Con 32, Int 35, Wis 31, Cha 36      
 Skills: [[rangoric-srd/skills/Appraise|Appraise]] +35, [[rangoric-srd/skills/Arcana|Arcana]] +35, [[rangoric-srd/skills/Athletics|Athletics]] +31 (+43 jumping), [[rangoric-srd/skills/Deception|Deception]] +36, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +37, [[rangoric-srd/skills/Investigation|Investigation]] +35, [[rangoric-srd/skills/Mysticism|Mysticism]] +37, [[rangoric-srd/skills/Perception|Perception]] +33, [[rangoric-srd/skills/Persuasion|Persuasion]] +36, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +33, [[rangoric-srd/skills/Society|Society]] +35, [[rangoric-srd/skills/Stealth|Stealth]] +21, [[rangoric-srd/skills/Theology|Theology]] +35     
 **Unspent Skill Points**: 40
+**Unassigned Flavor Skill Points**: 20
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Quicken Spell|Quicken Spell]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]      
 Climate/Terrain: Temperate and warm land or underground      
 Organization: Solitary or nest (2-4)      
