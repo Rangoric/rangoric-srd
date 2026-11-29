@@ -22,7 +22,12 @@
 - Save wording: defenses replace saving throws (Saving Throws as Defenses, 2026-11-27), so no note under the README's
   Note rules but rules/Saving Throws.md and unearthed-arcana/ says "save DC", "DC 15 Reflex save", "Reflex DC 15",
   "Reflex save for half" or "makes a saving throw" (SAVE_WORDING), outside code and comments. Base save progressions
-  ("good Fortitude saves") and a creature's own "Reflex check (1d20 + Reflex save bonus)" don't match.
+  ("good Fortitude saves") don't match.
+- Own checks: no creature rolls its own Reflex, Will or Fortitude check (Own Reflex Saves, OW 1, 2026-11-29):
+  what acts on it attacks its defense, or the GM rolls (Saving Throws, When Nothing Attacks). So a changed note's
+  text, outside code and comments, has no "Reflex check", "Will checks", "Fortitude check" or "(1d20 + Reflex save
+  bonus" (OWN_CHECK). rules/Saving Throws.md, unearthed-arcana/ and the notes exempt from Note rules (the root
+  notes and legal/) are exempt.
 - Edition names: the SRD's text doesn't name the rulesets it came from (Edition Labels on Main, 2026-11-26), so a
   changed note's text has no "(3.5)", "(Pathfinder)" or "(PF1)", and no bare Pathfinder, 3.5 or 3.0 (EDITION).
   Frontmatter, link targets and numbers ("d6 | 3.5", "3.5 for d6 HD") are skipped; legal/, the Changelog, the
@@ -463,6 +468,18 @@ SAVE_WORDING = re.compile(
     r'|allowing)\s+(?:an?\s+|its\s+|her\s+|his\s+|their\s+)?(?:(?:Fortitude|Reflex|Will|new|second|successful)\s+)?'
     r'(?:saving throws?\b|(?:Fortitude|Reflex|Will) saves?\b(?! bonus))',
     re.I)
+
+
+OWN_CHECK = re.compile(r'\b(?:[Rr]eflex|Will|[Ff]ortitude) checks?\b|\(1d20 \+[^)\n]*\bsave bonus\b')
+
+
+def own_check(rel, body):
+    """A creature's own Reflex, Will or Fortitude check (Own Reflex Saves): Saving Throws, which gives the table's
+    roll, unearthed-arcana/ and the notes exempt from Note rules may have it."""
+    if rel == 'rules/Saving Throws.md' or rel.startswith('unearthed-arcana/') or exempt(rel):
+        return []
+    text = re.sub(r'<!--.*?-->', '', strip_code(body), flags=re.S)
+    return [f'own check: {" ".join(m.group(0).split())}' for m in OWN_CHECK.finditer(text)]
 
 
 def save_wording(rel, body):
@@ -913,6 +930,7 @@ for rel in sorted(f for f in files if f.endswith('.md')):
     links.extend(f'{rel}: {p}' for p in edition_names(rel, body))
     links.extend(f'{rel}: {p}' for p in slips(rel, text))
     links.extend(f'{rel}: {p}' for p in run_together(rel, body))
+    links.extend(f'{rel}: {p}' for p in own_check(rel, body))
     links.extend(f'{rel}: {p}' for p in linnorm(rel, text))
     links.extend(f'{rel}: {p}' for p in setting_names(rel, body))
     links.extend(f'{rel}: {p}' for p in two_skill_feat(rel, body))
