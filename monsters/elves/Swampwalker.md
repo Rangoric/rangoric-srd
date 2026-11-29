@@ -18,8 +18,8 @@ special-attacks: "Favored enemy (aquatic humanoids +4, humans +2)"
 special-qualities: "Low-light vision, evasion, elf blood, favored terrain (forest +2, swamp +4), hunter's bond (companions), swift tracker, track +4, wild empathy +8, woodland stride, immunity to sleep"
 defenses: "Fort 18, Ref 17, Will 15 (+2 vs. enchantments)"
 abilities: "Str 18, Dex 12, Con 14, Int 10, Wis 14, Cha 8"
-skills: "Animal Handling +6, Athletics +16, Fieldcraft +14, Nature +12, Perception +16, Stealth +16"
-skill-ranks: "Animal Handling 4, Athletics 9, Fieldcraft 9, Nature 9, Perception 11, Stealth 12"
+skills: "Animal Handling +11, Athletics +16, Fieldcraft +14, Nature +12, Perception +16, Stealth +16"
+skill-ranks: "Animal Handling 9, Athletics 9, Fieldcraft 9, Nature 9, Perception 11, Stealth 12"
 feats: "Deadly Aim, Endurance, Exotic Weapon Proficiency (spiked chain), Improved Critical (composite longbow), Point Blank Shot, Rapid Shot, Skill Focus (Stealth), Track, Vital Strike, Weapon Focus (composite longbow)"
 environment: "Temperate forests"
 organization: "Solitary, or with other half-elves (see Elf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Ranger#^ranger-evasion|evasion]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (forest +2, swamp +4), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (companions), [[rangoric-srd/classes/Ranger#^ranger-swift-tracker|swift tracker]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +4, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +8, [[rangoric-srd/classes/Ranger#^ranger-woodland-stride|woodland stride]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 18, Ref 17, Will 15 (+2 vs. enchantments)
 - **Abilities**: Str 18, Dex 12, Con 14, Int 10, Wis 14, Cha 8
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +14, [[rangoric-srd/skills/Nature|Nature]] +12, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +14, [[rangoric-srd/skills/Nature|Nature]] +12, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (spiked chain), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (composite longbow), [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (composite longbow)
 - **Environment**: Temperate forests
 - **Organization**: Solitary, or with other half-elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])

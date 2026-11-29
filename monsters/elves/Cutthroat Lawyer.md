@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Low-light vision, elf blood"
 defenses: "Fort 13, Ref 12, Will 19 (+2 vs. enchantments)"
 abilities: "Str 9, Dex 8, Con 10, Int 12, Wis 12, Cha 16"
-skills: "Deception +21, Intimidation +22, Linguistics +6, Mysticism +8, Perception +13, Persuasion +21, Background (barrister) +13, Sense Motive +13, Society +9"
-skill-ranks: "Deception 15, Intimidation 14, Linguistics 2, Mysticism 4, Perception 8, Persuasion 17, Background (barrister) 9, Sense Motive 11, Society 5"
+skills: "Deception +21, Intimidation +22, Linguistics +13, Mysticism +8, Perception +13, Persuasion +21, Background (barrister) +13, Sense Motive +13, Society +9"
+skill-ranks: "Deception 15, Intimidation 14, Linguistics 9, Mysticism 4, Perception 8, Persuasion 17, Background (barrister) 9, Sense Motive 11, Society 5"
 feats: "Iron Will, Martial Weapon Proficiency (rapier), Skill Focus (Deception, Persuasion, Intimidation, Perception)"
 environment: "Temperate forests"
 organization: "Solitary, or with other half-elves (see Elf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]]
 - **Defenses**: Fort 13, Ref 12, Will 19 (+2 vs. enchantments)
 - **Abilities**: Str 9, Dex 8, Con 10, Int 12, Wis 12, Cha 16
-- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +21, [[rangoric-srd/skills/Intimidation|Intimidation]] +22, [[rangoric-srd/skills/Linguistics|Linguistics]] +6, [[rangoric-srd/skills/Mysticism|Mysticism]] +8, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Persuasion|Persuasion]] +21, [[rangoric-srd/skills/Background|Background]] (barrister) +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Society|Society]] +9
+- **Skills**: [[rangoric-srd/skills/Deception|Deception]] +21, [[rangoric-srd/skills/Intimidation|Intimidation]] +22, [[rangoric-srd/skills/Linguistics|Linguistics]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +8, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Persuasion|Persuasion]] +21, [[rangoric-srd/skills/Background|Background]] (barrister) +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Society|Society]] +9
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] (rapier), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception, Persuasion, Intimidation, Perception)
 - **Environment**: Temperate forests
 - **Organization**: Solitary, or with other half-elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])
@@ -67,7 +68,7 @@ The lawyer does have standards, and will not defend those accused of crimes agai
 
 The lawyer has a network of contacts, observers, and expert witnesses ready to follow people, investigate crime scenes, badger city guards for information, testify in trials, and otherwise make themselves useful for her profession. She usually has the assistance of one or more less skilled lawyers (use the [[rangoric-srd/monsters/humans/Successful Merchant|successful merchant]] stat block, expert 7) hoping to gain some prestige by association, and payrolls two or three investigator wizards (human diviner 4) at any one time. All of these agents are people she believes she can trust not to violate any laws in the pursuit of information, for one slip-up can invalidate her entire case and—worst of all—embarrass her professionally. An agent who shows a lack of discretion or discipline in this matter is cut off and disavowed; depending on the infraction, she might bring her litigious powers to bear against that person, in which case it is usually best for the target to flee the city, change his or her name, and attempt a new life somewhere else.
 
-A cutthroat lawyer speaks Celestial, Common, Draconic, Dwarven, Elven, Gnome, Halfling, and Infernal.
+A cutthroat lawyer speaks Celestial, Common, Draconic, Dwarven, Elven, Gnome, Halfling, Infernal, Goblin, Gnoll, Sphinx, Drow Sign Language, Grippli, Adlet, and Strix.
 
 ### Combat
 

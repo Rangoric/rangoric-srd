@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 17, Will 14
 - **Abilities**: Str 14, Dex 17, Con 15, Int 11, Wis 10, Cha 12
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+13 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +7 (+11 with hive mind), [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Acrobatics), [[rangoric-srd/feats/Step Up|Step Up]]
 - **Environment**: Warm or temperate land or underground; a lawful-aligned plane
 - **Organization**: Solitary, pair, band (5–8 plus 3–15 workers and 1 taskmaster), patrol (3–12), team (2–4), or troop (6–11)

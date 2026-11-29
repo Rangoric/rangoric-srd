@@ -18,8 +18,8 @@ special-attacks: "Rage (14 rounds/day), rage powers (quick reflexes, superstitio
 special-qualities: "Low-light vision, improved uncanny dodge, trap sense +1, elf blood, fast movement, immunity to sleep"
 defenses: "Fort 19, Ref 13, Will 15 (+3 vs. spells and spell-like and supernatural abilities, +2 vs. enchantments)"
 abilities: "Str 22, Dex 13, Con 18, Int 10, Wis 12, Cha 8"
-skills: "Acrobatics +2, Animal Handling +8, Athletics +12, Fieldcraft +5, Perception +11"
-skill-ranks: "Acrobatics 1, Animal Handling 4, Athletics 3, Fieldcraft 1, Perception 7"
+skills: "Acrobatics +2, Animal Handling +9, Athletics +12, Fieldcraft +5, Perception +11"
+skill-ranks: "Acrobatics 1, Animal Handling 5, Athletics 3, Fieldcraft 1, Perception 7"
 feats: "Mounted Combat, Ride-By Attack, Skill Focus (Animal Handling), Spirited Charge"
 environment: "Temperate forests"
 organization: "Solitary, or with other half-elves (see Elf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +1, [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 19, Ref 13, Will 15 (+3 vs. spells and spell-like and supernatural abilities, +2 vs. enchantments)
 - **Abilities**: Str 22, Dex 13, Con 18, Int 10, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Perception|Perception]] +11
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Perception|Perception]] +11
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Animal Handling), [[rangoric-srd/feats/Spirited Charge|Spirited Charge]]
 - **Environment**: Temperate forests
 - **Organization**: Solitary, or with other half-elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])
