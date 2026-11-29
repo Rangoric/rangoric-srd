@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 43, Ref 41, Will 43
 - **Abilities**: Str 35, Dex 6, Con -, Int 1 or as controlling spirit, Wis 11 or as controlling spirit, Cha 1 or as controlling spirit
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +115 or as controlling spirit (+119 jumping)
-- **Unassigned Flavor Skill Points**: 100
+- **Unassigned Flavor Skill Points**: 100 or skills as controlling spirit
 - **Climate/Terrain**: Any
 - **Organization**: Solitary
 - **Challenge Rating**: 27

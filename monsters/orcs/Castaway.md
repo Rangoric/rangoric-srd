@@ -59,6 +59,8 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
+It speaks Common, Goblin, and Shae.
+
 A castaway is a [[rangoric-srd/monsters/orcs/Orc#Half-Orcs|half-orc]] with 12 levels of [[rangoric-srd/classes/Druid|druid]]. By way of a shipwreck or magical transportation, some druids find themselves alone on far-flung islands.
 
 ### Combat

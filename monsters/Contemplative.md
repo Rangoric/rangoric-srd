@@ -57,6 +57,8 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
+It speaks Common.
+
 Once, the entities that would become known as contemplatives were relatively normal humanoids, notable only for their extreme intelligence. At some point in the distant past, however, their race discovered a great secret within itself, unlocking the mind's potential for such sought-after mental powers as telekinesis. Evolution—whether natural or forced by the contemplatives themselves—made their incredible brains the sole focus of their advancement, and as the contemplatives grew to rely more and more on their psychic abilities, their limbs withered and shrank.
 
 Today, a contemplative's massive brain makes up roughly 80 percent of its body weight. Below the pulsating and partially translucent sac that protects the vital organ, the rest of its body hangs almost vestigially, used for little more than breathing and processing food. Movement, speech, and the manipulation of objects are handled by the creatures' psychic abilities, resulting in a collection of eerily quiet figures that float slowly and precisely along the halls of their fortresses, mulling over ideas that only their advanced brains are capable of understanding. Though alien in appearance and demeanor, contemplatives are rarely malicious; instead, when their unexplainable goals bring them into conflict with other races, it can generally be assumed that they have good reasons for their actions, though this may be of little comfort to those inconvenienced by the far-seeing brain-people's schemes. Perhaps the most disturbing thing about the contemplatives, however, is the chance that their abhorrent, brain-centric form may in fact be the ultimate destination of all humanoid evolution.
