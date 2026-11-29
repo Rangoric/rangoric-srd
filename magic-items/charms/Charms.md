@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/overview]
 
 Charms are small pieces of jewelry normally hung from a bracelet, made by fey item crafters with special enchantments. When suspended from a [[rangoric-srd/magic-items/charms/Charm Bracelet|charm bracelet]] by a fine chain or metal threads, each _charm_ bestows magical powers upon the wearer of the _bracelet_.
 
-A character can only wear up to a maximum of eight _charms_, whether on one bracelet or two. A ninth charm doesn’t work if the wearer is already wearing eight _charms_. Some _charm bracelets_ are only equipped to carry smaller numbers of _charms_ (see the charm bracelet).
+A character can wear up to eight _charms_ in all, on a bracelet and a necklace, each holding up to five. A ninth charm doesn’t work if the wearer is already wearing eight _charms_. Some _charm bracelets_ and necklaces are only equipped to carry smaller numbers of _charms_ (see the [[rangoric-srd/magic-items/charms/Charm Bracelet|charm bracelet]]).
 
 **Physical Description**: Magical _charms_ have no appreciable weight. An individual _charm_ is normally cast gold or silver, or sculpted gemstone, in the shape of a miniature figurine, shape, or natural form. Other materials such as carefully carved precious wood, bone, or stone are also used. The materials and craftsmanship of the _charm_ must have a value of no less than 50 gp. A _charm_ has an AC of 14, 2 hit points, a hardness of 10, and a break DC of 20.
 
@@ -20,7 +20,7 @@ A character can only wear up to a maximum of eight _charms_, whether on one brac
 
 ## Creating Charms
 
-To create a magic _charm_, a character needs materials, the most obvious being a gem or piece of precious wood or metal. The cost for the materials is subsumed in the cost for creating the _charm_. A new _charm_ built on a spell has a market price of its caster level × the spell’s level × 1,000 gp (a 0-level spell counts as ½), as the base price tables for charms work out; creating a _charm_ costs half its market price. The prices in the table below are guidelines for new charms (see [[rangoric-srd/magic-items/Creating Magic Items|Creating Magic Items]]).
+To create a magic _charm_, a character needs materials, the most obvious being a gem or piece of precious wood or metal. The cost for the materials is subsumed in the cost for creating the _charm_. _Charm_ costs are difficult to formularize. Refer to [[rangoric-srd/magic-items/Creating Magic Items#^table-estimating-values|Table: Estimating Magic Item Gold Piece Values]] and use the charm prices in the table below as a guideline. Creating a _charm_ costs half its market price.
 
 If spells are involved in the prerequisites for making the _charm_, the creator must have prepared the spells to be cast (or must know the spells, in the case of a sorcerer or bard) but need not provide any material components or focuses the spells require, nor are any XP costs inherent in a prerequisite spell incurred in the creation of the item. The act of working on the _charm_ triggers the prepared spells, making them unavailable for casting during each day of the _charm’s_ creation; the spell slot is expended from the creator’s currently prepared spells, just as if it had been cast.
 

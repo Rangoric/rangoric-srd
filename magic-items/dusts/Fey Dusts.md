@@ -46,34 +46,10 @@ Multiple pinches (a measured quantity of _dust_) can be used as follows:
 
 ## Creating Dusts
 
-The character needs a supply of materials to create magic _dust_, the most obvious being the material components of the spell being made into a dust and possibly _magic sand_. The cost for the materials is subsumed in the cost for creating the _dust_—500 gp times the level of the spell times the level of the caster. _Dusts_ always have the maximum number of uses (50 pinches) when created.
+The character needs a supply of materials to create magic _dust_, the most obvious being the material components of the spell being made into a dust and possibly _magic sand_. The cost for the materials is subsumed in the cost for creating the _dust_. A _dust_ has a price of 1,000 gp times the level of the spell times the level of the caster (a 0-level spell counts as ½); creating it costs half that price in raw materials and 1/25 of it in XP. _Dusts_ always have the maximum number of uses (50 pinches) when created.
 
 The creator must have prepared the spells to be cast (or must know the spells, in the case of a sorcerer or bard) and must provide any material components or focuses the spell requires. Fifty of each needed component are required—one for each charge. If casting the spell would reduce the caster’s XP total, he pays the cost (multiplied by 50) upon beginning the _dust_ in addition to the XP cost for making the _dust_ itself. Likewise, material components are consumed when he begins working, but focuses are not. (A focus used in creating a _dust_ can be reused.) The act of working on the _dust_ triggers the prepared spell, making it unavailable for casting during each day devoted to the dust’s creation. (That is, the spell slot is expended from his currently prepared spells, just as if it had been cast.)
 
-Crafting a _dust_ requires one day for each 1,000 gp value of the completed _dust_.
+Crafting a _dust_ requires one day for each 1,000 gp of its price, and at least 2 days.
 
 **Item Creation Feat Required**: [[rangoric-srd/feats/Craft Fey Dusts|Craft Fey Dusts]]
-
-**Table: Dust Base Prices (By Crafter’s Class)** ^table-dust-base-prices
-
-| Spell Level | Clr, Drd, Wiz | Sor       | Brd       | Pal, Rgr\* |
-| ----------- | ------------- | --------- | --------- | ---------- |
-| 0           | 250 gp        | 250 gp    | 250 gp    | —          |
-| 1           | 500 gp        | 500 gp    | 1,000 gp  | 1,000 gp   |
-| 2           | 3,000 gp      | 4,000 gp  | 4,000 gp  | 4,000 gp   |
-| 3           | 7,500 gp      | 9,000 gp  | 10,500 gp | 8,250 gp   |
-| 4           | 14,000 gp     | 16,000 gp | 20,000 gp | 14,000 gp  |
-| 5           | 22,500 gp     | 25,000 gp | 32,500 gp | —          |
-
-**Table: Base Cost to Craft Dust (By Crafter’s Class)** ^table-base-cost-to-craft-dust
-
-| Spell Level | Clr, Drd, Wiz      | Sor                  | Brd                  | Pal, Rgr\*        |
-| ----------- | ------------------ | -------------------- | -------------------- | ----------------- |
-| 0           | 125 gp + 10 XP     | 125 gp + 10 XP       | 125 gp + 10 XP       | —                 |
-| 1           | 250 gp + 20 XP     | 250 gp + 20 XP       | 500 gp + 40 XP       | 500 gp + 40 XP    |
-| 2           | 1,500 gp + 120 XP  | 2,000 gp + 160 XP    | 2,000 gp + 160 XP    | 2,000 gp + 160 XP |
-| 3           | 3,750 gp + 300 XP  | 4,500 gp + 360 XP    | 5,250 gp + 420 XP    | 4,125 gp + 330 XP |
-| 4           | 7,000 gp + 560 XP  | 8,000 gp + 640 XP    | 10,000 gp + 800 XP   | 7,000 gp + 560 XP |
-| 5           | 11,250 gp + 900 XP | 12,500 gp + 1,000 XP | 16,250 gp + 1,300 XP | —                 |
-
-\*Caster level is half class level. Prices assume that the _dust_ was made at the minimum caster level. Material component costs are not accounted for in these prices and must be included.
