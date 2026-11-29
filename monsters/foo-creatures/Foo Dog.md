@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 15, Will 13
 - **Abilities**: Str 17, Dex 15, Con 17, Int 6, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +3 (+11 jumping), [[rangoric-srd/skills/Perception|Perception]] +8
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any (Nirvana)
 - **Organization**: Solitary or pair

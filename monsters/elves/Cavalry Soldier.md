@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Low-light vision, elf blood"
 defenses: "Fort 17, Ref 13, Will 14 (+2 vs. enchantments)"
 abilities: "Str 16, Dex 10, Con 12, Int 11, Wis 8, Cha 10"
-skills: "Animal Handling +8, Perception +8"
-skill-ranks: "Animal Handling 5, Perception 6"
+skills: "Animal Handling +8, Background (soldier) +12, Perception +8"
+skill-ranks: "Animal Handling 5, Background (soldier) 9, Perception 6"
 feats: "Iron Will, Mounted Archery, Mounted Combat, Ride-By Attack, Skill Focus (Perception), Spirited Charge"
 environment: "Temperate forests"
 organization: "Solitary, or with other half-elves (see Elf)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]]
 - **Defenses**: Fort 17, Ref 13, Will 14 (+2 vs. enchantments)
 - **Abilities**: Str 16, Dex 10, Con 12, Int 11, Wis 8, Cha 10
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Perception|Perception]] +8
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Background|Background]] (soldier) +12, [[rangoric-srd/skills/Perception|Perception]] +8
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mounted Archery|Mounted Archery]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Spirited Charge|Spirited Charge]]
 - **Environment**: Temperate forests
 - **Organization**: Solitary, or with other half-elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])

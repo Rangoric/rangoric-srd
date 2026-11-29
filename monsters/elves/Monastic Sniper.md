@@ -18,8 +18,8 @@ special-attacks: "Flurry of blows, stunning fist (13/day, +10 vs Fortitude)"
 special-qualities: "Low-light vision, improved evasion, abundant step, diamond body, diamond soul, elven magic, fast movement, high jump, ki pool (10 points, lawful, magic), maneuver training, purity of body, slow fall 60 ft., weapon familiarity, wholeness of body, immunity to disease, poison and sleep, spell resistance 23"
 defenses: "Fort 21, Ref 23, Will 24 (+4 vs. enchantments)"
 abilities: "Str 14, Dex 16, Con 12, Int 11, Wis 18, Cha 10"
-skills: "Acrobatics +15, Athletics +8 (+37 jumping), Deception +5, Linguistics +2, Perception +19, Persuasion +10, Sense Motive +15, Society +5, Stealth +15, Theology +5"
-skill-ranks: "Acrobatics 9, Athletics 3, Deception 2, Linguistics 2, Perception 12, Persuasion 7, Sense Motive 8, Society 2, Stealth 9, Theology 2"
+skills: "Acrobatics +15, Athletics +8 (+37 jumping), Deception +5, Linguistics +13, Perception +19, Persuasion +10, Sense Motive +15, Society +5, Stealth +15, Theology +5"
+skill-ranks: "Acrobatics 9, Athletics 3, Deception 2, Linguistics 13, Perception 12, Persuasion 7, Sense Motive 8, Society 2, Stealth 9, Theology 2"
 feats: "Combat Reflexes, Deadly Aim, Dodge, Improved Critical (rapier), Improved Disarm, Improved Unarmed Strike, Point Blank Shot, Power Attack, Precise Shot, Quick Draw, Spring Attack, Stunning Fist, Vital Strike"
 environment: "Temperate forest"
 organization: "Solitary, or with other elves (see Elf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/classes/Monk#^monk-abundant-step|abundant step]], [[rangoric-srd/classes/Monk#^monk-diamond-body|diamond body]], [[rangoric-srd/classes/Monk#^monk-diamond-soul|diamond soul]], [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-high-jump|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (10 points, lawful, magic), [[rangoric-srd/classes/Monk#^monk-maneuver-training|maneuver training]], [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/classes/Monk#^monk-slow-fall|slow fall]] 60 ft., [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/classes/Monk#^monk-wholeness-of-body|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease, poison and sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 23
 - **Defenses**: Fort 21, Ref 23, Will 24 (+4 vs. enchantments)
 - **Abilities**: Str 14, Dex 16, Con 12, Int 11, Wis 18, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+37 jumping), [[rangoric-srd/skills/Deception|Deception]] +5, [[rangoric-srd/skills/Linguistics|Linguistics]] +2, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Persuasion|Persuasion]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +15, [[rangoric-srd/skills/Society|Society]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+37 jumping), [[rangoric-srd/skills/Deception|Deception]] +5, [[rangoric-srd/skills/Linguistics|Linguistics]] +13, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Persuasion|Persuasion]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +15, [[rangoric-srd/skills/Society|Society]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (rapier), [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Stunning Fist|Stunning Fist]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Temperate forest
 - **Organization**: Solitary, or with other elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 A monastic sniper is an [[rangoric-srd/monsters/elves/Elf|elf]] with 13 levels of [[rangoric-srd/classes/Monk|monk]]. Both archers and diplomats, monastic snipers consider a well-placed warning shot the ideal method to open the channels of diplomacy from a position of power.
 
-A monastic sniper speaks Common, Dwarven, Elven, and Sylvan.
+A monastic sniper speaks Common, Dwarven, Elven, Sylvan, Goblin, Strix, Aklo, Tengu, Yithian, Drow Sign Language, Undercommon, Auran, Garuda, Fae, and Halfling.
 
 ### Combat
 

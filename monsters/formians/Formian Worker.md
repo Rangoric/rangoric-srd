@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 12, Will 12
 - **Abilities**: Str 13, Dex 10, Con 13, Int 10, Wis 10, Cha 9
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Background|Background]] (any one craft) +4, [[rangoric-srd/skills/Engineering|Engineering]] +4, [[rangoric-srd/skills/Perception|Perception]] +4 (+8 with hive mind), [[rangoric-srd/skills/Background|Background]] (miner) +7, [[rangoric-srd/skills/Stealth|Stealth]] +8
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Background (miner))
 - **Environment**: Warm or temperate land or underground; a lawful-aligned plane
 - **Organization**: Solitary, work crew (6–12 plus 1 taskmaster), band (3–15 plus 5–8 warriors and 1 taskmaster), team (2–4), or crew (7–18)

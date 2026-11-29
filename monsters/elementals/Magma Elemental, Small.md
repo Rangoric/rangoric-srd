@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 12, Will 10
 - **Abilities**: Str 10, Dex 8, Con 11, Int 4, Wis 11, Cha 11
 - **Skills**: [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +2, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +8
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any (Elemental Plane of Fire)
 - **Organization**: Solitary, pair, or gang (3–8)

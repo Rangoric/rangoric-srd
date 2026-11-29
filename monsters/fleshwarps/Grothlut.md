@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 9, Will 13
 - **Abilities**: Str 15, Dex 6, Con 18, Int 1, Wis 8, Cha 5
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)
 - **Environment**: Any underground
 - **Organization**: Solitary or rout (2–10)

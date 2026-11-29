@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 18, Ref 27, Will 21 (+2 vs. enchantments, +4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 10, Dex 24, Con 13, Int 8, Wis 12, Cha 16
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +0, [[rangoric-srd/skills/Emulation|Emulation]] +7, [[rangoric-srd/skills/Mysticism|Mysticism]] +3, [[rangoric-srd/skills/Perception|Perception]] +25, [[rangoric-srd/skills/Performance|Performance]] (oratory, sing) +22, [[rangoric-srd/skills/Society|Society]] +8
+- **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Far Shot|Far Shot]], [[rangoric-srd/feats/Manyshot|Manyshot]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longbow)
 - **Environment**: Temperate forests
 - **Organization**: Solitary, or with other half-elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])

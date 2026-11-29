@@ -18,8 +18,8 @@ special-attacks: "Greater rage (38 rounds/day), rage powers (clear mind, mighty 
 special-qualities: "Low-light vision, improved uncanny dodge, indomitable will, trap sense +5, elven magic, fast movement, tireless rage, weapon familiarity, damage reduction 4/-, immunity to sleep"
 defenses: "Fort 27, Ref 22, Will 21 (+6 vs. enchantments)"
 abilities: "Str 24, Dex 20, Con 20, Int 12, Wis 12, Cha 8"
-skills: "Acrobatics +24, Animal Handling +14, Athletics +10 (+31 jumping), Fieldcraft +10, Intimidation +16, Nature +10, Perception +23, Stealth +20"
-skill-ranks: "Acrobatics 16, Animal Handling 6, Athletics 3, Fieldcraft 6, Intimidation 14, Nature 6, Perception 19, Stealth 12"
+skills: "Acrobatics +24, Animal Handling +25, Athletics +10 (+31 jumping), Fieldcraft +10, Intimidation +16, Nature +10, Perception +23, Stealth +20"
+skill-ranks: "Acrobatics 16, Animal Handling 17, Athletics 3, Fieldcraft 6, Intimidation 14, Nature 6, Perception 19, Stealth 12"
 feats: "Bleeding Critical, Critical Focus, Improved Critical (composite longbow), Manyshot, Point Blank Shot, Power Attack, Rapid Shot, Staggering Critical, Stunning Critical"
 environment: "Temperate forest"
 organization: "Solitary, or with other elves (see Elf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-indomitable-will|indomitable will]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +5, [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/classes/Barbarian#^barbarian-tireless-rage|tireless rage]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/classes/Barbarian#^barbarian-damage-reduction|damage reduction]] 4/-, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 27, Ref 22, Will 21 (+6 vs. enchantments)
 - **Abilities**: Str 24, Dex 20, Con 20, Int 12, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+31 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Nature|Nature]] +10, [[rangoric-srd/skills/Perception|Perception]] +23, [[rangoric-srd/skills/Stealth|Stealth]] +20
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +25, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+31 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Nature|Nature]] +10, [[rangoric-srd/skills/Perception|Perception]] +23, [[rangoric-srd/skills/Stealth|Stealth]] +20
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (composite longbow), [[rangoric-srd/feats/Manyshot|Manyshot]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Stunning Critical|Stunning Critical]]
 - **Environment**: Temperate forest
 - **Organization**: Solitary, or with other elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])

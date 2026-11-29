@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 12, Will 9 (+2 vs. enchantments)
 - **Abilities**: Str 8, Dex 14, Con 13, Int 11, Wis 9, Cha 10
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Imitation|Imitation]] +2, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception)
 - **Environment**: Temperate forests
 - **Organization**: Solitary, or with other half-elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])

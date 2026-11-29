@@ -18,8 +18,8 @@ special-attacks: "Flurry of blows, quivering palm (1/day, +14 vs Fortitude), stu
 special-qualities: "Improved evasion, abundant step, diamond body, diamond soul, empty body, fast movement, high jump, ki pool (16 points, adamantine, lawful, magic), maneuver training, purity of body, slow fall 90 ft., timeless body, wholeness of body, immunity to disease and poison, spell resistance 29"
 defenses: "Fort 24, Ref 29, Will 29 (+4 vs. enchantments)"
 abilities: "Str 20, Dex 20, Con 10, Int 12, Wis 20, Cha 8"
-skills: "Acrobatics +27, Arcana +6, Athletics +5 (+48 jumping), Intimidation +12, Linguistics +5, Perception +19, Sense Motive +26, Society +14, Stealth +16, Theology +9"
-skill-ranks: "Acrobatics 19, Arcana 2, Athletics 0, Intimidation 10, Linguistics 1, Perception 11, Sense Motive 18, Society 10, Stealth 8, Theology 5"
+skills: "Acrobatics +27, Arcana +6, Athletics +5 (+48 jumping), Intimidation +12, Linguistics +23, Perception +19, Sense Motive +26, Society +14, Stealth +16, Theology +9"
+skill-ranks: "Acrobatics 19, Arcana 2, Athletics 0, Intimidation 10, Linguistics 19, Perception 11, Sense Motive 18, Society 10, Stealth 8, Theology 5"
 feats: "Cleave, Combat Reflexes, Critical Focus, Dodge, Extra Ki, Great Cleave, Improved Bull Rush, Improved Critical (longsword), Improved Trip, Improved Unarmed Strike, Lunge, Martial Weapon Proficiency (longsword), Power Attack, Spring Attack, Stand Still, Stunning Fist, Tiring Critical, Weapon Focus (longsword)"
 environment: "Temperate forest"
 organization: "Solitary, or with other elves (see Elf)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/classes/Monk#^monk-abundant-step|abundant step]], [[rangoric-srd/classes/Monk#^monk-diamond-body|diamond body]], [[rangoric-srd/classes/Monk#^monk-diamond-soul|diamond soul]], [[rangoric-srd/classes/Monk#^monk-empty-body|empty body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-high-jump|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (16 points, adamantine, lawful, magic), [[rangoric-srd/classes/Monk#^monk-maneuver-training|maneuver training]], [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/classes/Monk#^monk-slow-fall|slow fall]] 90 ft., [[rangoric-srd/classes/Monk#^monk-timeless-body|timeless body]], [[rangoric-srd/classes/Monk#^monk-wholeness-of-body|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 29
 - **Defenses**: Fort 24, Ref 29, Will 29 (+4 vs. enchantments)
 - **Abilities**: Str 20, Dex 20, Con 10, Int 12, Wis 20, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +27, [[rangoric-srd/skills/Arcana|Arcana]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+48 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Linguistics|Linguistics]] +5, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Society|Society]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +16, [[rangoric-srd/skills/Theology|Theology]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +27, [[rangoric-srd/skills/Arcana|Arcana]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+48 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Linguistics|Linguistics]] +23, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Society|Society]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +16, [[rangoric-srd/skills/Theology|Theology]] +9
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Extra Ki|Extra Ki]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (longsword), [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] (longsword), [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Stand Still|Stand Still]], [[rangoric-srd/feats/Stunning Fist|Stunning Fist]], [[rangoric-srd/feats/Tiring Critical|Tiring Critical]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword)
 - **Environment**: Temperate forest
 - **Organization**: Solitary, or with other elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 A sword savant is an [[rangoric-srd/monsters/elves/Elf|elf]] with 19 levels of [[rangoric-srd/classes/Monk|monk]]. Some elven monks master the art of carnage with one chosen weapon. Sword savants are particularly adept at keeping their foes at a distance until it's time to land the killing blow.
 
-A sword savant speaks Common, Draconic, Dwarven, Elven, Giant, Infernal, and Undercommon.
+A sword savant speaks Common, Draconic, Dwarven, Elven, Giant, Infernal, Undercommon, Goblin, Vishkanya, Shadow, Xeph, Kasatha, Aboleth, Sphinx, Cyclops, Abyssal, Ignan, Terran, Shae, Aquan, Garuda, Aklo, Gnoll, Auran, and Sahuagin.
 
 ### Combat
 
