@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 14, Will 16
 - **Abilities**: Str 22, Dex 9, Con 17, Int 6, Wis 13, Cha 6
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +7 (+15 when underground)
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth)
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, hunting party (3–5), or clan (6–30)

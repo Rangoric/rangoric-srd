@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 14, Will 12
 - **Abilities**: Str 1, Dex 15, Con 6, Int 2, Wis 14, Cha 5
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate and hot forests and deserts
 - **Organization**: Colony (10–400) or crowd (10–50)

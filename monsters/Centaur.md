@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 16, Will 16
 - **Abilities**: Str 15, Dex 14, Con 15, Int 11, Wis 14, Cha 12
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Nature|Nature]] +4, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Persuasion|Persuasion]] +5
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Run|Run]]
 - **Environment**: Temperate forests and plains
 - **Organization**: Solitary, pair, band (3–10), tribe (11–30 plus 3 hunters of 3rd level and 1 leader of 6th level), company (5–8), or troop (8–18 plus 1 leader of 2nd–5th level)

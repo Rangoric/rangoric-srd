@@ -51,6 +51,7 @@ Full **Attack:** Sting +7 melee (1d3+3)   
 **Defenses:** Fort 18, Ref 16, Will 12     
 **Abilities:** Str 15, Dex 14, Con 12, Int 6, Wis 10, Cha 14     
 **Skills:** [[rangoric-srd/skills/Appraise|Appraise]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +2, [[rangoric-srd/skills/Perception|Perception]] +11     
+**Unassigned Flavor Skill Points:** 6     
 **Feats:** [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)     
 **Environment:** Underground     
 **Organization:** Solitary or facet (2-5)     

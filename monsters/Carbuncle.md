@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 11, Will 13
 - **Abilities**: Str 5, Dex 7, Con 12, Int 6, Wis 13, Cha 10
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +10 (+14 in grass or brush)
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]]
 - **Environment**: Any forests or swamps
 - **Organization**: Solitary or group (2–8)

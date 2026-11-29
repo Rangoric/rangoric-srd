@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 13, Will 11
 - **Abilities**: Str 10, Dex 13, Con 15, Int 2, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Escape Artist|Escape Artist]] +5, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate forests
 - **Organization**: Solitary, pair, clan (3–6), or cete (3–5)

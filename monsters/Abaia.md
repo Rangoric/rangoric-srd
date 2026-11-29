@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 22, Will 18
 - **Abilities**: Str 26, Dex 16, Con 21, Int 17, Wis 14, Cha 17
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Mysticism|Mysticism]] +17, [[rangoric-srd/skills/Nature|Nature]] +17, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Stealth|Stealth]] +12 (+24 in water)
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)
 - **Environment**: Warm lakes
 - **Organization**: Solitary

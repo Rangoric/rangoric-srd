@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 9, Will 14
 - **Abilities**: Str 10, Dex 8, Con 12, Int 15, Wis 14, Cha 15
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +10, [[rangoric-srd/skills/Arcana|Arcana]] +6, [[rangoric-srd/skills/Medicine|Medicine]] +6, [[rangoric-srd/skills/Mysticism|Mysticism]] +6
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/feats/Combat Casting|Combat Casting]]
 - **Environment**: Any
 - **Organization**: Solitary

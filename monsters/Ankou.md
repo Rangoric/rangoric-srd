@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 28, Will 23
 - **Abilities**: Str 26, Dex 28, Con 22, Int 17, Wis 19, Cha 25
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +32, [[rangoric-srd/skills/Deception|Deception]] +24, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +26, [[rangoric-srd/skills/Intimidation|Intimidation]] +21, [[rangoric-srd/skills/Nature|Nature]] +20, [[rangoric-srd/skills/Perception|Perception]] +21, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +21, [[rangoric-srd/skills/Stealth|Stealth]] +22, [[rangoric-srd/skills/Theology|Theology]] +17
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Stance|Lightning Stance]], [[rangoric-srd/feats/Wind Stance|Wind Stance]]
 - **Environment**: Any (primal land of fey)
 - **Organization**: Solitary

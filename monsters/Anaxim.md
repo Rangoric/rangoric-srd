@@ -51,6 +51,7 @@ Special Attacks: Rend 4d6+18, sonic blast, spell-like abilities, summon [[rangor
 Special Qualities: Abomination traits, magic immunity, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 15, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 34, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/chaotic and epic and adamantine    
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +53 (+65 jumping)    
 **Unspent Skill Points**: 38
+**Unassigned Flavor Skill Points**: 38
 Feats: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (blade), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (blade)    
 Epic Feats: [[rangoric-srd/feats/Devastating Critical|Devastating Critical]] (blade), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]], [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (blade), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (blade)    
 Defenses: Fort 22, Ref 29, Will 27     

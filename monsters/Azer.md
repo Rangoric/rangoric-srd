@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 11, Will 14
 - **Abilities**: Str 13, Dex 12, Con 15, Int 12, Wis 12, Cha 9
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +0, [[rangoric-srd/skills/Appraise|Appraise]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +3, [[rangoric-srd/skills/Background|Background]] (any two crafts) +6, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Society|Society]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any land (Elemental Plane of Fire)
 - **Organization**: Solitary, pair, team (3–6), squad (11–20 plus 2 sergeants of 3rd level and 1 leader of 3rd–6th level), or clan (30–100 plus 50% noncombatants plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, and 3 captains of 7th level)

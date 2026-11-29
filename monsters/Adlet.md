@@ -18,8 +18,8 @@ special-attacks: "Frozen breath, spell-like abilities"
 special-qualities: "Low-light vision, scent, arctic stride, immunity to cold, vulnerability to fire"
 defenses: "Fort 19, Ref 27, Will 18"
 abilities: "Str 18, Dex 26, Con 18, Int 13, Wis 17, Cha 13"
-skills: "Acrobatics +13, Animal Handling +9, Athletics +12 (+16 jumping), Fieldcraft +22, Medicine +3, Perception +13, Stealth +13 (+21 in snow)"
-skill-ranks: "Acrobatics 2, Animal Handling 5, Athletics 5, Fieldcraft 14, Medicine 2, Perception 7, Stealth 2"
+skills: "Acrobatics +13, Animal Handling +19, Athletics +12 (+16 jumping), Fieldcraft +22, Medicine +3, Perception +13, Stealth +13 (+21 in snow)"
+skill-ranks: "Acrobatics 2, Animal Handling 15, Athletics 5, Fieldcraft 14, Medicine 2, Perception 7, Stealth 2"
 feats: "Diehard, Dodge, Improved Initiative, Power Attack, Run, Weapon Focus (spear), Skill Focus (Fieldcraft)"
 environment: "Cold plains, hills, or mountains"
 organization: "Solitary, pair, or pack (3–18 plus 1 shaman)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Arctic Stride|arctic stride]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, vulnerability to fire
 - **Defenses**: Fort 19, Ref 27, Will 18
 - **Abilities**: Str 18, Dex 26, Con 18, Int 13, Wis 17, Cha 13
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+16 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +22, [[rangoric-srd/skills/Medicine|Medicine]] +3, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +13 (+21 in snow)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +19, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+16 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +22, [[rangoric-srd/skills/Medicine|Medicine]] +3, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +13 (+21 in snow)
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (spear), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Fieldcraft)
 - **Environment**: Cold plains, hills, or mountains
 - **Organization**: Solitary, pair, or pack (3–18 plus 1 shaman)

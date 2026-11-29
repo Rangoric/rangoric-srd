@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 13, Will 11
 - **Abilities**: Str 17, Dex 10, Con 17, Int 2, Wis 13, Cha 4
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate or tropical forests
 - **Organization**: Solitary, pair, group (3–8), or herd (5–8)
