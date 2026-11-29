@@ -47,6 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 14, Will 12
 - **Abilities**: Str 16, Dex 13, Con 17, Int 2, Wis 13, Cha 6
 - **Skills**: Perception +7
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: Endurance, Run
 - **Environment**: Temperate plains
 - **Organization**: Domesticated

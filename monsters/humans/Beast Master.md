@@ -17,8 +17,8 @@ special-attacks: "Favored enemy (humanoid [human] +4, animal +2)"
 special-qualities: "Favored terrain (urban +2), hunter's bond (animal companion), track +3, wild empathy +6, woodland stride"
 defenses: "Fort 17, Ref 16, Will 13"
 abilities: "Str 18, Dex 13, Con 14, Int 10, Wis 12, Cha 8"
-skills: "Animal Handling +10, Athletics +11, Dungeoneering +5, Fieldcraft +11 (+14 to follow tracks), Medicine +5, Nature +5, Perception +11, Stealth +10"
-skill-ranks: "Animal Handling 6, Athletics 4, Dungeoneering 2, Fieldcraft 7, Medicine 1, Nature 2, Perception 7, Stealth 6"
+skills: "Animal Handling +11, Athletics +11, Dungeoneering +5, Fieldcraft +11 (+14 to follow tracks), Medicine +5, Nature +5, Perception +11, Stealth +10"
+skill-ranks: "Animal Handling 7, Athletics 4, Dungeoneering 2, Fieldcraft 7, Medicine 1, Nature 2, Perception 7, Stealth 6"
 feats: "Diehard, Double Slice, Endurance, Improved Two-Weapon Fighting, Lunge, Step Up, Track, Two-Weapon Defense, Two-Weapon Fighting"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|Favored terrain]] (urban +2), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (animal companion), [[rangoric-srd/classes/Ranger#^ranger-track|track]] +3, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +6, [[rangoric-srd/classes/Ranger#^ranger-woodland-stride|woodland stride]]
 - **Defenses**: Fort 17, Ref 16, Will 13
 - **Abilities**: Str 18, Dex 13, Con 14, Int 10, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +11 (+14 to follow tracks), [[rangoric-srd/skills/Medicine|Medicine]] +5, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +11 (+14 to follow tracks), [[rangoric-srd/skills/Medicine|Medicine]] +5, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Double Slice|Double Slice]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Two-Weapon Fighting|Improved Two-Weapon Fighting]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Step Up|Step Up]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Two-Weapon Defense|Two-Weapon Defense]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

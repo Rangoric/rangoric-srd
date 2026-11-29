@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "—"
 defenses: "Fort 11, Ref 12, Will 11"
 abilities: "Str 8, Dex 13, Con 11, Int 9, Wis 10, Cha 13"
-skills: "Perception +7, Persuasion +6, Sense Motive +4, Society +4"
-skill-ranks: "Perception 3, Persuasion 2, Sense Motive 3, Society 2"
+skills: "Background (barmaid) +7, Perception +7, Persuasion +6, Sense Motive +4, Society +4"
+skill-ranks: "Background (barmaid) 5, Perception 3, Persuasion 2, Sense Motive 3, Society 2"
 feats: "Dodge, Fleet, Nimble Moves, Skill Focus (Perception)"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: —
 - **Defenses**: Fort 11, Ref 12, Will 11
 - **Abilities**: Str 8, Dex 13, Con 11, Int 9, Wis 10, Cha 13
-- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +4, [[rangoric-srd/skills/Society|Society]] +4
+- **Skills**: [[rangoric-srd/skills/Background|Background]] (barmaid) +7, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +4, [[rangoric-srd/skills/Society|Society]] +4
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Fleet|Fleet]], [[rangoric-srd/feats/Nimble Moves|Nimble Moves]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

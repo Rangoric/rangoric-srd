@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 12, Will 12
 - **Abilities**: Str 8, Dex 15, Con 11, Int 12, Wis 10, Cha 9
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +5, [[rangoric-srd/skills/Background|Background]] (jewelcrafting) +8, [[rangoric-srd/skills/Emulation|Emulation]] +3, [[rangoric-srd/skills/Engineering|Engineering]] +6, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Persuasion|Persuasion]] +3, [[rangoric-srd/skills/Society|Society]] +5
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Background \[jewelcrafting\])
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])

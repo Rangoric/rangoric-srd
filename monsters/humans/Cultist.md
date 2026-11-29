@@ -17,8 +17,8 @@ special-attacks: "Channel negative energy 6/day (+4 vs Will, 2d6), rebuke undead
 special-qualities: "—"
 defenses: "Fort 14, Ref 12, Will 15"
 abilities: "Str 10, Dex 13, Con 12, Int 8, Wis 15, Cha 16"
-skills: "Linguistics +4, Mysticism +3, Perception +3, Sense Motive +6, Theology +4"
-skill-ranks: "Linguistics 2, Mysticism 1, Perception 1, Sense Motive 1, Theology 2"
+skills: "Linguistics +5, Mysticism +3, Perception +3, Sense Motive +6, Theology +4"
+skill-ranks: "Linguistics 3, Mysticism 1, Perception 1, Sense Motive 1, Theology 2"
 feats: "Alignment Channel, Combat Casting, Selective Channeling"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: —
 - **Defenses**: Fort 14, Ref 12, Will 15
 - **Abilities**: Str 10, Dex 13, Con 12, Int 8, Wis 15, Cha 16
-- **Skills**: [[rangoric-srd/skills/Linguistics|Linguistics]] +4, [[rangoric-srd/skills/Mysticism|Mysticism]] +3, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Theology|Theology]] +4
+- **Skills**: [[rangoric-srd/skills/Linguistics|Linguistics]] +5, [[rangoric-srd/skills/Mysticism|Mysticism]] +3, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Theology|Theology]] +4
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Alignment Channel|Alignment Channel]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Selective Channeling|Selective Channeling]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
@@ -64,7 +65,7 @@ Cultists can be found leading small cult cells or congregations of a half-dozen 
 
 Cultists might also serve as disciples of more powerful spellcasters. A pair of cultists can be acolytes of an evil medium (CR 6), three cultists might be apprenticed to a shaman (CR 7), four could follow a conjurist (CR 8), or up to a dozen cultists might follow a cult leader (CR 12).
 
-A cultist speaks Abyssal, Common, and Infernal.
+A cultist speaks Abyssal, Common, Infernal, and Goblin.
 
 ### Combat
 

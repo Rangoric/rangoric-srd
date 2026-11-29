@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "—"
 defenses: "Fort 19, Ref 15, Will 13"
 abilities: "Str 19, Dex 12, Con 12, Int 8, Wis 9, Cha 10"
-skills: "Animal Handling +6, Athletics +7, Intimidation +19, Perception +2"
-skill-ranks: "Animal Handling 3, Athletics 3, Intimidation 16, Perception 3"
+skills: "Animal Handling +15, Athletics +7, Intimidation +19, Perception +2"
+skill-ranks: "Animal Handling 12, Athletics 3, Intimidation 16, Perception 3"
 feats: "Critical Focus, Diehard, Endurance, Improved Critical (greatsword), Intimidating Prowess, Lunge, Toughness"
 environment: "Any"
 organization: "Solitary, or with other humans (see Human)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: —
 - **Defenses**: Fort 19, Ref 15, Will 13
 - **Abilities**: Str 19, Dex 12, Con 12, Int 8, Wis 9, Cha 10
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +19, [[rangoric-srd/skills/Perception|Perception]] +2
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +19, [[rangoric-srd/skills/Perception|Perception]] +2
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (greatsword), [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, or with other humans (see [[rangoric-srd/monsters/humans/Human|Human]])
