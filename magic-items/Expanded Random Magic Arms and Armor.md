@@ -560,8 +560,8 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | d%    | Item                                                                                                                                       | Market Price |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
 | 1–4   | [[rangoric-srd/magic-items/wondrous-items/Aspected Aketon\|Aspected Aketon]]                                                               | 300          |
-| 5–7   | [[rangoric-srd/magic-items/wondrous-items/Backplate of Blurring\|Backplate of Blurring]]                                                   | 500          |
-| 9–11  | [[rangoric-srd/magic-items/wondrous-items/Breastplate of Blinding\|Breastplate of Blinding]]                                               | 600          |
+| 5–7   | [[rangoric-srd/magic-items/armor/Backplate of Blurring\|Backplate of Blurring]]                                                            | 850          |
+| 9–11  | [[rangoric-srd/magic-items/armor/Breastplate of Blinding\|Breastplate of Blinding]]                                                        | 1,950        |
 | 12–16 | [[rangoric-srd/magic-items/wondrous-items/Oil of Rust Protection\|Penelope’s Oil of Rust Protection]]                                      | 750          |
 | 17–20 | [[rangoric-srd/magic-items/wondrous-items/Plentiful Quiver\|Quiver, Plentiful]]                                                            | 800          |
 | 21–25 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +1\|Bracers of Armor (+1)]]                                                     | 1,000        |
