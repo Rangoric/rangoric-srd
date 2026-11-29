@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 14, Will 18
 - **Abilities**: Str 20, Dex 13, Con 19, Int 14, Wis 14, Cha 15
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +25, [[rangoric-srd/skills/Background|Background]] (gemcutting) +14, [[rangoric-srd/skills/Deception|Deception]] +14, [[rangoric-srd/skills/Engineering|Engineering]] +14, [[rangoric-srd/skills/Mysticism|Mysticism]] +14, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14
+- **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Greater Bull Rush|Greater Bull Rush]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (glitterdust)
 - **Environment**: Any (Elemental Plane of Earth)
 - **Organization**: Solitary, pair, company (3–6), or band (7–12)
