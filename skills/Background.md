@@ -17,7 +17,6 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 
 ### Crafts
 
-- **alchemy**: (now its own skill, [[rangoric-srd/skills/Alchemy|Alchemy]])
 - **armorsmithing**: making armor and shields
 - **baking**: bread, pastries, cakes and pies
 - **basketweaving**: weaving baskets, mats and wicker

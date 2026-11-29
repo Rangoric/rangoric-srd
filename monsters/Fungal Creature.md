@@ -18,8 +18,8 @@ special-attacks: "Create spawn, poison spore cloud (+10 vs Fortitude), stunning 
 special-qualities: "Darkvision 60 ft., low-light vision, blinding beauty (30 ft., +11 vs Fortitude), poisonous blood (+10 vs Fortitude), fungal metabolism, inspiration, rejuvenation, unearthly grace, wild empathy +21, damage reduction 10/cold iron, immunity to disease, plant traits"
 defenses: "Fort 25, Ref 27, Will 26"
 abilities: "Str 14, Dex 19, Con 22, Int 16, Wis 17, Cha 25"
-skills: "Athletics +10, Background (alchemy) +14, Dungeoneering +11, Escape Artist +15, Fieldcraft +5, Medicine +13, Nature +14, Perception +14, Persuasion +18, Sense Motive +14, Stealth +15"
-skill-ranks: "Athletics 5, Background (alchemy) 8, Dungeoneering 5, Escape Artist 8, Fieldcraft 2, Medicine 7, Nature 8, Perception 8, Persuasion 8, Sense Motive 8, Stealth 8"
+skills: "Alchemy +14, Athletics +10, Dungeoneering +11, Escape Artist +15, Fieldcraft +5, Medicine +13, Nature +14, Perception +14, Persuasion +18, Sense Motive +14, Stealth +15"
+skill-ranks: "Alchemy 8, Athletics 5, Dungeoneering 5, Escape Artist 8, Fieldcraft 2, Medicine 7, Nature 8, Perception 8, Persuasion 8, Sense Motive 8, Stealth 8"
 feats: "Agile Maneuvers, Combat Casting, Reciprocal Knowledge (Fieldcraft and Medicine), Weapon Finesse"
 environment: "Any ruins or underground"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], blinding beauty (30 ft., +11 vs Fortitude), [[rangoric-srd/monsters/Fungal Creature#^poisonous-blood|poisonous blood]] (+10 vs Fortitude), fungal metabolism, inspiration, [[rangoric-srd/monsters/Fungal Creature#^rejuvenation|rejuvenation]], [[rangoric-srd/monsters/abilities/Unearthly Grace|unearthly grace]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +21, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/cold iron, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]]
 - **Defenses**: Fort 25, Ref 27, Will 26
 - **Abilities**: Str 14, Dex 19, Con 22, Int 16, Wis 17, Cha 25
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Background|Background]] (alchemy) +14, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +11, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +15, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Medicine|Medicine]] +13, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +11, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +15, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Medicine|Medicine]] +13, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +15
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Reciprocal Knowledge|Reciprocal Knowledge]] (Fieldcraft and Medicine), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any ruins or underground
 - **Organization**: Solitary
