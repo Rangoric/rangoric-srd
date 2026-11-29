@@ -74,6 +74,9 @@
   The Changelog is exempt, and so is unearthed-arcana/Alternate Crafting and Profession Rules, an optional variant of
   the old skills kept as it is (Wilson, BG 4.2). Alchemy is a skill of its own, not a Background subject
   (Alchemy Skill, AS 4, 2026-11-28), so alchemy isn't on the list and any Background (alchemy) fails (BACKGROUND).
+- Run-together links: no two links touch ("]][[") in a changed note's text, outside code and comments (Other
+  Overview Bases, OB 1, 2026-11-28; RUN_TOGETHER): "[[X|Monstrous]][[X|Humanoid]]" is one link, and two links side
+  by side are parted by a word, a comma or a slash. The Changelog is exempt.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -748,6 +751,18 @@ def slips(rel, text):
             for pat, name in SLIPS for m in pat.finditer(line.strip())]
 
 
+RUN_TOGETHER = re.compile(r'\]\]\[\[')
+
+
+def run_together(rel, body):
+    """Two links run together ("]][["), outside code and comments (Other Overview Bases, OB 1)."""
+    if rel == 'Changelog.md':
+        return []
+    text = re.sub(r'<!--.*?-->|%%.*?%%', '', strip_code(body), flags=re.S)
+    return [f'links run together: {line.strip()[max(0, m.start() - 60):m.end() + 60]}' for line in text.split('\n')
+            for m in RUN_TOGETHER.finditer(line.strip())]
+
+
 TABLE_LINK = re.compile(r'\[\[[^\]\n]*?(?<!\\)\|')
 
 
@@ -897,6 +912,7 @@ for rel in sorted(f for f in files if f.endswith('.md')):
     problems.extend(f'{rel}: {p}' for p in letter_list(rel))
     links.extend(f'{rel}: {p}' for p in edition_names(rel, body))
     links.extend(f'{rel}: {p}' for p in slips(rel, text))
+    links.extend(f'{rel}: {p}' for p in run_together(rel, body))
     links.extend(f'{rel}: {p}' for p in linnorm(rel, text))
     links.extend(f'{rel}: {p}' for p in setting_names(rel, body))
     links.extend(f'{rel}: {p}' for p in two_skill_feat(rel, body))

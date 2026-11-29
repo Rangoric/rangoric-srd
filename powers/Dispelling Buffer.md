@@ -13,7 +13,7 @@ duration: "1 hour/level (D)"
 defense: "None"
 power-resistance: "Yes (harmless, object)"
 power-points: "11"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/power]
 ---
@@ -31,7 +31,7 @@ Defense: None
 Power Resistance: Yes (harmless, object)  
 Power Points: 11
 
-You create a psychokinetic shield around the subject that improves the chance that any powers affecting the subject will resist a [[rangoric-srd/powers/Dispel Psionics|dispel psionics]] power (or a [[rangoric-srd/spells/Dispel Magic|dispel magic]] spell) or a negation effect that targets a specific power (such as [[rangoric-srd/powers/Shatter Mind Blank|shatter]][[rangoric-srd/powers/Shatter Mind Blank|mind blank]]). When dispelling buffer is manifested on a creature or object, add +5 to the DC of the dispel check for each ongoing effect that is subject to being dispelled.
+You create a psychokinetic shield around the subject that improves the chance that any powers affecting the subject will resist a [[rangoric-srd/powers/Dispel Psionics|dispel psionics]] power (or a [[rangoric-srd/spells/Dispel Magic|dispel magic]] spell) or a negation effect that targets a specific power (such as [[rangoric-srd/powers/Shatter Mind Blank|shatter mind blank]]). When dispelling buffer is manifested on a creature or object, add +5 to the DC of the dispel check for each ongoing effect that is subject to being dispelled.
 
 Dispel psionics can negate dispelling buffer, but against a targeted dispel, dispelling buffer is always checked last (with the same +5 bonus). Against an area dispel, dispelling buffer is checked in the order according to its level (with the same +5 bonus).
 

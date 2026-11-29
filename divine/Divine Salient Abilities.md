@@ -544,7 +544,7 @@ Suggested Portfolio Elements: Destruction, rage, strength, war.
 
 ##### Divine Ranger
 
-Prerequisites: [[rangoric-srd/classes/Ranger|Ranger]] level 20th, Wis 25, [[rangoric-srd/skills/Skills All|Wilderness Lore]] 37 ranks, [[rangoric-srd/skills/Nature|Nature]] 27 ranks.
+Prerequisites: [[rangoric-srd/classes/Ranger|Ranger]] level 20th, Wis 25, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] 37 ranks, [[rangoric-srd/skills/Nature|Nature]] 27 ranks.
 
 Benefit: Any weapon the deity wields against one of its favored enemies is treated as a bane weapon against that creature type. Thus, its enhancement bonus is increased by +2 and it deals +2d6 points of damage.  
 The deity can follow tracks at its normal land speed. It treats all normal terrain as very soft ground for purposes of tracking and ignores DC modifiers for time or weather. The deity can track creatures across water, underwater, or through the air by means of the minute disturbances they make and traces of their passage. The table below adds across water, underwater, and air to the list of surfaces found in the Track feat description.

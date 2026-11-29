@@ -47,3 +47,9 @@ tags: [rangoric, rangoric/overview]
 - [[rangoric-srd/monsters/Vermiurge|Vermiurge]]
 - [[rangoric-srd/monsters/Winterwight (Epic)|Winterwight (Epic)]]
 - [[rangoric-srd/monsters/Worm That Walks (Epic)|Worm That Walks (Epic)]]
+
+## Abominations
+
+[[rangoric-srd/monsters/Abomination|Abomination]] says how abominations are built. Every monster with abomination traits, from the [[rangoric-srd/monsters/Monsters Index.base|Monsters Index]]:
+
+![[rangoric-srd/monsters/Monsters Index.base#Abominations]]

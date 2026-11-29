@@ -50,6 +50,22 @@ views:
       - property: file.name
         direction: ASC
   - type: table
+    name: By key ability
+    filters:
+      and:
+        - file.hasTag("rangoric/skill")
+        - note.status != "replaced"
+    groupBy:
+      property: note.key-ability
+      direction: ASC
+    order:
+      - file.name
+      - trained-only
+      - armor-check-penalty
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
     name: Failing
     filters:
       and:

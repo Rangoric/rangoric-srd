@@ -75,6 +75,35 @@ views:
       - property: file.name
         direction: ASC
   - type: table
+    name: "Psionic"
+    filters:
+      and:
+        - file.hasTag("rangoric/monster")
+        - note.subtypes.contains("Psionic")
+    order:
+      - file.name
+      - note.size
+      - note.creature-type
+      - note.challenge-rating
+      - note.environment
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Abominations"
+    filters:
+      and:
+        - file.hasTag("rangoric/monster")
+        - note["special-qualities"].contains("Abomination traits")
+    order:
+      - file.name
+      - note.size
+      - note.creature-type
+      - note.challenge-rating
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
     name: Failing
     filters:
       and:

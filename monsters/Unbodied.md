@@ -37,7 +37,7 @@ tags: [rangoric, rangoric/monster]
 
 # Unbodied
 
-Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous]][[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]], Psionic)     
+Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]], Psionic)     
 **Hit Dice:** 4d8+4 (22 hp)     
 **Initiative:** +1     
 **Speed:** Fly 30 ft. (good) (6 squares)     
