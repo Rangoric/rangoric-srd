@@ -191,6 +191,30 @@ _Traits_: An azata possesses the following traits (unless otherwise noted in a c
 
 - Azatas have the [[#^chaotic|chaotic]] and [[#^good|good]] subtypes, so their natural weapons and any weapons they wield count as chaotic and good for overcoming [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]].
 
+**Behemoth Subtype**: A behemoth is a neutral Colossal [[#^magical-beast|magical beast]] of great strength and power. ^behemoth
+
+_Traits_: Behemoths possess the following traits unless otherwise noted.
+
+- [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 feet.
+
+- [[rangoric-srd/monsters/abilities/Immunity|Immunity]] to ability damage, aging, bleed, disease, [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]], fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison, and polymorph. Some behemoths possess additional immunities.
+
+- _[[rangoric-srd/monsters/abilities/Regeneration|Regeneration]] (Ex)_: No form of attack can suppress a behemoth's regeneration—it regenerates even if disintegrated or slain by a death effect. If an effect that would kill it instantly hits a behemoth, it rises from death 3 rounds later with 1 hit point if no further damage is dealt to its remains. It can be banished or otherwise transported away as a means to save a region, but the only way to truly kill a behemoth is to use _[[rangoric-srd/spells/Miracle|miracle]]_ or _[[rangoric-srd/spells/Wish|wish]]_ to negate its regeneration (see below).
+
+- [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 15/epic.
+
+- [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] equal to 11 + the behemoth's CR.
+
+- Behemoths understand Aklo, but cannot speak.
+
+- Behemoths eat, but do not breathe or sleep.
+
+- [[rangoric-srd/monsters/abilities/Ruinous|Ruinous]].
+
+- [[rangoric-srd/monsters/abilities/Unstoppable|Unstoppable]].
+
+- [[rangoric-srd/monsters/abilities/Vulnerable to Miracles and Wishes|Vulnerable to miracles and wishes]].
+
 **Blindsense (Ex)**: See [[rangoric-srd/monsters/abilities/Blindsense|blindsense]]. ^blindsense
 
 **Blindsight (Ex)**: See [[rangoric-srd/monsters/abilities/Blindsight|blindsight]]. ^blindsight
