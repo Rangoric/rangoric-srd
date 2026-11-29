@@ -18,8 +18,8 @@ special-attacks: "Deadly range (+20 feet), sneak attack +4d6, poison, spell-like
 special-qualities: "Darkvision 120 ft., evasion, improved uncanny dodge, poison use, rogue talents (bleeding attack +4, fast stealth, sniper's eye, surprise attack), immunity to sleep, spell resistance 14, light blindness, finesse training (short sword), rogue's edge (Stealth)"
 defenses: "Fort 13, Ref 20, Will 13 (+2 vs. enchantment)"
 abilities: "Str 14, Dex 18, Con 12, Int 10, Wis 12, Cha 10"
-skills: "Acrobatics +15, Athletics +10, Dungeoneering +9, Engineering +13, Fieldcraft +7, Linguistics +5, Perception +14, Sense Motive +9, Society +7, Stealth +15"
-skill-ranks: "Acrobatics 8, Athletics 5, Dungeoneering 6, Engineering 6, Fieldcraft 3, Linguistics 2, Perception 10, Sense Motive 5, Society 4, Stealth 8"
+skills: "Acrobatics +15, Athletics +10, Dungeoneering +9, Engineering +13, Fieldcraft +7, Linguistics +11, Perception +14, Sense Motive +9, Society +7, Stealth +15"
+skill-ranks: "Acrobatics 8, Athletics 5, Dungeoneering 6, Engineering 6, Fieldcraft 3, Linguistics 8, Perception 10, Sense Motive 5, Society 4, Stealth 8"
 feats: "Point Blank Shot, Precise Shot, Rapid Shot, Weapon Finesse, Weapon Focus (short sword)"
 environment: "Underground"
 organization: "Solitary, or with other drow (see Drow, 1st-Level Warrior)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/classes/Rogue#^rogue-evasion|evasion]], [[rangoric-srd/classes/Rogue#^rogue-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/races/racial-traits/Poison Use|poison use]], [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talents]] ([[rangoric-srd/class-options/rogue-talents/Bleeding Attack (Rogue Talent)|bleeding attack]] +4, [[rangoric-srd/class-options/rogue-talents/Fast Stealth (Rogue Talent)|fast stealth]], [[rangoric-srd/class-options/rogue-talents/Sniper's Eye (Rogue Talent)|sniper's eye]], [[rangoric-srd/class-options/rogue-talents/Surprise Attack (Rogue Talent)|surprise attack]]), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 14, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]], [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]] (short sword), [[rangoric-srd/classes/Rogue#^rogue-edge|rogue’s edge]] ([[rangoric-srd/skills/Stealth|Stealth]])
 - **Defenses**: Fort 13, Ref 20, Will 13 (+2 vs. enchantment)
 - **Abilities**: Str 14, Dex 18, Con 12, Int 10, Wis 12, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +9, [[rangoric-srd/skills/Engineering|Engineering]] +13, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Linguistics|Linguistics]] +5, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Society|Society]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +9, [[rangoric-srd/skills/Engineering|Engineering]] +13, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Linguistics|Linguistics]] +11, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Society|Society]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (short sword)
 - **Environment**: Underground
 - **Organization**: Solitary, or with other drow (see [[rangoric-srd/monsters/drow/Drow, 1st-Level Warrior|Drow, 1st-Level Warrior]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 A drow master scout is a [[rangoric-srd/monsters/drow/Drow, 1st-Level Warrior|drow]] with 8 levels of [[rangoric-srd/classes/Rogue|rogue]] (the [[rangoric-srd/class-options/archetypes/rogue/Sniper (Rogue Archetype)|sniper]] archetype), one of the drow scouts. Scouts are cunning and resourceful, but still must prove themselves to higher-ranked drow before being considered anything but expendable.
 
-A drow master scout speaks Common, Dwarven, Elven, and Undercommon.
+A drow master scout speaks Common, Dwarven, Elven, Undercommon, Goblin, Gnome, Yithian, Terran, Kasatha, and Strix.
 
 ### Combat
 

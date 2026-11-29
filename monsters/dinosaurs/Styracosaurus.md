@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 16, Will 15
 - **Abilities**: Str 22, Dex 13, Con 17, Int 2, Wis 12, Cha 7
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +11
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (gore)
 - **Environment**: Warm plains
 - **Organization**: Solitary, pair, or herd (3–16)

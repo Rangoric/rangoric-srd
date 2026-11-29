@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 28, Ref 32, Will 31
 - **Abilities**: Str 35, Dex 26, Con 30, Int 19, Wis 24, Cha 27
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +28, [[rangoric-srd/skills/Arcana|Arcana]] +31, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+20 jumping), [[rangoric-srd/skills/Deception|Deception]] +43, [[rangoric-srd/skills/Emulation|Emulation]] +23, [[rangoric-srd/skills/Intimidation|Intimidation]] +31, [[rangoric-srd/skills/Mysticism|Mysticism]] +19, [[rangoric-srd/skills/Perception|Perception]] +34, [[rangoric-srd/skills/Persuasion|Persuasion]] +31, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +30, [[rangoric-srd/skills/Theology|Theology]] +31
+- **Unassigned Flavor Skill Points**: 24
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Stunning Critical|Stunning Critical]]
 - **Environment**: Any (a neutral evil-aligned plane: [[rangoric-srd/rules/planes/Abaddon|Abaddon]])
 - **Organization**: Solitary

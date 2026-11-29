@@ -18,8 +18,8 @@ special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, dragon
 special-qualities: "Darkvision 60 ft., defensive training (+4 dodge bonus to AC vs. giants), blood of dragons, bloodline arcana (electricity spells deal +1 damage per die), resistance to electricity 5"
 defenses: "Fort 21, Ref 14, Will 19 (+2 vs. poison, spells, and spell-like abilities)"
 abilities: "Str 22, Dex 12, Con 16, Int 10, Wis 10, Cha 14"
-skills: "Arcana +8, Athletics +6, Deception +7, Fieldcraft +2, Intimidation +6, Investigation +0 (+2 to notice unusual stonework), Linguistics +1, Nature +1, Perception +10, Performance (oratory) +6, Persuasion +5, Society +1"
-skill-ranks: "Arcana 5, Athletics 0, Deception 2, Fieldcraft 2, Intimidation 1, Linguistics 1, Nature 1, Perception 7, Performance (oratory) 3, Persuasion 3, Society 1"
+skills: "Arcana +8, Athletics +6, Deception +7, Fieldcraft +2, Intimidation +6, Investigation +0 (+2 to notice unusual stonework), Linguistics +9, Nature +1, Perception +10, Performance (oratory) +7, Persuasion +5, Society +1"
+skill-ranks: "Arcana 5, Athletics 0, Deception 2, Fieldcraft 2, Intimidation 1, Linguistics 9, Nature 1, Perception 7, Performance (oratory) 4, Persuasion 3, Society 1"
 feats: "Arcane Armor Mastery, Arcane Armor Training, Combat Casting, Eschew Materials, Great Fortitude, Improved Initiative, Power Attack, Weapon Focus (claws)"
 environment: "Temperate mountains"
 organization: "Solitary, or with other dwarves (see Dwarf)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/prestige-classes/Dragon Disciple|blood of dragons]], [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|bloodline arcana]] (electricity spells deal +1 damage per die), [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 5
 - **Defenses**: Fort 21, Ref 14, Will 19 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 22, Dex 12, Con 16, Int 10, Wis 10, Cha 14
-- **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +2, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Investigation|Investigation]] +0 (+2 to notice unusual stonework), [[rangoric-srd/skills/Linguistics|Linguistics]] +1, [[rangoric-srd/skills/Nature|Nature]] +1, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Performance|Performance]] (oratory) +6, [[rangoric-srd/skills/Persuasion|Persuasion]] +5, [[rangoric-srd/skills/Society|Society]] +1
+- **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +2, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Investigation|Investigation]] +0 (+2 to notice unusual stonework), [[rangoric-srd/skills/Linguistics|Linguistics]] +9, [[rangoric-srd/skills/Nature|Nature]] +1, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Performance|Performance]] (oratory) +7, [[rangoric-srd/skills/Persuasion|Persuasion]] +5, [[rangoric-srd/skills/Society|Society]] +1
 - **Feats**: [[rangoric-srd/feats/Arcane Armor Mastery|Arcane Armor Mastery]], [[rangoric-srd/feats/Arcane Armor Training|Arcane Armor Training]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claws)
 - **Environment**: Temperate mountains
 - **Organization**: Solitary, or with other dwarves (see [[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]])
@@ -61,7 +61,7 @@ tags: [rangoric, rangoric/monster]
 
 A storm prophet is a [[rangoric-srd/monsters/dwarves/Dwarf|dwarf]] with 7 levels of [[rangoric-srd/classes/Sorcerer|sorcerer]] and 2 levels of [[rangoric-srd/prestige-classes/Dragon Disciple|dragon disciple]]. Storm prophets are as terrible as thunderheads and as capricious as tornados.
 
-A storm prophet speaks Common, Draconic, and Dwarven.
+A storm prophet speaks Common, Draconic, Dwarven, Goblin, Protean, Catfolk, Aklo, Undercommon, Celestial, Maenad, and Sylvan.
 
 ### Combat
 

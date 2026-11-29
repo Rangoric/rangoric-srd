@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 14, Will 23 (+2 vs. spells)
 - **Abilities**: Str 13, Dex 10, Con 14, Int 8, Wis 20, Cha 12
 - **Skills**: [[rangoric-srd/skills/Mysticism|Mysticism]] +9, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Theology|Theology]] +8
+- **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Gray Dwarf Magic|Gray Dwarf Magic]] (ironskin), [[rangoric-srd/feats/Giant Steps|Giant Steps]], [[rangoric-srd/feats/Innate Flexibility|Innate Flexibility]], [[rangoric-srd/feats/Tough as Iron|Tough as Iron]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (heavy mace)
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other duergar (see [[rangoric-srd/monsters/duergar/Duergar, 1st-Level Warrior|Duergar, 1st-Level Warrior]])

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 18, Will 15
 - **Abilities**: Str 26, Dex 9, Con 19, Int 2, Wis 12, Cha 7
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +24
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (gore), [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (gore)
 - **Environment**: Warm plains; temperate plains
 - **Organization**: Solitary, pair, or herd (5–8)

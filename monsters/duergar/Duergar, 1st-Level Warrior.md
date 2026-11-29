@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 9, Will 11
 - **Abilities**: Str 12, Dex 9, Con 15, Int 10, Wis 13, Cha 4
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +1, [[rangoric-srd/skills/Stealth|Stealth]] –3
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (warhammer)
 - **Environment**: Any underground
 - **Organization**: Solitary, team (2–5), squad (6–12 plus 3 sergeants of 3rd level and 1 leader of 3rd–8th level), or clan (13–80 plus 25% noncombatant children plus 1 sergeant of 3rd level per 5 adults, 3–6 lieutenants of 3rd–6th level, and 1–4 captains of 9th level)
