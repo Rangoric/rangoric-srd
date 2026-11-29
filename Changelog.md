@@ -8,6 +8,7 @@ Every departure from the source rules, newest first. One line each, with links t
 
 | Date | Change | Rangoric note | Source | Why |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | The Backplate of Blurring and Breastplate of Blinding are specific armor now, a masterwork and a +1 gemstone breastplate, at 850 gp and 1,950 gp, instead of wondrous chest pieces worn with other armor (HA 1). | [[HA Batch 1 Changes]] | | [[Half-Armor Pieces]] HA 1 |
 | 2026-11-29 | Activating a rune: activating an inscribed rune is a standard action, for rune casters and the Activate Rune feat alike (Rune Magic said a full-round action). | [[rangoric-srd/rules/rune-magic/Rune Magic#Inscribing Runes\|Rune Magic]] | [[Activating a rune - standard or full-round action]] AR 0.1 | |
 | 2026-11-29 | By-class price tables (BC 1): Creating Magic Items' potion, scroll and wand price and cost tables by creator's class are removed, since their class columns used caster levels Rangoric's classes don't have; prices come from the formulas (spell level × caster level × 50 gp for a potion, 25 gp for a scroll, 750 gp for a wand). | [[rangoric-srd/magic-items/Creating Magic Items\|Creating Magic Items]] | | [[By-class Price Tables]] BC 1 |
 | 2026-11-29 | A stalker vigilante's hidden strike counts as sneak attack for anything that requires or changes sneak attack, written once on the Vigilante; Shadows of Fear no longer names hidden strike in its prerequisite (HS 1). | [[HS Batch 1 Changes]] | | [[Hidden Strike as Sneak Attack]] HS 1 |
