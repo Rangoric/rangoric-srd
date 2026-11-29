@@ -18,8 +18,8 @@ special-attacks: "Weapon training (spears +1)"
 special-qualities: "Darkvision 90 ft., stench (30 ft., +5 vs Fortitude, 10 rounds), bravery +2, armor training 1"
 defenses: "Fort 23, Ref 14, Will 14 (+2 vs. fear)"
 abilities: "Str 18, Dex 12, Con 18, Int 8, Wis 13, Cha 9"
-skills: "Animal Handling +6, Intimidation +6, Perception +3, Stealth +3 (+7 in rocky areas)"
-skill-ranks: "Animal Handling 4, Intimidation 4, Perception 2, Stealth 2"
+skills: "Animal Handling +10, Intimidation +6, Perception +3, Stealth +3 (+7 in rocky areas)"
+skill-ranks: "Animal Handling 8, Intimidation 4, Perception 2, Stealth 2"
 feats: "Improved Bull Rush, Mounted Combat, Power Attack, Quick Draw, Ride-By Attack, Spirited Charge, Toughness, Unseat"
 environment: "Any underground"
 organization: "Solitary, or with other troglodytes (see Troglodyte)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 90 ft., [[rangoric-srd/monsters/abilities/Stench|stench]] (30 ft., +5 vs Fortitude, 10 rounds), [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +2, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1
 - **Defenses**: Fort 23, Ref 14, Will 14 (+2 vs. fear)
 - **Abilities**: Str 18, Dex 12, Con 18, Int 8, Wis 13, Cha 9
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +3 (+7 in rocky areas)
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +3 (+7 in rocky areas)
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Spirited Charge|Spirited Charge]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Unseat|Unseat]]
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other troglodytes (see [[rangoric-srd/monsters/troglodytes/Troglodyte|Troglodyte]])

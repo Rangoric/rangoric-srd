@@ -18,8 +18,8 @@ special-attacks: "Blood frenzy"
 special-qualities: "Blindsense 30 ft., darkvision 60 ft., bravery +1, armor training 1, light blindness, speak with sharks"
 defenses: "Fort 16, Ref 17, Will 16 (+1 vs. fear)"
 abilities: "Str 19, Dex 16, Con 17, Int 12, Wis 15, Cha 8"
-skills: "Animal Handling +7, Athletics +16, Fieldcraft +6, Intimidation +11, Perception +10, Stealth +7"
-skill-ranks: "Animal Handling 1, Athletics 9, Fieldcraft 1, Intimidation 9, Perception 5, Stealth 1"
+skills: "Animal Handling +11, Athletics +16, Fieldcraft +6, Intimidation +11, Perception +10, Stealth +7"
+skill-ranks: "Animal Handling 5, Athletics 9, Fieldcraft 1, Intimidation 9, Perception 5, Stealth 1"
 feats: "Greater Blood Frenzy, Intimidating Prowess, Power Attack, Toughness, Weapon Focus (trident)"
 environment: "Temperate or warm ocean"
 organization: "Solitary, or with other sahuagin (see Sahuagin)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]], [[rangoric-srd/monsters/sahuagin/Sahuagin|speak with sharks]]
 - **Defenses**: Fort 16, Ref 17, Will 16 (+1 vs. fear)
 - **Abilities**: Str 19, Dex 16, Con 17, Int 12, Wis 15, Cha 8
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Greater Blood Frenzy|Greater Blood Frenzy]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (trident)
 - **Environment**: Temperate or warm ocean
 - **Organization**: Solitary, or with other sahuagin (see [[rangoric-srd/monsters/sahuagin/Sahuagin|Sahuagin]])

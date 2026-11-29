@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 14, Will 18
 - **Abilities**: Str 22, Dex 13, Con 20, Int 8, Wis 13, Cha 9
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +5 (+9 in rocky areas)
+- **Unassigned Flavor Skill Points**: 10
 - **Feats**: [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]] (claws), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other troglodytes (see [[rangoric-srd/monsters/troglodytes/Troglodyte|Troglodyte]])

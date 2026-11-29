@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 26, Ref 18, Will 18
 - **Abilities**: Str 25, Dex 12, Con 22, Int 10, Wis 15, Cha 10
 - **Skills**: [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +12, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +17 (+19 above- or underground and following tracks), [[rangoric-srd/skills/Investigation|Investigation]] +9, [[rangoric-srd/skills/Nature|Nature]] +7, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +8
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Endurance|Endurance (B)]], [[rangoric-srd/feats/Improved Natural Armor|Improved Natural Armor]], [[rangoric-srd/feats/Improved Two-Weapon Fighting|Improved Two-Weapon Fighting (B)]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Track|Track (B)]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting (B)]]
 - **Environment**: Cold mountains
 - **Organization**: Solitary

@@ -53,6 +53,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 22, Dex 13, Con 16, Int 16, Wis 15, Cha 15
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (blacksmithing) +25, [[rangoric-srd/skills/Deception|Deception]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Persuasion|Persuasion]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +15
 - **Unspent Skill Points**: 75
+- **Unassigned Flavor Skill Points**: 15
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Background \[blacksmithing\]), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Elemental Plane of Fire
 - **Organization**: Solitary, pair, or noble party (9–14)

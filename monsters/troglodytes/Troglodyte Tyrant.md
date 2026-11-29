@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 27, Ref 16, Will 20 (+1 vs. fear)
 - **Abilities**: Str 20, Dex 15, Con 22, Int 14, Wis 20, Cha 14
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +11, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+4 in rocky areas), [[rangoric-srd/skills/Theology|Theology]] +13
+- **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Ability Focus|Ability Focus]] (stench), [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Selective Channeling|Selective Channeling]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (battleaxe)
 - **Environment**: Any underground
 - **Organization**: Solitary, or with other troglodytes (see [[rangoric-srd/monsters/troglodytes/Troglodyte|Troglodyte]])

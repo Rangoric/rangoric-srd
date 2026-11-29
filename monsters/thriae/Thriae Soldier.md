@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 17, Will 15
 - **Abilities**: Str 20, Dex 17, Con 16, Int 12, Wis 13, Cha 15
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]]
 - **Environment**: Any
 - **Organization**: Pair, troop (3–8), or company (9–20 soldiers, 2–4 rangers of 3–5th level, 1–2 rogues of 4–6th level, and 1 fighter commander of 5–8th level)

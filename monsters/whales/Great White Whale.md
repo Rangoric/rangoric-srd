@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 31, Ref 19, Will 18
 - **Abilities**: Str 50, Dex 6, Con 27, Int 2, Wis 11, Cha 5
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +39, [[rangoric-srd/skills/Perception|Perception]] +13
+- **Unassigned Flavor Skill Points**: 18
 - **Feats**: [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]]
 - **Environment**: Any oceans
 - **Organization**: Solitary, pair, or pod (3–16)

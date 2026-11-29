@@ -47,6 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 16, Will 12
 - **Abilities**: Str 10, Dex 17, Con 11, Int 1, Wis 12, Cha 2
 - **Skills**: Acrobatics +11, Athletics +3 (+11 climbing, +11 swimming), Perception +9, Stealth +8
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: Improved Initiative, Weapon Finesse
 - **Environment**: Temperate marshes
 - **Organization**: Solitary

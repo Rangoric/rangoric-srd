@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 21, Ref 21, Will 26
 - **Abilities**: Str 12, Dex 19, Con 20, Int 18, Wis 19, Cha 20
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Arcana|Arcana]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +1 (–3 jumping), [[rangoric-srd/skills/Deception|Deception]] +15, [[rangoric-srd/skills/Emulation|Emulation]] +15, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Imitation|Imitation]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +13, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Mysticism|Mysticism]] +18, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Persuasion|Persuasion]] +15, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Society|Society]] +17, [[rangoric-srd/skills/Theology|Theology]] +17
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any land (usually jungles or underground)
 - **Organization**: Solitary, or with other serpentfolk (see [[rangoric-srd/monsters/serpentfolk/Serpentfolk|Serpentfolk]])

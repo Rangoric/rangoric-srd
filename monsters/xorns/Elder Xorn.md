@@ -53,6 +53,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 25, Dex 10, Con 19, Int 10, Wis 11, Cha 10
 - **Skills**: [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +18, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +18 (+20 following tracks or underground), [[rangoric-srd/skills/Intimidation|Intimidation]] +18, [[rangoric-srd/skills/Investigation|Investigation]] +22, [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Unspent Skill Points**: 30
+- **Unassigned Flavor Skill Points**: 15
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave (B)]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Elemental Plane of Earth
 - **Organization**: Solitary, pair, or party (6–11)

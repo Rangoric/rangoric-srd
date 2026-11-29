@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 29, Ref 16, Will 15 (+2 vs. magic)
 - **Abilities**: Str 29, Dex 16, Con 31, Int 6, Wis 11, Cha 4
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +13, [[rangoric-srd/skills/Perception|Perception]] +11
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Mighty Bite|Mighty Bite]], [[rangoric-srd/feats/Raging Regeneration|Raging Regeneration]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Cold mountains
 - **Organization**: Solitary, or with other trolls (see [[rangoric-srd/monsters/trolls/Troll|Troll]])

@@ -53,6 +53,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (blacksmithing) +9, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +12
 - **Unspent Skill Points**: 28
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Elemental Plane of Fire
 - **Organization**: Solitary, pair, or cluster (3–5)

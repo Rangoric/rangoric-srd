@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 9, Will 10
 - **Abilities**: Str 12, Dex 9, Con 14, Int 8, Wis 11, Cha 11
 - **Skills**: [[rangoric-srd/skills/Stealth|Stealth]] +5 (+9 in rocky areas)
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]]
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, clutch (3–6), squad (7–12 plus 1 cleric or druid of 3rd level and 1–2 monitor lizards), or band (20–80 plus 20% noncombatants,1 chieftain of 3rd–6th level, 1–3 clerics or druids of 3rd–6th level, and 3–13 monitor lizards)

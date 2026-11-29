@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 14, Will 14
 - **Abilities**: Str 14, Dex 13, Con 14, Int 14, Wis 13, Cha 9
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +15, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]]
 - **Environment**: Temperate or warm ocean
 - **Organization**: Solitary, pair, team (5–8), patrol (11–20 plus 1 lieutenant of 3rd level and 1–2 sharks), band (20–80 plus 100% noncombatants, 1 lieutenant of 3rd level and 1 chieftain of 4th level per 20 adults, and 1–2 sharks), or tribe (70–160 plus 100% noncombatants, 1 lieutenant of 3rd level per 20 adults, 1 chieftain of 4th level per 40 adults, 9 guards of 4th level, 1–4 underpriestesses of 3rd–6th level, 1 priestess of 7th level, 1 baron of 6th–8th level, and 5–8 sharks)
