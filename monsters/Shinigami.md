@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 30, Ref 22, Will 29
 - **Abilities**: Str 21, Dex 20, Con 24, Int 17, Wis 22, Cha 29
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +36, [[rangoric-srd/skills/Intimidation|Intimidation]] +34, [[rangoric-srd/skills/Mysticism|Mysticism]] +28, [[rangoric-srd/skills/Perception|Perception]] +31, [[rangoric-srd/skills/Persuasion|Persuasion]] +34, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +31, [[rangoric-srd/skills/Stealth|Stealth]] +26, [[rangoric-srd/skills/Theology|Theology]] +28
+- **Unassigned Flavor Skill Points**: 22
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Stand Still|Stand Still]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (scythe), [[rangoric-srd/feats/Whirlwind Attack|Whirlwind Attack]]
 - **Environment**: Any
 - **Organization**: Solitary

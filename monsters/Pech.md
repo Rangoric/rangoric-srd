@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 16, Will 16
 - **Abilities**: Str 19, Dex 12, Con 13, Int 12, Wis 13, Cha 12
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Background|Background]] (stonemasonry) +14, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +10, [[rangoric-srd/skills/Engineering|Engineering]] +10, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Background|Background]] (miner) +14, [[rangoric-srd/skills/Stealth|Stealth]] +14
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any underground (Plane of Earth)
 - **Organization**: Solitary, pair, gang (3–4), pack (5–10), or tribe (11–40 plus 50% noncombatants, 1–4 fighters of 2nd–4th level, and 1–2 druids of 2nd–4th level)

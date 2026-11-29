@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 27, Will 28
 - **Abilities**: Str 27, Dex 32, Con 27, Int 20, Wis 23, Cha 22
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +34, [[rangoric-srd/skills/Athletics|Athletics]] +39, [[rangoric-srd/skills/Deception|Deception]] +26, [[rangoric-srd/skills/Emulation|Emulation]] +26, [[rangoric-srd/skills/Intimidation|Intimidation]] +29, [[rangoric-srd/skills/Investigation|Investigation]] +9, [[rangoric-srd/skills/Nature|Nature]] +25, [[rangoric-srd/skills/Perception|Perception]] +29, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +26
+- **Unassigned Flavor Skill Points**: 20
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (tentacles)
 - **Environment**: Any water
 - **Organization**: Solitary

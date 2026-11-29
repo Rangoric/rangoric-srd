@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 21, Will 17
 - **Abilities**: Str 34, Dex 15, Con 20, Int 2, Wis 13, Cha 11
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –4, [[rangoric-srd/skills/Perception|Perception]] +32
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Snatch|Snatch]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (talon), [[rangoric-srd/feats/Wingover|Wingover]]
 - **Environment**: Warm deserts or mountains
 - **Organization**: Solitary, pair, or nest (2 adults and 1d4 juveniles)

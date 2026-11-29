@@ -50,6 +50,7 @@ Full **Attack:** 2 claws +11 melee (1d6+6) and bite +6 melee (1d6+3 plus mind fe
 **Defenses:** Fort 19, Ref 16, Will 18     
 **Abilities:** Str 23, Dex 12, Con 21, Int 10, Wis 16, Cha 16     
 **Skills:** [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Stealth|Stealth]] +6     
+**Unassigned Flavor Skill Points:** 6     
 **Feats:** [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)     
 **Environment:** Any     
 **Organization:** Solitary or gang (2-4)     

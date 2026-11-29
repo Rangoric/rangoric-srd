@@ -18,8 +18,8 @@ special-attacks: "Weapon training (heavy blades +2, crossbows +1)"
 special-qualities: "Low-light vision, bravery +2, armor training 2, mimic, plant traits"
 defenses: "Fort 18, Ref 14, Will 14"
 abilities: "Str 19, Dex 13, Con 14, Int 10, Wis 12, Cha 4"
-skills: "Animal Handling +10, Athletics +13, Perception +4, Sense Motive +1"
-skill-ranks: "Animal Handling 6, Athletics 6, Perception 2, Sense Motive 2"
+skills: "Animal Handling +13, Athletics +13, Perception +4, Sense Motive +1"
+skill-ranks: "Animal Handling 9, Athletics 6, Perception 2, Sense Motive 2"
 feats: "Cleave, Great Cleave, Greater Weapon Focus (longsword), Improved Critical (longsword), Improved Initiative, Power Attack, Toughness, Vital Strike, Weapon Focus (longsword), Weapon Specialization (longsword), Skill Focus (Perception)"
 environment: "Any"
 organization: "Any"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +2, [[rangoric-srd/monsters/abilities/Armor Training|armor training]] 2, [[rangoric-srd/monsters/Pod-Spawned Creature#^mimic|mimic]], [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]]
 - **Defenses**: Fort 18, Ref 14, Will 14
 - **Abilities**: Str 19, Dex 13, Con 14, Int 10, Wis 12, Cha 4
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +1
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +13, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +1
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Greater Weapon Focus|Greater Weapon Focus]] (longsword), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (longsword), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (longsword), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any
 - **Organization**: Any

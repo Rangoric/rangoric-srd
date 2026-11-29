@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 11, Will 14
 - **Abilities**: Str 3, Dex 13, Con —, Int 4, Wis 12, Cha 13
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +2 (+10 when playing dead), [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any
 - **Organization**: Solitary

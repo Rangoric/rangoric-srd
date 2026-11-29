@@ -51,6 +51,7 @@ Full **Attack:** Bite +4 melee (1d2-5)   
 **Abilities:** Str 1, Dex 15, Con 11, Int 14, Wis 16, Cha 14     
 **Skills:** [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +22     
 **Unspent Skill Points**: 1
+**Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Iron Will|Iron Will]]     
 **Environment:** Underground     
 **Organization:** Solitary or pack (2-8)     

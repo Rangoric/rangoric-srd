@@ -50,6 +50,7 @@ Full **Attack:** Bite +6 melee (1d6+2) and 2 tail blades +1 melee (1d4+1)   
 **Defenses:** Fort 18, Ref 16, Will 14     
 **Abilities:** Str 14, Dex 17, Con 21, Int 11, Wis 12, Cha 12     
 **Skills:** [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +13     
+**Unassigned Flavor Skill Points:** 3     
 **Feats:** [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)     
 **Environment:** Underground     
 **Organization:** Solitary or cluster (2-5)     

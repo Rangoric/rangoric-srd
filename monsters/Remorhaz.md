@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 21, Ref 17, Will 14
 - **Abilities**: Str 22, Dex 13, Con 21, Int 5, Wis 12, Cha 10
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +16
+- **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Cold deserts and glaciers
 - **Organization**: Solitary

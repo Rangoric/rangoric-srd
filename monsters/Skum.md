@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 14, Will 13
 - **Abilities**: Str 15, Dex 13, Con 17, Int 10, Wis 10, Cha 6
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +3, [[rangoric-srd/skills/Perception|Perception]] +5 (+9 underwater), [[rangoric-srd/skills/Stealth|Stealth]] +6 (+10 underwater)
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate or cold aquatic or underground
 - **Organization**: Solitary, brood (2–5), pack (6–12), or cabal (13–95 plus 50% noncombatants, 1 subchief of 3rd level per 20 adults, 1 sorcerer of 4th–6th level per 40 adults, 1 chieftain of 7th–9th level, and 2–6 oozes)

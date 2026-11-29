@@ -55,6 +55,7 @@ Defenses: Fort 41, Ref 39, Will 39    
 Abilities: Str -, Dex 25, Con 28, Int 24, Wis 16, Cha 33      
 Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +46, [[rangoric-srd/skills/Arcana|Arcana]] +46, [[rangoric-srd/skills/Athletics|Athletics]] +39 (+59 jumping), [[rangoric-srd/skills/Investigation|Investigation]] +46, [[rangoric-srd/skills/Mysticism|Mysticism]] +46, [[rangoric-srd/skills/Perception|Perception]] +48, [[rangoric-srd/skills/Persuasion|Persuasion]] +50, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +42, [[rangoric-srd/skills/Stealth|Stealth]] +42, [[rangoric-srd/skills/Theology|Theology]] +46     
 **Unspent Skill Points**: 216
+**Unassigned Flavor Skill Points**: 36
 Feats: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (incorporeal touch)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x2), [[rangoric-srd/feats/Epic Will|Epic Will]], [[rangoric-srd/feats/Spell Stowaway|Spell Stowaway]] (time stop)     
 Climate/Terrain: Any land and underground      

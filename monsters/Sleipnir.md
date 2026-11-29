@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 24, Ref 25, Will 19
 - **Abilities**: Str 22, Dex 18, Con 21, Int 10, Wis 17, Cha 13
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +18, [[rangoric-srd/skills/Athletics|Athletics]] +16 (+36 jumping), [[rangoric-srd/skills/Perception|Perception]] +16
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (hoof)
 - **Environment**: Cold mountains
 - **Organization**: Solitary, pair, or herd (3–10)

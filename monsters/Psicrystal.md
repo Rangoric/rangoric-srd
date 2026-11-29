@@ -47,6 +47,7 @@ Full **Attack:** -   
 **Defenses:** As master’s defenses     
 **Abilities:** Str 1\*, Dex 15\*, Con -, Int 6, Wis 10, Cha 10     
 **Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +6\* (+14 climbing), [[rangoric-srd/skills/Investigation|Investigation]] +2, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +18     
+**Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)     
 **Environment:** Any     
 **Organization:** Solitary     

@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 15, Will 14
 - **Abilities**: Str 20, Dex 13, Con 18, Int 10, Wis 11, Cha 13
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8, [[rangoric-srd/skills/Intimidation|Intimidation]] +9, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +2
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiweapon Fighting|Multiweapon Fighting]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (shobhad longrifle)
 - **Environment**: Cold deserts or mountains
 - **Organization**: Solitary, pair, raiding party (3–19), or clan (20 or more plus 1 sergeant of 3rd–4th level per 10 adults and 1 leader of 5th–7th level), plus mounts (use statistics for [[rangoric-srd/monsters/dinosaurs/Ankylosaurus|ankylosaurus]]).
