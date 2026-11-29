@@ -35,6 +35,10 @@
 - Regeneration: every creature with regeneration names what stops it (Regeneration Pass, 2026-11-27), so a note in
   monsters/ but monsters/abilities/ has no "regeneration N" without a parenthesis after it ("regeneration 5 (acid or
   fire)"), in its frontmatter or its text outside code and comments (REGEN_UNNAMED).
+- Flavor points: each Hit Die gives a creature with an Int score 1 Flavor skill point (Monster Flavor Points,
+  2026-11-29), so a note in monsters/ but monsters/abilities/ with an Int score and Hit Dice (one form) has Flavor
+  skill ranks in `skill-ranks` (an entry naming several subjects counts once per subject) plus Unassigned Flavor
+  Skill Points that come to at least its Hit Dice (FLAVOR_ENTRY, UNASSIGNED).
 - Tables of sources: SRD notes don't carry them (SRD Content Rules, "The SRD's text"; No Source Tables, 2026-11-27),
   so no note but legal/, the Changelog and Rangoric SRD has a table whose header has a cell that is exactly Source,
   Sources, Publisher, Source book or Book source (any case, emphasis ignored; SOURCE_HEADERS), outside code.
@@ -536,6 +540,43 @@ def regeneration_unnamed(rel, data, body):
     return [f'regeneration names nothing: {m.group(0)}' for m in REGEN_UNNAMED.finditer(text)]
 
 
+FLAVOR_SKILLS = ('Animal Handling', 'Appraise', 'Background', 'Linguistics', 'Performance')
+FLAVOR_ENTRY = re.compile(r'(%s)\b(?:\s*\(([^()]*)\))?\s+(\d+)$' % '|'.join(FLAVOR_SKILLS))
+UNASSIGNED = re.compile(r'Unassigned Flavor Skill Points\W*?(\d+)')
+
+
+def flavor_hit_dice(hd):
+    """Total Hit Dice of a stat block's one form, or None when it has several forms or can't be read."""
+    if re.search(r' / | or ', re.sub(r'\([^()]*\)', '', hd)):
+        return None
+    if re.search(r'[½¼]|\b1/[24]\b', hd):
+        return 1
+    dice = re.findall(r'(\d[\d,]*)\s*d\d+', hd.split(';')[0])
+    return sum(int(d.replace(',', '')) for d in dice) or None
+
+
+def flavor_points(rel, data, body):
+    """Each Hit Die gives a creature with an Int score 1 Flavor skill point (Monster Flavor Points): in monsters/ but
+    monsters/abilities/, a note with an Int score and Hit Dice has Flavor skill ranks (an entry naming several
+    subjects counts once per subject) and Unassigned Flavor Skill Points that come to at least its Hit Dice."""
+    if not rel.startswith('monsters/') or rel.startswith('monsters/abilities/'):
+        return []
+    ab, hd = str(data.get('abilities') or ''), data.get('hit-dice')
+    if not re.search(r'\bInt \d+', ab) or hd is None:
+        return []
+    n = flavor_hit_dice(str(hd))
+    if not n:
+        return []
+    have = 0
+    for e in re.split(r',\s*(?![^()]*\))', str(data.get('skill-ranks') or '')):
+        m = FLAVOR_ENTRY.match(e.strip())
+        if m:
+            k = len([s for s in m.group(2).split(', ') if not s.startswith('usually ')]) if m.group(2) else 1
+            have += int(m.group(3)) * k
+    have += sum(int(x) for x in UNASSIGNED.findall(body))
+    return [f'Flavor skill points short: {have} of {n} Hit Dice'] if have < n else []
+
+
 OLD_AFFLICTION = re.compile(r'\b(?:initial|secondary)\s+damage\b|\bincubation\s+period\b'
                             r'|\b\d+(?:d\d+)?\s+(?:Str|Dex|Con|Int|Wis|Cha)\s*/\s*\d+(?:d\d+)?\s+(?:Str|Dex|Con|Int|Wis|Cha)\b',
                             re.I)
@@ -876,6 +917,7 @@ def rule_problems(rel, data, body):
     folder = folder_rules(rel)
     data = {k: v for k, v in data.items() if k not in ('sweep', 'sweep-issues')}
     out += regeneration_unnamed(rel, data, body)
+    out += flavor_points(rel, data, body)
     out += old_affliction(rel, body)
     out += alignment_tags(data)
     out += spell_list(rel, body)
