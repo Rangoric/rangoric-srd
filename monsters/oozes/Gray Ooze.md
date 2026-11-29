@@ -17,8 +17,8 @@ special-attacks: "Acid, constrict (1d6+4 plus 1d6 acid)"
 special-qualities: "Blindsight 60 ft., ooze traits, transparent, immunity to cold and fire"
 defenses: "Fort 19, Ref 6, Will 6"
 abilities: "Str 16, Dex 1, Con 26, Int —, Wis 1, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +10"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Cold marshes and underground"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], transparent, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold and fire
 - **Defenses**: Fort 19, Ref 6, Will 6
 - **Abilities**: Str 16, Dex 1, Con 26, Int —, Wis 1, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
 - **Feats**: —
 - **Environment**: Cold marshes and underground
 - **Organization**: Solitary

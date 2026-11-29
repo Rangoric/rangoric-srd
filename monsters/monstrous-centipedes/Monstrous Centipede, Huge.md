@@ -18,7 +18,7 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., vermin traits"
 defenses: "Fort 16, Ref 14, Will 12"
 abilities: "Str 17, Dex 15, Con 12, Int —, Wis 10, Cha 2"
-skills: "Athletics +3 (+11 climbing), Perception +4, Stealth +11"
+skills: "Athletics +3 (+11 climbing), Perception +4, Stealth +7"
 skill-ranks: "Athletics 0, Perception 0, Stealth 6"
 feats: "—"
 environment: "Underground"
@@ -46,7 +46,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Darkvision 60 ft., vermin traits
 - **Defenses**: Fort 16, Ref 14, Will 12
 - **Abilities**: Str 17, Dex 15, Con 12, Int —, Wis 10, Cha 2
-- **Skills**: Athletics +3 (+11 climbing), Perception +4, Stealth +11
+- **Skills**: Athletics +3 (+11 climbing), Perception +4, Stealth +7
 - **Feats**: —
 - **Environment**: Underground
 - **Organization**: Solitary or colony (2–5)

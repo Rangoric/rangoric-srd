@@ -18,8 +18,8 @@ special-attacks: "Breath weapon (20-ft. cone, 3d6 cold damage, +3 vs Reflex; a m
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 5/adamantine, immunity to cold and magic, construct traits, vulnerability to fire"
 defenses: "Fort 12, Ref 11, Will 12"
 abilities: "Str 16, Dex 9, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +12"
+skill-ranks: "Athletics 6"
 feats: "—"
 environment: "Any cold"
 organization: "Solitary or gang (2–4)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold and magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Vulnerabilities|vulnerability to fire]]
 - **Defenses**: Fort 12, Ref 11, Will 12
 - **Abilities**: Str 16, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12
 - **Feats**: —
 - **Environment**: Any cold
 - **Organization**: Solitary or gang (2–4)

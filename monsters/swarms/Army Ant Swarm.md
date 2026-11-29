@@ -18,8 +18,8 @@ special-attacks: "Cling, consume, distraction (+5 vs Fortitude)"
 special-qualities: "Darkvision 60 ft., scent, swarm traits, immunity to weapon damage"
 defenses: "Fort 17, Ref 15, Will 13"
 abilities: "Str 1, Dex 15, Con 10, Int —, Wis 10, Cha 2"
-skills: "Athletics +10, Perception +4"
-skill-ranks: "Athletics 12, Perception 0"
+skills: "Athletics +13 (+17 climbing), Perception +4"
+skill-ranks: "Athletics 11, Perception 0"
 feats: "—"
 environment: "Any tropical"
 organization: "Solitary, pair, patrol (3–6 swarms), or legion (7–16 swarms)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to weapon damage
 - **Defenses**: Fort 17, Ref 15, Will 13
 - **Abilities**: Str 1, Dex 15, Con 10, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +13 (+17 climbing), [[rangoric-srd/skills/Perception|Perception]] +4
 - **Feats**: —
 - **Environment**: Any tropical
 - **Organization**: Solitary, pair, patrol (3–6 swarms), or legion (7–16 swarms)

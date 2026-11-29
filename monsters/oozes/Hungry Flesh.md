@@ -17,8 +17,8 @@ special-attacks: "Constrict (1d6+4 plus disease)"
 special-qualities: "Blindsight 60 ft., scent, regeneration 5 (acid or fire), amorphous, compression, monstrous growth, reactive regeneration, slime trail, ooze traits"
 defenses: "Fort 16, Ref 8, Will 6"
 abilities: "Str 16, Dex 5, Con 20, Int —, Wis 1, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +11 (+15 swimming)"
+skill-ranks: "Athletics 5"
 feats: "—"
 environment: "Any land or underground"
 organization: "Solitary or cluster (2–5)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid or fire), [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Monstrous Growth|monstrous growth]], [[rangoric-srd/monsters/abilities/Reactive Regeneration|reactive regeneration]], [[rangoric-srd/monsters/abilities/Slime Trail|slime trail]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]]
 - **Defenses**: Fort 16, Ref 8, Will 6
 - **Abilities**: Str 16, Dex 5, Con 20, Int —, Wis 1, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11 (+15 swimming)
 - **Feats**: —
 - **Environment**: Any land or underground
 - **Organization**: Solitary or cluster (2–5)

@@ -17,8 +17,8 @@ special-attacks: "Constrict (1d6+4), poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 17, Ref 11, Will 11"
 abilities: "Str 19, Dex 10, Con 16, Int —, Wis 10, Cha 2"
-skills: "Athletics +8, Perception +4, Stealth +0"
-skill-ranks: "Athletics 0, Perception 0, Stealth 0"
+skills: "Athletics +16, Perception +4, Stealth +0"
+skill-ranks: "Athletics 5, Perception 0, Stealth 0"
 feats: "—"
 environment: "Warm or temperate deserts, forests, plains, or underground"
 organization: "Solitary or colony (2–5)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 17, Ref 11, Will 11
 - **Abilities**: Str 19, Dex 10, Con 16, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0
 - **Feats**: —
 - **Environment**: Warm or temperate deserts, forests, plains, or underground
 - **Organization**: Solitary or colony (2–5)

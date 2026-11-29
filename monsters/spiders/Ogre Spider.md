@@ -17,8 +17,8 @@ special-attacks: "Web (+5 ranged, DC 16, hp 7), poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., compression, immunity to mind-affecting effects"
 defenses: "Fort 18, Ref 14, Will 13"
 abilities: "Str 21, Dex 15, Con 16, Int —, Wis 12, Cha 2"
-skills: "Athletics +29, Perception +5, Stealth –2"
-skill-ranks: "Athletics 5, Perception 0, Stealth 0"
+skills: "Athletics +21 (+29 climbing), Perception +5, Stealth –2"
+skill-ranks: "Athletics 7, Perception 0, Stealth 0"
 feats: "—"
 environment: "Temperate or cold hills or underground"
 organization: "Solitary or pair"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 18, Ref 14, Will 13
 - **Abilities**: Str 21, Dex 15, Con 16, Int —, Wis 12, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +29, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] –2
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +21 (+29 climbing), [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] –2
 - **Feats**: —
 - **Environment**: Temperate or cold hills or underground
 - **Organization**: Solitary or pair

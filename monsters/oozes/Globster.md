@@ -18,8 +18,8 @@ special-attacks: "Create spawn, constrict (2d6+9)"
 special-qualities: "Stench (+8 vs Fortitude, 10 rounds), decompose, water dependency, immunity to acid and bludgeoning and piercing damage, ooze traits, resistance to cold 10 and electricity 10"
 defenses: "Fort 17, Ref 7, Will 7"
 abilities: "Str 22, Dex 1, Con 20, Int —, Wis 1, Cha 1"
-skills: "Athletics +14"
-skill-ranks: "Athletics 5"
+skills: "Athletics +15 (+19 swimming)"
+skill-ranks: "Athletics 6"
 feats: "—"
 environment: "Any oceans or coastlines"
 organization: "Solitary, pair, or beaching (3–8)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Stench|Stench]] (+8 vs Fortitude, 10 rounds), [[rangoric-srd/monsters/abilities/Decompose|decompose]], [[rangoric-srd/monsters/abilities/Water Dependency|water dependency]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid and bludgeoning and piercing damage, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10 and electricity 10
 - **Defenses**: Fort 17, Ref 7, Will 7
 - **Abilities**: Str 22, Dex 1, Con 20, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +14
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15 (+19 swimming)
 - **Feats**: —
 - **Environment**: Any oceans or coastlines
 - **Organization**: Solitary, pair, or beaching (3–8)

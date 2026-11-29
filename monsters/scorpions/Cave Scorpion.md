@@ -17,8 +17,8 @@ special-attacks: "Rend (2 claws, 2d4), poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 14, Ref 11, Will 11"
 abilities: "Str 11, Dex 10, Con 13, Int —, Wis 10, Cha 2"
-skills: "Athletics +8, Perception +4, Stealth +0 (+12 in caves)"
-skill-ranks: "Athletics 5, Perception 0, Stealth 0"
+skills: "Athletics +6 (+10 climbing), Perception +4, Stealth +0 (+12 in caves)"
+skill-ranks: "Athletics 3, Perception 0, Stealth 0"
 feats: "—"
 environment: "Any underground"
 organization: "Solitary, pair, or swarm (3–12)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 14, Ref 11, Will 11
 - **Abilities**: Str 11, Dex 10, Con 13, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+12 in caves)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+12 in caves)
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, or swarm (3–12)

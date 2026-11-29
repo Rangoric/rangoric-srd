@@ -17,8 +17,8 @@ special-attacks: "Destructive strike, trample (6d10+19, +28 vs Reflex)"
 special-qualities: "Darkvision 60 ft., low-light vision, fast healing 10, indestructible, damage reduction 15/epic, immunity to magic, construct traits"
 defenses: "Fort 20, Ref 19, Will 20"
 abilities: "Str 36, Dex 9, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +46"
+skill-ranks: "Athletics 30"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, [[rangoric-srd/monsters/abilities/Indestructible|indestructible]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/epic, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 20, Ref 19, Will 20
 - **Abilities**: Str 36, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +46
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

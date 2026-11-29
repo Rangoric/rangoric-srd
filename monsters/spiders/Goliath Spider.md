@@ -17,8 +17,8 @@ special-attacks: "Poison, poisoned web (+13 ranged, DC 23, 14 hp), trample (4d8+
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 25, Ref 15, Will 14"
 abilities: "Str 41, Dex 13, Con 22, Int —, Wis 10, Cha 2"
-skills: "Athletics +23, Perception +4, Stealth –7 (+1 in forests)"
-skill-ranks: "Athletics 0, Perception 0, Stealth 0"
+skills: "Athletics +32 (+36 climbing), Perception +4, Stealth –7 (+1 in forests)"
+skill-ranks: "Athletics 14, Perception 0, Stealth 0"
 feats: "—"
 environment: "Any forests or swamps"
 organization: "Solitary, pair, or colony (3–6)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 25, Ref 15, Will 14
 - **Abilities**: Str 41, Dex 13, Con 22, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +23, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –7 (+1 in forests)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +32 (+36 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –7 (+1 in forests)
 - **Feats**: —
 - **Environment**: Any forests or swamps
 - **Organization**: Solitary, pair, or colony (3–6)

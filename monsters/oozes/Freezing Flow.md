@@ -18,7 +18,7 @@ special-attacks: "Constrict (2d4+6 plus 1d6 cold), jagged slam, numbing touch"
 special-qualities: "Blindsense 60 ft., crystalline, immunity to cold, ooze traits, vulnerable to fire"
 defenses: "Fort 16, Ref 13, Will 6"
 abilities: "Str 18, Dex 16, Con 20, Int —, Wis 1, Cha 1"
-skills: "Athletics +12"
+skills: "Athletics +12 (+16 swimming)"
 skill-ranks: "Athletics 5"
 feats: "—"
 environment: "Any cold"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 ft., [[rangoric-srd/monsters/abilities/Crystalline|crystalline]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], vulnerable to fire
 - **Defenses**: Fort 16, Ref 13, Will 6
 - **Abilities**: Str 18, Dex 16, Con 20, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12 (+16 swimming)
 - **Feats**: —
 - **Environment**: Any cold
 - **Organization**: Solitary

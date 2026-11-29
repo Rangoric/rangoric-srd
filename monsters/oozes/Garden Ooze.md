@@ -17,8 +17,8 @@ special-attacks: "Acid, stink"
 special-qualities: "Blindsight 60 ft., ooze traits, camouflage, immunity to acid"
 defenses: "Fort 13, Ref 14, Will 6"
 abilities: "Str 11, Dex 16, Con 15, Int —, Wis 1, Cha 2"
-skills: "Athletics +8"
-skill-ranks: "Athletics 5"
+skills: "Athletics +6 (+10 climbing)"
+skill-ranks: "Athletics 3"
 feats: "—"
 environment: "Temperate forests, marshes, and urban"
 organization: "Solitary, pair, or patch (3–5)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Camouflage|camouflage]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to [[rangoric-srd/monsters/abilities/Acid (Garden Ooze)|acid]]
 - **Defenses**: Fort 13, Ref 14, Will 6
 - **Abilities**: Str 11, Dex 16, Con 15, Int —, Wis 1, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 climbing)
 - **Feats**: —
 - **Environment**: Temperate forests, marshes, and urban
 - **Organization**: Solitary, pair, or patch (3–5)

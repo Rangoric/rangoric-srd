@@ -17,8 +17,8 @@ special-attacks: "Disease"
 special-qualities: "Darkvision 60 ft., low-light vision, junk repair, discorporate, damage reduction 5/adamantine, immunity to magic, construct traits"
 defenses: "Fort 11, Ref 10, Will 11"
 abilities: "Str 18, Dex 9, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +11"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–6)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Junk Repair|junk repair]], [[rangoric-srd/monsters/abilities/Discorporate|discorporate]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 11, Ref 10, Will 11
 - **Abilities**: Str 18, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–6)

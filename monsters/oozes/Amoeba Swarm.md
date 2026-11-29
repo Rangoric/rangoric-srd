@@ -18,8 +18,8 @@ special-attacks: "Distraction (+1 vs Fortitude)"
 special-qualities: "Blindsight 30 ft., ooze and swarm traits, amphibious, immunity to weapon damage"
 defenses: "Fort 10, Ref 5, Will 5"
 abilities: "Str 1, Dex 1, Con 10, Int —, Wis 1, Cha 1"
-skills: "Athletics +3"
-skill-ranks: "Athletics 5"
+skills: "Athletics +0 (+4 climbing)"
+skill-ranks: "Athletics 2"
 feats: "—"
 environment: "Any land or underground"
 organization: "Solitary or colony (2–5)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 30 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze]] and [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to weapon damage
 - **Defenses**: Fort 10, Ref 5, Will 5
 - **Abilities**: Str 1, Dex 1, Con 10, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +3
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +0 (+4 climbing)
 - **Feats**: —
 - **Environment**: Any land or underground
 - **Organization**: Solitary or colony (2–5)

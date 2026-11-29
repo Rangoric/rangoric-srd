@@ -17,8 +17,8 @@ special-attacks: "Constrict (2d6+4 plus 2d6 acid), corrosion"
 special-qualities: "Blindsight 60 ft., split, ooze traits, suction"
 defenses: "Fort 19, Ref 8, Will 8"
 abilities: "Str 16, Dex 1, Con 22, Int —, Wis 1, Cha 1"
-skills: "Athletics +11"
-skill-ranks: "Athletics 5"
+skills: "Athletics +16 (+20 climbing)"
+skill-ranks: "Athletics 10"
 feats: "—"
 environment: "Any underground"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Split|split]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], suction
 - **Defenses**: Fort 19, Ref 8, Will 8
 - **Abilities**: Str 16, Dex 1, Con 22, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +16 (+20 climbing)
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Solitary

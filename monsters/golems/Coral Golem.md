@@ -17,8 +17,8 @@ special-attacks: "Bleed (1d6)"
 special-qualities: "Darkvision 60 ft., low-light vision, aquatic reconstruction, powerful blows (slam), damage reduction 10/adamantine, immunity to magic, construct traits"
 defenses: "Fort 14, Ref 14, Will 14"
 abilities: "Str 24, Dex 11, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +22"
+skill-ranks: "Athletics 12"
 feats: "Improved Critical (claw)"
 environment: "Warm oceans or coastlines"
 organization: "Solitary or gang (2–5)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Aquatic Reconstruction|aquatic reconstruction]], powerful blows (slam), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 14, Ref 14, Will 14
 - **Abilities**: Str 24, Dex 11, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +22
 - **Feats**: [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw)
 - **Environment**: Warm oceans or coastlines
 - **Organization**: Solitary or gang (2–5)

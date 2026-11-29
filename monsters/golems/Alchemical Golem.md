@@ -17,8 +17,8 @@ special-attacks: "Alchemy, bombs, splash"
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 10/adamantine or bludgeoning, immunity to magic, construct traits"
 defenses: "Fort 14, Ref 18, Will 14"
 abilities: "Str 27, Dex 18, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +23"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Any"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine or bludgeoning, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 14, Ref 18, Will 14
 - **Abilities**: Str 27, Dex 18, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +23
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

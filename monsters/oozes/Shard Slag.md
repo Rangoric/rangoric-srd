@@ -18,8 +18,8 @@ special-attacks: "Excruciating burn (+6 vs Fortitude), molten form, slag blades"
 special-qualities: "Blindsight 60 ft., tremorsense 60 ft., molten form (5 ft., 1d6 fire damage), no breath, damage reduction 5/magic, immunity to acid, electricity and fire, ooze traits, vulnerable to cold and water"
 defenses: "Fort 20, Ref 12, Will 9"
 abilities: "Str 22, Dex 6, Con 23, Int —, Wis 1, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +21"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Any volcanoes or underground"
 organization: "Solitary"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Molten Form|molten form]] (5 ft., 1d6 fire damage), [[rangoric-srd/monsters/abilities/No Breath|no breath]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/magic, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, electricity and fire, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], vulnerable to cold and [[rangoric-srd/monsters/abilities/Vulnerable to Water|water]]
 - **Defenses**: Fort 20, Ref 12, Will 9
 - **Abilities**: Str 22, Dex 6, Con 23, Int —, Wis 1, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +21
 - **Feats**: —
 - **Environment**: Any volcanoes or underground
 - **Organization**: Solitary

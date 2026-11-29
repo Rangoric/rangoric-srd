@@ -17,8 +17,8 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 13, Ref 12, Will 10"
 abilities: "Str 9, Dex 15, Con 12, Int —, Wis 10, Cha 2"
-skills: "Athletics +10, Perception +4, Stealth +10"
-skill-ranks: "Athletics 8, Perception 0, Stealth 0"
+skills: "Athletics +2 (+10 climbing), Perception +4, Stealth +10"
+skill-ranks: "Athletics 0, Perception 0, Stealth 1"
 feats: "Weapon Finesse"
 environment: "Temperate or warm forest or underground"
 organization: "Solitary, pair, or colony (3–6)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 13, Ref 12, Will 10
 - **Abilities**: Str 9, Dex 15, Con 12, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +2 (+10 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate or warm forest or underground
 - **Organization**: Solitary, pair, or colony (3–6)

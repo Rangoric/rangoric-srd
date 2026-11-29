@@ -17,8 +17,8 @@ special-attacks: "Engulf, paralysis"
 special-qualities: "Blindsight 60 ft., transparent, immunity to electricity, ooze traits"
 defenses: "Fort 19, Ref 6, Will 6"
 abilities: "Str 10, Dex 1, Con 26, Int —, Wis 1, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +7"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., transparent, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to electricity, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]]
 - **Defenses**: Fort 19, Ref 6, Will 6
 - **Abilities**: Str 10, Dex 1, Con 26, Int —, Wis 1, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +7
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

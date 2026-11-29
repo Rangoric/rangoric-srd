@@ -17,8 +17,8 @@ special-attacks: "Plague carrier, disease"
 special-qualities: "Blindsense 10 ft., darkvision 60 ft., low-light vision, foul stench (+2 vs Fortitude, 1 round), damage reduction 5/bludgeoning or slashing, immunity to magic, construct traits"
 defenses: "Fort 11, Ref 12, Will 11"
 abilities: "Str 17, Dex 12, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +10"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any land"
 organization: "Solitary or gang (2–4)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 10 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Foul Stench|foul stench]] (+2 vs Fortitude, 1 round), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/bludgeoning or slashing, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 11, Ref 12, Will 11
 - **Abilities**: Str 17, Dex 12, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary or gang (2–4)

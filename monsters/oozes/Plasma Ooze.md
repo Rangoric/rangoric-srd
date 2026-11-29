@@ -17,8 +17,8 @@ special-attacks: "Constrict (4d6+19 plus 4d6 electricity and 4d6 fire), engulf (
 special-qualities: "Blindsight 60 ft., magnetic pulse (30 ft., DC 27), split (slashing or sonic, 46 hp), no breath, damage reduction 15/-, immunity to acid, electricity, fire and bludgeoning and piercing damage, ooze traits, resistance to cold 30"
 defenses: "Fort 24, Ref 17, Will 12"
 abilities: "Str 36, Dex 11, Con 24, Int —, Wis 1, Cha 1"
-skills: "Acrobatics +2"
-skill-ranks: "Acrobatics 5"
+skills: "Acrobatics +26"
+skill-ranks: "Acrobatics 21"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Magnetic Pulse|magnetic pulse]] (30 ft., DC 27), [[rangoric-srd/monsters/abilities/Split|split]] (slashing or sonic, 46 hp), [[rangoric-srd/monsters/abilities/No Breath|no breath]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/-, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, electricity, fire and bludgeoning and piercing damage, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 30
 - **Defenses**: Fort 24, Ref 17, Will 12
 - **Abilities**: Str 36, Dex 11, Con 24, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +26
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

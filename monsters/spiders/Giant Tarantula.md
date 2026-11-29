@@ -17,8 +17,8 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., barbed hairs, immunity to mind-affecting effects"
 defenses: "Fort 24, Ref 14, Will 13"
 abilities: "Str 35, Dex 13, Con 24, Int —, Wis 10, Cha 2"
-skills: "Athletics +28, Perception +4, Stealth –7 (–3 in webs)"
-skill-ranks: "Athletics 13, Perception 1, Stealth 1"
+skills: "Athletics +29 (+33 climbing), Perception +4, Stealth –7 (–3 in webs)"
+skill-ranks: "Athletics 10, Perception 0, Stealth 0"
 feats: "—"
 environment: "Any forests"
 organization: "Solitary, pair, or colony (3–8)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Barbed Hairs|barbed hairs]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 24, Ref 14, Will 13
 - **Abilities**: Str 35, Dex 13, Con 24, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +28, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –7 (–3 in webs)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +29 (+33 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –7 (–3 in webs)
 - **Feats**: —
 - **Environment**: Any forests
 - **Organization**: Solitary, pair, or colony (3–8)

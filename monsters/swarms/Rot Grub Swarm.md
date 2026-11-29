@@ -18,8 +18,8 @@ special-attacks: "Distraction (+9 vs Fortitude), infestation"
 special-qualities: "Blindsense 30 ft., swarm traits, immunity to mind-affecting effects and weapon damage"
 defenses: "Fort 21, Ref 15, Will 13"
 abilities: "Str 1, Dex 15, Con 18, Int —, Wis 10, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +8"
+skill-ranks: "Athletics 10"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects and weapon damage
 - **Defenses**: Fort 21, Ref 15, Will 13
 - **Abilities**: Str 1, Dex 15, Con 18, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary

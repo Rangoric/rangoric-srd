@@ -18,8 +18,8 @@ special-attacks: "Blood drain (1d4 Con), cling, distraction (+11 vs Fortitude), 
 special-qualities: "Darkvision 60 ft., scent, swarm traits, immunity to mind-affecting effects and weapon damage"
 defenses: "Fort 23, Ref 17, Will 15"
 abilities: "Str 1, Dex 14, Con 16, Int —, Wis 11, Cha 1"
-skills: "Athletics +10"
-skill-ranks: "Athletics 12"
+skills: "Athletics +18 (+22 climbing)"
+skill-ranks: "Athletics 16"
 feats: "—"
 environment: "Temperate forests"
 organization: "Solitary, pair, or colony (3–6)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects and weapon damage
 - **Defenses**: Fort 23, Ref 17, Will 15
 - **Abilities**: Str 1, Dex 14, Con 16, Int —, Wis 11, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +18 (+22 climbing)
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Solitary, pair, or colony (3–6)

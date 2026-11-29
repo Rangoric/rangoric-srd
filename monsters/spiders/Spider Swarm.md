@@ -18,8 +18,8 @@ special-attacks: "Distraction (+1 vs Fortitude), poison"
 special-qualities: "Darkvision 60 ft., tremorsense 30 ft, swarm traits, immunity to mind-affecting effects and weapon damage"
 defenses: "Fort 13, Ref 13, Will 10"
 abilities: "Str 1, Dex 17, Con 10, Int —, Wis 10, Cha 2"
-skills: "Athletics +11, Perception +4"
-skill-ranks: "Athletics 13, Perception 0"
+skills: "Athletics +4 (+11 climbing), Perception +4"
+skill-ranks: "Athletics 2, Perception 0"
 feats: "—"
 environment: "Any"
 organization: "Solitary, pair, tangle (3–6 swarms), or colony (11–20 swarms)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 30 ft, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects and weapon damage
 - **Defenses**: Fort 13, Ref 13, Will 10
 - **Abilities**: Str 1, Dex 17, Con 10, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +4 (+11 climbing), [[rangoric-srd/skills/Perception|Perception]] +4
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary, pair, tangle (3–6 swarms), or colony (11–20 swarms)

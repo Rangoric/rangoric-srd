@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., damage reduction 5/bludgeoning, immunity to cold, undead traits"
 defenses: "Fort 10, Ref 12, Will 12"
 abilities: "Str 15, Dex 14, Con —, Int —, Wis 10, Cha 10"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +6"
+skill-ranks: "Athletics 1"
 feats: "Improved Initiative"
 environment: "Any"
 organization: "Any"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/bludgeoning, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
 - **Defenses**: Fort 10, Ref 12, Will 12
 - **Abilities**: Str 15, Dex 14, Con —, Int —, Wis 10, Cha 10
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any
 - **Organization**: Any
