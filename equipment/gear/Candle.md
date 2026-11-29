@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/gear]
 
 # Candle
 
-A candle dimly illuminates a 5-foot radius and burns for 1 hour.
+A candle increases the light level in a 5-foot radius by one step (darkness becomes dim light and dim light becomes normal light). A candle cannot increase the light level above normal light. A candle burns for 1 hour.
 
 Price 1 cp; Weight —.

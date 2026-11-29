@@ -89,6 +89,11 @@
 - Run-together links: no two links touch ("]][[") in a changed note's text, outside code and comments (Other
   Overview Bases, OB 1, 2026-11-28; RUN_TOGETHER): "[[X|Monstrous]][[X|Humanoid]]" is one link, and two links side
   by side are parted by a word, a comma or a slash. The Changelog is exempt.
+- Light levels: light comes in four levels, bright, normal, dim light and darkness (Light Levels, LL 2,
+  2026-11-29; Vision and Light in rules/Carrying, Movement, and Exploration), so no note but unearthed-arcana/
+  and the notes exempt from Note rules says 3.5's "shadowy illumination", "shadowy light", "clearly
+  illuminat...", "clear illumination", "dim illumination", "dimly illuminat...", "bright illumination" or
+  "clearly lit" (OLD_LIGHT). Plain description ("a dimly lit dimension") doesn't match.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -621,6 +626,18 @@ def old_affliction(rel, body):
             for m in OLD_AFFLICTION.finditer(text)]
 
 
+OLD_LIGHT = re.compile(r'shadowy (?:illumination|light)|clear(?:ly)? illuminat\w*|clear illumination'
+                       r'|dim illumination|dimly illuminat\w*|bright illumination|clearly lit', re.I)
+
+
+def old_light(rel, body):
+    """3.5's light terms in a note (Light Levels, LL 2): Vision and Light's four levels replaced them.
+    unearthed-arcana/, kept as printed, may have them."""
+    if rel.startswith('unearthed-arcana/'):
+        return []
+    return [f"3.5's light term (use Vision and Light's levels): {m.group(0)}" for m in OLD_LIGHT.finditer(body)]
+
+
 RACE_PERKS = re.compile(r'^Perks:\s*$', re.M)
 
 
@@ -947,6 +964,7 @@ def rule_problems(rel, data, body):
     out += flavor_points(rel, data, body)
     out += mindless(rel, data)
     out += old_affliction(rel, body)
+    out += old_light(rel, body)
     out += alignment_tags(data)
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)

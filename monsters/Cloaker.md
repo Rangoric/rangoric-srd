@@ -84,4 +84,4 @@ _Unnerve_: Anyone within a 60-foot spread automatically takes a –2 penalty on 
 
 Cloakers are immune to these sonic, mind-affecting attacks. A creature the cloaker's fear, nausea, or unnerve moan misses cannot be affected by that same moan effect from that cloaker for 24 hours. Every attack bonus of a cloaker's moan is +5. Attack bonuses are Charisma-based.
 
-**Shadow Shift (Su)**: When in dim illumination, a cloaker can manipulate shadows as a free action to create one of three effects: blur (lasts 1d4 rounds, self only), mirror image (CL 6th), or silent image (+5 vs Will, CL 6th, attack bonus is Charisma-based).
+**Shadow Shift (Su)**: When in dim light, a cloaker can manipulate shadows as a free action to create one of three effects: blur (lasts 1d4 rounds, self only), mirror image (CL 6th), or silent image (+5 vs Will, CL 6th, attack bonus is Charisma-based).

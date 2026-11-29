@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/gear]
 
 # Lantern, Bullseye
 
-A bullseye lantern provides clear illumination in a 60-foot cone and shadowy illumination in a 120-foot cone. It burns for 6 hours on a pint of oil. You can carry a bullseye lantern in one hand.
+A bullseye lantern provides normal light in a 60-foot cone and increases the light level by one step in the area beyond that, out to a 120-foot cone (darkness becomes dim light and dim light becomes normal light). A bullseye lantern does not increase the light level in normal light or bright light. It burns for 6 hours on a pint of oil. You can carry a bullseye lantern in one hand.
 
 Price 12 gp; Weight 3 lb.

@@ -80,7 +80,7 @@ Breath weapons come in two basic shapes, line and cone, whose areas vary with th
 
 **Blindsense (Ex)**: Dragons can pinpoint creatures within a distance of 60 feet. Opponents the dragon can’t actually see still have total concealment against the dragon.
 
-**Keen Senses (Ex)**: A dragon sees four times as well a human in shadowy illumination and twice as well in normal light. It also has darkvision out to 120 feet.
+**Keen Senses (Ex)**: A dragon sees four times as well as a human in dim light and twice as well in normal light. It also has darkvision out to 120 feet.
 
 **Skills**: All dragons have skill points equal to (6 + Int modifier, minimum 1) x Hit Dice. Their class skills are those of the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|dragon type]]. [[rangoric-srd/skills/Imitation|Imitation]] is a class skill for bronze, gold and silver dragons. Each variety description lists the skills its dragons typically take at each age.
 
