@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 14, Will 20 (+2 vs. illusions)
 - **Abilities**: Str 6, Dex 14, Con 12, Int 12, Wis 14, Cha 18
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +8, [[rangoric-srd/skills/Deception|Deception]] +12, [[rangoric-srd/skills/Emulation|Emulation]] +11, [[rangoric-srd/skills/Mysticism|Mysticism]] +8, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +10
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Greater Spell Focus|Greater Spell Focus]] (illusion), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (illusion)
 - **Environment**: Temperate hills
 - **Organization**: Solitary, or with other gnomes (see [[rangoric-srd/monsters/gnomes/Gnome|Gnome]])

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 13, Will 13
 - **Abilities**: Str 8, Dex 13, Con 11, Int 8, Wis 13, Cha 8
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]]
 - **Environment**: Any underground
 - **Organization**: Solitary, band (2–8), or tribe (9–20 plus 1 chieftain of 2nd–4th level and 2–6 giant vermin)

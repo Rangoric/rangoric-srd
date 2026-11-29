@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 10, Will 10
 - **Abilities**: Str 15, Dex 10, Con 13, Int 8, Wis 11, Cha 8
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +2
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Warm plains or desert
 - **Organization**: Solitary, pair, hunting party (2–5 gnolls and 1–2 hyenas), band (10–100 adults plus 50% noncombatant children, 1 sergeant of 3rd level per 20 adults, 1 leader of 4th–6th level, and 5–8 hyenas), or tribe (20–200 plus 1 sergeant of 3rd level per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th–8th level, 7–12 hyenas, and 4–7 hyaenodons)

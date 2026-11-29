@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 26, Ref 15, Will 17
 - **Abilities**: Str 24, Dex 13, Con 21, Int 8, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +14, [[rangoric-srd/skills/Perception|Perception]] +10
+- **Unassigned Flavor Skill Points**: 10
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Disarm Partner|Disarm Partner]], [[rangoric-srd/feats/Improved Disarm Partner|Improved Disarm Partner]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Snapping Flank|Snapping Flank]], [[rangoric-srd/feats/Snapping Jaws|Snapping Jaws]], [[rangoric-srd/feats/Step Up|Step Up]]
 - **Environment**: Warm plains or desert
 - **Organization**: Solitary, or with other gnolls (see [[rangoric-srd/monsters/gnolls/Gnoll|Gnoll]])

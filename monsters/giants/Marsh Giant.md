@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 17, Will 18
 - **Abilities**: Str 27, Dex 17, Con 19, Int 8, Wis 15, Cha 12
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +5 (+13 in swamps)
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Temperate marshes
 - **Organization**: Solitary, gang (2–6), or tribe (7–22, plus 20% noncombatants plus 1 cleric or witch leader of 4th–8th level, 1–3 barbarian or fighter champions of 2nd–5th level, 2–12 merrows, 10–20 boggards, and 6–12 giant frogs)

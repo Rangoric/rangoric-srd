@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 18, Ref 18, Will 23
 - **Abilities**: Str 20, Dex 18, Con —, Int 15, Wis 14, Cha 18
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +16, [[rangoric-srd/skills/Intimidation|Intimidation]] +19, [[rangoric-srd/skills/Mysticism|Mysticism]] +17, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Persuasion|Persuasion]] +19, [[rangoric-srd/skills/Stealth|Stealth]] +18
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Extra Rage|Extra Rage]], [[rangoric-srd/feats/Greater Trip|Greater Trip]], [[rangoric-srd/feats/Improved Natural Armor|Improved Natural Armor]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Any land
 - **Organization**: Solitary, or with other ghouls (see [[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]])

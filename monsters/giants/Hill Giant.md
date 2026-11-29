@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 21, Ref 12, Will 13
 - **Abilities**: Str 25, Dex 8, Con 19, Int 6, Wis 10, Cha 7
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 10
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] (greatclub), [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greatclub)
 - **Environment**: Temperate hills
 - **Organization**: Solitary, gang (2–5), band (6–8), raiding party (9–12 plus 1d4 dire wolves), tribe (13–30 plus 35% noncombatants plus 1 barbarian or fighter chief of 4th–6th level, 11–16 dire wolves, 1–4 ogres, and 13–20 orc slaves), or hunting/raiding party (6–9 plus 2–4 dire wolves)

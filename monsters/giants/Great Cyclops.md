@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 16, Will 24
 - **Abilities**: Str 36, Dex 13, Con 25, Int 7, Wis 14, Cha 8
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +22
+- **Unassigned Flavor Skill Points**: 17
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Sickening Critical|Sickening Critical]]
 - **Environment**: Any temperate or tropical
 - **Organization**: Solitary, colony (2–5), or tribe (6–14)

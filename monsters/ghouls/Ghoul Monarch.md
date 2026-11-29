@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 22, Will 24
 - **Abilities**: Str 13, Dex 22, Con —, Int 15, Wis 16, Cha 22
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +23, [[rangoric-srd/skills/Mysticism|Mysticism]] +19, [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +28
+- **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Old as Dust|Old as Dust]], [[rangoric-srd/feats/Quicken Spell|Quicken Spell]], [[rangoric-srd/feats/Sleeper|Sleeper]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Warren Digger|Warren Digger]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any land
 - **Organization**: Solitary, or with other ghouls (see [[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]])

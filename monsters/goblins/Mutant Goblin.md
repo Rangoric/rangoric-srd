@@ -18,8 +18,8 @@ special-attacks: "Breath weapon (20-ft. line, 3d4 acid damage, +4 vs Reflex; a m
 special-qualities: "Darkvision 60 ft., fast healing 1, trap sense +1, uncanny dodge, fast movement, mutations (breath weapon, claws, fast healing, wings)"
 defenses: "Fort 17, Ref 14, Will 14 (+2 vs. magic)"
 abilities: "Str 21, Dex 17, Con 18, Int 8, Wis 12, Cha 6"
-skills: "Acrobatics –4, Animal Handling +6, Athletics +10, Intimidation +4, Perception +7, Stealth +13"
-skill-ranks: "Acrobatics 0, Animal Handling 0, Athletics 2, Intimidation 3, Perception 3, Stealth 2"
+skills: "Acrobatics –4, Animal Handling +12, Athletics +10, Intimidation +4, Perception +7, Stealth +13"
+skill-ranks: "Acrobatics 0, Animal Handling 3, Athletics 2, Intimidation 3, Perception 3, Stealth 2"
 feats: "Improved Initiative, Power Attack"
 environment: "Temperate forest and plains (usually coastal regions)"
 organization: "Solitary, or with other goblins (see Goblin)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 1, [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +1, [[rangoric-srd/classes/Barbarian#^barbarian-uncanny-dodge|uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/monsters/goblins/Mutant Goblin#Creating a Mutant Goblin|mutations]] ([[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]], claws, fast healing, wings)
 - **Defenses**: Fort 17, Ref 14, Will 14 (+2 vs. magic)
 - **Abilities**: Str 21, Dex 17, Con 18, Int 8, Wis 12, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –4, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –4, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +13
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate forest and plains (usually coastal regions)
 - **Organization**: Solitary, or with other goblins (see [[rangoric-srd/monsters/goblins/Goblin|Goblin]])

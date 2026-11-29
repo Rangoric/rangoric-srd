@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 16, Will 12
 - **Abilities**: Str 13, Dex 15, Con 14, Int 10, Wis 10, Cha 8
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +6, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +4, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4 (+5 tracking), [[rangoric-srd/skills/Medicine|Medicine]] +4, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +12 (+14 underground)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any underground
 - **Organization**: Solitary, company (2–4), squad (5–20 plus 1 leader of 3rd–6th level and 2 sergeants of 3rd level), or band (30–50 plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, 3 captains of 7th level, and 2–5 Medium earth elementals)

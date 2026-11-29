@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Abilities**: Str 17, Dex 17, Con —, Int 13, Wis 14, Cha 16
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Unspent Skill Points**: 4
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, gang (2–4), or pack (2–4 plus 7–12 ghouls)

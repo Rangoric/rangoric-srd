@@ -18,8 +18,8 @@ special-attacks: "Rock throwing (120 ft.), spell-like abilities"
 special-qualities: "Low-light vision, tremorsense 30 ft., rock catching, earth attunement, resistance to acid 10 and fire 10"
 defenses: "Fort 19, Ref 17, Will 21"
 abilities: "Str 26, Dex 13, Con 21, Int 13, Wis 14, Cha 12"
-skills: "Animal Handling +11, Athletics +18, Fieldcraft +12, Nature +11, Perception +15, Persuasion +8, Society +5"
-skill-ranks: "Animal Handling 7, Athletics 7, Fieldcraft 7, Nature 7, Perception 10, Persuasion 4, Society 1"
+skills: "Animal Handling +18, Athletics +18, Fieldcraft +12, Nature +11, Perception +15, Persuasion +8, Society +5"
+skill-ranks: "Animal Handling 14, Athletics 7, Fieldcraft 7, Nature 7, Perception 10, Persuasion 4, Society 1"
 feats: "Improved Initiative, Lightning Reflexes, Martial Weapon Proficiency (greatclub), Power Attack, Skill Focus (Athletics), Skill Focus (Perception), Weapon Focus (rock)"
 environment: "Temperate or warm deserts or plains"
 organization: "Solitary, pair or family (3–5 plus 2–3 non–combatants)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 30 ft., [[rangoric-srd/monsters/abilities/Rock Catching|rock catching]], [[rangoric-srd/monsters/abilities/Earth Attunement|earth attunement]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10 and fire 10
 - **Defenses**: Fort 19, Ref 17, Will 21
 - **Abilities**: Str 26, Dex 13, Con 21, Int 13, Wis 14, Cha 12
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +12, [[rangoric-srd/skills/Nature|Nature]] +11, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Society|Society]] +5
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +18, [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +12, [[rangoric-srd/skills/Nature|Nature]] +11, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Society|Society]] +5
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] (greatclub), [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Athletics), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (rock)
 - **Environment**: Temperate or warm deserts or plains
 - **Organization**: Solitary, pair or family (3–5 plus 2–3 non–combatants)

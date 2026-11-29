@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 13, Will 14
 - **Abilities**: Str 3, Dex 13, Con 11, Int 10, Wis 14, Cha 6
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +2, [[rangoric-srd/skills/Background|Background]] (trapmaking) +4, [[rangoric-srd/skills/Deception|Deception]] +2, [[rangoric-srd/skills/Engineering|Engineering]] +2, [[rangoric-srd/skills/Perception|Perception]] +6 (+2 Listening), [[rangoric-srd/skills/Stealth|Stealth]] +17
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Warm hills
 - **Organization**: Solitary, pair, mob (3–12), or infestation (13–20 with 1–3 druids of 1st–3rd level, 1 fighter leader of 2nd–4th level, 2–8 trained stirges, and 2–5 trained baboons)

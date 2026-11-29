@@ -17,8 +17,8 @@ special-attacks: "Channel negative energy (+7 vs Will, 4d6), disease (+5 vs Fort
 special-qualities: "Darkvision 60 ft., aura of cowardice (10 ft.), channel resistance +2, cruelties (fatigued, staggered), fiendish boon (fiendish dire boar servant), touch of corruption 7/day (3d6), immunity to disease, undead traits"
 defenses: "Fort 23, Ref 19, Will 25"
 abilities: "Str 20, Dex 17, Con —, Int 13, Wis 16, Cha 18"
-skills: "Animal Handling +12, Deception +11, Intimidation +16, Perception +15"
-skill-ranks: "Animal Handling 6, Deception 4, Intimidation 9, Perception 9"
+skills: "Animal Handling +15, Deception +11, Intimidation +16, Perception +15"
+skill-ranks: "Animal Handling 9, Deception 4, Intimidation 9, Perception 9"
 feats: "Cleave, Improved Critical (greataxe), Power Attack, Toughness, Weapon Focus (greataxe)"
 environment: "Any land"
 organization: "Solitary, or with other ghouls (see Ghoul)"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Antipaladin#^antipaladin-aura-of-cowardice|aura of cowardice]] (10 ft.), [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +2, [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelties]] ([[rangoric-srd/class-options/cruelties/Fatigued (Cruelty)|fatigued]], [[rangoric-srd/class-options/cruelties/Staggered (Cruelty)|staggered]]), [[rangoric-srd/classes/Antipaladin#^antipaladin-fiendish-boon|fiendish boon]] (fiendish dire boar servant), [[rangoric-srd/classes/Antipaladin#^antipaladin-touch-of-corruption|touch of corruption]] 7/day (3d6), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
 - **Defenses**: Fort 23, Ref 19, Will 25
 - **Abilities**: Str 20, Dex 17, Con —, Int 13, Wis 16, Cha 18
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Perception|Perception]] +15
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Perception|Perception]] +15
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (greataxe), [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greataxe)
 - **Environment**: Any land
 - **Organization**: Solitary, or with other ghouls (see [[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]])
