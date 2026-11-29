@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 19, Ref 21, Will 15
 - **Abilities**: Str 26, Dex 17, Con 21, Int 13, Wis 12, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+16 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +17, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Perception|Perception]] +9
+- **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (scimitar), [[rangoric-srd/feats/Improved Two-Weapon Fighting|Improved Two-Weapon Fighting]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (scimitar)
 - **Environment**: Warm desert
 - **Organization**: Solitary, gang (2–4), band (5–8), raiding party (9–12 plus 1 fighter of 1st–3rd level), or tribe (10–30 plus 35% noncombatants, 1–3 clerics of 2nd–4th level, 2–4 fighters of 1st–3rd level, and 1 fighter sheik of 4th–6th level, 50% chance of 10–20 human slaves)

@@ -51,6 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 10, Will 9
 - **Abilities**: Str 11, Dex 11, Con 14, Int 10, Wis 9, Cha 10
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (light crossbow)
 - **Environment**: Temperate hills (Forest gnomes: Temperate forests)
 - **Organization**: Company (2–4), squad (11–20 plus 1 leader of 3rd–6th level and 2 3rd-level lieutenants), or band (30–50 plus 1 3rd-level sergeant per 20 adults, 5 5th-level lieutenants, 3 7th-level captains, and 2–5 dire badgers)

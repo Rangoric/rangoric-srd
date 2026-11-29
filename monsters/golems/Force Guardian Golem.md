@@ -52,6 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 18, Will 17
 - **Abilities**: Str 20, Dex 14, Con —, Int 6, Wis 12, Cha 1
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +9
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any
 - **Organization**: Solitary or gang (2–4)

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 16, Will 14
 - **Abilities**: Str 3, Dex 19, Con 11, Int 14, Wis 14, Cha 15
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (trapmaking) +10, [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Emulation|Emulation]] +6, [[rangoric-srd/skills/Engineering|Engineering]] +9, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +8, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any underground or urban
 - **Organization**: Solitary, pair, mob (3–12), or infestation (13–20 with 1–3 sorcerers of 1st–3rd level, 1 rogue leader of 2nd–4th level, 2–8 trained stirges, 2–5 trained darkmantles, and 1–2 trained dire bats)

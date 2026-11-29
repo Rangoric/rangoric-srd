@@ -18,8 +18,8 @@ special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, 
 special-qualities: "Low-light vision, aura of courage (10 ft.), defensive training (+4 dodge bonus to AC vs. giants), aura, code of conduct, lay on hands (2d6, 6/day), mercy (fatigued), immunity to disease and fear"
 defenses: "Fort 21, Ref 17, Will 18 (+2 vs. illusions)"
 abilities: "Str 12, Dex 12, Con 15, Int 10, Wis 8, Cha 18"
-skills: "Animal Handling +8, Perception +5, Persuasion +8, Stealth +6"
-skill-ranks: "Animal Handling 1, Perception 3, Persuasion 1, Stealth 1"
+skills: "Animal Handling +11, Perception +5, Persuasion +8, Stealth +6"
+skill-ranks: "Animal Handling 4, Perception 3, Persuasion 1, Stealth 1"
 feats: "Point Blank Shot, Weapon Focus (longbow)"
 environment: "Temperate hills"
 organization: "Solitary, or with other gnomes (see Gnome)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|aura of courage]] (10 ft.), [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Paladin|aura]], [[rangoric-srd/classes/Paladin#^paladin-code-of-conudct|code of conduct]], [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (2d6, 6/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercy]] (fatigued), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and fear
 - **Defenses**: Fort 21, Ref 17, Will 18 (+2 vs. illusions)
 - **Abilities**: Str 12, Dex 12, Con 15, Int 10, Wis 8, Cha 18
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +6
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +6
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longbow)
 - **Environment**: Temperate hills
 - **Organization**: Solitary, or with other gnomes (see [[rangoric-srd/monsters/gnomes/Gnome|Gnome]])

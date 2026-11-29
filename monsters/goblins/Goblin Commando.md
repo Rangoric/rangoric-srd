@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., bravery +1, armor training 1"
 defenses: "Fort 14, Ref 15, Will 10 (+1 vs. fear)"
 abilities: "Str 13, Dex 18, Con 13, Int 10, Wis 8, Cha 10"
-skills: "Animal Handling +4, Intimidation +6, Perception +2, Stealth +11"
-skill-ranks: "Animal Handling 0, Intimidation 3, Perception 3, Stealth 0"
+skills: "Animal Handling +10, Intimidation +6, Perception +2, Stealth +11"
+skill-ranks: "Animal Handling 3, Intimidation 3, Perception 3, Stealth 0"
 feats: "Combat Reflexes, Improved Initiative, Power Attack, Weapon Focus (horsechopper)"
 environment: "Temperate forest and plains (usually coastal regions)"
 organization: "Solitary, or with other goblins (see Goblin)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1
 - **Defenses**: Fort 14, Ref 15, Will 10 (+1 vs. fear)
 - **Abilities**: Str 13, Dex 18, Con 13, Int 10, Wis 8, Cha 10
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +11
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (horsechopper)
 - **Environment**: Temperate forest and plains (usually coastal regions)
 - **Organization**: Solitary, or with other goblins (see [[rangoric-srd/monsters/goblins/Goblin|Goblin]])

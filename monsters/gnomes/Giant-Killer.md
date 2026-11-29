@@ -18,8 +18,8 @@ special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, 
 special-qualities: "Low-light vision, defensive training (+4 dodge bonus to AC vs. giants), evasion, favored terrain (mountain +2, underground +4), hunter's bond (companions), quarry, swift tracker, track +5, wild empathy +11, woodland stride, immunity to poison, resistance to fire 20"
 defenses: "Fort 22, Ref 20, Will 16 (+2 vs. illusions)"
 abilities: "Str 14, Dex 14, Con 18, Int 10, Wis 14, Cha 10"
-skills: "Acrobatics +17, Athletics +8 (+4 jumping), Dungeoneering +5, Fieldcraft +16, Linguistics +1, Nature +8, Perception +18, Society +8, Stealth +19"
-skill-ranks: "Acrobatics 12, Athletics 3, Dungeoneering 2, Fieldcraft 11, Linguistics 1, Nature 5, Perception 13, Society 5, Stealth 10"
+skills: "Acrobatics +17, Athletics +8 (+4 jumping), Dungeoneering +5, Fieldcraft +16, Linguistics +11, Nature +8, Perception +18, Society +8, Stealth +19"
+skill-ranks: "Acrobatics 12, Athletics 3, Dungeoneering 2, Fieldcraft 11, Linguistics 11, Nature 5, Perception 13, Society 5, Stealth 10"
 feats: "Dodge, Double Slice, Endurance, Improved Critical (gnome hooked hammer), Lunge, Mobility, Power Attack, Track, Two-Weapon Fighting, Two-Weapon Rend, Vital Strike"
 environment: "Temperate hills"
 organization: "Solitary, or with other gnomes (see Gnome)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Ranger#^ranger-evasion|evasion]], [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (mountain +2, underground +4), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (companions), [[rangoric-srd/classes/Ranger#^ranger-quarry|quarry]], [[rangoric-srd/classes/Ranger#^ranger-swift-tracker|swift tracker]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +5, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +11, [[rangoric-srd/classes/Ranger#^ranger-woodland-stride|woodland stride]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 20
 - **Defenses**: Fort 22, Ref 20, Will 16 (+2 vs. illusions)
 - **Abilities**: Str 14, Dex 14, Con 18, Int 10, Wis 14, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+4 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +16, [[rangoric-srd/skills/Linguistics|Linguistics]] +1, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Society|Society]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+4 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +16, [[rangoric-srd/skills/Linguistics|Linguistics]] +11, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Society|Society]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Double Slice|Double Slice]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (gnome hooked hammer), [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]], [[rangoric-srd/feats/Two-Weapon Rend|Two-Weapon Rend]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Temperate hills
 - **Organization**: Solitary, or with other gnomes (see [[rangoric-srd/monsters/gnomes/Gnome|Gnome]])
@@ -61,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 A giant-killer is a [[rangoric-srd/monsters/gnomes/Gnome|gnome]] with 11 levels of [[rangoric-srd/classes/Ranger|ranger]]. The giant-killer is trained to kill monsters many times her size, using speed, specialized weapons, and time honored techniques to bring down even the most daunting foes.
 
-A giant-killer speaks Common, Giant, and Gnome.
+A giant-killer speaks Common, Giant, Gnome, Goblin, Aklo, Dwarven, Catfolk, Undercommon, Shadow, Celestial, Adlet, Fae, and Kasatha.
 
 ### Combat
 

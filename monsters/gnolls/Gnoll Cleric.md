@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 23, Ref 13, Will 23
 - **Abilities**: Str 18, Dex 8, Con 14, Int 8, Wis 16, Cha 14
 - **Skills**: [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +8
+- **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Extra Channel|Extra Channel]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Selective Channeling|Selective Channeling]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (falchion)
 - **Environment**: Warm plains or desert
 - **Organization**: Solitary, or with other gnolls (see [[rangoric-srd/monsters/gnolls/Gnoll|Gnoll]])

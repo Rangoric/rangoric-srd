@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 15, Will 14
 - **Abilities**: Str 6, Dex 15, Con 14, Int 11, Wis 12, Cha 13
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Engineering|Engineering]] +8, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +18 (+14 when moving)
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any urban
 - **Organization**: Solitary, pair, congregation (3–12), or infestation (13–20 plus 1–3 sorcerers of 1st–3rd level, 1 rogue leader of 2nd–4th level, 2–14 trained dire rats, 2–5 trained venomous snakes, and 1–3 rat swarms)

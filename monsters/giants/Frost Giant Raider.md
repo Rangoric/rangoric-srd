@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 32, Ref 15, Will 20
 - **Abilities**: Str 39, Dex 11, Con 28, Int 10, Wis 16, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +32, [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Stealth|Stealth]] –5 (-1 in snow)
+- **Unassigned Flavor Skill Points**: 16
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Shatter Defenses|Shatter Defenses]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greataxe)
 - **Environment**: Cold mountains
 - **Organization**: Solitary, or with other frost giants (see [[rangoric-srd/monsters/giants/Frost Giant|Frost Giant]])

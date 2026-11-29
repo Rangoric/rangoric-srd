@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 20, Ref 13, Will 12 (+1 vs. fear)
 - **Abilities**: Str 20, Dex 12, Con 15, Int 6, Wis 10, Cha 12
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +16
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (whip), [[rangoric-srd/feats/Improved Whip Mastery|Improved Whip Mastery]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (whip), [[rangoric-srd/feats/Whip Mastery|Whip Mastery]]
 - **Environment**: Warm plains or desert
 - **Organization**: Solitary, or with other gnolls (see [[rangoric-srd/monsters/gnolls/Gnoll|Gnoll]])

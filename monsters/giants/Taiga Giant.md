@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 25, Ref 19, Will 20
 - **Abilities**: Str 31, Dex 14, Con 22, Int 12, Wis 17, Cha 15
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +22, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +6 (+12 in undergrowth), [[rangoric-srd/skills/Theology|Theology]] +11
+- **Unassigned Flavor Skill Points**: 15
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Shot on the Run|Shot on the Run]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Fieldcraft, Perception)
 - **Environment**: Cold mountains or forests
 - **Organization**: Solitary, warband (2–7), or tribe (20–50 plus 30% noncombatants, 1 druid or oracle of 3rd–5th level, 2–4 barbarian or ranger hunters of 3rd–5th level, 1 chieftain barbarian or fighter of 4th–7th level, 2–6 dire bears, 2–6 dire tigers, and 8–12 stone giants)

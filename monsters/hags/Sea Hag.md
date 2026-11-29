@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 17, Will 15
 - **Abilities**: Str 19, Dex 16, Con 18, Int 12, Wis 13, Cha 15
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Deception|Deception]] +9, [[rangoric-srd/skills/Knowledge|Knowledge]] (any one) +5, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception, Perception)
 - **Environment**: Any aquatic
 - **Organization**: Solitary, coven (3 hags of any kind), or covey (3 hags of any kind plus 1–8 ogres and 1–4 evil giants)

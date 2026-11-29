@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 13, Will 13
 - **Abilities**: Str 6, Dex 13, Con 14, Int 12, Wis 13, Cha 11
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Background|Background]] (trapmaking) +5, [[rangoric-srd/skills/Engineering|Engineering]] +9, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +13 (+17 in metal or stony areas, +9 when moving)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Engineering), [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any underground or urban
 - **Organization**: Solitary, pair, mob (3–12), or infestation (13–20 with 1–3 sorcerers of 1st–3rd level, 1 rogue leader of 2nd–4th level, 2–14 trained dire rats, 2–5 trained venomous snakes, and 1–3 rat swarms)

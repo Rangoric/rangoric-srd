@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 12, Ref 12, Will 15
 - **Abilities**: Str 18, Dex 15, Con —, Int 2, Wis 14, Cha 14
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any land
 - **Organization**: Solitary, guard (2–4 plus 2–4 ghouls), or pack (4–6 plus 2–4 ghouls)

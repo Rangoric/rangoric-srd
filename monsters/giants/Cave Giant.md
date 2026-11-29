@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 19, Ref 13, Will 13
 - **Abilities**: Str 23, Dex 10, Con 17, Int 6, Wis 10, Cha 7
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (battleaxe)
 - **Environment**: Any underground
 - **Organization**: Solitary, gang (2–5), band (6–8 plus 1–2 monitor lizards), raiding party (9–12 plus 1–4 monitor lizards), or tribe (13–20 plus 30% noncombatants, plus 1 barbarian, fighter, or ranger chief of 3rd–5th level; 2–9 monitor lizards; 1–4 giant frilled lizards; and 10–15 dwarf, orc, or troglodyte slaves)

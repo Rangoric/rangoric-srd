@@ -51,6 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 35, Ref 23, Will 23
 - **Abilities**: Str 32, Dex 12, Con 22, Int 10, Wis 12, Cha 18
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +29, [[rangoric-srd/skills/Athletics|Athletics]] +25, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +5, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Unassigned Flavor Skill Points**: 22
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quick Draw|Quick Draw]]
 - **Environment**: Cold mountains
 - **Organization**: Solitary or with tribe
