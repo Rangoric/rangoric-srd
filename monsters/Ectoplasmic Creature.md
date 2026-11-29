@@ -17,8 +17,8 @@ special-attacks: "Horrifying ooze, spell-like abilities"
 special-qualities: "Darkvision 60 ft., phase lurch, damage reduction 5/slashing, undead traits"
 defenses: "Fort 10, Ref 10, Will 12"
 abilities: "Str 16, Dex 11, Con —, Int —, Wis 10, Cha 12"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +7"
+skill-ranks: "Athletics 1"
 feats: "Toughness"
 environment: "Any"
 organization: "Solitary, pair, or haunt (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/Ectoplasmic Creature#^phase-lurch|phase lurch]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/slashing, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
 - **Defenses**: Fort 10, Ref 10, Will 12
 - **Abilities**: Str 16, Dex 11, Con —, Int —, Wis 10, Cha 12
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +7
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or haunt (3–6)

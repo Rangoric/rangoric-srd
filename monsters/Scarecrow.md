@@ -17,8 +17,8 @@ special-attacks: "Fascinating gaze"
 special-qualities: "Darkvision 60 ft., low-light vision, freeze, immunity to cold, construct traits, vulnerability to fire"
 defenses: "Fort 11, Ref 11, Will 11"
 abilities: "Str 16, Dex 10, Con —, Int —, Wis 11, Cha 14"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +11"
+skill-ranks: "Athletics 5"
 feats: "—"
 environment: "Any land"
 organization: "Solitary, pair, or gang (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Freeze|freeze]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerability to fire
 - **Defenses**: Fort 11, Ref 11, Will 11
 - **Abilities**: Str 16, Dex 10, Con —, Int —, Wis 11, Cha 14
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or gang (3–6)

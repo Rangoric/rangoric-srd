@@ -17,8 +17,8 @@ special-attacks: "Regurgitate"
 special-qualities: "Darkvision 60 ft., immunity to disease and mind-affecting effects"
 defenses: "Fort 15, Ref 9, Will 7"
 abilities: "Str 10, Dex 8, Con 16, Int —, Wis 5, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +4"
+skill-ranks: "Athletics 1"
 feats: "—"
 environment: "Any temperate or tropical"
 organization: "Solitary or swarm (2–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and mind-affecting effects
 - **Defenses**: Fort 15, Ref 9, Will 7
 - **Abilities**: Str 10, Dex 8, Con 16, Int —, Wis 5, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +4
 - **Feats**: —
 - **Environment**: Any temperate or tropical
 - **Organization**: Solitary or swarm (2–12)

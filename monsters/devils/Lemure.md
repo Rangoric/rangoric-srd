@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., see in darkness, damage reduction 5/good or silver, immunity to fire, mind-affecting effects and poison, resistance to acid 10 and cold 10"
 defenses: "Fort 14, Ref 13, Will 10"
 abilities: "Str 11, Dex 10, Con 12, Int —, Wis 11, Cha 5"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +5"
+skill-ranks: "Athletics 2"
 feats: "—"
 environment: "A lawful evil-aligned plane"
 organization: "Solitary, pair, gang (3–5), swarm (6–17), or mob (10–40 or more)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/See in Darkness|see in darkness]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/good or silver, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire, mind-affecting effects and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10 and cold 10
 - **Defenses**: Fort 14, Ref 13, Will 10
 - **Abilities**: Str 11, Dex 10, Con 12, Int —, Wis 11, Cha 5
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +5
 - **Feats**: —
 - **Environment**: A lawful evil-aligned plane
 - **Organization**: Solitary, pair, gang (3–5), swarm (6–17), or mob (10–40 or more)

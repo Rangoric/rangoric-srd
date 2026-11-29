@@ -17,8 +17,8 @@ special-attacks: "Swallow whole (no damage [see below], AC 18, 40 hp), trample (
 special-qualities: "Darkvision 60 ft., low-light vision, conductive, damage reduction 5/adamantine, immunity to fire, construct traits"
 defenses: "Fort 14, Ref 13, Will 15"
 abilities: "Str 26, Dex 8, Con —, Int —, Wis 12, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +25"
+skill-ranks: "Athletics 14"
 feats: "—"
 environment: "Any"
 organization: "Solitary or prison (2–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Conductive|conductive]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 14, Ref 13, Will 15
 - **Abilities**: Str 26, Dex 8, Con —, Int —, Wis 12, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +25
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or prison (2–12)

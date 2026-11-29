@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Low-light vision, luminescence, immunity to mind-affecting effects"
 defenses: "Fort 12, Ref 10, Will 10"
 abilities: "Str 10, Dex 11, Con 11, Int —, Wis 10, Cha 7"
-skills: "Acrobatics –2"
-skill-ranks: "Acrobatics 0"
+skills: "Acrobatics –2, Athletics +4"
+skill-ranks: "Acrobatics 0, Athletics 1"
 feats: "—"
 environment: "Any"
 organization: "Solitary, cluster (2–6), or colony (7–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], luminescence, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 12, Ref 10, Will 10
 - **Abilities**: Str 10, Dex 11, Con 11, Int —, Wis 10, Cha 7
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –2
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –2, [[rangoric-srd/skills/Athletics|Athletics]] +4
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary, cluster (2–6), or colony (7–12)

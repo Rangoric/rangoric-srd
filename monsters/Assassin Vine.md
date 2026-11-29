@@ -17,8 +17,8 @@ special-attacks: "Constrict (1d8+7), entangle"
 special-qualities: "Blindsight 30 ft., low-light vision, camouflage, immunity to electricity, plant traits, resistance to cold 10 and fire 10"
 defenses: "Fort 17, Ref 11, Will 12"
 abilities: "Str 20, Dex 10, Con 16, Int —, Wis 13, Cha 9"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +12"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Temperate forests"
 organization: "Solitary, pair, or patch (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 30 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], camouflage, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to electricity, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10 and fire 10
 - **Defenses**: Fort 17, Ref 11, Will 12
 - **Abilities**: Str 20, Dex 10, Con 16, Int —, Wis 13, Cha 9
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Solitary, pair, or patch (3–6)

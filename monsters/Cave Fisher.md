@@ -17,8 +17,8 @@ special-attacks: "Pull (filament, 10 feet)"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 16, Ref 12, Will 11"
 abilities: "Str 17, Dex 12, Con 17, Int —, Wis 10, Cha 4"
-skills: "Athletics +11"
-skill-ranks: "Athletics 5"
+skills: "Athletics +9 (+13 climbing)"
+skill-ranks: "Athletics 3"
 feats: "—"
 environment: "Any underground"
 organization: "Solitary, pair, or tangle (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 16, Ref 12, Will 11
 - **Abilities**: Str 17, Dex 12, Con 17, Int —, Wis 10, Cha 4
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9 (+13 climbing)
 - **Feats**: —
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, or tangle (3–6)

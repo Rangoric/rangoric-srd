@@ -17,8 +17,8 @@ special-attacks: "Bleed 2, magic weapon, rest eternal, spell-like abilities"
 special-qualities: "Darkvision 60 ft., low-light vision, fast healing 2, guardian domains (Death, Repose), damage reduction 5/adamantine, construct traits, spell resistance 16, faith bound"
 defenses: "Fort 12, Ref 14, Will 13"
 abilities: "Str 16, Dex 15, Con —, Int —, Wis 12, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +12"
+skill-ranks: "Athletics 6"
 feats: "—"
 environment: "Any land"
 organization: "Solitary, band (2–4), or assembly (5–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 2, guardian domains (Death, Repose), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 16, [[rangoric-srd/monsters/abilities/Faith Bound|faith bound]]
 - **Defenses**: Fort 12, Ref 14, Will 13
 - **Abilities**: Str 16, Dex 15, Con —, Int —, Wis 12, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary, band (2–4), or assembly (5–12)

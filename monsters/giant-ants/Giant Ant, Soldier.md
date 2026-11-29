@@ -18,7 +18,7 @@ special-attacks: "Improved grab, acid sting"
 special-qualities: "Scent, vermin traits"
 defenses: "Fort 14, Ref 10, Will 11"
 abilities: "Str 14, Dex 10, Con 13, Int —, Wis 13, Cha 11"
-skills: "Athletics +7 (+15 climbing)"
+skills: "Athletics +7 (+11 climbing)"
 skill-ranks: "Athletics 2"
 feats: "TrackB"
 environment: "Temperate plains"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Scent, vermin traits
 - **Defenses**: Fort 14, Ref 10, Will 11
 - **Abilities**: Str 14, Dex 10, Con 13, Int —, Wis 13, Cha 11
-- **Skills**: Athletics +7 (+15 climbing)
+- **Skills**: Athletics +7 (+11 climbing)
 - **Feats**: TrackB
 - **Environment**: Temperate plains
 - **Organization**: Solitary or gang (2–4)

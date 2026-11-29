@@ -17,8 +17,8 @@ special-attacks: "Sand trap"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 19, Ref 12, Will 12"
 abilities: "Str 20, Dex 11, Con 17, Int —, Wis 11, Cha 10"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +16"
+skill-ranks: "Athletics 8"
 feats: "—"
 environment: "Warm deserts"
 organization: "Solitary or nest (2–4)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 19, Ref 12, Will 12
 - **Abilities**: Str 20, Dex 11, Con 17, Int —, Wis 11, Cha 10
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +16
 - **Feats**: —
 - **Environment**: Warm deserts
 - **Organization**: Solitary or nest (2–4)

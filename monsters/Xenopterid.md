@@ -17,8 +17,8 @@ special-attacks: "Blood drain (1d2 Constitution), poison"
 special-qualities: "Darkvision 60 ft., lifesense, ferocity, entangling slime, immunity to mind-affecting effects"
 defenses: "Fort 21, Ref 16, Will 14"
 abilities: "Str 20, Dex 17, Con 19, Int —, Wis 12, Cha 7"
-skills: "Acrobatics –5, Athletics +13, Imitation +6 (+14 when disguised as a humanoid), Stealth +11"
-skill-ranks: "Acrobatics 0, Athletics 5, Imitation 0, Stealth 0"
+skills: "Acrobatics –5, Athletics +19 (+23 climbing), Imitation +6 (+14 when disguised as a humanoid), Stealth +11"
+skill-ranks: "Acrobatics 0, Athletics 11, Imitation 0, Stealth 0"
 feats: "Improved Critical (claw)"
 environment: "Any land or underground"
 organization: "Solitary, pair, or hive (3–30)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Lifesense|lifesense]], [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/monsters/abilities/Entangling Slime|entangling slime]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 21, Ref 16, Will 14
 - **Abilities**: Str 20, Dex 17, Con 19, Int —, Wis 12, Cha 7
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –5, [[rangoric-srd/skills/Athletics|Athletics]] +13, [[rangoric-srd/skills/Imitation|Imitation]] +6 (+14 when disguised as a humanoid), [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –5, [[rangoric-srd/skills/Athletics|Athletics]] +19 (+23 climbing), [[rangoric-srd/skills/Imitation|Imitation]] +6 (+14 when disguised as a humanoid), [[rangoric-srd/skills/Stealth|Stealth]] +11
 - **Feats**: [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw)
 - **Environment**: Any land or underground
 - **Organization**: Solitary, pair, or hive (3–30)

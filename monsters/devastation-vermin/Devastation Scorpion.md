@@ -18,7 +18,7 @@ special-attacks: "Improved grab, squeeze, poison"
 special-qualities: "Darkvision 300 ft., SR 50, DR 15/-"
 defenses: "Fort 87, Ref 64, Will 52"
 abilities: "Str 38, Dex 35, Con 32, Int -, Wis 10, Cha 2"
-skills: "Athletics +153 (+181 jumping), Perception +8, Stealth +4"
+skills: "Athletics +149 (+177 jumping), Perception +8, Stealth +4"
 skill-ranks: "Athletics 128, Perception 0, Stealth 0"
 environment: "Any land"
 organization: "Solitary or cluster (2-5)"
@@ -46,7 +46,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: Darkvision 300 ft., [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 50, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 15/-
 - **Defenses**: Fort 87, Ref 64, Will 52
 - **Abilities**: Str 38, Dex 35, Con 32, Int -, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +153 (+181 jumping), [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +4
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +149 (+177 jumping), [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +4
 - **Climate/Terrain**: Any land
 - **Organization**: Solitary or cluster (2-5)
 - **Challenge Rating**: 42

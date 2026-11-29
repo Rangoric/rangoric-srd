@@ -17,8 +17,8 @@ special-attacks: "Bleed (2d4), blood drain (1d2 Constitution), disease"
 special-qualities: "Darkvision 60 ft., scent, immunity to mind-affecting effects"
 defenses: "Fort 19, Ref 19, Will 13"
 abilities: "Str 18, Dex 25, Con 17, Int —, Wis 13, Cha 6"
-skills: "Acrobatics +11, Perception +9"
-skill-ranks: "Acrobatics 1, Perception 5"
+skills: "Acrobatics +22, Perception +9"
+skill-ranks: "Acrobatics 8, Perception 0"
 feats: "—"
 environment: "Temperate or tropical swamps"
 organization: "Solitary, pair, or swarm (3–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 19, Ref 19, Will 13
 - **Abilities**: Str 18, Dex 25, Con 17, Int —, Wis 13, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Perception|Perception]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +22, [[rangoric-srd/skills/Perception|Perception]] +9
 - **Feats**: —
 - **Environment**: Temperate or tropical swamps
 - **Organization**: Solitary, pair, or swarm (3–12)

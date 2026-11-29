@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., low-light vision, fast healing 2, repair clockwork, swift reactions, winding, construct traits, vulnerable to electricity"
 defenses: "Fort 10, Ref 14, Will 10"
 abilities: "Str 19, Dex 14, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +9"
+skill-ranks: "Athletics 2"
 feats: "Improved Initiative, Lightning Reflexes"
 environment: "Any"
 organization: "Solitary, team (2–4), or squadron (5–10)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 2, [[rangoric-srd/monsters/abilities/Repair Clockwork|repair clockwork]], swift reactions, winding, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerable to electricity
 - **Defenses**: Fort 10, Ref 14, Will 10
 - **Abilities**: Str 19, Dex 14, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any
 - **Organization**: Solitary, team (2–4), or squadron (5–10)

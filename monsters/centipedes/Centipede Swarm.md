@@ -18,8 +18,8 @@ special-attacks: "Distraction (+3 vs Fortitude), poison"
 special-qualities: "Darkvision 60 ft., tremorsense 30 ft, swarm traits, immunity to weapon damage"
 defenses: "Fort 15, Ref 17, Will 13"
 abilities: "Str 1, Dex 19, Con 8, Int —, Wis 10, Cha 2"
-skills: "Athletics +12, Perception +4"
-skill-ranks: "Athletics 14, Perception 0"
+skills: "Athletics +11 (+15 climbing), Perception +4"
+skill-ranks: "Athletics 9, Perception 0"
 feats: "Weapon Finesse"
 environment: "Temperate or warm forest or underground"
 organization: "Solitary, pair, tangle (3–6 swarms), or colony (7–12 swarms)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 30 ft, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to weapon damage
 - **Defenses**: Fort 15, Ref 17, Will 13
 - **Abilities**: Str 1, Dex 19, Con 8, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11 (+15 climbing), [[rangoric-srd/skills/Perception|Perception]] +4
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate or warm forest or underground
 - **Organization**: Solitary, pair, tangle (3–6 swarms), or colony (7–12 swarms)

@@ -18,8 +18,8 @@ special-attacks: "Self-destruction, trample (3d6+25, +31 vs Reflex)"
 special-qualities: "Darkvision 60 ft., low-light vision, swift reactions, winding, damage reduction 15/adamantine, construct traits, vulnerable to electricity"
 defenses: "Fort 19, Ref 26, Will 19"
 abilities: "Str 45, Dex 20, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +48"
+skill-ranks: "Athletics 28"
 feats: "Improved Initiative, Lightning Reflexes"
 environment: "Any"
 organization: "Solitary, pair, or siege (3–6)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], swift reactions, winding, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/adamantine, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerable to electricity
 - **Defenses**: Fort 19, Ref 26, Will 19
 - **Abilities**: Str 45, Dex 20, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +48
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or siege (3–6)

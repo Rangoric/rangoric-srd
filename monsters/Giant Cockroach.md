@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., hold breath, light sensitivity"
 defenses: "Fort 16, Ref 11, Will 10"
 abilities: "Str 11, Dex 12, Con 19, Int —, Wis 11, Cha 2"
-skills: "Acrobatics –1, Athletics +8, Perception +4, Stealth +9"
-skill-ranks: "Acrobatics 0, Athletics 5, Perception 0, Stealth 0"
+skills: "Acrobatics –1, Athletics +4 (+8 climbing), Perception +4, Stealth +9"
+skill-ranks: "Acrobatics 0, Athletics 1, Perception 0, Stealth 0"
 feats: "Diehard, Endurance"
 environment: "Any land"
 organization: "Solitary or intrusion (2–20)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 16, Ref 11, Will 10
 - **Abilities**: Str 11, Dex 12, Con 19, Int —, Wis 11, Cha 2
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –1, [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –1, [[rangoric-srd/skills/Athletics|Athletics]] +4 (+8 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +9
 - **Feats**: [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]]
 - **Environment**: Any land
 - **Organization**: Solitary or intrusion (2–20)

@@ -17,8 +17,8 @@ special-attacks: "Rend (2 claws, 1d3+1)"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 15, Ref 12, Will 10"
 abilities: "Str 12, Dex 15, Con 15, Int —, Wis 11, Cha 2"
-skills: "Athletics +9, Perception +4, Stealth +10"
-skill-ranks: "Athletics 5, Perception 0, Stealth 0"
+skills: "Athletics +6 (+10 climbing), Perception +4, Stealth +10"
+skill-ranks: "Athletics 2, Perception 0, Stealth 0"
 feats: "—"
 environment: "Warm deserts"
 organization: "Solitary, pair, or colony (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 15, Ref 12, Will 10
 - **Abilities**: Str 12, Dex 15, Con 15, Int —, Wis 11, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Feats**: —
 - **Environment**: Warm deserts
 - **Organization**: Solitary, pair, or colony (3–6)

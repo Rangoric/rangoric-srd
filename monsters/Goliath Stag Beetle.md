@@ -17,8 +17,8 @@ special-attacks: "Trample (3d8+16, +16 vs Reflex)"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 22, Ref 13, Will 13"
 abilities: "Str 32, Dex 10, Con 21, Int —, Wis 10, Cha 4"
-skills: "Acrobatics –8"
-skill-ranks: "Acrobatics 0"
+skills: "Acrobatics –8, Athletics +25"
+skill-ranks: "Acrobatics 0, Athletics 11"
 feats: "—"
 environment: "Warm forests or plains"
 organization: "Solitary, pair, or herd (3–8)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 22, Ref 13, Will 13
 - **Abilities**: Str 32, Dex 10, Con 21, Int —, Wis 10, Cha 4
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –8
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –8, [[rangoric-srd/skills/Athletics|Athletics]] +25
 - **Feats**: —
 - **Environment**: Warm forests or plains
 - **Organization**: Solitary, pair, or herd (3–8)

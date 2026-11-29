@@ -18,7 +18,7 @@ special-attacks: "Extending jaw"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 16, Ref 12, Will 12"
 abilities: "Str 15, Dex 13, Con 14, Int —, Wis 12, Cha 5"
-skills: "Athletics +10, Stealth +5 (+13 in shallow water)"
+skills: "Athletics +10 (+14 swimming), Stealth +5 (+13 in shallow water)"
 skill-ranks: "Athletics 5, Stealth 0"
 feats: "—"
 environment: "Temperate or warm water"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 16, Ref 12, Will 12
 - **Abilities**: Str 15, Dex 13, Con 14, Int —, Wis 12, Cha 5
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +5 (+13 in shallow water)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10 (+14 swimming), [[rangoric-srd/skills/Stealth|Stealth]] +5 (+13 in shallow water)
 - **Feats**: —
 - **Environment**: Temperate or warm water
 - **Organization**: Solitary, pair, or brood (3–8)

@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Blindsight 60 ft., malleable, damage reduction 10/slashing or piercing, immunity to acid and mind-affecting effects, susceptible to salt"
 defenses: "Fort 22, Ref 10, Will 14"
 abilities: "Str 27, Dex 2, Con 18, Int —, Wis 10, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +23"
+skill-ranks: "Athletics 12"
 feats: "—"
 environment: "Temperate and warm marshes and underground"
 organization: "Solitary"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., malleable, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/slashing or piercing, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid and mind-affecting effects, [[rangoric-srd/monsters/abilities/Susceptible to Salt|susceptible to salt]]
 - **Defenses**: Fort 22, Ref 10, Will 14
 - **Abilities**: Str 27, Dex 2, Con 18, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +23
 - **Feats**: —
 - **Environment**: Temperate and warm marshes and underground
 - **Organization**: Solitary

@@ -17,8 +17,8 @@ special-attacks: "Pounce, rake (2 claws +23, 1d6+10), swallow whole (suffocation
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 10/adamantine, construct traits, resistance to acid 10, cold 10, electricity 10 and fire 10, vulnerable to sonic"
 defenses: "Fort 14, Ref 16, Will 16"
 abilities: "Str 30, Dex 15, Con —, Int —, Wis 14, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +27"
+skill-ranks: "Athletics 14"
 feats: "—"
 environment: "Any"
 organization: "Solitary or pair"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10, cold 10, electricity 10 and fire 10, vulnerable to sonic
 - **Defenses**: Fort 14, Ref 16, Will 16
 - **Abilities**: Str 30, Dex 15, Con —, Int —, Wis 14, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +27
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary or pair

@@ -17,8 +17,8 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., compression, immunity to mind-affecting effects"
 defenses: "Fort 19, Ref 11, Will 11"
 abilities: "Str 25, Dex 11, Con 21, Int —, Wis 10, Cha 2"
-skills: "Athletics +15, Perception +4, Stealth +0"
-skill-ranks: "Athletics 5, Perception 0, Stealth 0"
+skills: "Athletics +14 (+18 climbing), Perception +4, Stealth +0"
+skill-ranks: "Athletics 4, Perception 0, Stealth 0"
 feats: "—"
 environment: "Temperate or warm forests or underground"
 organization: "Solitary, pair, or colony (3–6)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 19, Ref 11, Will 11
 - **Abilities**: Str 25, Dex 11, Con 21, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +15, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +14 (+18 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0
 - **Feats**: —
 - **Environment**: Temperate or warm forests or underground
 - **Organization**: Solitary, pair, or colony (3–6)

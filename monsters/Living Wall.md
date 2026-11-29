@@ -17,8 +17,8 @@ special-attacks: "Crushing push, push (slam, 5 ft.)"
 special-qualities: "Darkvision 60 ft., low-light vision, fast healing 1, fleshy link, damage reduction 5/slashing, construct traits, resistance to acid 5, cold 5 and fire 5"
 defenses: "Fort 11, Ref 7, Will 11"
 abilities: "Str 18, Dex 3, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +10"
+skill-ranks: "Athletics 3"
 feats: "Improved Bull Rush"
 environment: "Any ruins or underground"
 organization: "Solitary or pack (2–8)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 1, [[rangoric-srd/monsters/abilities/Fleshy Link|fleshy link]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/slashing, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 5, cold 5 and fire 5
 - **Defenses**: Fort 11, Ref 7, Will 11
 - **Abilities**: Str 18, Dex 3, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
 - **Feats**: [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]]
 - **Environment**: Any ruins or underground
 - **Organization**: Solitary or pack (2–8)

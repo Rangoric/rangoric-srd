@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft., water skating, immunity to mind-affecting effects"
 defenses: "Fort 15, Ref 12, Will 11"
 abilities: "Str 13, Dex 13, Con 14, Int —, Wis 10, Cha 2"
-skills: "Acrobatics –5, Athletics +5, Perception +4"
-skill-ranks: "Acrobatics 0, Athletics 0, Perception 0"
+skills: "Acrobatics –5, Athletics +11, Perception +4"
+skill-ranks: "Acrobatics 0, Athletics 3, Perception 0"
 feats: "—"
 environment: "Any water"
 organization: "Solitary or colony (2–9)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Water Skating|water skating]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 15, Ref 12, Will 11
 - **Abilities**: Str 13, Dex 13, Con 14, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –5, [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –5, [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +4
 - **Feats**: —
 - **Environment**: Any water
 - **Organization**: Solitary or colony (2–9)

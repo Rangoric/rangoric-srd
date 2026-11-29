@@ -17,8 +17,8 @@ special-attacks: "Gnaw, grab (Medium), poison"
 special-qualities: "Blindsense 30 ft., immunity to mind-affecting effects"
 defenses: "Fort 18, Ref 12, Will 11"
 abilities: "Str 14, Dex 12, Con 18, Int —, Wis 10, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +9"
+skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any"
 organization: "Solitary, pair, or nest (3–8)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 18, Ref 12, Will 11
 - **Abilities**: Str 14, Dex 12, Con 18, Int —, Wis 10, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary, pair, or nest (3–8)

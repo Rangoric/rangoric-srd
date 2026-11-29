@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., immunity to mind-affecting effects"
 defenses: "Fort 21, Ref 16, Will 13"
 abilities: "Str 24, Dex 16, Con 19, Int —, Wis 11, Cha 10"
-skills: "Acrobatics +3"
-skill-ranks: "Acrobatics 1"
+skills: "Acrobatics +3, Athletics +20"
+skill-ranks: "Acrobatics 0, Athletics 10"
 feats: "—"
 environment: "Warm deserts"
 organization: "Solitary or cloud (2–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 21, Ref 16, Will 13
 - **Abilities**: Str 24, Dex 16, Con 19, Int —, Wis 11, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +20
 - **Feats**: —
 - **Environment**: Warm deserts
 - **Organization**: Solitary or cloud (2–12)

@@ -18,8 +18,8 @@ special-attacks: "Confusing critical, poison"
 special-qualities: "Darkvision 120 ft., low-light vision, demon-souled, find master, guard, shield other, damage reduction 10/-, construct traits, resistance to acid 10, cold 10, electricity 10 and fire 10, spell resistance 24"
 defenses: "Fort 16, Ref 19, Will 20"
 abilities: "Str 28, Dex 17, Con —, Int —, Wis 19, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +30"
+skill-ranks: "Athletics 18"
 feats: "—"
 environment: "Any land"
 organization: "Solitary or pair"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Demon-Souled|demon-souled]], [[rangoric-srd/monsters/abilities/Find Master|find master]], [[rangoric-srd/monsters/abilities/Guard|guard]], [[rangoric-srd/monsters/abilities/Shield Other|shield other]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/-, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10, cold 10, electricity 10 and fire 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 24
 - **Defenses**: Fort 16, Ref 19, Will 20
 - **Abilities**: Str 28, Dex 17, Con —, Int —, Wis 19, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +30
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary or pair

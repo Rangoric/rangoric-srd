@@ -17,8 +17,8 @@ special-attacks: "Poison"
 special-qualities: "Darkvision 60 ft., low-light vision, find target, damage reduction 5/—, construct traits, spell resistance 13"
 defenses: "Fort 10, Ref 12, Will 10"
 abilities: "Str 12, Dex 15, Con —, Int —, Wis 11, Cha 1"
-skills: "Stealth +12"
-skill-ranks: "Stealth 0"
+skills: "Stealth +14"
+skill-ranks: "Stealth 1"
 feats: "—"
 environment: "Any"
 organization: "Solitary, pair, or nest (3–10)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], find target, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/—, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 13
 - **Defenses**: Fort 10, Ref 12, Will 10
 - **Abilities**: Str 12, Dex 15, Con —, Int —, Wis 11, Cha 1
-- **Skills**: [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Skills**: [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary, pair, or nest (3–10)

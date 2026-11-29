@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., Construction Points (additional movement [fly], extra attack [bite]), undead traits"
 defenses: "Fort 12, Ref 12, Will 14"
 abilities: "Str 15, Dex 13, Con —, Int —, Wis 10, Cha 13"
-skills: "Investigation +4"
-skill-ranks: ""
+skills: "Athletics +9, Investigation +4"
+skill-ranks: "Athletics 4, Investigation 0"
 feats: "Toughness"
 environment: "Any land or underground"
 organization: "Solitary, pair, or gang (3–6)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., Construction Points (additional movement \[fly\], extra attack \[bite\]), [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
 - **Defenses**: Fort 12, Ref 12, Will 14
 - **Abilities**: Str 15, Dex 13, Con —, Int —, Wis 10, Cha 13
-- **Skills**: [[rangoric-srd/skills/Investigation|Investigation]] +4
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Investigation|Investigation]] +4
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any land or underground
 - **Organization**: Solitary, pair, or gang (3–6)

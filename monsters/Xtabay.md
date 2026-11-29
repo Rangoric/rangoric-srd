@@ -17,8 +17,8 @@ special-attacks: "Devour, soporific pollen"
 special-qualities: "Low-light vision, tremorsense 30 ft., immunity to acid, plant traits"
 defenses: "Fort 16, Ref 11, Will 11"
 abilities: "Str 8, Dex 13, Con 19, Int —, Wis 12, Cha 11"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +3"
+skill-ranks: "Athletics 1"
 feats: "—"
 environment: "Any land"
 organization: "Solitary, pair, copse (3–5), or garden (6–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 30 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]]
 - **Defenses**: Fort 16, Ref 11, Will 11
 - **Abilities**: Str 8, Dex 13, Con 19, Int —, Wis 12, Cha 11
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +3
 - **Feats**: —
 - **Environment**: Any land
 - **Organization**: Solitary, pair, copse (3–5), or garden (6–12)

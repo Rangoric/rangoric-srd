@@ -17,8 +17,8 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., low-light vision, shatter weapons, statue, damage reduction 5/-, immunity to magic, construct traits"
 defenses: "Fort 11, Ref 10, Will 11"
 abilities: "Str 18, Dex 9, Con —, Int —, Wis 11, Cha 1"
-skills: "—"
-skill-ranks: ""
+skills: "Athletics +10"
+skill-ranks: "Athletics 3"
 feats: "—"
 environment: "Any"
 organization: "Solitary, pair, or colonnade (6–11)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Shatter Weapons|shatter weapons]], [[rangoric-srd/monsters/abilities/Statue|statue]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/-, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to magic, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 11, Ref 10, Will 11
 - **Abilities**: Str 18, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **Skills**: —
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary, pair, or colonnade (6–11)

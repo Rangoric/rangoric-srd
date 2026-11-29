@@ -17,8 +17,8 @@ special-attacks: "Blood drain (1 Constitution), disease"
 special-qualities: "Darkvision 60 ft., scent, immunity to mind-affecting effects"
 defenses: "Fort 15, Ref 10, Will 10"
 abilities: "Str 11, Dex 10, Con 15, Int —, Wis 11, Cha 2"
-skills: "Athletics +8, Stealth +8"
-skill-ranks: "Athletics 5, Stealth 0"
+skills: "Athletics +5 (+9 climbing), Stealth +8"
+skill-ranks: "Athletics 2, Stealth 0"
 feats: "—"
 environment: "Temperate forests"
 organization: "Solitary, pair, cluster (3–6), or nest (7–12)"
@@ -47,7 +47,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 15, Ref 10, Will 10
 - **Abilities**: Str 11, Dex 10, Con 15, Int —, Wis 11, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +8
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +5 (+9 climbing), [[rangoric-srd/skills/Stealth|Stealth]] +8
 - **Feats**: —
 - **Environment**: Temperate forests
 - **Organization**: Solitary, pair, cluster (3–6), or nest (7–12)

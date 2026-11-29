@@ -17,8 +17,8 @@ special-attacks: "Trample (6d6+24, +21 vs Reflex), poison"
 special-qualities: "Darkvision 60 ft., compression, immunity to mind-affecting effects"
 defenses: "Fort 26, Ref 13, Will 13"
 abilities: "Str 43, Dex 11, Con 29, Int —, Wis 10, Cha 2"
-skills: "Athletics +24, Perception +4, Stealth –8"
-skill-ranks: "Athletics 5, Perception 0, Stealth 0"
+skills: "Athletics +29 (+33 climbing), Perception +4, Stealth –8"
+skill-ranks: "Athletics 10, Perception 0, Stealth 0"
 feats: "—"
 environment: "Temperate or warm forests or underground"
 organization: "Solitary, pair, or colony (3–6)"
@@ -48,7 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to mind-affecting effects
 - **Defenses**: Fort 26, Ref 13, Will 13
 - **Abilities**: Str 43, Dex 11, Con 29, Int —, Wis 10, Cha 2
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +24, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –8
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +29 (+33 climbing), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] –8
 - **Feats**: —
 - **Environment**: Temperate or warm forests or underground
 - **Organization**: Solitary, pair, or colony (3–6)
