@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 14, Will 11
 - **Abilities**: Str 8, Dex 15, Con —, Int 10, Wis 12, Cha 7
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +12
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any
 - **Organization**: Solitary

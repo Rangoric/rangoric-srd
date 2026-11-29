@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 14, Will 13
 - **Abilities**: Str 15, Dex 11, Con 15, Int 8, Wis 10, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any land (Elemental Plane of Fire)
 - **Organization**: Solitary, gang (2–8), or squad (6–10)

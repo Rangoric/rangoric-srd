@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 22, Will 21
 - **Abilities**: Str 20, Dex 19, Con 17, Int 16, Wis 16, Cha 21
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Arcana|Arcana]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +13 (+17 jumping), [[rangoric-srd/skills/Deception|Deception]] +21, [[rangoric-srd/skills/Emulation|Emulation]] +21, [[rangoric-srd/skills/Imitation|Imitation]] +11, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Knowledge|Knowledge]] +15, [[rangoric-srd/skills/Mysticism|Mysticism]] +15, [[rangoric-srd/skills/Persuasion|Persuasion]] +11
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Double Slice|Double Slice]], [[rangoric-srd/feats/Extend Spell|Extend Spell]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (scimitar), [[rangoric-srd/feats/Improved Two-Weapon Fighting|Improved Two-Weapon Fighting]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (scimitar)
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or cult (3–6)

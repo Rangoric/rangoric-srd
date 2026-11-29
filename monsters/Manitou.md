@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 28, Ref 22, Will 27
 - **Abilities**: Str 34, Dex 23, Con 24, Int 19, Wis 22, Cha 25
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +22, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +28, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Medicine|Medicine]] +16, [[rangoric-srd/skills/Mysticism|Mysticism]] +14, [[rangoric-srd/skills/Nature|Nature]] +26, [[rangoric-srd/skills/Perception|Perception]] +34, [[rangoric-srd/skills/Persuasion|Persuasion]] +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +19, [[rangoric-srd/skills/Society|Society]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +17, [[rangoric-srd/skills/Theology|Theology]] +17
+- **Unassigned Flavor Skill Points**: 19
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)
 - **Environment**: Any plains or forests
 - **Organization**: Solitary

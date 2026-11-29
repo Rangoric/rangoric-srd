@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 16, Will 15
 - **Abilities**: Str 12, Dex 17, Con 13, Int 8, Wis 15, Cha 10
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Medicine|Medicine]] +5, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Nimble Moves|Nimble Moves]]
 - **Environment**: Any lake or river
 - **Organization**: Solitary, pair, or bale (3–6)

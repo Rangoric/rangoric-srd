@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 27, Ref 26, Will 32
 - **Abilities**: Str 41, Dex 16, Con 30, Int 11, Wis 24, Cha 21
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +34, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +32, [[rangoric-srd/skills/Intimidation|Intimidation]] +45, [[rangoric-srd/skills/Perception|Perception]] +32
+- **Unassigned Flavor Skill Points**: 22
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (longsword), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any forests
 - **Organization**: Solitary

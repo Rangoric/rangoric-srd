@@ -49,6 +49,7 @@ Space/Reach: 5 ft./5 ft.    
 Special Attacks: Rend 6d8+31, blazefire, spell-like abilities      
 Special Qualities: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead traits]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|fire subtype]], heat aura, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 34, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/- , fiery hardness      
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +56 (+68 jumping), [[rangoric-srd/skills/Investigation|Investigation]] +35, [[rangoric-srd/skills/Perception|Perception]] +41, [[rangoric-srd/skills/Theology|Theology]] +35     
+Unassigned Flavor Skill Points: 32     
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x2), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw)      
 Defenses: Fort 22, Ref 28, Will 34      

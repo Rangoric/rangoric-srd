@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 18, Will 18
 - **Abilities**: Str 12, Dex 23, Con 21, Int 16, Wis 10, Cha 17
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +19, [[rangoric-srd/skills/Emulation|Emulation]] +11, [[rangoric-srd/skills/Imitation|Imitation]] +11, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +8, [[rangoric-srd/skills/Society|Society]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +29
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any underground
 - **Organization**: Solitary, brood (2–6), tribe (7–16), or pod (2–4)

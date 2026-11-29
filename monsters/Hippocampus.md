@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 12, Will 11
 - **Abilities**: Str 16, Dex 9, Con 15, Int 2, Wis 12, Cha 11
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Endurance|Endurance]]
 - **Environment**: Any water
 - **Organization**: Solitary, pair, or school (3–16)

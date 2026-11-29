@@ -18,8 +18,8 @@ special-attacks: "Disorienting gaze, spell-like abilities"
 special-qualities: "Low-light vision, change shape (elk, beast shape II), hide in plain sight"
 defenses: "Fort 18, Ref 23, Will 23"
 abilities: "Str 16, Dex 15, Con 18, Int 15, Wis 19, Cha 22"
-skills: "Animal Handling +20, Arcana +16, Escape Artist +19, Fieldcraft +18, Intimidation +20, Nature +19, Perception +21, Stealth +19"
-skill-ranks: "Animal Handling 11, Arcana 11, Escape Artist 14, Fieldcraft 11, Intimidation 11, Nature 14, Perception 14, Stealth 14"
+skills: "Animal Handling +23, Arcana +16, Escape Artist +19, Fieldcraft +18, Intimidation +20, Nature +19, Perception +21, Stealth +19"
+skill-ranks: "Animal Handling 14, Arcana 11, Escape Artist 14, Fieldcraft 11, Intimidation 11, Nature 14, Perception 14, Stealth 14"
 feats: "Acrobatic Steps, Blind-Fight, Combat Reflexes, Dodge, Lightning Reflexes, Mobility, Nimble Moves"
 environment: "Cold forests or plains"
 organization: "Solitary"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (elk, beast shape II), [[rangoric-srd/monsters/abilities/Hide in Plain Sight|hide in plain sight]]
 - **Defenses**: Fort 18, Ref 23, Will 23
 - **Abilities**: Str 16, Dex 15, Con 18, Int 15, Wis 19, Cha 22
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +20, [[rangoric-srd/skills/Arcana|Arcana]] +16, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +19, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Nature|Nature]] +19, [[rangoric-srd/skills/Perception|Perception]] +21, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +23, [[rangoric-srd/skills/Arcana|Arcana]] +16, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +19, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Nature|Nature]] +19, [[rangoric-srd/skills/Perception|Perception]] +21, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Acrobatic Steps|Acrobatic Steps]], [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Nimble Moves|Nimble Moves]]
 - **Environment**: Cold forests or plains
 - **Organization**: Solitary

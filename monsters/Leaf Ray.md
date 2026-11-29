@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 13, Will 11
 - **Abilities**: Str 12, Dex 16, Con 17, Int 1, Wis 13, Cha 4
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]]
 - **Environment**: Temperate or warm forests
 - **Organization**: Solitary or rustle (2–20)

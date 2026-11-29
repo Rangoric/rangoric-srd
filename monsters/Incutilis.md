@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 13, Will 15
 - **Abilities**: Str 15, Dex 15, Con 11, Int 12, Wis 13, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +17, [[rangoric-srd/skills/Deception|Deception]] +3, [[rangoric-srd/skills/Imitation|Imitation]] +3, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +17
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Step Up|Step Up]]
 - **Environment**: Any oceans
 - **Organization**: Solitary, pair, or colony (3–12 plus enslaved puppets)

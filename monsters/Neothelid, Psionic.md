@@ -51,6 +51,7 @@ Full **Attack:** 4 tentacle rakes +24 melee (2d6+10/19-20)   
 **Abilities:** Str 30, Dex 7, Con 27, Int 16, Wis 15, Cha 20     
 **Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +38, [[rangoric-srd/skills/Mysticism|Mysticism]] +31, [[rangoric-srd/skills/Perception|Perception]] +30, [[rangoric-srd/skills/Psionics (Skill)|Psionics]] +31     
 **Unspent Skill Points**: 50
+**Unassigned Flavor Skill Points:** 25     
 **Feats:** [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (tentacle rake), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Psionic Endowment|Psionic Endowment]], [[rangoric-srd/feats/Psionic Fist (Feat)|Psionic Fist]], [[rangoric-srd/feats/Quickened Focus|Quickened Focus]], [[rangoric-srd/feats/Speed of Thought|Speed of Thought]], [[rangoric-srd/feats/Wild Talent|Wild Talent]]     
 **Environment:** Underground     
 **Organization:** Solitary     

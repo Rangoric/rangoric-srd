@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 19, Will 15
 - **Abilities**: Str 14, Dex 19, Con 15, Int 5, Wis 14, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Athletics|Athletics]] +22, [[rangoric-srd/skills/Stealth|Stealth]] +8 (+12 in caverns)
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Any underground
 - **Organization**: Solitary, pair, band (3–6), or tribe (7–18)

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 11, Will 11
 - **Abilities**: Str 10, Dex 12, Con 10, Int 13, Wis 13, Cha 11
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Background|Background]] (any one craft) +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +3
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longspear)
 - **Environment**: Temperate or warm aquatic
 - **Organization**: Solitary, band (2–10), tribe (11–30 plus 2 fighter sergeants of 1st–3rd level and 1 cleric leader of 3rd–6th level), company (2–4), or patrol (11–20 plus 2 3rd-level sergeants and 1 leader of 3rd–6th level)

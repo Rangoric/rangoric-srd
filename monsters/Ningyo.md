@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 14, Will 15
 - **Abilities**: Str 8, Dex 13, Con 12, Int 6, Wis 15, Cha 11
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Step Up|Step Up]]
 - **Environment**: Warm oceans
 - **Organization**: Solitary, pair, or shoal (3–22)

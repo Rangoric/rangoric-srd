@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 8, Will 12
 - **Abilities**: Str 15, Dex 7, Con 12, Int 2, Wis 14, Cha 7
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +7
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Ability Focus|Ability Focus]] (strangling ensnare)
 - **Environment**: Temperate forests, hills, or plains (pumpkin patches)
 - **Organization**: Solitary or patch (2–12)
