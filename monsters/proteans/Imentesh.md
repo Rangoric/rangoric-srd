@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 22, Ref 17, Will 24
 - **Abilities**: Str 24, Dex 17, Con 18, Int 23, Wis 18, Cha 21
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Arcana|Arcana]] +22, [[rangoric-srd/skills/Athletics|Athletics]] +15, [[rangoric-srd/skills/Deception|Deception]] +21, [[rangoric-srd/skills/Engineering|Engineering]] +16, [[rangoric-srd/skills/Intimidation|Intimidation]] +21, [[rangoric-srd/skills/Knowledge|Knowledge]] +19, [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Persuasion|Persuasion]] +27, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +22
+- **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Feint|Improved Feint]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion)
 - **Environment**: Any (a chaotic neutral-aligned plane: [[rangoric-srd/rules/planes/Limbo|Limbo]])
 - **Organization**: Solitary, pair, or envoy (3–10)

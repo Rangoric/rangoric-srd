@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 10, Will 11 (+1 vs. fear)
 - **Abilities**: Str 23, Dex 8, Con 14, Int 8, Wis 11, Cha 10
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +12
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Bullying Blow|Bullying Blow]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Scarred Legion|Scarred Legion]]
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

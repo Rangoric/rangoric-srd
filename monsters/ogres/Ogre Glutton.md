@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 26, Ref 16, Will 19 (+4 vs. magic)
 - **Abilities**: Str 30, Dex 15, Con 21, Int 4, Wis 12, Cha 7
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +14
+- **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Gluttonous Gobbler|Gluttonous Gobbler]], [[rangoric-srd/feats/Greater Grapple|Greater Grapple]], [[rangoric-srd/feats/Improved Grapple|Improved Grapple]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate or cold hills
 - **Organization**: Solitary, or with other ogres (see [[rangoric-srd/monsters/ogres/Ogre|Ogre]])

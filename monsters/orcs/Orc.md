@@ -48,6 +48,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 13, Ref 10, Will 9
 - **Abilities**: Str 17, Dex 11, Con 12, Int 7, Wis 8, Cha 6
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +2
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (falchion)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, gang (2–4), squad (11–20 plus 2 sergeants of 3rd level and 1 leader of 3rd–6th level), or band (30–100 plus 150% noncombatants plus 1 sergeant of 3rd level per 10 adults, 1 lieutenant of 5th level per 20 adults, and 1 leader of 7th level per 30 adults)

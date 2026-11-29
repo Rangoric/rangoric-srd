@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 10, Will 15
 - **Abilities**: Str 8, Dex 10, Con 14, Int 13, Wis 17, Cha 14
 - **Skills**: [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Turn Undead|Turn Undead]]
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or team (3–6)

@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 17, Ref 14, Will 16
 - **Abilities**: Str 18, Dex 17, Con 16, Int 12, Wis 15, Cha 17
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +8, [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Emulation|Emulation]] +11, [[rangoric-srd/skills/Imitation|Imitation]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +11, [[rangoric-srd/skills/Mysticism|Mysticism]] +5, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +4
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Any
 - **Organization**: Solitary or gang (1 plus 3–10 humans of 1st–3rd level)

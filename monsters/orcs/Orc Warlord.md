@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 19, Ref 14, Will 12
 - **Abilities**: Str 23, Dex 14, Con 18, Int 8, Wis 6, Cha 10
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5
+- **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Ferocious Action|Ferocious Action]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Resolute Rager|Resolute Rager]]
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

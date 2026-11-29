@@ -18,8 +18,8 @@ special-attacks: "Blood frenzy, multiweapon mastery, rage (19 rounds/day), rage 
 special-qualities: "Blindsense 30 ft., darkvision 60 ft., improved uncanny dodge, trap sense +2, fast movement, damage reduction 1/—, light blindness, speak with sharks"
 defenses: "Fort 24, Ref 20, Will 20"
 abilities: "Str 26, Dex 16, Con 21, Int 12, Wis 13, Cha 10"
-skills: "Acrobatics +14, Animal Handling +8, Athletics +27 (+31 jumping), Intimidation +20, Perception +13, Stealth +11"
-skill-ranks: "Acrobatics 8, Animal Handling 2, Athletics 16, Intimidation 17, Perception 9, Stealth 5"
+skills: "Acrobatics +14, Animal Handling +15, Athletics +27 (+31 jumping), Intimidation +20, Perception +13, Stealth +11"
+skill-ranks: "Acrobatics 8, Animal Handling 9, Athletics 16, Intimidation 17, Perception 9, Stealth 5"
 feats: "Great Fortitude, Improved Initiative, Improved Shield Bash, Intimidating Prowess, Multiattack, Power Attack, Toughness"
 environment: "Temperate or warm ocean"
 organization: "Solitary, or with other sahuagin (see Sahuagin)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +2, [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 1/—, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]], [[rangoric-srd/monsters/sahuagin/Sahuagin|speak with sharks]]
 - **Defenses**: Fort 24, Ref 20, Will 20
 - **Abilities**: Str 26, Dex 16, Con 21, Int 12, Wis 13, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +27 (+31 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +27 (+31 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Shield Bash|Improved Shield Bash]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Temperate or warm ocean
 - **Organization**: Solitary, or with other sahuagin (see [[rangoric-srd/monsters/sahuagin/Sahuagin|Sahuagin]])

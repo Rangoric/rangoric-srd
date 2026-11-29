@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 10, Ref 12, Will 12
 - **Abilities**: Str 6, Dex 15, Con 11, Int 14, Wis 10, Cha 9
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +8, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +3 (+7 with rodents), [[rangoric-srd/skills/Appraise|Appraise]] +6, [[rangoric-srd/skills/Emulation|Emulation]] +5, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Persuasion|Persuasion]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Warm deserts or urban
 - **Organization**: Solitary, pair, pack (3–12), or colony (13–100)

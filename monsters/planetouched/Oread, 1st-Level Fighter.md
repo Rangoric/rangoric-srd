@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 12, Will 14
 - **Abilities**: Str 15, Dex 15, Con 14, Int 8, Wis 14, Cha 8
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longbow)
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or team (3–5)

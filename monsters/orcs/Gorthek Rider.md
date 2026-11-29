@@ -18,8 +18,8 @@ special-attacks: "Banner +2/+1, cavalier's charge, challenge (+7, +2, 3/day)"
 special-qualities: "Darkvision 60 ft., ferocity, expert trainer +3, mount (gorthek), order of the cockatrice (braggart), tactician (2/day, 6 rounds, standard action), weapon familiarity, light sensitivity"
 defenses: "Fort 18, Ref 13, Will 13"
 abilities: "Str 19, Dex 10, Con 14, Int 6, Wis 10, Cha 12"
-skills: "Animal Handling +10, Intimidation +13, Perception +6"
-skill-ranks: "Animal Handling 5, Intimidation 9, Perception 3"
+skills: "Animal Handling +12, Intimidation +13, Perception +6"
+skill-ranks: "Animal Handling 7, Intimidation 9, Perception 3"
 feats: "Beast Rider (gorthek), Dazzling Display, Horde Charge, Intimidating Prowess, Quick Draw, Toughness, Skill Focus (Animal Handling)"
 environment: "Temperate hills, mountains, or underground"
 organization: "Solitary, or with other orcs (see Orc)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Cavalier#^cavalier-expert-trainer|expert trainer]] +3, [[rangoric-srd/classes/Cavalier#^cavalier-mount|mount]] ([[rangoric-srd/monsters/Gorthek|gorthek]]), [[rangoric-srd/class-options/orders/Order of the Cockatrice|order of the cockatrice]] ([[rangoric-srd/class-options/orders/Order of the Cockatrice|braggart]]), [[rangoric-srd/classes/Cavalier#^cavalier-tactician|tactician]] (2/day, 6 rounds, standard action), [[rangoric-srd/races/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 18, Ref 13, Will 13
 - **Abilities**: Str 19, Dex 10, Con 14, Int 6, Wis 10, Cha 12
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +13, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Intimidation|Intimidation]] +13, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Beast Rider|Beast Rider]] (gorthek), [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Horde Charge|Horde Charge]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Animal Handling)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

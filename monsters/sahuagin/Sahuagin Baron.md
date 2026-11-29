@@ -18,8 +18,8 @@ special-attacks: "Blood frenzy, weapon training (natural +1)"
 special-qualities: "Blindsense 30 ft., darkvision 60 ft., bravery +2, armor training 2, light blindness, speak with sharks"
 defenses: "Fort 21, Ref 19, Will 17 (+2 vs. fear)"
 abilities: "Str 24, Dex 16, Con 21, Int 16, Wis 13, Cha 6"
-skills: "Animal Handling +14, Athletics +18, Intimidation +10, Perception +13, Sense Motive +10, Society +12"
-skill-ranks: "Animal Handling 8, Athletics 8, Intimidation 9, Perception 9, Sense Motive 6, Society 6"
+skills: "Animal Handling +15, Athletics +18, Intimidation +10, Perception +13, Sense Motive +10, Society +12"
+skill-ranks: "Animal Handling 9, Athletics 8, Intimidation 9, Perception 9, Sense Motive 6, Society 6"
 feats: "Blood Tide, Combat Expertise, Greater Blood Frenzy, Improved Critical (claw), Lunge, Multiattack, Power Attack, Weapon Focus (claw), Weapon Specialization (claw)"
 environment: "Temperate or warm ocean"
 organization: "Solitary, or with other sahuagin (see Sahuagin)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +2, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 2, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]], [[rangoric-srd/monsters/sahuagin/Sahuagin|speak with sharks]]
 - **Defenses**: Fort 21, Ref 19, Will 17 (+2 vs. fear)
 - **Abilities**: Str 24, Dex 16, Con 21, Int 16, Wis 13, Cha 6
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Society|Society]] +12
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Society|Society]] +12
+- **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Blood Tide|Blood Tide]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Greater Blood Frenzy|Greater Blood Frenzy]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (claw)
 - **Environment**: Temperate or warm ocean
 - **Organization**: Solitary, or with other sahuagin (see [[rangoric-srd/monsters/sahuagin/Sahuagin|Sahuagin]])

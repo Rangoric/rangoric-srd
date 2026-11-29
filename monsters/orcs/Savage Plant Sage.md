@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 12, Will 15 (+4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 18, Dex 12, Con 14, Int 8, Wis 13, Cha 10
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Natural Spell|Natural Spell]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (club)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

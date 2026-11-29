@@ -18,8 +18,8 @@ special-attacks: "Wild shape 5/day"
 special-qualities: "Darkvision 60 ft., orc ferocity, nature bond (Weather domain), nature sense, orc blood, trackless step, weapon familiarity, wild empathy +11, woodland stride, immunity to poison"
 defenses: "Fort 21, Ref 19, Will 24 (+4 vs. fey and plant-targeted effects)"
 abilities: "Str 14, Dex 16, Con 13, Int 10, Wis 18, Cha 8"
-skills: "Acrobatics +9, Animal Handling +5, Athletics +8, Fieldcraft +15, Intimidation +1, Linguistics +3, Medicine +11, Nature +13, Perception +17, Sense Motive +9"
-skill-ranks: "Acrobatics 3, Animal Handling 3, Athletics 3, Fieldcraft 8, Intimidation 2, Linguistics 3, Medicine 4, Nature 10, Perception 10, Sense Motive 2"
+skills: "Acrobatics +9, Animal Handling +14, Athletics +8, Fieldcraft +15, Intimidation +1, Linguistics +6, Medicine +11, Nature +13, Perception +17, Sense Motive +9"
+skill-ranks: "Acrobatics 3, Animal Handling 12, Athletics 3, Fieldcraft 8, Intimidation 2, Linguistics 6, Medicine 4, Nature 10, Perception 10, Sense Motive 2"
 feats: "Augment Summoning, Combat Casting, Combat Reflexes, Dodge, Power Attack, Spell Focus (conjuration)"
 environment: "Temperate hills, mountains, or underground"
 organization: "Solitary, or with other half-orcs (see Orc)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Weather Domain|Weather domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +11, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]]
 - **Defenses**: Fort 21, Ref 19, Will 24 (+4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 14, Dex 16, Con 13, Int 10, Wis 18, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +1, [[rangoric-srd/skills/Linguistics|Linguistics]] +3, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Nature|Nature]] +13, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +1, [[rangoric-srd/skills/Linguistics|Linguistics]] +6, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Nature|Nature]] +13, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9
 - **Feats**: [[rangoric-srd/feats/Augment Summoning|Augment Summoning]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (conjuration)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])

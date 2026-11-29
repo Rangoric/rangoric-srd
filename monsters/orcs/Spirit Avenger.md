@@ -18,8 +18,8 @@ special-attacks: "Rage (12 rounds/day), rage powers (no escape, superstition +3)
 special-qualities: "Darkvision 60 ft., orc ferocity, trap sense +1, uncanny dodge, bloodline arcana (summoned creatures gain DR 3/evil), diverse training, fast movement, orc blood, weapon familiarity, resistance to acid 5 and cold 5"
 defenses: "Fort 28, Ref 22, Will 26"
 abilities: "Str 10, Dex 18, Con 14, Int 10, Wis 16, Cha 16"
-skills: "Animal Handling +11, Athletics +8, Fieldcraft +11, Intimidation +5, Linguistics +1, Nature +8, Perception +16, Persuasion +5, Theology +5"
-skill-ranks: "Animal Handling 5, Athletics 5, Fieldcraft 5, Intimidation 2, Linguistics 1, Nature 5, Perception 10, Persuasion 2, Theology 2"
+skills: "Animal Handling +23, Athletics +8, Fieldcraft +11, Intimidation +5, Linguistics +6, Nature +8, Perception +16, Persuasion +5, Theology +5"
+skill-ranks: "Animal Handling 17, Athletics 5, Fieldcraft 5, Intimidation 2, Linguistics 6, Nature 5, Perception 10, Persuasion 2, Theology 2"
 feats: "Arcane Armor Mastery, Arcane Armor Training, Blind-Fight, Combat Casting, Dodge, Eschew Materials, Great Fortitude, Iron Will, Point Blank Shot, Rapid Shot, Weapon Focus (shortbow), Weapon Specialization (shortbow)"
 environment: "Temperate hills, mountains, or underground"
 organization: "Solitary, or with other half-orcs (see Orc)"
@@ -49,7 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +1, [[rangoric-srd/classes/Barbarian#^barbarian-uncanny-dodge|uncanny dodge]], [[rangoric-srd/class-options/bloodlines/Celestial Bloodline|bloodline arcana]] (summoned creatures gain DR 3/evil), [[rangoric-srd/prestige-classes/Eldritch Knight|diverse training]], [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 5 and cold 5
 - **Defenses**: Fort 28, Ref 22, Will 26
 - **Abilities**: Str 10, Dex 18, Con 14, Int 10, Wis 16, Cha 16
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +11, [[rangoric-srd/skills/Intimidation|Intimidation]] +5, [[rangoric-srd/skills/Linguistics|Linguistics]] +1, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Persuasion|Persuasion]] +5, [[rangoric-srd/skills/Theology|Theology]] +5
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +23, [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +11, [[rangoric-srd/skills/Intimidation|Intimidation]] +5, [[rangoric-srd/skills/Linguistics|Linguistics]] +6, [[rangoric-srd/skills/Nature|Nature]] +8, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Persuasion|Persuasion]] +5, [[rangoric-srd/skills/Theology|Theology]] +5
 - **Feats**: [[rangoric-srd/feats/Arcane Armor Mastery|Arcane Armor Mastery]], [[rangoric-srd/feats/Arcane Armor Training|Arcane Armor Training]], [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (shortbow), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (shortbow)
 - **Environment**: Temperate hills, mountains, or underground
 - **Organization**: Solitary, or with other half-orcs (see [[rangoric-srd/monsters/orcs/Orc|Orc]])
@@ -61,7 +61,7 @@ tags: [rangoric, rangoric/monster]
 
 A spirit avenger is a [[rangoric-srd/monsters/orcs/Orc#Half-Orcs|half-orc]] with 4 levels of [[rangoric-srd/classes/Barbarian|barbarian]] and 6 levels of [[rangoric-srd/classes/Sorcerer|sorcerer]] and 7 levels of [[rangoric-srd/prestige-classes/Eldritch Knight|eldritch knight]]. Dedicated to protecting the world from evil outsiders and undead, spirit avengers realize it's better to contain an enemy than to destroy it.
 
-A spirit avenger speaks Celestial, Common, Giant, and Orc.
+A spirit avenger speaks Celestial, Common, Giant, Orc, Goblin, Sphinx, Sahuagin, Infernal, and Aklo.
 
 ### Combat
 

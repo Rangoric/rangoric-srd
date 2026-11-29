@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 15, Ref 18, Will 19
 - **Abilities**: Str 10, Dex 17, Con 16, Int 13, Wis 14, Cha 19
 - **Skills**: [[rangoric-srd/skills/Emulation|Emulation]] +10, [[rangoric-srd/skills/Medicine|Medicine]] +8, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Persuasion|Persuasion]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +12, [[rangoric-srd/skills/Theology|Theology]] +10
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]]
 - **Environment**: Any (a neutral-aligned plane: [[rangoric-srd/rules/planes/Purgatory|Purgatory]])
 - **Organization**: Solitary, pair, or reception (3–10)

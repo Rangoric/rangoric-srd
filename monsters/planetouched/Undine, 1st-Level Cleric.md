@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 13, Will 15
 - **Abilities**: Str 11, Dex 14, Con 8, Int 10, Wis 17, Cha 14
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +4, [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Theology|Theology]] +4
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Extra Channel|Extra Channel]]
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or gang (3–5)

@@ -17,8 +17,8 @@ special-attacks: "Blinding beauty (30 ft., +11 vs Fortitude), stunning glance, s
 special-qualities: "Low-light vision, inspiration, unearthly grace, wild empathy +21, damage reduction 10/cold iron"
 defenses: "Fort 23, Ref 28, Will 26"
 abilities: "Str 10, Dex 21, Con 18, Int 16, Wis 17, Cha 25"
-skills: "Animal Handling +15, Athletics +19, Escape Artist +16, Medicine +11, Nature +14, Perception +14, Persuasion +18, Sense Motive +14, Stealth +16"
-skill-ranks: "Animal Handling 5, Athletics 16, Escape Artist 8, Medicine 5, Nature 8, Perception 8, Persuasion 8, Sense Motive 8, Stealth 8"
+skills: "Animal Handling +18, Athletics +19, Escape Artist +16, Medicine +11, Nature +14, Perception +14, Persuasion +18, Sense Motive +14, Stealth +16"
+skill-ranks: "Animal Handling 8, Athletics 16, Escape Artist 8, Medicine 5, Nature 8, Perception 8, Persuasion 8, Sense Motive 8, Stealth 8"
 feats: "Agile Maneuvers, Combat Casting, Dodge, Weapon Finesse"
 environment: "Temperate forest"
 organization: "Solitary"
@@ -48,7 +48,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], inspiration, unearthly grace, wild empathy +21, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/cold iron
 - **Defenses**: Fort 23, Ref 28, Will 26
 - **Abilities**: Str 10, Dex 21, Con 18, Int 16, Wis 17, Cha 25
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +16, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +18, [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +16, [[rangoric-srd/skills/Medicine|Medicine]] +11, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +16
+- **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate forest
 - **Organization**: Solitary

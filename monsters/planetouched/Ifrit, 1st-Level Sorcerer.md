@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 11, Ref 13, Will 10
 - **Abilities**: Str 10, Dex 16, Con —, Int 13, Wis 6, Cha 17
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +5, [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Mysticism|Mysticism]] +5
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] (scimitar)
 - **Environment**: Any land
 - **Organization**: Solitary, pair, or gang (3–5)

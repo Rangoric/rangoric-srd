@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 32, Ref 24, Will 32
 - **Abilities**: Str 29, Dex 21, Con 24, Int 20, Wis 25, Cha 24
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +31, [[rangoric-srd/skills/Arcana|Arcana]] +31, [[rangoric-srd/skills/Athletics|Athletics]] +40, [[rangoric-srd/skills/Deception|Deception]] +33, [[rangoric-srd/skills/Intimidation|Intimidation]] +33, [[rangoric-srd/skills/Knowledge|Knowledge]] +28, [[rangoric-srd/skills/Perception|Perception]] +33, [[rangoric-srd/skills/Persuasion|Persuasion]] +33, [[rangoric-srd/skills/Stealth|Stealth]] +27, [[rangoric-srd/skills/Theology|Theology]] +31
+- **Unassigned Flavor Skill Points**: 23
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], Empower Spell-like Ability (chaos hammer), [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], Quicken Spell-like Ability (confusion), [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any (a chaotic neutral-aligned plane: [[rangoric-srd/rules/planes/Limbo|Limbo]])
 - **Organization**: Solitary or chorus (2–4)
