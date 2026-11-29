@@ -56,6 +56,8 @@ tags: [rangoric, rangoric/monster]
 - **Alignment**: Always neutral
 - **Advancement**: 25–36 HD (Gargantuan); 37–40 HD (Colossal)
 
+It speaks Common, Goblin, Dwarven, Aquan, Sphinx, Grippli, Xeph, Shadow, Draconic, Yithian, Fae, Halfling, Tengu, Celestial, Aboleth, Boggard, Abyssal, Ignan, Maenad, Gnome, and Protean.
+
 Doorway guardians are the largest of the fey guardian creatures ever seen by mortals. Larger siblings to the crossroads guardian, doorway guardians are magically bound to a pair of fey _[[rangoric-srd/rules/Fey Roads and Doorways#Doorways|doorways]]_. Some academics who do not understand the fey mindset think the sentinels are being abused through their captivity at the _doorways_. However, their lives are mostly magical and wholly bound to the existence of the doorways to the roads they guard.
 
 Sidestepping a guardian to gain access to a _[[rangoric-srd/rules/Fey Roads and Doorways#Fey Roads|fey road]]_ can have disastrous consequences. News of such an event often spreads to other guardians on other roads, making future travel more difficult.

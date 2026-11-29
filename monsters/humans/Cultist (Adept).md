@@ -67,7 +67,7 @@ The cultist may believe the masters of the apocalypse will reward her with power
 
 Her minions in town include secret alliances with enforcers (adepts 5), ruffians (commoners 7), or even a traitor (commoner 10). The members of this conspiracy may not know each other's identities, or may believe that someone other than the cultist is in charge.
 
-A cultist (adept) speaks Common and Aklo.
+A cultist (adept) speaks Common, Aklo, Goblin, Sylvan, and Catfolk.
 
 ### Combat
 
