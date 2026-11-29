@@ -54,6 +54,6 @@ You place a curse on the subject. Choose one of the following three effects.
 
 You may also invent your own curse, but it should be no more powerful than those described above.
 
-The curse bestowed by this spell cannot be dispelled, but it can be removed with a _[[rangoric-srd/spells/Break Enchantment|break enchantment]]_, _[[rangoric-srd/spells/Limited Wish|limited wish]]_, _[[rangoric-srd/spells/Miracle|miracle]]_, _[[rangoric-srd/spells/Remove Curse|remove curse]]_, or _[[rangoric-srd/spells/Wish|wish]]_ spell.
+The curse bestowed by this spell cannot be dispelled, but it can be removed with a _[[rangoric-srd/spells/Break Enchantment|break enchantment]]_, _[[rangoric-srd/spells/Limited Wish|limited wish]]_, _[[rangoric-srd/spells/Miracle|miracle]]_, _[[rangoric-srd/spells/Remove Curse|remove curse]]_, or _[[rangoric-srd/spells/Wish|wish]]_ spell. The DC to remove the curse is 10 + the spell’s attack bonus.
 
 _Bestow curse_ counters _[[rangoric-srd/spells/Remove Curse|remove curse]]_.
