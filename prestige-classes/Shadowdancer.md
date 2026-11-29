@@ -99,4 +99,4 @@ If a character gains uncanny dodge (see above) from a second class the character
 
 **Improved Evasion (Ex)**: This ability, gained at 10th level, works like evasion (see above). A shadowdancer takes no damage at all when an attack against her Reflex Defense that deals half damage on a miss misses her. What’s more, she takes only half damage even when it hits.
 
-**Shadow Master (Su)**: At 10th level, whenever a shadowdancer is in an area of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Vision and Light|shadowy illumination]], she gains damage reduction 10/— and a +2 luck bonus on all defenses. In addition, whenever she successfully scores a critical hit against a foe who is in an area of shadowy illumination, that foe is blinded for 1d6 rounds.
+**Shadow Master (Su)**: At 10th level, whenever a shadowdancer is in an area of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Vision and Light|dim light]], she gains damage reduction 10/— and a +2 luck bonus on all defenses. In addition, whenever she successfully scores a critical hit against a foe who is in an area of dim light, that foe is blinded for 1d6 rounds.

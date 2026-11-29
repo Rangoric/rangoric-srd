@@ -48,3 +48,5 @@ An overview lists notes by embedding a view of an Index base, not by a written l
 property a view can filter on. A list of notes that share none may stay written.
 
 No two links run together (`]][[`) in a note's text; "Check notes" flags it in the notes a change touches.
+
+Light comes in four levels, bright, normal, dim light and darkness ([Vision and Light](rules/Carrying,%20Movement,%20and%20Exploration.md#vision-and-light)), so no note but `unearthed-arcana/` says "shadowy illumination", "shadowy light", "clearly illuminates", "clear illumination", "dim illumination", "dimly illuminates", "bright illumination" or "clearly lit".
