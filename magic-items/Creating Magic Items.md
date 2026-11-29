@@ -177,32 +177,6 @@ Brewing a potion requires one day.
 
 **Item Creation Feat Required**: Brew Potion.
 
-**POTION BASE PRICES (BY BREWER'S CLASS)**
-
-| Spell Level | Clr, Drd, Wiz | Sor    | Brd      | Pal, Rgr\* |
-| ----------- | ------------- | ------ | -------- | ---------- |
-| 0           | 25 gp         | 25 gp  | 25 gp    | —          |
-| 1st         | 50 gp         | 50 gp  | 100 gp   | 100 gp     |
-| 2nd         | 300 gp        | 400 gp | 400 gp   | 400 gp     |
-| 3rd         | 750 gp        | 900 gp | 1,050 gp | 750 gp     |
-
-\* _Caster level is half class level._
-
-_Prices assume that the potion was made at the minimum caster level._
-
-**BASE COST TO BREW A POTION (BY BREWER'S CLASS)**
-
-| Spell Level | Clr, Drd, Wiz    | Sor              | Brd              | Pal, Rgr\*    |
-| ----------- | ---------------- | ---------------- | ---------------- | ------------- |
-| 0           | 12 gp 5 sp +1 XP | 12 gp 5 sp +1 XP | 12 gp 5 sp +1 XP | —             |
-| 1st         | 25 gp + 2 XP     | 25 gp + 2 XP     | 50 gp +4 XP      | 50 gp +4 XP   |
-| 2nd         | 150 gp +12 XP    | 200 gp +16 XP    | 200 gp +16 XP    | 200 gp +16 XP |
-| 3rd         | 375 gp +30 XP    | 450 gp +36 XP    | 525 gp +42 XP    | 375 gp +30 XP |
-
-\* _Caster level is half class level._
-
-_Costs assume that the creator makes the potion at the minimum caster level._
-
 ##### Creating Rings
 
 To create a magic ring, a character needs a heat source. He also needs a supply of materials, the most obvious being a ring or the pieces of the ring to be assembled. The cost for the materials is subsumed in the cost for creating the ring. Ring costs are difficult to formularize. Refer to Table: Estimating Magic Item Gold Piece Values and use the ring prices in the ring descriptions as a guideline. Creating a ring generally costs half the ring’s market price.
@@ -239,44 +213,6 @@ Scribing a scroll requires one day per each 1,000 gp of the base price.
 
 **Item Creation Feat Required**: Scribe Scroll.
 
-**SCROLL BASE PRICES (BY SCRIBER'S CLASS)**
-
-| Spell Level | Clr, Drd, Wiz | Sor        | Brd        | Pal, Rgr\* |
-| ----------- | ------------- | ---------- | ---------- | ---------- |
-| 0           | 12 gp 5 sp    | 12 gp 5 sp | 12 gp 5 sp | —          |
-| 1st         | 25 gp         | 25 gp      | 50 gp      | 50 gp      |
-| 2nd         | 150 gp        | 200 gp     | 200 gp     | 200 gp     |
-| 3rd         | 375 gp        | 450 gp     | 525 gp     | 375 gp     |
-| 4th         | 700 gp        | 800 gp     | 1,000 gp   | 700 gp     |
-| 5th         | 1,125 gp      | 1,250 gp   | 1,625 gp   | —          |
-| 6th         | 1,650 gp      | 1,800 gp   | 2,400 gp   | —          |
-| 7th         | 2,275 gp      | 2,450 gp   | —          | —          |
-| 8th         | 3,000 gp      | 3,200 gp   | —          | —          |
-| 9th         | 3,825 gp      | 4,050 gp   | —          | —          |
-
-\* _Caster level is half class level._
-
-_Prices assume that the scroll was made at the minimum caster level._
-
-**BASE MAGIC SUPPLIES AND XP COST TO SCRIBE A SCROLL (BY SCRIBER'S CLASS)**
-
-| Spell Level | Clr, Drd, Wiz          | Sor                  | Brd                  | Pal, Rgr\*         |
-| ----------- | ---------------------- | -------------------- | -------------------- | ------------------ |
-| 0           | 6 gp 2 sp 5 cp +1 XP   | 6 gp 2 sp 5 cp +1 XP | 6 gp 2 sp 5 cp +1 XP | —                  |
-| 1st         | 12 gp 5 sp +1 XP       | 12 gp 5 sp +1 XP     | 25 gp +1 XP          | 25 gp +2 XP        |
-| 2nd         | 75 gp +6 XP            | 100 gp +8 XP         | 100 gp +8 XP         | 100 gp +8 XP       |
-| 3rd         | 187 gp 5 sp +15 XP     | 225 gp +18 XP        | 262 gp 5 sp +21 XP   | 187 gp 5 sp +15 XP |
-| 4th         | 350 gp +28 XP          | 400 gp +32 XP        | 500 gp +40 XP        | 350 gp +28 XP      |
-| 5th         | 562 gp 5 sp +45 XP     | 625 gp +50 XP        | 812 gp 5 sp +65 XP   | —                  |
-| 6th         | 826 gp +66 XP          | 900 gp +72 XP        | 1,200 gp +96 XP      | —                  |
-| 7th         | 1,135 gp 5 sp +91 XP   | 1,225 gp +98 XP      | —                    | —                  |
-| 8th         | 1,500 gp +120 XP       | 1,600 gp +128 XP     | —                    | —                  |
-| 9th         | 1,912 gp 5 sp + 153 XP | 2, 025 gp +162 XP    | —                    | —                  |
-
-\* _Caster level is half class level._
-
-_Costs assume that the creator makes the scroll at the minimum caster level._
-
 ##### Creating Staffs
 
 To create a magic staff, a character needs a supply of materials, the most obvious being a staff or the pieces of the staff to be assembled.
@@ -302,34 +238,6 @@ The creator must have prepared the spell to be stored (or must know the spell, i
 Crafting a wand requires one day per each 1,000 gp of the base price.
 
 **Item Creation Feat Required**: Craft Wand.
-
-**WAND BASE PRICES (BY CRAFTER'S CLASS)**
-
-| Spell Level | Clr, Drd, Wiz | Sor       | Brd       | Pal, Rgr\* |
-| ----------- | ------------- | --------- | --------- | ---------- |
-| 0           | 375 gp        | 375 gp    | 375 gp    | —          |
-| 1st         | 750 gp        | 750 gp    | 1,500 gp  | 1,500 gp   |
-| 2nd         | 4,500 gp      | 6,000 gp  | 6,000 gp  | 6,000 gp   |
-| 3rd         | 11,250 gp     | 13,500 gp | 15,750 gp | 11,250 gp  |
-| 4th         | 21,000 gp     | 24,000 gp | 30,000 gp | 21,000 gp  |
-
-\* _Caster level is half class level._
-
-_Prices assume that the wand was made at the minimum caster level._
-
-**BASE MAGIC SUPPLIES AND XP COST TO CRAFT A WAND (BY CRAFTER'S CLASS)**
-
-| Spell Level | Clr, Drd, Wiz      | Sor                | Brd                 | Pal, Rgr\*        |
-| ----------- | ------------------ | ------------------ | ------------------- | ----------------- |
-| 0           | 187 gp 5 sp +15 XP | 187 gp 5 sp +15 XP | 187 gp 5 sp +15 XP  | —                 |
-| 1st         | 375 gp 30 XP       | 375 gp 30 XP       | 750 gp +60 XP       | 750 gp +60 XP     |
-| 2nd         | 2,250 gp 180 XP    | 3,000 gp +240 XP   | 3,000 gp +240 XP    | 3,000 gp +240 XP  |
-| 3rd         | 5,625 gp +450 XP   | 6,750 gp +540 XP   | 7,785 gp +630 XP    | 5,625 gp +450 XP  |
-| 4th         | 10,500 gp +840 XP  | 12,000 gp +960 XP  | 15,000 gp +1,200 XP | 10,500 gp +840 XP |
-
-\* _Caster level is half class level._
-
-_Costs assume that the creator makes the wand at the minimum caster level._
 
 ##### Creating Wondrous Items
 
