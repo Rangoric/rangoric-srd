@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 16, Ref 12, Will 12
 - **Abilities**: Str 10, Dex 15, Con 16, Int 7, Wis 14, Cha 15
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +3 (+7 in swamps and underground), [[rangoric-srd/skills/Stealth|Stealth]] +10 (+14 in swamps and underground)
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]]
 - **Environment**: Any swamp or underground
 - **Organization**: Solitary or cluster (2–16)

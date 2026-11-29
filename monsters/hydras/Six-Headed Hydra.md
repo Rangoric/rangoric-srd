@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 19, Ref 18, Will 14
 - **Abilities**: Str 17, Dex 12, Con 18, Int 2, Wis 11, Cha 9
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +11
+- **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Temperate marshes (pyrohydra: warm marshes, deserts or volcanic mountains; cryohydra: cold marshes or glaciers)
 - **Organization**: Solitary

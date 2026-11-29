@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 23, Ref 22, Will 26
 - **Abilities**: Str 28, Dex 15, Con 24, Int 19, Wis 20, Cha 21
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +27, [[rangoric-srd/skills/Emulation|Emulation]] +23, [[rangoric-srd/skills/Engineering|Engineering]] +22, [[rangoric-srd/skills/Mysticism|Mysticism]] +25, [[rangoric-srd/skills/Nature|Nature]] +22, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Society|Society]] +22, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Unassigned Flavor Skill Points**: 18
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (tentacle), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (tentacle)
 - **Environment**: Any
 - **Organization**: Solitary, pair, or storm (3–10)

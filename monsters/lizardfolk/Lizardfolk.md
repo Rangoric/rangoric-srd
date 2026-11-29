@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 10, Will 10
 - **Abilities**: Str 13, Dex 10, Con 13, Int 9, Wis 10, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +8, [[rangoric-srd/skills/Perception|Perception]] +1
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]]
 - **Environment**: Temperate swamps; temperate marshes
 - **Organization**: Solitary, pair, band (3–12), tribe (13–60), or gang (2–3)

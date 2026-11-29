@@ -55,6 +55,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 16, Ref 13, Will 13 | | Fort 19, Ref 13, Will 13 | | Fort 19, Ref 13, Will 13 |
 | **Abilities:** | Str 13, Dex 11, Con 12, Int 10, Wis 11, Cha 8 | | Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8 | | Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8 |
 | **Skills:** | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +6, [[rangoric-srd/skills/Intimidation\|Intimidation]] +6, [[rangoric-srd/skills/Perception\|Perception]] +7 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +6, [[rangoric-srd/skills/Intimidation\|Intimidation]] +6, [[rangoric-srd/skills/Perception\|Perception]] +7 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +6, [[rangoric-srd/skills/Intimidation\|Intimidation]] +6, [[rangoric-srd/skills/Perception\|Perception]] +7 |
+| **Unassigned Flavor Skill Points:** | 4 | | 4 | | 4 |
 | **Feats:** | [[rangoric-srd/feats/Improved Bull Rush\|Improved Bull Rush]], [[rangoric-srd/feats/Iron Will\|Iron Will (B)]], [[rangoric-srd/feats/Power Attack\|Power Attack]], [[rangoric-srd/feats/Skill Focus\|Skill Focus]] (Perception) (B), [[rangoric-srd/feats/Toughness\|Toughness]] | | (same as human form) | | (same as human form) |
 | **Environment:** | Temperate forests | | Temperate forests | | Temperate forests |
 | **Organization:** | Solitary, pair, brood (3–4), or troupe (2–4 plus 1–4 boars) | | (same as human form) | | (same as human form) |

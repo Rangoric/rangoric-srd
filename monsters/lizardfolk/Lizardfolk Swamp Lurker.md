@@ -18,8 +18,8 @@ special-attacks: "Combat style (natural weapon), favored enemy (humans +4, repti
 special-qualities: "Favored terrain (swamp +2), hold breath, hunter's bond (companions), track +3, wild empathy +6, woodland stride"
 defenses: "Fort 21, Ref 16, Will 13"
 abilities: "Str 18, Dex 12, Con 17, Int 9, Wis 12, Cha 8"
-skills: "Acrobatics +5, Animal Handling +3, Athletics +19, Fieldcraft +12, Medicine +6, Nature +6, Perception +12, Stealth +11"
-skill-ranks: "Acrobatics 0, Animal Handling 1, Athletics 12, Fieldcraft 8, Medicine 2, Nature 4, Perception 8, Stealth 7"
+skills: "Acrobatics +5, Animal Handling +11, Athletics +19, Fieldcraft +12, Medicine +6, Nature +6, Perception +12, Stealth +11"
+skill-ranks: "Acrobatics 0, Animal Handling 9, Athletics 12, Fieldcraft 8, Medicine 2, Nature 4, Perception 8, Stealth 7"
 feats: "Aquatic Adaption, Dangerous Tail, Endurance, Improved Initiative, Improved Natural Attack (claw), Point Blank Shot, Swift Swimmer, Track, Weapon Focus (claw)"
 environment: "Temperate swamps"
 organization: "Solitary, or with other lizardfolk (see Lizardfolk)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|Favored terrain]] (swamp +2), [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (companions), [[rangoric-srd/classes/Ranger|track]] +3, [[rangoric-srd/classes/Ranger|wild empathy]] +6, [[rangoric-srd/classes/Ranger#^ranger-woodland-stride|woodland stride]]
 - **Defenses**: Fort 21, Ref 16, Will 13
 - **Abilities**: Str 18, Dex 12, Con 17, Int 9, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +12, [[rangoric-srd/skills/Medicine|Medicine]] +6, [[rangoric-srd/skills/Nature|Nature]] +6, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +19, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +12, [[rangoric-srd/skills/Medicine|Medicine]] +6, [[rangoric-srd/skills/Nature|Nature]] +6, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +11
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Aquatic Adaption|Aquatic Adaption]], [[rangoric-srd/feats/Dangerous Tail|Dangerous Tail]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]] (claw), [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Swift Swimmer|Swift Swimmer]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Temperate swamps
 - **Organization**: Solitary, or with other lizardfolk (see [[rangoric-srd/monsters/lizardfolk/Lizardfolk|Lizardfolk]])

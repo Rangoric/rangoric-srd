@@ -53,6 +53,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 17, Ref 12, Will 12 | | Fort 18, Ref 12, Will 12 |
 | **Abilities:** | Str 17, Dex 13, Con 14, Int 12, Wis 12, Cha 6 | | Str 19, Dex 13, Con 16, Int 12, Wis 12, Cha 6 |
 | **Skills:** | [[rangoric-srd/skills/Athletics\|Athletics]] +11, [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] +7, [[rangoric-srd/skills/Intimidation\|Intimidation]] +4, [[rangoric-srd/skills/Perception\|Perception]] +4, [[rangoric-srd/skills/Stealth\|Stealth]] +5 | | [[rangoric-srd/skills/Athletics\|Athletics]] +19, [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] +7, [[rangoric-srd/skills/Intimidation\|Intimidation]] +4, [[rangoric-srd/skills/Perception\|Perception]] +4, [[rangoric-srd/skills/Stealth\|Stealth]] +5 |
+| **Unassigned Flavor Skill Points:** | 3 | | 3 |
 | **Feats:** | [[rangoric-srd/feats/Cleave\|Cleave]], [[rangoric-srd/feats/Great Fortitude\|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative\|Improved Initiative]], [[rangoric-srd/feats/Power Attack\|Power Attack]], [[rangoric-srd/feats/Run\|Run]] | | [[rangoric-srd/feats/Cleave\|Cleave]], [[rangoric-srd/feats/Great Fortitude\|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative\|Improved Initiative]], [[rangoric-srd/feats/Power Attack\|Power Attack]], [[rangoric-srd/feats/Run\|Run]] |
 | **Environment:** | Warm rivers or marshes | | Warm rivers or marshes |
 | **Organization:** | Solitary, pair, or colony (3–12) | | Solitary, pair, or colony (3–12) |

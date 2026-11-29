@@ -55,6 +55,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 18, Ref 15, Will 14 | | Fort 22, Ref 16, Will 14 | | Fort 22, Ref 16, Will 14 |
 | **Abilities:** | Str 13, Dex 11, Con 12, Int 10, Wis 11, Cha 8 | | Str 29, Dex 13, Con 20, Int 10, Wis 11, Cha 8 | | Str 29, Dex 13, Con 20, Int 10, Wis 11, Cha 8 |
 | **Skills:** | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +9, [[rangoric-srd/skills/Athletics\|Athletics]] +8, [[rangoric-srd/skills/Perception\|Perception]] +7 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +9, [[rangoric-srd/skills/Athletics\|Athletics]] +20, [[rangoric-srd/skills/Perception\|Perception]] +7 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +9, [[rangoric-srd/skills/Athletics\|Athletics]] +16, [[rangoric-srd/skills/Perception\|Perception]] +8 |
+| **Unassigned Flavor Skill Points:** | 7 |
 | **Feats:** | [[rangoric-srd/feats/Endurance\|Endurance]], [[rangoric-srd/feats/Iron Will\|Iron Will (B)]], [[rangoric-srd/feats/Multiattack\|Multiattack]], [[rangoric-srd/feats/Power Attack\|Power Attack]], [[rangoric-srd/feats/Run\|Run]], [[rangoric-srd/feats/Track\|Track (B)]] | | (same as human form) | | (same as human form) |
 | **Environment:** | Cold forests | | Cold forests | | Cold forests |
 | **Organization:** | Solitary, pair, family (3–4), or troupe (2–4 plus 1–4 brown bears) | | (same as human form) | | (same as human form) |

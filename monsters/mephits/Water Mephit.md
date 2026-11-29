@@ -52,6 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 13, Will 13
 - **Abilities**: Str 14, Dex 10, Con 13, Int 6, Wis 11, Cha 15
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +8 (+16 swimming), [[rangoric-srd/skills/Deception|Deception]] +8, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6 (+8 with bindings), [[rangoric-srd/skills/Imitation|Imitation]] –2 (+0 acting), [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Persuasion|Persuasion]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Elemental Plane of Water
 - **Organization**: Solitary (1), gang (2–4 mephits of mixed types), or mob (5–12 mephits of mixed types)

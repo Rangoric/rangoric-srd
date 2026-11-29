@@ -49,6 +49,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 43, Ref 35, Will 32
 - **Abilities**: Str 40, Dex 27, Con 42, Int 22, Wis 30, Cha 27
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +36, [[rangoric-srd/skills/Athletics|Athletics]] +56, [[rangoric-srd/skills/Mysticism|Mysticism]] +36, [[rangoric-srd/skills/Nature|Nature]] +36, [[rangoric-srd/skills/Perception|Perception]] +43, [[rangoric-srd/skills/Society|Society]] +36, [[rangoric-srd/skills/Stealth|Stealth]] +37, [[rangoric-srd/skills/Theology|Theology]] +36
+- **Unassigned Flavor Skill Points**: 30
 - **Feats**: [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Greater Bull Rush|Greater Bull Rush]], [[rangoric-srd/feats/Greater Overrun|Greater Overrun]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (sting), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Improved Overrun|Improved Overrun]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (feeblemind)
 - **Environment**: Any water
 - **Organization**: Solitary (unique)

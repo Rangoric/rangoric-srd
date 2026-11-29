@@ -54,6 +54,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 27, Ref 18, Will 22 | | Fort 30, Ref 18, Will 22 | | Fort 30, Ref 18, Will 22 |
 | **Abilities:** | Str 25, Dex 8, Con 19, Int 6, Wis 12, Cha 7 | | Str 41, Dex 8, Con 25, Int 6, Wis 12, Cha 7 | | Str 41, Dex 8, Con 25, Int 6, Wis 12, Cha 7 |
 | **Skills:** | [[rangoric-srd/skills/Athletics\|Athletics]] +17, [[rangoric-srd/skills/Perception\|Perception]] +16 | | [[rangoric-srd/skills/Athletics\|Athletics]] +28 (+32 jumping), [[rangoric-srd/skills/Perception\|Perception]] +16 | | [[rangoric-srd/skills/Athletics\|Athletics]] +28 (+32 jumping), [[rangoric-srd/skills/Perception\|Perception]] +16 |
+| **Unassigned Flavor Skill Points:** | 19 |
 | **Feats:** | [[rangoric-srd/feats/Cleave\|Cleave]], [[rangoric-srd/feats/Endurance\|Endurance]], [[rangoric-srd/feats/Improved Bull Rush\|Improved Bull Rush]], [[rangoric-srd/feats/Improved Sunder\|Improved Sunder]], [[rangoric-srd/feats/Iron Will\|Iron Will (B)]], [[rangoric-srd/feats/Power Attack\|Power Attack]], [[rangoric-srd/feats/Skill Focus\|Skill Focus]] (Perception) (B), [[rangoric-srd/feats/Weapon Focus\|Weapon Focus]] (greatclub) | | (same as giant form) | | (same as giant form) |
 | **Environment:** | Temperate hills | | Temperate hills | | Temperate hills |
 | **Organization:** | Solitary, pair, brood (3–4), or troupe (2–4 plus 1–4 dire boars) | | (same as giant form) | | (same as giant form) |

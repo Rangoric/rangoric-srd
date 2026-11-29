@@ -55,6 +55,7 @@ tags: [rangoric, rangoric/monster]
 | **Defenses:** | Fort 16, Ref 13, Will 12 | | Fort 18, Ref 15, Will 12 | | Fort 18 Ref 15, Will 12 |
 | **Abilities:** | Str 13, Dex 11, Con 12, Int 10, Wis 11, Cha 8 | | Str 15, Dex 15, Con 16, Int 10, Wis 11, Cha 8 | | Str 15, Dex 15, Con 16, Int 10, Wis 11, Cha 8 |
 | **Skills:** | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +5, [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] +6, [[rangoric-srd/skills/Perception\|Perception]] +4, [[rangoric-srd/skills/Stealth\|Stealth]] +3 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +5, [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] +6\*, [[rangoric-srd/skills/Perception\|Perception]] +4, [[rangoric-srd/skills/Stealth\|Stealth]] +7 | | [[rangoric-srd/skills/Animal Handling\|Animal Handling]] +5, [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] +6\*, [[rangoric-srd/skills/Perception\|Perception]] +4, [[rangoric-srd/skills/Stealth\|Stealth]] +7 |
+| **Unassigned Flavor Skill Points:** | 3 | | 3 | | 3 |
 | **Feats:** | [[rangoric-srd/feats/Improved Initiative\|Improved Initiative]], [[rangoric-srd/feats/Iron Will\|Iron Will (B)]], [[rangoric-srd/feats/Skill Focus\|Skill Focus]] (Stealth), [[rangoric-srd/feats/Track\|Track (B)]], [[rangoric-srd/feats/Weapon Focus\|Weapon Focus]] (bite) | | (same as human form) | | (same as human form) |
 | **Environment:** | Temperate forests | | Temperate forests | | Temperate forests |
 | **Organization:** | Solitary, pair, pack (6–10), or troupe (2–5 plus 5–8 wolves) | | (same as human form) | | (same as human form) |

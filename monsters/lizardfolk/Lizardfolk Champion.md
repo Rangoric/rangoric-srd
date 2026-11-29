@@ -18,8 +18,8 @@ special-attacks: "Banner +2/+1, cavalier's charge, challenge (+9, +3, 3/day)"
 special-qualities: "Expert trainer +4, greater tactician (2/day, 7 rounds, swift action), hold breath, mount (styracosaurus), order of the dragon (aid allies, strategy)"
 defenses: "Fort 22, Ref 13, Will 14"
 abilities: "Str 21, Dex 10, Con 17, Int 7, Wis 12, Cha 12"
-skills: "Animal Handling +5, Athletics +11, Perception +13"
-skill-ranks: "Animal Handling 2, Athletics 3, Perception 9"
+skills: "Animal Handling +14, Athletics +11, Perception +13"
+skill-ranks: "Animal Handling 11, Athletics 3, Perception 9"
 feats: "Duck and Cover, Improved Critical (lance), Improved Natural Attack (claw), Mounted Combat, Power Attack, Ride-By Attack, Shield Wall, Trample, Weapon Focus (lance)"
 environment: "Temperate swamps"
 organization: "Solitary, or with other lizardfolk (see Lizardfolk)"
@@ -49,7 +49,8 @@ tags: [rangoric, rangoric/monster]
 - **Special Qualities**: [[rangoric-srd/classes/Cavalier#^cavalier-expert-trainer|Expert trainer]] +4, [[rangoric-srd/classes/Cavalier#^cavalier-greater-tactician|greater tactician]] (2/day, 7 rounds, swift action), [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/classes/Cavalier#^cavalier-mount|mount]] ([[rangoric-srd/monsters/dinosaurs/Styracosaurus|styracosaurus]]), [[rangoric-srd/class-options/orders/Order of the Dragon|order of the dragon]] ([[rangoric-srd/class-options/orders/Order of the Dragon|aid allies]], [[rangoric-srd/class-options/orders/Order of the Dragon|strategy]])
 - **Defenses**: Fort 22, Ref 13, Will 14
 - **Abilities**: Str 21, Dex 10, Con 17, Int 7, Wis 12, Cha 12
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +13
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +13
+- **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Duck and Cover|Duck and Cover]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (lance), [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]] (claw), [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Ride-By Attack|Ride-By Attack]], [[rangoric-srd/feats/Shield Wall|Shield Wall]], [[rangoric-srd/feats/Trample|Trample]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (lance)
 - **Environment**: Temperate swamps
 - **Organization**: Solitary, or with other lizardfolk (see [[rangoric-srd/monsters/lizardfolk/Lizardfolk|Lizardfolk]])

@@ -50,6 +50,7 @@ tags: [rangoric, rangoric/monster]
 - **Defenses**: Fort 14, Ref 12, Will 10
 - **Abilities**: Str 6, Dex 15, Con 14, Int 6, Wis 11, Cha 15
 - **Skills**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +0 (+4 in plains and undergrowth), [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +6 (+10 in plains and undergrowth)
+- **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Any hills or plains
 - **Organization**: Solitary or patch (2–16)
