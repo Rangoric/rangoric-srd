@@ -156,6 +156,37 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
   uses: 2
 ```
 
+### Character sheets
+
+A card tagged `sheet` says what a character sheet shows, in order: each of its decks is a section, and each starting card in a section is a row. A row card has `row: value`, which shows a query card's answer (`query`), or `row: deck`, which lists the cards in one of the character's decks (`deck`, a deck id, found at any depth, so the Equipped deck inside a gear card counts; only the first deck with that id is listed, the character's own decks first, then depth first through their cards). The row card's `name` is the row's label.
+
+```yaml
+- id: character-sheet
+  name: Character Sheet
+  tags: [sheet]
+  decks:
+    - id: abilities
+      name: Abilities
+      cards: [row-strength, row-strength-modifier]
+    - id: feats
+      name: Feats
+      cards: [row-feats]
+- id: row-strength
+  name: STR
+  row: value
+  query: query-strength
+- id: row-strength-modifier
+  name: STR mod
+  row: value
+  query: query-strength-modifier
+- id: row-feats
+  name: Feats
+  row: deck
+  deck: feats
+```
+
+A row whose `row` is anything else, a value row without `query` or a deck row without `deck` is left off the sheet and reported; a `query` naming no query card is reported too (`unknown_query`), but the row stays and shows 0.
+
 ## Keys and units
 
 Keys stay short; the unit belongs to the key's meaning here, not its name. A key that gets a meaning gets a row.
@@ -171,6 +202,9 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 | `to`                | In a limit effect: the cap, a whole number. Armor's maximum Dexterity bonus is `on: AC`, `limit: query-dexterity-modifier`, `to: 4`; the lowest cap wins.                                                                                                               |
 | `uses`              | How much of each slot tag the card takes in a deck with capacity by tag, a whole number from 1 (default 1; anything else is `bad_uses`). A two-handed weapon has `uses: 2`. It is a card value, so adding a card can override it (a giant's greatsword with `uses: 1`). |
 | `applies-to-parent` | `false` for a card that only holds things: queries don't see it or its contents ([[#Equipped and carried]]).                                                                                                                                                            |
+| `row`               | On a sheet's row card: `value` (show a query's answer) or `deck` (list a deck's cards) ([[#Character sheets]]).                                                                                                                                                         |
+| `query`             | A query card's id: what a `row: value` row shows, or what a prerequisites entry checks.                                                                                                                                                                                 |
+| `deck`              | On a `row: deck` row: the id of the character deck it lists.                                                                                                                                                                                                            |
 
 ## Checking edits
 
