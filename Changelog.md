@@ -8,6 +8,7 @@ Every departure from the source rules, newest first. One line each, with links t
 
 | Date | Change | Rangoric note | Source | Why |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | Languid venom (LV 1): new spell Languid Venom (Alc 2, Sha 2, Sor/Wiz 2), linked from Contingent Venom, which functions as it, and added to the sorcerer/wizard, alchemist and shaman lists, All Spells and Spells H to L. | [[rangoric-srd/spells/Languid Venom\|Languid Venom]] | | [[Languid Venom]] LV 1 |
 | 2026-11-30 | A card tagged `sheet` lays out a character sheet: its decks are sections, and its row cards show a query's answer (`row: value`, `query`) or list a character deck (`row: deck`, `deck`) | [[rangoric-srd/Card Frontmatter\|Card Frontmatter]] | | Shared Core: minimum card list |
 | 2026-11-30 | Names the totem rage powers and their lines of three. | [[rangoric-srd/class-options/rage-powers/Rage Powers\|Rage Powers]] | | [[TL Batch 1 Changes]], [[Totem Lines]] TL 1 |
 | 2026-11-30 | Its world serpent spirit link points to World Serpent Spirit. | [[rangoric-srd/class-options/rage-powers/World Serpent Totem Unity (Rage Power)\|World Serpent Totem Unity]] | | [[TL Batch 1 Changes]], [[Totem Lines]] TL 1 |
