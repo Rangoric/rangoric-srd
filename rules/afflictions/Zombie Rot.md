@@ -15,7 +15,7 @@ tags: [rangoric, rangoric/affliction]
 
 # Zombie Rot
 
-A disease; how afflictions work, and what each line means, is in [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictions]]. Spread by plague zombies: anyone who dies while infected rises as a plague zombie in 2d6 hours.
+A disease; how afflictions work, and what each line means, is in [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictions]]. Spread by [[rangoric-srd/monsters/zombies/Alternate Zombie#Plague Zombie|plague zombies]]: anyone who dies while infected rises as a plague zombie in 2d6 hours.
 
 - **Type**: disease, injury
 - **Attack**: +1/2 the zombie’s Hit Dice + the zombie’s Cha modifier vs Fortitude

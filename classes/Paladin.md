@@ -84,7 +84,7 @@ Alternatively, a paladin can use this healing power to deal damage to undead cre
 
 **Aura of Courage (Su)**: Beginning at 3rd level, a paladin is immune to fear (magical or otherwise). Each ally within 10 feet of her gains a +4 morale bonus on defenses against fear effects. This ability functions while the paladin is conscious, but not if she is [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]]. ^paladin-aura-of-courage
 
-**Divine Health (Ex)**: At 3rd level, a paladin gains immunity to all diseases, including supernatural and magical diseases, including mummy rot. ^paladin-divine-health
+**Divine Health (Ex)**: At 3rd level, a paladin gains immunity to all diseases, including supernatural and magical diseases, including [[rangoric-srd/rules/afflictions/Mummy Rot|mummy rot]]. ^paladin-divine-health
 
 **Mercy (Su)**: At 3rd level, and every three levels thereafter, a paladin can select one mercy. Each mercy adds an effect to the paladin's lay on hands ability. Whenever the paladin uses lay on hands to heal damage to one target, the target also receives the additional effects from all of the mercies possessed by the paladin. A mercy can remove a condition caused by a curse, disease, or poison without curing the affliction. Such conditions return after 1 hour unless the mercy actually removes the affliction that causes the condition. ^paladin-mercy
 
