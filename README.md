@@ -13,8 +13,8 @@ source rules is listed in the [Changelog](Changelog.md).
 
 ## Note rules
 
-Every note has these, except the root notes (this README, the Changelog, Rangoric SRD and the Tag Register) and
-`legal/`. What each key means is in [Rangoric SRD's Properties](Rangoric%20SRD.md#properties). Each folder's
+Every note has these, except the root notes (this README, the Changelog, Rangoric SRD, the Tag Register and Card
+Frontmatter) and `legal/`. What each key means is in [Rangoric SRD's Properties](Rangoric%20SRD.md#properties). Each folder's
 `<Folder> Note Rules.md` says what its own notes look like, and the "Check notes" workflow checks both. A note that
 doesn't meet them yet is marked `sweep: failing`, with one line per problem under `sweep-issues`, and its folder's
 Note Rules note lists it.
@@ -34,6 +34,9 @@ Note Rules note lists it.
 | `save-dc`      | never                       |                                                    |
 | `book`         | never                       |                                                    |
 | `page`         | never                       |                                                    |
+
+Any note can also carry a `cards` list, the game cards it defines ([Card Frontmatter](Card%20Frontmatter.md)). A note
+without one has no way into the Shared Core or the other games.
 
 Defenses replace saving throws ([Saving Throws](rules/Saving%20Throws.md)), so no note has the keys marked never, and no
 note says "save DC", "DC 15 Reflex save", "Reflex DC 15", "Reflex save for half" or "makes a saving throw": an

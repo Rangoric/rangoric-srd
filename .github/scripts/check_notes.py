@@ -337,7 +337,8 @@ def folder_rules(rel):
 
 
 def exempt(rel):
-    """The root notes (README, Changelog, Rangoric SRD, Tag Register) and legal/ (Note Rules plan, Decision 5)."""
+    """The root notes (README, Changelog, Rangoric SRD, Tag Register, Card Frontmatter) and legal/ (Note Rules plan,
+    Decision 5)."""
     return '/' not in rel or rel.startswith('legal/')
 
 
