@@ -1,0 +1,162 @@
+---
+tags: [rangoric, rangoric/overview]
+---
+
+# Card Frontmatter
+
+How a note says what game cards it defines. The games read only a note's `cards` key; everything else in its frontmatter (`srd-type`, `tags`, `status`, ...) is for Obsidian and the website. So tidying a note for Obsidian or the website can't break a character, and the other way round.
+
+Any note can carry `cards`, and a note can define several cards (Bull's Armor has a +2 and a +4 version). A note without `cards` has no way into the Shared Core or the other games.
+
+A query card works out a number, such as a character's Strength modifier, from steps; the games change a card's values in play without changing its template.
+
+## Shape
+
+`cards` is a list of card templates:
+
+```yaml
+---
+srd-type: "magic-item" # Obsidian and website data
+tags: [rangoric, rangoric/magic-item]
+cards:
+  - id: bulls-armor-2 # required: what saved characters store
+    name: "Bull's Armor +2" # optional: defaults to the note's file name
+    tags: [armor-ability, buff] # optional: tags from the Tag Register
+    on: Strength # every other key is a card value
+    type: enhancement
+    magnitude: 2
+  - id: bulls-armor-4
+    name: "Bull's Armor +4"
+    on: Strength
+    type: enhancement
+    magnitude: 4
+---
+```
+
+A container, and an item whose bonuses are cards inside it. A template is a snapshot of the item as it starts: in play a belt is a belt card with its bonus cards added to it, and the template hands over one already built. Adding a card to a character adds its whole tree, every starting card at every depth, at once.
+
+```yaml
+cards:
+  - id: backpack
+    weight: 20 # 2 lb
+    cost: 200 # 2 gp
+    decks:
+      - id: inventory
+        name: Inventory
+        capacity: 10 # cards; 0 or missing means no limit
+        cards: [rope-hemp] # starts with a card defined elsewhere, by id
+
+  - id: belt-of-physical-might-str-con-2
+    name: "Belt of Physical Might (Str, Con +2)"
+    weight: 10
+    cost: 1000000
+    decks:
+      - id: bonuses
+        cards: # starting cards written inline
+          - on: Strength
+            type: enhancement
+            magnitude: 2
+          - on: Constitution
+            type: enhancement
+            magnitude: 2
+```
+
+## Rules
+
+- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `prerequisites`); every other key holds one value. Only `tags`, `decks`, `effects`, `steps`, `prerequisites`, a deck's `cards`, a deck's `accepts`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, and `count-cards-by-tags` may be lists.
+- **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. An inline starting card may leave it out and is then named after where it sits: `belt-of-physical-might-str-con-2/bonuses/1` (counting from 1).
+- **`name`**: optional; defaults to the note's file name.
+- **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags.
+- **Tags match exactly**, case and spelling: `hand` and `Hand` are different tags.
+- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`) or a limit (`on`, `limit`, `to`). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit` or `to` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form.
+- **`steps`**: a query card's list of steps, each a map with one key naming its action and where its number comes from:
+  - `add`, `subtract`, `multiply` or `divide` a whole number (`add: 10`);
+  - the same with `-query` and a query card's id (`add-query: query-dexterity`);
+  - the same with `-value` and a target, plus `best-of` or `sum-of` lists of bonus types (`add-value: Strength`);
+  - a clamp, `at-most` or `at-least` a whole number;
+  - a count of cards on the character, which always adds: `count-cards-by-tags` (a tag or a list; a card counts when it has all of them) or `count-cards-by-template` (a card id).
+- **`prerequisites`**: optional list of maps, what a character must meet before the card can be added. Each has `query` (a query card's id) and exactly one of `minimum` (the answer is at least the number), `maximum` (at most) or `count` (at least that many cards fit the query), all inclusive whole numbers; every entry must hold. A badly shaped entry is `bad_prerequisites` and skips the card; a `query` naming no usable query card is reported with the query card problems (`unknown_query`), and the card can never be added. The query cards a card's prerequisites use can sit in the same note:
+
+  ```yaml
+  - id: cleave
+    tags: [feat, fighter-bonus]
+    prerequisites:
+      - query: query-strength
+        minimum: 13
+      - query: query-has-power-attack
+        count: 1
+  - id: query-has-power-attack
+    tags: [query]
+    steps:
+      - count-cards-by-template: power-attack
+  ```
+
+- **`decks`**: optional list; each deck has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, or a list of `tag` and `value` rows; see [[#Equipped and carried]]), `accepts` and `cards`. Nothing else.
+- **A deck's `accepts`**: optional list of tags, the cards the deck is meant for (a feats deck accepts `feat`). It is a hint for pickers such as a character editor, which lists matching cards first, not a rule: another card can still be added. A new character's starting decks come from a card tagged `new-character`, so its decks say what each character deck accepts.
+- **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value); both are `over_capacity`.
+- **Nesting limits**: inline cards can go 3 levels below the top card (a chain 4 cards tall), because each level adds four levels of YAML and the parser stops at 16; a deeper chain makes the whole note fail to load; `rangoric-cli cards` and `rangoric-cli srd` name it. Cards named by id can nest up to 16 deep, so use ids for anything deeper.
+- **Size limit**: a card and all its starting cards, at every depth, counted once for each place they appear, can be at most 1,024 cards (a card listed 4 times in a deck, 5 levels down, is already 1,365). A card over it is skipped with `too_many_cards`, since adding it makes the whole tree.
+- **Values are whole numbers or text.** Write numbers without quotes; a quoted number stays text. **No decimals**: use a whole number in the key's unit ([[#Keys and units]]).
+- **Hard to break**: a card with a problem is skipped and reported, together with the card that holds it as a starting card (so a belt never loads half built). The rest still load.
+
+### Equipped and carried
+
+A card that only holds things (an inventory, a backpack) says `applies-to-parent: false` (`true` or `false`, default `true`; anything else is `bad_applies`). Queries see neither it nor anything inside it: carried gear adds no bonuses, limits nothing and isn't counted until it is moved into a deck that applies.
+
+Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `tag` and a whole-number `value` (0 means no limit, but the tag still lets a card in). Such a deck takes only cards with at least one of its tags, and each card takes its `uses` (1 unless it says otherwise) of every listed tag it has, so a card with two slot tags uses both. An item has one way to be worn. A bad row is `bad_capacity`.
+
+```yaml
+- id: basic-equipment
+  name: Basic Equipment
+  tags: [gear]
+  decks:
+    - id: equipped
+      name: Equipped
+      capacity:
+        - tag: hand
+          value: 2
+        - tag: ring
+          value: 2
+        - tag: slotless
+          value: 0
+- id: inventory
+  name: Inventory
+  tags: [gear]
+  applies-to-parent: false
+  decks:
+    - id: carried
+      name: Carried
+- id: greatsword
+  tags: [item, weapon, hand]
+  uses: 2
+```
+
+## Keys and units
+
+Keys stay short; the unit belongs to the key's meaning here, not its name. A key that gets a meaning gets a row.
+
+| Key                 | Meaning                                                                                                                                                                                                                                                                 |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `weight`            | Weight in **tenths of a pound** (`weight: 5` is 0.5 lb).                                                                                                                                                                                                                |
+| `cost`              | Price in **copper pieces** (`cost: 100` is 1 gp).                                                                                                                                                                                                                       |
+| `on`, `of`          | The value this card adds to (`Strength`). The two work the same.                                                                                                                                                                                                        |
+| `type`              | The bonus type (`base`, `enhancement`, `untyped`, `penalty`, ...). Each query says which types it counts and how they stack.                                                                                                                                            |
+| `magnitude`         | How much it adds, a whole number. **Penalties are negative**, as the text writes them (`magnitude: -2`).                                                                                                                                                                |
+| `limit`             | In a limit effect: the query card whose answer is capped (`query-dexterity-modifier`).                                                                                                                                                                                  |
+| `to`                | In a limit effect: the cap, a whole number. Armor's maximum Dexterity bonus is `on: AC`, `limit: query-dexterity-modifier`, `to: 4`; the lowest cap wins.                                                                                                               |
+| `uses`              | How much of each slot tag the card takes in a deck with capacity by tag, a whole number from 1 (default 1; anything else is `bad_uses`). A two-handed weapon has `uses: 2`. It is a card value, so adding a card can override it (a giant's greatsword with `uses: 1`). |
+| `applies-to-parent` | `false` for a card that only holds things: queries don't see it or its contents ([[#Equipped and carried]]).                                                                                                                                                            |
+
+## Checking edits
+
+`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+
+Problems with query cards (`no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, and `unknown_template`, a `count-cards-by-template` step naming no card) aren't printed by `rangoric-cli cards` yet.
+
+## Later
+
+Ideas to come back to, not planned yet.
+
+- **A command for query card problems**: `rangoric-cli cards` could print them too, so query cards can be checked from the command line.
+- **Keep only the cards**: long term, a game keeps only each note's `cards`, dropping the rest of its frontmatter and its text right after reading it, to load in less memory.
+- **Write a note's text from its cards**: way down the line, a note's text could be made from its cards, so a game never needs the text.
