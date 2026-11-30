@@ -658,6 +658,30 @@ def old_ability_damage(rel, body):
             for m in OLD_ABILITY_DAMAGE.finditer(body)]
 
 
+KI_POOL_NOTE = 'rules/Ki Pool.md'
+KI_POOL_REPEAT = re.compile(r'ki\s+pool\s+is\s+replenished\s+each\s+morning|ki\s+points\s+replenish\s+at\s+the\s+start\s+of'
+                            r'\s+each\s+day|levels\s+in\s+another\s+class\s+that\s+grants\s+points\s+to\s+a\s+ki\s+pool', re.I)
+KI_POOL_CLASS_LINK = re.compile(r'\[\[rangoric-srd/classes/(?:Monk#\^monk-ki-pool|Ninja#\^ninja-ki-pool)(?:\\?\|([^\]]*))?\]\]')
+KI_POOL_ANY = ('feats/', 'magic-items/', 'equipment/', 'rules/', 'skills/', 'spells/')
+
+
+def ki_pool(rel, body):
+    """Ki pools share one note, Ki Pool (One Home for the Ki Pool, KP 1): no other note restates its refill or how
+    pools combine, and a feat's Prerequisites or an item's construction line that needs a ki pool links it, not a class's
+    (a label naming the monk or ninja may). Emphasis and non-breaking spaces are folded first."""
+    if rel == KI_POOL_NOTE or rel.startswith('unearthed-arcana/'):
+        return []
+    plain = body.replace('\u00a0', ' ').replace('_', '')
+    out = [f'repeats the Ki Pool rules (point to Ki Pool): {" ".join(m.group(0).split())}' for m in KI_POOL_REPEAT.finditer(plain)]
+    if rel.startswith(KI_POOL_ANY):   # requirement lines: a feat's Prerequisites, an item's construction line
+        for line in body.split('\n'):
+            if line.startswith('**Prerequisites**') or 'creator must have' in line:
+                out += [f"links a class's ki pool where any ki pool is meant (link Ki Pool): {m.group(0)}"
+                        for m in KI_POOL_CLASS_LINK.finditer(line)
+                        if not any(w in (m.group(1) or '').lower() for w in ('monk', 'ninja'))]
+    return out
+
+
 RACE_PERKS = re.compile(r'^Perks:\s*$', re.M)
 
 
@@ -986,6 +1010,7 @@ def rule_problems(rel, data, body):
     out += old_affliction(rel, body)
     out += old_light(rel, body)
     out += old_ability_damage(rel, body)
+    out += ki_pool(rel, body)
     out += alignment_tags(data)
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)

@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/feat, fighter-bonus]
 
 Your adulation of death not only shields you from your fears, it allows you to feed on them.
 
-**Prerequisites**: Wis 19, [[rangoric-srd/feats/Deadhand Style|Deadhand Style]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/skills/Theology|Theology]] 6 ranks, [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] class feature, nongood alignment.
+**Prerequisites**: Wis 19, [[rangoric-srd/feats/Deadhand Style|Deadhand Style]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/skills/Theology|Theology]] 6 ranks, [[rangoric-srd/rules/Ki Pool|ki pool]] class feature, nongood alignment.
 
 **Benefit**: While using Deadhand Style with at least 1 point in your ki pool, your bonus on defenses against [[rangoric-srd/rules/Special Abilities and Conditions#Fear|fear]] effects increases to +4, and the DC of Intimidation checks against you increases by 8 instead.
 

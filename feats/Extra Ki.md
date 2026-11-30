@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/feat]
 
 You can use your ki pool more times per day than most.
 
-**Prerequisites**: [[rangoric-srd/classes/Monk#^monk-ki-pool|Ki pool]] class feature.
+**Prerequisites**: [[rangoric-srd/rules/Ki Pool|Ki pool]] class feature.
 
 **Benefit**: Your ki pool increases by 2.
 
