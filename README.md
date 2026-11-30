@@ -55,3 +55,5 @@ No two links run together (`]][[`) in a note's text; "Check notes" flags it in t
 Light comes in four levels, bright, normal, dim light and darkness ([Vision and Light](rules/Carrying,%20Movement,%20and%20Exploration.md#vision-and-light)), so no note but `unearthed-arcana/` says "shadowy illumination", "shadowy light", "clearly illuminates", "clear illumination", "dim illumination", "dimly illuminates", "bright illumination" or "clearly lit".
 
 Ability damage is always temporary ([Ability Damaged](rules/Special%20Abilities%20and%20Conditions.md)), so no note says "temporary Strength damage" (or another ability's), "temporary ability damage" or "permanent ability damage": it is "Strength damage", "ability damage" and ability drain.
+
+Ki pools share one note, [Ki Pool](rules/Ki%20Pool.md): no note but it and `unearthed-arcana/` restates how a ki pool refills or how pools from several classes combine, and a feat's prerequisites or an item's construction line that needs a ki pool links Ki Pool, not a class's ki pool.

@@ -26,6 +26,6 @@ A creature can also concentrate inside the box to gain the benefits of restorati
 - _[[rangoric-srd/spells/Remove Blindness-Deafness|remove blindness/deafness]]_ (3 hours, DC 16)
 - _[[rangoric-srd/spells/Restoration|restoration]]_ (4 hours, DC 18; can't remove a permanent negative level)
 
-A user with a [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] can instead focus to regain ki points, much as with a [[rangoric-srd/magic-items/wondrous-items/Ki Mat|ki mat]]: he attempts a Wisdom check (DC 10 + his current number of ki points; ability checks don't automatically succeed on a natural 20), and on a success regains 1 ki point.
+A user with a [[rangoric-srd/rules/Ki Pool|ki pool]] can instead focus to regain ki points, much as with a [[rangoric-srd/magic-items/wondrous-items/Ki Mat|ki mat]]: he attempts a Wisdom check (DC 10 + his current number of ki points; ability checks don't automatically succeed on a natural 20), and on a success regains 1 ki point.
 
 Moderate conjuration; CL 7th; [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], _[[rangoric-srd/spells/Restoration, Lesser|lesser restoration]]_, _[[rangoric-srd/spells/Remove Blindness-Deafness|remove blindness/deafness]]_, _[[rangoric-srd/spells/Restoration|restoration]]_; Price 48,000 gp; Cost 24,000 gp; Weight 150 lb.
