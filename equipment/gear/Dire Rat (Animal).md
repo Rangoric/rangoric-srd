@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/gear]
 
 # Dire Rat (Animal)
 
-These Small animals are vicious scavengers in the wild. However, dire rats raised in captivity can be trained as loyal pets and protectors. Pet dire rats do not have filth fever.
+These Small animals are vicious scavengers in the wild. However, dire rats raised in captivity can be trained as loyal pets and protectors. Pet dire rats do not have [[rangoric-srd/rules/afflictions/Filth Fever|filth fever]].
 
 The animal is described in [[rangoric-srd/monsters/dire-animals/Dire Rat|Dire Rat]].
 

@@ -152,13 +152,13 @@ Supernatural Abilities: Some creatures have psionic abilities that are considere
 
 Ability Burn: This is a special form of [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]] that cannot be magically or psionically healed. It is caused by the use of certain psionic feats and powers. It returns only through natural healing.
 
-Disease, Cascade Flu: Spread by brain moles and other vermin. [[rangoric-srd/rules/Afflictions#Disease|Disease]], injury; _attack_ +3 vs Fortitude; _onset_ 1 day; _frequency_ 1/day; _effect_ psionic cascade; _cure_ 2 consecutive misses.
+Disease, [[rangoric-srd/rules/afflictions/Cascade Flu|Cascade Flu]]: Spread by brain moles and other vermin. [[rangoric-srd/rules/Afflictions#Disease|Disease]], injury; _attack_ +3 vs Fortitude; _onset_ 1 day; _frequency_ 1/day; _effect_ psionic cascade; _cure_ 2 consecutive misses.
 
 A psionic cascade is a loss of control over psionic abilities. Using power points becomes dangerous for a character infected by cascade flu, once its onset has passed. Every time an afflicted character manifests a power, she must make a DC 16 [[rangoric-srd/psionics/Psionics#Concentration|Concentration]] check. On a failed check, a psionic cascade is triggered. The power operates normally, but during the following round, without the character’s volition, two additional powers she knows manifest randomly, and their power cost is deducted from the character’s reserve. During the next round, three additional powers manifest, and so on, until all the psionic character’s power points are drained. Powers with a range of personal or touch always affect the diseased character. For other powers that affect targets, roll d%: On a 01-50 result, the power affects the diseased character, and 51-00 indicates that the power targets other creatures in the vicinity. Psionic creatures (those that manifest their powers without paying points) cascade until all the powers they know have manifested at least twice.
 
 Psionic diseases are caught, run their course and are cured as any other [[rangoric-srd/rules/Afflictions#Disease|disease]] is.
 
-Disease, Cerebral Parasites: Spread by contact with infected psionic creatures. [[rangoric-srd/rules/Afflictions#Disease|Disease]], contact; _attack_ +5 vs Fortitude; _onset_ 1d4 days; _frequency_ 1/day; _effect_ 1d8 power points; _cure_ 2 consecutive misses.
+Disease, [[rangoric-srd/rules/afflictions/Cerebral Parasites|Cerebral Parasites]]: Spread by contact with infected psionic creatures. [[rangoric-srd/rules/Afflictions#Disease|Disease]], contact; _attack_ +5 vs Fortitude; _onset_ 1d4 days; _frequency_ 1/day; _effect_ 1d8 power points; _cure_ 2 consecutive misses.
 
 Cerebral parasites are tiny organisms, undetectable to normal sight. An afflicted character may not even know he carries the parasites - until he discovers he has fewer power points for the day than expected. Psionic creatures with cerebral parasites are limited to using each of their known powers only once per day (instead of freely manifesting them). See the note about diseases under Cascade Flu, above.
 

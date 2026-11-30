@@ -66,11 +66,11 @@ The boilborn detailed here is by far the most common, but as with diseases, othe
 
 **Abyssal Boilborn (CR 3)**: Colored in hues of bruised blue and bloody red and smelling like bile and pus, this dangerous boilborn has squeezed through a rift from a chaotic evil-aligned plane. It has the [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature|fiendish creature]] simple template and the [[rangoric-srd/monsters/simple-templates/Advanced Creature|advanced creature]] simple template, and infects its victims with demon fever.
 
-**Blindborn (CR 1)**: Pale greenish gray in color and slightly luminescent, this boilborn transmits blinding sickness (+4 vs Fortitude) to creatures affected by its slam attack or death throes ability.
+**Blindborn (CR 1)**: Pale greenish gray in color and slightly luminescent, this boilborn transmits [[rangoric-srd/rules/afflictions/Blinding Sickness|blinding sickness]] (+4 vs Fortitude) to creatures affected by its slam attack or death throes ability.
 
 **Infernal Boilborn (CR 3)**: Accompanied by the smell of brimstone, this black-skinned boilborn has the [[rangoric-srd/monsters/simple-templates/Advanced Creature|advanced creature]] simple template and the [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature|fiendish creature]] simple template, and infects victims it slams or splatters upon with devil chills.
 
-**Plagueborn (CR 2)**: Sickly yellow and wracked with perpetual palpitations that emit a fine mist, this boilborn has the [[rangoric-srd/monsters/simple-templates/Giant Creature|giant simple template]]. The mist attacks any creatures within 5 feet of a plagueborn at +6 vs Fortitude, and those it hits contract cackle fever.
+**Plagueborn (CR 2)**: Sickly yellow and wracked with perpetual palpitations that emit a fine mist, this boilborn has the [[rangoric-srd/monsters/simple-templates/Giant Creature|giant simple template]]. The mist attacks any creatures within 5 feet of a plagueborn at +6 vs Fortitude, and those it hits contract [[rangoric-srd/rules/afflictions/Cackle Fever|cackle fever]].
 
 ### Combat
 
