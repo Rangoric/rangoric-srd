@@ -158,7 +158,7 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
 
 ### Character sheets
 
-A card tagged `sheet` says what a character sheet shows, in order: each of its decks is a section, and each starting card in a section is a row. A row card has `row: value`, which shows a query card's answer (`query`), or `row: deck`, which lists the cards in one of the character's decks (`deck`, a deck id, found at any depth, so the Equipped deck inside a gear card counts). The row card's `name` is the row's label.
+A card tagged `sheet` says what a character sheet shows, in order: each of its decks is a section, and each starting card in a section is a row. A row card has `row: value`, which shows a query card's answer (`query`), or `row: deck`, which lists the cards in one of the character's decks (`deck`, a deck id, found at any depth, so the Equipped deck inside a gear card counts; only the first deck with that id is listed, the character's own decks first, then depth first through their cards). The row card's `name` is the row's label.
 
 ```yaml
 - id: character-sheet
@@ -185,7 +185,7 @@ A card tagged `sheet` says what a character sheet shows, in order: each of its d
   deck: feats
 ```
 
-A row whose `row` is anything else, a value row without `query` or a deck row without `deck` is left off the sheet and reported; a `query` naming no query card keeps the row, which shows 0.
+A row whose `row` is anything else, a value row without `query` or a deck row without `deck` is left off the sheet and reported; a `query` naming no query card is reported too (`unknown_query`), but the row stays and shows 0.
 
 ## Keys and units
 
