@@ -63,7 +63,7 @@ cards:
 
 ## Rules
 
-- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `prerequisites`); every other key holds one value. Only `tags`, `decks`, `effects`, `steps`, `prerequisites`, a deck's `cards`, a deck's `accepts`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, and `count-cards-by-tags` may be lists.
+- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`); every other key holds one value. Only `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`, a deck's `cards`, a deck's `accepts`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, and `count-cards-by-tags` may be lists.
 - **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. An inline starting card may leave it out and is then named after where it sits: `belt-of-physical-might-str-con-2/bonuses/1` (counting from 1).
 - **`name`**: optional; defaults to the note's file name.
 - **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags.
@@ -74,6 +74,7 @@ cards:
   - the same with `-query` and a query card's id (`add-query: query-dexterity`);
   - the same with `-value` and a target, plus `best-of` or `sum-of` lists of bonus types (`add-value: Strength`);
   - a clamp, `at-most` or `at-least` a whole number;
+  - the same four actions with `-scalar` and one of the character's scalars (`subtract-scalar: damage`); a step naming a scalar the character doesn't declare is skipped and says so;
   - a count of cards on the character, which always adds: `count-cards-by-tags` (a tag or a list; a card counts when it has all of them) or `count-cards-by-template` (a card id).
 - **`prerequisites`**: optional list of maps, what a character must meet before the card can be added. Each has `query` (a query card's id) and exactly one of `minimum` (the answer is at least the number), `maximum` (at most) or `count` (at least that many cards fit the query), all inclusive whole numbers; every entry must hold. A badly shaped entry is `bad_prerequisites` and skips the card; a `query` naming no usable query card is reported with the query card problems (`unknown_query`), and the card can never be added. The query cards a card's prerequisites use can sit in the same note:
 
@@ -89,6 +90,30 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-template: power-attack
+  ```
+
+- **`scalars`**: optional list of maps, the numbers every card made from the template keeps track of in play (charges, uses spent, coins). They change in play on their own, not through the card's values. Each has `id` (the same rule as card ids, unique in the list), optional `start` (a whole number, default 0) and optional `max` (a query card's id: spending counts up toward its answer instead of down to 0). A bad entry is `bad_scalars` and skips the card; a `max` naming no usable query card is reported with the query card problems (`unknown_query`). Adding a card may start a declared scalar at another value (a wand found with 37 charges). The `new-character` card's `scalars` are the character's own, `max` included; a character made before one was declared starts it at its `start`:
+
+  ```yaml
+  - id: wand-of-cure-light-wounds
+    tags: [item, magic-item, hand]
+    scalars:
+      - id: charges
+        start: 50
+  - id: pearl-of-power-1
+    tags: [item, magic-item, slotless]
+    on: Pearl of Power Uses # its effect gives the uses per day
+    type: base
+    magnitude: 1
+    scalars:
+      - id: uses-spent
+        max: query-pearl-of-power-uses
+  - id: coin-purse # one scalar per coin; gems are cards
+    scalars:
+      - id: cp
+      - id: sp
+      - id: gp
+      - id: pp
   ```
 
 - **`decks`**: optional list; each deck has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, or a list of `tag` and `value` rows; see [[#Equipped and carried]]), `accepts` and `cards`. Nothing else.
@@ -149,7 +174,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 ## Checking edits
 
-`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
 Problems with query cards (`no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, and `unknown_template`, a `count-cards-by-template` step naming no card) aren't printed by `rangoric-cli cards` yet.
 
