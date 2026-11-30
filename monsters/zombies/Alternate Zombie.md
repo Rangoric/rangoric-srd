@@ -13,7 +13,7 @@ Zombies are the animated corpses of dead creatures, forced into foul unlife via 
 
 Zombies are unthinking automatons, and can do little more than follow orders. When left unattended, zombies tend to mill about in search of living creatures to slaughter and devour. Zombies attack until destroyed, having no regard for their own safety.
 
-Although capable of following orders, zombies are more often unleashed into an area with no command other than to kill living creatures. As a result, zombies are often encountered in packs, wandering around places the living frequent, looking for victims. Most zombies are created using _[[rangoric-srd/spells/Animate Dead|animate dead]]_. Such zombies are always of the standard type, unless the creator also casts _[[rangoric-srd/spells/Haste|haste]]_ or _[[rangoric-srd/spells/Remove Paralysis|remove paralysis]]_ to create fast zombies, or _[[rangoric-srd/spells/Contagion|contagion]]_ to create plague zombies.
+Although capable of following orders, zombies are more often unleashed into an area with no command other than to kill living creatures. As a result, zombies are often encountered in packs, wandering around places the living frequent, looking for victims. Most zombies are created using _[[rangoric-srd/spells/Animate Dead|animate dead]]_. Such zombies are always of the standard type, unless the creator also casts _[[rangoric-srd/spells/Haste|haste]]_ or _[[rangoric-srd/spells/Remove Paralysis|remove paralysis]]_ to create fast zombies, or _[[rangoric-srd/spells/Contagion|contagion]]_ to create [[rangoric-srd/monsters/zombies/Alternate Zombie#Plague Zombie|plague zombies]].
 
 This is the second version of the zombie template; the first is [[rangoric-srd/monsters/zombies/Zombie|Zombie]]. Its sample is the [[rangoric-srd/monsters/zombies/Human Zombie|human zombie]].
 
@@ -121,4 +121,4 @@ These zombies carry a terrible disease that perpetuates their undead lineage—t
 
 **[[rangoric-srd/monsters/abilities/Disease|Disease]] (Su)**: The slam attack—as well as any other natural attacks—of a plague zombie carries the zombie rot disease.
 
-[[rangoric-srd/rules/afflictions/Zombie Rot|Zombie rot]]: slam; _save_ Fort DC = 10 + 1/2 the zombie’s Hit Dice + the zombie’s Cha modifier; _onset_ 1d4 days; _frequency_ 1/day; _effect_ 1d2 Con, this damage cannot be healed while the creature is infected; _cure_ 2 consecutive misses. Anyone who dies while infected rises as a plague zombie in 2d6 hours.
+[[rangoric-srd/rules/afflictions/Zombie Rot|Zombie rot]]: slam; _attack_ +1/2 the zombie’s Hit Dice + the zombie’s Cha modifier vs Fortitude; _onset_ 1d4 days; _frequency_ 1/day; _effect_ 1d2 Con, this damage cannot be healed while the creature is infected; _cure_ 2 consecutive misses. Anyone who dies while infected rises as a plague zombie in 2d6 hours.
