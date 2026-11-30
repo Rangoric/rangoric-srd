@@ -44,7 +44,7 @@ When advancing a monster by adding racial HD, you should start by deciding what 
 
 ## Step 2: Add Hit Dice
 
-Next, determine how many Hit Points the base monster receives per Hit Die (see [[rangoric-srd/design-notes/Monster Creation|Table: Average Die Results]] for average results based on the die type). Using [[#^monster-advancement|Table: Monster Advancement]], add up all of the values in the Hit Point Change column for each increase using the Higher CR column. For example, if the base monster was CR 3 and the new monster is set to be CR 5, the total would be 25 hit points. Next, add additional Hit Dice to the monster to increase its hit points by the desired amount. Note that if the creature increases in size, its Constitution may also increase, as noted on [[rangoric-srd/monsters/Improving Monsters#Size Increases|Table: Changes to Statistics by Size]], granting it additional hit points that might offset the need for additional Hit Dice (this also applies to any other Constitution increases).
+Next, determine how many Hit Points the base monster receives per Hit Die (see [[rangoric-srd/design-notes/Monster Creation#^average-die-results|Table: Average Die Results]] for average results based on the die type). Using [[#^monster-advancement|Table: Monster Advancement]], add up all of the values in the Hit Point Change column for each increase using the Higher CR column. For example, if the base monster was CR 3 and the new monster is set to be CR 5, the total would be 25 hit points. Next, add additional Hit Dice to the monster to increase its hit points by the desired amount. Note that if the creature increases in size, its Constitution may also increase, as noted on [[rangoric-srd/monsters/Improving Monsters#Size Increases|Table: Changes to Statistics by Size]], granting it additional hit points that might offset the need for additional Hit Dice (this also applies to any other Constitution increases).
 
 These values are not absolute. Some monsters have fewer hit points than normal for a creature of their CR and rely on a higher AC or other defenses. Some creatures are primarily spellcasters and typically have fewer Hit Dice. When advancing your monster in this way, be sure to take these factors into account and adjust your monster accordingly.
 
@@ -80,7 +80,7 @@ Next, adjust the creature's derived statistics, such as its initiative, AC, defe
 
 ## Step 6: Comparison
 
-Finally, compare the new monster's statistics to those presented on [[rangoric-srd/design-notes/Monster Creation|Table: Monster Statistics by CR]] for a creature of its adjusted CR. Note that if the original creature deviated from these values, the new one should do so in a similar fashion. For example, if the original creature had higher than normal hit points but a lower than normal CR, the creature should maintain that balance at a higher CR (even though its hit points and AC both increased).
+Finally, compare the new monster's statistics to those presented on [[rangoric-srd/design-notes/Monster Creation#^monster-statistics-by-cr|Table: Monster Statistics by CR]] for a creature of its adjusted CR. Note that if the original creature deviated from these values, the new one should do so in a similar fashion. For example, if the original creature had higher than normal hit points but a lower than normal CR, the creature should maintain that balance at a higher CR (even though its hit points and AC both increased).
 
 ## Reducing Hit Dice
 

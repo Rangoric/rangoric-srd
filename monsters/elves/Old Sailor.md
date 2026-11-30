@@ -61,7 +61,7 @@ tags: [rangoric, rangoric/monster]
 
 An old sailor is an [[rangoric-srd/monsters/elves/Elf|elf]] with 2 levels of [[rangoric-srd/classes/Expert|expert]]. Quite weathered for an elf, a sailor spends most of his free time playing cards, making music, or whittling away at wood or ivory. Old sailors are superstitious and wary of bad omens before or during a voyage.
 
-Though an old sailor is able to defend himself if attacked, his work relates to ship maintenance and transporting cargo rather than repelling boarders. For an experienced military sailor, use the [[rangoric-srd/monsters/humans/Veteran Buccaneer|veteran buccaneer]] stat block or apply the advanced creature simple template to the old sailor stat block. You can also use this stat block for laborers whose work requires strength and maneuverability, such as lumberjacks.
+Though an old sailor is able to defend himself if attacked, his work relates to ship maintenance and transporting cargo rather than repelling boarders. For an experienced military sailor, use the [[rangoric-srd/monsters/humans/Veteran Buccaneer|veteran buccaneer]] stat block or apply the [[rangoric-srd/monsters/simple-templates/Advanced Creature|advanced creature simple template]] to the old sailor stat block. You can also use this stat block for laborers whose work requires strength and maneuverability, such as lumberjacks.
 
 An old sailor speaks Common and Elven.
 
