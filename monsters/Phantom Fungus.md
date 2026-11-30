@@ -25,7 +25,7 @@ organization: "Solitary or grove (2–5)"
 challenge-rating: 3
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "3–4 HD (Medium); 5–6 HD (Large)"
+advancement: "5–6 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 3–4 HD (Medium); 5–6 HD (Large)
+- **Advancement**: 5–6 HD (Large)
 - **Level Adjustment**: —
 
 A phantom fungus is a tripedal carnivorous plant that roams the vast and deep underground caverns of the world. It wanders in search of food, using its rootlike feet to detect movement along the cavern floors and the sensitive tendrils surrounding its mouth to pinpoint prey.

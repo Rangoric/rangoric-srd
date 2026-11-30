@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 7
 treasure: "None"
 alignment: "Usually neutral"
-advancement: "8–14 HD (Huge); 15–21 HD (Gargantuan)"
+advancement: "10–14 HD (Huge); 15–21 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: None
 - **Alignment**: Usually neutral
-- **Advancement**: 8–14 HD (Huge); 15–21 HD (Gargantuan)
+- **Advancement**: 10–14 HD (Huge); 15–21 HD (Gargantuan)
 - **Level Adjustment**: —
 
 In a world of ice and snow, the remorhaz is particularly feared for the terrible fires that burn within its body. These internal fires cause the armor plates along its back to glow red-hot when the creature is particularly angry, excited, or in pain. Creatures adapted to arctic regions are often particularly vulnerable to fire, making the remorhaz's primary defense an incredibly potent one and securing its role as a dangerous predator in such frozen reaches.

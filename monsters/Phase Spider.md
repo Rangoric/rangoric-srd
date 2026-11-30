@@ -25,7 +25,7 @@ organization: "Solitary, pair, or cluster (3–6)"
 challenge-rating: 5
 treasure: "None"
 alignment: "Always neutral"
-advancement: "6–8 HD (Large); 9–15 HD (Huge)"
+advancement: "7–8 HD (Large); 9–15 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 6–8 HD (Large); 9–15 HD (Huge)
+- **Advancement**: 7–8 HD (Large); 9–15 HD (Huge)
 - **Level Adjustment**: —
 
 Phase spiders are voracious predators from the Ethereal Plane who hunt on the Material Plane. When prey is located, the spider shifts to the Ethereal Plane to prepare an ambush. Against a lone victim, the spider shifts to the Material Plane, bites the victim, then retreats back to the Ethereal Plane to wait for the poison to take effect. Against multiple foes, a phase spider follows these same tactics, and on each round a foe remains in reach at the start of its turn, it repeats this gambit. If no foes are in reach, it moves while ethereal to prepare an attack on an available target, but unless it feels safe in spending an entire round on the Material, it won't phase back to attack unless it can do so while saving a move action for an escape.

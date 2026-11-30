@@ -25,7 +25,7 @@ organization: "Solitary, pair, group (3–6), nest (7–19), or swarm (2–5)"
 challenge-rating: 3
 treasure: "None"
 alignment: "Usually neutral"
-advancement: "6–8 HD (Large); 9–15 HD (Huge)"
+advancement: "5–8 HD (Large); 9–15 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
@@ -54,7 +54,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: None
 - **Alignment**: Usually neutral
-- **Advancement**: 6–8 HD (Large); 9–15 HD (Huge)
+- **Advancement**: 5–8 HD (Large); 9–15 HD (Huge)
 - **Level Adjustment**: —
 
 Giant wasps nearly always form nests, though not like their much smaller cousins. Each nest functions with one leader (the queen), a few workers, and several soldiers. The workers and the queen produce offspring while the soldiers protect the nest and hunt for food. Giant wasp nests are typically found in caves, abandoned houses, or any complex large enough to fit a dozen 10-foot-tall insects.

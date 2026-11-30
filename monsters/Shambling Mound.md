@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 6
 treasure: "Standard"
 alignment: "Usually neutral"
-advancement: "9–12 HD (Large); 13–24 HD (Huge)"
+advancement: "10–12 HD (Large); 13–24 HD (Huge)"
 level-adjustment: "+6"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 6
 - **Treasure**: Standard
 - **Alignment**: Usually neutral
-- **Advancement**: 9–12 HD (Large); 13–24 HD (Huge)
+- **Advancement**: 10–12 HD (Large); 13–24 HD (Huge)
 - **Level Adjustment**: +6
 
 Shambling mounds, also called shamblers, appear to be heaps of rotting vegetation. They are actually intelligent, carnivorous plants with a fondness for elf flesh in particular. What serve as a shambler's brain and sensory organs are located in its upper body. Shambling mounds typically have an 8-foot girth and stand between 6 and 9 feet tall. They weigh about 3,800 pounds.

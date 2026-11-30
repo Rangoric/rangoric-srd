@@ -26,7 +26,7 @@ organization: "Solitary, pair, or flight (3–6)"
 challenge-rating: 10
 treasure: "Standard"
 alignment: "Always lawful good"
-advancement: "10–13 HD (Large); 14–27 HD (Huge)"
+advancement: "13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "+7"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 10
 - **Treasure**: Standard
 - **Alignment**: Always lawful good
-- **Advancement**: 10–13 HD (Large); 14–27 HD (Huge)
+- **Advancement**: 13 HD (Large); 14–27 HD (Huge)
 - **Level Adjustment**: +7
 
 Couatls are servants of lawful and good deities, though some operate independently of any greater being. Respected and admired for their wisdom and beauty, they try to steer mortals onto the right path and use their powers to fight evil, particularly those known to shift between the planes. Some couatls are viewed as benevolent gods by isolated societies, and while most couatls cringe at the thought of pretending to be a god, they allow such misconceptions to continue since they allow the couatls to guide and coax these societies onto paths of peace and cooperation with their neighbors. A couatl is about 12 feet long, with a wingspan of about 15 feet. It weighs 1,800 pounds.

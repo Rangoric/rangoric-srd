@@ -26,7 +26,7 @@ organization: "Solitary"
 challenge-rating: 27
 treasure: "Standard"
 alignment: "Usually chaotic evil"
-advancement: "27-54 HD (Huge); 55-108 HD (Gargantuan)"
+advancement: "28–54 HD (Huge); 55–108 HD (Gargantuan)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/monster]
@@ -58,7 +58,7 @@ Organization: Solitary    
 Challenge Rating: 27      
 Treasure: Standard      
 Alignment: Usually chaotic evil      
-Advancement: 27-54 HD (Huge); 55-108 HD (Gargantuan)    
+Advancement: 28–54 HD (Huge); 55–108 HD (Gargantuan)    
 
 A gibbering orb can speak all languages.
 

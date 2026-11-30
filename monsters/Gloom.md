@@ -26,7 +26,7 @@ organization: "Solitary"
 challenge-rating: 25
 treasure: "Nonstandard (just its dagger)"
 alignment: "Usually lawful evil"
-advancement: "25+ HD (Medium-size)"
+advancement: "26+ HD (Medium)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/monster]
@@ -58,7 +58,7 @@ Organization: Solitary    
 Challenge Rating: 25      
 Treasure: Nonstandard (just its dagger)      
 Alignment:    Usually lawful evil      
-Advancement: 25+ HD (Medium-size)    
+Advancement: 26+ HD (Medium)    
 
 In the hand of any other creature but a gloom, the dagger is a +5 keen dagger.
 

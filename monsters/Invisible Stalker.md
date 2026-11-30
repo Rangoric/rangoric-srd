@@ -26,7 +26,7 @@ organization: "Solitary"
 challenge-rating: 7
 treasure: "Standard"
 alignment: "Usually neutral"
-advancement: "9–12 HD (Large); 13–24 HD (Huge)"
+advancement: "8–12 HD (Large); 13–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Standard
 - **Alignment**: Usually neutral
-- **Advancement**: 9–12 HD (Large); 13–24 HD (Huge)
+- **Advancement**: 8–12 HD (Large); 13–24 HD (Huge)
 - **Level Adjustment**: —
 
 Very little is known about these enigmatic and mysterious creatures, as their very nature makes details of their true form difficult to discern. Brought to this world from the Plane of Air, these creatures fulfill tasks for those who conjure them. Invisible stalkers act as guardians, assassins, and trackers, occupations in which they excel. Their natural invisibility and skill at stealth allow them to follow their quarry without detection and give them the upper hand when it comes to exterminating a mark.

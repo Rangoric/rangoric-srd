@@ -26,7 +26,7 @@ organization: "Solitary, gang (2–8), or squad (6–10)"
 challenge-rating: 3
 treasure: "Standard"
 alignment: "Always chaotic neutral"
-advancement: "3–4 HD (Small); 5–6 HD (Medium)"
+advancement: "5–6 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Standard
 - **Alignment**: Always chaotic neutral
-- **Advancement**: 3–4 HD (Small); 5–6 HD (Medium)
+- **Advancement**: 5–6 HD (Medium)
 - **Level Adjustment**: —
 
 While magmins populate the Plane of Fire, they sometimes slip through elemental rifts into the Material Plane. These rifts usually occur in places of searing heat, such as volcanoes or underground rivers of magma, or in places of strong, unpredictable magic. The latter scenario usually results in more problematic entrances, as magmins tend to accidently set fire to any nearby flammable objects.

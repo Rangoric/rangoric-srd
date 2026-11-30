@@ -25,7 +25,7 @@ organization: "Solitary, brood (2–6), tribe (7–16), or pod (2–4)"
 challenge-rating: 8
 treasure: "Double"
 alignment: "Always Chaotic Evil"
-advancement: "7-8 HD (Small); 9-15 HD (Medium); 16-18 HD (Large)"
+advancement: "9–15 HD (Medium); 16–18 HD (Large)"
 level-adjustment: "+6"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Double
 - **Alignment**: Always Chaotic Evil
-- **Advancement**: 7-8 HD (Small); 9-15 HD (Medium); 16-18 HD (Large)
+- **Advancement**: 9–15 HD (Medium); 16–18 HD (Large)
 - **Level Adjustment**: +6
 
 Thought by some to be invaders from another dimension or planet, the sinister intellect devourers are certainly one of the world's cruelest races. Incapable of experiencing emotions or wallowing in the sins of physical pleasure on their own, intellect devourers are forced to steal bodies in order to indulge their gluttony, lust, and cruelty. Stories tell of entire cities of these creatures deep underground, where host bodies are worn like clothes to hideous orgies and vile feasts. Lone intellect devourers often dwell in ruins or caves on the edge of a civilized region so they can make periodic forays into town to “shop” for an attractive new body.

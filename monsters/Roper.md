@@ -25,7 +25,7 @@ organization: "Solitary, pair, or cluster (3–6)"
 challenge-rating: 12
 treasure: "Standard"
 alignment: "Usually chaotic evil"
-advancement: "11–15 HD (Large); 16–30 HD (Huge)"
+advancement: "13–15 HD (Large); 16–30 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 12
 - **Treasure**: Standard
 - **Alignment**: Usually chaotic evil
-- **Advancement**: 11–15 HD (Large); 16–30 HD (Huge)
+- **Advancement**: 13–15 HD (Large); 16–30 HD (Huge)
 - **Level Adjustment**: —
 
 The roper is an ambush hunter. Capable of altering the coloration and shape of its body, a roper in hiding looks remarkably like a stalagmite of stone or ice (or in low-ceilinged chambers, a stony or icy pillar). In areas without such features to hide among, a roper can compress its body into a much more squat, boulder-like shape. The strands it extrudes are not flesh but a thick, semiliquid material similar to partially melted wax but with the strength of an iron chain and the ability to numb flesh and sap strength. The roper can manipulate these strands with great finesse, and can fling them as far as 50 feet to snatch objects that attract its attention.

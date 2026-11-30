@@ -25,7 +25,7 @@ organization: "Solitary, pair, roost (3–10), or company (3–5)"
 challenge-rating: 5
 treasure: "None"
 alignment: "Usually lawful neutral"
-advancement: "5–8 HD (Large); 9–12 HD (Huge)"
+advancement: "7–12 HD (Huge)"
 level-adjustment: "+2 (cohort)"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: None
 - **Alignment**: Usually lawful neutral
-- **Advancement**: 5–8 HD (Large); 9–12 HD (Huge)
+- **Advancement**: 7–12 HD (Huge)
 - **Level Adjustment**: +2 (cohort)
 
 The noble giant owl roosts in the tallest trees or in high caves near its forest home. No mere animals, giant owls pride themselves as intellectuals and keen judges of character. Little passes a giant owl's notice in its home forest. What it doesn't observe directly, it learns from its wide network of animal informants. Giant owls view themselves more as watchers than participants, rarely interfering in the affairs of others barring a threat to their homes. Giant owls stand 18 feet tall and have 30-foot wingspans, yet they rarely weigh over 600 pounds.

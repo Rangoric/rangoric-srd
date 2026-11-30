@@ -26,7 +26,7 @@ organization: "Solitary"
 challenge-rating: 11
 treasure: "Standard"
 alignment: "Always neutral evil"
-advancement: "13–24 HD (Large); 25–36 HD (Huge)"
+advancement: "15–24 HD (Large); 25–36 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 11
 - **Treasure**: Standard
 - **Alignment**: Always neutral evil
-- **Advancement**: 13–24 HD (Large); 25–36 HD (Huge)
+- **Advancement**: 15–24 HD (Large); 25–36 HD (Huge)
 - **Level Adjustment**: —
 
 Devourers are the undead remnants of fiends and evil spellcasters who became lost beyond the farthest reaches of the multiverse. Returning with warped bodies, alien sentience, and a hunger for life, devourers threaten all souls with a terrifying, tormented annihilation. These withered corpses stand 10 feet tall but weigh a mere 200 pounds.

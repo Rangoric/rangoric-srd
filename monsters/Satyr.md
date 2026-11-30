@@ -25,7 +25,7 @@ organization: "Solitary, pair, band (3–6), orgy (7–11), or troop (6–11)"
 challenge-rating: 4
 treasure: "Standard (dagger, short bow plus 20 arrows, masterwork panpipes, other treasure)"
 alignment: "Usually chaotic neutral"
-advancement: "6–10 HD (Medium)"
+advancement: "9–10 HD (Medium)"
 level-adjustment: "+2"
 status: draft
 pi-review: 2026-11-17
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: Standard (dagger, short bow plus 20 arrows, masterwork panpipes, other treasure)
 - **Alignment**: Usually chaotic neutral
-- **Advancement**: 6–10 HD (Medium)
+- **Advancement**: 9–10 HD (Medium)
 - **Level Adjustment**: +2
 
 Satyrs, known in some regions as fauns, are debauched and hedonistic creatures of the deepest, most primeval parts of the woods. They adore wine, music, and carnal delights, and are renowned as rakes and smooth-talkers, wooing unwary maidens and shepherd boys and leaving a trail of awkward explanations and unplanned pregnancies in their wakes.

@@ -26,7 +26,7 @@ organization: "Solitary, pair, cluster (3–6), or pack (7–15)"
 challenge-rating: 5
 treasure: "None"
 alignment: "Usually neutral"
-advancement: "5–6 HD (Medium); 7–12 HD (Large)"
+advancement: "7–12 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: None
 - **Alignment**: Usually neutral
-- **Advancement**: 5–6 HD (Medium); 7–12 HD (Large)
+- **Advancement**: 7–12 HD (Large)
 - **Level Adjustment**: —
 
 Hailing from the barren wastes of the Elemental Plane of Fire, the rast is as dangerous as it is bizarre. Its body is a single tumorous sack that bulges with hidden organs and veins and bears no sensory apparatus beyond two miniscule eyes almost lost in the folds and wattles of its flesh. Instead, its defining feature is a mouth of flesh-ripping teeth and a wriggling mass of tangled legs. The exact number of legs on a particular rast is seemingly a random trait. Strangely, these tangled limbs do not support the creature, but rather hang twitching and waving beneath it as the rast floats through the air with an easy grace, only reaching out to manipulate objects or—more often—to slash at its prey.

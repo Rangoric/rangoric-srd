@@ -25,7 +25,7 @@ organization: "Solitary or pair"
 challenge-rating: 7
 treasure: "None"
 alignment: "Always neutral"
-advancement: "10–16 HD (Huge); 17–27 HD (Gargantuan)"
+advancement: "9–16 HD (Huge); 17–27 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 10–16 HD (Huge); 17–27 HD (Gargantuan)
+- **Advancement**: 9–16 HD (Huge); 17–27 HD (Gargantuan)
 - **Level Adjustment**: —
 
 The creation of some unknown [[rangoric-srd/classes/Arcanist|arcanist]] in millennia past, the bulette has bred true to become one of the fiercest predators of the hills. Burrowing rapidly through the earth just beneath the surface, sometimes with its armored fin cutting a distinctive wake behind it, the bulette launches itself free of stone and soil to tear into its prey without remorse, giving rise to the common appellation “landshark.”

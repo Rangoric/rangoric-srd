@@ -26,7 +26,7 @@ organization: "Solitary, pair, or gang (3–4)"
 challenge-rating: 8
 treasure: "None"
 alignment: "Always chaotic evil"
-advancement: "10–13 HD (Medium); 14–27 HD (Large)"
+advancement: "11–13 HD (Medium); 14–27 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: None
 - **Alignment**: Always chaotic evil
-- **Advancement**: 10–13 HD (Medium); 14–27 HD (Large)
+- **Advancement**: 11–13 HD (Medium); 14–27 HD (Large)
 - **Level Adjustment**: —
 
 When mortal humanoids find themselves exposed to profound, supernatural evil, a horrific, occult transformation can strip them of their souls and damn them to the tortured existence of a bodak. Changed into a twisted, misanthropic husk, a bodak wanders the endless tracts of evil-aligned planes, periodically stumbling into other realms by passing through portals or otherwise being conjured elsewhere. Possessing only fragmented memories of its former existence, the bodak is driven by profound emptiness, sorrowful longing, and vengeful hatred of all life.

@@ -26,7 +26,7 @@ organization: "Solitary"
 challenge-rating: 11
 treasure: "None"
 alignment: "Always chaotic evil"
-advancement: "11–15 HD (Huge); 16–30 HD (Gargantuan)"
+advancement: "16–30 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 11
 - **Treasure**: None
 - **Alignment**: Always chaotic evil
-- **Advancement**: 11–15 HD (Huge); 16–30 HD (Gargantuan)
+- **Advancement**: 16–30 HD (Gargantuan)
 - **Level Adjustment**: —
 
 Not all constructs are formed from unliving matter like stone, wood, metal, or dead flesh. In the darkest corners of the Outer Planes, certain powerful demon lords have mastered the art of shaping the raw, protoplasmic flesh of the chaotic evil planes into hideous monstrosities devoid of life, emotion, and the will to resist control. The monstrous retriever is the best-known of such constructs, a huge spider-like creation capable of unleashing potent energy upon those it has been ordered to seek.

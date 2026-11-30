@@ -26,7 +26,7 @@ organization: "Solitary or flock (5–8)"
 challenge-rating: 5
 treasure: "Standard"
 alignment: "Always lawful evil"
-advancement: "7–12 HD (Large); 13–18 HD (Huge)"
+advancement: "8–12 HD (Large); 13–18 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: Standard
 - **Alignment**: Always lawful evil
-- **Advancement**: 7–12 HD (Large); 13–18 HD (Huge)
+- **Advancement**: 8–12 HD (Large); 13–18 HD (Huge)
 - **Level Adjustment**: —
 
 An achaierai is a predator and scavenger of the lower planes that looks like a 15-foot-tall flightless bird, though its head and body are fused into one large unit, with four legs and atrophied wings. The thick, oily plumage covering its body all but conceals these tiny wings. An adult achaierai weighs roughly 750 pounds.

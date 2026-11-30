@@ -25,7 +25,7 @@ organization: "Solitary (plus bonded creatures if any)"
 challenge-rating: 8
 treasure: "Incidental"
 alignment: "Usually neutral"
-advancement: "11–15 HD (Large); 16–30 HD (Huge)"
+advancement: "9–15 HD (Large); 16–30 HD (Huge)"
 level-adjustment: "+5 (cohort)"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Incidental
 - **Alignment**: Usually neutral
-- **Advancement**: 11–15 HD (Large); 16–30 HD (Huge)
+- **Advancement**: 9–15 HD (Large); 16–30 HD (Huge)
 - **Level Adjustment**: +5 (cohort)
 
 Standing over 9 feet tall and weighing in excess of 4,000 pounds, a gray render is a solitary and savage predator. Renders are gifted with immense strength, and some reports claim to have witnessed a gray render uprooting a fully grown tree and tearing it to splinters in order to catch prey hiding within. Gray renders actively avoid forming groups or communities with their own kind, and perhaps only tolerate the presence of other renders when it is time to mate. Some sages claim they are asexual, but it is more likely they are hermaphrodites able to self-fertilize, and reproduce only rarely. Each render produces one offspring and carries it for a time in a pouch, but thereafter the young render must fend for itself.
