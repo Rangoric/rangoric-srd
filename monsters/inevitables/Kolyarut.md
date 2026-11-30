@@ -26,7 +26,7 @@ organization: "Solitary, pair, or inquisition (3–6)"
 challenge-rating: 12
 treasure: "Standard (+2 bastard sword, other treasure)"
 alignment: "Always lawful neutral"
-advancement: "14–22 HD (Medium); 23–39 HD (Large)"
+advancement: "13–22 HD (Medium); 23–39 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/inevitables/Inevitable|Inevitable]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 12
 - **Treasure**: Standard (+2 bastard sword, other treasure)
 - **Alignment**: Always lawful neutral
-- **Advancement**: 14–22 HD (Medium); 23–39 HD (Large)
+- **Advancement**: 13–22 HD (Medium); 23–39 HD (Large)
 - **Level Adjustment**: —
 
 Kolyaruts are enforcers of bargains, traveling to the very edges of the planes in order to punish oath-breakers and see that contracts are kept. They care little for the terms of the agreements in question, only that promises are fulfilled, debts are paid, and balance is maintained.

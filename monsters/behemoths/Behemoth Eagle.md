@@ -29,7 +29,7 @@ organization: "Solitary or pair"
 challenge-rating: 18
 treasure: "None"
 alignment: "Always neutral"
-advancement: "21-42 HD (Colossal)"
+advancement: "22–42 HD (Colossal)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/monster]
@@ -60,7 +60,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 18
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 21-42 HD (Colossal)
+- **Advancement**: 22–42 HD (Colossal)
 
 Skills: \*A behemoth eagle receives a +8 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
 

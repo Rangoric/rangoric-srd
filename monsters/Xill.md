@@ -26,7 +26,7 @@ organization: "Solitary, pair, or gang (3–6)"
 challenge-rating: 6
 treasure: "Standard (heavy steel shield, 2 short swords, 2 longbows with 40 arrows, other treasure)"
 alignment: "Always lawful evil"
-advancement: "6–8 HD (Medium); 9–15 HD (Large)"
+advancement: "10–15 HD (Large)"
 level-adjustment: "+4"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 6
 - **Treasure**: Standard (heavy steel shield, 2 short swords, 2 longbows with 40 arrows, other treasure)
 - **Alignment**: Always lawful evil
-- **Advancement**: 6–8 HD (Medium); 9–15 HD (Large)
+- **Advancement**: 10–15 HD (Large)
 - **Level Adjustment**: +4
 
 Xills are the scourge of the Ethereal Plane, conquering everything in their paths with only one purpose: to perpetuate their race at the expense of others. All xills are female and capable of fertilizing their own eggs, but require living hosts to incubate these eggs, which they inject into [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] victims by means of a grotesque ovipositor normally kept retracted behind their mandibles. Evil and alien, the plane-shifting xills possess impressive intelligence and a totalitarian, militaristic culture all their own. Though they see most other life forms as incubators, they particularly prize phase spiders for this purpose.

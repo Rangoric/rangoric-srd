@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 7
 treasure: "Standard (dagger, other treasure)"
 alignment: "Usually chaotic good"
-advancement: "7–12 HD (Medium)"
+advancement: "9–12 HD (Medium)"
 level-adjustment: "+7"
 group: "[[rangoric-srd/monsters/nymphs/Nymphs|Nymphs]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Standard (dagger, other treasure)
 - **Alignment**: Usually chaotic good
-- **Advancement**: 7–12 HD (Medium)
+- **Advancement**: 9–12 HD (Medium)
 - **Level Adjustment**: +7
 
 Many have lost their lives in vain search of the beauty of the nymph, and many more to the madness and obsession their grace has upon minds and bodies unprepared for their companionship. Yet the nymph herself is not a cruel creature—a guardian of nature's purest places and most beautiful realms, she treats those who respect her and her abode with kindness, and may even favor someone who takes her fancy with magical gifts. Yet those who would seek to abuse or harm her or her home quickly find that behind her beauty is a fierce protector more than capable of defending her charge.

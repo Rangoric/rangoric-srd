@@ -26,7 +26,7 @@ organization: "Solitary, pair, or nest (3–4)"
 challenge-rating: 7
 treasure: "Standard"
 alignment: "Usually neutral"
-advancement: "8–10 HD (Large); 11–21 HD (Huge)"
+advancement: "9–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Standard
 - **Alignment**: Usually neutral
-- **Advancement**: 8–10 HD (Large); 11–21 HD (Huge)
+- **Advancement**: 9–10 HD (Large); 11–21 HD (Huge)
 - **Level Adjustment**: —
 
 With mottled scales of blue and green, water nagas' serpentine beauty belies their deadliness. Although doubtlessly intelligent, these nagas have more in common with normal snakes than most of their kind, preferring to be left to their own devices and lashing out at any creatures that would disturb them. A typical water naga measures 10 feet long and weighs 250 pounds.

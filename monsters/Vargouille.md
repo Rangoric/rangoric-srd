@@ -26,7 +26,7 @@ organization: "Pair, cluster (3–6), or mob (7–12)"
 challenge-rating: 2
 treasure: "None"
 alignment: "Always neutral evil"
-advancement: "2–3 HD (Small)"
+advancement: "—"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 2
 - **Treasure**: None
 - **Alignment**: Always neutral evil
-- **Advancement**: 2–3 HD (Small)
+- **Advancement**: —
 - **Level Adjustment**: —
 
 A vargouille is larger than a human head, typically between 12 and 20 inches high with a 15- to 35-inch wing span. Vargouilles are not natives of the Material Plane but can often be found there nevertheless, occupying graveyards, ancient battlefields, or anywhere one can find remnants of death and decay. These hideous monsters come from the fiendish outer planes, where they flop and flap through strange and haunted skies in constant search of fresh souls to torment. In these nightmare realms, vargouilles play a role similar to that of a raven or vulture, although they augment these roles with a malevolent delight in causing pain and anguish that no scavenger bird could ever hope to match.

@@ -25,7 +25,7 @@ organization: "Solitary, pair, grove (3–12), patch (2–4), or mixed patch (2�
 challenge-rating: 3
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "3–6 HD (Medium)"
+advancement: "5–6 HD (Medium)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/fungi/Fungus|Fungus]]"
 status: draft
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 3–6 HD (Medium)
+- **Advancement**: 5–6 HD (Medium)
 - **Level Adjustment**: —
 
 The violet fungus is one of the most notorious and feared dangers of the world's caves. A traveler can often see signs of the violet fungus in those who dwell or hunt in places where these carnivorous fungi lurk. In these folk, deep and hideous scars mar bodies where entire furrows of flesh seem scooped away—the marks of a close encounter with a violet fungus.

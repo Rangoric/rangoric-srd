@@ -26,7 +26,7 @@ organization: "Solitary, pair, gang (3–6), or swarm (7–12)"
 challenge-rating: 7
 treasure: ""
 alignment: "Always lawful evil"
-advancement: "8–14 HD (Medium)"
+advancement: "9–14 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**:
 - **Alignment**: Always lawful evil
-- **Advancement**: 8–14 HD (Medium)
+- **Advancement**: 9–14 HD (Medium)
 - **Level Adjustment**: —
 
 Spectres are evil undead that hate sunlight and living things. Most are the remnants of murdered or evil humans, their anger preventing them from entering the afterlife. Like ghosts, spectres haunt the places of their deaths, and seek to draw others into the lonely abyss of undeath.

@@ -25,7 +25,7 @@ organization: "Solitary or pair"
 challenge-rating: 8
 treasure: "None"
 alignment: "Always neutral"
-advancement: "17–32 HD (Large); 33–48 (Huge)"
+advancement: "15–32 HD (Large); 33–48 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 17–32 HD (Large); 33–48 (Huge)
+- **Advancement**: 15–32 HD (Large); 33–48 HD (Huge)
 - **Level Adjustment**: —
 
 While the tiger itself is a fearsome predator, its strength and ferocity pales in comparison to that of the larger dire tiger. Known to many scholars as the smilodon and to tribal societies as the saber-toothed tiger, the dire tiger is invariably one of the region's top predators. Its defining feature is a pair of huge incisors that hang down like fearsome knives from the upper jaw, protruding menacingly even when the creature's mouth is shut.

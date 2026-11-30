@@ -24,7 +24,7 @@ feats: "—"
 environment: "Underground"
 organization: "Solitary"
 challenge-rating: 6
-advancement: "17–23 HD (Gargantuan)"
+advancement: "13–23 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
@@ -51,5 +51,5 @@ tags: [rangoric, rangoric/monster]
 - **Environment**: Underground
 - **Organization**: Solitary
 - **Challenge Rating**: 6
-- **Advancement**: 17–23 HD (Gargantuan)
+- **Advancement**: 13–23 HD (Gargantuan)
 - **Level Adjustment**: —

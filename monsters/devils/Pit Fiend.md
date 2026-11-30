@@ -26,7 +26,7 @@ organization: "Solitary, pair, council (3–9), team (3–4), or troupe (1–2 p
 challenge-rating: 20
 treasure: "Double"
 alignment: "Always lawful evil"
-advancement: "19–36 HD (Large); 37–54 HD (Huge)"
+advancement: "21–36 HD (Large); 37–54 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/devils/Devil|Devil]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 20
 - **Treasure**: Double
 - **Alignment**: Always lawful evil
-- **Advancement**: 19–36 HD (Large); 37–54 HD (Huge)
+- **Advancement**: 21–36 HD (Large); 37–54 HD (Huge)
 - **Level Adjustment**: —
 
 Rulers of infernal realms, generals of infernal armies, and advisors to the archfiends, pit fiends embody the awesome and terrible pinnacle of devilkind. Massive, physically indomitable, and possessed of ingenious evil intellects, these diabolical tyrants hold great autonomy whether in their service to the archfiends, in their rule of vast infernal fiefdoms, or in subjugation of mortal worlds. Thick muscles cling to their gigantic frames, armored over by dense, bladed scales capable of deflecting all but the most potent assaults. Fangs as thick as daggers fill their maws, bestial visages disguising some of the most insidious minds in the lawful evil planes. Born within the deepest layer of the lawful evil planes, pit fiends are raised from the ranks of cornugons and gelugons by the archdevils and their dukes alone. While many travel to higher layers and far from their plane to command infernal legions, most remain in the deepest layer serving in the courts of the infernal elite or in dark councils with unknowable purposes. Pit fiends always stand over 14 feet tall, with wingspans in excess of 20 feet and weights over 1,000 pounds.

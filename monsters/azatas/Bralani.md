@@ -26,7 +26,7 @@ organization: "Solitary, pair, or squad (3–6)"
 challenge-rating: 6
 treasure: "Double (+1 scimitar, +1 composite longbow [+5 Str])"
 alignment: "Always chaotic good"
-advancement: "7–12 HD (Medium); 13–18 HD (Large)"
+advancement: "8–12 HD (Medium); 13–18 HD (Large)"
 level-adjustment: "+5"
 group: "[[rangoric-srd/monsters/azatas/Azata|Azata]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 6
 - **Treasure**: Double (+1 scimitar, +1 composite longbow [+5 Str])
 - **Alignment**: Always chaotic good
-- **Advancement**: 7–12 HD (Medium); 13–18 HD (Large)
+- **Advancement**: 8–12 HD (Medium); 13–18 HD (Large)
 - **Level Adjustment**: +5
 
 Bralanis are among the fiercest and wildest of the azatas, living from moment to moment and always on the lookout for chances to test their skill in battle. In addition to their elf-like forms, they can take the shape of whirlwinds of dust, snow, or sand. In the mortal realm, they are often mistaken for djinn. They delight in violent weather, not for the destructive qualities of such events, but for the intensity and energy, and many tales describe bralani as spirits who laugh as they sail amid the strongest storms.

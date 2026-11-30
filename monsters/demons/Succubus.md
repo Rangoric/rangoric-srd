@@ -26,7 +26,7 @@ organization: "Solitary, pair, or harem (3–12)"
 challenge-rating: 7
 treasure: "Double"
 alignment: "Always chaotic evil"
-advancement: "7–12 HD (Medium)"
+advancement: "9–12 HD (Medium)"
 level-adjustment: "+6"
 group: "[[rangoric-srd/monsters/demons/Demon|Demon]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Double
 - **Alignment**: Always chaotic evil
-- **Advancement**: 7–12 HD (Medium)
+- **Advancement**: 9–12 HD (Medium)
 - **Level Adjustment**: +6
 
 Among the demon hordes, a succubus can often rise to incredible heights of power through her manipulations and sensual charms, and many a demonic war has raged due to the subtle machinations of such creatures. A succubus is formed from the souls of particularly lustful and rapacious evil mortals.

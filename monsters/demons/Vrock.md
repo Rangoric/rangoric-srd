@@ -26,7 +26,7 @@ organization: "Solitary, pair, gang (3–10), or squad (6–10)"
 challenge-rating: 9
 treasure: "Standard"
 alignment: "Always chaotic evil"
-advancement: "11–14 HD (Large); 15–30 HD (Huge)"
+advancement: "10–14 HD (Large); 15–30 HD (Huge)"
 level-adjustment: "+8"
 group: "[[rangoric-srd/monsters/demons/Demon|Demon]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 9
 - **Treasure**: Standard
 - **Alignment**: Always chaotic evil
-- **Advancement**: 11–14 HD (Large); 15–30 HD (Huge)
+- **Advancement**: 10–14 HD (Large); 15–30 HD (Huge)
 - **Level Adjustment**: +8
 
 Profane champions of the chaotic evil planes, vrocks embody all the rage, hatred, and violence of those despicable realms. As ravenous and grotesquely opportunistic as the scavengers they resemble, vrocks delight in bloodshed, relishing the sounds and sensations of ripping the still-pulsing entrails from a living husk.

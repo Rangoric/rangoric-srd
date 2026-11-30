@@ -26,7 +26,7 @@ organization: "Solitary, pair, or patrol (3–5)"
 challenge-rating: 15
 treasure: "None"
 alignment: "Always lawful neutral"
-advancement: "16–28 HD (Large); 29–45 HD (Huge)"
+advancement: "17–28 HD (Large); 29–45 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/inevitables/Inevitable|Inevitable]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 15
 - **Treasure**: None
 - **Alignment**: Always lawful neutral
-- **Advancement**: 16–28 HD (Large); 29–45 HD (Huge)
+- **Advancement**: 17–28 HD (Large); 29–45 HD (Huge)
 - **Level Adjustment**: —
 
 Behemoths of onyx and golden armor, maruts shake the ground when they walk, each thunderous step ringing a death knell for those they've come to take. Rarely seeming to hurry, a marut's onslaught is deliberate, purposeful, and relentless. Its quarry may impede it or flee, running for decades or centuries, but from the initial meeting onward, the target must always look over its shoulder with the knowledge that, like death itself, the marut is ever at its heels, slowly but surely approaching, bringing balance through inevitable oblivion.

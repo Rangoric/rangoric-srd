@@ -26,7 +26,7 @@ organization: "Solitary, pair, or squad (3–6)"
 challenge-rating: 13
 treasure: "Triple (+2 holy greatsword)"
 alignment: "Always chaotic good"
-advancement: "11–15 HD (Medium); 16–30 HD (Large)"
+advancement: "14–15 HD (Medium); 16–30 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/azatas/Azata|Azata]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 13
 - **Treasure**: Triple (+2 holy greatsword)
 - **Alignment**: Always chaotic good
-- **Advancement**: 11–15 HD (Medium); 16–30 HD (Large)
+- **Advancement**: 14–15 HD (Medium); 16–30 HD (Large)
 - **Level Adjustment**: —
 
 Ghaeles are the most knightly of the azatas, hunting fiends, dragons, and undead with equal vigor. Most appear like idealized humans or elves and are quick to smile—and equally quick to strike against those they perceive as wicked.

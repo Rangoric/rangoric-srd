@@ -25,7 +25,7 @@ organization: "Solitary or grove (2–7)"
 challenge-rating: 8
 treasure: "Standard"
 alignment: "Usually neutral good"
-advancement: "8–16 HD (Huge); 17–21 HD (Gargantuan)"
+advancement: "13–16 HD (Huge); 17–21 HD (Gargantuan)"
 level-adjustment: "+5"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Standard
 - **Alignment**: Usually neutral good
-- **Advancement**: 8–16 HD (Huge); 17–21 HD (Gargantuan)
+- **Advancement**: 13–16 HD (Huge); 17–21 HD (Gargantuan)
 - **Level Adjustment**: +5
 
 Treants are guardians of the forest and speakers for the trees. As long-lived as the forests themselves, and seeing themselves as parents and shepherds rather than gardeners, treants are slow and methodical in most things but terrifying when forced to fight in defense of their flock. Though they rarely seek out the companionship of the short-lived races, and have an inherent distrust of change, they have been known to tolerate those who seek to learn from their long, rambling monologues, especially if the pupils express a desire to help protect the wildlands. Yet against those who would threaten the forest, especially loggers who seek to harvest wood for lumber or those who try to clearcut a section of forest in order to build a fort or establish a town, the treants' wrath is swift and devastating. They are particularly gifted at tearing down what others build—a trait that serves angry treants well.
