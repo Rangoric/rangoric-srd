@@ -63,19 +63,20 @@ cards:
 
 ## Rules
 
-- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`); every other key holds one value. Only `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`, a deck's `cards`, a deck's `accepts`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, and `count-cards-by-tags` may be lists.
+- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`); every other key holds one value. Only `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`, a deck's `cards`, a deck's `accepts`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, `count-cards-by-tags` and `count-subject-tags`, and `damage-types` and `for-tags` (on a card or an effect) may be lists. Items of `damage-types` and `for-tags` are single words.
 - **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. An inline starting card may leave it out and is then named after where it sits: `belt-of-physical-might-str-con-2/bonuses/1` (counting from 1).
 - **`name`**: optional; defaults to the note's file name.
 - **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags.
 - **Tags match exactly**, case and spelling: `hand` and `Hand` are different tags.
-- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`) or a limit (`on`, `limit`, `to`). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit` or `to` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form.
+- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`) or a limit (`on`, `limit`, `to`). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `for` or `for-tags` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), and `for` or `for-tags` makes it count only for some attacks ([[#Weapons]]).
 - **`steps`**: a query card's list of steps, each a map with one key naming its action and where its number comes from:
   - `add`, `subtract`, `multiply` or `divide` a whole number (`add: 10`);
   - the same with `-query` and a query card's id (`add-query: query-dexterity`);
   - the same with `-value` and a target, plus `best-of` or `sum-of` lists of bonus types (`add-value: Strength`);
   - a clamp, `at-most` or `at-least` a whole number;
   - the same four actions with `-scalar` and one of the character's scalars (`subtract-scalar: damage`); a step naming a scalar the character doesn't declare is skipped and says so;
-  - a count of cards on the character, which always adds: `count-cards-by-tags` (a tag or a list; a card counts when it has all of them) or `count-cards-by-template` (a card id).
+  - a count of cards on the character, which always adds: `count-cards-by-tags` (a tag or a list; a card counts when it has all of them) or `count-cards-by-template` (a card id);
+  - in a query about an attack ([[#Weapons]]): the same six actions (the four, `at-most` and `at-least`) with `-subject` and a value key, reading the attack card's whole-number value, else its weapon's (`at-most-subject: strength-rating`); and `count-subject-tags` (a tag or a list), which adds 1 when the attack and its weapon have all of them between them. Without an attack, or when neither card has the value, the step is skipped and says so.
 - **`prerequisites`**: optional list of maps, what a character must meet before the card can be added. Each has `query` (a query card's id) and exactly one of `minimum` (the answer is at least the number), `maximum` (at most) or `count` (at least that many cards fit the query), all inclusive whole numbers; every entry must hold. A badly shaped entry is `bad_prerequisites` and skips the card; a `query` naming no usable query card is reported with the query card problems (`unknown_query`), and the card can never be added. The query cards a card's prerequisites use can sit in the same note:
 
   ```yaml
@@ -156,9 +157,53 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
   uses: 2
 ```
 
+### Weapons
+
+A weapon is an item card with one or more attacks. Each attack is a card in the weapon's `attacks` deck (one per head of a double weapon, per grip, per mode such as melee and thrown, and per damage type a weapon deals "or" another); a weapon with one attack writes its attack values on itself instead. Values beside an `attacks` deck are `bad_attack`. Damage is written for a Medium weapon; the weapon's `size` steps it along the damage table.
+
+```yaml
+- id: longsword
+  tags: [item, weapon, hand, martial, one-handed, melee]
+  die-count: 1
+  die-sides: 8
+  threat: 2 # 19-20
+  damage-types: [slashing]
+  attack-query: query-weapon-melee-attack
+  damage-query: query-weapon-strength-damage
+- id: dagger
+  tags: [item, weapon, hand, simple, light]
+  decks:
+    - id: attacks
+      cards:
+        - name: Melee
+          tags: [melee]
+          die-count: 1
+          die-sides: 4
+          threat: 2
+          damage-types: [piercing]
+          attack-query: query-weapon-melee-attack
+          damage-query: query-weapon-strength-damage
+        - name: Thrown
+          tags: [ranged, thrown]
+          die-count: 1
+          die-sides: 4
+          threat: 2
+          range: 10
+          damage-types: [piercing]
+          attack-query: query-weapon-ranged-attack
+          damage-query: query-weapon-strength-damage
+```
+
+- **Attack values** (on an attack card, or on a weapon with one attack): `die-count` and `die-sides` (both or neither, from 1; none means no damage, as for a net), `threat`, `multiplier`, `damage-types`, `range`, `range-max`, `reach`, `attack-query`, `damage-query` ([[#Keys and units]]). A weapon with attack values lists its effects under `effects`, so its dice aren't read as an effect's: attack values beside a top-level `on` or `of` are `bad_attack`.
+- **Weapon values**: `size`, `strength-rating`, `counts-as`.
+- **`for` and `for-tags`** on an effect make it count only while an attack it matches is worked out, and never in a query not about an attack: `for: self` matches the attack the effect sits in (or the weapon holding it, outside its other attack cards), `for: <card id>` an attack or weapon made from that card or with that `counts-as`, and `for-tags` an attack whose card and weapon have every tag between them. An effect with both must match both. An effect with neither counts for the whole character, as before, so a spiked shield still gives AC.
+- **Dice effects** (`die-count`, `die-sides` and `damage-types` on an effect, such as flaming's `on: Damage`, `die-count: 1`, `die-sides: 6`, `damage-types: [fire]`, `for: self`) add extra dice to an attack's damage; they are never multiplied on a critical, and value steps don't count them.
+- **Damage on a critical**: the weapon's dice and its damage query's answer are multiplied; extra dice aren't.
+- A bad attack value is `bad_attack` and skips the card; a bad dice effect or `for` key is `bad_effects`.
+
 ### Character sheets
 
-A card tagged `sheet` says what a character sheet shows, in order: each of its decks is a section, and each starting card in a section is a row. A row card has `row: value`, which shows a query card's answer (`query`), or `row: deck`, which lists the cards in one of the character's decks (`deck`, a deck id, found at any depth, so the Equipped deck inside a gear card counts; only the first deck with that id is listed, the character's own decks first, then depth first through their cards). The row card's `name` is the row's label.
+A card tagged `sheet` says what a character sheet shows, in order: each of its decks is a section, and each starting card in a section is a row. A row card has `row: value`, which shows a query card's answer (`query`), `row: deck`, which lists the cards in one of the character's decks (`deck`, a deck id, found at any depth, so the Equipped deck inside a gear card counts; only the first deck with that id is listed, the character's own decks first, then depth first through their cards). A `row: attacks` row lists every attack of the weapons in a deck (`deck`, found the same way), skipping carried ones, each as `Longsword  +5  1d8+3 slashing  19-20/x2`; optional `threat-query` and `multiplier-query` name the query cards shared by every weapon for faces that threaten and the critical multiplier (without them, each attack's own `threat` and `multiplier`). The row card's `name` is the row's label.
 
 ```yaml
 - id: character-sheet
@@ -185,33 +230,45 @@ A card tagged `sheet` says what a character sheet shows, in order: each of its d
   deck: feats
 ```
 
-A row whose `row` is anything else, a value row without `query` or a deck row without `deck` is left off the sheet and reported; a `query` naming no query card is reported too (`unknown_query`), but the row stays and shows 0.
+A row whose `row` is anything else, a value row without `query` or a deck or attacks row without `deck` is left off the sheet and reported; a `query` naming no query card is reported too (`unknown_query`), but the row stays and shows 0, and so is a `threat-query` or `multiplier-query` naming none, but the row stays and uses each attack's values.
 
 ## Keys and units
 
 Keys stay short; the unit belongs to the key's meaning here, not its name. A key that gets a meaning gets a row.
 
-| Key                 | Meaning                                                                                                                                                                                                                                                                 |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `weight`            | Weight in **tenths of a pound** (`weight: 5` is 0.5 lb).                                                                                                                                                                                                                |
-| `cost`              | Price in **copper pieces** (`cost: 100` is 1 gp).                                                                                                                                                                                                                       |
-| `on`, `of`          | The value this card adds to (`Strength`). The two work the same.                                                                                                                                                                                                        |
-| `type`              | The bonus type (`base`, `enhancement`, `untyped`, `penalty`, ...). Each query says which types it counts and how they stack.                                                                                                                                            |
-| `magnitude`         | How much it adds, a whole number. **Penalties are negative**, as the text writes them (`magnitude: -2`).                                                                                                                                                                |
-| `limit`             | In a limit effect: the query card whose answer is capped (`query-dexterity-modifier`).                                                                                                                                                                                  |
-| `to`                | In a limit effect: the cap, a whole number. Armor's maximum Dexterity bonus is `on: AC`, `limit: query-dexterity-modifier`, `to: 4`; the lowest cap wins.                                                                                                               |
-| `uses`              | How much of each slot tag the card takes in a deck with capacity by tag, a whole number from 1 (default 1; anything else is `bad_uses`). A two-handed weapon has `uses: 2`. It is a card value, so adding a card can override it (a giant's greatsword with `uses: 1`). |
-| `applies-to-parent` | `false` for a card that only holds things: queries don't see it or its contents ([[#Equipped and carried]]).                                                                                                                                                            |
-| `row`               | On a sheet's row card: `value` (show a query's answer) or `deck` (list a deck's cards) ([[#Character sheets]]).                                                                                                                                                         |
-| `query`             | A query card's id: what a `row: value` row shows, or what a prerequisites entry checks.                                                                                                                                                                                 |
-| `deck`              | On a `row: deck` row: the id of the character deck it lists.                                                                                                                                                                                                            |
-| `size`              | On a race card: the size of its members, lowercase (`medium`).                                                                                                                                                                                                          |
-| `creature-type`     | On a race card: its creature type, lowercase (`humanoid`). Not `type`, which is the bonus type.                                                                                                                                                                         |
-| `creature-subtype`  | On a race card: its creature subtype, lowercase (`dwarf`).                                                                                                                                                                                                              |
+| Key                                | Meaning                                                                                                                                                                                                                                                                 |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `weight`                           | Weight in **tenths of a pound** (`weight: 5` is 0.5 lb).                                                                                                                                                                                                                |
+| `cost`                             | Price in **copper pieces** (`cost: 100` is 1 gp).                                                                                                                                                                                                                       |
+| `on`, `of`                         | The value this card adds to (`Strength`). The two work the same.                                                                                                                                                                                                        |
+| `type`                             | The bonus type (`base`, `enhancement`, `untyped`, `penalty`, ...). Each query says which types it counts and how they stack.                                                                                                                                            |
+| `magnitude`                        | How much it adds, a whole number. **Penalties are negative**, as the text writes them (`magnitude: -2`).                                                                                                                                                                |
+| `limit`                            | In a limit effect: the query card whose answer is capped (`query-dexterity-modifier`).                                                                                                                                                                                  |
+| `to`                               | In a limit effect: the cap, a whole number. Armor's maximum Dexterity bonus is `on: AC`, `limit: query-dexterity-modifier`, `to: 4`; the lowest cap wins.                                                                                                               |
+| `uses`                             | How much of each slot tag the card takes in a deck with capacity by tag, a whole number from 1 (default 1; anything else is `bad_uses`). A two-handed weapon has `uses: 2`. It is a card value, so adding a card can override it (a giant's greatsword with `uses: 1`). |
+| `applies-to-parent`                | `false` for a card that only holds things: queries don't see it or its contents ([[#Equipped and carried]]).                                                                                                                                                            |
+| `row`                              | On a sheet's row card: `value` (show a query's answer), `deck` (list a deck's cards) or `attacks` (list a deck's weapons' attacks) ([[#Character sheets]]).                                                                                                             |
+| `query`                            | A query card's id: what a `row: value` row shows, or what a prerequisites entry checks.                                                                                                                                                                                 |
+| `deck`                             | On a `row: deck` or `row: attacks` row: the id of the character deck it lists.                                                                                                                                                                                          |
+| `die-count`, `die-sides`           | Damage dice for a Medium weapon, whole numbers from 1 (`die-count: 2`, `die-sides: 6` is 2d6; `die-sides: 1` is a fixed number). On an effect: extra dice ([[#Weapons]]).                                                                                               |
+| `threat`                           | How many faces of the d20 threaten a critical: 1 is 20 only (default), 2 is 19-20, 3 is 18-20. Counting faces makes Improved Critical a multiply.                                                                                                                       |
+| `multiplier`                       | Critical multiplier, a whole number from 1 (default 2).                                                                                                                                                                                                                 |
+| `damage-types`                     | A list of damage types that all apply at once (`[bludgeoning, piercing]`); a weapon that deals one type or another has an attack card per type.                                                                                                                         |
+| `range`, `range-max`               | Range increment and maximum range in **feet**; 0 or missing when it has none.                                                                                                                                                                                           |
+| `reach`                            | Reach in **feet** for a Medium wielder, when it isn't 5 ft. (a whip's 15).                                                                                                                                                                                              |
+| `attack-query`, `damage-query`     | An attack's query cards for its attack bonus and its flat damage (on the attack card, else its weapon). Each is asked about that attack.                                                                                                                                |
+| `strength-rating`                  | A composite bow's Strength rating, a whole number from 0; queries read it with `-subject` steps.                                                                                                                                                                        |
+| `counts-as`                        | A card id the weapon counts as for `for` (a composite longbow counts as a `longbow`).                                                                                                                                                                                   |
+| `for`                              | On an effect: `self` or a card id; the effect counts only for matching attacks ([[#Weapons]]).                                                                                                                                                                          |
+| `for-tags`                         | On an effect: a list of tags; the effect counts only for attacks with all of them between the attack and its weapon.                                                                                                                                                    |
+| `threat-query`, `multiplier-query` | On a `row: attacks` row: the query cards for faces that threaten and the critical multiplier, asked about each attack.                                                                                                                                                  |
+| `size`                             | On a race card: the size of its members. On a weapon: the size it was made for (default `medium`), which steps its damage dice. Lowercase: `fine`, `diminutive`, `tiny`, `small`, `medium`, `large`, `huge`, `gargantuan`, `colossal`; anything else is `bad_attack`.   |
+| `creature-type`                    | On a race card: its creature type, lowercase (`humanoid`). Not `type`, which is the bonus type.                                                                                                                                                                         |
+| `creature-subtype`                 | On a race card: its creature subtype, lowercase (`dwarf`).                                                                                                                                                                                                              |
 
 ## Checking edits
 
-`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
 Problems with query cards (`no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, and `unknown_template`, a `count-cards-by-template` step naming no card) aren't printed by `rangoric-cli cards` yet.
 
