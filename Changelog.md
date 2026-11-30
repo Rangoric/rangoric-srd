@@ -8,6 +8,7 @@ Every departure from the source rules, newest first. One line each, with links t
 
 | Date | Change | Rangoric note | Source | Why |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | Basics splits in two: Basics keeps the core mechanic, dice, rounding and multiplying, and ends with a pointer to the new Ability Scores note, which holds ability modifiers and their table, abilities and spellcasters, and the six abilities, word for word. Antipaladin's link to the ability modifiers table points to Ability Scores, and Rangoric SRD's folder table names it. | [[rangoric-srd/rules/Basics\|Basics]], [[rangoric-srd/rules/Ability Scores\|Ability Scores]] (see [[ABS Batch 1 Changes]]) | | [[Ability Scores]] ABS 1 |
 | 2026-11-29 | Ability damage without 3.5's "temporary" (TAD 1) | [[rangoric-srd/combat/Combat\|Combat]] (see [[TAD Batch 1 Changes]]) | | [[Temporary Ability Damage]] TAD 1 |
 | 2026-11-29 | Conversion rule: temporary ability damage is ability damage, permanent ability damage is drain (TAD 1) | [[rangoric-srd/design-notes/Converting Material\|Converting Material]] (see [[TAD Batch 1 Changes]]) | | [[Temporary Ability Damage]] TAD 1 |
 | 2026-11-29 | Ability damage without 3.5's "temporary" (TAD 1) | [[rangoric-srd/epic/Developing Epic Spells\|Developing Epic Spells]] (see [[TAD Batch 1 Changes]]) | | [[Temporary Ability Damage]] TAD 1 |
