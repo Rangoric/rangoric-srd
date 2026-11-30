@@ -218,7 +218,7 @@ When you improve a monster by adding Hit Dice, use Table: Improved Monster CR In
 
 | Creature’s Original Type                                                                        | CR Increase                   |
 | ----------------------------------------------------------------------------------------------- | ----------------------------- |
-| Aberration, construct, elemental, fey, giant, humanoid, ooze, plant, undead, vermin             | +1 per 4 HD added             |
+| Aberration, construct, elemental outsider, fey, humanoid, ooze, plant, undead, vermin           | +1 per 4 HD added             |
 | Animal, magical beast, monstrous humanoid                                                       | +1 per 3 HD added             |
 | Dragon, outsider, nonassociated class levels                                                    | +1 per 2 HD or 2 levels added |
 | Directly associated class levels                                                                | +1 per level added            |

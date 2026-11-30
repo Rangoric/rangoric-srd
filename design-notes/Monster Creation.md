@@ -44,6 +44,8 @@ The first step in creating a new monster is to define its concept and role in th
 | 19  | 330        | 34          | 29          | 22         | 110                 | 82                 | 16                     | 9                        | 31           | 26           |
 | 20  | 370        | 36          | 30          | 23         | 120                 | 90                 | 17                     | 10                       | 32           | 27           |
 
+^monster-statistics-by-cr
+
 ## Step 2: Target Statistics
 
 Once you have a creature's type and CR determined, use Table: Monster Statistics by CR to determine its approximate statistics by CR. These values are a rough guideline only. You will notice that many of the existing monsters do not follow these guidelines exactly. Most monsters excel in one of these areas, usually in the amount of damage dealt, but lag in one or two other areas to help balance them out. When referring to Table: Monster Statistics by CR, keep the following points in mind.
@@ -87,6 +89,8 @@ This is the average defense for a creature of this CR if the defense is one of t
 | d12                                                                                                             | 6.5              |
 | d20                                                                                                             | 10.5             |
 | \*Always round down after multiplying. For example, treat the average of 1d4 as 2, and the average of 2d4 as 5. |                  |
+
+^average-die-results
 
 ## Step 3: Hit Dice
 
