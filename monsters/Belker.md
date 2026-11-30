@@ -26,7 +26,7 @@ organization: "Solitary, pair, or clutch (3–4)"
 challenge-rating: 6
 treasure: "Incidental"
 alignment: "Usually neutral evil"
-advancement: "8–10 HD (Large); 11–21 HD (Huge)"
+advancement: "9–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 6
 - **Treasure**: Incidental
 - **Alignment**: Usually neutral evil
-- **Advancement**: 8–10 HD (Large); 11–21 HD (Huge)
+- **Advancement**: 9–10 HD (Large); 11–21 HD (Huge)
 - **Level Adjustment**: —
 
 Belkers are hateful elemental air creatures resembling fiends made of smoke. Xenophobic in the extreme, they see most non-elemental creatures as threats, and stalk and kill any such intruders in their territory. Among their elemental kin, they especially hate djinn and jann. They tolerate air mephits, dust mephits, steam mephits, air elementals, and fire elementals, but given the choice, prefer the company of their own kind.

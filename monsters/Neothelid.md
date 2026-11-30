@@ -25,7 +25,7 @@ organization: "Solitary, pair, or cult (3–5 plus 4–12 charmed slaves of vari
 challenge-rating: 15
 treasure: "Standard"
 alignment: "Usually chaotic evil"
-advancement: "26-45 HD (Colossal)"
+advancement: "21–45 HD (Colossal)"
 level-adjustment: "-"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 15
 - **Treasure**: Standard
 - **Alignment**: Usually chaotic evil
-- **Advancement**: 26-45 HD (Colossal)
+- **Advancement**: 21–45 HD (Colossal)
 - **Level Adjustment**: -
 
 Dwelling only in the deepest reaches of the underworld, the immense neothelids once ruled empires in the depths, yet their numbers have been vastly reduced as other races have proven swifter to breed and adapt. Today, the neothelid is a legend, the subject of tales of horror among those few to have experienced the creature's wrath in person and lived to tell about it.

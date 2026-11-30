@@ -25,7 +25,7 @@ organization: "Solitary, pair, or pride (6–10)"
 challenge-rating: 4
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "8–10 HD (Large); 11–21 HD (Huge)"
+advancement: "6–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "+3 (cohort)"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 8–10 HD (Large); 11–21 HD (Huge)
+- **Advancement**: 6–10 HD (Large); 11–21 HD (Huge)
 - **Level Adjustment**: +3 (cohort)
 
 Griffons are powerful aerial predators, swooping down from their high aeries to take their prey with beak and talon. Aggressive and territorial, they are no mere beasts, but rather calculating combatants and loyal companions to those who earn their respect, fighting to the death to protect their friends and kin.

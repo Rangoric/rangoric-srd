@@ -26,7 +26,7 @@ organization: "Solitary or invasion (2–5)"
 challenge-rating: 7
 treasure: "None"
 alignment: "Always chaotic neutral"
-advancement: "9–12 HD (Medium); 13–24 HD (Large)"
+advancement: "10–12 HD (Medium); 13–24 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: None
 - **Alignment**: Always chaotic neutral
-- **Advancement**: 9–12 HD (Medium); 13–24 HD (Large)
+- **Advancement**: 10–12 HD (Medium); 13–24 HD (Large)
 - **Level Adjustment**: —
 
 A chaos beast's form changes without any goal or purpose. Though at any particular second a chaos beast may appear to have dozens of limbs, whether claws, tentacles, stingers, and so on, the lightning-quick shifts of its body mean most of these are gone before it has a chance to use them, and its attacks are always treated as claws regardless of the creature's appearance.

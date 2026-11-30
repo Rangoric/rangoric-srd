@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 12
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "16–32 HD (Gargantuan); 33–48 HD (Colossal)"
+advancement: "17–32 HD (Gargantuan); 33–48 HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 12
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 16–32 HD (Gargantuan); 33–48 HD (Colossal)
+- **Advancement**: 17–32 HD (Gargantuan); 33–48 HD (Colossal)
 - **Level Adjustment**: —
 
 Purple worms are giant scavengers that inhabit the deepest regions of the world, consuming any organic material that they encounter. They are notorious for swallowing their prey whole. It is not uncommon to hear of a group of adventurers vanishing down the ravenous maw of a purple worm, screaming as they disappear one by one.

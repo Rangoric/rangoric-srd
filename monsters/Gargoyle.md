@@ -26,7 +26,7 @@ organization: "Solitary, pair, or wing (3–12)"
 challenge-rating: 4
 treasure: "Standard"
 alignment: "Usually chaotic evil"
-advancement: "5–6 HD (Medium); 7–12 HD (Large)"
+advancement: "6 HD (Medium); 7–12 HD (Large)"
 level-adjustment: "+5"
 status: draft
 pi-review: 2026-11-15
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: Standard
 - **Alignment**: Usually chaotic evil
-- **Advancement**: 5–6 HD (Medium); 7–12 HD (Large)
+- **Advancement**: 6 HD (Medium); 7–12 HD (Large)
 - **Level Adjustment**: +5
 
 Gargoyles often appear to be winged stone statues, for they can perch indefinitely without moving, allowing them to surprise their foes. Gargoyles tend toward obsessive-compulsive behaviors that are as varied as their kind is plentiful. Books, stolen trinkets, weapons, and grisly trophies harvested from fallen foes are just a few examples of the types of things a gargoyle might collect to decorate its lair and territory. Gargoyles tend toward a solitary lifestyle, though they sometimes form fearsome groups called “wings” for protection and sport. In certain conditions, a tribe of gargoyles might even ally with other creatures, but even the most stable alliances with a gargoyle tribe can collapse for the smallest of reasons—gargoyles are nothing if not treacherous, petty, and vindictive. Gargoyles have been known to dwell in the heart of the largest of cities, crouching amid the decorations of stone cathedrals and buildings where they hide in plain sight by day and swoop down to feed on vagabonds, beggars, and other unfortunates at night.

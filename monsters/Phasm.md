@@ -27,7 +27,7 @@ organization: "Solitary"
 challenge-rating: 7
 treasure: "Standard"
 alignment: "Usually chaotic neutral"
-advancement: "15–21 HD (Huge); 22–45 HD (Gargantuan)"
+advancement: "16–21 HD (Huge); 22–45 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Standard
 - **Alignment**: Usually chaotic neutral
-- **Advancement**: 15–21 HD (Huge); 22–45 HD (Gargantuan)
+- **Advancement**: 16–21 HD (Huge); 22–45 HD (Gargantuan)
 - **Level Adjustment**: —
 
 A phasm is an amorphous creature that can assume the guise of almost any other creature or object. A phasm in its natural form is about 5 feet in diameter and 2 feet high at the center. Swirls of color indicate sensory organs. In this form, a phasm slithers about like an ooze and can attack with a pseudopod. It weighs about 400 pounds.

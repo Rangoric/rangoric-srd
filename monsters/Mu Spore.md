@@ -25,7 +25,7 @@ organization: "Solitary, pair, or polyp (3–7)"
 challenge-rating: 21
 treasure: "Standard"
 alignment: "Usually chaotic neutral"
-advancement: "36+ HD (Colossal)"
+advancement: "32+ HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 21
 - **Treasure**: Standard
 - **Alignment**: Usually chaotic neutral
-- **Advancement**: 36+ HD (Colossal)
+- **Advancement**: 32+ HD (Colossal)
 - **Level Adjustment**: —
 
 A mu spore is a thankfully rare plant of vast power and strange intellect. The smallest of mu spores (such as the one presented here) are never less than a hundred feet long from tentacle tip to tentacle tip, and weigh a minimum of 200,000 pounds. Yet despite their vast bulk, mu spores are capable of flying with an uncommon grace, venting jets of foul-smelling spores to guide their flight through the air.

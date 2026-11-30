@@ -25,7 +25,7 @@ organization: "Solitary, pair, or pack (3–14)"
 challenge-rating: 2
 treasure: "Incidental"
 alignment: "Usually lawful good"
-advancement: "5–7 HD (Medium); 8–12 HD (Large)"
+advancement: "4–7 HD (Medium); 8–12 HD (Large)"
 level-adjustment: "+2 (cohort)"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 2
 - **Treasure**: Incidental
 - **Alignment**: Usually lawful good
-- **Advancement**: 5–7 HD (Medium); 8–12 HD (Large)
+- **Advancement**: 4–7 HD (Medium); 8–12 HD (Large)
 - **Level Adjustment**: +2 (cohort)
 
 Though they resemble sleek, long-eared canines, blink dogs are as smart as humans. As social creatures, blink dogs travel in large packs, roaming forests and plains, running off evil creatures, and hunting for phase spiders—one of their natural enemies. Despite their intelligence and friendly natures, blink dogs tend to avoid humanoids, keeping their packs either hidden or frequently on the move. This shyness doesn't keep the blink dogs from helping out when needed, however, and they have been known to come to the rescue of a prairie village in their territory. Packs are typically led by an older, experienced male or female, called an alpha.

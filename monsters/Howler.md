@@ -26,7 +26,7 @@ organization: "Solitary or pack (2–4)"
 challenge-rating: 3
 treasure: "Incidental"
 alignment: "Always chaotic evil"
-advancement: "7–9 HD (Large); 11–18 HD (Huge)"
+advancement: "6–9 HD (Large); 11–18 HD (Huge)"
 level-adjustment: "+3 (cohort)"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Incidental
 - **Alignment**: Always chaotic evil
-- **Advancement**: 7–9 HD (Large); 11–18 HD (Huge)
+- **Advancement**: 6–9 HD (Large); 11–18 HD (Huge)
 - **Level Adjustment**: +3 (cohort)
 
 The howler is a native to the chaotic evil planes, Outer Planes where madness is the norm and cruelty is expected and often rewarded. The howler prowls these realms, serving the role of a hungry predator like a lion or tiger, save for the fact that the typical howler is much more intelligent than a big cat. Worse, howlers have little interest in eating their prey—they need not feed to live, but rather enjoy the process of stalking, mauling, and killing living creatures. In a way, the act of inflicting intense pain and madness upon mortal life is what fills a howler's life instead of the desire to feed.

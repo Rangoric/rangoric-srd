@@ -25,7 +25,7 @@ organization: "Solitary, pair, nest (3–6 plus 2–8 giant spiders), or troupe 
 challenge-rating: 3
 treasure: "Standard"
 alignment: "Usually neutral evil"
-advancement: "6–7 HD (Medium); 8–15 HD (Large)"
+advancement: "5–7 HD (Medium); 8–15 HD (Large)"
 level-adjustment: "+4"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Standard
 - **Alignment**: Usually neutral evil
-- **Advancement**: 6–7 HD (Medium); 8–15 HD (Large)
+- **Advancement**: 5–7 HD (Medium); 8–15 HD (Large)
 - **Level Adjustment**: +4
 
 Ettercaps are typically 6 feet tall and weigh about 200 pounds. They are solitary creatures and rarely group with others of their kind, even to mate. When they do group, they tend to attract a variety of different spiders, forming a strange collective of ettercaps and arachnids. Ettercaps are known for building cunning traps out of webs and other natural materials, using them to trap prey. They build shelters out of webbing, often high up in the trees away from other ground-based predators, and use monstrous spiders as lookouts and guardians.

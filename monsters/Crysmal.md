@@ -26,7 +26,7 @@ organization: "Solitary or cluster (2–5)"
 challenge-rating: 3
 treasure: "Standard (gems and magic gemstones only)"
 alignment: "Usually neutral"
-advancement: "7-12 HD (Medium); 13-18 HD (Large)"
+advancement: "5–12 HD (Medium); 13–18 HD (Large)"
 level-adjustment: "-"
 status: draft
 pi-review: 2026-11-16
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Standard (gems and magic gemstones only)
 - **Alignment**: Usually neutral
-- **Advancement**: 7-12 HD (Medium); 13-18 HD (Large)
+- **Advancement**: 5–12 HD (Medium); 13–18 HD (Large)
 - **Level Adjustment**: -
 
 Scorpion-like crysmals originate in the deepest caverns of the Plane of Earth. On rare occasions, these strange creatures wind up on the Material Plane, usually in subterranean areas rich with natural gem and crystal formations. The crystalline planes of their bodies absorb and refract natural light, which some claim is the source of their supernatural powers.

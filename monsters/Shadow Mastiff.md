@@ -26,7 +26,7 @@ organization: "Solitary, pair, or pack (3–8)"
 challenge-rating: 5
 treasure: "None"
 alignment: "Always neutral evil"
-advancement: "5–6 HD (Medium); 7–12 HD (Large)"
+advancement: "7–12 HD (Large)"
 level-adjustment: "+3 (cohort)"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: None
 - **Alignment**: Always neutral evil
-- **Advancement**: 5–6 HD (Medium); 7–12 HD (Large)
+- **Advancement**: 7–12 HD (Large)
 - **Level Adjustment**: +3 (cohort)
 
 Tireless hunters, stealthy trackers, and deadly predators, shadow mastiffs stalk the dark corners of the Outer Planes, preying upon all beings that stray from the light. These beasts have little in common with actual canines aside from their general forms (although with the notable addition of a long, spiked tail), their bodies being the evolution of countless centuries hunting the most merciless wildernesses of the Outer Planes and the Shadow Plane. On the Material Plane, they prefer to travel in shadow, moving soundlessly and unseen to find prey, hunting in vicious sport just as often as in hunger. Shadow mastiffs stand over 4 feet tall, with most weighing nearly 300 pounds.

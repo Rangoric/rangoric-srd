@@ -26,7 +26,7 @@ organization: "Solitary"
 challenge-rating: 8
 treasure: "Incidental"
 alignment: "Usually neutral"
-advancement: "9–12 HD (Large); 13–24 HD (Huge)"
+advancement: "13–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Incidental
 - **Alignment**: Usually neutral
-- **Advancement**: 9–12 HD (Large); 13–24 HD (Huge)
+- **Advancement**: 13–24 HD (Huge)
 - **Level Adjustment**: —
 
 The giant octopus is a true monster capable of catching and eating sharks, humans, or anything else it can grab with its tentacles.
