@@ -5,6 +5,42 @@ status: draft
 pi-review: 2026-10-15
 tags: [rangoric, rangoric/rule]
 cards:
+  - id: strength
+    name: "Strength"
+    tags: [ability]
+    of: Strength
+    type: base
+    magnitude: 10
+  - id: dexterity
+    name: "Dexterity"
+    tags: [ability]
+    of: Dexterity
+    type: base
+    magnitude: 10
+  - id: constitution
+    name: "Constitution"
+    tags: [ability]
+    of: Constitution
+    type: base
+    magnitude: 10
+  - id: intelligence
+    name: "Intelligence"
+    tags: [ability]
+    of: Intelligence
+    type: base
+    magnitude: 10
+  - id: wisdom
+    name: "Wisdom"
+    tags: [ability]
+    of: Wisdom
+    type: base
+    magnitude: 10
+  - id: charisma
+    name: "Charisma"
+    tags: [ability]
+    of: Charisma
+    type: base
+    magnitude: 10
   - id: query-strength
     name: "Strength"
     tags: [query]

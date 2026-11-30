@@ -14,6 +14,21 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
 tags: [rangoric, rangoric/magic-item]
+cards:
+  - id: belt-of-physical-might-str-con-2
+    name: "Belt of Physical Might (Str, Con +2)"
+    tags: [item, magic-item, waist]
+    weight: 10
+    decks:
+      - id: bonuses
+        name: "Bonuses"
+        cards:
+          - on: Strength
+            type: enhancement
+            magnitude: 2
+          - on: Constitution
+            type: enhancement
+            magnitude: 2
 ---
 
 # Belt of Physical Might +2

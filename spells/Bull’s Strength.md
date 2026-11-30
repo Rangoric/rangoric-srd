@@ -33,6 +33,13 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/spell]
+cards:
+  - id: bulls-strength
+    name: "Bull's Strength"
+    tags: [buff]
+    on: Strength
+    type: enhancement
+    magnitude: 4
 ---
 
 # Bull’s Strength

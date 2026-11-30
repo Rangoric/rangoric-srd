@@ -4,6 +4,19 @@ section: "Rules"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: darkvision
+    name: "Darkvision"
+  - id: fatigued
+    name: "Fatigued"
+    tags: [penalty]
+    effects:
+      - on: Strength
+        type: penalty
+        magnitude: -2
+      - on: Dexterity
+        type: penalty
+        magnitude: -2
 ---
 
 ## Special Abilities & Conditions

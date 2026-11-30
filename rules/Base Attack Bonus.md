@@ -4,6 +4,14 @@ section: "Rules"
 status: draft
 pi-review: 2026-11-25
 tags: [rangoric, rangoric/rule]
+cards:
+  - id: query-base-attack-bonus
+    name: "Base Attack Bonus"
+    tags: [query]
+    steps:
+      - add-value: Base Attack
+        sum-of: [quarters]
+      - divide: 4
 ---
 
 # Base Attack Bonus

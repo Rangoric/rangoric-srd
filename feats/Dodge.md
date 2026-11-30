@@ -5,6 +5,16 @@ prerequisites: "Dex 13."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/feat, fighter-bonus]
+cards:
+  - id: dodge
+    name: "Dodge"
+    tags: [feat, fighter-bonus]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+    on: AC
+    type: dodge
+    magnitude: 1
 ---
 
 # Dodge

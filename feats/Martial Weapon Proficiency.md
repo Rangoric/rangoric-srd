@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/feat]
+cards:
+  - id: martial-weapon-proficiency
+    name: "Martial Weapon Proficiency"
+    tags: [proficiency]
 ---
 
 # Martial Weapon Proficiency

@@ -5,6 +5,10 @@ prerequisites: "Armor Proficiency (light)."
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/feat, fighter-bonus]
+cards:
+  - id: armor-proficiency-medium
+    name: "Armor Proficiency (Medium)"
+    tags: [proficiency]
 ---
 
 # Armor Proficiency (Medium)

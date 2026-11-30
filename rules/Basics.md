@@ -8,14 +8,37 @@ cards:
   - id: new-character
     name: "New Character"
     tags: [new-character]
+    scalars:
+      - id: damage
+      - id: xp
     decks:
+      - id: classes
+        name: "Classes"
+        accepts: [class]
       - id: race
-        name: Race
+        name: "Race"
         capacity: 1
         accepts: [race]
-      - id: languages
-        name: Languages
-        accepts: [language]
+      - id: attributes
+        name: "Attributes"
+        capacity: 6
+        accepts: [ability]
+      - id: defenses
+        name: "Defenses"
+      - id: feats
+        name: "Feats"
+        accepts: [feat]
+      - id: gear
+        name: "Gear"
+        accepts: [gear]
+      - id: skills
+        name: "Skill Ranks"
+        accepts: [skill]
+  - id: query-experience
+    name: "Experience"
+    tags: [query]
+    steps:
+      - add-scalar: xp
 ---
 
 ## Basics

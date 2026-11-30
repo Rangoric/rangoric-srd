@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-11-30
 tags: [rangoric, rangoric/language]
 cards:
-  - id: language-common
+  - id: common
     name: "Common"
     tags: [language]
 ---

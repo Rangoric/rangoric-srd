@@ -6,6 +6,37 @@ armor-check-penalty: true
 status: draft
 pi-review: 2026-10-22
 tags: [rangoric, rangoric/skill, core]
+cards:
+  - id: athletics-rank
+    name: "Athletics Rank"
+    tags: [skill]
+    on: Athletics
+    type: ranks
+    magnitude: 1
+  - id: query-skill-athletics-trained
+    name: "Athletics Trained"
+    tags: [query]
+    steps:
+      - add-value: Athletics
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-athletics-class-bonus
+    name: "Athletics Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-athletics-trained
+      - multiply-value: Athletics Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-athletics
+    name: "Athletics"
+    tags: [query]
+    steps:
+      - add-value: Athletics
+        best-of: [competence]
+        sum-of: [ranks, racial, circumstance, untyped, penalty]
+      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-class-bonus
 ---
 
 # Athletics

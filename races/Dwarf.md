@@ -6,52 +6,53 @@ status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/race]
 cards:
-  - id: race-dwarf
+  - id: dwarf
     name: "Dwarf"
     tags: [race]
     size: medium
     creature-type: humanoid
     creature-subtype: dwarf
-    effects:
-      - on: Speed
-        type: base
-        magnitude: 20
-      - on: Constitution
-        type: racial
-        magnitude: 2
-      - on: Wisdom
-        type: racial
-        magnitude: 2
-      - on: Charisma
-        type: racial
-        magnitude: -2
+    on: Speed
+    type: base
+    magnitude: 20
     decks:
-      - id: racial-traits
-        name: Racial Traits
-        cards:
-          - id: dwarf-darkvision
-            name: "Darkvision"
-          - id: dwarf-defensive-training
-            name: "Defensive Training"
-          - id: dwarf-hardy
-            name: "Hardy"
-          - id: dwarf-stability
-            name: "Stability"
-          - id: dwarf-hatred
-            name: "Hatred"
-          - id: dwarf-weapon-familiarity
-            name: "Weapon Familiarity"
-          - id: dwarf-slow-and-steady
-            name: "Slow and Steady"
-          - id: dwarf-craftsman
-            name: "Craftsman"
-          - id: dwarf-greed
-            name: "Greed"
-          - id: dwarf-stonecunning
-            name: "Stonecunning"
+      - id: racial
+        name: "Racial Traits"
+        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, hardy, stability, hatred, weapon-familiarity, slow-and-steady, craftsman, greed, stonecunning]
       - id: languages
-        name: Languages
-        cards: [language-common, language-dwarven]
+        name: "Languages"
+        cards: [common, dwarven]
+  - id: dwarf-constitution
+    name: "Dwarf Constitution +2"
+    on: Constitution
+    type: racial
+    magnitude: 2
+  - id: dwarf-wisdom
+    name: "Dwarf Wisdom +2"
+    on: Wisdom
+    type: racial
+    magnitude: 2
+  - id: dwarf-charisma
+    name: "Dwarf Charisma -2"
+    on: Charisma
+    type: racial
+    magnitude: -2
+  - id: hardy
+    name: "Hardy"
+  - id: stability
+    name: "Stability"
+  - id: hatred
+    name: "Hatred"
+  - id: weapon-familiarity
+    name: "Weapon Familiarity"
+  - id: slow-and-steady
+    name: "Slow and Steady"
+  - id: craftsman
+    name: "Craftsman"
+  - id: greed
+    name: "Greed"
+  - id: stonecunning
+    name: "Stonecunning"
 ---
 
 ## Dwarves

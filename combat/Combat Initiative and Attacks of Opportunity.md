@@ -4,6 +4,14 @@ section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: query-initiative
+    name: "Initiative"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - add-value: Initiative
+        sum-of: [untyped, penalty]
 ---
 
 ## Combat

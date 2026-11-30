@@ -7,6 +7,12 @@ weight: "10 lb."
 status: draft
 pi-review: 2026-11-21
 tags: [rangoric, rangoric/gear]
+cards:
+  - id: rope-hempen
+    name: "Rope, Hempen (50 ft.)"
+    tags: [item]
+    weight: 100
+    cost: 100
 ---
 
 # Rope, Hempen
