@@ -25,7 +25,7 @@ organization: "Solitary or gang (2–4)"
 challenge-rating: 10
 treasure: "None"
 alignment: "Always neutral"
-advancement: "12–18 HD (Large); 19–33 HD (Huge)"
+advancement: "14–18 HD (Large); 19–33 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/golems/Golem|Golem]]"
 status: draft
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 10
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 12–18 HD (Large); 19–33 HD (Huge)
+- **Advancement**: 14–18 HD (Large); 19–33 HD (Huge)
 - **Level Adjustment**: —
 
 A clay golem wears no clothing except for a metal or stiff leather garment around its hips. It stands over 8 feet tall and weighs 600 pounds.

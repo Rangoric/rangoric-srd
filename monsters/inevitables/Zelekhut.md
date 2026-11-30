@@ -26,7 +26,7 @@ organization: "Solitary"
 challenge-rating: 9
 treasure: "None"
 alignment: "Always lawful neutral"
-advancement: "9–16 HD (Large); 17–24 HD (Huge)"
+advancement: "11–16 HD (Large); 17–24 HD (Huge)"
 level-adjustment: "+7"
 group: "[[rangoric-srd/monsters/inevitables/Inevitable|Inevitable]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 9
 - **Treasure**: None
 - **Alignment**: Always lawful neutral
-- **Advancement**: 9–16 HD (Large); 17–24 HD (Huge)
+- **Advancement**: 11–16 HD (Large); 17–24 HD (Huge)
 - **Level Adjustment**: +7
 
 Zelekhuts are bounty hunters and executioners all rolled into one. They seek out those beings who continually evade justice—either through active flight, or through power and station—and bring law and justice to the multiverse's most notorious fugitives and criminals.

@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 9
 treasure: "Standard"
 alignment: "Always chaotic good"
-advancement: "13–18 HD (Large); 19–36 HD (Huge)"
+advancement: "14–18 HD (Large); 19–36 HD (Huge)"
 level-adjustment: "+5 (cohort)"
 group: "[[rangoric-srd/monsters/sphinxes/Sphinx|Sphinx]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 9
 - **Treasure**: Standard
 - **Alignment**: Always chaotic good
-- **Advancement**: 13–18 HD (Large); 19–36 HD (Huge)
+- **Advancement**: 14–18 HD (Large); 19–36 HD (Huge)
 - **Level Adjustment**: +5 (cohort)
 
 The mightiest of the common sphinxes, androsphinxes see themselves as all that is worthy and noble in the species and carry themselves as though the weight of the world rests upon their good example. They view criosphinxes with paternalistic condescension, hieracosphinxes with poorly veiled disgust, and gynosphinxes as the only other sphinxes worthy of their time.

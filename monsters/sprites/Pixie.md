@@ -25,7 +25,7 @@ organization: "Solitary, gang (2–4), band (6–11), or tribe (20–80)"
 challenge-rating: 4
 treasure: "Standard"
 alignment: "Always neutral good"
-advancement: "2–3 HD (Small)"
+advancement: "—"
 level-adjustment: "+4 (+6 with irresistible dance)"
 group: "[[rangoric-srd/monsters/sprites/Sprite|Sprite]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: Standard
 - **Alignment**: Always neutral good
-- **Advancement**: 2–3 HD (Small)
+- **Advancement**: —
 - **Level Adjustment**: +4 (+6 with irresistible dance)
 
 Perhaps the best-known and most elusive of all fey creatures, pixies live in the deepest, most pristine forests, but their insatiable curiosity often leads them far from home. Most pixies stand just over 2 feet tall—though they typically fly about the eye level of creatures they're conversing with in order to maintain eye contact—and weigh about 30 pounds. Pixies talk quickly and easily become overexcited.

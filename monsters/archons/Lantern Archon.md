@@ -26,7 +26,7 @@ organization: "Solitary, pair, or squad (3–6)"
 challenge-rating: 2
 treasure: "None"
 alignment: "Always lawful good"
-advancement: "2–4 HD (Small)"
+advancement: "3–4 HD (Small)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/archons/Archon|Archon]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 2
 - **Treasure**: None
 - **Alignment**: Always lawful good
-- **Advancement**: 2–4 HD (Small)
+- **Advancement**: 3–4 HD (Small)
 - **Level Adjustment**: —
 
 Friendly and curious beings, lantern archons eagerly converse with and assist other creatures. Their bodies, however, are merely globes of spiritual purity and pale light, and though they might interact with their surroundings through pure force of will, such interaction proves too weak to help with most physical tasks. Their evasive natures make them exceptional at scouting—at least in areas where strange lights aren't unusual—relaying messages, and overwhelming enemies with surprise and group tactics. Although they appear fragile, their forms guard them against all but the most profane attacks.

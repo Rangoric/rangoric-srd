@@ -25,7 +25,7 @@ organization: "Solitary, pair, or herd (5–8)"
 challenge-rating: 8
 treasure: "None"
 alignment: "Always neutral"
-advancement: "17–32 HD (Huge); 33–48 HD (Gargantuan)"
+advancement: "15–32 HD (Huge); 33–48 HD (Gargantuan)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dinosaurs/Dinosaur|Dinosaur]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 17–32 HD (Huge); 33–48 HD (Gargantuan)
+- **Advancement**: 15–32 HD (Huge); 33–48 HD (Gargantuan)
 - **Level Adjustment**: —
 
 The triceratops is a stubborn and short-tempered herbivore.

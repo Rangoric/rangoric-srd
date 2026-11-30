@@ -25,7 +25,7 @@ organization: "Solitary, pair, or nest (3–6)"
 challenge-rating: 10
 treasure: "Standard"
 alignment: "Usually lawful good"
-advancement: "12–16 HD (Large); 17–33 HD (Huge)"
+advancement: "13–16 HD (Large); 17–33 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 10
 - **Treasure**: Standard
 - **Alignment**: Usually lawful good
-- **Advancement**: 12–16 HD (Large); 17–33 HD (Huge)
+- **Advancement**: 13–16 HD (Large); 17–33 HD (Huge)
 - **Level Adjustment**: —
 
 Although ferocious in shape, with radiant scales, cobra-like hoods, and powerful serpentine bodies, guardian nagas serve as dutiful protectors of places of fundamental power and sanctity. Their scales often bear elaborate patterns similar to those of exotic jungle snakes. A typical guardian naga stretches 14 feet long and weighs approximately 350 pounds.

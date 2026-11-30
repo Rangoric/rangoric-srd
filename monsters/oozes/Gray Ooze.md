@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 4
 treasure: "None"
 alignment: "Always neutral"
-advancement: "4–6 HD (Medium); 7–9 HD (Large)"
+advancement: "5–6 HD (Medium); 7–9 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/oozes/Ooze|Ooze]]"
 status: draft
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 4–6 HD (Medium); 7–9 HD (Large)
+- **Advancement**: 5–6 HD (Medium); 7–9 HD (Large)
 - **Level Adjustment**: —
 
 Slinking their way through cold swamps and bleary marshlands, or sometimes even dungeons and caverns, gray oozes consume any organic materials they encounter. Despite its lack of intelligence, the gray ooze is a most problematic creature due to its transparency. While the ooze cannot easily climb walls or swim, its habit of lurking in the thick mud that lines the banks of marsh pools or lying in harmless-looking pools on dull-colored dungeon floors makes it dangerously easy to overlook and step on.

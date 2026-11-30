@@ -25,7 +25,7 @@ organization: "Solitary, pair, troop (3–6), or company (5–8)"
 challenge-rating: 3
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "6–15 HD (Large)"
+advancement: "5–15 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 6–15 HD (Large)
+- **Advancement**: 5–15 HD (Large)
 - **Level Adjustment**: —
 
 Known to many scholars as the gigantopithecus, the dire ape is a much more dangerous and bestial creature than the relatively peaceful gorilla. An adult male dire ape stands 9 feet tall and weighs 1,200 pounds. The dire ape attacks anything that intrudes on its territory, including other dire apes not of its troop, and does not break off the attack until the trespasser is dead or runs off.

@@ -26,7 +26,7 @@ organization: "Gang (2–4), band (6–11), or tribe (20–80)"
 challenge-rating: 1
 treasure: "Standard (light crossbow with 20 bolts, short sword, other treasure)"
 alignment: "Always neutral"
-advancement: "2–3 HD (Small)"
+advancement: "3 HD (Small)"
 level-adjustment: "+3"
 group: "[[rangoric-srd/monsters/sprites/Sprite|Sprite]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 1
 - **Treasure**: Standard (light crossbow with 20 bolts, short sword, other treasure)
 - **Alignment**: Always neutral
-- **Advancement**: 2–3 HD (Small)
+- **Advancement**: 3 HD (Small)
 - **Level Adjustment**: +3
 
 Nixies are guardians of ponds, rivers, lakes, and springs. They prefer dwelling in idyllic places, which they protect from the depredations of predators and careless humanoids. While this often involves confusing enemies and driving foes away, nixies are not afraid of spilling blood to protect their homes—though they prefer not to resort to such means unless completely necessary. Nixies are 4 feet tall and rarely weigh more than 45 pounds.

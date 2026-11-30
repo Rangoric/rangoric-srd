@@ -25,7 +25,7 @@ organization: "Solitary or brood (2–12)"
 challenge-rating: 5
 treasure: "None"
 alignment: "Always neutral"
-advancement: "5–12 HD (Huge)"
+advancement: "6–12 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 5–12 HD (Huge)
+- **Advancement**: 6–12 HD (Huge)
 - **Level Adjustment**: —
 
 An amalgam of dangerous creatures, this predator, as its name suggests, prefers to hunt and feed upon spiders. Their greatest boon to spider hunting, aside from their stinger, ability to fly, and strong pincers, is their ability to slip through the stickiest of webs in order to get to their prey. Unfortunately for other creatures, when a spider eater is denied its preferred prey, it seeks out any living creature it can find to serve as a host for its ravenous young.

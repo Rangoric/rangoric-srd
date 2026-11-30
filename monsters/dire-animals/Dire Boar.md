@@ -25,7 +25,7 @@ organization: "Solitary, pair, or herd (3–8)"
 challenge-rating: 4
 treasure: "None"
 alignment: "Always neutral"
-advancement: "8–16 HD (Large); 17–21 HD (Huge)"
+advancement: "6–16 HD (Large); 17–21 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 8–16 HD (Large); 17–21 HD (Huge)
+- **Advancement**: 6–16 HD (Large); 17–21 HD (Huge)
 - **Level Adjustment**: —
 
 Whereas the boar is ill-tempered and generally unfriendly, the towering daeodon (known as the dire boar to most [[rangoric-srd/classes/Commoner|commoners]] and hunters) is legitimately hateful and violent. Although omnivorous like its smaller kin, the daeodon prefers to feed on flesh, and its razor-sharp tusks and keen eyesight make it particularly well suited as a predator. While the daeodon is primarily a scavenger, it isn't averse to attacking smaller creatures it encounters while searching for easier meals, or those who stumble unwittingly into its territory. Particularly brave or skilled orcs are fond of using daeodons as mounts, and orc cavalry mounted on dire boars make for a fearsome force indeed. A typical adult daeodon is 10 feet long and 7 feet tall at the shoulder. It weighs approximately 2,000 pounds.

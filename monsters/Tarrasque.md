@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 25
 treasure: "None"
 alignment: "Always neutral"
-advancement: "49+ HD (Colossal)"
+advancement: "31+ HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 25
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 49+ HD (Colossal)
+- **Advancement**: 31+ HD (Colossal)
 - **Level Adjustment**: —
 
 The legendary tarrasque is among the world's most destructive monsters. Thankfully, it spends most of its time in a deep torpor in an unknown cavern in a remote corner of the world—yet when it wakens, kingdoms die.

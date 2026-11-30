@@ -25,7 +25,7 @@ organization: "Solitary, pair, or den (3–6)"
 challenge-rating: 3
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "4–6 HD (Medium); 7–9 HD (Large)"
+advancement: "6–9 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 4–6 HD (Medium); 7–9 HD (Large)
+- **Advancement**: 6–9 HD (Large)
 - **Level Adjustment**: —
 
 Common in a variety of environments and climates, dire weasels are larger relatives of normal weasels. They're relentless predators known for their fearless nature and killing frenzies, and are dangerous to farmsteads and settlements—they not only prey on cattle and horses, but also target humanoids. Those that do often become obsessed with the taste of that flesh and hunt such prey exclusively.

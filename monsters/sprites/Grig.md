@@ -25,7 +25,7 @@ organization: "Solitary, gang (2–5), band (6–11), or tribe (20–80)"
 challenge-rating: 1
 treasure: "NPC gear (short sword, longbow with 20 arrows, other treasure)"
 alignment: "Always neutral good"
-advancement: "1–3 HD (Tiny)"
+advancement: "2–3 HD (Tiny)"
 level-adjustment: "+3"
 group: "[[rangoric-srd/monsters/sprites/Sprite|Sprite]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 1
 - **Treasure**: NPC gear (short sword, longbow with 20 arrows, other treasure)
 - **Alignment**: Always neutral good
-- **Advancement**: 1–3 HD (Tiny)
+- **Advancement**: 2–3 HD (Tiny)
 - **Level Adjustment**: +3
 
 Grigs are tiny fey with the upper bodies of elf-like sprites and cricket bodies below. Their humanoid features vary wildly in individual appearance, but they usually wear their brown, silver, or green hair long and uncombed. In most cases, grigs' skin bears gold or green stripes or markings, and their legs are brightly colored. They prefer to eschew clothes entirely, wearing clothing only when such apparel has desirable magical effects. Grigs stand 1-1/2 feet tall, and weigh just under 10 pounds.

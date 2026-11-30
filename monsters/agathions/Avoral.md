@@ -26,7 +26,7 @@ organization: "Solitary, pair, or squad (3–6)"
 challenge-rating: 9
 treasure: "Standard"
 alignment: "Always neutral good"
-advancement: "8–14 HD (Medium); 15–21 HD (Large)"
+advancement: "10–14 HD (Medium); 15–21 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/agathions/Agathion|Agathion]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 9
 - **Treasure**: Standard
 - **Alignment**: Always neutral good
-- **Advancement**: 8–14 HD (Medium); 15–21 HD (Large)
+- **Advancement**: 10–14 HD (Medium); 15–21 HD (Large)
 - **Level Adjustment**: —
 
 Avorals are generally human-shaped, but their upper limbs are great wings with a human-like hand at the end of each, allowing avorals to use tools and weapons, though in battle they prefer to attack from the air and slash with the large claws on their feet and buffets from their great wings. An avoral's head has a feathery cowl instead of hair, typically brown, white, gray, or golden, and its facial features are bird-like, with a large nose and piercing eyes. Its bones are hollow but strong, making it ideal for flying. Like eagles, avorals have phenomenal vision, and can see fine details even at great distances.
