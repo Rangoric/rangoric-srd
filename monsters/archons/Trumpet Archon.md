@@ -26,7 +26,7 @@ organization: "Solitary, pair, or squad (3–5)"
 challenge-rating: 14
 treasure: "Standard"
 alignment: "Always lawful good"
-advancement: "13–18 HD (Medium); 19–36 HD (Large)"
+advancement: "15–18 HD (Medium); 19–36 HD (Large)"
 level-adjustment: "+8"
 group: "[[rangoric-srd/monsters/archons/Archon|Archon]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 14
 - **Treasure**: Standard
 - **Alignment**: Always lawful good
-- **Advancement**: 13–18 HD (Medium); 19–36 HD (Large)
+- **Advancement**: 15–18 HD (Medium); 19–36 HD (Large)
 - **Level Adjustment**: +8
 
 Messengers of good deities and mighty celestials, trumpet archons serve as the vanguard of divine armies and rally the celestial legions to war. When lawful good deities have the need to communicate directly with a group of mortals, they often send trumpet archons to act as their intermediaries. Trumpet archons speak with clear, musical voices. Their otherworldly eyes are white and pupilless.

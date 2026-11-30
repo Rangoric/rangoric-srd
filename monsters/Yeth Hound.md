@@ -26,7 +26,7 @@ organization: "Solitary, pair, or pack (6–11)"
 challenge-rating: 3
 treasure: "Incidental"
 alignment: "Always neutral evil"
-advancement: "4–6 HD (Medium); 7–9 HD (Large)"
+advancement: "5–6 HD (Medium); 7–9 HD (Large)"
 level-adjustment: "+3 (cohort)"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Incidental
 - **Alignment**: Always neutral evil
-- **Advancement**: 4–6 HD (Medium); 7–9 HD (Large)
+- **Advancement**: 5–6 HD (Medium); 7–9 HD (Large)
 - **Level Adjustment**: +3 (cohort)
 
 Yeth hounds are evil outsiders that delight in hunting intelligent prey. They lope through the night skies, relentlessly pursuing their chosen quarry for miles, and harrying them with their frightful baying. Yeth hounds hunt only at night. They fear the sun and never venture out in daylight, even if their lives depend on it. A yeth hound stands 4 feet tall at the shoulder and weighs about 400 pounds.

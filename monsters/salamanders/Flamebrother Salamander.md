@@ -29,7 +29,7 @@ organization: "Solitary, pair, or cluster (3–5)"
 challenge-rating: 3
 treasure: "Standard (nonflammables only)"
 alignment: "Usually evil (any)"
-advancement: "4–6 HD (Small)"
+advancement: "5–6 HD (Small)"
 level-adjustment: "+4"
 status: draft
 pi-review: scanned 2026-10-15
@@ -60,5 +60,5 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Standard (nonflammables only)
 - **Alignment**: Usually evil (any)
-- **Advancement**: 4–6 HD (Small)
+- **Advancement**: 5–6 HD (Small)
 - **Level Adjustment**: +4

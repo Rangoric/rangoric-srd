@@ -25,7 +25,7 @@ organization: "Solitary or pair"
 challenge-rating: 7
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "13–16 HD (Large); 17–36 HD (Huge)"
+advancement: "11–16 HD (Large); 17–36 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 13–16 HD (Large); 17–36 HD (Huge)
+- **Advancement**: 11–16 HD (Large); 17–36 HD (Huge)
 - **Level Adjustment**: —
 
 Larger, more aggressive, and far more deadly than its lesser cousins, the dire bear (known to [[rangoric-srd/classes/Barbarian|barbarian]] tribes variously as the cave bear or the short-faced bear) is a primeval menace indeed. This behemoth avoids more civilized reaches of the world, preferring to dwell in remote wilderness locations. A dire bear is a rare and terrifying sight—especially to those not used to normal bears.

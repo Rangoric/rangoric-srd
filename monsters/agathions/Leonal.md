@@ -26,7 +26,7 @@ organization: "Solitary, pair, or pride (3–8)"
 challenge-rating: 12
 treasure: "Standard"
 alignment: "Always neutral good"
-advancement: "13–18 HD (Medium); 19–36 HD (Large)"
+advancement: "15–18 HD (Medium); 19–36 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/agathions/Agathion|Agathion]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 12
 - **Treasure**: Standard
 - **Alignment**: Always neutral good
-- **Advancement**: 13–18 HD (Medium); 19–36 HD (Large)
+- **Advancement**: 15–18 HD (Medium); 19–36 HD (Large)
 - **Level Adjustment**: —
 
 A leonal is a lion-like agathion, noble and fierce. Though gentle with their families and patient with strangers on their home plane, in battle leonals are deadly foes of evil and cruelty. They hunt fiends and other evil monsters, silently tailing their prey until they find the right time to leap and slash. Leonals pride themselves on their hunting prowess, and few land creatures can match their speed. Although capable of using weapons, the majority of leonals prefer to battle evil with tooth and claw.

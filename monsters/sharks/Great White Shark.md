@@ -26,7 +26,7 @@ organization: "Solitary, pair, school (3–6), or pack (7–13)"
 challenge-rating: 4
 treasure: "None"
 alignment: "Usually neutral"
-advancement: "11–17 HD (Huge)"
+advancement: "6–17 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/sharks/Shark|Shark]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: None
 - **Alignment**: Usually neutral
-- **Advancement**: 11–17 HD (Huge)
+- **Advancement**: 6–17 HD (Huge)
 - **Level Adjustment**: —
 
 The great white shark is one of the largest predatory fish in the ocean, and preys on seals, small whales, seabirds, dolphins, and turtles. Its strength and speed even allow it to leap out of the water to reach prey on land, rafts, or boats.

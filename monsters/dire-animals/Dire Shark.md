@@ -26,7 +26,7 @@ organization: "Solitary or school (2–5)"
 challenge-rating: 9
 treasure: "None"
 alignment: "Always neutral"
-advancement: "19–32 (Huge); 33–54 (Gargantuan)"
+advancement: "16–54 HD (Gargantuan)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 9
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 19–32 (Huge); 33–54 (Gargantuan)
+- **Advancement**: 16–54 HD (Gargantuan)
 - **Level Adjustment**: —
 
 The true nightmare of the sea is the megalodon, a shark that represents the pinnacle of this species' evolution. Horrifying in its immense size and ruinous appetite, the megalodon is certainly the beast behind many legends of enormous fish who swallow ships whole. A megalodon is 60 feet long and weighs 100,000 pounds.

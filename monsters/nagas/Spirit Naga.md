@@ -25,7 +25,7 @@ organization: "Solitary or nest (2–4)"
 challenge-rating: 9
 treasure: "Standard"
 alignment: "Usually chaotic evil"
-advancement: "10–13 HD (Large); 14–27 HD (Huge)"
+advancement: "11–13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 9
 - **Treasure**: Standard
 - **Alignment**: Usually chaotic evil
-- **Advancement**: 10–13 HD (Large); 14–27 HD (Huge)
+- **Advancement**: 11–13 HD (Large); 14–27 HD (Huge)
 - **Level Adjustment**: —
 
 Morbid-minded and wretched to look upon, spirit nagas are the witches of the naga race, hateful outcasts long shunned for their dark powers and loathsome ways. A typical spirit naga is slender, with the scales of a venomous serpent and a tangle of greasy hair framing their pale faces. Most measure 14 feet long but weigh less than 300 pounds.

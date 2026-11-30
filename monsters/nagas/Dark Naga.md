@@ -25,7 +25,7 @@ organization: "Solitary or nest (2–4)"
 challenge-rating: 8
 treasure: "Standard"
 alignment: "Usually lawful evil"
-advancement: "10–13 HD (Large); 14–27 HD (Huge)"
+advancement: "11–13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Standard
 - **Alignment**: Usually lawful evil
-- **Advancement**: 10–13 HD (Large); 14–27 HD (Huge)
+- **Advancement**: 11–13 HD (Large); 14–27 HD (Huge)
 - **Level Adjustment**: —
 
 Dark nagas covet luxury, wealth, and power over others. With bodies covered by shimmering, eel-like black scales, dark nagas slither deftly through forsaken lands and abandoned ruins, scouring such places for treasures and weaker creatures they might force into service. Their forked tongues spread only lies, and others whom they can't manipulate they destroy with their insidious poison and destructive magical abilities. A typical dark naga measures approximately 12 feet long and weighs upward of 300 pounds.

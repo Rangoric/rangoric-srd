@@ -25,7 +25,7 @@ organization: "Solitary, pair, or flock (3–8)"
 challenge-rating: 5
 treasure: "Incidental"
 alignment: "Always chaotic evil"
-advancement: "10–14 HD (Large); 15–27 HD (Huge)"
+advancement: "9–14 HD (Large); 15–27 HD (Huge)"
 level-adjustment: "+3 (cohort)"
 group: "[[rangoric-srd/monsters/sphinxes/Sphinx|Sphinx]]"
 status: draft
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: Incidental
 - **Alignment**: Always chaotic evil
-- **Advancement**: 10–14 HD (Large); 15–27 HD (Huge)
+- **Advancement**: 9–14 HD (Large); 15–27 HD (Huge)
 - **Level Adjustment**: +3 (cohort)
 
 The least intelligent of the common sphinxes, hieracosphinxes are a cowardly, cruel-hearted lot. All are male. They despise the larger and cleverer androsphinxes and criosphinxes. Toward gynosphinxes they hold a twisted mix of a lust and hate, simultaneously envying their beauty and power while craving them as mates. Hieracosphinxes attack other sphinxes whenever they have them at a disadvantage. Male sphinxes of other species they tear to shreds or drive away, whereas they prefer to leave gynosphinxes ravaged but alive. The other species of sphinx likewise hold nothing but disdain for hieracosphinxes, and typically attack these vile beasts on sight.

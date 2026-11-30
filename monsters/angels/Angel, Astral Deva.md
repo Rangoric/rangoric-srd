@@ -26,7 +26,7 @@ organization: "Solitary, pair, or squad (3–6)"
 challenge-rating: 14
 treasure: "Double (+2 disrupting warhammer)"
 alignment: "Usually neutral good"
-advancement: "13–18 HD (Medium); 19–36 HD (Large)"
+advancement: "16–18 HD (Medium); 19–36 HD (Large)"
 level-adjustment: "+8"
 group: "[[rangoric-srd/monsters/angels/Angel|Angel]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 14
 - **Treasure**: Double (+2 disrupting warhammer)
 - **Alignment**: Usually neutral good
-- **Advancement**: 13–18 HD (Medium); 19–36 HD (Large)
+- **Advancement**: 16–18 HD (Medium); 19–36 HD (Large)
 - **Level Adjustment**: +8
 
 Astral devas are messengers of the gods of good. They watch over planar travelers and sponsor powerful mortals, pushing them to take on good causes. A typical astral deva looks human except for its wings, though some look like other humanoid races and a rare few have even more unusual forms. An astral deva is 7-1/2 feet tall and weighs 250 pounds.

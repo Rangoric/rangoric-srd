@@ -25,7 +25,7 @@ organization: "Solitary, pair, clutch (3–6), or colony (7–12)"
 challenge-rating: 2
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "3–4 HD (Small); 5–6 HD (Medium)"
+advancement: "4 HD (Small); 5–6 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 2
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 3–4 HD (Small); 5–6 HD (Medium)
+- **Advancement**: 4 HD (Small); 5–6 HD (Medium)
 - **Level Adjustment**: —
 
 A shocker lizard has a pale yellow underside, with bright green scales elsewhere on its 3-foot-long body, and weighs about 25 pounds. Shocker lizards tend toward group living, as their electrical abilities grow in power when they are close to another lizard.

@@ -26,7 +26,7 @@ organization: "Solitary, pair, or cluster (3–5)"
 challenge-rating: 6
 treasure: "Standard (spear, other nonflammable treasure)"
 alignment: "Usually chaotic evil"
-advancement: "8–14 HD (Medium)"
+advancement: "9–14 HD (Medium)"
 level-adjustment: "+5"
 group: "[[rangoric-srd/monsters/salamanders/Salamander|Salamander]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 6
 - **Treasure**: Standard (spear, other nonflammable treasure)
 - **Alignment**: Usually chaotic evil
-- **Advancement**: 8–14 HD (Medium)
+- **Advancement**: 9–14 HD (Medium)
 - **Level Adjustment**: +5
 
 Salamanders are native to the Elemental Plane of Fire, where their legions of fierce warriors are much feared by the other inhabitants of the plane. Because some of the stronger elemental fire races enslave salamanders for their metalworking skill and fighting prowess, the salamanders hate the efreet and other inhabitants with a passion.

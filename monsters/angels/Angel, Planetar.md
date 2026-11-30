@@ -26,7 +26,7 @@ organization: "Solitary or pair"
 challenge-rating: 16
 treasure: "Double (+3 holy greatsword)"
 alignment: "Usually neutral good"
-advancement: "15–21 HD (Large); 22–42 HD (Huge)"
+advancement: "18–21 HD (Large); 22–42 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/angels/Angel|Angel]]"
 status: draft
@@ -57,7 +57,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 16
 - **Treasure**: Double (+3 holy greatsword)
 - **Alignment**: Usually neutral good
-- **Advancement**: 15–21 HD (Large); 22–42 HD (Huge)
+- **Advancement**: 18–21 HD (Large); 22–42 HD (Huge)
 - **Level Adjustment**: —
 
 Planetars are the generals of celestial armies. A typical planetar stands 9 feet tall and weighs 500 pounds. They focus on combat and the destruction of evil; though they understand diplomacy, a planetar would rather lead the charge against an army of fiends than negotiate peace.
