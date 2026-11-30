@@ -25,7 +25,7 @@ organization: "Solitary, pair, clutch (3–12), or swarm (6–15)"
 challenge-rating: 1
 treasure: "None"
 alignment: "Always neutral"
-advancement: "2–3 HD (Small)"
+advancement: "3 HD (Small)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 1
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 2–3 HD (Small)
+- **Advancement**: 3 HD (Small)
 - **Level Adjustment**: —
 
 A darkmantle's tentacle-span measures just under 5 feet—when attached to a cave roof and disguised as a stalactite, its length varies from 2 to 3 feet. A typical darkmantle weighs 40 pounds. The creatures' heads and bodies are usually the color of basalt or dark granite, but their webbed tentacles can change color to match their surroundings.

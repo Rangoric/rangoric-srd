@@ -26,7 +26,7 @@ organization: "Solitary, pair, flight (3–12), or school (2–5)"
 challenge-rating: 1
 treasure: "None"
 alignment: "Usually neutral"
-advancement: "5–6 HD (Medium)"
+advancement: "4–6 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 1
 - **Treasure**: None
 - **Alignment**: Usually neutral
-- **Advancement**: 5–6 HD (Medium)
+- **Advancement**: 4–6 HD (Large)
 - **Level Adjustment**: —
 
 These fish are nonaggressive and generally avoid contact with other creatures. They filter plankton and similar small organisms from the water through their gaping, toothless maws.

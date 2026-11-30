@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 8
 treasure: "Standard"
 alignment: "Always lawful good"
-advancement: "8–10 HD (Large); 11–21 HD (Huge)"
+advancement: "10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "+5"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Standard
 - **Alignment**: Always lawful good
-- **Advancement**: 8–10 HD (Large); 11–21 HD (Huge)
+- **Advancement**: 10 HD (Large); 11–21 HD (Huge)
 - **Level Adjustment**: +5
 
 Lammasus are protectors of the weak and ever-vigilant champions against evil. These noble creatures dwell in crumbling desert ruins or other remote areas, where they tirelessly fight against the forces of darkness, hoping to defend those they consider lesser races from the evils that often lurk in such places.

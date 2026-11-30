@@ -25,7 +25,7 @@ organization: "Solitary, pair, group (3–8), or herd (5–8)"
 challenge-rating: 2
 treasure: "None"
 alignment: "Usually neutral"
-advancement: "4–5 HD (Medium)"
+advancement: "3–5 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 2
 - **Treasure**: None
 - **Alignment**: Usually neutral
-- **Advancement**: 4–5 HD (Medium)
+- **Advancement**: 3–5 HD (Medium)
 - **Level Adjustment**: —
 
 Much more ill-tempered and dangerous than their domesticated kin, boars are omnivorous creatures common to temperate forests, although they are not unknown in tropical climes. Other variants exist as well, such as the particularly ugly warthogs that dwell in tropical plains and savannahs. Boars are often hunted for their flesh, which is considered delicious by most humanoids. Those who hunt boars often do so with a special spear fitted with a cross beam to prevent an impaled boar from pushing forward along the spear shaft to gore its tormentor.

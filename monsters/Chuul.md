@@ -26,7 +26,7 @@ organization: "Solitary, pair, or pack (3–6)"
 challenge-rating: 7
 treasure: "Standard"
 alignment: "Usually chaotic evil"
-advancement: "12–16 HD (Large); 17–33 HD (Huge)"
+advancement: "11–16 HD (Large); 17–33 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Standard
 - **Alignment**: Usually chaotic evil
-- **Advancement**: 12–16 HD (Large); 17–33 HD (Huge)
+- **Advancement**: 11–16 HD (Large); 17–33 HD (Huge)
 - **Level Adjustment**: —
 
 Chuuls are armored, crustacean-like predators that lurk beneath the surfaces of shallow ponds and mires, bursting from concealment to snatch up prey in their chitinous pincers and then paralyzing them with their mouth tentacles before eating them alive.

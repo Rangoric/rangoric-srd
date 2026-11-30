@@ -25,7 +25,7 @@ organization: "Solitary"
 challenge-rating: 1
 treasure: "None"
 alignment: "Neutral"
-advancement: "3–6 HD (Medium); 7–10 HD (Large)"
+advancement: "2–6 HD (Medium); 7–10 HD (Large)"
 status: draft
 pi-review: 2026-11-12
 tags: [rangoric, rangoric/monster]
@@ -54,7 +54,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 1
 - **Treasure**: None
 - **Alignment**: Neutral
-- **Advancement**: 3–6 HD (Medium); 7–10 HD (Large)
+- **Advancement**: 2–6 HD (Medium); 7–10 HD (Large)
 
 Someone once described the erlmantles as “a mobile collection of brambles, rosebushes, and ivies with the cunning and moodiness of a cat, the loyalty of a dog, and the ferocity of a cornered wolf when threatened.” While that hardly speaks to the true nature of the erlmantle, it serves as a good general introduction to this unique creature.
 

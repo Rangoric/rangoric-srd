@@ -26,7 +26,7 @@ organization: "Solitary, pair, pack (3–8), or pride (6–10)"
 challenge-rating: 7
 treasure: "Standard"
 alignment: "Always lawful evil"
-advancement: "9–10 HD (Large); 11–24 HD (Huge)"
+advancement: "10 HD (Large); 11–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
@@ -56,7 +56,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 7
 - **Treasure**: Standard
 - **Alignment**: Always lawful evil
-- **Advancement**: 9–10 HD (Large); 11–24 HD (Huge)
+- **Advancement**: 10 HD (Large); 11–24 HD (Huge)
 - **Level Adjustment**: —
 
 The hellcat is a devious predator native to the fiery pits of the lawful evil planes. While the hellcat is not a devil itself, it often acts as a guardian or mount for devils. Some might assume that hellcats serve devils as pets, but since hellcats are as intelligent as humans, they take offense to the idea that they might be anyone's pet.

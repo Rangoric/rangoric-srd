@@ -25,7 +25,7 @@ organization: "Solitary, pair, or pack (3–5)"
 challenge-rating: 8
 treasure: "Incidental"
 alignment: "Usually neutral evil"
-advancement: "9–16 HD (Large); 17–24 HD (Huge)"
+advancement: "13–16 HD (Large); 17–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Incidental
 - **Alignment**: Usually neutral evil
-- **Advancement**: 9–16 HD (Large); 17–24 HD (Huge)
+- **Advancement**: 13–16 HD (Large); 17–24 HD (Huge)
 - **Level Adjustment**: —
 
 Despite its bestial appearance, the destrachan is in fact a creature of cunning and cruel intellect that enjoys inflicting pain and viciously toying with its prey. It has no eyes, and is completely blind, but possesses a pair of complex, tripartite ears it can adjust to different levels of sensitivity to sound, allowing the destrachan to hunt in absolute darkness as if it were able to see.

@@ -25,7 +25,7 @@ organization: "Solitary, pair, or herd (3–12)"
 challenge-rating: 4
 treasure: "None"
 alignment: "Usually neutral"
-advancement: "9–12 HD (Large); 13–24 HD (Huge)"
+advancement: "6–12 HD (Large); 13–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 4
 - **Treasure**: None
 - **Alignment**: Usually neutral
-- **Advancement**: 9–12 HD (Large); 13–24 HD (Huge)
+- **Advancement**: 6–12 HD (Large); 13–24 HD (Huge)
 - **Level Adjustment**: —
 
 The rhinoceros feeds on leafy plants, branches, and even thorny shrubs. Its thick hide is a mottled gray color, and it can run surprisingly fast for a beast of its size. The rhinoceros is notoriously short-tempered and [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] to attacking anything it perceives as approaching too closely (generally within a distance of 80 feet—the distance of a single charge—for most rhinos).

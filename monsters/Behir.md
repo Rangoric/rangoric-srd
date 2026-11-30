@@ -25,7 +25,7 @@ organization: "Solitary or pair"
 challenge-rating: 8
 treasure: "Double"
 alignment: "Often neutral"
-advancement: "10–13 HD (Huge); 14–27 HD (Gargantuan)"
+advancement: "11–13 HD (Huge); 14–27 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 8
 - **Treasure**: Double
 - **Alignment**: Often neutral
-- **Advancement**: 10–13 HD (Huge); 14–27 HD (Gargantuan)
+- **Advancement**: 11–13 HD (Huge); 14–27 HD (Gargantuan)
 - **Level Adjustment**: —
 
 Temperamental and avaricious, the behir spends most of its time slithering through the sandy hills and desert cliffs that make up its territory, preying upon all creatures who dare to enter its hunting grounds. The creature's six pairs of powerful, clawed legs remain folded against its sides most of the time, only extending in combat to grapple foes or carry the behir forward in a terrifying, low-slung gallop, or else when climbing the sheer cliff faces common to behir lairs.

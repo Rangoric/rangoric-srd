@@ -25,7 +25,7 @@ organization: "Solitary, pair, or colony (3–6)"
 challenge-rating: 5
 treasure: "Incidental"
 alignment: "Always neutral"
-advancement: "7–10 HD (Medium); 11–18 HD (Large)"
+advancement: "8–10 HD (Medium); 11–18 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 5
 - **Treasure**: Incidental
 - **Alignment**: Always neutral
-- **Advancement**: 7–10 HD (Medium); 11–18 HD (Large)
+- **Advancement**: 8–10 HD (Medium); 11–18 HD (Large)
 - **Level Adjustment**: —
 
 The basilisk, often called the “King of Serpents,” is in fact not a serpent at all, but rather an eight-legged reptile with a nasty disposition and the ability to turn creatures to stone with its gaze. Folklore holds that, much like the cockatrice, the first basilisks hatched from eggs laid by snakes and incubated by roosters, but little in the basilisk's physiology lends any credence to this claim.

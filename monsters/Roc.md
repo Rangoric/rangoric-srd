@@ -25,7 +25,7 @@ organization: "Solitary, mated pair, or pair"
 challenge-rating: 9
 treasure: "None"
 alignment: "Always neutral"
-advancement: "19–32 HD (Gargantuan); 33–54 (Colossal)"
+advancement: "17–32 HD (Gargantuan); 33–54 HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 9
 - **Treasure**: None
 - **Alignment**: Always neutral
-- **Advancement**: 19–32 HD (Gargantuan); 33–54 (Colossal)
+- **Advancement**: 17–32 HD (Gargantuan); 33–54 HD (Colossal)
 - **Level Adjustment**: —
 
 Rocs are terrifying, legendary birds renowned for their ability to carry off elephants and other big animals. A typical roc is 30 feet long from beak to tail, with an 80-foot wingspan and weight of up to 8,000 pounds. While their beaks are hooked like an eagle's and designed for slashing and tearing, most rocs prefer to seize prey in their massive, clawed talons and drop them from great heights before feasting on the shattered remains. For this reason, they are often followed by flocks of scavengers like rooks, buzzards, and eagles hoping to steal portions of the roc's messy meals. The roc generally ignores such opportunists, but if the scavengers don't take care, they nevertheless may find themselves accidentally consumed by the feeding roc.

@@ -25,7 +25,7 @@ organization: "Solitary or cluster (2–5)"
 challenge-rating: 3
 treasure: "Incidental"
 alignment: "Usually neutral"
-advancement: "3–4 HD (Medium); 5–6 HD (Large)"
+advancement: "6 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Challenge Rating**: 3
 - **Treasure**: Incidental
 - **Alignment**: Usually neutral
-- **Advancement**: 3–4 HD (Medium); 5–6 HD (Large)
+- **Advancement**: 6 HD (Large)
 - **Level Adjustment**: —
 
 The worm-like grick is a terror of the caverns and tunnels in which it dwells, lying in wait near heavily traveled underground passages or subterranean cities for the chance to reach forth from the darkness and take its prey. Those laid low by a grick are rarely consumed on the spot. Instead, fresh food is hauled back to the grick's lair in a tight burrow or high on a cavern ledge, where it is consumed in small bites at the grick's leisure.
