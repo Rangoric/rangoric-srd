@@ -31,34 +31,24 @@ cards:
         cards:
           - id: dwarf-darkvision
             name: "Darkvision"
-            tags: [racial-trait/senses]
           - id: dwarf-defensive-training
             name: "Defensive Training"
-            tags: [racial-trait/defense]
           - id: dwarf-hardy
             name: "Hardy"
-            tags: [racial-trait/defense]
           - id: dwarf-stability
             name: "Stability"
-            tags: [racial-trait/defense]
           - id: dwarf-hatred
             name: "Hatred"
-            tags: [racial-trait/offense]
           - id: dwarf-weapon-familiarity
             name: "Weapon Familiarity"
-            tags: [racial-trait/offense]
           - id: dwarf-slow-and-steady
             name: "Slow and Steady"
-            tags: [racial-trait/movement]
           - id: dwarf-craftsman
             name: "Craftsman"
-            tags: [racial-trait/feat-skill]
           - id: dwarf-greed
             name: "Greed"
-            tags: [racial-trait/feat-skill]
           - id: dwarf-stonecunning
             name: "Stonecunning"
-            tags: [racial-trait/feat-skill]
       - id: languages
         name: Languages
         cards: [language-common, language-dwarven]
