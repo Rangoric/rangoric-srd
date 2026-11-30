@@ -4,6 +4,127 @@ section: "Rules"
 status: draft
 pi-review: 2026-10-15
 tags: [rangoric, rangoric/rule]
+cards:
+  - id: query-strength
+    name: "Strength"
+    tags: [query]
+    steps:
+      - add-value: Strength
+        best-of: [base, enhancement]
+        sum-of: [racial, untyped, penalty]
+  - id: query-strength-modifier
+    name: "Strength Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-strength
+      - divide: 2
+      - subtract: 5
+  - id: query-strength-penalty
+    name: "Strength Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-strength-modifier
+      - at-most: 0
+  - id: query-dexterity
+    name: "Dexterity"
+    tags: [query]
+    steps:
+      - add-value: Dexterity
+        best-of: [base, enhancement]
+        sum-of: [racial, untyped, penalty]
+  - id: query-dexterity-modifier
+    name: "Dexterity Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity
+      - divide: 2
+      - subtract: 5
+  - id: query-dexterity-penalty
+    name: "Dexterity Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - at-most: 0
+  - id: query-constitution
+    name: "Constitution"
+    tags: [query]
+    steps:
+      - add-value: Constitution
+        best-of: [base, enhancement]
+        sum-of: [racial, untyped, penalty]
+  - id: query-constitution-modifier
+    name: "Constitution Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-constitution
+      - divide: 2
+      - subtract: 5
+  - id: query-constitution-penalty
+    name: "Constitution Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-constitution-modifier
+      - at-most: 0
+  - id: query-intelligence
+    name: "Intelligence"
+    tags: [query]
+    steps:
+      - add-value: Intelligence
+        best-of: [base, enhancement]
+        sum-of: [racial, untyped, penalty]
+  - id: query-intelligence-modifier
+    name: "Intelligence Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence
+      - divide: 2
+      - subtract: 5
+  - id: query-intelligence-penalty
+    name: "Intelligence Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
+      - at-most: 0
+  - id: query-wisdom
+    name: "Wisdom"
+    tags: [query]
+    steps:
+      - add-value: Wisdom
+        best-of: [base, enhancement]
+        sum-of: [racial, untyped, penalty]
+  - id: query-wisdom-modifier
+    name: "Wisdom Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom
+      - divide: 2
+      - subtract: 5
+  - id: query-wisdom-penalty
+    name: "Wisdom Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
+      - at-most: 0
+  - id: query-charisma
+    name: "Charisma"
+    tags: [query]
+    steps:
+      - add-value: Charisma
+        best-of: [base, enhancement]
+        sum-of: [racial, untyped, penalty]
+  - id: query-charisma-modifier
+    name: "Charisma Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-charisma
+      - divide: 2
+      - subtract: 5
+  - id: query-charisma-penalty
+    name: "Charisma Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
+      - at-most: 0
 ---
 
 ## Ability Scores
