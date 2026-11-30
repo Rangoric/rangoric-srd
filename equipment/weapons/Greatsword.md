@@ -10,9 +10,16 @@ damage-medium: "2d6"
 critical: "19–20/x2"
 weight-lb: 8
 damage-type: "Slashing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+cards:
+  - id: greatsword
+    name: "Greatsword"
+    tags: [item, weapon, hand]
+    uses: 2
+    weight: 80
+    cost: 5000
 ---
 
 # Greatsword

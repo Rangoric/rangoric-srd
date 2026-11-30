@@ -22,15 +22,15 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Celestial
 
 Bonus Languages:
 
 - Draconic
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Gnome
+- [[rangoric-srd/languages/Gnome|Gnome]]
 - Halfling
 - Sylvan
 

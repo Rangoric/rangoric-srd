@@ -4,6 +4,41 @@ section: "Rules"
 status: draft
 pi-review: 2026-10-15
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: new-character
+    name: "New Character"
+    tags: [new-character]
+    scalars:
+      - id: damage
+      - id: xp
+    decks:
+      - id: classes
+        name: "Classes"
+        accepts: [class]
+      - id: race
+        name: "Race"
+        capacity: 1
+        accepts: [race]
+      - id: attributes
+        name: "Attributes"
+        capacity: 6
+        accepts: [ability]
+      - id: defenses
+        name: "Defenses"
+      - id: feats
+        name: "Feats"
+        accepts: [feat]
+      - id: gear
+        name: "Gear"
+        accepts: [gear]
+      - id: skills
+        name: "Skill Ranks"
+        accepts: [skill]
+  - id: query-experience
+    name: "Experience"
+    tags: [query]
+    steps:
+      - add-scalar: xp
 ---
 
 ## Basics

@@ -4,6 +4,85 @@ section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: query-hit-points
+    name: "Hit Points"
+    tags: [query]
+    steps:
+      - add-value: Hit Points
+        sum-of: [hit-dice, untyped, penalty]
+      - add-query: query-constitution-modifier
+  - id: query-current-hit-points
+    name: "Current Hit Points"
+    tags: [query]
+    steps:
+      - add-query: query-hit-points
+      - subtract-scalar: damage
+  - id: base-armor-class
+    name: "Base Armor Class"
+    of: AC
+    type: base
+    magnitude: 10
+  - id: query-armor
+    name: "Armor"
+    tags: [query]
+    steps:
+      - add-value: Armor
+        best-of: [base, enhancement]
+        sum-of: [untyped, penalty]
+  - id: query-shield
+    name: "Shield"
+    tags: [query]
+    steps:
+      - add-value: Shield
+        best-of: [base, enhancement]
+        sum-of: [untyped, penalty]
+  - id: query-ac
+    name: "AC"
+    tags: [query]
+    steps:
+      - add-query: query-armor
+      - add-query: query-shield
+      - add-value: AC
+        best-of: [base, natural-armor, deflection]
+        sum-of: [dodge, untyped, penalty]
+      - add-query: query-dexterity-modifier
+  - id: query-ac-touch
+    name: "Touch AC"
+    tags: [query]
+    steps:
+      - add-value: AC
+        best-of: [base, deflection]
+        sum-of: [dodge, untyped, penalty]
+      - add-query: query-dexterity-modifier
+  - id: query-ac-flat-footed
+    name: "Flat-footed AC"
+    tags: [query]
+    steps:
+      - add-query: query-armor
+      - add-query: query-shield
+      - add-value: AC
+        best-of: [base, natural-armor, deflection]
+        sum-of: [untyped, penalty]
+      - add-query: query-dexterity-penalty
+  - id: query-melee
+    name: "Melee"
+    tags: [query]
+    steps:
+      - add-query: query-base-attack-bonus
+      - add-query: query-strength-modifier
+      - add-value: Melee
+        best-of: [enhancement, luck, morale]
+        sum-of: [untyped, penalty]
+  - id: query-ranged
+    name: "Ranged"
+    tags: [query]
+    steps:
+      - add-query: query-base-attack-bonus
+      - add-query: query-dexterity-modifier
+      - add-value: Ranged
+        best-of: [enhancement, luck, morale]
+        sum-of: [untyped, penalty]
 ---
 
 ## Combat

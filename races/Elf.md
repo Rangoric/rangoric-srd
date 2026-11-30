@@ -23,7 +23,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Elven
 
 Bonus Languages:
@@ -31,9 +31,9 @@ Bonus Languages:
 - Celestial
 - Draconic
 - Gnoll
-- Gnome
-- Goblin
-- Orc
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
 - Sylvan
 
 Paragon Class: [[rangoric-srd/classes/Elf Paragon|Elf Paragon]]

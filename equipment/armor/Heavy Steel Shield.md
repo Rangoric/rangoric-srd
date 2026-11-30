@@ -8,9 +8,18 @@ armor-bonus: 2
 check-penalty: -2
 spell-failure: 15
 weight-lb: 15
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
+cards:
+  - id: heavy-steel-shield
+    name: "Heavy Steel Shield"
+    tags: [item, armor, hand]
+    on: Shield
+    type: base
+    magnitude: 2
+    weight: 150
+    cost: 2000
 ---
 
 # Heavy Steel Shield

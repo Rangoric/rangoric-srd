@@ -23,20 +23,20 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Abyssal or Infernal
 
 Bonus Languages:
 
 - Abyssal
 - Draconic
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Halfling
 - Infernal
-- Orc
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]])
 

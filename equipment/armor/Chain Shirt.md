@@ -11,9 +11,22 @@ spell-failure: 20
 speed-30: 30
 speed-20: 20
 weight-lb: 25
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
+cards:
+  - id: chain-shirt
+    name: "Chain Shirt"
+    tags: [item, armor, body]
+    weight: 250
+    cost: 10000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Chain Shirt

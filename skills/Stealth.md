@@ -6,6 +6,37 @@ armor-check-penalty: true
 status: draft
 pi-review: 2026-10-18
 tags: [rangoric, rangoric/skill, core]
+cards:
+  - id: stealth-rank
+    name: "Stealth Rank"
+    tags: [skill]
+    on: Stealth
+    type: ranks
+    magnitude: 1
+  - id: query-skill-stealth-trained
+    name: "Stealth Trained"
+    tags: [query]
+    steps:
+      - add-value: Stealth
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-stealth-class-bonus
+    name: "Stealth Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-stealth-trained
+      - multiply-value: Stealth Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-stealth
+    name: "Stealth"
+    tags: [query]
+    steps:
+      - add-value: Stealth
+        best-of: [competence]
+        sum-of: [ranks, racial, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-stealth-class-bonus
 ---
 
 # Stealth

@@ -22,7 +22,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Fae
 - Sylvan
 
@@ -30,7 +30,7 @@ Bonus Languages:
 
 - Aquan
 - Auran
-- Terran
+- [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +X (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]): add up the ECL modifiers of the faerie’s traits and round up to the nearest whole number (see [[rangoric-srd/races/Faerie#Faerie Traits|faerie traits]]).
 

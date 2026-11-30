@@ -1,0 +1,221 @@
+---
+srd-type: "rule"
+section: "Rules"
+status: draft
+pi-review: 2026-11-30
+tags: [rangoric, rangoric/rule]
+cards:
+  - id: character-sheet
+    name: "Character Sheet"
+    tags: [sheet]
+    decks:
+      - id: character
+        name: "Character"
+        cards: [row-class, row-race, row-experience]
+      - id: abilities
+        name: "Abilities"
+        cards: [row-strength, row-strength-modifier, row-dexterity, row-dexterity-modifier, row-constitution, row-constitution-modifier, row-intelligence, row-intelligence-modifier, row-wisdom, row-wisdom-modifier, row-charisma, row-charisma-modifier]
+      - id: hit-points
+        name: "Hit Points"
+        cards: [row-hit-points, row-current-hit-points]
+      - id: armor-class
+        name: "Armor Class"
+        cards: [row-ac, row-ac-touch, row-ac-flat-footed]
+      - id: defenses
+        name: "Defenses"
+        cards: [row-fortitude, row-reflex, row-will]
+      - id: attacks
+        name: "Attacks"
+        cards: [row-base-attack-bonus, row-melee, row-ranged, row-cmb, row-cmd]
+      - id: initiative
+        name: "Initiative"
+        cards: [row-initiative]
+      - id: skills
+        name: "Skills"
+        cards: [row-skill-athletics, row-skill-perception, row-skill-stealth]
+      - id: feats
+        name: "Feats"
+        cards: [row-feats]
+      - id: racial-abilities
+        name: "Racial Abilities"
+        cards: [row-racial-abilities]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [row-proficiencies]
+      - id: equipped
+        name: "Equipped"
+        cards: [row-equipped]
+      - id: carried
+        name: "Carried"
+        cards: [row-carried]
+      - id: languages
+        name: "Languages"
+        cards: [row-languages]
+      - id: active-effects
+        name: "Active Effects"
+        cards: [row-buffs, row-penalties]
+  - id: row-class
+    name: "Class & Level"
+    row: deck
+    deck: classes
+  - id: row-race
+    name: "Race"
+    row: deck
+    deck: race
+  - id: row-experience
+    name: "Experience"
+    row: value
+    query: query-experience
+  - id: row-strength
+    name: "STR"
+    row: value
+    query: query-strength
+  - id: row-strength-modifier
+    name: "STR mod"
+    row: value
+    query: query-strength-modifier
+  - id: row-dexterity
+    name: "DEX"
+    row: value
+    query: query-dexterity
+  - id: row-dexterity-modifier
+    name: "DEX mod"
+    row: value
+    query: query-dexterity-modifier
+  - id: row-constitution
+    name: "CON"
+    row: value
+    query: query-constitution
+  - id: row-constitution-modifier
+    name: "CON mod"
+    row: value
+    query: query-constitution-modifier
+  - id: row-intelligence
+    name: "INT"
+    row: value
+    query: query-intelligence
+  - id: row-intelligence-modifier
+    name: "INT mod"
+    row: value
+    query: query-intelligence-modifier
+  - id: row-wisdom
+    name: "WIS"
+    row: value
+    query: query-wisdom
+  - id: row-wisdom-modifier
+    name: "WIS mod"
+    row: value
+    query: query-wisdom-modifier
+  - id: row-charisma
+    name: "CHA"
+    row: value
+    query: query-charisma
+  - id: row-charisma-modifier
+    name: "CHA mod"
+    row: value
+    query: query-charisma-modifier
+  - id: row-hit-points
+    name: "HP"
+    row: value
+    query: query-hit-points
+  - id: row-current-hit-points
+    name: "Current HP"
+    row: value
+    query: query-current-hit-points
+  - id: row-ac
+    name: "AC"
+    row: value
+    query: query-ac
+  - id: row-ac-touch
+    name: "Touch"
+    row: value
+    query: query-ac-touch
+  - id: row-ac-flat-footed
+    name: "Flat-footed"
+    row: value
+    query: query-ac-flat-footed
+  - id: row-fortitude
+    name: "Fortitude Defense"
+    row: value
+    query: query-fortitude
+  - id: row-reflex
+    name: "Reflex Defense"
+    row: value
+    query: query-reflex
+  - id: row-will
+    name: "Will Defense"
+    row: value
+    query: query-will
+  - id: row-base-attack-bonus
+    name: "Base Attack Bonus"
+    row: value
+    query: query-base-attack-bonus
+  - id: row-melee
+    name: "Melee"
+    row: value
+    query: query-melee
+  - id: row-ranged
+    name: "Ranged"
+    row: value
+    query: query-ranged
+  - id: row-cmb
+    name: "CMB"
+    row: value
+    query: query-cmb
+  - id: row-cmd
+    name: "CMD"
+    row: value
+    query: query-cmd
+  - id: row-initiative
+    name: "Initiative"
+    row: value
+    query: query-initiative
+  - id: row-skill-athletics
+    name: "Athletics"
+    row: value
+    query: query-skill-athletics
+  - id: row-skill-perception
+    name: "Perception"
+    row: value
+    query: query-skill-perception
+  - id: row-skill-stealth
+    name: "Stealth"
+    row: value
+    query: query-skill-stealth
+  - id: row-feats
+    name: "Feats"
+    row: deck
+    deck: feats
+  - id: row-racial-abilities
+    name: "Racial Abilities"
+    row: deck
+    deck: racial
+  - id: row-proficiencies
+    name: "Proficiencies"
+    row: deck
+    deck: proficiencies
+  - id: row-equipped
+    name: "Equipped"
+    row: deck
+    deck: equipped
+  - id: row-carried
+    name: "Carried"
+    row: deck
+    deck: carried
+  - id: row-languages
+    name: "Languages"
+    row: deck
+    deck: languages
+  - id: row-buffs
+    name: "Buffs"
+    row: deck
+    deck: buffs
+  - id: row-penalties
+    name: "Penalties"
+    row: deck
+    deck: penalties
+---
+
+## Character Sheet
+
+What a character sheet shows, in order. Each section lists numbers worked out from a character's cards, such as ability scores, Armor Class and defenses, or the cards in one of the character's decks, such as feats and gear. How a sheet card is written is in [[rangoric-srd/Card Frontmatter#Character sheets|Card Frontmatter]].

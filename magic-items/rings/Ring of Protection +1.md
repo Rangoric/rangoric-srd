@@ -12,6 +12,13 @@ price: "2,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
+cards:
+  - id: ring-of-protection-1
+    name: "Ring of Protection +1"
+    tags: [item, magic-item, ring]
+    on: AC
+    type: deflection
+    magnitude: 1
 ---
 
 # Ring of Protection +1

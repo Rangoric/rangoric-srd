@@ -5,6 +5,20 @@ prerequisites: "Str 13."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/feat, fighter-bonus]
+cards:
+  - id: power-attack
+    name: "Power Attack"
+    tags: [feat, fighter-bonus]
+    prerequisites:
+      - query: query-strength
+        minimum: 13
+      - query: query-base-attack-bonus
+        minimum: 1
+  - id: query-has-power-attack
+    name: "Has Power Attack"
+    tags: [query]
+    steps:
+      - count-cards-by-template: power-attack
 ---
 
 # Power Attack

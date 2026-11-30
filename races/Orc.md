@@ -22,16 +22,16 @@ Racial Traits:
 
 Languages:
 
-- Common
-- Orc
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Bonus Languages:
 
-- Dwarven
-- Giant
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
+- [[rangoric-srd/languages/Giant|Giant]]
 - Gnoll
-- Goblin
-- Undercommon
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Paragon Class: [[rangoric-srd/classes/Orc Paragon|Orc Paragon]]
 

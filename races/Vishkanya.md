@@ -24,7 +24,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Vishkanya
 
 Bonus Languages:
@@ -32,9 +32,9 @@ Bonus Languages:
 - Aklo
 - Draconic
 - Elven
-- Goblin
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Sylvan
-- Undercommon
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 ### Age, Height and Weight
 

@@ -22,7 +22,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Grippli
 
 Bonus Languages:
@@ -30,8 +30,8 @@ Bonus Languages:
 - Boggard
 - Draconic
 - Elven
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Sylvan
 
 ### Age, Height and Weight

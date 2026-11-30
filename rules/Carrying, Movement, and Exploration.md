@@ -4,6 +4,14 @@ section: "Rules"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: query-speed
+    name: "Speed"
+    tags: [query]
+    steps:
+      - add-value: Speed
+        best-of: [base, enhancement]
+        sum-of: [untyped, penalty]
 ---
 
 ## Carrying, Movement, and Exploration

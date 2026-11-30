@@ -21,19 +21,19 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - One other language of her choice (not a secret language, such as Druidic)
 
 Bonus Languages:
 
 - Aklo
 - Draconic
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Giant
+- [[rangoric-srd/languages/Giant|Giant]]
 - Gnoll
-- Goblin
-- Orc
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
 
 ### Age, Height and Weight
 

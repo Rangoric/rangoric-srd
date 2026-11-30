@@ -27,20 +27,20 @@ Racial Traits:
 
 Languages:
 
-- Gnome
-- Undercommon
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Bonus Languages:
 
 - Aklo
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Draconic
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Giant
-- Goblin
-- Orc
-- Terran
+- [[rangoric-srd/languages/Giant|Giant]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
+- [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]])
 

@@ -7,6 +7,17 @@ aliases:
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/feat, fighter-bonus]
+cards:
+  - id: cleave
+    name: "Cleave"
+    tags: [feat, fighter-bonus]
+    prerequisites:
+      - query: query-strength
+        minimum: 13
+      - query: query-base-attack-bonus
+        minimum: 1
+      - query: query-has-power-attack
+        count: 1
 ---
 
 # Cleave

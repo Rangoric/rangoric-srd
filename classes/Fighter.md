@@ -11,6 +11,52 @@ skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
 tags: [rangoric, rangoric/class]
+cards:
+  - id: fighter-1
+    name: "Fighter 1"
+    tags: [class, class-level]
+    decks:
+      - id: features
+        name: "Class Features"
+        cards: [fighter-hit-die, fighter-bab, fighter-fortitude-good, fighter-fortitude, fighter-reflex, fighter-will, fighter-class-skill-athletics]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+  - id: fighter-hit-die
+    name: "Fighter Hit Die (d10)"
+    on: Hit Points
+    type: hit-dice
+    magnitude: 10
+  - id: fighter-bab
+    name: "Fighter Base Attack (full)"
+    on: Base Attack
+    type: quarters
+    magnitude: 4
+  - id: fighter-fortitude-good
+    name: "Fighter Good Fortitude"
+    on: Fortitude
+    type: good-save
+    magnitude: 2
+  - id: fighter-fortitude
+    name: "Fighter Fortitude (good)"
+    on: Fortitude Fraction
+    type: sixths
+    magnitude: 3
+  - id: fighter-reflex
+    name: "Fighter Reflex (poor)"
+    on: Reflex Fraction
+    type: sixths
+    magnitude: 2
+  - id: fighter-will
+    name: "Fighter Will (poor)"
+    on: Will Fraction
+    type: sixths
+    magnitude: 2
+  - id: fighter-class-skill-athletics
+    name: "Fighter Class Skill: Athletics"
+    on: Athletics Class Skill
+    type: base
+    magnitude: 1
 ---
 
 ## Character Classes

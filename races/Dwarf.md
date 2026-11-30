@@ -5,6 +5,54 @@ race-points: 12
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/race]
+cards:
+  - id: dwarf
+    name: "Dwarf"
+    tags: [race]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: dwarf
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: racial
+        name: "Racial Traits"
+        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, hardy, stability, hatred, weapon-familiarity, slow-and-steady, craftsman, greed, stonecunning]
+      - id: languages
+        name: "Languages"
+        cards: [common, dwarven]
+  - id: dwarf-constitution
+    name: "Dwarf Constitution +2"
+    on: Constitution
+    type: racial
+    magnitude: 2
+  - id: dwarf-wisdom
+    name: "Dwarf Wisdom +2"
+    on: Wisdom
+    type: racial
+    magnitude: 2
+  - id: dwarf-charisma
+    name: "Dwarf Charisma -2"
+    on: Charisma
+    type: racial
+    magnitude: -2
+  - id: hardy
+    name: "Hardy"
+  - id: stability
+    name: "Stability"
+  - id: hatred
+    name: "Hatred"
+  - id: weapon-familiarity
+    name: "Weapon Familiarity"
+  - id: slow-and-steady
+    name: "Slow and Steady"
+  - id: craftsman
+    name: "Craftsman"
+  - id: greed
+    name: "Greed"
+  - id: stonecunning
+    name: "Stonecunning"
 ---
 
 ## Dwarves
@@ -28,17 +76,17 @@ Racial Traits:
 
 Languages:
 
-- Common
-- Dwarven
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 
 Bonus Languages:
 
-- Giant
-- Gnome
-- Goblin
-- Orc
-- Terran
-- Undercommon
+- [[rangoric-srd/languages/Giant|Giant]]
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
+- [[rangoric-srd/languages/Terran|Terran]]
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Paragon Class: [[rangoric-srd/classes/Dwarf Paragon|Dwarf Paragon]]
 

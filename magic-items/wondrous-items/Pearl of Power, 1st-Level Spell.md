@@ -12,6 +12,22 @@ price: "1,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
+cards:
+  - id: pearl-of-power-1
+    name: "Pearl of Power (1st level)"
+    tags: [item, magic-item, slotless]
+    on: Pearl of Power Uses
+    type: base
+    magnitude: 1
+    scalars:
+      - id: uses-spent
+        max: query-pearl-of-power-uses
+  - id: query-pearl-of-power-uses
+    name: "Pearl of Power Uses"
+    tags: [query]
+    steps:
+      - add-value: Pearl of Power Uses
+        sum-of: [base]
 ---
 
 # Pearl of Power, 1st-Level Spell

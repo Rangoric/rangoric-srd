@@ -4,6 +4,48 @@ section: "Rules"
 status: draft
 pi-review: 2026-11-25
 tags: [rangoric, rangoric/rule]
+cards:
+  - id: query-character-level
+    name: "Character Level"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: class-level
+  - id: query-fortitude
+    name: "Fortitude Defense"
+    tags: [query]
+    steps:
+      - add-value: Fortitude Fraction
+        sum-of: [sixths]
+      - divide: 6
+      - add-value: Fortitude
+        best-of: [good-save, resistance, luck, morale]
+        sum-of: [racial, untyped, penalty]
+      - add-query: query-constitution-modifier
+      - add: 10
+  - id: query-reflex
+    name: "Reflex Defense"
+    tags: [query]
+    steps:
+      - add-value: Reflex Fraction
+        sum-of: [sixths]
+      - divide: 6
+      - add-value: Reflex
+        best-of: [good-save, resistance, luck, morale]
+        sum-of: [racial, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add: 10
+  - id: query-will
+    name: "Will Defense"
+    tags: [query]
+    steps:
+      - add-value: Will Fraction
+        sum-of: [sixths]
+      - divide: 6
+      - add-value: Will
+        best-of: [good-save, resistance, luck, morale]
+        sum-of: [racial, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add: 10
 ---
 
 # Saving Throws

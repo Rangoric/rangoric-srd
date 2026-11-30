@@ -7,6 +7,17 @@ weight: "2 lb."
 status: draft
 pi-review: 2026-11-17
 tags: [rangoric, rangoric/gear]
+cards:
+  - id: backpack
+    name: "Backpack"
+    tags: [item]
+    applies-to-parent: false
+    weight: 20
+    cost: 200
+    decks:
+      - id: inventory
+        name: "Inventory"
+        capacity: 10
 ---
 
 # Backpack

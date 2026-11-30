@@ -4,6 +4,9 @@ section: "Races"
 status: draft
 pi-review: 2026-11-10
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: defensive-training
+    name: "Defensive Training"
 ---
 
 ## Races

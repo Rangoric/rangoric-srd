@@ -26,18 +26,18 @@ Racial Traits:
 
 Languages:
 
-- Common
-- Gnome
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Gnome|Gnome]]
 - Sylvan
 
 Bonus Languages:
 
 - Draconic
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Giant
-- Goblin
-- Orc
+- [[rangoric-srd/languages/Giant|Giant]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Paragon Class: [[rangoric-srd/classes/Gnome Paragon|Gnome Paragon]]
 

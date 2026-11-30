@@ -20,16 +20,16 @@ Racial Traits:
 
 Languages:
 
-- Common
-- Goblin
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 
 Bonus Languages:
 
 - Draconic
-- Dwarven
-- Giant
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
+- [[rangoric-srd/languages/Giant|Giant]]
 - Infernal
-- Orc
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]])
 

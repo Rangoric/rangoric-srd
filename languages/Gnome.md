@@ -1,0 +1,19 @@
+---
+srd-type: "language"
+section: "Languages"
+status: draft
+pi-review: 2026-11-30
+tags: [rangoric, rangoric/language]
+cards:
+  - id: gnome
+    name: "Gnome"
+    tags: [language]
+---
+
+# Gnome
+
+Typical speakers: Gnomes
+
+Alphabet: Dwarven
+
+How languages are learned and used is in [[rangoric-srd/skills/Linguistics#Languages|Linguistics]].

@@ -4,6 +4,27 @@ section: "Combat"
 status: draft
 pi-review: 2026-11-01
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: query-cmb
+    name: "CMB"
+    tags: [query]
+    steps:
+      - add-query: query-base-attack-bonus
+      - add-query: query-strength-modifier
+      - add-value: CMB
+        best-of: [enhancement, luck, morale]
+        sum-of: [untyped, penalty]
+  - id: query-cmd
+    name: "CMD"
+    tags: [query]
+    steps:
+      - add: 10
+      - add-query: query-base-attack-bonus
+      - add-query: query-strength-modifier
+      - add-query: query-dexterity-modifier
+      - add-value: CMD
+        best-of: [deflection, luck, morale]
+        sum-of: [dodge, untyped, penalty]
 ---
 
 # Combat Maneuvers

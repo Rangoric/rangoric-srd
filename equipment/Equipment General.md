@@ -4,6 +4,31 @@ section: "Equipment"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: basic-equipment
+    name: "Basic Equipment"
+    tags: [gear]
+    decks:
+      - id: equipped
+        name: "Equipped"
+        capacity:
+          - tag: hand
+            value: 2
+          - tag: body
+            value: 1
+          - tag: waist
+            value: 1
+          - tag: ring
+            value: 2
+          - tag: slotless
+            value: 0
+  - id: inventory
+    name: "Inventory"
+    tags: [gear]
+    applies-to-parent: false
+    decks:
+      - id: carried
+        name: "Carried"
 ---
 
 ## Equipment

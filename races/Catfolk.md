@@ -21,17 +21,17 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Catfolk
 
 Bonus Languages:
 
 - Elven
 - Gnoll
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Halfling
-- Orc
+- [[rangoric-srd/languages/Orc|Orc]]
 - Sylvan
 
 ### Age, Height and Weight
