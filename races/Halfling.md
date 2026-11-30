@@ -24,16 +24,16 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Halfling
 
 Bonus Languages:
 
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Gnome
-- Goblin
-- Orc
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Cavalier Order: halfling [[rangoric-srd/classes/Cavalier|cavaliers]] can take the [[rangoric-srd/class-options/orders/Order of the Paw|order of the paw]].
 

@@ -25,10 +25,10 @@ Languages:
 Bonus Languages:
 
 - Aquan
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Gnoll
-- Goblin
-- Orc
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]])
 

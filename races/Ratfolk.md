@@ -21,19 +21,19 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 
 Bonus Languages:
 
 - Aklo
 - Draconic
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Gnoll
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Halfling
-- Orc
-- Undercommon
+- [[rangoric-srd/languages/Orc|Orc]]
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 ### Age, Height and Weight
 

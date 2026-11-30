@@ -24,7 +24,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 
 Bonus Languages:
 

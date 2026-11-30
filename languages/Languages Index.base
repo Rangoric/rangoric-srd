@@ -1,0 +1,24 @@
+filters:
+  and:
+    - file.inFolder("rangoric-srd/languages")
+views:
+  - type: table
+    name: All notes
+    order:
+      - file.name
+      - srd-type
+      - source
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Failing
+    filters:
+      and:
+        - note.sweep == "failing"
+    order:
+      - file.name
+      - note.sweep-issues
+    sort:
+      - property: file.name
+        direction: ASC

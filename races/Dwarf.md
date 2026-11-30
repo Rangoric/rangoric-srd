@@ -5,6 +5,63 @@ race-points: 12
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/race]
+cards:
+  - id: race-dwarf
+    name: "Dwarf"
+    tags: [race]
+    size: medium
+    creature-type: humanoid
+    subtype: dwarf
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Constitution
+        type: racial
+        magnitude: 2
+      - on: Wisdom
+        type: racial
+        magnitude: 2
+      - on: Charisma
+        type: racial
+        magnitude: -2
+    decks:
+      - id: racial-traits
+        name: Racial Traits
+        cards:
+          - id: dwarf-darkvision
+            name: "Darkvision"
+            tags: [racial-trait/senses]
+          - id: dwarf-defensive-training
+            name: "Defensive Training"
+            tags: [racial-trait/defense]
+          - id: dwarf-hardy
+            name: "Hardy"
+            tags: [racial-trait/defense]
+          - id: dwarf-stability
+            name: "Stability"
+            tags: [racial-trait/defense]
+          - id: dwarf-hatred
+            name: "Hatred"
+            tags: [racial-trait/offense]
+          - id: dwarf-weapon-familiarity
+            name: "Weapon Familiarity"
+            tags: [racial-trait/offense]
+          - id: dwarf-slow-and-steady
+            name: "Slow and Steady"
+            tags: [racial-trait/movement]
+          - id: dwarf-craftsman
+            name: "Craftsman"
+            tags: [racial-trait/feat-skill]
+          - id: dwarf-greed
+            name: "Greed"
+            tags: [racial-trait/feat-skill]
+          - id: dwarf-stonecunning
+            name: "Stonecunning"
+            tags: [racial-trait/feat-skill]
+      - id: languages
+        name: Languages
+        cards: [language-common, language-dwarven]
 ---
 
 ## Dwarves
@@ -28,17 +85,17 @@ Racial Traits:
 
 Languages:
 
-- Common
-- Dwarven
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 
 Bonus Languages:
 
-- Giant
-- Gnome
-- Goblin
-- Orc
-- Terran
-- Undercommon
+- [[rangoric-srd/languages/Giant|Giant]]
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
+- [[rangoric-srd/languages/Terran|Terran]]
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Paragon Class: [[rangoric-srd/classes/Dwarf Paragon|Dwarf Paragon]]
 

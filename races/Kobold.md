@@ -26,10 +26,10 @@ Languages:
 
 Bonus Languages:
 
-- Common
-- Dwarven
-- Gnome
-- Undercommon
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Sorcerer Bloodline: kobold [[rangoric-srd/classes/Sorcerer|sorcerers]] can take the [[rangoric-srd/class-options/bloodlines/Kobold Bloodline|kobold bloodline]].
 

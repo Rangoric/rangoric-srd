@@ -23,7 +23,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 
 Bonus Languages:
 
@@ -32,7 +32,7 @@ Bonus Languages:
 - Auran
 - Draconic
 - Ignan
-- Terran
+- [[rangoric-srd/languages/Terran|Terran]]
 
 ### Age, Height and Weight
 

@@ -21,19 +21,19 @@ Racial Traits:
 
 Languages:
 
-- Goblin
+- [[rangoric-srd/languages/Goblin|Goblin]]
 
 Bonus Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Draconic
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Giant
+- [[rangoric-srd/languages/Giant|Giant]]
 - Gnoll
-- Gnome
+- [[rangoric-srd/languages/Gnome|Gnome]]
 - Halfling
-- Orc
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Witch Hex: goblin [[rangoric-srd/classes/Witch|witches]] can take the [[rangoric-srd/class-options/hexes/Mud Witch (Hex)|mud witch]] hex.
 

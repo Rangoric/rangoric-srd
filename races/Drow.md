@@ -27,18 +27,18 @@ Racial Traits:
 Languages:
 
 - Elven
-- Undercommon
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Bonus Languages:
 
 - Abyssal
 - Aklo
 - Aquan
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Draconic
 - Drow Sign Language
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]])
 

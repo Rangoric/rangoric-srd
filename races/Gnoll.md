@@ -23,11 +23,11 @@ Languages:
 
 Bonus Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Draconic
 - Elven
-- Goblin
-- Orc
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]])
 

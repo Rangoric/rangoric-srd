@@ -24,13 +24,13 @@ Languages:
 
 - Fae
 - Sylvan
-- Undercommon
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Bonus Languages:
 
 - Aquan
-- Common
-- Terran
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +2 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]), except when unprotected in surface campaigns, for which no number is given.
 

@@ -21,7 +21,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Vanaran
 
 Bonus Languages:
@@ -29,8 +29,8 @@ Bonus Languages:
 - Aklo
 - Celestial
 - Elven
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Sylvan
 
 ### Age, Height and Weight

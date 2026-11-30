@@ -22,7 +22,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Sylvan
 
 Bonus Languages:
@@ -30,7 +30,7 @@ Bonus Languages:
 - Aklo
 - Celestial
 - Elven
-- Gnome
+- [[rangoric-srd/languages/Gnome|Gnome]]
 - Tengu
 
 ### Age, Height and Weight

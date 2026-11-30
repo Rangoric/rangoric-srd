@@ -28,7 +28,7 @@ Bonus Languages:
 
 - Auran
 - Celestial
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Elven
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]) with the racial class. A nymph that starts play with a regular class and all the abilities of her race instead has level adjustment +12.

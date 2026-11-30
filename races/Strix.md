@@ -27,11 +27,11 @@ Languages:
 Bonus Languages:
 
 - Auran
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Draconic
-- Giant
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Giant|Giant]]
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Infernal
 
 ### Age, Height and Weight

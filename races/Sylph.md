@@ -21,18 +21,18 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Auran
 
 Bonus Languages:
 
 - Aquan
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Gnome
+- [[rangoric-srd/languages/Gnome|Gnome]]
 - Halfling
 - Ignan
-- Terran
+- [[rangoric-srd/languages/Terran|Terran]]
 
 ### Age, Height and Weight
 

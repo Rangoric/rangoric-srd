@@ -23,21 +23,21 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Aklo
 
 Bonus Languages:
 
 - Abyssal
 - Aquan
-- Dwarven
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
 - Elven
-- Giant
-- Gnome
-- Goblin
+- [[rangoric-srd/languages/Giant|Giant]]
+- [[rangoric-srd/languages/Gnome|Gnome]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Halfling
-- Orc
-- Undercommon
+- [[rangoric-srd/languages/Orc|Orc]]
+- [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 ### Age, Height and Weight
 

@@ -22,7 +22,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Aquan
 
 Bonus Languages:

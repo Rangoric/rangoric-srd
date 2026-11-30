@@ -23,15 +23,15 @@ Racial Traits:
 
 Languages:
 
-- Common
-- Orc
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Orc|Orc]]
 
 Bonus Languages:
 
 - Draconic
-- Giant
+- [[rangoric-srd/languages/Giant|Giant]]
 - Gnoll
-- Goblin
+- [[rangoric-srd/languages/Goblin|Goblin]]
 - Abyssal
 
 Paragon Class: [[rangoric-srd/classes/Half-Orc Paragon|Half-Orc Paragon]]; after a level of it, [[rangoric-srd/classes/Orc Paragon|Orc Paragon]] or [[rangoric-srd/classes/Human Paragon|Human Paragon]] (divided ancestry)

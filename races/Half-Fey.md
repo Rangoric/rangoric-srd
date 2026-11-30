@@ -21,7 +21,7 @@ Racial Traits:
 
 Languages:
 
-- Common
+- [[rangoric-srd/languages/Common|Common]]
 - Fae and Sylvan, if raised by the fey parent
 
 Bonus Languages:

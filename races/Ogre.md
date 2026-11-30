@@ -20,15 +20,15 @@ Racial Traits:
 
 Languages:
 
-- Giant
+- [[rangoric-srd/languages/Giant|Giant]]
 
 Bonus Languages:
 
-- Common
-- Dwarven
-- Goblin
-- Orc
-- Terran
+- [[rangoric-srd/languages/Common|Common]]
+- [[rangoric-srd/languages/Dwarven|Dwarven]]
+- [[rangoric-srd/languages/Goblin|Goblin]]
+- [[rangoric-srd/languages/Orc|Orc]]
+- [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +2 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]])
 

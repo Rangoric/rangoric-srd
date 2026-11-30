@@ -4,6 +4,18 @@ section: "Rules"
 status: draft
 pi-review: 2026-10-15
 tags: [rangoric, rangoric/overview]
+cards:
+  - id: new-character
+    name: "New Character"
+    tags: [new-character]
+    decks:
+      - id: race
+        name: Race
+        capacity: 1
+        accepts: [race]
+      - id: languages
+        name: Languages
+        accepts: [language]
 ---
 
 ## Basics
