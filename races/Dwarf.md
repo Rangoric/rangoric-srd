@@ -11,7 +11,7 @@ cards:
     tags: [race]
     size: medium
     creature-type: humanoid
-    subtype: dwarf
+    creature-subtype: dwarf
     effects:
       - on: Speed
         type: base

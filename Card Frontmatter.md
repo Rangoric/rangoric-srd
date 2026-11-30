@@ -207,7 +207,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 | `deck`              | On a `row: deck` row: the id of the character deck it lists.                                                                                                                                                                                                            |
 | `size`              | On a race card: the size of its members, lowercase (`medium`).                                                                                                                                                                                                          |
 | `creature-type`     | On a race card: its creature type, lowercase (`humanoid`). Not `type`, which is the bonus type.                                                                                                                                                                         |
-| `subtype`           | On a race card: its subtype, lowercase (`dwarf`).                                                                                                                                                                                                                       |
+| `creature-subtype`  | On a race card: its creature subtype, lowercase (`dwarf`).                                                                                                                                                                                                              |
 
 ## Checking edits
 
