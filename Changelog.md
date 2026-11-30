@@ -8,6 +8,7 @@ Every departure from the source rules, newest first. One line each, with links t
 
 | Date | Change | Rangoric note | Source | Why |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | Cards can declare `scalars`, numbers a card keeps track of in play (charges, uses spent, coins), and query steps can read the character's scalars (`-scalar` steps) | [[rangoric-srd/Card Frontmatter\|Card Frontmatter]] | | Shared Core: scalars |
 | 2026-11-30 | New root note Card Frontmatter: how a note's `cards` key defines game cards. The README names it as a root note and says any note can carry `cards`, Rangoric SRD's Properties points to it, and the Tag Register holds card tags too, with `new-character` (CF 1) | [[rangoric-srd/Card Frontmatter\|Card Frontmatter]], [[rangoric-srd/README\|README]], [[rangoric-srd/Rangoric SRD#Properties\|Rangoric SRD]], [[rangoric-srd/Tag Register\|Tag Register]] (see [[CF Batch 1 Changes]]) | | [[Card Spec in the SRD]] CF 1 |
 | 2026-11-29 | Retraining simplified: 5 days per thing replaced (languages 20, spells 2 per spell level), no trainer needed (one halves the time), one rule for class feature choices in place of the class list, class levels without synergy (WFW 1) | [[rangoric-srd/unearthed-arcana/Campaign Systems/Retraining\|Retraining]] (see [[WFW Batch 1 Changes]]) | | [[Warpriest Favored Weapon]] WFW 1 |
 | 2026-11-29 | The warpriest's favored weapon can be changed by retraining (WFW 1) | [[rangoric-srd/classes/Warpriest\|Warpriest]] (see [[WFW Batch 1 Changes]]) | | [[Warpriest Favored Weapon]] WFW 1 |
