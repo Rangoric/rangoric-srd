@@ -15,4 +15,4 @@ _A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
 
 While raging, the barbarian doubles her fast movement bonus to land speed and cannot be knocked [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. She also doubles her world serpent totem insight bonus to AC against attack rolls made by an outsider or aberration to confirm a critical hit against her.
 
-A barbarian must have the [[rangoric-srd/class-options/rage-powers/World Serpent Totem (Rage Power)|world serpent totem]] and [[rangoric-srd/class-options/rage-powers/World Serpent Totem (Rage Power)|world serpent totem]] spirit rage powers and be at least 10th level before selecting this rage power.
+A barbarian must have the [[rangoric-srd/class-options/rage-powers/World Serpent Totem (Rage Power)|world serpent totem]] and [[rangoric-srd/class-options/rage-powers/World Serpent Spirit (Rage Power)|world serpent spirit]] rage powers and be at least 10th level before selecting this rage power.

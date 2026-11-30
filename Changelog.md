@@ -9,6 +9,8 @@ Every departure from the source rules, newest first. One line each, with links t
 | Date | Change | Rangoric note | Source | Why |
 | --- | --- | --- | --- | --- |
 | 2026-11-30 | A card tagged `sheet` lays out a character sheet: its decks are sections, and its row cards show a query's answer (`row: value`, `query`) or list a character deck (`row: deck`, `deck`) | [[rangoric-srd/Card Frontmatter\|Card Frontmatter]] | | Shared Core: minimum card list |
+| 2026-11-30 | Names the totem rage powers and their lines of three. | [[rangoric-srd/class-options/rage-powers/Rage Powers\|Rage Powers]] | | [[TL Batch 1 Changes]], [[Totem Lines]] TL 1 |
+| 2026-11-30 | Its world serpent spirit link points to World Serpent Spirit. | [[rangoric-srd/class-options/rage-powers/World Serpent Totem Unity (Rage Power)\|World Serpent Totem Unity]] | | [[TL Batch 1 Changes]], [[Totem Lines]] TL 1 |
 | 2026-11-30 | Cards can declare `scalars`, numbers a card keeps track of in play (charges, uses spent, coins), and query steps can read the character's scalars (`-scalar` steps) | [[rangoric-srd/Card Frontmatter\|Card Frontmatter]] | | Shared Core: scalars |
 | 2026-11-29 | Kept 3.5 Advancement lines start at the Pathfinder Hit Dice + 1: bands at or below them dropped, bands smaller than the creature take its size, a line with nothing left becomes "—"; 3.5's size steps and top kept (AV 3, 48 notes) | (see [[AV Batch 3 Changes]]) | | [[Monster Advancement]] AV 3 |
 | 2026-11-29 | Kept 3.5 Advancement lines start at the Pathfinder Hit Dice + 1: bands at or below them dropped, bands smaller than the creature take its size, a line with nothing left becomes "—"; 3.5's size steps and top kept (AV 2, 49 notes) | (see [[AV Batch 2 Changes]]) | | [[Monster Advancement]] AV 2 |
