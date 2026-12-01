@@ -8,13 +8,12 @@ The content is Open Game Content under the Open Game License 1.0a, except what i
 license, each source's Section 15 notice and the Product Identity declarations are in [legal/Legal.md](legal/Legal.md)
 and [legal/Source Product Identity.md](legal/Source%20Product%20Identity.md).
 
-Changes arrive as pull requests, one per batch of work, each reviewed before it's merged. Every departure from the
-source rules is listed in the [Changelog](Changelog.md).
+Changes arrive as pull requests, one per batch of work, each reviewed before it's merged. The commit history records
+every change.
 
 ## Note rules
 
-Every note has these, except the root notes (this README, the Changelog, Rangoric SRD, the Tag Register and Card
-Frontmatter) and `legal/`. What each key means is in [Rangoric SRD's Properties](Rangoric%20SRD.md#properties). Each folder's
+Every note has these, except the root notes (this README, Rangoric SRD, the Tag Register and Card Frontmatter) and `legal/`. What each key means is in [Rangoric SRD's Properties](Rangoric%20SRD.md#properties). Each folder's
 `<Folder> Note Rules.md` says what its own notes look like, and the "Check notes" workflow checks both. A note that
 doesn't meet them yet is marked `sweep: failing`, with one line per problem under `sweep-issues`, and its folder's
 Note Rules note lists it.
@@ -45,7 +44,7 @@ effect attacks a defense instead. Saving Throws itself and `unearthed-arcana/` a
 on it attacks its defense, or the GM rolls.
 
 Source books aren't named in an SRD note, in its text or its frontmatter. Source links are kept in the workshop, not
-in SRD notes. Legal, the Changelog and the sources table in Rangoric SRD are the exceptions.
+in SRD notes. Legal and the sources table in Rangoric SRD are the exceptions.
 
 An overview lists notes by embedding a view of an Index base, not by a written list, when they share a tag or
 property a view can filter on. A list of notes that share none may stay written.
