@@ -18,7 +18,6 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 ### Crafts
 
 - **armorsmithing**: making armor and shields
-- **baking**: bread, pastries, cakes and pies
 - **basketweaving**: weaving baskets, mats and wicker
 - **blacksmithing**: working iron and steel into tools, fittings and hardware
 - **bookbinding**: binding pages into books and making covers
@@ -43,8 +42,7 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 - **pottery**: shaping and firing clay
 - **puppetmaking**: making puppets and marionettes
 - **ropemaking**: making rope, cord and nets
-- **scrimshaw**: carving bone, ivory and shell
-- **sculpting**: carving or modeling statues in stone, wood or clay
+- **sculpting**: carving or modeling figures in stone, wood, clay, bone or ivory
 - **shipmaking**: building boats and ships
 - **siegecraft**: building siege engines
 - **stonemasonry**: cutting and laying stone
@@ -59,12 +57,10 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 - **accountant**: keeping books and accounts
 - **apothecary**: preparing and selling medicines
 - **architect**: designing buildings and overseeing their building
-- **barkeep**: running a bar or tavern
-- **barmaid**: serving in a tavern or inn
+- **barkeep**: running a bar, tavern or inn, or serving in one
 - **barrister**: pleading cases before a court
 - **beekeeper**: keeping bees for honey and wax
 - **brewer**: brewing beer and ale
-- **clerk**: keeping records for a business or office
 - **courtesan**: companionship, charm and court manners for hire
 - **driver**: driving carts, wagons and carriages
 - **drover**: herding livestock over long distances
@@ -72,7 +68,7 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 - **falconer**: keeping and flying hunting birds
 - **farmer**: working the land and raising crops and livestock
 - **fisherman**: catching fish with nets, lines and traps
-- **fortune-teller**: telling fortunes for pay
+- **fortune-teller**: reading omens and telling fortunes, often for pay
 - **gambler**: making a living at games of chance
 - **gardener**: tending gardens and grounds
 - **herbalist**: gathering and using plants of every kind
@@ -82,12 +78,10 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 - **midwife**: delivering babies and tending mothers
 - **miner**: digging for ore and stone
 - **sailor**: working a ship, its rigging and its course
-- **scribe**: writing and copying documents
+- **scribe**: writing, copying and keeping documents and records
 - **showman**: putting on shows and drawing crowds
 - **siege engineer**: crewing and aiming siege engines
 - **soldier**: soldiering: drill, camp life and the chain of command
-- **soothsayer**: reading omens and foretelling events
-- **tanner**: tanning hides into leather
 - **torturer**: extracting information and confessions by pain
 - **trapper**: trapping animals for fur and food
 
