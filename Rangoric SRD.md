@@ -20,7 +20,7 @@ My combined rules: one version of each rule, drawn from the sources below. The p
 ## How it gets built
 
 - **Adjust piecemeal.** Pull in improvements from the other sources one area at a time, starting with what the shared core of the rogue-like and auto-battler needs.
-- **Sources are kept outside the SRD.** The workshop keeps which notes each entry came from. When an entry changes, log it in the [[Changelog]].
+- **Sources are kept outside the SRD.** The workshop keeps which notes each entry came from.
 
 ## Folders
 
@@ -65,7 +65,7 @@ Topic tags go in the same `tags` list, lowercase and with no prefix, such as `co
 
 ## Decisions to make
 
-- [x] Changed content: edit the copied note in place; the [[Changelog]] records the change
+- [x] Changed content: edit the copied note in place; the commit history records the change
 - [ ] Resolve the 11 notes with `pi-review: flagged` (their `pi-flags` property says why)
 - [ ] Do feats, class features, talents and Starfinder theme features become one `talents` pool?
 - [ ] Do spells, psionic powers and monster special attacks become one `abilities` format?
@@ -73,5 +73,4 @@ Topic tags go in the same `tags` list, lowercase and with no prefix, such as `co
 
 ## Related
 
-- [[Changelog]]: departures from the SRD, one line each
 - [[rangoric-srd/legal/Legal|Legal]]: the OGL with every source's Section 15 notice; include it with anything published
