@@ -12,7 +12,7 @@ attack-bonus: 5
 frequency: "1/minute for 2 minutes"
 effect: "nauseated for 1 minute/1d8 damage"
 status: draft
-pi-review: 2026-11-15
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/herb]
 ---
 
@@ -22,7 +22,7 @@ tags: [rangoric, rangoric/herb]
 - **Environment**: Temperate forests
 - **Harvest**: Perennial
 - **Cost**: 5 gp/oz. of dried leaves and flowers, stalks, or root or 1 oz. of berry juice (12 berries)
-- **Game Use**: Poison (+5 vs Fortitude, Nausea/1d8 hp damage per dose ingested), Special (Eat within an hour of a lycanthrope’s attack to make the lycanthropic curse attack your Fortitude at +10, a miss resisting it).
+- **Game Use**: Poison (+5 vs Fortitude, Nausea/1d8 hp damage per dose ingested), Special (Eat within an hour of a lycanthrope’s attack to make the [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropic curse]] attack your Fortitude at +10, a miss resisting it).
 
 **Poison**: As an [[rangoric-srd/rules/Afflictions#The Affliction Block|affliction]]:
 

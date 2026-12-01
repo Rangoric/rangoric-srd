@@ -32,7 +32,7 @@ subtypes:
   - "Human"
   - "Shapechanger"
 status: draft
-pi-review: scanned 2026-10-15
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/monster]
 ---
 
@@ -73,7 +73,7 @@ In wolf form, a werewolf can trip just as a normal wolf does. A werewolf in hybr
 
 **Alternate Form (Su)**: A werewolf can assume a bipedal hybrid form or the form of a [[rangoric-srd/monsters/Wolf|wolf]].
 
-**Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werewolf’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts lycanthropy.
+**Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werewolf’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 
 **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
 

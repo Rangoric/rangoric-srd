@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
 status: draft
-pi-review: 2026-11-24
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/monster]
 ---
 
@@ -41,7 +41,7 @@ This is the second version of the lycanthrope template; the first is [[rangoric-
 
 #### Lycanthropy
 
-A creature that catches lycanthropy becomes an afflicted lycanthrope, but shows no symptoms (and does not gain any of the template’s adjustments or abilities) until the night of the next full moon, when the victim involuntarily assumes animal form and forgets his or her own identity. The character remains in animal form until the next dawn and remembers nothing about the entire episode (or subsequent episodes) unless the curse attacks his Will at +10 and misses, in which case he becomes aware of his condition.
+A creature that catches [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]] becomes an afflicted lycanthrope, but shows no symptoms (and does not gain any of the template’s adjustments or abilities) until the night of the next full moon, when the victim involuntarily assumes animal form and forgets his or her own identity. The character remains in animal form until the next dawn and remembers nothing about the entire episode (or subsequent episodes) unless the curse attacks his Will at +10 and misses, in which case he becomes aware of his condition.
 
 A _[[rangoric-srd/spells/Remove Disease|remove disease]]_ or _[[rangoric-srd/spells/Heal (Spell)|heal]]_ spell cast by a [[rangoric-srd/classes/Cleric|cleric]] of 12th level or higher cures the affliction, provided the character receives the spell within 3 days of the infecting lycanthrope’s attack. Alternatively, consuming a dose of [[rangoric-srd/rules/afflictions/Wolfsbane|wolfsbane]] makes the curse attack an afflicted lycanthrope's Fortitude again, and a miss lets it recover from lycanthropy.
 

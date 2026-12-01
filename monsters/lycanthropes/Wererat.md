@@ -32,7 +32,7 @@ subtypes:
   - "Human"
   - "Shapechanger"
 status: draft
-pi-review: scanned 2026-10-15
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/monster]
 ---
 
@@ -73,7 +73,7 @@ In animal form, wererats avoid combat, preferring to use their dire rat shape fo
 
 **Alternate Form (Su)**: A wererat can assume a bipedal hybrid form or the form of a [[rangoric-srd/monsters/dire-animals/Dire Rat|dire rat]].
 
-**Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a wererat’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts lycanthropy.
+**Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a wererat’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 
 **[[rangoric-srd/monsters/abilities/Disease|Disease]] (Ex)**: [[rangoric-srd/rules/afflictions/Filth Fever|Filth Fever]]: Bite—injury; _attack_ +2 vs Fortitude; _onset_ 1d3 days; _frequency_ 1/day; _effect_ 1d3 Dex damage and 1d3 Con damage; _cure_ 2 consecutive misses. The attack bonus is Constitution-based.
 

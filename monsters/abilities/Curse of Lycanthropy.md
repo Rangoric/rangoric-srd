@@ -4,7 +4,7 @@ section: "Monsters"
 ability-type: ["Su"]
 kind: ["attack rider"]
 status: draft
-pi-review: 2026-11-13
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/monster-ability]
 ---
 
@@ -12,4 +12,4 @@ tags: [rangoric, rangoric/monster-ability]
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^special-abilities|Supernatural]] (Su). In a stat block_: “curse of lycanthropy”, on the Attack line.
 
-A natural [[rangoric-srd/monsters/lycanthropes/Lycanthrope|lycanthrope]]'s bite attack in animal or hybrid form infects a humanoid target with lycanthropy (+5 vs Fortitude). If the victim's size is not within one size category of the lycanthrope's size, this ability has no effect.
+A natural [[rangoric-srd/monsters/lycanthropes/Lycanthrope|lycanthrope]]'s bite attack in animal or hybrid form infects a humanoid target with [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]] (+5 vs Fortitude). If the victim's size is not within one size category of the lycanthrope's size, this ability has no effect.
