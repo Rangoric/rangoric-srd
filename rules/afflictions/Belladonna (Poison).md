@@ -11,7 +11,7 @@ effect: "1d2 Str, see note"
 cure: "1 miss"
 price: "100 gp"
 status: draft
-pi-review: 2026-11-13
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/affliction]
 ---
 
@@ -23,6 +23,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Attack**: +4 vs Fortitude
 - **Onset**: 10 minutes
 - **Frequency**: 1/minute for 6 minutes
-- **Effect**: 1d2 Str damage; [[rangoric-srd/monsters/lycanthropes/Lycanthrope#Lycanthropy as an Affliction|lycanthropy]] contracted in the past hour attacks the target once more, and is cured if it misses
+- **Effect**: 1d2 Str damage; [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]] contracted in the past hour attacks the target once more, and is cured if it misses
 - **Cure**: 1 miss
 - **Price**: 100 gp

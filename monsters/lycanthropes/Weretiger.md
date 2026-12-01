@@ -32,7 +32,7 @@ subtypes:
   - "Human"
   - "Shapechanger"
 status: draft
-pi-review: scanned 2026-10-15
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/monster]
 ---
 
@@ -73,7 +73,7 @@ Weretigers can assume a hybrid form as well as an animal form. In tiger form, th
 
 **Alternate Form (Su)**: A weretiger can assume a bipedal hybrid form or the form of a [[rangoric-srd/monsters/Tiger|tiger]].
 
-**Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a weretiger’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts lycanthropy.
+**Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a weretiger’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 
 **Improved Grab (Ex)**: To use this ability, a weretiger in tiger form must hit with a claw or bite attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it succeeds on the grapple check, it establishes a hold and can rake.
 

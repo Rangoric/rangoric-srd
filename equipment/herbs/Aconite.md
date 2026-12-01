@@ -7,7 +7,7 @@ environment: "Any Temperate"
 harvest: "Perennial"
 cost: "5 sp/palm-sized sprig or oz. of seeds; 1 gp/syrup decoction"
 status: draft
-pi-review: 2026-11-10
+pi-review: 2026-11-30
 tags: [rangoric, rangoric/herb]
 ---
 
@@ -19,7 +19,7 @@ Also called wolfsbane.
 - **Environment**: Any Temperate
 - **Harvest**: Perennial
 - **Cost**: 5 sp/palm-sized sprig or oz. of seeds; 1 gp/syrup decoction
-- **Game Use**: Component (Spell), Medicine (antidote vs. animal-based poisons, +1 to Fortitude Defense), Poison, Special (Eat within an hour of a lycanthrope’s attack to make the lycanthropic curse attack again at +10 vs Fortitude, a miss shaking off its effects).
+- **Game Use**: Component (Spell), Medicine (antidote vs. animal-based poisons, +1 to Fortitude Defense), Poison, Special (Eat within an hour of a lycanthrope’s attack to make the [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropic curse]] attack again at +10 vs Fortitude, a miss shaking off its effects).
 
 Wolfsbane grows as erect green stems covered by glossy dark green leaves with white undersides, and clusters of dark blue to purple flowers shaped like a monk’s hood (thus giving one of its other names—monkshood). It is mildly poisonous to the touch when fresh (inducing a mild rash) and highly poisonous if decocted or infused into food or drink (+3 vs Fortitude; a hit causes nausea for 1d4 rounds, then vomiting and 1d4 Str loss). Despite these dangers, it is often kept at hand to prevent the spread of lycanthropy and as a component for invisibility spells.
 
