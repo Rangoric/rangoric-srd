@@ -75,7 +75,7 @@ All of the following are Class Features of the loremaster prestige class.
 
 **Bonus Languages**: A loremaster can choose any new language at 4th and 8th level.
 
-**Greater Lore (Ex)**: At 6th level, a loremaster gains the ability to understand magic items, as with the identify spell. She also gets a +10 circumstance bonus on Mysticism checks to [[rangoric-srd/skills/Mysticism#Advanced Uses|identify the properties of a magic item]].
+**Greater Lore (Ex)**: At 6th level, a loremaster gains the ability to understand magic items, as with the identify spell. She also gets a +10 circumstance bonus on Mysticism checks to [[rangoric-srd/actions/Identify a Magic Item|identify the properties of a magic item]].
 
 **True Lore (Ex)**: At 10th level, once per day a loremaster can use her knowledge to gain the effect of a legend lore spell or an analyze dweomer spell. Used as _legend lore_, it takes 1 minute, however much is already known about the subject.
 
