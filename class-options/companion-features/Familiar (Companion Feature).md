@@ -12,4 +12,4 @@ tags: [rangoric, rangoric/class-option]
 
 _A [[rangoric-srd/class-options/animal-companions/Animal Companions#^companion-features|companion feature]] of a familiar’s master (a [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|wizard]], [[rangoric-srd/class-options/bloodlines/Arcane Bloodline|arcane bloodline sorcerer]], [[rangoric-srd/classes/Witch|witch]] or [[rangoric-srd/classes/Arcanist|arcanist]])._
 
-![[rangoric-srd/class-options/familiars/Familiars]]
+![[rangoric-srd/class-options/familiars/Familiars#Familiar Rules]]
