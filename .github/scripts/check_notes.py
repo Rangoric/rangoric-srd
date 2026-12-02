@@ -29,9 +29,10 @@
   bonus" (OWN_CHECK). rules/Saving Throws.md, unearthed-arcana/ and the notes exempt from Note rules (the root
   notes and legal/) are exempt.
 - Edition names: the SRD's text doesn't name the rulesets it came from (Edition Labels on Main, 2026-11-26), so a
-  changed note's text has no "(3.5)", "(Pathfinder)" or "(PF1)", and no bare Pathfinder, 3.5 or 3.0 (EDITION).
-  Frontmatter, link targets and numbers ("d6 | 3.5", "3.5 for d6 HD") are skipped; legal/, the Changelog, the
-  Note Rules notes and Rangoric SRD's sources table are exempt.
+  changed note's text has no "(3.5)" and no bare 3.5 or 3.0 (EDITION). Other publishers' names are checked by the
+  workshop's tools before a change reaches this repository, since listing them here would publish them.
+  Frontmatter, link targets and numbers ("d6 | 3.5", "3.5 for d6 HD") are skipped; legal/, the Changelog and the
+  Note Rules notes are exempt.
 - Regeneration: every creature with regeneration names what stops it (Regeneration Pass, 2026-11-27), so a note in
   monsters/ but monsters/abilities/ has no "regeneration N" without a parenthesis after it ("regeneration 5 (acid or
   fire)"), in its frontmatter or its text outside code and comments (REGEN_UNNAMED).
@@ -72,10 +73,6 @@
   capitalized words ("speak with outsiders") isn't a language list (LANGUAGE).
 - Linnorm: no note but legal/ and the Changelog says "linnorm" outside a [[path srd 3.5/...]] link; the SRD calls
   it the lindwurm (Linnorm to Lindwurm, 2026-11-27; LINNORM).
-- Setting names: a changed note's text names none of Pathfinder's own setting names (World Building for Pathfinder
-  Names, 2026-11-27; SRD Content Rules, Setting names): its gods, places and cosmology, and Kostchtchie (Koschei now),
-  whole words (SETTING_NAMES). What a reader sees is checked: link targets, code and comments are dropped. legal/ and
-  the Changelog are exempt. The gods the SRD uses are in divine/Pantheons.
 - Letter lists: monsters/ has no hand-kept list "Monsters <letter>..." or "All Monsters" (Monster Letter Lists as
   Bases, LB 1, 2026-11-28; LETTER_LIST): Monsters Index.base lists every monster. Fails anywhere.
 - Background subjects: Craft, Profession and Lore are one flavor skill, Background, and Perform is Performance
@@ -98,7 +95,7 @@
   Ability Damaged in rules/Special Abilities and Conditions), so no note under the README's Note rules
   but design-notes/Converting Material says "temporary Strength damage" (or another ability's),
   "temporary ability damage", "(temporary damage, ..." or "permanent ability damage"
-  (OLD_ABILITY_DAMAGE). Pathfinder's "temporary ability bonus" and "permanent ability drain" don't match.
+  (OLD_ABILITY_DAMAGE). "temporary ability bonus" and "permanent ability drain" don't match.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -711,23 +708,19 @@ def alignment_tags(data):
             + [f'tag {d} without the descriptor {d.capitalize()}' for d in sorted(have - want)])
 
 
-EDITION = re.compile(r"\((?:Pathfinder|3\.5|PF1)\)|\bPathfinder(?:’s|'s)?\b"
+EDITION = re.compile(r"\(3\.5\)"
                      r"|(?<![\d.|])\b3\.[05](?:’s|'s)?(?=[\s’'*]|$)(?! for d)")
 
 
 def edition_names(rel, body):
     """Edition names in a note's text (Edition Labels on Main): what a reader sees, link targets dropped, rows of
-    numbers skipped. legal/, the Changelog, the Note Rules notes and Rangoric SRD's sources table are exempt.
+    numbers skipped. legal/, the Changelog and the Note Rules notes are exempt.
     Converting Material may say "3.5 SRD", as what it converts from (Conversion Guide 0.1): only that phrase, and only
-    in that note; a bare 3.5 or Pathfinder there still counts."""
+    in that note; a bare 3.5 there still counts."""
     if rel.startswith('legal/') or rel == 'Changelog.md' or rel.endswith(' Note Rules.md'):
         return []
-    out, skip = [], False
+    out = []
     for line in body.split('\n'):
-        if rel == 'Rangoric SRD.md' and line.startswith('## '):
-            skip = line.strip() == '## Sources it draws from'
-        if skip:
-            continue
         vis = re.sub(r'\[\[[^\]|]*\\?\|', '[[', line)
         vis = re.sub(r'\[\[[^\]|]*/([^\]|/]*)\]\]', r'[[\1]]', vis)
         if rel == 'design-notes/Converting Material.md':
@@ -813,29 +806,6 @@ def linnorm(rel, text):
     text = re.sub(r'\[\[path srd 3\.5/[^\]]*\]\]', '', text)
     return [f'linnorm (the SRD says lindwurm) -- {line.strip()[:80]}' for line in text.split('\n')
             if LINNORM.search(line)]
-
-
-SETTING_NAMES = ['Abadar', 'Cayden Cailean', 'Calistria', 'Desna', 'Erastil', 'Gorum', 'Gozreh', 'Iomedae', 'Irori',
-                 'Nethys', 'Norgorber', 'Pharasma', 'Rovagug', 'Sarenrae', 'Shelyn', 'Torag', 'Urgathoa', 'Zon-Kuthon',
-                 'Dawnflower', 'Aroden',
-                 'Golarion', 'Darklands', 'Absalom', 'Inner Sea', 'Varisia', 'Cheliax', 'Osirion', 'Qadira', 'Taldor',
-                 'Andoran', 'Numeria', 'Mwangi', 'Tian Xia', 'Vudra', 'Irrisen', 'Ustalav', 'Jalmeray', 'Kyonin',
-                 'Thassilon', 'Azlant', 'Nar-Voth', 'Sekamina', 'Orv', 'Pact Worlds', 'Shibaxet', 'xulgath',
-                 'Great Beyond', 'First World', 'Boneyard', 'Axis', 'Outer Sphere', 'Inner Sphere',
-                 'Kostchtchie']
-SETTING = re.compile(r'(?<![\w-])(' + '|'.join(re.escape(n) for n in SETTING_NAMES) + r')(?![\w-])')
-
-
-def setting_names(rel, body):
-    """Pathfinder setting names in what a reader sees of a note (World Building for Pathfinder Names). legal/ and the
-    Changelog are exempt."""
-    if rel.startswith('legal/') or rel == 'Changelog.md':
-        return []
-    text = re.sub(r'<!--.*?-->|%%.*?%%', '', strip_code(body), flags=re.S)
-    text = re.sub(r'\[\[[^\]|]*\\?\|', '[[', text)
-    text = re.sub(r'\[\[[^\]|]*/([^\]|/]*)\]\]', r'[[\1]]', text)
-    return list(dict.fromkeys(f'Pathfinder setting name: {m.group(1)} (see SRD Content Rules, Setting names)'
-                              for m in SETTING.finditer(text)))
 
 
 BACKGROUND = {
@@ -1074,7 +1044,6 @@ for rel in sorted(f for f in files if f.endswith('.md')):
     links.extend(f'{rel}: {p}' for p in run_together(rel, body))
     links.extend(f'{rel}: {p}' for p in own_check(rel, body))
     links.extend(f'{rel}: {p}' for p in linnorm(rel, text))
-    links.extend(f'{rel}: {p}' for p in setting_names(rel, body))
     links.extend(f'{rel}: {p}' for p in two_skill_feat(rel, body))
     links.extend(f'{rel}: {p}' for p in languages(rel, body))
     problems.extend(f'{rel}: {p}' for p in background_subjects(rel, body))   # fails anywhere (BG 1.11)
