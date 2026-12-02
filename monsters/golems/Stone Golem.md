@@ -70,10 +70,6 @@ Like most golems, a stone golem cannot speak and makes no sound other than the g
 
 Stone golems are formidable opponents, being physically powerful and difficult to harm.
 
-A stone golem’s body is chiseled from a single block of hard stone, such as granite, weighing at least 3,000 pounds. The stone must be of exceptional quality, and costs 5,000 gp. Assembling the body requires a DC 17 [[rangoric-srd/skills/Background|Background]] (sculpting) check or a DC 17 Background (stonemasonry) check.
-
-CL 14th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], [[rangoric-srd/spells/Antimagic Field|antimagic field]], [[rangoric-srd/spells/Geas-Quest|geas/quest]], [[rangoric-srd/spells/Slow|slow]], [[rangoric-srd/spells/Symbol of Stunning|symbol of stunning]], caster must be at least 14th level; Price 90,000 gp; Cost 50,000 gp + 3,400 XP.
-
 **Immunity to Magic (Ex)**: A stone golem is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below.
 
 - A _[[rangoric-srd/spells/Transmute Rock to Mud|transmute rock to mud]]_ spell slows a stone golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 2d6 rounds, with no attack against a defense, while _[[rangoric-srd/spells/Transmute Mud to Rock|transmute mud to rock]]_ heals all of its lost hit points.
@@ -81,3 +77,9 @@ CL 14th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], [[rangoric-srd/
 - A _[[rangoric-srd/spells/Stone to Flesh|stone to flesh]]_ spell does not actually change the golem's structure but negates its damage reduction and immunity to magic for 1 full round.
 
 **Slow (Su)**: A stone golem can use a slow effect, as the spell, as a free action once every 2 rounds. The effect has a range of 10 feet in a burst centered on the golem and a duration of 7 rounds, attacking at +7 vs Will, and a miss negates it. The attack bonus is Constitution-based.
+
+### Construction
+
+A stone golem’s body is chiseled from a single block of hard stone, such as granite, weighing at least 3,000 pounds. The stone must be of exceptional quality, and costs 5,000 gp.
+
+CL 14th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Antimagic Field|antimagic field]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_, _[[rangoric-srd/spells/Limited Wish|limited wish]]_, _[[rangoric-srd/spells/Symbol of Stunning|symbol of stunning]]_, creator must be caster level 14th; Skill [[rangoric-srd/skills/Background|Background]] (sculpting) or Background (stonemasonry) DC 19; Price 105,000 gp; Cost 55,000 gp.
