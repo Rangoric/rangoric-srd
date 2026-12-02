@@ -35,4 +35,4 @@ _Necromancy_
 - **Duration**: 10 \* caster level minute(s)
 - **Spell Resistance**: No
 
-This spell functions as [[rangoric-srd/spells/Object Possession, Lesser|lesser object possession]], except as noted above. The possessed animated object has a number of Construction Points appropriate for its size (up to 3 CP for Large objects). You can return your consciousness to your body as a standard action. On your next turn, you can attempt to possess a different object as a standard action instead of ending the spell.
+This spell functions as [[rangoric-srd/spells/Object Possession, Lesser|lesser object possession]], except as noted above. The possessed animated object has a number of [[rangoric-srd/monsters/animated-objects/Animated Object#Construction Points|Construction Points]] appropriate for its size (up to 3 CP for Large objects). You can return your consciousness to your body as a standard action. On your next turn, you can attempt to possess a different object as a standard action instead of ending the spell.

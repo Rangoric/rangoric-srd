@@ -2,7 +2,7 @@
 srd-type: "monster"
 section: "Monsters"
 status: draft
-pi-review: 2026-11-21
+pi-review: 2026-12-01
 tags: [rangoric, rangoric/monster]
 ---
 
@@ -18,6 +18,18 @@ tags: [rangoric, rangoric/monster]
 
 Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as [[rangoric-srd/spells/Animate Objects|animate objects]] or similar supernatural abilities.
 
+An animated object is not simply one monster, but a whole category. The stats presented here are for a [[rangoric-srd/monsters/animated-objects/Animated Object, Medium|Medium animated object]] (with 2 CP that have not been spent to gain additional abilities), but any object can become animated, most commonly via the spell _[[rangoric-srd/spells/Animate Objects|animate objects]]_. Permanent animated objects can be built using the [[rangoric-srd/feats/Craft Construct|Craft Construct]] feat. Unless an animated object uses a Construction Point to be made of another material, all animated objects are made of wood or material of equivalent hardness. Creating an animated object of a different size than Medium can be done simply by adjusting the object's size (and thus adjusting its Strength, Dexterity, natural armor bonus, and size modifier to attack and AC as detailed on [[rangoric-srd/monsters/Improving Monsters#^size-changes|Table: Changes to Statistics by Size]]) and Hit Dice.
+
+| Size                                                                               | Sample Object | HD       | CP  | CR  |
+| ---------------------------------------------------------------------------------- | ------------- | -------- | --- | --- |
+| [[rangoric-srd/monsters/animated-objects/Animated Object, Tiny\|Tiny]]             | Candelabra    | 1d10     | 1   | 1/2 |
+| [[rangoric-srd/monsters/animated-objects/Animated Object, Small\|Small]]           | Chair         | 2d10+10  | 1   | 2   |
+| [[rangoric-srd/monsters/animated-objects/Animated Object, Medium\|Medium]]         | Cage          | 3d10+20  | 2   | 3   |
+| [[rangoric-srd/monsters/animated-objects/Animated Object, Large\|Large]]           | Statue        | 4d10+30  | 3   | 5   |
+| [[rangoric-srd/monsters/animated-objects/Animated Object, Huge\|Huge]]             | Wagon         | 7d10+40  | 4   | 7   |
+| [[rangoric-srd/monsters/animated-objects/Animated Object, Gargantuan\|Gargantuan]] | Catapult      | 10d10+60 | 5   | 9   |
+| [[rangoric-srd/monsters/animated-objects/Animated Object, Colossal\|Colossal]]     | Ship          | 13d10+80 | 6   | 11  |
+
 ### Combat
 
 Animated objects fight only as directed by the animator. They follow orders without question and to the best of their abilities. Since they do not need to breathe and never tire, they can be extremely capable minions.
@@ -26,19 +38,41 @@ An animated object can have one or more of the following special abilities, depe
 
 **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] until removed.
 
-**Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1- 1/2 times its Strength bonus with a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check against a creature up to one size larger than itself.
+### Construction Points
 
-An object of at least Large size can make constriction attacks against multiple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
+Animated objects have a number of Construction Points (CP) used to purchase abilities and defenses in addition to those presented above. A medium animated object has 2 CP; differently sized objects have CP totals as detailed on the size chart above. If an animated object spends more CP than its size category would allow, its CR increases by 1 (minimum of +1) for every 2 additional CP spent.
 
-**Hardness (Ex)**: An animated object has the same hardness it had before it was animated.
+#### Additional Attack (Ex, 1 CP)
 
-**Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along.
+Gains an additional slam attack.
 
-Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multiple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed.
+#### Additional Movement (Ex, 1 CP)
 
-Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
+Gains a new mode of movement (burrow, climb, fly \[clumsy\], or swim) at a speed equal to its base speed.
 
-**Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can [[rangoric-srd/combat/Combat Special Attacks|trample]] creatures two or more sizes smaller than itself, dealing damage equal to the object’s slam damage + 1-1/2 times its Strength bonus. The trample attacks the Reflex of opponents who do not make attacks of opportunity against the object (attack bonus 1/2 object’s HD + object’s Str modifier), and a miss halves the damage.
+#### Constrict (Ex, 1 CP)
+
+Gains [[rangoric-srd/monsters/abilities/Constrict|constrict]] with its slam attacks (the object must have [[#Grab (Ex, 1 CP)|grab]] before it can take this ability).
+
+#### Faster (Ex, 1 CP)
+
+One of the object's movement modes increases by +10 ft.
+
+#### Grab (Ex, 1 CP)
+
+Gains [[rangoric-srd/monsters/abilities/Grab|grab]] special attack with slam attacks.
+
+#### Metal (Ex, 2 CP)
+
+The object is made of common metal. Its hardness increases to 10, and it gains a +2 increase to its natural armor bonus. Mithral objects cost 4 CP, and gain hardness 15 plus a +4 increase to natural armor. Adamantine objects cost 6 CP, gain hardness 20, and receive a +6 increase to natural armor.
+
+#### Stone (Ex, 1 CP)
+
+The object is made of stone or crystal. Its hardness increases to 8 and it gains a +1 increase to its natural armor bonus.
+
+#### Trample (Ex, 2 CP)
+
+The object gains the [[rangoric-srd/monsters/abilities/Trample|trample]] special attack.
 
 ### Construction
 
