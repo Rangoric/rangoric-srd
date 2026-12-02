@@ -20,7 +20,7 @@ Dangers that belong to a place rather than being built, such as bad air or a cur
 
 Dungeons are frequently equipped with deadly mechanical (nonmagical) traps. A trap typically is defined by its location and triggering conditions, how hard it is to spot before it goes off, how much damage it deals, and whether or not the heroes can defend against it to mitigate its effects. Traps that attack with arrows, sweeping blades, and other types of weaponry make normal attack rolls, with a specific attack bonus dictated by the trap’s design.
 
-A character who comes within 10 feet of a mechanical trap notices that something is off in that area if the character's passive [[rangoric-srd/skills/Perception|Perception]] (10 + Perception modifier, no roll) equals or exceeds the trap's Investigation DC. This tells the character that a trap is somewhere within about 10 feet, but not where its trigger is or what it does.
+A character who comes within 10 feet of a mechanical trap notices that something is off in that area if the character's passive [[rangoric-srd/skills/Perception|Perception]] (10 + Perception bonus, no roll) equals or exceeds the trap's Investigation DC. This tells the character that a trap is somewhere within about 10 feet, but not where its trigger is or what it does.
 
 Finding the trap itself takes a search: a character who succeeds on an [[rangoric-srd/skills/Investigation|Investigation]] check against the trap's Investigation DC detects it before it is triggered. Beating the DC by 5 or more also gives some indication of what the trap is designed to do.
 
@@ -118,7 +118,7 @@ A trap usually makes an attack roll, either against Armor Class or against a def
 
 Uncovered pits serve mainly to discourage intruders from going a certain way, although they cause much grief to characters who stumble into them in the dark, and they can greatly complicate a melee taking place nearby.
 
-Covered pits are much more dangerous. They can be detected with a DC 20 [[rangoric-srd/skills/Investigation|Investigation]] check, but only if the character is taking the time to carefully examine the area before walking across it. A character who fails to detect a covered pit can still defend against it: it attacks her Reflex Defense at +10, and if it misses, she avoids falling into it. However, if she was running or moving recklessly at the time, the pit makes no attack and she falls automatically.
+Covered pits are much more dangerous. They can be noticed and found like any other mechanical trap (see Mechanical Traps, above), with an [[rangoric-srd/skills/Investigation|Investigation]] DC of typically 20. A character who fails to detect a covered pit can still defend against it: it attacks her Reflex Defense at +10, and if it misses, she avoids falling into it. However, if she was running or moving recklessly at the time, the pit makes no attack and she falls automatically.
 
 Trap coverings can be as simple as piled refuse (straw, leaves, sticks, garbage), a large rug, or an actual trapdoor concealed to appear as a normal part of the floor. Such a trapdoor usually swings open when enough weight (usually about 50 to 80 pounds) is placed upon it. Devious trap builders sometimes design trapdoors so that they spring back shut after they open. The trapdoor might lock once it’s back in place, leaving the stranded character well and truly trapped. Opening such a trapdoor is just as difficult as opening a regular door (assuming the trapped character can reach it), and a DC 13 Strength check is needed to keep a spring-loaded door open.
 
@@ -516,7 +516,7 @@ For a magic trap, only one modifier applies to the CR—either the level of the 
 
 **Multiple Traps**: If a trap is really two or more connected traps that affect approximately the same area, determine the CR of each one separately.
 
-_Multiple Dependent Traps_: If one trap depends on the success of the other (that is, you can avoid the second trap by not falling victim to the first), characters earn XP for both traps by defeating the first one, regardless if the second one is also sprung.
+_Multiple Dependent Traps_: If one trap depends on the success of the other (that is, you can avoid the second trap by not falling victim to the first), characters earn XP for both traps by defeating the first one, whether or not the second one is also sprung.
 
 _Multiple Independent Traps_: If two or more traps act independently (they do not depend on one another to activate), characters only earn XP for traps that they defeat.
 
