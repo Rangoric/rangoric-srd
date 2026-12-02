@@ -206,17 +206,17 @@ Rangers set traps of their own, improvised on the spot and without a CR: the [[r
 
 **Fusillade of Darts**: CR 1; mechanical; location trigger; manual reset; Atk +10 ranged (1d4+1, dart); multiple targets (fires 1d4 darts at each target in two adjacent 5-ft. squares); Investigation DC 14; Engineering DC 20. Market Price: 500 gp.
 
+**Pit Trap**: CR 1; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (all targets in a 10-ft.-square area); Investigation DC 20; Engineering DC 20. Market Price: 1,000 gp.
+
+**Pit Trap (40 Ft. Deep)**: CR 1; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 40 ft. deep (4d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 1,000 gp.
+
 **Poison Dart Trap**: CR 1; mechanical; location trigger; manual reset; Atk +8 ranged (1d4 plus poison, dart); poison ([[rangoric-srd/rules/afflictions/Bloodroot|bloodroot]], +2 vs Fortitude); Investigation DC 20; Engineering DC 18. Market Price: 700 gp.
 
-**Poison Needle Trap**: CR 1; mechanical; touch trigger; manual reset; Atk +8 ranged (1 plus greenblood oil poison); Investigation DC 22; Engineering DC 20. Market Price: 1,300 gp.
+**Poisoned Dart Trap**: CR 1; mechanical; touch trigger; no reset; Atk +10 ranged (1d3 plus poison, dart); poison ([[rangoric-srd/rules/afflictions/Greenblood Oil|greenblood oil]], +3 vs Fortitude); Investigation DC 20; Engineering DC 20. Market Price: 600 gp.
 
 **Portcullis Trap**: CR 1; mechanical; location trigger; manual reset; Atk +10 melee (3d6); Investigation DC 20; Engineering DC 20. Note: Damage applies only to those underneath the portcullis. Portcullis blocks passageway. Market Price: 1,400 gp.
 
 **Razor-Wire across Hallway**: CR 1; mechanical; location trigger; no reset; Atk +10 melee (2d6, wire); multiple targets (first target in each of two adjacent 5-ft. squares); Investigation DC 22; Engineering DC 15. Market Price: 400 gp.
-
-**Rolling Rock Trap**: CR 1; mechanical; location trigger; manual reset; Atk +10 melee (2d6, rock); Investigation DC 20; Engineering DC 22. Market Price: 1,400 gp.
-
-**Scything Blade Trap**: CR 1; mechanical; location trigger; automatic reset; Atk +8 melee (1d8/x3); Investigation DC 21; Engineering DC 20. Market Price: 1,700 gp.
 
 **Spear Trap**: CR 1; mechanical; location trigger; manual reset; Atk +12 ranged (1d8/x3, spear); Investigation DC 20; Engineering DC 20. Note: 200-ft. max range, target determined randomly from those in its path. Market Price: 1,200 gp.
 
@@ -224,17 +224,13 @@ Rangers set traps of their own, improvised on the spot and without a CR: the [[r
 
 **Swinging Block Trap**: CR 1; mechanical; touch trigger; manual reset; Atk +5 melee (4d6, stone block); Investigation DC 20; Engineering DC 20. Market Price: 500 gp.
 
-**Wall Blade Trap**: CR 1; mechanical; touch trigger; automatic reset; hidden switch bypass (Investigation DC 25); Atk +10 melee (2d4/x4, scythe); Investigation DC 22; Engineering DC 22. Market Price: 2,500 gp.
-
 ###### CR 2 Traps
 
 **[[rangoric-srd/rules/traps/Acid Drop Trap|Acid Drop Trap]]**: CR 2; mechanical; location trigger; no reset. Its full entry is in its note.
 
-**Box of Brown Mold**: CR 2; mechanical; touch trigger (opening the box); automatic reset; 5-ft. cold aura (3d6, cold nonlethal); Investigation DC 22; Engineering DC 16. Market Price: 3,000 gp.
-
 **Bricks from Ceiling**: CR 2; mechanical; touch trigger; repair reset; Atk +12 melee (2d6, bricks); multiple targets (all targets in two adjacent 5-ft. squares); Investigation DC 20; Engineering DC 20. Market Price: 2,400 gp.
 
-**Burning Hands Trap**: CR 2; magic device; proximity trigger (alarm); automatic reset; spell effect (burning hands, 1st-level wizard, 1d4 fire, +1 vs Reflex half); Investigation DC 26; Engineering DC 26. Cost: 500 gp, 40 XP.
+**Burning Hands Trap**: CR 2; magic device; proximity trigger (alarm); no reset; spell effect (burning hands, 2nd-level wizard, 15-ft. cone, 2d4 fire, +1 vs Reflex half); Investigation DC 26; Engineering DC 26. Cost: 100 gp, 8 XP.
 
 **Camouflaged Pit Trap**: CR 2; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Investigation DC 24; Engineering DC 19. Market Price: 3,400 gp.
 
@@ -244,51 +240,51 @@ Rangers set traps of their own, improvised on the spot and without a CR: the [[r
 
 **Inflict Light Wounds Trap**: CR 2; magic device; touch trigger; automatic reset; spell effect (inflict light wounds, 1st-level cleric, 1d8+1, +1 vs Will half); Investigation DC 26; Engineering DC 26. Cost: 500 gp, 40 XP.
 
-**Javelin Trap**: CR 2; mechanical; location trigger; manual reset; Atk +16 ranged (1d6+4, javelin); Investigation DC 20; Engineering DC 18. Market Price: 4,800 gp.
+**Javelin Trap**: CR 2; mechanical; location trigger; no reset; Atk +15 ranged (1d6+6, javelin); Investigation DC 20; Engineering DC 20. Market Price: 3,000 gp.
 
 **Large Net Trap**: CR 2; mechanical; location trigger; manual reset; Atk +5 melee (see note); Investigation DC 20; Engineering DC 25. Note: Characters in 10-ft. square are grappled by net (Str 18) if it hits them at +4 vs Reflex. Market Price: 3,000 gp.
 
-**Pit Trap**: CR 2; mechanical, location trigger; manual reset; Atk +10 vs Reflex; 40 ft. deep (4d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 2,000 gp.
+**Pit Trap (60 Ft. Deep)**: CR 2; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 60 ft. deep (6d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 2,000 gp.
 
-**Poison Needle Trap**: CR 2; mechanical; touch trigger; repair reset; lock bypass (Sleight of Hand DC 30); Atk +17 melee (1 plus poison, needle); poison ([[rangoric-srd/rules/afflictions/Blue Whinnis|blue whinnis]], +4 vs Fortitude (poison only)); Investigation DC 22; Engineering DC 17. Market Price: 4,720 gp.
+**Poison Needle Trap**: CR 2; mechanical; touch trigger; manual reset; Atk +8 ranged (1 plus greenblood oil poison); Investigation DC 22; Engineering DC 20. Market Price: 2,600 gp.
 
-**Spiked Pit Trap**: CR 2; mechanical; location trigger; automatic reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Investigation DC 18; Engineering DC 15. Market Price: 1,600 gp.
+**Rolling Rock Trap**: CR 2; mechanical; location trigger; manual reset; Atk +10 melee (2d6, rock); Investigation DC 20; Engineering DC 22. Market Price: 2,800 gp.
 
-**Tripping Chain**: CR 2; mechanical; location trigger; automatic reset; multiple traps (tripping and melee attack); Atk +15 melee touch (trip), Atk +15 melee (2d4+2, spiked chain); Investigation DC 15; Engineering DC 18. Market Price: 3,800 gp. Note: This trap is really one CR 1 trap that trips and a second CR 1 trap that attacks with a spiked chain. If the tripping attack succeeds, a +4 bonus applies to the spiked chain attack because the opponent is prone.
+**Scything Blade Trap**: CR 2; mechanical; location trigger; automatic reset; Atk +8 melee (1d8/x3); Investigation DC 21; Engineering DC 20. Market Price: 3,400 gp.
+
+**Spiked Pit Trap**: CR 2; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 10 ft. deep (1d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Investigation DC 20; Engineering DC 20. Market Price: 2,000 gp.
+
+**Stone Blocks from Ceiling**: CR 2; mechanical; location trigger; repair reset; Atk +10 melee (4d6, stone blocks); Investigation DC 25; Engineering DC 20. Market Price: 3,600 gp.
+
+**Tripping Chain**: CR 2; mechanical; location trigger; automatic reset; multiple traps (tripping and melee attack); Atk +15 melee touch (trip), Atk +15 melee (2d4+2, spiked chain); Investigation DC 15; Engineering DC 18. Market Price: 3,800 gp. Note: This trap is really one CR 2 trap that trips and a second CR 2 trap that attacks with a spiked chain. If the tripping attack succeeds, a +4 bonus applies to the spiked chain attack because the opponent is prone.
 
 **Well-Camouflaged Pit Trap**: CR 2; mechanical; location trigger; repair reset; Atk +10 vs Reflex; 10 ft. deep (1d6, fall); Investigation DC 27; Engineering DC 20. Market Price: 4,400 gp.
 
 ###### CR 3 Traps
 
-**Burning Hands Trap**: CR 3; magic device; proximity trigger (alarm); automatic reset; spell effect (burning hands, 5th-level wizard, 5d4 fire, +1 vs Reflex half); Investigation DC 26; Engineering DC 26. Cost: 2,500 gp, 200 XP.
+**Acid Arrow Trap**: CR 3; magic device; proximity trigger (alarm); no reset; Atk +2 ranged touch; spell effect (acid arrow, 9th-level wizard, 2d4 acid/round for 4 rounds); Investigation DC 27; Engineering DC 27. Cost: 900 gp, 72 XP.
 
-**Camouflaged Pit Trap**: CR 3; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 30 ft. deep (3d6, fall); multiple targets (first target in each of two adjacent squares); Investigation DC 24; Engineering DC 18. Market Price: 4,800 gp.
+**Acid Arrow Trap**: CR 3; magic device; visual trigger (true seeing); automatic reset; multiple traps (two simultaneous acid arrow traps); Atk +9 ranged touch and +9 ranged touch; spell effect (acid arrow, 18th-level wizard, 2d4 acid damage for 7 rounds); Investigation DC 27; Engineering DC 27. Cost: 83,500 gp, 4,680 XP. Note: This trap is really two CR 3 acid arrow traps that fire simultaneously, using the same trigger and reset.
 
-**Ceiling Pendulum**: CR 3; mechanical; timed trigger; automatic reset; Atk +15 melee (1d12+8/x3, greataxe); Investigation DC 15; Engineering DC 27. Market Price: 14,100 gp.
+**Box of Brown Mold**: CR 3; mechanical; touch trigger (opening the box); automatic reset; 5-ft. cold aura (3d6, cold nonlethal); Investigation DC 22; Engineering DC 16. Market Price: 4,500 gp.
+
+**Camouflaged Pit Trap**: CR 3; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 30 ft. deep (3d6, fall); multiple targets (all targets in a 10-ft.-square area); Investigation DC 25; Engineering DC 20. Market Price: 6,000 gp.
 
 **[[rangoric-srd/rules/traps/Ettercap Deadfall|Ettercap Deadfall]]**: CR 3; mechanical; location trigger; repair reset. Its full entry is in its note.
+
+**Extended Bane Trap**: CR 3; magic device; proximity trigger (detect good); automatic reset; spell effect (extended bane, 3rd-level cleric, +3 vs Will); Investigation DC 27; Engineering DC 27. Cost: 3,500 gp, 280 XP.
 
 **[[rangoric-srd/rules/traps/Falling Log Trap|Falling Log Trap]]**: CR 3; mechanical; location trigger; repair reset. Its full entry is in its note.
 
 **Fire Trap**: CR 3; spell; spell trigger; no reset; spell effect (fire trap, 3rd-level druid, 1d4+3 fire, +3 vs Reflex half); Investigation DC 27; Engineering DC 27. Cost: 85 gp to hire NPC spellcaster.
 
-**Extended Bane Trap**: CR 3; magic device; proximity trigger (detect good); automatic reset; spell effect (extended bane, 3rd-level cleric, +3 vs Will); Investigation DC 27; Engineering DC 27. Cost: 3,500 gp, 280 XP.
-
 **Ghoul Touch Trap**: CR 3; magic device; touch trigger; automatic reset; spell effect (ghoul touch, 3rd-level wizard, +3 vs Fortitude); Investigation DC 27; Engineering DC 27. Cost: 3,000 gp, 240 XP.
 
-**Hail of Needles**: CR 3; mechanical; location trigger; manual reset; Atk +20 ranged (2d4); Investigation DC 22; Engineering DC 22. Market Price: 5,400 gp.
-
-**Acid Arrow Trap**: CR 3; magic device; proximity trigger (alarm); automatic reset; Atk +2 ranged touch; spell effect (acid arrow, 3rd-level wizard, 2d4 acid/round for 2 rounds); Investigation DC 27; Engineering DC 27. Cost: 3,000 gp, 240 XP.
-
-**Pit Trap**: CR 3; mechanical, location trigger; manual reset; Atk +10 vs Reflex; 60 ft. deep (6d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 3,000 gp.
+**Pit Trap (80 Ft. Deep)**: CR 3; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 80 ft. deep (8d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 3,000 gp.
 
 **Poisoned Arrow Trap**: CR 3; mechanical; touch trigger; manual reset; lock bypass (Sleight of Hand DC 30); Atk +12 ranged (1d8 plus poison, arrow); poison ([[rangoric-srd/rules/afflictions/Large Scorpion Venom|Large monstrous scorpion venom]], +4 vs Fortitude); Investigation DC 19; Engineering DC 15. Market Price: 2,900 gp.
 
 **[[rangoric-srd/rules/traps/Snake Spear Trap|Snake Spear Trap]]**: CR 3; mechanical; location trigger; repair reset. Its full entry is in its note.
-
-**Spiked Pit Trap**: CR 3; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Investigation DC 21; Engineering DC 20. Market Price: 3,600 gp.
-
-**Stone Blocks from Ceiling**: CR 3; mechanical; location trigger; repair reset; Atk +10 melee (4d6, stone blocks); Investigation DC 25; Engineering DC 20. Market Price: 5,400 gp.
 
 ###### CR 4 Traps
 
@@ -300,7 +296,11 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 - **Attack**: +4 vs Will
 - **Effect**: –6 penalty to Strength
 
+**Burning Hands Trap**: CR 4; magic device; proximity trigger (alarm); automatic reset; spell effect (burning hands, 5th-level wizard, 5d4 fire, +1 vs Reflex half); Investigation DC 26; Engineering DC 26. Cost: 2,500 gp, 200 XP.
+
 **Camouflaged Pit Trap**: CR 4; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 40 ft. deep (4d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Investigation DC 25; Engineering DC 17. Market Price: 6,800 gp.
+
+**Ceiling Pendulum**: CR 4; mechanical; timed trigger; automatic reset; Atk +15 melee (1d12+8/x3, greataxe); Investigation DC 15; Engineering DC 27. Market Price: 18,800 gp.
 
 **Collapsing Column**: CR 4; mechanical; touch trigger (attached); no reset; Atk +15 melee (6d6, stone blocks); Investigation DC 20; Engineering DC 24. Market Price: 8,800 gp.
 
@@ -308,23 +308,17 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Glyph of Warding (Blast)**: CR 4; spell; spell trigger; no reset; spell effect (glyph of warding \[blast\], 5th-level cleric, 2d8 acid, +4 vs Reflex half); multiple targets (all targets within 5 ft.); Investigation DC 28; Engineering DC 28. Cost: 350 gp to hire NPC spellcaster.
 
-**Lightning Bolt Trap**: CR 4; magic device; proximity trigger (alarm); automatic reset; spell effect (lightning bolt, 5th-level wizard, 5d6 electricity, +4 vs Reflex half); Investigation DC 28; Engineering DC 28. Cost: 7,500 gp, 600 XP.
+**Pit Trap (100 Ft. Deep)**: CR 4; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 100 ft. deep (10d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 4,000 gp.
 
-**Pit Trap**: CR 4; mechanical, location trigger; manual reset; Atk +10 vs Reflex; 80 ft. deep (8d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 4,000 gp.
-
-**Poisoned Dart Trap**: CR 4; mechanical; location trigger; manual reset; Atk +15 ranged (1d4+4 plus poison, dart); multiple targets (1 dart per target in a 10-ft.-by-10-ft. area); poison ([[rangoric-srd/rules/afflictions/Small Centipede Poison|Small monstrous centipede poison]], +0 vs Fortitude); Investigation DC 21; Engineering DC 22. Market Price: 12,090 gp.
+**Poison Needle Trap**: CR 4; mechanical; touch trigger; repair reset; lock bypass (Sleight of Hand DC 30); Atk +17 melee (1 plus poison, needle); poison ([[rangoric-srd/rules/afflictions/Blue Whinnis|blue whinnis]], +4 vs Fortitude (poison only)); Investigation DC 22; Engineering DC 17. Market Price: 9,320 gp.
 
 **[[rangoric-srd/rules/traps/Rotting Badger Under a Falling Rock Trap|Rotting Badger Under a Falling Rock Trap]]**: CR 4; mechanical; location trigger; repair reset. Its full entry is in its note.
 
 **Sepia Snake Sigil Trap**: CR 4; spell; spell trigger; no reset; spell effect (sepia snake sigil, 5th-level wizard, +4 vs Reflex); Investigation DC 28; Engineering DC 28. Cost: 650 gp to hire NPC spellcaster.
 
-**Spiked Pit Trap**: CR 4; mechanical; location trigger; automatic reset; Atk +10 vs Reflex; 60 ft. deep (6d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 each); Investigation DC 20; Engineering DC 20. Market Price: 4,000 gp.
+**Wall Blade Trap**: CR 4; mechanical; touch trigger; automatic reset; hidden switch bypass (Investigation DC 25); Atk +10 melee (2d4/x4, scythe); Investigation DC 22; Engineering DC 22. Market Price: 10,000 gp.
 
-**Wall Scythe Trap**: CR 4; mechanical; location trigger; automatic reset; Atk +20 melee (2d4+8/x4, scythe); Investigation DC 21; Engineering DC 18. Market Price: 17,200 gp.
-
-**Water-Filled Room Trap**: CR 4; mechanical; location trigger; automatic reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (5 rounds); liquid; Investigation DC 17; Engineering DC 23. Market Price: 11,200 gp.
-
-**Wide-Mouth Spiked Pit Trap**: CR 4; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Investigation DC 18; Engineering DC 25. Market Price: 7,200 gp.
+**Wall Scythe Trap**: CR 4; mechanical; location trigger; automatic reset; Atk +20 melee (2d4+6/x4, scythe); Investigation DC 20; Engineering DC 20. Market Price: 14,000 gp.
 
 ###### CR 5 Traps
 
@@ -332,97 +326,87 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Doorknob Smeared with Contact Poison**: CR 5; mechanical; touch trigger (attached); manual reset; poison ([[rangoric-srd/rules/afflictions/Nitharit|nitharit]], +3 vs Fortitude); Investigation DC 25; Engineering DC 19. Market Price: 9,650 gp.
 
-**Falling Block Trap**: CR 5; mechanical; location trigger; manual reset; Atk +15 melee (6d6); multiple targets (can strike all characters in two adjacent specified squares); Investigation DC 20; Engineering DC 25. Market Price: 15,000 gp.
+**Falling Block Trap**: CR 5; mechanical; location trigger; manual reset; Atk +15 melee (6d6); multiple targets (all targets in a 10-ft.-square area); Investigation DC 20; Engineering DC 20. Market Price: 10,000 gp.
 
 **Fire Trap**: CR 5; spell; spell trigger; no reset; spell effect (fire trap, 7th-level wizard, 1d4+7 fire, +6 vs Reflex half); Investigation DC 29; Engineering DC 29. Cost: 305 gp to hire NPC spellcaster.
 
-**Fireball Trap**: CR 5; magic device; touch trigger; automatic reset; spell effect (fireball, 8th-level wizard, 8d6 fire, +4 vs Reflex half); Investigation DC 28; Engineering DC 28. Cost: 12,000 gp, 960 XP.
+**Fireball Trap**: CR 5; magic device; proximity trigger (alarm); no reset; spell effect (fireball, 6th-level wizard, 20-ft.-radius burst, 6d6 fire, +4 vs Reflex half); Investigation DC 28; Engineering DC 28. Cost: 900 gp, 72 XP.
 
-**Flooding Room Trap**: CR 5; mechanical; proximity trigger; automatic reset; no attack roll necessary (see note below); Investigation DC 20; Engineering DC 25. Note: Room floods in 4 rounds. Market Price: 17,500 gp.
+**Hail of Needles**: CR 5; mechanical; location trigger; manual reset; Atk +20 ranged (2d4); Investigation DC 22; Engineering DC 22. Market Price: 9,000 gp.
 
-**Fusillade of Darts**: CR 5; mechanical; location trigger; manual reset; Atk +18 ranged (1d4+1, dart); multiple targets (1d8 darts per target in a 10-ft.-by-10-ft. area); Investigation DC 19; Engineering DC 25. Market Price: 18,000 gp.
-
-**Moving Executioner Statue**: CR 5; mechanical; location trigger; automatic reset; hidden switch bypass (Investigation DC 25); Atk +16 melee (1d12+8/x3, greataxe); multiple targets (both arms attack); Investigation DC 25; Engineering DC 18. Market Price: 22,500 gp.
+**Lightning Bolt Trap**: CR 5; magic device; proximity trigger (alarm); automatic reset; spell effect (lightning bolt, 5th-level wizard, 5d6 electricity, +4 vs Reflex half); Investigation DC 28; Engineering DC 28. Cost: 7,500 gp, 600 XP.
 
 **Phantasmal Killer Trap**: CR 5; magic device; proximity trigger (alarm covering the entire room); automatic reset; spell effect (phantasmal killer, 7th-level wizard, +6 vs Will disbelief and +6 vs Fortitude partial); Investigation DC 29; Engineering DC 29. Cost: 14,000 gp, 1,120 XP.
 
-**Pit Trap**: CR 5; mechanical, location trigger; manual reset; Atk +10 vs Reflex; 100 ft. deep (10d6, fall); Investigation DC 20; Engineering DC 20. Market Price: 5,000 gp.
+**Poisoned Dart Volley Trap**: CR 5; mechanical; location trigger; manual reset; Atk +15 ranged (1d4+4 plus poison, dart); multiple targets (1 dart per target in a 10-ft.-by-10-ft. area); poison ([[rangoric-srd/rules/afflictions/Small Centipede Poison|Small monstrous centipede poison]], +0 vs Fortitude); Investigation DC 21; Engineering DC 22. Market Price: 15,090 gp.
 
-**Poison Wall Spikes**: CR 5; mechanical; location trigger; manual reset; Atk +16 melee (1d8+4 plus poison, spike); multiple targets (closest target in each of two adjacent 5-ft. squares); poison ([[rangoric-srd/rules/afflictions/Medium Spider Venom|Medium monstrous spider venom]], +2 vs Fortitude); Investigation DC 17; Engineering DC 21. Market Price: 12,650 gp.
+**Spiked Pit Trap**: CR 5; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Investigation DC 21; Engineering DC 20. Market Price: 6,000 gp.
 
-**Spiked Pit Trap**: CR 5; mechanical; location trigger; manual reset; Atk +15 vs Reflex; 40 ft. deep (4d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+4 each); Investigation DC 21; Engineering DC 20. Market Price: 13,500 gp.
+**Spiked Pit Trap**: CR 5; mechanical; location trigger; automatic reset; Atk +10 vs Reflex; 60 ft. deep (6d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 each); Investigation DC 20; Engineering DC 20. Market Price: 5,000 gp.
+
+**Spiked Pit Trap (100 Ft. Deep)**: CR 5; mechanical; location trigger, manual reset; Atk +10 vs Reflex; 100 ft. deep (10d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 each); Investigation DC 20; Engineering DC 20. Market Price: 5,000 gp.
 
 **Spiked Pit Trap (80 Ft. Deep)**: CR 5; mechanical; location trigger, manual reset; Atk +10 vs Reflex; 80 ft. deep (8d6, fall), pit spikes (Atk +10 melee, 1d4 spikes for 1d4+5 each); Investigation DC 20; Engineering DC 20. Market Price: 5,000 gp.
 
-**Ungol Dust Vapor Trap**: CR 5; mechanical; location trigger; manual reset; gas; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (2 rounds); poison ([[rangoric-srd/rules/afflictions/Ungol Dust|ungol dust]], +5 vs Fortitude); Investigation DC 20; Engineering DC 16. Market Price: 9,000 gp.
+**Wide-Mouth Spiked Pit Trap**: CR 5; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Investigation DC 18; Engineering DC 25. Market Price: 9,000 gp.
 
 ###### CR 6 Traps
 
-**Built-to-Collapse Wall**: CR 6; mechanical; proximity trigger; no reset; Atk +20 melee (8d6, stone blocks); multiple targets (all targets in a 10-ft.-by-10-ft. area); Investigation DC 14; Engineering DC 16. Market Price: 15,000 gp.
+**Flame Strike Trap**: CR 6; magic device; proximity trigger (alarm); no reset; spell effect (flame strike, 8th-level cleric, 10-ft.-radius cylinder, 8d6 fire, +7 vs Reflex half); Investigation DC 30; Engineering DC 30. Cost: 2,000 gp, 160 XP.
 
-**Compacting Room**: CR 6; mechanical; timed trigger; automatic reset; hidden switch bypass (Investigation DC 25); walls move together (12d6, crush); multiple targets (all targets in a 10-ft.-by- 10-ft. room); never miss; onset delay (4 rounds); Investigation DC 20; Engineering DC 22. Market Price: 25,200 gp.
-
-**Flame Strike Trap**: CR 6; magic device; proximity trigger (detect magic); automatic reset; spell effect (flame strike, 9th-level cleric, 9d6 fire, +7 vs Reflex half); Investigation DC 30; Engineering DC 30. Cost: 22,750 gp, 1,820 XP.
-
-**Fusillade of Spears**: CR 6; mechanical; proximity trigger; repair reset; Atk +21 ranged (1d8, spear); multiple targets (1d6 spears per target in a 10 ft.-by-10-ft. area); Investigation DC 26; Engineering DC 20. Market Price: 31,200 gp.
-
-**Glyph of Warding (Blast)**: CR 6; spell; spell trigger; no reset; spell effect (glyph of warding \[blast\], 16th-level cleric, 8d8 sonic, +4 vs Reflex half); multiple targets (all targets within 5 ft.); Investigation DC 28; Engineering DC 28. Cost: 680 gp to hire NPC spellcaster.
-
-**Lightning Bolt Trap**: CR 6; magic device; proximity trigger (alarm); automatic reset; spell effect (lightning bolt, 10th-level wizard, 10d6 electricity, +4 vs Reflex half); Investigation DC 28; Engineering DC 28. Cost: 15,000 gp, 1,200 XP.
-
-**Spiked Blocks from Ceiling**: CR 6; mechanical; location trigger; repair reset; Atk +20 melee (6d6, spikes); multiple targets (all targets in a 10-ft.-by-10-ft. area); Investigation DC 24; Engineering DC 20. Market Price: 21,600 gp.
-
-**Spiked Pit Trap (100 Ft. Deep)**: CR 6; mechanical; location trigger, manual reset; Atk +10 vs Reflex; 100 ft. deep (10d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 each); Investigation DC 20; Engineering DC 20. Market Price: 6,000 gp.
+**Ungol Dust Vapor Trap**: CR 6; mechanical; location trigger; manual reset; gas; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (2 rounds); poison ([[rangoric-srd/rules/afflictions/Ungol Dust|ungol dust]], +5 vs Fortitude); Investigation DC 20; Engineering DC 16. Market Price: 10,600 gp.
 
 **Whirling Poison Blades**: CR 6; mechanical; timed trigger; automatic reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 melee (1d4+4/19–20 plus poison, dagger); poison ([[rangoric-srd/rules/afflictions/Purple Worm Poison|purple worm poison]], +14 vs Fortitude); multiple targets (one target in each of three preselected 5-ft. squares); Investigation DC 20; Engineering DC 20. Market Price: 30,200 gp.
 
-**Wide-Mouth Pit Trap**: CR 6; mechanical; location trigger, manual reset; Atk +15 vs Reflex; 40 ft. deep (4d6, fall); multiple targets (all targets within a 10-ft.-by-10-ft. area); Investigation DC 26; Engineering DC 25. Market Price: 28,200 gp.
-
-**Wyvern Arrow Trap**: CR 6; mechanical; proximity trigger; manual reset; Atk +14 ranged (1d8 plus poison, arrow); poison ([[rangoric-srd/rules/afflictions/Wyvern Poison|wyvern poison]], +7 vs Fortitude); Investigation DC 20; Engineering DC 16. Market Price: 17,400 gp.
+**Wyvern Arrow Trap**: CR 6; mechanical; location trigger; no reset; Atk +15 ranged (1d6/x3 plus poison, arrow); poison ([[rangoric-srd/rules/afflictions/Wyvern Poison|wyvern poison]], +7 vs Fortitude); Investigation DC 20; Engineering DC 20. Market Price: 12,000 gp.
 
 ###### CR 7 Traps
 
 **Acid Fog Trap**: CR 7; magic device; proximity trigger (alarm); automatic reset; spell effect (acid fog, 11th-level wizard, 2d6/round acid for 11 rounds); Investigation DC 31; Engineering DC 31. Cost: 33,000 gp, 2,640 XP.
 
-**Blade Barrier Trap**: CR 7; magic device; proximity trigger (alarm); automatic reset; spell effect (blade barrier, 11th-level cleric, 11d6 slashing, +9 vs Reflex half); Investigation DC 31; Engineering DC 31. Cost: 33,000 gp, 2,640 XP.
-
-**Burnt Othur Vapor Trap**: CR 7; mechanical; location trigger; repair reset; gas; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (3 rounds); poison ([[rangoric-srd/rules/afflictions/Burnt Othur Fumes|burnt othur fumes]], +8 vs Fortitude); Investigation DC 21; Engineering DC 21. Market Price: 17,500 gp.
-
-**Chain Lightning Trap**: CR 7; magic device; proximity trigger (alarm); automatic reset; spell effect (chain lightning, 11th-level wizard, 11d6 electricity to target nearest center of trigger area plus 5d6 electricity to each of up to eleven secondary targets, +9 vs Reflex half); Investigation DC 31; Engineering DC 31. Cost: 33,000 gp, 2,640 XP.
-
-**Black Tentacles Trap**: CR 7; magic device; proximity trigger (alarm); no reset; spell effect (black tentacles, 7th-level wizard, 1d4+7 tentacles, Atk +7 melee \[1d6+4, tentacle\]); multiple targets (up to six tentacles per target in each of two adjacent 5-ft. squares); Investigation DC 29; Engineering DC 29. Cost: 1,400 gp, 112 XP.
+**Flooding Room Trap**: CR 7; mechanical; proximity trigger; automatic reset; no attack roll necessary (see note below); Investigation DC 20; Engineering DC 25. Note: Room floods in 4 rounds. Market Price: 24,500 gp.
 
 **[[rangoric-srd/rules/traps/Frost Fangs Trap|Frost Fangs Trap]]**: CR 7; mechanical; location trigger; no reset. Its full entry is in its note.
 
-**Fusillade of Greenblood Oil Darts**: CR 7; mechanical; location trigger; manual reset; Atk +18 ranged (1d4+1 plus poison, dart); poison ([[rangoric-srd/rules/afflictions/Greenblood Oil|greenblood oil]], +3 vs Fortitude); multiple targets (1d8 darts per target in a 10-ft.-by-10-ft. area); Investigation DC 25; Engineering DC 25. Market Price: 33,000 gp.
+**Fusillade of Darts**: CR 7; mechanical; location trigger; manual reset; Atk +18 ranged (1d4+1, dart); multiple targets (1d8 darts per target in a 10-ft.-by-10-ft. area); Investigation DC 19; Engineering DC 25. Market Price: 25,200 gp.
 
-**Lock Covered in Dragon Bile**: CR 7; mechanical; touch trigger (attached); no reset; poison ([[rangoric-srd/rules/afflictions/Dragon Bile|dragon bile]], +16 vs Fortitude); Investigation DC 27; Engineering DC 16. Market Price: 11,300 gp.
+**Moving Executioner Statue**: CR 7; mechanical; location trigger; automatic reset; hidden switch bypass (Investigation DC 25); Atk +16 melee (1d12+8/x3, greataxe); multiple targets (both arms attack); Investigation DC 25; Engineering DC 18. Market Price: 31,500 gp.
+
+**Poison Wall Spikes**: CR 7; mechanical; location trigger; manual reset; Atk +16 melee (1d8+4 plus poison, spike); multiple targets (closest target in each of two adjacent 5-ft. squares); poison ([[rangoric-srd/rules/afflictions/Medium Spider Venom|Medium monstrous spider venom]], +2 vs Fortitude); Investigation DC 17; Engineering DC 21. Market Price: 17,650 gp.
+
+**Spiked Blocks from Ceiling**: CR 7; mechanical; location trigger; repair reset; Atk +20 melee (6d6, spikes); multiple targets (all targets in a 10-ft.-by-10-ft. area); Investigation DC 24; Engineering DC 20. Market Price: 25,200 gp.
 
 **Summon Monster VI Trap**: CR 7; magic device; proximity trigger (alarm); no reset; spell effect (summon monster VI, 11th-level wizard), Investigation DC 31; Engineering DC 31. Cost: 3,300 gp, 264 XP.
 
-**Water-Filled Room**: CR 7; mechanical; location trigger; manual reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (3 rounds); water; Investigation DC 20; Engineering DC 25. Market Price: 21,000 gp.
-
-**Well-Camouflaged Pit Trap**: CR 7; mechanical; location trigger; repair reset; Atk +15 vs Reflex; 70 ft. deep (7d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Investigation DC 27; Engineering DC 18. Market Price: 24,500 gp.
+**Wide-Mouth Pit Trap**: CR 7; mechanical; location trigger, manual reset; Atk +15 vs Reflex; 40 ft. deep (4d6, fall); multiple targets (all targets within a 10-ft.-by-10-ft. area); Investigation DC 26; Engineering DC 25. Market Price: 32,900 gp.
 
 ###### CR 8 Traps
 
+**Built-to-Collapse Wall**: CR 8; mechanical; proximity trigger; no reset; Atk +20 melee (8d6, stone blocks); multiple targets (all targets in a 10-ft.-by-10-ft. area); Investigation DC 14; Engineering DC 16. Market Price: 20,000 gp.
+
 **[[rangoric-srd/rules/traps/Camouflaged Spiked Pit Trap|Camouflaged Spiked Pit Trap]]**: CR 8; mechanical; location trigger; manual reset. Its full entry is in its note.
 
-**Deathblade Wall Scythe**: CR 8; mechanical; touch trigger; manual reset; Atk +16 melee (2d4+8 plus poison, scythe); poison ([[rangoric-srd/rules/afflictions/Deathblade|deathblade]], +10 vs Fortitude); Investigation DC 24; Engineering DC 19. Market Price: 31,400 gp.
+**Crushing Wall Trap**: CR 8; mechanical; location trigger; automatic reset; no attack roll required (18d6, crush); Investigation DC 20; Engineering DC 25. Market Price: 20,000 gp.
 
-**Destruction Trap**: CR 8; magic device; touch trigger (alarm); automatic reset; spell effect (destruction, 13th-level cleric, +10 vs Fortitude partial, 10d6 damage on a miss); Investigation DC 32; Engineering DC 32. Cost: 45,500 gp, 3,640 XP.
+**Destruction Touch Trap**: CR 8; magic device; touch trigger (alarm); automatic reset; spell effect (destruction, 13th-level cleric, +10 vs Fortitude partial, 10d6 damage on a miss); Investigation DC 32; Engineering DC 32. Cost: 45,500 gp, 3,640 XP.
 
 **Earthquake Trap**: CR 8; magic device; proximity trigger (alarm); automatic reset; spell effect (earthquake, 13th-level cleric, 65-ft. radius, +5 or +10 vs Reflex, depending on terrain); Investigation DC 32; Engineering DC 32. Cost: 45,500 gp, 3,640 XP.
 
+**Glyph of Warding (Blast)**: CR 8; spell; spell trigger; no reset; spell effect (glyph of warding \[blast\], 16th-level cleric, 8d8 sonic, +4 vs Reflex half); multiple targets (all targets within 5 ft.); Investigation DC 28; Engineering DC 28. Cost: 680 gp to hire NPC spellcaster.
+
 **Insanity Mist Vapor Trap**: CR 8; mechanical; location trigger; repair reset; gas; never miss; onset delay (1 round); poison ([[rangoric-srd/rules/afflictions/Insanity Mist|insanity mist]], +5 vs Fortitude); multiple targets (all targets in a 10-ft.-by-10-ft. room); Investigation DC 25; Engineering DC 20. Market Price: 23,900 gp. Note: Also called an insanity mist trap.
 
-**Acid Arrow Trap**: CR 8; magic device; visual trigger (true seeing); automatic reset; multiple traps (two simultaneous acid arrow traps); Atk +9 ranged touch and +9 ranged touch; spell effect (acid arrow, 18th-level wizard, 2d4 acid damage for 7 rounds); Investigation DC 27; Engineering DC 27. Cost: 83,500 gp, 4,680 XP. Note: This trap is really two CR 6 acid arrow traps that fire simultaneously, using the same trigger and reset.
+**Lightning Bolt Trap**: CR 8; magic device; proximity trigger (alarm); automatic reset; spell effect (lightning bolt, 10th-level wizard, 10d6 electricity, +4 vs Reflex half); Investigation DC 28; Engineering DC 28. Cost: 15,000 gp, 1,200 XP.
+
+**Lock Covered in Dragon Bile**: CR 8; mechanical; touch trigger (attached); no reset; poison ([[rangoric-srd/rules/afflictions/Dragon Bile|dragon bile]], +16 vs Fortitude); Investigation DC 27; Engineering DC 16. Market Price: 12,700 gp.
 
 **Power Word Stun Trap**: CR 8; magic device; touch trigger; no reset; spell effect (power word stun, 13th-level wizard), Investigation DC 32; Engineering DC 32. Cost: 4,550 gp, 364 XP.
 
 **Prismatic Spray Trap**: CR 8; magic device; proximity trigger (alarm); automatic reset; spell effect (prismatic spray, 13th-level wizard, +10 vs Reflex, Fortitude, or Will, depending on effect); Investigation DC 32; Engineering DC 32. Cost: 45,500 gp, 3,640 XP.
 
-**Reverse Gravity Trap**: CR 8; magic device; proximity trigger (alarm, 10-ft. area); automatic reset; spell effect (reverse gravity, 13th-level wizard, 6d6 fall \[upon hitting the ceiling of the 60-ft.- high room\], then 6d6 fall \[upon falling 60 ft. to the floor when the spell ends\], +10 vs Reflex, a miss avoids damage); Investigation DC 32; Engineering DC 32. Cost: 45,500 gp, 3,640 XP.
+**Spiked Pit Trap**: CR 8; mechanical; location trigger; manual reset; Atk +15 vs Reflex; 40 ft. deep (4d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+4 each); Investigation DC 21; Engineering DC 20. Market Price: 21,600 gp.
+
+**Well-Camouflaged Pit Trap**: CR 8; mechanical; location trigger; repair reset; Atk +15 vs Reflex; 70 ft. deep (7d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Investigation DC 27; Engineering DC 18. Market Price: 28,000 gp.
 
 **Well-Camouflaged Pit Trap**: CR 8; mechanical; location trigger; repair reset; Atk +10 vs Reflex; 100 ft. deep (10d6, fall); Investigation DC 27; Engineering DC 18. Market Price: 16,000 gp.
 
@@ -430,37 +414,49 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 ###### CR 9 Traps
 
-**Drawer Handle Smeared with Contact Poison**: CR 9; mechanical; touch trigger (attached); manual reset; poison ([[rangoric-srd/rules/afflictions/Black Lotus Extract|black lotus extract]], +10 vs Fortitude); Investigation DC 18; Engineering DC 26. Market Price: 21,600 gp.
+**Black Tentacles Trap**: CR 9; magic device; proximity trigger (alarm); no reset; spell effect (black tentacles, 7th-level wizard, 1d4+7 tentacles, Atk +7 melee \[1d6+4, tentacle\]); multiple targets (up to six tentacles per target in each of two adjacent 5-ft. squares); Investigation DC 29; Engineering DC 29. Cost: 1,400 gp, 112 XP.
 
-**Dropping Ceiling**: CR 9; mechanical; location trigger; repair reset; ceiling moves down (12d6, crush); multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (1 round); Investigation DC 20; Engineering DC 16. Market Price: 12,600 gp.
+**Blade Barrier Trap**: CR 9; magic device; proximity trigger (alarm); automatic reset; spell effect (blade barrier, 11th-level cleric, 11d6 slashing, +9 vs Reflex half); Investigation DC 31; Engineering DC 31. Cost: 33,000 gp, 2,640 XP.
+
+**Chain Lightning Trap**: CR 9; magic device; proximity trigger (alarm); automatic reset; spell effect (chain lightning, 11th-level wizard, 11d6 electricity to target nearest center of trigger area plus 5d6 electricity to each of up to eleven secondary targets, +9 vs Reflex half); Investigation DC 31; Engineering DC 31. Cost: 33,000 gp, 2,640 XP.
+
+**Deathblade Wall Scythe**: CR 9; mechanical; touch trigger; manual reset; Atk +16 melee (2d4+8 plus poison, scythe); poison ([[rangoric-srd/rules/afflictions/Deathblade|deathblade]], +10 vs Fortitude); Investigation DC 24; Engineering DC 19. Market Price: 35,100 gp.
+
+**Fusillade of Greenblood Oil Darts**: CR 9; mechanical; location trigger; manual reset; Atk +18 ranged (1d4+1 plus poison, dart); poison ([[rangoric-srd/rules/afflictions/Greenblood Oil|greenblood oil]], +3 vs Fortitude); multiple targets (1d8 darts per target in a 10-ft.-by-10-ft. area); Investigation DC 25; Engineering DC 25. Market Price: 42,400 gp.
+
+**Fusillade of Spears**: CR 9; mechanical; proximity trigger; repair reset; Atk +21 ranged (1d8, spear); multiple targets (1d6 spears per target in a 10 ft.-by-10-ft. area); Investigation DC 26; Engineering DC 20. Market Price: 46,800 gp.
 
 **[[rangoric-srd/rules/traps/Hail of Arrows Trap|Hail of Arrows Trap]]**: CR 9; mechanical; visual trigger (arcane eye); repair reset. Its full entry is in its note.
 
 **Incendiary Cloud Trap**: CR 9; magic device; proximity trigger (alarm); automatic reset; spell effect (incendiary cloud, 15th-level wizard, 4d6/round for 15 rounds, +12 vs Reflex half); Investigation DC 33; Engineering DC 33. Cost: 60,000 gp, 4,800 XP.
 
+**Reverse Gravity Trap**: CR 9; magic device; proximity trigger (alarm, 10-ft. area); automatic reset; spell effect (reverse gravity, 13th-level wizard, 6d6 fall \[upon hitting the ceiling of the 60-ft.- high room\], then 6d6 fall \[upon falling 60 ft. to the floor when the spell ends\], +10 vs Reflex, a miss avoids damage); Investigation DC 32; Engineering DC 32. Cost: 45,500 gp, 3,640 XP.
+
 **[[rangoric-srd/rules/traps/Shocking Floor Trap|Shocking Floor Trap]]**: CR 9; magic; proximity trigger (alarm); no reset. Its full entry is in its note.
 
-**Wide-Mouth Pit Trap**: CR 9; mechanical; location trigger; manual reset; Atk +15 vs Reflex; 100 ft. deep (10d6, fall); multiple targets (all targets within a 10-ft.-by-10-ft. area); Investigation DC 25; Engineering DC 25. Market Price: 40,500 gp.
-
-**Wide-Mouth Spiked Pit with Poisoned Spikes**: CR 9; mechanical; location trigger; manual reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 vs Reflex; 70 ft. deep (7d6, fall); multiple targets (all targets within a 10-ft.-by-10-ft. area); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 plus poison each); poison ([[rangoric-srd/rules/afflictions/Giant Wasp Poison|giant wasp poison]], +4 vs Fortitude); Investigation DC 20; Engineering DC 20. Market Price: 11,910 gp.
+**Water-Filled Room**: CR 9; mechanical; location trigger; manual reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (3 rounds); water; Investigation DC 20; Engineering DC 25. Market Price: 27,000 gp.
 
 ###### CR 10 Traps
 
 **[[rangoric-srd/rules/traps/Chamber of Blades Trap|Chamber of Blades Trap]]**: CR 10; mechanical; location trigger; repair reset. Its full entry is in its note.
 
-**Crushing Room**: CR 10; mechanical; location trigger; automatic reset; walls move together (16d6, crush); multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (2 rounds); Investigation DC 22; Engineering DC 20. Market Price: 29,000 gp.
+**Drawer Handle Smeared with Contact Poison**: CR 10; mechanical; touch trigger (attached); manual reset; poison ([[rangoric-srd/rules/afflictions/Black Lotus Extract|black lotus extract]], +10 vs Fortitude); Investigation DC 18; Engineering DC 26. Market Price: 23,500 gp.
 
-**Crushing Wall Trap**: CR 10; mechanical; location trigger; automatic reset; no attack roll required (18d6, crush); Investigation DC 20; Engineering DC 25. Market Price: 25,000 gp.
+**Dropping Ceiling**: CR 10; mechanical; location trigger; repair reset; ceiling moves down (12d6, crush); multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (1 round); Investigation DC 20; Engineering DC 16. Market Price: 14,000 gp.
 
-**Energy Drain Trap**: CR 10; magic device; visual trigger (true seeing); automatic reset; Atk +8 ranged touch; spell effect (energy drain, 17th-level wizard, 2d4 negative levels for 24 hours, +13 vs Fortitude); Investigation DC 34; Engineering DC 34. Cost: 124,000 gp, 7,920 XP.
+**Energy Drain Trap**: CR 10; magic device; visual trigger (true seeing); no reset; Atk +10 ranged touch; spell effect (energy drain, 17th-level wizard, 2d4 negative levels for 24 hours, +13 vs Fortitude); Investigation DC 34; Engineering DC 34. Cost: 7,650 gp, 612 XP.
 
 **Forcecage and Summon Monster VII trap**: CR 10; magic device; proximity trigger (alarm); automatic reset; multiple traps (one forcecage trap and one summon monster VII trap that summons a hamatula); spell effect (forcecage, 13th-level wizard), spell effect (summon monster VII, 13th-level wizard, hamatula); Investigation DC 32; Engineering DC 32. Cost: 241,000 gp, 7,280 XP. Note: This trap is really one CR 8 trap that creates a forcecage and a second CR 8 trap that summons a hamatula in the same area. If both succeed, the hamatula appears inside the forcecage. These effects are independent of each other.
 
-**Poisoned Spiked Pit Trap**: CR 10; mechanical; location trigger; manual reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 vs Reflex; 50 ft. deep (5d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 plus poison each); poison ([[rangoric-srd/rules/afflictions/Purple Worm Poison|purple worm poison]], +14 vs Fortitude); Investigation DC 16; Engineering DC 25. Market Price: 19,700 gp.
-
 **Wail of the Banshee Trap**: CR 10; magic device; proximity trigger (alarm); automatic reset; spell effect (wail of the banshee, 17th-level wizard, +13 vs Fortitude); multiple targets (up to 17 creatures); Investigation DC 34; Engineering DC 34. Cost: 76,500 gp, 6,120 XP.
 
+**Water-Filled Room Trap**: CR 10; mechanical; location trigger; automatic reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (5 rounds); liquid; Investigation DC 17; Engineering DC 23. Market Price: 28,000 gp.
+
+**Wide-Mouth Pit Trap**: CR 10; mechanical; location trigger; manual reset; Atk +15 vs Reflex; 100 ft. deep (10d6, fall); multiple targets (all targets within a 10-ft.-by-10-ft. area); Investigation DC 25; Engineering DC 25. Market Price: 45,000 gp.
+
 ###### CR 11 Traps
+
+**Burnt Othur Vapor Trap**: CR 11; mechanical; location trigger; repair reset; gas; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (3 rounds); poison ([[rangoric-srd/rules/afflictions/Burnt Othur Fumes|burnt othur fumes]], +8 vs Fortitude); Investigation DC 21; Engineering DC 21. Market Price: 26,300 gp.
 
 **[[rangoric-srd/rules/traps/Cone of Cold Trap|Cone of Cold Trap]]**: CR 11; magic; proximity trigger (alarm); no reset. Its full entry is in its note.
 
@@ -468,7 +464,13 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **[[rangoric-srd/rules/traps/Poisoned Pit Trap|Poisoned Pit Trap]]**: CR 12; mechanical; location trigger; manual reset. Its full entry is in its note.
 
+**Poisoned Spiked Pit Trap**: CR 12; mechanical; location trigger; manual reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 vs Reflex; 50 ft. deep (5d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 plus poison each); poison ([[rangoric-srd/rules/afflictions/Purple Worm Poison|purple worm poison]], +14 vs Fortitude); Investigation DC 16; Engineering DC 25. Market Price: 23,500 gp.
+
+**Wide-Mouth Spiked Pit with Poisoned Spikes**: CR 12; mechanical; location trigger; manual reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 vs Reflex; 70 ft. deep (7d6, fall); multiple targets (all targets within a 10-ft.-by-10-ft. area); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 plus poison each); poison ([[rangoric-srd/rules/afflictions/Giant Wasp Poison|giant wasp poison]], +4 vs Fortitude); Investigation DC 20; Engineering DC 20. Market Price: 15,810 gp.
+
 ###### CR 13 Traps
+
+**Compacting Room**: CR 13; mechanical; timed trigger; automatic reset; hidden switch bypass (Investigation DC 25); walls move together (12d6, crush); multiple targets (all targets in a 10-ft.-by- 10-ft. room); never miss; onset delay (4 rounds); Investigation DC 20; Engineering DC 22. Market Price: 54,600 gp.
 
 **[[rangoric-srd/rules/traps/Maximized Fireball Trap|Maximized Fireball Trap]]**: CR 13; magic; proximity trigger (alarm); no reset. Its full entry is in its note.
 
@@ -477,6 +479,8 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 **[[rangoric-srd/rules/traps/Harm Trap|Harm Trap]]**: CR 14; magic; touch trigger; no reset. Its full entry is in its note.
 
 ###### CR 15 Traps
+
+**Crushing Room**: CR 15; mechanical; location trigger; automatic reset; walls move together (16d6, crush); multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (2 rounds); Investigation DC 22; Engineering DC 20. Market Price: 43,500 gp.
 
 **[[rangoric-srd/rules/traps/Crushing Stone Trap|Crushing Stone Trap]]**: CR 15; mechanical; location trigger; manual reset. Its full entry is in its note.
 
@@ -496,6 +500,10 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **[[rangoric-srd/rules/traps/Meteor Swarm Trap|Meteor Swarm Trap]]**: CR 19; magic; visual trigger (true seeing); no reset. Its full entry is in its note.
 
+###### CR 20 Traps
+
+**Destruction Trap**: CR 20; magic device; proximity trigger (alarm); no reset; spell effect (heightened destruction, 19th-level cleric, 190 damage, +13 vs Fortitude partial, 10d6 damage on a miss); Investigation DC 34; Engineering DC 34. Cost: 8,550 gp, 684 XP.
+
 ##### Designing a Trap
 
 **Mechanical Traps**: Simply select the elements you want the trap to have and add up the adjustments to the trap’s Challenge Rating that those elements require (see Table: CR Modifiers for Mechanical Traps) to arrive at the trap’s final CR. From the CR you can derive the DC of the [[rangoric-srd/skills/Background|Background]] (trapmaking) checks a character must make to construct the trap.
@@ -510,7 +518,7 @@ To calculate the Challenge Rating of a trap, add all the CR modifiers (see the t
 
 **Magic Trap**: For a spell trap or magic device trap, the base CR is 1. The highest-level spell used modifies the CR (see Table: CR Modifiers for Magic Traps).
 
-**Average Damage**: If a trap (either mechanical or magic) does hit point damage, calculate the average damage for a successful hit and round that value to the nearest multiple of 10. If the trap is designed to hit more than one target, multiply this value by 2. If the trap is designed to deal damage over a number of rounds, multiply this value by the number of rounds the trap will be active (or the average number of rounds, if the duration is variable). Use this value to adjust the Challenge Rating of the trap, as indicated on the tables below. Damage from poisons does not count toward this value, but damage from a high strength rating and extra damage from pit spikes and multiple attacks does.
+**Average Damage**: If a trap (either mechanical or magic) does hit point damage, calculate the average damage for a successful hit and round that value to the nearest multiple of 10. If the trap is designed to hit more than one target, multiply this value by 2. If the trap is designed to deal damage over a number of rounds, multiply this value by the number of rounds the trap will be active (or the average number of rounds, if the duration is variable), counting at most 3 rounds. Use this value to adjust the Challenge Rating of the trap, as indicated on the tables below. Damage from poisons does not count toward this value, but damage from a high strength rating and extra damage from pit spikes and multiple attacks does.
 
 For a magic trap, only one modifier applies to the CR—either the level of the highest-level spell used in the trap, or the average damage figure, whichever is larger.
 
@@ -570,7 +578,7 @@ _Multiple Independent Traps_: If two or more traps act independently (they do no
 | Proximity or visual trigger                                    |         | +1                       |             |
 | Touch attack                                                   |         | +1                       |             |
 
-\* _Rounded to the nearest multiple of 10 (round up for an average that lies exactly between two numbers), then doubled for multiple targets and multiplied by the rounds of duration (see Average Damage, above)._
+\* _Rounded to the nearest multiple of 10 (round up for an average that lies exactly between two numbers), then doubled for multiple targets and multiplied by the rounds of duration, at most 3 (see Average Damage, above)._
 
 **Table: CR MODIFIERS FOR MAGIC TRAPS**
 
