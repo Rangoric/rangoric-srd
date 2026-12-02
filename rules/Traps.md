@@ -514,9 +514,9 @@ For a magic trap, only one modifier applies to the CR—either the level of the 
 
 **Multiple Traps**: If a trap is really two or more connected traps that affect approximately the same area, determine the CR of each one separately.
 
-_Multiple Dependent Traps_: If one trap depends on the success of the other (that is, you can avoid the second trap altogether by not falling victim to the first), they must be treated as separate traps.
+_Multiple Dependent Traps_: If one trap depends on the success of the other (that is, you can avoid the second trap by not falling victim to the first), characters earn XP for both traps by defeating the first one, regardless if the second one is also sprung.
 
-_Multiple Independent Traps_: If two or more traps act independently (that is, none depends on the success of another to activate), use their CRs to determine their combined Encounter Level as though they were monsters. The resulting Encounter Level is the CR for the combined traps.
+_Multiple Independent Traps_: If two or more traps act independently (they do not depend on one another to activate), characters only earn XP for traps that they defeat.
 
 **Table: CR MODIFIERS FOR MECHANICAL TRAPS**
 
@@ -545,12 +545,10 @@ _Multiple Independent Traps_: If two or more traps act independently (that is, n
 | Average damage                                                 |         | +1/7 points\*            |             |
 | _Miscellaneous Features_                                       |         |                          |             |
 | Alchemical device                                              |         | Level of spell mimicked  |             |
+| Automatic reset                                                |         | +1                       |             |
 | Liquid                                                         |         | +5                       |             |
 | Multiple target                                                |         | +1 (or 0 if never miss)  |             |
-| Onset delay 1 round                                            |         | +3                       |             |
-| Onset delay 2 rounds                                           |         | +2                       |             |
-| Onset delay 3 rounds                                           |         | +1                       |             |
-| Onset delay 4+ rounds                                          |         | –1                       |             |
+| Never miss                                                     |         | +2                       |             |
 | Poison                                                         |         | CR of poison (see below) |             |
 | Black adder venom                                              | +1      | Large scorpion venom     | +3          |
 | Black lotus extract                                            | +8      | Malyss root paste        | +3          |
@@ -564,6 +562,7 @@ _Multiple Independent Traps_: If two or more traps act independently (that is, n
 | Insanity mist                                                  | +4      | Ungol dust               | +3          |
 | Wyvern poison                                                  | +5      |                          |             |
 | Pit spikes                                                     |         | +1                       |             |
+| Proximity or visual trigger                                    |         | +1                       |             |
 | Touch attack                                                   |         | +1                       |             |
 
 \* _Rounded to the nearest multiple of 7 (round up for an average that lies exactly between two numbers)._
