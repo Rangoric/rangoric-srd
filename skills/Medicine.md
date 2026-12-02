@@ -2,7 +2,6 @@
 srd-type: "skill"
 section: "Skills"
 key-ability: "Int"
-trained-only: true
 status: draft
 pi-review: 2026-10-31
 tags: [rangoric, rangoric/skill, core]
@@ -24,17 +23,11 @@ Medicine can take any [[rangoric-srd/actions/First Aid|First Aid]] action: stabi
 
 ## Reviving
 
-**Check**: With a [[rangoric-srd/equipment/gear/Healer's Kit|healer’s kit]], a DC 15 check removes the dazed, stunned or unconscious condition from a character. You can’t revive an unconscious character at –1 hit points or lower without first stabilizing him or her.
-
-**Action**: Standard action.
+See the [[rangoric-srd/actions/Revive (Action)|Revive]] action.
 
 ## Surgery
 
-**Check**: With surgical tools (a surgery kit, in modern settings), a DC 20 check restores 1d6 hit points per character level of the patient, up to his or her full normal total. Surgery can be used successfully on a character only once in 24 hours. The patient is fatigued for 24 hours, minus 2 hours for every point by which you beat the DC, but never less than 6 hours.
-
-Installing or removing a cybernetic implant, in settings that have them, is also surgery.
-
-**Action**: 1d4 hours, plus 1 hour for every point below 0 hit points the patient has fallen.
+See the [[rangoric-srd/actions/Perform Surgery|Perform Surgery]] action.
 
 ## Making Remedies
 
