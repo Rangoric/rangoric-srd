@@ -11,8 +11,8 @@ armor-class: "24 (+9 armor, +1 deflection, +1 natural, +3 shield), touch 11, fla
 base-attack: "+13"
 cmb: "+16"
 cmd: "27"
-attack: "+1 shock katana +18 melee (1d8+4/15–20 plus 1d6 electricity) or masterwork naginata +17 melee (1d8+4/×4) or masterwork composite shortbow +14 ranged (1d6+3/×3)"
-full-attack: "+1 shock katana +18/+13/+8 melee (1d8+4/15–20 plus 1d6 electricity); or masterwork naginata +17/+12/+7 melee (1d8+4/×4); or masterwork composite shortbow +14/+9/+4 ranged (1d6+3/×3)"
+attack: "+1 shock katana +18 melee (1d10+4/17–20 plus 1d6 electricity) or masterwork naginata +17 melee (1d8+4/×4) or masterwork composite shortbow +14 ranged (1d6+3/×3)"
+full-attack: "+1 shock katana +18/+13/+8 melee (1d10+4/17–20 plus 1d6 electricity); or masterwork naginata +17/+12/+7 melee (1d8+4/×4); or masterwork composite shortbow +14/+9/+4 ranged (1d6+3/×3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Banner +3/+2, challenge (+13, DR 4/-, 5/day), demanding challenge"
 special-qualities: "Darkvision 60 ft., greater resolve, honorable stand 1/day, resolve 7/day, mount (horse), mounted archer, order of the warrior (honor in all things 3/day, way of the samurai), weapon expertise (katana)"
@@ -42,8 +42,8 @@ tags: [rangoric, rangoric/monster]
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+9 armor, +1 deflection, +1 natural, +3 shield), touch 11, flat-footed 24
 - **Base Attack**: +13; **CMB**: +16; **CMD**: 27
-- **Attack**: +1 shock katana +18 melee (1d8+4/15–20 plus 1d6 electricity) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Naginata|naginata]] +17 melee (1d8+4/×4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Composite Shortbow|composite shortbow]] +14 ranged (1d6+3/×3)
-- **Full Attack**: +1 shock katana +18/+13/+8 melee (1d8+4/15–20 plus 1d6 electricity); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Naginata|naginata]] +17/+12/+7 melee (1d8+4/×4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Composite Shortbow|composite shortbow]] +14/+9/+4 ranged (1d6+3/×3)
+- **Attack**: +1 shock katana +18 melee (1d10+4/17–20 plus 1d6 electricity) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Naginata|naginata]] +17 melee (1d8+4/×4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Composite Shortbow|composite shortbow]] +14 ranged (1d6+3/×3)
+- **Full Attack**: +1 shock katana +18/+13/+8 melee (1d10+4/17–20 plus 1d6 electricity); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Naginata|naginata]] +17/+12/+7 melee (1d8+4/×4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Composite Shortbow|composite shortbow]] +14/+9/+4 ranged (1d6+3/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Samurai#^samurai-banner|Banner]] +3/+2, [[rangoric-srd/classes/Samurai#^samurai-challenge|challenge]] (+13, DR 4/-, 5/day), [[rangoric-srd/classes/Samurai#^samurai-demanding-challenge|demanding challenge]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Samurai#^samurai-greater-resolve|greater resolve]], [[rangoric-srd/classes/Samurai#^samurai-honorable-stand|honorable stand]] 1/day, [[rangoric-srd/classes/Samurai#^samurai-resolve|resolve]] 7/day, [[rangoric-srd/classes/Samurai#^samurai-mount|mount]] ([[rangoric-srd/monsters/Commander's Warhorse|horse]]), [[rangoric-srd/classes/Samurai#^samurai-mounted-archer|mounted archer]], [[rangoric-srd/class-options/orders/Order of the Warrior|order of the warrior]] ([[rangoric-srd/class-options/orders/Order of the Warrior|honor in all things]] 3/day, [[rangoric-srd/class-options/orders/Order of the Warrior|way of the samurai]]), [[rangoric-srd/classes/Samurai#^samurai-weapon-expertise|weapon expertise]] (katana)
