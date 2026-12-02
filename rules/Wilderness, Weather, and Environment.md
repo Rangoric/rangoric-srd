@@ -142,7 +142,7 @@ Dungeon doors come in three basic types: wooden, stone, and iron.
 
 1 DC to lift. Use appropriate door figure for breaking.
 
-Wooden Doors: Constructed of thick planks nailed together, sometimes bound with iron for strength (and to reduce swelling from dungeon dampness), wooden doors are the most common type. Wooden doors come in varying strengths: simple, good, and strong doors. Simple doors (break DC 13) are not meant to keep out motivated attackers. Good doors (break DC 16), while sturdy and long-lasting, are still not meant to take much punishment. Strong doors (break DC 23) are bound in iron and are a sturdy barrier to those attempting to get past them. Iron hinges fasten the door to its frame, and typically a circular pull-ring in the center is there to help open it. Sometimes, instead of a pull-ring, a door has an iron pull-bar on one or both sides of the door to serve as a handle. In inhabited dungeons, these doors are usually well maintained (not stuck) and unlocked, although important areas are locked up if possible.
+Wooden Doors: Constructed of thick planks nailed together, sometimes bound with iron for strength (and to reduce swelling from dungeon dampness), wooden doors are the most common type. Wooden doors come in varying strengths: simple, good, and strong doors. Simple doors (break DC 15) are not meant to keep out motivated attackers. Good doors (break DC 18), while sturdy and long-lasting, are still not meant to take much punishment. Strong doors (break DC 25) are bound in iron and are a sturdy barrier to those attempting to get past them. Iron hinges fasten the door to its frame, and typically a circular pull-ring in the center is there to help open it. Sometimes, instead of a pull-ring, a door has an iron pull-bar on one or both sides of the door to serve as a handle. In inhabited dungeons, these doors are usually well maintained (not stuck) and unlocked, although important areas are locked up if possible.
 
 Stone: Carved from solid blocks of stone, these heavy, unwieldy doors are often built so that they pivot when opened, although dwarves and other skilled craftsfolk are able to fashion hinges strong enough to hold up a stone door. Secret doors concealed within a stone wall are usually stone doors. Otherwise, such doors stand as tough barriers protecting something important beyond. Thus, they are often locked or barred.
 
@@ -414,7 +414,7 @@ The leading edge of a fire (the downwind side) can advance faster than a human c
 
 Within the bounds of a forest fire, a character faces three dangers: heat damage, catching on fire, and smoke inhalation.
 
-**Heat Damage**: Getting caught within a forest fire is even worse than being exposed to extreme heat (see Heat Dangers). Breathing the air causes a character to take 1d6 points of damage per round (no defense). In addition, the fire attacks a character’s Fortitude every 5 rounds (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. A character who holds his breath can avoid the lethal damage, but not the nonlethal damage. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a heat metal spell.
+**Heat Damage**: Getting caught within a forest fire is even worse than being exposed to extreme heat (see Heat Dangers). Breathing the air causes a character to take 1d6 points of fire damage per round (no defense). In addition, the fire attacks a character’s Fortitude every 5 rounds (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. A character who holds his breath can avoid the lethal damage, but not the nonlethal damage. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a heat metal spell.
 
 **Catching on Fire**: Characters engulfed in a forest fire are at risk of catching on fire when the leading edge of the fire overtakes them, and are then at risk once per minute thereafter (see Catching on Fire).
 
@@ -946,7 +946,7 @@ _Duststorm (CR 3)_: These desert storms differ from other storms in that they ha
 
 _Snowstorm_: In addition to the wind and precipitation common to other storms, snowstorms leave 1d6 inches of snow on the ground afterward.
 
-_Thunderstorm_: In addition to wind and precipitation (usually rain, but sometimes also hail), thunderstorms are accompanied by lightning that can pose a hazard to characters without proper shelter (especially those in metal armor). As a rule of thumb, assume one bolt per minute for a 1-hour period at the center of the storm. Each bolt causes electricity damage equal to 1d10 eight-sided dice. One in ten thunderstorms is accompanied by a tornado (see below).
+_Thunderstorm_: In addition to wind and precipitation (usually rain, but sometimes also hail), thunderstorms are accompanied by lightning that can pose a hazard to characters without proper shelter (especially those in metal armor). As a rule of thumb, assume one bolt per minute for a 1-hour period at the center of the storm. Each bolt causes electricity damage equal to 1d6+4 eight-sided dice. One in ten thunderstorms is accompanied by a tornado (see below).
 
 **Powerful Storms**: Very high winds and torrential precipitation reduce visibility to zero, making Perception and Investigation checks and all ranged weapon attacks impossible. Unprotected flames are automatically extinguished, and protected flames have a 75% chance of being doused. The storm attacks the Fortitude of creatures caught in the area at +10, and those it hits face the effects based on the size of the creature (see Table: Wind Effects). Powerful storms are divided into the ^powerful-storms
 
@@ -1117,15 +1117,15 @@ In severe heat (above 110° F), the heat attacks a character’s Fortitude once 
 
 A character who takes any nonlethal damage from heat exposure now suffers from heatstroke and is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. These penalties end when the character recovers the nonlethal damage she took from the heat.
 
-Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals lethal damage. Breathing air in these temperatures deals 1d6 points of damage per minute (no defense). In addition, the heat attacks a character’s Fortitude every 5 minutes (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a [[rangoric-srd/spells/Heat Metal|heat metal]] spell.
+Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals lethal damage. Breathing air in these temperatures deals 1d6 points of fire damage per minute (no defense). In addition, the heat attacks a character’s Fortitude every 5 minutes (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a [[rangoric-srd/spells/Heat Metal|heat metal]] spell.
 
-Boiling water deals 1d6 points of scalding damage, unless the character is fully immersed, in which case it deals 10d6 points of damage per round of exposure.
+Boiling water deals 1d6 points of fire damage, unless the character is fully immersed, in which case it deals 10d6 points of fire damage per round of exposure.
 
 ###### Catching on Fire
 
 Characters exposed to burning oil, bonfires, and noninstantaneous magic fires might find their clothes, hair, or equipment on fire. Spells with an instantaneous duration don’t normally set a character on fire, since the heat and flame from these come and go in a flash.
 
-Fire attacks the Reflex of characters at risk of catching fire at +5, and a miss avoids this fate. If a character’s clothes or hair catch fire, he takes 1d6 points of damage immediately. In each subsequent round, the fire attacks the burning character’s Reflex again. A hit means he takes another 1d6 points of damage that round. A miss means that the fire has gone out. (That is, once it misses, he’s no longer on fire.)
+Fire attacks the Reflex of characters at risk of catching fire at +5, and a miss avoids this fate. If a character’s clothes or hair catch fire, he takes 1d6 points of fire damage immediately. In each subsequent round, the fire attacks the burning character’s Reflex again. A hit means he takes another 1d6 points of fire damage that round. A miss means that the fire has gone out. (That is, once it misses, he’s no longer on fire.)
 
 A character on fire may automatically extinguish the flames by jumping into enough water to douse himself. If no body of water is at hand, rolling on the ground or smothering the fire with cloaks or the like makes the fire attack again, with a +4 bonus on his Reflex Defense against it.
 
@@ -1133,7 +1133,7 @@ When the clothes or equipment of the unlucky catch fire, the fire attacks each i
 
 ###### Lava Effects
 
-Lava or magma deals 2d6 points of damage per round of exposure, except in the case of total immersion (such as when a character falls into the crater of an active volcano), which deals 20d6 points of damage per round.
+Lava or magma deals 2d6 points of fire damage per round of exposure, except in the case of total immersion (such as when a character falls into the crater of an active volcano), which deals 20d6 points of fire damage per round.
 
 Damage from magma continues for 1d3 rounds after exposure ceases, but this additional damage is only half of that dealt during actual contact (that is, 1d6 or 10d6 points per round).
 

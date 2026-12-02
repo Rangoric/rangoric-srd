@@ -134,7 +134,7 @@ Characters exploring an area use local movement, measured in feet per minute.
 
 **Hustle**: A character can hustle without a problem on the local scale. See Overland Movement, below, for movement measured in miles per hour.
 
-**Run**: A character with a Constitution score of 9 or higher can run for a minute without a problem. Generally, a character can run for a minute or two before having to rest for a minute
+**Run**: A character can [[rangoric-srd/combat/Combat Actions#Run|run]] for a number of rounds equal to his Constitution score on the local scale without needing to rest.
 
 ##### Overland Movement
 
@@ -422,11 +422,11 @@ A crowbar or portable ram improves a character’s chance of breaking open a doo
 | Object                     | Hardness | Hit Points | Break DC |
 | -------------------------- | -------- | ---------- | -------- |
 | Rope (1 inch diam.)        | 0        | 2          | 23       |
-| Simple wooden door         | 5        | 10         | 13       |
+| Simple wooden door         | 5        | 10         | 15       |
 | Small chest                | 5        | 1          | 17       |
 | Good wooden door           | 5        | 15         | 18       |
 | Treasure chest             | 5        | 15         | 23       |
-| Strong wooden door         | 5        | 20         | 23       |
+| Strong wooden door         | 5        | 20         | 25       |
 | Masonry wall (1 ft. thick) | 8        | 90         | 35       |
 | Hewn stone (3 ft. thick)   | 8        | 540        | 50       |
 | Chain                      | 10       | 5          | 26       |
@@ -438,9 +438,9 @@ A crowbar or portable ram improves a character’s chance of breaking open a doo
 
 | Strength Check to:     | DC                |
 | ---------------------- | ----------------- |
-| Break down simple door | 13                |
+| Break down simple door | 15                |
 | Break down good door   | 18                |
-| Break down strong door | 23                |
+| Break down strong door | 25                |
 | Burst rope bonds       | 23                |
 | Bend iron bars         | 24                |
 | Break down barred door | 25                |

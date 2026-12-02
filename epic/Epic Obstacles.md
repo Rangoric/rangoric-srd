@@ -65,7 +65,7 @@ In addition to the standard types of wall, walls in dungeons can be made of mith
 | Antimagic field            | Negates all spells or magical effects.                                                                         |
 | Dimensional anchor trap    | Blocks bodily extradimensional travel.                                                                         |
 | Hurricane-force winds      | Ranged attacks impossible, flight virtually impossible.                                                        |
-| Lava pit                   | 2d6 damage per round, or 20d6 per round for total immersion; plus continuing damage.                           |
+| Lava pit                   | 2d6 fire damage per round, or 20d6 per round for total immersion; plus continuing damage.                      |
 | Permanent prismatic sphere | Requires seven different spells to bypass.                                                                     |
 | Permanent solid fog        | Move at one-tenth normal speed, -2 penalty on attack and damage (good when coupled with incorporeal monsters). |
 | Permanent wall of force    | Blocks most spells and ethereal travel, can’t be dispelled.                                                    |
