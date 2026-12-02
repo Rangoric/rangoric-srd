@@ -13,7 +13,6 @@ level:
   - "Sha 3"
   - "Sor/Wiz 3"
   - "Sum 3"
-  - "SumU 3"
   - "Water 3"
 components:
   - "V"
@@ -34,7 +33,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Alc 3, Blr 3, Clr 3, Drd 3, Hun 3, Mag 3, Psy 3, Sha 3, Sor/Wiz 3, Sum 3, SumU 3, Water 3
+- **Level**: Alc 3, Blr 3, Clr 3, Drd 3, Hun 3, Mag 3, Psy 3, Sha 3, Sor/Wiz 3, Sum 3, Water 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action
 - **Range**: Touch

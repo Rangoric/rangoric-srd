@@ -13,4 +13,4 @@ tags: [rangoric, rangoric/class-option]
 
 _A 1-point evolution (Ex) for a [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
-An eidolon grows a long, powerful tail. This grants it a +2 racial bonus on Acrobatics checks made to balance on a surface. This evolution can be selected more than once.
+The eidolon grows a long, powerful tail. This grants it a +2 racial bonus on Acrobatics checks to balance on a surface. This evolution can be selected more than once. _Requirements_: Agathion, daemon, demon, devil, div, elemental, protean, or psychopomp subtype.

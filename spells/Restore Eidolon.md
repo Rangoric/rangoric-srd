@@ -5,7 +5,6 @@ school: "Conjuration"
 subschool: "Healing"
 level:
   - "Sum 3"
-  - "SumU 3"
 components:
   - "V"
   - "S"
@@ -25,7 +24,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Healing)_
 
-- **Level**: Sum 3, SumU 3
+- **Level**: Sum 3
 - **Components**: V, S, M (diamond dust worth 100 gp or 1,000 gp, see text)
 - **Casting Time**: 1 minute
 - **Range**: Touch

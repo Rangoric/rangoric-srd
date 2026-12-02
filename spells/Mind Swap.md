@@ -13,7 +13,6 @@ level:
   - "Sor/Wiz 6"
   - "Spi 4"
   - "Sum 5"
-  - "SumU 5"
   - "Wit 6"
 components:
   - "V"
@@ -33,7 +32,7 @@ tags: [rangoric, rangoric/spell]
 
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
-- **Level**: Med 3, Mes 5, Occ 4, Psy 5, Sor/Wiz 6, Spi 4, Sum 5, SumU 5, Wit 6
+- **Level**: Med 3, Mes 5, Occ 4, Psy 5, Sor/Wiz 6, Spi 4, Sum 5, Wit 6
 - **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: Medium (100 ft. + 10 ft./level)

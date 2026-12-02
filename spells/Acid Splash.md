@@ -10,7 +10,6 @@ level:
   - "Mag 0"
   - "Sor/Wiz 0"
   - "Sum 0"
-  - "SumU 0"
 components:
   - "V"
   - "S"
@@ -29,7 +28,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation) \[Acid\]_
 
-- **Level**: Inq 0, Mag 0, Sor/Wiz 0, Sum 0, SumU 0
+- **Level**: Inq 0, Mag 0, Sor/Wiz 0, Sum 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

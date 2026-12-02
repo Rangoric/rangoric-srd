@@ -9,7 +9,6 @@ level:
   - "Psy 6"
   - "Sor/Wiz 6"
   - "Sum 5"
-  - "SumU 5"
 components:
   - "V"
   - "S"
@@ -29,7 +28,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Summoning) \[Acid\]_
 
-- **Level**: Psy 6, Sor/Wiz 6, Sum 5, SumU 5
+- **Level**: Psy 6, Sor/Wiz 6, Sum 5
 - **Components**: V, S, M (a flask of acid worth 10 gp)
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 level)

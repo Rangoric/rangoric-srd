@@ -10,8 +10,7 @@ level:
   - "Sha 7"
   - "Sor/Wiz 7"
   - "Spi 5"
-  - "Sum 5"
-  - "SumU 6"
+  - "Sum 6"
   - "Wit 7"
 components:
   - "V"
@@ -32,7 +31,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Teleportation)_
 
-- **Level**: Clr 5, Med 4, Psy 5, Sha 7, Sor/Wiz 7, Spi 5, Sum 5, SumU 6, Wit 7
+- **Level**: Clr 5, Med 4, Psy 5, Sha 7, Sor/Wiz 7, Spi 5, Sum 6, Wit 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Touch

@@ -10,7 +10,7 @@ level:
   - "Psy 3"
   - "Skd 3"
   - "Sor/Wiz 3"
-  - "SumU 3"
+  - "Sum 3"
 components:
   - "V"
   - "S"
@@ -25,7 +25,7 @@ tags: [rangoric, rangoric/spell]
 
 _Illusion (Glamer)_
 
-- **Level**: Brd 3, Mes 3, Occ 3, Psy 3, Skd 3, Sor/Wiz 3, SumU 3
+- **Level**: Brd 3, Mes 3, Occ 3, Psy 3, Skd 3, Sor/Wiz 3, Sum 3
 - **Components**: V, S, M
 - **Area**: 10-ft.-radius emanation around the creature or object touched
 

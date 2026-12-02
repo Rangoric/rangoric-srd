@@ -12,7 +12,6 @@ level:
   - "Sor/Wiz 3"
   - "Spi 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -31,7 +30,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation)_
 
-- **Level**: Blr 3, Brd 3, Mag 3, Occ 3, Skd 3, Sor/Wiz 3, Spi 2, Sum 2, SumU 2
+- **Level**: Blr 3, Brd 3, Mag 3, Occ 3, Skd 3, Sor/Wiz 3, Spi 2, Sum 2
 - **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: 0 ft.

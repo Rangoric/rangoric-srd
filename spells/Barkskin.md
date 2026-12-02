@@ -10,7 +10,6 @@ level:
   - "Plant 2"
   - "Sha 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -30,7 +29,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Alc 2, Drd 2, Hun 2, Rgr 2, Plant 2, Sha 2, Sum 2, SumU 2
+- **Level**: Alc 2, Drd 2, Hun 2, Rgr 2, Plant 2, Sha 2, Sum 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action
 - **Range**: Touch

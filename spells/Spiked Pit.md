@@ -6,7 +6,6 @@ subschool: "Creation"
 level:
   - "Sor/Wiz 3"
   - "Sum 3"
-  - "SumU 3"
 components:
   - "V"
   - "S"
@@ -26,7 +25,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation)_
 
-- **Level**: Sor/Wiz 3, Sum 3, SumU 3
+- **Level**: Sor/Wiz 3, Sum 3
 - **Components**: V, S, F (miniature shovel costing 10 gp)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)

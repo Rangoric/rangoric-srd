@@ -15,7 +15,6 @@ level:
   - "Sor/Wiz 1"
   - "Spi 1"
   - "Sum 1"
-  - "SumU 1"
 components:
   - "V"
   - "S"
@@ -35,7 +34,7 @@ tags: [rangoric, rangoric/spell]
 
 _Abjuration_
 
-- **Level**: Brd 1, Fhn 1, Hun 1, Inq 1, Msl 1, Occ 1, Psy 1, Rgr 1, Skd 1, Sor/Wiz 1, Spi 1, Sum 1, SumU 1
+- **Level**: Brd 1, Fhn 1, Hun 1, Inq 1, Msl 1, Occ 1, Psy 1, Rgr 1, Skd 1, Sor/Wiz 1, Spi 1, Sum 1
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

@@ -14,7 +14,6 @@ level:
   - "Sor/Wiz 0"
   - "Spi 0"
   - "Sum 0"
-  - "SumU 0"
   - "Wit 0"
 components:
   - "V"
@@ -35,7 +34,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation \[Language-Dependent\]_
 
-- **Level**: Brd 0, Med 0, Mes 0, Occ 0, Psy 0, Skd 0, Sor/Wiz 0, Spi 0, Sum 0, SumU 0, Wit 0
+- **Level**: Brd 0, Med 0, Mes 0, Occ 0, Psy 0, Skd 0, Sor/Wiz 0, Spi 0, Sum 0, Wit 0
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)

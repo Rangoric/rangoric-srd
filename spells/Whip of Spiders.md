@@ -10,7 +10,6 @@ level:
   - "Skd 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
   - "Wit 2"
 components:
   - "V"
@@ -32,7 +31,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Summoning)_
 
-- **Level**: Brd 2, Drd 2, Hun 2, Skd 2, Sor/Wiz 2, Sum 2, SumU 2, Wit 2
+- **Level**: Brd 2, Drd 2, Hun 2, Skd 2, Sor/Wiz 2, Sum 2, Wit 2
 - **Components**: V, S, M/DF (a square of red cloth)
 - **Casting Time**: 1 standard action
 - **Range**: 0 ft.

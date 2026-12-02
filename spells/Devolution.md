@@ -6,7 +6,6 @@ level:
   - "Psy 3"
   - "Sor/Wiz 3"
   - "Sum 3"
-  - "SumU 3"
 components:
   - "V"
   - "S"
@@ -26,7 +25,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Psy 3, Sor/Wiz 3, Sum 3, SumU 3
+- **Level**: Psy 3, Sor/Wiz 3, Sum 3
 - **Components**: V, S, M (a chameleon scale)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

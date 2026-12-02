@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "eidolon subtype"
-class: ["Unchained Summoner"]
+class: ["Summoner"]
 status: draft
 pi-review: 2026-11-10
 tags: [rangoric, rangoric/class-option]
@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Daemon Eidolon
 
-_An [[rangoric-srd/classes/Unchained Summoner#^unchained-summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_An [[rangoric-srd/classes/Summoner#^summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 The agents of horrible deaths, daemon eidolons desire the utter annihilation of all things. Their forms vary wildly depending on which type of death they embody, and daemon eidolons sometimes represent a more obscure kind of death than the most famous daemons. Daemon eidolons wish to sow death and misery through a variety of means. Most are capable of seeing the big picture, and will obediently follow even a neutral summoner. Ending lives is a typical part of an adventurer’s career, so following along with a summoner gives a daemon eidolon many opportunities to gather mortal soul energy for its own dark and inscrutable purposes.
 

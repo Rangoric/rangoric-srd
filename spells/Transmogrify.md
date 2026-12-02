@@ -4,7 +4,6 @@ section: "Spells"
 school: "Transmutation"
 level:
   - "Sum 4"
-  - "SumU 4"
 components:
   - "V"
   - "S"
@@ -24,7 +23,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Sum 4, SumU 4
+- **Level**: Sum 4
 - **Components**: V, S, M (a flask of quicksilver worth 1,000 gp)
 - **Casting Time**: 1 hour
 - **Range**: Touch

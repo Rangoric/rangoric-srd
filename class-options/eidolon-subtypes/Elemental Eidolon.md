@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "eidolon subtype"
-class: ["Unchained Summoner"]
+class: ["Summoner"]
 status: draft
 pi-review: 2026-11-10
 tags: [rangoric, rangoric/class-option]
@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Elemental Eidolon
 
-_An [[rangoric-srd/classes/Unchained Summoner#^unchained-summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_An [[rangoric-srd/classes/Summoner#^summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 Pulled in from one of the four elemental planes, these eidolons are linked to one of the four elements: air, earth, fire, or water. Generally, an elemental eidolon appears as a creature made entirely of one element, but there is some variation. Elemental eidolons are decidedly moderate in their views and actions. They tend to avoid the conflicts of others when they can and seek to maintain balance. The only exception is when facing off against emissaries of their opposing elements, which they hate utterly.
 

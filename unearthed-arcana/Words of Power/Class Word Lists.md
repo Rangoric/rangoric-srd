@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/rules]
 
 Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only needs to learn the base version of a word in order to be able to cast its boosted versions.
 
-Spellcasting classes not listed here (the arcanist, bloodrager, hunter, shaman, skald, warpriest, antipaladin, medium, mesmerist, occultist, psychic, spiritualist and unchained summoner) have no word list.
+Spellcasting classes not listed here (the arcanist, bloodrager, hunter, shaman, skald, warpriest, antipaladin, medium, mesmerist, occultist, psychic and spiritualist) have no word list.
 
 ## Alchemist Words
 

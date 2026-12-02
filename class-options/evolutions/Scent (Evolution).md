@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "evolution"
-class: ["Summoner", "Unchained Summoner"]
+class: ["Summoner"]
 evolution-cost: 1
 status: draft
 pi-review: 2026-11-10
@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/class-option]
 
 # Scent
 
-_A 1-point evolution (Ex) for a [[rangoric-srd/classes/Summoner|summoner]]’s or [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_A 1-point evolution (Ex) for a [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 An eidolon’s sense of smell becomes quite acute. The eidolon gains the [[rangoric-srd/rules/Special Abilities and Conditions#Scent|scent]] special quality, allowing it to detect opponents within 30 feet by sense of smell. If the opponent is upwind, the range increases to 60 feet; if downwind, it drops to 15 feet. Strong scents can be detected at twice the normal range. Scent does not allow the eidolon to precisely locate the creature, only to detect its presence. It can detect the direction with a move action. The eidolon can pinpoint the creature’s location if it is within 5 feet. The eidolon can use scent to track creatures.

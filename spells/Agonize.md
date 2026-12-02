@@ -10,8 +10,7 @@ level:
   - "Occ 3"
   - "Psy 4"
   - "Sor/Wiz 4"
-  - "Sum 3"
-  - "SumU 4"
+  - "Sum 4"
 components:
   - "V"
   - "S"
@@ -30,7 +29,7 @@ tags: [rangoric, rangoric/spell, evil]
 
 _Evocation \[Evil, Pain\]_
 
-- **Level**: Clr 3, Occ 3, Psy 4, Sor/Wiz 4, Sum 3, SumU 4
+- **Level**: Clr 3, Occ 3, Psy 4, Sor/Wiz 4, Sum 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

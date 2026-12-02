@@ -10,8 +10,7 @@ level:
   - "Occ 5"
   - "Psy 5"
   - "Sor/Wiz 5"
-  - "Sum 4"
-  - "SumU 5"
+  - "Sum 5"
 components:
   - "V"
   - "S"
@@ -30,7 +29,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Calling) \[see text\]_
 
-- **Level**: Med 4, Occ 5, Psy 5, Sor/Wiz 5, Sum 4, SumU 5
+- **Level**: Med 4, Occ 5, Psy 5, Sor/Wiz 5, Sum 5
 - **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels); see text

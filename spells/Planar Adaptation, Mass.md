@@ -8,7 +8,6 @@ level:
   - "Psy 6"
   - "Sor/Wiz 7"
   - "Sum 6"
-  - "SumU 6"
 components:
   - "V"
   - "S"
@@ -27,7 +26,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Clr 6, Occ 6, Psy 6, Sor/Wiz 7, Sum 6, SumU 6
+- **Level**: Clr 6, Occ 6, Psy 6, Sor/Wiz 7, Sum 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

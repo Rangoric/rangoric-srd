@@ -15,7 +15,6 @@ level:
   - "Skd 4"
   - "Sor/Wiz 4"
   - "Sum 4"
-  - "SumU 4"
   - "Wit 4"
 components:
   - "V"
@@ -35,7 +34,7 @@ tags: [rangoric, rangoric/spell]
 
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
-- **Level**: Brd 4, Inq 4, Med 3, Mes 4, Occ 4, Psy 3, Skd 4, Sor/Wiz 4, Sum 4, SumU 4, Wit 4
+- **Level**: Brd 4, Inq 4, Med 3, Mes 4, Occ 4, Psy 3, Skd 4, Sor/Wiz 4, Sum 4, Wit 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)

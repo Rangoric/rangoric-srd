@@ -7,7 +7,6 @@ level:
   - "Psy 3"
   - "Sor/Wiz 3"
   - "Sum 3"
-  - "SumU 3"
 components:
   - "V"
   - "S"
@@ -27,7 +26,7 @@ tags: [rangoric, rangoric/spell]
 
 _Abjuration_
 
-- **Level**: Alc 3, Psy 3, Sor/Wiz 3, Sum 3, SumU 3
+- **Level**: Alc 3, Psy 3, Sor/Wiz 3, Sum 3
 - **Components**: V, S, F (a piece of tortoiseshell or turtle shell)
 - **Casting Time**: 1 standard action
 - **Range**: Touch

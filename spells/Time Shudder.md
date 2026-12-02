@@ -7,7 +7,6 @@ level:
   - "Psy 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -27,7 +26,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Mag 2, Psy 2, Sor/Wiz 2, Sum 2, SumU 2
+- **Level**: Mag 2, Psy 2, Sor/Wiz 2, Sum 2
 - **Components**: V, S, M (a tiny hourglass)
 - **Casting Time**: 1 standard action
 - **Range**: 30 ft.

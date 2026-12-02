@@ -2,7 +2,7 @@
 srd-type: "class-bonus"
 section: "Races"
 race: "Elf"
-class: ["Summoner", "Unchained Summoner"]
+class: ["Summoner"]
 status: draft
 pi-review: 2026-11-16
 tags: [rangoric, rangoric/class-bonus]
@@ -10,6 +10,6 @@ tags: [rangoric, rangoric/class-bonus]
 
 # Elf Summoner
 
-_An [[rangoric-srd/races/Elf|elf]] [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Summoner#^summoner-class-bonuses|summoner]] or [[rangoric-srd/classes/Unchained Summoner#^unchained-summoner-class-bonuses|unchained summoner]] level._
+_An [[rangoric-srd/races/Elf|elf]] [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Summoner#^summoner-class-bonuses|summoner]] level._
 
 The amount of time the summoner must spend to summon his [[rangoric-srd/classes/Summoner#^summoner-eidolon|eidolon]] is reduced by 1 round, to a minimum of 1 round.

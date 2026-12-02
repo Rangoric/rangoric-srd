@@ -13,7 +13,6 @@ level:
   - "Skd 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
   - "Wit 2"
 components:
   - "V"
@@ -34,7 +33,7 @@ tags: [rangoric, rangoric/spell]
 
 _Illusion (Shadow) \[Language-Dependent, Shadow\]_
 
-- **Level**: Apl 1, Brd 2, Clr 2, Skd 2, Sor/Wiz 2, Sum 2, SumU 2, Wit 2
+- **Level**: Apl 1, Brd 2, Clr 2, Skd 2, Sor/Wiz 2, Sum 2, Wit 2
 - **Components**: V, S, F, F/DF
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)

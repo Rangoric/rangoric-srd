@@ -12,8 +12,7 @@ level:
   - "Mag 4"
   - "Occ 4"
   - "Sor/Wiz 4"
-  - "Sum 3"
-  - "SumU 4"
+  - "Sum 4"
   - "Sun 4"
 components:
   - "V"
@@ -32,7 +31,7 @@ tags: [rangoric, rangoric/spell]
 
 _Evocation \[Fire or Cold\]_
 
-- **Level**: Alc 4, Blr 4, Fire 5, Mag 4, Occ 4, Sor/Wiz 4, Sum 3, SumU 4, Sun 4
+- **Level**: Alc 4, Blr 4, Fire 5, Mag 4, Occ 4, Sor/Wiz 4, Sum 4, Sun 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action
 - **Range**: Personal

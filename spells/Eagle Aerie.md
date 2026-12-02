@@ -9,7 +9,6 @@ level:
   - "Drd 6"
   - "Hun 6"
   - "Sum 6"
-  - "SumU 6"
 components:
   - "V"
   - "S"
@@ -29,7 +28,7 @@ tags: [rangoric, rangoric/spell, good]
 
 _Conjuration (Summoning) \[Good\]_
 
-- **Level**: Drd 6, Hun 6, Sum 6, SumU 6
+- **Level**: Drd 6, Hun 6, Sum 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 round
 - **Range**: Long (400 ft. + 40 ft./level)

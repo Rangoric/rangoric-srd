@@ -929,7 +929,7 @@ def table_links(rel, body):
 SPELL_ABBR = {'Sor/Wiz': 'Sorcerer and Wizards', 'Wiz': 'Sorcerer and Wizards', 'Psy': 'Psychic', 'Wit': 'Witch',
               'Clr': 'Cleric', 'Brd': 'Bard', 'Hun': 'Hunter', 'Occ': 'Occultist', 'Drd': 'Druid', 'Mes': 'Mesmerist',
               'Inq': 'Inquisitor', 'Spi': 'Spiritualist', 'Mag': 'Magus', 'Sha': 'Shaman', 'Med': 'Medium',
-              'Alc': 'Alchemist Formula', 'Sum': 'Summoner', 'Rgr': 'Ranger', 'SumU': 'Unchained Summoner',
+              'Alc': 'Alchemist Formula', 'Sum': 'Summoner', 'Rgr': 'Ranger',
               'Blr': 'Bloodrager', 'Pal': 'Paladin', 'Apl': 'Antipaladin', 'Tot': 'Totem Mage'}
 SPELL_LIST = re.compile(r'spells/(.+?)(?: Spell List| List)\.md')
 SPELL_LINK = re.compile(r'\[\[rangoric-srd/spells/([^\]\\|]+)\\\|([^\]]*)\]\]\s*(?:\(([^)]*)\))?')

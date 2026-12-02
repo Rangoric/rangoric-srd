@@ -12,8 +12,7 @@ level:
   - "Skd 3"
   - "Sor/Wiz 3"
   - "Spi 3"
-  - "Sum 2"
-  - "SumU 3"
+  - "Sum 3"
 components:
   - "V"
   - "S"
@@ -33,7 +32,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Blr 3, Brd 3, Mag 3, Med 2, Occ 3, Psy 3, Skd 3, Sor/Wiz 3, Spi 3, Sum 2, SumU 3
+- **Level**: Blr 3, Brd 3, Mag 3, Med 2, Occ 3, Psy 3, Skd 3, Sor/Wiz 3, Spi 3, Sum 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

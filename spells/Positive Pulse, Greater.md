@@ -9,7 +9,6 @@ level:
   - "Sor/Wiz 4"
   - "Spi 4"
   - "Sum 3"
-  - "SumU 3"
   - "Wit 4"
 components:
   - "V"
@@ -29,7 +28,7 @@ tags: [rangoric, rangoric/spell]
 
 _Necromancy_
 
-- **Level**: Clr 4, Inq 4, Pal 3, Sor/Wiz 4, Spi 4, Sum 3, SumU 3, Wit 4
+- **Level**: Clr 4, Inq 4, Pal 3, Sor/Wiz 4, Spi 4, Sum 3, Wit 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

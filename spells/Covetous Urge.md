@@ -12,7 +12,6 @@ level:
   - "Skd 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
   - "Wit 2"
 components:
   - "V"
@@ -33,7 +32,7 @@ tags: [rangoric, rangoric/spell]
 
 _Enchantment (Compulsion) \[Curse, Language-Dependent, Mind-Affecting\]_
 
-- **Level**: Brd 2, Skd 2, Sor/Wiz 2, Sum 2, SumU 2, Wit 2
+- **Level**: Brd 2, Skd 2, Sor/Wiz 2, Sum 2, Wit 2
 - **Components**: V, S, M (a golden coin)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

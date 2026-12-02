@@ -15,8 +15,7 @@ level:
   - "Psy 5"
   - "Skd 4"
   - "Sor/Wiz 5"
-  - "Sum 4"
-  - "SumU 5"
+  - "Sum 5"
   - "Wit 5"
 components:
   - "V"
@@ -32,7 +31,7 @@ tags: [rangoric, rangoric/spell]
 
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
-- **Level**: Brd 4, Inq 4, Law 6, Med 4, Mes 4, Occ 4, Psy 5, Skd 4, Sor/Wiz 5, Sum 4, SumU 5, Wit 5
+- **Level**: Brd 4, Inq 4, Law 6, Med 4, Mes 4, Occ 4, Psy 5, Skd 4, Sor/Wiz 5, Sum 5, Wit 5
 - **Components**: V, S, M/DF
 - **Target**: One living creature
 
