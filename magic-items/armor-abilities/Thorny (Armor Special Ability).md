@@ -15,7 +15,7 @@ tags: [rangoric, rangoric/magic-item]
 
 # Thorny
 
-Armors and shields that possess this enchantment appear as if they are crafted from strips of bark, weeds, vines, leaves, and other vegetable matter that is woven or sewn together in some fashion. As a free action (and in response to a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] attack), the wearer can activate this ability, causing hundreds of razor-sharp barbs to sprout from his armor. Creatures grappling the wearer suffer 25 points of damage per round (minus their Armor Class, excluding Dodge and Dexterity adjustments).
+Armors and shields that possess this enchantment appear as if they are crafted from strips of bark, weeds, vines, leaves, and other vegetable matter that is woven or sewn together in some fashion. As a free action (and in response to a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] attack), the wearer can activate this ability, causing hundreds of razor-sharp barbs to sprout from his armor. Creatures grappling the wearer suffer 25 points of damage per round, minus their flat-footed Armor Class.
 
 Three times per day, the wearer can activate the armor to serve as a bramble coating that inflicts 1d6 points of damage against all creatures that successfully strike him. Activating the armor in this fashion is a free action, and each use lasts for 1d4 minutes.
 

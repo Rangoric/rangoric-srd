@@ -21,4 +21,4 @@ _Martial light melee weapon._ Cost 8 gp; Dmg 1d3 (S), 1d4 (M); Critical 18–20/
 
 This crudely made weapon is a short, heavy, curved blade with a jagged interior cutting edge. The jagged cuts delivered by this weapon are difficult to bandage and often carry an increased risk of infection (10% chance of contracting a disease from its wounds).
 
-Additionally, the blade is sectioned, with a catch on the hilt that the wielder can use to cause the blade to curl shut. Using the weapon in this fashion can enable the user to grip an opponent’s weapon (+2 bonus on combat maneuver checks to grapple or disarm). If grappled with a kukri, freeing oneself from a hold requires tearing one’s self free from the weapon, inflicting full weapon damage.
+Additionally, the blade is sectioned, with a catch on the hilt that the wielder can use to cause the blade to curl shut. Using the weapon in this fashion can enable the user to grip an opponent’s weapon (+2 bonus on combat maneuver checks to grapple or disarm). A creature that breaks a grapple made with a kukri tears itself free, taking the kukri’s weapon damage.
