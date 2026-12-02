@@ -662,9 +662,10 @@ Once you know the Challenge Rating of a trap determine the [[rangoric-srd/skills
 
 | Trap CR | Base Background (trapmaking) DC |
 | ------- | ------------------------------- |
-| 1–3     | 20                              |
-| 4–6     | 25                              |
-| 7–10    | 30                              |
+| 1–5     | 20                              |
+| 6–10    | 25                              |
+| 11–15   | 30                              |
+| 16+     | 35                              |
 
 | Additional Components | Modifier to Background (trapmaking) DC |
 | --------------------- | -------------------------------------- |
