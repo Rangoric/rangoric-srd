@@ -96,6 +96,11 @@
   but design-notes/Converting Material says "temporary Strength damage" (or another ability's),
   "temporary ability damage", "(temporary damage, ..." or "permanent ability damage"
   (OLD_ABILITY_DAMAGE). "temporary ability bonus" and "permanent ability drain" don't match.
+- Rage power first lines: a `rage-power` note's first line under its heading links the Rage Powers overview and
+  names the classes in its `class` (Rage Power First Lines, RPF 2, 2026-12-02; Class Options Note Rules):
+  "_A [[...Rage Powers|rage power]] (Ex) of the [[...Barbarian#^barbarian-rage-powers|barbarian]]._", with its
+  (Ex), (Su) or none, and " and the [[...Skald#^skald-rage-powers|skald]]" when `class` includes Skald
+  (RAGE_POWER_LINE). Fails anywhere.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -690,6 +695,30 @@ def race_perks(rel, data, body):
     return ['"Perks:" list (use Ability Scores and Racial Traits: Races Note Rules)'] if RACE_PERKS.search(body) else []
 
 
+RAGE_POWER_CLASSES = {'Barbarian': '[[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]',
+                      'Skald': '[[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]'}
+RAGE_POWER_LINE = re.compile(r'_A \[\[rangoric-srd/class-options/rage-powers/Rage Powers\|rage power\]\]'
+                             r'(?: \((?:Ex|Su|Sp)\))? of (.+)\._')
+
+
+def rage_power_line(data, body):
+    """A rage power note's first line under its heading (Rage Power First Lines, RPF 2; Class Options Note Rules):
+    it links the Rage Powers overview and names the classes in `class`, the barbarian first."""
+    if data.get('option-type') != 'rage-power':
+        return []
+    lines = [s.strip() for s in body.split('\n') if s.strip()]
+    first = lines[1] if len(lines) > 1 and lines[0].startswith('# ') else (lines[0] if lines else '')
+    m = RAGE_POWER_LINE.fullmatch(first)
+    if not m:
+        return ['first line doesn\'t link the Rage Powers overview (Class Options Note Rules)']
+    cls = data.get('class')
+    cls = [cls] if isinstance(cls, str) else list(cls or [])
+    if any(c not in RAGE_POWER_CLASSES for c in cls) or 'Barbarian' not in cls:
+        return [f'rage power class not in the first-line rule: {show(data.get("class"))}']
+    want = ' and '.join(f'the {RAGE_POWER_CLASSES[c]}' for c in sorted(cls, key=list(RAGE_POWER_CLASSES).index))
+    return [] if m.group(1) == want else ['first line doesn\'t name the classes in `class` (Class Options Note Rules)']
+
+
 ALIGNMENT = {'Chaotic': 'chaotic', 'Lawful': 'lawful', 'Good': 'good', 'Evil': 'evil'}
 
 
@@ -984,6 +1013,7 @@ def rule_problems(rel, data, body):
     out += alignment_tags(data)
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)
+    out += rage_power_line(data, body)
     if 'all' in README_RULES:
         apply_table(README_RULES['all']['keys'], data, out)
     if 'all' in folder:
