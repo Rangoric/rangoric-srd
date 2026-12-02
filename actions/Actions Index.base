@@ -17,6 +17,18 @@ views:
       - property: file.name
         direction: ASC
   - type: table
+    name: "Trained only"
+    filters:
+      and:
+        - file.hasTag("rangoric/action")
+        - note.trained-only == true
+    order:
+      - file.name
+      - note.skills
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
     name: "All notes"
     order:
       - file.name

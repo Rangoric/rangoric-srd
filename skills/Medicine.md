@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/skill, core]
 
 # Medicine
 
-Medicine is the trained study of the body and how to mend it: treating wounds and illness, surgery, and making remedies. It came from Modern’s Treat Injury and Starfinder’s Medicine (2026-10-31). Without training you can still give first aid through [[rangoric-srd/skills/Fieldcraft|Fieldcraft]].
+Medicine is the trained study of the body and how to mend it: treating wounds and illness, surgery, and making remedies. It came from Modern’s Treat Injury and Starfinder’s Medicine (2026-10-31).
 
 ## First Aid
 

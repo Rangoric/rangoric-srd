@@ -15,13 +15,13 @@ Knowing about a kind of magic (its traditions, its history, the creatures tied t
 
 See the [[rangoric-srd/actions/Identify a Spell|Identify a Spell]] action.
 
-**Epic Spells**: Casting an epic spell takes a Mysticism check against the spell’s Casting DC; see [[rangoric-srd/epic/Developing Epic Spells|Developing Epic Spells]].
+See the [[rangoric-srd/actions/Cast an Epic Spell|Cast an Epic Spell]] action.
 
 **Item Creation**: Making a magic item has no check of its own yet. When it gets one, it will be a Mysticism check.
 
 **Special**: A [[rangoric-srd/classes/Wizard#Arcane School|specialist wizard]] is better at Mysticism checks involving her specialty school and worse with her opposition schools; see the wizard. A [[rangoric-srd/psionics/Psion#Psionic Disciplines|psion]] is better at Mysticism checks involving his discipline; see the psion.
 
-Additionally, certain spells and powers allow you to gain information about magic, provided that you make a successful Mysticism check as detailed in the spell or power description.
+See the [[rangoric-srd/actions/Gain Magic Information|Gain Magic Information]] action.
 
 ## Psionic Powers
 

@@ -92,7 +92,7 @@ In general, you can try a skill check again if you fail, and you can keep trying
 
 Generally, if your character attempts to use a skill he or she does not possess, you make a skill check as normal. The skill modifier doesn’t have a skill rank added in because the character has no ranks in the skill. Any other applicable modifiers, such as the modifier for the skill’s key ability, are applied to the check.
 
-Many skills can be used only by someone who is trained in them.
+Some actions can be used only by someone who is trained in the skill.
 
 ###### Favorable and Unfavorable Conditions
 
@@ -153,7 +153,7 @@ The skill name line includes (in addition to the name of the skill) the followin
 
 **Key Ability**: The abbreviation of the ability whose modifier applies to the skill check.
 
-**Trained Only**: If this notation is included in the skill name line, you must have at least 1 rank in the skill to use it. If it is omitted, the skill can be used untrained (with a rank of 0). If any special notes apply to trained or untrained use, they are covered in the Untrained section (see below). An action can also be marked trained only; then you need at least 1 rank in the skill you use for it.
+**Trained Only**: A skill is never trained only as a whole. An action can be marked trained only; then you need at least 1 rank in the skill you use for it. Every other use can be used untrained (with a rank of 0). If any special notes apply to trained or untrained use, they are covered in the Untrained section (see below).
 
 **Armor Check Penalty**: If this notation is included in the skill name line, an armor check penalty applies (when appropriate) to checks using this skill. If this entry is absent, an armor check penalty does not apply.
 
@@ -169,4 +169,4 @@ The skill name line is followed by a general description of what using the skill
 
 **Restriction**: The full utility of certain skills is restricted to characters of certain classes or characters who possess certain feats. This entry indicates whether any such restrictions exist for the skill.
 
-**Untrained**: This entry indicates what a character without at least 1 rank in the skill can do with it. If this entry doesn’t appear, it means that the skill functions normally for untrained characters (if it can be used untrained) or that an untrained character can’t attempt checks with this skill (for skills that are designated as “Trained Only”).
+**Untrained**: This entry indicates what a character without at least 1 rank in the skill can do with it. If this entry doesn’t appear, it means that the skill functions normally for untrained characters (if it can be used untrained) or that an untrained character can’t attempt the skill’s trained-only actions.

@@ -30,6 +30,6 @@ Breaking into a system you aren’t allowed in takes several steps. A system can
 
 1. **Covering your tracks** (optional, DC 20): anyone trying to identify you takes a –5 penalty.
 2. **Getting in**: either reach a computer on the system physically, or find the system over a network (DC 10) and then defeat its security.
-3. **Finding what you want**: as Finding Files.
+3. **Finding what you want**: as [[rangoric-srd/skills/Computers#Finding Files|Finding Files]].
 4. **Defeating file security**, if the files have their own.
 5. **Doing what you came for**: reading needs no further check. Changing or deleting records may need another security check. Copying a lot of data can take minutes.
