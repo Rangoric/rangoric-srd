@@ -1052,7 +1052,7 @@ In many cases, some characters or monsters might be able to see, while others ar
 
 —Creatures blinded by darkness lose the ability to deal extra damage due to precision (for example, a ranger’s favored enemy or a sneak attack).
 
-—Blinded creatures are hampered in their movement, and pay 2 squares of movement per square moved into (double normal cost). Blinded creatures can’t run or [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]].
+—Blinded creatures are hampered in their movement, and pay 2 squares of movement per square moved into (double normal cost). Blind creatures must make a DC 10 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check to move faster than half speed. Creatures that fail this check fall [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. Blinded creatures can’t run or [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]].
 
 —All opponents have total concealment from a blinded creature, so the blinded creature has a 50% miss chance in combat. A blinded creature must first pinpoint the location of an opponent in order to attack the right square; if the blinded creature launches an attack without pinpointing its foe, it attacks a random square within its reach. For ranged attacks or spells against a foe whose location is not pinpointed, roll to determine which adjacent square the blinded creature is facing; its attack is directed at the closest target that lies in that direction.
 
