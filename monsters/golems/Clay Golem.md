@@ -64,10 +64,6 @@ A clay golem cannot speak or make any vocal noise.
 
 ### Combat
 
-A clay golem’s body must be sculpted from a single block of clay weighing at least 1,000 pounds, treated with rare oils and powders worth 1,500 gp. Creating the body requires a DC 15 [[rangoric-srd/skills/Background|Background]] (sculpting) check or a DC 15 Background (pottery) check.
-
-CL 11th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], [[rangoric-srd/spells/Animate Objects|animate objects]], [[rangoric-srd/spells/Commune|commune]], [[rangoric-srd/spells/Resurrection|resurrection]], caster must be at least 11th level; Price 40,000 gp; Cost 21,500 gp + 1,540 XP.
-
 **Berserk (Ex)**: When a clay golem enters combat, there is a cumulative 1% chance each round that its elemental spirit breaks free and the golem goes berserk. This chance resets to 0% after one minute of inactivity. A berserk golem attacks the nearest living creature or smashes some object smaller than itself if no creature is within reach. Once it goes berserk, no known method can reestablish control.
 
 **Cursed Wound (Ex)**: The damage a clay golem deals doesn't heal naturally and resists magical healing. A character attempting to use magical healing on a creature damaged by a clay golem must succeed on a DC 26 caster level check, or the healing has no effect on the injured creature.
@@ -80,3 +76,9 @@ CL 11th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], [[rangoric-srd/
 - A _[[rangoric-srd/spells/Disintegrate|disintegrate]]_ spell slows the golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 1d6 rounds and deals 1d12 points of damage (no attack against a defense).
 - An _[[rangoric-srd/spells/Earthquake|earthquake]]_ spell cast directly at a clay golem stops it from moving on its next turn and deals 5d10 points of damage (no attack against a defense).
 - Any magical attack against a clay golem that deals acid damage heals 1 point of damage for every 3 points of damage it would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points. Magical attacks that deal acid damage hit a clay golem's defenses automatically.
+
+### Construction
+
+A clay golem’s body must be sculpted from a single block of clay weighing at least 1,000 pounds, treated with rare oils and powders worth 1,500 gp.
+
+CL 11th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Animate Objects|animate objects]]_, _[[rangoric-srd/spells/Bless|bless]]_, _[[rangoric-srd/spells/Commune|commune]]_, _[[rangoric-srd/spells/Prayer|prayer]]_, _[[rangoric-srd/spells/Resurrection|resurrection]]_, creator must be caster level 11th; Skill [[rangoric-srd/skills/Background|Background]] (sculpting) or Background (pottery) DC 16; Price 41,500 gp; Cost 21,500 gp.

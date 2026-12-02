@@ -66,15 +66,17 @@ Although most flesh golems are mindless, there are persistent rumors of unusual 
 
 ### Combat
 
-The pieces of a flesh golem must come from normal human corpses that have not decayed significantly. Assembly requires a minimum of six different bodies - one for each limb, the torso (including head), and the brain. In some cases, more bodies may be necessary. Special unguents and bindings worth 500 gp are also required. Note that creating a flesh golem requires casting a spell with the evil descriptor.
-
-Assembling the body requires a DC 13 [[rangoric-srd/skills/Background|Background]] (leatherworking) check or a DC 13 [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] check.
-
-CL 8th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], [[rangoric-srd/spells/Animate Dead|animate dead]], [[rangoric-srd/spells/Bull’s Strength|bull’s strength]], [[rangoric-srd/spells/Geas-Quest|geas/quest]], [[rangoric-srd/spells/Limited Wish|limited wish]], caster must be at least 8th level; Price 20,000 gp; Cost 10,500 gp + 780 XP.
-
 **Berserk (Ex)**: When a flesh golem enters combat, there is a cumulative 1% chance each round that its elemental spirit breaks free and the golem goes berserk. The uncontrolled golem goes on a rampage, attacking the nearest living creature or smashing some object smaller than itself if no creature is within reach, then moving on to spread more destruction. The golem's creator, if within 60 feet, can try to regain control by speaking firmly and persuasively to the golem, which requires a DC 19 Charisma check. It takes 1 minute of inactivity by the golem to reset the golem's berserk chance to 0%.
 
 **Immunity to Magic (Ex)**: A flesh golem is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below.
 
 - A magical attack that deals cold or fire damage slows a flesh golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 2d6 rounds (no attack against a defense).
 - A magical attack that deals electricity damage breaks any _[[rangoric-srd/spells/Slow|slow]]_ effect on the golem and heals 1 point of damage for every 3 points of damage the attack would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points. Attacks that deal electricity damage hit a flesh golem's defenses automatically.
+
+### Construction
+
+The pieces of a flesh golem must come from normal humanoid corpses that have not decayed significantly. Assembly requires a minimum of six different bodies - one for each limb, the torso (including head), and the brain. In some cases, more bodies may be necessary. Special unguents and bindings worth 500 gp are also required.
+
+Note that creating a flesh golem requires casting a spell with the evil descriptor.
+
+CL 8th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Animate Dead|animate dead]]_, _[[rangoric-srd/spells/Bull’s Strength|bull’s strength]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_, _[[rangoric-srd/spells/Limited Wish|limited wish]]_, creator must be caster level 8th; Skill [[rangoric-srd/skills/Background|Background]] (leatherworking) or [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] DC 13; Price 20,500 gp; Cost 10,500 gp.

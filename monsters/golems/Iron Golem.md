@@ -66,10 +66,6 @@ Although the practice has fallen out of favor in modern times, the ancients of c
 
 ### Combat
 
-An iron golem’s body is sculpted from 5,000 pounds of pure iron, smelted with rare tinctures and admixtures costing at least 10,000 gp. Assembling the body requires a DC 20 [[rangoric-srd/skills/Background|Background]] (armorsmithing) check or a DC 20 Background (weaponsmithing) check.
-
-CL 16th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], [[rangoric-srd/spells/Cloudkill|cloudkill]], [[rangoric-srd/spells/Geas-Quest|geas/quest]], [[rangoric-srd/spells/Limited Wish|limited wish]], caster must be at least 16th level; Price 150,000 gp; Cost 80,000 gp + 5,600 XP.
-
 **Breath Weapon (Su)**: As a free action once every 1d4+1 rounds, an iron golem can exhale a 10-foot cube of poisonous gas. This gas cloud persists for 1 round; any creature within the area when the golem creates it (as well as any creature that passes through the cloud during the remainder of that round) is exposed to the cloud's poisonous effects. This poison is magically created each time the golem uses this power. The attack bonus is Constitution-based.
 
 Breath—inhaled; _attack_ +9 vs Fortitude; _frequency_ 1/round for 4 rounds; _effect_ 1d4 Con damage; _cure_ 2 misses.
@@ -83,3 +79,9 @@ Breath—inhaled; _attack_ +9 vs Fortitude; _frequency_ 1/round for 4 rounds; _e
 - An iron golem is affected normally by rust attacks, such as those of a rust monster or a _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_ spell.
 
 **Powerful Blows (Ex)**: An iron golem inflicts one and a half times its Strength modifier and threatens a critical hit on a 19–20 with its slam attacks.
+
+### Construction
+
+An iron golem’s body is sculpted from 5,000 pounds of iron, smelted with rare tinctures costing at least 10,000 gp.
+
+CL 16th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Cloudkill|cloudkill]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_, _[[rangoric-srd/spells/Limited Wish|limited wish]]_, _[[rangoric-srd/spells/Polymorph Any Object|polymorph any object]]_, creator must be caster level 16th; Skill [[rangoric-srd/skills/Background|Background]] (armorsmithing) or Background (weaponsmithing) DC 21; Price 150,000 gp; Cost 80,000 gp.

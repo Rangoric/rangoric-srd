@@ -64,18 +64,20 @@ Homunculi are little more than tools designed to carry out assigned tasks. They 
 
 On rare occasions, a homunculus freed from its servitude rises above its master's original intent and becomes more than a half-insane construct guardian of a long-forgotten lair. In some cases, a homunculus might even come to see itself as the rightful heir to its master's legacy, or even the reincarnated spirit of the master himself.
 
-A homunculus is shaped from a mixture of clay, ash, mandrake root, spring water, and one pint of the creator's own blood. These materials cost 50 gp. After the body is sculpted, it is animated through an extended magical ritual that requires a specially prepared laboratory or workroom, similar to an [[rangoric-srd/classes/Alchemist|alchemist]]'s laboratory, and costing an additional 1,000 gp to supply. If the creator is personally constructing the creature's body, the building and ritual can be performed together. A homunculus with more than 2 Hit Dice can be created, but each additional Hit Die adds +2,000 gp to the cost to create.
-
-The person whose blood is used to form a homunculus's body becomes its master; it is possible for one person to give blood for the creation, another to sculpt the base material, and another to magically animate it as a minion for the one who provided the blood.
-
 Homunculi understand Common but can't speak.
 
 ### Combat
 
 Homunculi land on their victims and bite with their venomous fangs.
 
-[[rangoric-srd/feats/Craft Construct|Craft Construct]], [[rangoric-srd/spells/Arcane Eye|arcane eye]], [[rangoric-srd/spells/Mirror Image|mirror image]], [[rangoric-srd/spells/Mending|mending]], caster must be at least 4th level; Price — (never sold); Cost 1,050 gp + 78 XP.
-
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 60 minutes; _effect_ sleep for 1 minute; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 racial bonus.
 
 **Telepathic Link (Su)**: A homunculus cannot speak, but the process of creating one links it telepathically with its creator. A homunculus knows what its master knows and can convey to him or her everything it sees and hears, out to a distance of 1,500 feet.
+
+### Construction
+
+A homunculus is shaped from a mixture of clay, ash, mandrake root, spring water, and one pint of the creator's own blood. These materials cost 50 gp. After the body is sculpted, it is animated through an extended magical ritual that requires a specially prepared laboratory or workroom, similar to an [[rangoric-srd/classes/Alchemist|alchemist]]'s laboratory, and costing an additional 1,000 gp to supply. If the creator is personally constructing the creature's body, the building and ritual can be performed together. A homunculus with more than 2 Hit Dice can be created, but each additional Hit Die adds +2,000 gp to the cost to create.
+
+The person whose blood is used to form a homunculus's body becomes its master; it is possible for one person to give blood for the creation, another to sculpt the base material, and another to magically animate it as a minion for the one who provided the blood.
+
+CL 7th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Arcane Eye|arcane eye]]_, _[[rangoric-srd/spells/Mirror Image|mirror image]]_, _[[rangoric-srd/spells/Mending|mending]]_; Skill [[rangoric-srd/skills/Background|Background]] (leatherworking) or Background (sculpting) DC 12; Price 2,050 gp; Cost 1,050 gp.
