@@ -13,8 +13,6 @@ Computers covers using, programming and breaking into computers and networks, an
 
 Most ordinary computer use needs no check. Finding public information is research, which is [[rangoric-srd/skills/Investigation#Research|Investigation]]. Forging a document, on paper or not, is [[rangoric-srd/skills/Imitation|Imitation]]. Building and repairing the machine itself is [[rangoric-srd/skills/Engineering|Engineering]].
 
-**Trained only**: Defeating security, degrading programming and writing programs can’t be done untrained. Everything else can.
-
 ## Finding Files
 
 **Check**: You can find files or data on a private system you don’t know. The DC and the time depend on the size of the system.
@@ -28,24 +26,7 @@ Most ordinary computer use needs no check. Finding public information is researc
 
 ## Defeating Security
 
-**Check**: The DC depends on the quality of the security. If you fail by 5 or more, the system alerts its administrator, who may try to identify you or cut off your access. If you beat the DC by 10 or more, you automatically succeed at later security checks on the same system until your session ends.
-
-| Level of Security | DC  |
-| ----------------- | --- |
-| Minimum           | 20  |
-| Average           | 25  |
-| Exceptional       | 35  |
-| Maximum           | 40  |
-
-### Hacking
-
-Breaking into a system you aren’t allowed in takes several steps. A system can be one computer or a network of many; every system has an administrator who keeps its security, and each visit is one session.
-
-1. **Covering your tracks** (optional, DC 20): anyone trying to identify you takes a –5 penalty.
-2. **Getting in**: either reach a computer on the system physically, or find the system over a network (DC 10) and then defeat its security.
-3. **Finding what you want**: as Finding Files.
-4. **Defeating file security**, if the files have their own.
-5. **Doing what you came for**: reading needs no further check. Changing or deleting records may need another security check. Copying a lot of data can take minutes.
+See the [[rangoric-srd/actions/Defeat Security|Defeat Security]] action.
 
 ## Defending a System
 
@@ -53,17 +34,11 @@ Breaking into a system you aren’t allowed in takes several steps. A system can
 
 ## Degrading Programming
 
-**Check**: You can crash a computer, destroy its programs so it can’t be used until they’re repaired, or damage them so that every Computers check on it takes a –4 penalty, which its user may not notice. Each extra computer on the same system adds +2 to the DC. Fixing the damage takes 1 hour and a check against the DC to cause it + 5.
-
-| Change              | DC  | Time       |
-| ------------------- | --- | ---------- |
-| Crash computer      | 10  | 1 minute   |
-| Destroy programming | 15  | 10 minutes |
-| Damage programming  | 20  | 10 minutes |
+See the [[rangoric-srd/actions/Degrade Programming|Degrade Programming]] action.
 
 ## Writing Programs
 
-**Check**: A DC 20 check and 1 hour make a program for one specific task (one kind of operation against one target). It gives a +2 circumstance bonus on that task.
+See the [[rangoric-srd/actions/Write a Program|Write a Program]] action.
 
 ## Operating Remote Devices
 
