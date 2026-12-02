@@ -13,4 +13,4 @@ Your senses are keener among the rocks and stones.
 
 **Prerequisites**: [[rangoric-srd/races/Oread|Oread]].
 
-**Benefit**: You gain a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks underground, and on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks to avoid becoming lost in caverns and rocky areas.
+**Benefit**: You gain a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks underground, and on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks to avoid [[rangoric-srd/rules/Wilderness, Weather, and Environment#Getting Lost|becoming lost]] in caverns and rocky areas.
