@@ -1078,7 +1078,7 @@ If a character deliberately jumps instead of merely slipping or falling, the dam
 
 Falls onto yielding surfaces (soft ground, mud) also convert the first 1d6 of damage to nonlethal damage. This reduction is cumulative with reduced damage due to deliberate jumps and the Athletics skill.
 
-A character cannot cast a spell while falling, unless the fall is greater than 500 feet or the spell is an immediate action, such as _[[rangoric-srd/spells/Feather Fall|feather fall]]_. Casting a spell while falling requires a [[rangoric-srd/rules/Concentration (Check)|concentration check]] with a DC equal to 20 + the spell’s level. Casting _[[rangoric-srd/spells/Teleport|teleport]]_ or a similar spell while falling does not end your momentum, it just changes your location, meaning that you still take falling damage, even if you arrive atop a solid surface.
+A character cannot cast a spell while falling, unless the fall is greater than 500 feet or the spell is an immediate or free action, such as _[[rangoric-srd/spells/Feather Fall|feather fall]]_. Casting a spell while falling requires a [[rangoric-srd/rules/Concentration (Check)|concentration check]] with a DC equal to 20 + the spell’s level. Casting _[[rangoric-srd/spells/Teleport|teleport]]_ or a similar spell while falling does not end your momentum; it just changes your location, meaning that you still take falling damage, even if you arrive atop a solid surface.
 
 **Falling into Water**: Falls into water are handled somewhat differently. If the water is at least 10 feet deep, the first 20 feet of falling do no damage. The next 20 feet do nonlethal damage (1d3 per 10-foot increment). Beyond that, falling damage is lethal damage (1d6 per additional 10-foot increment).
 
