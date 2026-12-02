@@ -36,6 +36,54 @@ In addition to the normal choices of animal companions, a druid who is so inclin
 
 ![[rangoric-srd/class-options/animal-companions/Animal Companions Index.base]]
 
+## Alternative Animal Companions
+
+A druid of sufficiently high level can select her animal companion from one of the following lists, applying the indicated adjustment to the druid’s level (in parentheses) for purposes of determining the companion’s characteristics and special abilities.
+
+**4th Level or Higher (Level –3)**
+
+| Ape (animal)           | Dire weasel                 |
+| ---------------------- | --------------------------- |
+| Bear, black (animal)   | Leopard (animal)            |
+| Bison (animal)         | Lizard, monitor (animal)    |
+| Boar (animal)          | Shark, Large (1) (animal)   |
+| Cheetah (animal)       | Snake, constrictor (animal) |
+| Crocodile (animal) (1) | Snake, Large viper (animal) |
+| Dire badger            | Wolverine (animal)          |
+| Dire bat               |                             |
+
+**7th Level or Higher (Level –6)**
+
+| Bear, brown (animal)      | Dire wolf                   |
+| ------------------------- | --------------------------- |
+| Dire wolverine            | Elasmosaurus (1) (dinosaur) |
+| Crocodile, giant (animal) | Lion (animal)               |
+| Deinonychus (dinosaur)    | Rhinoceros (animal)         |
+| Dire ape                  | Snake, Huge viper (animal)  |
+| Dire boar                 | Tiger (animal)              |
+
+**10th Level or Higher (Level –9)**
+
+| Bear, polar (animal)  | Shark, Huge (1) (animal)          |
+| --------------------- | --------------------------------- |
+| Dire lion             | Snake, giant constrictor (animal) |
+| Megaraptor (dinosaur) | Whale, orca (1) (animal)          |
+
+**13th Level or Higher (Level –12)**
+
+| Dire bear         | Octopus, giant (1) (animal) |
+| ----------------- | --------------------------- |
+| Elephant (animal) |                             |
+
+**16th Level or Higher (Level –15)**
+
+| Dire shark (1)            | Triceratops (dinosaur)   |
+| ------------------------- | ------------------------ |
+| Dire tiger                | Tyrannosaurus (dinosaur) |
+| Squid, giant (1) (animal) |                          |
+
+1 _Available only in an aquatic environment._
+
 ## Companion Features
 
 The abilities an animal companion gains as its master advances, and the ones a familiar gives its master, one note each. They are described once, in the [[rangoric-srd/classes/Druid#The Druid’s Animal Companion|druid]]’s or the [[rangoric-srd/classes/Wizard#Familiars|wizard]]’s note; the notes here show that text and point to the [[rangoric-srd/classes/Summoner#^table-eidolon-base-statistics|eidolon’s]] version where it has one. ^companion-features

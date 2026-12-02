@@ -96,7 +96,7 @@ The second option is to form a close bond with an animal companion, as described
 
 A 1st-level druid’s companion is completely typical for its kind except as noted below. As a druid advances in level, the animal’s power increases as shown on the table. If a druid releases her companion from service, she may gain a new one by performing a ceremony requiring 24 uninterrupted hours of prayer. This ceremony can also replace an animal companion that has perished.
 
-A druid of 4th level or higher may select from alternative lists of animals (see below). Should she select an animal companion from one of these alternative lists, the creature gains abilities as if the character’s druid level were lower than it actually is. Subtract the value indicated in the appropriate list header from the character’s druid level and compare the result with the druid level entry on the table to determine the animal companion’s powers. (If this adjustment would reduce the druid’s effective level to 0 or lower, she can’t have that animal as a companion.)
+A druid of 4th level or higher may select from [[rangoric-srd/class-options/animal-companions/Animal Companions#Alternative Animal Companions|alternative lists of animals]]. Should she select an animal companion from one of these alternative lists, the creature gains abilities as if the character’s druid level were lower than it actually is. Subtract the value indicated in the appropriate list header from the character’s druid level and compare the result with the druid level entry on the table to determine the animal companion’s powers. (If this adjustment would reduce the druid’s effective level to 0 or lower, she can’t have that animal as a companion.)
 
 Instead of a base creature from these lists, a druid can choose one of the [[rangoric-srd/class-options/animal-companions/Animal Companions|animal companions]] that have stat blocks of their own, which come with their own advancement. A druid who would rather not have a traditional animal companion can choose a [[rangoric-srd/class-options/animal-companions/Animal Companions#Vermin Companions|vermin companion]] instead. ^druid-stat-block-companions
 
@@ -189,51 +189,3 @@ _Improved Evasion (Ex)_: When subjected to an attack against its Reflex Defense 
 _Animal Skills_: An animal companion can have ranks in any of the following skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]]\* (Dex), [[rangoric-srd/skills/Athletics|Athletics]]\* (Str), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Perception|Perception]]\* (Wis), [[rangoric-srd/skills/Stealth|Stealth]]\* (Dex), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis). All of the skills marked with an (\*) are class skills for animal companions. An animal companion with an Intelligence of 3 or higher can put ranks into any skill. ^animal-companion-skills
 
 _Animal Feats_: An animal companion can select from the following feats: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], Armor Proficiency ([[rangoric-srd/feats/Armor Proficiency (Light)|light]], [[rangoric-srd/feats/Armor Proficiency (Medium)|medium]], and [[rangoric-srd/feats/Armor Proficiency (Heavy)|heavy]]), [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Natural Armor|Improved Natural Armor]], [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]], [[rangoric-srd/feats/Improved Overrun|Improved Overrun]], [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Run|Run]], [[rangoric-srd/feats/Skill Focus|Skill Focus]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], and [[rangoric-srd/feats/Weapon Focus|Weapon Focus]]. A companion that would have taken a feat for a bonus on a skill takes [[rangoric-srd/feats/Skill Focus|Skill Focus]] in that skill instead. An animal companion with an Intelligence of 3 or higher can select any feat it is physically capable of using. The GM might expand this list. ^animal-companion-feats
-
-##### Alternative Animal Companions
-
-A druid of sufficiently high level can select her animal companion from one of the following lists, applying the indicated adjustment to the druid’s level (in parentheses) for purposes of determining the companion’s characteristics and special abilities.
-
-**4th Level or Higher (Level –3)**
-
-| Ape (animal)           | Dire weasel                 |
-| ---------------------- | --------------------------- |
-| Bear, black (animal)   | Leopard (animal)            |
-| Bison (animal)         | Lizard, monitor (animal)    |
-| Boar (animal)          | Shark, Large (1) (animal)   |
-| Cheetah (animal)       | Snake, constrictor (animal) |
-| Crocodile (animal) (1) | Snake, Large viper (animal) |
-| Dire badger            | Wolverine (animal)          |
-| Dire bat               |                             |
-
-**7th Level or Higher (Level –6)**
-
-| Bear, brown (animal)      | Dire wolf                   |
-| ------------------------- | --------------------------- |
-| Dire wolverine            | Elasmosaurus (1) (dinosaur) |
-| Crocodile, giant (animal) | Lion (animal)               |
-| Deinonychus (dinosaur)    | Rhinoceros (animal)         |
-| Dire ape                  | Snake, Huge viper (animal)  |
-| Dire boar                 | Tiger (animal)              |
-
-**10th Level or Higher (Level –9)**
-
-| Bear, polar (animal)  | Shark, Huge (1) (animal)          |
-| --------------------- | --------------------------------- |
-| Dire lion             | Snake, giant constrictor (animal) |
-| Megaraptor (dinosaur) | Whale, orca (1) (animal)          |
-
-**13th Level or Higher (Level –12)**
-
-| Dire bear         | Octopus, giant (1) (animal) |
-| ----------------- | --------------------------- |
-| Elephant (animal) |                             |
-
-**16th Level or Higher (Level –15)**
-
-| Dire shark (1)            | Triceratops (dinosaur)   |
-| ------------------------- | ------------------------ |
-| Dire tiger                | Tyrannosaurus (dinosaur) |
-| Squid, giant (1) (animal) |                          |
-
-1 _Available only in an aquatic environment._
