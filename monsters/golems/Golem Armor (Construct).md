@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/golems/Golem|Golem]]"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "12d10 (66 hp)"
+hit-dice: "12d10+20 (86 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 90 ft. (good), swim 60 ft."
 armor-class: "31 (+5 Dex, +16 natural), touch 15, flat-footed 26"
@@ -36,7 +36,7 @@ tags: [rangoric, rangoric/monster]
 # Golem Armor (Construct)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 12d10 (66 hp)
+- **Hit Dice**: 12d10+20 (86 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (good), swim 60 ft.
 - **Armor Class**: 31 (+5 Dex, +16 natural), touch 15, flat-footed 26

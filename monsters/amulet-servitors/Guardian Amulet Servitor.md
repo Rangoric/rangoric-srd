@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/amulet-servitors/Amulet Servitor|Amulet Servitor]]"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "6d10 (33 hp)"
+hit-dice: "6d10+20 (53 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+1 Dex, +6 natural), touch 11, flat-footed 16"
@@ -35,7 +35,7 @@ tags: [rangoric, rangoric/monster]
 # Guardian Amulet Servitor
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 6d10 (33 hp)
+- **Hit Dice**: 6d10+20 (53 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+1 Dex, +6 natural), touch 11, flat-footed 16

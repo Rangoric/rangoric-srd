@@ -11,8 +11,8 @@ armor-class: "29 (+8 armor, +1 Dex, +11 natural, –1 size), touch 10, flat-foot
 base-attack: "+17"
 cmb: "+28"
 cmd: "41"
-attack: "+1 katana* +27 melee (2d6+16/18–20) or slam +26 melee (1d10+10) or fiery missile +19 ranged touch (4d6 fire plus burn)"
-full-attack: "+1 katana* +27/+22/+17/+12 melee (2d6+16/18–20); or 2 slams +26 melee (1d10+10); or fiery missile +19 ranged touch (4d6 fire plus burn)"
+attack: "+1 katana* +27 melee (2d8+16/19–20) or slam +26 melee (1d10+10) or fiery missile +19 ranged touch (4d6 fire plus burn)"
+full-attack: "+1 katana* +27/+22/+17/+12 melee (2d8+16/19–20); or 2 slams +26 melee (1d10+10); or fiery missile +19 ranged touch (4d6 fire plus burn)"
 space-reach: "10 ft./10 ft."
 special-attacks: "Burn (2d6, +16 vs Reflex), smoke form, spell-like abilities"
 special-qualities: "Darkvision 60 ft., low-light vision, regeneration 5 (acid or cold), change shape (Medium or Large humanoid; alter self or giant form I), immunity to fire, spell resistance 26, vulnerability to cold"
@@ -41,8 +41,8 @@ tags: [rangoric, rangoric/monster]
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good); 30 ft., fly 40 ft. (good) in armor
 - **Armor Class**: 29 (+8 armor, +1 Dex, +11 natural, –1 size), touch 10, flat-footed 28
 - **Base Attack**: +17; **CMB**: +28; **CMD**: 41
-- **Attack**: +1 katana\* +27 melee (2d6+16/18–20) or slam +26 melee (1d10+10) or fiery missile +19 ranged touch (4d6 fire plus [[rangoric-srd/monsters/abilities/Burn|burn]])
-- **Full Attack**: +1 katana\* +27/+22/+17/+12 melee (2d6+16/18–20); or 2 slams +26 melee (1d10+10); or fiery missile +19 ranged touch (4d6 fire plus [[rangoric-srd/monsters/abilities/Burn|burn]])
+- **Attack**: +1 katana\* +27 melee (2d8+16/19–20) or slam +26 melee (1d10+10) or fiery missile +19 ranged touch (4d6 fire plus [[rangoric-srd/monsters/abilities/Burn|burn]])
+- **Full Attack**: +1 katana\* +27/+22/+17/+12 melee (2d8+16/19–20); or 2 slams +26 melee (1d10+10); or fiery missile +19 ranged touch (4d6 fire plus [[rangoric-srd/monsters/abilities/Burn|burn]])
 - **Space/Reach**: 10 ft./10 ft.
 - **Special Attacks**: [[rangoric-srd/monsters/abilities/Burn|Burn]] (2d6, +16 vs Reflex), [[rangoric-srd/monsters/abilities/Smoke Form|smoke form]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid or cold), [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (Medium or Large humanoid; alter self or giant form I), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 26, vulnerability to cold

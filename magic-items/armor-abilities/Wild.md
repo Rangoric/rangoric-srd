@@ -5,7 +5,7 @@ item-type: "Armor Special Ability"
 aura: "Moderate transmutation"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, baleful polymorph"
-price: "+3 bonus"
+price: "+1 bonus"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
@@ -15,4 +15,4 @@ tags: [rangoric, rangoric/magic-item]
 
 The wearer of a suit of armor or a shield with this ability preserves his armor bonus (and any enhancement bonus) while in a wild shape. Armor and shields with this ability usually appear to be made covered in leaf patterns. While the wearer is in a wild shape, the armor cannot be seen.
 
-Moderate transmutation; CL 9th; Craft Magic Arms and Armor, baleful polymorph; Price +3 bonus.
+Moderate transmutation; CL 9th; Craft Magic Arms and Armor, baleful polymorph; Price +1 bonus.
