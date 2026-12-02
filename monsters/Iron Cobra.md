@@ -71,10 +71,12 @@ Iron is the most common material for these creations, but some crafters prefer m
 
 ### Combat
 
-An iron cobra's body is built from 100 pounds of magically treated materials (typically iron). Creating the body requires a DC 15 [[rangoric-srd/skills/Background|Background]] (armorsmithing), Background (blacksmithing), Background (carpentry) (for darkwood cobras only), or Background (weaponsmithing) check.
-
-CL 7th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Animate Objects|animate object]]_, _[[rangoric-srd/spells/Discern Location|discern location]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_; Price 4,000 gp (iron), 5,000 gp (darkwood), 8,000 gp (cold iron), 10,000 gp (mithral), or 20,000 gp (adamantine); Cost 2,000 gp (iron), 2,500 gp (darkwood), 4,000 gp (cold iron), 5,000 gp (mithral), or 10,000 gp (adamantine).
-
 **Find Target (Su)**: Once per day, an iron cobra's creator can order it to find and kill a specific creature within 1 mile, which it does as if guided by _[[rangoric-srd/spells/Discern Location|discern location]]_. The creator must have seen or be holding an item from the specified creature for this order to function.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: An iron cobra's bite injects poison from a hidden reservoir within its body. Because it is a construct, the cobra does not naturally produce this poison, and its creator must refill this reservoir manually. The reservoir holds enough poison for 3 successful bite attacks, after which the creature merely deals bite damage. Refilling the reservoir takes 5 rounds and provokes attacks of opportunity. The creator can fill the reservoir with any injury poison (typically black adder venom), though acid, alchemical substances, and even stranger liquids have been used. [[rangoric-srd/rules/afflictions/Black Adder Venom|Black Adder Venom]]: Bite—injury; _attack_ +1 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage; _cure_ 1 miss.
+
+### Construction
+
+An iron cobra's body is built from 100 pounds of magically treated materials (typically iron).
+
+CL 7th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Animate Objects|animate object]]_, _[[rangoric-srd/spells/Discern Location|discern location]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_; Skill [[rangoric-srd/skills/Background|Background]] (armorsmithing), Background (blacksmithing), Background (carpentry) (darkwood cobras only), or Background (weaponsmithing) DC 15; Price 4,000 gp (iron), 5,000 gp (darkwood), 8,000 gp (cold iron), 10,000 gp (mithral), or 20,000 gp (adamantine); Cost 2,000 gp (iron), 2,500 gp (darkwood), 4,000 gp (cold iron), 5,000 gp (mithral), or 10,000 gp (adamantine).

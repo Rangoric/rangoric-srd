@@ -65,10 +65,6 @@ Ice golems cannot speak, and move with the sound of cracking and popping ice. An
 
 ### Combat
 
-An ice golem's body must be constructed from a single block of ice weighing at least 1,000 pounds. The ice is treated with magical powders and unguents worth at least 500 gp. Creating the body requires a DC 17 [[rangoric-srd/skills/Background|Background]] (sculpting) check.
-
-CL 12th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Chill Touch|chill touch]]_, _[[rangoric-srd/spells/Cone of Cold|cone of cold]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_, _[[rangoric-srd/spells/Ice Storm|ice storm]]_, _[[rangoric-srd/spells/Resist Energy|resist energy]]_ (cold), caster must be at least 12th level; Price 18,500 gp; Cost 9,500 gp.
-
 **Cold (Ex)**: An ice golem's body generates intense cold, dealing 1d6 points of damage with its touch. Creatures attacking an ice golem with unarmed strikes or natural weapons take this same cold damage each time one of their attacks hits.
 
 **Icy Destruction (Ex)**: When reduced to 0 hit points, an ice golem shatters in an explosion of jagged shards of ice. All creatures within a 10-foot burst take 3d6 points of slashing damage and 2d6 points of cold damage; it attacks at +3 vs Reflex, and a miss halves the damage. The attack bonus is Constitution-based.
@@ -77,3 +73,9 @@ CL 12th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd
 
 - A magical attack that deals electricity damage slows an ice golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 2d6 rounds, with no attack against a defense.
 - A magical attack that deals cold damage breaks any _[[rangoric-srd/spells/Slow|slow]]_ effect on the golem and heals 1 point of damage for every 3 points of damage the attack would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points. Cold effects hit an ice golem's defenses automatically.
+
+### Construction
+
+An ice golem's body must be constructed from a single block of ice weighing at least 1,000 pounds. The ice is treated with magical powders and unguents worth at least 500 gp.
+
+CL 12th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Chill Touch|chill touch]]_, _[[rangoric-srd/spells/Cone of Cold|cone of cold]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_, _[[rangoric-srd/spells/Ice Storm|ice storm]]_, _[[rangoric-srd/spells/Resist Energy|resist energy]]_ (cold), caster must be at least 12th level; Skill [[rangoric-srd/skills/Background|Background]] (sculpting) DC 17; Price 18,500 gp; Cost 9,500 gp.
