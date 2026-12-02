@@ -14,7 +14,7 @@ _A rune of [[rangoric-srd/rules/rune-magic/Rune Magic|rune magic]], for the [[ra
 
 The rune of water, Laguz is popular amongst sailors and alchemists. Those attuned to it change behavior quickly, going from calm to raging in mere seconds. This behavior makes others uncomfortable around rune casters known to favor Laguz.
 
-**Special Power**: Rune casters attuned to Laguz may rebuke or command water elementals as an [[rangoric-srd/combat/Combat Special Attacks#Evil Clerics and Undead|evil cleric]] of the same level rebukes or commands undead, using the [[rangoric-srd/combat/Combat Special Attacks#Turning Other Creatures|turning]] rules. This ability may be used a number of times per day equal to 3 plus the rune caster’s Constitution bonus.
+**Special Power**: Rune casters attuned to Laguz may command water elementals as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead, with an effective cleric level equal to the rune caster’s level. This ability may be used a number of times per day equal to 3 plus the rune caster’s Constitution bonus.
 
 **Spells Available** (by level; see [[rangoric-srd/rules/rune-magic/Rune Magic#The Runes|the runes]]):
 

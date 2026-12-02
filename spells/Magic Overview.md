@@ -68,7 +68,7 @@ Once you know which creatures (or objects or areas) are affected, and whether th
 
 Many special spell effects are handled according to the school of the spells in question Certain other special spell features are found across spell schools.
 
-**Attacks**: Some spell descriptions refer to attacking. All offensive combat actions, even those that don’t damage opponents are considered attacks. Attempts to turn or rebuke undead count as attacks. All spells that attack a defense, that deal damage, or that otherwise harm or hamper subjects are attacks. Spells that summon monsters or other allies are not attacks because the spells themselves don’t harm anyone.
+**Attacks**: Some spell descriptions refer to attacking. All offensive combat actions, even those that don’t damage opponents are considered attacks. Attempts to turn or command undead count as attacks. All spells that attack a defense, that deal damage, or that otherwise harm or hamper subjects are attacks. Spells that summon monsters or other allies are not attacks because the spells themselves don’t harm anyone.
 
 **Bonus Types**: Usually, a bonus has a type that indicates how the spell grants the bonus. The important aspect of bonus types is that two bonuses of the same type don’t generally stack. With the exception of dodge bonuses, most circumstance bonuses, and racial bonuses, only the better bonus works (see Combining Magical Effects, below). The same principle applies to penalties—a character taking two or more penalties of the same type applies only the worst one.
 

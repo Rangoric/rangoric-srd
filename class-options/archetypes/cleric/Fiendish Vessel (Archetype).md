@@ -8,7 +8,6 @@ replaces:
   - "alignment"
   - "domains (1st)"
   - "channel energy (1st)"
-  - "turn or rebuke undead (1st)"
 status: draft
 pi-review: 2026-11-17
 tags: [rangoric, rangoric/class-option]

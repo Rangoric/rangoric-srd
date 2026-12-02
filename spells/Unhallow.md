@@ -41,7 +41,7 @@ Unhallow makes a particular site, building, or structure an unholy site. This ha
 
 First, the site or structure is guarded by a magic circle against good effect.
 
-Second, all turning checks made to [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turn undead]] take a –4 penalty, and turning checks to rebuke undead gain a +4 profane bonus. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.)
+Second, channel energy used to [[rangoric-srd/feats/Turn Undead|turn undead]] takes a –4 penalty on its attack, and channel energy used to command undead gains a +4 profane bonus on its attack. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.)
 
 Finally, you may choose to fix a single spell effect to the unhallowed site. The spell effect lasts for one year and functions throughout the entire site, regardless of its normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures that share your faith or alignment, or creatures that adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting unhallow again.
 

@@ -26,7 +26,7 @@ Most epic feats are general, meaning that no special rules govern them as a grou
 
 ###### Divine Feats
 
-The feats in this category share a few characteristics. First, they all have as a prerequisite the ability to turn (or, in most cases, rebuke) undead. Thus, they are open to clerics, paladins of 4th level or higher, and any prestige class that has that ability. (An ability to turn other creatures does not qualify a character to select one of these feats.) Second, the force that powers a divine feat is the ability to channel positive or negative energy to turn or rebuke undead. Each use of a divine feat costs the character one turn/rebuke attempt from his or her number of attempts each day. If a character doesn’t have any turn/rebuke attempts left, he or she can’t use the feat. Since turning or rebuking is a standard action, activating any of these feats is also a standard action.
+The feats in this category share a few characteristics. First, they all have as a prerequisite [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]. Thus, they are open to clerics, paladins of 4th level or higher, and any prestige class that has that ability. (An ability to turn other creatures does not qualify a character to select one of these feats.) Second, the force that powers a divine feat is the ability to channel positive or negative energy. Each use of a divine feat costs the character one use of channel energy from his or her uses each day. If a character doesn’t have any uses of channel energy left, he or she can’t use the feat. Since channeling energy is a standard action, activating any of these feats is also a standard action.
 
 ###### Wild Feats
 

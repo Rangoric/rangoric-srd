@@ -48,18 +48,18 @@ The jewel mage’s class skills (and the key ability for each skill) are [[rango
 
 **Table: The Jewel Mage** ^table-the-jewel-mage
 
-| Level | Special                                         | Spells per Day             |
-| ----- | ----------------------------------------------- | -------------------------- |
-| 1st   | Create attunement jewel, rebuke earth creatures | +1 level of existing class |
-| 2nd   | —                                               | +1 level of existing class |
-| 3rd   | Create greater attunement jewel                 | +1 level of existing class |
-| 4th   | —                                               | +1 level of existing class |
-| 5th   | Create encoded jewel                            | +1 level of existing class |
-| 6th   | —                                               | +1 level of existing class |
-| 7th   | Create binding jewel                            | +1 level of existing class |
-| 8th   | —                                               | +1 level of existing class |
-| 9th   | —                                               | +1 level of existing class |
-| 10th  | Soul gem                                        | +1 level of existing class |
+| Level | Special                                          | Spells per Day             |
+| ----- | ------------------------------------------------ | -------------------------- |
+| 1st   | Create attunement jewel, command earth creatures | +1 level of existing class |
+| 2nd   | —                                                | +1 level of existing class |
+| 3rd   | Create greater attunement jewel                  | +1 level of existing class |
+| 4th   | —                                                | +1 level of existing class |
+| 5th   | Create encoded jewel                             | +1 level of existing class |
+| 6th   | —                                                | +1 level of existing class |
+| 7th   | Create binding jewel                             | +1 level of existing class |
+| 8th   | —                                                | +1 level of existing class |
+| 9th   | —                                                | +1 level of existing class |
+| 10th  | Soul gem                                         | +1 level of existing class |
 
 ###### Class Features
 
@@ -69,7 +69,7 @@ All of the following are class features of the jewel mage prestige class.
 
 **Spells per Day**: A jewel mage continues to study spellcasting, even as she begins to explore the arts of jewel magic. When a jewel mage advances in level, she gains new spells as if she had advanced a level in any spellcasting class she belonged to before she became a jewel mage. She does not gain any other class benefits that a member of that class would have gained. ^jewel-mage-spells-per-day
 
-**Rebuke Earth Creatures**: At 1st level, a jewel mage can rebuke or command earth creatures as an [[rangoric-srd/combat/Combat Special Attacks#Evil Clerics and Undead|evil cleric]] of her jewel mage level rebukes or commands undead, using the [[rangoric-srd/combat/Combat Special Attacks#Turning Other Creatures|turning]] rules. She may use this ability a total number of times per day equal to 2 + her Charisma modifier; these are its own uses, not uses of channel energy. ^jewel-mage-rebuke-earth-creatures
+**Command Earth Creatures**: At 1st level, a jewel mage can command earth creatures as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead, with an effective cleric level equal to her jewel mage level. She may use this ability a total number of times per day equal to 2 + her Charisma modifier; these are its own uses, not uses of channel energy. ^jewel-mage-command-earth-creatures
 
 ###### Jewel Mage Techniques
 

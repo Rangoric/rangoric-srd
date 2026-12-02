@@ -23,7 +23,6 @@ Mage-gold is the better of the two known mage-metals, and only alchemists can ma
 
 - Spell effects emitted by a mage-gold item gain the Enlarge Spell and Spell Penetration bonuses whether the caster has the feat or not; if the feat is already present, the bonus increases by another 50% (i.e. half again as much range or +3 to caster level check vs. spell resistance).
 - During enchantment of either weapons or armor, there is a cumulative 25% chance per +1 bonus added that the bonus will be +1 higher than anticipated without additional XP or gp costs incurred (i.e. a +4 weapon enchantment will automatically become a +5). This benefit only appears the first time the metal is enchanted, not any other time.
-- If used as part of a ritual for turning or rebuking undead, mage-gold holy symbols allow the clerics or paladins to add +4 to their turning damage totals.
 - Lastly, weapons sheathed or wholly forged from mage-gold inflict an additional 4 points of damage to outsiders (those from another plane).
 
 Like every mage-metal, it follows the [[rangoric-srd/equipment/Special Materials#^mage-metals|mage-metal rules]]: what it adds to an item’s cost, how much of an item must be made of it, and how it turns up in treasure.

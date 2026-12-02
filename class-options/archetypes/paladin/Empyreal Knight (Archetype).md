@@ -8,7 +8,6 @@ replaces:
   - "lay on hands (2nd)"
   - "mercy (3rd–18th)"
   - "channel positive energy (4th)"
-  - "turn undead (4th)"
   - "special mount (5th)"
   - "holy champion (20th)"
 status: draft

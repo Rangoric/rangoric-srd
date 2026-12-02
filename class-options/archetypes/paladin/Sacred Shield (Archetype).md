@@ -6,7 +6,6 @@ class: ["Paladin"]
 replaces:
   - "smite evil (1st)"
   - "channel positive energy (4th)"
-  - "turn undead (4th)"
   - "divine bond (5th)"
   - "aura of justice (11th)"
   - "holy champion (20th)"

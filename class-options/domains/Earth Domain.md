@@ -22,7 +22,7 @@ You have mastery over earth, metal, and stone, can fire darts of acid, and comma
 
 **Acid Resistance (Ex)**: At 6th level, you gain resist acid 10. This resistance increases to 20 at 12th level. At 20th level, you gain immunity to acid.
 
-**Granted Power**: Turn or destroy air creatures as a good cleric turns undead. Rebuke, command, or bolster earth creatures as an evil cleric rebukes undead. Use these abilities a total number of times per day equal to 3 + your Charisma modifier. This granted power is a supernatural ability.
+**Granted Power**: Turn air creatures as the [[rangoric-srd/feats/Turn Undead|Turn Undead]] feat turns undead. Command earth creatures as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead. Use these abilities a total number of times per day equal to 3 + your Charisma modifier. This granted power is a supernatural ability.
 
 ## Domain Spells
 

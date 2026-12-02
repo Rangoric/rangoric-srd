@@ -99,8 +99,6 @@ Skill Points at Each Additional Level: 2 + Int modifier
 
 Spells: The cleric’s caster level is equal to his or her class level. The cleric’s number of spells per day does not increase after 20th level
 
-Turn or Rebuke Undead: Use the cleric’s class level to determine the most powerful undead affected by a turn or rebuke check and the turning damage, just as normal.
-
 Bonus Feats: The epic cleric gains a bonus feat (selected from the list of epic cleric bonus feats) every three levels after 20th.
 
 Epic Cleric Bonus Feat List: Armor Skin, Automatic Quicken Spell, Automatic Silent Spell, Automatic Still Spell, Bonus Domain, Enhance Spell, Epic Spell Focus, Epic Spell Penetration, Epic Spellcasting, Ignore Material Components, Improved Alignment-Based Casting, Improved Combat Casting, Improved Heighten Spell, Improved Metamagic, Improved Spell Capacity, Intensify Spell, Multispell, Negative Energy Burst, Permanent Emanation, Planar Turning, Positive Energy Aura, Spectral Strike, Spell Stowaway, Spell Opportunity, Spontaneous Domain Access, Spontaneous Spell, Tenacious Magic, Undead Mastery, Zone of Animation.
@@ -231,8 +229,6 @@ Skill Points at Each Additional Level: 2 + Int modifier
 Lay on Hands (Su): Each day a paladin can cure a total number of hit points equal to his or her Charisma bonus (if any) times his or her class level, as normal
 
 Smite Evil (Su): The epic paladin adds his or her class level to damage with any smite evil attack, as normal. He or she can smite one additional time per day for every five levels higher than 20th.
-
-Turn Undead: The paladin turns undead as a cleric of two levels lower, as normal.
 
 Spells: The paladin’s caster level is equal to one-half his or her class level, as normal.  The paladin’s number of spells per day does not increase after 20th level.
 

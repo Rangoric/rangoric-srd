@@ -11,7 +11,6 @@ replaces:
   - "aura of courage (3rd, by oath)"
   - "mercy (3rd, by oath)"
   - "channel positive energy (4th, by oath)"
-  - "turn undead (4th, by oath)"
   - "divine bond (5th, by oath)"
   - "special mount (5th, by oath)"
   - "aura of resolve (8th, by oath)"

@@ -69,7 +69,7 @@ Always Maximize Roll: Greater deities (rank 16-20) automatically get the best re
 
 Defenses: A deity’s outsider Hit Dice and character level determine its base save bonuses, from which its defenses are built. A deity gets its divine rank as a divine bonus on all defenses.
 
-Checks: A deity gets its divine rank as a divine bonus on all skill checks, ability checks, caster level checks, and turning checks. Lesser deities (rank 6-10) may take 10 on any check, provided they need to make a check at all. Intermediate and greater deities (rank 11-20) always get a result of 20 on any check, provided they need to make a check at all.
+Checks: A deity gets its divine rank as a divine bonus on all skill checks, ability checks, caster level checks, and the attacks of channel energy used to turn or command undead. Lesser deities (rank 6-10) may take 10 on any check, provided they need to make a check at all. Intermediate and greater deities (rank 11-20) always get a result of 20 on any check, provided they need to make a check at all.
 
 Immunities: Deities have the following immunities. Individual deities may have more immunities. Unless otherwise indicated, these immunities do not apply if the attacker is a deity of equal or higher rank.
 
@@ -81,7 +81,7 @@ Mind-Affecting Effects: A deity is immune to mind-affecting effects (charms, com
 
 Energy Immunity: Deities of rank 1 or higher are immune to electricity, cold, and acid, even if the attacker is a deity of higher divine rank. Some deities have additional energy immunities.  
 Deities of rank 1 or higher are immune to [[rangoric-srd/rules/Afflictions#Disease|disease]] and [[rangoric-srd/rules/Afflictions#Poison|poison]], [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunning]], sleep, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]], and death effects, and disintegration.  
-Deities of rank 6 or higher are immune to effects that imprison or banish them. Such effects include [[rangoric-srd/spells/Banishment|banishment]], [[rangoric-srd/spells/Binding|binding]], [[rangoric-srd/spells/Dimensional Anchor|dimensional anchor]], [[rangoric-srd/spells/Dismissal|dismissal]], [[rangoric-srd/spells/Imprisonment|imprisonment]], [[rangoric-srd/spells/Repulsion|repulsion]], [[rangoric-srd/spells/Soul Bind|soul bind]], [[rangoric-srd/spells/Temporal Stasis|temporal stasis]], [[rangoric-srd/spells/Trap the Soul|trap the soul]], and [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turning and rebuking]].
+Deities of rank 6 or higher are immune to effects that imprison or banish them. Such effects include [[rangoric-srd/spells/Banishment|banishment]], [[rangoric-srd/spells/Binding|binding]], [[rangoric-srd/spells/Dimensional Anchor|dimensional anchor]], [[rangoric-srd/spells/Dismissal|dismissal]], [[rangoric-srd/spells/Imprisonment|imprisonment]], [[rangoric-srd/spells/Repulsion|repulsion]], [[rangoric-srd/spells/Soul Bind|soul bind]], [[rangoric-srd/spells/Temporal Stasis|temporal stasis]], [[rangoric-srd/spells/Trap the Soul|trap the soul]], and [[rangoric-srd/combat/Combat Special Attacks#^channel-energy|turning and commanding]].
 
 Damage Reduction: A deity has [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] as shown below
 

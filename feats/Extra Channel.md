@@ -1,7 +1,7 @@
 ---
 srd-type: "feat"
 section: "Feats"
-prerequisites: "Channel energy class feature, or another ability to turn or rebuke creatures."
+prerequisites: "Channel energy class feature, or another ability to turn or command creatures."
 status: draft
 pi-review: 2026-11-06
 tags: [rangoric, rangoric/feat]
@@ -11,9 +11,9 @@ tags: [rangoric, rangoric/feat]
 
 You can channel divine energy more often.
 
-**Prerequisites**: [[rangoric-srd/combat/Combat Special Attacks#^channel-energy|Channel energy]] class feature, or another ability to turn or rebuke creatures.
+**Prerequisites**: [[rangoric-srd/combat/Combat Special Attacks#^channel-energy|Channel energy]] class feature, or another ability to turn or command creatures.
 
-**Benefit**: You can channel energy four more times per day. If you have an ability to turn or rebuke creatures that has uses of its own (such as the [[rangoric-srd/class-options/domains/Plant Domain|Plant domain]]’s), it also gains four uses per day.
+**Benefit**: You can channel energy four more times per day. If you have an ability to turn or command creatures that has uses of its own (such as the [[rangoric-srd/class-options/domains/Plant Domain|Plant domain]]’s), it also gains four uses per day.
 
 **Normal**: The class that grants channel energy says how many times per day you can use it.
 

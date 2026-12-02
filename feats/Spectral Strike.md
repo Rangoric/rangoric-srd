@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/feat, epic]
 
 # Spectral Strike
 
-Prerequisites: Wis 19, ability to turn or rebuke undead.
+Prerequisites: Wis 19, [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]] class feature.
 
 Benefit: The character’s attacks deal damage normally against incorporeal creatures.
 

@@ -13,9 +13,9 @@ You can command the undead.
 
 **Prerequisites**: [[rangoric-srd/feats/Shadesight|Shadesight]], Cha 15.
 
-**Benefit**: You may rebuke or command undead as an [[rangoric-srd/combat/Combat Special Attacks#Evil Clerics and Undead|evil cleric]] of half your total character level, using the [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turning]] rules; each use of this feat is one turning attempt. You must speak, and the undead must hear you.
+**Benefit**: You may command undead as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat does, with an effective cleric level of half your total character level. You must speak, and the undead must hear you.
 
-This ability does not stack with any other turning or rebuking abilities you receive from other classes (such as uses of [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]).
+This ability does not stack with any other turning or commanding abilities you receive from other classes (such as uses of [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]).
 
 You also gain a +2 profane bonus on verbal [[rangoric-srd/skills/Intimidation|Intimidation]] checks due to the power of your voice.
 

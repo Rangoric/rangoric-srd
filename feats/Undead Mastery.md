@@ -8,6 +8,6 @@ tags: [rangoric, rangoric/feat, epic, divine]
 
 # Undead Mastery
 
-Prerequisites: Cha 21, ability to rebuke or command undead.
+Prerequisites: Cha 21, [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat.
 
 Benefit: The character may command up to ten times his or her level in HD of undead.
