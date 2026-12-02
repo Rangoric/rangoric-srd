@@ -355,7 +355,7 @@ There are many ways to get lost in the wilderness. Following an obvious road, tr
 | Underground, map     | 10            | Maze-like caverns   | 20            |
 | Poor visibility      | 12            |                     |               |
 
-A character with at least 2 ranks in [[rangoric-srd/skills/Society|Society]], [[rangoric-srd/skills/Nature|Nature]], or [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] pertaining to the area being traveled through gains a +2 bonus on this check.
+A character with at least 2 ranks in [[rangoric-srd/skills/Society|Society]] or [[rangoric-srd/skills/Nature|Nature]] pertaining to the area being traveled through gains a +2 bonus on this check. Underground, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] takes the place of Society.
 
 Check once per hour (or portion of an hour) spent in local or overland movement to see if travelers have become lost. In the case of a party moving together, only the character leading the way makes the check.
 
