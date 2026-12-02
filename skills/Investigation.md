@@ -15,19 +15,17 @@ Investigation is finding things, working out what they mean, and digging through
 
 **Check**: You generally must be within 10 feet of the object or surface to be searched. The table below gives DCs for typical tasks involving the Investigation skill.
 
-| Task                                                | Investigation DC                        |
-| --------------------------------------------------- | --------------------------------------- |
-| Ransack a chest full of junk to find a certain item | 10                                      |
-| Notice a typical secret door or a simple trap       | 20                                      |
-| Find a difficult nonmagical trap (rogue only) (1)   | 21 or higher                            |
-| Find a magic trap (rogue only) (1)                  | 25 + level of spell used to create trap |
-| Notice a well-hidden secret door                    | 30                                      |
-| Find a footprint                                    | Varies (2)                              |
-| Sense magic                                         | 60                                      |
+| Task                                                | Investigation DC                         |
+| --------------------------------------------------- | ---------------------------------------- |
+| Ransack a chest full of junk to find a certain item | 10                                       |
+| Notice a typical secret door                        | 20                                       |
+| Find a nonmagical trap                              | The trap's Investigation DC (20 typical) |
+| Find a magic trap (trapfinding only)                | 25 + level of spell used to create trap  |
+| Notice a well-hidden secret door                    | 30                                       |
+| Find a footprint                                    | Varies (1)                               |
+| Sense magic                                         | 60                                       |
 
-1 _Dwarves can also find traps built into or out of stone; see the dwarf’s [[rangoric-srd/races/Dwarf#^dwarf-stonecunning|stonecunning]]._
-
-2 _A successful Investigation check can find a footprint or similar sign of a creature’s passage,  
+1 _A successful Investigation check can find a footprint or similar sign of a creature’s passage,  
 but it won’t let you find or follow a trail. See the [[rangoric-srd/feats/Track|Track]] feat for the appropriate DC._
 
 **Action**: It takes a full-round action to search a 5-foot-by-5-foot area or a volume of goods 5 feet on a side.
@@ -38,9 +36,7 @@ The spells explosive runes, fire trap, glyph of warding, symbol, and teleportati
 
 Active abjuration spells within 10 feet of each other for 24 hours or more create barely visible energy fluctuations. These fluctuations give you a +4 bonus on Investigation checks to locate such abjuration spells.
 
-**Restriction**: Anyone can use Investigation to find simple traps, but finding harder ones takes [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]]. (Exception: The spell find traps temporarily enables a cleric to use the Investigation skill as if he were a rogue.)
-
-A dwarf, even one without trapfinding, can use the Investigation skill to find difficult traps built into or out of stone; see the dwarf’s [[rangoric-srd/races/Dwarf#^dwarf-stonecunning|stonecunning]].
+**Restriction**: Anyone can use Investigation to find mechanical traps, but finding magic traps takes [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]]. (Exception: The spell find traps temporarily enables a cleric to use the Investigation skill as if he were a rogue.) Passive [[rangoric-srd/skills/Perception|Perception]] can notice that an area holds a trap before anyone searches; see [[rangoric-srd/rules/Traps|Traps]].
 
 ## Advanced Uses
 

@@ -76,7 +76,7 @@ Any creature that is immune to critical hits (such as an [[rangoric-srd/rules/Sp
 
 **Finesse Training (Ex)**: At 1st level, a rogue gains [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]] as a bonus feat. In addition, starting at 3rd level, she can select any one type of weapon that can be used with Weapon Finesse (such as rapiers or daggers). Once this choice is made, it cannot be changed. Whenever she makes a successful melee attack with the selected weapon, she adds her Dexterity modifier instead of her Strength modifier to the damage roll. If any effect would prevent the rogue from adding her Strength modifier to the damage roll, she does not add her Dexterity modifier. The rogue can select a second weapon at 11th level and a third at 19th level. ^rogue-finesse-training
 
-**Trapfinding**: Characters with trapfinding, such as rogues, can use the Investigation skill to locate traps when the task has a Difficulty Class higher than 20. Finding a nonmagical trap has a DC of at least 20, or higher if it is well hidden. Finding a magic trap has a DC of 25 + the level of the spell used to create it. ^rogue-trapfinding
+**Trapfinding**: Characters with trapfinding, such as rogues, can use the Investigation skill to locate magic traps. Finding a magic trap has a DC of 25 + the level of the spell used to create it. ^rogue-trapfinding
 
 Characters with trapfinding can use the Engineering skill to disarm magic traps. A magic trap generally has a DC of 25 + the level of the spell used to create it.
 
