@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Chaos Totem, Greater
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 While raging, the barbarian gains DR/lawful equal to 1/2 her barbarian level. Her weapons and natural weapons are considered chaotic for the purpose of overcoming damage reduction. A barbarian must have the [[rangoric-srd/class-options/rage-powers/Chaos Totem (Rage Power)|chaos totem]] rage power to select this rage power.
 

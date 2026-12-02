@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Spirit Steed
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 While raging and mounted, the barbarian’s mount gains DR/magic equal to 1/2 the barbarian’s level. The mount’s natural weapons count as magical for the purpose of overcoming damage reduction.
 

@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Infernal Blood
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 While raging, the barbarian gains fire resistance 5, as well as a +2 bonus on defenses against poison.
 

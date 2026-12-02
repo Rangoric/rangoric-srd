@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Elemental Blood
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 While raging, the barbarian gains energy resistance 10 against the energy type chosen when she took lesser elemental blood.
 
