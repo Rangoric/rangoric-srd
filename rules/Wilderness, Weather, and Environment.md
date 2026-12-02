@@ -688,6 +688,8 @@ Land-based creatures can have considerable difficulty when fighting in water. Wa
 
 The surface of a body of water blocks line of effect for any fire spell. If the caster has made a Mysticism check to make the fire spell usable underwater, the surface still blocks the spell’s line of effect.
 
+A creature that cannot breathe water must make a [[rangoric-srd/rules/Concentration (Check)|concentration check]] (DC 15 + spell level) to cast a spell underwater (this is in addition to the Mysticism check to successfully cast a fire spell underwater). Creatures that can breathe water are unaffected and can cast spells normally.
+
 **Table: COMBAT ADJUSTMENTS UNDERWATER**
 
 | Condition                  | ————— Attack/Damage —————: Slashing or Bludgeoning | ————— Attack/Damage —————: Tail | Movement            | Off Balance? (4) |
@@ -1070,11 +1072,13 @@ A creature blinded by darkness can make a [[rangoric-srd/skills/Perception|Perce
 
 ##### Falling
 
-**Falling Damage**: The basic rule is simple: 1d6 points of damage per 10 feet fallen, to a maximum of 20d6.
+**Falling Damage**: The basic rule is simple: 1d6 points of damage per 10 feet fallen, to a maximum of 20d6. Creatures that take lethal damage from a fall land in a [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] position.
 
 If a character deliberately jumps instead of merely slipping or falling, the damage is the same but the first 1d6 is nonlethal damage. A DC 15 [[rangoric-srd/skills/Athletics|Athletics]] check or DC 15 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check allows the character to avoid any damage from the first 10 feet fallen and converts any damage from the second 10 feet to nonlethal damage. Thus, a character who slips from a ledge 30 feet up takes 3d6 damage. If the same character deliberately jumped, he takes 1d6 points of nonlethal damage and 2d6 points of lethal damage. And if the character leaps down with a successful Athletics or Acrobatics check, he takes only 1d6 points of nonlethal damage and 1d6 points of lethal damage from the plunge.
 
 Falls onto yielding surfaces (soft ground, mud) also convert the first 1d6 of damage to nonlethal damage. This reduction is cumulative with reduced damage due to deliberate jumps and the Athletics skill.
+
+A character cannot cast a spell while falling, unless the fall is greater than 500 feet or the spell is an immediate or free action, such as _[[rangoric-srd/spells/Feather Fall|feather fall]]_. Casting a spell while falling requires a [[rangoric-srd/rules/Concentration (Check)|concentration check]] with a DC equal to 20 + the spell’s level. Casting _[[rangoric-srd/spells/Teleport|teleport]]_ or a similar spell while falling does not end your momentum; it just changes your location, meaning that you still take falling damage, even if you arrive atop a solid surface.
 
 **Falling into Water**: Falls into water are handled somewhat differently. If the water is at least 10 feet deep, the first 20 feet of falling do no damage. The next 20 feet do nonlethal damage (1d3 per 10-foot increment). Beyond that, falling damage is lethal damage (1d6 per additional 10-foot increment).
 

@@ -345,7 +345,7 @@ _Vulnerability to Certain Attacks_: Certain attacks are especially successful ag
 
 _Damaged Objects_: A damaged object remains fully functional until the item’s hit points are reduced to 0, at which point it is destroyed.
 
-Damaged (but not destroyed) objects can be repaired with the [[rangoric-srd/skills/Background#Making Things|Craft]] skill.
+Damaged (but not destroyed) objects can be repaired with the [[rangoric-srd/skills/Background#Making Things|Craft]] skill and a number of spells.
 
 **Defenses**: Nonmagical, unattended items have no defenses. Spells hit them automatically, so they are always affected. An item attended by a character (being grasped, touched, or worn) uses the character’s defenses.
 
