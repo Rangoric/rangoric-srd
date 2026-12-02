@@ -3,9 +3,11 @@ name: Check notes
 # Frontmatter loads as strict YAML and as the website reads it, links into the SRD have a target, and notes meet
 # the written note rules (the README's "Note rules" and each folder's Note Rules note; see check_notes.py).
 # On a pull request, link problems fail only in the notes it changes (the rest show as warnings), and the notes it
-# changes must be formatted by Prettier (.prettierrc).
+# changes must be formatted by Prettier (.prettierrc). A pull request's body carries no claude.ai project or session
+# link (this repository is public; .claude/CLAUDE.md), checked again when the body is edited.
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
   push:
     branches: [main]
   workflow_dispatch:
@@ -17,6 +19,15 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      - name: No project or session links in the pull request's body
+        if: ${{ github.event_name == 'pull_request' }}
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if printf '%s' "$BODY" | grep -Eo 'claude\.ai/code/(project|session)[^ )]*'; then
+            echo "::error::The pull request's body links a claude.ai project or session; this repository is public. Remove the link."
+            exit 1
+          fi
       - uses: actions/checkout@v6
         with:
           fetch-depth: 0
