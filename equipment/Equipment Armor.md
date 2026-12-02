@@ -92,6 +92,7 @@ Each armor, shield and extra has its own note in the `armor` folder, linked from
 | [[rangoric-srd/equipment/armor/Studded Leather\|Studded leather]]                              | 25 gp     | +3                 | +5                | –1                  | 15%                         | 30 ft.         | 20 ft.         | 20 lb.     |
 | [[rangoric-srd/equipment/armor/Studded Web\|Studded web]]                                      | 200 gp    | +3                 | +7                | –1                  | 10%                         | 30 ft.         | 20 ft.         | 10 lb.     |
 | [[rangoric-srd/equipment/armor/Bone Exoskeleton\|Bone exoskeleton]]                            | 1,300 gp  | +3                 | +6                | –2                  | 15%                         | 30 ft.         | 20 ft.         | 15 lb.     |
+| [[rangoric-srd/equipment/armor/Elven Chain\|Elven chain]]                                      | 4,150 gp  | +3                 | +4                | –2                  | 20%                         | 30 ft.         | 20 ft.         | 20 lb.     |
 | [[rangoric-srd/equipment/armor/Lamellar, Leather\|Lamellar, leather]]                          | 60 gp     | +4                 | +3                | –2                  | 20%                         | 30 ft.         | 20 ft.         | 25 lb.     |
 | [[rangoric-srd/equipment/armor/Chain Shirt\|Chain shirt]]                                      | 100 gp    | +4                 | +4                | –2                  | 20%                         | 30 ft.         | 20 ft.         | 25 lb.     |
 | [[rangoric-srd/equipment/armor/Plated Leather\|Plated leather]]                                | 200 gp    | +4                 | +5                | –1                  | 15%                         | 30 ft.         | 20 ft.         | 25 lb.     |
@@ -155,6 +156,7 @@ Each armor, shield and extra has its own note in the `armor` folder, linked from
 | [[rangoric-srd/equipment/armor/O-Yoroi\|O-Yoroi]]                                              | 1,700 gp  | +8                 | +2                | –6                  | 35%                         | 20 ft. (2)     | 15 ft. (2)     | 45 lb.     |
 | [[rangoric-srd/equipment/armor/Stoneplate\|Stoneplate]]                                        | 1,800 gp  | +9                 | +1                | –6                  | 35%                         | 15 ft. (2)     | 10 ft. (2)     | 75 lb.     |
 | [[rangoric-srd/equipment/armor/Armor of the Beetle\|Armor of the beetle]]                      | 2,000 gp  | +9                 | 0                 | –8                  | 45%                         | 20 ft. (2)     | 15 ft. (2)     | 60 lb.     |
+| [[rangoric-srd/equipment/armor/Dwarven Plate\|Dwarven plate]]                                  | 2,500 gp  | +10                | +2                | –6                  | 35%                         | 20 ft. (2)     | 15 ft. (2)     | 55 lb.     |
 | [[rangoric-srd/equipment/armor/Double Plate\|Double plate]]                                    | 3,500 gp  | +12                | 0                 | –8                  | 50%                         | 15 ft. (2)     | 10 ft. (2)     | 100 lb.    |
 | Shields                                                                                        |           |                    |                   |                     |                             |                |                |            |
 | [[rangoric-srd/equipment/armor/Light Wooden Shield\|Shield, light wooden]]                     | 3 gp      | +1                 | —                 | –1                  | 5%                          | —              | —              | 5 lb.      |
@@ -281,6 +283,8 @@ Any special benefits or accessories to the types of armor found on Table: Armor 
 ![[rangoric-srd/equipment/armor/Reversible Bardic Doublet]]
 
 ![[rangoric-srd/equipment/armor/Shadow Doublet]]
+
+![[rangoric-srd/equipment/armor/Dwarven Plate]]
 
 ![[rangoric-srd/equipment/armor/Elven Leafweave]]
 

@@ -12,22 +12,22 @@ What the notes in `equipment/armor` look like. Expands on [[rangoric-srd/equipme
 
 ## armor
 
-| Key                | Required | Values                                        |
-| ------------------ | -------- | --------------------------------------------- |
-| `srd-type`         | yes      | `armor`                                       |
-| `section`          | yes      | `Equipment`                                   |
-| `table-name`       | yes      | `text`                                        |
-| `category`         | yes      | `light`, `medium`, `heavy`, `extra`, `shield` |
-| `cost-gp`          | yes      | `number`                                      |
-| `weight-lb`        | yes      | `number`                                      |
-| `check-penalty`    | no       |                                               |
-| `spell-failure`    | no       | `number`                                      |
-| `armor-bonus`      | no       | `number`                                      |
-| `max-dex`          | no       | `number`                                      |
-| `speed-30`         | no       | `number`                                      |
-| `speed-20`         | no       | `number`                                      |
-| `dr-armor-bonus`   | no       | `number`                                      |
-| `damage-reduction` | no       | `1/–`, `2/–`, `3/–`, `none`, `4/–`, `6/–`     |
+| Key                | Required | Values                                           |
+| ------------------ | -------- | ------------------------------------------------ |
+| `srd-type`         | yes      | `armor`                                          |
+| `section`          | yes      | `Equipment`                                      |
+| `table-name`       | yes      | `text`                                           |
+| `category`         | yes      | `light`, `medium`, `heavy`, `extra`, `shield`    |
+| `cost-gp`          | yes      | `number`                                         |
+| `weight-lb`        | yes      | `number`                                         |
+| `check-penalty`    | no       |                                                  |
+| `spell-failure`    | no       | `number`                                         |
+| `armor-bonus`      | no       | `number`                                         |
+| `max-dex`          | no       | `number`                                         |
+| `speed-30`         | no       | `number`                                         |
+| `speed-20`         | no       | `number`                                         |
+| `dr-armor-bonus`   | no       | `number`                                         |
+| `damage-reduction` | no       | `1/–`, `2/–`, `3/–`, `none`, `4/–`, `5/–`, `6/–` |
 
 Headings, in order:
 

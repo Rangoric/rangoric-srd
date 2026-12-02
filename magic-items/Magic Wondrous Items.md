@@ -76,7 +76,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 50  | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Rust\|Bag of tricks, rust]]                                                 | 3,000 gp     |
 | 51  | [[rangoric-srd/magic-items/wondrous-items/Bead of Force\|Bead of force]]                                                             | 3,000 gp     |
 | 52  | [[rangoric-srd/magic-items/wondrous-items/Chime of Opening\|Chime of opening]]                                                       | 3,000 gp     |
-| 53  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Speed\|Horseshoes of speed]]                                                 | 3,000 gp     |
+| 53  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Speed\|Horseshoes of speed (+10)]]                                           | 6,000 gp     |
 | 54  | [[rangoric-srd/magic-items/wondrous-items/Rope of Climbing\|Rope of climbing]]                                                       | 3,000 gp     |
 | 55  | [[rangoric-srd/magic-items/wondrous-items/Dust of Disappearance\|Dust of disappearance]]                                             | 3,500 gp     |
 | 56  | [[rangoric-srd/magic-items/wondrous-items/Lens of Detection\|Lens of detection]]                                                     | 3,500 gp     |
@@ -108,7 +108,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 82  | [[rangoric-srd/magic-items/wondrous-items/Eversmoking Bottle\|Eversmoking bottle]]                                                   | 5,400 gp     |
 | 83  | [[rangoric-srd/magic-items/wondrous-items/Sustaining Spoon\|Sustaining spoon]]                                                       | 5,400 gp     |
 | 84  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs IV\|Necklace of fireballs type IV]]                                  | 5,400 gp     |
-| 85  | [[rangoric-srd/magic-items/wondrous-items/Boots of Striding and Springing\|Boots of striding and springing]]                         | 5,500 gp     |
+| 85  | [[rangoric-srd/magic-items/wondrous-items/Boots of Striding and Springing\|Boots of striding and springing (+10)]]                   | 6,000 gp     |
 | 86  | [[rangoric-srd/magic-items/wondrous-items/Wind Fan\|Wind fan]]                                                                       | 5,500 gp     |
 | 87  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs V\|Necklace of fireballs type V]]                                    | 5,850 gp     |
 | 88  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +1\|Amulet of mighty fists +1]]                                     | 6,000 gp     |

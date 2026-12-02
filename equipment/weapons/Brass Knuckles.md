@@ -4,19 +4,22 @@ section: "Equipment"
 table-name: "Brass knuckles"
 proficiency: "simple"
 category: "unarmed"
-cost-gp: 0.5
-damage-small: "1d3"
-damage-medium: "1d4"
+cost-gp: 1
+damage-small: "1d2"
+damage-medium: "1d3"
 critical: "x2"
 weight-lb: 1
 damage-type: "Bludgeoning"
+special: ["monk"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/close]
+tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/monk]
 ---
 
 # Brass Knuckles
 
-_Simple unarmed attack._ Cost 5 sp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 1 lb.; Type Bludgeoning. ^stats
+_Simple unarmed attack (monk)._ Cost 1 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Weight 1 lb.; Type Bludgeoning. ^stats
 
-Crude but effective weapons of the street, brass knuckles increase the damage inflicted by unarmed strikes, allowing a medium-sized character to deal 1d4 points of nonlethal damage in combat and a small-sized character to deal 1d3 points. The Weapon Finesse feat allows users to apply their Dexterity modifiers instead of Strength modifiers to attack rolls with brass knuckles. Available in three sizes: slender for elves and halflings; medium for humans; and extra-thick for half-orcs.
+Crude but effective weapons of the street, brass knuckles are designed to fit comfortably around the knuckles, narrowing the contact area and therefore magnifying the amount of force delivered by a punch. They allow you to deal lethal damage with unarmed attacks. You may hold, but not wield, a weapon or other object in a hand wearing brass knuckles. You may cast a spell with a somatic component while wearing brass knuckles if you make a [[rangoric-srd/rules/Concentration (Check)|concentration check]] (DC 10 + the level of the spell you’re casting). Monks are proficient with brass knuckles and can use their monk unarmed damage when fighting with them. The Weapon Finesse feat allows users to apply their Dexterity modifiers instead of Strength modifiers to attack rolls with brass knuckles. Available in three sizes: slender for elves and halflings; medium for humans; and extra-thick for half-orcs.
+
+Brass knuckles are a special [[rangoric-srd/classes/Monk|monk]] weapon.

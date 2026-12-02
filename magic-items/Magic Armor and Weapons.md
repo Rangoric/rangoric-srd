@@ -439,10 +439,10 @@ The following specific suits of armor usually are preconstructed with exactly th
 | ------ | ------ | ------ | ------------------------------------------------------------------------------------------- | ------------ |
 | 01–50  | 01–25  | —      | [[rangoric-srd/magic-items/armor/Mithral Shirt\|Mithral shirt]]                             | 1,100 gp     |
 | 51–80  | 26–45  | —      | [[rangoric-srd/magic-items/armor/Dragonhide Plate\|Dragonhide plate]]                       | 3,300 gp     |
-| 81–100 | 46–57  | —      | [[rangoric-srd/magic-items/armor/Elven Chain\|Elven chain]]                                 | 4,150 gp     |
+| 81–100 | 46–57  | —      | [[rangoric-srd/magic-items/armor/Mithral Chainmail\|Mithral chainmail]]                     | 4,150 gp     |
 | —      | 58–67  | —      | [[rangoric-srd/magic-items/armor/Rhino Hide\|Rhino hide]]                                   | 5,165 gp     |
 | —      | 68–82  | 01–10  | [[rangoric-srd/magic-items/armor/Adamantine Breastplate\|Adamantine breastplate]]           | 10,200 gp    |
-| —      | 83–97  | 11–20  | [[rangoric-srd/magic-items/armor/Dwarven Plate\|Dwarven plate]]                             | 16,500 gp    |
+| —      | 83–97  | 11–20  | [[rangoric-srd/magic-items/armor/Adamantine Full Plate\|Adamantine full plate]]             | 16,500 gp    |
 | —      | 98–100 | 21–32  | [[rangoric-srd/magic-items/armor/Banded Mail of Luck\|Banded mail of luck]]                 | 18,900 gp    |
 | —      | —      | 33–50  | [[rangoric-srd/magic-items/armor/Celestial Armor\|Celestial armor]]                         | 22,400 gp    |
 | —      | —      | 51–60  | [[rangoric-srd/magic-items/armor/Plate Armor of the Deep\|Plate armor of the deep]]         | 24,650 gp    |
@@ -468,7 +468,7 @@ Every specific armor and shield, by price:
 | [[rangoric-srd/magic-items/armor/Mistmail\|Mistmail]]                                                               | 2,250 gp                                                                  | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Otyugh Hide\|Otyugh Hide]]                                                         | 2,565 gp                                                                  | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Dragonhide Plate\|Dragonhide Plate]]                                               | 3,300 gp                                                                  | Specific Armor      |
-| [[rangoric-srd/magic-items/armor/Elven Chain\|Elven Chain]]                                                         | 4,150 gp                                                                  | Specific Armor      |
+| [[rangoric-srd/magic-items/armor/Mithral Chainmail\|Mithral Chainmail]]                                             | 4,150 gp                                                                  | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Doublet of Distinction\|Doublet of Distinction]]                                   | 4,170 gp                                                                  | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Burglar’s Buckler\|Burglar’s Buckler]]                                             | 4,655 gp                                                                  | Specific Shield     |
 | [[rangoric-srd/magic-items/armor/Rhino Hide\|Rhino Hide]]                                                           | 5,165 gp                                                                  | Specific Armor      |
@@ -503,7 +503,7 @@ Every specific armor and shield, by price:
 | [[rangoric-srd/magic-items/armor/Battlement Shield\|Battlement Shield]]                                             | 16,180 gp                                                                 | Specific Shield     |
 | [[rangoric-srd/magic-items/armor/Emperor’s Scale\|Emperor’s Scale]]                                                 | 16,200 gp                                                                 | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Aegis of the Stalwart Defender\|Aegis of the Stalwart Defender]]                   | 16,250 gp                                                                 | Specific Shield     |
-| [[rangoric-srd/magic-items/armor/Dwarven Plate\|Dwarven Plate]]                                                     | 16,500 gp                                                                 | Specific Armor      |
+| [[rangoric-srd/magic-items/armor/Adamantine Full Plate\|Adamantine Full Plate]]                                     | 16,500 gp                                                                 | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Hero’s Hauberk\|Hero’s Hauberk]]                                                   | 16,600 gp                                                                 | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Winged Shield\|Winged Shield]]                                                     | 17,257 gp                                                                 | Specific Shield     |
 | [[rangoric-srd/magic-items/armor/Financier’s Mail\|Financier’s Mail]]                                               | 17,650 gp                                                                 | Specific Armor      |

@@ -98,7 +98,7 @@ If that’s not to your liking, you can rule that a character’s armor bonus ov
 
 ### Armor as Damage Reduction, Second Version
 
-A second version of [[#Armor as Damage Reduction|armor as damage reduction]]. It gives the standard armors the same armor bonus and damage reduction as Table: Armor and Damage Reduction above, adds values for more armors, and changes how magic armor, critical hits and some weapon qualities work. It gives [[rangoric-srd/magic-items/armor/Elven Chain|elven chain]] an armor bonus of +3 and DR 2/–. ^armor-as-dr-arms-and-armor
+A second version of [[#Armor as Damage Reduction|armor as damage reduction]]. It gives the standard armors the same armor bonus and damage reduction as Table: Armor and Damage Reduction above, adds values for more armors, and changes how magic armor, critical hits and some weapon qualities work. ^armor-as-dr-arms-and-armor
 
 Encasing one’s body in armor is an important protective measure for an adventurer to embrace. Vorpal, sharpness, and crushing weapons can cause grievous injury with a single swing. The rules presented below serve to augment this protection, providing more incentive to wear armor. Wearing armor gives you both Damage Reduction and Armor Class, as on Table: Second Version Armor and Damage Reduction, below.
 
@@ -175,6 +175,7 @@ The standard armors aren’t repeated here; they have the values on Table: Armor
 | [[rangoric-srd/equipment/armor/Double Leather\|Double leather]]                        | +2              | 1/–              |
 | [[rangoric-srd/equipment/armor/Studded Web\|Studded web]]                              | +2              | 1/–              |
 | [[rangoric-srd/equipment/armor/Bone Exoskeleton\|Bone exoskeleton]]                    | +2              | 1/–              |
+| [[rangoric-srd/equipment/armor/Elven Chain\|Elven chain]]                              | +3              | 2/–              |
 | [[rangoric-srd/equipment/armor/Plated Leather\|Plated leather]]                        | +2              | 2/–              |
 | [[rangoric-srd/equipment/armor/Sap Hide\|Sap hide]]                                    | +2              | 2/–              |
 | [[rangoric-srd/equipment/armor/Silver Spiderweave\|Spiderweave, silver]]               | +2              | 2/–              |
@@ -212,6 +213,7 @@ The standard armors aren’t repeated here; they have the values on Table: Armor
 | [[rangoric-srd/equipment/armor/Blue Bone Mail\|Blue bone mail]]                        | +4              | 3/–              |
 | [[rangoric-srd/equipment/armor/Lancer's Half-Plate\|Lancer's half-plate]]              | +4              | 3/–              |
 | [[rangoric-srd/equipment/armor/Armor of the Beetle\|Armor of the beetle]]              | +5              | 4/–              |
+| [[rangoric-srd/equipment/armor/Dwarven Plate\|Dwarven plate]]                          | +5              | 5/–              |
 | [[rangoric-srd/equipment/armor/Double Plate\|Double plate]]                            | +6              | 6/–              |
 
 1 _Add any enhancement bonus to this value._

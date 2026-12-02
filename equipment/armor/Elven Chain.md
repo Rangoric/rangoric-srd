@@ -1,0 +1,23 @@
+---
+srd-type: "armor"
+section: "Equipment"
+table-name: "Elven chain"
+category: "light"
+cost-gp: 4150
+armor-bonus: 3
+max-dex: 4
+check-penalty: -2
+spell-failure: 20
+speed-30: 30
+speed-20: 20
+weight-lb: 20
+dr-armor-bonus: 3
+damage-reduction: "2/–"
+status: draft
+pi-review: 2026-12-01
+tags: [rangoric, rangoric/armor]
+---
+
+# Elven Chain
+
+_Light armor._ Cost 4,150 gp; Armor Bonus +3; Maximum Dex Bonus +4; Armor Check Penalty –2; Arcane Spell Failure 20%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 20 lb. ^stats
