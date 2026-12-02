@@ -538,9 +538,9 @@ _Multiple Independent Traps_: If two or more traps act independently (that is, n
 | _Attack Bonus (Melee or Ranged Attack Trap)_                   |         |                          |             |
 | +0 or lower                                                    |         | –2                       |             |
 | +1 to +5                                                       |         | –1                       |             |
-| +6 to +14                                                      |         | —                        |             |
-| +15 to +19                                                     |         | +1                       |             |
-| +20 to +24                                                     |         | +2                       |             |
+| +6 to +10                                                      |         | —                        |             |
+| +11 to +15                                                     |         | +1                       |             |
+| +16 to +20                                                     |         | +2                       |             |
 | _Damage/Effect_                                                |         |                          |             |
 | Average damage                                                 |         | +1/7 points\*            |             |
 | _Miscellaneous Features_                                       |         |                          |             |
