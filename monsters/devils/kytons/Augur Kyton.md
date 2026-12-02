@@ -21,7 +21,7 @@ abilities: "Str 8, Dex 17, Con 12, Int 13, Wis 12, Cha 7"
 skills: "Acrobatics +15, Deception +4, Escape Artist +9, Intimidation +4, Perception +7, Sense Motive +7, Sleight of Hand +9, Stealth +17"
 skill-ranks: "Acrobatics 5, Deception 3, Escape Artist 3, Intimidation 3, Perception 3, Sense Motive 3, Sleight of Hand 3, Stealth 3"
 feats: "Improved Initiative, Lightning Reflexes"
-environment: "Any (Plane of Shadow)"
+environment: "Any (Plane of Shadows)"
 organization: "Solitary, pair, pack (3–5), or squad (6–8)"
 challenge-rating: 2
 treasure: "Standard"
@@ -52,7 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +17
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
-- **Environment**: Any (Plane of Shadow)
+- **Environment**: Any (Plane of Shadows)
 - **Organization**: Solitary, pair, pack (3–5), or squad (6–8)
 - **Challenge Rating**: 2
 - **Treasure**: Standard
@@ -60,7 +60,7 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
-Gory sentinels with a lust for flesh and the myriad bodily fluids contained within, augurs number among the most common—as well as most despicable—kytons on the Plane of Shadow. Having given up their humanoid bodies in favor of the more stealthy and wretched guise of a singular large eye armored in bloodied metal plates, augurs act as spies and sycophants for more powerful kytons. Their miniscule size, sturdy exterior, and unnerving gazes make them ideally equipped for dangerous reconnaissance missions to the Material Plane, where the augurs are able to scout out potential raiding locations or spot vulnerable, lone travelers before their more powerful kyton brethren cross the planes to attack.
+Gory sentinels with a lust for flesh and the myriad bodily fluids contained within, augurs number among the most common—as well as most despicable—kytons on the Plane of Shadows. Having given up their humanoid bodies in favor of the more stealthy and wretched guise of a singular large eye armored in bloodied metal plates, augurs act as spies and sycophants for more powerful kytons. Their miniscule size, sturdy exterior, and unnerving gazes make them ideally equipped for dangerous reconnaissance missions to the Material Plane, where the augurs are able to scout out potential raiding locations or spot vulnerable, lone travelers before their more powerful kyton brethren cross the planes to attack.
 
 While their usefulness in tasks of stealth and guile makes augurs deadly companions, their insatiable lust for blood often proves their ultimate downfall. Augurs, like most kytons, find themselves in a heightened state of arousal when witness to the destruction of flesh, but the extent to which these muscular orbs find pleasure in blood is far more treacherous than their more disciplined peers. Many augurs cannot help but indulge themselves when exposed to gore—rolling within and dipping their blades into freshly spilled pools—an unfortunate trait which has led many careless augurs to their capture or doom.
 

@@ -21,7 +21,7 @@ abilities: "Str 10, Dex 15, Con 14, Int 19, Wis 18, Cha 19"
 skills: "Deception +14, Escape Artist +9, Intimidation +14, Medicine +14, Perception +17, Performance (oratory) +14, Persuasion +14, Sense Motive +14, Stealth +12, Theology +14"
 skill-ranks: "Deception 7, Escape Artist 4, Intimidation 7, Medicine 7, Perception 9, Performance (oratory) 7, Persuasion 7, Sense Motive 9, Stealth 7, Theology 7"
 feats: "Blind-Fight, Improved Initiative, Iron Will, Skill Focus (Perception)"
-environment: "Any (Plane of Shadow)"
+environment: "Any (Plane of Shadows)"
 organization: "Solitary, pair, or synod (5–9)"
 challenge-rating: 5
 treasure: "Standard"
@@ -52,7 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +14, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Medicine|Medicine]] +14, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Performance|Performance]] (oratory) +14, [[rangoric-srd/skills/Persuasion|Persuasion]] +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +12, [[rangoric-srd/skills/Theology|Theology]] +14
 - **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
-- **Environment**: Any (Plane of Shadow)
+- **Environment**: Any (Plane of Shadows)
 - **Organization**: Solitary, pair, or synod (5–9)
 - **Challenge Rating**: 5
 - **Treasure**: Standard
@@ -60,16 +60,16 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
-Ostiariuses mind the gate between the world of mortals and the delights of the Plane of Shadow. Their role is twofold: admitting their brethren onto the Material Plane and—more insidiously—convincing mortals to willingly journey with them to their shadowed homeland. They are the emissaries of their race, encouraging susceptible mortals to abandon their tired philosophies and embrace the possibilities of a realm of inscrutable darkness. Most proudly stand over 6 feet tall, though their weights range from exceedingly light to grossly heavy.
+Ostiariuses mind the gate between the world of mortals and the delights of the Plane of Shadows. Their role is twofold: admitting their brethren onto the Material Plane and—more insidiously—convincing mortals to willingly journey with them to their shadowed homeland. They are the emissaries of their race, encouraging susceptible mortals to abandon their tired philosophies and embrace the possibilities of a realm of inscrutable darkness. Most proudly stand over 6 feet tall, though their weights range from exceedingly light to grossly heavy.
 
 Ostiarius kytons speak Common and Infernal.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 7th; concentration +11): Constant—_[[rangoric-srd/spells/Shield|shield]]_; At will—_[[rangoric-srd/spells/Calm Emotions|calm emotions]]_ (+6 vs Will), _[[rangoric-srd/spells/Darkness|darkness]]_, _[[rangoric-srd/spells/Enthrall|enthrall]]_ (+6 vs Will), _[[rangoric-srd/spells/Major Image|major image]]_ (+7 vs Will); 3/day—_[[rangoric-srd/spells/Crushing Despair|crushing despair]]_ (+7 vs Will), _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_, _[[rangoric-srd/spells/Silence|silence]]_ (+6 vs Will); 1/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (+11 vs Will; to the Material Plane and the Plane of Shadow only, lawful evil creatures only), _[[rangoric-srd/spells/Shout|shout]]_ (+8).
+**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 7th; concentration +11): Constant—_[[rangoric-srd/spells/Shield|shield]]_; At will—_[[rangoric-srd/spells/Calm Emotions|calm emotions]]_ (+6 vs Will), _[[rangoric-srd/spells/Darkness|darkness]]_, _[[rangoric-srd/spells/Enthrall|enthrall]]_ (+6 vs Will), _[[rangoric-srd/spells/Major Image|major image]]_ (+7 vs Will); 3/day—_[[rangoric-srd/spells/Crushing Despair|crushing despair]]_ (+7 vs Will), _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_, _[[rangoric-srd/spells/Silence|silence]]_ (+6 vs Will); 1/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (+11 vs Will; to the Material Plane and the Plane of Shadows only, lawful evil creatures only), _[[rangoric-srd/spells/Shout|shout]]_ (+8).
 
 **[[rangoric-srd/monsters/abilities/Compel Courage|Compel Courage]] (Ex)**: An ostiarius can inspire courage as a 5th-level bard using bardic performance, granting a +2 morale bonus on defenses against charm and fear effects and a +2 competence bonus on attack and weapon damage rolls. This ability has a range of 50 feet and affects those creatures the ostiarius chooses who also willingly accept the benefits of the effect (with no attack against its defense). The ostiarius's performance compels creatures to perform at dangerous extremes. Any living non-outsider that benefits from this ability takes 1 point of bleed damage. A creature that accepts these benefits for multiple consecutive rounds gains additional points of bleed damage that stack with one another (to a maximum of 5). This is an audible, mind-affecting effect and can be countered by a bard's countersong class feature.
 
-**[[rangoric-srd/monsters/abilities/Shadow Traveler|Shadow Traveler]] (Ex)**: When an ostiarius uses plane shift to travel to the Plane of Shadow, it arrives at its intended destination with complete accuracy. When an ostiarius uses shadow walk, it moves at 100 miles per hour.
+**[[rangoric-srd/monsters/abilities/Shadow Traveler|Shadow Traveler]] (Ex)**: When an ostiarius uses plane shift to travel to the Plane of Shadows, it arrives at its intended destination with complete accuracy. When an ostiarius uses shadow walk, it moves at 100 miles per hour.
 
 **[[rangoric-srd/monsters/abilities/Unnerving Gaze (Ostiarius Kyton)|Unnerving Gaze]] (Ex)**: A creature that succumbs to an ostiarius's unnerving gaze becomes [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1d4 rounds. This is a mind-affecting fear effect. The attack bonus is Charisma-based.

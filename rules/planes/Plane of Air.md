@@ -14,9 +14,7 @@ The Plane of Air has the following traits (what each means is in [[rangoric-srd/
 
 - **Subjective Directional Gravity**: Inhabitants of the plane determine their own “down” direction. Objects not under the motive force of others do not move.
 - **Air-Dominant**
-- **Enhanced Magic**: Spells and spell-like abilities with the air descriptor or that use, manipulate, or create air (including those of the Air domain and the elemental \[air\] bloodline) are enhanced.
+- **Enhanced Magic**: Spells and spell-like abilities with the air descriptor or that use, manipulate, or create air (including those of the Air domain and the elemental \[air\] bloodline) are enhanced. They are both empowered and enlarged (as if the [[rangoric-srd/feats/Empower Spell|Empower Spell]] and [[rangoric-srd/feats/Enlarge Spell|Enlarge Spell]] metamagic feats had been used on them, but the spells don’t require higher-level slots).
 - **Impeded Magic**: Spells and spell-like abilities with the earth descriptor or that use or create earth (including those of the Earth domain, spell-like abilities of the elemental \[earth\] bloodline, and spells that summon earth elementals or outsiders with the earth subtype) are impeded.
-
-[[rangoric-srd/rules/Planes|Planes]] describes this plane too: see [[rangoric-srd/rules/Planes#Elemental Plane of Air|Elemental Plane of Air]].
 
 The planes of this cosmology are listed in [[rangoric-srd/rules/planes/Cosmology|Cosmology]].

@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/feat, racial]
 
 # Shadow Walker
 
-You can pierce the veil between the Shadow Plane and the Material Plane more often, and to greater effect.
+You can pierce the veil between the Plane of Shadows and the Material Plane more often, and to greater effect.
 
 **Prerequisites**: [[rangoric-srd/races/Fetchling|Fetchling]], _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ spell-like ability.
 

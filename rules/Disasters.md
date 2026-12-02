@@ -52,7 +52,7 @@ As the uprising gathers strength, the unquiet souls of bodies long since turned 
 
 The infusion of negative energy strengthens the undead within the area of the incursion, providing the benefits of a _[[rangoric-srd/spells/Desecrate|desecrate]]_ spell. Areas that were once consecrated are now treated as normal ground, and may well provide new sources of corpses for the undead armies, but hallowed ground remains inviolate.
 
-As the undead grow stronger, the growing flood of negative energy brings the [[rangoric-srd/rules/planes/Shadow Plane|Shadow Plane]] closer, leaving colors muted or gray except during the brightest hours of daylight. Even those undead most vulnerable to light can move about with impunity from late afternoon to mid-morning.
+As the undead grow stronger, the growing flood of negative energy brings the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]] closer, leaving colors muted or gray except during the brightest hours of daylight. Even those undead most vulnerable to light can move about with impunity from late afternoon to mid-morning.
 
 ### Necropolis
 

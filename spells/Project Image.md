@@ -38,7 +38,7 @@ _Illusion (Shadow)_
 - **Defense**: Will disbelief (if interacted with)
 - **Spell Resistance**: No
 
-You tap energy from the Plane of Shadow to create a quasi-real, illusory version of yourself. The projected image looks, sounds, and smells like you but is intangible. The projected image mimics your actions (including speech) unless you direct it to act differently (which is a move action).
+You tap energy from the Plane of Shadows to create a quasi-real, illusory version of yourself. The projected image looks, sounds, and smells like you but is intangible. The projected image mimics your actions (including speech) unless you direct it to act differently (which is a move action).
 
 You can see through its eyes and hear through its ears as if you were standing where it is, and during your turn you can switch from using its senses to using your own, or back again, as a free action. While you are using its senses, your body is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] and [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]].
 

@@ -13,4 +13,4 @@ tags: [rangoric, rangoric/racial-trait, racial-trait/feat-skill, racial-trait/st
 
 **Race**: [[rangoric-srd/races/Fetchling|Fetchling]]. **Replaces**: shadow blending.
 
-Rare fetchlings excel in the role of emissary between the [[rangoric-srd/rules/Planes#Plane of Shadow|Plane of Shadow]] and the Material Plane. Once per day, such a fetchling can roll twice when making a [[rangoric-srd/skills/Deception|Deception]] or [[rangoric-srd/skills/Persuasion|Persuasion]] check and take the better roll.
+Rare fetchlings excel in the role of emissary between the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]] and the Material Plane. Once per day, such a fetchling can roll twice when making a [[rangoric-srd/skills/Deception|Deception]] or [[rangoric-srd/skills/Persuasion|Persuasion]] check and take the better roll.

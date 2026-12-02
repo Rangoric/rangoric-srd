@@ -16,9 +16,7 @@ The Plane of Water has the following traits (what each means is in [[rangoric-sr
 
 - **Subjective Directional Gravity**: The gravity here works similarly to that of the Plane of Air, but sinking or rising on the Plane of Water is slower (and less dangerous) than on the Plane of Air.
 - **Water-Dominant**
-- **Enhanced Magic**: Spells and spell-like abilities with the water descriptor or that use or create water (including those of the Water domain or the elemental \[water\] bloodline) are enhanced.
+- **Enhanced Magic**: Spells and spell-like abilities with the water descriptor or that use or create water (including those of the Water domain or the elemental \[water\] bloodline) are enhanced. They are both extended and enlarged (as if the [[rangoric-srd/feats/Extend Spell|Extend Spell]] and [[rangoric-srd/feats/Enlarge Spell|Enlarge Spell]] metamagic feats had been used on them, but the spells don’t require higher-level slots). Spells and spell-like abilities that are already extended or enlarged are unaffected by this benefit.
 - **Impeded Magic**: Spells and spell-like abilities with the fire descriptor or that use or create fire (including spells of the Fire domain, spell-like abilities of the elemental \[fire\] bloodline, and spells that summon fire elementals or outsiders with the fire subtype) are impeded.
-
-[[rangoric-srd/rules/Planes|Planes]] describes this plane too: see [[rangoric-srd/rules/Planes#Elemental Plane of Water|Elemental Plane of Water]].
 
 The planes of this cosmology are listed in [[rangoric-srd/rules/planes/Cosmology|Cosmology]].

@@ -36,7 +36,7 @@ _Illusion (Shadow)_
 - **Defense**: Will disbelief (if interacted with); varies; see text
 - **Spell Resistance**: Yes; see text
 
-You use material from the Plane of Shadow to shape quasi-real illusions of one or more creatures, objects, or forces. Shadow conjuration can mimic any sorcerer or wizard conjuration (summoning) or conjuration (creation) spell of 3rd level or lower.
+You use material from the Plane of Shadows to shape quasi-real illusions of one or more creatures, objects, or forces. Shadow conjuration can mimic any sorcerer or wizard conjuration (summoning) or conjuration (creation) spell of 3rd level or lower.
 
 Shadow conjurations are actually one-fifth (20%) as strong as the real things, though creatures who believe the shadow conjurations to be real are affected by them at full strength.
 

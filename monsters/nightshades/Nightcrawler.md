@@ -21,7 +21,7 @@ abilities: "Str 41, Dex 10, Con —, Int 20, Wis 21, Cha 23"
 skills: "Arcana +33, Athletics +40, Intimidation +34, Mysticism +33, Perception +33, Sense Motive +33, Stealth +16 (+24 in darkness), Theology +33"
 skill-ranks: "Arcana 25, Athletics 22, Intimidation 25, Mysticism 25, Perception 25, Sense Motive 25, Stealth 25, Theology 25"
 feats: "Combat Expertise, Command Undead, Critical Focus, Greater Vital Strike, Improved Critical (bite), Improved Critical (sting), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Quicken Spell-Like Ability (cone of cold), Staggering Critical, Vital Strike"
-environment: "Any (Negative Energy Plane or Plane of Shadow)"
+environment: "Any (Negative Energy Plane or Plane of Shadows)"
 organization: "Solitary or pair"
 challenge-rating: 18
 treasure: "Standard"
@@ -52,7 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +33, [[rangoric-srd/skills/Athletics|Athletics]] +40, [[rangoric-srd/skills/Intimidation|Intimidation]] +34, [[rangoric-srd/skills/Mysticism|Mysticism]] +33, [[rangoric-srd/skills/Perception|Perception]] +33, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +33, [[rangoric-srd/skills/Stealth|Stealth]] +16 (+24 in darkness), [[rangoric-srd/skills/Theology|Theology]] +33
 - **Unassigned Flavor Skill Points**: 25
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (sting), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (cone of cold), [[rangoric-srd/feats/Staggering Critical|Staggering Critical]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
-- **Environment**: Any (Negative Energy Plane or Plane of Shadow)
+- **Environment**: Any (Negative Energy Plane or Plane of Shadows)
 - **Organization**: Solitary or pair
 - **Challenge Rating**: 18
 - **Treasure**: Standard

@@ -21,7 +21,7 @@ abilities: "Str 12, Dex 21, Con 17, Int 18, Wis 14, Cha 21"
 skills: "Acrobatics +21, Athletics +1 (+5 jumping), Deception +21, Escape Artist +27, Intimidation +18, Nature +20, Perception +18, Sense Motive +18, Sleight of Hand +21, Stealth +27, Theology +17"
 skill-ranks: "Acrobatics 13, Athletics 0, Deception 13, Escape Artist 17, Intimidation 10, Nature 13, Perception 13, Sense Motive 13, Sleight of Hand 13, Stealth 23, Theology 10"
 feats: "Agile Maneuvers, Combat Casting, Iron Will, Skill Focus (Escape Artist, Stealth), Vital Strike, Weapon Focus (longsword)"
-environment: "Any (Shadow Plane)"
+environment: "Any (Plane of Shadows)"
 organization: "Solitary, pair, cabal (3–12), or clan (10–30)"
 challenge-rating: 8
 treasure: "NPC gear (+1 longsword, other treasure)"
@@ -51,7 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +1 (+5 jumping), [[rangoric-srd/skills/Deception|Deception]] +21, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +27, [[rangoric-srd/skills/Intimidation|Intimidation]] +18, [[rangoric-srd/skills/Nature|Nature]] +20, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +21, [[rangoric-srd/skills/Stealth|Stealth]] +27, [[rangoric-srd/skills/Theology|Theology]] +17
 - **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Escape Artist, Stealth), [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword)
-- **Environment**: Any (Shadow Plane)
+- **Environment**: Any (Plane of Shadows)
 - **Organization**: Solitary, pair, cabal (3–12), or clan (10–30)
 - **Challenge Rating**: 8
 - **Treasure**: NPC gear (+1 longsword, other treasure)
@@ -59,7 +59,7 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
-The ancestors of the svartalfars were exiled from their primordial home for grave crimes that no fey will speak of. Fleeing to the Shadow Plane, they formed assassin clans, and now they hire their services to any who pay them. Their payment must be in secrets, bits of occult science, and obscure information to add to their huge, dark libraries in underground warrens hidden away on the Shadow Plane. Svartalfars are extremely interested in knowledge about the realm of the fey. Many fear the svartalfars are searching for a way to finally take their revenge upon those who expelled them.
+The ancestors of the svartalfars were exiled from their primordial home for grave crimes that no fey will speak of. Fleeing to the Plane of Shadows, they formed assassin clans, and now they hire their services to any who pay them. Their payment must be in secrets, bits of occult science, and obscure information to add to their huge, dark libraries in underground warrens hidden away on the Plane of Shadows. Svartalfars are extremely interested in knowledge about the realm of the fey. Many fear the svartalfars are searching for a way to finally take their revenge upon those who expelled them.
 
 These cold, calculating killers are not swayed by whimsy or deeper passions. They pride themselves on their pitilessness and inability to be bribed or dissuaded from ending a target's life once they've been contracted to do so. Once an assassination is paid for, it's the duty of all the svartalfars of a clan or cabal to make sure it gets done. If a clan or cabal fails, another one will finish the job.
 

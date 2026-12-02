@@ -14,9 +14,9 @@ The Negative Energy Plane has the following traits (what each means is in [[rang
 
 - **Subjective Directional Gravity**
 - **Major Negative-Dominant**: Some areas within the plane have only the minor negative-dominant trait, and these islands tend to be inhabited.
-- **Enhanced Magic**: Spells and spell-like abilities that use negative energy are enhanced. Class abilities that use negative energy, such as channel negative energy, gain a +4 bonus to the ability’s attack bonus.
-- **Impeded Magic**: Spells and spell-like abilities that use positive energy (including cure spells) are impeded. Characters on this plane take a –10 penalty on Fortitude Defense against the daily attacks of negative levels bestowed by an energy drain attack.
+- **Enhanced Magic**: Spells and spell-like abilities that use negative energy are enhanced. They are maximized (as if the [[rangoric-srd/feats/Maximize Spell|Maximize Spell]] metamagic feat had been used on them, but the spells don’t require higher-level slots). Spells and spell-like abilities that are already maximized are unaffected by this benefit. Class abilities that use negative energy, such as channel negative energy, gain a +4 bonus to the ability’s attack bonus. (Alternate) Class abilities that use negative energy, such as commanding undead, gain a +10 bonus on their attack to determine Hit Dice affected.
+- **Impeded Magic**: Spells and spell-like abilities that use positive energy (including cure spells) are impeded. Characters on this plane take a –10 penalty on Fortitude Defense against the daily attacks of negative levels bestowed by an [[rangoric-srd/rules/Special Abilities and Conditions#^energy-drained|energy drain]] attack.
 
-[[rangoric-srd/rules/Planes|Planes]] describes this plane too: see [[rangoric-srd/rules/Planes#Negative Energy Plane|Negative Energy Plane]].
+**Random Encounters**: Because the Negative Energy Plane is virtually devoid of creatures, random encounters on the plane are exceedingly rare.
 
 The planes of this cosmology are listed in [[rangoric-srd/rules/planes/Cosmology|Cosmology]].

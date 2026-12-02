@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/monster]
 
 # Shadow-Summoned Creature
 
-Creatures with the shadow-summoned creature template dwell on the [[rangoric-srd/rules/Planes#Plane of Shadow|Plane of Shadow]], only rarely venturing onto other, brighter planes, and can be summoned by [[rangoric-srd/class-options/archetypes/summoner/Shadow Caller (Archetype)|shadow callers]]. This template is for summoned creatures; a creature native to the Plane of Shadow uses the [[rangoric-srd/monsters/Shadow Creature|shadow creature]] template instead.
+Creatures with the shadow-summoned creature template dwell on the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]], only rarely venturing onto other, brighter planes, and can be summoned by [[rangoric-srd/class-options/archetypes/summoner/Shadow Caller (Archetype)|shadow callers]]. This template is for summoned creatures; a creature native to the Plane of Shadows uses the [[rangoric-srd/monsters/Shadow Creature|shadow creature]] template instead.
 
 ### Creating a Shadow-Summoned Creature
 

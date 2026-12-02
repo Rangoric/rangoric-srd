@@ -21,7 +21,7 @@ abilities: "Str 15, Dex 17, Con 15, Int 2, Wis 12, Cha 10"
 skills: "Acrobatics +5, Perception +9, Stealth +7 (+11 in dim light)"
 skill-ranks: "Acrobatics 1, Perception 5, Stealth 5"
 feats: "Ability Focus (confusion), Flyby Attack, Hover"
-environment: "Any (Plane of Shadow)"
+environment: "Any (Plane of Shadows)"
 organization: "Solitary"
 challenge-rating: 4
 treasure: "None"
@@ -51,7 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +7 (+11 in dim light)
 - **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Ability Focus|Ability Focus]] (confusion), [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Hover|Hover]]
-- **Environment**: Any (Plane of Shadow)
+- **Environment**: Any (Plane of Shadows)
 - **Organization**: Solitary
 - **Challenge Rating**: 4
 - **Treasure**: None
@@ -59,7 +59,7 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
-Gloomwings are strange, moth-like natives of the Plane of Shadow. Despite their appearance, they are not vermin and possess a crude but serviceable intelligence. While gloomwings can be conjured via spells like _lesser planar ally_ or _lesser planar binding_ to serve as guardians or even mounts, occasionally a gloomwing will slip through a tear in the fabric of the planes and make the journey to the Material Plane on its own. A gloomwing loose on the Material Plane is active for 2 to 3 hours at dawn and again for 2 to 3 hours at dusk, preferring to spend the remaining hours of the day hiding in abandoned buildings, caves, or deep canyons or foliage where the shadows are thickest. During its periods of activity, it flies through the sky on the hunt for creatures to attack and implant its eggs in—the gloomwing does not need to eat, leaving this urge to propagate its species as its primary drive.
+Gloomwings are strange, moth-like natives of the Plane of Shadows. Despite their appearance, they are not vermin and possess a crude but serviceable intelligence. While gloomwings can be conjured via spells like _lesser planar ally_ or _lesser planar binding_ to serve as guardians or even mounts, occasionally a gloomwing will slip through a tear in the fabric of the planes and make the journey to the Material Plane on its own. A gloomwing loose on the Material Plane is active for 2 to 3 hours at dawn and again for 2 to 3 hours at dusk, preferring to spend the remaining hours of the day hiding in abandoned buildings, caves, or deep canyons or foliage where the shadows are thickest. During its periods of activity, it flies through the sky on the hunt for creatures to attack and implant its eggs in—the gloomwing does not need to eat, leaving this urge to propagate its species as its primary drive.
 
 For all the dangers a gloomwing presents, it is the creature's young that pose the gravest threat. These creatures are known as tenebrous worms, and despite being the larval form of the adult gloomwing, are much more dangerous creatures. The fact that a gloomwing can lay several eggs a day if presented with enough living hosts makes them dangerous not for what they can inflict themselves, but for what they can spawn.
 

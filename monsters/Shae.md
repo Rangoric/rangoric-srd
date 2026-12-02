@@ -21,7 +21,7 @@ abilities: "Str 16, Dex 22, Con 18, Int 21, Wis 13, Cha 17"
 skills: "Acrobatics +13, Arcana +9, Deception +10, Emulation +10, Imitation +10, Intimidation +7, Perception +8, Persuasion +10, Sense Motive +8, Stealth +13 (+23 in regions of low light or darkness), Theology +12"
 skill-ranks: "Acrobatics 4, Arcana 1, Deception 4, Emulation 4, Imitation 4, Intimidation 1, Perception 4, Persuasion 4, Sense Motive 4, Stealth 4, Theology 4"
 feats: "Combat Expertise, Iron Will"
-environment: "Any (Shadow Plane)"
+environment: "Any (Plane of Shadows)"
 organization: "Solitary, pair, or ascendance (3–12)"
 challenge-rating: 4
 treasure: "Standard (masterwork falchion, other treasure)"
@@ -51,7 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Arcana|Arcana]] +9, [[rangoric-srd/skills/Deception|Deception]] +10, [[rangoric-srd/skills/Emulation|Emulation]] +10, [[rangoric-srd/skills/Imitation|Imitation]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Persuasion|Persuasion]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +13 (+23 in regions of low light or darkness), [[rangoric-srd/skills/Theology|Theology]] +12
 - **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Iron Will|Iron Will]]
-- **Environment**: Any (Shadow Plane)
+- **Environment**: Any (Plane of Shadows)
 - **Organization**: Solitary, pair, or ascendance (3–12)
 - **Challenge Rating**: 4
 - **Treasure**: Standard (masterwork falchion, other treasure)
@@ -59,7 +59,7 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
-The mysterious people known as the shaes are natives of the Shadow Plane. In their own language, their name means “unbound” or “unfettered.” According to shae history, they were once humanoids who through tireless study and self-perfection managed to transcend the bonds of a definite form. Though they still bear roughly humanoid shapes, shaes' outlines are perpetually wispy and impossible for any non-shaes to focus directly on.
+The mysterious people known as the shaes are natives of the Plane of Shadows. In their own language, their name means “unbound” or “unfettered.” According to shae history, they were once humanoids who through tireless study and self-perfection managed to transcend the bonds of a definite form. Though they still bear roughly humanoid shapes, shaes' outlines are perpetually wispy and impossible for any non-shaes to focus directly on.
 
 Though shaes may engage in all the same pursuits and professions as other humanoids, their overwhelming racial pride often leads them to see all other humanoids—especially humans—as lesser beings. Ironically, this casual disdain sometimes leads individual shaes to gather harems of worshipful human consorts, and it is from these unions that fetchlings often issue. Humans involved in such relationships often hope to learn the secret of the shaes' power over shadows, and claim that only in sacred union with the creatures can one glimpse their true features.
 

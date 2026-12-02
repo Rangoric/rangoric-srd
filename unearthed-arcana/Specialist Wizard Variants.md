@@ -188,13 +188,13 @@ An illusionist using this variant permanently gives up the ability to obtain a f
 
 ###### Shadow Shaper
 
-An illusionist using this variant has a special bond with the [[rangoric-srd/rules/Planes|Plane of Shadow]], and gains several special abilities as he advances in level.
+An illusionist using this variant has a special bond with the [[rangoric-srd/rules/Planes|Plane of Shadows]], and gains several special abilities as he advances in level.
 
 At 1st level, [[rangoric-srd/skills/Stealth|Stealth]] is treated as a class skill for the illusionist.
 
 At 5th level, the illusionist may add his Intelligence modifier (in addition to his Dexterity modifier) to his [[rangoric-srd/skills/Stealth|Stealth]] skill checks.
 
-At 10th level the illusionist's illusions become infused with shadow stuff from the [[rangoric-srd/rules/Planes|Plane of shadow]], making them more realistic and more likely to fool the senses. The save DCs of the illusionist's illusion spells increase by +1. This benefit stacks with similar bonuses, such as from [[rangoric-srd/feats/Spell Focus|Spell Focus]].
+At 10th level the illusionist's illusions become infused with shadow stuff from the [[rangoric-srd/rules/Planes|Plane of Shadows]], making them more realistic and more likely to fool the senses. The save DCs of the illusionist's illusion spells increase by +1. This benefit stacks with similar bonuses, such as from [[rangoric-srd/feats/Spell Focus|Spell Focus]].
 
 At 15th level, the illusionist can hide in plain sight (as the [[rangoric-srd/classes/Ranger|ranger]] ability, except that the illusionist need not be in natural terrain).
 

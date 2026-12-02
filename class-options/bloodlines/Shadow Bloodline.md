@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Shadow Bloodline
 
-Spirits from the shadow plane dally at times in the world of light, and such as these lay with your ancestors once upon a time, imparting the mystery of shadow-stuff into your lineage. You are often sullen and withdrawn, preferring to skulk at the fringes of social circles and keep to yourself, cultivating an air of mystery and majesty that is all your own.
+Spirits from the Plane of Shadows dally at times in the world of light, and such as these lay with your ancestors once upon a time, imparting the mystery of shadow-stuff into your lineage. You are often sullen and withdrawn, preferring to skulk at the fringes of social circles and keep to yourself, cultivating an air of mystery and majesty that is all your own.
 
 **Class Skill**: [[rangoric-srd/skills/Stealth|Stealth]].
 

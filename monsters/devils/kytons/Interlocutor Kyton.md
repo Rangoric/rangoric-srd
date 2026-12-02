@@ -21,7 +21,7 @@ abilities: "Str 24, Dex 17, Con 21, Int 15, Wis 22, Cha 20"
 skills: "Arcana +9, Dungeoneering +12, Intimidation +22, Medicine +23, Nature +12, Perception +23, Sense Motive +23, Society +9, Stealth +16, Theology +12"
 skill-ranks: "Arcana 4, Dungeoneering 7, Intimidation 14, Medicine 14, Nature 7, Perception 14, Sense Motive 14, Society 4, Stealth 14, Theology 7"
 feats: "Cleave, Combat Reflexes, Dodge, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack"
-environment: "Any (Plane of Shadow)"
+environment: "Any (Plane of Shadows)"
 organization: "Solitary, pair, or gang (3–5)"
 challenge-rating: 12
 treasure: "Standard"
@@ -52,7 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +9, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +12, [[rangoric-srd/skills/Intimidation|Intimidation]] +22, [[rangoric-srd/skills/Medicine|Medicine]] +23, [[rangoric-srd/skills/Nature|Nature]] +12, [[rangoric-srd/skills/Perception|Perception]] +23, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +23, [[rangoric-srd/skills/Society|Society]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +16, [[rangoric-srd/skills/Theology|Theology]] +12
 - **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]]
-- **Environment**: Any (Plane of Shadow)
+- **Environment**: Any (Plane of Shadows)
 - **Organization**: Solitary, pair, or gang (3–5)
 - **Challenge Rating**: 12
 - **Treasure**: Standard
@@ -62,7 +62,7 @@ tags: [rangoric, rangoric/monster]
 
 Interlocutors are the self-proclaimed surgeon-sculptors among kytons, viewing their practice as more art than medical process. Each victim is a new chance to study the art of pain and sensation through horror-stricken eyes. Their ability to heal the damage they inflict, even to the extent of restoring life to a subject that has only just expired, is perhaps more feared than their eagerness to cut flesh. To an interlocutor's victim, death is a mercy that is rarely offered.
 
-Nowhere is the interlocutor's mastery of flesh more apparent than in their bodies, for their apotheosis from mortal into kyton involves the shedding of useless parts down to a tangle of nerves, veins, and various organs. These are then incorporated into bodies made of semi-living metal fashioned from raw shadowstuff harvested in strange reaches of the Plane of Shadow, giving the kyton a terrifying body. Periodically, an arm or other “leftover” limb is retained by the kyton, but only in the same way someone might retain ownership of a treasured piece of jewelry as a keepsake or memento. Some interlocutors retain nothing of their old bodies of flesh save the brain, nerves, and portions of their circulatory system.
+Nowhere is the interlocutor's mastery of flesh more apparent than in their bodies, for their apotheosis from mortal into kyton involves the shedding of useless parts down to a tangle of nerves, veins, and various organs. These are then incorporated into bodies made of semi-living metal fashioned from raw shadowstuff harvested in strange reaches of the Plane of Shadows, giving the kyton a terrifying body. Periodically, an arm or other “leftover” limb is retained by the kyton, but only in the same way someone might retain ownership of a treasured piece of jewelry as a keepsake or memento. Some interlocutors retain nothing of their old bodies of flesh save the brain, nerves, and portions of their circulatory system.
 
 Interlocutors are 9 feet tall and weigh 800 pounds.
 
@@ -70,7 +70,7 @@ Interlocutor kytons speak Common and Infernal.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 14th; concentration +19): At will—_[[rangoric-srd/spells/Bleed|bleed]]_ (+5 vs Will), _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (from the Material Plane to the Plane of Shadow, self only), _[[rangoric-srd/spells/Stabilize (Spell)|stabilize]]_; 3/day—_[[rangoric-srd/spells/Cure Serious Wounds|cure serious wounds]]_, _[[rangoric-srd/spells/Restoration|restoration]]_; 1/day—_[[rangoric-srd/spells/Breath of Life|breath of life]]_.
+**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 14th; concentration +19): At will—_[[rangoric-srd/spells/Bleed|bleed]]_ (+5 vs Will), _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (from the Material Plane to the Plane of Shadows, self only), _[[rangoric-srd/spells/Stabilize (Spell)|stabilize]]_; 3/day—_[[rangoric-srd/spells/Cure Serious Wounds|cure serious wounds]]_, _[[rangoric-srd/spells/Restoration|restoration]]_; 1/day—_[[rangoric-srd/spells/Breath of Life|breath of life]]_.
 
 **[[rangoric-srd/monsters/abilities/Surgical Strikes|Surgical Strikes]] (Ex)**: An interlocutor's claws threaten a critical hit on a roll of 19–20. On a successful critical hit, that claw deals 2d6 bleed damage rather than 1d6.
 
