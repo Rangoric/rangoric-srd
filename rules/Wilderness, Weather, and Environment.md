@@ -343,17 +343,19 @@ There are many ways to get lost in the wilderness. Following an obvious road, tr
 
 **Poor Visibility**: Any time characters cannot see at least 60 feet in the prevailing conditions of visibility, they may become lost. Characters traveling through fog, snow, or a downpour might easily lose the ability to see any landmarks not in their immediate vicinity. Similarly, characters traveling at night may be at risk, too, depending on the quality of their light sources, the amount of moonlight, and whether they have darkvision or lowlight vision.
 
-**Difficult Terrain**: Any character in forest, moor, hill, or mountain terrain may become lost if he or she moves away from a trail, road, stream, or other obvious path or track. Forests are especially dangerous because they obscure far-off landmarks and make it hard to see the sun or stars.
+**Difficult Terrain**: Any character in forest, moor, hill, or mountain terrain, or underground, may become lost if he or she moves away from a trail, road, stream, or other obvious path or track. Forests are especially dangerous because they obscure far-off landmarks and make it hard to see the sun or stars.
 
 **Chance to Get Lost**: If conditions exist that make getting lost a possibility, the character leading the way must succeed on a [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] check or become lost. The difficulty of this check varies based on the terrain, the visibility conditions, and whether or not the character has a map of the area being traveled through. Refer to the table below and use the highest DC that applies.
 
-|                      | Fieldcraft DC |                  | Fieldcraft DC |
-| -------------------- | ------------- | ---------------- | ------------- |
-| Moor or hill, map    | 6             | Poor visibility  | 12            |
-| Mountain, map        | 8             | Mountain, no map | 12            |
-| Moor or hill, no map | 10            | Forest           | 15            |
+|                      | Fieldcraft DC |                     | Fieldcraft DC |
+| -------------------- | ------------- | ------------------- | ------------- |
+| Moor or hill, map    | 6             | Mountain, no map    | 12            |
+| Mountain, map        | 8             | Forest              | 15            |
+| Moor or hill, no map | 10            | Underground, no map | 15            |
+| Underground, map     | 10            | Maze-like caverns   | 20            |
+| Poor visibility      | 12            |                     |               |
 
-A character with at least 2 ranks in [[rangoric-srd/skills/Society|Society]] or [[rangoric-srd/skills/Nature|Nature]] pertaining to the area being traveled through gains a +2 bonus on this check.
+A character with at least 2 ranks in [[rangoric-srd/skills/Society|Society]], [[rangoric-srd/skills/Nature|Nature]], or [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] pertaining to the area being traveled through gains a +2 bonus on this check.
 
 Check once per hour (or portion of an hour) spent in local or overland movement to see if travelers have become lost. In the case of a party moving together, only the character leading the way makes the check.
 
