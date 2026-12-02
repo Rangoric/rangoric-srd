@@ -84,15 +84,18 @@ Quadrupeds can carry heavier loads than characters can. Instead of the multiplie
 
 ###### Armor and Encumbrance for Other Base Speeds
 
-The table below provides reduced speed figures for all base speeds from 20 feet to 100 feet (in 10-foot increments).
+The table below provides reduced speed figures for all base speeds from 5 feet to 120 feet (in 5-foot increments).
 
-| Base Speed | Reduced Speed | Base Speed | Reduced Speed |
-| ---------- | ------------- | ---------- | ------------- |
-| 20 ft.     | 15 ft.        | 70 ft.     | 50 ft.        |
-| 30 ft.     | 20 ft.        | 80 ft.     | 55 ft.        |
-| 40 ft.     | 30 ft.        | 90 ft.     | 60 ft.        |
-| 50 ft.     | 35 ft.        | 100 ft.    | 70 ft.        |
-| 60 ft.     | 40 ft.        |            |               |
+| Base Speed | Reduced Speed | Base Speed  | Reduced Speed |
+| ---------- | ------------- | ----------- | ------------- |
+| 5 ft.      | 5 ft.         | 65 ft.      | 45 ft.        |
+| 10–15 ft.  | 10 ft.        | 70–75 ft.   | 50 ft.        |
+| 20 ft.     | 15 ft.        | 80 ft.      | 55 ft.        |
+| 25–30 ft.  | 20 ft.        | 85–90 ft.   | 60 ft.        |
+| 35 ft.     | 25 ft.        | 95 ft.      | 65 ft.        |
+| 40–45 ft.  | 30 ft.        | 100–105 ft. | 70 ft.        |
+| 50 ft.     | 35 ft.        | 110 ft.     | 75 ft.        |
+| 55–60 ft.  | 40 ft.        | 115–120 ft. | 80 ft.        |
 
 ### Movement
 
@@ -110,9 +113,9 @@ _Walk_: A walk represents unhurried but purposeful movement at 3 miles per hour 
 
 _Hustle_: A hustle is a jog at about 6 miles per hour for an unencumbered human. A character moving his or her speed twice in a single round, or moving that speed in the same round that he or she performs a standard action or another move action is hustling when he or she moves.
 
-_Run (x3)_: Moving three times speed is a running pace for a character in heavy armor. It represents about 9 miles per hour for a human in full plate.
+_Run (x3)_: Moving three times speed is a running pace for a character in heavy armor.
 
-_Run (x4)_: Moving four times speed is a running pace for a character in light, medium, or no armor. It represents about 12 miles per hour for an unencumbered human, or 8 miles per hour for a human in chainmail.
+_Run (x4)_: Moving four times speed is a running pace for a character in light, medium, or no armor. It represents about 12 miles per hour for an unencumbered human.
 
 ##### Tactical Movement
 
@@ -319,7 +322,7 @@ Characters with darkvision (dwarves and half-orcs) can see lit areas normally as
 
 ###### Smashing an Object
 
-Smashing a weapon or shield with a slashing or bludgeoning weapon is accomplished by the [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] special attack. Smashing an object is a lot like sundering a weapon or shield, except that your attack roll is opposed by the object’s AC. Generally, you can smash an object only with a bludgeoning or slashing weapon.
+Smashing a weapon or shield with a slashing or bludgeoning weapon is accomplished by the [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] special attack. Smashing an object is a lot like sundering a weapon or shield, except that your combat maneuver check is opposed by the object’s AC. Generally, you can smash an object only with a bludgeoning or slashing weapon.
 
 **Armor Class**: Objects are easier to hit than creatures because they usually don’t move, but many are tough enough to shrug off some damage from each blow. An object’s Armor Class is equal to 10 + its size modifier + its Dexterity modifier. An inanimate object has not only a Dexterity of 0 (–5 penalty to AC), but also an additional –2 penalty to its AC. Furthermore, if you take a full-round action to line up a shot, you get an automatic hit with a melee weapon and a +5 bonus on attack rolls with a ranged weapon.
 
