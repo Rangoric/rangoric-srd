@@ -42,7 +42,7 @@ cards:
 
 Perception replaces Spot and Listen: it covers noticing things by sight and by hearing. Finding concealed or secret doors, traps and other small details is still [[rangoric-srd/skills/Investigation|Investigation]].
 
-**Check**: Perception is used primarily to notice characters or creatures who are trying not to be noticed. Your Perception check is opposed by the [[rangoric-srd/skills/Stealth|Stealth]] check of the creature trying not to be seen or heard; one Perception check against one Stealth check covers both. Sometimes a creature isn’t intentionally hiding but is still difficult to see or hear, so a successful Perception check is necessary to notice it.
+**Check**: Perception is used primarily to notice characters or creatures who are trying not to be noticed. A creature trying not to be seen or heard makes a [[rangoric-srd/skills/Stealth|Stealth]] check opposed by your Perception; if you spend your action looking for it, you make the check instead, opposed by its Stealth. One Perception against one Stealth covers both. Sometimes a creature isn’t intentionally hiding but is still difficult to see or hear, so a successful Perception check is necessary to notice it.
 
 Perception can also make you aware of an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] creature near you, though you can’t actually see it.
 
@@ -50,7 +50,7 @@ Perception is also used to detect someone in disguise (see the [[rangoric-srd/sk
 
 Perception checks may be called for to determine the distance at which an encounter begins.
 
-_Hearing_: To hear a noise, your Perception check is made against a DC that reflects how quiet the noise is, or it is opposed by the Stealth check of someone trying to be quiet.
+_Hearing_: To hear a noise, your Perception check is made against a DC that reflects how quiet the noise is, or your Perception opposes the Stealth check of someone trying to be quiet.
 
 | Perception DC | Sound                                                                                       |
 | ------------- | ------------------------------------------------------------------------------------------- |

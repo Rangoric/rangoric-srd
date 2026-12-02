@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/skill, core]
 
 Intimidation covers threats and showing who's in charge. It was Intimidate.
 
-**Check**: You can change another’s behavior with a successful check. Your Intimidation check is opposed by the target’s modified level check (1d20 + character level or Hit Dice + target’s Wisdom bonus \[if any\] + target’s modifiers on defenses against fear). If you beat your target’s check result, you may treat the target as friendly, but only for the purpose of actions taken while it remains intimidated. (That is, the target retains its normal attitude, but will chat, advise, offer limited help, or advocate on your behalf while intimidated. See the [[rangoric-srd/skills/Persuasion|Persuasion]] skill for additional details.) The effect lasts as long as the target remains in your presence, and for 1d6×10 minutes afterward. Once it ends, the target treats you as unfriendly (or, if it was already unfriendly, as hostile) and may report you to the local authorities.
+**Check**: You can change another’s behavior with a successful check. The DC of this check is equal to 10 + the target’s Hit Dice + the target’s Wisdom modifier. If you succeed, you may treat the target as friendly, but only for the purpose of actions taken while it remains intimidated. (That is, the target retains its normal attitude, but will chat, advise, offer limited help, or advocate on your behalf while intimidated. See the [[rangoric-srd/skills/Persuasion|Persuasion]] skill for additional details.) The effect lasts as long as the target remains in your presence, and for 1d6×10 minutes afterward. Once it ends, the target treats you as unfriendly (or, if it was already unfriendly, as hostile) and may report you to the local authorities.
 
 If you fail the check by 5 or more, the target provides you with incorrect or useless information, or otherwise frustrates your efforts.
 
@@ -19,7 +19,7 @@ _Demoralize Opponent_: You can also use Intimidation to weaken an opponent’s r
 
 **Action**: Varies. Changing another’s behavior requires 1 minute of interaction. Intimidating an opponent in combat is a standard action.
 
-**Try Again**: Yes, but each additional attempt against the same target gives it a +5 bonus on its opposed check, or increases the DC by 5 when you demoralize it. This resets after 1 hour.
+**Try Again**: Yes, but each additional attempt against the same target increases the DC by 5. This resets after 1 hour.
 
 **Special**: You gain a +4 bonus on your Intimidation check for every size category that you are larger than your target. Conversely, you take a –4 penalty on your Intimidation check for every size category that you are smaller than your target.
 
