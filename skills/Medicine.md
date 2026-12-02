@@ -31,7 +31,7 @@ See the [[rangoric-srd/actions/Perform Surgery|Perform Surgery]] action.
 
 ## Making Remedies
 
-You make antitoxin and other remedies with Medicine instead of [[rangoric-srd/skills/Alchemy|Alchemy]], following the [[rangoric-srd/skills/Background#Making Things|Background]] rules for time and raw materials and [[rangoric-srd/skills/Alchemy#Making Alchemical Items|Alchemy’s]] for alchemical equipment. Antitoxin has a DC of 25. In tech settings, drugs and medicines are made the same way.
+You make antitoxin and other remedies with Medicine instead of [[rangoric-srd/skills/Alchemy|Alchemy]], following the [[rangoric-srd/skills/Background#Making Things|Background]] rules for time and raw materials and [[rangoric-srd/actions/Make an Alchemical Item|Alchemy’s]] for alchemical equipment. Antitoxin has a DC of 25. In tech settings, drugs and medicines are made the same way.
 
 ## For Every Use
 

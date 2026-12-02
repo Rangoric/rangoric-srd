@@ -188,7 +188,7 @@ Every now and again, people need mysterious substances identified, and that’s 
 
 Bear in mind that this applies only to an alchemist telling PCs what the item is made of (in the case of many magical items), although he can fully identify any items an alchemist can create. In fact, even if he cannot create such an item, his basic training in alchemy taught him what many items and potions should look like or how they should react. However, if you’ve given an alchemist something new and unfamiliar, you might find someone willing to take the item off your hands—and there’s another adventure in unscrupulous alchemists giving clients fake potions after analysis, and keeping the real samples to study and possibly duplicate.
 
-These checks are [[rangoric-srd/skills/Alchemy#Identifying Substances|Alchemy]] checks, beside the usual ways of [[rangoric-srd/skills/Mysticism|identifying magic]]; their DCs are in [[rangoric-srd/skills/Alchemy#Identifying Substances|Identifying Substances]].
+These checks are [[rangoric-srd/actions/Identify a Substance|Alchemy]] checks, beside the usual ways of [[rangoric-srd/skills/Mysticism|identifying magic]]; their DCs are in [[rangoric-srd/actions/Identify a Substance|Identifying Substances]].
 
 ### Other Common Deeds
 
