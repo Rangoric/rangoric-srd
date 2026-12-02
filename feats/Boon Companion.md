@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/feat]
 
 Your bond with your animal companion or familiar is unusually close.
 
-**Prerequisites**: [[rangoric-srd/classes/Druid#^druid-animal-companion|Animal companion]] class feature or [[rangoric-srd/classes/Wizard#Familiars|familiar]] class feature.
+**Prerequisites**: [[rangoric-srd/classes/Druid#^druid-animal-companion|Animal companion]] class feature or [[rangoric-srd/class-options/familiars/Familiars|familiar]] class feature.
 
 **Benefit**: The abilities of your animal companion or familiar are calculated as though your class were 4 levels higher, to a maximum effective druid level equal to your character level. If you have more than one animal companion or familiar, choose one to receive this benefit. If you dismiss or lose an animal companion or familiar that has received this benefit, you can apply this feat to the replacement creature.
 

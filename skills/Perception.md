@@ -93,7 +93,7 @@ A [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|ranger]] gains a bonus on 
 
 Some races are better at noticing things; see the [[rangoric-srd/races/PC Races|race]] for its racial bonuses.
 
-The masters of some [[rangoric-srd/classes/Wizard#Familiars|familiars]] gain a bonus on Perception checks.
+The masters of some [[rangoric-srd/class-options/familiars/Familiars|familiars]] gain a bonus on Perception checks.
 
 A sleeping character may make Perception checks to hear things (with the asleep penalty above). A successful check awakens the sleeper.
 

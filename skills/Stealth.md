@@ -70,7 +70,7 @@ Higher-level [[rangoric-srd/classes/Ranger#^ranger-camouflage|rangers]] can use 
 
 Some races are better at staying hidden; see the [[rangoric-srd/races/PC Races|race]] for its racial bonuses.
 
-The masters of some [[rangoric-srd/classes/Wizard#Familiars|familiars]] gain a bonus on Stealth checks.
+The masters of some [[rangoric-srd/class-options/familiars/Familiars|familiars]] gain a bonus on Stealth checks.
 
 ## Advanced Uses
 

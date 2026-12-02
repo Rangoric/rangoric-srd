@@ -325,8 +325,6 @@ Skill Points at Each Additional Level: 2 + Int modifier.
 
 Spells: The sorcerer’s caster level is equal to his or her class level. The sorcerer’s number of spells per day does not increase after 20th level. The sorcerer does not learn additional spells unless he or she selects the Spell Knowledge feat.
 
-Familiar: The sorcerer’s familiar continues to increase in power. Every two levels beyond 20th the familiar’s natural armor and Intelligence each increase by +1. The familiar’s spell resistance is equal to the master’s class level + 5. At 21st level and again every ten levels higher than 21st, the familiar gains the benefit of the Familiar Spell epic feat for a spell of its master’s choice.
-
 Bonus Feats: The epic sorcerer gains a bonus feat (selected from the list of epic sorcerer bonus feats) every three levels after 20th.
 
 Epic Sorcerer Bonus Feat List: Augmented Alchemy, Automatic Quicken Spell, Automatic Silent Spell, Automatic Still Spell, Energy Resistance, Enhance Spell, Epic Spell Focus, Epic Spell Penetration, Epic Spellcasting, Familiar Spell, Ignore Material Components, Improved Combat Casting, Improved Heighten Spell, Improved Metamagic, Improved Spell Capacity, Intensify Spell, Master Staff, Master Wand, Multispell, Permanent Emanation, Spell Knowledge, Spell Stowaway, Spell Opportunity.

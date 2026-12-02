@@ -69,7 +69,7 @@ When Table: The Adept indicates that the adept gets 0 spells per day of a given 
 
 Each adept has a particular holy symbol (as a divine focus) depending on the adept’s magical tradition.
 
-**Summon Familiar**: At 2nd level, an adept can call a familiar, just as a sorcerer or wizard can.
+**Summon Familiar**: At 2nd level, an adept can call a [[rangoric-srd/class-options/familiars/Familiars|familiar]], just as a wizard can.
 
 ## Adept Spell List
 

@@ -38,7 +38,7 @@ For the purposes of these classes, the following class features can be selected 
 
 **Evasion (Ex):** As the [[rangoric-srd/classes/Monk#^monk-evasion|monk ability]]. _Prerequisite:_ Base Reflex save +3. ^evasion
 
-**Familiar:** As the [[rangoric-srd/classes/Sorcerer#^sorcerer-familiar|sorcerer ability]]. Use spellcaster level to determine [[rangoric-srd/classes/Wizard#Familiars|familiar's]] abilities. _Prerequisite:_ ability to cast arcane spells. ^familiar
+**Familiar:** As the [[rangoric-srd/class-options/familiars/Familiars#^getting-a-familiar|familiar rules]]. Use spellcaster level to determine [[rangoric-srd/class-options/familiars/Familiars|familiar's]] abilities. _Prerequisite:_ ability to cast arcane spells. ^familiar
 
 **Favored Enemy (Ex):** As the [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|ranger ability]]. May be selected more than once; each additional selection improves any one favored enemy bonus (including the one just selected) by 2. ^favored-enemy
 
