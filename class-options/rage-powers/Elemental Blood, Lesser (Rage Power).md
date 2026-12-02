@@ -11,8 +11,8 @@ tags: [rangoric, rangoric/class-option]
 
 # Elemental Blood, Lesser
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 Choose an energy type: acid, cold, fire, or electricity. While raging, as a swift action up to three times a day, the barbarian can imbue her melee attacks with elemental energy, dealing an additional 1d6 points of damage of the chosen energy type for 1 round.
 
-A barbarian cannot take blood rage powers from more than one group of blood rage powers.
+Which groups of blood rage powers a barbarian can take is in [[rangoric-srd/class-options/rage-powers/Rage Powers|Rage Powers]].
