@@ -13,7 +13,7 @@ cmd: "18"
 attack: "Dagger +8 melee (1d4–1/19–20) or light crossbow +9 ranged (1d8/19–20)"
 full-attack: "Dagger +8 melee (1d4–1/19–20); or light crossbow +9 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 5/day (+8 vs Will, 7d6), turn undead, calm emotions (1/day), inspire allies (+2, 2 rounds, 1/day)"
+special-attacks: "Channel positive energy 5/day (+8 vs Will, 7d6), calm emotions (1/day), inspire allies (+2, 2 rounds, 1/day)"
 special-qualities: "Unity (2/day)"
 defenses: "Fort 23, Ref 17, Will 28"
 abilities: "Str 8, Dex 10, Con 15, Int 12, Wis 24, Cha 14"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +8 melee (1d4–1/19–20) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +9 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +8 melee (1d4–1/19–20); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +9 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+8 vs Will, 7d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], _[[rangoric-srd/spells/Calm Emotions|calm emotions]]_ (1/day, [[rangoric-srd/class-options/domains/Community Domain|Community domain]]), [[rangoric-srd/class-options/domains/Nobility Domain|inspire allies]] (+2, 2 rounds, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+8 vs Will, 7d6), _[[rangoric-srd/spells/Calm Emotions|calm emotions]]_ (1/day, [[rangoric-srd/class-options/domains/Community Domain|Community domain]]), [[rangoric-srd/class-options/domains/Nobility Domain|inspire allies]] (+2, 2 rounds, 1/day)
 - **Special Qualities**: [[rangoric-srd/class-options/domains/Community Domain|Unity]] (2/day)
 - **Defenses**: Fort 23, Ref 17, Will 28
 - **Abilities**: Str 8, Dex 10, Con 15, Int 12, Wis 24, Cha 14

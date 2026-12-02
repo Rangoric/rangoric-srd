@@ -14,7 +14,7 @@ cmd: "28"
 attack: "+1 cold iron scythe +13 melee (2d4+2/×4)"
 full-attack: "+1 cold iron scythe +13/+8/+3 melee (2d4+2/×4)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 6/day, rebuke plant creatures (2/day)"
+special-attacks: "Wild shape 6/day, command plant creatures (2/day)"
 special-qualities: "Low-light vision, 25% chance to negate critical hits and sneak attacks, a thousand faces, bramble armor (1d6+7, 15 rounds/day), elven magic, nature bond (Plant domain), nature sense, timeless body, trackless step, weapon familiarity, wild empathy +14, woodland stride, damage reduction 10/adamantine (150 points), immunity to poison and sleep"
 defenses: "Fort 22, Ref 20, Will 26 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 13, Dex 16, Con 12, Int 12, Wis 20, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 cold iron scythe +13 melee (2d4+2/×4)
 - **Full Attack**: +1 cold iron scythe +13/+8/+3 melee (2d4+2/×4)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 6/day, [[rangoric-srd/class-options/domains/Plant Domain|rebuke plant creatures]] (2/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 6/day, [[rangoric-srd/class-options/domains/Plant Domain|command plant creatures]] (2/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], 25% chance to negate critical hits and sneak attacks, [[rangoric-srd/classes/Druid#^druid-a-thousand-faces|a thousand faces]], [[rangoric-srd/class-options/domains/Plant Domain|bramble armor]] (1d6+7, 15 rounds/day), [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Plant Domain|Plant domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-timeless-body|timeless body]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +14, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine (150 points), [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]] and sleep
 - **Defenses**: Fort 22, Ref 20, Will 26 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 13, Dex 16, Con 12, Int 12, Wis 20, Cha 8

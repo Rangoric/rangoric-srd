@@ -14,7 +14,7 @@ cmd: "30"
 attack: "Rod of the viper +18 melee (1d8+3) or +1 heavy crossbow +16 ranged (1d10+1/19–20)"
 full-attack: "Rod of the viper +18/+13/+8 melee (1d8+3); or +1 heavy crossbow +16 ranged (1d10+1/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 6/day (+13 vs Will, 10d6), hand of the acolyte (8/day), rebuke undead, rebuke fire creatures, turn water creatures (6/day)"
+special-attacks: "Channel negative energy 6/day (+13 vs Will, 10d6), hand of the acolyte (8/day), command fire creatures, turn water creatures (6/day)"
 special-qualities: "Aura, immunity to fire"
 defenses: "Fort 28, Ref 20, Will 33"
 abilities: "Str 13, Dex 10, Con 14, Int 13, Wis 21, Cha 16"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: Rod of the viper +18 melee (1d8+3) or +1 [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +16 ranged (1d10+1/19–20)
 - **Full Attack**: Rod of the viper +18/+13/+8 melee (1d8+3); or +1 [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +16 ranged (1d10+1/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+13 vs Will, 10d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (8/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Fire Domain|rebuke fire creatures, turn water creatures]] (6/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+13 vs Will, 10d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (8/day), [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (6/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire
 - **Defenses**: Fort 28, Ref 20, Will 33
 - **Abilities**: Str 13, Dex 10, Con 14, Int 13, Wis 21, Cha 16

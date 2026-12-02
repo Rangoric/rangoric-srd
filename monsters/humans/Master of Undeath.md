@@ -14,7 +14,7 @@ cmd: "25"
 attack: "+3 scythe +17 melee (2d4+6/19–20/×4)"
 full-attack: "+3 scythe +17/+12/+7 melee (2d4+6/19–20/×4)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 4/day (+8 vs Will, 8d6), scythe of evil (7 rounds, 2/day), rebuke undead, death touch (15d6, 1/day)"
+special-attacks: "Channel negative energy 4/day (+8 vs Will, 8d6), scythe of evil (7 rounds, 2/day), death touch (15d6, 1/day)"
 special-qualities: "Aura, death's embrace"
 defenses: "Fort 24, Ref 17, Will 27"
 abilities: "Str 15, Dex 12, Con 18, Int 10, Wis 24, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +3 [[rangoric-srd/equipment/weapons/Scythe|scythe]] +17 melee (2d4+6/19–20/×4)
 - **Full Attack**: +3 [[rangoric-srd/equipment/weapons/Scythe|scythe]] +17/+12/+7 melee (2d4+6/19–20/×4)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+8 vs Will, 8d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (7 rounds, 2/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Death Domain|death touch]] (15d6, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+8 vs Will, 8d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (7 rounds, 2/day), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (15d6, 1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/class-options/domains/Death Domain|death's embrace]]
 - **Defenses**: Fort 24, Ref 17, Will 27
 - **Abilities**: Str 15, Dex 12, Con 18, Int 10, Wis 24, Cha 8

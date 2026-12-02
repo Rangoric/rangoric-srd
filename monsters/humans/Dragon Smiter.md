@@ -14,7 +14,7 @@ cmd: "30"
 attack: "+1 dragon-bane greatsword +21 melee (2d6+10/19–20) or masterwork heavy crossbow +15 ranged (1d10/19–20)"
 full-attack: "+1 dragon-bane greatsword +21/+16/+11 melee (2d6+10/19–20); or masterwork heavy crossbow +15 ranged (1d10/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy (+7 vs Will, 7d6), smite evil 5/day (+1 attack and AC, +13 damage), turn undead"
+special-attacks: "Channel positive energy (+7 vs Will, 7d6), smite evil 5/day (+1 attack and AC, +13 damage)"
 special-qualities: "Aura of courage (10 ft.), aura of justice (10 ft.), aura of resolve (10 ft.), aura, code of conduct, divine bond (weapon +3, 3/day), lay on hands (6d6, 7/day), mercies (frightened, paralyzed, shaken, staggered), immunity to charm, disease and fear, special mount, remove disease 3/week"
 defenses: "Fort 23, Ref 20, Will 20"
 abilities: "Str 22, Dex 12, Con 14, Int 10, Wis 8, Cha 13"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 dragon-bane greatsword +21 melee (2d6+10/19–20) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +15 ranged (1d10/19–20)
 - **Full Attack**: +1 dragon-bane greatsword +21/+16/+11 melee (2d6+10/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +15 ranged (1d10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Paladin#^paladin-channel-positive-energy|Channel positive energy]] (+7 vs Will, 7d6), [[rangoric-srd/classes/Paladin#^paladin-smite-evil|smite evil]] 5/day (+1 attack and AC, +13 damage), [[rangoric-srd/classes/Paladin#^paladin-turn-undead|turn undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Paladin#^paladin-channel-positive-energy|Channel positive energy]] (+7 vs Will, 7d6), [[rangoric-srd/classes/Paladin#^paladin-smite-evil|smite evil]] 5/day (+1 attack and AC, +13 damage)
 - **Special Qualities**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-justice|aura of justice]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|aura of resolve]] (10 ft.), [[rangoric-srd/classes/Paladin|aura]], [[rangoric-srd/classes/Paladin#^paladin-code-of-conudct|code of conduct]], [[rangoric-srd/classes/Paladin#^paladin-divine-bond|divine bond]] (weapon +3, 3/day), [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (6d6, 7/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercies]] ([[rangoric-srd/class-options/mercies/Frightened (Mercy)|frightened]], [[rangoric-srd/class-options/mercies/Paralyzed (Mercy)|paralyzed]], [[rangoric-srd/class-options/mercies/Shaken (Mercy)|shaken]], [[rangoric-srd/class-options/mercies/Staggered (Mercy)|staggered]]), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to charm, disease and fear, [[rangoric-srd/classes/Paladin#^paladin-special-mount|special mount]], [[rangoric-srd/classes/Paladin#^paladin-remove-disease|remove disease]] 3/week
 - **Defenses**: Fort 23, Ref 20, Will 20
 - **Abilities**: Str 22, Dex 12, Con 14, Int 10, Wis 8, Cha 13

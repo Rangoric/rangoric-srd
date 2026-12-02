@@ -14,7 +14,7 @@ cmd: "22"
 attack: "+1 heavy mace +10 melee (1d8+2)"
 full-attack: "+1 heavy mace +10/+5 melee (1d8+2)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 4/day (+1 vs Will, 3d6), hand of the acolyte (8/day), intense spells (+2 damage), rebuke undead, death touch (5d6, 1/day)"
+special-attacks: "Channel negative energy 4/day (+1 vs Will, 3d6), hand of the acolyte (8/day), intense spells (+2 damage), death touch (5d6, 1/day)"
 special-qualities: "Low-light vision, aura, arcane bond (staff of swarming insects), combined spells (4th), elf blood, immunity to charm monster, fireball, lightning bolt and sleep"
 defenses: "Fort 24, Ref 17, Will 31 (+2 vs. enchantments)"
 abilities: "Str 12, Dex 10, Con 18, Int 16, Wis 20, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +10 melee (1d8+2)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +10/+5 melee (1d8+2)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+1 vs Will, 3d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (8/day), [[rangoric-srd/class-options/arcane-schools/Evocation School|intense spells]] (+2 damage), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Death Domain|death touch]] (5d6, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+1 vs Will, 3d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (8/day), [[rangoric-srd/class-options/arcane-schools/Evocation School|intense spells]] (+2 damage), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (5d6, 1/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (staff of [[rangoric-srd/monsters/abilities/Swarming|swarming]] insects), [[rangoric-srd/prestige-classes/Mystic Theurge|combined spells]] (4th), [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to charm monster, _[[rangoric-srd/spells/Fireball|fireball]]_, lightning bolt and sleep
 - **Defenses**: Fort 24, Ref 17, Will 31 (+2 vs. enchantments)
 - **Abilities**: Str 12, Dex 10, Con 18, Int 16, Wis 20, Cha 8

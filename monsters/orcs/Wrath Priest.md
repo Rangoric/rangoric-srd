@@ -14,7 +14,7 @@ cmd: "20"
 attack: "+1 greataxe +12 melee (1d12+9/×3) or javelin +6 ranged (1d6+6)"
 full-attack: "+1 greataxe +12/+7 melee (1d12+9/×3); or javelin +6/+1 ranged (1d6+6)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 4/day (+5 vs Will, 4d6), destructive aura (+4, 8 rounds/day), destructive smite (+4, 5/day), scythe of evil (4 rounds, 1/day), rebuke undead, smite (+4, +8 damage, 1/day)"
+special-attacks: "Channel negative energy 4/day (+5 vs Will, 4d6), destructive aura (+4, 8 rounds/day), destructive smite (+4, 5/day), scythe of evil (4 rounds, 1/day), smite (+4, +8 damage, 1/day)"
 special-qualities: "Darkvision 60 ft., orc ferocity, aura, orc blood, weapon familiarity, immunity to fire (96 points)"
 defenses: "Fort 18, Ref 12, Will 18 (+2 resistance vs. good)"
 abilities: "Str 18, Dex 10, Con 14, Int 8, Wis 14, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Greataxe|greataxe]] +12 melee (1d12+9/×3) or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +6 ranged (1d6+6)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Greataxe|greataxe]] +12/+7 melee (1d12+9/×3); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +6/+1 ranged (1d6+6)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+5 vs Will, 4d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive aura]] (+4, 8 rounds/day), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+4, 5/day), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (4 rounds, 1/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +8 damage, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+5 vs Will, 4d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive aura]] (+4, 8 rounds/day), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+4, 5/day), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (4 rounds, 1/day), [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +8 damage, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire (96 points)
 - **Defenses**: Fort 18, Ref 12, Will 18 (+2 resistance vs. good)
 - **Abilities**: Str 18, Dex 10, Con 14, Int 8, Wis 14, Cha 12

@@ -14,7 +14,7 @@ cmd: "21 (25 vs. bull rush or trip)"
 attack: "+1 heavy mace +12 melee (1d8+2) or masterwork light crossbow +10 ranged (1d8/19–20)"
 full-attack: "+1 heavy mace +12/+7 melee (1d8+2); or masterwork light crossbow +10 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 4/day (+7 vs Will, 7d6), spell-like abilities, rebuke undead, charm domain +4 Cha (1/day)"
+special-attacks: "Channel negative energy 4/day (+7 vs Will, 7d6), spell-like abilities, charm domain +4 Cha (1/day)"
 special-qualities: "Darkvision 120 ft., slow and steady, stability, immunity to paralysis, phantasms and poison, light sensitivity"
 defenses: "Fort 20, Ref 14, Will 23 (+2 vs. spells)"
 abilities: "Str 13, Dex 10, Con 14, Int 8, Wis 20, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +12 melee (1d8+2) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +10 ranged (1d8/19–20)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +12/+7 melee (1d8+2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +10 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+7 vs Will, 7d6), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Charm Domain|charm domain]] +4 Cha (1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+7 vs Will, 7d6), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/class-options/domains/Charm Domain|charm domain]] +4 Cha (1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., slow and steady, stability, immunity to [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], phantasms and poison, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 20, Ref 14, Will 23 (+2 vs. spells)
 - **Abilities**: Str 13, Dex 10, Con 14, Int 8, Wis 20, Cha 12

@@ -14,7 +14,7 @@ cmd: "23"
 attack: "Masterwork dagger +10 melee (1d3/19–20) or masterwork dagger +14 ranged (1d3/19–20)"
 full-attack: "Masterwork dagger +10/+5 melee (1d3/19–20); or masterwork dagger +14/+9 ranged (1d3/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Bardic performance 17 rounds/day (countersong, distraction, fascinate, inspire competence +2, inspire courage +2), wild shape 2/day, rebuke air creatures, turn earth creatures (8/day)"
+special-attacks: "Bardic performance 17 rounds/day (countersong, distraction, fascinate, inspire competence +2, inspire courage +2), wild shape 2/day, command air creatures, turn earth creatures (8/day)"
 special-qualities: "Bardic knowledge +2, combined spells (2nd), lore master 1/day, nature bond (Air domain), nature sense, trackless step, versatile performance (oratory), wild empathy +9, woodland stride"
 defenses: "Fort 20, Ref 21, Will 26 (+2 vs. fear, +4 vs. fey and plant-targeted effects, +4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 10, Dex 16, Con 10, Int 10, Wis 15, Cha 20"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10 melee (1d3/19–20) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +14 ranged (1d3/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10/+5 melee (1d3/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +14/+9 ranged (1d3/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 17 rounds/day (countersong, distraction, fascinate, inspire competence +2, inspire courage +2), [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 2/day, [[rangoric-srd/class-options/domains/Air Domain|rebuke air creatures, turn earth creatures]] (8/day)
+- **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 17 rounds/day (countersong, distraction, fascinate, inspire competence +2, inspire courage +2), [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 2/day, [[rangoric-srd/class-options/domains/Air Domain|command air creatures, turn earth creatures]] (8/day)
 - **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +2, [[rangoric-srd/prestige-classes/Mystic Theurge|combined spells]] (2nd), [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Air Domain|Air domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (oratory), [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +9, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]]
 - **Defenses**: Fort 20, Ref 21, Will 26 (+2 vs. fear, +4 vs. fey and plant-targeted effects, +4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 10, Dex 16, Con 10, Int 10, Wis 15, Cha 20

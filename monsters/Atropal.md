@@ -18,7 +18,7 @@ attack: "Touch +49 (2d6 Con drain/19-20) melee touch"
 full-attack: "2 touches +49 (2d6 Con drain/19-20) melee touch, eye ray +30 (negative level damage/19-20) ranged touch"
 space-reach: "10 ft/10 ft."
 special-attacks: "Constitution drain, energy drain (2d4 negative levels, +49 vs Fortitude), spell-like abilities, summon nightcrawler"
-special-qualities: "Abomination traits, undead traits, rebuke/command undead, regeneration 20 (good weapons, living weapons), SR 42, DR 15/good and epic and silver, negative energy aura"
+special-qualities: "Abomination traits, undead traits, command undead, regeneration 20 (good weapons, living weapons), SR 42, DR 15/good and epic and silver, negative energy aura"
 defenses: "Fort 32, Ref 36, Will 53"
 abilities: "Str 43, Dex 15, Con -, Int 28, Wis 22, Cha 42"
 skills: "Athletics +85 (+67 jumping), Deception +85, Intimidation +89, Arcana +78, Mysticism +84, Society +78, Theology +82, Perception +81, Persuasion +93, Investigation +78, Sense Motive +75, Stealth +67"
@@ -49,7 +49,7 @@ Attack:  Touch +49 (2d6 Con drain/19-20) melee touch 
 Full Attack:  2 touches +49 (2d6 Con drain/19-20) melee touch, eye ray +30 (negative level damage/19-20) ranged touch     
 Space/Reach:  10 ft/10 ft.     
 Special Attacks:  Constitution [[rangoric-srd/monsters/abilities/Ability Damage and Drain|drain]], [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]] (2d4 negative levels, +49 vs Fortitude), spell-like abilities, summon [[rangoric-srd/monsters/nightshades/Nightcrawler|nightcrawler]]     
-Special Qualities: Abomination traits, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead traits]], [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|rebuke/command undead]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 20 (good weapons, living weapons), [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 42, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 15/good and epic and silver, negative energy aura     
+Special Qualities: Abomination traits, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead traits]], [[rangoric-srd/feats/Command Undead (Feat)|command undead]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 20 (good weapons, living weapons), [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 42, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 15/good and epic and silver, negative energy aura     
 Defenses: Fort 32, Ref 36, Will 53     
 Abilities:  Str 43, Dex 15, Con -, Int 28, Wis 22, Cha 42     
 Skills:  [[rangoric-srd/skills/Arcana|Arcana]] +78, [[rangoric-srd/skills/Athletics|Athletics]] +85 (+67 jumping), [[rangoric-srd/skills/Deception|Deception]] +85, [[rangoric-srd/skills/Intimidation|Intimidation]] +89, [[rangoric-srd/skills/Investigation|Investigation]] +78, [[rangoric-srd/skills/Mysticism|Mysticism]] +84, [[rangoric-srd/skills/Perception|Perception]] +81, [[rangoric-srd/skills/Persuasion|Persuasion]] +93, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +75, [[rangoric-srd/skills/Society|Society]] +78, [[rangoric-srd/skills/Stealth|Stealth]] +67, [[rangoric-srd/skills/Theology|Theology]] +82    
@@ -74,7 +74,7 @@ At will - [[rangoric-srd/spells/Animate Dead|animate dead]], [[rangoric-srd/spel
 
 5/day - [[rangoric-srd/spells/Haste|haste]], [[rangoric-srd/spells/Project Image|project image]], weird. 
 
-Rebuke/Command Undead (Su): Atropals can [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|rebuke or command]] undead as a cleric with a level equal to the atropal’s HD + 6.
+Command Undead (Su): Atropals can command undead as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat, with an effective cleric level equal to the atropal’s HD + 6.
 
 Negative Energy Aura (Su): A 30-foot-radius spread negative energy aura spreads from each atropal. All undead in the field (including the atropal) are treated as if having [[rangoric-srd/monsters/abilities/Channel Resistance|turn resistance]] +20 and a negative energy version of [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 20. Living creatures in the aura are treated as having ten [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels|negative levels]] unless they have some sort of negative energy protection or [[rangoric-srd/spells/Protection from Evil|protection from evil]]. Creatures with 10 or fewer HD or levels perish (and, at the atropal’s option, rise as [[rangoric-srd/monsters/Spectre|spectres]] under the atropal’s command 1 minute later).
 

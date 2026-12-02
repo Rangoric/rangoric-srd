@@ -14,7 +14,7 @@ cmd: "18"
 attack: "+1 scimitar +7 melee (1d4–1/18–20) or dart +11 ranged (1d3–2)"
 full-attack: "+1 scimitar +7/+2 melee (1d4–1/18–20); or dart +11/+6 ranged (1d3–2)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, wild shape 4/day, rebuke water creatures, turn fire creatures (4/day)"
+special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, wild shape 4/day, command water creatures, turn fire creatures (4/day)"
 special-qualities: "Low-light vision, defensive training (+4 dodge bonus to AC vs. giants), nature bond (Water domain), nature sense, trackless step, wild empathy +11, woodland stride, immunity to poison, resistance to cold 10"
 defenses: "Fort 20, Ref 19, Will 22 (+2 vs. illusions, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 6, Dex 16, Con 15, Int 15, Wis 18, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +7 melee (1d4–1/18–20) or [[rangoric-srd/equipment/weapons/Dart|dart]] +11 ranged (1d3–2)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +7/+2 melee (1d4–1/18–20); or [[rangoric-srd/equipment/weapons/Dart|dart]] +11/+6 ranged (1d3–2)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 4/day, [[rangoric-srd/class-options/domains/Water Domain|rebuke water creatures, turn fire creatures]] (4/day)
+- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 4/day, [[rangoric-srd/class-options/domains/Water Domain|command water creatures, turn fire creatures]] (4/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Water Domain|Water domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +11, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10
 - **Defenses**: Fort 20, Ref 19, Will 22 (+2 vs. illusions, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 6, Dex 16, Con 15, Int 15, Wis 18, Cha 12

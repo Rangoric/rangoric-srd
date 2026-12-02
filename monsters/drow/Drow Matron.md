@@ -14,7 +14,7 @@ cmd: "25"
 attack: "+1 heavy mace +12 melee (1d8+1)"
 full-attack: "+1 heavy mace +12/+7/+2 melee (1d8+1)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Demonic channel 7/day (+9 vs Will, 8d6 plus sicken or special), hand of the acolyte (10/day), scythe of evil (7 rounds, 2/day), spell-like abilities, rebuke undead"
+special-attacks: "Demonic channel 7/day (+9 vs Will, 8d6 plus sicken or special), hand of the acolyte (10/day), scythe of evil (7 rounds, 2/day), spell-like abilities"
 special-qualities: "Darkvision 120 ft., poison use, quasit familiar, immunity to sleep, spell resistance 26, light blindness"
 defenses: "Fort 20, Ref 17, Will 28 (+2 vs. enchantment)"
 abilities: "Str 10, Dex 14, Con 12, Int 14, Wis 24, Cha 15"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +12 melee (1d8+1)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +12/+7/+2 melee (1d8+1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/class-options/archetypes/cleric/Demonic Apostle (Archetype)|Demonic channel]] 7/day (+9 vs Will, 8d6 plus sicken or special), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (10/day), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (7 rounds, 2/day), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/class-options/archetypes/cleric/Demonic Apostle (Archetype)|Demonic channel]] 7/day (+9 vs Will, 8d6 plus sicken or special), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (10/day), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (7 rounds, 2/day), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/races/racial-traits/Poison Use|poison use]], [[rangoric-srd/monsters/demons/Quasit|quasit]] familiar, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 26, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
 - **Defenses**: Fort 20, Ref 17, Will 28 (+2 vs. enchantment)
 - **Abilities**: Str 10, Dex 14, Con 12, Int 14, Wis 24, Cha 15

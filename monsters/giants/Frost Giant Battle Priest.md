@@ -14,7 +14,7 @@ cmd: "39 (41 vs. sunder)"
 attack: "+1 battleaxe +29 melee (2d6+13/×3) or rock +14 ranged (1d8+18)"
 full-attack: "+1 battleaxe +29/+24/+19/+14 melee (2d6+13/×3); or rock +14 ranged (1d8+18)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Channel negative energy 5/day (+6 vs Will, 4d6), might of the gods (+8, 8 rounds/day), rock throwing (120 ft.), weapon master (8 rounds/day), rebuke undead, feat of strength (+8 Str, 1/day)"
+special-attacks: "Channel negative energy 5/day (+6 vs Will, 4d6), might of the gods (+8, 8 rounds/day), rock throwing (120 ft.), weapon master (8 rounds/day), feat of strength (+8 Str, 1/day)"
 special-qualities: "Low-light vision, rock catching, icicle 9/day (1d6+3), immunity to cold, vulnerability to fire"
 defenses: "Fort 29, Ref 17, Will 26"
 abilities: "Str 34, Dex 8, Con 18, Int 13, Wis 23, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Battleaxe|battleaxe]] +29 melee (2d6+13/×3) or rock +14 ranged (1d8+18)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Battleaxe|battleaxe]] +29/+24/+19/+14 melee (2d6+13/×3); or rock +14 ranged (1d8+18)
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+6 vs Will, 4d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+8, 8 rounds/day), [[rangoric-srd/monsters/abilities/Rock Throwing|rock throwing]] (120 ft.), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (8 rounds/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+8 Str, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+6 vs Will, 4d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+8, 8 rounds/day), [[rangoric-srd/monsters/abilities/Rock Throwing|rock throwing]] (120 ft.), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (8 rounds/day), [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+8 Str, 1/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Rock Catching|rock catching]], [[rangoric-srd/class-options/domains/Water Domain|icicle]] 9/day (1d6+3), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, vulnerability to fire
 - **Defenses**: Fort 29, Ref 17, Will 26
 - **Abilities**: Str 34, Dex 8, Con 18, Int 13, Wis 23, Cha 14

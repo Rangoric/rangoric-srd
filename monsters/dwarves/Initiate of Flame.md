@@ -14,7 +14,7 @@ cmd: "12 (16 vs. bull rush or trip)"
 attack: "Spear +2 melee (1d8+3/×3) or sling +0 ranged (1d4+2)"
 full-attack: "Spear +2 melee (1d8+3/×3); or sling +0 ranged (1d4+2)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, rebuke fire creatures, turn water creatures (1/day)"
+special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, command fire creatures, turn water creatures (1/day)"
 special-qualities: "Defensive training (+4 dodge bonus to AC vs. giants), nature bond (Fire domain), nature sense, wild empathy –1"
 defenses: "Fort 15, Ref 10, Will 14 (+2 vs. poison, spells, and spell-like abilities)"
 abilities: "Str 15, Dex 10, Con 16, Int 12, Wis 15, Cha 6"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Spear|Spear]] +2 melee (1d8+3/×3) or [[rangoric-srd/equipment/weapons/Sling|sling]] +0 ranged (1d4+2)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Spear|Spear]] +2 melee (1d8+3/×3); or [[rangoric-srd/equipment/weapons/Sling|sling]] +0 ranged (1d4+2)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/class-options/domains/Fire Domain|rebuke fire creatures, turn water creatures]] (1/day)
+- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (1/day)
 - **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Fire Domain|Fire domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] –1
 - **Defenses**: Fort 15, Ref 10, Will 14 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 15, Dex 10, Con 16, Int 12, Wis 15, Cha 6

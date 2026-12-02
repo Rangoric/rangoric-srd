@@ -14,7 +14,7 @@ cmd: "32"
 attack: "+4 spiked chain +23 melee (2d4+10/19–20)"
 full-attack: "+4 spiked chain +23/+18/+13 melee (2d4+10/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 7/day (+13 vs Will, 12d6), rebuke undead, death touch (19d6, 1/day)"
+special-attacks: "Channel negative energy 7/day (+13 vs Will, 12d6), death touch (19d6, 1/day)"
 special-qualities: "Aura, death's embrace, eyes of darkness (9 rounds/day)"
 defenses: "Fort 26, Ref 17, Will 30"
 abilities: "Str 18, Dex 10, Con 18, Int 8, Wis 22, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +4 [[rangoric-srd/equipment/weapons/Spiked Chain|spiked chain]] +23 melee (2d4+10/19–20)
 - **Full Attack**: +4 [[rangoric-srd/equipment/weapons/Spiked Chain|spiked chain]] +23/+18/+13 melee (2d4+10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+13 vs Will, 12d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Death Domain|death touch]] (19d6, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+13 vs Will, 12d6), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (19d6, 1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/class-options/domains/Death Domain|death's embrace]], [[rangoric-srd/class-options/domains/Darkness Domain|eyes of darkness]] (9 rounds/day)
 - **Defenses**: Fort 26, Ref 17, Will 30
 - **Abilities**: Str 18, Dex 10, Con 18, Int 8, Wis 22, Cha 14

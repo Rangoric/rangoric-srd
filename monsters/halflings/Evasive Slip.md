@@ -14,7 +14,7 @@ cmd: "17"
 attack: "Masterwork sickle +6 melee (1d4) or masterwork sling +11 ranged (1d3)"
 full-attack: "Masterwork sickle +6 melee (1d4); or masterwork sling +11 ranged (1d3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 2/day, rebuke air creatures, turn earth creatures (3/day)"
+special-attacks: "Wild shape 2/day, command air creatures, turn earth creatures (3/day)"
 special-qualities: "Nature bond (Air domain), nature sense, trackless step, wild empathy +6, woodland stride, resistance to electricity 10"
 defenses: "Fort 17, Ref 17, Will 18 (+2 vs. fear, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 10, Dex 18, Con 13, Int 10, Wis 14, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Sickle|sickle]] +6 melee (1d4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sling|sling]] +11 ranged (1d3)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Sickle|sickle]] +6 melee (1d4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sling|sling]] +11 ranged (1d3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 2/day, [[rangoric-srd/class-options/domains/Air Domain|rebuke air creatures, turn earth creatures]] (3/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 2/day, [[rangoric-srd/class-options/domains/Air Domain|command air creatures, turn earth creatures]] (3/day)
 - **Special Qualities**: [[rangoric-srd/classes/Druid#^druid-nature-bond|Nature bond]] (Air domain), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +6, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 10
 - **Defenses**: Fort 17, Ref 17, Will 18 (+2 vs. fear, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 10, Dex 18, Con 13, Int 10, Wis 14, Cha 10

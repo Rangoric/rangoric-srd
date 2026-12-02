@@ -14,7 +14,7 @@ cmd: "11"
 attack: "Sickle +1 melee (1d4–2)"
 full-attack: "Sickle +1 melee (1d4–2)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, rebuke air creatures, turn earth creatures (5/day)"
+special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, command air creatures, turn earth creatures (5/day)"
 special-qualities: "Low-light vision, defensive training (+4 dodge bonus to AC vs. giants), nature bond (Air domain), nature sense, wild empathy +5, woodland stride, trackless step"
 defenses: "Fort 15, Ref 13, Will 15 (+2 vs. illusions)"
 abilities: "Str 6, Dex 14, Con 15, Int 10, Wis 15, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Sickle|Sickle]] +1 melee (1d4–2)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Sickle|Sickle]] +1 melee (1d4–2)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/class-options/domains/Air Domain|rebuke air creatures, turn earth creatures]] (5/day)
+- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/class-options/domains/Air Domain|command air creatures, turn earth creatures]] (5/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Air Domain|Air domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +5, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]]
 - **Defenses**: Fort 15, Ref 13, Will 15 (+2 vs. illusions)
 - **Abilities**: Str 6, Dex 14, Con 15, Int 10, Wis 15, Cha 14

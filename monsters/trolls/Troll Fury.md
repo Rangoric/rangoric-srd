@@ -14,7 +14,7 @@ cmd: "27"
 attack: "Bite +13 melee (1d8+6) or claw +13 melee (1d6+6)"
 full-attack: "Bite +13 melee (1d8+6) and 2 claws +13 melee (1d6+6)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Chosen prey (humans +2), fire bolt (1d6+3 fire, 6/day), rend (2 claws, 1d6+7), wild shape 2/day, rebuke fire creatures, turn water creatures (0/day)"
+special-attacks: "Chosen prey (humans +2), fire bolt (1d6+3 fire, 6/day), rend (2 claws, 1d6+7), wild shape 2/day, command fire creatures, turn water creatures (0/day)"
 special-qualities: "Darkvision 60 ft., low-light vision, scent, regeneration 5 (acid or fire), inspire fervor +2, nature bond (Fire domain), nature sense, trackless step, woodland stride, resistance to fire 10"
 defenses: "Fort 29, Ref 17, Will 23"
 abilities: "Str 23, Dex 14, Con 27, Int 8, Wis 16, Cha 4"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: Bite +13 melee (1d8+6) or claw +13 melee (1d6+6)
 - **Full Attack**: Bite +13 melee (1d8+6) and 2 claws +13 melee (1d6+6)
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/class-options/archetypes/druid/Troll Fury (Archetype)|Chosen prey]] (humans +2), [[rangoric-srd/class-options/domains/Fire Domain|fire bolt]] (1d6+3 fire, 6/day), [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 1d6+7), [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 2/day, [[rangoric-srd/class-options/domains/Fire Domain|rebuke fire creatures, turn water creatures]] (0/day)
+- **Special Attacks**: [[rangoric-srd/class-options/archetypes/druid/Troll Fury (Archetype)|Chosen prey]] (humans +2), [[rangoric-srd/class-options/domains/Fire Domain|fire bolt]] (1d6+3 fire, 6/day), [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 1d6+7), [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 2/day, [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (0/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid or fire), [[rangoric-srd/class-options/archetypes/druid/Troll Fury (Archetype)|inspire fervor]] +2, [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] (Fire domain), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 10
 - **Defenses**: Fort 29, Ref 17, Will 23
 - **Abilities**: Str 23, Dex 14, Con 27, Int 8, Wis 16, Cha 4

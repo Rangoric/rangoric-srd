@@ -14,7 +14,7 @@ cmd: "23"
 attack: "Bite +9 melee (1d8+5) or claw +10 melee (1d6+5)"
 full-attack: "Bite +9 melee (1d8+5) and 2 claws +10 melee (1d6+5)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Channel negative energy 3/day (+1 vs Will, 1d6), destructive smite (+1, 4/day), rend (2 claws, 1d6+7), rebuke undead, smite (+4, +2 damage, 1/day)"
+special-attacks: "Channel negative energy 3/day (+1 vs Will, 1d6), destructive smite (+1, 4/day), rend (2 claws, 1d6+7), smite (+4, +2 damage, 1/day)"
 special-qualities: "Darkvision 60 ft., low-light vision, scent, regeneration 5 (acid or fire)"
 defenses: "Fort 25, Ref 13, Will 18"
 abilities: "Str 21, Dex 12, Con 25, Int 8, Wis 13, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: Bite +9 melee (1d8+5) or claw +10 melee (1d6+5)
 - **Full Attack**: Bite +9 melee (1d8+5) and 2 claws +10 melee (1d6+5)
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 3/day (+1 vs Will, 1d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+1, 4/day), [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 1d6+7), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +2 damage, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 3/day (+1 vs Will, 1d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+1, 4/day), [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 1d6+7), [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +2 damage, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid or fire)
 - **Defenses**: Fort 25, Ref 13, Will 18
 - **Abilities**: Str 21, Dex 12, Con 25, Int 8, Wis 13, Cha 10

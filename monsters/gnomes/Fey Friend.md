@@ -14,7 +14,7 @@ cmd: "21"
 attack: "+1 sickle +13 melee (1d4) or masterwork sling +13 ranged (1d3–1)"
 full-attack: "+1 sickle +13/+8 melee (1d4); or masterwork sling +13/+8 ranged (1d3–1)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, wild shape 5/day, rebuke water creatures, turn fire creatures (3/day)"
+special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, wild shape 5/day, command water creatures, turn fire creatures (3/day)"
 special-qualities: "Low-light vision, 25% chance to negate critical hits and sneak attacks, defensive training (+4 dodge bonus to AC vs. giants), a thousand faces, nature bond (Water domain), nature sense, trackless step, wild empathy +13, woodland stride, immunity to poison, resistance to cold 20"
 defenses: "Fort 22, Ref 18, Will 25 (+2 vs. illusions, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 8, Dex 14, Con 14, Int 13, Wis 20, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Sickle|sickle]] +13 melee (1d4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sling|sling]] +13 ranged (1d3–1)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Sickle|sickle]] +13/+8 melee (1d4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sling|sling]] +13/+8 ranged (1d3–1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 5/day, [[rangoric-srd/class-options/domains/Water Domain|rebuke water creatures, turn fire creatures]] (3/day)
+- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] 5/day, [[rangoric-srd/class-options/domains/Water Domain|command water creatures, turn fire creatures]] (3/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], 25% chance to negate critical hits and sneak attacks, [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Druid#^druid-a-thousand-faces|a thousand faces]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Water Domain|Water domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +13, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 20
 - **Defenses**: Fort 22, Ref 18, Will 25 (+2 vs. illusions, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 8, Dex 14, Con 14, Int 13, Wis 20, Cha 10

@@ -14,7 +14,7 @@ cmd: "12"
 attack: "Quarterstaff +3 melee (1d6+1) or light crossbow +1 ranged (1d8/19–20)"
 full-attack: "Quarterstaff +3 melee (1d6+1); or light crossbow +1 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 7/day (+3 vs Will, 2d6), hand of the acolyte (6/day), rebuke undead"
+special-attacks: "Channel negative energy 7/day (+3 vs Will, 2d6), hand of the acolyte (6/day)"
 special-qualities: "Aura"
 defenses: "Fort 14, Ref 10, Will 18"
 abilities: "Str 12, Dex 8, Con 13, Int 10, Wis 16, Cha 15"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Quarterstaff|Quarterstaff]] +3 melee (1d6+1) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +1 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Quarterstaff|Quarterstaff]] +3 melee (1d6+1); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +1 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+3 vs Will, 2d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (6/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+3 vs Will, 2d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (6/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]]
 - **Defenses**: Fort 14, Ref 10, Will 18
 - **Abilities**: Str 12, Dex 8, Con 13, Int 10, Wis 16, Cha 15

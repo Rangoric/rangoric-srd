@@ -14,7 +14,7 @@ cmd: "21"
 attack: "Masterwork whip +9 melee (1d3–1 nonlethal) or masterwork heavy crossbow +12 ranged (1d10/19–20)"
 full-attack: "Masterwork whip +9/+4 melee (1d3–1 nonlethal); or masterwork heavy crossbow +12 ranged (1d10/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 8/day (+11 vs Will, 6d6), rebuke undead, charm domain +4 Cha (1/day)"
+special-attacks: "Channel negative energy 8/day (+11 vs Will, 6d6), charm domain +4 Cha (1/day)"
 special-qualities: "Aura"
 defenses: "Fort 22, Ref 19, Will 24"
 abilities: "Str 8, Dex 15, Con 16, Int 10, Wis 20, Cha 16"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Whip|whip]] +9 melee (1d3–1 nonlethal) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +12 ranged (1d10/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Whip|whip]] +9/+4 melee (1d3–1 nonlethal); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +12 ranged (1d10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 8/day (+11 vs Will, 6d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Charm Domain|charm domain]] +4 Cha (1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 8/day (+11 vs Will, 6d6), [[rangoric-srd/class-options/domains/Charm Domain|charm domain]] +4 Cha (1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]]
 - **Defenses**: Fort 22, Ref 19, Will 24
 - **Abilities**: Str 8, Dex 15, Con 16, Int 10, Wis 20, Cha 16

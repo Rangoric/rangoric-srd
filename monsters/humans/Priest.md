@@ -13,7 +13,7 @@ cmd: "19"
 attack: "+1 merciful morningstar +9 melee (1d8+3 plus 1d6 nonlethal) or dagger +8 melee (1d4+2/19–20) or masterwork light crossbow +8 ranged (1d8/19–20) or dagger +7 ranged (1d4+2/19–20)"
 full-attack: "+1 merciful morningstar +9/+4 melee (1d8+3 plus 1d6 nonlethal); or dagger +8/+3 melee (1d4+2/19–20); or masterwork light crossbow +8 ranged (1d8/19–20); or dagger +7 ranged (1d4+2/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 5/day (+4 vs Will, 5d6), staff of order (4 rounds, 1/day), turn undead"
+special-attacks: "Channel positive energy 5/day (+4 vs Will, 5d6), staff of order (4 rounds, 1/day)"
 special-qualities: "Healer's blessing"
 defenses: "Fort 19, Ref 15, Will 21"
 abilities: "Str 14, Dex 12, Con 14, Int 8, Wis 18, Cha 10"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 merciful morningstar +9 melee (1d8+3 plus 1d6 nonlethal) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +8 melee (1d4+2/19–20) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +7 ranged (1d4+2/19–20)
 - **Full Attack**: +1 merciful morningstar +9/+4 melee (1d8+3 plus 1d6 nonlethal); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +8/+3 melee (1d4+2/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +7 ranged (1d4+2/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+4 vs Will, 5d6), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (4 rounds, 1/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+4 vs Will, 5d6), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (4 rounds, 1/day)
 - **Special Qualities**: [[rangoric-srd/class-options/domains/Healing Domain|Healer's blessing]]
 - **Defenses**: Fort 19, Ref 15, Will 21
 - **Abilities**: Str 14, Dex 12, Con 14, Int 8, Wis 18, Cha 10

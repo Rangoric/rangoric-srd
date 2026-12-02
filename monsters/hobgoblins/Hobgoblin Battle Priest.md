@@ -14,7 +14,7 @@ cmd: "18"
 attack: "+1 morningstar +10 melee (1d8+3) or masterwork heavy crossbow +7 ranged (1d10/19–20)"
 full-attack: "+1 morningstar +10/+5 melee (1d8+3); or masterwork heavy crossbow +7 ranged (1d10/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 6/day (+9 vs Will, 5d6), staff of order (4 rounds, 1/day), weapon master (9 rounds/day), rebuke undead"
+special-attacks: "Channel negative energy 6/day (+9 vs Will, 5d6), staff of order (4 rounds, 1/day), weapon master (9 rounds/day)"
 special-qualities: "Darkvision 60 ft."
 defenses: "Fort 19, Ref 14, Will 20"
 abilities: "Str 14, Dex 10, Con 14, Int 10, Wis 16, Cha 16"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Morningstar|morningstar]] +10 melee (1d8+3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +7 ranged (1d10/19–20)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Morningstar|morningstar]] +10/+5 melee (1d8+3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +7 ranged (1d10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+9 vs Will, 5d6), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (4 rounds, 1/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (9 rounds/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+9 vs Will, 5d6), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (4 rounds, 1/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (9 rounds/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft.
 - **Defenses**: Fort 19, Ref 14, Will 20
 - **Abilities**: Str 14, Dex 10, Con 14, Int 10, Wis 16, Cha 16

@@ -14,7 +14,7 @@ cmd: "24"
 attack: "+1 flaming greatsword +16 melee (2d6+8/17–20 plus 1d6 fire) or masterwork dagger +15 melee (1d4+7/19–20) or masterwork heavy crossbow +10 ranged (1d10/19–20)"
 full-attack: "+1 flaming greatsword +16/+11 melee (2d6+8/17–20 plus 1d6 fire); or masterwork dagger +15/+10 melee (1d4+7/19–20); or masterwork heavy crossbow +10 ranged (1d10/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 4/day (+5 vs Will, 7d6), might of the gods (+13, 13 rounds/day), weapon master (13 rounds/day), rebuke undead, feat of strength (+13 Str, 1/day)"
+special-attacks: "Channel negative energy 4/day (+5 vs Will, 7d6), might of the gods (+13, 13 rounds/day), weapon master (13 rounds/day), feat of strength (+13 Str, 1/day)"
 special-qualities: "Aura, damage reduction 10/adamantine (150 points)"
 defenses: "Fort 23, Ref 15, Will 24"
 abilities: "Str 20, Dex 10, Con 18, Int 12, Wis 17, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 flaming greatsword +16 melee (2d6+8/17–20 plus 1d6 fire) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +15 melee (1d4+7/19–20) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +10 ranged (1d10/19–20)
 - **Full Attack**: +1 flaming greatsword +16/+11 melee (2d6+8/17–20 plus 1d6 fire); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +15/+10 melee (1d4+7/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +10 ranged (1d10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+5 vs Will, 7d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+13, 13 rounds/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (13 rounds/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+13 Str, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+5 vs Will, 7d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+13, 13 rounds/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (13 rounds/day), [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+13 Str, 1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine (150 points)
 - **Defenses**: Fort 23, Ref 15, Will 24
 - **Abilities**: Str 20, Dex 10, Con 18, Int 12, Wis 17, Cha 8

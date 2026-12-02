@@ -14,7 +14,7 @@ cmd: "19"
 attack: "Masterwork shortspear +6 melee (1d6) or club +5 melee (1d6) or masterwork shortspear +8 ranged (1d6)"
 full-attack: "Masterwork shortspear +6 melee (1d6); or club +5 melee (1d6); or masterwork shortspear +8 ranged (1d6)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 2/day, rebuke water creatures, turn fire creatures (2/day)"
+special-attacks: "Wild shape 2/day, command water creatures, turn fire creatures (2/day)"
 special-qualities: "Low-light vision, elven magic, nature bond (Water domain), nature sense, trackless step, weapon familiarity, wild empathy +6, woodland stride, immunity to sleep, resistance to cold 10"
 defenses: "Fort 16, Ref 16, Will 18 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 10, Dex 14, Con 12, Int 15, Wis 16, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +6 melee (1d6) or [[rangoric-srd/equipment/weapons/Club|club]] +5 melee (1d6) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +8 ranged (1d6)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +6 melee (1d6); or [[rangoric-srd/equipment/weapons/Club|club]] +5 melee (1d6); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +8 ranged (1d6)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 2/day, [[rangoric-srd/class-options/domains/Water Domain|rebuke water creatures, turn fire creatures]] (2/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 2/day, [[rangoric-srd/class-options/domains/Water Domain|command water creatures, turn fire creatures]] (2/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Water Domain|Water domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +6, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10
 - **Defenses**: Fort 16, Ref 16, Will 18 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 10, Dex 14, Con 12, Int 15, Wis 16, Cha 8

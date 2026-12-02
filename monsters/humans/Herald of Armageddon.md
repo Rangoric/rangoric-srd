@@ -14,7 +14,7 @@ cmd: "28"
 attack: "+2 greataxe +18 melee (1d12+6/19–20/×3)"
 full-attack: "+2 greataxe +18/+13/+8 melee (1d12+6/19–20/×3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 6/day (+13 vs Will, 9d6), scythe of evil (8 rounds, 3/day), weapon master (17 rounds/day), rebuke undead"
+special-attacks: "Channel negative energy 6/day (+13 vs Will, 9d6), scythe of evil (8 rounds, 3/day), weapon master (17 rounds/day)"
 special-qualities: "Aura"
 defenses: "Fort 23, Ref 17, Will 28 (+1 vs. good)"
 abilities: "Str 16, Dex 12, Con 14, Int 8, Wis 20, Cha 16"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +2 [[rangoric-srd/equipment/weapons/Greataxe|greataxe]] +18 melee (1d12+6/19–20/×3)
 - **Full Attack**: +2 [[rangoric-srd/equipment/weapons/Greataxe|greataxe]] +18/+13/+8 melee (1d12+6/19–20/×3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+13 vs Will, 9d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (8 rounds, 3/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (17 rounds/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+13 vs Will, 9d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (8 rounds, 3/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (17 rounds/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]]
 - **Defenses**: Fort 23, Ref 17, Will 28 (+1 vs. good)
 - **Abilities**: Str 16, Dex 12, Con 14, Int 8, Wis 20, Cha 16

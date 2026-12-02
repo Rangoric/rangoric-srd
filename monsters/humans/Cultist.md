@@ -13,7 +13,7 @@ cmd: "13"
 attack: "Masterwork sickle +3 melee (1d6) or dart +3 ranged (1d4)"
 full-attack: "Masterwork sickle +3 melee (1d6); or dart +3 ranged (1d4)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 6/day (+4 vs Will, 2d6), rebuke undead"
+special-attacks: "Channel negative energy 6/day (+4 vs Will, 2d6)"
 special-qualities: "—"
 defenses: "Fort 14, Ref 12, Will 15"
 abilities: "Str 10, Dex 13, Con 12, Int 8, Wis 15, Cha 16"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Sickle|sickle]] +3 melee (1d6) or [[rangoric-srd/equipment/weapons/Dart|dart]] +3 ranged (1d4)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Sickle|sickle]] +3 melee (1d6); or [[rangoric-srd/equipment/weapons/Dart|dart]] +3 ranged (1d4)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+4 vs Will, 2d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+4 vs Will, 2d6)
 - **Special Qualities**: —
 - **Defenses**: Fort 14, Ref 12, Will 15
 - **Abilities**: Str 10, Dex 13, Con 12, Int 8, Wis 15, Cha 16

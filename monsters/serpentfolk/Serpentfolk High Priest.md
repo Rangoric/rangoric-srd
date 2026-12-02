@@ -13,7 +13,7 @@ cmd: "28"
 attack: "+3 unholy light mace +24 melee (1d6+6) or bite +21 melee (1d6+3 plus poison) or masterwork light crossbow +22 ranged (1d8+3/19–20)"
 full-attack: "+3 unholy light mace +24/+19/+14/+9 melee (1d6+6) and bite +16 melee (1d6+3 plus poison); or masterwork light crossbow +22 ranged (1d8+3/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 10/day (+12 vs Will, 5d6), scythe of evil (5 rounds, 1/day), weapon master (10 rounds/day), poison, spell-like abilities, rebuke undead"
+special-attacks: "Channel negative energy 10/day (+12 vs Will, 5d6), scythe of evil (5 rounds, 1/day), weapon master (10 rounds/day), poison, spell-like abilities"
 special-qualities: "Darkvision 60 ft., scent, telepathy 100 ft., immunity to mind-affecting effects, paralysis and poison, spell resistance 25"
 defenses: "Fort 25, Ref 23, Will 27"
 abilities: "Str 10, Dex 23, Con 20, Int 16, Wis 22, Cha 20"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +3 unholy light mace +24 melee (1d6+6) or bite +21 melee (1d6+3 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +22 ranged (1d8+3/19–20)
 - **Full Attack**: +3 unholy light mace +24/+19/+14/+9 melee (1d6+6) and bite +16 melee (1d6+3 plus [[rangoric-srd/monsters/abilities/Poison|poison]]); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +22 ranged (1d8+3/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 10/day (+12 vs Will, 5d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (10 rounds/day), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 10/day (+12 vs Will, 5d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/class-options/domains/War Domain|weapon master]] (10 rounds/day), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., immunity to mind-affecting effects, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]] and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 25
 - **Defenses**: Fort 25, Ref 23, Will 27
 - **Abilities**: Str 10, Dex 23, Con 20, Int 16, Wis 22, Cha 20

@@ -14,7 +14,7 @@ cmd: "16"
 attack: "Masterwork heavy mace +6 melee (1d6–2)"
 full-attack: "Masterwork heavy mace +6/+1 melee (1d6–2)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 5/day (+5 vs Will, 4d6), turn undead, protective ward (+7, 1/day)"
+special-attacks: "Channel positive energy 5/day (+5 vs Will, 4d6), protective ward (+7, 1/day)"
 special-qualities: "Aura, lore +1, secrets (instant mastery)"
 defenses: "Fort 18, Ref 17, Will 24 (+2 vs. fear)"
 abilities: "Str 6, Dex 14, Con 10, Int 17, Wis 16, Cha 15"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +6 melee (1d6–2)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +6/+1 melee (1d6–2)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+5 vs Will, 4d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (+7, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+5 vs Will, 4d6), [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (+7, 1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/prestige-classes/Loremaster|lore]] +1, [[rangoric-srd/prestige-classes/Loremaster|secrets]] (instant mastery)
 - **Defenses**: Fort 18, Ref 17, Will 24 (+2 vs. fear)
 - **Abilities**: Str 6, Dex 14, Con 10, Int 17, Wis 16, Cha 15

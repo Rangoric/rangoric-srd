@@ -14,7 +14,7 @@ cmd: "23"
 attack: "+1 falchion +15 melee (2d4+7/18–20) or +1 spear +14 melee (1d8+5/×3) or +1 spear +9 ranged (1d8+5/×3)"
 full-attack: "+1 falchion +15/+10 melee (2d4+7/18–20) and +1 spear +14/+9 melee (1d8+5/×3); or +1 spear +9 ranged (1d8+5/×3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 7/day (+7 vs Will, 6d6), might of the gods (+11, 11 rounds/day), scythe of evil (5 rounds, 1/day), rebuke undead, feat of strength (+11 Str, 1/day)"
+special-attacks: "Channel negative energy 7/day (+7 vs Will, 6d6), might of the gods (+11, 11 rounds/day), scythe of evil (5 rounds, 1/day), feat of strength (+11 Str, 1/day)"
 special-qualities: "Darkvision 60 ft., damage reduction 10/adamantine (110 hp)"
 defenses: "Fort 23, Ref 13, Will 23"
 abilities: "Str 18, Dex 8, Con 14, Int 8, Wis 16, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Falchion|falchion]] +15 melee (2d4+7/18–20) or +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +14 melee (1d8+5/×3) or +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +9 ranged (1d8+5/×3)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Falchion|falchion]] +15/+10 melee (2d4+7/18–20) and +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +14/+9 melee (1d8+5/×3); or +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +9 ranged (1d8+5/×3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+7 vs Will, 6d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+11, 11 rounds/day), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+11 Str, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+7 vs Will, 6d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+11, 11 rounds/day), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+11 Str, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine (110 hp)
 - **Defenses**: Fort 23, Ref 13, Will 23
 - **Abilities**: Str 18, Dex 8, Con 14, Int 8, Wis 16, Cha 14

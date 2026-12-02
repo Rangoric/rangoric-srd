@@ -14,7 +14,7 @@ cmd: "18"
 attack: "Masterwork falchion +8 melee (2d4+4/18–20) or javelin +5 ranged (1d6+3)"
 full-attack: "Masterwork falchion +8 melee (2d4+4/18–20); or javelin +5 ranged (1d6+3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 6/day (+5 vs Will, 2d6), rebuke undead, feat of strength (+4 Str, 1/day)"
+special-attacks: "Channel negative energy 6/day (+5 vs Will, 2d6), feat of strength (+4 Str, 1/day)"
 special-qualities: "Darkvision 60 ft."
 defenses: "Fort 17, Ref 12, Will 17"
 abilities: "Str 17, Dex 12, Con 10, Int 8, Wis 16, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Falchion|falchion]] +8 melee (2d4+4/18–20) or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +5 ranged (1d6+3)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Falchion|falchion]] +8 melee (2d4+4/18–20); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +5 ranged (1d6+3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+5 vs Will, 2d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+4 Str, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 6/day (+5 vs Will, 2d6), [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+4 Str, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft.
 - **Defenses**: Fort 17, Ref 12, Will 17
 - **Abilities**: Str 17, Dex 12, Con 10, Int 8, Wis 16, Cha 12

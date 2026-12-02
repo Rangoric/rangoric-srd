@@ -14,7 +14,7 @@ cmd: "17"
 attack: "+1 heavy mace +9 melee (1d6–1)"
 full-attack: "+1 heavy mace +9/+4 melee (1d6–1)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, aura of madness (+8 vs Will, 9 rounds/day), bardic performance 7 rounds/day (countersong, distraction, epic tales, fascinate, inspire courage +1), channel negative energy 8/day (+7 vs Will, 5d6), rebuke undead"
+special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, aura of madness (+8 vs Will, 9 rounds/day), bardic performance 7 rounds/day (countersong, distraction, epic tales, fascinate, inspire courage +1), channel negative energy 8/day (+7 vs Will, 5d6)"
 special-qualities: "Low-light vision, defensive training (+4 dodge bonus to AC vs. giants), live to tell the tale (2/day), aura, bardic knowledge +2, deep pockets (400 gp), improved aid, master scribe, pathfinding, insanity 4"
 defenses: "Fort 21, Ref 17, Will 21 (+2 vs. illusions)"
 abilities: "Str 6, Dex 12, Con 12, Int 14, Wis 19, Cha 16"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +9 melee (1d6–1)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +9/+4 melee (1d6–1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/class-options/domains/Madness Domain|aura of madness]] (+8 vs Will, 9 rounds/day), [[rangoric-srd/prestige-classes/Wandering Chronicler|bardic performance]] 7 rounds/day (countersong, distraction, epic tales, fascinate, inspire courage +1), [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 8/day (+7 vs Will, 5d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/class-options/domains/Madness Domain|aura of madness]] (+8 vs Will, 9 rounds/day), [[rangoric-srd/prestige-classes/Wandering Chronicler|bardic performance]] 7 rounds/day (countersong, distraction, epic tales, fascinate, inspire courage +1), [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 8/day (+7 vs Will, 5d6)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/prestige-classes/Wandering Chronicler|live to tell the tale]] (2/day), [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/prestige-classes/Wandering Chronicler|bardic knowledge]] +2, [[rangoric-srd/prestige-classes/Wandering Chronicler|deep pockets]] (400 gp), [[rangoric-srd/prestige-classes/Wandering Chronicler|improved aid]], [[rangoric-srd/prestige-classes/Wandering Chronicler|master scribe]], [[rangoric-srd/prestige-classes/Wandering Chronicler|pathfinding]], [[rangoric-srd/class-options/domains/Madness Domain|insanity]] 4
 - **Defenses**: Fort 21, Ref 17, Will 21 (+2 vs. illusions)
 - **Abilities**: Str 6, Dex 12, Con 12, Int 14, Wis 19, Cha 16

@@ -14,7 +14,7 @@ cmd: "15"
 attack: "Masterwork light mace +8 melee (1d4) or light crossbow +7 ranged (1d6/19–20)"
 full-attack: "Masterwork light mace +8/+3 melee (1d4); or light crossbow +7 ranged (1d6/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 7/day (+6 vs Will, 5d6), swarming, rebuke undead, protective ward (1/day)"
+special-attacks: "Channel positive energy 7/day (+6 vs Will, 5d6), swarming, protective ward (1/day)"
 special-qualities: "Darkvision 60 ft., agile feet (7/day), aura of protection (+1 deflection, energy resistance 5, 9 rounds/day), +10 base speed from Travel domain, freedom of movement (9 rounds/day)"
 defenses: "Fort 22, Ref 15, Will 22"
 abilities: "Str 10, Dex 10, Con 14, Int 12, Wis 18, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Light Mace|light mace]] +8 melee (1d4) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +7 ranged (1d6/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Light Mace|light mace]] +8/+3 melee (1d4); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +7 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+6 vs Will, 5d6), [[rangoric-srd/monsters/abilities/Swarming|swarming]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+6 vs Will, 5d6), [[rangoric-srd/monsters/abilities/Swarming|swarming]], [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/class-options/domains/Travel Domain|agile feet]] (7/day), [[rangoric-srd/class-options/domains/Protection Domain|aura of protection]] (+1 deflection, energy [[rangoric-srd/monsters/abilities/Resistance|resistance]] 5, 9 rounds/day), +10 base speed from [[rangoric-srd/class-options/domains/Travel Domain|Travel domain]], [[rangoric-srd/class-options/domains/Travel Domain|freedom of movement]] (9 rounds/day)
 - **Defenses**: Fort 22, Ref 15, Will 22
 - **Abilities**: Str 10, Dex 10, Con 14, Int 12, Wis 18, Cha 14

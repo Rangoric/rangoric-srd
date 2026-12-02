@@ -14,7 +14,7 @@ cmd: "16"
 attack: "Masterwork rapier +4 melee (1d6+1/18–20) or hand crossbow +5 ranged (1d4/19–20 plus poison)"
 full-attack: "Masterwork rapier +4 melee (1d6+1/18–20); or hand crossbow +5 ranged (1d4/19–20 plus poison)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Bleeding touch (6/day), channel negative energy (4/day, 2d6, +2 vs Will), death touch (3d6, 1/day), poison, rebuke undead, spell-like abilities, touch of chaos (6/day)"
+special-attacks: "Bleeding touch (6/day), channel negative energy (4/day, 2d6, +2 vs Will), death touch (3d6, 1/day), poison, spell-like abilities, touch of chaos (6/day)"
 special-qualities: "Darkvision 120 ft., poison use, immunity to sleep, spell resistance 14, light blindness"
 defenses: "Fort 14, Ref 14, Will 16"
 abilities: "Str 12, Dex 17, Con 12, Int 10, Wis 17, Cha 12"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Rapier|rapier]] +4 melee (1d6+1/18–20) or [[rangoric-srd/equipment/weapons/Hand Crossbow|hand crossbow]] +5 ranged (1d4/19–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Rapier|rapier]] +4 melee (1d6+1/18–20); or [[rangoric-srd/equipment/weapons/Hand Crossbow|hand crossbow]] +5 ranged (1d4/19–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/class-options/domains/Death Domain|Bleeding touch]] (6/day), [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] (4/day, 2d6, +2 vs Will), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (3d6, 1/day), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/class-options/domains/Chaos Domain|touch of chaos]] (6/day)
+- **Special Attacks**: [[rangoric-srd/class-options/domains/Death Domain|Bleeding touch]] (6/day), [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] (4/day, 2d6, +2 vs Will), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (3d6, 1/day), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/class-options/domains/Chaos Domain|touch of chaos]] (6/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/races/racial-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 14, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
 - **Defenses**: Fort 14, Ref 14, Will 16
 - **Abilities**: Str 12, Dex 17, Con 12, Int 10, Wis 17, Cha 12

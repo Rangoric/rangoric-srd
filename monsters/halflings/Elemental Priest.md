@@ -14,7 +14,7 @@ cmd: "21"
 attack: "Masterwork quarterstaff +13 melee (1d4–1) or masterwork light crossbow +14 ranged (1d6/19–20)"
 full-attack: "Masterwork quarterstaff +13/+8/+3 melee (1d4–1); or masterwork light crossbow +14 ranged (1d6/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 7/day (+10 vs Will, 8d6), rebuke undead, rebuke air creatures, turn earth creatures (5/day), rebuke water creatures, turn fire creatures (5/day)"
+special-attacks: "Channel negative energy 7/day (+10 vs Will, 8d6), command air creatures, turn earth creatures (5/day), command water creatures, turn fire creatures (5/day)"
 special-qualities: "Aura, immunity to fire (120 points), resistance to cold 20, electricity 20 and fire 30"
 defenses: "Fort 27, Ref 20, Will 30 (+2 vs. fear)"
 abilities: "Str 8, Dex 10, Con 18, Int 12, Wis 25, Cha 15"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +13 melee (1d4–1) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +14 ranged (1d6/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +13/+8/+3 melee (1d4–1); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +14 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+10 vs Will, 8d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Air Domain|rebuke air creatures, turn earth creatures]] (5/day), [[rangoric-srd/class-options/domains/Water Domain|rebuke water creatures, turn fire creatures]] (5/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+10 vs Will, 8d6), [[rangoric-srd/class-options/domains/Air Domain|command air creatures, turn earth creatures]] (5/day), [[rangoric-srd/class-options/domains/Water Domain|command water creatures, turn fire creatures]] (5/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire (120 points), [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 20, electricity 20 and fire 30
 - **Defenses**: Fort 27, Ref 20, Will 30 (+2 vs. fear)
 - **Abilities**: Str 8, Dex 10, Con 18, Int 12, Wis 25, Cha 15

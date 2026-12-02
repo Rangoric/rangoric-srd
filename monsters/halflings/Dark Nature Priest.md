@@ -14,7 +14,7 @@ cmd: "29"
 attack: "+1 quarterstaff +15 melee (1d4) or +1 sling +19 ranged (1d3)"
 full-attack: "+1 quarterstaff +15/+10/+5 melee (1d4); or +1 sling +19/+14/+9 ranged (1d3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 8/day, rebuke plant creatures (3/day)"
+special-attacks: "Wild shape 8/day, command plant creatures (3/day)"
 special-qualities: "A thousand faces, bramble armor (1d6+9, 18 rounds/day), nature bond (Plant domain), nature sense, timeless body, trackless step, wild empathy +18, woodland stride, immunity to poison"
 defenses: "Fort 28, Ref 23, Will 30 (+2 vs. fear, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 8, Dex 16, Con 16, Int 12, Wis 20, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +15 melee (1d4) or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +19 ranged (1d3)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +15/+10/+5 melee (1d4); or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +19/+14/+9 ranged (1d3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 8/day, [[rangoric-srd/class-options/domains/Plant Domain|rebuke plant creatures]] (3/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 8/day, [[rangoric-srd/class-options/domains/Plant Domain|command plant creatures]] (3/day)
 - **Special Qualities**: [[rangoric-srd/classes/Druid#^druid-a-thousand-faces|A thousand faces]], [[rangoric-srd/class-options/domains/Plant Domain|bramble armor]] (1d6+9, 18 rounds/day), [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Plant Domain|Plant domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-timeless-body|timeless body]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +18, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]]
 - **Defenses**: Fort 28, Ref 23, Will 30 (+2 vs. fear, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 8, Dex 16, Con 16, Int 12, Wis 20, Cha 10
