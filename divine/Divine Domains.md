@@ -104,7 +104,7 @@ Granted Power: Free Blind-Fight feat.
 
 ##### Glory Domain
 
-**Granted Power:** Turn undead with a +2 bonus on the turning check and +1d6 to the turning damage roll.
+**Granted Power:** Your [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]] gains a +2 bonus on its attack against undead (including the [[rangoric-srd/feats/Turn Undead|Turn Undead]] feat) and deals +1d6 damage to undead.
 
 ###### Glory Domain Spells
 
@@ -216,7 +216,7 @@ Granted Power: Free Scribe Scroll feat.
 
 ##### Skalykind Domain
 
-Granted Power: Rebuke or command animals (reptilian creatures and snakes only) as an evil cleric rebukes or commands undead.  
+Granted Power: Command animals (reptilian creatures and snakes only) as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead.  
 Use this ability a total number of times per day equal to 3 + Charisma modifier.
 
 ###### Skalykind Domain Spells

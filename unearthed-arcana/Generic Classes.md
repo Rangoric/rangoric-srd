@@ -52,7 +52,7 @@ For the purposes of these classes, the following class features can be selected 
 
 **Sneak Attack (Ex):** As the [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|rogue ability]], but +2d6 on damage rolls. _Prerequisites:_ [[rangoric-srd/skills/Stealth|Stealth]] 1 rank. ^sneak-attack
 
-**Turn undead (Su):** As the [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|cleric ability]]. _Prerequisite:_ ability to cast divine spells. ^turn-undead
+**Turn undead (Su):** As the [[rangoric-srd/unearthed-arcana/Class Variants#^cleric-turn-or-rebuke-undead|cleric ability]]. _Prerequisite:_ ability to cast divine spells. ^turn-undead
 
 **Trap Sense (Ex):** Combines the rogue class features [[rangoric-srd/classes/Rogue#^rogue-trap-sense|trap sense]] and [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]]. _Prerequisite:_ Investigation 1 rank. ^trap-sense
 

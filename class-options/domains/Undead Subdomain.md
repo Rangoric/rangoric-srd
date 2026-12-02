@@ -17,7 +17,7 @@ _A [[rangoric-srd/class-options/domains/Domains#^subdomains|subdomain]] of the [
 
 This power replaces the [[rangoric-srd/class-options/domains/Death Domain#Granted Powers|bleeding touch]] power of the [[rangoric-srd/class-options/domains/Death Domain|Death]] domain.
 
-**Death's Kiss (Su)**: You can cause a creature to take on some of the traits of the undead with a melee touch attack. Touched creatures are treated as undead for the purposes of effects that heal or cause damage based on positive and negative energy. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). It does not apply to [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turning or rebuking undead]]. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
+**Death's Kiss (Su)**: You can cause a creature to take on some of the traits of the undead with a melee touch attack. Touched creatures are treated as undead for the purposes of effects that heal or cause damage based on positive and negative energy. This effect lasts for a number of rounds equal to 1/2 your cleric level (minimum 1). It does not apply to [[rangoric-srd/combat/Combat Special Attacks#^channel-energy|turning or commanding undead]]. You can use this ability a number of times per day equal to 3 + your Wisdom modifier.
 
 ## Replacement Domain Spells
 

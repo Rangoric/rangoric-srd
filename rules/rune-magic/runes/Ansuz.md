@@ -14,7 +14,7 @@ _A rune of [[rangoric-srd/rules/rune-magic/Rune Magic|rune magic]], for the [[ra
 
 Ansuz is the rune of air and communication, drawing its power from the power of the wind. Politicians and leaders favor Ansuz. Those attuned to the Ansuz rune are talkative, sometimes to the point of annoyance.
 
-**Special Power**: Rune casters attuned to Ansuz may rebuke or command air elementals as an [[rangoric-srd/combat/Combat Special Attacks#Evil Clerics and Undead|evil cleric]] of the same level rebukes or commands undead, using the [[rangoric-srd/combat/Combat Special Attacks#Turning Other Creatures|turning]] rules. This ability may be used a number of times per day equal to the rune caster’s Constitution modifier.
+**Special Power**: Rune casters attuned to Ansuz may command air elementals as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead, with an effective cleric level equal to the rune caster’s level. This ability may be used a number of times per day equal to the rune caster’s Constitution modifier.
 
 **Spells Available** (by level; see [[rangoric-srd/rules/rune-magic/Rune Magic#The Runes|the runes]]):
 

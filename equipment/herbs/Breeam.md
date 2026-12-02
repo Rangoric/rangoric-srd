@@ -16,7 +16,7 @@ tags: [rangoric, rangoric/herb]
 - **Environment**: Any forests and seacoasts
 - **Harvest**: Perennial
 - **Cost**: 5 sp/oz. of powdered bark or dried flowers, 1 gp/
-- **Game Use**: Component (Item), Herb/ Food, Special (tossing a handful of dried bark onto a fire emits a cloud of smoke that turns undead in a 10’-diameter for 1d4 minutes as a 1st level cleric)
+- **Game Use**: Component (Item), Herb/ Food, Special (tossing a handful of dried bark onto a fire emits a cloud of smoke that turns undead in a 10’-diameter for 1d4 minutes as the [[rangoric-srd/feats/Turn Undead|Turn Undead]] feat of a 1st level cleric)
 
 Breeam is a tough shrub suited for soft sandy soils, where its roots help toughen the ground. The plant produces strong, straight fibrous to woody stalks, bright yellow flowers, and seed pods that pop when ripe. Its wood is used as thatch where it grows in abundance, as well as for brooms or woven into baskets. If carefully prepared while still freshly harvested, breeam fibers can be pounded into paper or woven into ropes or cloth.
 

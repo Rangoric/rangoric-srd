@@ -11,7 +11,6 @@ replaces:
   - "mercy (3rd, 9th, 12th, 15th, 18th)"
   - "spells (4th)"
   - "channel positive energy (4th)"
-  - "turn undead (4th)"
   - "divine bond (5th)"
   - "aura of justice (11th)"
   - "holy champion (20th)"

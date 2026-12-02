@@ -348,7 +348,7 @@ tags: [rangoric, rangoric/overview]
 | [[rangoric-srd/spells/Divine Eminence\|Divine Eminence]]:                                   | Raise one of the subject’s ability scores to 24 +1/3 levels.                                                         |
 | [[rangoric-srd/spells/Divine Power\|Divine Power]]:                                         | You gain attack bonus, +6 to Str, and 1 hp/level.                                                                    |
 | [[rangoric-srd/spells/Enchantment Foil\|Enchantment Foil]]:                                 | Trick opponents who try to cast enchantments on you.                                                                 |
-| [[rangoric-srd/spells/Expunge\|Expunge]]:                                                   | Damage from a turn or rebuke attempt is increased.                                                                   |
+| [[rangoric-srd/spells/Expunge\|Expunge]]:                                                   | Damage from channeled energy is increased.                                                                           |
 | [[rangoric-srd/spells/False Future\|False Future]] (M):                                     | Cause divinations of the future to reveal the result you choose.                                                     |
 | [[rangoric-srd/spells/Fleshworm Infestation\|Fleshworm Infestation]]:                       | Worms deal hp and Dex damage.                                                                                        |
 | [[rangoric-srd/spells/Freedom of Movement\|Freedom of Movement]]:                           | Subject moves normally despite impediments.                                                                          |

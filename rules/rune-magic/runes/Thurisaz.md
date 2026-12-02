@@ -14,7 +14,7 @@ _A rune of [[rangoric-srd/rules/rune-magic/Rune Magic|rune magic]], for the [[ra
 
 Thurisaz is the rune of ruin and flames. It is primarily concerned with destruction so the old can be moved aside to make room for the new. Those attuned to the Thurisaz rune seek to destroy, especially those that are corrupt or already damaged.
 
-**Special Power**: Rune casters attuned to the Thurisaz rune may rebuke or command fire elementals as an [[rangoric-srd/combat/Combat Special Attacks#Evil Clerics and Undead|evil cleric]] of the same level rebukes or commands undead, using the [[rangoric-srd/combat/Combat Special Attacks#Turning Other Creatures|turning]] rules. This ability may be used a total number of times per day equal to 3 plus the rune caster’s Constitution modifier.
+**Special Power**: Rune casters attuned to the Thurisaz rune may command fire elementals as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead, with an effective cleric level equal to the rune caster’s level. This ability may be used a total number of times per day equal to 3 plus the rune caster’s Constitution modifier.
 
 **Spells Available** (by level; see [[rangoric-srd/rules/rune-magic/Rune Magic#The Runes|the runes]]):
 

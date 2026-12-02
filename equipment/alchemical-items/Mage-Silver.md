@@ -23,7 +23,6 @@ Mage-silver shines with the brilliance of water in moonlight—silver within sil
 
 - Spell effects emitted by a mage-silver item gain the Extend Spell and Heighten Spell bonuses whether the caster has the feat or not; if the feat is already present, the bonus increases by another 50% (i.e. spell lasts three times longer than normal or add an additional possible level to spells normally less than 5th level—+2 levels to spells of levels 1-4 but only +1 to higher-level spells).
 - During enchantment of either weapons or armors, there is a cumulative 15% chance per +1 bonus added that the bonus will be +1 higher than anticipated without additional XP or gp costs incurred. This benefit only appears the first time the metal is enchanted, not any other time.
-- If used as part of a ritual for turning or rebuking undead, mage-silver holy symbols allow the clerics or paladins to act as if they were a level higher for the purpose of how many creatures are affected.
 - Lastly, weapons sheathed or wholly forged from mage-silver inflict an additional +4 points of damage to undead, lycanthropes, and others vulnerable to silver.
 
 Like every mage-metal, it follows the [[rangoric-srd/equipment/Special Materials#^mage-metals|mage-metal rules]]: what it adds to an item’s cost, how much of an item must be made of it, and how it turns up in treasure.

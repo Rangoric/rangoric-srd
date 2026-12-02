@@ -14,7 +14,7 @@ _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
 ## Granted Powers
 
-**Granted Power**: Rebuke or command animals (reptilian creatures and snakes only) as an evil cleric rebukes or commands undead. Use this ability a total number of times per day equal to 3 + Charisma modifier.
+**Granted Power**: Command animals (reptilian creatures and snakes only) as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead. Use this ability a total number of times per day equal to 3 + Charisma modifier.
 
 ## Domain Spells
 

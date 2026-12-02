@@ -30,7 +30,7 @@ With this variant, clerics and paladins have the class features below, and turni
 
 **Turn or Rebuke Undead (Su)**: Any cleric, regardless of alignment, has the power to affect undead creatures by channeling the power of his faith through his holy (or unholy) symbol (see Turn or Rebuke Undead). ^cleric-turn-or-rebuke-undead
 
-A good cleric (or a neutral cleric who worships a good deity) can turn or destroy undead creatures. An evil cleric (or a neutral cleric who worships an evil deity) instead rebukes or commands such creatures. A neutral cleric of a neutral deity must choose whether his turning ability functions as that of a good cleric or an evil cleric. Once this choice is made, it cannot be reversed. This decision also determines whether the cleric can cast spontaneous cure or inflict spells (see above).
+A good cleric (or a neutral cleric who worships a good deity) can turn or destroy undead creatures. An evil cleric (or a neutral cleric who worships an evil deity) instead rebukes or commands such creatures. A neutral cleric of a neutral deity must choose whether his turning ability functions as that of a good cleric or an evil cleric. Once this choice is made, it cannot be reversed. This decision also determines whether the cleric can cast spontaneous cure or inflict spells (see [[rangoric-srd/classes/Cleric#^cleric-spontaneous-casting|Spontaneous Casting]]).
 
 Each attempt to [[#Turn or Rebuke Undead|turn undead]] spends one use of the cleric’s channel energy.
 

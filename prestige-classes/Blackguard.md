@@ -84,7 +84,7 @@ At 5th level, and again at 10th level, a blackguard may smite good one additiona
 
 **Aura of Despair (Su)**: Beginning at 3rd level, the blackguard radiates a malign aura that causes enemies within 10 feet of him to take a –2 penalty on all defenses.
 
-**Command Undead (Su)**: When a blackguard reaches 3rd level, he gains the supernatural ability to command and rebuke undead. He commands undead as would a cleric of two levels lower. He also gains the ability to channel negative energy ([[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]) a number of times per day equal to 3 + his Charisma modifier, with an effective cleric level two lower than his blackguard level; each rebuke or command attempt spends one of these uses.
+**Command Undead (Su)**: When a blackguard reaches 3rd level, he gains the supernatural ability to command undead, as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat. He commands undead as would a cleric of two levels lower. He also gains the ability to channel negative energy ([[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]) a number of times per day equal to 3 + his Charisma modifier, with an effective cleric level two lower than his blackguard level; each command attempt spends one of these uses.
 
 **Sneak Attack**: This ability, gained at 4th level, is like the rogue ability of the same name. The extra damage increases by +1d6 every third level beyond 4th (7th and 10th). If a blackguard gets a sneak attack bonus from another source the bonuses on damage stack.
 
@@ -120,7 +120,7 @@ A fallen paladin who becomes a blackguard gains all of the following abilities t
 
 7-8: Fiendish summoning. Once per day, the blackguard can use a summon monster I spell to call forth an evil creature. For this spell, the caster level is double the blackguard's class level.
 
-9-10: Undead companion. In addition to the fiendish servant, the blackguard gains (at 5th level) a Medium-size skeleton or zombie as a companion. This companion cannot be turned or rebuked and gains all special bonuses as a fiendish servant when the blackguard gains levels. Smite good 3/day.
+9-10: Undead companion. In addition to the fiendish servant, the blackguard gains (at 5th level) a Medium-size skeleton or zombie as a companion. This companion cannot be turned or commanded and gains all special bonuses as a fiendish servant when the blackguard gains levels. Smite good 3/day.
 
 11 or more: A fallen paladin of this stature immediately gains a blackguard level for each level of paladin he trades in.
 

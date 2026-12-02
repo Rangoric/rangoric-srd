@@ -43,7 +43,7 @@ Hallow makes a particular site, building, or structure a holy site. This has fou
 
 First, the site or structure is guarded by a magic circle against evil effect.
 
-Second, all Charisma checks made to [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turn undead]] gain a +4 sacred bonus, and Charisma checks to command undead take a –4 penalty. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.)
+Second, channel energy used to [[rangoric-srd/feats/Turn Undead|turn undead]] gains a +4 sacred bonus on its attack, and channel energy used to command undead takes a –4 penalty on its attack. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.)
 
 Third, any [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] body interred in a hallowed site cannot be turned into an undead creature.
 
