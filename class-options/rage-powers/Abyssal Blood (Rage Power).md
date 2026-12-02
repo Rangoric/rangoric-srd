@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Abyssal Blood
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 Once per day when the barbarian enters a rage, she can choose to grow one size category larger than her base size (as _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_, even if the barbarian isn’t humanoid).
 

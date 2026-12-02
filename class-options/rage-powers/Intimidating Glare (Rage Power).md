@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/class-option]
 
 # Intimidating Glare
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Ex)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 The barbarian can make an [[rangoric-srd/skills/Intimidation|Intimidation]] check against one adjacent foe as a move action. If the barbarian successfully demoralizes her opponent, the foe is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1d4 rounds + 1 round for every 5 points by which the barbarian's check exceeds the DC.

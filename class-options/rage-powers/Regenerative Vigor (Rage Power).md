@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Regenerative Vigor
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Ex)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 After using her [[rangoric-srd/class-options/rage-powers/Renewed Vigor (Rage Power)|renewed vigor]] rage power until her current rage ends, the barbarian gains [[rangoric-srd/rules/Special Abilities and Conditions#Fast Healing|fast healing]] 1 for every 6 barbarian levels she has (maximum fast healing 3). She regains hit points from fast healing at the start of each of her turns.
 

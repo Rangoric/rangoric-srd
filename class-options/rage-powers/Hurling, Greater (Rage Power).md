@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Hurling, Greater
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Ex)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 As hurling, but the barbarian can increase the range increment to 30 feet or increase the size of a hurled object by two size categories.
 

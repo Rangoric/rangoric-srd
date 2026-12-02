@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Ferocious Trample, Greater
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Ex)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 A barbarian’s mount can affect creatures up to its own size with its ferocious trample. In addition, it can make an [[rangoric-srd/combat/Combat Maneuvers|overrun]] combat maneuver check as a free action against a creature its trample hits (or that chooses to take an attack of opportunity instead).
 

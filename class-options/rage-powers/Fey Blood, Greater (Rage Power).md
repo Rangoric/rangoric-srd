@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Fey Blood, Greater
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 While raging, as long as the barbarian moves at least 10 feet, she gains the effects of _[[rangoric-srd/spells/Blur|blur]]_ for 1 round.
 

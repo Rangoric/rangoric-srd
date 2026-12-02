@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Fiend Totem
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 While raging, the barbarian sprouts dozens of wicked barbs from her body. Anyone striking the barbarian with a melee weapon, an unarmed strike, or a natural weapon takes 1d6 points of piercing damage. A barbarian must have the [[rangoric-srd/class-options/rage-powers/Fiend Totem, Lesser (Rage Power)|lesser fiend totem]] rage power to select this rage power.
 

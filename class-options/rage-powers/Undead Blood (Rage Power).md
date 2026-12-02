@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Undead Blood
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 While the barbarian is raging, her melee attacks are treated as if they were made with a weapon with the _[[rangoric-srd/magic-items/weapon-abilities/Ghost Touch (Weapon Special Ability)|ghost touch]]_ weapon special ability.
 

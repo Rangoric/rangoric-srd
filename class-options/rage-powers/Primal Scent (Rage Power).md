@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Primal Scent
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Ex)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 When using her scent rage power, the barbarian adds half her barbarian level on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks made to track by scent and on [[rangoric-srd/skills/Perception|Perception]] checks to pinpoint the location of creatures she cannot see. If she pinpoints the location of a creature that has total concealment, she treats it as having concealment.
 

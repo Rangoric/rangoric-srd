@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Undead Blood, Greater
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]._
 
 While raging, the barbarian gains cold resistance 10, as well as DR 10/— against nonlethal damage.
 

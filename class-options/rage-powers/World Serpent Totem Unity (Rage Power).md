@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # World Serpent Totem Unity
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 While raging, the barbarian doubles her fast movement bonus to land speed and cannot be knocked [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. She also doubles her world serpent totem insight bonus to AC against attack rolls made by an outsider or aberration to confirm a critical hit against her.
 

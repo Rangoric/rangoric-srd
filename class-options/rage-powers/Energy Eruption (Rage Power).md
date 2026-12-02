@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Energy Eruption
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 While raging, the barbarian can absorb energy from a single attack and unleash it upon her enemies once per rage. She takes no damage from it, and it doesn’t attack her defense. At any point during the remainder of her rage she can unleash the stored energy as a [[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]] in either a 60-foot line or 30-foot cone. The breath weapon inflicts damage equal to the damage from the attack absorbed by the barbarian, and it attacks the Reflex of each creature in the area at 1/2 the barbarian’s level + her Constitution modifier, even if the absorbed attack didn’t attack a defense; a miss halves the damage.
 

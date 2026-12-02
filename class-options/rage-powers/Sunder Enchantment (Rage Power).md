@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Sunder Enchantment
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] (Su)._
+_A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Su) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
 While raging, whenever the barbarian succeeds at a [[rangoric-srd/combat/Combat Maneuvers|sunder]] combat maneuver on a magical item, that item’s magical abilities are suppressed for 1 round, plus 1 round for every 5 points by which her combat maneuver check exceeded the target’s CMD.
 
