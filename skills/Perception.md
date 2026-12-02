@@ -81,7 +81,7 @@ _Read Lips_: To understand what someone is saying by reading lips, you must be w
 
 If your Perception check succeeds, you can understand the general content of a minute’s worth of speaking, but you usually still miss certain details. If the check fails by 4 or less, you can’t read the speaker’s lips. If the check fails by 5 or more, you draw some incorrect conclusion about the speech. The check is rolled secretly in this case, so that you don’t know whether you succeeded or missed by 5.
 
-**Action**: Varies. Every time you have a chance to notice something in a reactive manner (such as when someone makes a noise or you move into a new area), you can make a Perception check without using an action. Trying to notice something you failed to see or hear previously is a move action. To read lips, you must concentrate for a full minute before making a Perception check, and you can’t perform any other action (other than moving at up to half speed) during this minute.
+**Action**: Varies. Every time you have a chance to notice something in a reactive manner (such as when someone makes a noise or you move into a new area), you make a [[rangoric-srd/skills/Skills Overview#^passive-checks|passive]] Perception check without using an action. Trying to notice something you failed to see or hear previously is a move action, and you roll. To read lips, you must concentrate for a full minute before making a Perception check, and you can’t perform any other action (other than moving at up to half speed) during this minute.
 
 **Try Again**: Yes. You can try to notice something that you failed to see or hear previously at no penalty. You can attempt to read lips once per minute.
 
