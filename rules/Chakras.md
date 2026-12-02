@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/rules]
 
 # Chakras
 
-Ki gathers in seven vortices within a living creature’s body, called chakras, which distribute it through the body. On the creature’s etheric double (its image on the [[rangoric-srd/rules/Planes#The Ethereal Plane|Ethereal Plane]]) they appear as small whirling disks of colored energy; they are part of what makes up its [[rangoric-srd/rules/Auras|aura]]. An initiate who has mastered ki can awaken his chakras one after another, from the root chakra at the base of the spine to the crown chakra at the top of the head, by channeling kundalini, the serpent-fire, through them. Each awakened chakra grants a supernatural ability.
+Ki gathers in seven vortices within a living creature’s body, called chakras, which distribute it through the body. On the creature’s etheric double (its image on the [[rangoric-srd/rules/planes/Ethereal Plane|Ethereal Plane]]) they appear as small whirling disks of colored energy; they are part of what makes up its [[rangoric-srd/rules/Auras|aura]]. An initiate who has mastered ki can awaken his chakras one after another, from the root chakra at the base of the spine to the crown chakra at the top of the head, by channeling kundalini, the serpent-fire, through them. Each awakened chakra grants a supernatural ability.
 
 ## Activating Chakras
 

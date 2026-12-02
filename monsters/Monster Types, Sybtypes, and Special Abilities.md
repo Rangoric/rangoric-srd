@@ -453,7 +453,7 @@ _Traits_: A div has the following traits (unless otherwise noted in a creature's
 
 **Evil Subtype**: A subtype usually applied only to outsiders native to the evil-aligned Outer Planes. Evil outsiders are also called fiends. Most creatures that have this subtype also have evil alignments; however, if their alignments change, they still retain the subtype. Any effect that depends on alignment affects a creature with this subtype as if the creature has an evil alignment, no matter what its alignment actually is. The creature also suffers effects according to its actual alignment. A creature with the evil subtype overcomes damage reduction as if its natural weapons and any weapons it wields were evil-aligned (see Damage Reduction, above). ^evil
 
-**Extraplanar Subtype**: A subtype applied to any creature when it is on a plane other than its native plane. A creature that travels the planes can gain or lose this subtype as it goes from plane to plane. Monster entries assume that encounters with creatures take place on the Material Plane, and every creature whose native plane is not the Material Plane has the extraplanar subtype (but would not have when on its home plane). Every extraplanar creature has its home plane mentioned in its description. Creatures not labeled as extraplanar are natives of the Material Plane, and they gain the extraplanar subtype if they leave the Material Plane. No creature has the extraplanar subtype when it is on a transitive plane, such as the Astral Plane, the Ethereal Plane, and the Plane of Shadow. ^extraplanar
+**Extraplanar Subtype**: A subtype applied to any creature when it is on a plane other than its native plane. A creature that travels the planes can gain or lose this subtype as it goes from plane to plane. Monster entries assume that encounters with creatures take place on the Material Plane, and every creature whose native plane is not the Material Plane has the extraplanar subtype (but would not have when on its home plane). Every extraplanar creature has its home plane mentioned in its description. Creatures not labeled as extraplanar are natives of the Material Plane, and they gain the extraplanar subtype if they leave the Material Plane. No creature has the extraplanar subtype when it is on a transitive plane, such as the Astral Plane, the Ethereal Plane, and the Plane of Shadows. ^extraplanar
 
 **Fast Healing (Ex)**: See [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]]. ^fast-healing
 
@@ -635,7 +635,7 @@ _Traits_: A kami has the following traits (unless otherwise noted in a creature'
 
 **Kitsune Subtype**: A humanoid subtype for [[rangoric-srd/races/Kitsune|kitsune]], who also have the [[#^shapechanger|shapechanger subtype]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^kitsune
 
-**Kyton Subtype**: Kytons are lawful evil [[#^outsider|outsiders]] native to the Plane of Shadow who feed on fear and pain. ^kyton
+**Kyton Subtype**: Kytons are lawful evil [[#^outsider|outsiders]] native to the Plane of Shadows who feed on fear and pain. ^kyton
 
 _Traits_: A kyton has the following traits (unless otherwise noted in a creature's entry).
 

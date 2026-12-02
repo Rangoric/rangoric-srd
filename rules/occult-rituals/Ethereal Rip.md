@@ -25,7 +25,7 @@ _Evocation; [[rangoric-srd/rules/occult-rituals/Occult Rituals|occult ritual]] l
 - **Backlash**: The caster takes 4d6 points of damage.
 - **Failure**: The caster gains the [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] subtype and is [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 24 hours.
 
-When the ritual is complete, the focus dagger can cut a momentary rift between the [[rangoric-srd/rules/Planes#The Material Plane|Material Plane]] and the [[rangoric-srd/rules/Planes#The Ethereal Plane|Ethereal Plane]], if the caster keeps to the ritual’s restrictions.
+When the ritual is complete, the focus dagger can cut a momentary rift between the [[rangoric-srd/rules/planes/Material Plane|Material Plane]] and the [[rangoric-srd/rules/planes/Ethereal Plane|Ethereal Plane]], if the caster keeps to the ritual’s restrictions.
 
 At the ritual’s start, the caster must find a place where the features of the two planes are closely aligned (the GM determines the exact spot). After an incantation that weakens the border between the planes there, she coats the whole blade of the focus dagger with the material components. The ritual then succeeds and the backlash occurs, but its true effect can be delayed: as long as the caster doesn’t leave her space or let go of the dagger, she can cut into the weakened border as a standard action that doesn’t provoke attacks of opportunity, within 1 hour per character level of completing the ritual.
 

@@ -13,7 +13,7 @@ tags: [rangoric, rangoric/spellbook]
 
 # Mysteries of Shadow
 
-Each volume of this three-book set is written in gold ink on jet-black paper. Illusory script hides descriptions of the geography and denizens of the Shadow Plane.
+Each volume of this three-book set is written in gold ink on jet-black paper. Illusory script hides descriptions of the geography and denizens of the Plane of Shadows.
 
 **Level**: 16 illusionist
 
@@ -37,4 +37,4 @@ Each volume of this three-book set is written in gold ink on jet-black paper. Il
 
 ## Preparation Ritual
 
-**Shadow Knowledge (Su)**: The knowledge in this book clings to your consciousness like the Shadow Plane itself. Unlike other boons, you do not spend this one. Until you prepare spells again, you are considered trained in all Knowledge skills as long as the check pertains to the geography and denizens of the Shadow Plane. If you are already trained in the appropriate Knowledge skill, you gain a +2 circumstance bonus on these checks instead.
+**Shadow Knowledge (Su)**: The knowledge in this book clings to your consciousness like the Plane of Shadows itself. Unlike other boons, you do not spend this one. Until you prepare spells again, you are considered trained in all Knowledge skills as long as the check pertains to the geography and denizens of the Plane of Shadows. If you are already trained in the appropriate Knowledge skill, you gain a +2 circumstance bonus on these checks instead.

@@ -21,7 +21,7 @@ abilities: "Str 13, Dex 17, Con 14, Int 8, Wis 8, Cha 14"
 skills: "Appraise +3, Deception +6, Perception +3, Persuasion +6, Sense Motive +3, Society +3, Stealth +7, Theology +2"
 skill-ranks: "Appraise 1, Deception 1, Perception 1, Persuasion 1, Sense Motive 1, Society 1, Stealth 2, Theology 3"
 feats: "Weapon Finesse"
-environment: "Any (Plane of Shadow)"
+environment: "Any (Plane of Shadows)"
 organization: "Solitary, pair, guild (3–12), or enclave (13–30 plus 1–4 2nd–4th level rogue spies, 1–4 2nd–4th level sorcerers, and 1 3rd–6th level fighter/rogue leader)"
 challenge-rating: "1/2"
 treasure: "NPC gear (chain shirt, dagger, other treasure)"
@@ -52,7 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +3, [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +3, [[rangoric-srd/skills/Society|Society]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +7, [[rangoric-srd/skills/Theology|Theology]] +2
 - **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
-- **Environment**: Any (Plane of Shadow)
+- **Environment**: Any (Plane of Shadows)
 - **Organization**: Solitary, pair, guild (3–12), or enclave (13–30 plus 1–4 2nd–4th level rogue spies, 1–4 2nd–4th level sorcerers, and 1 3rd–6th level fighter/rogue leader)
 - **Challenge Rating**: 1/2
 - **Treasure**: NPC gear (chain shirt, dagger, other treasure)
@@ -60,7 +60,7 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
-Fetchlings are descended from generations of humans trapped on the Plane of Shadow. Infused with the essence of that plane, they are more and less than human, and often serve as middlemen in planar trade and politics. Other than their yellow eyes, their flesh has no color—it is either stark white, midnight black, or a shade of gray. On the Material Plane, they conceal themselves with heavy clothing or dim light so they can work without prejudice. The name “fetchling” is a human word; their own name for their race is _kayal_, meaning “shadow people.”
+Fetchlings are descended from generations of humans trapped on the Plane of Shadows. Infused with the essence of that plane, they are more and less than human, and often serve as middlemen in planar trade and politics. Other than their yellow eyes, their flesh has no color—it is either stark white, midnight black, or a shade of gray. On the Material Plane, they conceal themselves with heavy clothing or dim light so they can work without prejudice. The name “fetchling” is a human word; their own name for their race is _kayal_, meaning “shadow people.”
 
 A fetchling stands 6 feet tall, but is generally lithe and wiry of frame, weighing only 150 pounds. Fetchlings live as long as half-elves.
 
@@ -74,4 +74,4 @@ Fetchlings speak Common.
 
 **[[rangoric-srd/monsters/abilities/Shadow Blending|Shadow Blending]] (Su)**: Attacks against a fetchling in dim light have a 50% miss chance instead of the normal 20% miss chance. This ability does not grant total concealment; it just increases the miss chance.
 
-**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]] (Sp)**: A fetchling can use _[[rangoric-srd/spells/Disguise Self|disguise self]]_ once per day as a spell-like ability. It can assume the form of any humanoid creature using this spell-like ability. When a fetchling reaches 9th level in any combination of classes, it gains _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ (self only) as a spell-like ability usable once per day, and at 13th level, it gains _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to the Plane of Shadow or the Material Plane only) usable once per day. A fetchling's caster level is equal to its total Hit Dice.
+**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]] (Sp)**: A fetchling can use _[[rangoric-srd/spells/Disguise Self|disguise self]]_ once per day as a spell-like ability. It can assume the form of any humanoid creature using this spell-like ability. When a fetchling reaches 9th level in any combination of classes, it gains _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ (self only) as a spell-like ability usable once per day, and at 13th level, it gains _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to the Plane of Shadows or the Material Plane only) usable once per day. A fetchling's caster level is equal to its total Hit Dice.

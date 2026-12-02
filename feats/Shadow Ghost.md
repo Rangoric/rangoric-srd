@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/feat, racial]
 
 # Shadow Ghost
 
-You can move between the Shadow Plane and the Material Plane more often.
+You can move between the Plane of Shadows and the Material Plane more often.
 
 **Prerequisites**: [[rangoric-srd/races/Fetchling|Fetchling]], _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ spell-like ability.
 

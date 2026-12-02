@@ -21,7 +21,7 @@ abilities: "Str 35, Dex 14, Con —, Int 20, Wis 21, Cha 21"
 skills: "Arcana +29, Athletics +33, Intimidation +29, Mysticism +29, Perception +29, Sense Motive +29, Stealth +18 (+26 in darkness), Theology +29"
 skill-ranks: "Arcana 21, Athletics 18, Intimidation 21, Mysticism 21, Perception 21, Sense Motive 21, Stealth 21, Theology 21"
 feats: "Combat Expertise, Command Undead, Greater Sunder, Greater Vital Strike, Improved Critical (claws), Improved Disarm, Improved Sunder, Improved Vital Strike, Power Attack, Quicken Spell-Like Ability (unholy blight), Vital Strike"
-environment: "Any (Negative Energy Plane or Plane of Shadow)"
+environment: "Any (Negative Energy Plane or Plane of Shadows)"
 organization: "Solitary, pair, or gang (3–4)"
 challenge-rating: 16
 treasure: "Standard"
@@ -52,7 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +29, [[rangoric-srd/skills/Athletics|Athletics]] +33, [[rangoric-srd/skills/Intimidation|Intimidation]] +29, [[rangoric-srd/skills/Mysticism|Mysticism]] +29, [[rangoric-srd/skills/Perception|Perception]] +29, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +29, [[rangoric-srd/skills/Stealth|Stealth]] +18 (+26 in darkness), [[rangoric-srd/skills/Theology|Theology]] +29
 - **Unassigned Flavor Skill Points**: 21
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Greater Sunder|Greater Sunder]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claws), [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Quicken Spell-Like Ability|Quicken Spell-Like Ability]] (unholy blight), [[rangoric-srd/feats/Vital Strike|Vital Strike]]
-- **Environment**: Any (Negative Energy Plane or Plane of Shadow)
+- **Environment**: Any (Negative Energy Plane or Plane of Shadows)
 - **Organization**: Solitary, pair, or gang (3–4)
 - **Challenge Rating**: 16
 - **Treasure**: Standard

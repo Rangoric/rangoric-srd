@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/rules]
 
 # Mindscapes
 
-Mindscapes are temporary constructs of the mind that come into being on the [[rangoric-srd/rules/Planes#The Astral Plane|Astral Plane]] and fade away again, much as a sleeper’s imagined landscape forms and dissolves while he dreams. The main difference between a mindscape and a dream is intent: a creature often builds a mindscape deliberately and precisely, while a dreamer usually doesn’t. A mindscape can come into being when creatures fight a [[rangoric-srd/rules/Psychic Duels|psychic duel]], and through certain spells (such as _[[rangoric-srd/spells/Create Mindscape|create mindscape]]_), magic items, rituals and other occult phenomena.
+Mindscapes are temporary constructs of the mind that come into being on the [[rangoric-srd/rules/planes/Astral Plane|Astral Plane]] and fade away again, much as a sleeper’s imagined landscape forms and dissolves while he dreams. The main difference between a mindscape and a dream is intent: a creature often builds a mindscape deliberately and precisely, while a dreamer usually doesn’t. A mindscape can come into being when creatures fight a [[rangoric-srd/rules/Psychic Duels|psychic duel]], and through certain spells (such as _[[rangoric-srd/spells/Create Mindscape|create mindscape]]_), magic items, rituals and other occult phenomena.
 
 In theory, a mindscape can take any form or appearance and have any conceivable trait, much as the planes do. In practice, mindscapes often look mostly normal, or have only one or two traits that stray from reality, and the psychic avatars of creatures within might not be able to tell they’re no longer in the real world.
 

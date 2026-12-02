@@ -36,7 +36,7 @@ _Illusion (Shadow)_
 - **Defense**: Will disbelief (if interacted with)
 - **Spell Resistance**: Yes
 
-You tap energy from the Plane of Shadow to cast a quasi-real, illusory version of a sorcerer or wizard evocation spell of 4th level or lower. (For a spell with more than one level, use the best one applicable to you.)
+You tap energy from the Plane of Shadows to cast a quasi-real, illusory version of a sorcerer or wizard evocation spell of 4th level or lower. (For a spell with more than one level, use the best one applicable to you.)
 
 Spells that deal damage have normal effects if they hit an affected creature’s Will; on a miss, the creature disbelieves. Each disbelieving creature takes only one-fifth damage from the attack. If the disbelieved attack has a special effect other than damage, that effect is one-fifth as strong (if applicable) or only 20% likely to occur. If recognized as a shadow evocation, a damaging spell deals only one-fifth (20%) damage. Whether or not the attack to be disbelieved hits, the spell being simulated also attacks any defense it normally attacks (and allows any spell resistance it allows), but its attack bonus is set according to shadow evocation’s level (5th) rather than the spell’s normal level.
 

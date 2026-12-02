@@ -21,7 +21,7 @@ abilities: "Str 31, Dex 18, Con —, Int 18, Wis 21, Cha 21"
 skills: "Acrobatics +24, Arcana +24, Athletics +27, Mysticism +24, Perception +25, Sense Motive +25, Stealth +16 (+24 in darkness), Theology +24"
 skill-ranks: "Acrobatics 21, Arcana 17, Athletics 14, Mysticism 17, Perception 17, Sense Motive 17, Stealth 17, Theology 17"
 feats: "Cleave, Combat Reflexes, Command Undead, Great Cleave, Improved Critical (bite), Improved Initiative, Improved Sunder, Power Attack, Snatch"
-environment: "Any (Negative Energy Plane or Plane of Shadow)"
+environment: "Any (Negative Energy Plane or Plane of Shadows)"
 organization: "Solitary, pair, or flight (3–6)"
 challenge-rating: 14
 treasure: "Standard"
@@ -52,7 +52,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Arcana|Arcana]] +24, [[rangoric-srd/skills/Athletics|Athletics]] +27, [[rangoric-srd/skills/Mysticism|Mysticism]] +24, [[rangoric-srd/skills/Perception|Perception]] +25, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +25, [[rangoric-srd/skills/Stealth|Stealth]] +16 (+24 in darkness), [[rangoric-srd/skills/Theology|Theology]] +24
 - **Unassigned Flavor Skill Points**: 17
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Snatch|Snatch]]
-- **Environment**: Any (Negative Energy Plane or Plane of Shadow)
+- **Environment**: Any (Negative Energy Plane or Plane of Shadows)
 - **Organization**: Solitary, pair, or flight (3–6)
 - **Challenge Rating**: 14
 - **Treasure**: Standard

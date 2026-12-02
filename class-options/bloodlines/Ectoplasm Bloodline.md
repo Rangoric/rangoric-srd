@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Ectoplasm Bloodline
 
-_A [[rangoric-srd/classes/Sorcerer#^sorcerer-bloodline|sorcerer bloodline]]._ Your family has a connection with ectoplasm and the [[rangoric-srd/rules/Planes#The Ethereal Plane|Ethereal Plane]].
+_A [[rangoric-srd/classes/Sorcerer#^sorcerer-bloodline|sorcerer bloodline]]._ Your family has a connection with ectoplasm and the [[rangoric-srd/rules/planes/Ethereal Plane|Ethereal Plane]].
 
 **Class Skill**: [[rangoric-srd/skills/Stealth|Stealth]].
 

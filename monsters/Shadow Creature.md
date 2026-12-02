@@ -8,13 +8,13 @@ tags: [rangoric, rangoric/monster]
 
 # Shadow Creature
 
-When a Material Plane creature is trapped on or chooses to remain on the [[rangoric-srd/rules/Planes#Plane of Shadow|Plane of Shadow]], it often finds that its offspring take on some of the eerie qualities of its new home dimension. Those who are born in that place become weird mockeries of their kin on the Material Plane.
+When a Material Plane creature is trapped on or chooses to remain on the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]], it often finds that its offspring take on some of the eerie qualities of its new home dimension. Those who are born in that place become weird mockeries of their kin on the Material Plane.
 
-Their colorings become jet-black (or at best a hazy gray), their features become more menacing, and their eyes glow white, a dulled crimson, a dark green, or a strange violet. The variety of shadow creatures is as vast as that on the Material Plane, creating dangers that are similar but have additional defenses and abilities characteristic of creatures truly native to the Plane of Shadow's perpetual gloom.
+Their colorings become jet-black (or at best a hazy gray), their features become more menacing, and their eyes glow white, a dulled crimson, a dark green, or a strange violet. The variety of shadow creatures is as vast as that on the Material Plane, creating dangers that are similar but have additional defenses and abilities characteristic of creatures truly native to the Plane of Shadows' perpetual gloom.
 
-Shadow creatures on the Material Plane will produce offspring, giving rise to shadow creature enclaves in dark corners of the world. Stranger still, a burgeoning ecology of shadow creatures that forms a colony on the Material Plane seems to create a small blighted realm of shadow where they dwell. As such, areas grow more and more overcast. Shadows become unnaturally deeper, darker, and more cloying until the land itself seems to assume the landscape and terrain of the Plane of Shadow. As part of this transformation process, one of the more intelligent shadow creatures in the area becomes a [[rangoric-srd/monsters/Shadow Lord|shadow lord]]—a dread agent of shadow that controls powerful shadow abilities and works to expand its alien domain.
+Shadow creatures on the Material Plane will produce offspring, giving rise to shadow creature enclaves in dark corners of the world. Stranger still, a burgeoning ecology of shadow creatures that forms a colony on the Material Plane seems to create a small blighted realm of shadow where they dwell. As such, areas grow more and more overcast. Shadows become unnaturally deeper, darker, and more cloying until the land itself seems to assume the landscape and terrain of the Plane of Shadows. As part of this transformation process, one of the more intelligent shadow creatures in the area becomes a [[rangoric-srd/monsters/Shadow Lord|shadow lord]]—a dread agent of shadow that controls powerful shadow abilities and works to expand its alien domain.
 
-This template is for creatures native to the Plane of Shadow; a summoned creature uses the [[rangoric-srd/monsters/Shadow-Summoned Creature|shadow-summoned creature]] template instead.
+This template is for creatures native to the Plane of Shadows; a summoned creature uses the [[rangoric-srd/monsters/Shadow-Summoned Creature|shadow-summoned creature]] template instead.
 
 ### Creating a Shadow Creature
 

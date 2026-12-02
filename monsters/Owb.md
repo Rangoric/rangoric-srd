@@ -21,7 +21,7 @@ abilities: "Str 18, Dex 22, Con 19, Int 11, Wis 15, Cha 16"
 skills: "Acrobatics +18, Deception +12, Mysticism +7, Perception +13, Persuasion +11, Sense Motive +13, Stealth +17, Theology +11"
 skill-ranks: "Acrobatics 9, Deception 6, Mysticism 4, Perception 8, Persuasion 5, Sense Motive 8, Stealth 8, Theology 8"
 feats: "Dodge, Flyby Attack, Improved Initiative, Point Blank Shot"
-environment: "Any land or underground (Plane of Shadow)"
+environment: "Any land or underground (Plane of Shadows)"
 organization: "Solitary or cabal (2–4)"
 challenge-rating: 6
 treasure: "None"
@@ -51,7 +51,7 @@ tags: [rangoric, rangoric/monster]
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +18, [[rangoric-srd/skills/Deception|Deception]] +12, [[rangoric-srd/skills/Mysticism|Mysticism]] +7, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +17, [[rangoric-srd/skills/Theology|Theology]] +11
 - **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]]
-- **Environment**: Any land or underground (Plane of Shadow)
+- **Environment**: Any land or underground (Plane of Shadows)
 - **Organization**: Solitary or cabal (2–4)
 - **Challenge Rating**: 6
 - **Treasure**: None
@@ -59,15 +59,15 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: —
 - **Level Adjustment**: —
 
-An owb is a sinister visitor from the Shadow Plane, a creature resembling a humanoid torso draped in darkness. Alien in nature, this mysterious shade never speaks audible words, but it constantly uses its telepathy to project mumbles of curses and threats into the minds of those it encounters.
+An owb is a sinister visitor from the Plane of Shadows, a creature resembling a humanoid torso draped in darkness. Alien in nature, this mysterious shade never speaks audible words, but it constantly uses its telepathy to project mumbles of curses and threats into the minds of those it encounters.
 
 The race's closest relationship is with the dark folk, who worship owbs as proxies to gods of the shadows. Most dark folk believe the first of their kind were created by owbs—or more powerful owb-like beings.
 
 An owb despises any light other than the dim flicker created by its burning cold ability, and shrinks from its presence. It often seeks to destroy those who bring light near it, relentlessly attacking the perpetrators until its enemies flee or die.
 
-An owb usually keeps its presence hidden from mortals. Lurking nearby, the shadowy creature listens in on nearby thoughts, always searching for a collection of fears and worries it can capitalize on for its own machinations. It may serve as an intermediary between doppelgangers on the surface world and dark folk in subterranean lands. An owb associated with a tribe of dark folk may scrutinize newborns and tune the children's connection to the Shadow Plane so they eventually grow into a different type of dark folk than the type they were born (allowing a dark creeper to become a dark stalker, and so on).
+An owb usually keeps its presence hidden from mortals. Lurking nearby, the shadowy creature listens in on nearby thoughts, always searching for a collection of fears and worries it can capitalize on for its own machinations. It may serve as an intermediary between doppelgangers on the surface world and dark folk in subterranean lands. An owb associated with a tribe of dark folk may scrutinize newborns and tune the children's connection to the Plane of Shadows so they eventually grow into a different type of dark folk than the type they were born (allowing a dark creeper to become a dark stalker, and so on).
 
-An owb loves manipulation and runs conspiratorial plots involving denizens of the Shadow Plane and those of the Material Plane. An owb or cabal of owbs may control entire clans of dark folk, and use them as spies and pawns in some inscrutable plan.
+An owb loves manipulation and runs conspiratorial plots involving denizens of the Plane of Shadows and those of the Material Plane. An owb or cabal of owbs may control entire clans of dark folk, and use them as spies and pawns in some inscrutable plan.
 
 Though most of an owb's form measures only 3-1/2 feet tall, it typically floats so its head is level with that of a Medium humanoid. Deceptively light, an owb weighs only 20 pounds.
 
@@ -75,7 +75,7 @@ Owbs understand Dark Folk but can't speak.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 8th; concentration +11): Constant—_[[rangoric-srd/spells/Blur|blur]]_; At will—_[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_, _[[rangoric-srd/spells/Detect Thoughts|detect thoughts]]_, _[[rangoric-srd/spells/Dust of Twilight|dust of twilight]]_ (+5 vs Fortitude); 5/day—_[[rangoric-srd/spells/Shadow Step|shadow step]]_; 1/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to or from the Shadow Plane only).
+**[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 8th; concentration +11): Constant—_[[rangoric-srd/spells/Blur|blur]]_; At will—_[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_, _[[rangoric-srd/spells/Detect Thoughts|detect thoughts]]_, _[[rangoric-srd/spells/Dust of Twilight|dust of twilight]]_ (+5 vs Fortitude); 5/day—_[[rangoric-srd/spells/Shadow Step|shadow step]]_; 1/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to or from the Plane of Shadows only).
 
 **[[rangoric-srd/monsters/abilities/Burning Cold|Burning Cold]] (Su)**: As a standard action, an owb can conjure a ball of flickering flames and hurl it at an opponent. The flames can be thrown as a ranged touch attack at a range of 120 feet with no range increment, and deal 3d6 points of cold damage.
 

@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/monster]
 
 # Kyton
 
-Kytons are lawful evil outsiders native to the Plane of Shadow who feed on fear and pain.
+Kytons are lawful evil outsiders native to the Plane of Shadows who feed on fear and pain.
 
 ### Combat
 

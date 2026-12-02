@@ -306,7 +306,7 @@ While spell descriptors are frequently overlooked, they play an important role i
 
 **Poison**: Poison is a new spell descriptor. Poison effects use poison, venom, drugs, or similar toxic substances to disrupt and damage living creatures through chemical reactions. Technically, acids and poisons are both chemical reactions, but for the purpose of the game, they are categorized as different effects, with acids dealing hit point damage and poisons causing ability damage, ability drain, bleeding, confusion, convulsions, nausea, paralysis, reduced healing, suffocation, unconsciousness, or death. Creatures with resistance to poison (such as dwarves) apply that resistance to their defenses and the effects of poison spells. Creatures with immunity are immune to poisonous aspects of poison spells, but not necessarily all effects of the spell (for example, a spell that creates a pit full of liquid poison could still trap or drown a poison-immune creature).
 
-**Shadow**: Shadow is a new spell descriptor. Shadow spells manipulate matter or energy from the Shadow Plane, or allow transport to or from that plane.
+**Shadow**: Shadow is a new spell descriptor. Shadow spells manipulate matter or energy from the Plane of Shadows, or allow transport to or from that plane.
 
 **Sonic**: Sonic effects transmit energy to the target through frequent oscillations of pressure through the air, water, or ground. Sounds that are too high or too low for the humanoid ear to detect can still transmit enough energy to cause harm, which means that these effects can even affect deafened creatures. Sound effects can cause hit point damage, deafness, dizziness, nausea, pain, shortness of breath, and temporary blindness, and can detect creatures using batlike echolocation.
 

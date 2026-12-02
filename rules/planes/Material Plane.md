@@ -19,6 +19,4 @@ The Material Plane has the following traits (what each means is in [[rangoric-sr
 - **Mildly Neutral-Aligned**: Though it may contain high concentrations of evil or good, law or chaos in places.
 - **Normal Magic**
 
-[[rangoric-srd/rules/Planes|Planes]] describes this plane too: see [[rangoric-srd/rules/Planes#The Material Plane|The Material Plane]].
-
 The planes of this cosmology are listed in [[rangoric-srd/rules/planes/Cosmology|Cosmology]].
