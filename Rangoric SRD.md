@@ -8,9 +8,11 @@ My combined rules: one version of each rule, drawn from Open Game Content. The p
 
 ## Goals
 
-- Have many choices, that are meaningful, but maybe to different types of players.
-  - While balance will likely never be really good and certainly not perfect, however, everything should at least be worthwhile and not obviously out of whack.
-- Feats should not be a cost. They are for customizing your character, or customizing a monster. So feat taxes should do something worthwhile each step. Later ones can be better, but early ones should be seen as a cost of that later one.
+End goals to keep in sight over the long term. There's no way to measure them yet, so they guide the work rather than set tasks for now.
+
+- Have many meaningful choices, though some may matter more to different types of players.
+  - Balance will likely never be very good, and certainly not perfect, but everything should at least be worthwhile and not obviously out of whack.
+- Feats are not a cost. They are for customizing a character or a monster, so each step of a feat chain should do something worthwhile. Later feats can be better, and the weaker early ones are the price of reaching them, but every step should still be worth having.
 
 ## How it gets built
 
