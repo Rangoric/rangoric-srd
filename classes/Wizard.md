@@ -76,7 +76,7 @@ Unlike a bard or sorcerer, a wizard may know any number of spells. She must choo
 
 **Bonus Languages**: A wizard may substitute Draconic for one of the bonus languages available to the character because of her race. ^wizard-bonus-languages
 
-**Arcane Bond (Sp)**: At 1st level, wizards form a powerful bond with an object or a creature. This bond can take one of two forms: a familiar or a bonded object. A familiar is a magical pet that enhances the wizard's skills and senses and can aid her in magic, while a bonded object is an item a wizard can use to cast additional spells or to serve as a magical item. Once a wizard makes this choice, it is permanent and cannot be changed. Rules for bonded objects are given below; a familiar is gained in the same manner as a sorcerer’s, with the rules in Familiars, below. ^wizard-arcane-bond
+**Arcane Bond (Sp)**: At 1st level, wizards form a powerful bond with an object or a creature. This bond can take one of two forms: a familiar or a bonded object. A familiar is a magical pet that enhances the wizard's skills and senses and can aid her in magic, while a bonded object is an item a wizard can use to cast additional spells or to serve as a magical item. Once a wizard makes this choice, it is permanent and cannot be changed. Rules for bonded objects are given below; a familiar is gained with the rules in [[rangoric-srd/class-options/familiars/Familiars|Familiars]]. ^wizard-arcane-bond
 
 Wizards who select a bonded object begin play with one at no cost. Objects that are the subject of an arcane bond must fall into one of the following categories: amulet, ring, staff, wand, or weapon. These objects are always masterwork quality. Weapons acquired at 1st level are not made of any special material. If the object is an amulet or ring, it must be worn to have effect, while staves, wands, and weapons must be held in one hand. If a wizard attempts to cast a spell without her bonded object worn or in hand, she must make a [[rangoric-srd/rules/Concentration (Check)|concentration]] check or lose the spell. The DC for this check is equal to 20 + the spell's level. If the object is a ring or amulet, it occupies the ring or neck slot accordingly.
 
@@ -86,7 +86,7 @@ A wizard can add additional magic abilities to her bonded object as if she has t
 
 If a bonded object is damaged, it is restored to full hit points the next time the wizard prepares her spells. If the object of an arcane bond is lost or destroyed, it can be replaced after 1 week in a special ritual that costs 200 gp per wizard level plus the cost of the masterwork item. This ritual takes 8 hours to complete. Items replaced in this way do not possess any of the additional enchantments of the previous bonded item. A wizard can designate an existing magic item as her bonded item. This functions in the same way as replacing a lost or destroyed item except that the new magic item retains its abilities while gaining the benefits and drawbacks of becoming a bonded item. ^wizard-familiar
 
-If a wizard’s familiar is dismissed, lost, or dies, it can be replaced 1 week later through a specialized ritual that costs 200 gp per wizard level. The ritual takes 8 hours to complete. (A sorcerer’s familiar follows the rule in the sorcerer’s note.) ^wizard-familiar-replacement
+If a wizard’s familiar is dismissed, lost, or dies, it can be replaced 1 week later through a specialized ritual that costs 200 gp per wizard level. The ritual takes 8 hours to complete. (Other familiars follow the rule in [[rangoric-srd/class-options/familiars/Familiars#^familiar-loss|Familiars]].) ^wizard-familiar-replacement
 
 **Arcane School**: At 1st level, a wizard chooses an arcane school, or takes the universalist school; see Arcane School, below. ^wizard-arcane-school-feature
 
@@ -131,89 +131,6 @@ The schools and their powers, one note each: [[rangoric-srd/class-options/arcane
 **Five Elements**: In some lands, scholars of magic insist that material things consist of five elements, not four: fire, earth, metal, water, and wood. Rather than directly opposing each other, these five elements counter and generate each other in a wheel-like formation: wood overcomes earth, earth overcomes water, water overcomes fire, fire overcomes metal, and metal overcomes wood. Some wizards specialize in the schools based on metal or wood. Like a normal arcane school, an elemental school grants a number of school powers and one bonus spell slot of each level the wizard can cast, from 1st on up. This bonus spell slot must be used to prepare a spell from the elemental school's spell list (see below). Unlike a normal arcane school, each elemental school requires the wizard to select his opposed element as his opposition school—in the case of the five-element system, he must choose the element that overcomes his element as his opposition element (so a metal elementalist must select fire as his opposition school because fire overcomes metal). He does not need to select a second opposition school. He must expend two spell slots to prepare a spell from his opposed elemental school as normal.
 
 **Focused Schools**: A wizard who specializes in a school can instead choose a focused school of it: it works like that school, except that it replaces one or more of the school’s powers with its own, as each focused school notes. Opposition schools are chosen as normal. ^wizard-focused-schools
-
-##### Familiars
-
-A familiar is a normal animal that gains new powers and becomes a magical beast when summoned to service by a sorcerer, wizard, [[rangoric-srd/classes/Witch|witch]], or [[rangoric-srd/classes/Arcanist|arcanist]] (with the [[rangoric-srd/class-options/arcanist-exploits/Familiar (Exploit)|familiar]] exploit). It retains the appearance, Hit Dice, base attack bonus, base save bonuses, skills, and feats of the normal animal it once was, but it is treated as a magical beast instead of an animal for the purpose of any effect that depends on its type. Only a normal, unmodified animal may become a familiar. An animal companion cannot also function as a familiar.
-
-A familiar also grants special abilities to its master (a sorcerer, wizard, witch, or arcanist), as given on the table below. These special abilities apply only when the master and familiar are within 1 mile of each other.
-
-Levels of different classes that are entitled to familiars stack for the purpose of determining any familiar abilities that depend on the master’s level.
-
-| Familiar  | Special                                                                                          |
-| --------- | ------------------------------------------------------------------------------------------------ |
-| Bat       | Master gains a +3 bonus on [[rangoric-srd/skills/Perception\|Perception]] checks                 |
-| Cat       | Master gains a +3 bonus on [[rangoric-srd/skills/Stealth\|Stealth]] checks                       |
-| Centipede | Master gains a +3 bonus on [[rangoric-srd/skills/Stealth\|Stealth]] checks                       |
-| Crab      | Master gains a +2 bonus on combat maneuver checks to grapple                                     |
-| Fox       | Master gains a +2 bonus on Reflex Defense                                                        |
-| Hawk      | Master gains a +3 bonus on [[rangoric-srd/skills/Perception\|Perception]] checks in bright light |
-| Lizard    | Master gains a +3 bonus on [[rangoric-srd/skills/Athletics\|Athletics]] checks                   |
-| Monkey    | Master gains a +3 bonus on [[rangoric-srd/skills/Acrobatics\|Acrobatics]] checks                 |
-| Octopus   | Master gains a +3 bonus on [[rangoric-srd/skills/Athletics\|Athletics]] checks to swim           |
-| Owl       | Master gains a +3 bonus on Perception checks in shadows                                          |
-| Rat       | Master gains a +2 bonus on Fortitude Defense                                                     |
-| Raven (1) | Master gains a +3 bonus on [[rangoric-srd/skills/Appraise\|Appraise]] checks                     |
-| Scorpion  | Master gains a +2 bonus on initiative checks                                                     |
-| Snake (2) | Master gains a +3 bonus on [[rangoric-srd/skills/Deception\|Deception]] checks                   |
-| Spider    | Master gains a +3 bonus on [[rangoric-srd/skills/Athletics\|Athletics]] checks to climb          |
-| Toad      | Master gains +3 hit points                                                                       |
-| Weasel    | Master gains a +2 bonus on Reflex Defense                                                        |
-
-1 _A raven familiar can speak one language of its master’s choice as a supernatural ability._
-
-2 _Tiny viper._
-
-**Familiar Basics**: Use the basic statistics for a creature of the familiar’s kind, but make the following changes: ^familiar-basics
-
-_Hit Dice_: For the purpose of effects related to number of Hit Dice, use the master’s character level or the familiar’s normal HD total, whichever is higher.
-
-_Hit Points_: The familiar has one-half the master’s total hit points (not including temporary hit points), rounded down, regardless of its actual Hit Dice.
-
-_Attacks_: Use the master’s base attack bonus, as calculated from all his classes. Use the familiar’s Dexterity or Strength modifier, whichever is greater, to get the familiar’s melee attack bonus with natural weapons. Damage equals that of a normal creature of the familiar’s kind.
-
-_Defenses_: For each of its Fortitude, Reflex and Will Defenses, use either the familiar’s base save bonus (Fortitude +2, Reflex +2, Will +0) or the master’s (as calculated from all his classes), whichever is better. The familiar uses its own ability modifiers for these defenses, and it doesn’t share any of the other bonuses that the master might have on defenses.
-
-_Skills_: For each skill in which either the master or the familiar has ranks, use either the normal skill ranks for an animal of that type or the master’s skill ranks, whichever are better. In either case, the familiar uses its own ability modifiers. Regardless of a familiar’s total skill modifiers, some skills may remain beyond the familiar’s ability to use. Familiars treat [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]] as class skills.
-
-**Familiar Ability Descriptions**: All familiars have special abilities (or impart abilities to their masters) depending on the master’s combined level in classes that grant familiars, as shown on the table below. The abilities given on the table are cumulative.
-
-_Natural Armor Adj._: The number noted here is an improvement to the familiar’s existing natural armor bonus.
-
-_Int_: The familiar’s Intelligence score.
-
-_Keen Senses (Ex)_: While a familiar is within arm’s reach, the master gains the [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception) feat. ^familiar-alertness
-
-_Improved Evasion (Ex)_: When subjected to an attack against its Reflex Defense that normally deals half damage on a miss, a familiar takes no damage on a miss and half damage even on a hit. ^familiar-improved-evasion
-
-_Share Spells_: At the master’s option, he may have any spell (but not any spell-like ability) he casts on himself also affect his familiar. The familiar must be within 5 feet at the time of casting to receive the benefit. If the spell or effect has a duration other than instantaneous, it stops affecting the familiar if it moves farther than 5 feet away and will not affect the familiar again even if it returns to the master before the duration expires. Additionally, the master may cast a spell with a target of “You” on his familiar (as a touch range spell) instead of on himself. A master and his familiar can share spells even if the spells normally do not affect creatures of the familiar’s type (magical beast). ^familiar-share-spells
-
-_Empathic Link (Su)_: The master has an empathic link with his familiar out to a distance of up to 1 mile. The master cannot see through the familiar’s eyes, but they can communicate empathically. Because of the limited nature of the link, only general emotional content can be communicated. ^familiar-empathic-link
-
-Because of this empathic link, the master has the same connection to an item or place that his familiar does. ^familiar-empathic-link-connection
-
-_Deliver Touch Spells (Su)_: If the master is 3rd level or higher, a familiar can deliver touch spells for him. If the master and the familiar are in contact at the time the master casts a touch spell, he can designate his familiar as the “toucher.” The familiar can then deliver the touch spell just as the master could. As usual, if the master casts another spell before the touch is delivered, the touch spell dissipates. ^familiar-deliver-touch-spell
-
-_Speak with Master (Ex)_: If the master is 5th level or higher, a familiar and the master can communicate verbally as if they were using a common language. Other creatures do not understand the communication without magical help. ^familiar-speak-with-master
-
-_Speak with Animals of Its Kind (Ex)_: If the master is 7th level or higher, a familiar can communicate with animals of approximately the same kind as itself (including dire varieties): bats with bats, rats with rodents, cats with felines, hawks and owls and ravens with birds, lizards and snakes with reptiles, toads with amphibians, weasels with similar creatures (weasels, minks, polecats, ermines, skunks, wolverines, and badgers). Such communication is limited by the intelligence of the conversing creatures. ^familiar-speak-with-animals-of-its-kind
-
-_Spell Resistance (Ex)_: If the master is 11th level or higher, a familiar gains spell resistance equal to the master’s level + 5. To affect the familiar with a spell, another spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the familiar’s spell resistance. ^familiar-spell-resistance
-
-_Scry on Familiar (Sp)_: If the master is 13th level or higher, he may scry on his familiar (as if casting the scrying spell) once per day. ^scry-on-familiar
-
-| Master Class Level | Natural Armor Adj. | Int | Special                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ------------------ | ------------------ | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1st–2nd            | +1                 | 6   | [[rangoric-srd/class-options/companion-features/Keen Senses (Familiar Feature)\|keen senses]], [[rangoric-srd/class-options/companion-features/Improved Evasion (Familiar Feature)\|improved evasion]], [[rangoric-srd/class-options/companion-features/Share Spells (Familiar Feature)\|share spells]], [[rangoric-srd/class-options/companion-features/Empathic Link (Familiar Feature)\|empathic link]] |
-| 3rd–4th            | +2                 | 7   | [[rangoric-srd/class-options/companion-features/Deliver Touch Spells (Familiar Feature)\|Deliver touch spells]]                                                                                                                                                                                                                                                                                            |
-| 5th–6th            | +3                 | 8   | [[rangoric-srd/class-options/companion-features/Speak with Master (Familiar Feature)\|Speak with master]]                                                                                                                                                                                                                                                                                                  |
-| 7th–8th            | +4                 | 9   | [[rangoric-srd/class-options/companion-features/Speak with Animals of Its Kind (Familiar Feature)\|Speak with animals of its kind]]                                                                                                                                                                                                                                                                        |
-| 9th–10th           | +5                 | 10  | —                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 11th–12th          | +6                 | 11  | [[rangoric-srd/class-options/companion-features/Spell Resistance (Familiar Feature)\|Spell resistance]]                                                                                                                                                                                                                                                                                                    |
-| 13th–14th          | +7                 | 12  | [[rangoric-srd/class-options/companion-features/Scry on Familiar (Familiar Feature)\|Scry on familiar]]                                                                                                                                                                                                                                                                                                    |
-| 15th–16th          | +8                 | 13  | —                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 17th–18th          | +9                 | 14  | —                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 19th–20th          | +10                | 15  | —                                                                                                                                                                                                                                                                                                                                                                                                          |
 
 ##### Arcane Spells and Armor
 

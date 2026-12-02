@@ -69,7 +69,7 @@ All of the following are class features of the nomad shaman prestige class.
 
 **Spirit Walker (Sp)**: At 3rd level, a nomad shaman can send her sight out from her body: she can use the clairvoyance form of _[[rangoric-srd/spells/Clairaudience-Clairvoyance|clairaudience/clairvoyance]]_ as a full-round action a number of times per day equal to her nomad shaman level. ^nomad-shaman-spirit-walker
 
-**Illuminated Familiar (Su)**: At 5th level, a nomad shaman's [[rangoric-srd/classes/Wizard#^familiar-basics|familiar]] gains 2 extra hit points per Hit Die and can cast 0-level spells from its master's list a number of times per day equal to her nomad shaman level. It knows a number of them equal to its Intelligence modifier (minimum 1). ^nomad-shaman-illuminated-familiar
+**Illuminated Familiar (Su)**: At 5th level, a nomad shaman's [[rangoric-srd/class-options/familiars/Familiars#^familiar-basics|familiar]] gains 2 extra hit points per Hit Die and can cast 0-level spells from its master's list a number of times per day equal to her nomad shaman level. It knows a number of them equal to its Intelligence modifier (minimum 1). ^nomad-shaman-illuminated-familiar
 
 **Words of Wisdom (Ex)**: At 7th level, a nomad shaman can take 10 on any [[rangoric-srd/skills/Society|Society]] check or [[rangoric-srd/skills/Mysticism|Mysticism]] check. ^nomad-shaman-words-of-wisdom
 

@@ -21,7 +21,7 @@ A [[rangoric-srd/equipment/gear/Magnifying Glass|magnifying glass]] helps with A
 
 **Special**: Dwarves are better at appraising items made of stone or metal; see the [[rangoric-srd/races/Dwarf|dwarf]].
 
-The master of a [[rangoric-srd/classes/Wizard#Familiars|raven familiar]] gains a bonus on Appraise checks.
+The master of a [[rangoric-srd/class-options/familiars/Familiars|raven familiar]] gains a bonus on Appraise checks.
 
 **Untrained**: For common items, failure on an untrained check means no estimate. For rare items, success means an estimate of 50% to 150% (2d6+3 times 10%).
 

@@ -110,7 +110,7 @@ Using a hex is a standard action that doesn’t provoke an attack of opportunity
 
 ##### Spirit Animal
 
-By communing with the incredible powers of her spirit, the shaman forges a cherished bond with one specific servant of that spirit—known as a spirit animal. A spirit animal is a creature chosen by a shaman to serve as a conduit, allowing her to more fully access the magic of her spirit on a daily basis. The shaman’s spirit animal also grants her special powers. This uses Rangoric’s [[rangoric-srd/classes/Wizard#Familiars|familiar]] rules, and the spirit animal is treated as a familiar, except as noted below.
+By communing with the incredible powers of her spirit, the shaman forges a cherished bond with one specific servant of that spirit—known as a spirit animal. A spirit animal is a creature chosen by a shaman to serve as a conduit, allowing her to more fully access the magic of her spirit on a daily basis. The shaman’s spirit animal also grants her special powers. This uses Rangoric’s [[rangoric-srd/class-options/familiars/Familiars|familiar]] rules, and the spirit animal is treated as a familiar, except as noted below.
 
 A shaman uses her level as her effective wizard level when determining the abilities of her spirit animal. A shaman can select any familiar available to wizards to serve as her spirit animal, although her spirit animal is augmented by the power of her chosen spirit. Once selected, the spirit animal cannot be changed. Although a shaman’s spirit animal uses the statistics of a specific animal, it is treated as an outsider with the native subtype for the purposes of spells and abilities that affect it.
 

@@ -88,6 +88,6 @@ There are rumors of greater alchemunculi, crafted by high practitioners of alche
 
 ### Alchemunculus Familiars
 
-As bound servants of their creators, alchemunculi retain all their standard abilities as noted above but they also gain the abilities of a [[rangoric-srd/classes/Wizard#^familiar-basics|familiar]] if the creator does not already have a familiar. If he does, the rituals used in the alchemunculus creation only serve to bind it to the creator as a servitor (as above).
+As bound servants of their creators, alchemunculi retain all their standard abilities as noted above but they also gain the abilities of a [[rangoric-srd/class-options/familiars/Familiars#^familiar-basics|familiar]] if the creator does not already have a familiar. If he does, the rituals used in the alchemunculus creation only serve to bind it to the creator as a servitor (as above).
 
 If bound as a familiar, the alchemunculus can gain more abilities. While it already has an enhanced empathic and telepathic link with its master or mistress as well as vocal abilities, it gains the standard abilities slowly rather than automatically. Every year on the anniversary of its creation (or any time its master has gone up two levels), the alchemunculus gains the next set of a familiar’s potential improvements, both in its AC, in an Intelligence increase if higher than its norm, and in the special abilities, if they apply or do not reduce existing abilities. The genus of animals with which the alchemunculus can speak is chosen by the bonded wizard.

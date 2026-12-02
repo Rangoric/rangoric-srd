@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/feat]
 
 Your familiar is different from others of its kind.
 
-**Prerequisites**: Int 13, Cha 13, [[rangoric-srd/classes/Wizard#Familiars|familiar]] class feature.
+**Prerequisites**: Int 13, Cha 13, [[rangoric-srd/class-options/familiars/Familiars|familiar]] class feature.
 
 **Benefit**: Select an evolution from the list of [[rangoric-srd/class-options/evolutions/Evolutions#Summoner Evolutions|1-point evolutions]] available to a summoner’s eidolon. Your familiar has this evolution. The familiar must conform to any limitations of the evolution. For instance, no familiars can benefit from the [[rangoric-srd/class-options/evolutions/Mount (Evolution)|mount]] evolution and only familiars with wings can take the [[rangoric-srd/class-options/evolutions/Wing Buffet (Evolution)|wing buffet]] evolution.
 

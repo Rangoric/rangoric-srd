@@ -31,7 +31,7 @@ _Delivering a Secret Message_: You can use Deception to get a message across to 
 
 **Special**: A [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|ranger]] gains a bonus on Deception checks when using this skill against a favored enemy.
 
-The master of a [[rangoric-srd/classes/Wizard#Familiars|snake familiar]] gains a bonus on Deception checks.
+The master of a [[rangoric-srd/class-options/familiars/Familiars|snake familiar]] gains a bonus on Deception checks.
 
 **Deception Examples**
 

@@ -91,7 +91,7 @@ _Catching a Falling Character While Climbing_: If someone climbing above you or 
 
 Halflings are better at climbing; see the [[rangoric-srd/races/Halfling|halfling]].
 
-The master of a [[rangoric-srd/classes/Wizard#Familiars|lizard familiar]] gains a bonus on Athletics checks.
+The master of a [[rangoric-srd/class-options/familiars/Familiars|lizard familiar]] gains a bonus on Athletics checks.
 
 A creature with a climb speed is better at climbing and always climbs carefully; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]].
 
