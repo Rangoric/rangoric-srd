@@ -168,7 +168,7 @@ Some traps include optional features that can make them considerably more deadly
 
 **Poison**: Traps that employ poison are deadlier than their nonpoisonous counterparts, so they have correspondingly higher CRs. To determine the CR modifier for a given poison, consult Table: CR Modifiers for Mechanical Traps. Only injury, contact, and inhaled poisons are suitable for traps; ingested types are not. Some traps simply deal the poison’s damage. Others deal damage with ranged or melee attacks as well.
 
-**Pit Spikes**: Treat spikes at the bottom of a pit as daggers, each with a +10 attack bonus. The damage bonus for each spike is +1 per 10 feet of pit depth (to a maximum of +5). Each character who falls into the pit is attacked by 1d4 spikes. Pit spikes do not add to the average damage of the trap (see Average Damage, below).
+**Pit Spikes**: Treat spikes at the bottom of a pit as daggers, each with a +10 attack bonus. The damage bonus for each spike is +1 per 10 feet of pit depth (to a maximum of +5). Each character who falls into the pit is attacked by 1d4 spikes. Pit spikes add to the average damage of the trap (see Average Damage, below).
 
 **Pit Bottom**: If something other than spikes waits at the bottom of a pit, it’s best to treat that as a separate trap (see Multiple Traps, below) with a location trigger that activates on any significant impact, such as a falling character.
 
@@ -508,7 +508,7 @@ To calculate the Challenge Rating of a trap, add all the CR modifiers (see the t
 
 **Magic Trap**: For a spell trap or magic device trap, the base CR is 1. The highest-level spell used modifies the CR (see Table: CR Modifiers for Magic Traps).
 
-**Average Damage**: If a trap (either mechanical or magic) does hit point damage, calculate the average damage for a successful hit and round that value to the nearest multiple of 7. Use this value to adjust the Challenge Rating of the trap, as indicated on the tables below. Damage from poisons and pit spikes does not count toward this value, but damage from a high strength rating and extra damage from multiple attacks does.
+**Average Damage**: If a trap (either mechanical or magic) does hit point damage, calculate the average damage for a successful hit and round that value to the nearest multiple of 10. If the trap is designed to hit more than one target, multiply this value by 2. If the trap is designed to deal damage over a number of rounds, multiply this value by the number of rounds the trap will be active (or the average number of rounds, if the duration is variable). Use this value to adjust the Challenge Rating of the trap, as indicated on the tables below. Damage from poisons does not count toward this value, but damage from a high strength rating and extra damage from pit spikes and multiple attacks does.
 
 For a magic trap, only one modifier applies to the CR—either the level of the highest-level spell used in the trap, or the average damage figure, whichever is larger.
 
@@ -524,12 +524,16 @@ _Multiple Independent Traps_: If two or more traps act independently (they do no
 | -------------------------------------------------------------- | ------- | ------------------------ | ----------- |
 | _[[rangoric-srd/skills/Investigation\|Investigation]] DC_      |         |                          |             |
 | 15 or lower                                                    |         | –1                       |             |
-| 25–29                                                          |         | +1                       |             |
-| 30 or higher                                                   |         | +2                       |             |
+| 16–20                                                          |         | —                        |             |
+| 21–25                                                          |         | +1                       |             |
+| 26–29                                                          |         | +2                       |             |
+| 30 or higher                                                   |         | +3                       |             |
 | _[[rangoric-srd/skills/Engineering\|Engineering]] DC_          |         |                          |             |
 | 15 or lower                                                    |         | –1                       |             |
-| 25–29                                                          |         | +1                       |             |
-| 30 or higher                                                   |         | +2                       |             |
+| 16–20                                                          |         | —                        |             |
+| 21–25                                                          |         | +1                       |             |
+| 26–29                                                          |         | +2                       |             |
+| 30 or higher                                                   |         | +3                       |             |
 | _Attack Bonus vs Reflex (Pit or Other Defense-Dependent Trap)_ |         |                          |             |
 | +5 or lower                                                    |         | –1                       |             |
 | +6 to +14                                                      |         | —                        |             |
@@ -542,12 +546,12 @@ _Multiple Independent Traps_: If two or more traps act independently (they do no
 | +11 to +15                                                     |         | +1                       |             |
 | +16 to +20                                                     |         | +2                       |             |
 | _Damage/Effect_                                                |         |                          |             |
-| Average damage                                                 |         | +1/7 points\*            |             |
+| Average damage                                                 |         | +1/10 points\*           |             |
 | _Miscellaneous Features_                                       |         |                          |             |
 | Alchemical device                                              |         | Level of spell mimicked  |             |
 | Automatic reset                                                |         | +1                       |             |
 | Liquid                                                         |         | +5                       |             |
-| Multiple target                                                |         | +1 (or 0 if never miss)  |             |
+| Multiple targets (non-damage)                                  |         | +1                       |             |
 | Never miss                                                     |         | +2                       |             |
 | Poison                                                         |         | CR of poison (see below) |             |
 | Black adder venom                                              | +1      | Large scorpion venom     | +3          |
@@ -561,17 +565,16 @@ _Multiple Independent Traps_: If two or more traps act independently (they do no
 | Greenblood oil                                                 | +1      | Terinav root             | +5          |
 | Insanity mist                                                  | +4      | Ungol dust               | +3          |
 | Wyvern poison                                                  | +5      |                          |             |
-| Pit spikes                                                     |         | +1                       |             |
 | Proximity or visual trigger                                    |         | +1                       |             |
 | Touch attack                                                   |         | +1                       |             |
 
-\* _Rounded to the nearest multiple of 7 (round up for an average that lies exactly between two numbers)._
+\* _Rounded to the nearest multiple of 10 (round up for an average that lies exactly between two numbers), then doubled for multiple targets and multiplied by the rounds of duration (see Average Damage, above)._
 
 **Table: CR MODIFIERS FOR MAGIC TRAPS**
 
-| Feature             | CR Modifier                                                    |
-| ------------------- | -------------------------------------------------------------- |
-| Highest-level spell | + Spell level OR +1 per 7 points of average damage per round\* |
+| Feature             | CR Modifier                                           |
+| ------------------- | ----------------------------------------------------- |
+| Highest-level spell | + Spell level OR +1 per 10 points of average damage\* |
 
 \* _See the note following Table: CR Modifiers for Mechanical Traps._
 
