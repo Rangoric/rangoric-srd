@@ -134,7 +134,7 @@ Characters exploring an area use local movement, measured in feet per minute.
 
 **Hustle**: A character can hustle without a problem on the local scale. See Overland Movement, below, for movement measured in miles per hour.
 
-**Run**: A character can run for a number of rounds equal to his Constitution score on the local scale without needing to rest.
+**Run**: A character can [[rangoric-srd/combat/Combat Actions#Run|run]] for a number of rounds equal to his Constitution score on the local scale without needing to rest.
 
 ##### Overland Movement
 
