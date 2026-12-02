@@ -1090,7 +1090,7 @@ Just as characters take damage when they fall more than 10 feet, so too do they 
 
 Objects that fall upon characters deal damage based on their size and the distance they have fallen. Table: Damage from Falling Objects determines the amount of damage dealt by an object based on its size. Note that this assumes that the object is made of dense, heavy material, such as stone. Objects made of lighter materials might deal as little as half the listed damage, subject to GM discretion. For example, a Huge boulder that hits a character deals 6d6 points of damage, whereas a Huge wooden wagon might deal only 3d6 damage. If an object falls less than 30 feet, it deals half the listed damage. If an object falls more than 150 feet, it deals double the listed damage. Note that a falling object takes the same amount of damage as it deals.
 
-Dropping an object on a creature requires a ranged touch attack. Such attacks generally have a range increment of 20 feet. If an object falls on a creature (instead of being thrown), that creature takes half the damage if it misses (+5 vs Reflex), if he is aware of the object. Falling objects that are part of a trap use the trap rules instead of these general guidelines.
+Dropping an object on a creature requires a ranged touch attack. Such attacks generally have a range increment of 20 feet. If an object falls on a creature (instead of being thrown), it attacks the creature (+5 vs Reflex), and a miss deals half the damage if the creature is aware of the object. Falling objects that are part of a trap use the trap rules instead of these general guidelines.
 
 **Table: DAMAGE FROM FALLING OBJECTS**
 
