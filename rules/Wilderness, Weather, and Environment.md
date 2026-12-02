@@ -946,7 +946,7 @@ _Duststorm (CR 3)_: These desert storms differ from other storms in that they ha
 
 _Snowstorm_: In addition to the wind and precipitation common to other storms, snowstorms leave 1d6 inches of snow on the ground afterward.
 
-_Thunderstorm_: In addition to wind and precipitation (usually rain, but sometimes also hail), thunderstorms are accompanied by lightning that can pose a hazard to characters without proper shelter (especially those in metal armor). As a rule of thumb, assume one bolt per minute for a 1-hour period at the center of the storm. Each bolt causes electricity damage equal to 1d10 eight-sided dice. One in ten thunderstorms is accompanied by a tornado (see below).
+_Thunderstorm_: In addition to wind and precipitation (usually rain, but sometimes also hail), thunderstorms are accompanied by lightning that can pose a hazard to characters without proper shelter (especially those in metal armor). As a rule of thumb, assume one bolt per minute for a 1-hour period at the center of the storm. Each bolt causes electricity damage equal to 1d6+4 eight-sided dice. One in ten thunderstorms is accompanied by a tornado (see below).
 
 **Powerful Storms**: Very high winds and torrential precipitation reduce visibility to zero, making Perception and Investigation checks and all ranged weapon attacks impossible. Unprotected flames are automatically extinguished, and protected flames have a 75% chance of being doused. The storm attacks the Fortitude of creatures caught in the area at +10, and those it hits face the effects based on the size of the creature (see Table: Wind Effects). Powerful storms are divided into the ^powerful-storms
 
@@ -1117,7 +1117,7 @@ In severe heat (above 110° F), the heat attacks a character’s Fortitude once 
 
 A character who takes any nonlethal damage from heat exposure now suffers from heatstroke and is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. These penalties end when the character recovers the nonlethal damage she took from the heat.
 
-Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals lethal damage. Breathing air in these temperatures deals 1d6 points of damage per minute (no defense). In addition, the heat attacks a character’s Fortitude every 5 minutes (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a [[rangoric-srd/spells/Heat Metal|heat metal]] spell.
+Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals lethal damage. Breathing air in these temperatures deals 1d6 points of fire damage per minute (no defense). In addition, the heat attacks a character’s Fortitude every 5 minutes (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a [[rangoric-srd/spells/Heat Metal|heat metal]] spell.
 
 Boiling water deals 1d6 points of scalding damage, unless the character is fully immersed, in which case it deals 10d6 points of damage per round of exposure.
 
