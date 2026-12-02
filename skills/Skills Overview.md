@@ -67,7 +67,11 @@ Some checks are made against a Difficulty Class (DC). The DC is a number (set us
 
 ###### Opposed Checks
 
-An opposed check is a check whose success or failure is determined by comparing the check result to another character’s check result. In an opposed check, the higher result succeeds, while the lower result fails. In case of a tie, the higher skill modifier wins. If these scores are the same, roll again to break the tie.
+An opposed check is a check whose success or failure is determined by comparing the check result to another character’s check result. In an opposed check, only the side that acts rolls. The other side doesn’t roll: its result is 10 + its bonus, as if it took 10, even where it couldn’t take 10. The side that acts is the one trying to do something to the other or get past it, such as lying to it, sneaking past it, picking its pocket or slipping its bonds; where a rule says that one creature makes a check opposed by another’s, the creature making the check is the one acting. A side that spends its own action looking, such as a guard searching for an intruder, is the one acting instead, and rolls against 10 + the other side’s bonus. The roller succeeds if its result meets or beats the other side’s, and fails if it is lower. One check can be opposed by several creatures, such as one Stealth check against everyone who might notice you: it is compared with each of them.
+
+When both sides act at once, such as two diplomats pleading opposite cases or two controllers giving one creature conflicting orders, both roll. The higher result succeeds, while the lower result fails. In case of a tie, the higher skill modifier wins. If these scores are the same, roll again to break the tie.
+
+Opposed ability checks and opposed caster level checks work the same way.
 
 **Table: Example Opposed Checks**
 
@@ -75,14 +79,12 @@ An opposed check is a check whose success or failure is determined by comparing 
 | -------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------- |
 | Con someone                | [[rangoric-srd/skills/Deception\|Deception]] (Cha)             | [[rangoric-srd/skills/Sense Motive\|Sense Motive]] (Wis)   |
 | Pretend to be someone else | [[rangoric-srd/skills/Imitation\|Imitation]] (Int)             | [[rangoric-srd/skills/Perception\|Perception]] (Wis)       |
-| Create a false map         | [[rangoric-srd/skills/Imitation\|Imitation]] (Int)             | Imitation (Int)                                            |
+| Create a false map         | [[rangoric-srd/skills/Imitation\|Imitation]] (Int)             | [[rangoric-srd/skills/Investigation\|Investigation]] (Int) |
 | Hide from someone          | [[rangoric-srd/skills/Stealth\|Stealth]] (Dex)                 | Perception (Wis)                                           |
-| Make a bully back down     | [[rangoric-srd/skills/Intimidation\|Intimidation]] (Cha)       | Special (1)                                                |
+| Make a bully back down     | [[rangoric-srd/skills/Intimidation\|Intimidation]] (Cha)       | None (a fixed DC; see Intimidation)                        |
 | Sneak up on someone        | [[rangoric-srd/skills/Stealth\|Stealth]] (Dex)                 | [[rangoric-srd/skills/Perception\|Perception]] (Wis)       |
 | Steal a coin pouch         | [[rangoric-srd/skills/Sleight of Hand\|Sleight of Hand]] (Dex) | Perception (Wis)                                           |
 | Tie a prisoner securely    | [[rangoric-srd/skills/Fieldcraft\|Fieldcraft]] (Wis)           | [[rangoric-srd/skills/Escape Artist\|Escape Artist]] (Dex) |
-
-1 _An Intimidation check is opposed by the target’s level check, not a skill check. See the Intimidation skill description for more information._
 
 ###### Trying Again
 
