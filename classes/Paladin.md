@@ -6,7 +6,7 @@ hit-die: "d10"
 bab: full
 fort: good
 ref: poor
-will: poor
+will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
@@ -27,7 +27,7 @@ Through a select, worthy few shines the power of the divine. Called paladins, th
 
 **[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
 
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
+**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
 
 ###### Class Skills
 
@@ -43,20 +43,20 @@ The paladin’s class skills (and the key ability for each skill) are [[rangoric
 | 2nd   | Divine grace, lay on hands                  | —                   | —                   | —                   | —                   |
 | 3rd   | Aura of courage, divine health, mercy       | —                   | —                   | —                   | —                   |
 | 4th   | Channel positive energy, smite evil 2/day   | 0                   | —                   | —                   | —                   |
-| 5th   | Divine bond, special mount                  | 1                   | —                   | —                   | —                   |
-| 6th   | Mercy, remove disease 1/week                | 1                   | —                   | —                   | —                   |
+| 5th   | Divine bond                                 | 1                   | —                   | —                   | —                   |
+| 6th   | Mercy                                       | 1                   | —                   | —                   | —                   |
 | 7th   | Smite evil 3/day                            | 1                   | 0                   | —                   | —                   |
 | 8th   | Aura of resolve                             | 1                   | 1                   | —                   | —                   |
-| 9th   | Mercy, remove disease 2/week                | 2                   | 1                   | —                   | —                   |
+| 9th   | Mercy                                       | 2                   | 1                   | —                   | —                   |
 | 10th  | Smite evil 4/day                            | 2                   | 1                   | 0                   | —                   |
 | 11th  | Aura of justice                             | 2                   | 1                   | 1                   | —                   |
-| 12th  | Mercy, remove disease 3/week                | 2                   | 2                   | 1                   | —                   |
+| 12th  | Mercy                                       | 2                   | 2                   | 1                   | —                   |
 | 13th  | Smite evil 5/day                            | 3                   | 2                   | 1                   | 0                   |
 | 14th  | Aura of faith                               | 3                   | 2                   | 1                   | 1                   |
-| 15th  | Mercy, remove disease 4/week                | 3                   | 2                   | 2                   | 1                   |
+| 15th  | Mercy                                       | 3                   | 2                   | 2                   | 1                   |
 | 16th  | Smite evil 6/day                            | 3                   | 3                   | 2                   | 1                   |
 | 17th  | Aura of righteousness                       | 4                   | 3                   | 2                   | 1                   |
-| 18th  | Mercy, remove disease 5/week                | 4                   | 3                   | 2                   | 2                   |
+| 18th  | Mercy                                       | 4                   | 3                   | 2                   | 2                   |
 | 19th  | Smite evil 7/day                            | 4                   | 3                   | 3                   | 2                   |
 | 20th  | Holy champion                               | 4                   | 4                   | 3                   | 3                   |
 
@@ -104,19 +104,19 @@ A paladin prepares and casts spells the way a cleric does, though she cannot los
 
 Through 3rd level, a paladin has no caster level. At 4th level and higher, her caster level is equal to her paladin level – 3.
 
-**Divine Bond (Sp)**: Upon reaching 5th level, a paladin forms a divine bond with her god, which allows her to enhance her weapon as a standard action by calling upon the aid of a celestial spirit for 1 minute per paladin level. When called, the spirit causes the weapon to shed light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. For every three levels beyond 5th, the weapon gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonuses can be added to the weapon, stacking with existing weapon bonuses to a maximum of +5, or they can be used to add any of the following weapon properties: _[[rangoric-srd/magic-items/weapon-abilities/Axiomatic|axiomatic]]_, _[[rangoric-srd/magic-items/weapon-abilities/Brilliant Energy|brilliant energy]]_, _[[rangoric-srd/magic-items/weapon-abilities/Defending|defending]]_, _[[rangoric-srd/magic-items/weapon-abilities/Disruption|disruption]]_, _[[rangoric-srd/magic-items/weapon-abilities/Flaming|flaming]]_, _[[rangoric-srd/magic-items/weapon-abilities/Flaming Burst|flaming burst]]_, _[[rangoric-srd/magic-items/weapon-abilities/Holy|holy]]_, _[[rangoric-srd/magic-items/weapon-abilities/Keen|keen]]_, _[[rangoric-srd/magic-items/weapon-abilities/Merciful|merciful]]_, and _[[rangoric-srd/magic-items/weapon-abilities/Speed|speed]]_. Adding these properties consumes an amount of bonus equal to the property's cost (see [[rangoric-srd/magic-items/Magic Armor and Weapons|Magic Armor and Weapons]]). These bonuses are added to any properties the weapon already has, but duplicate abilities do not stack. If the weapon is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. The bonus and properties granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The celestial spirit imparts no bonuses if the weapon is held by anyone other than the paladin but resumes giving bonuses if returned to the paladin. These bonuses apply to only one end of a double weapon. A paladin can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level. ^paladin-divine-bond
+**Divine Bond (Sp)**: Upon reaching 5th level, a paladin forms a divine bond with her god. This bond can take one of two forms. Once the form is chosen, it cannot be changed. ^paladin-divine-bond
+
+The first type of bond allows the paladin to enhance her weapon as a standard action by calling upon the aid of a celestial spirit for 1 minute per paladin level. When called, the spirit causes the weapon to shed light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. For every three levels beyond 5th, the weapon gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonuses can be added to the weapon, stacking with existing weapon bonuses to a maximum of +5, or they can be used to add any of the following weapon properties: _[[rangoric-srd/magic-items/weapon-abilities/Axiomatic|axiomatic]]_, _[[rangoric-srd/magic-items/weapon-abilities/Brilliant Energy|brilliant energy]]_, _[[rangoric-srd/magic-items/weapon-abilities/Defending|defending]]_, _[[rangoric-srd/magic-items/weapon-abilities/Disruption|disruption]]_, _[[rangoric-srd/magic-items/weapon-abilities/Flaming|flaming]]_, _[[rangoric-srd/magic-items/weapon-abilities/Flaming Burst|flaming burst]]_, _[[rangoric-srd/magic-items/weapon-abilities/Holy|holy]]_, _[[rangoric-srd/magic-items/weapon-abilities/Keen|keen]]_, _[[rangoric-srd/magic-items/weapon-abilities/Merciful|merciful]]_, and _[[rangoric-srd/magic-items/weapon-abilities/Speed|speed]]_. Adding these properties consumes an amount of bonus equal to the property's cost (see [[rangoric-srd/magic-items/Magic Armor and Weapons|Magic Armor and Weapons]]). These bonuses are added to any properties the weapon already has, but duplicate abilities do not stack. If the weapon is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. The bonus and properties granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The celestial spirit imparts no bonuses if the weapon is held by anyone other than the paladin but resumes giving bonuses if returned to the paladin. These bonuses apply to only one end of a double weapon. A paladin can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
 If a weapon bonded with a celestial spirit is destroyed, the paladin loses the use of this ability for 30 days, or until she gains a level, whichever comes first. During this 30-day period, the paladin takes a –1 penalty on attack and weapon damage rolls.
 
-**Special Mount (Sp)**: Also at 5th level, a paladin gains the service of an unusually intelligent, strong, and loyal steed to serve her in her crusade against evil (see below). This mount is usually a heavy warhorse (for a Medium paladin) or a warpony (for a Small paladin). ^paladin-special-mount
+The second type of bond allows a paladin to gain the service of an unusually intelligent, strong, and loyal steed to serve her in her crusade against evil (see below). This mount is usually a heavy warhorse (for a Medium paladin) or a warpony (for a Small paladin).
 
 Once per day, as a full-round action, a paladin may magically call her mount from the celestial realms in which it resides. This ability is the equivalent of a spell of a level equal to one-third the paladin’s class level. The mount immediately appears adjacent to the paladin and remains for 2 hours per paladin level; it may be dismissed at any time as a free action. The mount is the same creature each time it is summoned, though the paladin may release a particular mount from service.
 
 Each time the mount is called, it appears in full health, regardless of any damage it may have taken previously. The mount also appears wearing or carrying any gear it had when it was last dismissed. Calling a mount is a conjuration (calling) effect.
 
 Should the paladin’s mount die, it immediately disappears, leaving behind any equipment it was carrying. The paladin may not summon another mount for thirty days or until she gains a paladin level, whichever comes first, even if the mount is somehow returned from the dead. During this thirty-day period, the paladin takes a –1 penalty on attack and weapon damage rolls.
-
-**Remove Disease (Sp)**: At 6th level, a paladin can produce a remove disease effect, as the spell, once per week. She can use this ability one additional time per week for every three levels after 6th (twice per week at 9th, three times at 12th, and so forth). ^paladin-remove-disease
 
 **Aura of Resolve (Su)**: At 8th level, a paladin is immune to charm spells and spell-like abilities. Each ally within 10 feet of her gains a +4 morale bonus on defenses against charm effects. This ability functions only while the paladin is conscious, not if she is unconscious or dead. ^paladin-aura-of-resolve
 
@@ -157,7 +157,7 @@ The paladin’s mount is superior to a normal mount of its kind and has special 
 
 **Paladin’s Mount Basics**: Use the base statistics for a creature of the mount’s kind, but make changes to take into account the attributes and characteristics summarized on the table and described below. ^paladins-mount-basics
 
-_Bonus HD_: Extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Extra Hit Dice improve the mount’s base attack and base save bonuses. A special mount’s base attack bonus is equal to that of a cleric of a level equal to the mount’s HD. A mount has good Fortitude and Reflex saves (treat it as a character whose level equals the animal’s HD). The mount gains additional skill points or feats for bonus HD as normal for advancing a monster’s Hit Dice.
+_Bonus HD_: Extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Extra Hit Dice improve the mount’s base attack and base save bonuses. The mount’s base attack bonus is equal to that of a cleric of a level equal to the mount’s HD. A mount has good Fortitude and Reflex saves (treat it as a character whose level equals the animal’s HD). The mount gains additional skill points or feats for bonus HD as normal for advancing a monster’s Hit Dice.
 
 _Natural Armor Adj._: The number on the table is an improvement to the mount’s existing natural armor bonus.
 
@@ -177,6 +177,6 @@ _Share Defenses_: For each of its Fortitude, Reflex and Will Defenses, the mount
 
 _Improved Speed (Ex)_: The mount’s speed increases by 10 feet. ^paladins-mount-improved-speed
 
-_Command (Sp)_: Once per day per two paladin levels of its master, a mount can use this ability to command other any normal animal of approximately the same kind as itself (for warhorses and warponies, this category includes donkeys, mules, and ponies), as long as the target creature has fewer Hit Dice than the mount. This ability functions like the command spell, but the mount must make a DC 21 Concentration check to succeed if it’s being ridden at the time. If the check fails, the ability does not work that time, but it still counts against the mount’s daily uses. The command attacks each target's Will, its attack bonus 1/2 the paladin’s level + the paladin’s Cha modifier. ^paladins-mount-command
+_Command (Sp)_: Once per day per two paladin levels of its master, a mount can use this ability to command any other normal animal of approximately the same kind as itself (for warhorses and warponies, this category includes donkeys, mules, and ponies), as long as the target creature has fewer Hit Dice than the mount. This ability functions like the command spell, but the mount must make a DC 21 Concentration check to succeed if it’s being ridden at the time. If the check fails, the ability does not work that time, but it still counts against the mount’s daily uses. The command attacks each target's Will, its attack bonus 1/2 the paladin’s level + the paladin’s Cha modifier. ^paladins-mount-command
 
 _Spell Resistance (Ex)_: A mount’s spell resistance equals its master’s paladin level + 5. To affect the mount with a spell, a spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the mount’s spell resistance.

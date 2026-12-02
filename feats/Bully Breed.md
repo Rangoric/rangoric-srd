@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/feat]
 
 Your animal companion can terrify as well as fight.
 
-**Prerequisites**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] 4 ranks, [[rangoric-srd/skills/Intimidation|Intimidation]] 4 ranks, [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]] or [[rangoric-srd/classes/Paladin#^paladin-special-mount|special mount]] class feature.
+**Prerequisites**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] 4 ranks, [[rangoric-srd/skills/Intimidation|Intimidation]] 4 ranks, [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]] or [[rangoric-srd/classes/Paladin#The Paladin’s Mount|special mount]] class feature.
 
 **Benefit**: Your animal companion or mount gains [[rangoric-srd/skills/Intimidation|Intimidation]] as a class skill. It can attempt to [[rangoric-srd/skills/Intimidation|demoralize]] an opponent using Intimidation as a move action on the same round that it damages an opponent with a natural attack.
 
