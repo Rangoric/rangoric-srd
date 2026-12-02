@@ -4,22 +4,11 @@ tags: [rangoric, rangoric/index]
 
 # Rangoric SRD
 
-My combined rules: one version of each rule, drawn from the sources below. The processed notes stay untouched as reference; everything here is mine.
-
-## Sources it draws from
-
-| Source                  | Folder                 | Good for                                                                                                       |
-| ----------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------- |
-| 3.5 SRD                 | `fantasy srd 3.5`      | The base: classes, feats, spells, monsters, Unearthed Arcana variants                                          |
-| Pathfinder 1e (PSRD)    | `path srd 3.5`         | Cleaned-up 3.5, monster creation and roles, Unchained variants                                                 |
-| Pathfinder 1e (Foundry) | `path srd 3.5 foundry` | Later rulebooks, Occult, Unchained classes                                                                     |
-| Starfinder              | `star srd 3.5`         | Simpler stat blocks, universal creature rules, stamina/resolve                                                 |
-| Modern SRD              | `modern srd 3.5`       | Generic classes, defense bonus, non-fantasy content                                                            |
-| Individual books        | `individual books/*`   | Arms & Armor, Alchemy & Herbalists, Spells & Magic, Faeries, Encyclopaedia Arcane: Star Magic (mechanics only) |
+My combined rules: one version of each rule, drawn from Open Game Content. The processed notes stay untouched as reference; everything here is mine.
 
 ## How it gets built
 
-- **Adjust piecemeal.** Pull in improvements from the other sources one area at a time, starting with what the shared core of the rogue-like and auto-battler needs.
+- **Adjust piecemeal.** Pull in improvements from other open sources one area at a time, starting with what the shared core of the rogue-like and auto-battler needs.
 - **Sources are kept outside the SRD.** The workshop keeps which notes each entry came from.
 
 ## Folders
