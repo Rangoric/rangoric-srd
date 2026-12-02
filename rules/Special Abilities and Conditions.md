@@ -493,14 +493,6 @@ If no straight path exists through the ground from the creature to those that it
 
 As long as the other creatures are taking physical actions, including casting spells with somatic components, they’re considered moving; they don’t have to move from place to place for a creature with tremorsense to detect them.
 
-##### Turn Resistance
-
-Some creatures (usually undead) are less easily affected by the turning ability of clerics or paladins.
-
-Turn resistance is an extraordinary ability.
-
-When resolving a turn, rebuke, command, or bolster attempt, added the appropriate bonus to the creature’s Hit Dice total.
-
 ### Conditions
 
 | |

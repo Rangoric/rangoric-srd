@@ -94,8 +94,6 @@ These abilities are cumulative. For example, a 12th-level paladin's lay on hands
 
 **Channel Positive Energy (Su)**: When a paladin reaches 4th level, she gains the supernatural ability to channel positive energy like a cleric (see [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]). She may use this ability a number of times per day equal to 3 + her Charisma modifier, and she can also channel by spending two uses of her lay on hands ability. A paladin uses her level as her effective cleric level when channeling positive energy. This is a Charisma-based ability. ^paladin-channel-positive-energy
 
-**Turn Undead (Su)**: A paladin can spend a use of channel energy to [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turn undead]]. She turns undead as a cleric of three levels lower would. ^paladin-turn-undead
-
 **Spells**: Beginning at 4th level, a paladin gains the ability to cast a small number of divine spells, which are drawn from the [[rangoric-srd/spells/Paladin Spell List|paladin spell list]]. A paladin must choose and prepare her spells in advance. ^paladin-spells
 
 To prepare or cast a spell, a paladin must have a Charisma score equal to at least 10 + the spell level. The attack bonus of a paladin’s spell is the spell level + the paladin’s Charisma modifier.

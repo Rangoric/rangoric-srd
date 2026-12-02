@@ -79,7 +79,7 @@ Old skill names become Rangoric's skills:
 
 ## Classes
 
-- **Turn undead and channel energy**: clerics channel energy, and an attempt to turn undead spends one use of it ([[rangoric-srd/combat/Combat Special Attacks#Channel Energy|Channel Energy]]). Anything that spent turn undead uses spends channel energy uses.
+- **Turn undead and channel energy**: clerics channel energy ([[rangoric-srd/combat/Combat Special Attacks#Channel Energy|Channel Energy]]), and no class turns undead as a class feature: turning and commanding undead come from the [[rangoric-srd/feats/Turn Undead|Turn Undead]] and [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feats, which spend uses of channel energy. Anything that spent turn undead uses spends channel energy uses; a source's turn or rebuke undead class feature, turning check or turning damage has no counterpart outside the [[rangoric-srd/unearthed-arcana/Class Variants#Turn or Rebuke Undead|turning checks variant]], and "rebuke" becomes "command".
 - **A class's own spell list** goes on the spells: each spell's level line gains the class.
 - **No class feature runs on skill ranks**: it runs on class level or caster level instead.
 - **Ki pools** share one note ([[rangoric-srd/rules/Ki Pool|Ki Pool]]): a class or option says only when it gains a ki pool, its size and its powers, and anything that needs a ki pool takes one from any source. Pools from several classes combine by adding each class's fraction of its level, rounded down only at the end, plus one ability modifier.
