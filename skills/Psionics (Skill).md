@@ -13,6 +13,6 @@ Psionics covers ancient mysteries, psionic traditions, psychic symbols, cryptic 
 
 **Identifying Creatures**: Psionics identifies psionic monsters and their special powers or vulnerabilities; see [[rangoric-srd/skills/Identifying Creatures|Identifying Creatures]].
 
-**Identifying Magic**: Identifying a psionic power or effect is a [[rangoric-srd/skills/Mysticism|Mysticism]] check (see [[rangoric-srd/skills/Mysticism#Psionic Powers|Psionic Powers]]); Psionics is what you know about psionics and its traditions.
+**Identifying Magic**: Identifying a psionic power or effect is a [[rangoric-srd/skills/Mysticism|Mysticism]] check (see [[rangoric-srd/actions/Identify a Power|Psionic Powers]]); Psionics is what you know about psionics and its traditions.
 
 **Unlocks**: Psionics uses the Knowledge skills’ unlocks (in [[rangoric-srd/skills/Knowledge#Unlocks|Knowledge]]).
