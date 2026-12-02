@@ -1119,13 +1119,13 @@ A character who takes any nonlethal damage from heat exposure now suffers from h
 
 Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals lethal damage. Breathing air in these temperatures deals 1d6 points of fire damage per minute (no defense). In addition, the heat attacks a character’s Fortitude every 5 minutes (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a [[rangoric-srd/spells/Heat Metal|heat metal]] spell.
 
-Boiling water deals 1d6 points of scalding damage, unless the character is fully immersed, in which case it deals 10d6 points of damage per round of exposure.
+Boiling water deals 1d6 points of fire damage, unless the character is fully immersed, in which case it deals 10d6 points of fire damage per round of exposure.
 
 ###### Catching on Fire
 
 Characters exposed to burning oil, bonfires, and noninstantaneous magic fires might find their clothes, hair, or equipment on fire. Spells with an instantaneous duration don’t normally set a character on fire, since the heat and flame from these come and go in a flash.
 
-Fire attacks the Reflex of characters at risk of catching fire at +5, and a miss avoids this fate. If a character’s clothes or hair catch fire, he takes 1d6 points of damage immediately. In each subsequent round, the fire attacks the burning character’s Reflex again. A hit means he takes another 1d6 points of damage that round. A miss means that the fire has gone out. (That is, once it misses, he’s no longer on fire.)
+Fire attacks the Reflex of characters at risk of catching fire at +5, and a miss avoids this fate. If a character’s clothes or hair catch fire, he takes 1d6 points of fire damage immediately. In each subsequent round, the fire attacks the burning character’s Reflex again. A hit means he takes another 1d6 points of fire damage that round. A miss means that the fire has gone out. (That is, once it misses, he’s no longer on fire.)
 
 A character on fire may automatically extinguish the flames by jumping into enough water to douse himself. If no body of water is at hand, rolling on the ground or smothering the fire with cloaks or the like makes the fire attack again, with a +4 bonus on his Reflex Defense against it.
 
@@ -1133,7 +1133,7 @@ When the clothes or equipment of the unlucky catch fire, the fire attacks each i
 
 ###### Lava Effects
 
-Lava or magma deals 2d6 points of damage per round of exposure, except in the case of total immersion (such as when a character falls into the crater of an active volcano), which deals 20d6 points of damage per round.
+Lava or magma deals 2d6 points of fire damage per round of exposure, except in the case of total immersion (such as when a character falls into the crater of an active volcano), which deals 20d6 points of fire damage per round.
 
 Damage from magma continues for 1d3 rounds after exposure ceases, but this additional damage is only half of that dealt during actual contact (that is, 1d6 or 10d6 points per round).
 
