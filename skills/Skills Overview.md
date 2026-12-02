@@ -153,7 +153,7 @@ The skill name line includes (in addition to the name of the skill) the followin
 
 **Key Ability**: The abbreviation of the ability whose modifier applies to the skill check.
 
-**Trained Only**: If this notation is included in the skill name line, you must have at least 1 rank in the skill to use it. If it is omitted, the skill can be used untrained (with a rank of 0). If any special notes apply to trained or untrained use, they are covered in the Untrained section (see below).
+**Trained Only**: If this notation is included in the skill name line, you must have at least 1 rank in the skill to use it. If it is omitted, the skill can be used untrained (with a rank of 0). If any special notes apply to trained or untrained use, they are covered in the Untrained section (see below). An action can also be marked trained only; then you need at least 1 rank in the skill you use for it.
 
 **Armor Check Penalty**: If this notation is included in the skill name line, an armor check penalty applies (when appropriate) to checks using this skill. If this entry is absent, an armor check penalty does not apply.
 

@@ -18,12 +18,15 @@ action: standard          # standard, move, full-round, swift, immediate, free, 
 skills:                   # the skills that can make the check, if any
   - "[[rangoric-srd/skills/Fieldcraft|Fieldcraft]]"
 provokes: true            # whether it provokes an attack of opportunity
+trained-only: true        # optional: whether it needs training; left out, it can be used untrained
 tags: [rangoric, rangoric/action]
 ```
 
 The text says what the action does, what the check is (if there is one), and any special cases.
 
-The [[rangoric-srd/actions/Actions Index.base|Actions Index]] lists every action with its type, skills and whether it provokes.
+An action can also be marked trained only; then you need at least 1 rank in the skill you use for it.
+
+The [[rangoric-srd/actions/Actions Index.base|Actions Index]] lists every action with its type, skills, whether it provokes and whether it needs training.
 
 ## Action types
 

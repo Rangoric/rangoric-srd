@@ -12,6 +12,7 @@ views:
       - note.action
       - note.skills
       - note.provokes
+      - note.trained-only
     sort:
       - property: file.name
         direction: ASC
