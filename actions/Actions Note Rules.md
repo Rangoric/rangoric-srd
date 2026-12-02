@@ -12,13 +12,14 @@ What the notes in `actions` look like. The whole-SRD rules are in the [README](.
 
 ## action
 
-| Key        | Required | Values                                                                                         |
-| ---------- | -------- | ---------------------------------------------------------------------------------------------- |
-| `srd-type` | yes      | `action`                                                                                       |
-| `section`  | yes      | `Actions`                                                                                      |
-| `action`   | yes      | `standard`, `move`, `full-round`, `swift`, `immediate`, `free`, `none`, or a time ("1 minute") |
-| `skills`   | no       | list of links to skills                                                                        |
-| `provokes` | yes      | `true`, `false`                                                                                |
+| Key            | Required | Values                                                                                         |
+| -------------- | -------- | ---------------------------------------------------------------------------------------------- |
+| `srd-type`     | yes      | `action`                                                                                       |
+| `section`      | yes      | `Actions`                                                                                      |
+| `action`       | yes      | `standard`, `move`, `full-round`, `swift`, `immediate`, `free`, `none`, or a time ("1 minute") |
+| `skills`       | no       | list of links to skills                                                                        |
+| `provokes`     | yes      | `true`, `false`                                                                                |
+| `trained-only` | no       | `true`, `false`                                                                                |
 
 Headings, in order:
 
