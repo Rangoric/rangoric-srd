@@ -40,7 +40,7 @@ cards:
 
 # Perception
 
-Perception replaces Spot and Listen: it covers noticing things by sight and by hearing. Finding concealed or secret doors, traps and other small details is still [[rangoric-srd/skills/Investigation|Investigation]].
+Perception replaces Spot and Listen: it covers noticing things by sight and by hearing. Finding concealed or secret doors, traps and other small details is still [[rangoric-srd/skills/Investigation|Investigation]], though passive Perception can notice that an area holds a trap (see [[rangoric-srd/rules/Traps|Traps]]).
 
 **Check**: Perception is used primarily to notice characters or creatures who are trying not to be noticed. A creature trying not to be seen or heard makes a [[rangoric-srd/skills/Stealth|Stealth]] check opposed by your Perception; if you spend your action looking for it, you make the check instead, opposed by its Stealth. One Perception against one Stealth covers both. Sometimes a creature isn’t intentionally hiding but is still difficult to see or hear, so a successful Perception check is necessary to notice it.
 

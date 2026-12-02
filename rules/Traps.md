@@ -20,15 +20,17 @@ Dangers that belong to a place rather than being built, such as bad air or a cur
 
 Dungeons are frequently equipped with deadly mechanical (nonmagical) traps. A trap typically is defined by its location and triggering conditions, how hard it is to spot before it goes off, how much damage it deals, and whether or not the heroes can defend against it to mitigate its effects. Traps that attack with arrows, sweeping blades, and other types of weaponry make normal attack rolls, with a specific attack bonus dictated by the trap’s design.
 
-Creatures who succeed on a DC 20 [[rangoric-srd/skills/Investigation|Investigation]] check detect a simple mechanical trap before it is triggered. (A simple trap is a snare, a trap triggered by a tripwire, or a large trap such as a pit.)
+A character who comes within 10 feet of a mechanical trap notices that something is off in that area if the character's passive [[rangoric-srd/skills/Perception|Perception]] (10 + Perception modifier, no roll) equals or exceeds the trap's Investigation DC. This tells the character that a trap is somewhere within about 10 feet, but not where its trigger is or what it does.
 
-A character with the trap sense class feature who succeeds on a DC 21 (or higher) Investigation check detects a well-hidden or complex mechanical trap before it is triggered. Complex traps are denoted by their triggering mechanisms and involve pressure plates, mechanisms linked to doors, changes in weight, disturbances in the air, vibrations, and other sorts of unusual triggers.
+Finding the trap itself takes a search: a character who succeeds on an [[rangoric-srd/skills/Investigation|Investigation]] check against the trap's Investigation DC detects it before it is triggered. Beating the DC by 5 or more also gives some indication of what the trap is designed to do.
 
 ##### Magic Traps
 
 Many spells can be used to create dangerous traps. Unless the spell or item description states otherwise, assume the following to be true.
 
-- A successful [[rangoric-srd/skills/Investigation|Investigation]] check (DC 25 + spell level) made by a character with [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]] detects a magic trap before it goes off. Other characters have no chance to find a magic trap with an Investigation check.
+- A character who comes within 10 feet of a magic trap notices that something is off in that area if the character's passive [[rangoric-srd/skills/Perception|Perception]] equals or exceeds 25 + the spell level, as for mechanical traps.
+
+- A successful [[rangoric-srd/skills/Investigation|Investigation]] check (DC 25 + spell level) made by a character with [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]] detects a magic trap before it goes off, and beating the DC by 5 or more also gives some indication of what it does. Other characters can notice the area but have no chance to find a magic trap with an Investigation check.
 
 - Magic traps attack a defense, and a miss avoids the effect (attack bonus equal to spell level x 1.5).
 
