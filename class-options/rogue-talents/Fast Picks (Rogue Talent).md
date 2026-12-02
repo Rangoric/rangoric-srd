@@ -15,4 +15,4 @@ tags: [rangoric, rangoric/class-option]
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex)._
 
-A rogue with this talent can use the [[rangoric-srd/skills/Sleight of Hand#Picking Locks|Sleight of Hand]] skill to attempt to open a lock as a standard action instead of a full-round action.
+A rogue with this talent can use the [[rangoric-srd/actions/Pick a Lock|Sleight of Hand]] skill to attempt to open a lock as a standard action instead of a full-round action.

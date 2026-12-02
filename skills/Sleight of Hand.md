@@ -2,7 +2,6 @@
 srd-type: "skill"
 section: "Skills"
 key-ability: "Dex"
-trained-only: true
 armor-check-penalty: true
 status: draft
 pi-review: scanned 2026-10-15
@@ -42,29 +41,7 @@ The character can lift another’s weapon and perform major feats of legerdemain
 
 ## Picking Locks
 
-The armor check penalty doesn't apply to picking locks.
-
-Without a set of [[rangoric-srd/equipment/gear/Thieves' Tools|thieves’ tools]] an Sleight of Hand check is harder, even if a simple tool is employed; masterwork thieves’ tools make it easier.
-
-**Check**: The DC for opening a lock varies from 20 to 40, depending on the quality of the lock, as given on the table below.
-
-| Lock             | DC  | Lock         | DC  |
-| ---------------- | --- | ------------ | --- |
-| Very simple lock | 20  | Good lock    | 30  |
-| Average lock     | 25  | Amazing lock | 40  |
-
-**Action**: Opening a lock is a full-round action.
-
-**Untrained**: You cannot pick locks untrained, but you might successfully force them open.
-
-### Advanced Uses
-
-The character can open locks more quickly than normal.
-
-| Open lock as . . .     | DC Modifier |
-| ---------------------- | ----------- |
-| Move-equivalent action | +20         |
-| Free action            | +50         |
+See the [[rangoric-srd/actions/Pick a Lock|Pick a Lock]] action.
 
 ## Unlocks
 
