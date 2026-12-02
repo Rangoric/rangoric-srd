@@ -13,7 +13,7 @@ tags: [rangoric, rangoric/magic-item]
 
 # Nagley
 
-_Nagley_ (the creatures are detailed in _Complete Minions_) armors appear as garishly colorful and utterly ridiculous looking suits that, once donned, always seem to be either just a bit too small or just a tad too large. Rumors abound that these armors are the creations of nagley sorcerers with too much time on their hands. Whatever their origins, these suits of armor allow their wearers to make use of the nagley’s innate distraction attack once per day as well as the tiny fey’s supernatural dummy ability.
+_Nagley_ armors appear as garishly colorful and utterly ridiculous looking suits that, once donned, always seem to be either just a bit too small or just a tad too large. Rumors abound that these armors are the creations of nagley sorcerers with too much time on their hands. Whatever their origins, these suits of armor allow their wearers to make use of the nagley’s innate distraction attack once per day as well as the tiny fey’s supernatural dummy ability.
 
 The distraction ability must be used on an opponent’s turn. The wearer of the armor must yell something embarrassing to distract his opponent, attacking his Will at +6; on a hit, he automatically fails his next die roll. This distracting statement must be made in a language the target understands.
 
