@@ -698,7 +698,7 @@ def race_perks(rel, data, body):
 RAGE_POWER_CLASSES = {'Barbarian': '[[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]',
                       'Skald': '[[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]'}
 RAGE_POWER_LINE = re.compile(r'_A \[\[rangoric-srd/class-options/rage-powers/Rage Powers\|rage power\]\]'
-                             r'(?: \((?:Ex|Su|Sp)\))? of (.+)\._')
+                             r'(?: \((?:Ex|Su)\))? of (.+)\._')
 
 
 def rage_power_line(data, body):
@@ -710,11 +710,11 @@ def rage_power_line(data, body):
     first = lines[1] if len(lines) > 1 and lines[0].startswith('# ') else (lines[0] if lines else '')
     m = RAGE_POWER_LINE.fullmatch(first)
     if not m:
-        return ['first line doesn\'t link the Rage Powers overview (Class Options Note Rules)']
+        return ['first line isn\'t the rage power form: the Rage Powers overview link, (Ex), (Su) or no type, then the classes (Class Options Note Rules)']
     cls = data.get('class')
     cls = [cls] if isinstance(cls, str) else list(cls or [])
     if any(c not in RAGE_POWER_CLASSES for c in cls) or 'Barbarian' not in cls:
-        return [f'rage power class not in the first-line rule: {show(data.get("class"))}']
+        return [f'rage power class not in the first-line rule: {show(data.get("class"))} (Class Options Note Rules)']
     want = ' and '.join(f'the {RAGE_POWER_CLASSES[c]}' for c in sorted(cls, key=list(RAGE_POWER_CLASSES).index))
     return [] if m.group(1) == want else ['first line doesn\'t name the classes in `class` (Class Options Note Rules)']
 
