@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/skill, core, knowledge]
 
 # Society
 
-Society covers people and how they live, now and in the past. It took over from History (2026-10-31) and added Modern's society fields and Starfinder's Culture:
+Society covers people and how they live, now and in the past. It took over from History (2026-10-31) and covers:
 
 - **Peoples and cultures**: customs, traditions, legends, religion as people practice it, and inhabitants and personalities.
 - **Law and government**: laws, legal rights and duties, rulers, political and governmental bodies and how they work.

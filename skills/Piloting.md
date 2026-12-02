@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/skill, core]
 
 # Piloting
 
-Piloting is steering and navigating vehicles, from wagons and sailing ships to cars, aircraft and starships. It came from Modern’s Drive, Pilot and Navigate and Starfinder’s Piloting (2026-10-31). Handling the animals that pull a vehicle is [[rangoric-srd/skills/Animal Handling|Animal Handling]], and finding your way on foot is [[rangoric-srd/skills/Fieldcraft|Fieldcraft]].
+Piloting is steering and navigating vehicles, from wagons and sailing ships to cars, aircraft and starships. Handling the animals that pull a vehicle is [[rangoric-srd/skills/Animal Handling|Animal Handling]], and finding your way on foot is [[rangoric-srd/skills/Fieldcraft|Fieldcraft]].
 
 Rules for specific vehicles and starships come later; until then the GM sets the DCs for maneuvers.
 

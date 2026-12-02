@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/skill, core]
 
 # Computers
 
-Computers covers using, programming and breaking into computers and networks, and knowing technology in general: what a device does, and how robots and starships are built. It came from Modern’s Computer Use and Knowledge (technology) and Starfinder’s Computers (2026-10-31). It only comes up in settings that have computers.
+Computers covers using, programming and breaking into computers and networks, and knowing technology in general: what a device does, and how robots and starships are built. It only comes up in settings that have computers.
 
 Most ordinary computer use needs no check. Finding public information is research, which is [[rangoric-srd/skills/Investigation#Research|Investigation]]. Forging a document, on paper or not, is [[rangoric-srd/skills/Imitation|Imitation]]. Building and repairing the machine itself is [[rangoric-srd/skills/Engineering|Engineering]].
 
