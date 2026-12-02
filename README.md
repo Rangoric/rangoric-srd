@@ -5,8 +5,8 @@ piecemeal.
 It's an Obsidian vault folder; start at [Rangoric SRD.md](Rangoric%20SRD.md).
 
 The content is Open Game Content under the Open Game License 1.0a, except what is declared Product Identity. The
-license, each source's Section 15 notice and the Product Identity declarations are in [legal/Legal.md](legal/Legal.md)
-and [legal/Source Product Identity.md](legal/Source%20Product%20Identity.md).
+license, each source's Section 15 notice and Rangoric's Product Identity declaration are in
+[legal/Legal.md](legal/Legal.md).
 
 Changes arrive as pull requests, one per batch of work, each reviewed before it's merged. The commit history records
 every change.

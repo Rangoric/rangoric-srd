@@ -59,7 +59,7 @@ tags: [rangoric, rangoric/monster]
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A mad prophet is a [[rangoric-srd/monsters/gnomes/Gnome|gnome]] with 9 levels of [[rangoric-srd/classes/Cleric|cleric]] and 4 levels of [[rangoric-srd/prestige-classes/Wandering Chronicler|wandering chronicler]]. These Pathfinders know some paths are twisted and mad.
+A mad prophet is a [[rangoric-srd/monsters/gnomes/Gnome|gnome]] with 9 levels of [[rangoric-srd/classes/Cleric|cleric]] and 4 levels of [[rangoric-srd/prestige-classes/Wandering Chronicler|wandering chronicler]]. These chroniclers know some paths are twisted and mad.
 
 A mad prophet speaks Abyssal, Aklo, Common, Draconic, Gnome, Sylvan, Goblin, Kasatha, Orc, Xeph, Maenad, Giant, Fae, Auran, Protean, and Drow Sign Language.
 
