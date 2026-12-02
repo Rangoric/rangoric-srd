@@ -62,10 +62,6 @@ A wood golem is carved from rare woods, assembled into a roughly humanoid body w
 
 ### Combat
 
-The pieces of a wood golem are assembled from blocks of fine wood and sprinkled with rare powders and crushed herbs worth at least 300 gp. Creating the body requires a DC 17 [[rangoric-srd/skills/Background|Background]] (carpentry) check.
-
-CL 7th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Alarm|alarm]]_, _[[rangoric-srd/spells/Animate Objects|animate objects]]_, _[[rangoric-srd/spells/Cat’s Grace|cat's grace]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_, _[[rangoric-srd/spells/Limited Wish|limited wish]]_, caster must be at least 12th level; Price 19,300 gp; Cost 8,800 gp.
-
 **Immunity to Magic (Ex)**: A wood golem is immune to any spell or spell-like ability that allows spell resistance, with the exception of spells and spell-like abilities that have the Fire descriptor, which affect it normally. In addition, certain spells and effects function differently against the creature, as noted below.
 
 _[[rangoric-srd/spells/Warp Wood|Warp wood]]_ or _[[rangoric-srd/spells/Wood Shape|wood shape]]_ slows a wood golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 2d6 rounds (no attack against a defense).
@@ -75,3 +71,9 @@ _[[rangoric-srd/spells/Repel Wood|Repel wood]]_ drives the golem back 60 feet an
 A magical attack that deals cold damage breaks any _[[rangoric-srd/spells/Slow|slow]]_ effect on the golem and heals 1 point of damage for every 3 points of damage the attack would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points. Attacks that deal cold damage hit a wood golem's defenses automatically.
 
 **Splintering (Su)**: As a free action once every 1d4+1 rounds, a wood golem can launch a barrage of razor-sharp wooden splinters from its body in a 20-foot-radius burst. All creatures caught within this area take 6d6 points of slashing damage (+4 vs Reflex; a miss halves). The attack bonus is Constitution-based.
+
+### Construction
+
+The pieces of a wood golem are assembled from blocks of fine wood and sprinkled with rare powders and crushed herbs worth at least 300 gp.
+
+CL 7th; [[rangoric-srd/feats/Craft Construct|Craft Construct]], _[[rangoric-srd/spells/Alarm|alarm]]_, _[[rangoric-srd/spells/Animate Objects|animate objects]]_, _[[rangoric-srd/spells/Cat’s Grace|cat's grace]]_, _[[rangoric-srd/spells/Geas-Quest|geas/quest]]_, _[[rangoric-srd/spells/Limited Wish|limited wish]]_, caster must be at least 12th level; Skill [[rangoric-srd/skills/Background|Background]] (carpentry) DC 17; Price 19,300 gp; Cost 8,800 gp.
