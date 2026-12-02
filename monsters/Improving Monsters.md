@@ -82,7 +82,7 @@ A creature may become larger when its Hit Dice are increased (the new size is no
 
 A size increase affects any special ability the creature has that is affected by size. Increased size also affects a creature’s ability scores, AC, attack bonuses, and damage values as indicated on the tables below.
 
-**Table: Changes to Statistics by Size**
+**Table: Changes to Statistics by Size** ^size-changes
 
 | Old Size (\*) | New Size   | Str  | Dex  | Con  | Natural Armor | AC/Attack |
 | ------------- | ---------- | ---- | ---- | ---- | ------------- | --------- |

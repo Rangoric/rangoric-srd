@@ -5,31 +5,31 @@ group: "[[rangoric-srd/monsters/animated-objects/Animated Object|Animated Object
 size: "Large"
 creature-type: "Construct"
 hit-dice: "4d10+30 (52 hp)"
-initiative: "+0"
-speed: "20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels"
-armor-class: "14 (–1 size, +5 natural), touch 9, flat-footed 14"
-base-attack: "+3"
-cmb: "+7"
-cmd: "17"
-attack: "Slam +5 melee (1d8+4)"
-full-attack: "Slam +5 melee (1d8+4)"
+initiative: "–1"
+speed: "30 ft. (6 squares)"
+armor-class: "14 (–1 Dex, +6 natural, –1 size), touch 8, flat-footed 14"
+base-attack: "+4"
+cmb: "+11"
+cmd: "20"
+attack: "Slam +9 melee (1d8+9)"
+full-attack: "Slam +9 melee (1d8+9)"
 space-reach: "10 ft./5 ft. (long) 10 ft./10 ft. (tall)"
-special-attacks: "See text"
-special-qualities: "Construct traits, darkvision 60 ft., low-light vision; also see text"
-defenses: "Fort 11, Ref 11, Will 6"
-abilities: "Str 16, Dex 10, Con —, Int —, Wis 1, Cha 1"
-skills: "Athletics +10"
+special-attacks: "—"
+special-qualities: "Construct traits, darkvision 60 ft., low-light vision, hardness 5 (or more), Construction Points (3 CP)"
+defenses: "Fort 11, Ref 10, Will 6"
+abilities: "Str 22, Dex 8, Con —, Int —, Wis 1, Cha 1"
+skills: "Athletics +13"
 skill-ranks: "Athletics 4"
 feats: "—"
 environment: "Any"
 organization: "Solitary"
-challenge-rating: 3
+challenge-rating: 5
 treasure: "None"
 alignment: "Always neutral"
 advancement: "—"
 level-adjustment: "—"
 status: draft
-pi-review: scanned 2026-10-15
+pi-review: 2026-12-01
 tags: [rangoric, rangoric/monster]
 ---
 
@@ -37,22 +37,22 @@ tags: [rangoric, rangoric/monster]
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
 - **Hit Dice**: 4d10+30 (52 hp)
-- **Initiative**: +0
-- **Speed**: 20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels
-- **Armor Class**: 14 (–1 size, +5 natural), touch 9, flat-footed 14
-- **Base Attack**: +3; **CMB**: +7; **CMD**: 17
-- **Attack**: Slam +5 melee (1d8+4)
-- **Full Attack**: Slam +5 melee (1d8+4)
+- **Initiative**: –1
+- **Speed**: 30 ft. (6 squares)
+- **Armor Class**: 14 (–1 Dex, +6 natural, –1 size), touch 8, flat-footed 14
+- **Base Attack**: +4; **CMB**: +11; **CMD**: 20
+- **Attack**: Slam +9 melee (1d8+9)
+- **Full Attack**: Slam +9 melee (1d8+9)
 - **Space/Reach**: 10 ft./5 ft. (long) 10 ft./10 ft. (tall)
-- **Special Attacks**: See text
-- **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct traits]], darkvision 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]; also see text
-- **Defenses**: Fort 11, Ref 11, Will 6
-- **Abilities**: Str 16, Dex 10, Con —, Int —, Wis 1, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10
+- **Special Attacks**: —
+- **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct traits]], darkvision 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], hardness 5 (or more), [[rangoric-srd/monsters/animated-objects/Animated Object#Construction Points|Construction Points]] (3 CP)
+- **Defenses**: Fort 11, Ref 10, Will 6
+- **Abilities**: Str 22, Dex 8, Con —, Int —, Wis 1, Cha 1
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +13
 - **Feats**: —
 - **Environment**: Any
 - **Organization**: Solitary
-- **Challenge Rating**: 3
+- **Challenge Rating**: 5
 - **Treasure**: None
 - **Alignment**: Always neutral
 - **Advancement**: —
