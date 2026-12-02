@@ -4,7 +4,6 @@ section: "Spells"
 school: "Transmutation"
 level:
   - "Sum 1"
-  - "SumU 1"
 components:
   - "V"
   - "S"
@@ -24,7 +23,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Sum 1, SumU 1
+- **Level**: Sum 1
 - **Components**: V, S, M (a broken chain)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)

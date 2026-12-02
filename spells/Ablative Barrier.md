@@ -12,8 +12,7 @@ level:
   - "Occ 2"
   - "Psy 3"
   - "Sor/Wiz 3"
-  - "Sum 2"
-  - "SumU 3"
+  - "Sum 3"
 components:
   - "V"
   - "S"
@@ -33,7 +32,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation) \[Force\]_
 
-- **Level**: Alc 2, Blr 2, Mag 2, Occ 2, Psy 3, Sor/Wiz 3, Sum 2, SumU 3
+- **Level**: Alc 2, Blr 2, Mag 2, Occ 2, Psy 3, Sor/Wiz 3, Sum 3
 - **Components**: V, S, M (a piece of metal cut from a shield)
 - **Casting Time**: 1 standard action
 - **Range**: Touch

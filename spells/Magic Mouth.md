@@ -12,7 +12,6 @@ level:
   - "Skd 1"
   - "Sor/Wiz 2"
   - "Sum 1"
-  - "SumU 1"
 components:
   - "V"
   - "S"
@@ -32,7 +31,7 @@ tags: [rangoric, rangoric/spell]
 
 _Illusion (Glamer)_
 
-- **Level**: Brd 1, Med 2, Mes 1, Occ 2, Psy 2, Skd 1, Sor/Wiz 2, Sum 1, SumU 1
+- **Level**: Brd 1, Med 2, Mes 1, Occ 2, Psy 2, Skd 1, Sor/Wiz 2, Sum 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

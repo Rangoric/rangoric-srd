@@ -8,8 +8,7 @@ level:
   - "Mes 6"
   - "Psy 7"
   - "Sor/Wiz 7"
-  - "Sum 5"
-  - "SumU 6"
+  - "Sum 6"
 components:
   - "V"
   - "S"
@@ -25,7 +24,7 @@ tags: [rangoric, rangoric/spell]
 
 _Illusion (Glamer)_
 
-- **Level**: Illusion 7, Mes 6, Psy 7, Sor/Wiz 7, Sum 5, SumU 6
+- **Level**: Illusion 7, Mes 6, Psy 7, Sor/Wiz 7, Sum 6
 - **Components**: V, S, M
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Targets**: Any number of creatures, no two of which can be more than 180 ft. apart

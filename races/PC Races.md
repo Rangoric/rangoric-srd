@@ -86,7 +86,7 @@ Members of a race gain bonuses from their training in some classes. Each race no
 - **Limits**: a bonus with a limit ("maximum bonus of +4", "to a minimum of 1 round") stops there; levels after that add nothing more to it.
 - **Choices**: when a bonus asks for a choice (a domain power, a weapon, an energy type), the choice is made at each level, and different levels can choose differently, unless the bonus says otherwise. A choice that can't be made yet, because the character doesn't have anything to choose from at that level, is made as soon as there is something.
 - **Companions**: a bonus given to an animal companion, mount, eidolon, familiar or spirit animal stays with the character: if the companion is ever replaced, the new one gains it.
-- **Only the classes listed**: a race has bonuses only for the classes its note lists, and levels in prestige classes give none. The monk's and summoner's bonuses also apply to the [[rangoric-srd/classes/Unchained Monk|unchained monk]] and [[rangoric-srd/classes/Unchained Summoner|unchained summoner]], where that class has the feature the bonus names.
+- **Only the classes listed**: a race has bonuses only for the classes its note lists, and levels in prestige classes give none. The monk's bonuses also apply to the [[rangoric-srd/classes/Unchained Monk|unchained monk]], where that class has the feature the bonus names.
 
 ##### Racial Attitudes
 

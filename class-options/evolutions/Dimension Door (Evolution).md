@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "evolution"
-class: ["Summoner", "Unchained Summoner"]
+class: ["Summoner"]
 evolution-cost: 4
 status: draft
 pi-review: 2026-11-10
@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/class-option]
 
 # Dimension Door
 
-_A 4-point evolution (Sp) for a [[rangoric-srd/classes/Summoner|summoner]]’s or [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_A 4-point evolution (Sp) for a [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 An eidolon learns to cast _[[rangoric-srd/spells/Dimension Door|dimension door]]_ as a spell-like ability once per day. The caster level for this evolution is equal to the eidolon’s Hit Dice. The attack bonus for this spell is 1/2 the eidolon’s HD + the eidolon’s Charisma modifier. The eidolon must have a Charisma score of at least 14 to take this evolution. The summoner must be at least 13th level before selecting this evolution.

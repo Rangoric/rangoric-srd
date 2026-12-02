@@ -16,7 +16,6 @@ level:
   - "Skd 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -36,7 +35,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Alc 2, Apl 2, Blr 2, Brd 2, Clr 2, Med 2, Mes 2, Pal 2, Psy 2, Sha 2, Skd 2, Sor/Wiz 2, Sum 2, SumU 2
+- **Level**: Alc 2, Apl 2, Blr 2, Brd 2, Clr 2, Med 2, Mes 2, Pal 2, Psy 2, Sha 2, Skd 2, Sor/Wiz 2, Sum 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action
 - **Range**: Touch

@@ -5,7 +5,6 @@ school: "Conjuration"
 subschool: "Summoning"
 level:
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -25,7 +24,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Summoning)_
 
-- **Level**: Sum 2, SumU 2
+- **Level**: Sum 2
 - **Components**: V, S, M (a silver coin)
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)

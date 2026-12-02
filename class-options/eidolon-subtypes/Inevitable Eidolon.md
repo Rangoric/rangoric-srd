@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "eidolon subtype"
-class: ["Unchained Summoner"]
+class: ["Summoner"]
 status: draft
 pi-review: 2026-11-10
 tags: [rangoric, rangoric/class-option]
@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Inevitable Eidolon
 
-_An [[rangoric-srd/classes/Unchained Summoner#^unchained-summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_An [[rangoric-srd/classes/Summoner#^summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 Implacable and ceaseless in their fight against chaos and those who break natural laws, inevitables make loyal, if literal-minded, companions for lawful summoners. Summoners of inevitables generally get along well with axiomites, who share their understanding of the process of forging and modifying an inevitable. Inevitable eidolons appear as a mixture between clockwork constructs and idealized humanoid statues.
 

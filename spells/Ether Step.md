@@ -6,7 +6,6 @@ level:
   - "Mag 5"
   - "Sor/Wiz 6"
   - "Sum 5"
-  - "SumU 5"
 components:
   - "S"
 casting-time: "1 immediate action"
@@ -23,7 +22,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Mag 5, Sor/Wiz 6, Sum 5, SumU 5
+- **Level**: Mag 5, Sor/Wiz 6, Sum 5
 - **Components**: S
 - **Casting Time**: 1 immediate action
 - **Range**: Personal

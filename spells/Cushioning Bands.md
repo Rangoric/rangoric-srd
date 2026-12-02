@@ -9,7 +9,6 @@ level:
   - "Psy 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -28,7 +27,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation) \[Force\]_
 
-- **Level**: Psy 2, Sor/Wiz 2, Sum 2, SumU 2
+- **Level**: Psy 2, Sor/Wiz 2, Sum 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch

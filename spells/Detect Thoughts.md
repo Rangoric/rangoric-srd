@@ -17,7 +17,6 @@ level:
   - "Sor/Wiz 2"
   - "Spi 2"
   - "Sum 2"
-  - "SumU 2"
   - "Wit 2"
 components:
   - "V"
@@ -38,7 +37,7 @@ tags: [rangoric, rangoric/spell]
 
 _Divination \[Mind-Affecting\]_
 
-- **Level**: Alc 2, Brd 2, Fpk 2, Inq 2, Knowledge 2, Med 2, Mes 2, Psy 1, Skd 2, Sor/Wiz 2, Spi 2, Sum 2, SumU 2, Wit 2
+- **Level**: Alc 2, Brd 2, Fpk 2, Inq 2, Knowledge 2, Med 2, Mes 2, Psy 1, Skd 2, Sor/Wiz 2, Spi 2, Sum 2, Wit 2
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action
 - **Range**: 60 ft.

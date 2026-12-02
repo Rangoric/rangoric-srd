@@ -9,7 +9,6 @@ level:
   - "Psy 3"
   - "Sor/Wiz 3"
   - "Sum 3"
-  - "SumU 3"
   - "Wit 3"
 components:
   - "V"
@@ -30,7 +29,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Summoning)_
 
-- **Level**: Drd 3, Hun 3, Psy 3, Sor/Wiz 3, Sum 3, SumU 3, Wit 3
+- **Level**: Drd 3, Hun 3, Psy 3, Sor/Wiz 3, Sum 3, Wit 3
 - **Components**: V, S, M (a lizard's tooth)
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)

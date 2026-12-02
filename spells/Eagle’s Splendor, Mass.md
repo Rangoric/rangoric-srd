@@ -9,8 +9,7 @@ level:
   - "Sha 6"
   - "Skd 6"
   - "Sor/Wiz 6"
-  - "Sum 4"
-  - "SumU 6"
+  - "Sum 6"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature/level, no two of which can be more than 30 ft. apart"
 status: draft
@@ -22,7 +21,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Brd 6, Clr 6, Psy 6, Sha 6, Skd 6, Sor/Wiz 6, Sum 4, SumU 6
+- **Level**: Brd 6, Clr 6, Psy 6, Sha 6, Skd 6, Sor/Wiz 6, Sum 6
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature/level, no two of which can be more than 30 ft. apart
 

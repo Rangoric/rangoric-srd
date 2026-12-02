@@ -9,7 +9,6 @@ level:
   - "Psy 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -27,7 +26,7 @@ tags: [rangoric, rangoric/spell]
 
 _Abjuration_
 
-- **Level**: Blr 1, Mag 1, Occ 1, Psy 2, Sor/Wiz 2, Sum 2, SumU 2
+- **Level**: Blr 1, Mag 1, Occ 1, Psy 2, Sor/Wiz 2, Sum 2
 - **Components**: V, S, F (one melee weapon you are proficient in and you are holding)
 - **Casting Time**: 1 standard action
 - **Range**: Personal

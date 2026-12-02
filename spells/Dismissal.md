@@ -11,8 +11,7 @@ level:
   - "Sha 4"
   - "Sor/Wiz 5"
   - "Spi 5"
-  - "Sum 4"
-  - "SumU 5"
+  - "Sum 5"
 components:
   - "V"
   - "S"
@@ -32,7 +31,7 @@ tags: [rangoric, rangoric/spell]
 
 _Abjuration_
 
-- **Level**: Clr 4, Inq 4, Med 4, Occ 4, Psy 5, Sha 4, Sor/Wiz 5, Spi 5, Sum 4, SumU 5
+- **Level**: Clr 4, Inq 4, Med 4, Occ 4, Psy 5, Sha 4, Sor/Wiz 5, Spi 5, Sum 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

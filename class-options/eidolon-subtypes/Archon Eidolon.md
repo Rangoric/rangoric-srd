@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "eidolon subtype"
-class: ["Unchained Summoner"]
+class: ["Summoner"]
 status: draft
 pi-review: 2026-11-10
 tags: [rangoric, rangoric/class-option]
@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Archon Eidolon
 
-_An [[rangoric-srd/classes/Unchained Summoner#^unchained-summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_An [[rangoric-srd/classes/Summoner#^summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 Summoned from heaven, archon eidolons are the embodiments of righteousness. They often take on powerful, graceful forms, rippling with muscles but refined in their movements. Archon eidolons are totally dedicated to the cause of good, and have little patience for those who violate their oaths and ideals—including the summoner who called them. Archons will do whatever it takes to stop the advance of evil and protect the innocent.
 

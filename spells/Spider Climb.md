@@ -13,7 +13,6 @@ level:
   - "Psy 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -33,7 +32,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Alc 2, Blr 2, Drd 2, Hun 2, Mag 2, Med 2, Occ 2, Psy 2, Sor/Wiz 2, Sum 2, SumU 2
+- **Level**: Alc 2, Blr 2, Drd 2, Hun 2, Mag 2, Med 2, Occ 2, Psy 2, Sor/Wiz 2, Sum 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

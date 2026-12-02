@@ -9,8 +9,7 @@ level:
   - "Clr 7"
   - "Psy 7"
   - "Sor/Wiz 7"
-  - "Sum 5"
-  - "SumU 6"
+  - "Sum 6"
   - "Wit 7"
 status: draft
 pi-review: scanned 2026-10-15
@@ -21,7 +20,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Summoning) \[see text for summon monster I\]_
 
-- **Level**: Clr 7, Psy 7, Sor/Wiz 7, Sum 5, SumU 6, Wit 7
+- **Level**: Clr 7, Psy 7, Sor/Wiz 7, Sum 6, Wit 7
 
 This spell functions like [[rangoric-srd/spells/Summon Monster I|summon monster I]], except that you can summon one creature from the 7th-level list, 1d3 creatures of the same kind from the 6th-level list, or 1d4+1 creatures of the same kind from a lower-level list.
 

@@ -10,8 +10,7 @@ level:
   - "Sha 5"
   - "Sor/Wiz 5"
   - "Spi 5"
-  - "Sum 4"
-  - "SumU 5"
+  - "Sum 5"
   - "Wit 5"
 components:
   - "V"
@@ -28,7 +27,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Alc 5, Mag 5, Occ 5, Psy 5, Sha 5, Sor/Wiz 5, Spi 5, Sum 4, SumU 5, Wit 5
+- **Level**: Alc 5, Mag 5, Occ 5, Psy 5, Sha 5, Sor/Wiz 5, Spi 5, Sum 5, Wit 5
 - **Components**: V, S
 - **Range**: Personal
 - **Target**: You

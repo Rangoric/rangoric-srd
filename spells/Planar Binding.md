@@ -9,8 +9,7 @@ level:
   - "Occ 6"
   - "Psy 6"
   - "Sor/Wiz 6"
-  - "Sum 5"
-  - "SumU 6"
+  - "Sum 6"
 components:
   - "V"
   - "S"
@@ -24,7 +23,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Calling) \[see text for lesser planar binding\]_
 
-- **Level**: Occ 6, Psy 6, Sor/Wiz 6, Sum 5, SumU 6
+- **Level**: Occ 6, Psy 6, Sor/Wiz 6, Sum 6
 - **Components**: V, S
 - **Targets**: Up to three elementals or outsiders, totaling no more than 12 HD, no two of which can be more than 30 ft. apart when they appear
 

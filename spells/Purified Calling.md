@@ -5,7 +5,6 @@ school: "Conjuration"
 subschool: "Healing"
 level:
   - "Sum 4"
-  - "SumU 4"
 components:
   - "V"
   - "S"
@@ -23,7 +22,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Healing)_
 
-- **Level**: Sum 4, SumU 4
+- **Level**: Sum 4
 - **Components**: V, S, M (a stick of incense)
 - **Casting Time**: 1 standard action
 - **Range**: Personal

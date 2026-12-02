@@ -5,7 +5,6 @@ school: "Conjuration"
 subschool: "Healing"
 level:
   - "Sum 1"
-  - "SumU 1"
 components:
   - "V"
   - "S"
@@ -25,7 +24,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Healing)_
 
-- **Level**: Sum 1, SumU 1
+- **Level**: Sum 1
 - **Components**: V, S, M (a drop of your blood)
 - **Casting Time**: 1 standard action
 - **Range**: Touch

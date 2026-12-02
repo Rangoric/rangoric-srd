@@ -8,7 +8,6 @@ descriptor:
 level:
   - "Sor/Wiz 5"
   - "Sum 4"
-  - "SumU 4"
   - "Wit 5"
 casting-time: "1 standard action"
 target: "Self and creatures within a 10-foot-radius burst (see below)"
@@ -24,7 +23,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Teleportation) \[Fire\]_
 
-- **Level**: Sor/Wiz 5, Sum 4, SumU 4, Wit 5
+- **Level**: Sor/Wiz 5, Sum 4, Wit 5
 - **Components**:
 - **Casting Time**: 1 standard action
 - **Target**: Self and creatures within a 10-foot-radius burst (see below)

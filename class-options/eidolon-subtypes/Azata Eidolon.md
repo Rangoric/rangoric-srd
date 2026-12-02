@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "eidolon subtype"
-class: ["Unchained Summoner"]
+class: ["Summoner"]
 status: draft
 pi-review: 2026-11-10
 tags: [rangoric, rangoric/class-option]
@@ -10,7 +10,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Azata Eidolon
 
-_An [[rangoric-srd/classes/Unchained Summoner#^unchained-summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_An [[rangoric-srd/classes/Summoner#^summoner-eidolon-subtypes|eidolon subtype]] for the [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 Embodiments of the untamable beauty and noble passion of Elysium, azata eidolons have wild and beautiful features. They often take graceful forms reminiscent of elves or fey, but they occasionally appear like lillends, with serpentine tails. Azata eidolons are flighty and independent, and they often have their own ideas about how to defeat evil or have a good time. Thus, an azata eidolon is likely to balk if its summoner commands it to perform offensive or nefarious actions. On the other hand, an azata eidolon in sync with its summoner is a passionate and devoted companion.
 

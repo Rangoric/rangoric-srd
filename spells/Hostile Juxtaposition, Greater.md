@@ -8,7 +8,6 @@ level:
   - "Psy 7"
   - "Sor/Wiz 7"
   - "Sum 6"
-  - "SumU 6"
   - "Wit 7"
 components:
   - "V"
@@ -29,7 +28,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Teleportation)_
 
-- **Level**: Mes 6, Psy 7, Sor/Wiz 7, Sum 6, SumU 6, Wit 7
+- **Level**: Mes 6, Psy 7, Sor/Wiz 7, Sum 6, Wit 7
 - **Components**: V, S, M (a coin)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "evolution"
-class: ["Summoner", "Unchained Summoner"]
+class: ["Summoner"]
 evolution-cost: 2
 status: draft
 pi-review: 2026-11-10
@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/class-option]
 
 # Constrict
 
-_A 2-point evolution (Ex) for a [[rangoric-srd/classes/Summoner|summoner]]’s or [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_A 2-point evolution (Ex) for a [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 An eidolon gains powerful muscles that allow it to crush those it grapples. Whenever the eidolon successfully grapples a foe using the [[rangoric-srd/class-options/evolutions/Grab (Evolution)|grab]] evolution, it deals additional damage equal to the amount of damage dealt by the attack used by the grab evolution. This evolution is only available to eidolons of the serpentine base form.

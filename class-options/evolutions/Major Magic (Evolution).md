@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "evolution"
-class: ["Summoner", "Unchained Summoner"]
+class: ["Summoner"]
 evolution-cost: 3
 status: draft
 pi-review: 2026-11-10
@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Major Magic
 
-_A 3-point evolution (Sp) for a [[rangoric-srd/classes/Summoner|summoner]]’s or [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_A 3-point evolution (Sp) for a [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 An eidolon learns to cast a major spell as a spell-like ability. Select one spell from the following list: _[[rangoric-srd/spells/Acid Arrow|acid arrow]]_, _[[rangoric-srd/spells/Cure Moderate Wounds|cure moderate wounds]]_, _[[rangoric-srd/spells/Darkness|darkness]]_, _[[rangoric-srd/spells/Daze Monster|daze monster]]_, _[[rangoric-srd/spells/Glide|glide]]_, _[[rangoric-srd/spells/Invisibility|invisibility]]_ (self only), _[[rangoric-srd/spells/Restoration, Lesser|lesser restoration]]_, _[[rangoric-srd/spells/Levitate|levitate]]_, _[[rangoric-srd/spells/Minor Image|minor image]]_, _[[rangoric-srd/spells/Scorching Ray|scorching ray]]_, _[[rangoric-srd/spells/See Invisibility|see invisibility]]_, or _[[rangoric-srd/spells/Spider Climb|spider climb]]_. This spell can be cast once per day as a spell-like ability.
 

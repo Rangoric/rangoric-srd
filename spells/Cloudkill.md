@@ -7,7 +7,7 @@ level:
   - "Mag 5"
   - "Sor/Wiz 5"
   - "Spi 5"
-  - "SumU 5"
+  - "Sum 5"
   - "Wit 5"
 components:
   - "V"
@@ -27,7 +27,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation)_
 
-- **Level**: Mag 5, Sor/Wiz 5, Spi 5, SumU 5, Wit 5
+- **Level**: Mag 5, Sor/Wiz 5, Spi 5, Sum 5, Wit 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)

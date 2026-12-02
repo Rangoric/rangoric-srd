@@ -10,7 +10,6 @@ level:
   - "Pal 2"
   - "Rgr 2"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -29,7 +28,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Summoning)_
 
-- **Level**: Apl 2, Drd 2, Hun 2, Pal 2, Rgr 2, Sum 2, SumU 2
+- **Level**: Apl 2, Drd 2, Hun 2, Pal 2, Rgr 2, Sum 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 round
 - **Range**: Medium (100 ft. + 10 ft./level)

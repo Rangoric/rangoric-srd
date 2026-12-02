@@ -8,7 +8,6 @@ level:
   - "Psy 4"
   - "Sor/Wiz 4"
   - "Sum 2"
-  - "SumU 2"
 components:
   - "V"
   - "S"
@@ -28,7 +27,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation)_
 
-- **Level**: Blr 4, Psy 4, Sor/Wiz 4, Sum 2, SumU 2
+- **Level**: Blr 4, Psy 4, Sor/Wiz 4, Sum 2
 - **Components**: V, S, F (dire wolf tooth)
 - **Casting Time**: 10 minutes
 - **Range**: 0 ft.

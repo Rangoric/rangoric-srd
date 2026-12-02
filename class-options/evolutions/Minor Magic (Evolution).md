@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "evolution"
-class: ["Summoner", "Unchained Summoner"]
+class: ["Summoner"]
 evolution-cost: 2
 status: draft
 pi-review: 2026-11-10
@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Minor Magic
 
-_A 2-point evolution (Sp) for a [[rangoric-srd/classes/Summoner|summoner]]’s or [[rangoric-srd/classes/Unchained Summoner|unchained summoner]]’s eidolon._
+_A 2-point evolution (Sp) for a [[rangoric-srd/classes/Summoner|summoner]]’s eidolon._
 
 An eidolon learns to cast a minor spell as a spell-like ability. Select one spell from the following list: _[[rangoric-srd/spells/Burning Hands|burning hands]]_, _[[rangoric-srd/spells/Comprehend Languages|comprehend languages]]_, _[[rangoric-srd/spells/Cure Light Wounds|cure light wounds]]_, _[[rangoric-srd/spells/Detect Chaos|detect chaos]]/[[rangoric-srd/spells/Detect Evil|evil]]/[[rangoric-srd/spells/Detect Good|good]]/[[rangoric-srd/spells/Detect Law|law]]_, _[[rangoric-srd/spells/Magic Missile|magic missile]]_, _[[rangoric-srd/spells/Obscuring Mist|obscuring mist]]_, _[[rangoric-srd/spells/Silent Image|silent image]]_, _[[rangoric-srd/spells/Vanish|vanish]]_ (self only), or _[[rangoric-srd/spells/Ventriloquism|ventriloquism]]_. This spell can be cast once per day as a spell-like ability. At 7th level, this spell can be cast three times per day by spending 2 additional evolution points. The caster level for this evolution is equal to the eidolon’s Hit Dice – 2. The attack bonus for this spell is 1/2 the eidolon’s HD + the eidolon’s Charisma modifier. The eidolon must have a Charisma score of at least 11 and must possess the [[rangoric-srd/class-options/evolutions/Basic Magic (Evolution)|basic magic]] evolution to take this evolution.
 

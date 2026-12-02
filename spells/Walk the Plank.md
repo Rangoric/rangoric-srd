@@ -6,7 +6,6 @@ subschool: "Creation"
 level:
   - "Sor/Wiz 5"
   - "Sum 5"
-  - "SumU 5"
 components:
   - "V"
   - "S"
@@ -26,7 +25,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation)_
 
-- **Level**: Sor/Wiz 5, Sum 5, SumU 5
+- **Level**: Sor/Wiz 5, Sum 5
 - **Components**: V, S, M (a shark tooth and a splinter of a ship's hull)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

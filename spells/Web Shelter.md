@@ -11,7 +11,6 @@ level:
   - "Sha 2"
   - "Sor/Wiz 2"
   - "Sum 2"
-  - "SumU 2"
   - "Wit 2"
 components:
   - "V"
@@ -32,7 +31,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation)_
 
-- **Level**: Clr 2, Drd 2, Hun 2, Rgr 2, Sha 2, Sor/Wiz 2, Sum 2, SumU 2, Wit 2
+- **Level**: Clr 2, Drd 2, Hun 2, Rgr 2, Sha 2, Sor/Wiz 2, Sum 2, Wit 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 minute
 - **Range**: Close (25 ft. + 5 ft./two levels)

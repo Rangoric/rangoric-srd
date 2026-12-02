@@ -9,7 +9,6 @@ level:
   - "Psy 4"
   - "Sor/Wiz 4"
   - "Sum 3"
-  - "SumU 3"
 components:
   - "V"
   - "S"
@@ -26,7 +25,7 @@ tags: [rangoric, rangoric/spell]
 
 _Conjuration (Creation, teleportation)_
 
-- **Level**: Alc 3, Mag 3, Psy 4, Sor/Wiz 4, Sum 3, SumU 3
+- **Level**: Alc 3, Mag 3, Psy 4, Sor/Wiz 4, Sum 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal

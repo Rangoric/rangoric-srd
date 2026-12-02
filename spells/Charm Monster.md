@@ -13,8 +13,7 @@ level:
   - "Psy 4"
   - "Skd 3"
   - "Sor/Wiz 4"
-  - "Sum 3"
-  - "SumU 4"
+  - "Sum 4"
   - "Wit 4"
 target: "One living creature"
 duration: "One day/level"
@@ -27,7 +26,7 @@ tags: [rangoric, rangoric/spell]
 
 _Enchantment (Charm) \[Mind-Affecting\]_
 
-- **Level**: Brd 3, Fpk 3, Mes 3, Occ 4, Psy 4, Skd 3, Sor/Wiz 4, Sum 3, SumU 4, Wit 4
+- **Level**: Brd 3, Fpk 3, Mes 3, Occ 4, Psy 4, Skd 3, Sor/Wiz 4, Sum 4, Wit 4
 - **Target**: One living creature
 - **Duration**: One day/level
 

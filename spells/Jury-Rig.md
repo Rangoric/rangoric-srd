@@ -10,7 +10,6 @@ level:
   - "Skd 1"
   - "Sor/Wiz 1"
   - "Sum 1"
-  - "SumU 1"
   - "Wit 1"
 components:
   - "V"
@@ -31,7 +30,7 @@ tags: [rangoric, rangoric/spell]
 
 _Transmutation_
 
-- **Level**: Brd 1, Mag 1, Occ 1, Psy 1, Skd 1, Sor/Wiz 1, Sum 1, SumU 1, Wit 1
+- **Level**: Brd 1, Mag 1, Occ 1, Psy 1, Skd 1, Sor/Wiz 1, Sum 1, Wit 1
 - **Components**: V, S, M (a pinch of tree resin)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
