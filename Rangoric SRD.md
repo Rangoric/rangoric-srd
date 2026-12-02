@@ -6,6 +6,12 @@ tags: [rangoric, rangoric/index]
 
 My combined rules: one version of each rule, drawn from Open Game Content. The processed notes stay untouched as reference; everything here is mine.
 
+## Goals
+
+- Have many choices, that are meaningful, but maybe to different types of players.
+  - While balance will likely never be really good and certainly not perfect, however, everything should at least be worthwhile and not obviously out of whack.
+- Feats should not be a cost. They are for customizing your character, or customizing a monster. So feat taxes should do something worthwhile each step. Later ones can be better, but early ones should be seen as a cost of that later one.
+
 ## How it gets built
 
 - **Adjust piecemeal.** Pull in improvements from other open sources one area at a time, starting with what the shared core of the rogue-like and auto-battler needs.
