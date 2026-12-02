@@ -335,24 +335,24 @@ Anyone can use a feet slot wondrous item unless specified otherwise by its descr
 | 51–60  | [[rangoric-srd/magic-items/wondrous-items/Boots of the Winterlands\|Boots of the winterlands]]       | 2,500 gp |
 | 61–76  | [[rangoric-srd/magic-items/wondrous-items/Boots of Elvenkind\|Boots of elvenkind]]                   | 2,500 gp |
 | 77–85  | [[rangoric-srd/magic-items/wondrous-items/Acrobat Slippers\|Acrobat slippers]]                       | 3,000 gp |
-| 86–92  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Speed\|Horseshoes of speed]]                 | 3,000 gp |
+| 86–92  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Speed\|Horseshoes of speed (+10)]]           | 6,000 gp |
 | 93–100 | [[rangoric-srd/magic-items/wondrous-items/Boots of the Mire\|Boots of the mire]]                     | 3,500 gp |
 
 **Table: Greater Minor Feet Item**
 
-| d%     | Greater Minor Feet Item                                                                                      | Price    |
-| ------ | ------------------------------------------------------------------------------------------------------------ | -------- |
-| 01–07  | [[rangoric-srd/magic-items/wondrous-items/Burglar Boots, Minor\|Burglar boots, minor]]                       | 4,000 gp |
-| 08–13  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Crushing Blows +1\|Horseshoes of crushing blows +1]] | 4,000 gp |
-| 14–19  | [[rangoric-srd/magic-items/wondrous-items/Sandals of Quick Reaction\|Sandals of quick reaction]]             | 4,000 gp |
-| 20–26  | [[rangoric-srd/magic-items/wondrous-items/Slippers of Cloudwalking\|Slippers of cloudwalking]]               | 4,400 gp |
-| 27–40  | [[rangoric-srd/magic-items/wondrous-items/Slippers of Spider Climbing\|Slippers of spider climbing]]         | 4,800 gp |
-| 41–46  | [[rangoric-srd/magic-items/wondrous-items/Sandals of the Lightest Step\|Sandals of the lightest step]]       | 5,000 gp |
-| 47–60  | [[rangoric-srd/magic-items/wondrous-items/Boots of Striding and Springing\|Boots of striding and springing]] | 5,500 gp |
-| 61–68  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of a Zephyr\|Horseshoes of a zephyr]]                   | 6,000 gp |
-| 69–75  | [[rangoric-srd/magic-items/wondrous-items/Haunted Shoes\|Haunted shoes]]                                     | 6,480 gp |
-| 76–82  | [[rangoric-srd/magic-items/wondrous-items/Jaunt Boots\|Jaunt boots]]                                         | 7,200 gp |
-| 83–100 | [[rangoric-srd/magic-items/wondrous-items/Boots of Levitation\|Boots of levitation]]                         | 7,500 gp |
+| d%     | Greater Minor Feet Item                                                                                            | Price    |
+| ------ | ------------------------------------------------------------------------------------------------------------------ | -------- |
+| 01–07  | [[rangoric-srd/magic-items/wondrous-items/Burglar Boots, Minor\|Burglar boots, minor]]                             | 4,000 gp |
+| 08–13  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Crushing Blows +1\|Horseshoes of crushing blows +1]]       | 4,000 gp |
+| 14–19  | [[rangoric-srd/magic-items/wondrous-items/Sandals of Quick Reaction\|Sandals of quick reaction]]                   | 4,000 gp |
+| 20–26  | [[rangoric-srd/magic-items/wondrous-items/Slippers of Cloudwalking\|Slippers of cloudwalking]]                     | 4,400 gp |
+| 27–40  | [[rangoric-srd/magic-items/wondrous-items/Slippers of Spider Climbing\|Slippers of spider climbing]]               | 4,800 gp |
+| 41–46  | [[rangoric-srd/magic-items/wondrous-items/Sandals of the Lightest Step\|Sandals of the lightest step]]             | 5,000 gp |
+| 47–60  | [[rangoric-srd/magic-items/wondrous-items/Boots of Striding and Springing\|Boots of striding and springing (+10)]] | 6,000 gp |
+| 61–68  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of a Zephyr\|Horseshoes of a zephyr]]                         | 6,000 gp |
+| 69–75  | [[rangoric-srd/magic-items/wondrous-items/Haunted Shoes\|Haunted shoes]]                                           | 6,480 gp |
+| 76–82  | [[rangoric-srd/magic-items/wondrous-items/Jaunt Boots\|Jaunt boots]]                                               | 7,200 gp |
+| 83–100 | [[rangoric-srd/magic-items/wondrous-items/Boots of Levitation\|Boots of levitation]]                               | 7,500 gp |
 
 **Table: Lesser Medium Feet Item**
 

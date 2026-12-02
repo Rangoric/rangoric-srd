@@ -22,4 +22,6 @@ _Exotic light melee weapon (monk)._ Cost 2 gp; Dmg 1d2 (S), 1d3 (M); Critical x3
 
 (_Emei Ci_): The emei piercer is a foot-long slender metal rod, sharpened at both ends with an adjustable ring affixed to its midpoint. The ring is worn on the index finger, allowing the rod to be gripped comfortably for stabbing attacks, with no chance of the weapon being dropped or disarmed. Emei piercers are nearly always used in pairs. The Weapon Finesse feat can be applied to add one’s Dexterity modifier instead of one’s Strength modifier to attack rolls.
 
+This weapon is used to augment unarmed martial techniques. It consists of an 8- to 10-inch-long, dual-pointed steel spike set on swivels and mounted on a ring, so that it can be spun around at high speeds when slipped over the wielder’s ring finger. The ring prevents the wielder from being disarmed and turns unarmed strikes into piercing attacks.
+
 An emei piercer is a special [[rangoric-srd/classes/Monk|monk]] weapon.

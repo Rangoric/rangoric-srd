@@ -1,0 +1,25 @@
+---
+srd-type: "armor"
+section: "Equipment"
+table-name: "Dwarven plate"
+category: "heavy"
+cost-gp: 2500
+armor-bonus: 10
+max-dex: 2
+check-penalty: -6
+spell-failure: 35
+speed-30: 20
+speed-20: 15
+weight-lb: 55
+dr-armor-bonus: 5
+damage-reduction: "5/–"
+status: draft
+pi-review: 2026-12-01
+tags: [rangoric, rangoric/armor]
+---
+
+# Dwarven Plate
+
+_Heavy armor._ Cost 2,500 gp; Armor Bonus +10; Maximum Dex Bonus +2; Armor Check Penalty –6; Arcane Spell Failure 35%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 55 lb. ^stats
+
+The pinnacle of dwarven armorsmithing, this is the preferred armor of many dwarf paladins and knights. Without training in the use of such heavy armor, it is difficult to do anything other than walk while wearing dwarven plate.

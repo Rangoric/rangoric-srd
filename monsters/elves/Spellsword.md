@@ -24,7 +24,7 @@ feats: "Arcane Strike, Bleeding Critical, Cleave, Critical Focus, Improved Criti
 environment: "Temperate forest"
 organization: "Solitary, or with other elves (see Elf)"
 challenge-rating: 15
-treasure: "NPC gear (combat gear: scroll of teleport, wand of cure moderate wounds (50 charges), wand of fireball (50 charges); other gear: +2 shadow elven chain, +2 elven curve blade, belt of giant strength +4, headband of alluring charisma +2, 345 gp)"
+treasure: "NPC gear (combat gear: scroll of teleport, wand of cure moderate wounds (50 charges), wand of fireball (50 charges); other gear: +2 shadow mithral chainmail, +2 elven curve blade, belt of giant strength +4, headband of alluring charisma +2, 345 gp)"
 alignment: "Neutral"
 advancement: "By character class"
 level-adjustment: "—"
@@ -55,7 +55,7 @@ tags: [rangoric, rangoric/monster]
 - **Environment**: Temperate forest
 - **Organization**: Solitary, or with other elves (see [[rangoric-srd/monsters/elves/Elf|Elf]])
 - **Challenge Rating**: 15
-- **Treasure**: NPC gear (combat gear: scroll of teleport, wand of cure moderate wounds (50 charges), wand of fireball (50 charges); other gear: +2 shadow elven chain, +2 elven curve blade, belt of giant strength +4, headband of alluring charisma +2, 345 gp)
+- **Treasure**: NPC gear (combat gear: scroll of teleport, wand of cure moderate wounds (50 charges), wand of fireball (50 charges); other gear: +2 shadow mithral chainmail, +2 elven curve blade, belt of giant strength +4, headband of alluring charisma +2, 345 gp)
 - **Alignment**: Neutral
 - **Advancement**: By character class
 - **Level Adjustment**: —

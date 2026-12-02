@@ -4,12 +4,13 @@ section: "Equipment"
 table-name: "Bardiche"
 proficiency: "martial"
 category: "two-handed"
-cost-gp: 30
+cost-gp: 13
 damage-small: "1d8"
 damage-medium: "1d10"
-critical: "19-20/x2"
-weight-lb: 9
+critical: "19–20/x2"
+weight-lb: 14
 damage-type: "Slashing"
+special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
@@ -17,6 +18,10 @@ tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
 
 # Bardiche
 
-_Martial two-handed melee weapon._ Cost 30 gp; Dmg 1d8 (S), 1d10 (M); Critical 19-20/x2; Weight 9 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon (brace, reach)._ Cost 13 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 14 lb.; Type Slashing. ^stats
 
 This is a heavy axe with a long, broad blade 2 to 3 ft. in length mounted by two rings onto a 4 ft. shaft. This is a two-handed weapon when wielded by a medium-sized or smaller creature.
+
+The crescent axe-blade of this polearm is attached to the haft at two points: the center of the blade attaches to a socket at the top of the haft, and the lower point of the blade attaches to a secondary mount point. The blade is often very long, sometimes almost as long as the haft. You gain a +2 bonus to your CMD to resist sunder attempts against a bardiche.
+
+A bardiche has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe. A bardiche is a [[rangoric-srd/equipment/Equipment Weapons#^weapon-brace|brace]] weapon.
