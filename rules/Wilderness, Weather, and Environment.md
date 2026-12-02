@@ -309,7 +309,7 @@ A weakened ceiling may collapse when subjected to a major impact or concussion. 
 
 Characters in the bury zone of a cave-in take 8d6 points of damage, or half that amount if it misses (+5 vs Reflex). They are subsequently buried. Characters in the slide zone take 3d6 points of damage, or no damage at all if it misses (+5 vs Reflex). Characters in the slide zone that it hits are buried.
 
-Characters take 1d6 points of nonlethal damage per minute while buried. If such a character falls unconscious, he must make a DC 15 Constitution check. If it fails, he takes 1d6 points of lethal damage each minute thereafter until freed or dead.
+Characters take 1d6 points of nonlethal damage per minute while buried. If such a character falls unconscious, he must make a DC 15 Constitution check each minute. If it fails, he takes 1d6 points of lethal damage each minute until freed or dead.
 
 Characters who aren’t buried can dig out their friends. In 1 minute, using only her hands, a character can clear rocks and debris equal to five times her heavy load limit. The amount of loose stone that fills a 5-foot-by-5-foot area weighs one ton (2,000 pounds). Armed with an appropriate tool, such as a pick, crowbar, or shovel, a digger can clear loose stone twice as quickly as by hand. You may allow a buried character to free himself with a DC 25 Strength check.
 
@@ -1088,24 +1088,21 @@ Characters who deliberately dive into water take no damage on a successful DC 15
 
 Just as characters take damage when they fall more than 10 feet, so too do they take damage when they are hit by falling objects.
 
-Objects that fall upon characters deal damage based on their weight and the distance they have fallen.
+Objects that fall upon characters deal damage based on their size and the distance they have fallen. Table: Damage from Falling Objects determines the amount of damage dealt by an object based on its size. Note that this assumes that the object is made of dense, heavy material, such as stone. Objects made of lighter materials might deal as little as half the listed damage, subject to GM discretion. For example, a Huge boulder that hits a character deals 6d6 points of damage, whereas a Huge wooden wagon might deal only 3d6 damage. If an object falls less than 30 feet, it deals half the listed damage. If an object falls more than 150 feet, it deals double the listed damage. Note that a falling object takes the same amount of damage as it deals.
 
-For each 200 pounds of an object’s weight, the object deals 1d6 points of damage, provided it falls at least 10 feet. Distance also comes into play, adding an additional 1d6 points of damage for every 10-foot increment it falls beyond the first (to a maximum of 20d6 points of damage).
-
-Objects smaller than 200 pounds also deal damage when dropped, but they must fall farther to deal the same damage. Use Table: Damage from Falling Objects to see how far an object of a given weight must drop to deal 1d6 points of damage.
+Dropping an object on a creature requires a ranged touch attack. Such attacks generally have a range increment of 20 feet. If an object falls on a creature (instead of being thrown), it attacks the creature (+5 vs Reflex), and a miss deals half the damage if the creature is aware of the object. Falling objects that are part of a trap use the trap rules instead of these general guidelines.
 
 **Table: DAMAGE FROM FALLING OBJECTS**
 
-| Object Weight | Falling Distance |
-| ------------- | ---------------- |
-| 200–101 lb.   | 20 ft.           |
-| 100–51 lb.    | 30 ft.           |
-| 50–31 lb.     | 40 ft.           |
-| 30–11 lb.     | 50 ft.           |
-| 10–6 lb.      | 60 ft.           |
-| 5–1 lb.       | 70 ft.           |
-
-For each additional increment an object falls, it deals an additional 1d6 points of damage. Objects weighing less than 1 pound do not deal damage to those they land upon, no matter how far they have fallen.
+| Object Size     | Damage |
+| --------------- | ------ |
+| Tiny or smaller | 1d6    |
+| Small           | 2d6    |
+| Medium          | 3d6    |
+| Large           | 4d6    |
+| Huge            | 6d6    |
+| Gargantuan      | 8d6    |
+| Colossal        | 10d6   |
 
 ##### Heat Dangers
 

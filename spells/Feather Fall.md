@@ -45,6 +45,6 @@ _The spell affects one or more Medium or smaller creatures (including gear and c
 
 You can cast this spell with an instant utterance, quickly enough to save yourself if you unexpectedly fall. Casting the spell is a free action, like casting a quickened spell, and it counts toward the normal limit of one quickened spell per round. You may even cast this spell when it isn’t your turn.
 
-This spell has no special effect on ranged weapons unless they are falling quite a distance. If the spell is cast on a falling item the object does half normal damage based on its weight, with no bonus for the height of the drop.
+This spell has no special effect on ranged weapons unless they are falling quite a distance. If the spell is cast on a falling item the object does half normal damage based on its size, with no bonus for the height of the drop.
 
 Feather fall works only upon free-falling objects. It does not affect a sword blow or a charging or flying creature.
