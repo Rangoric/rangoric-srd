@@ -30,7 +30,6 @@ tags: [rangoric, rangoric/overview]
 | [[#Throw Splash Weapon\|Throw splash weapon]]                     | Throw container of dangerous liquid at target                                          |
 | [[rangoric-srd/combat/Combat Maneuvers#Trip\|Trip]]               | Knock an opponent prone (combat maneuver)                                              |
 | [[#Channel Energy\|Channel energy]]                               | Release positive (or negative) energy in a burst that heals or harms                   |
-| [[#Turn or Rebuke Undead\|Turn (rebuke) undead]]                  | Channel positive (or negative) energy to turn away (or awe) undead                     |
 | [[#Two-Weapon Fighting\|Two-weapon fighting]]                     | Fight with a weapon in each hand                                                       |
 
 ##### Aid Another
@@ -135,71 +134,7 @@ Some characters can release a wave of energy by channeling the power of their fa
 
 **Effect**: Channeling energy causes a burst that affects all creatures of one type (either undead or living) in a 30-foot radius centered on the channeler. The amount of damage dealt or healed is equal to 1d6 points of damage plus 1d6 points of damage for every two effective cleric levels beyond 1st (2d6 at 3rd, 3d6 at 5th, and so on). Channeled energy attacks the Will of each creature it damages, and a miss halves the damage. Its attack bonus is equal to 1/2 the channeler’s effective cleric level + the channeler’s Charisma modifier. Creatures healed by channeled energy cannot exceed their maximum hit point total—all excess healing is lost. Channeling energy is a standard action that does not provoke an attack of opportunity. The channeler can choose whether or not to include herself in this effect, and must be able to present her holy symbol to use this ability.
 
-**Turning Is a Use of Channel Energy**: Channel energy alone doesn't grant turning. Instead of a burst, a character whose class names turning (the cleric's turn or rebuke undead, the paladin's turn undead) or who has another power to turn creatures (such as a domain's) can spend one use of channel energy to make a turning attempt (see [[#Turn or Rebuke Undead|Turn or Rebuke Undead]]): to turn, rebuke, command, or bolster undead, to dispel turning, or to turn other creatures she has the power to turn. Turning attempts have no uses per day of their own. Anything that grants extra turning attempts (such as the [[rangoric-srd/feats/Extra Channel|Extra Channel]] feat) grants that many extra uses of channel energy, and anything that spends turning attempts (such as the Divine Might feat) spends uses of channel energy. ^channel-energy
-
-##### Turn or Rebuke Undead
-
-Good clerics and paladins and some neutral clerics can channel positive energy, which can halt, drive off (rout), or destroy undead. Evil clerics and some neutral clerics can channel negative energy, which can halt, awe (rebuke), control (command), or bolster undead. Regardless of the effect, the general term for the activity is “turning.” Each turning attempt spends one use of [[#Channel Energy|channel energy]]. When attempting to exercise their divine control over these creatures, characters make turning checks.
-
-###### Turning Checks
-
-Turning undead is a supernatural ability that a character can perform as a standard action. It does not provoke attacks of opportunity. You must present your holy symbol to turn undead. Turning is considered an attack.
-
-**Times per Day**: Each turning attempt spends one use of your [[#Channel Energy|channel energy]], so you can make as many attempts as you have uses left. The [[rangoric-srd/feats/Extra Channel|Extra Channel]] feat gives you more uses.
-
-**Range**: You turn the closest turnable undead first, and you can’t turn undead that are more than 60 feet away or that have total cover relative to you. You don’t need line of sight to a target, but you do need line of effect.
-
-**Turning Check**: The first thing you do is roll a turning check to see how powerful an undead creature you can turn. This is a Charisma check (1d20 + your Charisma modifier). Table: Turning Undead gives you the Hit Dice of the most powerful undead you can affect, relative to your level. On a given turning attempt, you can turn no undead creature whose Hit Dice exceed the result on this table.
-
-**Turning Damage**: If your roll on Table: Turning Undead is high enough to let you turn at least some of the undead within 60 feet, roll 2d6 + your cleric level + your Charisma modifier for turning damage. That’s how many total Hit Dice of undead you can turn.
-
-If your Charisma score is average or low, it’s possible to roll fewer Hit Dice of undead turned than indicated on Table: Turning Undead.
-
-You may skip over already turned undead that are still within range, so that you do not waste your turning capacity on them.
-
-**Effect and Duration of Turning**: Turned undead flee from you by the best and fastest means available to them. They flee for 10 rounds (1 minute). If they cannot flee, they cower (giving any attack rolls against them a +2 bonus). If you approach within 10 feet of them, however, they overcome being turned and act normally. (You can stand within 10 feet without breaking the turning effect—you just can’t approach them.) You can attack them with ranged attacks (from at least 10 feet away), and others can attack them in any fashion, without breaking the turning effect.
-
-**Destroying Undead**: If you have twice as many levels (or more) as the undead have Hit Dice, you destroy any that you would normally turn.
-
-**Table: Turning Undead**
-
-| Turning Check Result | Most Powerful Undead Affected (Maximum Hit Dice) |
-| -------------------- | ------------------------------------------------ |
-| 0 or lower           | Cleric’s level – 4                               |
-| 1–3                  | Cleric’s level – 3                               |
-| 4–6                  | Cleric’s level – 2                               |
-| 7–9                  | Cleric’s level – 1                               |
-| 10–12                | Cleric’s level                                   |
-| 13–15                | Cleric’s level + 1                               |
-| 16–18                | Cleric’s level + 2                               |
-| 19–21                | Cleric’s level + 3                               |
-| 22 or higher         | Cleric’s level + 4                               |
-
-###### Evil Clerics and Undead
-
-Evil clerics channel negative energy to rebuke (awe) or command (control) undead rather than channeling positive energy to turn or destroy them. An evil cleric makes the equivalent of a turning check. Undead that would be turned are rebuked instead, and those that would be destroyed are commanded.
-
-**Rebuked**: A rebuked undead creature cowers as if in awe (attack rolls against the creature get a +2 bonus). The effect lasts 10 rounds.
-
-**Commanded**: A commanded undead creature is under the mental control of the evil cleric. The cleric must take a standard action to give mental orders to a commanded undead. At any one time, the cleric may command any number of undead whose total Hit Dice do not exceed his level. He may voluntarily relinquish command on any commanded undead creature or creatures in order to command new ones.
-
-**Dispelling Turning**: An evil cleric may channel negative energy to dispel a good cleric’s turning effect. The evil cleric makes a turning check as if attempting to rebuke the undead. If the turning check result is equal to or greater than the turning check result that the good cleric scored when turning the undead, then the undead are no longer turned. The evil cleric rolls turning damage of 2d6 + cleric level + Charisma modifier to see how many Hit Dice worth of undead he can affect in this way (as if he were rebuking them).
-
-**Bolstering Undead**: An evil cleric may also bolster undead creatures against turning in advance. He makes a turning check as if attempting to rebuke the undead, but the Hit Dice result on Table: Turning Undead becomes the undead creatures’ effective Hit Dice as far as turning is concerned (provided the result is higher than the creatures’ actual Hit Dice). The bolstering lasts 10 rounds. An evil undead cleric can bolster himself in this manner.
-
-###### Neutral Clerics and Undead
-
-A cleric of neutral alignment can either turn undead but not rebuke them, or rebuke undead but not turn them. See Turn or Rebuke Undead for more information.
-
-Even if a cleric is neutral, channeling positive energy is a good act and channeling negative energy is evil.
-
-###### Paladins and Undead
-
-Beginning at 4th level, paladins can turn undead as if they were clerics of three levels lower than they actually are.
-
-###### Turning Other Creatures
-
-Some clerics have the ability to turn creatures other than undead. The turning check result is determined as normal.
+**Turning and Commanding Undead**: Channel energy alone doesn't turn or command undead. Instead of a burst, the [[rangoric-srd/feats/Turn Undead|Turn Undead]] and [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feats each spend one use of channel energy to turn or command undead, and so does any other power to turn or command creatures (such as a domain's). Anything that grants extra turning attempts (such as the [[rangoric-srd/feats/Extra Channel|Extra Channel]] feat) grants that many extra uses of channel energy, and anything that spends turning attempts (such as the Divine Might feat) spends uses of channel energy. ^channel-energy
 
 ##### Two-Weapon Fighting
 

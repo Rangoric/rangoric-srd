@@ -270,13 +270,12 @@ You apply your character’s Wisdom modifier to:
 
 ##### Charisma (Cha)
 
-Charisma measures a character’s force of personality, persuasiveness, personal magnetism, ability to lead, and physical attractiveness. This ability represents actual strength of personality, not merely how one is perceived by others in a social setting. Charisma is most important for [[rangoric-srd/classes/Paladin|paladins]], [[rangoric-srd/classes/Sorcerer|sorcerers]], and [[rangoric-srd/classes/Bard|bards]]. It is also important for [[rangoric-srd/classes/Cleric|clerics]], since it affects their ability to [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turn undead]]. Every creature has a Charisma score.
+Charisma measures a character’s force of personality, persuasiveness, personal magnetism, ability to lead, and physical attractiveness. This ability represents actual strength of personality, not merely how one is perceived by others in a social setting. Charisma is most important for [[rangoric-srd/classes/Paladin|paladins]], [[rangoric-srd/classes/Sorcerer|sorcerers]], and [[rangoric-srd/classes/Bard|bards]]. It is also important for [[rangoric-srd/classes/Cleric|clerics]], since it affects their [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]. Every creature has a Charisma score.
 
 You apply your character’s Charisma modifier to:
 
 - [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Imitation|Imitation]], [[rangoric-srd/skills/Animal Handling|Animal Handling]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Performance|Performance]], and [[rangoric-srd/skills/Emulation|Emulation]] checks. These are the skills that have Charisma as their key ability.
 - Checks that represent attempts to influence others.
-- Turning checks for [[rangoric-srd/classes/Cleric|clerics]] and [[rangoric-srd/classes/Paladin|paladins]] attempting to turn zombies, vampires, and other undead.
 
 [[rangoric-srd/classes/Paladin|Paladins]], [[rangoric-srd/classes/Sorcerer|sorcerers]], and [[rangoric-srd/classes/Bard|bards]] get bonus spells based on their Charisma scores. The minimum Charisma score needed to cast a paladin, sorcerer, or bard spell is 10 + the spell’s level.
 
