@@ -14,7 +14,7 @@ cmd: "34 (38 vs. bull rush or trip)"
 attack: "+1 ghost touch quarterstaff +19 melee (1d6+5) or +1 light hammer +17 ranged (1d4+4)"
 full-attack: "+1 ghost touch quarterstaff +19/+14/+9 melee (1d6+5); or +1 light hammer +17/+12/+7 ranged (1d4+4)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, wild shape at will, rebuke earth creatures, turn air creatures (1/day)"
+special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, wild shape at will, command earth creatures, turn air creatures (1/day)"
 special-qualities: "Defensive training (+4 dodge bonus to AC vs. giants), evasion, a thousand faces, nature bond (Earth domain), nature sense, timeless body, trackless step, wild empathy +18, woodland stride, immunity to acid and poison"
 defenses: "Fort 27, Ref 20, Will 32 (+2 vs. poison, spells, and spell-like abilities; +4 vs. fey and plant-targeted effects)"
 abilities: "Str 16, Dex 13, Con 14, Int 10, Wis 24, Cha 6"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 ghost touch quarterstaff +19 melee (1d6+5) or +1 [[rangoric-srd/equipment/weapons/Light Hammer|light hammer]] +17 ranged (1d4+4)
 - **Full Attack**: +1 ghost touch quarterstaff +19/+14/+9 melee (1d6+5); or +1 [[rangoric-srd/equipment/weapons/Light Hammer|light hammer]] +17/+12/+7 ranged (1d4+4)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], wild shape at will, [[rangoric-srd/class-options/domains/Earth Domain|rebuke earth creatures, turn air creatures]] (1/day)
+- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], wild shape at will, [[rangoric-srd/class-options/domains/Earth Domain|command earth creatures, turn air creatures]] (1/day)
 - **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), evasion, [[rangoric-srd/classes/Druid#^druid-a-thousand-faces|a thousand faces]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Earth Domain|Earth domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-timeless-body|timeless body]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +18, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid and poison
 - **Defenses**: Fort 27, Ref 20, Will 32 (+2 vs. poison, spells, and spell-like abilities; +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 16, Dex 13, Con 14, Int 10, Wis 24, Cha 6

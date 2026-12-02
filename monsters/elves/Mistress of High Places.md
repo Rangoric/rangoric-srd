@@ -14,7 +14,7 @@ cmd: "22"
 attack: "+1 sickle +10 melee (1d6+2) or masterwork shortspear +10 ranged (1d6+1)"
 full-attack: "+1 sickle +10/+5 melee (1d6+2); or masterwork shortspear +10/+5 ranged (1d6+1)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 4/day, rebuke air creatures, turn earth creatures (3/day)"
+special-attacks: "Wild shape 4/day, command air creatures, turn earth creatures (3/day)"
 special-qualities: "Low-light vision, elf blood, nature bond (Air domain), nature sense, trackless step, wild empathy +11, woodland stride, immunity to poison, resistance to electricity 10"
 defenses: "Fort 20, Ref 15, Will 23 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 12, Dex 13, Con 15, Int 8, Wis 20, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Sickle|sickle]] +10 melee (1d6+2) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +10 ranged (1d6+1)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Sickle|sickle]] +10/+5 melee (1d6+2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +10/+5 ranged (1d6+1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 4/day, [[rangoric-srd/class-options/domains/Air Domain|rebuke air creatures, turn earth creatures]] (3/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 4/day, [[rangoric-srd/class-options/domains/Air Domain|command air creatures, turn earth creatures]] (3/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Air Domain|Air domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +11, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 10
 - **Defenses**: Fort 20, Ref 15, Will 23 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 12, Dex 13, Con 15, Int 8, Wis 20, Cha 10

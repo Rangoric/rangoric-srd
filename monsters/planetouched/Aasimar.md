@@ -14,7 +14,7 @@ cmd: "9"
 attack: "Heavy mace –1 melee (1d8–1) or light crossbow +0 ranged (1d8/19–20)"
 full-attack: "Heavy mace –1 melee (1d8–1); or light crossbow +0 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy (5/day, 1d6, +2 vs Will), turn undead, rebuke death (1d4+1, 6/day), touch of good (6/day), spell-like abilities"
+special-attacks: "Channel positive energy (5/day, 1d6, +2 vs Will), rebuke death (1d4+1, 6/day), touch of good (6/day), spell-like abilities"
 special-qualities: "Darkvision 60 ft., resistance to acid 5, cold 5 and electricity 5"
 defenses: "Fort 14, Ref 10, Will 15"
 abilities: "Str 8, Dex 10, Con 14, Int 13, Wis 17, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Heavy Mace|Heavy mace]] –1 melee (1d8–1) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +0 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Heavy Mace|Heavy mace]] –1 melee (1d8–1); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +0 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] (5/day, 1d6, +2 vs Will), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], [[rangoric-srd/class-options/domains/Healing Domain|rebuke death]] (1d4+1, 6/day), [[rangoric-srd/class-options/domains/Good Domain|touch of good]] (6/day), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] (5/day, 1d6, +2 vs Will), [[rangoric-srd/class-options/domains/Healing Domain|rebuke death]] (1d4+1, 6/day), [[rangoric-srd/class-options/domains/Good Domain|touch of good]] (6/day), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 5, cold 5 and electricity 5
 - **Defenses**: Fort 14, Ref 10, Will 15
 - **Abilities**: Str 8, Dex 10, Con 14, Int 13, Wis 17, Cha 14

@@ -14,7 +14,7 @@ cmd: "14"
 attack: "+1 heavy mace +6 melee (1d6+1) or light crossbow +7 ranged (1d6/19–20)"
 full-attack: "+1 heavy mace +6 melee (1d6+1); or light crossbow +7 ranged (1d6/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 7/day (+5 vs Will, 3d6), turn undead, charm domain +4 Cha (1/day)"
+special-attacks: "Channel positive energy 7/day (+5 vs Will, 3d6), charm domain +4 Cha (1/day)"
 special-qualities: "Aura"
 defenses: "Fort 18, Ref 14, Will 19 (+2 vs. fear)"
 abilities: "Str 11, Dex 12, Con 14, Int 8, Wis 16, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +6 melee (1d6+1) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +7 ranged (1d6/19–20)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +6 melee (1d6+1); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +7 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+5 vs Will, 3d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], [[rangoric-srd/class-options/domains/Charm Domain|charm domain]] +4 Cha (1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+5 vs Will, 3d6), [[rangoric-srd/class-options/domains/Charm Domain|charm domain]] +4 Cha (1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]]
 - **Defenses**: Fort 18, Ref 14, Will 19 (+2 vs. fear)
 - **Abilities**: Str 11, Dex 12, Con 14, Int 8, Wis 16, Cha 14

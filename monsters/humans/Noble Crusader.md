@@ -14,7 +14,7 @@ cmd: "15"
 attack: "Masterwork longsword +8 melee (1d8+3/19–20)"
 full-attack: "Masterwork longsword +8 melee (1d8+3/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 6/day (+3 vs Will, 3d6), turn undead"
+special-attacks: "Channel positive energy 6/day (+3 vs Will, 3d6)"
 special-qualities: "Aura"
 defenses: "Fort 17, Ref 11, Will 19"
 abilities: "Str 17, Dex 8, Con 14, Int 10, Wis 14, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Longsword|longsword]] +8 melee (1d8+3/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Longsword|longsword]] +8 melee (1d8+3/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 6/day (+3 vs Will, 3d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 6/day (+3 vs Will, 3d6)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]]
 - **Defenses**: Fort 17, Ref 11, Will 19
 - **Abilities**: Str 17, Dex 8, Con 14, Int 10, Wis 14, Cha 12

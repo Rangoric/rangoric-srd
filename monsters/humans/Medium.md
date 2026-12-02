@@ -13,7 +13,7 @@ cmd: "13"
 attack: "Light mace +2 melee (1d6–1) or dart +4 ranged (1d4–1)"
 full-attack: "Light mace +2 melee (1d6–1); or dart +4 ranged (1d4–1)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 7/day (+4 vs Will, 3d6), turn undead, calm emotions (1/day), death touch (5d6, 1/day)"
+special-attacks: "Channel positive energy 7/day (+4 vs Will, 3d6), calm emotions (1/day), death touch (5d6, 1/day)"
 special-qualities: "—"
 defenses: "Fort 15, Ref 13, Will 18"
 abilities: "Str 8, Dex 12, Con 10, Int 14, Wis 17, Cha 14"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Light Mace|Light mace]] +2 melee (1d6–1) or [[rangoric-srd/equipment/weapons/Dart|dart]] +4 ranged (1d4–1)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Light Mace|Light mace]] +2 melee (1d6–1); or [[rangoric-srd/equipment/weapons/Dart|dart]] +4 ranged (1d4–1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+4 vs Will, 3d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], _[[rangoric-srd/spells/Calm Emotions|calm emotions]]_ (1/day, [[rangoric-srd/class-options/domains/Community Domain|Community domain]]), [[rangoric-srd/class-options/domains/Repose Domain|death touch]] (5d6, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+4 vs Will, 3d6), _[[rangoric-srd/spells/Calm Emotions|calm emotions]]_ (1/day, [[rangoric-srd/class-options/domains/Community Domain|Community domain]]), [[rangoric-srd/class-options/domains/Repose Domain|death touch]] (5d6, 1/day)
 - **Special Qualities**: —
 - **Defenses**: Fort 15, Ref 13, Will 18
 - **Abilities**: Str 8, Dex 12, Con 10, Int 14, Wis 17, Cha 14

@@ -14,7 +14,7 @@ cmd: "22"
 attack: "+1 morningstar +15 melee (1d8+5) or tongue +13 melee touch (sticky tongue)"
 full-attack: "+1 morningstar +15/+10 melee (1d8+5) and tongue +8 melee touch (sticky tongue)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 5/day (+7 vs Will, 5d6), scythe of evil (5 rounds, 1/day), terrifying croak (+5 vs Will), spell-like abilities, rebuke undead, rebuke water creatures, turn fire creatures (5/day)"
+special-attacks: "Channel negative energy 5/day (+7 vs Will, 5d6), scythe of evil (5 rounds, 1/day), terrifying croak (+5 vs Will), spell-like abilities, command water creatures, turn fire creatures (5/day)"
 special-qualities: "Darkvision 60 ft., low-light vision, hold breath, priest-king, swamp stride, resistance to cold 10"
 defenses: "Fort 24, Ref 16, Will 24"
 abilities: "Str 18, Dex 9, Con 16, Int 10, Wis 20, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Morningstar|morningstar]] +15 melee (1d8+5) or tongue +13 melee touch (sticky tongue)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Morningstar|morningstar]] +15/+10 melee (1d8+5) and tongue +8 melee touch (sticky tongue)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+7 vs Will, 5d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/monsters/boggards/Boggard#^terrifying-croak|terrifying croak]] (+5 vs Will), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Water Domain|rebuke water creatures, turn fire creatures]] (5/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+7 vs Will, 5d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/monsters/boggards/Boggard#^terrifying-croak|terrifying croak]] (+5 vs Will), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/class-options/domains/Water Domain|command water creatures, turn fire creatures]] (5/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/boggards/Boggard#^priest-kings|priest-king]], [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10
 - **Defenses**: Fort 24, Ref 16, Will 24
 - **Abilities**: Str 18, Dex 9, Con 16, Int 10, Wis 20, Cha 14

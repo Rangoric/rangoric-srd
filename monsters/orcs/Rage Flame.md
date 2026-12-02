@@ -14,7 +14,7 @@ cmd: "32"
 attack: "+1 club +17 melee (1d6+3) or +1 sling +17 ranged (1d4+3)"
 full-attack: "+1 club +17/+12/+7 melee (1d6+3); or +1 sling +17/+12/+7 ranged (1d4+3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 8/day, rebuke fire creatures, turn water creatures (2/day)"
+special-attacks: "Wild shape 8/day, command fire creatures, turn water creatures (2/day)"
 special-qualities: "Darkvision 60 ft., orc ferocity, a thousand faces, nature bond (Fire domain), nature sense, orc blood, timeless body, trackless step, weapon familiarity, wild empathy +18, woodland stride, immunity to poison, resistance to fire 20"
 defenses: "Fort 26, Ref 21, Will 32 (+4 vs. fey and plant-targeted effects)"
 abilities: "Str 14, Dex 14, Con 14, Int 10, Wis 26, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Club|club]] +17 melee (1d6+3) or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +17 ranged (1d4+3)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Club|club]] +17/+12/+7 melee (1d6+3); or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +17/+12/+7 ranged (1d4+3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 8/day, [[rangoric-srd/class-options/domains/Fire Domain|rebuke fire creatures, turn water creatures]] (2/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 8/day, [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (2/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Druid#^druid-a-thousand-faces|a thousand faces]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Fire Domain|Fire domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Druid#^druid-timeless-body|timeless body]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +18, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 20
 - **Defenses**: Fort 26, Ref 21, Will 32 (+4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 14, Dex 14, Con 14, Int 10, Wis 26, Cha 8

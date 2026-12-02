@@ -14,7 +14,7 @@ cmd: "21"
 attack: "+1 spear +13 melee (1d8+7/×3) or masterwork heavy crossbow +6 ranged (1d10/19–20)"
 full-attack: "+1 spear +13 melee (1d8+7/×3); or masterwork heavy crossbow +6 ranged (1d10/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 6/day (+2 vs Will [+4 against undead], 2d6), turn undead, glorious turning (+2 on turning checks, +1d6 turning damage)"
+special-attacks: "Channel positive energy 6/day (+2 vs Will [+4 against undead], 2d6), glorious turning (+2 on channel energy's attack against undead, +1d6 damage to undead)"
 special-qualities: "Aura, bloodline arcana (summoned creatures gain DR 2/evil), combined spells (1st), resistance to acid 5 and cold 5"
 defenses: "Fort 17, Ref 13, Will 23"
 abilities: "Str 22, Dex 10, Con 14, Int 8, Wis 14, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +13 melee (1d8+7/×3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +6 ranged (1d10/19–20)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +13 melee (1d8+7/×3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +6 ranged (1d10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 6/day (+2 vs Will \[+4 against undead\], 2d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], [[rangoric-srd/class-options/domains/Glory Domain|glorious turning]] (+2 on turning checks, +1d6 turning damage)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 6/day (+2 vs Will \[+4 against undead\], 2d6), [[rangoric-srd/class-options/domains/Glory Domain|glorious turning]] (+2 on channel energy's attack against undead, +1d6 damage to undead)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/class-options/bloodlines/Celestial Bloodline|bloodline arcana]] (summoned creatures gain DR 2/evil), [[rangoric-srd/prestige-classes/Mystic Theurge|combined spells]] (1st), [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 5 and cold 5
 - **Defenses**: Fort 17, Ref 13, Will 23
 - **Abilities**: Str 22, Dex 10, Con 14, Int 8, Wis 14, Cha 12

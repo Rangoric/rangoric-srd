@@ -14,7 +14,7 @@ cmd: "14"
 attack: "Masterwork flail +4 melee (1d8)"
 full-attack: "Masterwork flail +4 melee (1d8)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 7/day (+4 vs Will, 3d6), hand of the acolyte (7/day), spell-like abilities, rebuke undead"
+special-attacks: "Channel negative energy 7/day (+4 vs Will, 3d6), hand of the acolyte (7/day), spell-like abilities"
 special-qualities: "Darkvision 120 ft., poison use, immunity to sleep, spell resistance 16, light blindness"
 defenses: "Fort 15, Ref 12, Will 18 (+2 vs. enchantment)"
 abilities: "Str 10, Dex 12, Con 12, Int 14, Wis 18, Cha 15"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Flail|flail]] +4 melee (1d8)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Flail|flail]] +4 melee (1d8)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+4 vs Will, 3d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (7/day), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+4 vs Will, 3d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (7/day), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/races/racial-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 16, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
 - **Defenses**: Fort 15, Ref 12, Will 18 (+2 vs. enchantment)
 - **Abilities**: Str 10, Dex 12, Con 12, Int 14, Wis 18, Cha 15

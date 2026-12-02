@@ -14,7 +14,7 @@ cmd: "16"
 attack: "Masterwork spiked chain +7 melee (2d4+1) or light crossbow +5 ranged (1d8/19–20)"
 full-attack: "Masterwork spiked chain +7 melee (2d4+1); or light crossbow +5 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 5/day (+7 vs Will, 4d6), rebuke undead, death touch (7d6, 1/day)"
+special-attacks: "Channel negative energy 5/day (+7 vs Will, 4d6), death touch (7d6, 1/day)"
 special-qualities: "Aura"
 defenses: "Fort 18, Ref 13, Will 21"
 abilities: "Str 12, Dex 10, Con 14, Int 8, Wis 17, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Spiked Chain|spiked chain]] +7 melee (2d4+1) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +5 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Spiked Chain|spiked chain]] +7 melee (2d4+1); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +5 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+7 vs Will, 4d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Death Domain|death touch]] (7d6, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+7 vs Will, 4d6), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (7d6, 1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]]
 - **Defenses**: Fort 18, Ref 13, Will 21
 - **Abilities**: Str 12, Dex 10, Con 14, Int 8, Wis 17, Cha 14

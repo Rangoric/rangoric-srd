@@ -14,7 +14,7 @@ cmd: "15"
 attack: "Masterwork dagger +5 melee (1d3–3/19–20) or dagger +10 ranged (1d3–3/19–20)"
 full-attack: "Masterwork dagger +5/+0 melee (1d3–3/19–20); or dagger +10 ranged (1d3–3/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 5/day (+6 vs Will, 4d6, +8 against creatures denied their Dex bonus to AC), staff of order (4 rounds, 1/day), rebuke undead"
+special-attacks: "Channel negative energy 5/day (+6 vs Will, 4d6, +8 against creatures denied their Dex bonus to AC), staff of order (4 rounds, 1/day)"
 special-qualities: "Darkvision 60 ft., crafty, light sensitivity"
 defenses: "Fort 16, Ref 15, Will 19"
 abilities: "Str 4, Dex 16, Con 10, Int 10, Wis 16, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +5 melee (1d3–3/19–20) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10 ranged (1d3–3/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +5/+0 melee (1d3–3/19–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10 ranged (1d3–3/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+6 vs Will, 4d6, +8 against creatures denied their Dex bonus to AC), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (4 rounds, 1/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+6 vs Will, 4d6, +8 against creatures denied their Dex bonus to AC), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (4 rounds, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 16, Ref 15, Will 19
 - **Abilities**: Str 4, Dex 16, Con 10, Int 10, Wis 16, Cha 14

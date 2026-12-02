@@ -14,7 +14,7 @@ cmd: "18"
 attack: "Masterwork heavy mace +10 melee (1d8+1) or masterwork light crossbow +8 ranged (1d8/19–20)"
 full-attack: "Masterwork heavy mace +10/+5 melee (1d8+1); or masterwork light crossbow +8 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 7/day (+9 vs Will, 6d6), staff of order (5 rounds, 1/day), rebuke undead, rebuke fire creatures, turn water creatures (5/day)"
+special-attacks: "Channel negative energy 7/day (+9 vs Will, 6d6), staff of order (5 rounds, 1/day), command fire creatures, turn water creatures (5/day)"
 special-qualities: "Aura, resistance to electricity 20 and fire 10"
 defenses: "Fort 19, Ref 15, Will 23"
 abilities: "Str 13, Dex 8, Con 12, Int 10, Wis 21, Cha 14"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +10 melee (1d8+1) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +10/+5 melee (1d8+1); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+9 vs Will, 6d6), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (5 rounds, 1/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Fire Domain|rebuke fire creatures, turn water creatures]] (5/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 7/day (+9 vs Will, 6d6), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (5 rounds, 1/day), [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (5/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 20 and fire 10
 - **Defenses**: Fort 19, Ref 15, Will 23
 - **Abilities**: Str 13, Dex 8, Con 12, Int 10, Wis 21, Cha 14

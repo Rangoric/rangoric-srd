@@ -13,7 +13,7 @@ cmd: "23"
 attack: "+1 human bane morningstar +10 melee (1d8+2) or dagger +10 ranged (1d4+1/19–20)"
 full-attack: "+1 human bane morningstar +10/+5 melee (1d8+2); or dagger +10 ranged (1d4+1/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 5/day (+5 vs Will, 5d6), scythe of evil (5 rounds, 1/day), sneak attack +1d6, rebuke undead"
+special-attacks: "Channel negative energy 5/day (+5 vs Will, 5d6), scythe of evil (5 rounds, 1/day), sneak attack +1d6"
 special-qualities: "Evasion, aura, healer's blessing, rogue talent (combat trick), trapfinding, finesse training"
 defenses: "Fort 20, Ref 19, Will 23"
 abilities: "Str 12, Dex 14, Con 14, Int 8, Wis 21, Cha 10"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 human bane morningstar +10 melee (1d8+2) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10 ranged (1d4+1/19–20)
 - **Full Attack**: +1 human bane morningstar +10/+5 melee (1d8+2); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10 ranged (1d4+1/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+5 vs Will, 5d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] +1d6, [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+5 vs Will, 5d6), [[rangoric-srd/class-options/domains/Evil Domain|scythe of evil]] (5 rounds, 1/day), [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] +1d6
 - **Special Qualities**: [[rangoric-srd/classes/Rogue#^rogue-evasion|Evasion]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/class-options/domains/Healing Domain|healer's blessing]], [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] ([[rangoric-srd/class-options/rogue-talents/Combat Trick (Rogue Talent)|combat trick]]), [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]], [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]]
 - **Defenses**: Fort 20, Ref 19, Will 23
 - **Abilities**: Str 12, Dex 14, Con 14, Int 8, Wis 21, Cha 10

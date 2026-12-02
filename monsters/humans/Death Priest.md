@@ -14,7 +14,7 @@ cmd: "18"
 attack: "Dagger +5 melee (1d4–1/19–20) or light crossbow +8 ranged (1d8/19–20)"
 full-attack: "Dagger +5/+0 melee (1d4–1/19–20); or light crossbow +8 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 4/day (+7 vs Will, 5d6), hand of the acolyte (7/day), rebuke undead, death touch (9d6, 1/day)"
+special-attacks: "Channel negative energy 4/day (+7 vs Will, 5d6), hand of the acolyte (7/day), death touch (9d6, 1/day)"
 special-qualities: "Aura, death's embrace"
 defenses: "Fort 21, Ref 16, Will 21"
 abilities: "Str 8, Dex 15, Con 18, Int 10, Wis 19, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +5 melee (1d4–1/19–20) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +5/+0 melee (1d4–1/19–20); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+7 vs Will, 5d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (7/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Death Domain|death touch]] (9d6, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+7 vs Will, 5d6), [[rangoric-srd/class-options/domains/Magic Domain|hand of the acolyte]] (7/day), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (9d6, 1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/class-options/domains/Death Domain|death's embrace]]
 - **Defenses**: Fort 21, Ref 16, Will 21
 - **Abilities**: Str 8, Dex 15, Con 18, Int 10, Wis 19, Cha 12

@@ -14,7 +14,7 @@ cmd: "28"
 attack: "+1 scimitar +15 melee (1d6+3/18–20) or +1 sling +15 ranged (1d4+3)"
 full-attack: "+1 scimitar +15/+10/+5 melee (1d6+3/18–20); or +1 sling +15/+10/+5 ranged (1d4+3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 7/day, rebuke water creatures, turn fire creatures (2/day)"
+special-attacks: "Wild shape 7/day, command water creatures, turn fire creatures (2/day)"
 special-qualities: "A thousand faces, nature bond (Water domain), nature sense, timeless body, trackless step, wild empathy +15, woodland stride, immunity to poison, resistance to cold 20"
 defenses: "Fort 24, Ref 19, Will 28 (+4 vs. fey and plant-targeted effects)"
 abilities: "Str 14, Dex 14, Con 14, Int 10, Wis 22, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +15 melee (1d6+3/18–20) or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +15 ranged (1d4+3)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +15/+10/+5 melee (1d6+3/18–20); or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +15/+10/+5 ranged (1d4+3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 7/day, [[rangoric-srd/class-options/domains/Water Domain|rebuke water creatures, turn fire creatures]] (2/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 7/day, [[rangoric-srd/class-options/domains/Water Domain|command water creatures, turn fire creatures]] (2/day)
 - **Special Qualities**: [[rangoric-srd/classes/Druid#^druid-a-thousand-faces|A thousand faces]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Water Domain|Water domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-timeless-body|timeless body]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +15, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 20
 - **Defenses**: Fort 24, Ref 19, Will 28 (+4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 14, Dex 14, Con 14, Int 10, Wis 22, Cha 8

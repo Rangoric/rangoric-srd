@@ -14,7 +14,7 @@ cmd: "22"
 attack: "+1 spear +13 melee (2d6+8/×3) or bite +11 melee (1d8+5) or masterwork underwater heavy crossbow +6 ranged (2d8/19–20)"
 full-attack: "+1 spear +13/+8 melee (2d6+8/×3) and bite +6 melee (1d8+5); or masterwork underwater heavy crossbow +6 ranged (2d8/19–20)"
 space-reach: "10 ft./5 ft."
-special-attacks: "Blood frenzy, channel negative energy 5/day (+3 vs Will, 4d6), destructive smite (+3, 8/day), rebuke undead, smite (+4, +7 damage, 1/day)"
+special-attacks: "Blood frenzy, channel negative energy 5/day (+3 vs Will, 4d6), destructive smite (+3, 8/day), smite (+4, +7 damage, 1/day)"
 special-qualities: "Blindsense 30 ft., darkvision 60 ft., agile feet (8/day), light blindness, freedom of movement (7 rounds/day), speak with sharks"
 defenses: "Fort 23, Ref 16, Will 23"
 abilities: "Str 20, Dex 9, Con 26, Int 14, Wis 20, Cha 11"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +13 melee (2d6+8/×3) or bite +11 melee (1d8+5) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] underwater heavy crossbow +6 ranged (2d8/19–20)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +13/+8 melee (2d6+8/×3) and bite +6 melee (1d8+5); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] underwater heavy crossbow +6 ranged (2d8/19–20)
 - **Space/Reach**: 10 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/sahuagin/Sahuagin|Blood frenzy]], [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 5/day (+3 vs Will, 4d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+3, 8/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +7 damage, 1/day)
+- **Special Attacks**: [[rangoric-srd/monsters/sahuagin/Sahuagin|Blood frenzy]], [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 5/day (+3 vs Will, 4d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+3, 8/day), [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +7 damage, 1/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/class-options/domains/Travel Domain|agile feet]] (8/day), [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]], [[rangoric-srd/class-options/domains/Travel Domain|freedom of movement]] (7 rounds/day), [[rangoric-srd/monsters/sahuagin/Sahuagin|speak with sharks]]
 - **Defenses**: Fort 23, Ref 16, Will 23
 - **Abilities**: Str 20, Dex 9, Con 26, Int 14, Wis 20, Cha 11

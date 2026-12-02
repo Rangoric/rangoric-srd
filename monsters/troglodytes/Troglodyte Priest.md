@@ -14,7 +14,7 @@ cmd: "17"
 attack: "+1 obsidian spiked gauntlet +10 melee (1d4+6) or bite +8 melee (1d4+5) or claw +8 melee (1d4+5) or javelin +2 ranged (1d6+5)"
 full-attack: "+1 obsidian spiked gauntlet +10 melee (1d4+6) and bite +3 melee (1d4+5) and claw +3 melee (1d4+5); or bite +8 melee (1d4+5) and 2 claws +8 melee (1d4+5); or javelin +2 ranged (1d6+5)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 4/day (+4 vs Will, 2d6), fury of the Abyss (+1, 5/day), rebuke undead, feat of strength (+3 Str, 1/day)"
+special-attacks: "Channel negative energy 4/day (+4 vs Will, 2d6), fury of the Abyss (+1, 5/day), feat of strength (+3 Str, 1/day)"
 special-qualities: "Darkvision 90 ft., stench (30 ft., +4 vs Fortitude, 10 rounds)"
 defenses: "Fort 17, Ref 10, Will 15"
 abilities: "Str 20, Dex 9, Con 12, Int 10, Wis 15, Cha 13"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 obsidian spiked gauntlet +10 melee (1d4+6) or bite +8 melee (1d4+5) or claw +8 melee (1d4+5) or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +2 ranged (1d6+5)
 - **Full Attack**: +1 obsidian spiked gauntlet +10 melee (1d4+6) and bite +3 melee (1d4+5) and claw +3 melee (1d4+5); or bite +8 melee (1d4+5) and 2 claws +8 melee (1d4+5); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +2 ranged (1d6+5)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+4 vs Will, 2d6), [[rangoric-srd/class-options/domains/Demon Subdomain|fury of the Abyss]] (+1, 5/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+3 Str, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 4/day (+4 vs Will, 2d6), [[rangoric-srd/class-options/domains/Demon Subdomain|fury of the Abyss]] (+1, 5/day), [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+3 Str, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 90 ft., [[rangoric-srd/monsters/abilities/Stench|stench]] (30 ft., +4 vs Fortitude, 10 rounds)
 - **Defenses**: Fort 17, Ref 10, Will 15
 - **Abilities**: Str 20, Dex 9, Con 12, Int 10, Wis 15, Cha 13

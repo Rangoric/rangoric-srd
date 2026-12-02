@@ -14,7 +14,7 @@ cmd: "13 (17 vs. bull rush or trip)"
 attack: "Masterwork greatsword with magic weapon +4 melee (2d6+4/19–20) or light crossbow +1 ranged (1d8/19–20)"
 full-attack: "Masterwork greatsword with magic weapon +4 melee (2d6+4/19–20); or light crossbow +1 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, channel negative energy 3/day (+1 vs Will, 1d6), destructive smite (+1, 6/day), rebuke undead, smite (+4, +2 damage, 1/day)"
+special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, channel negative energy 3/day (+1 vs Will, 1d6), destructive smite (+1, 6/day), smite (+4, +2 damage, 1/day)"
 special-qualities: "Darkvision 60 ft., aura"
 defenses: "Fort 15, Ref 10, Will 16 (+2 vs. poison, spells, and spell-like abilities)"
 abilities: "Str 15, Dex 10, Con 15, Int 8, Wis 16, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] greatsword with magic weapon +4 melee (2d6+4/19–20) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +1 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] greatsword with magic weapon +4 melee (2d6+4/19–20); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +1 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 3/day (+1 vs Will, 1d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+1, 6/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +2 damage, 1/day)
+- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 3/day (+1 vs Will, 1d6), [[rangoric-srd/class-options/domains/Destruction Domain|destructive smite]] (+1, 6/day), [[rangoric-srd/class-options/domains/Destruction Domain|smite]] (+4, +2 damage, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Cleric#^cleric-aura|aura]]
 - **Defenses**: Fort 15, Ref 10, Will 16 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 15, Dex 10, Con 15, Int 8, Wis 16, Cha 10

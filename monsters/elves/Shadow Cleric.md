@@ -14,7 +14,7 @@ cmd: "31"
 attack: "+4 short sword +21 melee (1d6+5/17–20) or +4 seeking light crossbow +20 ranged (1d8+4/19–20)"
 full-attack: "+4 short sword +21/+16/+11 melee (1d6+5/17–20); or +4 seeking light crossbow +20/+15/+10 ranged (1d8+4/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 2/day (+8 vs Will, 9d6), rebuke undead, death touch (18d6, 1/day)"
+special-attacks: "Channel negative energy 2/day (+8 vs Will, 9d6), death touch (18d6, 1/day)"
 special-qualities: "Low-light vision, aura, death's embrace, elven magic, weapon familiarity, immunity to sleep"
 defenses: "Fort 27, Ref 23, Will 31 (+2 vs. enchantments)"
 abilities: "Str 12, Dex 16, Con 14, Int 12, Wis 22, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +4 [[rangoric-srd/equipment/weapons/Short Sword|short sword]] +21 melee (1d6+5/17–20) or +4 seeking light crossbow +20 ranged (1d8+4/19–20)
 - **Full Attack**: +4 [[rangoric-srd/equipment/weapons/Short Sword|short sword]] +21/+16/+11 melee (1d6+5/17–20); or +4 seeking light crossbow +20/+15/+10 ranged (1d8+4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 2/day (+8 vs Will, 9d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Death Domain|death touch]] (18d6, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 2/day (+8 vs Will, 9d6), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (18d6, 1/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/class-options/domains/Death Domain|death's embrace]], [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 27, Ref 23, Will 31 (+2 vs. enchantments)
 - **Abilities**: Str 12, Dex 16, Con 14, Int 12, Wis 22, Cha 8

@@ -112,7 +112,7 @@ Driving a wooden stake through a vampire’s heart instantly slays the monster. 
 
 Vampires are always evil, which causes characters of certain classes to lose some class abilities. In addition, certain classes take additional penalties.
 
-**Clerics**: Vampire clerics lose their ability to [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|turn undead]] but gain the ability to rebuke undead. This ability does not affect the vampire’s controller or any other vampires that a master controls.
+**Clerics**: Vampire clerics lose their ability to [[rangoric-srd/feats/Turn Undead|turn undead]] but gain the ability to command undead, as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat. This ability does not affect the vampire’s controller or any other vampires that a master controls.
 
 A vampire cleric has access to two of the following domains: [[rangoric-srd/class-options/domains/Chaos Domain|Chaos]], [[rangoric-srd/class-options/domains/Destruction Domain|Destruction]], [[rangoric-srd/class-options/domains/Evil Domain|Evil]], or [[rangoric-srd/class-options/domains/Trickery Domain|Trickery]].
 

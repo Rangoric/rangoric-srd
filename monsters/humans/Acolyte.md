@@ -13,7 +13,7 @@ cmd: "11"
 attack: "Shortspear +1 melee (1d6+1) or shortspear +0 ranged (1d6+1)"
 full-attack: "Shortspear +1 melee (1d6+1); or shortspear +0 ranged (1d6+1)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 7/day (+2 vs Will, 1d6), turn undead"
+special-attacks: "Channel positive energy 7/day (+2 vs Will, 1d6)"
 special-qualities: "—"
 defenses: "Fort 13, Ref 10, Will 14"
 abilities: "Str 12, Dex 10, Con 13, Int 10, Wis 15, Cha 14"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Shortspear|Shortspear]] +1 melee (1d6+1) or [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +0 ranged (1d6+1)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Shortspear|Shortspear]] +1 melee (1d6+1); or [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +0 ranged (1d6+1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+2 vs Will, 1d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 7/day (+2 vs Will, 1d6)
 - **Special Qualities**: —
 - **Defenses**: Fort 13, Ref 10, Will 14
 - **Abilities**: Str 12, Dex 10, Con 13, Int 10, Wis 15, Cha 14

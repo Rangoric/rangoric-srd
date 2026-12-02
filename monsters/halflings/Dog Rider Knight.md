@@ -14,7 +14,7 @@ cmd: "22"
 attack: "+1 lance +14 melee (1d6+5/×3) or masterwork longsword +13 melee (1d6+4/19–20)"
 full-attack: "+1 lance +14/+9 melee (1d6+5/×3); or masterwork longsword +13/+8 melee (1d6+4/19–20)"
 space-reach: "5 ft./5 ft. (10 ft. with lance)"
-special-attacks: "Channel positive energy (+6 vs Will, 4d6), smite evil 3/day (+3 attack and AC, +7 damage), turn undead"
+special-attacks: "Channel positive energy (+6 vs Will, 4d6), smite evil 3/day (+3 attack and AC, +7 damage)"
 special-qualities: "Aura of courage (10 ft.), aura, code of conduct, divine bond (weapon +1, 1/day), lay on hands (3d6, 6/day), mercies (dazed, shaken), immunity to disease and fear, special mount, remove disease 1/week"
 defenses: "Fort 20, Ref 18, Will 18 (+2 vs. fear)"
 abilities: "Str 18, Dex 14, Con 13, Int 10, Wis 8, Cha 16"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Lance|lance]] +14 melee (1d6+5/×3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Longsword|longsword]] +13 melee (1d6+4/19–20)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Lance|lance]] +14/+9 melee (1d6+5/×3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Longsword|longsword]] +13/+8 melee (1d6+4/19–20)
 - **Space/Reach**: 5 ft./5 ft. (10 ft. with lance)
-- **Special Attacks**: [[rangoric-srd/classes/Paladin#^paladin-channel-positive-energy|Channel positive energy]] (+6 vs Will, 4d6), [[rangoric-srd/classes/Paladin#^paladin-smite-evil|smite evil]] 3/day (+3 attack and AC, +7 damage), [[rangoric-srd/classes/Paladin#^paladin-turn-undead|turn undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Paladin#^paladin-channel-positive-energy|Channel positive energy]] (+6 vs Will, 4d6), [[rangoric-srd/classes/Paladin#^paladin-smite-evil|smite evil]] 3/day (+3 attack and AC, +7 damage)
 - **Special Qualities**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] (10 ft.), [[rangoric-srd/classes/Paladin|aura]], [[rangoric-srd/classes/Paladin#^paladin-code-of-conudct|code of conduct]], [[rangoric-srd/classes/Paladin#^paladin-divine-bond|divine bond]] (weapon +1, 1/day), [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (3d6, 6/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercies]] ([[rangoric-srd/class-options/mercies/Dazed (Mercy)|dazed]], [[rangoric-srd/class-options/mercies/Shaken (Mercy)|shaken]]), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and fear, [[rangoric-srd/classes/Paladin#^paladin-special-mount|special mount]], [[rangoric-srd/classes/Paladin#^paladin-remove-disease|remove disease]] 1/week
 - **Defenses**: Fort 20, Ref 18, Will 18 (+2 vs. fear)
 - **Abilities**: Str 18, Dex 14, Con 13, Int 10, Wis 8, Cha 16

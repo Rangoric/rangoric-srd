@@ -14,7 +14,7 @@ cmd: "28"
 attack: "+1 club +16 melee (1d6+6) or masterwork shortspear +12 ranged (1d6+5)"
 full-attack: "+1 club +16/+11 melee (1d6+6); or masterwork shortspear +12/+7 ranged (1d6+5)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 6/day, rebuke fire creatures, turn water creatures (2/day)"
+special-attacks: "Wild shape 6/day, command fire creatures, turn water creatures (2/day)"
 special-qualities: "A thousand faces, nature bond (Fire domain), nature sense, trackless step, wild empathy +13, woodland stride, immunity to poison, resistance to fire 20"
 defenses: "Fort 23, Ref 17, Will 25 (+4 vs. fey and plant-targeted effects)"
 abilities: "Str 20, Dex 12, Con 15, Int 10, Wis 18, Cha 8"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Club|club]] +16 melee (1d6+6) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +12 ranged (1d6+5)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Club|club]] +16/+11 melee (1d6+6); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +12/+7 ranged (1d6+5)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 6/day, [[rangoric-srd/class-options/domains/Fire Domain|rebuke fire creatures, turn water creatures]] (2/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 6/day, [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (2/day)
 - **Special Qualities**: [[rangoric-srd/classes/Druid#^druid-a-thousand-faces|A thousand faces]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Fire Domain|Fire domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +13, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]], [[rangoric-srd/classes/Druid#^druid-venom-immunity|immunity to poison]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 20
 - **Defenses**: Fort 23, Ref 17, Will 25 (+4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 20, Dex 12, Con 15, Int 10, Wis 18, Cha 8

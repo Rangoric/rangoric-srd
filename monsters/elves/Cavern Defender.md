@@ -14,7 +14,7 @@ cmd: "15"
 attack: "Quarterstaff +2 melee (1d6–1) or sickle +2 melee (1d6–1) or masterwork sling +6 ranged (1d4–1)"
 full-attack: "Quarterstaff +2 melee (1d6–1); or sickle +2 melee (1d6–1); or masterwork sling +6 ranged (1d4–1)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Wild shape 1/day, rebuke earth creatures, turn air creatures (3/day)"
+special-attacks: "Wild shape 1/day, command earth creatures, turn air creatures (3/day)"
 special-qualities: "Low-light vision, elf blood, nature bond (Earth domain), nature sense, trackless step, wild empathy +5, woodland stride"
 defenses: "Fort 16, Ref 16, Will 19 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)"
 abilities: "Str 8, Dex 14, Con 13, Int 12, Wis 18, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Quarterstaff|Quarterstaff]] +2 melee (1d6–1) or [[rangoric-srd/equipment/weapons/Sickle|sickle]] +2 melee (1d6–1) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sling|sling]] +6 ranged (1d4–1)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Quarterstaff|Quarterstaff]] +2 melee (1d6–1); or [[rangoric-srd/equipment/weapons/Sickle|sickle]] +2 melee (1d6–1); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sling|sling]] +6 ranged (1d4–1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 1/day, [[rangoric-srd/class-options/domains/Earth Domain|rebuke earth creatures, turn air creatures]] (3/day)
+- **Special Attacks**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] 1/day, [[rangoric-srd/class-options/domains/Earth Domain|command earth creatures, turn air creatures]] (3/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Earth Domain|Earth domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] +5, [[rangoric-srd/classes/Druid#^druid-woodland-stride|woodland stride]]
 - **Defenses**: Fort 16, Ref 16, Will 19 (+2 vs. enchantments, +4 vs. fey and plant-targeted effects)
 - **Abilities**: Str 8, Dex 14, Con 13, Int 12, Wis 18, Cha 10

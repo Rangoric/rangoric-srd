@@ -69,7 +69,7 @@ Aura of Despair (Su): This jarl radiates a malign aura that causes enemies withi
 
 Aura of Evil (Ex): This jarl radiates a strong aura of evil (see the [[rangoric-srd/spells/Detect Evil|detect evil]] spell) as an 8th-level cleric of an evil deity.
 
-Command Undead (Su): This jarl can command and rebuke undead as a 6th-level cleric.
+Command Undead (Su): This jarl can command undead as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat, with an effective cleric level of 6th.
 
 Dark Blessing (Su): This jarl applies his Charisma modifier as a bonus on all defenses.
 

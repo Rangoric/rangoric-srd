@@ -14,7 +14,7 @@ cmd: "23"
 attack: "Masterwork glaive +11 melee (1d8–1/×3) or masterwork light crossbow +14 ranged (1d6/19–20)"
 full-attack: "Masterwork glaive +11/+6 melee (1d8–1/×3); or masterwork light crossbow +14 ranged (1d6/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy 5/day (+9 vs Will, 7d6), +1 on attack rolls against goblinoid and reptilian humanoids, turn undead, protective ward (+14, 1/day)"
+special-attacks: "Channel positive energy 5/day (+9 vs Will, 7d6), +1 on attack rolls against goblinoid and reptilian humanoids, protective ward (+14, 1/day)"
 special-qualities: "Low-light vision, aura, aura of protection (+2 deflection, energy resistance 10, 14 rounds/day), good fortune (2/day), immunity to fire (120 points), good fortune (1/day)"
 defenses: "Fort 26, Ref 19, Will 28 (+2 vs. illusions)"
 abilities: "Str 8, Dex 14, Con 18, Int 13, Wis 22, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Glaive|glaive]] +11 melee (1d8–1/×3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +14 ranged (1d6/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Glaive|glaive]] +11/+6 melee (1d8–1/×3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +14 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+9 vs Will, 7d6), [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (+14, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel positive energy]] 5/day (+9 vs Will, 7d6), [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (+14, 1/day)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/class-options/domains/Protection Domain|aura of protection]] (+2 deflection, energy [[rangoric-srd/monsters/abilities/Resistance|resistance]] 10, 14 rounds/day), [[rangoric-srd/class-options/domains/Luck Domain|good fortune]] (2/day), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire (120 points), [[rangoric-srd/class-options/domains/Luck Domain|good fortune]] (1/day)
 - **Defenses**: Fort 26, Ref 19, Will 28 (+2 vs. illusions)
 - **Abilities**: Str 8, Dex 14, Con 18, Int 13, Wis 22, Cha 10

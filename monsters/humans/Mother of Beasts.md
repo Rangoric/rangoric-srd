@@ -14,7 +14,7 @@ cmd: "20"
 attack: "+1 falchion +11 melee (2d4+5/18–20)"
 full-attack: "+1 falchion +11/+6 melee (2d4+5/18–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Aura of madness (+9 vs Will, 10 rounds/day), channel negative energy 4/day (+6 vs Will, 5d6), might of the gods (+10, 10 rounds/day), rebuke undead, feat of strength (+10 Str, 1/day)"
+special-attacks: "Aura of madness (+9 vs Will, 10 rounds/day), channel negative energy 4/day (+6 vs Will, 5d6), might of the gods (+10, 10 rounds/day), feat of strength (+10 Str, 1/day)"
 special-qualities: "Aura, insanity 5"
 defenses: "Fort 20, Ref 13, Will 19 (+2 vs. good opponents)"
 abilities: "Str 16, Dex 8, Con 14, Int 10, Wis 18, Cha 12"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Falchion|falchion]] +11 melee (2d4+5/18–20)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Falchion|falchion]] +11/+6 melee (2d4+5/18–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/class-options/domains/Madness Domain|Aura of madness]] (+9 vs Will, 10 rounds/day), [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 4/day (+6 vs Will, 5d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+10, 10 rounds/day), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+10 Str, 1/day)
+- **Special Attacks**: [[rangoric-srd/class-options/domains/Madness Domain|Aura of madness]] (+9 vs Will, 10 rounds/day), [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] 4/day (+6 vs Will, 5d6), [[rangoric-srd/class-options/domains/Strength Domain|might of the gods]] (+10, 10 rounds/day), [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+10 Str, 1/day)
 - **Special Qualities**: [[rangoric-srd/classes/Cleric#^cleric-aura|Aura]], [[rangoric-srd/class-options/domains/Madness Domain|insanity]] 5
 - **Defenses**: Fort 20, Ref 13, Will 19 (+2 vs. good opponents)
 - **Abilities**: Str 16, Dex 8, Con 14, Int 10, Wis 18, Cha 12

@@ -14,7 +14,7 @@ cmd: "24 (28 vs. bull rush or trip)"
 attack: "+1 holy warhammer +13 melee (1d8+1/×3)"
 full-attack: "+1 holy warhammer +13/+8 melee (1d8+1/×3)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, channel positive energy 5/day (+2 vs Will, 3d6), hand of the apprentice (9/day), spell synthesis, turn undead, protective ward (+5, 1/day)"
+special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, channel positive energy 5/day (+2 vs Will, 3d6), hand of the apprentice (9/day), spell synthesis, protective ward (+5, 1/day)"
 special-qualities: "Darkvision 60 ft., defensive training (+4 dodge bonus to AC vs. giants), 20% miss chance, aura, arcane bond (+1 holy warhammer), combined spells (5th), damage reduction 10/adamantine (150 points), immunity to electricity (120 points) and fire (120 points)"
 defenses: "Fort 26, Ref 16, Will 35 (+6 vs. poison, +4 vs. fear, +2 vs. spells and spell-like abilities)"
 abilities: "Str 10, Dex 8, Con 22, Int 22, Wis 24, Cha 11"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: +1 holy warhammer +13 melee (1d8+1/×3)
 - **Full Attack**: +1 holy warhammer +13/+8 melee (1d8+1/×3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel positive energy]] 5/day (+2 vs Will, 3d6), [[rangoric-srd/class-options/arcane-schools/Universalist School|hand of the apprentice]] (9/day), [[rangoric-srd/prestige-classes/Mystic Theurge|spell synthesis]], [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|turn undead]], [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (+5, 1/day)
+- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel positive energy]] 5/day (+2 vs Will, 3d6), [[rangoric-srd/class-options/arcane-schools/Universalist School|hand of the apprentice]] (9/day), [[rangoric-srd/prestige-classes/Mystic Theurge|spell synthesis]], [[rangoric-srd/class-options/domains/Protection Domain|protective ward]] (+5, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), 20% miss chance, [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (+1 holy warhammer), [[rangoric-srd/prestige-classes/Mystic Theurge|combined spells]] (5th), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine (150 points), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to electricity (120 points) and fire (120 points)
 - **Defenses**: Fort 26, Ref 16, Will 35 (+6 vs. poison, +4 vs. fear, +2 vs. spells and spell-like abilities)
 - **Abilities**: Str 10, Dex 8, Con 22, Int 22, Wis 24, Cha 11

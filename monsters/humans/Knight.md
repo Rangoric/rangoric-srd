@@ -13,7 +13,7 @@ cmd: "22"
 attack: "Masterwork lance +12 melee (1d8+4/×3) or +1 longsword +12 melee (1d8+5/19–20) or dagger +11 melee (1d4+4/19–20) or dagger +8 ranged (1d4+4/19–20)"
 full-attack: "Masterwork lance +12/+7 melee (1d8+4/×3); or +1 longsword +12/+7 melee (1d8+5/19–20); or dagger +11/+6 melee (1d4+4/19–20); or dagger +8 ranged (1d4+4/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel positive energy (+5 vs Will, 3d6), smite evil 2/day (+2 attack and AC, +6 damage), spell-like abilities, turn undead"
+special-attacks: "Channel positive energy (+5 vs Will, 3d6), smite evil 2/day (+2 attack and AC, +6 damage), spell-like abilities"
 special-qualities: "Aura of courage (10 ft.), divine grace +2, aura of good, divine bond (heavy horse), lay on hands (3d6, 5/day), mercies (fatigued, shaken), immunity to disease and fear, special mount, remove disease 1/week"
 defenses: "Fort 19, Ref 15, Will 19"
 abilities: "Str 18, Dex 12, Con 14, Int 10, Wis 8, Cha 14"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Lance|lance]] +12 melee (1d8+4/×3) or +1 [[rangoric-srd/equipment/weapons/Longsword|longsword]] +12 melee (1d8+5/19–20) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +11 melee (1d4+4/19–20) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +8 ranged (1d4+4/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Lance|lance]] +12/+7 melee (1d8+4/×3); or +1 [[rangoric-srd/equipment/weapons/Longsword|longsword]] +12/+7 melee (1d8+5/19–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +11/+6 melee (1d4+4/19–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +8 ranged (1d4+4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Paladin#^paladin-channel-positive-energy|Channel positive energy]] (+5 vs Will, 3d6), [[rangoric-srd/classes/Paladin#^paladin-smite-evil|smite evil]] 2/day (+2 attack and AC, +6 damage), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/classes/Paladin#^paladin-turn-undead|turn undead]]
+- **Special Attacks**: [[rangoric-srd/classes/Paladin#^paladin-channel-positive-energy|Channel positive energy]] (+5 vs Will, 3d6), [[rangoric-srd/classes/Paladin#^paladin-smite-evil|smite evil]] 2/day (+2 attack and AC, +6 damage), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-divine-grace|divine grace]] +2, [[rangoric-srd/classes/Paladin|aura of good]], [[rangoric-srd/classes/Paladin#^paladin-divine-bond|divine bond]] (heavy horse), [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (3d6, 5/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercies]] ([[rangoric-srd/class-options/mercies/Fatigued (Mercy)|fatigued]], [[rangoric-srd/class-options/mercies/Shaken (Mercy)|shaken]]), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and fear, [[rangoric-srd/classes/Paladin#^paladin-special-mount|special mount]], [[rangoric-srd/classes/Paladin#^paladin-remove-disease|remove disease]] 1/week
 - **Defenses**: Fort 19, Ref 15, Will 19
 - **Abilities**: Str 18, Dex 12, Con 14, Int 10, Wis 8, Cha 14

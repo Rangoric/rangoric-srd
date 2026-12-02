@@ -14,7 +14,7 @@ cmd: "16"
 attack: "Bastard sword +5 melee (1d10+2/19–20) or light crossbow +4 ranged (1d8/19–20)"
 full-attack: "Bastard sword +5 melee (1d10+2/19–20); or light crossbow +4 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Channel negative energy 3/day (+3 vs Will, 1d6), rebuke undead, feat of strength (+2 Str, 1/day)"
+special-attacks: "Channel negative energy 3/day (+3 vs Will, 1d6), feat of strength (+2 Str, 1/day)"
 special-qualities: "Darkvision 60 ft."
 defenses: "Fort 17, Ref 12, Will 15"
 abilities: "Str 14, Dex 14, Con 15, Int 8, Wis 15, Cha 10"
@@ -45,7 +45,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: [[rangoric-srd/equipment/weapons/Bastard Sword|Bastard sword]] +5 melee (1d10+2/19–20) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Bastard Sword|Bastard sword]] +5 melee (1d10+2/19–20); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 3/day (+3 vs Will, 1d6), [[rangoric-srd/classes/Cleric#^cleric-turn-or-rebuke-undead|rebuke undead]], [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+2 Str, 1/day)
+- **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 3/day (+3 vs Will, 1d6), [[rangoric-srd/class-options/domains/Strength Domain|feat of strength]] (+2 Str, 1/day)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft.
 - **Defenses**: Fort 17, Ref 12, Will 15
 - **Abilities**: Str 14, Dex 14, Con 15, Int 8, Wis 15, Cha 10

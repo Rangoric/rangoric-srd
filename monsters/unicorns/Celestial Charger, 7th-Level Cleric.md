@@ -14,7 +14,7 @@ cmd: "35 (39 vs. trip)"
 attack: "Horn +22 melee (1d8+10)"
 full-attack: "Horn +22 melee (1d8+10) and 2 hooves +14 melee (1d4+3)"
 space-reach: "10 ft./5 ft."
-special-attacks: "Turn undead 13/day, smite evil, spells"
+special-attacks: "Smite evil, spells"
 special-qualities: "Damage reduction 10/magic, darkvision 60 ft., magic circle against evil, spell-like abilities, spell resistance 20, immunity to poison, charm, and compulsion, low-light vision, resistance to acid 10, cold 10, and electricity 10,scent, wild empathy"
 defenses: "Fort 26, Ref 22, Will 25"
 abilities: "Str 24, Dex 18, Con 20, Int 13, Wis 27, Cha 22"
@@ -44,7 +44,7 @@ tags: [rangoric, rangoric/monster]
 - **Attack**: Horn +22 melee (1d8+10)
 - **Full Attack**: Horn +22 melee (1d8+10) and 2 hooves +14 melee (1d4+3)
 - **Space/Reach**: 10 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/combat/Combat Special Attacks#Turn or Rebuke Undead|Turn undead]] 13/day, smite evil, spells
+- **Special Attacks**: Smite evil, spells
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Damage Reduction|Damage reduction]] 10/magic, darkvision 60 ft., [[rangoric-srd/spells/Magic Circle against Evil|magic circle against evil]], spell-like abilities, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 20, immunity to poison, charm, and compulsion, low-light vision, [[rangoric-srd/monsters/abilities/Resistance|resistance to]] acid 10, cold 10, and electricity 10,[[rangoric-srd/monsters/abilities/Scent|scent]], wild empathy
 - **Defenses**: Fort 26, Ref 22, Will 25
 - **Abilities**: Str 24, Dex 18, Con 20, Int 13, Wis 27, Cha 22
