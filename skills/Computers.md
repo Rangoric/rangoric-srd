@@ -74,6 +74,6 @@ Faced with an unfamiliar device, you can work out its main purpose. This doesnâ€
 
 ## For Every Use
 
-**Action**: At least a full-round action. Times for longer tasks are given above.
+**Action**: At least a full-round action. Times for longer tasks are given above and in its actions.
 
 **Try Again**: Usually. You can take 10, and you can take 20 except when failing has a cost, such as defeating or defending security.
