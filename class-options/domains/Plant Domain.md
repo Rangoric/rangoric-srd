@@ -24,7 +24,7 @@ You find solace in the green, can grow defensive thorns, and can communicate wit
 
 In place of the powers above, you can [[rangoric-srd/class-options/domains/Domains#^domains-choose-powers|choose]] this one when you take the domain.
 
-**Granted Power**: Command plant creatures as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead. Use this ability a total number of times per day equal to 3 + your Charisma modifier. This granted power is a supernatural ability. Add [[rangoric-srd/skills/Nature|Nature]] (Int) to your list of cleric class skills.
+**Granted Power**: Command plant creatures as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead. Use this ability a total number of times per day equal to 3 + your Charisma modifier. This granted power is a supernatural ability.
 
 Add [[rangoric-srd/skills/Nature|Nature]] to your list of cleric class skills.
 

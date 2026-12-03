@@ -24,7 +24,7 @@ You can speak with and befriend animals with ease. In addition, you treat Nature
 
 In place of the powers above, you can [[rangoric-srd/class-options/domains/Domains#^domains-choose-powers|choose]] this one when you take the domain.
 
-**Granted Power**: You can use speak with animals once per day as a spell-like ability. Add [[rangoric-srd/skills/Nature|Nature]] (Int) to your list of cleric class skills.
+**Granted Power**: You can use speak with animals once per day as a spell-like ability.
 
 Add [[rangoric-srd/skills/Nature|Nature]] to your list of cleric class skills.
 
