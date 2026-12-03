@@ -107,7 +107,6 @@ Some full-round actions can be taken as standard actions, but only in situations
 
 | Free Action                                  | Attack of Opportunity (1) |
 | -------------------------------------------- | ------------------------- |
-| Cast a quickened spell                       | No                        |
 | Cease concentration on a spell               | No                        |
 | Drop an item                                 | No                        |
 | Drop to the floor                            | No                        |
@@ -386,7 +385,7 @@ You can stop concentrating on an active spell as a free action.
 
 ###### Cast a Quickened Spell
 
-You can cast a quickened spell (see the Quicken Spell feat) or any spell whose casting time is designated as a free action as a free action. Only one such spell can be cast in any round, and such spells don’t count toward your normal limit of one spell per round. Casting a spell with a casting time of a free action doesn’t incur an attack of opportunity.
+Spells with a casting time of 1 swift action are under [[rangoric-srd/spells/Magic Overview#Casting Time|Casting Time]] in Magic Overview.
 
 ##### Miscellaneous Actions
 

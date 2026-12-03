@@ -50,37 +50,37 @@ A wizard can use a borrowed spellbook to prepare a spell she already knows and h
 
 Wizards can add new spells to their spellbooks through several methods. If a wizard has chosen to specialize in a school of magic, she can learn spells only from schools whose spells she can cast.
 
-**Spells Gained at a New Level**: Wizards perform a certain amount of spell research between adventures. Each time a character attains a new wizard level, she gains two spells of her choice to add to her spellbook. The two free spells must be of spell levels she can cast. If she has chosen to specialize in a school of magic, one of the two free spells must be from her specialty school.
+**Spells Gained at a New Level**: Wizards perform a certain amount of spell research between adventures. Each time a character attains a new wizard level, she gains two spells of her choice to add to her spellbook. The two free spells must be of spell levels she can cast.
 
-**Spells Copied from Another’s Spellbook or a Scroll**: A wizard can also add a spell to her book whenever she encounters one on a magic scroll or in another wizard’s spellbook. No matter what the spell’s source, the wizard must first decipher the magical writing (see Arcane Magical Writings, above). Next, she must spend a day studying the spell. At the end of the day, she must make a check of 1d20 + her caster level + her Intelligence modifier (DC 15 + spell’s level). A [[rangoric-srd/classes/Wizard|specialist wizard]] is better at this check for spells of her specialty school. She cannot, however, learn any spells from her prohibited schools. If the check succeeds, the wizard understands the spell and can copy it into her spellbook (see Writing a New Spell into a Spellbook, below). The process leaves a spellbook that was copied from unharmed, but a spell successfully copied from a magic scroll disappears from the parchment.
+**Spells Copied from Another’s Spellbook or a Scroll**: A wizard can also add a spell to her book whenever she encounters one on a magic scroll or in another wizard’s spellbook. No matter what the spell’s source, the wizard must first decipher the magical writing (see Arcane Magical Writings, above). Next, she must spend 1 hour per spell level studying the spell (30 minutes for a cantrip). At the end of that time, she must make a check of 1d20 + her caster level + her Intelligence modifier (DC 15 + spell’s level). A [[rangoric-srd/classes/Wizard|specialist wizard]] is better at this check for spells of her specialty school. A wizard can only learn new spells that belong to the wizard spell lists. A wizard with [[rangoric-srd/unearthed-arcana/Specialist Wizard Variants|prohibited schools]] cannot learn any spells from them; the [[rangoric-srd/classes/Wizard|Wizard]]’s opposition schools are not prohibited. If the check succeeds, the wizard understands the spell and can copy it into her spellbook (see Writing a New Spell into a Spellbook, below). The process leaves a spellbook that was copied from unharmed, but a spell successfully copied from a magic scroll disappears from the parchment.
 
-If the check fails, the wizard cannot understand or copy the spell. She cannot attempt to learn or copy that spell again until she gains another caster level. A spell that was being copied from a scroll does not vanish from the scroll.
+If the check fails, the wizard cannot understand or copy the spell. She cannot attempt to learn or copy that spell again until she learns another spell or gains a caster level. A spell that was being copied from a scroll does not vanish from the scroll.
 
-In most cases, wizards charge a fee for the privilege of copying spells from their spellbooks. This fee is usually equal to the spell’s level x 50 gp.
+In most cases, wizards charge a fee for the privilege of copying spells from their spellbooks. This fee is usually equal to half the cost to write the spell into a spellbook.
 
-**Independent Research**: A wizard also can research a spell independently, duplicating an existing spell or creating an entirely new one.
+**Independent Research**: A wizard also can research a spell independently, duplicating an existing spell or creating an entirely new one. Researching a spell takes at least 1 week and costs at least 1,000 gp per level of the spell.
 
 ###### Writing a New Spell into a Spellbook
 
 Once a wizard understands a new spell, she can record it into her spellbook.
 
-**Time**: The process takes 24 hours, regardless of the spell’s level.
+**Time**: The process takes 1 hour per spell level. Cantrips (0-level spells) take 30 minutes.
 
 **Space in the Spellbook**: A spell takes up one page of the spellbook per spell level. Even a 0-level spell (cantrip) takes one page. A spellbook has one hundred pages.
 
-**Materials and Costs**: Materials for writing the spell cost 100 gp per page.
+**Materials and Costs**: Materials for writing a spell cost 5 gp for a cantrip, 10 gp (1st level), 40 gp (2nd), 90 gp (3rd), 160 gp (4th), 250 gp (5th), 360 gp (6th), 490 gp (7th), 640 gp (8th) or 810 gp (9th).
 
 Note that a wizard does not have to pay these costs in time or gold for the spells she gains for free at each new level.
 
 ###### Replacing and Copying Spellbooks
 
-A wizard can use the procedure for learning a spell to reconstruct a lost spellbook. If she already has a particular spell prepared, she can write it directly into a new book at a cost of 100 gp per page (as noted in Writing a New Spell into a Spellbook, above). The process wipes the prepared spell from her mind, just as casting it would. If she does not have the spell prepared, she can prepare it from a borrowed spellbook and then write it into a new book.
+A wizard can use the procedure for learning a spell to reconstruct a lost spellbook. If she already has a particular spell prepared, she can write it directly into a new book at the cost noted in Writing a New Spell into a Spellbook, above. The process wipes the prepared spell from her mind, just as casting it would. If she does not have the spell prepared, she can prepare it from a borrowed spellbook and then write it into a new book.
 
-Duplicating an existing spellbook uses the same procedure as replacing it, but the task is much easier. The time requirement and cost per page are halved.
+Duplicating an existing spellbook uses the same procedure as replacing it, but the task is much easier. The time requirement and cost are halved.
 
 ###### Selling a Spellbook
 
-Captured spellbooks can be sold for a gp amount equal to one-half the cost of purchasing and inscribing the spells within (that is, one-half of 100 gp per page of spells). A spellbook entirely filled with spells (that is, with one hundred pages of spells inscribed in it) is worth 5,000 gp.
+Captured spellbooks can be sold for a gp amount equal to one-half the cost of purchasing and inscribing the spells within.
 
 ##### Sorcerers and Bards
 

@@ -38,7 +38,7 @@ It is possible to cast any spell as a counterspell. By doing so, you are using t
 
 If the target of your counterspell tries to cast a spell, make a [[rangoric-srd/skills/Mysticism|Mysticism]] check (DC 15 + the spell’s level). This check is a free action. If the check succeeds, you correctly identify the opponent’s spell and can attempt to counter it. If the check fails, you can’t do either of these things.
 
-To complete the action, you must then cast the correct spell. As a general rule, a spell can only counter itself. If you are able to cast the same spell and you have it prepared (if you prepare spells), you cast it, altering it slightly to create a counterspell effect. If the target is within range, both spells automatically negate each other with no other results.
+To complete the action, you must then cast the correct spell. As a general rule, a spell can only counter itself. If you are able to cast the same spell and you have it prepared (or have a slot of the appropriate level available), you cast it, altering it slightly to create a counterspell effect. If the target is within range, both spells automatically negate each other with no other results.
 
 **Counterspelling Metamagic Spells**: Metamagic feats are not taken into account when determining whether a spell can be countered
 
@@ -68,7 +68,7 @@ Once you know which creatures (or objects or areas) are affected, and whether th
 
 Many special spell effects are handled according to the school of the spells in question Certain other special spell features are found across spell schools.
 
-**Attacks**: Some spell descriptions refer to attacking. All offensive combat actions, even those that don’t damage opponents are considered attacks. Attempts to turn or command undead count as attacks. All spells that attack a defense, that deal damage, or that otherwise harm or hamper subjects are attacks. Spells that summon monsters or other allies are not attacks because the spells themselves don’t harm anyone.
+**Attacks**: Some spell descriptions refer to attacking. All offensive combat actions, even those that don’t damage opponents are considered attacks. Attempts to turn or command undead count as attacks, and attempts to channel energy count as attacks if they would harm any creatures in the area. All spells that attack a defense, that deal damage, or that otherwise harm or hamper subjects are attacks. Spells that summon monsters or other allies are not attacks because the spells themselves don’t harm anyone.
 
 **Bonus Types**: Usually, a bonus has a type that indicates how the spell grants the bonus. The important aspect of bonus types is that two bonuses of the same type don’t generally stack. With the exception of dodge bonuses, most circumstance bonuses, and racial bonuses, only the better bonus works (see Combining Magical Effects, below). The same principle applies to penalties—a character taking two or more penalties of the same type applies only the worst one.
 
@@ -92,7 +92,7 @@ More generally, two bonuses of the same type don’t stack even if they come fro
 
 _Different Bonus Names_: The bonuses or penalties from two different spells stack if the modifiers are of different types.
 
-A bonus that isn’t named stacks with any bonus.
+A bonus that isn’t named stacks with any bonus, unless both come from the same source.
 
 _Same Effect More than Once in Different Strengths_: In cases when two or more identical spells are operating in the same area or on the same target, but at different strengths, only the best one applies.
 
@@ -190,7 +190,7 @@ If the Components line includes F/DF or M/DF, the arcane version of the spell ha
 
 ##### Casting Time
 
-Most spells have a casting time of 1 standard action. Others take 1 round or more, while a few require only a free action.
+Most spells have a casting time of 1 standard action. Others take 1 round or more, while a few require only a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]].
 
 A spell that takes 1 round to cast is a full-round action. It comes into effect just before the beginning of your turn in the round after you began casting the spell. You then act normally after the spell is completed.
 
@@ -198,7 +198,7 @@ A spell that takes 1 minute to cast comes into effect just before your turn 1 mi
 
 When you begin a spell that takes 1 round or longer to cast, you must continue the concentration from the current round to just before your turn in the next round (at least). If you lose concentration before the casting is complete, you lose the spell.
 
-A spell with a casting time of 1 free action doesn’t count against your normal limit of one spell per round. However, you may cast such a spell only once per round. Casting a spell with a casting time of 1 free action doesn’t provoke attacks of opportunity.
+A spell with a casting time of 1 [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]] doesn’t count against your normal limit of one spell per round. However, you may cast such a spell only once per round. Casting a spell with a casting time of 1 swift action doesn’t provoke attacks of opportunity.
 
 You make all pertinent decisions about a spell (range, target, area, effect, version, and so forth) when the spell comes into effect.
 
@@ -208,7 +208,7 @@ A spell’s range indicates how far from you it can reach, as defined in the Ran
 
 **Personal**: The spell affects only you.
 
-**Touch**: You must touch a creature or object to affect it. A touch spell that deals damage can score a critical hit just as a weapon can. A touch spell threatens a critical hit on a natural roll of 20 and deals double damage on a successful critical hit. Some touch spells allow you to touch multiple targets. You can touch as many willing targets as you can reach as part of the casting, but all targets of the spell must be touched in the same round that you finish casting the spell.
+**Touch**: You must touch a creature or object to affect it. A touch spell that deals damage can score a critical hit just as a weapon can. A touch spell threatens a critical hit on a natural roll of 20 and deals double damage on a successful critical hit. Some touch spells allow you to touch multiple targets. You can touch up to 6 willing targets as part of the casting, but all targets of the spell must be touched in the same round that you finish casting the spell. If the spell allows you to touch targets over multiple rounds, you can touch up to 6 creatures each round as a full-round action.
 
 **Close**: The spell reaches as far as 25 feet away from you. The maximum range increases by 5 feet for every two full caster levels.
 
@@ -322,7 +322,7 @@ Usually a harmful spell attacks one of a target’s defenses, and a miss avoids 
 
 **(harmless)**: The spell is usually beneficial, not harmful, but a targeted creature can defend against it if it desires.
 
-**Spell Attack Bonus**: Your spell’s attack bonus against a defense is the level of the spell + your bonus for the relevant ability (Intelligence for a wizard, Charisma for a sorcerer or bard, or Wisdom for a cleric, druid, paladin, or ranger). A spell’s level can vary depending on your class. Always use the spell level applicable to your class.
+**Spell Attack Bonus**: Your spell’s attack bonus against a defense is the level of the spell + your bonus for the relevant ability (Intelligence for a wizard, Charisma for a sorcerer, bard, or paladin, or Wisdom for a cleric, druid, or ranger). A spell’s level can vary depending on your class. Always use the spell level applicable to your class.
 
 **Defending against a Spell**: A creature that a spell with no obvious physical effects misses feels a hostile force or a tingle, but cannot deduce the exact nature of the attack. Likewise, if your targeted spell misses a creature you sense that the spell has failed. You do not sense when effect and area spells miss creatures.
 

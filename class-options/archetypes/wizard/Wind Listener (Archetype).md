@@ -24,7 +24,7 @@ The wind listener takes a sylph's natural curiosity to the extreme, enhancing hi
 
 **Class Skills**: A wind listener adds [[rangoric-srd/skills/Perception|Perception]] (Wis) to his list of [[rangoric-srd/classes/Wizard#Class Skills|class skills]].
 
-**Arcane School**: A wind listener cannot select divination or illusion as a prohibited school (an [[rangoric-srd/classes/Wizard#^wizard-arcane-school|opposition school]]).
+**Arcane School**: A wind listener cannot select divination or illusion as an [[rangoric-srd/classes/Wizard#^wizard-arcane-school|opposition school]].
 
 **Spontaneous Divination (Su)**: At 1st level, a wind listener can reshape stored spell energy into divination spells he did not prepare ahead of time. The wind listener can "lose" any prepared spell that is not a cantrip in order to cast a divination spell of the same spell level or lower. The new spell must be one the wind listener knows and is capable of casting. Spells cast with this ability increase their casting time to a full-round action (if the spell's normal casting time is longer than a full-round action, it remains unchanged). This ability replaces [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]].
 

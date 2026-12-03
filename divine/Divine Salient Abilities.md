@@ -630,7 +630,7 @@ Suggested Portfolio Elements: Magic.
 
 ###### Spell Slots Above 9th Level
 
-The Divine Spellcasting ability grants deities access to spell slots above 9th level (which can be used to hold lower-level spells or spells whose level has been increased above 9th by the use of metamagic feats). The number of spell slots available to a deity depends on the deity’s key ability score (Intelligence for wizards, Wisdom for clerics, druids, paladins, and rangers, and Charisma for bards and sorcerers), as shown on Table: Divine Spellcasting.  
+The Divine Spellcasting ability grants deities access to spell slots above 9th level (which can be used to hold lower-level spells or spells whose level has been increased above 9th by the use of metamagic feats). The number of spell slots available to a deity depends on the deity’s key ability score (Intelligence for wizards, Wisdom for clerics, druids, and rangers, and Charisma for bards, paladins, and sorcerers), as shown on Table: Divine Spellcasting.  
 Even though the table only includes ability scores up to 61 and spell slots up to 25th level, the progression continues infinitely in both directions. For ability scores beyond 61, or for spell slots above 25th level, expand the table to follow the same patterns as shown.  
 The numbers on this table include bonus spells that a deity receives for having a sufficiently high ability score, as well as one additional spell of each level at which the deity gains at least one bonus spell. This additional spell is one of the benefits of the Divine Spellcasting salient divine ability.
 
