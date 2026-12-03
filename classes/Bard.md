@@ -101,6 +101,8 @@ Upon reaching 5th level, and at every third bard level after that (8th, 11th, an
 
 A bard need not prepare his spells in advance. He can cast any spell he knows at any time, assuming he has not yet used up his allotment of spells per day for the spell's level.
 
+A bard can also learn and call stars and constellations, but never higher than his highest spell level; see [[rangoric-srd/rules/star magic/Star Magic#^bardic-stargazing|Star Magic]].
+
 **Cantrips**: Bards learn a number of cantrips, or 0-level spells, as noted on Table: Bard Spells Known under “Spells Known.” These spells are cast like any other spell, but they do not consume any slots and may be used again. ^bard-cantrips
 
 **Bardic Knowledge (Ex)**: A bard adds half his class level (minimum 1) on all [[rangoric-srd/skills/Knowledge|Knowledge skill]] checks and may make all Knowledge skill checks untrained. ^bardic-knowledge
