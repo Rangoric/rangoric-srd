@@ -100,6 +100,8 @@ Upon reaching 4th level, and at every even-numbered sorcerer level after that (6
 
 Unlike a wizard or a cleric, a sorcerer need not prepare his spells in advance. He can cast any spell he knows at any time, assuming he has not yet used up his spells per day for that spell level. He does not have to decide ahead of time which spells he’ll cast.
 
+A sorcerer can also learn and call stars and constellations; see [[rangoric-srd/rules/star magic/Star Magic#^sorcerous-calling|Star Magic]].
+
 **Cantrips**: A sorcerer learns a number of cantrips, or 0-level spells, as noted on Table: Sorcerer Spells Known. These spells are cast like any other spell, but they do not use up spell slots and can be cast again and again.
 
 **Eschew Materials**: A sorcerer gains [[rangoric-srd/feats/Eschew Materials|Eschew Materials]] as a bonus feat at 1st level.

@@ -74,6 +74,8 @@ A witch can cast only a certain number of spells of each spell level per day. He
 
 A witch may know any number of spells. She must choose and prepare her spells ahead of time by getting 8 hours of sleep and spending 1 hour communing with her familiar. While communing, the witch decides which spells to prepare.
 
+A witch can also learn and call stars and constellations; see [[rangoric-srd/rules/star magic/Star Magic#^wizardly-science|Star Magic]].
+
 **Cantrips**: Witches can prepare a number of cantrips, or 0-level spells, each day, as noted on Table: The Witch under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again. Cantrips prepared using other spell slots, due to metamagic feats for example, are expended normally.
 
 **Hex**: Witches learn a number of magic tricks, called [[rangoric-srd/class-options/hexes/Hexes|hexes]], that grant them powers or weaken foes. At 1st level, a witch gains one hex of her choice. She gains an additional hex at 2nd level and for every 2 levels attained after 2nd level, as noted on Table: The Witch. A witch cannot select an individual hex more than once.

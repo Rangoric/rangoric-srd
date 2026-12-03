@@ -73,6 +73,6 @@ All of the following are class features of the nomad shaman prestige class.
 
 **Words of Wisdom (Ex)**: At 7th level, a nomad shaman can take 10 on any [[rangoric-srd/skills/Society|Society]] check or [[rangoric-srd/skills/Mysticism|Mysticism]] check. ^nomad-shaman-words-of-wisdom
 
-**Craft of the Ancients (Su)**: At 9th level, by giving up a prepared spell or unused spell slot of any level and taking a full-round action, a nomad shaman gains 7 ranks for 1 round in a skill in which she has no ranks. ^nomad-shaman-craft-of-the-ancients
+**Craft of the Ancients (Su)**: At 9th level, by giving up a prepared spell or unused spell slot of any level and taking a full-round action, a nomad shaman gains a +7 competence bonus on checks with a skill in which she has no ranks, and she counts as trained in it, for 1 round. ^nomad-shaman-craft-of-the-ancients
 
 **Master of Destiny (Ex)**: At 10th level, a nomad shaman knows her own fate. She is immune to fear and charm effects and can't be surprised. ^nomad-shaman-master-of-destiny
