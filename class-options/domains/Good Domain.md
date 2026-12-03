@@ -22,6 +22,8 @@ You have pledged your life and soul to goodness and purity.
 
 **Holy Lance (Su)**: At 8th level, you can give a weapon you touch the _[[rangoric-srd/magic-items/weapon-abilities/Holy|holy]]_ special weapon quality for a number of rounds equal to 1/2 your cleric level. You can use this ability once per day at 8th level, and an additional time per day for every four levels beyond 8th.
 
+In place of the powers above, you can [[rangoric-srd/class-options/domains/Domains#^domains-choose-powers|choose]] this one when you take the domain.
+
 **Granted Power**: You cast good spells at +1 caster level.
 
 ## Domain Spells

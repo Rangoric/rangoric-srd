@@ -22,6 +22,8 @@ You can manipulate water and mist and ice, conjure creatures of water, and resis
 
 **Cold Resistance (Ex)**: At 6th level, you gain resist cold 10. This resistance increases to 20 at 12th level. At 20th level, you gain immunity to cold.
 
+In place of the powers above, you can [[rangoric-srd/class-options/domains/Domains#^domains-choose-powers|choose]] this one when you take the domain.
+
 **Granted Power**: Turn fire creatures as the [[rangoric-srd/feats/Turn Undead|Turn Undead]] feat turns undead. Command water creatures as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat commands undead. Use these abilities a total number of times per day equal to 3 + your Charisma modifier. This granted power is a supernatural ability.
 
 ## Domain Spells
