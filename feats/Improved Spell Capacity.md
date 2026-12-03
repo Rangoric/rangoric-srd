@@ -18,7 +18,7 @@ Special: A character can gain this feat multiple times.
 
 The Improved Spell Capacity feat allows characters to gain spell slots above 9th level (which can be used to hold lower-level spells or spells whose level has been increased beyond 9th by the use of metamagic feats).
 
-A character with a very high score in the ability associated with his or her spellcasting (Intelligence for wizards; Wisdom for clerics, druids, paladins, and rangers; or Charisma for bards and sorcerers) may receive bonus spells of those levels, as shown on Table 1–35: Expanded Ability Modifiers and Bonus Spells, but only if they already have at least one spell slot of that level (such as from the Improved Spell Capacity feat). A character without any spell slots of a level can’t receive any bonus spells of that level, even if the appropriate ability score is high enough to award them.
+A character with a very high score in the ability associated with his or her spellcasting (Intelligence for wizards; Wisdom for clerics, druids, and rangers; or Charisma for bards, paladins, and sorcerers) may receive bonus spells of those levels, as shown on Table 1–35: Expanded Ability Modifiers and Bonus Spells, but only if they already have at least one spell slot of that level (such as from the Improved Spell Capacity feat). A character without any spell slots of a level can’t receive any bonus spells of that level, even if the appropriate ability score is high enough to award them.
 
 Table: Expanded Ability Modifiers and Bonus Spells
 
