@@ -16,7 +16,7 @@ tags: [rangoric, rangoric/magic-item]
 
 # Bodywrap of Mighty Strikes +2
 
-This long cloth is wrapped around the chest multiple times like a bandage. Once per round, the wearer may add an enhancement bonus of +1 to +5 on one attack and damage roll for an [[rangoric-srd/classes/Monk#^unarmed-strike|unarmed strike]] or natural attack (for one specific attack, not all attacks made with an unarmed strike that round). The wearer may use this item an additional time per round when his BAB reaches +6, +11, and +16.
+This long cloth is wrapped around the chest multiple times like a bandage. Once per round, the wearer may add an enhancement bonus of +1 to +5 on one attack and damage roll for an [[rangoric-srd/classes/Monk#^monk-unarmed-strike|unarmed strike]] or natural attack (for one specific attack, not all attacks made with an unarmed strike that round). The wearer may use this item an additional time per round when his BAB reaches +6, +11, and +16.
 
 Choosing to enhance an unarmed strike is not an action and may occur when it is not the wearer's turn (such as when making an attack of opportunity). The wearer must decide to use the item before the attack roll is made, but does not have to expend all uses at the same time. For example, if the wearer can use the item twice per round, he can use it once on his turn when making an attack and save the second for the possibility of making an attack of opportunity.
 

@@ -8,7 +8,9 @@ tags: [rangoric, rangoric/overview]
 
 # Ki Powers
 
-The [[rangoric-srd/classes/Unchained Monk|unchained monk]]’s ki powers. The class note says how they’re gained; some need a minimum monk level or another ki power (the `level` property is the minimum, 4 when there is none).
+The [[rangoric-srd/classes/Monk#^monk-ki-powers|monk]]’s ki powers. The class note says how they’re gained; some need a minimum monk level or another ki power (the `level` property is the minimum, 4 when there is none).
+
+A monster whose stat block lists a ki power uses it without spending ki points. ^ki-powers-monsters
 
 - [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|Abundant Step]]
 - [[rangoric-srd/class-options/ki-powers/Cobra Breath (Ki Power)|Cobra Breath]]

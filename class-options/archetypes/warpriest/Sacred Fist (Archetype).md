@@ -31,7 +31,7 @@ These bonuses to AC apply even against touch attacks or when the sacred fist is 
 
 **Flurry of Blows (Ex)**: At 1st level, a sacred fist can make a flurry of blows attack as a full-attack action. This ability works like the [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|monk ability of the same name]]. This ability replaces [[rangoric-srd/classes/Warpriest#^warpriest-sacred-weapon|sacred weapon]].
 
-**Unarmed Strike**: At 1st level, a sacred fist gains [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]] as a bonus feat. He uses his warpriest levels as monk levels for determining the amount of damage dealt with an [[rangoric-srd/classes/Monk#^unarmed-strike|unarmed strike]]. This ability replaces [[rangoric-srd/classes/Warpriest#^warpriest-focus-weapon|focus weapon]].
+**Unarmed Strike**: At 1st level, a sacred fist gains [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]] as a bonus feat. He uses his warpriest levels as monk levels for determining the amount of damage dealt with an [[rangoric-srd/classes/Monk#^monk-unarmed-strike|unarmed strike]]. This ability replaces [[rangoric-srd/classes/Warpriest#^warpriest-focus-weapon|focus weapon]].
 
 **Blessed Fortitude (Su)**: At 3rd level, a sacred fist can avoid even magical and unusual attacks with help from his deity. If an attack against his Fortitude that has a reduced effect on a miss misses him, he instead avoids the effect entirely. A helpless sacred fist does not gain the benefit of the blessed fortitude ability. This ability replaces the [[rangoric-srd/classes/Warpriest#^warpriest-bonus-feats|bonus feat]] gained at 3rd level.
 

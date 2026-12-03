@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/feat]
 
 You teleport with a mere thought, savaging your opponents as you flash in and out of reality.
 
-**Prerequisites**: Ability to use the [[rangoric-srd/classes/Monk#^monk-abundant-step|abundant step]] class feature or cast _[[rangoric-srd/spells/Dimension Door|dimension door]]_, [[rangoric-srd/feats/Dimensional Agility|Dimensional Agility]], [[rangoric-srd/feats/Dimensional Assault|Dimensional Assault]], base attack bonus +6.
+**Prerequisites**: Ability to use the [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]] class feature or cast _[[rangoric-srd/spells/Dimension Door|dimension door]]_, [[rangoric-srd/feats/Dimensional Agility|Dimensional Agility]], [[rangoric-srd/feats/Dimensional Assault|Dimensional Assault]], base attack bonus +6.
 
 **Benefit**: You can take a full-attack action, activating abundant step or casting _[[rangoric-srd/spells/Dimension Door|dimension door]]_ as a swift action. If you do, you can teleport up to twice your speed (up to the maximum distance allowed by the spell or ability), dividing this teleportation into increments you use before your first attack, between each attack, and after your last attack. You must teleport at least 5 feet each time you teleport.
 

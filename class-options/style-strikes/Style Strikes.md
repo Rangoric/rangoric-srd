@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/overview]
 
 # Style Strikes
 
-The [[rangoric-srd/classes/Unchained Monk|unchained monk]]’s style strikes. The class note says how they’re gained.
+The [[rangoric-srd/classes/Monk#^monk-style-strike|monk]]’s style strikes. The class note says how they’re gained.
 
 - [[rangoric-srd/class-options/style-strikes/Defensive Spin (Style Strike)|Defensive Spin]]
 - [[rangoric-srd/class-options/style-strikes/Elbow Smash (Style Strike)|Elbow Smash]]

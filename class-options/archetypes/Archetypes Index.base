@@ -453,19 +453,6 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: "Unchained Monk"
-    filters:
-      and:
-        - file.inFolder("rangoric-srd/class-options/archetypes/monk")
-        - note.class.contains("Unchained Monk")
-    order:
-      - file.name
-      - note.race
-      - note.replaces
-    sort:
-      - property: file.name
-        direction: ASC
-  - type: table
     name: "Rogue"
     filters:
       and:

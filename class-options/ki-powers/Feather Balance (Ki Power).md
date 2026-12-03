@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "ki-power"
-class: "Unchained Monk"
+class: "Monk"
 level: 4
 status: draft
 pi-review: 2026-11-02
@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/class-option]
 
 # Feather Balance
 
-_A [[rangoric-srd/classes/Unchained Monk#^unchained-monk-ki-powers|ki power]] (Ex)._
+_A [[rangoric-srd/classes/Monk#^monk-ki-powers|ki power]] (Ex)._
 
 A monk with this ability can spend 1 ki point as a swift action to achieve perfect balance. While this is active, the monk treats any [[rangoric-srd/skills/Acrobatics|Acrobatics]] attempt made to balance as if he had rolled a 20. This ability lasts for 1 minute.

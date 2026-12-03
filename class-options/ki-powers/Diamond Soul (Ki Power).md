@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "ki-power"
-class: "Unchained Monk"
+class: "Monk"
 level: 12
 status: draft
 pi-review: 2026-11-02
@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/class-option]
 
 # Diamond Soul
 
-_A [[rangoric-srd/classes/Unchained Monk#^unchained-monk-ki-powers|ki power]] (Ex)._
+_A [[rangoric-srd/classes/Monk#^monk-ki-powers|ki power]] (Ex)._
 
 A monk can spend 2 points from his ki pool as a swift action to gain spell resistance equal to his monk level + 10. This spell resistance lasts for a number of rounds equal to the monk's level. A monk must be at least 12th level before selecting this ki power.
