@@ -26,6 +26,6 @@ The kata master takes the visual aspect of his martial art to its logical extrem
 
 **Ki Pool (Su)**: At 4th level, a kata master can treat ki points as panache points for any swashbuckler deed gained through this archetype. This ability modifies [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]].
 
-**Targeted Strike (Ex)**: At 7th level, a kata master gains the swashbuckler’s [[rangoric-srd/class-options/deeds/Targeted Strike (Deed)|targeted strike]] deed. This ability replaces [[rangoric-srd/classes/Monk#^monk-wholeness-of-body|wholeness of body]].
+**Targeted Strike (Ex)**: At 7th level, a kata master gains the swashbuckler’s [[rangoric-srd/class-options/deeds/Targeted Strike (Deed)|targeted strike]] deed. This ability replaces [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]].
 
-**Dizzying Defense (Ex)**: At 15th level, a kata master gains the [[rangoric-srd/class-options/deeds/Dizzying Defense (Deed)|dizzying defense]] swashbuckler deed. This ability replaces [[rangoric-srd/classes/Monk#^monk-quivering-palm|quivering palm]].
+**Dizzying Defense (Ex)**: At 15th level, a kata master gains the [[rangoric-srd/class-options/deeds/Dizzying Defense (Deed)|dizzying defense]] swashbuckler deed. This ability replaces [[rangoric-srd/class-options/ki-powers/Quivering Palm (Ki Power)|quivering palm]].

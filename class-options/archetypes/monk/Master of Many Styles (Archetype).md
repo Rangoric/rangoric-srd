@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
-class: ["Monk", "Unchained Monk"]
+class: ["Monk"]
 replaces:
   - "bonus feat (1st–18th)"
   - "flurry of blows (1st)"
@@ -14,7 +14,7 @@ tags: [rangoric, rangoric/class-option]
 
 # Master of Many Styles
 
-_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] and [[rangoric-srd/classes/Unchained Monk#^unchained-monk-archetypes|unchained monk]] [[rangoric-srd/class-options/archetypes/Archetypes|archetype]]._
+_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-options/archetypes/Archetypes|archetype]]._
 
 The master of many styles is a collector. For every move, he seeks a counter. For every style, he has a riposte. Ultimately, he seeks perfection through the fusion of styles.
 

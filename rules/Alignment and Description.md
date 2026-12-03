@@ -110,7 +110,7 @@ Alternatively, roll the dice given for your class group in your race’s startin
 | ----------- | ------------------------------------------------------------------------------------------------------------ |
 | Intuitive   | Barbarian, bloodrager, ninja, rogue, skald, sorcerer                                                         |
 | Self-Taught | Antipaladin, bard, brawler, cavalier, fighter, hunter, paladin, ranger, samurai, slayer, swashbuckler, witch |
-| Trained     | Arcanist, cleric, druid, monk, shaman, unchained monk, wizard                                                |
+| Trained     | Arcanist, cleric, druid, monk, shaman, wizard                                                                |
 
 With age, a character’s physical ability scores decrease and his or her mental ability scores increase. The effects of each aging step are cumulative. However, none of a character’s ability scores can be reduced below 1 in this way. Each race gives the age at which its members reach each step.
 

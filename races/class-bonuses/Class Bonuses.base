@@ -356,17 +356,6 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: "Unchained Monk"
-    filters:
-      and:
-        - note.class.contains("Unchained Monk")
-    order:
-      - file.name
-      - note.race
-    sort:
-      - property: file.name
-        direction: ASC
-  - type: table
     name: "Gnome"
     filters:
       and:

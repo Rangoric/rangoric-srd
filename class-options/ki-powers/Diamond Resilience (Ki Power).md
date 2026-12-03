@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "ki-power"
-class: "Unchained Monk"
+class: "Monk"
 level: 12
 status: draft
 pi-review: 2026-11-02
@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/class-option]
 
 # Diamond Resilience
 
-_A [[rangoric-srd/classes/Unchained Monk#^unchained-monk-ki-powers|ki power]] (Ex)._
+_A [[rangoric-srd/classes/Monk#^monk-ki-powers|ki power]] (Ex)._
 
 By spending 1 ki point as a swift action, the monk gains DR 2/—. At 16th level, the damage reduction increases to 4/—. At 19th level, it increases to DR 6/—. This DR lasts for 1 minute. A monk must be at least 12th level before selecting this ki power.

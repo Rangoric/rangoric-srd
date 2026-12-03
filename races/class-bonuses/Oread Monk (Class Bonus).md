@@ -2,7 +2,7 @@
 srd-type: "class-bonus"
 section: "Races"
 race: "Oread"
-class: ["Monk", "Unchained Monk"]
+class: ["Monk"]
 status: draft
 pi-review: 2026-11-16
 tags: [rangoric, rangoric/class-bonus]
@@ -10,6 +10,6 @@ tags: [rangoric, rangoric/class-bonus]
 
 # Oread Monk
 
-_An [[rangoric-srd/races/Oread|oread]] [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Monk#^monk-class-bonuses|monk]] or [[rangoric-srd/classes/Unchained Monk#^unchained-monk-class-bonuses|unchained monk]] level._
+_An [[rangoric-srd/races/Oread|oread]] [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Monk#^monk-class-bonuses|monk]] level._
 
-Add +1/3 on critical hit confirmation rolls made with [[rangoric-srd/classes/Monk#^unarmed-strike|unarmed strikes]] (maximum bonus of +5). This bonus does not stack with [[rangoric-srd/feats/Critical Focus|Critical Focus]].
+Add +1/3 on critical hit confirmation rolls made with [[rangoric-srd/classes/Monk#^monk-unarmed-strike|unarmed strikes]] (maximum bonus of +5). This bonus does not stack with [[rangoric-srd/feats/Critical Focus|Critical Focus]].

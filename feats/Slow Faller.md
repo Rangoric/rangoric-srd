@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/feat]
 
 You can reduce the amount of falling damage you take when you are close to a wall.
 
-**Prerequisites**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] 5 ranks or [[rangoric-srd/classes/Monk#^monk-slow-fall|slow fall]] class feature.
+**Prerequisites**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] 5 ranks or [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] class feature.
 
 **Benefit**: When you are within arm’s reach of a wall, you can slow your descent, as long as you are not in heavy armor. You take damage as if the fall were 10 feet shorter than it actually is. This ability stacks with the slow fall class feature.
 

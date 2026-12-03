@@ -30,7 +30,7 @@ The shigenjo walks the path of enlightenment and transcendence by seeking onenes
 
 **Ki Pool (Su)**: At 7th level, a shigenjo gains a [[rangoric-srd/rules/Ki Pool|pool of *ki* points]]. The number of points in the shigenjo's _ki_ pool is equal to 1/3 her oracle level + her Charisma modifier.
 
-As long as she has at least 1 point in her _ki_ pool, a shigenjo can make a [[rangoric-srd/classes/Monk#^monk-ki-strike|*ki* strike]] as a [[rangoric-srd/classes/Monk|monk]] whose level is equal to her oracle level – 3. As a swift action, she may spend 1 point of _ki_ to gain one of the following benefits.
+As long as she has at least 1 point in her _ki_ pool, a shigenjo can make a [[rangoric-srd/classes/Monk#^monk-ki-pool|*ki* strike]] as a [[rangoric-srd/classes/Monk|monk]] whose level is equal to her oracle level – 3. As a swift action, she may spend 1 point of _ki_ to gain one of the following benefits.
 
 _Ki Magic_: Add +1 to the DC of the next spell she casts on her turn.
 
@@ -40,6 +40,6 @@ _Ki Insight_: Gain a +4 insight bonus on [[rangoric-srd/skills/Mysticism|Mystici
 
 This ability replaces the shigenjo's 7th-level [[rangoric-srd/classes/Oracle#^oracle-revelation|revelation]].
 
-**Quivering Palm (Su)**: At 15th level, a shigenjo may learn [[rangoric-srd/classes/Monk#^monk-quivering-palm|quivering palm]] as the monk ability of the same name in place of a revelation. She treats her oracle level as her monk level for this ability, and the DC is based on her Charisma bonus instead of her Wisdom bonus.
+**Quivering Palm (Su)**: At 15th level, a shigenjo may learn [[rangoric-srd/class-options/ki-powers/Quivering Palm (Ki Power)|quivering palm]] as the monk ability of the same name in place of a revelation. She treats her oracle level as her monk level for this ability, and the DC is based on her Charisma bonus instead of her Wisdom bonus.
 
 **Final Revelation**: Upon reaching 20th level, you achieve true enlightenment and become one with the celestial spirits. You gain the ability to speak with any creature that uses a language. For a number of days equal to your Wisdom score, you can ignore the negative effects of [[rangoric-srd/rules/Wilderness, Weather, and Environment#Weather|extreme weather]], starvation, thirst, and [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhaustion]]. If you die, your powerful connection to the celestial realm allows you to be reborn 3 days later (as _[[rangoric-srd/spells/Reincarnate|reincarnate]]_). This replaces the [[rangoric-srd/classes/Oracle#^oracle-final-revelation|final revelation]] of the shigenjo's mystery.
