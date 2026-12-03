@@ -16,17 +16,7 @@ A creature with this special quality ignores damage from most weapons and natura
 
 The entry indicates the amount of damage ignored (usually 5 to 15 points) and the type of weapon that negates the ability.
 
-Some monsters are vulnerable to piercing, bludgeoning, or slashing damage. Others are vulnerable to certain materials, such as adamantine, alchemical silver, or cold-forged iron. Attacks from weapons that are not of the correct type or made of the correct material have their damage reduced, although a high enhancement bonus can overcome some forms of damage reduction.
-
-Weapons with an enhancement bonus of +3 or greater can ignore some types of damage reduction, regardless of their actual material or alignment. The following table shows what enhancement bonus is needed to overcome some common types of damage reduction.
-
-| DR Type          | Weapon Enhancement Bonus Equivalent |
-| ---------------- | ----------------------------------- |
-| cold iron/silver | +3                                  |
-| adamantine\*     | +4                                  |
-| alignment-based  | +5                                  |
-
-\* This does not give the ability to ignore hardness, like an actual adamantine weapon does.
+Some monsters are vulnerable to piercing, bludgeoning, or slashing damage. Others are vulnerable to certain materials, such as adamantine, alchemical silver, or cold-forged iron. Attacks from weapons that are not of the correct type or made of the correct material have their damage reduced.
 
 Some monsters are vulnerable to magic weapons. Any weapon with at least a +1 magical enhancement bonus on attack and damage rolls overcomes the damage reduction of these monsters. Such creatures’ natural weapons (but not their attacks with weapons) are treated as magic weapons for the purpose of overcoming damage reduction.
 

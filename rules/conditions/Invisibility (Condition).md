@@ -18,21 +18,21 @@ Invisibility makes a creature undetectable by vision, including darkvision.
 
 Invisibility does not, by itself, make a creature immune to critical hits, but it does make the creature immune to extra damage from being a ranger’s favored enemy and from sneak attacks.
 
-A creature can generally notice the presence of an active invisible creature within 30 feet with a DC 20 Perception check. The observer gains a hunch that “something’s there” but can’t see it or target it accurately with an attack. A creature who is holding still is very hard to notice (DC 30). An inanimate object, an unliving creature holding still, or a completely immobile creature is even harder to spot (DC 40). It’s practically impossible (+20 DC) to pinpoint an invisible creature’s location with a Perception check, and even if a character succeeds on such a check, the invisible creature still benefits from total concealment (50% miss chance).
-
-A creature can use hearing to find an invisible creature. A character can make a Perception check for this purpose as a free action each round. A Perception check result at least equal to the invisible creature’s Stealth check result reveals its presence. (A creature with no ranks in Stealth makes a Stealth check as a Dexterity check to which an armor check penalty applies.) A successful check lets a character hear an invisible creature “over there somewhere.” It’s practically impossible to pinpoint the location of an invisible creature. A Perception check that beats the DC by 20 pinpoints the invisible creature’s location.
+A creature can generally notice the presence of an active invisible creature within 30 feet with a DC 20 Perception check. The observer gains a hunch that “something’s there” but can’t see it or target it accurately with an attack. It’s practically impossible (+20 DC) to pinpoint an invisible creature’s location with a Perception check, and even if a character succeeds on such a check, the invisible creature still benefits from total concealment (50% miss chance). The DC is modified if the invisible creature is moving or engaged in a noisy activity, as the table shows.
 
 **Table: Perception Check DCs to Detect Invisible Creatures** ^table-listen-check-dcs-to-detect-invisible-creatures
 
-| Invisible Creature Is . . .     | DC                       |
-| ------------------------------- | ------------------------ |
-| In combat or speaking           | 0                        |
-| Moving at half speed            | Stealth check result     |
-| Moving at full speed            | Stealth check result –4  |
-| Running or charging             | Stealth check result –20 |
-| Some distance away              | +1 per 10 feet           |
-| Behind an obstacle (door)       | +5                       |
-| Behind an obstacle (stone wall) | +15                      |
+| Invisible Creature Is . . .     | Perception DC Modifier |
+| ------------------------------- | ---------------------- |
+| In combat or speaking           | –20                    |
+| Moving at half speed            | –5                     |
+| Moving at full speed            | –10                    |
+| Running or charging             | –20                    |
+| Not moving                      | +20                    |
+| Using Stealth                   | Stealth check +20      |
+| Some distance away              | +1 per 10 feet         |
+| Behind an obstacle (door)       | +5                     |
+| Behind an obstacle (stone wall) | +15                    |
 
 A creature can grope about to find an invisible creature. A character can make a touch attack with his hands or a weapon into two adjacent 5-foot squares using a standard action. If an invisible target is in the designated area, there is a 50% miss chance on the touch attack. If successful, the groping character deals no damage but has successfully pinpointed the invisible creature’s current location. (If the invisible creature moves, its location, obviously, is once again unknown.)
 
@@ -63,5 +63,3 @@ Invisible creatures cannot use gaze attacks.
 Invisibility does not thwart detect spells.
 
 Since some creatures can detect or even see invisible creatures, it is helpful to be able to hide even when invisible.
-
-An invisible creature gains a +40 bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks if it is immobile, or a +20 bonus on Stealth checks if it’s moving.

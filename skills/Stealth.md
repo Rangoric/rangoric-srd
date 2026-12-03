@@ -64,7 +64,7 @@ _Creating a Diversion to Hide_: You can use [[rangoric-srd/skills/Deception|Dece
 
 **Action**: Usually none. Normally, you make a Stealth check as part of movement or other activity, so it doesn’t take a separate action. However, using Stealth immediately after a ranged attack (see Sniping, above) is a move action.
 
-**Special**: Being [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] gives you a large bonus on Stealth checks.
+**Special**: If you are [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] and using Stealth, the DC to notice you is your Stealth check + 20.
 
 Higher-level [[rangoric-srd/classes/Ranger#^ranger-camouflage|rangers]] can use Stealth in natural terrain without cover or concealment, and later even while observed.
 
