@@ -53,7 +53,7 @@ _Attack of Opportunity_: Does using the ability provoke attacks of opportunity t
 
 ##### Ability Score Loss
 
-Various attacks cause ability score loss, either ability damage or ability drain. Points lost to ability damage return at the rate of 1 point per day (or double that if the character gets complete bed rest) to each damaged ability, and the spells lesser restoration and restoration offset ability damage as well. Ability drain, however, is permanent, though restoration can restore even those lost ability score points.
+Various attacks cause ability score loss, either ability damage or ability drain. Points lost to ability damage return at the rate of 1 point per day to each damaged ability, and the spells lesser restoration and restoration offset ability damage as well. Ability drain, however, is permanent, though restoration can restore even those lost ability score points.
 
 While any loss is debilitating, losing all points in an ability score can be devastating.
 
@@ -75,7 +75,9 @@ Having a score of 0 in an ability is different from having no ability score what
 
 Some spells or abilities impose an effective ability score reduction, which is different from ability score loss. Any such reduction disappears at the end of the spell’s or ability’s duration, and the ability score immediately returns to its former value.
 
-If a character’s Constitution score drops, then he loses 1 hit point per Hit Die for every point by which his Constitution modifier drops. A hit point score can’t be reduced by Constitution damage or drain to less than 1 hit point per Hit Die.
+Ability penalties never reduce an ability score to less than 1, unlike ability damage.
+
+If a character’s Constitution score drops, recalculate his maximum hit points from the lowered score: usually, if his Constitution modifier changes, his hit points change by that much × his Hit Dice.
 
 The ability that some creatures have to drain ability scores is a supernatural one, requiring some sort of attack. Such creatures do not drain abilities from enemies when the enemies strike them, even with unarmed attacks or natural weapons.
 
@@ -189,7 +191,7 @@ Darkvision is the extraordinary ability to see with no light source at all, out 
 
 ##### Death Attacks
 
-In most cases, a death attack attacks the victim’s Fortitude, and a miss avoids the effect, but on a hit, the character dies instantly.
+In most cases, a death attack attacks the victim’s Fortitude, and a miss avoids the effect, but on a hit, some death attacks kill the character instantly, while others deal a large amount of damage that is likely to kill anyway. Each death attack says which.
 
 - Raise dead doesn’t work on someone killed by a death attack.
 
@@ -269,7 +271,7 @@ Spells, magic items, and certain monsters can affect characters with fear. In mo
 
 **Frightened**: Characters who are frightened are shaken, and in addition they flee from the source of their fear as quickly as they can. They can choose the path of their flight. Other than that stipulation, once they are out of sight (or hearing) of the source of their fear, they can act as they want. However, if the duration of their fear continues, characters can be forced to flee once more if the source of their fear presents itself again. Characters unable to flee can fight (though they are still shaken). ^fear-frightened
 
-**Panicked**: Characters who are panicked are shaken, and they run away from the source of their fear as quickly as they can. Other than running away from the source, their path is random. They flee from all other dangers that confront them rather than facing those dangers. Panicked characters cower if they are prevented from fleeing. ^fear-panicked
+**Panicked**: See the [[#^panicked|panicked]] condition. ^fear-panicked
 
 **Becoming Even More Fearful**: Fear effects are cumulative. A shaken character who is made shaken again becomes frightened, and a shaken character who is made frightened becomes panicked instead. A frightened character who is made shaken or frightened becomes panicked instead. ^fear-becoming-even-more-frightful
 
@@ -401,7 +403,7 @@ See [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] under the mons
 
 ##### Resistance to Energy
 
-A creature with resistance to energy has the ability (usually extraordinary) to ignore some damage of a certain type each round, but it does not have total immunity.
+A creature with resistance to energy has the ability (usually extraordinary) to ignore some damage of a certain type per attack, but it does not have total immunity.
 
 Each resistance ability is defined by what energy type it resists and how many points of damage are resisted. It doesn’t matter whether the damage has a mundane or magical source.
 
@@ -415,7 +417,7 @@ A creature with the scent ability can detect opponents by sense of smell, genera
 
 The creature detects another creature’s presence but not its specific location. Noting the direction of the scent is a move action. If it moves within 5 feet of the scent’s source, the creature can pinpoint that source.
 
-A creature with the scent ability can follow tracks by smell as if it had the [[rangoric-srd/feats/Track|Track]] feat (it doesn’t need the feat), making a Wisdom check to find or follow a track. The typical DC for a fresh trail is 10. The DC increases or decreases depending on how strong the quarry’s odor is, the number of creatures, and the age of the trail. For each hour that the trail is cold, the DC increases by 2. The ability otherwise follows the rules for the Track feat. Creatures tracking by scent ignore the effects of surface conditions and poor visibility.
+A creature with the scent ability can follow tracks by smell as if it had the [[rangoric-srd/feats/Track|Track]] feat (it doesn’t need the feat), making a [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] check (even untrained) to find or follow a track. The typical DC for a fresh trail is 10. The DC increases or decreases depending on how strong the quarry’s odor is, the number of creatures, and the age of the trail. For each hour that the trail is cold, the DC increases by 2. The ability otherwise follows the rules for the Track feat. Creatures tracking by scent ignore the effects of surface conditions and poor visibility.
 
 Creatures with the scent ability can identify familiar odors just as humans do familiar sights.
 
