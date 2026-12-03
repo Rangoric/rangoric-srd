@@ -22,6 +22,8 @@ You can cause the living to bleed at a touch, and find comfort in the presence o
 
 **Death's Embrace (Ex)**: At 8th level, you heal damage instead of taking damage from channeled negative energy. If the channeled negative energy targets undead, you heal hit points just like undead in the area.
 
+In place of the powers above, you can [[rangoric-srd/class-options/domains/Domains#^domains-choose-powers|choose]] this one when you take the domain.
+
 **Granted Power**: You may use a death touch once per day. Your death touch is a supernatural ability that produces a death effect. You must succeed on a melee touch attack against a living creature (using the rules for touch spells). When you touch, roll 1d6 per cleric level you possess. If the total at least equals the creature’s current hit points, it dies (no attack against a defense).
 
 ## Domain Spells

@@ -10,7 +10,9 @@ tags: [rangoric, rangoric/overview]
 
 The [[rangoric-srd/classes/Cleric|cleric]]’s domains, one note each. The class note has the rules for choosing domains and preparing domain spells; the [[rangoric-srd/classes/Druid|druid]] can take one of [[rangoric-srd/class-options/domains/Air Domain|Air]], [[rangoric-srd/class-options/domains/Animal Domain|Animal]], [[rangoric-srd/class-options/domains/Earth Domain|Earth]], [[rangoric-srd/class-options/domains/Fire Domain|Fire]], [[rangoric-srd/class-options/domains/Plant Domain|Plant]], [[rangoric-srd/class-options/domains/Water Domain|Water]], or [[rangoric-srd/class-options/domains/Weather Domain|Weather]], one of their subdomains, or a [[#Druid Domains|druid domain]] through her [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]]. The [[rangoric-srd/classes/Inquisitor (Class)|inquisitor]] chooses one domain from her deity (or an [[rangoric-srd/class-options/inquisitions/Inquisitions|inquisition]] in its place) and gains only its granted powers, not its domain spells (see her [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-domain|Domain]] feature).
 
-Each domain has several granted powers. Where a domain has two spells at a level, both are listed (a spell listed at two levels is kept only at the lower one), and the cleric prepares either one in that level’s domain spell slot. ^domains-two-spells
+Each domain has several granted powers. Where a domain has two versions of them, its powers and a single **Granted Power**, you choose one version when you take the domain. ^domains-choose-powers
+
+Where a domain has two spells at a level, both are its domain spells (a spell listed at two levels is kept only at the lower one), and the cleric prepares either one in that level’s domain spell slot. ^domains-two-spells
 
 A [[rangoric-srd/classes/Warpriest|warpriest]] chooses [[rangoric-srd/class-options/blessings/Blessings|blessings]] instead of domains: a deity grants the blessings with the same names as its domains (see his [[rangoric-srd/classes/Warpriest#^warpriest-blessings|Blessings]] feature). ^domains-warpriest-blessings
 
