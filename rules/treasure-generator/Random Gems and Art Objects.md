@@ -9,6 +9,20 @@ pi-review: 2026-11-24
 
 _A gemstone or art object reward names a grade; roll d% on the table for that grade. Any gemstone can be replaced by a piece of simple jewelry one grade lower, or a piece of complex jewelry two grades lower. The [[rangoric-srd/rules/Treasure Generator|Treasure Generator]] lists the rewards; [[rangoric-srd/rules/Treasure|Treasure]] has Rangoric’s own Gems and Art Objects tables._
 
+## Gems and Jewelry
+
+Principally used to make trinkets and adorn objects, gems may also serve as a compact form of currency, and jewelry can be an efficient way to store treasure. Gems can be found uncut or not set within jewelry. They are often used to adorn walls and statues, and can be plucked from their settings.
+
+There are two main categories of gemstones: semi-precious and precious gems. Most types of gems are semi-precious. Only a select number of gems are considered precious and fetch incredible prices. Some gems, such as those found in mines or quarries, are found in their unworked state. In general, an unworked gemstone is worth half as much as a worked gemstone of the same type.
+
+Gems and jewelry can be bought or sold at their total value, and are sometimes used as currency. For simplicity’s sake, assume that 50 gems weigh 1 pound.
+
+### Generating Gems
+
+When randomly determining gems, roll on the appropriate grade chart. To determine the gemstone’s total value, roll the added value and add it to the base value. If you would prefer the average value instead, simply double the base value.
+
+In addition, if the roll to determine the type of gem is an odd roll, the gem is unworked, which means its value is equal to half the total value of a normal gem of that type, but it can be made into a worked gem with a successful [[rangoric-srd/skills/Background|Background]] (jewelcrafting) check of the appropriate DC based on the gem’s grade (the gem counts as the raw material cost, so the crafter need not pay that amount). On an even roll, the gem is worked, can’t be improved upon, and is worth the listed cost.
+
 ## Random Gems
 
 **Table: Least Semi-Precious Gem (making DC 10)**
@@ -90,6 +104,112 @@ _A gemstone or art object reward names a grade; roll d% on the table for that gr
 | 26–50  | Emerald, brilliant green                      | 2,500 gp   | +2d4 × 500 gp |
 | 51–75  | Ruby, large                                   | 2,500 gp   | +2d4 × 500 gp |
 | 76–100 | Sapphire, star                                | 2,500 gp   | +2d4 × 500 gp |
+
+## Semi-Precious Stones
+
+Semi-precious stones can be very valuable, but tend to be more muddled or less brilliant than precious stones. They also come in more varieties. Semi-precious stones can be made into jewelry such as rings and amulets, used to decorate items like beads and buttons, or crafted into cameos and small gem figurines.
+
+**Agate**: These banded stones are a variety of quartz, and take on a variety of shapes and patterns.
+
+**Alabaster**: This white- to cream-colored stone is thinly cut to create decorative surfaces or shaped into small objects.
+
+**Amber**: Derived from golden-yellow to golden-orange fossilized tree resin, pieces of amber sometimes contain insects, pine needles, and even more exotic flora and fauna.
+
+**Amethyst**: This rare purple or mauve quartz is thought by some to ward off drunkenness, and is thus held in particularly high esteem by lushes and winos.
+
+**Aquamarine**: These blue or sea green crystals are often faceted to show off their luster and reflective qualities.
+
+**Azurite**: This blue copper mineral is produced after copper deposits are exposed to the elements for a long time, and is used to make blue dyes as well as jewelry.
+
+**Bloodstone**: This variety of chalcedony is green and dotted with blood red jasper, and is also called heliotrope.
+
+**Carnelian**: This translucent red or orange mineral is most often polished to create beads, decorative pieces, and cameos.
+
+**Chrysoberyl**: These hard gemstones can be green, greenish yellow, or yellow brown. They are brilliant when cut, but often lack the fire of more precious stones.
+
+**Chrysoprase**: This apple-green decorative stone is sometimes confused with jade, and is used both decoratively and in the creation of cameos.
+
+**Citrine**: This pale yellow to golden yellow stone is a type of quartz and is used to create faceted gemstones and decorative objects.
+
+**Coral**: Borne from the sea, coral is not a true mineral, but is the red, blue, or black skeletal remains of minute marine animals called coral polyps.
+
+**Garnet**: These gems come in a variety of colors, from red and orange to yellow and green. They are commonly faceted to set into jewelry.
+
+**Hematite**: These stones have a dark and metallic luster, and are the chief source of mined iron.
+
+**Ivory**: Ivory comes from the teeth or tusks of elephants, hippopotamuses, boars, and some whales, and is carved to create both decorative and functional items.
+
+**Jade**: This bright to dull green stone is carved and polished to create decorative pieces, small carved statues or objects, and various ornaments.
+
+**Jasper**: This stone comes in shades of brown, red, yellow, green, and rarely blue. Sometimes it is striped. It is often carved and polished to make decorative pieces such as vases and amulets.
+
+**Jet**: This fossil stone is dark gray to black, and is formed from decaying wood that has been under great pressure for millions of years.
+
+**Lapis Lazuli**: This spotted blue stone is composed of several different minerals, primarily lazurite.
+
+**Malachite**: This opaque green stone is often banded with paler hues. It is made up of crystals that are too small to be faceted, but can be polished into striking decorative items.
+
+**Moonstone**: This clear stone’s namesake comes from its blue-white sheen, though some cultures believe the gem comes from the moon itself.
+
+**Obsidian**: This natural volcanic glass is often black, but blue, brown, green, red, and gray obsidian also exist. It is carved and polished into decorative items, and holds a sharp edge that makes it suitable for primitive blades.
+
+**Onyx**: This stone features curved bands of black, white, and brown minerals. It is used to make decorative objects.
+
+**Opal**: Found in white, black, and orange colors, the orange variety is often called a fire opal. Sometimes opals feature iridescent flashes of other colors. They can be both faceted and used to create decorative items and cameos.
+
+**Pearl**: Formed by various types of shellfish, pearls are created when grit gets stuck inside a creature’s shell for an extended amount of time. Freshwater pearls tend to be irregular in shape, while saltwater pearls are typically a lustrous white and more evenly shaped. Black pearls are the rarest of pearls.
+
+**Peridot**: These olive green gems have an oily or greasy luster to them.
+
+**Quartz**: This common gem comes in a variety of forms. The nearly clear form of quartz is also known as rock crystal, and is the most common kind of quartz. Rose quartz has a pinkish hue, while smoky quartz is of a hazy brown color and is sometimes called brown quartz. As its name implies, milky quartz is a milky white color. Quartz is very versatile, and can be carved, faceted, and crafted into decorative items.
+
+**Rhodochrosite**: These pink- and white-banded stones can be shaped into decorative items and cameos.
+
+**Sard**: This brownish red stone is often translucent and features patchy coloring.
+
+**Sardonyx**: This banded mix of sard and onyx is used to make decorative pieces and cameos.
+
+**Shell**: Shells come in many forms, and can be fashioned into decorative items or cameos. Sometimes a shell is beautiful enough to be considered worked even in its natural form.
+
+**Spinel**: Found in pink, blue, red, and star stone varieties, the most popular form of spinel is red, which is sometimes confused with a ruby.
+
+**Tigereye**: This golden and brown striped stone, when polished, looks like a cat’s eye.
+
+**Topaz**: These transparent gems range wildly in color. They can be golden yellow, pink, gray, blue, or green, and are almost always faceted for fitting into jewelry.
+
+**Tourmaline**: These transparent stones can be crimson, blue, brown, or clear. They are almost always faceted for jewelry, especially rings and necklaces.
+
+**Turquoise**: This common gem is typically brilliant blue but is sometimes greenish blue. It is used to create decorative items, small figures, and cameos.
+
+**Zircon**: Clear varieties of this stone are often mistaken for diamonds, but are softer and often flawed. Zircon can be clear, green, golden, or brown.
+
+## Precious Stones
+
+Precious stones are the most highly sought after gems. They are typically faceted, and are popular choices for use in fine jewelry.
+
+**Diamond**: The most popular diamonds are clear, but they can also be golden, pale pink, pink-red, gray-green, or even black. Among the hardest of minerals, only other diamonds can cut these gems. These gems are nearly always faceted.
+
+**Emerald**: These beautiful green gems are rarely flawless, with only brilliant green specimens being truly void of defects or impurities. These gems can be polished into decorative items, but are more often faceted for jewelry.
+
+**Ruby**: Only slightly softer than diamonds, these striking gemstones come in numerous shades of red, and are often faceted but sometimes shaped and polished into decorative items.
+
+**Sapphire**: Sapphires are structurally almost identical to rubies, but are not red. While they can take on many colors, blue is the most highly sought after kind of sapphire. The most expensive sapphires are star sapphires.
+
+## Creating Jewelry
+
+Jewelry consists of worn ornamental pieces typically adorned with gemstones. To determine the price of a piece of simple jewelry with a single gemstone, treat the piece of jewelry as one grade higher to determine its price (5,000 gp plus 2d4 × 1,000 gp for a grade 6 gemstone). For ornate jewelry with a large number of gemstones (typically 2d6 gemstones of one grade and one gemstone of a grade higher than the others), determine the highest grade gemstone in the item and price the item as if it were two grades higher (25,000 gp plus 2d4 × 5,000 gp for a grade 6 gemstone).
+
+Pieces of jewelry without gemstones are typically worth 10 gp (in the case of copper or silver jewelry), 50 gp (in the case of gold or platinum jewelry), or 100 gp (in the case of mithral, adamantine, or more exotic metals).
+
+Jewelry can be created with a successful [[rangoric-srd/skills/Background|Background]] (jewelcrafting) check with a DC corresponding to the highest-grade gem in the jewelry or material, but unlike gems, jewelry requires the appropriate raw materials to craft.
+
+## Art Objects
+
+An art object is an item that has value not because of its function, but because of its aesthetics or the historical, religious, or sentimental value placed upon it by a particular culture. The following tables list art objects of value in a traditional fantasy campaign. In some cases, the listed price represents only the typical value of an item; it may have a higher value to a buyer who knows its origin or is descended from the original owner. For example, a painting of a historical queen may fetch a decent price in her home country, but it sells for much more if brought to an agent of the royal family. Likewise, a silver baby rattle is worth a certain amount as a curiosity or plaything for a wealthy merchant’s son, but a historian might recognize markings on it that indicate it belonged to an infant prince who was killed in a succession war, and pay a higher price for it. In this way, an art object may easily be used as a plot hook.
+
+The following listings are just examples of art objects. Feel free to alter the shape or nature of an object to make found objects more unique or to suit a campaign. For example, a gold chess set can serve as a different board game, or even a set of soldiers for a prince’s war games. A painting of a princess could instead be of a wealthy merchant or beloved religious or musical figure. A comb can be a hairbrush, a chalice can be a goblet, a bowl can be a plate, and so on. When creating new variants for these items, thinking in terms of race, religion, and nationality can inspire countless ideas—a comb may be a dwarven beard-tie, a holy symbol may be of a heretical cult, and a lion statue may be a bear statue to match a country’s flag.
+
+Art objects can usually be bought or sold for their base price, and are sometimes used as currency.
 
 ## Random Art Objects
 
