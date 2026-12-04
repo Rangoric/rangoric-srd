@@ -69,7 +69,7 @@ Titans speak Abyssal, Common, Celestial, Draconic, and Giant.
 
 A titan’s natural weapons, as well as any weapons it wields, are treated as chaotic-aligned for the purpose of overcoming [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]].
 
-**Change Shape (Su):** A titan can assume the form of any Small or Medium humanoid. The titan retains its oversized weapon special attack regardless of form.
+**Change Shape (Su):** A titan can assume the form of any Small or Medium humanoid, as if using _[[rangoric-srd/spells/Alter Self|alter self]]_. The titan retains its oversized weapon special attack regardless of form.
 
 **Oversized Weapon (Ex)**: A titan wields a great, two-handed warhammer (big enough for Gargantuan creatures) without penalty.
 
