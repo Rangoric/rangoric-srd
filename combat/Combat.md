@@ -93,13 +93,15 @@ Combat is cyclical; everybody acts in turn in a regular cycle of rounds. Combat 
 
 1.  Each combatant starts out flat-footed. Once a combatant acts, he or she is no longer flat-footed.
 
-2.  Determine which characters are aware of their opponents at the start of the battle. If some but not all of the combatants are aware of their opponents, a surprise round happens before regular rounds of combat begin. The combatants who are aware of the opponents can act in the surprise round, so they roll for initiative. In initiative order (highest to lowest), combatants who started the battle aware of their opponents each take one action (either a standard action or a move action) during the surprise round. Combatants who were unaware do not get to act in the surprise round. If no one or everyone starts the battle aware, there is no surprise round.
+2.  When combat begins, all combatants roll [[rangoric-srd/combat/Combat Initiative and Attacks of Opportunity#Initiative|initiative]].
 
-3.  Combatants who have not yet rolled initiative do so. All combatants are now ready to begin their first regular round of combat.
+3.  Determine which characters are aware of their opponents at the start of the battle. If some but not all of the combatants are aware of their opponents, a surprise round happens before regular rounds of combat begin. The combatants who are aware of the opponents can act in the surprise round. In initiative order (highest to lowest), combatants who started the battle aware of their opponents each take a standard or move action during the surprise round. Combatants who were unaware do not get to act in the surprise round. If no one or everyone starts the battle aware, there is no surprise round.
 
-4.  Combatants act in initiative order (highest to lowest).
+4.  All combatants are now ready to begin their first regular round of combat.
 
-5.  When everyone has had a turn, the combatant with the highest initiative acts again, and steps 4 and 5 repeat until combat ends.
+5.  Combatants act in initiative order (highest to lowest).
+
+6.  When everyone has had a turn, the combatant with the highest initiative acts again, and steps 5 and 6 repeat until combat ends.
 
 ### Combat Statistics
 
@@ -141,13 +143,13 @@ When your attack succeeds, you deal damage. The type of weapon used determines t
 
 Damage reduces a target’s current hit points.
 
-**Minimum Damage**: If penalties reduce the damage result to less than 1, a hit still deals 1 point of damage.
+**Minimum Damage**: If penalties reduce the damage result to less than 1, a hit still deals 1 point of nonlethal damage.
 
 **Strength Bonus**: When you hit with a melee or thrown weapon, including a sling, add your Strength modifier to the damage result. A Strength penalty, but not a bonus, applies on attacks made with a bow that is not a composite bow.
 
-_Off-Hand Weapon_: When you deal damage with a weapon in your off hand, you add only 1/2 your Strength bonus.
+_Off-Hand Weapon_: When you deal damage with a weapon in your off hand, you add only 1/2 your Strength bonus. If you have a Strength penalty, the entire penalty applies.
 
-_Wielding a Weapon Two-Handed_: When you deal damage with a weapon that you are wielding two-handed, you add 1-1/2 times your Strength bonus. However, you don’t get this higher Strength bonus when using a light weapon with two hands.
+_Wielding a Weapon Two-Handed_: When you deal damage with a weapon that you are wielding two-handed, you add 1-1/2 times your Strength bonus (Strength penalties are not multiplied). However, you don’t get this higher Strength bonus when using a light weapon with two hands.
 
 **Multiplying Damage**: Sometimes you multiply damage by some factor, such as on a critical hit. Roll the damage (with all modifiers) multiple times and total the results. Note: When you multiply damage more than once, each multiplier works off the original, unmultiplied damage.
 
