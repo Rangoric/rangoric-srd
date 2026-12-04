@@ -251,7 +251,7 @@ What each gem looks like, its value range and its uses in magic are in [[rangori
 | 35–54  | Half-plate (600 gp)                             |
 | 55–80  | Full plate (1,500 gp)                           |
 | 81–90  | Darkwood                                        |
-| 01–50  | Buckler (205 gp)                                |
+| 01–50  | Buckler (203 gp)                                |
 | 51–100 | Shield (257 gp)                                 |
 | 91–100 | Masterwork shield                               |
 | 01–17  | Buckler (165 gp)                                |
