@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, calm emotions, enthrall, glibness, hypnotic pattern
 price: "48,800 gp"
 cost: "24,400 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

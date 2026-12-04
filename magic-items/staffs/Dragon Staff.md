@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, alter self, dragon's breath, fly, form of the drago
 price: "81,000 gp"
 cost: "40,500 gp"
 weight: "7 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

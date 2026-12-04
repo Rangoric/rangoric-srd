@@ -5,10 +5,9 @@ item-type: "Staff"
 aura: "Moderate conjuration"
 caster-level: 11
 prerequisites: "Craft Staff, acid arrow, acid fog, corrosive touch"
-price: "28,600 gp"
-cost: "14,300 gp"
+price: "49,500 gp"
+cost: "24,750 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]
@@ -22,4 +21,4 @@ This staff is made of a rust-colored metal that has been corroded by acid, with 
 - _[[rangoric-srd/spells/Acid Arrow|Acid arrow]]_ (2 charges)
 - _[[rangoric-srd/spells/Acid Fog|Acid fog]]_ (3 charges)
 
-Moderate conjuration; CL 11th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Acid Arrow|acid arrow]]_, _[[rangoric-srd/spells/Acid Fog|acid fog]]_, _[[rangoric-srd/spells/Corrosive Touch|corrosive touch]]_; Price 28,600 gp; Cost 14,300 gp; Weight 5 lbs.
+Moderate conjuration; CL 11th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Acid Arrow|acid arrow]]_, _[[rangoric-srd/spells/Acid Fog|acid fog]]_, _[[rangoric-srd/spells/Corrosive Touch|corrosive touch]]_; Price 49,500 gp; Cost 24,750 gp; Weight 5 lbs.

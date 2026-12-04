@@ -7,8 +7,8 @@ aliases:
 aura: "Moderate varied"
 caster-level: 13
 prerequisites: "Craft Staff, Craft Magic Arms and Armor, animate plants, barkskin, charm animal, pass without trace, speak with animals, summon nature’s ally VI, wall of thorns"
-price: "101,250 gp"
-status: base
+price: "108,000 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -26,4 +26,4 @@ Appearing to have grown naturally into its shape, this oak, ash, or yew staff al
 
 The staff may be used as a weapon, functioning as a +2 quarterstaff. The staff of the woodlands also allows its wielder to pass without trace at will, with no charge cost. These two attributes continue to function after all the charges are expended.
 
-Moderate varied; CL 13th; Craft Staff, Craft Magic Arms and Armor, animate plants, barkskin, charm animal, pass without trace, speak with animals, summon nature’s ally VI, wall of thorns; Price 101,250 gp.
+Moderate varied; CL 13th; Craft Staff, Craft Magic Arms and Armor, animate plants, barkskin, charm animal, pass without trace, speak with animals, summon nature’s ally VI, wall of thorns; Price 108,000 gp.

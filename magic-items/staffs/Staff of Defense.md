@@ -7,8 +7,8 @@ aliases:
 aura: "Strong abjuration"
 caster-level: 15
 prerequisites: "Craft Staff, shield, shield of faith, shield of law, shield other, creator must be lawful"
-price: "58,250 gp"
-status: base
+price: "90,000 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -22,4 +22,4 @@ The staff of defense is a simple-looking staff that throbs with power when held 
 - [[rangoric-srd/spells/Shield Other|Shield other]] (1 charge)
 - [[rangoric-srd/spells/Shield of Law|Shield of law]] (3 charges)
 
-Strong abjuration; CL 15th; Craft Staff, shield, shield of faith, shield of law, shield other, creator must be lawful; Price 58,250 gp.
+Strong abjuration; CL 15th; Craft Staff, shield, shield of faith, shield of law, shield other, creator must be lawful; Price 90,000 gp.

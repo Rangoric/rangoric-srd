@@ -8,7 +8,6 @@ prerequisites: "Craft Magic Arms and Armor, Craft Staff, bless, cure critical wo
 price: "220,000 gp"
 cost: "110,000 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

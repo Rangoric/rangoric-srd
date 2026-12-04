@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, shatter, shout, sound burst"
 price: "36,000 gp"
 cost: "18,000 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

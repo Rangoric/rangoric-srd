@@ -8,7 +8,6 @@ prerequisites: "Craft Magic Arms and Armor, Craft Staff, ray of enfeeblement, sp
 price: "30,000 gp"
 cost: "15,300 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

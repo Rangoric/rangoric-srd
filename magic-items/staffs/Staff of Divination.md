@@ -7,8 +7,8 @@ aliases:
 aura: "Strong divination"
 caster-level: 13
 prerequisites: "Craft Staff, detect secret doors, locate creature, locate object, prying eyes, tongues, true seeing"
-price: "73,500 gp"
-status: base
+price: "78,400 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -24,4 +24,4 @@ Made from a supple length of willow, often with a forked tip, this staff allows 
 - [[rangoric-srd/spells/Prying Eyes|Prying eyes]] (2 charges)
 - [[rangoric-srd/spells/True Seeing|True seeing]] (3 charges)
 
-Strong divination; CL 13th; Craft Staff, detect secret doors, locate creature, locate object, prying eyes, tongues, true seeing; Price 73,500 gp.
+Strong divination; CL 13th; Craft Staff, detect secret doors, locate creature, locate object, prying eyes, tongues, true seeing; Price 78,400 gp.

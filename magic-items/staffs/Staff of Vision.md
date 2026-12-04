@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, arcane eye, arcane sight, prying eyes, see invisibi
 price: "86,666 gp"
 cost: "43,333 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

@@ -7,8 +7,8 @@ aliases:
 aura: "Strong necromancy"
 caster-level: 13
 prerequisites: "Craft Staff, cause fear, circle of death, enervation, ghoul touch, halt undead, waves of fatigue"
-price: "65,000 gp"
-status: base
+price: "69,333 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -24,4 +24,4 @@ This staff is made from ebony or other dark wood and carved with the images of b
 - [[rangoric-srd/spells/Waves of Fatigue|Waves of fatigue]] (2 charges)
 - [[rangoric-srd/spells/Circle of Death|Circle of death]] (3 charges)
 
-Strong necromancy; CL 13th; Craft Staff, cause fear, circle of death, enervation, ghoul touch, halt undead, waves of fatigue; Price 65,000 gp.
+Strong necromancy; CL 13th; Craft Staff, cause fear, circle of death, enervation, ghoul touch, halt undead, waves of fatigue; Price 69,333 gp.

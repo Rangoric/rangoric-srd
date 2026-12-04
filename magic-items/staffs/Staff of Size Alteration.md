@@ -7,8 +7,8 @@ aliases:
 aura: "Faint conjuration"
 caster-level: 8
 prerequisites: "Craft Staff, enlarge person, mass enlarge person, reduce person, mass reduce person, shrink item"
-price: "29,000 gp"
-status: base
+price: "30,933 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -23,4 +23,4 @@ Stout and sturdy, this staff of dark wood allows use of the following spells:
 - Enlarge person, mass (1 charge)
 - Reduce person, mass (1 charge)
 
-Faint conjuration; CL 8th; Craft Staff, enlarge person, mass enlarge person, reduce person, mass reduce person, shrink item; Price 29,000 gp.
+Faint conjuration; CL 8th; Craft Staff, enlarge person, mass enlarge person, reduce person, mass reduce person, shrink item; Price 30,933 gp.

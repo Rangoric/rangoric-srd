@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, daylight, glitterdust, light, searing light"
 price: "23,200 gp"
 cost: "11,600 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

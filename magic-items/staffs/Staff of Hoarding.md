@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, identify, legend lore, locate object, magic aura, s
 price: "55,866 gp"
 cost: "27,933 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

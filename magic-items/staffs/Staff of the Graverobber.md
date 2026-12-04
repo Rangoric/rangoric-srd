@@ -6,7 +6,7 @@ aliases:
   - "Graverobber"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, Craft Staff, detect secret doors, detect undead, disrupt undead, fear, knock"
-price: "49,550 gp"
+price: "52,853 gp"
 weight: "5 lb"
 status: draft
 pi-review: 2026-11-10
@@ -27,4 +27,4 @@ This 5foot staff of black oak, carved with images of falling leaves, skulls, and
 
 - _[[rangoric-srd/spells/Knock|Knock]]_ (1 charge)
 
-CL 12th; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Detect Secret Doors|detect secret doors]]_, _[[rangoric-srd/spells/Detect Undead|detect undead]]_, _[[rangoric-srd/spells/Disrupt Undead|disrupt undead]]_, _[[rangoric-srd/spells/Fear|fear]]_, _[[rangoric-srd/spells/Knock|knock]]_; Price 49,550 gp; Weight 5 lb.
+CL 12th; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Detect Secret Doors|detect secret doors]]_, _[[rangoric-srd/spells/Detect Undead|detect undead]]_, _[[rangoric-srd/spells/Disrupt Undead|disrupt undead]]_, _[[rangoric-srd/spells/Fear|fear]]_, _[[rangoric-srd/spells/Knock|knock]]_; Price 52,853 gp; Weight 5 lb.

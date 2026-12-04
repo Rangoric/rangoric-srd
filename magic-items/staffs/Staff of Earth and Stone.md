@@ -7,8 +7,8 @@ aliases:
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Staff, move earth, passwall"
-price: "80,500 gp"
-status: base
+price: "85,867 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -20,4 +20,4 @@ This staff is topped with a fist-sized emerald that gleams with smoldering power
 - [[rangoric-srd/spells/Passwall|Passwall]] (1 charge)
 - [[rangoric-srd/spells/Move Earth|Move earth]] (1 charge)
 
-Moderate transmutation; CL 11th; Craft Staff, move earth, passwall; Price 80,500 gp.
+Moderate transmutation; CL 11th; Craft Staff, move earth, passwall; Price 85,867 gp.

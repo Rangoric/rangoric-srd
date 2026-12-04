@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, baleful polymorph, bestow curse, blindness/deafness
 price: "56,700 gp"
 cost: "28,350 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

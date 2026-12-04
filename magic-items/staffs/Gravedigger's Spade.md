@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, expeditious excavation, create pit, spiked pit"
 price: "12,150 gp"
 cost: "6,100 gp"
 weight: "4 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

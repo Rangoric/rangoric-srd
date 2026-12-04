@@ -938,27 +938,27 @@ A staff is a long shaft of wood that stores several spells. Unlike wands, which 
 
 | Medium | Major  | Staff                                                                           | Market Price |
 | ------ | ------ | ------------------------------------------------------------------------------- | ------------ |
-| 01–15  | 01–03  | [[rangoric-srd/magic-items/staffs/Staff of Charming\|Charming]]                 | 16,500 gp    |
-| 16–30  | 04–09  | [[rangoric-srd/magic-items/staffs/Staff of Fire\|Fire]]                         | 17,750 gp    |
-| 31–40  | 10–11  | [[rangoric-srd/magic-items/staffs/Staff of Swarming Insects\|Swarming insects]] | 24,750 gp    |
-| 41–60  | 12–17  | [[rangoric-srd/magic-items/staffs/Staff of Healing\|Healing]]                   | 27,750 gp    |
-| 61–75  | 18–19  | [[rangoric-srd/magic-items/staffs/Staff of Size Alteration\|Size alteration]]   | 29,000 gp    |
-| 76–90  | 20–24  | [[rangoric-srd/magic-items/staffs/Staff of Illumination\|Illumination]]         | 48,250 gp    |
-| 91–95  | 25–31  | [[rangoric-srd/magic-items/staffs/Staff of Frost\|Frost]]                       | 56,250 gp    |
-| 96–100 | 32–38  | [[rangoric-srd/magic-items/staffs/Staff of Defense\|Defense]]                   | 58,250 gp    |
-| —      | 39–43  | [[rangoric-srd/magic-items/staffs/Staff of Abjuration\|Abjuration]]             | 65,000 gp    |
-| —      | 44–48  | [[rangoric-srd/magic-items/staffs/Staff of Conjuration\|Conjuration]]           | 65,000 gp    |
-| —      | 49–53  | [[rangoric-srd/magic-items/staffs/Staff of Enchantment\|Enchantment]]           | 65,000 gp    |
-| —      | 54–58  | [[rangoric-srd/magic-items/staffs/Staff of Evocation\|Evocation]]               | 65,000 gp    |
-| —      | 59–63  | [[rangoric-srd/magic-items/staffs/Staff of Illusion\|Illusion]]                 | 65,000 gp    |
-| —      | 64–68  | [[rangoric-srd/magic-items/staffs/Staff of Necromancy\|Necromancy]]             | 65,000 gp    |
-| —      | 69–73  | [[rangoric-srd/magic-items/staffs/Staff of Transmutation\|Transmutation]]       | 65,000 gp    |
-| —      | 74–77  | [[rangoric-srd/magic-items/staffs/Staff of Divination\|Divination]]             | 73,500 gp    |
-| —      | 78–82  | [[rangoric-srd/magic-items/staffs/Staff of Earth and Stone\|Earth and stone]]   | 80,500 gp    |
-| —      | 83–87  | [[rangoric-srd/magic-items/staffs/Staff of Woodlands\|Woodlands]]               | 101,250 gp   |
-| —      | 88–92  | [[rangoric-srd/magic-items/staffs/Staff of Life\|Life]]                         | 155,750 gp   |
-| —      | 93–97  | [[rangoric-srd/magic-items/staffs/Staff of Passage\|Passage]]                   | 170,500 gp   |
-| —      | 98–100 | [[rangoric-srd/magic-items/staffs/Staff of Power\|Power]]                       | 211,000 gp   |
+| 01–15  | 01–03  | [[rangoric-srd/magic-items/staffs/Staff of Charming\|Charming]]                 | 17,600 gp    |
+| 16–30  | 04–09  | [[rangoric-srd/magic-items/staffs/Staff of Fire\|Fire]]                         | 21,000 gp    |
+| 31–40  | 10–11  | [[rangoric-srd/magic-items/staffs/Staff of Swarming Insects\|Swarming insects]] | 33,750 gp    |
+| 41–60  | 12–17  | [[rangoric-srd/magic-items/staffs/Staff of Healing\|Healing]]                   | 29,600 gp    |
+| 61–75  | 18–19  | [[rangoric-srd/magic-items/staffs/Staff of Size Alteration\|Size alteration]]   | 30,933 gp    |
+| 76–90  | 20–24  | [[rangoric-srd/magic-items/staffs/Staff of Illumination\|Illumination]]         | 90,000 gp    |
+| 91–95  | 25–31  | [[rangoric-srd/magic-items/staffs/Staff of Frost\|Frost]]                       | 60,000 gp    |
+| 96–100 | 32–38  | [[rangoric-srd/magic-items/staffs/Staff of Defense\|Defense]]                   | 90,000 gp    |
+| —      | 39–43  | [[rangoric-srd/magic-items/staffs/Staff of Abjuration\|Abjuration]]             | 69,333 gp    |
+| —      | 44–48  | [[rangoric-srd/magic-items/staffs/Staff of Conjuration\|Conjuration]]           | 69,333 gp    |
+| —      | 49–53  | [[rangoric-srd/magic-items/staffs/Staff of Enchantment\|Enchantment]]           | 69,333 gp    |
+| —      | 54–58  | [[rangoric-srd/magic-items/staffs/Staff of Evocation\|Evocation]]               | 69,333 gp    |
+| —      | 59–63  | [[rangoric-srd/magic-items/staffs/Staff of Illusion\|Illusion]]                 | 69,333 gp    |
+| —      | 64–68  | [[rangoric-srd/magic-items/staffs/Staff of Necromancy\|Necromancy]]             | 69,333 gp    |
+| —      | 69–73  | [[rangoric-srd/magic-items/staffs/Staff of Transmutation\|Transmutation]]       | 69,333 gp    |
+| —      | 74–77  | [[rangoric-srd/magic-items/staffs/Staff of Divination\|Divination]]             | 78,400 gp    |
+| —      | 78–82  | [[rangoric-srd/magic-items/staffs/Staff of Earth and Stone\|Earth and stone]]   | 85,867 gp    |
+| —      | 83–87  | [[rangoric-srd/magic-items/staffs/Staff of Woodlands\|Woodlands]]               | 108,000 gp   |
+| —      | 88–92  | [[rangoric-srd/magic-items/staffs/Staff of Life\|Life]]                         | 166,133 gp   |
+| —      | 93–97  | [[rangoric-srd/magic-items/staffs/Staff of Passage\|Passage]]                   | 181,867 gp   |
+| —      | 98–100 | [[rangoric-srd/magic-items/staffs/Staff of Power\|Power]]                       | 225,067 gp   |
 
 ###### Staff Descriptions
 

@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, cloudkill, stinking cloud"
 price: "34,200 gp"
 cost: "17,100 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

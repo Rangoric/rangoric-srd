@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, ghost sound, mage hand, prestidigitation, silent im
 price: "8,800 gp"
 cost: "4,400 gp"
 weight: "3 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

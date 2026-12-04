@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, fireball, produce flame, scorching ray"
 price: "13,100 gp"
 cost: "6,700 gp"
 weight: "3 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

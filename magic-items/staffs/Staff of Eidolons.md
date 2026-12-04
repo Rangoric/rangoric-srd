@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, lesser evolution surge, lesser rejuvenate eidolon, 
 price: "14,400 gp"
 cost: "7,200 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

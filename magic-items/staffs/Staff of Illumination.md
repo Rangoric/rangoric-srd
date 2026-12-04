@@ -7,8 +7,8 @@ aliases:
 aura: "Strong evocation"
 caster-level: 15
 prerequisites: "Craft Staff, dancing lights, daylight, flare, sunburst"
-price: "48,250 gp"
-status: base
+price: "90,000 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -22,4 +22,4 @@ This staff is usually sheathed in silver and decorated with sunbursts. It allows
 - [[rangoric-srd/spells/Daylight|Daylight]] (2 charges)
 - [[rangoric-srd/spells/Sunburst|Sunburst]] (3 charges)
 
-Strong evocation; CL 15th; Craft Staff, dancing lights, daylight, flare, sunburst; Price 48,250 gp.
+Strong evocation; CL 15th; Craft Staff, dancing lights, daylight, flare, sunburst; Price 90,000 gp.

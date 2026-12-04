@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, bear's endurance, bull's strength, cat's grace, gre
 price: "41,600 gp"
 cost: "20,800 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

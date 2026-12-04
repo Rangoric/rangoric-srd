@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, control weather, fog cloud, gust of wind, ice storm
 price: "84,066 gp"
 cost: "42,033 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

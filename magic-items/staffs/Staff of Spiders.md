@@ -8,7 +8,6 @@ prerequisites: "Craft Magic Arms and Armor, Craft Staff, spider climb, summon mo
 price: "30,200 gp"
 cost: "15,400 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-28
 tags: [rangoric, rangoric/magic-item]

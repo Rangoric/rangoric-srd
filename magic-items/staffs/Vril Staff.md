@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, cure light wounds, cure moderate wounds, mage hand,
 price: "200,000 gp"
 cost: "100,000 gp"
 weight: "5 lb."
-recharge: true
 status: draft
 pi-review: 2026-11-17
 tags: [rangoric, rangoric/magic-item]
@@ -28,6 +27,6 @@ A spellcaster wielding a vril staff can, as a standard action, spend 1 charge an
 
 In a [[rangoric-srd/classes/Kineticist|kineticist]]'s hands, the staff works differently. By spending 1 charge as part of her [[rangoric-srd/classes/Kineticist#^kineticist-kinetic-blast|kinetic blast]], she can use a new simple energy blast, the vril blast, which deals untyped damage. A vril blast works only with form and substance [[rangoric-srd/classes/Kineticist#^kineticist-infusion|infusions]] that say they work with any blast. If she spends 3 charges instead, her vril blast is stronger and ignores spell resistance. A kineticist can use a vril staff without an [[rangoric-srd/skills/Emulation|Emulation]] check.
 
-A spellcaster can recharge a vril staff as normal (see [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#^recharging-staffs|recharging staffs]]). A kineticist can restore 1 charge to it by accepting 3 points of [[rangoric-srd/classes/Kineticist#^kineticist-burn|burn]].
+A spellcaster can recharge a vril staff as normal (see [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#^recharging-a-staff|recharging staffs]]). A kineticist can restore 1 charge to it by accepting 3 points of [[rangoric-srd/classes/Kineticist#^kineticist-burn|burn]].
 
 Strong transmutation; CL 15th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Cure Light Wounds|cure light wounds]]_, _[[rangoric-srd/spells/Cure Moderate Wounds|cure moderate wounds]]_, _[[rangoric-srd/spells/Mage Hand|mage hand]]_, _[[rangoric-srd/spells/Repulsion|repulsion]]_, _[[rangoric-srd/spells/Telekinesis|telekinesis]]_; Price 200,000 gp; Cost 100,000 gp; Weight 5 lb.

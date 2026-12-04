@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, darkness, enervation, planar binding, ray of enfeeb
 price: "69,300 gp"
 cost: "34,650 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

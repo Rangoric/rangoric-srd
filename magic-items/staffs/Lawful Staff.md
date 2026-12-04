@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, align weapon, detect chaos, magic circle against ch
 price: "29,600 gp"
 cost: "14,800 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

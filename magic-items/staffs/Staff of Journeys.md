@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, detect snares and pits, endure elements, freedom of
 price: "27,200 gp"
 cost: "13,600 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]
