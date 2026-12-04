@@ -15,7 +15,7 @@ tags: [rangoric, rangoric/magic-item]
 
 # Crystal Ball
 
-This is the most common form of scrying device, a crystal sphere about 6 inches in diameter. A character can use the device to see over virtually any distance or into other planes of existence, as with the spell scrying (+6 vs Will).
+This is the most common form of scrying device, a crystal sphere about 6 inches in diameter. So well-known are these items that many so-called oracles or fortune-tellers use similar appearing (but completely non-magical) replicas of these items to ply their trades. A character can use the device to see over virtually any distance or into other planes of existence, as with the spell scrying (+6 vs Will).
 
 Certain crystal balls have additional powers that can be used through the crystal ball on the target viewed.
 

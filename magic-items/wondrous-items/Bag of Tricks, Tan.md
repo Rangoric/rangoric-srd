@@ -6,7 +6,7 @@ slot: "none"
 aura: "Moderate conjuration"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, summon nature’s ally V"
-price: "6,300 gp"
+price: "16,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
@@ -20,7 +20,7 @@ The heavy warhorse appears with harness and tack and accepts the character who d
 
 Animals produced are always random, and only one may exist at a time. Up to ten animals can be drawn from the bag each week.
 
-Moderate conjuration; CL 9th; Craft Wondrous Item, summon nature’s ally V; Price 6,300 gp.
+Moderate conjuration; CL 9th; Craft Wondrous Item, summon nature’s ally V; Price 16,000 gp.
 
 | d%     | Animal         |
 | ------ | -------------- |

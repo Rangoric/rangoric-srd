@@ -15,6 +15,6 @@ tags: [rangoric, rangoric/magic-item]
 
 # Boots of Levitation
 
-On command, these leather boots allow the wearer to levitate as if she had cast levitate on herself.
+These soft leather boots are incredibly light and comfortable, with thin soles reinforced by strips of tough hide that provide an unexpected amount of support and protection to the foot. On command, these leather boots allow the wearer to levitate as if she had cast levitate on herself.
 
-Faint transmutation; CL 3rd; Craft Wondrous Item, levitate; Price 7,500 gp;Weight 1 lb.
+Faint transmutation; CL 3rd; Craft Wondrous Item, levitate; Price 7,500 gp; Weight 1 lb.

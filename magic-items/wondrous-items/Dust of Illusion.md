@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Faint illusion"
+aura: "Moderate illusion"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, disguise self"
 price: "1,200 gp"
@@ -16,4 +16,4 @@ tags: [rangoric, rangoric/magic-item]
 
 This unremarkable powder resembles chalk dust or powdered graphite. Stare at it, however, and the dust changes color and form. Put dust of illusion on a creature, and that creature is affected as if by a disguise self glamer, with the individual who sprinkles the dust envisioning the illusion desired. The dust attacks an unwilling target’s Reflex at +1, and a miss avoids it. The glamer lasts for 2 hours.
 
-Faint illusion; CL 6th; Craft Wondrous Item, disguise self; Price 1,200 gp.
+Moderate illusion; CL 6th; Craft Wondrous Item, disguise self; Price 1,200 gp.

@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Faint illusion"
+aura: "Moderate illusion"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, major image"
 price: "8,100 gp"
@@ -60,4 +60,4 @@ This set of parchment cards is usually found in an ivory, leather, or wooden box
 
 A randomly generated deck is usually complete (11–100 on d%), but may be discovered (01–10) with 1d20 of its cards missing. If cards are missing, reduce the price by a corresponding amount.
 
-Faint illusion; CL 6th; Craft Wondrous Item, major image; Price 8,100 gp;Weight 1/2 lb.
+Moderate illusion; CL 6th; Craft Wondrous Item, major image; Price 8,100 gp; Weight 1/2 lb.

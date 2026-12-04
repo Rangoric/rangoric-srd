@@ -5,7 +5,7 @@ item-type: "Wondrous Item"
 slot: "shoulders"
 aura: "Faint illusion"
 caster-level: 3
-prerequisites: "Craft Wondrous Item, displacement"
+prerequisites: "Craft Wondrous Item, blur"
 price: "24,000 gp"
 weight: "1 lb"
 status: draft
@@ -17,4 +17,4 @@ tags: [rangoric, rangoric/magic-item]
 
 This item appears to be a normal cloak, but when worn by a character its magical properties distort and warp light waves. This displacement works similar to the displacement spell except that it only grants a 20% miss chance on attacks against the wearer. It functions continually.
 
-Faint illusion; CL 3rd; Craft Wondrous Item, displacement; Price 24,000 gp;Weight 1 lb.
+Faint illusion; CL 3rd; Craft Wondrous Item, blur; Price 24,000 gp; Weight 1 lb.

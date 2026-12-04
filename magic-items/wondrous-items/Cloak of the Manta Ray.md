@@ -5,7 +5,7 @@ item-type: "Wondrous Item"
 slot: "shoulders"
 aura: "Moderate transmutation"
 caster-level: 9
-prerequisites: "Craft Wondrous Item, polymorph, water breathing"
+prerequisites: "Craft Wondrous Item, beast shape II, water breathing"
 price: "7,200 gp"
 weight: "1 lb"
 status: draft
@@ -19,4 +19,4 @@ This cloak appears to be made of leather until the wearer enters salt water. At 
 
 Although the cloak does not enable the wearer to bite opponents as a manta ray does, it does have a tail spine that can be used to strike at opponents behind the wearer, dealing 1d6 points of damage. This attack can be used in addition to any other attack the character has, using his highest melee attack bonus. The wearer can release his arms from the cloak without sacrificing underwater movement if so desired.
 
-Moderate transmutation; CL 9th; Craft Wondrous Item, polymorph, water breathing; Price 7,200 gp;Weight 1 lb.
+Moderate transmutation; CL 9th; Craft Wondrous Item, beast shape II, water breathing; Price 7,200 gp; Weight 1 lb.
