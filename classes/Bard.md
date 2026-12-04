@@ -107,14 +107,14 @@ A bard can also learn and call stars and constellations, but never higher than h
 
 **Bardic Knowledge (Ex)**: A bard adds half his class level (minimum 1) on all [[rangoric-srd/skills/Knowledge|Knowledge skill]] checks and may make all Knowledge skill checks untrained. ^bardic-knowledge
 
-In addition, a bard may make a special bardic knowledge check with a bonus equal to his bard level + his Intelligence modifier to see whether he knows some relevant information about local notable people, legendary items, or noteworthy places.
+In addition, a bard may make a special bardic knowledge check with a bonus equal to his bard level + his Intelligence modifier to see whether he knows some relevant information about local notable people, legendary items, or noteworthy places. Any [[rangoric-srd/skills/Knowledge|Knowledge skill]] that fits the question can be used in its place, against the same DC.
 
 A successful bardic knowledge check will not reveal the powers of a magic item but may give a hint as to its general function. A bard may not take 10 or take 20 on this check; this sort of knowledge is essentially random.
 
 | DC  | Type of Knowledge                                                                                                                                                       |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 10  | Common, known by at least a substantial minority drinking; common legends of the local population.                                                                      |
-| 20  | Uncommon but available, known by only a few people legends.                                                                                                             |
+| 10  | Common, known by at least a substantial minority of the local population.                                                                                               |
+| 20  | Uncommon but available, known by only a few people in the area.                                                                                                         |
 | 25  | Obscure, known by few, hard to come by.                                                                                                                                 |
 | 30  | Extremely obscure, known by very few, possibly forgotten by most who once knew it, possibly known only by those who don’t understand the significance of the knowledge. |
 

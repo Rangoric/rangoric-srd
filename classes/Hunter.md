@@ -151,11 +151,7 @@ The animals a hunter can emulate are below; each has its own note in [[rangoric-
 
 **Nature Training (Ex)**: A hunter counts her total hunter level as both [[rangoric-srd/classes/Druid|druid]] levels and [[rangoric-srd/classes/Ranger|ranger]] levels for the purpose of qualifying for feats, traits, and options that modify or improve an animal companion. ^hunter-nature-training
 
-**Wild Empathy (Ex)**: A hunter can improve the initial attitude of an animal. This ability functions as a [[rangoric-srd/skills/Persuasion|Persuasion]] check to improve the attitude of a person. The hunter rolls 1d20 and adds her hunter level and her Charisma modifier to determine the wild empathy check result. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. ^hunter-wild-empathy
-
-To use wild empathy, the hunter and the animal must be within 30 feet of one another under normal conditions. Generally, influencing an animal in this way takes 1 minute but, as with influencing people, it might take more or less time.
-
-The hunter can also use this ability to influence a magical beast with an Intelligence score of 1 or 2, but she takes a –4 penalty on the check.
+**Wild Empathy (Ex)**: A hunter can improve the attitude of an animal, as the druid’s [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] ability, adding her hunter level and her Charisma modifier to the check. ^hunter-wild-empathy
 
 **Precise Companion (Ex)**: At 2nd level, a hunter chooses either [[rangoric-srd/feats/Precise Shot|Precise Shot]] or [[rangoric-srd/feats/Outflank|Outflank]] as a bonus feat. She does not need to meet the prerequisites for this feat. If she chooses Outflank, she automatically grants this feat to her [[rangoric-srd/classes/Hunter#^hunter-animal-companion|animal companion]] as well. ^hunter-precise-companion
 
