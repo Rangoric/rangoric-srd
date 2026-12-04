@@ -22,4 +22,4 @@ _A [[rangoric-srd/classes/Witch#^witch-patron|witch’s patron]]. At each level 
 | 12th        | [[rangoric-srd/spells/Form of the Dragon I\|Form of the Dragon I]]     | You become a Medium dragon.                                                         |
 | 14th        | [[rangoric-srd/spells/Form of the Dragon II\|Form of the Dragon II]]   | You become a Medium or Large dragon.                                                |
 | 16th        | [[rangoric-srd/spells/Form of the Dragon III\|Form of the Dragon III]] | You become a Medium, Large or Huge dragon.                                          |
-| 18th        | [[rangoric-srd/spells/Shapechange\|Shapechange]]                       | Transforms you into any creature, and change forms once per round.                  |
+| 18th        | [[rangoric-srd/spells/Shapechange\|Shapechange]]                       | Transforms you into certain creatures, and lets you change forms once per round.    |

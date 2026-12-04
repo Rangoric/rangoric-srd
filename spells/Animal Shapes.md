@@ -2,6 +2,7 @@
 srd-type: "spell"
 section: "Spells"
 school: "Transmutation"
+subschool: "Polymorph"
 level:
   - "Animal 7"
   - "Drd 8"
@@ -23,7 +24,7 @@ tags: [rangoric, rangoric/spell]
 
 # Animal Shapes
 
-_Transmutation_
+_Transmutation (Polymorph)_
 
 - **Level**: Animal 7, Drd 8, Sha 8
 - **Components**: V, S, DF
@@ -34,4 +35,4 @@ _Transmutation_
 - **Defense**: None; see text
 - **Spell Resistance**: Yes (harmless)
 
-You transform up to one willing creature per caster level into an animal of your choice; the spell has no effect on unwilling creatures. Use the [[rangoric-srd/monsters/abilities/Alternate Form|alternate form]] special ability to determine each target’s new abilities. All creatures must take the same kind of animal form. Recipients remain in the animal form until the spell expires or until you dismiss it for all recipients. In addition, an individual subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone. The maximum HD of an assumed form is equal to the subject’s HD or your caster level, whichever is lower, to a maximum of 20 HD at 20th level.
+As _[[rangoric-srd/spells/Beast Shape III|beast shape III]]_, except you change the form of up to one willing creature per caster level into an animal of your choice; the spell has no effect on unwilling creatures. All creatures must take the same kind of animal form. Recipients remain in the animal form until the spell expires or until you dismiss it for all recipients. In addition, an individual subject may choose to resume its normal form as a full-round action; doing so ends the spell for that subject alone.

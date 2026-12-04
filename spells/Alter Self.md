@@ -2,6 +2,7 @@
 srd-type: "spell"
 section: "Spells"
 school: "Transmutation"
+subschool: "Polymorph"
 level:
   - "Alc 2"
   - "Brd 2"
@@ -17,10 +18,11 @@ level:
 components:
   - "V"
   - "S"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
-duration: "10 min./level (D)"
+duration: "1 min./level (D)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/spell]
@@ -28,29 +30,17 @@ tags: [rangoric, rangoric/spell]
 
 # Alter Self
 
-_Transmutation_
+_Transmutation (Polymorph)_
 
 - **Level**: Alc 2, Brd 2, Mag 2, Med 2, Mes 2, Psy 2, Sha 2, Skd 2, Sor/Wiz 2, Sum 2, Wit 2
-- **Components**: V, S
+- **Components**: V, S, M (a piece of the creature whose form you plan to assume)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You
-- **Duration**: 10 min./level (D)
+- **Duration**: 1 min./level (D)
 
-You assume the form of a creature of the same type as your normal form. The new form must be within one size category of your normal size. The maximum HD of an assumed form is equal to your caster level, to a maximum of 5 HD at 5th level. You can change into a member of your own kind or even into yourself.
+When you cast this spell, you can assume the form of any Small or Medium creature of the humanoid type. If the form you assume has any of the following abilities, you gain the listed ability: darkvision 60 feet, low-light vision, scent, and swim 30 feet.
 
-You retain your own ability scores. Your class and level, hit points, alignment, base attack bonus, and base save bonuses all remain the same. You retain all supernatural and spell-like special attacks and qualities of your normal form, except for those requiring a body part that the new form does not have (such as a mouth for a breath weapon or eyes for a gaze attack).
+_Small creature_: If the form you take is that of a Small humanoid, you gain a +2 size bonus to your Dexterity.
 
-You keep all extraordinary special attacks and qualities derived from class levels, but you lose any from your normal form that are not derived from class levels.
-
-If the new form is capable of speech, you can communicate normally. You retain any spellcasting ability you had in your original form, but the new form must be able to speak intelligibly (that is, speak a language) to use verbal components and must have limbs capable of fine manipulation to use somatic or material components.
-
-You acquire the physical qualities of the new form while retaining your own mind. Physical qualities include natural size, mundane movement capabilities (such as burrowing, climbing, walking, swimming, and flight with wings, to a maximum speed of 120 feet for flying or 60 feet for nonflying movement), natural armor bonus, natural weapons (such as claws, bite, and so on), racial skill bonuses, racial bonus feats, and any gross physical qualities (presence or absence of wings, number of extremities, and so forth). A body with extra limbs does not allow you to make more attacks (or more advantageous two-weapon attacks) than normal.
-
-You do not gain any extraordinary special attacks or special qualities not noted above under physical qualities, such as darkvision, low-light vision, blindsense, blindsight, fast healing, regeneration, scent, and so forth.
-
-You do not gain any supernatural special attacks, special qualities, or spell-like abilities of the new form. Your creature type and subtype (if any) remain the same regardless of your new form. You cannot take the form of any creature with a template, even if that template doesn’t change the creature type or subtype.
-
-You can freely designate the new form’s minor physical qualities (such as hair color, hair texture, and skin color) within the normal ranges for a creature of that kind. The new form’s significant physical qualities (such as height, weight, and gender) are also under your control, but they must fall within the norms for the new form’s kind. You are effectively disguised as an average member of the new form’s race. If you use this spell to create a disguise, you get a +10 bonus on your [[rangoric-srd/skills/Imitation|Imitation]] check.
-
-When the change occurs, your equipment, if any, either remains worn or held by the new form (if it is capable of wearing or holding the item), or melds into the new form and becomes nonfunctional. When you revert to your true form, any objects previously melded into the new form reappear in the same location on your body they previously occupied and are once again functional. Any new items you wore in the assumed form and can’t wear in your normal form fall off and land at your feet; any that you could wear in either form or carry in a body part common to both forms at the time of reversion are still held in the same way. Any part of the body or piece of equipment that is separated from the whole reverts to its true form.
+_Medium creature_: If the form you take is that of a Medium humanoid, you gain a +2 size bonus to your Strength.

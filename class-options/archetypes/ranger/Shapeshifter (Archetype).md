@@ -37,7 +37,7 @@ The shapeshifter must choose one of the following forms. Once this choice is mad
 
 **Form of the Otter**: The ranger's hands and feet grow webs, and his body grows an oily fur that is water resistant. While in this form, the ranger gains a swim speed of 30 feet and a +8 bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to swim.
 
-At 8th level and again every five levels thereafter, the ranger may select an additional form for his shifter's blessing and may use this ability one additional time per day. This is not a [[rangoric-srd/rules/Special Abilities and Conditions#Polymorph|polymorph]] ability; a ranger with shifter's blessing in one of his shifted forms can be affected by a polymorph ability and retain his bonus and traits gained by the class feature. This ability replaces [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]].
+At 8th level and again every five levels thereafter, the ranger may select an additional form for his shifter's blessing and may use this ability one additional time per day. This is not a [[rangoric-srd/spells/Schools of Magic#^polymorph|polymorph]] ability; a ranger with shifter's blessing in one of his shifted forms can be affected by a polymorph ability and retain his bonus and traits gained by the class feature. This ability replaces [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]].
 
 **Dual Form Shifter (Ex)**: At 12th level, when the shapeshifter takes on a shifter's blessing form, he can take on a hybrid of two of his forms. He gains the bonuses for both forms. This ability replaces [[rangoric-srd/classes/Ranger#^ranger-camouflage|camouflage]].
 

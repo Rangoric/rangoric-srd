@@ -231,7 +231,7 @@ Use this ability a total number of times per day equal to 3 + Charisma modifier.
 | 6 [[rangoric-srd/spells/Eyebite\|Eyebite]]                        | Target becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked\|panicked]], [[rangoric-srd/rules/Special Abilities and Conditions#^sickened\|sickened]], and comatose. |
 | 7 [[rangoric-srd/spells/Creeping Doom\|Creeping Doom*]]           | Swarms of centipedes attack at your command.                                                                                                                                           |
 | 8 [[rangoric-srd/spells/Animal Shapes\|Animal Shapes†]]           | One ally/level polymorphs into chosen animal.                                                                                                                                          |
-| 9 [[rangoric-srd/spells/Shapechange\|Shapechange]]                | Transforms you into any creature, and change forms once per round.                                                                                                                     |
+| 9 [[rangoric-srd/spells/Shapechange\|Shapechange]]                | Transforms you into certain creatures, and lets you change forms once per round.                                                                                                       |
 
 †Affects ophidian or reptilian creatures only.
 
