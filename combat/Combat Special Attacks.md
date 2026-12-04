@@ -52,7 +52,9 @@ If you don’t have line of sight to the opponent at the start of your turn, you
 
 You can’t take a 5-foot step in the same round as a charge.
 
-If you are able to take only a standard action or a move action on your turn, you can still charge, but you are only allowed to move up to your speed (instead of up to double your speed). You can’t use this option unless you are restricted to taking only a standard action or move action on your turn.
+If you move a distance equal to your speed or less, you can also draw a weapon during a charge attack if your base attack bonus is at least +1.
+
+If you are able to take only a standard action on your turn, you can still charge, but you are only allowed to move up to your speed (instead of up to double your speed) and you cannot draw a weapon unless you possess the [[rangoric-srd/feats/Quick Draw|Quick Draw]] feat. You can’t use this option unless you are restricted to taking only a standard action on your turn.
 
 **Attacking on a Charge**: After moving, you may make a single melee attack. You get a +2 bonus on the attack roll. and take a –2 penalty to your AC until the start of your next turn.
 
@@ -84,7 +86,7 @@ A grapple is a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]]; see [[r
 
 ##### Mounted Combat
 
-**Horses in Combat**: Warhorses and warponies can serve readily as combat steeds. Light horses, ponies, and heavy horses, however, are frightened by combat. If you don’t dismount, you must make a DC 20 Animal Handling check each round as a move action to control such a horse. If you succeed, you can perform a standard action after the move action. If you fail, the move action becomes a full round action and you can’t do anything else until your next turn.
+**Horses in Combat**: Warhorses and warponies can serve readily as combat steeds. Mounts that do not possess combat training, however, are frightened by combat. If you don’t dismount, you must make a DC 20 Animal Handling check each round as a move action to control such a mount. If you succeed, you can perform a standard action after the move action. If you fail, the move action becomes a full round action and you can’t do anything else until your next turn.
 
 Your mount acts on your initiative count as you direct it. You move at its speed, but the mount uses its action to move.
 
@@ -114,13 +116,13 @@ A sunder is a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]]; see [[ra
 
 ##### Throw Splash Weapon
 
-A splash weapon is a ranged weapon that breaks on impact, splashing or scattering its contents over its target and nearby creatures or objects. To attack with a splash weapon, make a ranged touch attack against the target. Thrown weapons require no weapon proficiency, so you don’t take the –4 nonproficiency penalty. A hit deals direct hit damage to the target, and splash damage to all creatures within 5 feet of the target.
+A splash weapon is a ranged weapon that breaks on impact, splashing or scattering its contents over its target and nearby creatures or objects. To attack with a splash weapon, make a ranged touch attack against the target. Thrown weapons require no weapon proficiency, so you don’t take the –4 nonproficiency penalty. A hit deals direct hit damage to the target, and splash damage to all creatures within 5 feet of the target. If the target is Large or larger, you choose one of its squares and the splash damage affects creatures within 5 feet of that square. Only the target (or a creature in the targeted square) can take precision-based damage (such as sneak attack) from a splash weapon; if you don’t target a creature, or no one is in the targeted square, the splash weapon deals no precision-based damage.
 
 You can instead target a specific grid intersection. Treat this as a ranged attack against AC 5. However, if you target a grid intersection, creatures in all adjacent squares are dealt the splash damage, and the direct hit damage is not dealt to any creature. (You can’t target a grid intersection occupied by a creature, such as a Large or larger creature; in this case, you’re aiming at the creature.)
 
-If you miss the target (whether aiming at a creature or a grid intersection), roll 1d8. This determines the misdirection of the throw, with 1 being straight back at you and 2 through 8 counting clockwise around the grid intersection or target creature. Then, count a number of squares in the indicated direction equal to the range increment of the throw.
+If you miss the target (whether aiming at a creature or a grid intersection), roll 1d8. This determines the misdirection of the throw, with 1 falling short (off-target in a straight line toward the thrower) and 2 through 8 counting clockwise around the grid intersection or target creature. Then, count a number of squares in the indicated direction equal to the range increment of the throw.
 
-After you determine where the weapon landed, it deals splash damage to all creatures in adjacent squares.
+After you determine where the weapon landed, it deals splash damage to all creatures in that square and in all adjacent squares.
 
 ##### Trip
 
