@@ -5,10 +5,9 @@ item-type: "Staff"
 aura: "Moderate evocation"
 caster-level: 11
 prerequisites: "Craft Staff, chain lightning, lightning bolt, shocking grasp"
-price: "31,900 gp"
-cost: "15,950 gp"
+price: "49,500 gp"
+cost: "24,750 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]
@@ -22,4 +21,4 @@ This staff is made of shining silver, with a tip shaped like a lightning bolt. T
 - _[[rangoric-srd/spells/Lightning Bolt|Lightning bolt]]_ (2 charges)
 - _[[rangoric-srd/spells/Chain Lightning|Chain lightning]]_ (3 charges)
 
-Moderate evocation; CL 11th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Chain Lightning|chain lightning]]_, _[[rangoric-srd/spells/Lightning Bolt|lightning bolt]]_, _[[rangoric-srd/spells/Shocking Grasp|shocking grasp]]_; Price 31,900 gp; Cost 15,950 gp; Weight 5 lbs.
+Moderate evocation; CL 11th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Chain Lightning|chain lightning]]_, _[[rangoric-srd/spells/Lightning Bolt|lightning bolt]]_, _[[rangoric-srd/spells/Shocking Grasp|shocking grasp]]_; Price 49,500 gp; Cost 24,750 gp; Weight 5 lbs.

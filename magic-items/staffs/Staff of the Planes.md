@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, planar adaptation, planar binding, plane shift"
 price: "63,960 gp"
 cost: "31,980 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

@@ -7,7 +7,7 @@ aliases:
   - "The Hierophants"
 caster-level: 27
 prerequisites: "Craft Staff, Craft Epic Staff, Enlarge Spell, Extend Spell, Intensify Spell, creeping doom, command plants, elemental swarm, shambler"
-price: "501,187 gp"
+price: "534,599 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item, epic]
@@ -22,4 +22,4 @@ This staff allows use of the following spells.
 - Elemental swarm (intensified, 2 charges, DC 34)
 - Shambler (intensified, 2 charges, DC 34)
 
-Caster Level: 27th; Prerequisites: Craft Staff, Craft Epic Staff, Enlarge Spell, Extend Spell, Intensify Spell, creeping doom, command plants, elemental swarm, shambler; Market Price: 501,187 gp.
+Caster Level: 27th; Prerequisites: Craft Staff, Craft Epic Staff, Enlarge Spell, Extend Spell, Intensify Spell, creeping doom, command plants, elemental swarm, shambler; Market Price: 534,599 gp.

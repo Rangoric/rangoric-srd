@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, know direction, pass without trace, summon nature's
 price: "9,600 gp"
 cost: "4,800 gp"
 weight: "4 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

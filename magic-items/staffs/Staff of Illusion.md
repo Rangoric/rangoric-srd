@@ -7,8 +7,8 @@ aliases:
 aura: "Strong illusion"
 caster-level: 13
 prerequisites: "Craft Staff, disguise self, major image, mirror image, persistent image, project image, rainbow pattern"
-price: "65,000 gp"
-status: base
+price: "69,333 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -24,4 +24,4 @@ This staff is made from ebony or other dark wood and carved into an intricately 
 - [[rangoric-srd/spells/Persistent Image|Persistent image]] (2 charges)
 - [[rangoric-srd/spells/Mislead|Mislead]] (3 charges)
 
-Strong illusion; CL 13th; Craft Staff, disguise self, major image, mirror image, persistent image, project image, rainbow pattern; Price 65,000 gp.
+Strong illusion; CL 13th; Craft Staff, disguise self, major image, mirror image, persistent image, project image, rainbow pattern; Price 69,333 gp.

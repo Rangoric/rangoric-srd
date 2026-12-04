@@ -2,9 +2,9 @@
 srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Staff"
-caster-level: 7
+caster-level: 8
 prerequisites: "Craft Staff, animate rope, baleful polymorph, rope trick, web"
-price: "8,500 gp"
+price: "10,362 gp"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-10
@@ -27,4 +27,4 @@ When used to cast _[[rangoric-srd/spells/Animate Rope|animate rope]]_ or _[[rang
 
 It can also, on command, change form into a +1 whip. When the staff is in whip form or extended to perform a _[[rangoric-srd/spells/Rope Trick|rope trick]]_ or _[[rangoric-srd/spells/Animate Rope|animate rope]]_ spell, it cannot be used for other magical effects until it’s restored to its staff form.
 
-CL 7th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Animate Rope|animate rope]]_, _[[rangoric-srd/spells/Baleful Polymorph|baleful polymorph]]_, _[[rangoric-srd/spells/Rope Trick|rope trick]]_, _[[rangoric-srd/spells/Web|web]]_; Price 8,500 gp; Weight 4 lb.
+CL 8th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Animate Rope|animate rope]]_, _[[rangoric-srd/spells/Baleful Polymorph|baleful polymorph]]_, _[[rangoric-srd/spells/Rope Trick|rope trick]]_, _[[rangoric-srd/spells/Web|web]]_; Price 10,362 gp; Weight 4 lb.

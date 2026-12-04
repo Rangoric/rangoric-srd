@@ -7,8 +7,8 @@ aliases:
 aura: "Strong evocation"
 caster-level: 13
 prerequisites: "Craft Staff, chain lightning, fireball, ice storm, magic missile, shatter, wall of force"
-price: "65,000 gp"
-status: base
+price: "69,333 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -24,4 +24,4 @@ Usually very smooth and carved from hickory, willow, or yew, this staff allows u
 - [[rangoric-srd/spells/Wall of Force|Wall of force]] (2 charges)
 - [[rangoric-srd/spells/Chain Lightning|Chain lightning]] (3 charges)
 
-Strong evocation; CL 13th; Craft Staff, chain lightning, fireball, ice storm, magic missile, shatter, wall of force; Price 65,000 gp.
+Strong evocation; CL 13th; Craft Staff, chain lightning, fireball, ice storm, magic missile, shatter, wall of force; Price 69,333 gp.

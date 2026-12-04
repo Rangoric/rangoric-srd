@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, animate objects, make whole, mending"
 price: "49,800 gp"
 cost: "24,900 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-28
 tags: [rangoric, rangoric/magic-item]

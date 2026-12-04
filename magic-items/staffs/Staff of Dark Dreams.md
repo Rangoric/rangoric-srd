@@ -6,7 +6,7 @@ aliases:
   - "Dark Dreams"
 caster-level: 17
 prerequisites: "Craft Staff, Craft Wondrous Item, Spell Focus (necromancy), cause fear, dream travel, fear, nightmare, scare"
-price: "124,500 gp"
+price: "132,800 gp"
 status: draft
 pi-review: 2026-11-10
 tags: [rangoric, rangoric/magic-item]
@@ -26,4 +26,4 @@ This slender staff of oak so dark it seems black is shod with iron. Decorated wi
 
 - _[[rangoric-srd/spells/Dream Travel (Spell)|Dream travel]]_ (2 charges)
 
-CL 17th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (necromancy), _[[rangoric-srd/spells/Cause Fear|cause fear]]_, _[[rangoric-srd/spells/Dream Travel (Spell)|dream travel]]_, _[[rangoric-srd/spells/Fear|fear]]_, _[[rangoric-srd/spells/Nightmare (Spell)|nightmare]]_, _[[rangoric-srd/spells/Scare|scare]]_; Price 124,500 gp.
+CL 17th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (necromancy), _[[rangoric-srd/spells/Cause Fear|cause fear]]_, _[[rangoric-srd/spells/Dream Travel (Spell)|dream travel]]_, _[[rangoric-srd/spells/Fear|fear]]_, _[[rangoric-srd/spells/Nightmare (Spell)|nightmare]]_, _[[rangoric-srd/spells/Scare|scare]]_; Price 132,800 gp.

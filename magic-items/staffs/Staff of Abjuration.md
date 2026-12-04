@@ -7,8 +7,8 @@ aliases:
 aura: "Strong abjuration"
 caster-level: 13
 prerequisites: "Craft Staff, dismissal, dispel magic, lesser globe of invulnerability, resist energy, repulsion, shield"
-price: "65,000 gp"
-status: base
+price: "69,333 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -24,4 +24,4 @@ Usually carved from the heartwood of an ancient oak or other large tree, this st
 - [[rangoric-srd/spells/Dismissal|Dismissal]] (2 charges)
 - [[rangoric-srd/spells/Repulsion|Repulsion]] (3 charges)
 
-Strong abjuration; CL 13th; Craft Staff, dismissal, dispel magic, lesser globe of invulnerability, resist energy, repulsion, shield; Price 65,000 gp.
+Strong abjuration; CL 13th; Craft Staff, dismissal, dispel magic, lesser globe of invulnerability, resist energy, repulsion, shield; Price 69,333 gp.

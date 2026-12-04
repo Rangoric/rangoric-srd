@@ -4,7 +4,7 @@ section: "Magic Items"
 item-type: "Staff"
 caster-level: 15
 prerequisites: "Craft Staff, befriend doorway guardian, detect fey doorway, resist energy, nature’s aspect, open doorway, permanency"
-price: "200,000 gp"
+price: "213,333 gp"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-11
@@ -19,7 +19,7 @@ This staff appears as an ornately carved wooden staff, capped on the bottom with
 - A +1 sacred bonus to all defenses; and
 - A +10 circumstance bonus on any [[rangoric-srd/feats/Crossing Over|Crossing Over]] checks.
 
-When newly created, each staff has 50 charges. These charges can be used to activate the following abilities.
+When newly created, each staff has 10 charges. These charges can be used to activate the following abilities.
 
 - _[[rangoric-srd/spells/Nature’s Aspect (Spell)|nature’s aspect]]_ (1 charge)
 - _[[rangoric-srd/spells/Detect Fey Doorway|detect fey doorway]]_ (1 charge)
@@ -36,4 +36,4 @@ In addition to the above effects, a comprehensive battery of _[[rangoric-srd/spe
 - _resist energy_ (electricity) (1 charge)
 - _resist energy_ (sonic) (1 charge)
 
-CL 15th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Befriend Doorway Guardian|befriend doorway guardian]]_, _[[rangoric-srd/spells/Detect Fey Doorway|detect fey doorway]]_, _[[rangoric-srd/spells/Resist Energy|resist energy]]_ (all), _[[rangoric-srd/spells/Nature’s Aspect (Spell)|nature’s aspect]]_, _[[rangoric-srd/spells/Open Doorway|open doorway]]_, _[[rangoric-srd/spells/Permanency|permanency]]_; Price 200,000 gp; Weight 1 lb.
+CL 15th; [[rangoric-srd/feats/Craft Staff|Craft Staff]], _[[rangoric-srd/spells/Befriend Doorway Guardian|befriend doorway guardian]]_, _[[rangoric-srd/spells/Detect Fey Doorway|detect fey doorway]]_, _[[rangoric-srd/spells/Resist Energy|resist energy]]_ (all), _[[rangoric-srd/spells/Nature’s Aspect (Spell)|nature’s aspect]]_, _[[rangoric-srd/spells/Open Doorway|open doorway]]_, _[[rangoric-srd/spells/Permanency|permanency]]_; Price 213,333 gp; Weight 1 lb.

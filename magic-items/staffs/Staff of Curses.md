@@ -8,7 +8,6 @@ prerequisites: "Craft Magic Arms and Armor, Craft Staff, baleful polymorph, best
 price: "43,500 gp"
 cost: "22,050 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

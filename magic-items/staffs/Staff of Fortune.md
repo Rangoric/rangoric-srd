@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, heroic fortune, mass heroic fortune"
 price: "44,400 gp"
 cost: "37,200 gp"
 weight: "3 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-13
 tags: [rangoric, rangoric/magic-item]

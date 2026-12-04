@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, ghost sound, piercing shriek, sculpt sound, wall of
 price: "32,000 gp"
 cost: "16,000 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

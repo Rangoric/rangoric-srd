@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, arcane lock, grease, wall of fire, wall of ice, wal
 price: "52,850 gp"
 cost: "26,425 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

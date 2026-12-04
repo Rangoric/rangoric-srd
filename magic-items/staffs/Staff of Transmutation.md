@@ -7,8 +7,8 @@ aliases:
 aura: "Strong transmutation"
 caster-level: 13
 prerequisites: "Craft Staff, alter self, baleful polymorph, blink, disintegrate, expeditious retreat, polymorph"
-price: "65,000 gp"
-status: base
+price: "69,333 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -24,4 +24,4 @@ This staff is generally carved from or decorated with petrified wood and allows 
 - [[rangoric-srd/spells/Baleful Polymorph|Baleful polymorph]] (2 charges)
 - [[rangoric-srd/spells/Disintegrate|Disintegrate]] (3 charges)
 
-Strong transmutation; CL 13th; Craft Staff, alter self, baleful polymorph, blink, disintegrate, expeditious retreat, polymorph; Price 65,000 gp.
+Strong transmutation; CL 13th; Craft Staff, alter self, baleful polymorph, blink, disintegrate, expeditious retreat, polymorph; Price 69,333 gp.

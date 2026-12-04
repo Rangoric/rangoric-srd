@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, Intensified Spell, lightning bolt, shocking grasp"
 price: "12,650 gp"
 cost: "6,475 gp"
 weight: "2 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

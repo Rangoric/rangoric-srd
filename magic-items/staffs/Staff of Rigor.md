@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, align weapon, bane, cause fear, command, magic weap
 price: "20,800 gp"
 cost: "10,400 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

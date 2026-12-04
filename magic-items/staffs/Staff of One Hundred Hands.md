@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, clenched fist, crushing hand, forceful hand, graspi
 price: "180,200 gp"
 cost: "90,100 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

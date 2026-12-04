@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, alarm, explosive runes, fire trap, magic mouth, pha
 price: "56,925 gp"
 cost: "28,462 gp"
 weight: "5 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

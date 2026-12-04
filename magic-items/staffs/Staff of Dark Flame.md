@@ -8,7 +8,6 @@ prerequisites: "Craft Magic Arms and Armor, Craft Staff, animate dead, false lif
 price: "47,000 gp"
 cost: "27,133 gp"
 weight: "4 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

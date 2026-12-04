@@ -8,7 +8,6 @@ prerequisites: "Craft Magic Arms and Armor, Craft Staff, bull's strength, enlarg
 price: "58,000 gp"
 cost: "29,300 gp"
 weight: "7 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

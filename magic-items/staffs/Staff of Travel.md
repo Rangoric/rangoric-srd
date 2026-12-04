@@ -8,7 +8,6 @@ prerequisites: "Craft Staff, dimension door, expeditious retreat, fly, teleport"
 price: "54,400 gp"
 cost: "27,200 gp"
 weight: "3 lbs."
-recharge: true
 status: draft
 pi-review: 2026-11-15
 tags: [rangoric, rangoric/magic-item]

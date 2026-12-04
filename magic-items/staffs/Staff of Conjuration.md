@@ -7,8 +7,8 @@ aliases:
 aura: "Strong conjuration"
 caster-level: 13
 prerequisites: "Craft Staff, cloudkill, stinking cloud, summon monster VI, summon swarm, unseen servant"
-price: "65,000 gp"
-status: base
+price: "69,333 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -24,4 +24,4 @@ This staff is usually made of ash or walnut and bears ornate carvings of many di
 - [[rangoric-srd/spells/Cloudkill|Cloudkill]] (2 charges)
 - [[rangoric-srd/spells/Summon Monster VI|Summon monster VI]] (3 charges)
 
-Strong conjuration; CL 13th; Craft Staff, cloudkill, stinking cloud, summon monster VI, summon swarm, unseen servant; Price 65,000 gp.
+Strong conjuration; CL 13th; Craft Staff, cloudkill, stinking cloud, summon monster VI, summon swarm, unseen servant; Price 69,333 gp.
