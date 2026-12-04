@@ -139,54 +139,54 @@ A character can only effectively wear two magic rings. A third magic ring doesn�
 
 **Table: RINGS**
 
-| Minor  | Medium | Major | Ring                                                                                    | Market Price |
-| ------ | ------ | ----- | --------------------------------------------------------------------------------------- | ------------ |
-| 01–18  | —      | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Protection +1]]              | 2,000 gp     |
-| 19–28  | —      | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Feather falling]]            | 2,200 gp     |
-| 29–36  | —      | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Sustenance]]                 | 2,500 gp     |
-| 37–44  | —      | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Climbing]]                   | 2,500 gp     |
-| 45–52  | —      | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Jumping]]                    | 2,500 gp     |
-| 53–60  | —      | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Swimming]]                   | 2,500 gp     |
-| 61–70  | 01–05  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Counterspells]]              | 4,000 gp     |
-| 71–75  | 06–08  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Mind shielding]]             | 8,000 gp     |
-| 76–80  | 09–18  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Protection +2]]              | 8,000 gp     |
-| 81–85  | 19–23  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Force shield]]               | 8,500 gp     |
-| 86–90  | 24–28  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Ram]]                        | 8,600 gp     |
-| —      | 29–34  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Climbing, improved]]         | 10,000 gp    |
-| —      | 35–40  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Jumping, improved]]          | 10,000 gp    |
-| —      | 41–46  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Swimming, improved]]         | 10,000 gp    |
-| 91–93  | 47–51  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Animal friendship]]          | 10,800 gp    |
-| 94–96  | 50–56  | 01–02 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Energy resistance, minor]]   | 12,000 gp    |
-| 97–98  | 57–61  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Chameleon power]]            | 12,700 gp    |
-| 99–100 | 62–66  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Water walking]]              | 15,000 gp    |
-| —      | 67–71  | 03–07 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Protection +3]]              | 18,000 gp    |
-| —      | 72–76  | 08–10 | [[rangoric-srd/magic-items/weapon-abilities/Spell Storing\|Spell storing, minor]]       | 18,000 gp    |
-| —      | 77–81  | 11–15 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Invisibility]]               | 20,000 gp    |
-| —      | 82–85  | 16–19 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Wizardry (I)]]               | 20,000 gp    |
-| —      | 86–90  | 20–25 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Evasion]]                    | 25,000 gp    |
-| —      | 91–93  | 26–28 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|X-ray vision]]               | 25,000 gp    |
-| —      | 94–97  | 29–32 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Blinking]]                   | 27,000 gp    |
-| —      | 98–100 | 33–39 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Energy resistance, major]]   | 28,000 gp    |
-| —      | —      | 40–49 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Protection +4]]              | 32,000 gp    |
-| —      | —      | 50–55 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Wizardry (II)]]              | 40,000 gp    |
-| —      | —      | 56–60 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Freedom of movement]]        | 40,000 gp    |
-| —      | —      | 61–63 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Energy resistance, greater]] | 44,000 gp    |
-| —      | —      | 64–65 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Friend shield (pair)]]       | 50,000 gp    |
-| —      | —      | 66–70 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Protection +5]]              | 50,000 gp    |
-| —      | —      | 71–74 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Shooting stars]]             | 50,000 gp    |
-| —      | —      | 75–79 | [[rangoric-srd/magic-items/weapon-abilities/Spell Storing\|Spell storing]]              | 50,000 gp    |
-| —      | —      | 80–83 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Wizardry (III)]]             | 70,000 gp    |
-| —      | —      | 84–86 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Telekinesis]]                | 75,000 gp    |
-| —      | —      | 87–88 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Regeneration]]               | 90,000 gp    |
-| —      | —      | 89    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Three wishes]]               | 120,000 gp   |
-| —      | —      | 90–92 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Spell turning]]              | 100,000 gp   |
-| —      | —      | 93–94 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Wizardry (IV)]]              | 100,000 gp   |
-| —      | —      | 95    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Djinni calling]]             | 125,000 gp   |
-| —      | —      | 96    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Elemental command (air)]]    | 200,000 gp   |
-| —      | —      | 97    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Elemental command (earth)]]  | 200,000 gp   |
-| —      | —      | 98    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Elemental command (fire)]]   | 200,000 gp   |
-| —      | —      | 99    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Elemental command (water)]]  | 200,000 gp   |
-| —      | —      | 100   | [[rangoric-srd/magic-items/weapon-abilities/Spell Storing\|Spell storing, major]]       | 200,000 gp   |
+| Minor  | Medium | Major | Ring                                                                                              | Market Price |
+| ------ | ------ | ----- | ------------------------------------------------------------------------------------------------- | ------------ |
+| 01–18  | —      | —     | [[rangoric-srd/magic-items/rings/Ring of Protection +1\|Protection +1]]                           | 2,000 gp     |
+| 19–28  | —      | —     | [[rangoric-srd/magic-items/rings/Ring of Feather Falling\|Feather falling]]                       | 2,200 gp     |
+| 29–36  | —      | —     | [[rangoric-srd/magic-items/rings/Ring of Sustenance\|Sustenance]]                                 | 2,500 gp     |
+| 37–44  | —      | —     | [[rangoric-srd/magic-items/rings/Ring of Climbing\|Climbing]]                                     | 2,500 gp     |
+| 45–52  | —      | —     | [[rangoric-srd/magic-items/rings/Ring of Jumping\|Jumping]]                                       | 2,500 gp     |
+| 53–60  | —      | —     | [[rangoric-srd/magic-items/rings/Ring of Swimming\|Swimming]]                                     | 2,500 gp     |
+| 61–70  | 01–05  | —     | [[rangoric-srd/magic-items/rings/Ring of Counterspells\|Counterspells]]                           | 4,000 gp     |
+| 71–75  | 06–08  | —     | [[rangoric-srd/magic-items/rings/Ring of Mind Shielding\|Mind shielding]]                         | 8,000 gp     |
+| 76–80  | 09–18  | —     | [[rangoric-srd/magic-items/rings/Ring of Protection +2\|Protection +2]]                           | 8,000 gp     |
+| 81–85  | 19–23  | —     | [[rangoric-srd/magic-items/rings/Ring of Force Shield\|Force shield]]                             | 8,500 gp     |
+| 86–90  | 24–28  | —     | [[rangoric-srd/magic-items/rings/Ring of Ram\|Ram]]                                               | 8,600 gp     |
+| —      | 29–34  | —     | [[rangoric-srd/magic-items/rings/Ring of Improved Climbing\|Climbing, improved]]                  | 10,000 gp    |
+| —      | 35–40  | —     | [[rangoric-srd/magic-items/rings/Ring of Improved Jumping\|Jumping, improved]]                    | 10,000 gp    |
+| —      | 41–46  | —     | [[rangoric-srd/magic-items/rings/Ring of Improved Swimming\|Swimming, improved]]                  | 10,000 gp    |
+| 91–93  | 47–51  | —     | [[rangoric-srd/magic-items/rings/Ring of Animal Friendship\|Animal friendship]]                   | 10,800 gp    |
+| 94–96  | 50–56  | 01–02 | [[rangoric-srd/magic-items/rings/Ring of Energy Resistance, Minor\|Energy resistance, minor]]     | 12,000 gp    |
+| 97–98  | 57–61  | —     | [[rangoric-srd/magic-items/rings/Ring of Chameleon Power\|Chameleon power]]                       | 12,700 gp    |
+| 99–100 | 62–66  | —     | [[rangoric-srd/magic-items/rings/Ring of Water Walking\|Water walking]]                           | 15,000 gp    |
+| —      | 67–71  | 03–07 | [[rangoric-srd/magic-items/rings/Ring of Protection +3\|Protection +3]]                           | 18,000 gp    |
+| —      | 72–76  | 08–10 | [[rangoric-srd/magic-items/rings/Ring of Minor Spell Storing\|Spell storing, minor]]              | 18,000 gp    |
+| —      | 77–81  | 11–15 | [[rangoric-srd/magic-items/rings/Ring of Invisibility\|Invisibility]]                             | 20,000 gp    |
+| —      | 82–85  | 16–19 | [[rangoric-srd/magic-items/rings/Ring of Wizardry I\|Wizardry (I)]]                               | 20,000 gp    |
+| —      | 86–90  | 20–25 | [[rangoric-srd/magic-items/rings/Ring of Evasion\|Evasion]]                                       | 25,000 gp    |
+| —      | 91–93  | 26–28 | [[rangoric-srd/magic-items/rings/Ring of X-Ray Vision\|X-ray vision]]                             | 25,000 gp    |
+| —      | 94–97  | 29–32 | [[rangoric-srd/magic-items/rings/Ring of Blinking\|Blinking]]                                     | 27,000 gp    |
+| —      | 98–100 | 33–39 | [[rangoric-srd/magic-items/rings/Ring of Energy Resistance, Major\|Energy resistance, major]]     | 28,000 gp    |
+| —      | —      | 40–49 | [[rangoric-srd/magic-items/rings/Ring of Protection +4\|Protection +4]]                           | 32,000 gp    |
+| —      | —      | 50–55 | [[rangoric-srd/magic-items/rings/Ring of Wizardry II\|Wizardry (II)]]                             | 40,000 gp    |
+| —      | —      | 56–60 | [[rangoric-srd/magic-items/rings/Ring of Freedom of Movement\|Freedom of movement]]               | 40,000 gp    |
+| —      | —      | 61–63 | [[rangoric-srd/magic-items/rings/Ring of Energy Resistance, Greater\|Energy resistance, greater]] | 44,000 gp    |
+| —      | —      | 64–65 | [[rangoric-srd/magic-items/rings/Ring of Friend Shield\|Friend shield (pair)]]                    | 50,000 gp    |
+| —      | —      | 66–70 | [[rangoric-srd/magic-items/rings/Ring of Protection +5\|Protection +5]]                           | 50,000 gp    |
+| —      | —      | 71–74 | [[rangoric-srd/magic-items/rings/Ring of Shooting Stars\|Shooting stars]]                         | 50,000 gp    |
+| —      | —      | 75–79 | [[rangoric-srd/magic-items/rings/Ring of Spell Storing\|Spell storing]]                           | 50,000 gp    |
+| —      | —      | 80–83 | [[rangoric-srd/magic-items/rings/Ring of Wizardry III\|Wizardry (III)]]                           | 70,000 gp    |
+| —      | —      | 84–86 | [[rangoric-srd/magic-items/rings/Ring of Telekinesis\|Telekinesis]]                               | 75,000 gp    |
+| —      | —      | 87–88 | [[rangoric-srd/magic-items/rings/Ring of Regeneration\|Regeneration]]                             | 90,000 gp    |
+| —      | —      | 89    | [[rangoric-srd/magic-items/rings/Ring of Three Wishes\|Three wishes]]                             | 120,000 gp   |
+| —      | —      | 90–92 | [[rangoric-srd/magic-items/rings/Ring of Spell Turning\|Spell turning]]                           | 100,000 gp   |
+| —      | —      | 93–94 | [[rangoric-srd/magic-items/rings/Ring of Wizardry IV\|Wizardry (IV)]]                             | 100,000 gp   |
+| —      | —      | 95    | [[rangoric-srd/magic-items/rings/Ring of Djinni Calling\|Djinni calling]]                         | 125,000 gp   |
+| —      | —      | 96    | [[rangoric-srd/magic-items/rings/Ring of Elemental Command\|Elemental command (air)]]             | 200,000 gp   |
+| —      | —      | 97    | [[rangoric-srd/magic-items/rings/Ring of Elemental Command\|Elemental command (earth)]]           | 200,000 gp   |
+| —      | —      | 98    | [[rangoric-srd/magic-items/rings/Ring of Elemental Command\|Elemental command (fire)]]            | 200,000 gp   |
+| —      | —      | 99    | [[rangoric-srd/magic-items/rings/Ring of Elemental Command\|Elemental command (water)]]           | 200,000 gp   |
+| —      | —      | 100   | [[rangoric-srd/magic-items/rings/Ring of Major Spell Storing\|Spell storing, major]]              | 200,000 gp   |
 
 ###### Ring Descriptions
 
@@ -321,44 +321,44 @@ Rods with charges can never be intelligent.
 
 **Table: RODS**
 
-| Medium | Major | Rod                                                                                       | Market Price |
-| ------ | ----- | ----------------------------------------------------------------------------------------- | ------------ |
-| 01–07  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Enlarge, lesser]]   | 3,000 gp     |
-| 08–14  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Extend, lesser]]    | 3,000 gp     |
-| 15–21  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Silent, lesser]]    | 3,000 gp     |
-| 22–28  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Immovable]]                    | 5,000 gp     |
-| 29–35  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Empower, lesser]]   | 9,000 gp     |
-| 36–42  | —     | [[#^rod-of-metal-and-mineral-detection\|Metal and mineral detection]]                     | 10,500 gp    |
-| 43–53  | 01–04 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Cancellation]]                 | 11,000 gp    |
-| 54–57  | 05–06 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Enlarge]]           | 11,000 gp    |
-| 58–61  | 07–08 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Extend]]            | 11,000 gp    |
-| 62–65  | 09–10 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Silent]]            | 11,000 gp    |
-| 66–71  | 11–14 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Wonder]]                       | 12,000 gp    |
-| 72–79  | 15–18 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Python]]                       | 13,000 gp    |
-| 80–83  | —     | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Maximize, lesser]]  | 14,000 gp    |
-| 84–89  | 19–21 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Flame extinguishing]]          | 15,000 gp    |
-| 90–97  | 22–25 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Viper]]                        | 19,000 gp    |
-| —      | 26–30 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Enemy detection]]              | 23,500 gp    |
-| —      | 31–36 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Enlarge, greater]]  | 24,500 gp    |
-| —      | 37–42 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Extend, greater]]   | 24,500 gp    |
-| —      | 43–48 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Silent, greater]]   | 24,500 gp    |
-| —      | 49–53 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Splendor]]                     | 25,000 gp    |
-| —      | 54–58 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Withering]]                    | 25,000 gp    |
-| 98–99  | 59–64 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Empower]]           | 32,500 gp    |
-| —      | 65–69 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Thunder and lightning]]        | 33,000 gp    |
-| 100    | 70–73 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Quicken, lesser]]   | 35,000 gp    |
-| —      | 74–77 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Negation]]                     | 37,000 gp    |
-| —      | 78–80 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Absorption]]                   | 50,000 gp    |
-| —      | 81–84 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Flailing]]                     | 50,000 gp    |
-| —      | 85–86 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Maximize]]          | 54,000 gp    |
-| —      | 87–88 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Rulership]]                    | 60,000 gp    |
-| —      | 89–90 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Security]]                     | 61,000 gp    |
-| —      | 91–92 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Lordly might]]                 | 70,000 gp    |
-| —      | 93–94 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Empower, greater]]  | 73,000 gp    |
-| —      | 95–96 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Quicken]]           | 75,500 gp    |
-| —      | 97–98 | [[rangoric-srd/magic-items/rods/Rod of Alertness\|Alertness]]                             | 85,000 gp    |
-| —      | 99    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Maximize, greater]] | 121,500 gp   |
-| —      | 100   | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Metamagic, Quicken, greater]]  | 170,000 gp   |
+| Medium | Major | Rod                                                                                               | Market Price |
+| ------ | ----- | ------------------------------------------------------------------------------------------------- | ------------ |
+| 01–07  | —     | [[rangoric-srd/magic-items/rods/Metamagic Rod, Enlarge, Lesser\|Metamagic, Enlarge, lesser]]      | 3,000 gp     |
+| 08–14  | —     | [[rangoric-srd/magic-items/rods/Metamagic Rod, Extend, Lesser\|Metamagic, Extend, lesser]]        | 3,000 gp     |
+| 15–21  | —     | [[rangoric-srd/magic-items/rods/Metamagic Rod, Silent, Lesser\|Metamagic, Silent, lesser]]        | 3,000 gp     |
+| 22–28  | —     | [[rangoric-srd/magic-items/rods/Immovable Rod\|Immovable]]                                        | 5,000 gp     |
+| 29–35  | —     | [[rangoric-srd/magic-items/rods/Metamagic Rod, Empower, Lesser\|Metamagic, Empower, lesser]]      | 9,000 gp     |
+| 36–42  | —     | [[rangoric-srd/magic-items/rods/Rod of Metal and Mineral Detection\|Metal and mineral detection]] | 10,500 gp    |
+| 43–53  | 01–04 | [[rangoric-srd/magic-items/rods/Rod of Cancellation\|Cancellation]]                               | 11,000 gp    |
+| 54–57  | 05–06 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Enlarge\|Metamagic, Enlarge]]                      | 11,000 gp    |
+| 58–61  | 07–08 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Extend\|Metamagic, Extend]]                        | 11,000 gp    |
+| 62–65  | 09–10 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Silent\|Metamagic, Silent]]                        | 11,000 gp    |
+| 66–71  | 11–14 | [[rangoric-srd/magic-items/rods/Rod of Wonder\|Wonder]]                                           | 12,000 gp    |
+| 72–79  | 15–18 | [[rangoric-srd/magic-items/rods/Rod of Python\|Python]]                                           | 13,000 gp    |
+| 80–83  | —     | [[rangoric-srd/magic-items/rods/Metamagic Rod, Maximize, Lesser\|Metamagic, Maximize, lesser]]    | 14,000 gp    |
+| 84–89  | 19–21 | [[rangoric-srd/magic-items/rods/Rod of Flame Extinguishing\|Flame extinguishing]]                 | 15,000 gp    |
+| 90–97  | 22–25 | [[rangoric-srd/magic-items/rods/Rod of Viper\|Viper]]                                             | 19,000 gp    |
+| —      | 26–30 | [[rangoric-srd/magic-items/rods/Rod of Enemy Detection\|Enemy detection]]                         | 23,500 gp    |
+| —      | 31–36 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Enlarge, Greater\|Metamagic, Enlarge, greater]]    | 24,500 gp    |
+| —      | 37–42 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Extend, Greater\|Metamagic, Extend, greater]]      | 24,500 gp    |
+| —      | 43–48 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Silent, Greater\|Metamagic, Silent, greater]]      | 24,500 gp    |
+| —      | 49–53 | [[rangoric-srd/magic-items/rods/Rod of Splendor\|Splendor]]                                       | 25,000 gp    |
+| —      | 54–58 | [[rangoric-srd/magic-items/rods/Rod of Withering\|Withering]]                                     | 25,000 gp    |
+| 98–99  | 59–64 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Empower\|Metamagic, Empower]]                      | 32,500 gp    |
+| —      | 65–69 | [[rangoric-srd/magic-items/rods/Rod of Thunder and Lightning\|Thunder and lightning]]             | 33,000 gp    |
+| 100    | 70–73 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Quicken, Lesser\|Metamagic, Quicken, lesser]]      | 35,000 gp    |
+| —      | 74–77 | [[rangoric-srd/magic-items/rods/Rod of Negation\|Negation]]                                       | 37,000 gp    |
+| —      | 78–80 | [[rangoric-srd/magic-items/rods/Rod of Absorption\|Absorption]]                                   | 50,000 gp    |
+| —      | 81–84 | [[rangoric-srd/magic-items/rods/Rod of Flailing\|Flailing]]                                       | 50,000 gp    |
+| —      | 85–86 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Maximize\|Metamagic, Maximize]]                    | 54,000 gp    |
+| —      | 87–88 | [[rangoric-srd/magic-items/rods/Rod of Rulership\|Rulership]]                                     | 60,000 gp    |
+| —      | 89–90 | [[rangoric-srd/magic-items/rods/Rod of Security\|Security]]                                       | 61,000 gp    |
+| —      | 91–92 | [[rangoric-srd/magic-items/rods/Rod of Lordly Might\|Lordly might]]                               | 70,000 gp    |
+| —      | 93–94 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Empower, Greater\|Metamagic, Empower, greater]]    | 73,000 gp    |
+| —      | 95–96 | [[rangoric-srd/magic-items/rods/Metamagic Rod, Quicken\|Metamagic, Quicken]]                      | 75,500 gp    |
+| —      | 97–98 | [[rangoric-srd/magic-items/rods/Rod of Alertness\|Alertness]]                                     | 85,000 gp    |
+| —      | 99    | [[rangoric-srd/magic-items/rods/Metamagic Rod, Maximize, Greater\|Metamagic, Maximize, greater]]  | 121,500 gp   |
+| —      | 100   | [[rangoric-srd/magic-items/rods/Metamagic Rod, Quicken, Greater\|Metamagic, Quicken, greater]]    | 170,000 gp   |
 
 ###### Rod Descriptions
 
