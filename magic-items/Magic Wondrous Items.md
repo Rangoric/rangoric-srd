@@ -216,7 +216,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 85  | [[rangoric-srd/magic-items/wondrous-items/Eyes of Doom\|Eyes of doom]]                                                               | 25,000 gp    |
 | 86  | [[rangoric-srd/magic-items/wondrous-items/Pearl of Power, 5th-Level Spell\|Pearl of power, 5th-level spell]]                         | 25,000 gp    |
 | 87  | [[rangoric-srd/magic-items/wondrous-items/Maul of the Titans\|Maul of the titans]]                                                   | 25,305 gp    |
-| 88  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads]]                                           | 25,800 gp    |
+| 88  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads]]                                           | 45,800 gp    |
 | 89  | [[rangoric-srd/magic-items/wondrous-items/Cloak of the Bat\|Cloak of the bat]]                                                       | 26,000 gp    |
 | 90  | [[rangoric-srd/magic-items/wondrous-items/Iron Bands of Binding\|Iron bands of binding]]                                             | 26,000 gp    |
 | 91  | [[rangoric-srd/magic-items/wondrous-items/Cube of Frost Resistance\|Cube of frost resistance]]                                       | 27,000 gp    |
@@ -304,7 +304,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 68  | [[rangoric-srd/magic-items/wondrous-items/Tome of Understanding +3\|Tome of understanding +3]]                                             | 82,500 gp    |
 | 69  | [[rangoric-srd/magic-items/wondrous-items/Apparatus of the Crab\|Apparatus of the crab]]                                                   | 90,000 gp    |
 | 70  | [[rangoric-srd/magic-items/wondrous-items/Mantle of Spell Resistance\|Mantle of spell resistance]]                                         | 90,000 gp    |
-| 71  | [[#^mirror-of-opposition\|Mirror of opposition]]                                                                                           | 92,000 gp    |
+| 71  | [[rangoric-srd/magic-items/wondrous-items/Mirror of Opposition\|Mirror of opposition]]                                                     | 92,000 gp    |
 | 72  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads, Greater\|Strand of prayer beads, greater]]                               | 95,800 gp    |
 | 73  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +4\|Amulet of mighty fists +4]]                                           | 64,000 gp    |
 | 74  | [[rangoric-srd/magic-items/wondrous-items/Eyes of Petrification\|Eyes of petrification]]                                                   | 98,000 gp    |

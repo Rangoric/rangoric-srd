@@ -123,14 +123,14 @@ Anyone can use a body slot wondrous item unless specified otherwise by its descr
 
 **Table: Lesser Minor Body Item**
 
-| d%     | Lesser Minor Body Item                                                                                   | Price     |
-| ------ | -------------------------------------------------------------------------------------------------------- | --------- |
-| 01–20  | [[rangoric-srd/magic-items/wondrous-items/Robe of Infinite Twine\|Robe of infinite twine]]               | 1,000 gp  |
-| 21–35  | [[rangoric-srd/magic-items/wondrous-items/Robe of Needles\|Robe of needles]]                             | 1,000 gp  |
-| 36–60  | [[rangoric-srd/magic-items/wondrous-items/Robe of Bones\|Robe of bones]]                                 | 2,400 gp  |
-| 61–70  | [[rangoric-srd/magic-items/wondrous-items/Bodywrap of Mighty Strikes +1\|Bodywrap of mighty strikes +1]] | 3,000 gp  |
-| 71–80  | [[rangoric-srd/magic-items/wondrous-items/Corset of the Vishkanya\|Corset of the vishkanya]]             | 3,000 gp  |
-| 81–100 | [[rangoric-srd/magic-items/wondrous-items/Vestment, Druid’s\|Druid's vestment]]                          | 10,000 gp |
+| d%     | Lesser Minor Body Item                                                                                   | Price    |
+| ------ | -------------------------------------------------------------------------------------------------------- | -------- |
+| 01–20  | [[rangoric-srd/magic-items/wondrous-items/Robe of Infinite Twine\|Robe of infinite twine]]               | 1,000 gp |
+| 21–35  | [[rangoric-srd/magic-items/wondrous-items/Robe of Needles\|Robe of needles]]                             | 1,000 gp |
+| 36–60  | [[rangoric-srd/magic-items/wondrous-items/Robe of Bones\|Robe of bones]]                                 | 2,400 gp |
+| 61–70  | [[rangoric-srd/magic-items/wondrous-items/Bodywrap of Mighty Strikes +1\|Bodywrap of mighty strikes +1]] | 3,000 gp |
+| 71–80  | [[rangoric-srd/magic-items/wondrous-items/Corset of the Vishkanya\|Corset of the vishkanya]]             | 3,000 gp |
+| 81–100 | [[rangoric-srd/magic-items/wondrous-items/Vestment, Druid’s\|Druid's vestment]]                          | 3,750 gp |
 
 **Table: Greater Minor Body Item**
 
@@ -1233,7 +1233,7 @@ Anyone can use slotless wondrous items unless specified otherwise by its descrip
 | 78–81  | [[rangoric-srd/magic-items/wondrous-items/Crystal Ball\|Crystal ball]]                                                              | 42,000 gp |
 | 82–83  | Golem manual (stone guardian)                                                                                                       | 44,000 gp |
 | 84–87  | [[rangoric-srd/magic-items/wondrous-items/Drums of Haste\|Drums of haste]]                                                          | 45,000 gp |
-| 88–91  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads (standard)]]                               | 25,800 gp |
+| 88–91  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads (standard)]]                               | 45,800 gp |
 | 92–94  | [[rangoric-srd/magic-items/wondrous-items/Orb of Storms\|Orb of storms]]                                                            | 48,000 gp |
 | 95–96  | [[rangoric-srd/magic-items/wondrous-items/Page of Spell Knowledge, 7th-Level Spell\|Page of spell knowledge (7th)]]                 | 49,000 gp |
 | 97–100 | [[rangoric-srd/magic-items/wondrous-items/Pearl of Power, 7th-Level Spell\|Pearl of Power (7th)]]                                   | 49,000 gp |

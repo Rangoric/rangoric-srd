@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Moderate transmutation"
+aura: "Strong transmutation"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, animate objects, animate rope, entangle"
 price: "21,000 gp"
@@ -19,4 +19,4 @@ A rope of entanglement looks just like any other hempen rope about 30 feet long.
 
 The rope has AC 22, 12 hit points, and hardness 10, and it has damage reduction 5/slashing as well. The rope repairs damage to itself at a rate of 1 point per 5 minutes, but if a rope of entanglement is severed (all 12 hit points lost to damage), it is destroyed.
 
-Moderate transmutation; CL 12th; Craft Wondrous Item, animate objects, animate rope, entangle; Price 21,000 gp; Weight 5 lb.
+Strong transmutation; CL 12th; Craft Wondrous Item, animate objects, animate rope, entangle; Price 21,000 gp; Weight 5 lb.

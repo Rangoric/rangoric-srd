@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Faint conjuration"
+aura: "Moderate conjuration"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, grease"
 price: "1,000 gp"
@@ -18,4 +18,4 @@ This substance provides a +20 competence bonus on all Escape Artist checks, mean
 
 Salve of slipperiness is needed to coat the inside of a container that is meant to hold sovereign glue (see below).
 
-Faint conjuration; CL 6th; Craft Wondrous Item, grease; Price 1,000 gp.
+Moderate conjuration; CL 6th; Craft Wondrous Item, grease; Price 1,000 gp.

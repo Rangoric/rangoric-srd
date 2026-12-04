@@ -23,4 +23,4 @@ The robe illuminates a 30-foot radius continuously.
 
 The effect can be used no more than a total of 10 rounds per day.
 
-Moderate illusion; CL 11th; Craft Wondrous Item, blur, rainbow pattern; Price 27,000 gp;Weight 1 lb.
+Moderate illusion; CL 11th; Craft Wondrous Item, blur, rainbow pattern; Price 27,000 gp; Weight 1 lb.

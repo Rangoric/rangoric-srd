@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Strong conjuration and divination"
+aura: "Strong abjuration and divination"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, detect thoughts, clairaudience/clairvoyance, gate, legend lore"
 price: "175,000 gp"
@@ -25,4 +25,4 @@ This mirror resembles an ordinary looking glass 5 feet tall by 2 feet wide. The 
 
 - Once per week the mirror accurately answers one short question regarding a creature whose image is shown on its surface (giving answers similar to those from the legend lore spell).
 
-Strong conjuration and divination; CL 17th; Craft Wondrous Item, detect thoughts, clairaudience/clairvoyance, gate, legend lore; Price 175,000 gp; Weight 40 lb.
+Strong abjuration and divination; CL 17th; Craft Wondrous Item, detect thoughts, clairaudience/clairvoyance, gate, legend lore; Price 175,000 gp; Weight 40 lb.
