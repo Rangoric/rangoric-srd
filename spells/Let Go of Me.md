@@ -5,7 +5,7 @@ school: "Transmutation"
 spellcraft-dc: "43"
 components:
   - "None"
-casting-time: "1 free action"
+casting-time: "1 immediate action"
 range: "Touch (see text)"
 target: "One creature or force grappling you"
 duration: "Instantaneous"
@@ -21,7 +21,7 @@ pi-review: scanned 2026-10-15
 Transmutation  
 Casting DC: 43  
 Components: None  
-Casting Time: 1 free action  
+Casting Time: 1 immediate action  
 Range: Touch (see text)  
 Target: One creature or force grappling you  
 Duration: Instantaneous  

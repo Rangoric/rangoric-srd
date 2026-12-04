@@ -39,6 +39,8 @@ Some full-round actions can be taken as standard actions, but only in situations
 
 **Free Action**: Free actions consume a very small amount of time and effort. You can perform one or more free actions while taking another action normally. However, there are reasonable limits on what you can really do for free. ^free-action
 
+Swift and immediate actions are under [[rangoric-srd/combat/Swift Action|Swift Action]] and [[rangoric-srd/combat/Immediate Action|Immediate Action]].
+
 **Not an Action**: Some activities are so minor that they are not even considered free actions. They literally don’t take any time at all to do and are considered an inherent part of doing something else. ^not-an-action
 
 **Restricted Activity**: In some situations, you may be unable to take a full round’s worth of actions. In such cases, you are restricted to taking only a single standard action or a single move action (plus free actions as normal). You can’t take a full-round action (though you can start or complete a full-round action by using a standard action; see below). ^restricted-activity

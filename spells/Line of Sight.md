@@ -24,6 +24,6 @@ _Transmutation_
 - **Range**: Personal
 - **Duration**: See text
 
-Casting this spell is a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell in the same round, and that spell has a range of Close, Medium or Long, that spell’s range is extended to reach a single creature that the caster can see. Magical and mundane aids cannot be used to further extend the range of that spell. The spell cast may not be of the highest level that the caster is capable of casting.
+Casting this spell is a [[rangoric-srd/combat/Swift Action|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell in the same round, and that spell has a range of Close, Medium or Long, that spell’s range is extended to reach a single creature that the caster can see. Magical and mundane aids cannot be used to further extend the range of that spell. The spell cast may not be of the highest level that the caster is capable of casting.
 
 _Arcane focus:_ a miniature spyglass made of copper and two round diamonds.

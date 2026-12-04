@@ -23,4 +23,4 @@ _Abjuration_
 - **Range**: Personal
 - **Duration**: See text
 
-Casting this spell is a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If you cast another spell in the same round, the caster level of that spell is +10 when resolving attempts to dispel it. The first attempt to counter a spell protected by Spellguard has no effect.
+Casting this spell is a [[rangoric-srd/combat/Swift Action|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If you cast another spell in the same round, the caster level of that spell is +10 when resolving attempts to dispel it. The first attempt to counter a spell protected by Spellguard has no effect.
