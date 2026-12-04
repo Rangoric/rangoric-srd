@@ -11,6 +11,8 @@ Curses, diseases, infestations, insanities and poisons are afflictions, and so a
 
 An affliction attacks again over time to bring on its effects ([[rangoric-srd/rules/Saving Throws|Saving Throws]]). With most afflictions, enough misses in a row remove it, and no further attacks are made. Some afflictions, usually supernatural ones, can’t be cured by misses alone and need powerful magic to remove. Each affliction is given as a short block of information.
 
+Progression tracks, an optional rule that replaces ability damage, are in [[rangoric-srd/unearthed-arcana/Progression Tracks|Progression Tracks]].
+
 ## The Affliction Block
 
 **Name**: The affliction’s name.
