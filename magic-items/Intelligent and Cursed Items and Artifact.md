@@ -59,7 +59,7 @@ Like a character, an intelligent item speaks Common plus one additional language
 
 1 _The possessor feels urges and sometimes emotions from the item that encourage or discourage certain courses of action._
 
-2 _Like a character, an intelligent item speaks Common plus one language per point of Intelligence bonus. It can communicate telepathically withthe wielder._
+2 _Like a character, an intelligent item speaks Common plus one language per point of Intelligence bonus. It can communicate telepathically with the wielder._
 
 3 _The item can also read any languages it can speak._
 
@@ -75,30 +75,29 @@ The table above determines how many lesser and greater powers an intelligent ite
 
 **INTELLIGENT ITEM LESSER POWERS**
 
-| d%     | Lesser Power                                                                                                                                      | Base Price Modifier |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| 01–05  | Item can bless its allies 3/day                                                                                                                   | +1,000 gp           |
-| 06–10  | Item can use faerie fire 3/day                                                                                                                    | +1,100 gp           |
-| 11–13  | Item can cast minor image 1/day                                                                                                                   | +2,200 gp           |
-| 14–20  | Item has deathwatch continually active                                                                                                            | +2,700 gp           |
-| 21–25  | Item can use detect magic at will                                                                                                                 | +3,600 gp           |
-| 26–31  | Item has 10 ranks in Intimidation                                                                                                                 | +5,000 gp           |
-| 32–33  | Item has 10 ranks in Linguistics                                                                                                                  | +5,000 gp           |
-| 34–36  | Item has 10 ranks in a Knowledge skill (choose one)                                                                                               | +5,000 gp           |
-| 37–40  | Item has 10 ranks in Investigation                                                                                                                | +5,000 gp           |
-| 41–45  | Item has 10 ranks in Perception                                                                                                                   | +5,000 gp           |
-| 46–50  | Item has 10 ranks in Perception                                                                                                                   | +5,000 gp           |
-| 51–54  | Item has 10 ranks in [[rangoric-srd/skills/Arcana\|Arcana]], [[rangoric-srd/skills/Nature\|Nature]] or [[rangoric-srd/skills/Theology\|Theology]] | +5,000 gp           |
-| 55–60  | Item has 10 ranks in Sense Motive                                                                                                                 | +5,000 gp           |
-| 61–66  | Item has 10 ranks in Deception                                                                                                                    | +5,000 gp           |
-| 67–72  | Item has 10 ranks in Persuasion                                                                                                                   | +5,000 gp           |
-| 73–77  | Item can cast major image 1/day                                                                                                                   | +5,400 gp           |
-| 78–80  | Item can cast darkness 3/day                                                                                                                      | +6,500 gp           |
-| 81–83  | Item can use hold person on an enemy 3/day                                                                                                        | +6,500 gp           |
-| 84–86  | Item can activate zone of truth 3/day                                                                                                             | +6,500 gp           |
-| 87–89  | Item can use daze monster 3/day                                                                                                                   | +6,500 gp           |
-| 90–95  | Item can use locate object 3/day                                                                                                                  | +6,500 gp           |
-| 96–100 | Item can use cure moderate wounds (2d8+3) on wielder 3/day                                                                                        | +6,500 gp           |
+| d%     | Lesser Power                                                      | Base Price Modifier |
+| ------ | ----------------------------------------------------------------- | ------------------- |
+| 01–05  | Item can bless its allies 3/day                                   | +1,000 gp           |
+| 06–10  | Item can use faerie fire 3/day                                    | +1,100 gp           |
+| 11–13  | Item can cast minor image 1/day                                   | +2,200 gp           |
+| 14–20  | Item has deathwatch continually active                            | +2,700 gp           |
+| 21–25  | Item can use detect magic at will                                 | +3,600 gp           |
+| 26–31  | Item has 10 ranks in Intimidation                                 | +5,000 gp           |
+| 32–33  | Item has 10 ranks in Linguistics                                  | +5,000 gp           |
+| 34–36  | Item has 10 ranks in a Knowledge skill (choose one)               | +5,000 gp           |
+| 37–40  | Item has 10 ranks in Investigation                                | +5,000 gp           |
+| 41–50  | Item has 10 ranks in Perception                                   | +5,000 gp           |
+| 51–54  | Item has 10 ranks in [[rangoric-srd/skills/Mysticism\|Mysticism]] | +5,000 gp           |
+| 55–60  | Item has 10 ranks in Sense Motive                                 | +5,000 gp           |
+| 61–66  | Item has 10 ranks in Deception                                    | +5,000 gp           |
+| 67–72  | Item has 10 ranks in Persuasion                                   | +5,000 gp           |
+| 73–77  | Item can cast major image 1/day                                   | +5,400 gp           |
+| 78–80  | Item can cast darkness 3/day                                      | +6,500 gp           |
+| 81–83  | Item can use hold person on an enemy 3/day                        | +6,500 gp           |
+| 84–86  | Item can activate zone of truth 3/day                             | +6,500 gp           |
+| 87–89  | Item can use daze monster 3/day                                   | +6,500 gp           |
+| 90–95  | Item can use locate object 3/day                                  | +6,500 gp           |
+| 96–100 | Item can use cure moderate wounds (2d8+3) on wielder 3/day        | +6,500 gp           |
 
 All powers function at the direction of the item, although intelligent items generally follow the wishes of their owner. Activating a power or concentrating on an active one is a standard action the item takes.
 
@@ -126,7 +125,7 @@ All powers function at the direction of the item, although intelligent items gen
 | 77–80  | Item can use invisibility purge (30 ft. range) 3/day                     | +16,000 gp          |
 | 81–85  | Item can use slow on its enemies 3/day                                   | +16,000 gp          |
 | 86–91  | Item can locate creature 3/day                                           | +30,000 gp          |
-| 91–97  | Item can use fear against foes 3/day                                     | +30,000 gp          |
+| 92–97  | Item can use fear against foes 3/day                                     | +30,000 gp          |
 | 98–100 | Item can use detect thoughts at will                                     | +44,000 gp          |
 
 If the same power is rolled twice, roll again.

@@ -27,7 +27,7 @@ A [[rangoric-srd/skills/Mysticism|Mysticism]] action: make a [[rangoric-srd/skil
 | 20 + spell level | Identify materials created or shaped by magic, such as noting that an iron wall is the result of a wall of iron spell. No action required. No retry.                                                                   |
 | 20 + spell level | Decipher a written spell (such as a scroll) without using read magic. One try per day. Requires a full-round action.                                                                                                   |
 | 25 + spell level | After a spell targeted on you attacks your defense, determine what that spell was. No action required. No retry.                                                                                                       |
-| 25               | Identify a potion. Requires 1 minute. No retry.                                                                                                                                                                        |
+| 15 + spell level | Identify a potion. Requires 1 minute. No retry.                                                                                                                                                                        |
 | 20               | Draw a diagram to allow dimensional anchor to be cast on a magic circle spell. Requires 10 minutes. No retry. This check is made secretly so you do not know the result.                                               |
 | 30 or higher     | Understand a strange or unique magical effect, such as the effects of a magic stream. Time required varies. No retry.                                                                                                  |
 

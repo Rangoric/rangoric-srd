@@ -138,7 +138,11 @@ Magic items, unless otherwise noted, take damage as nonmagical items of the same
 
 ##### Repairing Magic Items
 
-Some magic items take damage over the course of an adventure. It costs no more to repair a magic item with the craft Background than it does to repair its nonmagical counterpart. The make whole spell also repairs a damaged—but not completely broken—magic item.
+Some magic items take damage over the course of an adventure. Having a magic item repaired costs half its market price. Repairing a magic item yourself, if you could create it, costs half that (a quarter of its market price) and takes half the time to create it. The _[[rangoric-srd/spells/Make Whole|make whole]]_ spell can also repair a damaged or destroyed magic item (not a charged or single-use one), if the caster is high enough level.
+
+##### Purchasing Magic Items
+
+Which magic items can be found for sale depends on the community: its base value, and how many minor, medium and major magic items above that its size allows. See [[rangoric-srd/design-notes/Settlements in Play|Settlements in Play]].
 
 ##### Intelligent Items
 
@@ -155,6 +159,16 @@ Some items are cursed—incorrectly made, or corrupted by outside forces. Cursed
 Many items, particularly wands and staffs, are limited in power by the number of charges they hold. Normally, charged items have 50 charges at most (10 for [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#Staffs|staffs]]). If such an item is found as a random part of a treasure, roll d% and divide by 2 to determine the number of charges left (round down, minimum 1). If the item has a maximum number of charges other than 50, roll randomly to determine how many charges are left.
 
 Prices listed are always for fully charged items. (When an item is created, it is fully charged.) For an item that’s worthless when its charges run out (which is the case for almost all charged items), the value of the partially used item is proportional to the number of charges left. For an item that has usefulness in addition to its charges, only part of the item’s value is based on the number of charges left.
+
+Unless its description says otherwise, a charged item can be recharged. Having one charge restored costs half the item’s market price divided by its maximum number of charges (1/100 of the market price for an item with 50 charges). Restoring a charge yourself, if you could create the item, costs half that. Staffs also recharge in their own way (see [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#^recharging-a-staff|recharging staffs]]).
+
+**Table: Repair and Recharge Costs**
+
+| Service                             | Having it done                             | Doing it yourself                                |
+| ----------------------------------- | ------------------------------------------ | ------------------------------------------------ |
+| Repair a magic item                 | 1/2 its market price                       | 1/4 its market price, half the time to create it |
+| Restore one charge                  | 1/2 its market price ÷ its maximum charges | 1/4 its market price ÷ its maximum charges       |
+| Restore one charge (50-charge item) | 1/100 its market price                     | 1/200 its market price                           |
 
 ##### Extradimensional Spaces
 
