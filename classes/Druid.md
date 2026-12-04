@@ -102,7 +102,7 @@ Instead of a base creature from these lists, a druid can choose one of the [[ran
 
 **Nature Sense (Ex)**: A druid gains a +2 bonus on Nature and Fieldcraft checks. ^druid-nature-sense
 
-**Wild Empathy (Ex)**: A druid can improve the attitude of an animal. This ability functions just like a [[rangoric-srd/skills/Persuasion|Persuasion]] check made to improve the attitude of a person. The druid rolls 1d20 and adds her druid level and her Charisma modifier to determine the wild empathy check result. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. ^druid-wild-empathy
+**Wild Empathy (Ex)**: A druid can improve the attitude of an animal. This ability functions just like a [[rangoric-srd/skills/Persuasion|Persuasion]] check made to improve the attitude of a person. The druid rolls 1d20 and adds her druid level and her Charisma modifier to determine the wild empathy check result. An [[rangoric-srd/skills/Animal Handling|Animal Handling]] check can be used in its place, against the same DC. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. ^druid-wild-empathy
 
 To use wild empathy, the druid and the animal must be able to study each other, which means that they must be within 30 feet of one another under normal conditions. Generally, influencing an animal in this way takes 1 minute but, as with influencing people, it might take more or less time.
 
