@@ -1,11 +1,11 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Equipment"
 aliases:
   - "performance weapon"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Performance

@@ -47,17 +47,6 @@ Headings, in order:
 
 1. `# (name)`
 
-## rules
-
-| Key        | Required | Values        |
-| ---------- | -------- | ------------- |
-| `srd-type` | yes      | `rules`       |
-| `section`  | yes      | `Magic Items` |
-
-Headings, in order:
-
-1. `# (name)`
-
 ## Failing notes
 
 ![[rangoric-srd/magic-items/Magic Items Index.base#Failing]]

@@ -1,11 +1,11 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Rules"
 aliases:
   - "Possession Rules"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Possession

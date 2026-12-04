@@ -1,10 +1,10 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Unearthed Arcana"
 aliases: ["Step 2—Adolescence and Training"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Background Generator Step 2

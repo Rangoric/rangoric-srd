@@ -69,11 +69,11 @@ Headings, in order:
 
 1. `# (name)`
 
-## rules
+## rule
 
 | Key        | Required | Values  |
 | ---------- | -------- | ------- |
-| `srd-type` | yes      | `rules` |
+| `srd-type` | yes      | `rule`  |
 | `section`  | yes      | `Races` |
 
 Headings, in order:

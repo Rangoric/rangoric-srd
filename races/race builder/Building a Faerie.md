@@ -1,9 +1,9 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Races"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Building a Faerie
