@@ -41,4 +41,4 @@ _Conjuration (Summoning)_
 - **Defense**: None
 - **Spell Resistance**: No
 
-This spell functions as _[[rangoric-srd/spells/Summon Monster I|summon monster I]]_, except you can summon 1d3 Tiny or smaller animals, such as bats, lizards, monkeys, rats, ravens, toads, or weasels. The summoned animals must all be the same type of creature. As with animals summoned with _[[rangoric-srd/spells/Summon Monster I|summon monster I]]_, you may apply one alignment-appropriate template to these animals.
+This spell functions as _[[rangoric-srd/spells/Summon Monster I|summon monster I]]_, except you can summon 1d3 Tiny or smaller animals, such as bats, lizards, monkeys, rats, ravens, toads, or weasels. The summoned animals must all be the same type of creature. As with animals summoned with _[[rangoric-srd/spells/Summon Monster I|summon monster I]]_, you may apply one [[rangoric-srd/spells/Summon Monster I#^summon-monster-templates|alignment-appropriate template]] to these animals.

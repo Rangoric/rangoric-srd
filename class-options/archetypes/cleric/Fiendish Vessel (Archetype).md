@@ -42,7 +42,7 @@ _Fiendish Divination (Sp)_: At 9th level, the fiendish vessel can use a more pow
 
 _Extra Divination (Sp)_: At 13th level, the fiendish vessel can gain intelligence from her patron more often each day. She can use fiendish divination up to 3 times per day.
 
-**Fiendish Summoning**: When casting _[[rangoric-srd/spells/Summon Monster I|summon monster]]_ spells, a fiendish vessel is limited to summoning [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature|fiendish creatures]] and evil outsiders of the same alignment as her patron.
+**Fiendish Summoning**: When casting _[[rangoric-srd/spells/Summon Monster I|summon monster]]_ spells, a fiendish vessel is limited to summoning [[rangoric-srd/monsters/fiendish-creatures/Alternate Fiendish Creature|fiendish creatures]] and evil outsiders of the same alignment as her patron.
 
 ## Fiendish Patrons
 
