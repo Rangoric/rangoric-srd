@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/magic-items/artifacts")
-    - file.hasTag("rangoric/magic-item")
+    - note["srd-type"] == "magic-item"
 views:
   - type: table
     name: All artifacts

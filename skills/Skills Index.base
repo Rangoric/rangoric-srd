@@ -6,7 +6,7 @@ views:
     name: All skills
     filters:
       and:
-        - file.hasTag("rangoric/skill")
+        - note["srd-type"] == "skill"
         - note.status != "replaced"
     order:
       - file.name
@@ -20,7 +20,7 @@ views:
     name: Core skills
     filters:
       and:
-        - file.hasTag("rangoric/skill")
+        - note["srd-type"] == "skill"
         - note.status != "replaced"
         - file.hasTag("core")
     order:
@@ -35,7 +35,7 @@ views:
     name: Flavor skills
     filters:
       and:
-        - file.hasTag("rangoric/skill")
+        - note["srd-type"] == "skill"
         - note.status != "replaced"
         - file.hasTag("flavor")
     order:
@@ -50,7 +50,7 @@ views:
     name: By key ability
     filters:
       and:
-        - file.hasTag("rangoric/skill")
+        - note["srd-type"] == "skill"
         - note.status != "replaced"
     groupBy:
       property: note.key-ability

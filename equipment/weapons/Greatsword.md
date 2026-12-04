@@ -16,7 +16,7 @@ tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
 cards:
   - id: greatsword
     name: "Greatsword"
-    tags: [item, weapon, hand]
+    tags: [item, weapon, held]
     uses: 2
     weight: 80
     cost: 5000

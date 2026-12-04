@@ -30,10 +30,10 @@ cards:
         accepts: [feat]
       - id: gear
         name: "Gear"
-        accepts: [gear]
+        accepts: [container]
       - id: skills
         name: "Skill Ranks"
-        accepts: [skill]
+        accepts: [skill-rank]
   - id: query-experience
     name: "Experience"
     tags: [query]

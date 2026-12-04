@@ -6,7 +6,7 @@ views:
     name: Combat tricks
     filters:
       and:
-        - file.hasTag("rangoric/combat-trick")
+        - note["srd-type"] == "combat-trick"
     order:
       - file.name
       - feat
@@ -29,7 +29,7 @@ views:
     name: Stamina feats
     filters:
       and:
-        - file.hasTag("rangoric/feat")
+        - note["srd-type"] == "feat"
     order:
       - file.name
       - prerequisites

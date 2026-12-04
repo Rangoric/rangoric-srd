@@ -1,7 +1,7 @@
 filters:
   or:
     - file.inFolder("rangoric-srd/equipment/gear")
-    - file.hasTag("rangoric/gear")
+    - note["srd-type"] == "gear" || file.hasTag("gear")
 formulas:
   gp: if(note.price.contains(" cp"), 0.01, if(note.price.contains(" sp"), 0.1, 1)) * number(note.price.split(" ")[0].replace(",", ""))
 views:

@@ -6,7 +6,7 @@ views:
     name: "All spells"
     filters:
       and:
-        - file.hasTag("rangoric/spell")
+        - note["srd-type"] == "spell"
     order:
       - file.name
       - note.school
@@ -26,7 +26,7 @@ views:
     name: "By school"
     filters:
       and:
-        - file.hasTag("rangoric/spell")
+        - note["srd-type"] == "spell"
     groupBy:
       property: note.school
       direction: ASC

@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/monsters/abilities")
-    - file.hasTag("rangoric/monster-ability")
+    - note["srd-type"] == "monster-ability"
 views:
   - type: table
     name: "By kind"

@@ -8,7 +8,7 @@ weight: "10 lb."
 gear-type: "tools and skill kits"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/trap, rangoric/gear]
+tags: [rangoric, rangoric/trap, rangoric/gear, gear]
 ---
 
 # Bear Trap

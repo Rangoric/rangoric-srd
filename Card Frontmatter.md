@@ -66,8 +66,8 @@ cards:
 - **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`); every other key holds one value. Only `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`, a deck's `cards`, a deck's `accepts`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, `count-cards-by-tags` and `count-subject-tags`, and `damage-types` and `for-tags` (on a card or an effect) may be lists. Items of `damage-types` and `for-tags` are words (text without spaces, not a number), and one word may be written without a list (`damage-types: fire`); anything else, such as `damage-types: bludgeoning or piercing`, is `unsupported_value` on a card and `bad_effects` on an effect.
 - **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. An inline starting card may leave it out and is then named after where it sits: `belt-of-physical-might-str-con-2/bonuses/1` (counting from 1).
 - **`name`**: optional; defaults to the note's file name.
-- **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags.
-- **Tags match exactly**, case and spelling: `hand` and `Hand` are different tags.
+- **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags: a name means the same thing on a card as on a note (a `feat` card is a feat).
+- **Tags match exactly**, case and spelling: `held` and `Held` are different tags.
 - **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`) or a limit (`on`, `limit`, `to`). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `for` or `for-tags` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), and `for` or `for-tags` makes it count only for some attacks ([[#Weapons]]).
 - **`steps`**: a query card's list of steps, each a map with one key naming its action and where its number comes from:
   - `add`, `subtract`, `multiply` or `divide` a whole number (`add: 10`);
@@ -97,7 +97,7 @@ cards:
 
   ```yaml
   - id: wand-of-cure-light-wounds
-    tags: [item, magic-item, hand]
+    tags: [item, magic-item, held]
     scalars:
       - id: charges
         start: 50
@@ -127,19 +127,19 @@ cards:
 
 ### Equipped and carried
 
-A card that only holds things (an inventory, a backpack) says `applies-to-parent: false` (`true` or `false`, default `true`; anything else is `bad_applies`). Queries see neither it nor anything inside it: carried gear adds no bonuses, limits nothing and isn't counted until it is moved into a deck that applies.
+A card whose purpose is to hold other cards is tagged `container` (Basic Equipment, Inventory; a backpack, which is also an `item`). One that only holds things (an inventory, a backpack) says `applies-to-parent: false` (`true` or `false`, default `true`; anything else is `bad_applies`). Queries see neither it nor anything inside it: carried gear adds no bonuses, limits nothing and isn't counted until it is moved into a deck that applies.
 
 Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `tag` and a whole-number `value` (0 means no limit, but the tag still lets a card in). Such a deck takes only cards with at least one of its tags, and each card takes its `uses` (1 unless it says otherwise) of every listed tag it has, so a card with two slot tags uses both. An item has one way to be worn. A bad row is `bad_capacity`.
 
 ```yaml
 - id: basic-equipment
   name: Basic Equipment
-  tags: [gear]
+  tags: [container]
   decks:
     - id: equipped
       name: Equipped
       capacity:
-        - tag: hand
+        - tag: held
           value: 2
         - tag: ring
           value: 2
@@ -147,13 +147,13 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
           value: 0
 - id: inventory
   name: Inventory
-  tags: [gear]
+  tags: [container]
   applies-to-parent: false
   decks:
     - id: carried
       name: Carried
 - id: greatsword
-  tags: [item, weapon, hand]
+  tags: [item, weapon, held]
   uses: 2
 ```
 
@@ -163,7 +163,7 @@ A weapon is an item card with one or more attacks. Each attack is a card in the 
 
 ```yaml
 - id: longsword
-  tags: [item, weapon, hand, martial, one-handed, melee]
+  tags: [item, weapon, held, martial, one-handed, melee]
   die-count: 1
   die-sides: 8
   threat: 2 # 19-20
@@ -171,7 +171,7 @@ A weapon is an item card with one or more attacks. Each attack is a card in the 
   attack-query: query-weapon-melee-attack
   damage-query: query-weapon-strength-damage
 - id: dagger
-  tags: [item, weapon, hand, simple, light]
+  tags: [item, weapon, held, simple, light]
   decks:
     - id: attacks
       cards: # piercing shown; a dagger deals piercing or slashing, so it also has Melee and Thrown slashing cards

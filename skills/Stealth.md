@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/skill, core]
 cards:
   - id: stealth-rank
     name: "Stealth Rank"
-    tags: [skill]
+    tags: [skill-rank]
     on: Stealth
     type: ranks
     magnitude: 1

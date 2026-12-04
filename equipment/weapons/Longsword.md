@@ -16,7 +16,7 @@ tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
 cards:
   - id: longsword
     name: "Longsword"
-    tags: [item, weapon, hand]
+    tags: [item, weapon, held]
     weight: 40
     cost: 1500
 ---

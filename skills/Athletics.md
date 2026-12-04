@@ -9,7 +9,7 @@ tags: [rangoric, rangoric/skill, core]
 cards:
   - id: athletics-rank
     name: "Athletics Rank"
-    tags: [skill]
+    tags: [skill-rank]
     on: Athletics
     type: ranks
     magnitude: 1

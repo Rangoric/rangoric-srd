@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/races/racial-traits")
-    - file.hasTag("rangoric/racial-trait")
+    - note["srd-type"] == "racial-trait"
 views:
   - type: table
     name: All builder traits
