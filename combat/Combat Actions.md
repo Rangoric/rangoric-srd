@@ -173,23 +173,23 @@ Your attack roll is 1d20 + your attack bonus with the weapon you’re using. If 
 
 **Shooting or Throwing into a Melee**: If you shoot or throw a ranged weapon at a target engaged in melee with a friendly character, you take a –4 penalty on your attack roll. Two characters are engaged in melee if they are enemies of each other and either threatens the other. (An unconscious or otherwise immobilized character is not considered engaged unless he is actually being attacked.) ^shooting-or-throwing-into-melee
 
-If your target (or the part of your target you’re aiming at, if it’s a big target) is at least 10 feet away from the nearest friendly character, you can avoid the –4 penalty, even if the creature you’re aiming at is engaged in melee with a friendly character.
+If your target (or the part of your target you’re aiming at, if it’s a big target) is at least 10 feet away from the nearest friendly character, you can avoid the –4 penalty, even if the creature you’re aiming at is engaged in melee with a friendly character. If your target is two size categories larger than the friendly characters it is engaged with, this penalty is reduced to –2. There is no penalty for firing at a creature that is three size categories larger than the friendly characters it is engaged with.
 
 _Precise Shot_: If you have the Precise Shot feat you don’t take this penalty. ^precise-shot
 
-**Fighting Defensively as a Standard Action**: You can choose to fight defensively when attacking. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC for the same round. ^fighting-defensively-as-a-standard-action
+**Fighting Defensively as a Standard Action**: You can choose to fight defensively when attacking. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC until the start of your next turn. ^fighting-defensively-as-a-standard-action
 
 **Critical Hits**: When you make an attack roll and get a natural 20 (the d20 shows 20), you hit regardless of your target’s Armor Class, and you have scored a threat. The hit might be a critical hit (or “crit”). To find out if it’s a critical hit, you immediately make a critical roll — another attack roll with all the same modifiers as the attack roll you just made. If the critical roll also results in a hit against the target’s AC, your original hit is a critical hit. (The critical roll just needs to hit to give you a crit. It doesn’t need to come up 20 again.) If the critical roll is a miss, then your hit is just a regular hit. ^critical-hits
 
 A critical hit means that you roll your damage more than once, with all your usual bonuses, and add the rolls together. Unless otherwise specified, the threat range for a critical hit on an attack roll is 20, and the multiplier is x2.
 
-_Exception_: Extra damage over and above a weapon’s normal damage is not multiplied when you score a critical hit. ^critical-hit-exception
+_Exception_: Extra damage over and above a weapon’s normal damage is not multiplied when you score a critical hit. Precision damage (such as from a rogue’s sneak attack) and additional damage dice from special weapon abilities (such as _flaming_) are not multiplied. ^critical-hit-exception
 
 _Increased Threat Range_: Sometimes your threat range is greater than 20. That is, you can score a threat on a lower number. In such cases, a roll of lower than 20 is not an automatic hit. Any attack roll that doesn’t result in a hit is not a threat. ^increased-threat-range
 
 _Increased Critical Multiplier_: Some weapons deal better than double damage on a critical hit. ^increased-critical-multiplier
 
-_Spells and Critical Hits_: A spell that requires an attack roll can score a critical hit. A spell attack that requires no attack roll cannot score a critical hit. ^spells-and-critical-hits
+_Spells and Critical Hits_: A spell that requires an attack roll can score a critical hit. A spell attack that requires no attack roll cannot score a critical hit. If a spell causes ability damage or drain, the damage or drain is doubled on a critical hit. ^spells-and-critical-hits
 
 ###### Cast a Spell
 
@@ -222,6 +222,8 @@ Some spells have an experience point (XP) component and entail an experience poi
 _Touch Attacks_: Touching an opponent with a touch spell is considered to be an armed attack and therefore does not provoke attacks of opportunity. However, the act of casting a spell does provoke an attack of opportunity. Touch attacks come in two types: melee touch attacks and ranged touch attacks. You can score critical hits with either type of attack. Your opponent’s AC against a touch attack does not include any armor bonus, shield bonus, or natural armor bonus. His size modifier, Dexterity modifier, and deflection bonus (if any) all apply normally. ^touch-attacks
 
 _Holding the Charge_: If you don’t discharge the spell in the round when you cast the spell, you can hold the discharge of the spell (hold the charge) indefinitely. You can continue to make touch attacks round after round. You can touch one friend as a standard action or up to six friends as a full-round action. If you touch anything or anyone while holding a charge, even unintentionally, the spell discharges. If you cast another spell, the touch spell dissipates. Alternatively, you may make a normal unarmed attack (or an attack with a natural weapon) while holding a charge. In this case, you aren’t considered armed and you provoke attacks of opportunity as normal for the attack. (If your unarmed attack or natural weapon attack doesn’t provoke attacks of opportunity, neither does this attack.) If the attack hits, you deal normal damage for your unarmed attack or natural weapon and the spell discharges. If the attack misses, you are still holding the charge. ^holding-the-charge
+
+_Ranged Touch Spells in Combat_: Some spells allow you to make a ranged touch attack as part of the casting of the spell. These attacks are made as part of the spell and do not require a separate action. Ranged touch attacks provoke an attack of opportunity, even if the spell that causes the attacks was cast defensively. Unless otherwise noted, ranged touch attacks cannot be held until a later turn. ^ranged-touch-spells-in-combat
 
 _Dismiss a Spell_: Dismissing an active spell is a standard action that doesn’t provoke attacks of opportunity. ^dismiss-a-spell
 
@@ -265,7 +267,7 @@ Many nonstandard modes of movement are covered under this category, including cl
 
 **Accelerated Climbing**: You can climb one-half your speed as a move action by accepting a –5 penalty on your Athletics check. ^accelerated-climbing
 
-**Crawling**: You can crawl 5 feet as a move action. Crawling incurs attacks of opportunity from any attackers who threaten you at any point of your crawl. ^crawling
+**Crawling**: You can crawl 5 feet as a move action. Crawling incurs attacks of opportunity from any attackers who threaten you at any point of your crawl. A crawling character is considered prone and must take a move action to stand up. ^crawling
 
 ###### Draw or Sheathe a Weapon
 
@@ -297,7 +299,7 @@ Standing up from a prone position requires a move action and provokes attacks of
 
 Mounting or dismounting from a steed requires a move action.
 
-**Fast Mount or Dismount**: You can mount or dismount as a free action with a DC 20 Animal Handling check (your armor check penalty, if any, applies to this check). If you fail the check, mounting or dismounting is a move action instead. (You can’t attempt a fast mount or fast dismount unless you can perform the mount or dismount as a move action in the current round.) ^fast-mount-or-dismount
+**Fast Mount or Dismount**: See the [[rangoric-srd/actions/Fast Mount or Dismount|Fast Mount or Dismount]] action. ^fast-mount-or-dismount
 
 ##### Full-Round Actions
 
@@ -311,9 +313,9 @@ The only movement you can take during a full attack is a 5-foot step. You may ta
 
 If you get multiple attacks because your base attack bonus is high enough, you must make the attacks in order from highest bonus to lowest. If you are using two weapons, you can strike with either weapon first. If you are using a double weapon, you can strike with either part of the weapon first.
 
-**Deciding between an Attack or a Full Attack**: After your first attack, you can decide to take a move action instead of making your remaining attacks, depending on how the first attack turns out. If you’ve already taken a 5-foot step, you can’t use your move action to move any distance, but you could still use a different kind of move action. ^deciding-between-an-attack-or-a-full-attack
+**Deciding between an Attack or a Full Attack**: After your first attack, you can decide to take a move action instead of making your remaining attacks, depending on how the first attack turns out and assuming you have not already taken a move action this round. If you’ve already taken a 5-foot step, you can’t use your move action to move any distance, but you could still use a different kind of move action. ^deciding-between-an-attack-or-a-full-attack
 
-**Fighting Defensively as a Full-Round Action**: You can choose to fight defensively when taking a full attack action. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC for the same round. ^fighting-defensively-as-a-full-round-action
+**Fighting Defensively as a Full-Round Action**: You can choose to fight defensively when taking a full attack action. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC until the start of your next turn. ^fighting-defensively-as-a-full-round-action
 
 **Cleave**: The extra attack granted by the Cleave feat or Great Cleave feat can be taken whenever they apply. This is an exception to the normal limit to the number of attacks you can take when not using a full attack action. ^cleave
 
@@ -331,7 +333,7 @@ This action is otherwise identical to the cast a spell action described under St
 
 **Casting a Metamagic Spell**: Sorcerers and bards must take more time to cast a metamagic spell (one enhanced by a metamagic feat) than a regular spell. If a spell’s normal casting time is 1 standard action, casting a metamagic version of the spell is a full-round action for a sorcerer or bard. Note that this isn’t the same as a spell with a 1-round casting time — the spell takes effect in the same round that you begin casting, and you aren’t required to continue the invocations, gestures, and concentration until your next turn. For spells with a longer casting time, it takes an extra full-round action to cast the metamagic spell. ^casting-a-metamagic-spell
 
-Clerics must take more time to spontaneously cast a metamagic version of a cure or inflict spell. Spontaneously casting a metamagic version of a spell with a casting time of 1 standard action is a full-round action, and spells with longer casting times take an extra full-round action to cast.
+Anyone who casts a spell spontaneously can apply the metamagic feats they have to it, but must take more time to spontaneously cast a metamagic version of a spell. Spontaneously casting a metamagic version of a spell with a casting time of 1 standard action is a full-round action, and spells with longer casting times take an extra full-round action to cast.
 
 ###### Use Special Ability
 
