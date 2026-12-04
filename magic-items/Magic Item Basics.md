@@ -24,7 +24,7 @@ Magic items are divided into categories: armor, weapons, potions, rings, rods, s
 
 **Scrolls**: A scroll is a spell magically inscribed onto paper or parchment so that it can be used later.
 
-**Staffs**: A staff has a number of different (but often related) spell effects. A newly created staff has 50 charges, and each use of the staff depletes one or more of those charges.
+**Staffs**: A staff has a number of different (but often related) spell effects. A newly created staff has 10 charges, and each use of the staff depletes one or more of those charges.
 
 **Wands**: A wand is a short stick imbued with the power to cast a specific spell. A newly created wand has 50 charges, and each use of the wand depletes one of those charges.
 
@@ -152,7 +152,7 @@ Some items are cursed—incorrectly made, or corrupted by outside forces. Cursed
 
 ##### Charges, Doses, and Multiple Uses
 
-Many items, particularly wands and staffs, are limited in power by the number of charges they hold. Normally, charged items have 50 charges at most. If such an item is found as a random part of a treasure, roll d% and divide by 2 to determine the number of charges left (round down, minimum 1). If the item has a maximum number of charges other than 50, roll randomly to determine how many charges are left.
+Many items, particularly wands and staffs, are limited in power by the number of charges they hold. Normally, charged items have 50 charges at most (10 for [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#Staffs|staffs]]). If such an item is found as a random part of a treasure, roll d% and divide by 2 to determine the number of charges left (round down, minimum 1). If the item has a maximum number of charges other than 50, roll randomly to determine how many charges are left.
 
 Prices listed are always for fully charged items. (When an item is created, it is fully charged.) For an item that’s worthless when its charges run out (which is the case for almost all charged items), the value of the partially used item is proportional to the number of charges left. For an item that has usefulness in addition to its charges, only part of the item’s value is based on the number of charges left.
 

@@ -76,7 +76,7 @@ Some psionic items are cursed - incorrectly made, or corrupted by outside forces
 
 Some items are limited in power by the number of charges they hold or the number of power points they contain. Normally, charged items (such as dorjes) have 50 charges at most. If such an item is found as a random part of a treasure, roll d% and divide by 2 to determine the number of charges left (round down, minimum 1).
 
-Similarly, items that contain power points (such as psicrowns) have a number of points equal to 50 x the manifester level of the creator. If such an item is found as a random part of a treasure, roll d% and divide by 2 to determine the number by which the manifester level is multiplied (round down, minimum 1).
+Similarly, items that contain power points (such as psicrowns) have a number of points equal to 10 x the manifester level of the creator. If such an item is found as a random part of a treasure, roll d10 to determine the number by which the manifester level is multiplied.
 
 Market prices given on the tables are always for fully charged or fully powered items. (When an item is created, it is fully charged or fully powered.) For an item that’s worthless when its charges or power points run out (which is the case for almost all charged or powered items), the value of the partially used item is proportional to the number of charges left. For an item that has usefulness in addition to its charges, only part of the item’s value is based on the number of charges left.
 
@@ -192,15 +192,15 @@ Item Creation Feat Required: [[rangoric-srd/feats/Imprint Stone|Imprint Stone]].
 
 To create a psicrown, a character needs a supply of materials, the most obvious being a circlet, crown, or the pieces of the crown to be assembled. The cost of the materials is subsumed in the cost of creating the psicrown:
 
-375 gp x the level of the highest-level power x the level of the manifester,  
-\+ 75% of the value of the next highest-level power (281.25 gp x the level of the power x the level of the manifester),  
-\+ one-half of the value of any other powers (187.5 gp x the level of the power x the level of the manifester).
+400 gp x the level of the highest-level power x the level of the manifester,  
+\+ 75% of the value of the next highest-level power (300 gp x the level of the power x the level of the manifester),  
+\+ one-half of the value of any other powers (200 gp x the level of the power x the level of the manifester).
 
 Psicrowns are always created with full power points.
 
 Alternatively, if you want to have a higher manifester level in the psicrown, you must pay for the psicrown as if the highest-level power is one level higher for each additional two manifester levels you want.
 
-The creator must know the power or powers to be imprinted in the psicrown (or must have the power available in some other form). If any of the powers has an XP cost, the creator must provide XP equal to 50 x that cost. This expense is in addition to the experience point cost for making the psicrown itself. The act of working on a psicrown costs a number of power points per day equal to the cost of manifesting each of the powers associated with the psicrown once per day.
+The creator must know the power or powers to be imprinted in the psicrown (or must have the power available in some other form). If any of the powers has an XP cost, the creator must provide XP equal to 10 x that cost. This expense is in addition to the experience point cost for making the psicrown itself. The act of working on a psicrown costs a number of power points per day equal to the cost of manifesting each of the powers associated with the psicrown once per day.
 
 Crafting a psicrown requires one day for each 1,000 gp of the base price.
 
