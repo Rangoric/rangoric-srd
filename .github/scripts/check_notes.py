@@ -20,9 +20,9 @@
     order; one not listed is allowed unless the list ends with "(no others)".
   A folder whose Note Rules has a kind table holds every note in it to one of its kinds.
 - Save wording: defenses replace saving throws (Saving Throws as Defenses, 2026-11-27), so no note under the README's
-  Note rules but rules/Saving Throws.md and unearthed-arcana/ says "save DC", "DC 15 Reflex save", "Reflex DC 15",
-  "Reflex save for half" or "makes a saving throw" (SAVE_WORDING), outside code and comments. Base save progressions
-  ("good Fortitude saves") don't match.
+  Note rules but rules/Saving Throws.md and unearthed-arcana/ says "save DC" ("_save_ DC" too), "DC 15 Reflex save",
+  "Reflex DC 15" or "Fort DC = 10 + ..." (any DC after a save's name), "Reflex save for half" or "makes a saving
+  throw" (SAVE_WORDING), outside code and comments. Base save progressions ("good Fortitude saves") don't match.
 - Own checks: no creature rolls its own Reflex, Will or Fortitude check (Own Reflex Saves, OW 1, 2026-11-29):
   what acts on it attacks its defense, or the GM rolls (Saving Throws, When Nothing Attacks). So a changed note's
   text, outside code and comments, has no "Reflex check", "Will checks", "Fortitude check" or "(1d20 + Reflex save
@@ -484,9 +484,9 @@ def check_headings(rel, body, r, out):
 
 NOTE_CG = 'design-notes/Converting Material.md'   # the conversion guide names old words (CG 1.1)
 SAVE_WORDING = re.compile(
-    r'\bsave DCs?\b'
+    r'(?<![\w*])[_*]{0,2}save[_*]{0,2} DCs?\b'
     r'|\bDC \d+ (?:Fortitude|Reflex|Will|Fort|Ref)\.? sav(?:e|ing throw)s?\b(?! bonus)'
-    r'|\b(?:Fortitude|Reflex|Will|Fort|Ref)\.? (?:save |saving throw )?DC \d+'
+    r'|\b(?:Fortitude|Reflex|Will|Fort|Ref)\.? (?:save |saving throw )?DCs?\b'
     r'|\bDC \d+[^.;\n]{0,25}?\bsaving throws?\b'
     r'|\b(?:Fortitude|Reflex|Will) (?:save|saving throw)s? (?:for half|negates|halves|partial)'
     r'|\b(?:makes?|making|attempts?|attempting|succeeds? (?:at|on)|succeeding (?:at|on)|fails?|failing|failed|allows?'
