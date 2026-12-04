@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/rules]
 
 # Fey Roads and Doorways
 
-How travel works to, from and within the fey realm: its doorways, the fey roads they open onto, the paths it lays before visitors, and crossing between its regions. The plane itself, its traits and its flow of time are in [[rangoric-srd/rules/Planes#The Fey Realm|Planes]]; its places and lore are setting text, in [[rangoric-srd/flavor/the-fey-realm/The Fey Realm|The Fey Realm]].
+How travel works to, from and within the fey realm: its doorways, the fey roads they open onto, the paths it lays before visitors, and crossing between its regions. The plane itself, its traits and its flow of time are in [[rangoric-srd/rules/Planes#The Fey Realm|Planes]]; its places and lore are setting text, in [[rangoric-srd/fluff/the-fey-realm/The Fey Realm|The Fey Realm]].
 
 Travel between the mortal worlds and the fey realm happens, like that of any planar travel, thanks to some form of a gate or portal. The borders between the mortal worlds and the fey realm do not exist in the traditional sense, so therefore cannot be easily found or traveled save by esoteric methods. Whether the means to find the ways are temporary or permanent (derived from spells, magic, or supernatural abilities), the travel remains essentially the same.
 
@@ -35,7 +35,7 @@ When fey creatures create _doorways_, they often charge fey guardians (and somet
 
 The process of creating a _fey road_ with adjoining _doorways_ also enlists the service of a [[rangoric-srd/monsters/Doorway Guardian|doorway guardian]] to protect the route from accidental, unwanted, or unauthorized travelers. As a secondary layer of protection, many creators also add a method of activation. (See [[rangoric-srd/rules/Fey Roads and Doorways#Methods of Opening Doorways|Methods of Opening Doorways]] below.)
 
-Once made, a _doorway_ stays where it is. Only Alden, the Keeper of Doors of the [[rangoric-srd/flavor/the-fey-realm/places/Bottomless Pit|Bottomless Pit]], can latch onto a _doorway_ and move it, and only when he is directed to.
+Once made, a _doorway_ stays where it is. Only Alden, the Keeper of Doors of the [[rangoric-srd/fluff/the-fey-realm/places/Bottomless Pit|Bottomless Pit]], can latch onto a _doorway_ and move it, and only when he is directed to.
 
 **Crossroads:** “_Crossroads_” is a misnomer applied to _doorways_ that open onto roads with both endpoints on the same mortal world. These _doorways_ get their name from the x-shaped bluish-glowing shadows seen on the ground by eyes gifted with the [[rangoric-srd/feats/Second Sight (Feat)|Second Sight]] feat or those casting the 0-level spell _[[rangoric-srd/spells/Detect Doorway|detect doorway]]_.
 
@@ -127,7 +127,7 @@ The fey realm is endlessly fascinating to mortal visitors, and it all seems wond
 
 **Game effect:** A _fey path_ is laid before the visitor in such a way as to coax that visitor to follow it. Sometimes the path will manifest as a well-worn trail through the wilderness, or a path paved with gold bricks. Other times, it may be a faint trace of someone’s passing requiring tracking skills to decipher the broken twigs and disturbed plant growth before revealing the destination. The form of the path is up to the GM, but it should never be so subtle as to interfere with game-play when the player characters can’t find their path or paths.
 
-If characters stray from the path, the region attacks each one’s Will, with an attack bonus of its DC − 10 (for a site, its second DC; see the fey realm’s [[rangoric-srd/flavor/the-fey-realm/The Fey Realm#Places of Faerie|places]]). On a hit, that character’s path disappears and he is forcibly moved across the fey realm to a [[rangoric-srd/rules/Fey Roads and Doorways#^fey-distances|Distant]] location in a randomly determined direction. On a miss, he remains in the region unmoved, but his path still disappears.
+If characters stray from the path, the region attacks each one’s Will, with an attack bonus of its DC − 10 (for a site, its second DC; see the fey realm’s [[rangoric-srd/fluff/the-fey-realm/The Fey Realm#Places of Faerie|places]]). On a hit, that character’s path disappears and he is forcibly moved across the fey realm to a [[rangoric-srd/rules/Fey Roads and Doorways#^fey-distances|Distant]] location in a randomly determined direction. On a miss, he remains in the region unmoved, but his path still disappears.
 
 ## Travel Within the Fey Realm
 
@@ -141,7 +141,7 @@ If a person does not have the Crossing Over feat, they are allowed to attempt an
 
 ### Distances
 
-The fey realm measures space and distance in a far more subjective manner than mortal lands. A fey once remarked “Why tell people how many steps or gallops it takes to get from there to here? It doesn’t help you get there any faster.” To fey, things are either close by or not. Below are the closest ways to gauge distances among the various locations in the fey realm; the fey realm’s [[rangoric-srd/flavor/the-fey-realm/The Fey Realm#Places of Faerie|places]] use them for their travel times. ^fey-distances
+The fey realm measures space and distance in a far more subjective manner than mortal lands. A fey once remarked “Why tell people how many steps or gallops it takes to get from there to here? It doesn’t help you get there any faster.” To fey, things are either close by or not. Below are the closest ways to gauge distances among the various locations in the fey realm; the fey realm’s [[rangoric-srd/fluff/the-fey-realm/The Fey Realm#Places of Faerie|places]] use them for their travel times. ^fey-distances
 
 **Nearby:** As with many other things Faerie, this is an abstract definition of a location. Nearby refers to not only the physical distance of a place but also the general perception of that place. This perception is influenced by the will of powerful faeries and other beings. A locale once Nearby can become Remote due to the will of those who do not wish to be found. Typically, the travel time to something Nearby is two to five days (1d4+1 days), though influential beings of the fey realm can reach them in mere moments when they so choose. This time may be adjusted to suit the situation or the storyline.
 
@@ -159,7 +159,7 @@ The fey realm measures space and distance in a far more subjective manner than m
 
 \* Each number over DC on a successful travel attempt shortens the travel time as noted above. Conversely, a failure adds the same amount to the time in transit.
 
-Each region and site of the fey realm gives its distance and DC (see its [[rangoric-srd/flavor/the-fey-realm/The Fey Realm#Places of Faerie|places]]). The DC is the one that crossing into it, and straying from a path in it, are made against; travel times are shortened or lengthened by the margin of the Crossing Over check, as the table shows.
+Each region and site of the fey realm gives its distance and DC (see its [[rangoric-srd/fluff/the-fey-realm/The Fey Realm#Places of Faerie|places]]). The DC is the one that crossing into it, and straying from a path in it, are made against; travel times are shortened or lengthened by the margin of the Crossing Over check, as the table shows.
 
 ## Escaping the Fey Realm
 
@@ -171,4 +171,4 @@ Escaping a region whose boundaries are too strong for you to overcome can be dea
 
 There are records of people being chastised by the fey so that once they leave the fey realm, they suffer one or more different curses. One careless soul spent many days in the court of a fey king drinking, eating, and abusing his welcome. Rather than merely exercising his right to demand equal payment from the man, the king chose to inflict on him what is now known as the Curse of the Hourglass. When the man returned to his home world, the [[rangoric-srd/rules/Planes#^fey-realm-flow-of-time|erratic time]] of the fey realm caught up with him in an instant, aging him for the entire time he was away. The man hardly saw the sky of his home before he rapidly aged, died, and crumbled to dust.
 
-Thus, it is vastly important that one learns and lives by the laws of the fey realm. If you do not, there is a good chance you will find yourself as an indentured servant working off the value of some gift or another. See [[rangoric-srd/flavor/the-fey-realm/Laws of Faerie|Laws of Faerie]] for the etiquette and laws of this wild and unpredictable land.
+Thus, it is vastly important that one learns and lives by the laws of the fey realm. If you do not, there is a good chance you will find yourself as an indentured servant working off the value of some gift or another. See [[rangoric-srd/fluff/the-fey-realm/Laws of Faerie|Laws of Faerie]] for the etiquette and laws of this wild and unpredictable land.

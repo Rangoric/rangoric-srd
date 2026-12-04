@@ -1,0 +1,30 @@
+---
+srd-type: "fluff"
+place-kind: site
+region: "[[rangoric-srd/fluff/the-fey-realm/places/Land of Eternal Spring|Land of Eternal Spring]]"
+status: draft
+pi-review: 2026-11-11
+tags: [rangoric, rangoric/fluff, fluff]
+---
+
+# Market
+
+Faeries cannot resist a good market filled with produce, wares, and services. Just such a place exists in FaerieLand, although the lands around it seem to shift from place to place. Aside from being able to bring new goods to faeries across all of FaerieLand, the Market wagon train also enables fey to visit mortal lands normally outside of their usual haunting. Market rarely stays in any one place for more than a week, and aside from its physical location in FaerieLand, is never more than two days journey from those who want to visit—paths to Market are many and varied.
+
+While the location and ownership of a given establishment can change from time to time, the businesses themselves always seem to be present. See [[rangoric-srd/fluff/the-fey-realm/To Market, To Market|To Market, To Market…]] for more businesses and wares to be found within Market’s confines.
+
+**Distance:** Nearby (DC 20) / Nearby (DC 15)
+
+**Region:** [[rangoric-srd/fluff/the-fey-realm/places/Land of Eternal Spring|Land of Eternal Spring]]
+
+**Personalities:** [[rangoric-srd/fluff/the-fey-realm/personalities/Sidhnaar DiCrystala|Sidhnaar DiCrystala]], Master of Tolls
+
+**_Legends & Lore_**
+
+_Common:_ Everything from the mortal worlds can be found here at one time or another.
+
+_Uncommon:_ Professional [[rangoric-srd/races/Bogie|bogie]] procurers obtain nearly everything in Market, whether they must beg, barter or steal to obtain their wares.
+
+_Rare:_ -
+
+_Obscure:_ -

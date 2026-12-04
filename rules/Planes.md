@@ -230,7 +230,7 @@ Each plane has a note of its own, with its traits, listed in [[rangoric-srd/rule
 
 ##### The Fey Realm
 
-The fey realm, like the Astral Plane, is a plane sitting beside the Material Plane and connecting to it via countless distinct points. The two planes are coterminous: they share connections at their edges or termination points, and travel is possible via these connections if one knows the locations of the termination points. These connections are the fey realm’s doorways and fey roads (see [[rangoric-srd/rules/Fey Roads and Doorways|Fey Roads and Doorways]]); its places and lore are setting text, in [[rangoric-srd/flavor/the-fey-realm/The Fey Realm|The Fey Realm]].
+The fey realm, like the Astral Plane, is a plane sitting beside the Material Plane and connecting to it via countless distinct points. The two planes are coterminous: they share connections at their edges or termination points, and travel is possible via these connections if one knows the locations of the termination points. These connections are the fey realm’s doorways and fey roads (see [[rangoric-srd/rules/Fey Roads and Doorways|Fey Roads and Doorways]]); its places and lore are setting text, in [[rangoric-srd/fluff/the-fey-realm/The Fey Realm|The Fey Realm]].
 
 The fey realm has the following traits.
 

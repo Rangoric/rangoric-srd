@@ -34,7 +34,7 @@ _Conjuration (Creation)_
 - **Duration**: 1 round/level; see text
 - **Spell Resistance**: No
 
-This spell functions as the planar travel function of _[[rangoric-srd/spells/Gate|gate]]_, except it can be used to travel only between points on the Material Plane and the [[rangoric-srd/flavor/the-fey-realm/The Fey Realm|Fey Realm]], and it comes with additional dangers.
+This spell functions as the planar travel function of _[[rangoric-srd/spells/Gate|gate]]_, except it can be used to travel only between points on the Material Plane and the [[rangoric-srd/fluff/the-fey-realm/The Fey Realm|Fey Realm]], and it comes with additional dangers.
 
 This spell forms a circular portal between 5 and 20 feet in diameter (your choice) oriented in the direction you desire when it comes into being (typically vertical and facing you). The portal is full of gray fog that blocks line of sight.
 
