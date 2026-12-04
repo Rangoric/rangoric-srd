@@ -156,7 +156,7 @@ A character can only effectively wear two magic rings. A third magic ring doesn�
 | —      | 35–40  | —     | [[rangoric-srd/magic-items/rings/Ring of Improved Jumping\|Jumping, improved]]                    | 10,000 gp    |
 | —      | 41–46  | —     | [[rangoric-srd/magic-items/rings/Ring of Improved Swimming\|Swimming, improved]]                  | 10,000 gp    |
 | 91–93  | 47–51  | —     | [[rangoric-srd/magic-items/rings/Ring of Animal Friendship\|Animal friendship]]                   | 10,800 gp    |
-| 94–96  | 50–56  | 01–02 | [[rangoric-srd/magic-items/rings/Ring of Energy Resistance, Minor\|Energy resistance, minor]]     | 12,000 gp    |
+| 94–96  | 52–56  | 01–02 | [[rangoric-srd/magic-items/rings/Ring of Energy Resistance, Minor\|Energy resistance, minor]]     | 12,000 gp    |
 | 97–98  | 57–61  | —     | [[rangoric-srd/magic-items/rings/Ring of Chameleon Power\|Chameleon power]]                       | 12,700 gp    |
 | 99–100 | 62–66  | —     | [[rangoric-srd/magic-items/rings/Ring of Water Walking\|Water walking]]                           | 15,000 gp    |
 | —      | 67–71  | 03–07 | [[rangoric-srd/magic-items/rings/Ring of Protection +3\|Protection +3]]                           | 18,000 gp    |
