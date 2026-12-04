@@ -7,8 +7,8 @@ aliases:
 aura: "Strong abjuration"
 caster-level: 13
 prerequisites: "Forge Ring, spell turning"
-price: "98,280 gp"
-status: base
+price: "100,000 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -17,4 +17,4 @@ tags: [rangoric, rangoric/magic-item]
 
 Up to three times per day on command, this simple platinum band automatically reflects the next nine levels of spells cast at the wearer, exactly as if spell turning had been cast upon the wearer.
 
-Strong abjuration; CL 13th; Forge Ring, spell turning; Price 98,280 gp.
+Strong abjuration; CL 13th; Forge Ring, spell turning; Price 100,000 gp.

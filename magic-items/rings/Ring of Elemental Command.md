@@ -8,7 +8,7 @@ aura: "Strong conjuration"
 caster-level: 15
 prerequisites: "Forge Ring, summon monster VI, all appropriate spells"
 price: "200,000 gp"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -54,7 +54,7 @@ _Ring of Elemental Command (Earth)_
 - Passwall (twice per week)
 - Wall of stone (once per day)
 
-The ring appears to be a ring of meld into stone until the established condition is met.
+The ring appears to be a ring of meld into stone (allowing the wearer to cast _[[rangoric-srd/spells/Meld into Stone|meld into stone]]_ at will) until the established condition is met.
 
 _Ring of Elemental Command (Fire)_
 
