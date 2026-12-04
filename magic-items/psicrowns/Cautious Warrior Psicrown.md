@@ -7,15 +7,15 @@ aliases:
 aura: "Moderate psychometabolism"
 manifester-level: 9
 prerequisites: "Craft Psicrown, adapt body, body adjustment, defensive precognition, inertial barrier"
-price: "32,063 gp"
-status: base
+price: "34,201 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
 
 # Cautious Warrior Psicrown
 
-This psicrown has 450 power points. It is made from a shining iron alloy, similar to the material of a metallic shield. It allows use of the following powers.
+This psicrown has 90 power points. It is made from a shining iron alloy, similar to the material of a metallic shield. It allows use of the following powers.
 
 - [[rangoric-srd/powers/Adapt Body|Adapt body]]
 
@@ -25,4 +25,4 @@ This psicrown has 450 power points. It is made from a shining iron alloy, simila
 
 - [[rangoric-srd/powers/Inertial Barrier|Inertial barrier]]
 
-Moderate psychometabolism; ML 9th; Craft Psicrown, adapt body, body adjustment, defensive precognition, inertial barrier; Price 32,063 gp.
+Moderate psychometabolism; ML 9th; Craft Psicrown, adapt body, body adjustment, defensive precognition, inertial barrier; Price 34,201 gp.

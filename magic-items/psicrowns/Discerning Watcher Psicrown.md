@@ -7,7 +7,7 @@ aliases:
 aura: "Moderate clairsentience"
 manifester-level: 9
 prerequisites: "Craft Psicrown, aura sight, clairtangent hand, clairvoyant sense, psionic darkvision, psionic true seeing, remote viewing"
-price: "51,469 gp"
+price: "54,900 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
@@ -15,7 +15,7 @@ tags: [rangoric, rangoric/magic-item]
 
 # Discerning Watcher Psicrown
 
-This psicrown has 450 power points. It is made from pure transparent crystal. It allows use of the following powers.
+This psicrown has 90 power points. It is made from pure transparent crystal. It allows use of the following powers.
 
 - [[rangoric-srd/powers/Aura Sight|Aura sight]]
 
@@ -29,4 +29,4 @@ This psicrown has 450 power points. It is made from pure transparent crystal. It
 
 - [[rangoric-srd/powers/True Seeing, Psionic|True seeing, psionic]]
 
-Moderate clairsentience; ML 9th; Craft Psicrown, aura sight, clairtangent hand, clairvoyant sense, psionic darkvision, psionic true seeing, remote viewing; Price 51,469 gp.
+Moderate clairsentience; ML 9th; Craft Psicrown, aura sight, clairtangent hand, clairvoyant sense, psionic darkvision, psionic true seeing, remote viewing; Price 54,900 gp.

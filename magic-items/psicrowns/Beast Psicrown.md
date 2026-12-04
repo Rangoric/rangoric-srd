@@ -7,15 +7,15 @@ aliases:
 aura: "Moderate psychometabolism"
 manifester-level: 9
 prerequisites: "Craft Psicrown, claw of energy, duodimensional claw, prevenom, psionic lion’s charge, truevenom"
-price: "33,750 gp"
-status: base
+price: "36,000 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
 
 # Beast Psicrown
 
-This psicrown has 450 power points. It is made from a prickly collection of bear claws and snake fangs. It allows use of the following powers.
+This psicrown has 90 power points. It is made from a prickly collection of bear claws and snake fangs. It allows use of the following powers.
 
 - [[rangoric-srd/powers/Claw of Energy|Claw of energy]]
 
@@ -27,4 +27,4 @@ This psicrown has 450 power points. It is made from a prickly collection of bear
 
 - [[rangoric-srd/powers/Truevenom|Truevenom]]
 
-Moderate psychometabolism; ML 9th; Craft Psicrown, claw of energy, duodimensional claw, prevenom, psionic lion’s charge, truevenom; Price 33,750 gp.
+Moderate psychometabolism; ML 9th; Craft Psicrown, claw of energy, duodimensional claw, prevenom, psionic lion’s charge, truevenom; Price 36,000 gp.
