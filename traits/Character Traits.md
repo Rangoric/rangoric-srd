@@ -94,7 +94,7 @@ Religion traits are tied to specific deities. They are listed with the faith tra
 
 ## Drawbacks
 
-Drawbacks are traits in reverse. Instead of granting you a boon, they grant you a negative effect, typically in particular circumstances. If you choose to take a drawback, you can take a third trait that you have access to. You don't have to take a drawback.
+Drawbacks are traits in reverse. Instead of granting you a boon, they grant you a negative effect, typically in particular circumstances. If you choose to take a drawback, you can take a third trait that you have access to. You don't have to take a drawback. A [[rangoric-srd/traits/Character Traits#Benefit and Drawback Traits|benefit-and-drawback trait]] can be taken as your drawback; it is then also your third trait.
 
 ![[rangoric-srd/traits/Traits Index.base#Drawbacks]]
 
@@ -103,3 +103,9 @@ Drawbacks are traits in reverse. Instead of granting you a boon, they grant you 
 Another system of traits, an optional rule, pairs every trait's benefit with a drawback: see the optional [[rangoric-srd/unearthed-arcana/Traits|Traits]] rule.
 
 ![[rangoric-srd/traits/Traits Index.base#Benefit and drawback traits]]
+
+## Flaws
+
+Flaws, an optional rule, are entirely negative, like drawbacks, but each flaw you take buys a bonus feat instead of a trait: see the optional [[rangoric-srd/unearthed-arcana/Flaws|Flaws]] rule.
+
+![[rangoric-srd/traits/Traits Index.base#Flaws]]
