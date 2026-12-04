@@ -44,4 +44,4 @@ Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/d
 | 6th   | [[rangoric-srd/spells/Antilife Shell\|Antilife Shell]]                                                 | 10-ft. field hedges out living creatures.                                           |
 | 7th   | [[rangoric-srd/spells/Animal Shapes\|Animal Shapes]]                                                   | One ally/level polymorphs into chosen animal.                                       |
 | 8th   | [[rangoric-srd/spells/Summon Nature’s Ally VIII\|Summon Nature’s Ally VIII]] (can only summon animals) | Calls creature to fight.                                                            |
-| 9th   | [[rangoric-srd/spells/Shapechange\|Shapechange]] (F)                                                   | Transforms you into any creature, and change forms once per round.                  |
+| 9th   | [[rangoric-srd/spells/Shapechange\|Shapechange]] (F)                                                   | Transforms you into certain creatures, and lets you change forms once per round.    |

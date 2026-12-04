@@ -568,7 +568,7 @@ tags: [rangoric, rangoric/overview]
 | [[rangoric-srd/spells/Regenerate\|Regenerate]]:                                 | Subject’s severed limbs grow back, cures 4d8 damage +1/level (max +35).                                  |
 | [[rangoric-srd/spells/Sea of Dust\|Sea of Dust]]:                               | Permanently drive water out of a region to create a desert                                               |
 | [[rangoric-srd/spells/Shambler\|Shambler]]:                                     | Summons 1d4+2 shambling mounds to fight for you.                                                         |
-| [[rangoric-srd/spells/Shapechange\|Shapechange]] (F):                           | Transforms you into any creature, and change forms once per round.                                       |
+| [[rangoric-srd/spells/Shapechange\|Shapechange]] (F):                           | Transforms you into certain creatures, and lets you change forms once per round.                         |
 | [[rangoric-srd/spells/Siege of Trees, Greater\|Siege of Trees, Greater]]:       | As siege of trees, but can transform Huge and Gargantuan trees into arboreal catapults of the same size. |
 | [[rangoric-srd/spells/Storm of Vengeance\|Storm of Vengeance]]:                 | Storm rains acid, lightning, and hail.                                                                   |
 | [[rangoric-srd/spells/Summon Elder Worm\|Summon Elder Worm]]:                   | Summon a giant purple worm.                                                                              |

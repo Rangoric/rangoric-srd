@@ -29,7 +29,7 @@ A feral hunter has forged a bond with nature that's so strong that she doesn't m
 
 **Feral Focus (Su)**: At 1st level, a feral hunter gains a limited ability to change her shape into hybrid animal forms. This functions as the [[rangoric-srd/classes/Hunter#^hunter-animal-focus|animal focus]] class feature, except that the hunter always applies the animal aspect to herself, and there is no limit to this ability's duration. She can end this ability as a free action.
 
-When a feral hunter uses this ability, her body takes on cosmetic aspects of an animal, such as furry skin, longer nails, elongated teeth, and oddly colored eyes; these changes do not grant her any abilities other than what is stated in the animal focus, and end when she takes on a different aspect or ends the ability. This physical change is a [[rangoric-srd/rules/Special Abilities and Conditions#Polymorph|polymorph]] effect, though the effects of the animal focus are not.
+When a feral hunter uses this ability, her body takes on cosmetic aspects of an animal, such as furry skin, longer nails, elongated teeth, and oddly colored eyes; these changes do not grant her any abilities other than what is stated in the animal focus, and end when she takes on a different aspect or ends the ability. This physical change is a [[rangoric-srd/spells/Schools of Magic#^polymorph|polymorph]] effect, though the effects of the animal focus are not.
 
 This ability replaces the [[rangoric-srd/classes/Hunter#^hunter-animal-focus|animal focus]], [[rangoric-srd/classes/Hunter#^hunter-tactics|hunter tactics]], and [[rangoric-srd/classes/Hunter#^hunter-speak-with-master|speak with master]] class abilities.
 
