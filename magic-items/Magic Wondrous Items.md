@@ -51,7 +51,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 25  | [[rangoric-srd/magic-items/wondrous-items/Elixir of Fire Breath\|Elixir of fire breath]]                                             | 1,100 gp     |
 | 26  | [[rangoric-srd/magic-items/wondrous-items/Pipes of the Sewers\|Pipes of the sewers]]                                                 | 1,150 gp     |
 | 27  | [[rangoric-srd/magic-items/wondrous-items/Dust of Illusion\|Dust of illusion]]                                                       | 1,200 gp     |
-| 28  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]                                       | 1,250 gp     |
+| 28  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]                                       | 2,500 gp     |
 | 29  | [[rangoric-srd/magic-items/wondrous-items/Brooch of Shielding\|Brooch of shielding]]                                                 | 1,500 gp     |
 | 30  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs I\|Necklace of fireballs type I]]                                    | 1,650 gp     |
 | 31  | [[rangoric-srd/magic-items/wondrous-items/Dust of Appearance\|Dust of appearance]]                                                   | 1,800 gp     |
@@ -174,7 +174,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 43  | [[rangoric-srd/magic-items/wondrous-items/Stone Horse, Destrier\|Stone horse, destrier]]                                             | 14,800 gp    |
 | 44  | [[rangoric-srd/magic-items/wondrous-items/Belt of Dwarvenkind\|Belt of dwarvenkind]]                                                 | 14,900 gp    |
 | 45  | [[rangoric-srd/magic-items/wondrous-items/Periapt of Wound Closure\|Periapt of wound closure]]                                       | 15,000 gp    |
-| 46  | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                 | 15,100 gp    |
+| 46  | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                 | 15,000 gp    |
 | 47  | [[rangoric-srd/magic-items/wondrous-items/Pearl of the Sirines\|Pearl of the sirines]]                                               | 15,300 gp    |
 | 48  | [[rangoric-srd/magic-items/wondrous-items/Figurine of Wondrous Power, Onyx Dog\|Figurine of wondrous power, onyx dog]]               | 15,500 gp    |
 | 49  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Health +4\|Amulet of health +4]]                                                 | 16,000 gp    |

@@ -262,7 +262,7 @@ Anyone can use an eyes slot wondrous item unless specified otherwise by its desc
 | ------ | ---------------------------------------------------------------------------------------------------- | -------- |
 | 01–18  | [[rangoric-srd/magic-items/wondrous-items/Deathwatch Eyes\|Deathwatch eyes]]                         | 2,000 gp |
 | 19–38  | [[rangoric-srd/magic-items/wondrous-items/Eyes of the Eagle\|Eyes of the eagle]]                     | 2,500 gp |
-| 39–58  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]       | 1,250 gp |
+| 39–58  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]       | 2,500 gp |
 | 59–72  | [[rangoric-srd/magic-items/wondrous-items/Pirate's Eye Patch\|Pirate's eye patch]]                   | 2,600 gp |
 | 73–87  | [[rangoric-srd/magic-items/wondrous-items/Spectacles of Understanding\|Spectacles of understanding]] | 3,000 gp |
 | 88–100 | [[rangoric-srd/magic-items/wondrous-items/Lens of Detection\|Lenses of detection]]                   | 3,500 gp |
@@ -522,7 +522,7 @@ Anyone can use a head slot wondrous item unless specified otherwise by its descr
 | 35–42  | [[rangoric-srd/magic-items/wondrous-items/Mask of the Skull\|Mask of the skull]]                 | 22,000 gp |
 | 43–50  | [[rangoric-srd/magic-items/wondrous-items/Howling Helm\|Howling helm]]                           | 22,600 gp |
 | 51–62  | [[rangoric-srd/magic-items/wondrous-items/Circlet of Blasting, Major\|Crown of blasting, major]] | 23,760 gp |
-| 63–72  | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of underwater action]] | 57,000 gp |
+| 63–72  | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of underwater action]] | 24,000 gp |
 | 73–79  | [[rangoric-srd/magic-items/wondrous-items/Crown of Conquest\|Crown of conquest]]                 | 24,600 gp |
 | 80–85  | [[rangoric-srd/magic-items/wondrous-items/Batrachian Helm\|Batrachian helm]]                     | 26,000 gp |
 | 86–94  | [[rangoric-srd/magic-items/wondrous-items/Helm of Telepathy\|Helm of telepathy]]                 | 27,000 gp |
@@ -1155,7 +1155,7 @@ Anyone can use slotless wondrous items unless specified otherwise by its descrip
 | 74    | [[rangoric-srd/magic-items/wondrous-items/Book of the Loremaster\|Book of the loremaster]]                                            | 15,000 gp |
 | 75    | [[rangoric-srd/magic-items/wondrous-items/Cauldron of Plenty\|Cauldron of plenty]]                                                    | 15,000 gp |
 | 76    | [[rangoric-srd/magic-items/wondrous-items/Horn of Judgment\|Horn of judgment]]                                                        | 15,000 gp |
-| 77    | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                  | 15,100 gp |
+| 77    | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                  | 15,000 gp |
 | 78    | [[rangoric-srd/magic-items/wondrous-items/Pearl of the Sirines\|Pearl of the sirines]]                                                | 15,300 gp |
 | 79    | [[rangoric-srd/magic-items/wondrous-items/Figurine of Wondrous Power, Onyx Dog\|Figurine of wondrous power (onyx dog)]]               | 15,500 gp |
 | 80–81 | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Tan\|Bag of tricks (tan)]]                                                   | 16,000 gp |

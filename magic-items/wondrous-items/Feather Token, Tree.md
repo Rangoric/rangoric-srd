@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Moderate conjuration"
+aura: "Strong conjuration"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, major creation"
 price: "400 gp"
@@ -18,4 +18,4 @@ Each of these items is a small feather that has a power to suit a special need. 
 
 _Tree_: A token that causes a great oak to spring into being (5-foot diameter trunk, 60-foot height, 40-foot top diameter). This is an instantaneous effect.
 
-Moderate conjuration; CL 12th; Craft Wondrous Item, major creation; Price 400 gp.
+Strong conjuration; CL 12th; Craft Wondrous Item, major creation; Price 400 gp.

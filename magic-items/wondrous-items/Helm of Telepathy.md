@@ -15,6 +15,6 @@ tags: [rangoric, rangoric/magic-item]
 
 # Helm of Telepathy
 
-The wearer can use detect thoughts at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a suggestion (as the spell, +4 vs Will) along with his telepathic message.
+This pale metal or ivory helm covers much of the head when worn. The wearer can use detect thoughts at will. Furthermore, he can send a telepathic message to anyone whose surface thoughts he is reading (allowing two-way communication). Once per day, the wearer of the helm can implant a suggestion (as the spell, +4 vs Will) along with his telepathic message.
 
-Faint divination and enchantment; CL 5th; Craft Wondrous Item, detect thoughts, suggestion; Price 27,000 gp;Weight 3 lb.
+Faint divination and enchantment; CL 5th; Craft Wondrous Item, detect thoughts, suggestion; Price 27,000 gp; Weight 3 lb.

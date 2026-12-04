@@ -19,4 +19,4 @@ A backpack of this sort appears to be well made, well used, and quite ordinary. 
 
 While such storage is useful enough, the pack has an even greater power in addition. When the wearer reaches into it for a specific item, that item is always on top. Thus, no digging around and fumbling is ever necessary to find what a haversack contains. Retrieving any specific item from a haversack is a move action, but it does not provoke the attacks of opportunity that retrieving a stored item usually does.
 
-Moderate conjuration; CL 9th; Craft Wondrous Item, secret chest; Price 2,000 gp;Weight 5 lb.
+Moderate conjuration; CL 9th; Craft Wondrous Item, secret chest; Price 2,000 gp; Weight 5 lb.

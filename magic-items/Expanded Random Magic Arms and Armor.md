@@ -668,7 +668,7 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 59–60 | [[rangoric-srd/magic-items/wondrous-items/Orle of Dominion\|Orle of Dominion]]                                     | 54,000       |
 | 61–62 | [[rangoric-srd/magic-items/armor/Valkyrie Armor\|Valkyrie Armor]]                                                  | 54,370       |
 | 63–64 | [[rangoric-srd/magic-items/wondrous-items/Owl Gorget\|Owl Gorget]]                                                 | 56,400       |
-| 65–66 | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of Underwater Action]]                   | 57,000       |
+| 65–66 | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of Underwater Action]]                   | 24,000       |
 | 67–68 | [[rangoric-srd/magic-items/armor/Sycophant\|Sycophant (+12)]]                                                      | 60,000       |
 | 69–70 | [[rangoric-srd/magic-items/armor/Fiendish Barding, Greater\|Fiendish Barding, Greater]]                            | 63,800       |
 | 71–72 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +8\|Bracers of Armor (+8)]]                             | 64,000       |
