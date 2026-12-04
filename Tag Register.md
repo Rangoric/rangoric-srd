@@ -5,7 +5,7 @@ started: 2026-10-30
 
 # Tag Register
 
-Every name the SRD uses to sort its notes and cards, and what it is for. Each name has one note in `tags/`, and the base below lists them all. A new name is added by adding its note, in the same change that first uses it. How Obsidian handles tags is in [Tags - Obsidian Help](https://obsidian.md/help/tags); its Tags pane shows how many notes carry each one.
+Every name the SRD uses to sort its notes and cards, and what it is for. Each name has one note in `tags/`, and the base below lists them all. A new name is added by adding its note, in the same change that first uses it: the "Check notes" check fails a note that uses a name with no note (its `srd-type`, a tag or a card tag). How Obsidian handles tags is in [Tags - Obsidian Help](https://obsidian.md/help/tags); its Tags pane shows how many notes carry each one.
 
 ## How names are written
 

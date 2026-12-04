@@ -101,6 +101,10 @@
   "_A [[...Rage Powers|rage power]] (Ex) of the [[...Barbarian#^barbarian-rage-powers|barbarian]]._", with its
   (Ex), (Su) or none, and " and the [[...Skald#^skald-rage-powers|skald]]" when `class` includes Skald
   (RAGE_POWER_LINE). Fails anywhere.
+- Tag names: every name a note uses has its note in tags/ (Tags Rework, TG 6, 2026-12-04; Tag Register): its
+  `srd-type`, each of its `tags`, and in its `cards` every `tags`, `accepts`, capacity `tag`, `for-tags`,
+  `count-cards-by-tags` and `count-subject-tags` value (TAG_KEYS). A nested name is one its family's note lists as a
+  value (`weapon-group`'s note lists `weapon-group/axes`). Fails anywhere.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -1030,6 +1034,41 @@ def rule_problems(rel, data, body):
     return list(dict.fromkeys(out))
 
 
+TAG_KEYS = ('tags', 'accepts', 'tag', 'for-tags', 'count-cards-by-tags', 'count-subject-tags')
+TAG_NOTES = {f[len('tags/'):-len('.md')] for f in files if f.startswith('tags/') and f.endswith('.md') and f.count('/') == 1}
+# a family's values are the `family/value` items its note lists ("- `weapon-group/axes`")
+FAMILY_VALUES = {v for n in TAG_NOTES for v in re.findall(r'(?m)^- `(' + re.escape(n) + r'/[^`]+)`', read(f'tags/{n}.md'))}
+
+
+def card_tags(o):
+    """Every (key, name) under TAG_KEYS anywhere in a note's cards."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in TAG_KEYS:
+                yield from ((k, x) for x in (v if isinstance(v, list) else [v]) if isinstance(x, (str, int)))
+            else:
+                yield from card_tags(v)
+    elif isinstance(o, list):
+        for x in o:
+            yield from card_tags(x)
+
+
+def tag_names(data):
+    """Names the note uses that have no note in tags/ (TG 6)."""
+    used = [('srd-type', data['srd-type'])] if data.get('srd-type') is not None else []
+    tags = data.get('tags') or []
+    used += [('tag', x) for x in (tags if isinstance(tags, list) else [tags])]
+    used += [(f'card {k}', x) for k, x in card_tags(data.get('cards') or [])]
+    out = []
+    for k, x in used:
+        x = str(x)
+        if '/' in x and x not in FAMILY_VALUES:
+            out.append(f"{k} {x} is not a value its family's note in tags/ lists (Tag Register)")
+        elif '/' not in x and x not in TAG_NOTES:
+            out.append(f'{k} {x} has no note in tags/ (Tag Register)')
+    return list(dict.fromkeys(out))
+
+
 def yaml_item(s):
     """A sweep-issues line as a YAML list item: plain where it loads back as itself, else double quoted."""
     try:
@@ -1077,6 +1116,7 @@ for rel in sorted(f for f in files if f.endswith('.md')):
     links.extend(f'{rel}: {p}' for p in two_skill_feat(rel, body))
     links.extend(f'{rel}: {p}' for p in languages(rel, body))
     problems.extend(f'{rel}: {p}' for p in background_subjects(rel, body))   # fails anywhere (BG 1.11)
+    problems.extend(f'{rel}: {p}' for p in tag_names(data))   # fails anywhere (TG 6)
     marked = data.get('sweep') == 'failing'
     listed = data.get('sweep-issues') or []
     listed = [str(x) for x in listed] if isinstance(listed, list) else [str(listed)]
