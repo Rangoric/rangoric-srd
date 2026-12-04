@@ -976,7 +976,7 @@ Every staff, by price, from the [[rangoric-srd/magic-items/staffs/Staffs Index.b
 
 ##### Wands
 
-A wand is a thin baton that contains a single spell of any level. Each wand has 50 charges when created, and each charge expended allows the user to use the wand’s spell one time. A wand that runs out of charges is just a stick.
+A wand is a thin baton that contains a single spell of any level. Each wand has 50 charges when created, and each charge expended allows the user to use the wand’s spell one time. A wand that runs out of charges can’t be used until it is recharged.
 
 **Physical Description**: A typical wand is 6 inches to 12 inches long and about 1/4 inch thick, and often weighs no more than 1 ounce. Most wands are wood, but some are bone. A rare few are metal, glass, or even ceramic, but these are quite exotic. Occasionally, a wand has a gem or some device at its tip, and most are decorated with carvings or runes. A typical wand has AC 7, 5 hit points, hardness 5, and a break DC of 16.
 
