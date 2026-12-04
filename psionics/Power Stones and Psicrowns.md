@@ -82,16 +82,16 @@ Activation: Psicrowns use the power trigger activation method, so manifesting a 
 |        |        |                    |              |
 | ------ | ------ | ------------------ | ------------ |
 | Medium | Major  | Psicrown           | Market Price |
-| 01-20  | 01-09  | Dominator          | 20,250 gp    |
-| 21-51  | 10-20  | Evader             | 28,500 gp    |
-| 52-64  | 21-31  | Cautious warrior   | 32.063 gp    |
-| 65-79  | 32-41  | Beast              | 33,750 gp    |
-| 80-89  | 42-58  | Great dominator    | 45,000 gp    |
-| 90-97  | 59-68  | Astral legion      | 47,250 gp    |
-| 98-100 | 69-78  | Discerning watcher | 51,469 gp    |
-| -      | 79-89  | Fiery ruin         | 67,500 gp    |
-| -      | 90-97  | Traveler           | 80,156 gp    |
-| -      | 98-100 | Temporal juggler   | 95,625 gp    |
+| 01-20  | 01-09  | Dominator          | 21,600 gp    |
+| 21-51  | 10-20  | Evader             | 30,400 gp    |
+| 52-64  | 21-31  | Cautious warrior   | 34,201 gp    |
+| 65-79  | 32-41  | Beast              | 36,000 gp    |
+| 80-89  | 42-58  | Great dominator    | 48,000 gp    |
+| 90-97  | 59-68  | Astral legion      | 50,400 gp    |
+| 98-100 | 69-78  | Discerning watcher | 54,900 gp    |
+| -      | 79-89  | Fiery ruin         | 72,000 gp    |
+| -      | 90-97  | Traveler           | 85,500 gp    |
+| -      | 98-100 | Temporal juggler   | 102,000 gp   |
 
 ###### Psicrown Descriptions
 

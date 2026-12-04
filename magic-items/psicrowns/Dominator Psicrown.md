@@ -7,15 +7,15 @@ aliases:
 aura: "Moderate telepathy"
 manifester-level: 9
 prerequisites: "Craft Psicrown, psionic charm, psionic dominate, psionic suggestion"
-price: "20,250 gp"
-status: base
+price: "21,600 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
 
 # Dominator Psicrown
 
-This psicrown has 450 power points. It is made from gray iron and is shaped into an intricately fluted crown. It allows use of the following powers.
+This psicrown has 90 power points. It is made from gray iron and is shaped into an intricately fluted crown. It allows use of the following powers.
 
 - [[rangoric-srd/powers/Charm, Psionic|Charm, psionic]]
 
@@ -23,4 +23,4 @@ This psicrown has 450 power points. It is made from gray iron and is shaped into
 
 - [[rangoric-srd/powers/Suggestion, Psionic|Suggestion, psionic]]
 
-Moderate telepathy; ML 9th; Craft Psicrown, psionic charm, psionic dominate, psionic suggestion; Price 20,250 gp.
+Moderate telepathy; ML 9th; Craft Psicrown, psionic charm, psionic dominate, psionic suggestion; Price 21,600 gp.

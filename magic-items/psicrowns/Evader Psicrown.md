@@ -7,15 +7,15 @@ aliases:
 aura: "Moderate psychoportation"
 manifester-level: 8
 prerequisites: "Craft Psicrown, catfall, hustle, psionic fly, psionic freedom of movement, wall walker"
-price: "28,500 gp"
-status: base
+price: "30,400 gp"
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
 
 # Evader Psicrown
 
-This psicrown has 400 power points. It is made from silk, usually dyed emerald green, with an emerald crystal affixed to the material. It allows use of the following powers.
+This psicrown has 80 power points. It is made from silk, usually dyed emerald green, with an emerald crystal affixed to the material. It allows use of the following powers.
 
 - [[rangoric-srd/powers/Catfall|Catfall]]
 
@@ -27,4 +27,4 @@ This psicrown has 400 power points. It is made from silk, usually dyed emerald g
 
 - [[rangoric-srd/powers/Wall Walker|Wall walker]]
 
-Moderate psychoportation; ML 8th; Craft Psicrown, catfall, hustle, psionic fly, psionic freedom of movement, wall walker; Price 28,500 gp.
+Moderate psychoportation; ML 8th; Craft Psicrown, catfall, hustle, psionic fly, psionic freedom of movement, wall walker; Price 30,400 gp.
