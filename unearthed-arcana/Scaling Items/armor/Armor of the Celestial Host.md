@@ -10,7 +10,7 @@ weight: "20 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [item, armor, body]
+tags: [item, armor]
 ---
 
 # Armor of the Celestial Host

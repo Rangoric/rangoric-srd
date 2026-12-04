@@ -13,6 +13,8 @@ cards:
         capacity:
           - tag: held
             value: 2
+          - tag: armor
+            value: 1
           - tag: body
             value: 1
           - tag: waist
