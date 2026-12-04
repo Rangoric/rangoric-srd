@@ -28,4 +28,4 @@ _Evocation \[Good or Evil\]_
 - **Range**: Personal
 - **Duration**: See text
 
-Casting this spell is a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channels energy]] in the same round, the channeled energy deals an extra 1d6 points of damage. If the caster channels positive energy, this is a good spell. If the caster channels negative energy, this is an evil spell.
+Casting this spell is a [[rangoric-srd/combat/Swift Action|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channels energy]] in the same round, the channeled energy deals an extra 1d6 points of damage. If the caster channels positive energy, this is a good spell. If the caster channels negative energy, this is an evil spell.

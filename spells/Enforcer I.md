@@ -23,4 +23,4 @@ _Transmutation_
 - **Range**: Personal
 - **Duration**: See text
 
-Casting this spell is a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell in the same round, the level of that spell is considered to be 5 for purposes of determining the attack bonus, if any. This spell does not affect spells of 6th level or higher.
+Casting this spell is a [[rangoric-srd/combat/Swift Action|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell in the same round, the level of that spell is considered to be 5 for purposes of determining the attack bonus, if any. This spell does not affect spells of 6th level or higher.
