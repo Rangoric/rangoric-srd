@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
-slot: "none"
 aura: "Strong conjuration"
 caster-level: 20
 weight: "64,000 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor, slotless]
 ---
 
 # Portal Network

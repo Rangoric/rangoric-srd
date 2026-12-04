@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint abjuration and evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, resist energy, shocking grasp"
@@ -11,7 +9,7 @@ cost: "8,400 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Brooch of Amber Sparks

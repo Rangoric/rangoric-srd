@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Carpet of Flying"
 aura: "Moderate transmutation"
@@ -12,7 +10,7 @@ price: "20,000 gp"
 weight: "8 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Carpet of Flying, 5 ft. by 5 ft.

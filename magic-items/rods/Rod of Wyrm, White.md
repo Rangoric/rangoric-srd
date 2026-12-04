@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Wyrm"
   - "Rod of Wyrm"
@@ -11,7 +10,7 @@ price: "1,458,200 gp"
 cost: "729,400 gp + 24,576 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Wyrm, White

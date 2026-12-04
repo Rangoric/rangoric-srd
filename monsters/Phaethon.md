@@ -33,7 +33,6 @@ alignment: "Always chaotic evil"
 advancement: "63-80 HD (Gargantuan); 81-186 HD (Colossal)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Phaethon

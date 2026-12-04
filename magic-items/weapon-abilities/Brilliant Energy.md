@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong transmutation"
 caster-level: 16
 prerequisites: "Craft Magic Arms and Armor, gaseous form, continual flame"
 price: "+4 bonus"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Brilliant Energy

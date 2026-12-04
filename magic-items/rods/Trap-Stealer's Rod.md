@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Strong transmutation"
 caster-level: 15
 prerequisites: "Craft Rod, create pit, knock, plane shift"
@@ -9,7 +8,7 @@ price: "13,500 gp"
 cost: "6,750 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Trap-Stealer's Rod

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, Improved Unarmed Strike, Monkey Moves, Monkey Style, Stunning Fist, Acrobatics 11 ranks, Athletics 11 ranks."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Monkey Shine

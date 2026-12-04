@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy"
 caster-level: 18
 prerequisites: "Craft Magic Arms and Armor, unholy aura, unholy blight, creator must be evil"
@@ -9,7 +8,7 @@ price: "123,035 gp"
 cost: "63,035 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Bastard’s Sting

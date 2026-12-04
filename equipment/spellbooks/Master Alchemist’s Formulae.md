@@ -8,7 +8,7 @@ price: "6,500 gp"
 price-with-ritual: "11,000 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Master Alchemist’s Formulae

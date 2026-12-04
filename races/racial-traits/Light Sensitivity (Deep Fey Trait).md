@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Deep Fey|Deep Fey]], [[rangoric-srd/races/Scath|Scat
 replaces: "nothing (a standard trait of these races)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Light Sensitivity

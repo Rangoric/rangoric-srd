@@ -19,7 +19,6 @@ defense: "None"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/spell]
 ---
 
 # Force Hook Charge

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Reflexes, darkness racial spell-like ability."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Shadow Shroud

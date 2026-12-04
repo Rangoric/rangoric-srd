@@ -11,7 +11,6 @@ skill-points: "4 + Int modifier. (Does not include the human's bonus skill point
 race: "[[rangoric-srd/races/Human|humans]]"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class]
 ---
 
 ## Character Classes

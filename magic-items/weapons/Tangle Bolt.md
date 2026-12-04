@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong conjuration"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, true seeing and web or creator must have 5 ranks in Alchemy"
@@ -9,7 +8,7 @@ price: "226 gp"
 cost: "113 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Tangle Bolt

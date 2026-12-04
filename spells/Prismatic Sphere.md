@@ -12,7 +12,6 @@ range: "10 ft."
 effect: "10-ft.-radius sphere centered on you"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Prismatic Sphere

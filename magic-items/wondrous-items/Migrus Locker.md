@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate evocation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, reincarnate or stone to flesh"
@@ -11,7 +9,7 @@ cost: "5,000 gp"
 weight: "20 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Migrus Locker

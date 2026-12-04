@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate conjuration"
 caster-level: 8
 prerequisites: "Craft Magic Arms and Armor, black tentacles, summon monster I"
@@ -9,7 +8,7 @@ price: "13,308 gp"
 cost: "6,808 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Dragoncatch Guisarme

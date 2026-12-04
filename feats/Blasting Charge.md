@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base attack bonus +7, ability to cast 2nd-level bloodrager spells, bloodrage class feature."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Blasting Charge

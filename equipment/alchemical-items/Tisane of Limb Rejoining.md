@@ -13,7 +13,7 @@ dc: "23"
 price: "125 gp/1 ounce"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Tisane of Limb Rejoining

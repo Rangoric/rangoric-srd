@@ -10,7 +10,6 @@ replaces:
   - "true inspiration (20th)"
 status: draft
 pi-review: 2026-11-28
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Empiricist

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Moderate transmutation"
 caster-level: 6
 prerequisites: "Craft Magic Arms and Armor, bull’s strength"
 price: "+2 bonus (+2 to Str), +3 bonus (+4 to Str)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Bull’s Armor

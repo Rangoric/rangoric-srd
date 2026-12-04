@@ -17,7 +17,6 @@ defense: "None or Will (harmless, object)"
 spell-resistance: "No or Yes (harmless, object)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Word of Recall

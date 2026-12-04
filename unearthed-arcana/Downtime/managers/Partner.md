@@ -5,7 +5,6 @@ wage: "4 gp/day"
 skills: "Deception, Persuasion, Knowledge (any one), Background (barrister)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Partner

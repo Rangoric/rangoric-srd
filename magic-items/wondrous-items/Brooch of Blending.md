@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, alter self, creator must be a half-elf"
@@ -10,7 +8,7 @@ price: "2,000 gp"
 cost: "1,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Brooch of Blending

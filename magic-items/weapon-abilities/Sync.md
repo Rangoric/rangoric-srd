@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong enchantment"
 caster-level: 17
 prerequisites: "Craft Magic Arms and Armor, polymorph any object, true strike, creator must be a sync"
 price: "+6 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Sync

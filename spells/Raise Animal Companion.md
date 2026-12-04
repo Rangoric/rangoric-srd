@@ -20,7 +20,6 @@ defense: "None, see text"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Raise Animal Companion

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 17, Imitation 17 ranks, master disguise master ninja trick or master of disguise advanced rogue talent, ninja level 10th or rogue level 10th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # True Deception

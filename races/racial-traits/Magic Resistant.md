@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Dwarf|Dwarf]], [[rangoric-srd/races/Duergar|Duergar]
 replaces: "hardy for the dwarf; duergar immunities for the duergar"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Magic Resistant

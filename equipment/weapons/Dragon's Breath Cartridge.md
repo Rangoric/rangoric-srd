@@ -7,7 +7,7 @@ cost-gp: 40
 used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Dragon's Breath Cartridge

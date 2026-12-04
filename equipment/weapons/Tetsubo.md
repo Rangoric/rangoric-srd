@@ -12,7 +12,7 @@ weight-lb: 10
 damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/hammers, eastern]
+tags: [item, weapon-group/hammers, eastern]
 ---
 
 # Tetsubo

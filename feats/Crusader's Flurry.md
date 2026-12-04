@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel energy class feature, flurry of blows class feature, Weapon Focus with your deity's favored melee weapon."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Crusader's Flurry

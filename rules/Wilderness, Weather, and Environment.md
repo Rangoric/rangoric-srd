@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/overview]
 ---
 
 ## Wilderness, Weather, and Environment

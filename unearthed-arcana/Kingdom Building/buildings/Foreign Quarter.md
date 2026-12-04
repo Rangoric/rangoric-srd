@@ -8,7 +8,6 @@ settlement: "Crime +1, Lore +1, Society +2"
 special: "Increase the value of trade routes (see Trade Edicts) by 5% (maximum 100%)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Foreign Quarter

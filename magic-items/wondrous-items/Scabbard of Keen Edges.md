@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, keen edge"
@@ -10,7 +8,7 @@ price: "16,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Scabbard of Keen Edges

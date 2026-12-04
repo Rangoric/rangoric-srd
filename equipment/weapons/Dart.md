@@ -13,7 +13,7 @@ weight-lb: 0.5
 damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Dart

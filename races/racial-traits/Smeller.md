@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Orc|Orc]]"
 replaces: "ferocity and weapon familiarity"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Smeller

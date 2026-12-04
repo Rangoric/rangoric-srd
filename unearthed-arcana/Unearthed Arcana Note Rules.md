@@ -3,7 +3,6 @@ srd-type: "note-rules"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-25
-tags: [rangoric, rangoric/note-rules]
 ---
 
 # Unearthed Arcana Note Rules

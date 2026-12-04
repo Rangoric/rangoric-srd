@@ -10,7 +10,6 @@ effect: "1d3 Str"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Giant Rot Grub Venom

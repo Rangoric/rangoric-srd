@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 13, Combat Stamina, base attack bonus +1."
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/feat, fighter-bonus, stamina]
+tags: [fighter-bonus, stamina]
 ---
 
 # Push the Limits

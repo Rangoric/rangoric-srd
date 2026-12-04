@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["reach", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/flails]
+tags: [item, weapon-group/flails]
 ---
 
 # Spiked Chain

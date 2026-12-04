@@ -6,7 +6,7 @@ price: "500 gp"
 weight: "8 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Vampire Slayer's Kit

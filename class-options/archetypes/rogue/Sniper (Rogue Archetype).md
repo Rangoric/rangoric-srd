@@ -8,7 +8,6 @@ replaces:
   - "danger sense (3rd–18th)"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Sniper

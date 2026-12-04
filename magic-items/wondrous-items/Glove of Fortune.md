@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, detect thoughts, dispel magic"
 price: "31,500 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Glove of Fortune

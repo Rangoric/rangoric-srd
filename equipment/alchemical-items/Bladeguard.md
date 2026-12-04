@@ -7,7 +7,7 @@ dc: "15"
 price: "40 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Bladeguard

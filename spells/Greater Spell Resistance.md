@@ -16,7 +16,6 @@ spell-resistance: "Yes (harmless)"
 to-develop: "405,000 gp; 9 days; 16,200 XP. Seed: fortify (DC 27). Factor: +10 additional SR (+40 DC). Mitigating factor: two additional casters contributing 6th-level spell slots (-22 DC)."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Greater Spell Resistance

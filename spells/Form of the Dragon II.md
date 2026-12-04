@@ -17,7 +17,6 @@ defense: "See text"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/spell]
 ---
 
 # Form of the Dragon II

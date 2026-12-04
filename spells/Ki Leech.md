@@ -18,7 +18,7 @@ target: "You"
 duration: "1 minute/level (D)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, evil]
+tags: [evil]
 ---
 
 # Ki Leech

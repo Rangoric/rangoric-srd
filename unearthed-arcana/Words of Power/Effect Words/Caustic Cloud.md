@@ -6,7 +6,6 @@ word-group: "Acid"
 school: "conjuration (creation) [acid]"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/word-of-power]
 ---
 
 # Caustic Cloud

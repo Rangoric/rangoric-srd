@@ -6,7 +6,7 @@ price: "402 gp"
 weight: "7 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Undead Slayer's Kit

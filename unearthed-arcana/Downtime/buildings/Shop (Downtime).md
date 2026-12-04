@@ -5,7 +5,6 @@ resource-create: "14 Goods, 1 Influence, 12 Labor (550 gp)"
 rooms: "1 Lavatory, 1 Office, 1 Storage, 1 Storefront"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Shop

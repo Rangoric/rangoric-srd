@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Deception 1 rank, Sleight of Hand 1 rank."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Team Pickpocketing

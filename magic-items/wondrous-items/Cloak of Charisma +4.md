@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, eagle’s splendor"
@@ -10,7 +8,7 @@ price: "16,000 gp"
 weight: "2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Cloak of Charisma +4

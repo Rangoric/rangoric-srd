@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Specific Shield"
-slot: "shield"
 aura: "Strong abjuration"
 caster-level: 14
 prerequisites: "Craft Magic Arms and Armor, heroism, remove fear, resist energy"
@@ -12,7 +10,7 @@ weight: "10 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, shield, held]
 ---
 
 # Dragonshield

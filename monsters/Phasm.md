@@ -31,7 +31,6 @@ advancement: "16–21 HD (Huge); 22–45 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Phasm

@@ -29,7 +29,6 @@ advancement: "15–21 HD (Medium); 22–28 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Mohrg

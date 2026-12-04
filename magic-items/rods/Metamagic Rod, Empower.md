@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Metamagic, Empower"
 aura: "Strong (no school)"
@@ -10,7 +9,7 @@ prerequisites: "Craft Rod, Empower Spell"
 price: "32,500 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Empower

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Forge Ring, Spell Focus, creator must have the bloodrage class feature"
@@ -9,7 +8,7 @@ price: "3,000 gp"
 cost: "1,500 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Powerful Blood Magic

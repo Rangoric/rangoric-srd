@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, detect secret doors, identify, locate object"
@@ -10,7 +8,7 @@ price: "6,400 gp"
 cost: "3,200 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Treasure Hunter's Goggles

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, force punch"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Ramming

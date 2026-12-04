@@ -24,7 +24,6 @@ defense: "Reflex"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/spell]
 ---
 
 # Aqueous Orb

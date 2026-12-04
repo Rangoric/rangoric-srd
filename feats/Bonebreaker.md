@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Improved Grapple, Improved Unarmed Strike, Jawbreaker, Stunning Fist, Medicine 9 ranks."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Bonebreaker

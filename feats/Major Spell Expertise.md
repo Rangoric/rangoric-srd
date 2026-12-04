@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Minor Spell Expertise, ability to cast 9th-level spells."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Major Spell Expertise

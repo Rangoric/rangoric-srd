@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Grit class feature, gunslinger level 11th."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Signature Deed

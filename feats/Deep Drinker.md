@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Con 13, monk level 11, drunken ki class feature."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Deep Drinker

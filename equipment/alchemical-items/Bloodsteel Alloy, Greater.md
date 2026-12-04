@@ -14,7 +14,7 @@ dc: "27"
 price: "15,000 gp + cost of weapon"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Bloodsteel Alloy, Greater

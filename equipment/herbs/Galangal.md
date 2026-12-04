@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "3 gp/oz. of dried galangal root or 1 oz. of stems, dried and crushed"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Galangal

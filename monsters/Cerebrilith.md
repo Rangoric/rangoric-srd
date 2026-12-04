@@ -34,7 +34,6 @@ advancement: "10-18 HD (Large); 19-27 HD (Huge)"
 level-adjustment: "+9"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Cerebrilith

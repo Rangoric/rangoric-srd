@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong psychokinesis"
 manifester-level: 20
 prerequisites: "Craft Universal Item, dispel psionics"
 price: "43,200 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Repudiate

@@ -12,7 +12,7 @@ weight-lb: 50
 damage-type: "Bludgeoning or piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/hammers]
+tags: [item, weapon-group/hammers]
 ---
 
 # Ogre Maul

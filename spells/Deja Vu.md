@@ -20,7 +20,6 @@ duration: "2 round(s)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Deja Vu

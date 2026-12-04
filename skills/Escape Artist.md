@@ -5,7 +5,7 @@ key-ability: "Dex"
 armor-check-penalty: true
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 ---
 
 # Escape Artist

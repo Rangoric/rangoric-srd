@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Sense Motive 2 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Sense Relationships

@@ -13,7 +13,7 @@ dc: "12"
 price: "6 gp/4 oz. vial"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Bladeblack Oil

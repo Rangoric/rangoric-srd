@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, polymorph"
@@ -9,7 +8,7 @@ price: "68,702 gp"
 cost: "34,351 gp + 2,748 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Blade of the Changeling

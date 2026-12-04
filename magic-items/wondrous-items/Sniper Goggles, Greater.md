@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Moderate divination"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, true strike"
@@ -10,7 +8,7 @@ price: "50,000 gp"
 cost: "25,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Sniper Goggles, Greater

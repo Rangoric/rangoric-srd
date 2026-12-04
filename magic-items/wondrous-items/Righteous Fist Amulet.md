@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint transmutation"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, Improved Unarmed Strike, stone fist"
@@ -11,7 +9,7 @@ cost: "2,000 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Righteous Fist Amulet

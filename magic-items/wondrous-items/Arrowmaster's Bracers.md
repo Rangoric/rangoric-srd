@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Faint abjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, Craft Magic Arms and Armor, protection from arrows, true strike"
@@ -11,7 +9,7 @@ cost: "6,950 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Arrowmaster's Bracers

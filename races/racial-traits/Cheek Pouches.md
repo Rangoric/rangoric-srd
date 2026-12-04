@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Ratfolk|Ratfolk]]"
 replaces: "swarming"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Cheek Pouches

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Strong enchantment"
 caster-level: 14
 prerequisites: "Craft Magic Arms and Armor, keen edge, animate objects, the soul of a willing bard of at least 8th level"
@@ -16,7 +15,7 @@ senses: "30 ft."
 language: "speech (Common and four other languages)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Singing Sword

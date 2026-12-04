@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-25
-tags: [rangoric, rangoric/rule]
 cards:
   - id: query-base-attack-bonus
     name: "Base Attack Bonus"

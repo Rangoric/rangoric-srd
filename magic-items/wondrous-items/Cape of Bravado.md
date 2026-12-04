@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint enchantment"
 caster-level: 2
 prerequisites: "Craft Wondrous Item, compel hostility, creator must have 5 ranks in the Deception skill"
@@ -11,7 +9,7 @@ cost: "3,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Cape of Bravado

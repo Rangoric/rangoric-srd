@@ -12,7 +12,7 @@ damage-type: "Bludgeoning"
 special: ["double", "monk"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/monk]
+tags: [item, weapon-group/double, weapon-group/monk]
 ---
 
 # Quarterstaff

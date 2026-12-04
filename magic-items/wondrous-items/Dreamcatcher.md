@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint abjuration"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, resistance"
@@ -11,7 +9,7 @@ cost: "1,400 gp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Dreamcatcher

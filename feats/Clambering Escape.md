@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Combat Expertise, Improved Reposition, evasion class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Clambering Escape

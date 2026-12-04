@@ -12,7 +12,6 @@ alignment: "Usually lawful evil"
 advancement: "Wyrmling 5 HD; very young 7 HD; young 9 HD; juvenile 11 HD; young adult 13 HD; adult 15 HD; mature adult 17 HD; old 19 HD; very old 21 HD; ancient 23 HD; wyrm 25 HD; great wyrm 27+ HD"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/monster]
 ---
 
 # Imperial Underworld Dragon

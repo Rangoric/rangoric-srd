@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Twin Thunders Master|Twin Thunders Master]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Twin Thunders Master

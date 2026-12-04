@@ -5,7 +5,6 @@ option-type: "social talent"
 class: ["Vigilante"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Social Grace

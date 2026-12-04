@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Recall"
 caster-level: 14
@@ -9,7 +8,7 @@ prerequisites: "Forge Ring, contingency, greater teleport"
 price: "170,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Recall

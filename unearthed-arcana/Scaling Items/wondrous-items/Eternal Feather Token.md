@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint conjuration"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, major creation, make whole"
@@ -11,7 +9,7 @@ cost: "6,000 gp"
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Eternal Feather Token

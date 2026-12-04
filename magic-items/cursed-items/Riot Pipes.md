@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Moderate enchantment"
 caster-level: 10
 intended-item: "pipes of haunting, pipes of the sewers, pipes of sounding"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Riot Pipes

@@ -18,7 +18,6 @@ target: "One living creature touched"
 duration: "1 minute/level (D), special see below"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Blessing of Luck and Resolve

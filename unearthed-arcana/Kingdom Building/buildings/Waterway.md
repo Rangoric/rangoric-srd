@@ -6,7 +6,6 @@ lot: "1—2"
 special: "Counts as water district border for adjacent buildings"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Waterway

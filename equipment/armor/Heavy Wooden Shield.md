@@ -10,7 +10,7 @@ spell-failure: 15
 weight-lb: 10
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/shield]
+tags: [item]
 ---
 
 # Heavy Wooden Shield

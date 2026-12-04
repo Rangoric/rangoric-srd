@@ -28,7 +28,6 @@ alignment: "Usually chaotic evil"
 advancement: "21-40 HD (Colossal)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Ha-Naga

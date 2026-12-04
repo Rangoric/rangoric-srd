@@ -13,7 +13,6 @@ advancement: "Wyrmling 4 HD; very young 6 HD; young 8 HD; juvenile 10 HD; young 
 level-adjustment: "Wyrmling +2; very young +3; young +3; juvenile +5; others —"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # White Dragon

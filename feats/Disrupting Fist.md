@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel Smite, Improved Unarmed Strike, base attack bonus +9, channel positive energy 4d6."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Disrupting Fist

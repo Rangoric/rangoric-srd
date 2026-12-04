@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Moderate abjuration"
 caster-level: 8
 prerequisites: "Craft Magic Arms and Armor, entropic shield"
 price: "+1 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Arrow Catching

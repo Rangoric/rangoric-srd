@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate divination"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, alter self, contact other plane, detect thoughts, disguise self, modify memory, monstrous physique, nightmare, speak with dead, tongues"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Mask of Mad Memories

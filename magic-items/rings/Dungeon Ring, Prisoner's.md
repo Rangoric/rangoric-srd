@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate divination"
 caster-level: 8
 prerequisites: "Forge Ring, scrying, status"
@@ -9,7 +8,7 @@ price: "250 gp"
 cost: "125 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Dungeon Ring, Prisoner's

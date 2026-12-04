@@ -6,7 +6,7 @@ price: "25 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Symptom Kit

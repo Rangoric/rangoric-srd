@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate conjuration"
 caster-level: 11
 prerequisites: "Craft Staff, acid arrow, acid fog, corrosive touch"
@@ -10,7 +9,7 @@ cost: "24,750 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Acid

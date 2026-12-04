@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Ram"
 aura: "Moderate transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, bull’s strength, telekinesis"
 price: "8,600 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Ram

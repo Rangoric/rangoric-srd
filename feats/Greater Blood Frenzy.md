@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Blood frenzy ability, sahuagin."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Greater Blood Frenzy

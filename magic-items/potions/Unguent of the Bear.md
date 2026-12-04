@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Potion"
 caster-level: 9
 prerequisites: "Brew Potion, righteous might"
 price: "3,375 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, potion]
 ---
 
 # Unguent of the Bear

@@ -29,7 +29,6 @@ alignment: "Neutral evil"
 advancement: "By character class"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Demilich (Epic)

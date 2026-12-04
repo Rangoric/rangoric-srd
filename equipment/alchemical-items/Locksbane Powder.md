@@ -12,7 +12,7 @@ dc: "25"
 price: "285 gp/1 oz. bottle"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Locksbane Powder

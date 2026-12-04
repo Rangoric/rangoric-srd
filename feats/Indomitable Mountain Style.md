@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, Combat Reflexes, Improved Unarmed Strike, base attack bonus +4."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Indomitable Mountain Style

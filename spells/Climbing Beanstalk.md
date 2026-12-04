@@ -17,7 +17,6 @@ effect: "5-ft. square of climbable beanstalks"
 duration: "Instantaneous"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Climbing Beanstalk

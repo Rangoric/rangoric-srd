@@ -6,7 +6,7 @@ price: "1,200 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Wing Cloak

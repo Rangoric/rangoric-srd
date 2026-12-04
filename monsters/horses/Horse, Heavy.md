@@ -28,7 +28,6 @@ advancement: "—"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Horse, Heavy

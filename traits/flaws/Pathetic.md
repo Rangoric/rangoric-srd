@@ -4,7 +4,6 @@ section: "Traits"
 trait-type: "flaw"
 status: draft
 pi-review: 2026-12-03
-tags: [rangoric, rangoric/trait]
 ---
 
 # Pathetic

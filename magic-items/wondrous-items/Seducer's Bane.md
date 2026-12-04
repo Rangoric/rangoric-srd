@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate abjuration"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, detect magic, magic aura, resistance, creator must have 3 ranks in Sense Motive"
@@ -10,7 +8,7 @@ price: "9,900 gp"
 cost: "4,950 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Seducer's Bane

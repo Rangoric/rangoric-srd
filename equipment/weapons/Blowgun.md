@@ -14,7 +14,7 @@ damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Blowgun Darts|Blowgun Darts]]"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Blowgun

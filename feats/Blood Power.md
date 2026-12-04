@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to cast 3rd-level arcane spells, 10 hit points."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Blood Power

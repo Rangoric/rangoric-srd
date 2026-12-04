@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong universal"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, continual flame, creator must be 12th level"
@@ -10,7 +8,7 @@ price: "75 gp"
 cost: "62 gp, 5 sp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Ioun Torch

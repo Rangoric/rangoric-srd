@@ -23,7 +23,6 @@ defense: "None and Will (object)"
 spell-resistance: "No and Yes (object)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Teleport

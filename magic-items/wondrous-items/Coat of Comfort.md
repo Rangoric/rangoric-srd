@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, create food and water, endure elements, secret chest"
 price: "77,500 gp"
 weight: "3 lb"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Coat of Comfort

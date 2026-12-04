@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Nerve-Racking Negotiator, Skill Focus (Persuasion or Intimidation), Skill Focus (Intimidation)."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Threatening Negotiator

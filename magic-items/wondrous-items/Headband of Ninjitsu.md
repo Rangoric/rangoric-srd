@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Faint abjuration"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, eagle's splendor, see invisibility"
@@ -11,7 +9,7 @@ cost: "7,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Headband of Ninjitsu

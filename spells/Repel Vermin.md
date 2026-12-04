@@ -23,7 +23,6 @@ defense: "None or Will; see text"
 spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Repel Vermin

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint evocation and illusion"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, daylight, invisibility"
@@ -11,7 +9,7 @@ cost: "7,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Cape of Effulgent Escape

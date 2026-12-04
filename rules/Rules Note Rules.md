@@ -3,7 +3,6 @@ srd-type: "note-rules"
 section: "Rules"
 status: draft
 pi-review: 2026-11-25
-tags: [rangoric, rangoric/note-rules]
 ---
 
 # Rules Note Rules

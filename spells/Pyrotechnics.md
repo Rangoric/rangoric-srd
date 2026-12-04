@@ -22,7 +22,6 @@ defense: "Will or Fortitude; see text"
 spell-resistance: "Yes or No; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Pyrotechnics

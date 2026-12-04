@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Society 10 ranks, ability to cast greater teleport."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Cartogramancer

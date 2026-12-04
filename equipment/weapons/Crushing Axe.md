@@ -13,7 +13,7 @@ damage-type: "Bludgeoning and slashing"
 special: ["double"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/axes, weapon-group/double, weapon-group/hammers]
+tags: [item, weapon-group/axes, weapon-group/double, weapon-group/hammers]
 ---
 
 # Crushing Axe

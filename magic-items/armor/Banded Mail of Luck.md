@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong enchantment"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, bless"
@@ -9,7 +8,7 @@ price: "18,900 gp"
 cost: "10,150 gp + 700 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Banded Mail of Luck

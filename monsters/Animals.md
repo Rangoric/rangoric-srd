@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Monsters"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/overview]
 ---
 
 ## Monsters Animals

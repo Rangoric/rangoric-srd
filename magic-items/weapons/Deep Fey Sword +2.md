@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Deep Fey Sword"
 aura: "Moderate illusion"
@@ -11,7 +10,7 @@ price: "58,735 gp"
 cost: "29,368 gp + 2,349 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Deep Fey Sword +2

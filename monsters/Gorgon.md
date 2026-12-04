@@ -29,7 +29,6 @@ advancement: "9–15 HD (Large); 16–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Gorgon

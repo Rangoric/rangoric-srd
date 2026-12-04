@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, glibness"
@@ -11,7 +9,7 @@ cost: "3,950 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Bracers of the Glib Entertainer

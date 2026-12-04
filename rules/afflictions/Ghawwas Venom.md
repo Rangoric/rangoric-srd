@@ -10,7 +10,6 @@ effect: "1d6 Str"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Ghawwas Venom

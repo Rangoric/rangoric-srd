@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint clairsentience"
 manifester-level: 1
 prerequisites: "Craft Universal Item, ubiquitous vision"
 price: "3,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Eyes of Expanded Vision

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, lesser restoration, remove fear"
@@ -11,7 +9,7 @@ cost: "6,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Equilibrium

@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "2 gp/oz. of dried flowers"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Aletris

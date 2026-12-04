@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aliases:
   - "Shards"
 aura: "Moderate psychometabolism"
@@ -10,7 +9,7 @@ prerequisites: "Craft Universal Item, creator must have ranks in the specified s
 price: "10 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Shards +1

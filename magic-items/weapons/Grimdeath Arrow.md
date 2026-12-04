@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Arrow, Grimdeath"
 aura: "Moderate illusion (phantasm)"
@@ -11,7 +10,7 @@ price: "707 gp"
 cost: "357 gp + 14 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Grimdeath Arrow

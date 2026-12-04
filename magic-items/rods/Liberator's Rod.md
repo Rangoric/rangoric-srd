@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, Craft Rod, break enchantment, cast out, continual flame"
@@ -9,7 +8,7 @@ price: "30,000 gp"
 cost: "15,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Liberator's Rod

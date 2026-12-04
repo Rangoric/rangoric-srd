@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Strong transmutation and conjuration"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, make whole, telekinesis"
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Steelspray

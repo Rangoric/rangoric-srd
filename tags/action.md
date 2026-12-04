@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [srd-type]
 goes-on: [action notes]
 home: ["[[rangoric-srd/actions/Actions Note Rules|Actions Note Rules]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # action

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Strong (no school)"
 caster-level: 17
 prerequisites: "Craft Rod, Fearsome Spell"
@@ -9,7 +8,7 @@ price: "73,000 gp"
 cost: "36,500 gp"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Fearsome, Greater

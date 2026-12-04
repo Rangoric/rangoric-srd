@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong abjuration"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, dimensional anchor, mind blank, neutralize poison, resist energy, stone to flesh, and prismatic sphere, prismatic spray, or prismatic wall"
@@ -9,7 +8,7 @@ price: "160,650 gp"
 cost: "81,150 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Prismatic Plate

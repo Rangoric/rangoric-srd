@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Runic"
 caster-level: 14
@@ -9,7 +8,7 @@ prerequisites: "Craft Magic Arms and Armor, Dagaz rune"
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Runic

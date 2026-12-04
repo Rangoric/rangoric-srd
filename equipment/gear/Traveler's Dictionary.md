@@ -6,7 +6,7 @@ price: "50 gp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Traveler's Dictionary

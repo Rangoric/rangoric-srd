@@ -6,7 +6,6 @@ class: ["Cleric"]
 domain: ["Evil", "Law"]
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Devil Subdomain

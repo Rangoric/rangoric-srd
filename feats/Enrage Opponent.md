@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Amateur Swashbuckler or panache class feature, Skill Focus (Persuasion or Intimidation)."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Enrage Opponent

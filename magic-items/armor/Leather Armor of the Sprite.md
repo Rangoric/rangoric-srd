@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aliases:
   - "Armor, Leather Armor of the Sprite"
 caster-level: 6
@@ -9,7 +8,7 @@ prerequisites: "Craft Magic Arms and Armor, fly"
 price: "16,160 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Leather Armor of the Sprite

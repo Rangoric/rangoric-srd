@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Deception or Imitation), Spell Focus (enchantment)."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Subtle Enchantments

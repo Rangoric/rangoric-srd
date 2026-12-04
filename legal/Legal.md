@@ -1,5 +1,5 @@
 ---
-tags: [rangoric, rangoric/legal]
+tags: [legal]
 ---
 
 # Legal

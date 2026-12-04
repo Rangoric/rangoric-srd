@@ -8,7 +8,7 @@ dc: "20"
 price: "5 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Vermin Repellent

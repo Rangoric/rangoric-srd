@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate evocation"
 caster-level: 6
 prerequisites: "Craft Magic Arms and Armor, sound burst, creator must be a bard"
@@ -9,7 +8,7 @@ price: "15,800 gp"
 cost: "7,900 gp + 632 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Chainmail of Harmony

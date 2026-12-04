@@ -8,7 +8,7 @@ price: "800 gp"
 price-with-ritual: "2,050 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Journal of the Beast Within

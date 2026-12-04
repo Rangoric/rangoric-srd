@@ -5,7 +5,6 @@ hit-die: "d4 (breath), d10 (scales), d8 (talon) or d6 (wings)"
 skill-points: "3 + Int modifier"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class]
 ---
 
 ## Prestige Classes

@@ -5,7 +5,6 @@ race: "Elf"
 class: ["Warpriest"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Elf Warpriest

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate transmutation"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, align weapon, creator must be a paladin"
@@ -11,7 +9,7 @@ cost: "8,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Silver Smite Bracelet

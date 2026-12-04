@@ -12,7 +12,6 @@ components:
 duration: "Instantaneous (see text)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Minions of Death

@@ -29,7 +29,6 @@ advancement: "10–14 HD (Huge); 15–21 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Remorhaz

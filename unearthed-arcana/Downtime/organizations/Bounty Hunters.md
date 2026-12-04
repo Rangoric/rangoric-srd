@@ -5,7 +5,6 @@ resource-create: "8 Goods, 8 Influence, 10 Labor (600 gp)"
 teams: "1 Archers, 1 Bureaucrats, 1 Driver"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Bounty Hunters

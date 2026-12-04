@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, barkskin, creator’s caster level must be at least three times the amulet’s bonus"
 price: "50,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of Natural Armor +5

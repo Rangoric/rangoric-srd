@@ -24,7 +24,7 @@ Note Rules note lists it.
 | `status`       | yes                         | `base`, `draft`, `playtest`, `settled`, `replaced` |
 | `change`       | never                       | `copied`, `modified`, `new`                        |
 | `pi-review`    | yes                         |                                                    |
-| `tags`         | yes                         | list including `rangoric` and `rangoric/*`         |
+| `tags`         | no                          | list of names from the Tag Register                |
 | `based-on`     | never                       |                                                    |
 | `replaced-by`  | when `status` is `replaced` |                                                    |
 | `saving-throw` | never                       |                                                    |

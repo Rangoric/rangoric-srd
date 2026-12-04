@@ -7,7 +7,7 @@ harvest: "Biennial"
 cost: "3 sp/ 1 oz. of flowers or leaves, dried or fresh"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Mullein

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate abjuration"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, nondetection, trap the soul"
@@ -11,7 +9,7 @@ cost: "15,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Iron Circlet of Guarded Souls

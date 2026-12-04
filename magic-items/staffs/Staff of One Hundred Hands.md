@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Strong evocation"
 caster-level: 17
 prerequisites: "Craft Staff, clenched fist, crushing hand, forceful hand, grasping hand, interposing hand, mage hand"
@@ -10,7 +9,7 @@ cost: "90,100 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of One Hundred Hands

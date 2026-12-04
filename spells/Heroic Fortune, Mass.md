@@ -15,7 +15,6 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 targets: "One or more creatures, no two of which can be more than 30 ft. apart"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Heroic Fortune, Mass

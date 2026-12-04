@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Craft Rod, bless, calm emotion, the creator must have the human subtype"
@@ -9,7 +8,7 @@ price: "38,305 gp"
 cost: "19,305 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Steadfast Resolve

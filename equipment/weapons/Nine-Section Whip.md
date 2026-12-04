@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 special: ["blocking", "distracting", "monk", "trip"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/flails, weapon-group/monk, eastern]
+tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 ---
 
 # Nine-Section Whip

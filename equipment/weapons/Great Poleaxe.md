@@ -13,7 +13,7 @@ damage-type: "Piercing or slashing"
 special: ["reach"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/axes, weapon-group/pole-arms]
+tags: [item, weapon-group/axes, weapon-group/pole-arms]
 ---
 
 # Great Poleaxe

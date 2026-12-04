@@ -14,7 +14,7 @@ dc: "18 (wands), 20 (rods), 22 (staves)"
 price: "450 gp + cost of wand (wand), 600 gp + cost of rod or staff (rod, staff)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Graft Swathe

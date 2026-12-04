@@ -12,7 +12,6 @@ price: "200 gp"
 aliases: ["Giant Scorpion Venom"]
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Large Scorpion Venom

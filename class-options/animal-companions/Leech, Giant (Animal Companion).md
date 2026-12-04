@@ -8,7 +8,6 @@ speed: "5 ft., swim 20 ft."
 advancement-level: "7th"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Leech, Giant

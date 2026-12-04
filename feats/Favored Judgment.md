@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Wis 13, judgment class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Favored Judgment

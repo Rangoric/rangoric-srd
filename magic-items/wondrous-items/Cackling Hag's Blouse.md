@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Faint enchantment"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, hideous laughter or the cackle hex, creator must have 5 ranks in Intimidation"
@@ -11,7 +9,7 @@ cost: "3,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Cackling Hag's Blouse

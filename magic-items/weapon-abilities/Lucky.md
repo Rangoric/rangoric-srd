@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Weapon Special Ability"
 aura: "Moderate clairsentience"
 manifester-level: 8
 prerequisites: "Craft Psionic Arms and Armor, fate of one"
 price: "+1 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, weapon-ability]
 ---
 
 # Lucky

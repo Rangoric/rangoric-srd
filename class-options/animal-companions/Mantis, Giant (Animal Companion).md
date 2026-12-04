@@ -8,7 +8,6 @@ speed: "30 ft., climb 30 ft., fly 40 ft. (average)"
 advancement-level: "7th"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Mantis, Giant

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate abjuration"
 caster-level: 8
 prerequisites: "Craft Staff, alarm, explosive runes, fire trap, magic mouth, phantom trap, sepia snake sigil"
@@ -10,7 +9,7 @@ cost: "28,462 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Traps

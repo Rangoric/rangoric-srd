@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Int 13, Combat Expertise, Dodge, Mobility, Spring Attack, base attack bonus +4."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Whirlwind Attack

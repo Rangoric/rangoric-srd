@@ -22,7 +22,6 @@ major-items: "1d6"
 qualities: "academic, notorious, racially intolerant (halflings), tourist attraction"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # City of Thieves

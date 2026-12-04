@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Sorcery"
   - "Ring of Sorcery"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, limited wish (Sorcery I–Sorcery III)"
 price: "15,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Sorcery I

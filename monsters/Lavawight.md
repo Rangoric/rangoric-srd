@@ -31,7 +31,6 @@ alignment: "Chaotic evil"
 advancement: "33-42 HD (Medium-size); 43-55 HD (Huge)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Lavawight

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint psychometabolism"
 manifester-level: 4
 prerequisites: "Craft Universal Item, claws of the beast"
@@ -9,7 +8,7 @@ price: "16,000 gp"
 weight: "2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Skin of the Claw

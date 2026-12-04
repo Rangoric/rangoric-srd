@@ -6,7 +6,6 @@ class: "Wizard"
 school-type: "elemental"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Metal Elemental School

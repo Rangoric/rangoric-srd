@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Hobgoblin|Hobgoblin]]"
 replaces: "normal speed"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Bandy-Legged

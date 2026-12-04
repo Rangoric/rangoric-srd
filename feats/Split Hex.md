@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Witch level 10th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Split Hex

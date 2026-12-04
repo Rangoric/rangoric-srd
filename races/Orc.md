@@ -4,7 +4,6 @@ section: "Races"
 race-points: 8
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/race]
 ---
 
 ## Orcs

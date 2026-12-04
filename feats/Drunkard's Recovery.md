@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Con 13."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Drunkard's Recovery

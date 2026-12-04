@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Darkvision 60 feet."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Deepsight

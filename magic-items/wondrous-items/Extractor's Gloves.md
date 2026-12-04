@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Moderate transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, magic weapon, vampiric touch"
@@ -10,7 +8,7 @@ price: "5,000 gp"
 cost: "2,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Extractor's Gloves

@@ -12,7 +12,7 @@ hardness: 5
 hp: 80
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine]
+tags: [item]
 ---
 
 # Escalade Ladder, Gargantuan

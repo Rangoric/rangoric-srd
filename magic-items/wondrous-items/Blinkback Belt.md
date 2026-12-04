@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Moderate conjuration"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, teleport object"
@@ -11,7 +9,7 @@ cost: "2,500 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Blinkback Belt

@@ -7,7 +7,6 @@ level: 15
 panache-cost: "0"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Perfect Thrust

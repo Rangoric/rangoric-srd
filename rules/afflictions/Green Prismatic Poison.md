@@ -9,7 +9,6 @@ effect: "death/1 Con"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Green Prismatic Poison

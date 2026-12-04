@@ -13,7 +13,7 @@ dc: "30"
 price: "5,000 gp/4 oz"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Fangward Liniment

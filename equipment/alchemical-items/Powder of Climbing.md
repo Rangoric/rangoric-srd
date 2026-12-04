@@ -12,7 +12,7 @@ dc: "16"
 price: "200 gp/oz"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Powder of Climbing

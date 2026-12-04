@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Reflexes, Mobility, base attack bonus +5."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Combat Patrol

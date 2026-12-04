@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ki pool class feature, still mind class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spiritual Balance

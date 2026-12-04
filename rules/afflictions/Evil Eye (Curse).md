@@ -9,7 +9,6 @@ frequency: "1/day"
 effect: "staggered (or comatose if already under the evil eye)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Evil Eye (Curse)

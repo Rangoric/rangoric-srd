@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [srd-type]
 goes-on: [combat-trick notes]
 home: ["[[rangoric-srd/feats/Feats Note Rules|Feats Note Rules]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # combat-trick

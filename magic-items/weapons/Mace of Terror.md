@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, fear"
@@ -9,7 +8,7 @@ price: "38,552 gp"
 cost: "19,276 gp + 1,542 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Mace of Terror

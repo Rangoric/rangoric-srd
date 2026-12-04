@@ -7,7 +7,6 @@ attack-bonus: 10
 effect: "–4 on Will Defense and skill checks; loss of memory"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Amnesia

@@ -10,7 +10,6 @@ speed: "30 ft., burrow 10 ft., climb 10 ft."
 advancement-level: "4th"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Badger

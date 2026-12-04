@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aliases:
   - "Bodywrap of Mighty Strikes"
 aura: "Faint evocation"
@@ -13,7 +11,7 @@ cost: "1,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Bodywrap of Mighty Strikes +1

@@ -31,7 +31,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/swarms/Swarm|Swarm]]"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Rat Swarm

@@ -14,7 +14,7 @@ damage-type: "Bludgeoning"
 ammunition: ["[[rangoric-srd/equipment/weapons/Bolas Bolts|Bolas Bolts]]"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
+tags: [item, weapon-group/crossbows]
 ---
 
 # Heavy Slaver's Crossbow

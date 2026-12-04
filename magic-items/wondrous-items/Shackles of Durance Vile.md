@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate enchantment"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, dominate person"
@@ -11,7 +9,7 @@ cost: "8,200 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Shackles of Durance Vile

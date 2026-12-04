@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate transmutation"
 caster-level: 6
 prerequisites: "Craft Rod, stone shape"
@@ -9,7 +8,7 @@ price: "26,500 gp"
 cost: "13,250 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Earthbind Rod

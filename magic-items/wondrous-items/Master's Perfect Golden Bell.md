@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong abjuration"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, banishment"
@@ -11,7 +9,7 @@ cost: "10,000 gp"
 weight: "10 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Master's Perfect Golden Bell

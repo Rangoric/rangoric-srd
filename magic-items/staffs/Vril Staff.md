@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Strong transmutation"
 caster-level: 15
 prerequisites: "Craft Staff, cure light wounds, cure moderate wounds, mage hand, repulsion, telekinesis"
@@ -10,7 +9,7 @@ cost: "100,000 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Vril Staff

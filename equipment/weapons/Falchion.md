@@ -12,7 +12,7 @@ weight-lb: 8
 damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+tags: [item, weapon-group/heavy-blades]
 ---
 
 # Falchion

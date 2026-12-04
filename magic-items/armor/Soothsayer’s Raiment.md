@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint divination"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, augury, creator must be an oracle with the desired revelation"
@@ -9,7 +8,7 @@ price: "10,300 gp"
 cost: "5,300 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Soothsayer’s Raiment

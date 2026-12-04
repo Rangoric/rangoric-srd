@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate abjuration and divination"
 caster-level: 7
 prerequisites: "Craft Rod, detect thoughts, discern lies, nondetection"
@@ -9,7 +8,7 @@ price: "67,000 gp"
 cost: "33,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Mind Mastery

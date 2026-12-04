@@ -13,7 +13,7 @@ weight-lb: 0.5
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/light-blades, weapon-group/thrown]
+tags: [item, eastern, weapon-group/light-blades, weapon-group/thrown]
 ---
 
 # Judge's Brush

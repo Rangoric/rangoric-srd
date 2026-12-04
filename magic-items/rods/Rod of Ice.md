@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Craft Rod, cone of cold"
@@ -9,7 +8,7 @@ price: "8,500 gp"
 cost: "4,250 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Ice

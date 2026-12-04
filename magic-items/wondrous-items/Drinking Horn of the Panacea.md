@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate conjuration"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, cure serious wounds, lesser restoration, neutralize poison, remove disease"
@@ -11,7 +9,7 @@ cost: "6,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Drinking Horn of the Panacea

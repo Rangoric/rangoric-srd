@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Moderate enchantment"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, greater command"
 price: "2,000 gp"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Clay Armor of the Golem

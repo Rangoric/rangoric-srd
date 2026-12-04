@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Sickening Metamagic Rod"
   - "Metamagic, Sickening"
@@ -12,7 +11,7 @@ price: "32,500 gp"
 cost: "16,250 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Sickening

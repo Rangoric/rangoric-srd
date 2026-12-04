@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Nature 3 ranks, Fieldcraft 3 ranks, no levels in a class that has the animal focus class feature."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Stalker's Focus

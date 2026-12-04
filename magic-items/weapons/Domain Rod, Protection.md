@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Protection Rod"
 aura: "Moderate abjuration"
@@ -11,7 +10,7 @@ price: "50,308 gp"
 cost: "25,154 gp + 2,012 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Protection

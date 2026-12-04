@@ -30,7 +30,6 @@ advancement: "15–24 HD (Large); 25–36 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Devourer

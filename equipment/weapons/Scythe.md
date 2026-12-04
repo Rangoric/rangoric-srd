@@ -13,7 +13,7 @@ damage-type: "Piercing or slashing"
 special: ["trip"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+tags: [item, weapon-group/heavy-blades]
 ---
 
 # Scythe

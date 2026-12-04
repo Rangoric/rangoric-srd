@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong (no school)"
 caster-level: 17
 intended-item: "any metamagic rod"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Rod of Foiled Magic

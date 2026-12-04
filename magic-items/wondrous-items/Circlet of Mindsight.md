@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, clairaudience/clairvoyance, detect thoughts"
@@ -10,7 +8,7 @@ price: "22,000 gp"
 cost: "11,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Circlet of Mindsight

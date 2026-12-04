@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, bless water"
@@ -11,7 +9,7 @@ cost: "8,750 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Symbol of Sanguine Protection

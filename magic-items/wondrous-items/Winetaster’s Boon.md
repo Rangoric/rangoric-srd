@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, detect poison, neutralize poison"
 price: "12,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Winetaster’s Boon

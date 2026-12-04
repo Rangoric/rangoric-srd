@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Moderate psychometabolism"
 manifester-level: 7
 prerequisites: "Craft Universal Item, metamorphosis"
@@ -9,7 +8,7 @@ price: "84,000 gp"
 weight: "2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Skin of Proteus

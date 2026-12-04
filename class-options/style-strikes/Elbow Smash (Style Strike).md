@@ -5,7 +5,6 @@ option-type: "style-strike"
 class: "Monk"
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Elbow Smash

@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Moderate transmutation"
 caster-level: 15
 price: "62,000 gp"
-slot: "shoulders"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed, shoulders]
 ---
 
 # Cloak of Poisonousness

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Evasion class feature, improved evasion class feature, Acrobatics 12 ranks."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Cartwheel Dodge

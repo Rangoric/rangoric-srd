@@ -8,7 +8,6 @@ time: "6 days"
 size: "1-5 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Tollbooth

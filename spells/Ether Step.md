@@ -15,7 +15,6 @@ duration: "See text"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Ether Step

@@ -7,7 +7,7 @@ cost-gp: 1
 weight-lb: 2
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Atlatl Dart

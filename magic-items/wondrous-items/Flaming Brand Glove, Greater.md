@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, Maximize Spell, flame blade, resist energy"
 price: "38,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Flaming Brand Glove, Greater

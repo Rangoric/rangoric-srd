@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Strong transmutation"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, limited wish, polymorph, creator must be a sorcerer of the appropriate bloodline"
@@ -10,7 +8,7 @@ price: "20,000 gp"
 cost: "10,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Ampoule of False Blood

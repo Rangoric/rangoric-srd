@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Eschew Materials, Appraise 6 ranks, Mysticism 6 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Eye for Ingredients

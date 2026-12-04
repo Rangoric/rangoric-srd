@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, darkvision, pass without trace"
@@ -10,7 +8,7 @@ price: "43,600 gp"
 cost: "21,800 gp + 1,744 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Mask of the Elves

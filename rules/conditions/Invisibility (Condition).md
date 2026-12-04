@@ -3,7 +3,6 @@ srd-type: "condition"
 section: "Conditions"
 status: draft
 pi-review: 2026-10-20
-tags: [rangoric, rangoric/condition]
 ---
 
 # Invisibility

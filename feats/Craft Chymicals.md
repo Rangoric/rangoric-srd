@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Alchemy 2 ranks, Skill Focus (Alchemy)."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Craft Chymicals

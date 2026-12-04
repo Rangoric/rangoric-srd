@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, dwarf or gnome, Earth Child Style, Improved Trip, Improved Unarmed Strike, Acrobatics 6 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Earth Child Topple

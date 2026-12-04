@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, Spell Focus, Spell Specialization, able to prepare 5th-level spells."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Greater Spell Specialization

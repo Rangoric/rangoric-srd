@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Seeker's Sight"
 aura: "Moderate divination"
@@ -12,7 +10,7 @@ price: "12,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # See Invisibility Sight

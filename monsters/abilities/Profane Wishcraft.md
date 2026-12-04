@@ -5,7 +5,6 @@ ability-type: ["Su"]
 kind: ["special attack"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Profane Wishcraft

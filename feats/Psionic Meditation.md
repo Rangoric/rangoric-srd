@@ -4,7 +4,7 @@ section: "Feats"
 replaced-by: "[[rangoric-srd/feats/Quickened Focus|Quickened Focus]]"
 status: replaced
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, psionic]
+tags: [psionic]
 ---
 
 # Psionic Meditation

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint transmutation"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, bull's strength, cat's grace, expeditious retreat"
@@ -11,7 +9,7 @@ cost: "2,500 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Grappler's Mask

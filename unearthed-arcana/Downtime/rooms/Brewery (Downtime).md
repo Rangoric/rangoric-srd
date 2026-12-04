@@ -7,7 +7,6 @@ time: "24 days"
 size: "12-24 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Brewery

@@ -31,7 +31,6 @@ level-adjustment: "+2"
 group: "[[rangoric-srd/monsters/demons/Demon|Demon]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Dretch

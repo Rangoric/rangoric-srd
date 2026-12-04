@@ -31,7 +31,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/demons/Demon|Demon]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Nalfeshnee

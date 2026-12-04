@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Weapon"
 caster-level: 21
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, disintegrate"
 price: "1,000,312 gp"
 cost: "to Create: 500,312 gp + 20,000 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon]
 ---
 
 # Mace of Ruin

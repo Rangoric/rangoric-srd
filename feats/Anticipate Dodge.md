@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dodge, Mobility; base attack bonus +7, brawler level 4th, or monk level 4th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Anticipate Dodge

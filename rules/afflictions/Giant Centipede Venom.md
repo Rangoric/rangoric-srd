@@ -10,7 +10,6 @@ effect: "1d3 Dex"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Giant Centipede Venom

@@ -31,7 +31,6 @@ advancement: "4 HD (Medium); 5–9 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Ravid

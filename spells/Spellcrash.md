@@ -9,7 +9,6 @@ level:
   - "Wit 6"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Spellcrash

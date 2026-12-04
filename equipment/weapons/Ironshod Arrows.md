@@ -15,7 +15,7 @@ quantity: 20
 used-with: "composite longbows (strength rating +2 or more)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Ironshod Arrows

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Dazing Metamagic Rod"
   - "Metamagic, Dazing"
@@ -12,7 +11,7 @@ price: "54,000 gp"
 cost: "27,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Dazing

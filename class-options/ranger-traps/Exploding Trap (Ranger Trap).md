@@ -8,7 +8,7 @@ trap-type: "mechanical or magic"
 add-on: true
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option, rangoric/trap]
+tags: [trap]
 ---
 
 # Exploding Trap

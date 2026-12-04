@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Strong (no school)"
 caster-level: 17
 prerequisites: "Craft Rod, Reach Spell, creator must have the hex class feature"
@@ -9,7 +8,7 @@ price: "11,000 gp"
 cost: "5,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Grasping Hexes

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Viper"
 aura: "Moderate necromancy"
@@ -10,7 +9,7 @@ prerequisites: "Craft Rod, Craft Magic Arms and Armor, poison, creator must be e
 price: "19,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Viper

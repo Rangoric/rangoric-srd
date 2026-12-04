@@ -7,7 +7,6 @@ settlement: "Crime -1"
 resource-limit: "Settlement must have a Cathedral, Magic Shop, Magical Academy, or Temple"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Magical Streetlamps

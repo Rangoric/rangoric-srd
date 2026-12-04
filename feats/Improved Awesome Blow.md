@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13; Awesome Blow or awesome blow class feature; Power Attack."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Improved Awesome Blow

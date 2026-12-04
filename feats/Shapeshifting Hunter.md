@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Favored enemy class feature, wild shape class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, wild]
+tags: [wild]
 ---
 
 # Shapeshifting Hunter

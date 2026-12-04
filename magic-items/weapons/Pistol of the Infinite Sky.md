@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong conjuration"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, reloading hands"
@@ -9,7 +8,7 @@ price: "73,300 gp"
 cost: "37,300 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Pistol of the Infinite Sky

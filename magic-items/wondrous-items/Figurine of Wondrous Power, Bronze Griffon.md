@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Figurines of Wondrous Power"
 aura: "Moderate transmutation"
@@ -11,7 +9,7 @@ prerequisites: "Craft Wondrous Item, animate objects"
 price: "10,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Figurine of Wondrous Power, Bronze Griffon

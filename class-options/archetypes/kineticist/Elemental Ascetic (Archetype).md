@@ -11,7 +11,6 @@ replaces:
   - "infusion (5th, 9th, 13th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Elemental Ascetic

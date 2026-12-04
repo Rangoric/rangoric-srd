@@ -5,7 +5,6 @@ resource-create: "53 Goods, 6 Influence, 48 Labor (2,200 gp)"
 rooms: "1 Armory, 1 Cell, 1 Escape Route, 1 False Front, 1 Guard Post, 1 Office, 1 Secret Room, 1 Storage, 1 Vault"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Black Market

@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Seize the Moment|Seize the Moment]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Seize the Moment

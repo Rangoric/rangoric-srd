@@ -11,7 +11,6 @@ discount: "Caster's Tower, Library, Magic Shop"
 settlement: "Lore +2, Productivity +1, Society +2; increase Lore bonus by 2 for questions relating to one Knowledge or Profession skill"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Academy

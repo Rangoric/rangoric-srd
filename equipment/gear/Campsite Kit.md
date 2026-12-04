@@ -6,7 +6,7 @@ price: "12 gp"
 weight: "80 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Campsite Kit

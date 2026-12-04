@@ -30,7 +30,6 @@ level-adjustment: "+4 (+6 with irresistible dance)"
 group: "[[rangoric-srd/monsters/sprites/Sprite|Sprite]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Pixie

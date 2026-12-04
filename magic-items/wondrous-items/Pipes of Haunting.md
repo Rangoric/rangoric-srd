@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint necromancy"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, scare"
@@ -10,7 +8,7 @@ price: "6,000 gp"
 weight: "3 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Pipes of Haunting

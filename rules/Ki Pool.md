@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-29
-tags: [rangoric, rangoric/rule]
 ---
 
 # Ki Pool

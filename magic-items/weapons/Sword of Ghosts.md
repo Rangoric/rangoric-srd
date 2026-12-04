@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong conjuration"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, consecrate, plane shift"
@@ -9,7 +8,7 @@ price: "44,315 gp"
 cost: "22,315 gp + 1,760 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Sword of Ghosts

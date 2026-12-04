@@ -30,7 +30,6 @@ advancement: "8–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Mimic

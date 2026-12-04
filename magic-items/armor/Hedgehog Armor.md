@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, ironwood, spike growth"
@@ -9,7 +8,7 @@ price: "9,175 gp"
 cost: "4,588 gp + 367 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Hedgehog Armor

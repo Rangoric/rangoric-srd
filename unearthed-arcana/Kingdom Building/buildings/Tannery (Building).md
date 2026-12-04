@@ -8,7 +8,6 @@ settlement: "Society -1"
 resource-limit: "Cannot be adjacent to House, Mansion, Noble Villa, or Tenement"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Tannery

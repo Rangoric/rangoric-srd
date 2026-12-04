@@ -19,7 +19,6 @@ defense: "Will (object), see text"
 spell-resistance: "Yes (object), see text"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Thunder Fire

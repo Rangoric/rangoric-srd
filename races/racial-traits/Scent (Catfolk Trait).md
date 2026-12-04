@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Catfolk|Catfolk]]"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Scent

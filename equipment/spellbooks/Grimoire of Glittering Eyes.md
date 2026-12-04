@@ -8,7 +8,7 @@ price: "1,005 gp"
 price-with-ritual: "1,705 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Grimoire of Glittering Eyes

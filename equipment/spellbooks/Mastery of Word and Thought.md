@@ -8,7 +8,7 @@ price: "22,750 gp"
 price-with-ritual: "27,250 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Mastery of Word and Thought

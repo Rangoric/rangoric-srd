@@ -5,7 +5,6 @@ resource-create: "45 Goods, 4 Influence, 43 Labor, 2 Magic (2,080 gp)"
 rooms: "1 Bath, 1 Common Room, 2 Infirmaries, 1 Lavatory, 1 Office, 1 Statue, 1 Storage, 1 Storefront, 1 Workstation"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Hospital

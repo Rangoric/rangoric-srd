@@ -30,7 +30,6 @@ advancement: "5–12 HD (Medium); 13–18 HD (Large)"
 level-adjustment: "-"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Crysmal

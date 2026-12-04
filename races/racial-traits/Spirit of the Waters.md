@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Elf|Elf]]"
 replaces: "elven magic and weapon familiarity"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Spirit of the Waters

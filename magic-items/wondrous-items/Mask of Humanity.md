@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint enchantment"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, bless"
@@ -10,7 +8,7 @@ price: "32,000 gp"
 cost: "16,000 gp + 1,280 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Mask of Humanity

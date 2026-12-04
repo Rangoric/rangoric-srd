@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Adaptable luck racial trait, halfling."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Lucky Healer

@@ -4,7 +4,6 @@ section: "Traits"
 trait-type: "bloodline"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/trait]
 ---
 
 # Blood of Dragons

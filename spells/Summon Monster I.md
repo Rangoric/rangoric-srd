@@ -28,7 +28,6 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/spell]
 ---
 
 # Summon Monster I

@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 cp/oz. of flowers, dried or root, dried"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Cowslip

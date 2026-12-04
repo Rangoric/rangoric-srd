@@ -20,7 +20,6 @@ range: "Medium (100 ft. + 10 ft./level)"
 target: "One living creature of 6 HD or less"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Daze Monster

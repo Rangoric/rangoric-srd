@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Nature or Fieldcraft), Animal Handling 3 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Friend to Animals

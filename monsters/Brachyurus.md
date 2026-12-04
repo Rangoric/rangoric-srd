@@ -29,7 +29,6 @@ alignment: "Usually lawful neutral"
 advancement: "39-48 HD (Large); 49-58 HD (Huge); 59-66 HD (Gargantuan); 67-135 HD (Colossal)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Brachyurus

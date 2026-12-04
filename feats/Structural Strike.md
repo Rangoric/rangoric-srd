@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Engineering 5 ranks, precise strike class feature or precise strike deed."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Structural Strike

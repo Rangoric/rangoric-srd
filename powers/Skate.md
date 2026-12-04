@@ -15,7 +15,6 @@ power-resistance: "Yes (harmless, object)"
 power-points: "1"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Skate

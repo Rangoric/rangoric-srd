@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate necromancy"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, Maximize Spell, ray of enfeeblement, summon monster I"
@@ -10,7 +9,7 @@ cost: "11,810 gp"
 weight: "6 lbs."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Undercutting Axe

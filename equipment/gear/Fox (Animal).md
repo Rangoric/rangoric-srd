@@ -6,7 +6,7 @@ price: "8 gp"
 weight: "12 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Fox (Animal)

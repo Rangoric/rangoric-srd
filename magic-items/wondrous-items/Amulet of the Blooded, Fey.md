@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate illusion"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, greater invisibility, hideous laughter, creator must be a sorcerer of the fey bloodline"
@@ -11,7 +9,7 @@ cost: "5,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of the Blooded, Fey

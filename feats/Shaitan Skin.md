@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 15, Wis 15, Shaitan Style, Elemental Fist, Improved Unarmed Strike, base attack bonus +11 or monk level 9th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Shaitan Skin

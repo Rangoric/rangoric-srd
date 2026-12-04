@@ -30,7 +30,6 @@ alignment: "Usually chaotic neutral"
 advancement: "46-55 HD (Large); 56-65 HD (Huge); 66+ HD (Gargantuan)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Three-Headed Sirrush

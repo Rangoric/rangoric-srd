@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Arcane Strike, base attack bonus +11, ability to cast dispel magic."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, critical]
+tags: [critical]
 ---
 
 # Dispelling Critical

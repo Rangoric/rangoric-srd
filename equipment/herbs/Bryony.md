@@ -13,7 +13,7 @@ frequency: "1/minute for 2 minutes"
 effect: "nauseated for 1 minute/1d3 Str damage and 1d2 Con damage"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Bryony

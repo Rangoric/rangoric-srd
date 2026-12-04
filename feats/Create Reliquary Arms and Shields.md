@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Craft Magic Arms and Armor, ability to cast consecrate or desecrate."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Create Reliquary Arms and Shields

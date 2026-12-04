@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Staff, augury, commune, divination, speak with dead"
@@ -10,7 +9,7 @@ cost: "25,504 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Revelations

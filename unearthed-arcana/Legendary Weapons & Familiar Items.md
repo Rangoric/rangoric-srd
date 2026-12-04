@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/overview]
 ---
 
 ### Legendary Weapons

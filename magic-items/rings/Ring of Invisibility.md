@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Invisibility"
 aura: "Faint illusion"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, invisibility"
 price: "20,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Invisibility

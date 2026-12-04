@@ -12,7 +12,6 @@ duration: "1 round/level (D)"
 power-points: "11"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Form of Doom

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Faint transmutation"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, magic fang"
@@ -11,7 +9,7 @@ cost: "2,000 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Teeth

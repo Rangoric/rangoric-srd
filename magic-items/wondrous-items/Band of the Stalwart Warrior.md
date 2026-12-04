@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Strong abjuration"
 caster-level: 16
 prerequisites: "Craft Wondrous Item, remove fear"
@@ -11,7 +9,7 @@ cost: "7,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Band of the Stalwart Warrior

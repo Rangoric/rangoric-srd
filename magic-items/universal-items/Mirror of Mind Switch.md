@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Moderate telepathy"
 manifester-level: 11
 prerequisites: "Craft Universal Item, mind switch"
@@ -9,7 +8,7 @@ price: "19,800 gp"
 weight: "1/2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Mirror of Mind Switch

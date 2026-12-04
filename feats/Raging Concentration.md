@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Blood casting class feature."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Raging Concentration

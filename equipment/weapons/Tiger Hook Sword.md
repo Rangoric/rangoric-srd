@@ -13,7 +13,7 @@ damage-type: "Piercing or slashing"
 special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/heavy-blades]
+tags: [item, eastern, weapon-group/heavy-blades]
 ---
 
 # Tiger Hook Sword

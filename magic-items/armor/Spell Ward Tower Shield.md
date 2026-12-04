@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Strong abjuration"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, cat's grace, spell resistance"
@@ -9,7 +8,7 @@ price: "25,180 gp"
 cost: "12,680 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Spell Ward Tower Shield

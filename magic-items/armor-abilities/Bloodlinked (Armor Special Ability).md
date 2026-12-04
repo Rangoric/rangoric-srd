@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Bloodlinked"
 caster-level: 15
@@ -9,7 +8,7 @@ prerequisites: "Craft Magic Arms and Armor, vampiric touch"
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Bloodlinked

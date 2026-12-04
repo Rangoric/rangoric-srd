@@ -5,7 +5,7 @@ gear-type: "spellcasting and services"
 price: "1 cp"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Road or Gate Toll

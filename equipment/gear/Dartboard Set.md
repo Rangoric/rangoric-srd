@@ -6,7 +6,7 @@ price: "5 sp"
 weight: "10 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Dartboard Set

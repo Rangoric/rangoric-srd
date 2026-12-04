@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Persuasion or Intimidation), Intimidation 5 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Cutting Humiliation

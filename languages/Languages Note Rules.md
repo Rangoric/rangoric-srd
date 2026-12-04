@@ -3,7 +3,6 @@ srd-type: "note-rules"
 section: "Languages"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/note-rules]
 ---
 
 # Languages Note Rules

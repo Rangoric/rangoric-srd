@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Combat Expertise, Improved Steal, base attack bonus +6."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Quick Steal

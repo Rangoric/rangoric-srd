@@ -13,7 +13,7 @@ speed-20: 20
 weight-lb: 25
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/armor]
+tags: [item]
 cards:
   - id: chain-shirt
     name: "Chain Shirt"

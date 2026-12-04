@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Echoing Metamagic Rod"
 aura: "Strong (no school)"
@@ -11,7 +10,7 @@ price: "54,000 gp"
 cost: "27,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Echoing

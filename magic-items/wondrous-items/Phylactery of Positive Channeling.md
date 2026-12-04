@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Moderate necromancy [good]"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, creator must be a 10th-level cleric"
@@ -10,7 +8,7 @@ price: "11,000 gp"
 cost: "5,500 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Phylactery of Positive Channeling

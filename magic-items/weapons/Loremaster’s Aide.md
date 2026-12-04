@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate divination"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, detect magic, analyze dweomer, tongues, legend lore, Mysticism 7 ranks"
@@ -9,7 +8,7 @@ price: "120,600 gp"
 cost: "60,300 gp + 4,824 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Loremaster’s Aide

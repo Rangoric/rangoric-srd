@@ -6,7 +6,6 @@ class: "Paladin"
 level: 6
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Staggered

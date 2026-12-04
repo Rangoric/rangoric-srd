@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Nature Magic or the ability to cast druid or ranger spells, Vital Strike, Nature 5 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Faerie's Strike

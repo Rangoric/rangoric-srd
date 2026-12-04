@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Weapon Focus, proficiency with the selected weapon."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Dazzling Display

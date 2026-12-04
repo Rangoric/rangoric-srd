@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 17, Exotic Weapon Proficiency (spiked chain), Kyton Shield, Kyton Style, base attack bonus +8 or monk level 6th, Theology 3 ranks, ki pool class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Kyton Cut

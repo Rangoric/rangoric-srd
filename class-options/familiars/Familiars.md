@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Class Options"
 status: draft
 pi-review: 2026-12-02
-tags: [rangoric, rangoric/overview]
 ---
 
 # Familiars

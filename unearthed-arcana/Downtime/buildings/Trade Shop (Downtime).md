@@ -5,7 +5,6 @@ resource-create: "19 Goods, 1 Influence, 16 Labor (730 gp)"
 rooms: "1 Lavatory, 1 Storage, 1 Storefront, 1 Workstation"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Trade Shop

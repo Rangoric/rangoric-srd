@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Rulership"
 aura: "Strong enchantment"
@@ -11,7 +10,7 @@ price: "60,000 gp"
 cost: "27,500 gp + 2,200 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Rulership

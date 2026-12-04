@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 19, base attack bonus +6, wild shape class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, wild]
+tags: [wild]
 ---
 
 # Mutated Shape

@@ -13,7 +13,7 @@ damage-type: "Sonic"
 special: "Splash, see text"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Burst Jar

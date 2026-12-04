@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate (no school)"
 caster-level: 10
 prerequisites: "Craft Rod, creator must be a 10th-level occultist"
@@ -9,7 +8,7 @@ price: "5,000 gp"
 cost: "2,500 gp"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Refocusing Rod

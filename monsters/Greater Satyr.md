@@ -28,7 +28,6 @@ alignment: "Usually chaotic neutral"
 advancement: "5–10 HD (Small)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Greater Satyr

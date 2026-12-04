@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Strong varies"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, Craft Staff, bless, cure critical wounds, cure moderate wounds, flame strike, freedom of movement, hold person (heightened), prayer, righteous might, searing light, true resurrection, true seeing"
@@ -10,7 +9,7 @@ cost: "110,000 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of the Hierophant

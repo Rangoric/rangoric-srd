@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Shadow"
 aura: "Faint illusion"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, invisibility"
 price: "+3,750 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Shadow

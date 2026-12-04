@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Mesmerist level 7th, painful stare class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat, fighter-bonus, stare]
+tags: [fighter-bonus, stare]
 ---
 
 # Intense Pain

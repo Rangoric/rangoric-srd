@@ -5,7 +5,6 @@ race: "Human"
 class: ["Slayer"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Human Slayer

@@ -7,7 +7,7 @@ harvest: "Biennial"
 cost: "5 7sp/oz. of berries or leaves (dried or fresh)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Holly

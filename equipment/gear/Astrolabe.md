@@ -6,7 +6,7 @@ price: "1,000 gp"
 weight: "6 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Astrolabe

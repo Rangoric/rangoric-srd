@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, clairaudience/clairvoyance"
@@ -11,7 +9,7 @@ cost: "2,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # One-Way Window

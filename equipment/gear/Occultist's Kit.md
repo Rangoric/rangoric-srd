@@ -6,7 +6,7 @@ price: "45 gp"
 weight: "32-1/2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Occultist's Kit

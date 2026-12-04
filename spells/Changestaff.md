@@ -16,7 +16,6 @@ defense: "None"
 spell-resistance: "No"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Changestaff

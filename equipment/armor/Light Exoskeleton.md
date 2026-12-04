@@ -10,7 +10,7 @@ spell-failure: 5
 weight-lb: 40
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Light Exoskeleton

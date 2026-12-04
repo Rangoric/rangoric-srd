@@ -15,7 +15,6 @@ replaces:
   - "swashbuckler weapon mastery (20th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Flying Blade

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Strong divination"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, tongues, creator must be a dwarf"
@@ -10,7 +8,7 @@ price: "14,900 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Dwarvenkind

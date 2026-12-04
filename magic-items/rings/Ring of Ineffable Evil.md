@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Ring"
 aliases:
   - "Ineffable Evil"
 caster-level: 15
@@ -9,7 +8,7 @@ prerequisites: "Forge Ring, Forge Epic Ring, unholy aura, creator must be evil"
 price: "250,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, ring]
 ---
 
 # Ring of Ineffable Evil

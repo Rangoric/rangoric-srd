@@ -5,7 +5,6 @@ resource-create: "42 Goods, 3 Influence, 39 Labor (1,710 gp)"
 rooms: "1 Animal Pen, 1 Farmland, 1 Lavatory, 1 Office, 2 Stalls, 1 Storage"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Stable

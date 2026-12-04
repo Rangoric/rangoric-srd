@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Feather Falling"
 aura: "Faint transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, feather fall"
 price: "2,200 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Feather Falling

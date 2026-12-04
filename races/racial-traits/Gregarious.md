@@ -6,7 +6,7 @@ replaces: "agile"
 race-points: 1
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait, racial-trait/feat-skill, racial-trait/standard]
+tags: [racial-trait/feat-skill, racial-trait/standard]
 ---
 
 # Gregarious

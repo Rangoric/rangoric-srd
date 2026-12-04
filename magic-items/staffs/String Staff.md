@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 caster-level: 8
 prerequisites: "Craft Staff, animate rope, baleful polymorph, rope trick, web"
 price: "10,362 gp"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # String Staff

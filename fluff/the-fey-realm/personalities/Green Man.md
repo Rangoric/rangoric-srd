@@ -3,7 +3,7 @@ srd-type: "fluff"
 wanderer: true
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # Green Man

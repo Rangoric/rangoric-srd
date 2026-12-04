@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [srd-type, card tag]
 goes-on: [language notes, cards]
 home: ["[[rangoric-srd/languages/Languages Note Rules|Languages Note Rules]]", "[[rangoric-srd/skills/Linguistics#Languages|Linguistics]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # language

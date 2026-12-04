@@ -14,7 +14,7 @@ damage-type: "Bludgeoning"
 special: ["nonlethal", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Bolas

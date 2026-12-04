@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 19, Improved Precise Shot, Point Blank Shot, Precise Shot, base attack bonus +16."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Pinpoint Targeting

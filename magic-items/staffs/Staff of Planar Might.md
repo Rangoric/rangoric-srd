@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Staff"
 aliases:
   - "Planar Might"
 caster-level: 21
@@ -9,7 +8,7 @@ prerequisites: "Craft Staff, Craft Epic Staff, gate, greater planar ally, greate
 price: "490,667 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, staff]
 ---
 
 # Staff of Planar Might

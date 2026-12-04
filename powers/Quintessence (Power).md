@@ -17,7 +17,6 @@ power-resistance: "No"
 power-points: "7"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Quintessence

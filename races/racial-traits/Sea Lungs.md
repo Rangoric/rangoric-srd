@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Changeling|Changeling]]"
 replaces: "nothing (a hag racial trait)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Sea Lungs

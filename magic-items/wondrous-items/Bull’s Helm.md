@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, bull’s strength"
@@ -10,7 +8,7 @@ price: "13,155 gp"
 cost: "6,578 gp + 526 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Bull’s Helm

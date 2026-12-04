@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats, magic items]
 home: ["[[rangoric-srd/epic/Epic Feats#Acquiring Epic Feats|Epic Feats]]", "[[rangoric-srd/epic/Epic Magic Items|Epic Magic Items]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # epic

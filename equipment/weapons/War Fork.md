@@ -12,7 +12,7 @@ weight-lb: 15
 damage-type: "Piercing and slashing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
+tags: [item, weapon-group/pole-arms]
 ---
 
 # War Fork

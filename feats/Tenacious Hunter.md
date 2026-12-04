@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Perception 3 ranks, Stealth 3 ranks, animal companion."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Tenacious Hunter

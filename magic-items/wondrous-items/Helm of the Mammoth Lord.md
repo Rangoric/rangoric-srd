@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, beast shape I, charm animal, detect animals or plants, speak with animals, creator must have 5 ranks in Animal Handling"
@@ -11,7 +9,7 @@ cost: "4,250 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of the Mammoth Lord

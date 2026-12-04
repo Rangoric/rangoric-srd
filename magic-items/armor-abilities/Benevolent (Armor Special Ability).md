@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Benevolent"
 aura: "Faint enchantment"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, aid"
 price: "+2,000 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Benevolent

@@ -6,7 +6,6 @@ class: ["Oracle"]
 mystery: ["Wind"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Touch of Electricity

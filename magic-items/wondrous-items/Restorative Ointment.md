@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, cure light wounds, neutralize poison, remove disease"
@@ -10,7 +8,7 @@ price: "4,000 gp"
 weight: "1/2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Restorative Ointment

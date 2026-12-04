@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, bull’s strength"
@@ -10,7 +8,7 @@ price: "4,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Giant Strength +2

@@ -6,7 +6,6 @@ level:
   - "Clr 5"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Infected Wound

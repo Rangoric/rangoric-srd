@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate abjuration and necromancy"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, fear"
@@ -10,7 +8,7 @@ price: "11,000 gp"
 cost: "5,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Hyena Shawl

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 15, Selective Channeling, channel energy class feature."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Purifying Channel

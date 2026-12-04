@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Acrobatic Steps, Nimble Moves, elf."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Light Step

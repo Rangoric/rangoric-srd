@@ -15,7 +15,6 @@ target: "You"
 duration: "1 round/level"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Caging Bomb Admixture

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong necromancy and transmutation"
 caster-level: 18
 prerequisites: "Craft Magic Arms and Armor, circle of death, keen edge"
 price: "+5 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Vorpal

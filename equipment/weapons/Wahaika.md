@@ -14,7 +14,7 @@ damage-type: "Bludgeoning"
 special: ["disarm"]
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/hammers, weapon-group/thrown]
+tags: [item, weapon-group/hammers, weapon-group/thrown]
 ---
 
 # Wahaika

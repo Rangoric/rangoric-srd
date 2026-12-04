@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Intimidating Prowess."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Visceral Threat

@@ -5,7 +5,6 @@ wage: "4 gp/day"
 skills: "Appraise, Background (any one craft), Perception, Background (any one profession)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Master Smith

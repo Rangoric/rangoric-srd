@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Weapon Special Ability"
 caster-level: 22
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, summon monster IX"
 price: "+7 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon-ability]
 ---
 
 # Dread

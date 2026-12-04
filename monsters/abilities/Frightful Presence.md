@@ -5,7 +5,6 @@ ability-type: ["Ex"]
 kind: ["aura"]
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Frightful Presence

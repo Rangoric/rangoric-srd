@@ -8,7 +8,6 @@ time: "12 days"
 size: "2-4 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Storefront

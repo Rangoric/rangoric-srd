@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong abjuration"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, dispel magic, creator must be a caster of at least 10th level"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Dispelling

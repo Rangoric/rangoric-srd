@@ -5,7 +5,6 @@ resource-create: "22 Goods, 3 Influence, 20 Labor (930 gp)"
 rooms: "1 Animal Pen, 1 Dock, 1 Office, 2 Storages"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Pier

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dodge, Improved Unarmed Strike, Jabbing Dancer, Jabbing Style, Mobility, Power Attack; base attack bonus +12, brawler level 8th, or monk level 8th."
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/feat, fighter-bonus, obsolete]
+tags: [fighter-bonus, obsolete]
 ---
 
 # Jabbing Master

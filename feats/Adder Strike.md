@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Poison use class feature, Alchemy 1 rank, Improved Unarmed Strike."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Adder Strike

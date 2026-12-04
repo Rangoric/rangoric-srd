@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Elusive target class feature, Combat Expertise, Improved Unarmed Strike, flowing monk level 12th."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Elusive Redirection

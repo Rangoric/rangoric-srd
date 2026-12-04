@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Sword and Pistol|Sword and Pistol]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Sword and Pistol

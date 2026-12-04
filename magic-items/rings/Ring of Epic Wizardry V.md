@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Ring"
 aliases:
   - "Epic Wizardry"
   - "Ring of Epic Wizardry"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, Forge Epic Ring, wish"
 price: "250,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, ring]
 ---
 
 # Ring of Epic Wizardry V

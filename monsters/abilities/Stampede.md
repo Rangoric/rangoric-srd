@@ -5,7 +5,6 @@ ability-type: ["Ex"]
 kind: ["special attack"]
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Stampede

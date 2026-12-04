@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Point Blank Shot, dancing lights racial spell-like ability."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Sniper's Lantern

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Skill Focus (Perception), Beastmaster Salvation, Beastmaster Style, Animal Handling 9 ranks, Sense Motive 5 ranks."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Beastmaster Ire

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint evocation"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, gust of wind"
@@ -11,7 +9,7 @@ cost: "450 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Elixir of Forceful Exhalation

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to use the abundant step class feature or cast dimension door, Dimensional Agility, Dimensional Assault, base attack bonus +6."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Dimensional Dervish

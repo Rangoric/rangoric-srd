@@ -12,7 +12,6 @@ cure: "1 miss"
 price: "650 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Nitharit

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Fire"
 aura: "Moderate evocation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, burning hands, fireball, wall of fire"
 price: "21,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Fire

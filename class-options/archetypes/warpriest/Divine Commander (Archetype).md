@@ -8,7 +8,6 @@ replaces:
   - "bonus feats (3rd, 6th, 12th, 15th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Divine Commander

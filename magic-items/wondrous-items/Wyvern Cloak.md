@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, feather fall, fly, poison, resistance, creator must be at least caster level 12"
@@ -11,7 +9,7 @@ cost: "39,300 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Wyvern Cloak

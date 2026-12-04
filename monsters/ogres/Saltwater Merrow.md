@@ -31,7 +31,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/ogres/Ogre|Ogre]]"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/monster]
 ---
 
 # Saltwater Merrow

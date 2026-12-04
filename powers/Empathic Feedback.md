@@ -15,7 +15,6 @@ duration: "10 min./level"
 power-points: "Psion/wilder 7, psychic warrior 5"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Empathic Feedback

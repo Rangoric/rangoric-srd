@@ -6,7 +6,7 @@ price: "23 gp"
 weight: "112 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Cavalier's Kit

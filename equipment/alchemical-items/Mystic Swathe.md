@@ -18,7 +18,7 @@ dc: "38 (create and enspell swathe)"
 price: "120,000 gp"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Mystic Swathe

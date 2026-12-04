@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Wis 13, Believer's Boon, must be lawful good, alignment must be within one step of your deity's."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Believer's Hands

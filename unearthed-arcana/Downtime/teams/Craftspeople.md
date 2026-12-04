@@ -7,7 +7,6 @@ time: "2 days"
 size: "3 people"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-team]
 ---
 
 # Craftspeople

@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Armor Special Ability"
 caster-level: 25
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, spell turning"
 price: "+10 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, armor-ability]
 ---
 
 # Great Reflection

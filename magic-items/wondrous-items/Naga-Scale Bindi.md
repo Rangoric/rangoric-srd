@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, monstrous physique IV"
@@ -10,7 +8,7 @@ price: "6,600 gp"
 cost: "3,300 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Naga-Scale Bindi

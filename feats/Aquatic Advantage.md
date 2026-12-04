@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Combat Reflexes, natural swim speed."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat]
 ---
 
 # Aquatic Advantage

@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats]
 home: ["[[rangoric-srd/rules/star magic/Star Magic#^sign-feats|Star Magic]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # sign

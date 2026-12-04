@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Weapon of the Chosen, Weapon Focus with your deity’s favored weapon, Weapon of the Chosen, must worship and receive spells from a deity."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Weapon of the Chosen

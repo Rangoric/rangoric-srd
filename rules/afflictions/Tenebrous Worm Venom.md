@@ -10,7 +10,6 @@ effect: "paralysis for 1d4 rounds plus 1d2 Con"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Tenebrous Worm Venom

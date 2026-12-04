@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Int 3; naga, serpentfolk, or creature that has the constrict special attack as a racial ability; base attack bonus +3."
 status: draft
 pi-review: 2026-12-03
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Final Embrace

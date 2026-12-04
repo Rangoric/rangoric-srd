@@ -13,7 +13,7 @@ damage-type: "Bludgeoning or piercing"
 special: ["monk"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/monk]
+tags: [item, weapon-group/close, weapon-group/monk]
 ---
 
 # Cestus

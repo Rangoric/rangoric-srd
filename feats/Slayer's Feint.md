@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 15, Skill Focus (Acrobatics) or slayer level 1st, Combat Expertise, Acrobatics 1 rank."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Slayer's Feint

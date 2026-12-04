@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate evocation"
 caster-level: 8
 prerequisites: "Craft Staff, Intensified Spell, lightning bolt, shocking grasp"
@@ -10,7 +9,7 @@ cost: "6,475 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Spark Staff

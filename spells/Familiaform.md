@@ -18,7 +18,6 @@ defense: "Will (harmless)"
 spell-resistance: "Yes A rare and precious spell, *familiaform* grants a powerful ability to the familiar, the power of wild shape. Once cast, *familiaform* grants three transformations as per the druidical ability, all of which must be taken within 24 hours or they are lost. Transforming back into the familiar’s base form counts as one of these, but each form can be kept indefinitely until the duration ends. When the spell ends, the familiar reverts to base form. Each transformation heals the familiar an amount equal to the caster level in hit points."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Familiaform

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate varied"
 caster-level: 9
 prerequisites: "Craft Staff, arcane lock, grease, wall of fire, wall of ice, wall of stone, wind wall"
@@ -10,7 +9,7 @@ cost: "26,425 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Obstacles

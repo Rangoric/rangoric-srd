@@ -17,7 +17,6 @@ defense: "None (harmless)"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Eyes of the Bloodhound

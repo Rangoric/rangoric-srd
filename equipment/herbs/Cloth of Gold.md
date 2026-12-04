@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 gp/oz. of dried seeds (as spice) or by stalk (as dye) or by flower head"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Cloth of Gold

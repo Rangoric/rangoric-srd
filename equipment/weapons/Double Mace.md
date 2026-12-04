@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 special: ["double"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/hammers]
+tags: [item, weapon-group/double, weapon-group/hammers]
 ---
 
 # Double Mace

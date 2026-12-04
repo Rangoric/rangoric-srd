@@ -6,7 +6,7 @@ price: "30 gp"
 weight: "6 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Courtier's Outfit

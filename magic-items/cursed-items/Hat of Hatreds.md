@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Moderate illusion"
 caster-level: 10
 intended-item: "hat of disguise"
-slot: "head"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed, head]
 ---
 
 # Hat of Hatreds

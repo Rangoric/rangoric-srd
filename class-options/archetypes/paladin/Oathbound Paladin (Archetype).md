@@ -19,7 +19,6 @@ replaces:
   - "holy champion (20th, by oath)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Oathbound Paladin

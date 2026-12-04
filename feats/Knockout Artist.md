@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Sneak attack class feature, Improved Unarmed Strike."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Knockout Artist

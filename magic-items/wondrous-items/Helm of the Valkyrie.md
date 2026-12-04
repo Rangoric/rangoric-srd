@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Strong conjuration"
 caster-level: 14
 prerequisites: "Craft Wondrous Item, phantom steed"
@@ -11,7 +9,7 @@ cost: "8,000 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of the Valkyrie

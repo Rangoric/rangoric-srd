@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Grit class feature or Amateur Gunslinger feat, Deception 4 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # No Name

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Quiver, Plentiful"
 aura: "Moderate conjuration"
@@ -12,7 +10,7 @@ price: "800 gp"
 weight: "2 lbs"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Plentiful Quiver

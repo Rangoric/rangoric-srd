@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 sp/oz. of powdered bark or dried flowers, 1 gp/"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Breeam

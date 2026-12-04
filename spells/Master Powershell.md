@@ -7,7 +7,6 @@ level:
 duration: "5 rounds/level (D)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Master Powershell

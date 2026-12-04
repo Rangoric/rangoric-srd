@@ -5,7 +5,6 @@ resource-create: "28 Goods, 1 Influence, 22 Labor (1,030 gp)"
 rooms: "1 Furnishings (Storefront), 1 Office, 1 Storage, 1 Storefront, 1 Vault"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Luxury Store

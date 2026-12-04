@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Legendary Weapon"
 scion-class: "[[rangoric-srd/prestige-classes/Battle Scion|Battle Scion]]"
 aliases: ["Dragondeath"]
 price: "14,335 gp"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/magic-item]
+tags: [item, legendary, weapon]
 ---
 
 # Drakeblade

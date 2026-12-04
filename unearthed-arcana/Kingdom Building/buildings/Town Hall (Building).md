@@ -8,7 +8,6 @@ lot: "2"
 settlement: "Law +1"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Town Hall

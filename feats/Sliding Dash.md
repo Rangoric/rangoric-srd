@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 15, Acrobatics 10 ranks or acrobatic charge class feature, Deception 3 ranks."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Sliding Dash

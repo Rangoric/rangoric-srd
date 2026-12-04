@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 4th."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Weapon Specialization

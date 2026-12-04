@@ -5,7 +5,6 @@ option-type: "animal focus"
 class: ["Hunter"]
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Stag

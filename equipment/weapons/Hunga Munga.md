@@ -13,7 +13,7 @@ weight-lb: 3
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/light-blades, weapon-group/thrown]
+tags: [item, weapon-group/light-blades, weapon-group/thrown]
 ---
 
 # Hunga Munga

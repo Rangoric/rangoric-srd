@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong abjuration"
 caster-level: 13
 intended-item: "ring of spell storing (any) or a ring of spell turning"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Ring of Spell Devouring

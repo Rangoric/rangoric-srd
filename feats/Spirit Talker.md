@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Hex class feature; shaman level 6th or witch level 6th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spirit Talker

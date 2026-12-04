@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint divination"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, anticipate peril"
@@ -11,7 +9,7 @@ cost: "375 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Talisman of Danger Sense, Lesser

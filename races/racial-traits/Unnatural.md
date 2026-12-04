@@ -6,7 +6,7 @@ replaces: "rodent empathy"
 race-points: 2
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait, racial-trait/defense, racial-trait/standard]
+tags: [racial-trait/defense, racial-trait/standard]
 ---
 
 # Unnatural

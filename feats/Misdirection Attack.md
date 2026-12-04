@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Combat Expertise, Skill Focus (Deception or Imitation), Misdirection Redirection, Misdirection Tactics, Deception 10 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Misdirection Attack

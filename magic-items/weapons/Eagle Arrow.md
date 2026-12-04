@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Arrow, Eagle"
 aura: "Faint conjuration"
@@ -11,7 +10,7 @@ price: "263 gp"
 cost: "132 gp + 11 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Eagle Arrow

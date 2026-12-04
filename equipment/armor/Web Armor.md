@@ -15,7 +15,7 @@ dr-armor-bonus: 1
 damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Web Armor

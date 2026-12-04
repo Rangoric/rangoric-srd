@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Moderate evocation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, resist energy, water walk"
@@ -11,7 +9,7 @@ cost: "10,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Shoes of the Firewalker

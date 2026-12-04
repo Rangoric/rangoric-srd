@@ -30,7 +30,6 @@ advancement: "9–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Belker

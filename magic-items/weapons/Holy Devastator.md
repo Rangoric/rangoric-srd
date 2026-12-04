@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Weapon"
 caster-level: 23
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, holy aura, holy smite, holy word"
 price: "4,620,315 gp"
 cost: "to Create: 2,310,315 gp + 56,200 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon]
 ---
 
 # Holy Devastator

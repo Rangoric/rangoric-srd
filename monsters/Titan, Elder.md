@@ -31,7 +31,6 @@ alignment: "Always neutral"
 advancement: "71-140 HD (Colossal)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Titan, Elder

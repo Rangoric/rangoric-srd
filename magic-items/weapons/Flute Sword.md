@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint enchantment"
 caster-level: 8
 prerequisites: "Craft Magic Arms and Armor, charm person, enthrall"
@@ -9,7 +8,7 @@ price: "17,100 gp"
 cost: "8,550 gp +684 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Flute Sword

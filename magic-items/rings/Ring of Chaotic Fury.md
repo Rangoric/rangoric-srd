@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Ring"
 aliases:
   - "Chaotic Fury"
 caster-level: 15
@@ -9,7 +8,7 @@ prerequisites: "Forge Ring, Forge Epic Ring, cloak of chaos, creator must be cha
 price: "250,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, ring]
 ---
 
 # Ring of Chaotic Fury

@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Moderate transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, eagle's splendor, faerie fire, fly, mage's magnificent mansion, sunburst, suggestion, creator must be fey"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Robe of the Faerie Queen

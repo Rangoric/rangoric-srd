@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Weapon Special Ability"
 aura: "Strong psychokinesis"
 manifester-level: 12
 prerequisites: "Craft Psionic Arms and Armor, creator must be a manifester of at least 12th level"
 price: "+1 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, weapon-ability]
 ---
 
 # Power Storing

@@ -10,7 +10,6 @@ replaces:
   - "demanding challenge (12th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Honor Guard

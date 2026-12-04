@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Moderate conjuration and evocation [cold]"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, cone of cold, darkness"
 price: "+2 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Darklight

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Dire Totem"
   - "Totem, Dire"
@@ -11,7 +10,7 @@ prerequisites: "Craft Magic Arms and Armor, charm animal, summon nature’s ally
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Dire Totem

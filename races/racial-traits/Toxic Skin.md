@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Grippli|Grippli]]"
 replaces: "swamp stride and camouflage"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Toxic Skin

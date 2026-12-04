@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["monk"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/light-blades, weapon-group/monk, eastern]
+tags: [item, weapon-group/light-blades, weapon-group/monk, eastern]
 ---
 
 # Butterfly Sword

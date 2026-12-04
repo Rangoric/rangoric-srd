@@ -12,7 +12,6 @@ duration: "1 min./level (D) for a creature; 1 hour/level (D) for an object"
 power-points: "7"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Metamorphosis

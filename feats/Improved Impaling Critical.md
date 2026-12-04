@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Impaling Critical, Critical Focus, Weapon Specialization with selected piercing melee weapon, base attack bonus +13."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, critical]
+tags: [fighter-bonus, critical]
 ---
 
 # Improved Impaling Critical

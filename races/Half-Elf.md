@@ -4,7 +4,6 @@ section: "Races"
 race-points: 10
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/race]
 ---
 
 ## Half-Elves

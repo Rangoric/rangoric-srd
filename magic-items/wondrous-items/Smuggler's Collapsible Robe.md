@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Moderate conjuration"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, secret chest, magic aura, arcane eye"
@@ -11,7 +9,7 @@ cost: "24,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Smuggler's Collapsible Robe

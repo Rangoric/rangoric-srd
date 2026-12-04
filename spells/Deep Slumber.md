@@ -17,7 +17,6 @@ level:
 range: "Close (25 ft. + 5 ft./2 levels)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Deep Slumber

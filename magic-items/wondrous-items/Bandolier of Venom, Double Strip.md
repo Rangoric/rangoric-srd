@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Strong necromancy"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, arcane lock, poison"
@@ -11,7 +9,7 @@ cost: "35,000 gp + 2,800 XP"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Bandolier of Venom, Double Strip

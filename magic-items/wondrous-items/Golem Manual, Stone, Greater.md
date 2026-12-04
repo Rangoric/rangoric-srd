@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong abjuration and enchantment"
 caster-level: 16
 prerequisites: "Craft Construct, creator must be caster level 16th, antimagic field, geas/quest, symbol of stunning"
@@ -11,7 +9,7 @@ cost: "2,900 gp + 7,872 XP"
 weight: "5 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Golem Manual, Stone, Greater

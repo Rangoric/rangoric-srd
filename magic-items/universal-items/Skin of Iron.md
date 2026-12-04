@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong metacreativity"
 manifester-level: 15
 prerequisites: "Craft Universal Item, psionic iron body"
@@ -9,7 +8,7 @@ price: "129,600 gp"
 weight: "2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Skin of Iron

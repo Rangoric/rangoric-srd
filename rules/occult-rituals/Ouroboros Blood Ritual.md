@@ -7,7 +7,6 @@ level: 9
 casting-time: "90 minutes"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/occult-ritual]
 ---
 
 # Ouroboros Blood Ritual

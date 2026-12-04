@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aliases:
   - "Belt of Superior Maneuvers"
 aura: "Faint evocation"
@@ -12,7 +10,7 @@ price: "2,000 gp"
 cost: "1,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Superior Maneuvers +1

@@ -13,7 +13,7 @@ weight-lb: 3
 damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Boomerang

@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, create food and water, cure moderate wounds, delay poison, goodberry, heroes' feast, lesser restoration, remove paralysis"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Fruitful Sash

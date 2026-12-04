@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 7, undead creature that was originally humanoid."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat]
 ---
 
 # Skin Suit

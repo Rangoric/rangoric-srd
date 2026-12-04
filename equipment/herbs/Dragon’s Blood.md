@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "6 gp/oz. of resin (liquid) or 1 oz. dried resin or 2 oz. dried bark"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Dragon’s Blood

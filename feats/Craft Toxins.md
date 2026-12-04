@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Alchemy 5 ranks or Background (herbalist) 3 ranks, Great Fortitude."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Craft Toxins

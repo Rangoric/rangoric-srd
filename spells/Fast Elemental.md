@@ -13,7 +13,6 @@ casting-time: "1 standard action"
 effect: "One summoned creature"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Fast Elemental

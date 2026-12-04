@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
 aura: "Strong enchantment"
 caster-level: 18
-slot: "head"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor, head]
 ---
 
 # Crown of the Iron King

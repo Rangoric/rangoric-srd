@@ -23,7 +23,7 @@ hp: 70
 ammunition: "30 gp, 25 lb. per ball"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine, weapon-group/firearms]
+tags: [item, weapon-group/firearms]
 ---
 
 # Bombard, Light

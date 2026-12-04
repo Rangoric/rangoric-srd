@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Winter's Strike|Winter's Strike]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Winter's Strike

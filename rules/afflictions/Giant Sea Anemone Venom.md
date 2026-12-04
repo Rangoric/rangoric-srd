@@ -10,7 +10,6 @@ effect: "1d2 Dex"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Giant Sea Anemone Venom

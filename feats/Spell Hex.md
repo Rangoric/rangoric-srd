@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Major hex class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spell Hex

@@ -4,7 +4,6 @@ section: "Traits"
 trait-type: "religion"
 status: draft
 pi-review: 2026-11-27
-tags: [rangoric, rangoric/trait]
 ---
 
 # Wrecking Wrath

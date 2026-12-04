@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Fiery Ruin"
 aura: "Strong psychokinesis"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, energy ball, energy cone, energy missile, energy
 price: "72,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Fiery Ruin Psicrown

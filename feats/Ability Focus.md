@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Special attack."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat]
 ---
 
 # Ability Focus

@@ -6,7 +6,7 @@ price: "2 sp"
 weight: "10 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Folding Pole

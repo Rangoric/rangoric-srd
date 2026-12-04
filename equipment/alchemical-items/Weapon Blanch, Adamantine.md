@@ -8,7 +8,7 @@ price: "100 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Weapon Blanch, Adamantine

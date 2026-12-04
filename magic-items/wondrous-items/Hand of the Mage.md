@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint transmutation"
 caster-level: 2
 prerequisites: "Craft Wondrous Item, mage hand"
@@ -10,7 +8,7 @@ price: "900 gp"
 weight: "2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Hand of the Mage

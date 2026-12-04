@@ -5,7 +5,6 @@ race: "Elf"
 class: ["Brawler"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Elf Brawler

@@ -15,7 +15,6 @@ defense: "Yes (harmless) (see text) S"
 to-develop: "261,000 gp; 6 days; 10,400 XP. Seed: transport (DC 27). Factor: transport to region of dreams (+2 DC)."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Dreamscape

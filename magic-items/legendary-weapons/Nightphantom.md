@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Legendary Weapon"
 scion-class: "[[rangoric-srd/prestige-classes/Swift Scion|Swift Scion]]"
 aliases: ["Dreamcatcher"]
 price: "10,525 gp"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/magic-item]
+tags: [item, legendary, weapon]
 ---
 
 # Nightphantom

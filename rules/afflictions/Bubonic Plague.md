@@ -11,7 +11,6 @@ effect: "1d4 Con and 1 Cha and the target is fatigued"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Bubonic Plague

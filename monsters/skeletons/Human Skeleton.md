@@ -30,7 +30,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/monster]
 ---
 
 # Human Skeleton

@@ -8,7 +8,7 @@ price: "100 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Signal Rocket

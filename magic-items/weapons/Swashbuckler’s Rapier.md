@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, magic weapon, creator must have 5 ranks in Background (weaponsmithing)"
@@ -9,7 +8,7 @@ price: "7,320 gp"
 cost: "3,820 gp"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Swashbuckler’s Rapier

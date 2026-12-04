@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate transmutation"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, entangle, plant shape III, warp wood"
@@ -11,7 +9,7 @@ cost: "132,000 gp"
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Heart of the Elder Tree

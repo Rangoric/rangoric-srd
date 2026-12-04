@@ -14,7 +14,6 @@ target: "You"
 duration: "1d4+1 rounds (apparent time); see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Time Stop

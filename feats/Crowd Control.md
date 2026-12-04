@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +3."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Crowd Control

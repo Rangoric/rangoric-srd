@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/axes, weapon-group/flails]
+tags: [item, weapon-group/axes, weapon-group/flails]
 ---
 
 # Chained Axe

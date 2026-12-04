@@ -16,7 +16,6 @@ defense: "Will partial and Fortitude partial; see text"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/spell]
 ---
 
 # Psychic Crush V

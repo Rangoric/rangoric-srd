@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Moderate abjuration"
 caster-level: 7
 prerequisites: "Craft Wondrous Item; flame blade, flame strike, or fireball; heat metal; resist energy; spark; creator must have 5 ranks in Background (armorsmithing) and Background (weaponsmithing)"
@@ -12,7 +10,7 @@ weight: "4 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Forgemaster's Gauntlets

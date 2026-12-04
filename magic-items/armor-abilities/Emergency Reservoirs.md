@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, open/close"
 price: "540 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Emergency Reservoirs

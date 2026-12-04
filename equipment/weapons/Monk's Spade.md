@@ -13,7 +13,7 @@ damage-type: "Bludgeoning, piercing, or slashing"
 special: ["double", "monk", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
+tags: [item, eastern, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
 ---
 
 # Monk's Spade

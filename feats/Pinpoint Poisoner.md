@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Poison use class feature, Alchemy 6 ranks, Adder Strike, Improved Unarmed Strike, Two-Weapon Fighting or flurry of blows class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Pinpoint Poisoner

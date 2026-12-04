@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong divination"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, death knell, greater arcane sight, keen edge, limited wish"
@@ -9,7 +8,7 @@ price: "75,815 gp"
 cost: "37,815 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Scimitar of the Spellthief

@@ -4,7 +4,7 @@ section: "Feats"
 feat-type: "Metamagic"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, metamagic]
+tags: [metamagic]
 ---
 
 # Secret Star of Power

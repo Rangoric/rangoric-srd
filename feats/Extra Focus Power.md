@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Focus power class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Extra Focus Power

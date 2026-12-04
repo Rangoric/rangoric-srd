@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Wis 13, Improved Unarmed Strike, base attack bonus +14."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Paralyzing Strike

@@ -11,7 +11,6 @@ effect: "1d4 Con and fatigued"
 cure: "2 consecutive misses (animals take a –2 penalty on Fortitude Defense against it)"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Mortasheen

@@ -19,7 +19,6 @@ defense: "Will"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Crafter’s Curse

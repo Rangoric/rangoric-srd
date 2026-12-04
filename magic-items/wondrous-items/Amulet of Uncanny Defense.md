@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, true seeing"
@@ -10,7 +8,7 @@ price: "5,000 gp"
 cost: "2,500 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of Uncanny Defense

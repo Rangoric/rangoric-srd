@@ -9,7 +9,6 @@ effect: "1 Str, 1 Dex and nauseated for 1 minute"
 cure: "2 misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Fungal Blood or Flesh

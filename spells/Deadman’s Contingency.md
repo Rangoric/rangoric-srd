@@ -21,7 +21,6 @@ duration: "Up to 1 hour/level plus 1d6 rounds (D); see text"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Deadman’s Contingency

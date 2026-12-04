@@ -13,7 +13,7 @@ weight-lb: 8
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
+tags: [item, weapon-group/crossbows]
 ---
 
 # Underwater Heavy Crossbow

@@ -6,7 +6,7 @@ aliases:
   - "Cleaving Finish"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 cards:
   - id: cleave
     name: "Cleave"

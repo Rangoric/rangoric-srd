@@ -8,7 +8,7 @@ price: "75 gp"
 weight: "20 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Alchemist's Lab, Portable

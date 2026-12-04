@@ -12,7 +12,6 @@ level:
 effect: "One or two called elementals or outsiders, totaling no more than 12 HD, which cannot be more than 30 ft. apart when they appear"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Planar Ally

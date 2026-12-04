@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Moderate enchantment"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, Heighten Spell, murderous command"
@@ -10,7 +8,7 @@ price: "16,000 gp"
 cost: "8,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Saboteur's Goggles

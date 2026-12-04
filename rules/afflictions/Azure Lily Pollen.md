@@ -11,7 +11,6 @@ cure: "1 miss"
 price: "1,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Azure Lily Pollen

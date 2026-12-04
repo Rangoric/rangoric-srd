@@ -5,7 +5,6 @@ resource-create: "48 Goods, 2 Influence, 41 Labor, 1 Magic (1,940 gp)"
 rooms: "1 Alchemy Lab, 1 Bedroom, 1 Garden, 1 Kitchen, 1 Lavatory, 1 Sitting Room, 1 Storage, 1 Storefront"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Alchemist

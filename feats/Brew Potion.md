@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Caster level 3rd."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Brew Potion

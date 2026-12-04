@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Craft Magic Arms and Armor, creeping doom, spell turning, vermin shape II"
@@ -9,7 +8,7 @@ price: "32,350 gp"
 cost: "16,350 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Scarab Breastplate

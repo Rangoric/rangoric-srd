@@ -11,7 +11,7 @@ damage-type: "Bludgeoning"
 special: ["nonlethal"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/monk, weapon-group/natural]
+tags: [item, weapon-group/close, weapon-group/monk, weapon-group/natural]
 ---
 
 # Unarmed Strike

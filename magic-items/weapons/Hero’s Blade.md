@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, heroic fortune"
@@ -10,7 +9,7 @@ cost: "8,815 gp"
 weight: "4 lbs."
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Hero’s Blade

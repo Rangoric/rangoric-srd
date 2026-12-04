@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Moderate evocation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, Heighten Spell, resist energy, fireball"
@@ -11,7 +9,7 @@ cost: "5,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Blazing Robe

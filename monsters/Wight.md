@@ -29,7 +29,6 @@ advancement: "5–8 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Wight

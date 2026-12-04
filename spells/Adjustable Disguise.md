@@ -24,7 +24,6 @@ target: "You"
 duration: "10 minutes/level (D)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Adjustable Disguise

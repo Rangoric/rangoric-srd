@@ -5,7 +5,6 @@ resource-create: "6 Goods, 9 Influence, 7 Labor (530 gp)"
 teams: "1 Bureaucrats, 1 Driver, 2 Lackeys"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Entourage

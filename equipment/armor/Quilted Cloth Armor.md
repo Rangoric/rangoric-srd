@@ -15,7 +15,7 @@ speed-20: 20
 weight-lb: 15
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Quilted Cloth Armor

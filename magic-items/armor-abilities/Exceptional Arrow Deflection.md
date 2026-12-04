@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Armor Special Ability"
 caster-level: 23
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, shield, wall of force"
 price: "+8 bonus"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, armor-ability]
 ---
 
 # Exceptional Arrow Deflection

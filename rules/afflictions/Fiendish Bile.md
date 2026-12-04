@@ -10,7 +10,6 @@ effect: "1d4 Str (good-aligned creatures also take 2d8 damage)"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Fiendish Bile

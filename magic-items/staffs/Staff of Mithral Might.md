@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, Craft Staff, bull's strength, enlarge person, flesh to stone, fox's cunning, telekinesis"
@@ -10,7 +9,7 @@ cost: "29,300 gp"
 weight: "7 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Mithral Might

@@ -16,7 +16,6 @@ spell-resistance: "Yes"
 to-develop: "774,000 gp; 16 days; 30,960 XP. Seed: slay (DC 25). Factor: increase to 160 HD (+8 DC), quickened (+28 DC), no verbal or somatic components (+4 DC), +10 to attack bonus (+20 DC)."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Momento Mori

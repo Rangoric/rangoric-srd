@@ -5,7 +5,7 @@ key-ability: "Str"
 armor-check-penalty: true
 status: draft
 pi-review: 2026-10-22
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 cards:
   - id: athletics-rank
     name: "Athletics Rank"

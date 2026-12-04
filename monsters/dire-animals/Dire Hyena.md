@@ -30,7 +30,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Dire Hyena

@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["double"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades, weapon-group/double]
+tags: [item, weapon-group/heavy-blades, weapon-group/double]
 ---
 
 # Bladeharp

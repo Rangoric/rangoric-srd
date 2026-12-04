@@ -7,7 +7,7 @@ dc: "25"
 price: "30 gp/vial"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Black Fester

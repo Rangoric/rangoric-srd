@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Hunter's bond (hunting companions) class feature, ranger level 9th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Improved Hunter's Bond

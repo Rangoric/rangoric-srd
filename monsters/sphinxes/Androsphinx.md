@@ -30,7 +30,6 @@ level-adjustment: "+5 (cohort)"
 group: "[[rangoric-srd/monsters/sphinxes/Sphinx|Sphinx]]"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Androsphinx

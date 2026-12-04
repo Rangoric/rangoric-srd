@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Bane class feature, Dazzling Display, Weapon Focus, character level 8th."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Intimidating Bane

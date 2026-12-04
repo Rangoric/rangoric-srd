@@ -33,7 +33,6 @@ advancement: "13–18 HD (Medium); 19–25 HD (Large); 26–36 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Force Guardian Golem

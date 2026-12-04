@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 15, Point Blank Shot, Rapid Reload, Rapid Shot."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Crossbow Mastery

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, clairaudience/clairvoyance"
@@ -10,7 +8,7 @@ price: "2,000 gp"
 cost: "1,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Gloves of Reconnaissance

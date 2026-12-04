@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong transmutation"
 caster-level: 16
 prerequisites: "Craft Wondrous Item, creator must be able to prepare extracts of the extract level to be recalled"
@@ -10,7 +8,7 @@ price: "25,000 gp"
 cost: "12,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Boro Bead, 5th-Level Extract

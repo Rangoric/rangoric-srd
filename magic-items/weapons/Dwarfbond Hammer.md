@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, creator must be a dwarf of at least 7th level"
@@ -9,7 +8,7 @@ price: "25,312 gp"
 cost: "12,812 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Dwarfbond Hammer

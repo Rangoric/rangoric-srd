@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, Improved Unarmed Strike, Nature 3 ranks."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Wolf Style

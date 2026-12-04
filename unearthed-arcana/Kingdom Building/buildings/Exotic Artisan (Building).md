@@ -8,7 +8,6 @@ lot: "1"
 resource-limit: "Adjacent to 1 House"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Exotic Artisan

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Bardic performance class feature, Performance 10 ranks."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Discordant Voice

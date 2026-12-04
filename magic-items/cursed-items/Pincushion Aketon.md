@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aliases:
   - "Pincushion"
 aura: "Moderate transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, telekinesis"
 price: "4,500 gp"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Pincushion Aketon

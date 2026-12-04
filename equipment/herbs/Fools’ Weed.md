@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 cp/oz. of leaves or flowers, dried or fresh"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Fools’ Weed

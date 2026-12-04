@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint abjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, touch of the sea, the crafter must be an undine or have the water subtype"
@@ -10,7 +8,7 @@ price: "9,000 gp"
 cost: "4,500 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Shark Tooth Amulet

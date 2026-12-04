@@ -13,7 +13,6 @@ defense: "None and Fortitude; see text"
 power-points: "7"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Truevenom

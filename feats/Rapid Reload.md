@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Weapon Proficiency (crossbow type chosen) or Exotic Weapon Proficiency (firearms)."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Rapid Reload

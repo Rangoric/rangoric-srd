@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Moderate psychometabolism"
 manifester-level: 9
 prerequisites: "Craft Universal Item, grip of iron"
 price: "14,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Gloves of Titan’s Grip

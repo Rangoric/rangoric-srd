@@ -14,7 +14,7 @@ dc: "—"
 price: "7,500 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Bag of Swathe Holding

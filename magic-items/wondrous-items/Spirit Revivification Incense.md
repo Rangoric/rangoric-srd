@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate necromancy"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, heal"
@@ -11,7 +9,7 @@ cost: "400 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Spirit Revivification Incense

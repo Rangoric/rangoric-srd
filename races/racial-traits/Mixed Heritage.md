@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Human|Human]]"
 replaces: "bonus feat"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Mixed Heritage

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Dex 15, Careful Sneak, Stealth 6 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Exquisite Sneak

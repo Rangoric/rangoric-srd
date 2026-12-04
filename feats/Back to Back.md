@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Perception 3 ranks."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Back to Back

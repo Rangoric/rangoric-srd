@@ -14,7 +14,6 @@ components:
 range: "Medium (100 ft. + 10 ft./level)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Chains of Fire

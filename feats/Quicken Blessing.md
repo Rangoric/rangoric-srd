@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Access to a blessing’s major power, blessings class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Quicken Blessing

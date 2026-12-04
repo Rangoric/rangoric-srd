@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Armor Special Ability"
 aura: "Moderate psychoportation"
 manifester-level: 10
 prerequisites: "Craft Psionic Arms and Armor, psionic dimension door"
 price: "+40,320 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, armor-ability]
 ---
 
 # Aporter

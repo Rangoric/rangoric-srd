@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Strong transmutation"
 caster-level: 19
 prerequisites: "Craft Magic Arms and Armor, Craft Rod, bull's strength, telekinesis, creator must be a dwarf"
@@ -9,7 +8,7 @@ price: "80,000 gp"
 cost: "40,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Dwarven Might

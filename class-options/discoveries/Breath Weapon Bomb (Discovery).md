@@ -7,7 +7,6 @@ bomb: true
 level: 6
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Breath Weapon Bomb

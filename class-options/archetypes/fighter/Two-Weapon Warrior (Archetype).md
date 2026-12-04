@@ -9,7 +9,6 @@ replaces:
   - "armor mastery (19th)"
 status: draft
 pi-review: 2026-11-18
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Two-Weapon Warrior

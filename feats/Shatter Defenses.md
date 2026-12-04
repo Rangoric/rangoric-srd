@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dazzling Display, Weapon Focus, base attack bonus +6, proficiency with the weapon."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Shatter Defenses

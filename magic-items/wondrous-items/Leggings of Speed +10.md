@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "legs"
 aliases:
   - "Leggings of Speed"
 aura: "Faint transmutation"
@@ -12,7 +10,7 @@ price: "6,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, legs]
 ---
 
 # Leggings of Speed +10

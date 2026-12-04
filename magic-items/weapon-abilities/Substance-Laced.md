@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Laced, Substance"
 aura: "Moderate transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, 1 rank in Alchemy"
 price: "+1,000 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Substance-Laced

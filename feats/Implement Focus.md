@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Occultist level 3rd."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Implement Focus

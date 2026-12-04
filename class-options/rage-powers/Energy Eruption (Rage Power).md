@@ -6,7 +6,6 @@ class: ["Barbarian", "Skald"]
 level: 16
 status: draft
 pi-review: 2026-11-28
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Energy Eruption

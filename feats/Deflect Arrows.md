@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Improved Unarmed Strike."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Deflect Arrows

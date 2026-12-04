@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Step Up and Strike|Step Up and Strike]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Step Up and Strike

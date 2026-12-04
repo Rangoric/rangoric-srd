@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate conjuration"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, heroes' feast, the creator must have at least 4 ranks in Background (cook)"
@@ -11,7 +9,7 @@ cost: "14,400 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Book of Marvelous Recipes

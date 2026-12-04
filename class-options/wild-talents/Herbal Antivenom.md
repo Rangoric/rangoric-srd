@@ -9,7 +9,6 @@ talent-level: 4
 burn: "0"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Herbal Antivenom

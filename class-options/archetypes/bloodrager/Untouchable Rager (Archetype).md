@@ -10,7 +10,6 @@ replaces:
   - "bloodline spells (7th–16th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Untouchable Rager

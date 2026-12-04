@@ -3,7 +3,7 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-10-22
-tags: [rangoric, rangoric/feat, psionic]
+tags: [psionic]
 ---
 
 # Quickened Focus

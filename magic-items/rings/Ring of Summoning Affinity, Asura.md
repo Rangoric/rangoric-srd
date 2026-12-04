@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint conjuration [evil, law]"
 caster-level: 5
 prerequisites: "Forge Ring, planar ally or planar binding, creator must be lawful evil"
@@ -9,7 +8,7 @@ price: "7,600 gp"
 cost: "3,800 gp"
 status: draft
 pi-review: 2026-11-27
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Summoning Affinity, Asura

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, stinking cloud"
@@ -10,7 +9,7 @@ cost: "98 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Dustburst Bullet

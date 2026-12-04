@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint necromancy"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, death knell"
@@ -10,7 +8,7 @@ price: "2,000 gp"
 cost: "1,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Blood Reservoir of Physical Prowess

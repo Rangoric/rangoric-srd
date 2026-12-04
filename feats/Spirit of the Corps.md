@@ -3,7 +3,7 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Spirit of the Corps

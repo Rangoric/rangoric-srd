@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Spell-like ability at caster level 6th or higher."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat]
 ---
 
 # Sickening Spell-Like Ability

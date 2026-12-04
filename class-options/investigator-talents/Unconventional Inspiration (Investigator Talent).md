@@ -7,7 +7,6 @@ studied: false
 level: 17
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Unconventional Inspiration

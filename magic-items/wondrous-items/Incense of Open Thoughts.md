@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, telepathic bond"
@@ -11,7 +9,7 @@ cost: "1,400 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Incense of Open Thoughts

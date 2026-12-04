@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Armor Special Ability"
 aura: "Moderate psychokinesis"
 manifester-level: 9
 prerequisites: "Craft Psionic Arms and Armor"
 price: "+4 bonus"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, armor-ability]
 ---
 
 # Radiant

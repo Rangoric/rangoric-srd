@@ -12,7 +12,7 @@ weight-lb: 2
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/pole-arms]
+tags: [item, eastern, weapon-group/pole-arms]
 ---
 
 # Horse Halberd

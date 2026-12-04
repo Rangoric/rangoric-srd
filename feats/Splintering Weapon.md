@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base attack bonus +1, proficient with weapon, weapon made of primitive material."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Splintering Weapon

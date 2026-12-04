@@ -30,7 +30,6 @@ advancement: "10–15 HD (Large)"
 level-adjustment: "+4"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Xill

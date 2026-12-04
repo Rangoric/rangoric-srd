@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Trap class feature, ranger level 5th."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Advanced Ranger Trap

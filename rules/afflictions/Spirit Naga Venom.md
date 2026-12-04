@@ -10,7 +10,6 @@ effect: "1d4 Con"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Spirit Naga Venom

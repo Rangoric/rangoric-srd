@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, draconic or elemental bloodline."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Manifested Blood

@@ -16,7 +16,6 @@ area: "Allies in a 10-ft.-radius emanation centered on you"
 duration: "1 minute/level (see text)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Chameleon Stride, Greater

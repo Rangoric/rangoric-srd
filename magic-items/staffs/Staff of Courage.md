@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate enchantment"
 caster-level: 8
 prerequisites: "Craft Staff, bless, prayer, remove fear, remove paralysis"
@@ -10,7 +9,7 @@ cost: "10,400 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Courage

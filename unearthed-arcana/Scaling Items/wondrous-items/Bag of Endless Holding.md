@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate transmutation"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, secret chest"
@@ -12,7 +10,7 @@ weight: "15 lbs."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Bag of Endless Holding

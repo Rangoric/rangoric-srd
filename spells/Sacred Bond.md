@@ -19,7 +19,6 @@ defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Sacred Bond

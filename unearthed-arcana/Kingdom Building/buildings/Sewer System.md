@@ -8,7 +8,6 @@ settlement: "Crime +1, Productivity +1"
 resource-limit: "1 per district"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Sewer System

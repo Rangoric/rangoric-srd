@@ -11,7 +11,6 @@ cure: "1 miss"
 price: "1,500 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Insanity Mist

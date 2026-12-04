@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base Will save +2."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Insight of the Fey

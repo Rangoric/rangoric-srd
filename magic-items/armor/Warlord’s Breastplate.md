@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Armor"
 caster-level: 21
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, charm monster, sympathy"
 price: "416,200 gp"
 cost: "to Create: 210,200 gp + 14,120 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, armor]
 ---
 
 # Warlord’s Breastplate

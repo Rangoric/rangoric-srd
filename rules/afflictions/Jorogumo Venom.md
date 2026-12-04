@@ -10,7 +10,6 @@ effect: "1d6 Wis"
 cure: "3 misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Jorogumo Venom

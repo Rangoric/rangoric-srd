@@ -5,7 +5,6 @@ ability-type: ["Ex"]
 kind: ["defense"]
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Quill Defense

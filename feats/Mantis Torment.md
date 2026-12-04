@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Medicine 9 ranks, Improved Unarmed Strike, Mantis Style, Mantis Wisdom, Stunning Fist."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Mantis Torment

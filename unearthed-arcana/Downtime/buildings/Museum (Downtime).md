@@ -5,7 +5,6 @@ resource-create: "47 Goods, 5 Influence, 43 Labor, 1 Magic (2,050 gp)"
 rooms: "1 Guard Post, 1 Office, 1 Reliquary, 2 Statues, 2 Storages, 1 Storefront, 2 Trophy Rooms, 1 Vault"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Museum

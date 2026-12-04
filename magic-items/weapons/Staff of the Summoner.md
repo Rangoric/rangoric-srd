@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate conjuration"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, call lightning, summon nature’s ally III and VI, insect plague, and creeping doom"
@@ -9,7 +8,7 @@ price: "73,600 gp"
 cost: "36,800 gp + 2,944 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Staff of the Summoner

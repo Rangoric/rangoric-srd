@@ -31,7 +31,6 @@ group: "[[rangoric-srd/monsters/monstrous-spiders/Monstrous Spider|Monstrous Spi
 aliases: ["Giant Spider"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Monstrous Spider, Medium

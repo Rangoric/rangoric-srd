@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint evocation"
 caster-level: 2
 prerequisites: "Craft Magic Arms and Armor, faerie fire"
 price: "100 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Tracer Bullet

@@ -7,7 +7,7 @@ harvest: "Annual (harvest in early winter)"
 cost: "1 sp/ 4 fresh berries or a hand-sized sprig of dry mistletoe wood"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Mistletoe

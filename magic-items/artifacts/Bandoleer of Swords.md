@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
 caster-level: 18
 weight: "10 lb."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor]
 ---
 
 # Bandoleer of Swords

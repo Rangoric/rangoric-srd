@@ -7,7 +7,6 @@ lot: "1"
 special: "Base value +2,000 gp"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Bank

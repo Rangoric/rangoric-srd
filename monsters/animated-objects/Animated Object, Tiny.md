@@ -30,7 +30,6 @@ advancement: "—"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-12-01
-tags: [rangoric, rangoric/monster]
 ---
 
 # Animated Object, Tiny

@@ -6,7 +6,7 @@ price: "1 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Waffle Iron, Common

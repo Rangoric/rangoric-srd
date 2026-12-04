@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Sleight of Hand 5 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Swipe and Stash

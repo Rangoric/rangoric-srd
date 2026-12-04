@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel energy class feature, or another ability to turn or command creatures."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Extra Channel

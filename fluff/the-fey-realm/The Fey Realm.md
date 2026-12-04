@@ -3,7 +3,7 @@ srd-type: "fluff"
 setting: "The Fey Realm"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # The Fey Realm

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, damage reduction, Improved Bull Rush, Power Attack, base attack bonus +1."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Rebuffing Reduction

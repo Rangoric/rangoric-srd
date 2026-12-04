@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, rogue level 3rd, trap sense class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Betrayal Sense

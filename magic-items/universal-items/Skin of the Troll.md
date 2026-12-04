@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong psychometabolism"
 manifester-level: 17
 prerequisites: "Craft Universal Item, true metabolism"
@@ -9,7 +8,7 @@ price: "61,200 gp"
 weight: "2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Skin of the Troll

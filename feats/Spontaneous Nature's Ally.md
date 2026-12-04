@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Nature 5 ranks, ability to spontaneously cast cure or inflict spells, Animal or Plant domain."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spontaneous Nature's Ally

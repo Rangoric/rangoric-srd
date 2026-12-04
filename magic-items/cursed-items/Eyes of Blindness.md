@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Faint necromancy"
 caster-level: 5
 intended-item: "any glasses or lenses"
-slot: "eyes"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed, eyes]
 ---
 
 # Eyes of Blindness

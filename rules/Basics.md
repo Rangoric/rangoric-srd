@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-10-15
-tags: [rangoric, rangoric/overview]
 cards:
   - id: new-character
     name: "New Character"

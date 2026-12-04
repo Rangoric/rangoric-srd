@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Fieldcraft 2 ranks."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Learn Ranger Trap

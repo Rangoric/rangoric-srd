@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Ring"
 caster-level: 35
 prerequisites: "Forge Ring, Forge Epic Ring, wish"
 price: "810,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, ring]
 ---
 
 # Ring of Epic Wizardry IX

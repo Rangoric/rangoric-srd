@@ -6,7 +6,7 @@ replaces: "crafty for the kobold; gifted linguist for the tengu"
 race-points: 3
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait, racial-trait/movement, racial-trait/standard]
+tags: [racial-trait/movement, racial-trait/standard]
 ---
 
 # Gliding Wings

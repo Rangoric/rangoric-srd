@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint divination"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, bloodhound, the creator must have 4 ranks in Appraise"
@@ -11,7 +9,7 @@ cost: "1,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Miser's Mask

@@ -6,7 +6,7 @@ price: "300 gp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Celestial Lamp

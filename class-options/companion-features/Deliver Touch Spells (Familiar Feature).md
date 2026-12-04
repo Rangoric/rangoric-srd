@@ -5,7 +5,6 @@ option-type: "companion feature"
 class: ["Wizard", "Sorcerer", "Witch", "Arcanist"]
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Deliver Touch Spells

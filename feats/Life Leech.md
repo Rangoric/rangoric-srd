@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Exposure to death touch domain granted power or death knell spell."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, spelltouched]
+tags: [spelltouched]
 ---
 
 # Life Leech

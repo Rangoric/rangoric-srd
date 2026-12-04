@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Air Rod"
   - "Domain Rods"
@@ -12,7 +11,7 @@ price: "90,602 gp"
 cost: "45,300 gp + 3,624 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Air

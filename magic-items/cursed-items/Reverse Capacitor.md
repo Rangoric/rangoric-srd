@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Cursed Item"
 aura: "Strong telepathy"
 manifester-level: 15
 prerequisites: "Craft Universal Item, bend reality, power leech"
@@ -9,7 +8,7 @@ price: "112,000 gp"
 weight: "1 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, cursed]
 ---
 
 # Reverse Capacitor

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Magic Rod"
 aura: "Moderate evocation"
@@ -11,7 +10,7 @@ price: "52,315 gp"
 cost: "26,158 gp + 2,093 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Magic

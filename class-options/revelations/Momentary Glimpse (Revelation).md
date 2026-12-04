@@ -6,7 +6,6 @@ class: ["Oracle"]
 mystery: ["Time"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Momentary Glimpse

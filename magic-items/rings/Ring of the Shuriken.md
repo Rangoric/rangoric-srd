@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Shuriken"
 caster-level: 3
@@ -9,7 +8,7 @@ prerequisites: "Forge Ring, spiritual weapon"
 price: "2,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of the Shuriken

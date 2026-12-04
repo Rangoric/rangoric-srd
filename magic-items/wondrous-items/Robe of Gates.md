@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Strong conjuration"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, Maximize Spell, gate, summon eidolon"
@@ -11,7 +9,7 @@ cost: "32,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Robe of Gates

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, one metamagic feat, able to cast spells spontaneously."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spontaneous Metafocus

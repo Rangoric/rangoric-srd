@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Combat Expertise, ability to acquire an animal companion."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Pack Flanking

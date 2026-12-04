@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 15, flurry of blows class feature, Combat Expertise."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Feinting Flurry

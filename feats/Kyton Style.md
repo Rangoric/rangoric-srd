@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, Exotic Weapon Proficiency (spiked chain), Theology 3 ranks, ki pool class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Kyton Style

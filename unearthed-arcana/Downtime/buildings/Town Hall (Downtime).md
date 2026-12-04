@@ -5,7 +5,6 @@ resource-create: "23 Goods, 2 Influence, 23 Labor (980 gp)"
 rooms: "1 Common Room, 1 Lavatory, 1 Office, 1 Scriptorium, 1 Storage"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Town Hall

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Forge Ring, mnemonic enhancer"
@@ -9,7 +8,7 @@ price: "56,000 gp"
 cost: "28,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Continuation

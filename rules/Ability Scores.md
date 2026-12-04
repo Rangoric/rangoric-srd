@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-10-15
-tags: [rangoric, rangoric/rule]
 cards:
   - id: strength
     name: "Strength"

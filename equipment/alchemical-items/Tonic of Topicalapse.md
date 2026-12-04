@@ -12,7 +12,7 @@ dc: "24"
 price: "95 gp/1 oz"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Tonic of Topicalapse

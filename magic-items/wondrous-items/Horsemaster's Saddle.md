@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, mount, creator must have 5 ranks in Animal Handling"
@@ -11,7 +9,7 @@ cost: "6,000 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Horsemaster's Saddle

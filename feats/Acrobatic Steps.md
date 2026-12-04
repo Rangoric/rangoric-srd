@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Dex 15, Nimble Moves."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat]
 ---
 
 # Acrobatic Steps

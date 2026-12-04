@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong varied"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, creator must be 12th level"
 price: "36,000 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Ioun Stone, Vibrant Purple Prism

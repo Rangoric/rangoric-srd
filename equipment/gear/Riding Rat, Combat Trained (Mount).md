@@ -8,7 +8,7 @@ price: "75 gp"
 weight: "50 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Riding Rat, Combat Trained (Mount)

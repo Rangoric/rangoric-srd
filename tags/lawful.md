@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [spells, powers, occult rituals]
 home: ["[[rangoric-srd/spells/Magic Overview#^alignment-descriptors|Magic Overview]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # lawful

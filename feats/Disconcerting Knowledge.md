@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Bardic knowledge class feature or Knowledge domain, 3 ranks in each of two Knowledge skills."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Disconcerting Knowledge

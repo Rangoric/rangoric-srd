@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Faint abjuration"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, resist energy"
@@ -10,7 +8,7 @@ price: "21,000 gp"
 cost: "10,500 gp + 840 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Resistant Padding, 2 Elements

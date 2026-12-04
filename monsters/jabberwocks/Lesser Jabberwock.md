@@ -28,7 +28,6 @@ alignment: "Chaotic evil"
 advancement: "8–10 HD (Huge); 11–21 HD (Gargantuan)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/monster]
 ---
 
 # Lesser Jabberwock

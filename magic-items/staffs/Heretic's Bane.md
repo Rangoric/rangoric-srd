@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate enchantment"
 caster-level: 8
 prerequisites: "Craft Staff, castigate, command, denounce, zone of truth"
@@ -10,7 +9,7 @@ cost: "16,000 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Heretic's Bane

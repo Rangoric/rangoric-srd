@@ -5,7 +5,6 @@ option-type: "domain"
 class: ["Cleric"]
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Dream Domain

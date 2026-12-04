@@ -10,7 +10,6 @@ effect: "1d6 Dex"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Titan Centipede Venom

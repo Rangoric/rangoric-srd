@@ -7,7 +7,6 @@ level:
   - "Wit 7"
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/spell]
 ---
 
 # Familiar Double

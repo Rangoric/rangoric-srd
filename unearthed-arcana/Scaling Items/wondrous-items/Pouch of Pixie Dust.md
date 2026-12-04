@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint transmutation"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, faerie fire, fly, glitterdust"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Pouch of Pixie Dust

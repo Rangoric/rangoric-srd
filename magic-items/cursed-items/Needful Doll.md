@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong conjuration and illusion"
 caster-level: 13
 intended-item: "anatomy doll, ganji doll, hexing doll"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Needful Doll

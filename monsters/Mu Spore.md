@@ -29,7 +29,6 @@ advancement: "32+ HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Mu Spore

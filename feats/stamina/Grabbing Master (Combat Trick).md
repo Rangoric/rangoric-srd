@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Grabbing Master|Grabbing Master]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Grabbing Master

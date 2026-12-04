@@ -15,7 +15,6 @@ spell-resistance: "None (harmless)"
 to-develop: "639,000 gp; 13 days; 25,560 XP. Seed: transport (to move future you back in time 1 round) (DC 27). Factors: move to time stream (+8 DC), stretch the base temporal effect (ad hoc +8 DC), quickened (+28 DC)."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Time Duplicate

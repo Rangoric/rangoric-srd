@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Strong abjuration"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, holy aura, creator must be a tiefling of good alignment"
@@ -11,7 +9,7 @@ cost: "8,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Halo of Inner Calm

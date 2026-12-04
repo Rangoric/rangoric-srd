@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint illusion"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, magic mouth, major image"
@@ -11,7 +9,7 @@ cost: "250 gp"
 weight: "10 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Animated Portrait

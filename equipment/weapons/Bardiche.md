@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
+tags: [item, weapon-group/pole-arms]
 ---
 
 # Bardiche

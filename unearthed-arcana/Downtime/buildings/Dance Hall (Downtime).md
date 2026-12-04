@@ -5,7 +5,6 @@ resource-create: "53 Goods, 1 Influence, 53 Labor (2,150 gp)"
 rooms: "1 Ballroom, 1 Bar, 1 Common Room, 1 Lavatory, 1 Office, 1 Sitting Room, 1 Storage"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Dance Hall

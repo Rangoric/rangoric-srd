@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Rod, bull's strength, cat's grace, shatter"
@@ -9,7 +8,7 @@ price: "15,000 gp"
 cost: "7,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Escape

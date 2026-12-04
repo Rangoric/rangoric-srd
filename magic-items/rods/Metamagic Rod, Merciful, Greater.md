@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Strong (no school)"
 caster-level: 17
 prerequisites: "Craft Rod, Merciful Spell"
@@ -9,7 +8,7 @@ price: "12,250 gp"
 cost: "6,125 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Merciful, Greater

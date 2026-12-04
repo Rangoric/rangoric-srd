@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Faint abjuration"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, creator must have a ki pool"
@@ -11,7 +9,7 @@ cost: "2,700 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Headband of Ki Focus

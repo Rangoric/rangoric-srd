@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 15, Int 13, Combat Reflexes, Improved Overrun, Improved Trip, Improved Unarmed Strike, Vicious Stomp, base attack bonus +6."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Brute Style

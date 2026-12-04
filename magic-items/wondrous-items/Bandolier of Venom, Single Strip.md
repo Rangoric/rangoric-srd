@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aliases:
   - "Bandolier of Venom"
 aura: "Strong necromancy"
@@ -13,7 +11,7 @@ cost: "25,000 gp + 2,000 XP"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Bandolier of Venom, Single Strip

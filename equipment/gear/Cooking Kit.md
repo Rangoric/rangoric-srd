@@ -6,7 +6,7 @@ price: "3 gp"
 weight: "16 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Cooking Kit

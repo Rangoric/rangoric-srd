@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Moderate divination"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, legend lore, vision"
@@ -10,7 +8,7 @@ price: "66,000 gp"
 cost: "33,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Monocle of the Investigator

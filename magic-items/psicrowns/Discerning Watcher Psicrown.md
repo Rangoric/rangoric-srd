@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Discerning Watcher"
 aura: "Moderate clairsentience"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, aura sight, clairtangent hand, clairvoyant sense
 price: "54,900 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Discerning Watcher Psicrown

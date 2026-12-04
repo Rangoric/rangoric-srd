@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int or Cha 21, Hidden Presence, Manipulative Presence, ability to cast possession or greater possession."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Intrusive Presence

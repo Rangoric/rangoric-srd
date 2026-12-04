@@ -29,7 +29,6 @@ advancement: "8–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Giant Stag Beetle

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Acrobatics 6 ranks, Athletics 6 ranks, monk level 6th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spider Step

@@ -22,7 +22,6 @@ defense: "Will; see text"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/spell]
 ---
 
 # Sleepwalk

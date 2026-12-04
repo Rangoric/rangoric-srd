@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong transmutation"
 caster-level: 8
 intended-item: "headband of vast intelligence +4"
-slot: "headband"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed, forehead, headband]
 ---
 
 # Headband of Stupidity

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Tengu Wings, character level 7th, tengu."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Tengu Raven Form

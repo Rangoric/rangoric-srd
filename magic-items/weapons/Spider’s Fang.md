@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, bleed, keen edge, ray of enfeeblement"
@@ -9,7 +8,7 @@ price: "79,102 gp"
 cost: "39,702 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Spider’s Fang

@@ -8,7 +8,7 @@ price: "30 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Spider Sac

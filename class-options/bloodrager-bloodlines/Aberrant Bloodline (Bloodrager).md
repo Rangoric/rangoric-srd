@@ -5,7 +5,6 @@ option-type: "bloodline"
 class: "Bloodrager"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Aberrant Bloodline (Bloodrager)

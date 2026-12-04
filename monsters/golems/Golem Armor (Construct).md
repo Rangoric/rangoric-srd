@@ -30,7 +30,6 @@ advancement: "13–20 HD (Medium); 21–30 HD (Large); 31–32 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Golem Armor (Construct)

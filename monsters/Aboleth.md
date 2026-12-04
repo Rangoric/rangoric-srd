@@ -30,7 +30,6 @@ advancement: "9–16 HD (Huge); 17–24 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Aboleth

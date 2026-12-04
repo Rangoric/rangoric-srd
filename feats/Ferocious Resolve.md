@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 13, half-orc, orc ferocity racial trait."
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Ferocious Resolve

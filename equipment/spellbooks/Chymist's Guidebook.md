@@ -7,7 +7,7 @@ role: "Alchemist"
 price: "2,420 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Chymist's Guidebook

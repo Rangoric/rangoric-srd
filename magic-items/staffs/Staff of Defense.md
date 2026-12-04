@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Defense"
 aura: "Strong abjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, shield, shield of faith, shield of law, shield othe
 price: "90,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Defense

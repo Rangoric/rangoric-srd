@@ -29,7 +29,6 @@ alignment: "Usually neutral"
 advancement: "30-36 HD (Medium-size); 37-42 HD (Large)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Thorciasid

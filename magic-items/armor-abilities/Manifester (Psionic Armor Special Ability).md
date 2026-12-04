@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Armor Special Ability"
 aliases:
   - "Manifester"
 aura: "Moderate clairsentience"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psionic Arms and Armor, knowledge of any 2nd-level power"
 price: "+10,800 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, armor-ability]
 ---
 
 # Manifester

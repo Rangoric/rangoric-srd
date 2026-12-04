@@ -13,7 +13,6 @@ replaces:
   - "abundant step (12th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Student of Stone

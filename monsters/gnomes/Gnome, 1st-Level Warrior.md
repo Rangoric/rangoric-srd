@@ -32,7 +32,6 @@ advancement: "By character class"
 level-adjustment: "+0"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Gnome, 1st-Level Warrior

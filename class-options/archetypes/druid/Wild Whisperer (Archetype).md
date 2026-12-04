@@ -10,7 +10,6 @@ replaces:
   - "wild shape (4th; 6th- and 8th-level uses)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Wild Whisperer

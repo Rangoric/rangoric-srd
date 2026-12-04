@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Wondrous Item"
-slot: "neck"
 aliases:
   - "Amulet of Epic Natural Armor"
 caster-level: 20
@@ -11,7 +9,7 @@ price: "720,000 gp"
 weight: "-"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, wondrous-item, neck]
 ---
 
 # Amulet of Epic Natural Armor +6

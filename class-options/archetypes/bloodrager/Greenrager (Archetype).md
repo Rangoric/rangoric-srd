@@ -9,7 +9,6 @@ replaces:
   - "bloodline feat (9th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Greenrager

@@ -15,7 +15,7 @@ dr-armor-bonus: 6
 damage-reduction: "6/–"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Double Plate

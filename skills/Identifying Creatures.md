@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Skills"
 status: draft
 pi-review: 2026-10-30
-tags: [rangoric, rangoric/overview]
 ---
 
 # Identifying Creatures

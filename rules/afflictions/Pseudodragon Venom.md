@@ -10,7 +10,6 @@ effect: "sleep for 1 minute"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Pseudodragon Venom

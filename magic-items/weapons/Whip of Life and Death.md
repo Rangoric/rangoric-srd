@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate conjuration and necromancy [evil]"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, ability to channel energy, cure light wounds, inflict light wounds"
 price: "62,501 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Whip of Life and Death

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Sun Rod"
 aura: "Moderate transmutation"
@@ -11,7 +10,7 @@ price: "122,312 gp"
 cost: "61,156 gp + 4,892 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Sun

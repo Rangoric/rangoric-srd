@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Sneak attack +1d6."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Sap Adept

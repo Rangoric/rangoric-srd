@@ -1,10 +1,9 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Major Artifact"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, artifact, major]
 ---
 
 # Axe of the Dwarvish Lords

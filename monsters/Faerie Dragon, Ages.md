@@ -27,7 +27,6 @@ alignment: "Always chaotic good"
 advancement: "Wyrmling to very old (Tiny); ancient to great wyrm (Small)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Faerie Dragon, Ages

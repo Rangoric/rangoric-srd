@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate necromancy"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, poison, resistance"
@@ -11,7 +9,7 @@ cost: "6,500 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Harp of Contagion

@@ -7,7 +7,6 @@ skills:
 provokes: false
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/action]
 ---
 
 # Fast Mount or Dismount

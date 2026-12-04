@@ -10,7 +10,7 @@ spell-failure: 25
 weight-lb: 20
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/shield]
+tags: [item]
 ---
 
 # Mountain Kite Shield

@@ -5,7 +5,6 @@ resource-create: "52 Goods, 5 Influence, 47 Labor (2,130 gp)"
 rooms: "1 Bar, 1 Bath, 1 Bedroom, 1 Common Room, 1 Kitchen, 1 Lavatory, 1 Lodging, 1 Stall, 1 Storefront"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Inn

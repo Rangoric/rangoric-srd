@@ -5,7 +5,7 @@ key-ability: "Dex"
 armor-check-penalty: true
 status: draft
 pi-review: 2026-10-18
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 cards:
   - id: stealth-rank
     name: "Stealth Rank"

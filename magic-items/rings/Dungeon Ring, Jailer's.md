@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Dungeon Ring"
 aura: "Moderate divination"
@@ -11,7 +10,7 @@ price: "16,000 gp"
 cost: "8,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Dungeon Ring, Jailer's

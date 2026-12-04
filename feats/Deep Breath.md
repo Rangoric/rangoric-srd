@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Con 15."
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/feat]
 ---
 
 # Deep Breath

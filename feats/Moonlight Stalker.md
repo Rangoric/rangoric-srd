@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Blind-Fight, Combat Expertise, Deception 3 ranks, darkvision or low-light vision as a racial trait."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Moonlight Stalker

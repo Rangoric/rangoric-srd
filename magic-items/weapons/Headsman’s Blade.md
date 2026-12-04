@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate necromancy and transmutation"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, keen edge, slay living"
@@ -9,7 +8,7 @@ price: "13,850 gp"
 cost: "7,100 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Headsman’s Blade

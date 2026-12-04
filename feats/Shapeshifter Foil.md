@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Arcana or Nature 5 ranks, ability to use any polymorph effect."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Shapeshifter Foil

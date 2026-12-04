@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Ifrit|Ifrit]], [[rangoric-srd/races/Oread|Oread]], [
 replaces: "the race's elemental affinity"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Elemental Insight

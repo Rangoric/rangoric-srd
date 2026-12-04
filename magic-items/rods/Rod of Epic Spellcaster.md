@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Epic Spellcaster"
 caster-level: 21
@@ -9,7 +8,7 @@ prerequisites: "Craft Rod, Craft Epic Rod"
 price: "245,400 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Epic Spellcaster

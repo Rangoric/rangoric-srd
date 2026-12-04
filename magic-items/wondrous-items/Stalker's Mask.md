@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint illusion"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, disguise self, rage"
@@ -11,7 +9,7 @@ cost: "1,750 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Stalker's Mask

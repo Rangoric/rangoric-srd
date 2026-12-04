@@ -28,7 +28,6 @@ alignment: "Chaotic evil"
 advancement: "20–22 HD (Gargantuan); 23–26 HD (Colossal)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/monster]
 ---
 
 # Greater Jabberwock

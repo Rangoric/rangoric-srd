@@ -9,7 +9,6 @@ settlement: "Law +2"
 special: "Base value +1,000 gp; you may make two special edicts per turn, but take a -2 penalty on kingdom checks associated with each special edict"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Palace

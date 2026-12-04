@@ -6,7 +6,7 @@ price: "5 gp"
 weight: "16 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Buoy, Common

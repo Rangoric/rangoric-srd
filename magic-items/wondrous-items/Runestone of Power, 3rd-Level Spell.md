@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong transmutation"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, creator must be able to spontaneously cast spells of the appropriate spell level"
@@ -10,7 +8,7 @@ price: "18,000 gp"
 cost: "9,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Runestone of Power, 3rd-Level Spell

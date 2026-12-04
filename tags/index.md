@@ -5,7 +5,6 @@ status: draft
 pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [index notes]
-tags: [rangoric, rangoric/tag]
 ---
 
 # index

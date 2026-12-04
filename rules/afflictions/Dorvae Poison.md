@@ -10,7 +10,6 @@ effect: "1d4 Wis and susceptibility to lesser geas"
 cure: "3 misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Dorvae Poison

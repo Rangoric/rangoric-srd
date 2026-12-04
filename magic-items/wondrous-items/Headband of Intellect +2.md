@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aliases:
   - "Headband of Intellect"
 aura: "Moderate transmutation"
@@ -11,7 +9,7 @@ prerequisites: "Craft Wondrous Item, fox’s cunning"
 price: "4,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Headband of Intellect +2

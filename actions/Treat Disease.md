@@ -8,7 +8,7 @@ skills:
 provokes: false
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/action, first-aid]
+tags: [first-aid]
 ---
 
 # Treat Disease

@@ -6,7 +6,7 @@ price: "16 gp per day"
 weight: "—"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Inn Stay, Suite, Average

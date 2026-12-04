@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Faint transmutation"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, instant enemy, tireless pursuit, creator must have 5 ranks in Fieldcraft"
@@ -11,7 +9,7 @@ cost: "5,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Hunter's Band

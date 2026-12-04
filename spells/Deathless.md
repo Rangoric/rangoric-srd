@@ -21,7 +21,6 @@ defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/spell]
 ---
 
 # Deathless

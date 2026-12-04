@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Endurance, Extend Spell, Forge Ring, creator must have the bloodrage class feature"
@@ -9,7 +8,7 @@ price: "2,000 gp"
 cost: "1,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Lingering Blood Magic

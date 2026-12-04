@@ -30,7 +30,6 @@ advancement: "8–12 HD (Large); 13–18 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Achaierai

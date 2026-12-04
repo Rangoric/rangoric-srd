@@ -5,7 +5,6 @@ ability-type: ["Ex", "Su"]
 kind: ["movement"]
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Flight

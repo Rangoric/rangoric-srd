@@ -5,7 +5,6 @@ resource-create: "15 Goods, 11 Influence, 17 Labor, 18 Magic (2,770 gp)"
 teams: "4 Acolytes, 2 Guards, 1 Priest"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Cult

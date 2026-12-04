@@ -18,7 +18,6 @@ defense: "Reflex half"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Burst of Nettles

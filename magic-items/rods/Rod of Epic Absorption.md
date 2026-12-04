@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Epic Absorption"
 caster-level: 23
@@ -9,7 +8,7 @@ prerequisites: "Craft Rod, Craft Epic Rod, Empower Spell, Maximize Spell, empowe
 price: "1,500,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Epic Absorption

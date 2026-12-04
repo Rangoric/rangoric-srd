@@ -17,7 +17,6 @@ target: "Dead creature touched"
 duration: "24 hours"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Temporary Resurrection

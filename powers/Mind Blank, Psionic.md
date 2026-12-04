@@ -16,7 +16,6 @@ power-resistance: "Yes (harmless)"
 power-points: "15"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Mind Blank, Psionic

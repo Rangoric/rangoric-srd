@@ -10,7 +10,6 @@ replaces:
   - "high jump (5th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Underfoot Adept

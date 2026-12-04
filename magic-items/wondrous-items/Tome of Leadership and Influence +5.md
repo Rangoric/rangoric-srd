@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong evocation (if miracle is used)"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, miracle or wish"
@@ -11,7 +9,7 @@ cost: "6,250 gp + 25,500 XP"
 weight: "5 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Tome of Leadership and Influence +5

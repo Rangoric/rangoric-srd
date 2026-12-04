@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Vicious Stomp|Vicious Stomp]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Vicious Stomp

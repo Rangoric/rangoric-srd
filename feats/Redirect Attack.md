@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 15, Int 15, Dodge."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Redirect Attack

@@ -13,7 +13,7 @@ dc: "17"
 price: "(Normal cost of scroll) x2 + 100 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Steel Scrolls

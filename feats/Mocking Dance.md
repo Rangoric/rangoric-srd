@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Acrobatics 4 ranks or Performance (dance) 4 ranks."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/feat, performance, performance-combat]
+tags: [performance, performance-combat]
 ---
 
 # Mocking Dance

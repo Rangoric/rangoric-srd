@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Strong necromancy"
 caster-level: 16
 prerequisites: "Craft Wondrous Item, scrying"
@@ -10,7 +8,7 @@ price: "30,000 gp"
 cost: "15,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Soulbound Eye

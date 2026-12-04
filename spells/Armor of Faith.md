@@ -7,7 +7,6 @@ level:
   - "Pal 4"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Armor of Faith

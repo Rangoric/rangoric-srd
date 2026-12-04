@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, Theology 3 ranks."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Lucid Dreamer

@@ -13,7 +13,7 @@ dc: "32"
 price: "90,000 gp/travelerswathe"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Traveler’s Swathe

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "You have no levels in a class that has the grit class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Amateur Gunslinger

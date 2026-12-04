@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate necromancy"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, magic jar, plane shift"
@@ -9,7 +8,7 @@ price: "25,302 gp"
 cost: "12,802 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Spirit Caller

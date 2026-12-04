@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Charm"
 aliases:
   - "Scale Charm"
 caster-level: 3
@@ -9,7 +8,7 @@ prerequisites: "Craft Charms and Bracelets, shield of faith"
 price: "8,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, charm]
 ---
 
 # Scale Charm +2

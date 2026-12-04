@@ -10,7 +10,6 @@ effect: "1d2 Con damage"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Frog Poison

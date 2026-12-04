@@ -19,7 +19,6 @@ target: "You"
 duration: "1 round/level or until discharged"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Adjuring Step

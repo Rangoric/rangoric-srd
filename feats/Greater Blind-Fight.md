@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Perception 15 ranks, Improved Blind-Fight."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Blind-Fight

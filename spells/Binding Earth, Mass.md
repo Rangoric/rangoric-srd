@@ -11,7 +11,6 @@ level:
 target: "One creature or object/level, no two of which can be more than 30 ft. apart"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Binding Earth, Mass

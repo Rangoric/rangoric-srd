@@ -4,7 +4,6 @@ section: "Spellblights"
 severity: "major"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spellblight]
 ---
 
 # Spell Burn

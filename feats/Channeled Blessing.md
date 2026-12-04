@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Blessings class feature, channel energy class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Channeled Blessing

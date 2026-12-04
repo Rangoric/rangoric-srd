@@ -8,7 +8,7 @@ price: "4,520 gp"
 price-with-ritual: "6,320 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Conjurer’s Insights

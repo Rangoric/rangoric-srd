@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 19, ogre, sneak attack +2d6."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Savage Critical

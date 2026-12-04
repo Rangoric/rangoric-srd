@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aliases:
   - "Robes of Arcane Heritage"
 aura: "Moderate necromancy"
@@ -13,7 +11,7 @@ cost: "8,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Robe of Arcane Heritage

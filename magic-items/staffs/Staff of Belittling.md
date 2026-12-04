@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Craft Staff, mass reduce person, reduce animal, reduce person, shrink item"
@@ -10,7 +9,7 @@ cost: "10,500 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Belittling

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, soften earth and stone, stone shape, transmute rock to mud"
@@ -10,7 +8,7 @@ price: "10,000 gp"
 cost: "5,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Gloves of Shaping

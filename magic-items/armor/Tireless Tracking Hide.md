@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, bear's endurance"
@@ -9,7 +8,7 @@ price: "11,165 gp"
 cost: "5,665 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Tireless Tracking Hide

@@ -6,7 +6,7 @@ price: "100 gp"
 weight: "20 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Holy Text, Expensive

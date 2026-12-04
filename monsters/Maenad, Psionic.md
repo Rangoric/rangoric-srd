@@ -32,7 +32,6 @@ advancement: "By character class"
 level-adjustment: "+0"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Maenad, Psionic

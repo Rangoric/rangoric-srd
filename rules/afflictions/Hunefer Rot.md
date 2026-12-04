@@ -11,7 +11,6 @@ effect: "1d6 Con"
 cure: "none; remove disease or similar magic ends it"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Hunefer Rot

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Sunder, Power Attack, base attack bonus +6, Str 13."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Sunder

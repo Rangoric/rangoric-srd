@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Swarming Insects"
 aura: "Moderate conjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, insect plague, summon swarm"
 price: "33,750 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Swarming Insects

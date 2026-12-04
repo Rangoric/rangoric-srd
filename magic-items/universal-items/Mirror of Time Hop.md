@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint psychoportation"
 manifester-level: 5
 prerequisites: "Craft Universal Item, time hop"
@@ -9,7 +8,7 @@ price: "9,000 gp"
 weight: "1/2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Mirror of Time Hop

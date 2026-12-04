@@ -12,7 +12,7 @@ weight-lb: "special"
 damage-type: "Piercing"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/close]
+tags: [item, weapon-group/close]
 ---
 
 # Spiked Armor

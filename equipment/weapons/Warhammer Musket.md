@@ -17,7 +17,7 @@ weight-lb: 6
 damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/firearms]
+tags: [item, weapon-group/firearms]
 ---
 
 # Warhammer Musket

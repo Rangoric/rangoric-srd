@@ -6,7 +6,7 @@ price: "485 gp"
 weight: "64 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Dragonslayer's Kit

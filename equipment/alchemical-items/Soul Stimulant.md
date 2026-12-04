@@ -8,7 +8,7 @@ dc: "30"
 price: "300 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Soul Stimulant

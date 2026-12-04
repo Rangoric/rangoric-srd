@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel energy 6d6 (positive energy)."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Channeled Revival

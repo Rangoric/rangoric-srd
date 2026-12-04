@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, gnome magic racial trait, Arcana 1 rank."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Haunted Gnome

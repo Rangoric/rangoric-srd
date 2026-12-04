@@ -6,7 +6,7 @@ price: "9 gp"
 weight: "42 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Swashbuckler's Kit

@@ -7,7 +7,7 @@ price: "5 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Alchemical Sling Bullet

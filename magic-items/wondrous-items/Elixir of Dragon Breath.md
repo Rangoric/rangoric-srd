@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate evocation"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, dragon's breath"
@@ -10,7 +8,7 @@ price: "1,400 gp"
 cost: "700 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Elixir of Dragon Breath

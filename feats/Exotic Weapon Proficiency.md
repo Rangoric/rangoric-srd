@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1 (plus Str 13 for bastard sword or dwarven waraxe)."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Exotic Weapon Proficiency

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, Cha 13, familiar class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Evolved Familiar

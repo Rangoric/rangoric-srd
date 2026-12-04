@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, Extend Spell, dimensional anchor, magic circle against evil"
@@ -11,7 +9,7 @@ cost: "2,000 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Thaumaturgic Powder

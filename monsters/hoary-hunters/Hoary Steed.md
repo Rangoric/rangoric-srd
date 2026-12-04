@@ -32,7 +32,6 @@ alignment: "Always neutral evil"
 advancement: "13-24 HD (Large); 25-36 HD (Huge)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Hoary Steed

@@ -15,7 +15,6 @@ level:
 duration: "Concentration +2 rounds"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Minor Image

@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Major Artifact"
 aura: "Strong abjuration"
 caster-level: 20
 weight: "4 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, major]
 ---
 
 # Bottle of the Bound

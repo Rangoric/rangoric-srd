@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Faint divination"
 caster-level: 2
 prerequisites: "Craft Wondrous Item, share senses"
@@ -11,7 +9,7 @@ cost: "3,750 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Kinsight Goggles

@@ -6,7 +6,6 @@ class: "Sorcerer"
 associated-bloodline: "[[rangoric-srd/class-options/bloodlines/Dreamspun Bloodline|Dreamspun]]"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Visionary

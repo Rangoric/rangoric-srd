@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Strong transmutation"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, Maximize Spell, darkvision, dragon's breath, form of the dragon III, resist energy"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Dragon Robe

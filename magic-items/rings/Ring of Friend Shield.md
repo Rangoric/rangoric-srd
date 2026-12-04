@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Friend Shield"
 aura: "Moderate abjuration"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, shield other"
 price: "50,000 gp (for a pair)"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Friend Shield

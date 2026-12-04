@@ -6,7 +6,7 @@ price: "25 gp"
 weight: "8 oz."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Spider (Animal)

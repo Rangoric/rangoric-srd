@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Dex 13, grit class feature or Amateur Gunslinger feat, Dodge, Mobility, base attack bonus +4."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Leaping Shot Deed

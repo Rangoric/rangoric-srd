@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Casting, Skill Focus (Acrobatics)."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Acrobatic Spellcaster

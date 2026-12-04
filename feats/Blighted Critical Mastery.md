@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Blighted Critical, caster level 9th."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Blighted Critical Mastery

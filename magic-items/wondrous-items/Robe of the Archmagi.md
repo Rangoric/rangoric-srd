@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Strong varied"
 caster-level: 14
 prerequisites: "Craft Wondrous Item, antimagic field, mage armor or shield of faith, creator must be of same alignment as robe"
@@ -10,7 +8,7 @@ price: "75,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Robe of the Archmagi

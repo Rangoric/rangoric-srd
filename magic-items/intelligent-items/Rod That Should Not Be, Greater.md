@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Strong abjuration"
 caster-level: 16
 prerequisites: "Craft Rod, summon monster V"
@@ -16,7 +15,7 @@ senses: "120 ft., darkvision"
 language: "telepathy (Aklo)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Rod That Should Not Be, Greater

@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["monk"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/monk, eastern]
+tags: [item, weapon-group/monk, eastern]
 ---
 
 # Siangham

@@ -23,7 +23,7 @@ decks: "1"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Water Vehicles|Water Vehicles]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/vehicle]
+tags: [item]
 ---
 
 # Rowboat (Vehicle)

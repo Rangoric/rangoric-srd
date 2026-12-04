@@ -30,7 +30,6 @@ advancement: "3–4 HD (Medium); 5–6 HD (Large)"
 level-adjustment: "+3"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Skum

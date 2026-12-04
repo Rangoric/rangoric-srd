@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Amateur Swashbuckler or panache class feature; Dodge, Sleight of Hand 1 rank."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Dueling Cape

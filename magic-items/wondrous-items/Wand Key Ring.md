@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint universal"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, guidance, creator must have 10 ranks in the Emulation skill"
@@ -11,7 +9,7 @@ cost: "1,500 gp"
 weight: "8 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Wand Key Ring

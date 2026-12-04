@@ -6,7 +6,6 @@ word-group: "Life"
 school: "conjuration (healing)"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/word-of-power]
 ---
 
 # Revive

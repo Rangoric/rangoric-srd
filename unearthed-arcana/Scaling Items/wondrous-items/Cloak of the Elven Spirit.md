@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Strong transmutation"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, blend, greater invisibility, invisibility, creator must be an elf"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Cloak of the Elven Spirit

@@ -9,7 +9,6 @@ will: poor
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class]
 ---
 
 ## Prestige Classes

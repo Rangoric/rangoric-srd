@@ -19,7 +19,6 @@ defense: "Will"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/spell]
 ---
 
 # Zurlein’s Eon of Sleep

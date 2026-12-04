@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Shadesight, Great Fortitude, Con 15."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, shadetouched]
+tags: [shadetouched]
 ---
 
 # Shadehand

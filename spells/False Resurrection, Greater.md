@@ -21,7 +21,7 @@ duration: "Permanent"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, evil, lawful]
+tags: [evil, lawful]
 ---
 
 # False Resurrection, Greater

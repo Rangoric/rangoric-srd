@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 19, Deadhand Style, Improved Unarmed Strike, Theology 6 ranks, ki pool class feature, nongood alignment."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Deadhand Initiate

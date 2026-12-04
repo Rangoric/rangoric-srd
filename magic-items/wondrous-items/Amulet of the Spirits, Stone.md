@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate abjuration"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, heat metal, stoneskin, creator must be a shaman with the stone spirit"
@@ -11,7 +9,7 @@ cost: "5,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of the Spirits, Stone

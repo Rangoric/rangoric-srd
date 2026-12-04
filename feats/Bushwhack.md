@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Improved Grapple, Improved Unarmed Strike."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Bushwhack

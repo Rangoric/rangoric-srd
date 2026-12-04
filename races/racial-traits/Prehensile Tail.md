@@ -6,7 +6,7 @@ replaces: "fiendish sorcery for the tiefling; nothing for the vanara (a base rac
 race-points: 2
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait, racial-trait/other, racial-trait/standard]
+tags: [racial-trait/other, racial-trait/standard]
 ---
 
 # Prehensile Tail

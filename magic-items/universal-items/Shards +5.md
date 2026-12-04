@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Moderate psychometabolism"
 manifester-level: 7
 prerequisites: "Craft Universal Item, creator must have ranks in the specified skill at least equal to the imprinted bonus"
 price: "250 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Shards +5

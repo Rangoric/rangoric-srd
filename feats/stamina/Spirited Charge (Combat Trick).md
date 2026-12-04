@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Spirited Charge|Spirited Charge]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Spirited Charge

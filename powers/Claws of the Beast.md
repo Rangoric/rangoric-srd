@@ -12,7 +12,6 @@ duration: "1 hour/level"
 power-points: "see text"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Claws of the Beast

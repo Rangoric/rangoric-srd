@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Shield Focus, Tower Shield Proficiency, base attack bonus +11 or fighter level 8th."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Tower Shield Specialist

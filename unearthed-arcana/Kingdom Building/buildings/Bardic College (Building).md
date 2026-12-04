@@ -8,7 +8,6 @@ bp: "40"
 lot: "2"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Bardic College

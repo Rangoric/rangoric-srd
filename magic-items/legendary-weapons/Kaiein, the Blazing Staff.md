@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Legendary Weapon"
 scion-class: "[[rangoric-srd/prestige-classes/Spell Scion|Spell Scion]]"
 aliases: ["Hellspawn, the Burning Staff"]
 price: "24,600 gp"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/magic-item]
+tags: [item, legendary, weapon]
 ---
 
 # Kaiein, the Blazing Staff

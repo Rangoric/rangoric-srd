@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint clairsentience"
 manifester-level: 3
 prerequisites: "Craft Universal Item, creator must have 2 ranks in the Knowledge skill of the appropriate type"
@@ -9,7 +8,7 @@ price: "2,500 gp"
 weight: "1/2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Crystal Mask of Knowledge

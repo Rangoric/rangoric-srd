@@ -10,7 +10,7 @@ spell-failure: 15
 weight-lb: 80
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Heavy Exoskeleton

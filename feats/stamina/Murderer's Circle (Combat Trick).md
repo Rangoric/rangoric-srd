@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Murderer's Circle|Murderer's Circle]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Murderer's Circle

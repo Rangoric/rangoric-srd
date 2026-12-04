@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Ability to cast summon monster or summon nature’s ally spells, drow."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Spider Summoner

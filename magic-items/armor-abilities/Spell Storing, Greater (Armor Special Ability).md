@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Spell Storing, Greater"
 aura: "Strong evocation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, creator must be a caster of at least
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Spell Storing, Greater

@@ -13,7 +13,6 @@ level:
 targets: "One or more humanoid creatures, no two of which can be more than 30 ft. apart"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Hold Person, Mass

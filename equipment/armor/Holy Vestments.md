@@ -15,7 +15,7 @@ dr-armor-bonus: 1
 damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Holy Vestments

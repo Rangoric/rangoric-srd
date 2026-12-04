@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Excellent Magic"
 caster-level: 21
@@ -10,7 +9,7 @@ price: "650,000 gp"
 cost: "to Create: 325,000 gp + 26,000 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Excellent Magic

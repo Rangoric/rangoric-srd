@@ -28,7 +28,6 @@ advancement: "16–24 HD (Large); 25–45 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Shield Guardian

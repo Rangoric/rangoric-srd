@@ -5,7 +5,6 @@ wage: "2 gp/day"
 skills: "Persuasion, Imitation, Performance (any two)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Stage manager

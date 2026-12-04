@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate divination"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, discern lies, detect thoughts"
@@ -10,7 +8,7 @@ price: "14,500 gp"
 cost: "7,250 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Bracelet of Bargaining

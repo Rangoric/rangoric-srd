@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Character level 3rd, Skill Focus (Alchemy or Background (herbalist)), any one item creation feat."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Crisis Creation

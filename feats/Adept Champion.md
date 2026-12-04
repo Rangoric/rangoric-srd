@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Smite evil class feature, base attack bonus +5."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Adept Champion

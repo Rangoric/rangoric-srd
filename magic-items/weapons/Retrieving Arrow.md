@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Arrow, Retrieving"
 aura: "Strong conjuration"
@@ -11,7 +10,7 @@ price: "4,596 gp"
 cost: "2,301 gp + 183 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Retrieving Arrow

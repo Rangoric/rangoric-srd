@@ -14,7 +14,6 @@ targets: "You and your mount"
 duration: "1 round/level (D); see text"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Saddle Surge

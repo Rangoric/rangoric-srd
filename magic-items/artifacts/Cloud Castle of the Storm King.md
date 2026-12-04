@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Major Artifact"
 aura: "Strong (all schools)"
 caster-level: 20
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, major]
 ---
 
 # Cloud Castle of the Storm King

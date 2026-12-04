@@ -29,7 +29,6 @@ advancement: "10-20 HD (Huge); 21-27 HD (Gargantuan)"
 level-adjustment: "-"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Gray Glutton

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint illusion"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, creator must be a gnome or a wizard specialized in the school of illusion"
@@ -11,7 +9,7 @@ cost: "2,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Phantasmal Gem

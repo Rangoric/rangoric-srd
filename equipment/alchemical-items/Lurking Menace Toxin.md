@@ -21,7 +21,7 @@ frequency: "1/round for 2d4 rounds"
 effect: "1d8 damage and nauseated for 1 round/1d4+1 damage"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Lurking Menace Toxin

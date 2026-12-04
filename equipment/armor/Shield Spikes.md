@@ -9,7 +9,7 @@ weight-lb: 5
 weight-adds: true
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Shield Spikes

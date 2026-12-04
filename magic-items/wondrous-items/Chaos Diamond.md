@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong varied"
 caster-level: 19
 prerequisites: "Craft Wondrous Item, cloak of chaos, magic circle against law, random action, word of chaos, creator must be chaotic"
@@ -10,7 +8,7 @@ price: "160,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Chaos Diamond

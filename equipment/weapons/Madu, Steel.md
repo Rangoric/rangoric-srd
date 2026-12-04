@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["performance"]
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/close]
+tags: [item, weapon-group/close]
 ---
 
 # Madu, Steel

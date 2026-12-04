@@ -32,7 +32,6 @@ alignment: "Always lawful evil"
 advancement: "36-42 HD (Large); 43-70 HD (Huge)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Shadow of the Void

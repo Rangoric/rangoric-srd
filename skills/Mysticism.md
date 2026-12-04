@@ -4,7 +4,7 @@ section: "Skills"
 key-ability: "Int"
 status: draft
 pi-review: 2026-11-25
-tags: [rangoric, rangoric/skill, core, magic, psionic]
+tags: [core, magic, psionic]
 ---
 
 # Mysticism

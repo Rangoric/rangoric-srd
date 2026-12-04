@@ -11,7 +11,6 @@ effect: "1d3 Wis and 1d6 Cha drain"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Tursas

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate divination"
 caster-level: 11
 prerequisites: "Craft Staff, arcane eye, arcane sight, prying eyes, see invisibility, scrying, true seeing"
@@ -10,7 +9,7 @@ cost: "43,333 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Vision

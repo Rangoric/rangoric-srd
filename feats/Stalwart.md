@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Diehard, Endurance, base attack bonus +4."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Stalwart

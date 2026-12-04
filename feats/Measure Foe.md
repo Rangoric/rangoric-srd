@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Sense Motive 2 ranks, base attack bonus +1."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Measure Foe

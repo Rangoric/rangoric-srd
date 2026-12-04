@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate enchantment"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, baleful polymorph, lightning bolt, phantom steed, bull’s strength"
@@ -9,7 +8,7 @@ price: "54,370 gp"
 cost: "28,010 gp + 2,109 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Valkyrie Armor

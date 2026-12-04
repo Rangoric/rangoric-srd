@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Improved Two-Weapon Feint|Improved Two-Weapon Feint]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Improved Two-Weapon Feint

@@ -13,7 +13,7 @@ speed-20: 15
 weight-lb: 25
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Hide Armor

@@ -9,7 +9,7 @@ price-gp: 50
 hp: 160
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine]
+tags: [item]
 ---
 
 # Assault Bridge, Gargantuan

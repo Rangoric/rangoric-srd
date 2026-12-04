@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, atonement, commune, guidance"
@@ -11,7 +9,7 @@ cost: "9,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Mitre of the Hierophant

@@ -4,7 +4,7 @@ section: "Skills"
 key-ability: "Int"
 status: draft
 pi-review: 2026-10-30
-tags: [rangoric, rangoric/skill, core, knowledge]
+tags: [core, knowledge]
 ---
 
 # Dungeoneering

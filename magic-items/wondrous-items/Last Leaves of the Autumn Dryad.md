@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate divination and transmutation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, arcane eye, tree shape, whispering wind"
@@ -10,7 +8,7 @@ price: "52,000 gp"
 cost: "26,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Last Leaves of the Autumn Dryad

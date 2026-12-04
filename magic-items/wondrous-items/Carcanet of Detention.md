@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint conjuration"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, animate rope"
@@ -10,7 +8,7 @@ price: "7,200 gp"
 cost: "3,600 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Carcanet of Detention

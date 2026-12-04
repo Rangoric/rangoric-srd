@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Delayed bomb discovery."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Remote Bomb

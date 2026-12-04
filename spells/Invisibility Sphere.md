@@ -18,7 +18,6 @@ components:
 area: "10-ft.-radius emanation around the creature or object touched"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Invisibility Sphere

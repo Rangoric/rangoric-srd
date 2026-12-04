@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate (various schools)"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, heroism"
@@ -11,7 +9,7 @@ cost: "37,500 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Lord's Banner, Victory

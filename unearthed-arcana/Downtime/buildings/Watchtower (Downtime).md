@@ -5,7 +5,6 @@ resource-create: "35 Goods, 9 Influence, 25 Labor (1,470 gp)"
 rooms: "1 Armory, 1 Bell Tower, 1 Gatehouse"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Watchtower

@@ -7,7 +7,7 @@ harvest: "Biennial"
 cost: "4 gp/oz. of dried bark/root or per bud/seed or per 1 oz. resin"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Balm of Gilead

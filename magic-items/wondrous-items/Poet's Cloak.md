@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Moderate enchantment"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, good hope, rage, creator must have the bardic performance or raging song class feature"
@@ -11,7 +9,7 @@ cost: "4,875 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Poet's Cloak

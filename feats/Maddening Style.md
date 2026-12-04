@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 15, Cha 11, Improved Unarmed Strike, Stunning Fist, Arcana 4 ranks, ki pool class feature, nongood alignment."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Maddening Style

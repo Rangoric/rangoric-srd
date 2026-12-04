@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Moderate enchantment"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, comprehend languages, control summoned creature"
@@ -10,7 +8,7 @@ price: "30,000 gp"
 cost: "15,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Gloves of the Commanding Conjurer

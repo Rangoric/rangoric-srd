@@ -8,7 +8,6 @@ provokes: false
 trained-only: true
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/action]
 ---
 
 # Disguise or Detect a Gem's Value

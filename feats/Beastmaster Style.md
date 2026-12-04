@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Animal Handling 1 rank, must have an animal companion."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Beastmaster Style

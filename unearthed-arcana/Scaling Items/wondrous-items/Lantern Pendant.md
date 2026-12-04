@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint evocation"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, dancing lights, daylight, faerie fire, light, wandering star motes"
@@ -11,7 +9,7 @@ cost: "10,500 gp"
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Lantern Pendant

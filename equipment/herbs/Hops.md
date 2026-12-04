@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "1 cp/ 12 buds"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Hops

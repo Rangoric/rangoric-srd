@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Unarmed Strike; base attack bonus +6, brawler’s flurry class feature, or flurry of blows class feature."
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Pummeling Style

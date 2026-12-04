@@ -5,7 +5,6 @@ resource-create: "8 Goods, 10 Influence, 14 Labor (740 gp)"
 teams: "1 Bureaucrats, 2 Craftspeople, 2 Laborers"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Artisans' Guild

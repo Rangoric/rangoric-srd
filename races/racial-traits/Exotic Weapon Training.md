@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Tengu|Tengu]]"
 replaces: "swordtrained"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Exotic Weapon Training

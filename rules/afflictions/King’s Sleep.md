@@ -14,7 +14,6 @@ aliases:
   - "King's Sleep"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # King’s Sleep

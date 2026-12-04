@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation and conjuration"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, insect plague, keen edge"
@@ -9,7 +8,7 @@ price: "36,765 gp"
 cost: "18,540 gp +1,458 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Spiderblade

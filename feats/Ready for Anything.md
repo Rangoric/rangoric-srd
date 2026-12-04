@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Skill Focus (Perception), Improved Initiative, Lightning Reflexes, Quick Draw, base attack bonus +6 or uncanny dodge class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Ready for Anything

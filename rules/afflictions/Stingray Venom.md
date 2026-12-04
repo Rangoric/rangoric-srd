@@ -10,7 +10,6 @@ effect: "1d2 Dex and 1 Con"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Stingray Venom

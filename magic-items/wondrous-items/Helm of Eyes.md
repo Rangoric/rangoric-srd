@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, darkvision, true seeing"
@@ -11,7 +9,7 @@ cost: "80,500 gp + 6,440 XP"
 weight: "2 lb"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of Eyes

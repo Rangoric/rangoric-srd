@@ -13,7 +13,6 @@ duration: "Permanent unless ended or dismissed; see text"
 power-points: "11"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Suspend Life

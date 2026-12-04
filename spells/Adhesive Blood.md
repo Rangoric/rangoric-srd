@@ -19,7 +19,6 @@ defense: "Reflex (see text)"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Adhesive Blood

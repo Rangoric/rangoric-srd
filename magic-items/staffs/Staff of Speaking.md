@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate enchantment"
 caster-level: 9
 prerequisites: "Craft Staff, denounce, glibness, mass suggestion, suggestion, tongues"
@@ -10,7 +9,7 @@ cost: "28,600 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Speaking

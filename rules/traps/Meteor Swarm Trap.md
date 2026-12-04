@@ -5,7 +5,6 @@ cr: "19"
 trap-type: "magic"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/trap]
 ---
 
 # Meteor Swarm Trap

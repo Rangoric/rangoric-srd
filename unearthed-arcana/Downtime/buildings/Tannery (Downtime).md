@@ -5,7 +5,6 @@ resource-create: "20 Goods, 1 Influence, 20 Labor (830 gp)"
 rooms: "1 Laundry, 1 Lavatory, 1 Leather Workshop, 1 Office, 1 Pit, 1 Storage"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Tannery

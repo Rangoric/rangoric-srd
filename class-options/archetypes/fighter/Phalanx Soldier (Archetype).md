@@ -10,7 +10,6 @@ replaces:
   - "weapon mastery (20th)"
 status: draft
 pi-review: 2026-11-18
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Phalanx Soldier

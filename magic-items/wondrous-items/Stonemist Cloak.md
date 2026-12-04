@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint conjuration (creation) and illusion"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, invisibility, obscuring mist"
@@ -11,7 +9,7 @@ cost: "1,750 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Stonemist Cloak

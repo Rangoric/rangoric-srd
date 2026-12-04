@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint divination"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, comprehend languages, read magic"
@@ -10,7 +8,7 @@ price: "5,200 gp"
 weight: "3 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of Comprehend Languages and Read Magic

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, character level 5th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Brilliant Planner

@@ -19,7 +19,7 @@ frequency: "1/round for 1d4 rounds"
 effect: "1 Str drain/1d8 damage"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Oil of Ichorage

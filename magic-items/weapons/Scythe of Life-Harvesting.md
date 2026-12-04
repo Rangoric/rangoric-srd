@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy [evil]"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, unholy blight, finger of death, creator must be evil"
@@ -9,7 +8,7 @@ price: "89,518 gp"
 cost: "44,918 gp + 3,568 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Scythe of Life-Harvesting

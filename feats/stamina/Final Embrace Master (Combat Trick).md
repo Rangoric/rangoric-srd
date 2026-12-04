@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Final Embrace Master|Final Embrace Master]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Final Embrace Master

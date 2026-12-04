@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Sword, Foul Feyslayer"
 caster-level: 5
@@ -9,7 +8,7 @@ prerequisites: "Craft Magic Arms and Armor, anchor fey, cause fear, vampiric tou
 price: "115,145 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Foul Feyslayer Sword

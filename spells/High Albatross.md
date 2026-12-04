@@ -15,7 +15,6 @@ range: "10 miles (see text)"
 duration: "5 rounds"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # High Albatross

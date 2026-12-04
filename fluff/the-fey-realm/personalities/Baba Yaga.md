@@ -2,7 +2,7 @@
 srd-type: "fluff"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # Baba Yaga

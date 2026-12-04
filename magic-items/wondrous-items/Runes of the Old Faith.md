@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong universal"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, imbue with spell ability, creator must be able to cast 6th-level druid spells"
@@ -11,7 +9,7 @@ cost: "8,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Runes of the Old Faith

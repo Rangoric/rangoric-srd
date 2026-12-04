@@ -14,7 +14,6 @@ spell-resistance: "Yes"
 to-develop: "387,000 gp; 8 days; 15,480 XP. Seed: destroy (DC 29). Factors: quickened (+28 DC), no verbal or somatic components (+4 DC). Mitigating factors: limited circumstance (ad hoc -8 DC), 10d6 backlash (-10 DC)."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Let Go of Me

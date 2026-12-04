@@ -13,7 +13,6 @@ level:
   - "Wit 5"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Whip of Centipedes

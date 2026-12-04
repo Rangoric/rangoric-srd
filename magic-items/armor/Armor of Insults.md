@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate enchantment"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, confusion"
@@ -9,7 +8,7 @@ price: "16,175 gp"
 cost: "7,675 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Armor of Insults

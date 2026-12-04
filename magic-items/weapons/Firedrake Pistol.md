@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, burning hands, fireball"
@@ -9,7 +8,7 @@ price: "20,300 gp"
 cost: "10,800 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Firedrake Pistol

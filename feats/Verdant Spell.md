@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Spell Focus (enchantment), Nature 6 ranks."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, metamagic]
+tags: [metamagic]
 ---
 
 # Verdant Spell

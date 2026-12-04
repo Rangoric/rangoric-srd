@@ -30,7 +30,6 @@ advancement: "7–12 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Rast

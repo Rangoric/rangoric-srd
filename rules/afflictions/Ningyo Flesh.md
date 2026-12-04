@@ -11,7 +11,6 @@ effect: "1d2 Int"
 cure: "2 misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Ningyo Flesh

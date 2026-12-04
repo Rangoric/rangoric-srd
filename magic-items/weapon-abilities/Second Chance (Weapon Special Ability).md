@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Second Chance"
 aura: "Moderate abjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, ricochet shot"
 price: "+4 bonus"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Second Chance

@@ -10,7 +10,7 @@ damage-medium: "special"
 weight-lb: 1
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/thrown, eastern]
+tags: [item, weapon-group/thrown, eastern]
 ---
 
 # Poisoned Sand Tube

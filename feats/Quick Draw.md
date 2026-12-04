@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Quick Draw

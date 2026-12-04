@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate necromancy"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, keen edge, malediction, unholy blight"
@@ -10,7 +9,7 @@ cost: "40,318 gp"
 weight: "10 lbs."
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Reaver’s Scythe

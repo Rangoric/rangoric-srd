@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Kirin Strike|Kirin Strike]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Kirin Strike

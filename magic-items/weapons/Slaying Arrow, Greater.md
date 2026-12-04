@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, heightened finger of death"
@@ -9,7 +8,7 @@ price: "4,057 gp"
 cost: "2,032 gp + 162 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Slaying Arrow, Greater

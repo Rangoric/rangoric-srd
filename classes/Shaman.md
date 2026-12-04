@@ -10,7 +10,6 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/class]
 ---
 
 ## Character Classes

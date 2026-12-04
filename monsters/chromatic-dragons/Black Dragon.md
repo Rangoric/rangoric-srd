@@ -13,7 +13,6 @@ advancement: "Wyrmling 5 HD; very young 7 HD; young 9 HD; juvenile 11 HD; young 
 level-adjustment: "Wyrmling +3; very young +3; young +3; juvenile +4; others —"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Black Dragon

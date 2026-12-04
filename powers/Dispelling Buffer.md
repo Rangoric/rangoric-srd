@@ -15,7 +15,6 @@ power-resistance: "Yes (harmless, object)"
 power-points: "11"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Dispelling Buffer

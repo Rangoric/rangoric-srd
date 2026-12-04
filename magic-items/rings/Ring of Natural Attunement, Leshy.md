@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Forge Ring, plant growth, summon nature’s ally I"
@@ -9,7 +8,7 @@ price: "2,800 gp"
 cost: "1,400 gp"
 status: draft
 pi-review: 2026-11-27
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Natural Attunement, Leshy

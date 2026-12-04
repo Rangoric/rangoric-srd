@@ -6,7 +6,6 @@ class: "Wizard"
 school-type: "core"
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Abjuration School

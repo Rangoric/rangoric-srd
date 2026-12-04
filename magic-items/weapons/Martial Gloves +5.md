@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong enchantment"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor"
@@ -9,7 +8,7 @@ price: "50,303 gp"
 cost: "25,152 gp + 2,012 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Martial Gloves +5

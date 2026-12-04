@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Spring Attack|Spring Attack]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina, obsolete]
+tags: [stamina, obsolete]
 ---
 
 # Spring Attack

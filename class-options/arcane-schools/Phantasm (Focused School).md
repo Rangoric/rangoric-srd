@@ -6,7 +6,6 @@ class: "Wizard"
 school-type: "focused"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Phantasm (Focused School)

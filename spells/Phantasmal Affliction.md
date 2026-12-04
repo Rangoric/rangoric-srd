@@ -22,7 +22,6 @@ defense: "Will disbelief, then Fortitude or Will (see text)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Phantasmal Affliction

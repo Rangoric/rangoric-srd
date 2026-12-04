@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate evocation [good]"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, hallow, remove fear"
@@ -11,7 +9,7 @@ cost: "2,125 gp"
 weight: "8 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Glowing Gourd

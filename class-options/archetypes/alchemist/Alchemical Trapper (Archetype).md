@@ -9,7 +9,6 @@ replaces:
   - "discovery (4th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Alchemical Trapper

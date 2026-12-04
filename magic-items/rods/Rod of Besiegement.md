@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Besiegement"
 caster-level: 24
@@ -10,7 +9,7 @@ price: "447,745 gp"
 cost: "to Create: 224,025 gp + 14,474 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Besiegement

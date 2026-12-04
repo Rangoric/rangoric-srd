@@ -23,7 +23,6 @@ defense: "Reflex half; see text"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/spell]
 ---
 
 # Elemental Aura

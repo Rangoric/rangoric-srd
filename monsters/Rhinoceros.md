@@ -29,7 +29,6 @@ advancement: "6–12 HD (Large); 13–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Rhinoceros

@@ -14,7 +14,7 @@ dc: "23"
 price: "375 gp/2 oz"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Mirror Paste

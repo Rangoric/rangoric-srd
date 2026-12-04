@@ -8,7 +8,6 @@ sneak-attack: true
 level: 2
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Ki Block

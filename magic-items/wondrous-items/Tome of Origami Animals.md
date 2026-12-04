@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong transmutation"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, animate objects"
@@ -11,7 +9,7 @@ cost: "7,500 gp"
 weight: "15 lbs."
 status: draft
 pi-review: 2026-12-01
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Tome of Origami Animals

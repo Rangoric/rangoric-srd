@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong conjuration"
 caster-level: 14
 prerequisites: "Craft Magic Arms and Armor, heal, summon monster"
@@ -9,7 +8,7 @@ price: "50,302 gp"
 cost: "25,302 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Heartswood Spear

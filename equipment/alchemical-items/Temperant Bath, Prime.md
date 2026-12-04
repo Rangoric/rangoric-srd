@@ -15,7 +15,7 @@ dc: "36"
 price: "5,100 gp/gallon"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Temperant Bath, Prime

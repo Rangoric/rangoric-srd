@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13+, stern gaze class feature, Intimidation 5 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Intimidating Gaze

@@ -14,7 +14,6 @@ duration: "4d12 hours (see text)"
 defense: "Fortitude partial, Will Partial (see text)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Oracle’s Glimpse

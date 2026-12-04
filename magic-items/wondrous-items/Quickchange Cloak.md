@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint transmutation"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, prestidigitation, creator must have at least 5 ranks in Imitation"
@@ -11,7 +9,7 @@ cost: "750 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Quickchange Cloak

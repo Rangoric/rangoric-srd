@@ -7,7 +7,6 @@ replaces:
   - "trapfinding (1st)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Investigator

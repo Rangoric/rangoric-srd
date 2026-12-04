@@ -5,7 +5,6 @@ race: "Catfolk"
 class: ["Druid"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Catfolk Druid

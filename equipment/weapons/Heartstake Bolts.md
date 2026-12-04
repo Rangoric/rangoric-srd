@@ -11,7 +11,7 @@ quantity: 5
 used-with: "crossbows"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Heartstake Bolts

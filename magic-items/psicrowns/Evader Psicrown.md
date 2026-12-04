@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Evader"
 aura: "Moderate psychoportation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, catfall, hustle, psionic fly, psionic freedom of
 price: "30,400 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Evader Psicrown

@@ -31,7 +31,6 @@ level-adjustment: "—"
 aliases: ["Deep One (Monster)"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Deep One

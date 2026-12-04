@@ -13,7 +13,7 @@ weight-lb: 6
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/spears, weapon-group/thrown]
+tags: [item, eastern, weapon-group/spears, weapon-group/thrown]
 ---
 
 # Double-Headed Spear

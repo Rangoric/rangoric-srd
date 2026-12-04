@@ -16,7 +16,7 @@ target: "You or all creatures within 5 ft.; see text"
 duration: "10 minutes/level (D)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, good]
+tags: [good]
 ---
 
 # Veil of Positive Energy

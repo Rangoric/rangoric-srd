@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint transmutation"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, bull’s strength"
@@ -9,7 +8,7 @@ price: "24,310 gp"
 cost: "12,155 gp +922 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Axe of the Berserker

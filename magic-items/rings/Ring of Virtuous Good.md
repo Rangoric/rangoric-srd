@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Ring"
 aliases:
   - "Virtuous Good"
 caster-level: 15
@@ -10,7 +9,7 @@ price: "250,000 gp"
 cost: "to Create: 125,000 gp + 12,500 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, ring]
 ---
 
 # Ring of Virtuous Good

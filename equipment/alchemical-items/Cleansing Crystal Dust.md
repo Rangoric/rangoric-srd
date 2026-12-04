@@ -12,7 +12,7 @@ dc: "20"
 price: "500 gp/1 oz. dust bottle"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Cleansing Crystal Dust

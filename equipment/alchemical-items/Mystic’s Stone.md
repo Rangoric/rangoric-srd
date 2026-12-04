@@ -12,7 +12,7 @@ dc: "40 (if red alchemist), 41 (if another prestige class alchemist), 42 (if gen
 price: "300,000 gp (minimum)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Mystic’s Stone

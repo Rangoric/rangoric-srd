@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Necromancy"
 aura: "Strong necromancy"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, cause fear, circle of death, enervation, ghoul touc
 price: "69,333 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Necromancy

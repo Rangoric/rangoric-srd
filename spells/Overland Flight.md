@@ -20,7 +20,6 @@ target: "You"
 duration: "1 hour/level"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Overland Flight

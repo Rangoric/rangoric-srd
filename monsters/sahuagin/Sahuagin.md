@@ -30,7 +30,6 @@ advancement: "3–5 HD (Medium), 6–10 HD (Large), or by character class"
 level-adjustment: "+2 (+3 if four-armed)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Sahuagin

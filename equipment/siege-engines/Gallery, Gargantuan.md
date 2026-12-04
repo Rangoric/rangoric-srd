@@ -12,7 +12,7 @@ hardness: 5
 hp: 320
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine]
+tags: [item]
 ---
 
 # Gallery, Gargantuan

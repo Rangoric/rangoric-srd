@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Forge Ring, creator must have the obsessive racial trait"
@@ -9,7 +8,7 @@ price: "12,000 gp"
 cost: "6,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Craft Magic

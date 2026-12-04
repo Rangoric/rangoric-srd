@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Grapple; base attack bonus +6, the brawler's flurry class feature, or the flurry of blows class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Grabbing Style

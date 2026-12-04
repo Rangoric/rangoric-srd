@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Forge Ring, comprehend languages"
@@ -9,7 +8,7 @@ price: "3,500 gp"
 cost: "1,750 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Eloquence

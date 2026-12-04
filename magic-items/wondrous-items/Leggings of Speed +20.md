@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "legs"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, haste, expeditious retreat, jump"
@@ -10,7 +8,7 @@ price: "12,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, legs]
 ---
 
 # Leggings of Speed +20

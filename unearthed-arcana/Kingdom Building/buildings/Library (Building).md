@@ -8,7 +8,6 @@ lot: "1"
 settlement: "Lore +1"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Library

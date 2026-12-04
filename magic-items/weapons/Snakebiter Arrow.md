@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong divination"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, animate objects, poison, true strike"
@@ -9,7 +8,7 @@ price: "306 gp"
 cost: "156 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Snakebiter Arrow

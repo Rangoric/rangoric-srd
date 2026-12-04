@@ -29,7 +29,6 @@ advancement: "5–6 HD (Medium); 7–12 HD (Large)"
 level-adjustment: "+1 (cohort)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Worg

@@ -9,7 +9,7 @@ range-ft: 10
 weight-lb: 6
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Net

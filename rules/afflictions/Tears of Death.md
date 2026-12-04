@@ -11,7 +11,6 @@ effect: "1d6 Con and paralyzed for 1 minute"
 price: "6,500 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Tears of Death

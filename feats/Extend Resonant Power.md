@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Caster level 7th, mental focus class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Extend Resonant Power

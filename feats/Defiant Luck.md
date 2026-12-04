@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Human."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial, hero-feat]
+tags: [racial, hero-feat]
 ---
 
 # Defiant Luck

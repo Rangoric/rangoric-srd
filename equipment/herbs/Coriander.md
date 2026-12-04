@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "5 cp/oz. of seeds"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Coriander

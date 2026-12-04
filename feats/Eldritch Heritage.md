@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, Skill Focus in a class skill of the bloodline selected for this feat (see below), character level 3rd."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Eldritch Heritage

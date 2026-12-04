@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong psychokinesis"
 manifester-level: 16
 prerequisites: "Craft Universal Item, bend reality, dispel psionics"
@@ -9,7 +8,7 @@ price: "12,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Psionic Restraints, Greater

@@ -14,7 +14,7 @@ weight-lb: 12
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/weapon, weapon-group/axes]
+tags: [item, weapon-group/axes]
 ---
 
 # Dwarven Double Waraxe

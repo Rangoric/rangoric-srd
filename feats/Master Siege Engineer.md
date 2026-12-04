@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Siege Engineer, Engineering 10 ranks."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Master Siege Engineer

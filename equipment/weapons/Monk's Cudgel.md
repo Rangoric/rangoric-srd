@@ -12,7 +12,7 @@ weight-lb: 13
 damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/hammers, weapon-group/monk]
+tags: [item, eastern, weapon-group/hammers, weapon-group/monk]
 ---
 
 # Monk's Cudgel

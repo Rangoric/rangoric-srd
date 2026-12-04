@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint abjuration"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, protection from evil"
@@ -10,7 +8,7 @@ price: "3,500 gp"
 cost: "1,750 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Mind Sentinel Medallion

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Catch Off-Guard; base attack bonus +2; Nature or Fieldcraft 2 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Nature's Weapons

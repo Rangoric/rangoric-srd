@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Spell Mastery, wizard level 1st."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Flexible Wizardry

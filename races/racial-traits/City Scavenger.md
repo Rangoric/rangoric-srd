@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Goblin|Goblin]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # City Scavenger

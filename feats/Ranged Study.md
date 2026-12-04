@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Weapon Focus with the chosen weapon, studied combat class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Ranged Study

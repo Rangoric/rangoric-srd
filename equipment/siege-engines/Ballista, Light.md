@@ -20,7 +20,7 @@ hp: 50
 ammunition: "10 gp, 10 lb. per bolt"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine]
+tags: [item]
 ---
 
 # Ballista, Light

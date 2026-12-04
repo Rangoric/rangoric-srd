@@ -12,7 +12,6 @@ duration: "1 min./level (D)"
 power-points: "15, XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Fusion

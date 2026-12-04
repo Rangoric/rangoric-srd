@@ -4,7 +4,7 @@ place-kind: site
 region: "[[rangoric-srd/fluff/the-fey-realm/places/Fungal Forest|Fungal Forest]]"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # The Hovel of Durbin

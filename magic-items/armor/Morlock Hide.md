@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate illusion and transmutation"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, alter self, invisibility"
@@ -9,7 +8,7 @@ price: "8,910 gp"
 cost: "4,535 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Morlock Hide

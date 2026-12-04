@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 6
 prerequisites: "Craft Magic Arms and Armor, frostbite"
@@ -9,7 +8,7 @@ price: "9,380 gp"
 cost: "4,840 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Frostbite Sling

@@ -6,7 +6,7 @@ price: "11 gp"
 weight: "30 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Paladin's Kit

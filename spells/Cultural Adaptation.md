@@ -22,7 +22,6 @@ duration: "10 * caster level minute(s)"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Cultural Adaptation

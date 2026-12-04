@@ -29,7 +29,6 @@ advancement: "6–12 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Spider Eater

@@ -13,7 +13,6 @@ advancement: "Wyrmling 6 HD; very young 8 HD; young 10 HD; juvenile 12 HD; young
 level-adjustment: "Wyrmling +2; very young +3; young +4; juvenile +4; others —"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Copper Dragon

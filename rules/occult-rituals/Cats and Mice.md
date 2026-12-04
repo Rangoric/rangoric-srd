@@ -7,7 +7,6 @@ level: 5
 casting-time: "50 minutes"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/occult-ritual]
 ---
 
 # Cats and Mice

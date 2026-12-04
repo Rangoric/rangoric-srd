@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Strong transmutation"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, bull's strength, animate objects"
@@ -9,7 +8,7 @@ price: "36,170 gp"
 cost: "18,170 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Belligerent Shield

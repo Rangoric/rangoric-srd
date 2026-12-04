@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "The Path"
 caster-level: 21
@@ -9,7 +8,7 @@ prerequisites: "Craft Rod, Craft Epic Rod, find the path, freedom of movement, p
 price: "306,870 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of The Path

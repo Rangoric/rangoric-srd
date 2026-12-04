@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Intimidating Prowess, Killing Flourish, Intimidation 11 ranks, slayer level 11th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Gruesome Slaughter

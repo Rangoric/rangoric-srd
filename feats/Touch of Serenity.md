@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 18, Improved Unarmed Strike, base attack bonus +8."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Touch of Serenity

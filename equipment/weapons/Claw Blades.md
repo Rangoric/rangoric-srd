@@ -12,7 +12,7 @@ weight-lb: 2
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/weapon, weapon-group/light-blades]
+tags: [item, weapon-group/light-blades]
 ---
 
 # Claw Blades

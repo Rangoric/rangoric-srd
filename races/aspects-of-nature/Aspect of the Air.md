@@ -3,7 +3,6 @@ srd-type: "aspect-of-nature"
 section: "Races"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/aspect-of-nature]
 ---
 
 # Aspect of the Air

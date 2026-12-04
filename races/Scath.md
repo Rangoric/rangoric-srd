@@ -3,7 +3,6 @@ srd-type: "race"
 section: "Races"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/race]
 ---
 
 ## Scath

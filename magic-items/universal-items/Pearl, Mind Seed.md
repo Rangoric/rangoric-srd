@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong telepathy"
 manifester-level: 15
 prerequisites: "Craft Universal Item, mind seed"
@@ -9,7 +8,7 @@ cost: "6,000 gp + 2,500 XP"
 price: "18,500 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Pearl, Mind Seed

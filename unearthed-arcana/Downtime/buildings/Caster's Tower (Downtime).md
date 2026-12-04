@@ -5,7 +5,6 @@ resource-create: "88 Goods, 9 Influence, 81 Labor, 11 Magic (4,750 gp)"
 rooms: "1 Artisan's Workshop, 1 Bath, 1 Bedroom, 1 Cell, 1 Ceremonial Room, 1 Kitchen, 1 Lavatory, 1 Magical Repository, 1 Office, 1 Scriptorium, 1 Scrying Room, 1 Sitting Room, 1 Storage"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Caster's Tower

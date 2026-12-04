@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, Deception 3 ranks, Sense Motive 1 rank."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Willing Accomplice

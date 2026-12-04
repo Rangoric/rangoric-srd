@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Dex 15, Nimble Moves, woodland stride class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Mystic Stride

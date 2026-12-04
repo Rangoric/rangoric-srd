@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, creator must be an elf"
@@ -10,7 +8,7 @@ price: "2,500 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Boots of Elvenkind

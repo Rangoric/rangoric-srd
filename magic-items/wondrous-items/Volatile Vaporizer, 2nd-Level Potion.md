@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint transmutation"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, alchemical allocation"
@@ -10,7 +8,7 @@ price: "3,000 gp"
 cost: "1,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Volatile Vaporizer, 2nd-Level Potion

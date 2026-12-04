@@ -9,7 +9,6 @@ replaces:
   - "weapon training (5th, 9th, 13th, 17th)"
 status: draft
 pi-review: 2026-11-18
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Dirty Fighter

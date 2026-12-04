@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Strong evocation"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, Craft Wondrous Item, sunburst, heal, death ward, daylight, must be created in broad daylight"
@@ -10,7 +8,7 @@ price: "99,150 gp"
 cost: "50,150 gp + 3,916 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Silk Robe of Sunbeams

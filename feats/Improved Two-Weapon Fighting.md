@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 17, Two-Weapon Fighting, base attack bonus +6."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Improved Two-Weapon Fighting

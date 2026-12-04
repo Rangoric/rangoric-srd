@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate divination"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, clairaudience/clairvoyance"
@@ -11,7 +9,7 @@ cost: "13,500 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Hand of Stone

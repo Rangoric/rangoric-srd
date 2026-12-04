@@ -10,7 +10,6 @@ effect: "confusion and fatigue"
 cure: "no number of misses, but an “act normally” result on the confusion behavior table ends the effect"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Mandragora Venom

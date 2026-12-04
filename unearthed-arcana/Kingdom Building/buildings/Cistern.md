@@ -8,7 +8,6 @@ lot: "1"
 resource-limit: "Cannot be adjacent to a Dump, Graveyard, Stable, Stockyard, or Tannery"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Cistern

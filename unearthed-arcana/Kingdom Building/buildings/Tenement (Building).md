@@ -8,7 +8,6 @@ lot: "1"
 special: "Counts as House for buildings that must be adjacent to a House"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Tenement

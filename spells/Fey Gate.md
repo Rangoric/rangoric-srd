@@ -20,7 +20,6 @@ duration: "1 round/level; see text"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Fey Gate

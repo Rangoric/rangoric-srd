@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Disarm Partner, base attack bonus +5."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Improved Disarm Partner

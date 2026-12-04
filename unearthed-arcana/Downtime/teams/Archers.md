@@ -9,7 +9,6 @@ time: "4 days"
 size: "5 people"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-team]
 ---
 
 # Archers

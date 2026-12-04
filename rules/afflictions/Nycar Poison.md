@@ -10,7 +10,6 @@ effect: "1d4 acid and 1 Con damage"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Nycar Poison

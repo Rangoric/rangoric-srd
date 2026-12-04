@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "2 gp/oz. of dried leaves or flowers or 1 oz. macerated oil of same"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Mantle Sage

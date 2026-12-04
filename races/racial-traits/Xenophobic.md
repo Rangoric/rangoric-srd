@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Dwarf|Dwarf]]"
 replaces: "the dwarf's normal languages"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Xenophobic

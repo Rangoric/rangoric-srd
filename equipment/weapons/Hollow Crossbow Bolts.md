@@ -14,7 +14,7 @@ quantity: 10
 used-with: "crossbows"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Hollow Crossbow Bolts

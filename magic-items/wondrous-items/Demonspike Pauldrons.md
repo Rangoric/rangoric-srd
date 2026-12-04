@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Moderate necromancy"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, Craft Magic Arms and Armor, bleed"
@@ -11,7 +9,7 @@ cost: "7,175 gp"
 weight: "8 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Demonspike Pauldrons

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "5 ranks in any Craft or Profession skill."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Master Craftsman

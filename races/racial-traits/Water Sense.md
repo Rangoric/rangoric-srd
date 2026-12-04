@@ -6,7 +6,7 @@ replaces: "energy resistance"
 race-points: 1
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait, racial-trait/senses, racial-trait/standard]
+tags: [racial-trait/senses, racial-trait/standard]
 ---
 
 # Water Sense

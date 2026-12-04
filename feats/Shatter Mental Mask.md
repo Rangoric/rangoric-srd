@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Psychic Sensitivity or ability to cast psychic spells or use psychic spell-like abilities, character level 2nd."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Shatter Mental Mask

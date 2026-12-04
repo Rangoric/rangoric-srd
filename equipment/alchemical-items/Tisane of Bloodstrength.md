@@ -12,7 +12,7 @@ dc: "17"
 price: "15 gp/0.5 oz"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Tisane of Bloodstrength

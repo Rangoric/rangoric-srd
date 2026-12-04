@@ -8,7 +8,6 @@ lot: "2"
 discount: "City Wall, Granary, Jail"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Garrison

@@ -29,7 +29,6 @@ alignment: "Always neutral"
 advancement: "61-90 HD (Huge); 91-150 HD (Gargantuan)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Prismasaurus

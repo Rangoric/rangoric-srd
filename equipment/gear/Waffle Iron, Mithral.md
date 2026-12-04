@@ -6,7 +6,7 @@ price: "2,501 gp"
 weight: "2-1/2 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Waffle Iron, Mithral

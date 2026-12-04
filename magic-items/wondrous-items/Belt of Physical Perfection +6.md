@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Strong transmutation"
 caster-level: 16
 prerequisites: "Craft Wondrous Item, bear's endurance, bull's strength, cat's grace"
@@ -11,7 +9,7 @@ cost: "72,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Physical Perfection +6

@@ -18,7 +18,6 @@ duration: "1 round/caster level (D)"
 defense: "Will (object, harmless); Spell Resistance yes (object, harmless)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Reloading Hands

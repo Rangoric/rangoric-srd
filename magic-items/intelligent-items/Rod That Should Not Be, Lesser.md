@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aliases:
   - "Rod That Should Not Be"
 aura: "Moderate abjuration"
@@ -18,7 +17,7 @@ senses: "30 ft."
 language: "none"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Rod That Should Not Be, Lesser

@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, imbue with spell ability"
 price: "+1 bonus for light armor, +2 bonus for medium armor"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Spellcasting

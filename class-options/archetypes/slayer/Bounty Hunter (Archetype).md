@@ -10,7 +10,6 @@ replaces:
   - "slayer talent (10th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Bounty Hunter

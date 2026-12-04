@@ -19,7 +19,7 @@ driving-check: "Piloting or Acrobatics +10 to the DC"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Air Vehicles|Air Vehicles]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/vehicle]
+tags: [item]
 ---
 
 # Glider

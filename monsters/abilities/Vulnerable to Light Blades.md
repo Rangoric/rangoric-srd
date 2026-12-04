@@ -5,7 +5,6 @@ ability-type: ["Ex"]
 kind: ["quality", "weakness"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Vulnerable to Light Blades

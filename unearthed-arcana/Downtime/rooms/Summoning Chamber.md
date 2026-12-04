@@ -8,7 +8,6 @@ time: "28 days"
 size: "6-16 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Summoning Chamber

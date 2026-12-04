@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Moderate abjuration and transmutation"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, beastshape IV, protection from chaos/evil/ good/law"
@@ -11,7 +9,7 @@ cost: "19,800 gp"
 weight: "12 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Horseshoes of Glory

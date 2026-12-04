@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 ammunition: ["[[rangoric-srd/equipment/weapons/Sling Bullets|Sling Bullets]]", "[[rangoric-srd/equipment/weapons/Spiked Bullets|Spiked Bullets]]", "[[rangoric-srd/equipment/weapons/Sling Shuriken|Sling Shuriken]]", "[[rangoric-srd/equipment/weapons/Stun Stones|Stun Stones]]"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Sling

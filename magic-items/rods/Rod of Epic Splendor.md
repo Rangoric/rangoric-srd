@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Epic Splendor"
 caster-level: 21
@@ -10,7 +9,7 @@ price: "297,400 gp"
 cost: "to Create: 191,200 gp + 12,124 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Epic Splendor

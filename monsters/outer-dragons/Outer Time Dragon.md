@@ -11,7 +11,6 @@ alignment: "Usually neutral"
 advancement: "Wyrmling 10 HD; very young 12 HD; young 14 HD; juvenile 16 HD; young adult 18 HD; adult 20 HD; mature adult 22 HD; old 24 HD; very old 26 HD; ancient 28 HD; wyrm 30 HD; great wyrm 32+ HD"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/monster]
 ---
 
 # Outer Time Dragon

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Etherealness"
 aura: "Strong transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, ethereal jaunt"
 price: "+49,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Etherealness

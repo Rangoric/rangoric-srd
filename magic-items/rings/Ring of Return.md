@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate conjuration"
 caster-level: 7
 prerequisites: "Forge Ring, dimension door"
@@ -9,7 +8,7 @@ price: "33,600 gp"
 cost: "16,800 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Return

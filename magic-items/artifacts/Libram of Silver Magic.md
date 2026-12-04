@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Minor Artifact"
 caster-level: 19
 weight: "3 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, artifact, minor]
 ---
 
 # Libram of Silver Magic

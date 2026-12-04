@@ -7,7 +7,7 @@ role: "Abjurer"
 price: "160 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Defensive Primer

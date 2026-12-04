@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, 1 rank in at least one Knowledge skill, no levels in a class that has the inspiration class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Amateur Investigator

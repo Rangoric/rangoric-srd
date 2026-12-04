@@ -11,7 +11,6 @@ effect: "1d4 Wis drain (minimum Wis 1)"
 cure: "3 consecutive misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Wendigo Psychosis

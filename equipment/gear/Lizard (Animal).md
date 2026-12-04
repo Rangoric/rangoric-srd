@@ -6,7 +6,7 @@ price: "5 cp"
 weight: "2 oz."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Lizard (Animal)

@@ -15,7 +15,7 @@ dr-armor-bonus: 3
 damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Gemstone Mail

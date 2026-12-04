@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint telepathy"
 manifester-level: 5
 prerequisites: "Craft Universal Item, crisis of breath"
 price: "750 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Pearl, Breath Crisis

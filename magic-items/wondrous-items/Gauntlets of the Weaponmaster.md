@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Strong conjuration"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, heroism, rope trick"
@@ -11,7 +9,7 @@ cost: "55,000 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Gauntlets of the Weaponmaster

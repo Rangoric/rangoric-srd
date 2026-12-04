@@ -6,7 +6,7 @@ replaces: "adaptability"
 race-points: 1
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait, racial-trait/defense, racial-trait/standard]
+tags: [racial-trait/defense, racial-trait/standard]
 ---
 
 # Dual Minded

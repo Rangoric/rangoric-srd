@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong universal"
 caster-level: 20
 intended-item: "none (a unique cursed item)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Monkey's Paw (Cursed Item)

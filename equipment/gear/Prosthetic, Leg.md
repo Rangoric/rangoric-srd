@@ -6,7 +6,7 @@ price: "20 gp"
 weight: "6 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Prosthetic, Leg

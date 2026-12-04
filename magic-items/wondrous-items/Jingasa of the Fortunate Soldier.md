@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Strong divination"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, divine favor, moment of prescience"
@@ -11,7 +9,7 @@ cost: "2,500 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Jingasa of the Fortunate Soldier

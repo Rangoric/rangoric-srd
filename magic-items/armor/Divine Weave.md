@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong evocation"
 caster-level: 6
 prerequisites: "Craft Magic Arms and Armor, read magic, magic mouth, creator must have the Combat Casting feat"
@@ -9,7 +8,7 @@ price: "23,850 gp"
 cost: "11,925 gp + 954 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Divine Weave

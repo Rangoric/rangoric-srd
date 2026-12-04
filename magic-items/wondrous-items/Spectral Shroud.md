@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Moderate necromancy"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, hide from undead, see invisibility"
@@ -10,7 +8,7 @@ price: "26,000 gp"
 cost: "13,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Spectral Shroud

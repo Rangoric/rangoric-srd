@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Dodge, Mobility, Point Blank Shot, base attack bonus +4."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Shot on the Run

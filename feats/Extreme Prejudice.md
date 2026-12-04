@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Seething Hatred, sneak attack +3d6, studied target class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Extreme Prejudice

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, finger of death"
@@ -9,7 +8,7 @@ price: "2,282 gp"
 cost: "1,144 gp 5 sp + 91 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Slaying Arrow

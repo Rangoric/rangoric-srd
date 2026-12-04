@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Charming"
 aura: "Moderate enchantment"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, charm person, charm monster"
 price: "17,600 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Charming

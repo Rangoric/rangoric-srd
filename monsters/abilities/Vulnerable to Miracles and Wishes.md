@@ -5,7 +5,6 @@ ability-type: ["Su"]
 kind: ["quality", "weakness"]
 status: draft
 pi-review: 2026-11-29
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Vulnerable to Miracles and Wishes

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, calcific touch"
@@ -9,7 +8,7 @@ price: "8,305 gp"
 cost: "4,305 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Cave Dweller’s Greataxe

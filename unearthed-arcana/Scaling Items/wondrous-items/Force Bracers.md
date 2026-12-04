@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate evocation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, forceful hand, shield"
@@ -12,7 +10,7 @@ weight: "2 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Force Bracers

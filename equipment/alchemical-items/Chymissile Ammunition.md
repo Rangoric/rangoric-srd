@@ -13,7 +13,7 @@ dc: "15"
 price: "Cost of chymical/powder + 1 gp/sling bullet or bottle-bolt, 2 gp/fork arrow"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Chymissile Ammunition

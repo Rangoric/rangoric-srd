@@ -6,7 +6,7 @@ price: "5 cp"
 weight: "8 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Pole, 10-Foot

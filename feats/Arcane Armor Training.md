@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Armor Proficiency (Light), caster level 3rd."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Arcane Armor Training

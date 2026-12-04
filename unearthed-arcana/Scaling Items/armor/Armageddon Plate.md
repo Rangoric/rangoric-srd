@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Specific Armor"
-slot: "armor"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, breath of life, fear, either limited wish or miracle"
@@ -12,7 +10,7 @@ weight: "50 lbs."
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, armor, body]
 ---
 
 # Armageddon Plate

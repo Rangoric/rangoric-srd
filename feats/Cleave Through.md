@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Cleave, Power Attack, base attack bonus +11, dwarf."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Cleave Through

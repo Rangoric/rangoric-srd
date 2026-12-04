@@ -13,7 +13,7 @@ damage-type: "Bludgeoning or piercing"
 special: ["double"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/spears]
+tags: [item, weapon-group/double, weapon-group/spears]
 ---
 
 # Staff-Spear

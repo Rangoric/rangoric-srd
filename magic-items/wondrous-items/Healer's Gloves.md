@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, creator must have 5 ranks in Medicine"
@@ -10,7 +8,7 @@ price: "2,500 gp"
 cost: "1,250 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Healer's Gloves

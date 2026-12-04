@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, true strike"
@@ -9,7 +8,7 @@ price: "167 gp"
 cost: "84 gp + 7 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Arrow of the Forest

@@ -12,7 +12,6 @@ replaces:
   - "poison immunity (11th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Spiritualist

@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Quick Bull Rush|Quick Bull Rush]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Quick Bull Rush

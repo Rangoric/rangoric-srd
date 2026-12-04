@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Faint enchantment"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, zone of truth"
@@ -10,7 +8,7 @@ price: "6,800 gp"
 cost: "3,400 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Inquisitor's Monocle

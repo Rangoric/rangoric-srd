@@ -3,7 +3,6 @@ srd-type: "monster"
 section: "Monsters"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/monster]
 ---
 
 # Crystalline Creature

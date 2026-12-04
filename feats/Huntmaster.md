@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Animal Handling 1 rank; either the animal companion, special mount, or mount class feature; human."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Huntmaster

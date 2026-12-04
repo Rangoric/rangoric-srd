@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation [evil]"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, unholy blight, creator must be evil"
@@ -9,7 +8,7 @@ price: "79,315 gp"
 cost: "39,815 gp + 3,160 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Black Thresher

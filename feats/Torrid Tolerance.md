@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Desert Dweller or Jungle Survivalist."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Torrid Tolerance

@@ -8,7 +8,7 @@ weight-lb: 5
 quantity: 10
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Kestros Dart

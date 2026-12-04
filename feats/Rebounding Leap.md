@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Leaping lance class feature, Athletics 5 ranks, Animal Handling 11 ranks."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Rebounding Leap

@@ -5,7 +5,7 @@ prerequisites: "Ability to cast 3rd-level arcane spells spontaneously."
 feat-type: "Metamagic"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, metamagic]
+tags: [metamagic]
 ---
 
 # Secret Star of Time

@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/rule]
 cards:
   - id: character-sheet
     name: "Character Sheet"

@@ -6,7 +6,7 @@ price: "25 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Snuffbox, Bone or Tortoise Shell

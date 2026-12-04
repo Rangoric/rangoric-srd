@@ -18,7 +18,7 @@ frequency: "1/minute for 2 minutes"
 effect: "1d4 Cha damage/2d4 Cha damage"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Skinfernal Powder

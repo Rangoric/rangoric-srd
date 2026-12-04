@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [srd-type]
 goes-on: [tag notes]
 home: ["[[rangoric-srd/tags/Tags Note Rules|Tags Note Rules]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # tag

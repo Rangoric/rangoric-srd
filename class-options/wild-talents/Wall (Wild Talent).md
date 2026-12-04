@@ -9,7 +9,6 @@ talent-level: 5
 burn: "3"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Wall

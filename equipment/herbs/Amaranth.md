@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 sp/oz. of dried leaves and flowers"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Amaranth

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate divination"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, true seeing"
@@ -9,7 +8,7 @@ price: "121,115 gp"
 cost: "60,558 gp + 4,845 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Sword of Revealing

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Quadruped animal or magical beast."
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/feat]
 ---
 
 # Sure-Footed

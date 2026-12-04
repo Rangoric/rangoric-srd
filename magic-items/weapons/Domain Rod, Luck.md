@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Luck Rod"
 aura: "Moderate transmutation"
@@ -11,7 +10,7 @@ price: "74,315 gp"
 cost: "37,158 gp + 2,973 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Luck

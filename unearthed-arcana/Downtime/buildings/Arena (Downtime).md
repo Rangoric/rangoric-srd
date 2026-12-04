@@ -5,7 +5,6 @@ resource-create: "109 Goods, 20 Influence, 96 Labor, 1 Magic (4,800 gp)"
 rooms: "1 Bar, 1 Bath, 4 Battle Rings, 1 Game Room, 1 Infirmary, 1 Lavatory, 1 Office, 1 Storage, 1 Storefront"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Arena

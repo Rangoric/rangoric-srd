@@ -5,7 +5,6 @@ race: "Human"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Human Fighter

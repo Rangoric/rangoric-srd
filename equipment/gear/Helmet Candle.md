@@ -6,7 +6,7 @@ price: "2 gp"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Helmet Candle

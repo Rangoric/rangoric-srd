@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Wis 15, Int 15, 1st-level rune spell slot."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Learn Rune

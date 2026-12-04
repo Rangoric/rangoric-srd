@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Strong necromancy"
 caster-level: 12
 prerequisites: "Forge Ring, speak with dead, spectral hand, plane shift"
@@ -9,7 +8,7 @@ price: "70,000 gp"
 cost: "35,000 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Spiritualist Rings

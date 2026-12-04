@@ -8,7 +8,6 @@ replaces:
   - "bardic knowledge (1st)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Geisha

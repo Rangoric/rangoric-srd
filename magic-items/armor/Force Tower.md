@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Moderate evocation"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, etherealness, resilient sphere, shield"
@@ -9,7 +8,7 @@ price: "46,030 gp"
 cost: "23,530 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Force Tower

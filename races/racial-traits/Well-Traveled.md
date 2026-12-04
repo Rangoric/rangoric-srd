@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Gnome|Gnome]]"
 replaces: "nothing; added in the aquatic gnome subtype"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Well-Traveled

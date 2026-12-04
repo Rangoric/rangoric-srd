@@ -5,7 +5,6 @@ resource-create: "63 Goods, 7 Influence, 62 Labor, 1 Magic (2,810 gp)"
 rooms: "1 Bedroom, 1 Bunks, 1 Classroom, 1 Common Room, 1 Courtyard, 1 Infirmary, 1 Kitchen, 1 Laundry, 1 Lavatory, 1 Nursery, 1 Office, 2 Storages"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Orphanage

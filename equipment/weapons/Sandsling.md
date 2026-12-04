@@ -9,7 +9,7 @@ range-ft: 15
 weight-lb: 1
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Sandsling

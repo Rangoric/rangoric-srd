@@ -12,7 +12,7 @@ weight-lb: 13
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/spears]
+tags: [item, weapon-group/spears]
 ---
 
 # Pike

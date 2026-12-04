@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Moderate abjuration"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, eagle's splendor, fox's cunning, owl's wisdom, creator must be an alchemist"
@@ -11,7 +9,7 @@ cost: "10,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Vest of Stable Mutation

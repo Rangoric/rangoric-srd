@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Specific Weapon"
-slot: "none"
 aura: "Moderate divination"
 caster-level: 6
 prerequisites: "Craft Magic Arms and Armor, detect animals or plants, know direction, locate creature, telekinesis"
@@ -12,7 +10,7 @@ weight: "6 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, weapon, slotless]
 ---
 
 # Spear of the Huntmaster

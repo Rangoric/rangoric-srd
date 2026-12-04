@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Ring"
-slot: "ring"
 aura: "Moderate conjuration"
 caster-level: 6
 prerequisites: "Forge Ring, meld into stone, passwall, soften earth and stone, stone shape, stoneskin, summon monster VI, wall of stone"
@@ -11,7 +9,7 @@ cost: "79,500 gp"
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, ring]
 ---
 
 # Ring of the Earthlord

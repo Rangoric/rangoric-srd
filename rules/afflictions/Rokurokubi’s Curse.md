@@ -9,7 +9,6 @@ frequency: "1/day"
 effect: "1 Cha and permanent silence"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Rokurokubi’s Curse

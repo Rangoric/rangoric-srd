@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate abjuration"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, aura of doom, detect evil, dispel evil, magic circle against evil, tongues"
@@ -11,7 +9,7 @@ cost: "75,000 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Crown of Heaven

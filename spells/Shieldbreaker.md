@@ -9,7 +9,6 @@ level:
 defense: "Fortitude (object, see text)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Shieldbreaker

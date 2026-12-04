@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Animal Handling 5 ranks, wild empathy class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Fast Empathy

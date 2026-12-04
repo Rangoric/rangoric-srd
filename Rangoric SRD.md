@@ -1,5 +1,5 @@
 ---
-tags: [rangoric, rangoric/index]
+tags: [index]
 ---
 
 # Rangoric SRD
@@ -52,14 +52,13 @@ Every copied note keeps the SRD's own properties (`srd-type`, `school`, `level`,
 ```yaml
 status: base               # base (unchanged copy), draft, playtest, settled, replaced (with replaced-by)
 pi-review: scanned 2026-10-15   # scanned (scanner clean, not read), flagged (see pi-flags), or a date (reviewed in full)
-tags: [rangoric, rangoric/feat]
 ```
 
 Notes can add `games: [rogue-like, auto-battler]`.
 
 Notes that define game cards carry a `cards` list. What goes in it is in [[Card Frontmatter]].
 
-Topic tags go in the same `tags` list, lowercase and with no prefix, such as `core`, `flavor`, `knowledge` and `magic` on skills. Rule text capitalizes them ("Knowledge skills", "a Core skill"). Every tag has a note in `tags/` saying what it is for; the [[Tag Register]] lists them and how names are chosen.
+Tags go in a `tags` list (`srd-type` says what kind of note it is, not a tag), lowercase and with no prefix, such as `core`, `flavor`, `knowledge` and `magic` on skills. Rule text capitalizes them ("Knowledge skills", "a Core skill"). Every tag has a note in `tags/` saying what it is for; the [[Tag Register]] lists them and how names are chosen.
 
 ## Decisions to make
 

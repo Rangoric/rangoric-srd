@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Con 13, Wilding."
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/feat]
 ---
 
 # Wilding Stride

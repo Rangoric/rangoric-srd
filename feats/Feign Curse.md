@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Deception or Imitation), Deception 5 ranks, Mysticism 1 rank."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Feign Curse

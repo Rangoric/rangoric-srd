@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Faint necromancy"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, false life"
@@ -11,7 +9,7 @@ cost: "8,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Vest of the Cockroach

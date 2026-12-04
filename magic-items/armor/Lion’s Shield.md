@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Moderate conjuration"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, summon nature’s ally IV"
@@ -9,7 +8,7 @@ price: "9,170 gp"
 cost: "4,670 gp + 360 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Lion’s Shield

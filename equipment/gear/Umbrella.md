@@ -8,7 +8,7 @@ price: "2 gp"
 weight: "3 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Umbrella

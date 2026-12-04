@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Sleight of Hand)."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Deft Catcher

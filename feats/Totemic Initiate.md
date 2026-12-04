@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Str 13, Dex 13, Skill Focus (Athletics), base attack bonus +5, no barbarian totem rage powers except the one you choose with this feat, nonlawful alignment."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Totemic Initiate

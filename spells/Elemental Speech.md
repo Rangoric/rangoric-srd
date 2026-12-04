@@ -25,7 +25,6 @@ target: "You"
 duration: "1 minute/level"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Elemental Speech

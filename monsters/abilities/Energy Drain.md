@@ -5,7 +5,6 @@ ability-type: ["Su"]
 kind: ["special attack", "attack rider"]
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Energy Drain

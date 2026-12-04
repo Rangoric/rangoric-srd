@@ -6,7 +6,7 @@ replaces: "elven immunities and elven magic"
 race-points: 2
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait, racial-trait/magical, racial-trait/standard]
+tags: [racial-trait/magical, racial-trait/standard]
 ---
 
 # Lightbringer

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Background (herbalist) 5 ranks or Background (apothecary) 3 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Craft Herbal Restoratives

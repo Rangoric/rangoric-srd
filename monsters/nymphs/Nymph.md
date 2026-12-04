@@ -30,7 +30,6 @@ level-adjustment: "+7"
 group: "[[rangoric-srd/monsters/nymphs/Nymphs|Nymphs]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Nymph

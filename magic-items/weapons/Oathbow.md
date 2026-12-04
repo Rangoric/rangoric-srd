@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, creator must be an elf"
@@ -9,7 +8,7 @@ price: "25,600 gp"
 cost: "13,100 gp + 1,000 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Oathbow

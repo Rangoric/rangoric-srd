@@ -6,7 +6,7 @@ price: "1 sp"
 weight: "7 oz."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Thrush (Animal)

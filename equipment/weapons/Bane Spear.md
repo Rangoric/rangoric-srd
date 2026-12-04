@@ -14,7 +14,7 @@ damage-type: "Bludgeoning and piercing"
 special: ["double"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/spears, weapon-group/thrown]
+tags: [item, weapon-group/double, weapon-group/spears, weapon-group/thrown]
 ---
 
 # Bane Spear

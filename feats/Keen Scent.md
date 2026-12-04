@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, half-orc or orc."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Keen Scent

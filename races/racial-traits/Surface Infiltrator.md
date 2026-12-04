@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Drow|Drow]]"
 replaces: "darkvision and light blindness"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Surface Infiltrator

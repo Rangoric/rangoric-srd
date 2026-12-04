@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Spell Focus (necromancy), ability to cast summon monster."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Skeleton Summoner

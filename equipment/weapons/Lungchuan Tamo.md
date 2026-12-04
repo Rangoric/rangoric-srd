@@ -14,7 +14,7 @@ damage-type: "Piercing or slashing"
 special: ["monk"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/monk, weapon-group/thrown, eastern]
+tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 ---
 
 # Lungchuan Tamo

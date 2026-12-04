@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Twin Thunders Flurry|Twin Thunders Flurry]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Twin Thunders Flurry

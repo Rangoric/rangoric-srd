@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Improved Unarmed Strike, base attack bonus +11, ability to cast dispel magic, caster level 7th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Dispelling Fist

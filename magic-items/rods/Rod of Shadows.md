@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate abjuration"
 caster-level: 8
 prerequisites: "Craft Rod, deeper darkness, true seeing"
@@ -9,7 +8,7 @@ price: "64,305 gp"
 cost: "32,305 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Shadows

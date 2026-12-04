@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong transmutation"
 caster-level: 15
 prerequisites: "Craft Arms and Armor, baleful polymorph"
@@ -10,7 +9,7 @@ cost: "6,780 gp + 480 XP"
 weight: "10 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Shifter’s Sorrow

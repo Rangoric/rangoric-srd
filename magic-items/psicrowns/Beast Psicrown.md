@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Beast"
 aura: "Moderate psychometabolism"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, claw of energy, duodimensional claw, prevenom, p
 price: "36,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Beast Psicrown

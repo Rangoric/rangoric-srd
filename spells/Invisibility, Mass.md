@@ -17,7 +17,6 @@ range: "Long (400 ft. + 40 ft./level)"
 targets: "Any number of creatures, no two of which can be more than 180 ft. apart"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Invisibility, Mass

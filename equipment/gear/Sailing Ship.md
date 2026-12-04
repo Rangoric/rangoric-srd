@@ -6,7 +6,7 @@ price: "10,000 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Sailing Ship

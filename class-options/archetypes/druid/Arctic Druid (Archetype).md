@@ -12,7 +12,6 @@ replaces:
   - "a thousand faces (13th)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Arctic Druid

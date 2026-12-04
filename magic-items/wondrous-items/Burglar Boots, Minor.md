@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Faint divination"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, creator must have 4 ranks in Perception"
@@ -11,7 +9,7 @@ cost: "2,000 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Burglar Boots, Minor

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Staff"
 aliases:
   - "Staff of the Hierophants"
   - "The Hierophants"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, Craft Epic Staff, Enlarge Spell, Extend Spell, Inte
 price: "534,599 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, staff]
 ---
 
 # Staff of the Hierophants

@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["trip"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
+tags: [item, weapon-group/pole-arms]
 ---
 
 # Ogre Hook

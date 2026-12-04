@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint transmutation"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, spider climb, summon swarm, vermin shape II, web"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Arachnid Cloak

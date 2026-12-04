@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Charm"
 aliases:
   - "Fox Charm"
 caster-level: 3
@@ -9,7 +8,7 @@ prerequisites: "Craft Charms and Bracelets, fox’s cunning"
 price: "4,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, charm]
 ---
 
 # Fox Charm +2

@@ -9,7 +9,6 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/class]
 ---
 
 # Expert

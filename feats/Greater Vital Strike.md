@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Vital Strike, Vital Strike, base attack bonus +16."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Vital Strike

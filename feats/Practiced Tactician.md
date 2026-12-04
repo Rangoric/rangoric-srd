@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Tactician class feature."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Practiced Tactician

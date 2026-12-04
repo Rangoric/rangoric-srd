@@ -6,7 +6,6 @@ time: "4 days"
 size: "4-6 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Sewer Access

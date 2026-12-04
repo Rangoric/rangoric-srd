@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Bolt, Explosive"
 aura: "Moderate evocation"
@@ -11,7 +10,7 @@ price: "50 gp each"
 cost: "25 gp + 1 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Explosive Bolt

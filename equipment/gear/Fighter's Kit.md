@@ -6,7 +6,7 @@ price: "9 gp"
 weight: "29 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Fighter's Kit

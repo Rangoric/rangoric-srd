@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
-slot: "head"
 aura: "Strong abjuration"
 caster-level: 15
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor, head]
 ---
 
 # Stannum Crown

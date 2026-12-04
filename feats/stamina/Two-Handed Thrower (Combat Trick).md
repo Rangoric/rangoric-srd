@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Two-Handed Thrower|Two-Handed Thrower]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Two-Handed Thrower

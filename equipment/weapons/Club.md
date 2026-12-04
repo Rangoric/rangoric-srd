@@ -12,7 +12,7 @@ weight-lb: 3
 damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/hammers, weapon-group/thrown]
+tags: [item, weapon-group/hammers, weapon-group/thrown]
 ---
 
 # Club

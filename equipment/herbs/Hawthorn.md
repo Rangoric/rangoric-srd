@@ -7,7 +7,7 @@ harvest: "Perennial (Deciduous shrub/tree)"
 cost: "5 cp/ 1 oz. of dried blossoms or 3 oz. of twigs/ wood"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Hawthorn

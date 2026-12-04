@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Moderate illusion and abjuration"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, dispel magic, mirror image"
@@ -9,7 +8,7 @@ price: "30,055 gp"
 cost: "15,110 gp + 1,195 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Poet’s Protector

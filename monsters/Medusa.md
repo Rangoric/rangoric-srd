@@ -29,7 +29,6 @@ advancement: "By character class"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Medusa

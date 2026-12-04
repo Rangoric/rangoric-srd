@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate varied"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, detect undead, fireball, flame blade, flaming sphere, light, protection from energy, scorching ray"
@@ -11,7 +9,7 @@ cost: "18,000 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of Brilliance, Lesser

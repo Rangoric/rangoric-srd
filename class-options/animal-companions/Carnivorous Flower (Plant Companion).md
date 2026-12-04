@@ -8,7 +8,6 @@ speed: "30 ft., climb 10 ft."
 advancement-level: "4th"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Carnivorous Flower

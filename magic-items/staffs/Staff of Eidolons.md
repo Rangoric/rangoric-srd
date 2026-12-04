@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate conjuration and transmutation"
 caster-level: 8
 prerequisites: "Craft Staff, lesser evolution surge, lesser rejuvenate eidolon, unfetter"
@@ -10,7 +9,7 @@ cost: "7,200 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Eidolons

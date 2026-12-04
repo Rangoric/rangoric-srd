@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "5 cp/1 oz. of sprouted seeds or ground meal"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Barley

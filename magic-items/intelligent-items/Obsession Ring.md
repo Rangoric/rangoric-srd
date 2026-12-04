@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Forge Ring, shield of faith, creator must be 15th level (or 9th level if the creator is a gnome)"
@@ -16,7 +15,7 @@ senses: "30 ft."
 language: "telepathy (Common and seven other languages)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Obsession Ring

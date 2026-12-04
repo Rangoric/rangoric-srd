@@ -6,7 +6,6 @@ class: "Sorcerer"
 associated-bloodline: "[[rangoric-srd/class-options/bloodlines/Undead Bloodline|Undead]]"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Sanguine

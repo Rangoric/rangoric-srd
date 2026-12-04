@@ -5,7 +5,6 @@ resource-create: "17 Goods, 16 Labor (660 gp)"
 rooms: "1 Mill Room, 1 Office, 2 Storages"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Mill

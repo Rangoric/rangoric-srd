@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Background (herbalist) 9 ranks, Craft Powders & Dusts, ability to cast 3rd-level spells."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Grow Swathe

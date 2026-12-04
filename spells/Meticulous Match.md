@@ -22,7 +22,6 @@ defense: "Fort (object)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Meticulous Match

@@ -23,7 +23,7 @@ defense: "Will (harmless)"
 spell-resistance: "No; see text"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, good]
+tags: [good]
 ---
 
 # Protection from Evil, Communal

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dazzling Display, Weapon Focus, and proficiency with the selected weapon."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/feat, performance, performance-combat]
+tags: [performance, performance-combat]
 ---
 
 # Hero's Display

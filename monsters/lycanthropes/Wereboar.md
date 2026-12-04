@@ -33,7 +33,6 @@ subtypes:
   - "Shapechanger"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/monster]
 ---
 
 # Wereboar

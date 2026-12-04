@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate conjuration"
 caster-level: 9
 prerequisites: "Forge Ring, heal, time stop"
@@ -9,7 +8,7 @@ price: "45,000 gp"
 cost: "22,500 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Delayed Doom

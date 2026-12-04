@@ -6,7 +6,7 @@ price: "30 sp"
 weight: "17 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Troll Slayer's Kit

@@ -6,7 +6,7 @@ price: "1 sp–2,000 gp"
 weight: "1–5 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Kite

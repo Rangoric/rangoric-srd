@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 15, Improved Unarmed Strike, Theology 4 ranks, ki pool class feature, nongood alignment."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Deadhand Style

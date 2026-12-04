@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Transmutation"
 aura: "Strong transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, alter self, baleful polymorph, blink, disintegrate,
 price: "69,333 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Transmutation

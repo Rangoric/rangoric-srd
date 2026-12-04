@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, greater magic weapon"
@@ -10,7 +8,7 @@ price: "15,000 gp"
 cost: "7,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Gloves of Dueling

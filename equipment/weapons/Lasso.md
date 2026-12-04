@@ -8,7 +8,7 @@ cost-gp: 0.1
 weight-lb: 5
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Lasso

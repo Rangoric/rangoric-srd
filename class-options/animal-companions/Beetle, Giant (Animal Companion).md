@@ -8,7 +8,6 @@ speed: "20 ft., fly 20 ft. (poor)"
 advancement-level: "4th"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Beetle, Giant

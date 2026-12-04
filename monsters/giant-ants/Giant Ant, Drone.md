@@ -29,7 +29,6 @@ advancement: "3–4 HD (Medium); 5–6 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/monster]
 ---
 
 # Giant Ant, Drone

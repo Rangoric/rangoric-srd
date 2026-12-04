@@ -13,7 +13,7 @@ dc: "34"
 price: "Variable—750 gp/standard box of 4 sticks (1 each) and 4 vials of counteragent"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Trapped Sealing Waxes

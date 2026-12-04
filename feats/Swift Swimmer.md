@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Lizardfolk, swim speed."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Swift Swimmer

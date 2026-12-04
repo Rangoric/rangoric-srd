@@ -11,7 +11,7 @@ spell-failure: 10
 weight-lb: 10
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Tonlet

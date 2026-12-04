@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint illusion"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, shrink item, vanish"
@@ -11,7 +9,7 @@ cost: "3,200 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Cloak of the Sneaky Scoundrel

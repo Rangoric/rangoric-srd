@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Arcana 5 ranks, keen recollection class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Formula Recollection

@@ -8,7 +8,7 @@ harvest: "Perennial"
 cost: "5 cp/1/2 oz. of leaves or flowers; 1 gp/oz. tincture."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Wood Betony

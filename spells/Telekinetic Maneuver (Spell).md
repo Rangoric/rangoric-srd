@@ -19,7 +19,6 @@ duration: "Concentration (up to 1 round/level)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Telekinetic Maneuver

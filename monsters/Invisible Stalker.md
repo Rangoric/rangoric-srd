@@ -30,7 +30,6 @@ advancement: "8–12 HD (Large); 13–24 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Invisible Stalker

@@ -5,7 +5,6 @@ option-type: "totem"
 class: "Totem Mage"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Insect

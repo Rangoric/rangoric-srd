@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, creator must be a gnome or a wizard specialized in the school of conjuration"
@@ -11,7 +9,7 @@ cost: "4,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Boots of Escape

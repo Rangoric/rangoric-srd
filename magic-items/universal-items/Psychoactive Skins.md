@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint psychometabolism"
 manifester-level: 3
 prerequisites: "Craft Universal Item, chameleon"
@@ -9,7 +8,7 @@ price: "18,000 gp"
 weight: "2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Psychoactive Skins

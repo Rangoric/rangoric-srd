@@ -5,7 +5,6 @@ option-type: "combat-style"
 class: ["Ranger", "Slayer"]
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Underhanded Combat Style

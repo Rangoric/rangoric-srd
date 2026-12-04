@@ -12,7 +12,6 @@ replaces:
   - "true judgment (20th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Witch Hunter

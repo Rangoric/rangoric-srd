@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate conjuration"
 caster-level: 9
 prerequisites: "Craft Staff, dimension door, expeditious retreat, fly, teleport"
@@ -10,7 +9,7 @@ cost: "27,200 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Travel

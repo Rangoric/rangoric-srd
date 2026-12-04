@@ -9,7 +9,6 @@ discount: "Exotic Artisan, Luxury Store, Mansion"
 settlement: "Society +1"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Noble Villa

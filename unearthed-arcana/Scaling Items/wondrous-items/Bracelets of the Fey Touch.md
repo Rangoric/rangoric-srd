@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Faint enchantment"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, charm person, invisibility, creator must be fey"
@@ -11,7 +9,7 @@ cost: "825 gp"
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Bracelets of the Fey Touch

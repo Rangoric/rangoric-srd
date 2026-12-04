@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint telepathy"
 manifester-level: 5
 prerequisites: "Craft Universal Item, brain lock, psionic contingency, any telepathy power"
@@ -9,7 +8,7 @@ price: "24,000 gp"
 weight: "3 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Mind Crystal Anchor

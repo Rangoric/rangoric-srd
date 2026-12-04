@@ -12,7 +12,7 @@ dc: "42 (if red alchemist), 43 (if another prestige class alchemist), 44 (if gen
 price: "325,000 gp (minimum)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Sorcerer’s Stone

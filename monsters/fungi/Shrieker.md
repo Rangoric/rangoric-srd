@@ -30,7 +30,6 @@ advancement: "3 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Shrieker

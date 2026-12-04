@@ -13,7 +13,6 @@ target: "You"
 duration: "Instantaneous"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Mage’s Lucubration

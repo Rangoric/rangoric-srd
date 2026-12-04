@@ -13,7 +13,7 @@ weight-lb: 0.5
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Jolting Dart

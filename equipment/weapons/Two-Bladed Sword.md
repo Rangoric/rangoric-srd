@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["double"]
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades, weapon-group/double]
+tags: [item, weapon-group/heavy-blades, weapon-group/double]
 ---
 
 # Two-Bladed Sword

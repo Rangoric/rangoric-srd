@@ -5,7 +5,6 @@ race: "Grippli"
 class: ["Gunslinger"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Grippli Gunslinger

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong transmutation"
 caster-level: 16
 prerequisites: "Craft Wondrous Item, Craft Magic Arms and Armor, move earth"
@@ -11,7 +9,7 @@ cost: "13,348 gp + 800 XP"
 weight: "120 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Mattock of the Titans

@@ -29,7 +29,6 @@ advancement: "10–12 HD (Large); 13–24 HD (Huge)"
 level-adjustment: "+6"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Shambling Mound

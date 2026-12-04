@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Armor Special Ability"
 aura: "Strong metacreativity"
 manifester-level: 12
 prerequisites: "Craft Psionic Arms and Armor, wall of ectoplasm"
 price: "+20,160 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, armor-ability]
 ---
 
 # Wall

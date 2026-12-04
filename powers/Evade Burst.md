@@ -13,7 +13,6 @@ duration: "Instantaneous"
 power-points: "Psion/wilder 13, psychic warrior 5"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Evade Burst

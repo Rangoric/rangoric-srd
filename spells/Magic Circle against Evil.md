@@ -27,7 +27,7 @@ defense: "Will (harmless)"
 spell-resistance: "No; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell, good]
+tags: [good]
 ---
 
 # Magic Circle against Evil

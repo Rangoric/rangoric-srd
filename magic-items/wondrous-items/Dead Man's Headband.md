@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Faint enchantment and abjuration"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, doom, shrink item"
@@ -11,7 +9,7 @@ cost: "1,800 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Dead Man's Headband

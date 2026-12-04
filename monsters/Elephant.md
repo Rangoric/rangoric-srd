@@ -29,7 +29,6 @@ advancement: "12–22 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Elephant

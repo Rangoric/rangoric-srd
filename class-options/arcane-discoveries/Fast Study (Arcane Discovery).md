@@ -6,7 +6,6 @@ class: "Wizard"
 level: 5
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Fast Study

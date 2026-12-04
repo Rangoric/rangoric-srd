@@ -8,7 +8,6 @@ speed: "20 ft., fly 60 ft. (good)"
 advancement-level: "7th"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Wasp, Giant

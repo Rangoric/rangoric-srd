@@ -9,7 +9,6 @@ frequency: "1/day"
 effect: "1d6 Con drain plus constant stench"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Rotting Curse

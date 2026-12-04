@@ -16,7 +16,6 @@ duration: "10 min./level or instantaneous; see text"
 power-points: "11"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Aura Alteration

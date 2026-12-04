@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Alchemy 9 ranks, Create Alchana, ability to cast 4th-level spells."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Perfect Materials

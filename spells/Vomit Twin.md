@@ -18,7 +18,6 @@ effect: "Creates one ooze duplicate of the caster"
 duration: "1 round/level"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Vomit Twin

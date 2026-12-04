@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Moderate transmutation"
 caster-level: 11
 intended-item: "any cloak"
-slot: "shoulders"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed, shoulders]
 ---
 
 # Petrifying Cloak

@@ -6,7 +6,7 @@ price: "1 sp"
 weight: "3 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Hammock

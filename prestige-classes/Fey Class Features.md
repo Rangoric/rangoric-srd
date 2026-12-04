@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Prestige Classes"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/overview]
 ---
 
 # Fey Class Features

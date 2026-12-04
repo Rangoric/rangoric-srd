@@ -3,7 +3,6 @@ srd-type: "designer-reference"
 section: "Design Notes"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/designer-reference]
 ---
 
 # Ocean

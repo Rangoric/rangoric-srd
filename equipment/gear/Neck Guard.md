@@ -6,7 +6,7 @@ price: "10 gp"
 weight: "1/4 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Neck Guard

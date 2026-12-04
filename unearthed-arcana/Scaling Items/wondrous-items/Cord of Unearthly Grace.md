@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, cat's grace, grace, creator must have 10 ranks in the Acrobatics skill"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Cord of Unearthly Grace

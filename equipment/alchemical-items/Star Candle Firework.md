@@ -13,7 +13,7 @@ damage-type: "Fire/nonlethal"
 special: "See text"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Star Candle Firework

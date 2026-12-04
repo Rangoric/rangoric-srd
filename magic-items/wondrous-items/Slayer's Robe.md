@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, gaseous form, guidance"
@@ -11,7 +9,7 @@ cost: "7,500 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Slayer's Robe

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint abjuration"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, cat's grace"
@@ -11,7 +9,7 @@ cost: "1,500 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Pauldrons of the Serpent

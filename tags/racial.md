@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats]
 home: ["[[rangoric-srd/races/PC Races|PC Races]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # racial

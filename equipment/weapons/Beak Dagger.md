@@ -13,7 +13,7 @@ weight-lb: 1
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/light-blades, weapon-group/thrown]
+tags: [item, weapon-group/light-blades, weapon-group/thrown]
 ---
 
 # Beak Dagger

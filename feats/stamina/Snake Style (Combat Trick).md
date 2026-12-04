@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Snake Style|Snake Style]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Snake Style

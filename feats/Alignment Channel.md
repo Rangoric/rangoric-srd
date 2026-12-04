@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to channel energy."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Alignment Channel

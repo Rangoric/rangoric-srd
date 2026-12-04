@@ -6,7 +6,7 @@ price: "50 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Phrenologist's Kit

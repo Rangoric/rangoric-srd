@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Duck and Cover."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Improved Duck and Cover

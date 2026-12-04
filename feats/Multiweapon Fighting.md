@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Dex 13, three or more hands."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat]
 ---
 
 # Multiweapon Fighting

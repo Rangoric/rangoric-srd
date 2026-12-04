@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint illusion"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, disguise self"
@@ -10,7 +8,7 @@ price: "800 gp"
 cost: "400 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Cap of Human Guise

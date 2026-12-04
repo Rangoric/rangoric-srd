@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Arcane Strike, ability to cast arcane spells."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Riving Strike

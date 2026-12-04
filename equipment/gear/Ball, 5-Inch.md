@@ -6,7 +6,7 @@ price: "2 sp"
 weight: "—"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Ball, 5-Inch

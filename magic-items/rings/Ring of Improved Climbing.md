@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Climbing, Improved"
 aura: "Faint transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, creator must have 7 ranks in the Athletics skill"
 price: "10,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Improved Climbing

@@ -5,7 +5,7 @@ aliases:
   - "Psionic Fist"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, psionic]
+tags: [psionic]
 ---
 
 # Psionic Fist

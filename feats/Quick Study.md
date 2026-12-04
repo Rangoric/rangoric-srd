@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, bravery +3 class feature, fighter level 10th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Quick Study

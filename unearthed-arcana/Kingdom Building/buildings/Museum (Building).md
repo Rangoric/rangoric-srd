@@ -7,7 +7,6 @@ lot: "2"
 settlement: "Lore +2, Society +1; increase Lore bonus by 2 for questions relating to Society; apply Lore bonus on Appraise checks regarding art objects"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Museum

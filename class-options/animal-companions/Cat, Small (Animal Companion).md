@@ -10,7 +10,6 @@ speed: "50 ft."
 advancement-level: "4th"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Cat, Small

@@ -29,7 +29,6 @@ advancement: "5–7 HD (Medium); 8–15 HD (Large)"
 level-adjustment: "+4"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Ettercap

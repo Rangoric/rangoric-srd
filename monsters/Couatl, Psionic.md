@@ -9,7 +9,6 @@ subtypes:
 special-attacks: "Constrict 2d8+6, improved grab, poison, psi-like abilities, spells"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Couatl, Psionic

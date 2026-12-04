@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate necromancy"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, break enchantment, enervation, fear"
@@ -11,7 +9,7 @@ cost: "45,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Shrunken Head

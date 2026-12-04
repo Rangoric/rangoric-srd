@@ -22,7 +22,6 @@ major-items: "1d4"
 qualities: "pious, prosperous, strategic location"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # Dwarven Trade Town

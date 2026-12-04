@@ -29,7 +29,6 @@ advancement: "3–4 HD (Tiny)"
 level-adjustment: "+3"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Pseudodragon

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Craft Magic Arms and Armor, Craft Wondrous Item."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Craft Construct

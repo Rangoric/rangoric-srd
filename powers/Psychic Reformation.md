@@ -16,7 +16,6 @@ power-resistance: "No"
 power-points: "7, XP; see text"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Psychic Reformation

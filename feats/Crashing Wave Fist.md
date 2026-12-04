@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 15, Crashing Wave Buffet, Crashing Wave Style, Improved Drag, Improved Reposition, Improved Unarmed Strike, base attack bonus +9."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Crashing Wave Fist

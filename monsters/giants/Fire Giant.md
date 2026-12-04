@@ -31,7 +31,6 @@ level-adjustment: "+4"
 group: "[[rangoric-srd/monsters/giants/Giant|Giant]]"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Fire Giant

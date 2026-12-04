@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Strong varied"
 caster-level: 13
 prerequisites: "Craft Staff, control weather, fog cloud, gust of wind, ice storm, sleet storm, wind wall"
@@ -10,7 +9,7 @@ cost: "42,033 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Weather

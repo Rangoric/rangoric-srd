@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "2 gp/oz. of flowers or root, dried or fresh"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Orris

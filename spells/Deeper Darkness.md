@@ -13,7 +13,6 @@ level:
 duration: "One day/level (D)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Deeper Darkness

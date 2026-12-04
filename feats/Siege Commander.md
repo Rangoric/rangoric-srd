@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Background (siegecraft) 5 ranks, Engineering 5 ranks or Background (siege engineer) 1 rank."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Siege Commander

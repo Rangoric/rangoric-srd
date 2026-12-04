@@ -14,7 +14,7 @@ weight-lb: 55
 special: ["no-run-limit"]
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Agile Half-Plate

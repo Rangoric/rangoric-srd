@@ -5,7 +5,6 @@ resource-create: "30 Goods, 30 Labor (1,200 gp)"
 rooms: "10 Storages"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Granary

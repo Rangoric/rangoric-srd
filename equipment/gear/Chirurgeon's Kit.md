@@ -6,7 +6,7 @@ price: "400 gp"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Chirurgeon's Kit

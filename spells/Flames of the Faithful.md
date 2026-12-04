@@ -16,7 +16,6 @@ defense: "Fortitude (object, harmless)"
 spell-resistance: "Yes (object, harmless)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Flames of the Faithful

@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [card tag]
 goes-on: [cards]
 home: ["[[rangoric-srd/rules/Ability Scores|Ability Scores]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # ability

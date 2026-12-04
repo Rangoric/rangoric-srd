@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Three Wishes"
 aura: "Strong evocation (if miracle is used)"
@@ -11,7 +10,7 @@ price: "120,000 gp"
 cost: "11,475 gp + 15,918 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Three Wishes

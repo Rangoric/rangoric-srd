@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate enchantment"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, calm emotions, owl's wisdom"
@@ -10,7 +8,7 @@ price: "16,000 gp"
 cost: "8,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Necklace of Ki Serenity

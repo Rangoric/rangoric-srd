@@ -15,7 +15,7 @@ damage-type: "Slashing"
 special: ["double", "monk", "reach", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/flails, weapon-group/monk, eastern]
+tags: [item, weapon-group/double, weapon-group/flails, weapon-group/monk, eastern]
 ---
 
 # Double-Chained Kama

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 17, dhampir."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Natural Charmer

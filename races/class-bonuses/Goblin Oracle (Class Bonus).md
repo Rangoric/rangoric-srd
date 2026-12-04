@@ -5,7 +5,6 @@ race: "Goblin"
 class: ["Oracle"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Goblin Oracle

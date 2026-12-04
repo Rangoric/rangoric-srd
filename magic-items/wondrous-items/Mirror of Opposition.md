@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong necromancy"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, clone"
@@ -10,7 +8,7 @@ price: "92,000 gp"
 weight: "45 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Mirror of Opposition

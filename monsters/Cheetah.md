@@ -29,7 +29,6 @@ advancement: "4–5 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Cheetah

@@ -18,7 +18,6 @@ defense: "Reflex (object) and Fortitude"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Flashfire

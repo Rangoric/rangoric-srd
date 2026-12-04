@@ -6,7 +6,7 @@ price: "10 gp"
 weight: "10 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Traveling Bee Hive

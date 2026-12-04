@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Animal Friendship"
 aura: "Faint enchantment"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, charm animal"
 price: "10,800 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Animal Friendship

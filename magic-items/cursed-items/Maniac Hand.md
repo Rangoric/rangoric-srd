@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong necromancy"
 caster-level: 13
 intended-item: "hand of glory, hand of the mage, hand of stone"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Maniac Hand

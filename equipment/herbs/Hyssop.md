@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 cp/ 4 oz. of leaves or 2 full stalks of leaves or 3 bunches of flowers"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Hyssop

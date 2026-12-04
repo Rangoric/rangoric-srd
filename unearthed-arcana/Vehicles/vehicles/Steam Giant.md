@@ -26,7 +26,7 @@ weapons: "2 Large direct-fire ranged siege engines on the arms"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Land Vehicles|Land Vehicles]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/vehicle]
+tags: [item]
 ---
 
 # Steam Giant

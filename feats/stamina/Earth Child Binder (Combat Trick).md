@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Earth Child Binder|Earth Child Binder]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Earth Child Binder

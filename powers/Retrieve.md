@@ -15,7 +15,6 @@ power-resistance: "No"
 power-points: "11"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Retrieve

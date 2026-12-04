@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Quick Draw, Skill Focus (Persuasion or Intimidation), base attack bonus +3."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Betrayer

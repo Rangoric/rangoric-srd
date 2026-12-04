@@ -7,7 +7,7 @@ cost-gp: 30
 weight-lb: 2
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Gorget

@@ -30,7 +30,6 @@ advancement: "11–13 HD (Medium); 14–27 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Bodak

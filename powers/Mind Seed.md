@@ -18,7 +18,7 @@ power-resistance: "Yes"
 power-points: "15, XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power, evil]
+tags: [evil]
 ---
 
 # Mind Seed

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong abjuration"
 caster-level: 18
 prerequisites: "Craft Magic Arms and Armor, holy aura, creator must be good"
@@ -9,7 +8,7 @@ price: "120,630 gp"
 cost: "60,630 gp + 4,800 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Holy Avenger

@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Sylph|Sylph]]"
 replaces: "energy resistance"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Like the Wind

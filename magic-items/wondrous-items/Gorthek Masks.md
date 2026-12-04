@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate transmutation"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, speak with animals, versatile weapon"
@@ -11,7 +9,7 @@ cost: "2,900 gp"
 weight: "75 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Gorthek Masks

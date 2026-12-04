@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint enchantment and transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, animal messenger, animate objects"
 price: "3,800 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Figurine of Wondrous Power, Silver Raven

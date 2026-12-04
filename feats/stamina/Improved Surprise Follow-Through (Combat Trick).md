@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Improved Surprise Follow-Through|Improved Surprise Follow-Through]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Improved Surprise Follow-Through

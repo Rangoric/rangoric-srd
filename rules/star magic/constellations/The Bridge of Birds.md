@@ -19,7 +19,6 @@ defense: "Fortitude (thrown out only)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/constellation]
 ---
 
 # The Bridge of Birds

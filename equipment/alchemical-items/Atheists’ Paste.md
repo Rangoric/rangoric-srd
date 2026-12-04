@@ -18,7 +18,7 @@ attack-bonus: 7
 effect: "blinded and nauseated for 1d4 rounds; divine magic turns the paste into its vapor (see above)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Atheists’ Paste

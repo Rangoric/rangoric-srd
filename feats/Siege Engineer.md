@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Engineering 5 ranks or Background (siege engineer) 5 ranks, proficiency with one siege engine."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Siege Engineer

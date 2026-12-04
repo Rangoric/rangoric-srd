@@ -7,7 +7,7 @@ harvest: "Perennial/Evergreen"
 cost: "5 cp/oz. of berry juice or 20 berries or 3 oz. bark or twigs"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Juniper

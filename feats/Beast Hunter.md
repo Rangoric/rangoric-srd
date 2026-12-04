@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1; Nature or Fieldcraft 1 rank."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Beast Hunter

@@ -29,7 +29,6 @@ advancement: "10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "+5"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Lammasu

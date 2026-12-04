@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dwarf, hardy racial trait."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Toxic Recovery

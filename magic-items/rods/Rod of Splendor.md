@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Splendor"
 aura: "Strong conjuration and transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Rod, eagle’s splendor, fabricate, major creation"
 price: "25,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Splendor

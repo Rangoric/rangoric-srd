@@ -29,7 +29,6 @@ advancement: "6–7 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Bison

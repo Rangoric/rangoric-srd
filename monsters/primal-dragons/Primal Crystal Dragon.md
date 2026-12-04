@@ -12,7 +12,6 @@ alignment: "Usually chaotic good"
 advancement: "Wyrmling 4 HD; very young 6 HD; young 8 HD; juvenile 10 HD; young adult 12 HD; adult 14 HD; mature adult 16 HD; old 18 HD; very old 20 HD; ancient 22 HD; wyrm 24 HD; great wyrm 26+ HD"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/monster]
 ---
 
 # Primal Crystal Dragon

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, animal companion class feature."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Pack Tactics

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, create food and water, heroes' feast"
@@ -11,7 +9,7 @@ cost: "7,500 gp"
 weight: "25 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Cauldron of Plenty

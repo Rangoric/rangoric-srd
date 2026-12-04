@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong abjuration"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, fabricate, make whole, resist energy, and limited wish or miracle"
@@ -9,7 +8,7 @@ price: "137,650 gp"
 cost: "69,650 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Invincible Armor

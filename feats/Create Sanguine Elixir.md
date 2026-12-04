@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 15, Brew Potion, Alchemy 12 ranks, sorcerer level 3rd."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Create Sanguine Elixir

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Sense Motive 10 ranks, ability to cast detect thoughts, or telepathy."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Telepathy Tap

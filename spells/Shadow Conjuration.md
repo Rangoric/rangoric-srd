@@ -20,7 +20,6 @@ defense: "Will disbelief (if interacted with); varies; see text"
 spell-resistance: "Yes; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Shadow Conjuration

@@ -13,7 +13,7 @@ dc: "24"
 price: "300 gp/4 oz"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Wilderness Salve

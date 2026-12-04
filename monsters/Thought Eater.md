@@ -31,7 +31,6 @@ advancement: "4-6 HD (Small)"
 level-adjustment: "-"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Thought Eater

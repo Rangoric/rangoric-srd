@@ -5,7 +5,7 @@ gear-type: "spellcasting and services"
 price: "6 cp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Bath, Hot

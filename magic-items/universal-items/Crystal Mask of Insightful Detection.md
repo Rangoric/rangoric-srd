@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Moderate clairsentience"
 manifester-level: 7
 prerequisites: "Craft Universal Item, creator must have 6 ranks in both Investigation and Perception"
@@ -9,7 +8,7 @@ price: "20,250 gp"
 weight: "1/2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Crystal Mask of Insightful Detection

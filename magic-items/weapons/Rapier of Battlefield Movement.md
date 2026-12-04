@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, freedom of movement, creator must have 10 ranks in Background (weaponsmithing)"
@@ -9,7 +8,7 @@ price: "30,320 gp"
 cost: "15,350 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Rapier of Battlefield Movement

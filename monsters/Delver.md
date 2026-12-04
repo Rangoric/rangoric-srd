@@ -29,7 +29,6 @@ advancement: "16–30 HD (Huge); 31–45 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Delver

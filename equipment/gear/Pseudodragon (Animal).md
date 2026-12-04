@@ -6,7 +6,7 @@ price: "200 gp"
 weight: "7 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Pseudodragon (Animal)

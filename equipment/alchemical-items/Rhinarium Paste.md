@@ -8,7 +8,7 @@ price: "75 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Rhinarium Paste

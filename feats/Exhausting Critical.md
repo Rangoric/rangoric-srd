@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Critical Focus, Tiring Critical, base attack bonus +15."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, critical]
+tags: [fighter-bonus, critical]
 ---
 
 # Exhausting Critical

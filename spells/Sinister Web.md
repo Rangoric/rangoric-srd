@@ -8,7 +8,6 @@ defense: "Reflex, Fortitude (see text)"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Sinister Web

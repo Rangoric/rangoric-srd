@@ -12,7 +12,6 @@ duration: "1 min./level"
 power-points: "3"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Wall Walker

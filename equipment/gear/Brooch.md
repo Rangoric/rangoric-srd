@@ -6,7 +6,7 @@ price: "varies"
 weight: "—"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Brooch

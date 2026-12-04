@@ -10,7 +10,6 @@ effect: "–2 Dex, Con, Str and Wis"
 cure: "3 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Severe Addiction

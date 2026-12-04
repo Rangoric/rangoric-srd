@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint enchantment"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, bane, bless"
@@ -10,7 +8,7 @@ price: "2,200 gp"
 cost: "1,100 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Challenger's Gloves

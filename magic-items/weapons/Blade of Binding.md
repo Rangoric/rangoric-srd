@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, animate rope"
@@ -10,7 +9,7 @@ cost: "6,350 gp"
 weight: "8 lbs."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Blade of Binding

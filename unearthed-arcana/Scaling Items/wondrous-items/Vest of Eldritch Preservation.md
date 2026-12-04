@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, break enchantment"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Vest of Eldritch Preservation

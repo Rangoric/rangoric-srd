@@ -6,7 +6,7 @@ price: "5 sp–10 gp"
 weight: "15 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Bowling Set

@@ -4,7 +4,6 @@ section: "Rules"
 aliases: ["Foul Wasteland"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/plane]
 ---
 
 # Abaddon

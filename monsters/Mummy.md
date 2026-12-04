@@ -29,7 +29,6 @@ advancement: "9–16 HD (Medium); 17–24 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Mummy

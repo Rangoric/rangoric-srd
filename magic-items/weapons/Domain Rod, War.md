@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "War Rod"
 aura: "Moderate divination"
@@ -11,7 +10,7 @@ price: "90,920 gp"
 cost: "45,460 gp + 3,637 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, War

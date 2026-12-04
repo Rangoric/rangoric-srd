@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Construct Modification"
 cr-increase: "+1"
 prerequisites: "Craft Construct, Craft Magic Arms and Armor, animate objects, the construct modified must be the same size as the creator"
 cost: "35,000 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, construct-modification]
 ---
 
 # Construct Armor

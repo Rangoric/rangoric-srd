@@ -15,7 +15,7 @@ dc: "38"
 price: "50,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Elixir of Life, Impure

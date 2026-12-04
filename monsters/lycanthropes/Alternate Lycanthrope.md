@@ -4,7 +4,6 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/monster]
 ---
 
 # Alternate Lycanthrope

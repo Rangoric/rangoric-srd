@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Nature 3 ranks, gnome, gnome magic racial trait."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Enhanced Gnome Magic

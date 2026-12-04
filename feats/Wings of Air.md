@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Airy Step, character level 9th, sylph."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Wings of Air

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Rending Fury, Rending Fury, base attack bonus +12, rend special attack."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Rending Fury

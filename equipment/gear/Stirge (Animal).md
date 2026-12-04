@@ -6,7 +6,7 @@ price: "20 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Stirge (Animal)

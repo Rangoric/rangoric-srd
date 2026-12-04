@@ -7,7 +7,7 @@ role: "Universalist"
 price: "2,820 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Universalist’s Manuscript

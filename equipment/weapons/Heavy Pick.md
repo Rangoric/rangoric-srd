@@ -12,7 +12,7 @@ weight-lb: 6
 damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/axes]
+tags: [item, weapon-group/axes]
 ---
 
 # Heavy Pick

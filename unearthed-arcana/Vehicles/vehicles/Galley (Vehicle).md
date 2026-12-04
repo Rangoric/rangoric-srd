@@ -25,7 +25,7 @@ weapons: "Up to 40 Large direct-fire siege engines in banks of 20 positioned on 
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Water Vehicles|Water Vehicles]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/vehicle]
+tags: [item]
 ---
 
 # Galley (Vehicle)

@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-10-15
-tags: [rangoric, rangoric/overview]
 ---
 
 ### Armor as Damage Reduction

@@ -14,7 +14,7 @@ effect: "1d4 rounds, as rage; 1 hour, cold resistance 5"
 damage: "1d2 Con"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Dwarven Fire Ale

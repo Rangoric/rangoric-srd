@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Earth Rod"
 aura: "Moderate transmutation"
@@ -11,7 +10,7 @@ price: "161,105 gp"
 cost: "80,553 gp + 6,444 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Earth

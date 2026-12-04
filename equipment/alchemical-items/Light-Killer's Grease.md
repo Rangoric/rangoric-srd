@@ -7,7 +7,7 @@ dc: "15"
 price: "25 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Light-Killer's Grease

@@ -29,7 +29,6 @@ advancement: "10–13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "+4"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Lamia

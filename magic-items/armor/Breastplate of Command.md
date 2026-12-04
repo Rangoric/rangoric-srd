@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong enchantment"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, mass charm monster"
@@ -9,7 +8,7 @@ price: "25,400 gp"
 cost: "10,975 gp + 850 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Breastplate of Command

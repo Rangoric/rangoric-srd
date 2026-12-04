@@ -7,7 +7,6 @@ level: 6
 casting-time: "60 minutes"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/occult-ritual]
 ---
 
 # Breach the Veil of Dreams

@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["performance"]
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/light-blades]
+tags: [item, weapon-group/light-blades]
 ---
 
 # Sica

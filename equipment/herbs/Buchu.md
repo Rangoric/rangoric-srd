@@ -7,7 +7,7 @@ harvest: "Biennial"
 cost: "5 gp/oz. of leaves or bark, dried and powdered"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Buchu

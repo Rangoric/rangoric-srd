@@ -10,7 +10,6 @@ replaces:
   - "bravery (2nd)"
 status: draft
 pi-review: 2026-11-18
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Gladiator

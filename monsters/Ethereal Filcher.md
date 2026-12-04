@@ -29,7 +29,6 @@ advancement: "6–7 HD (Medium); 8–15 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Ethereal Filcher

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Strong divination"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, analyze dweomer, true seeing"
@@ -10,7 +8,7 @@ price: "184,800 gp"
 cost: "92,400 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Truesight Goggles

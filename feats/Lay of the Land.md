@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Animal focus class feature, wild empathy class feature."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Lay of the Land

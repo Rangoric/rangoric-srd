@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Staff"
 aliases:
   - "Fiery Power"
 caster-level: 25
@@ -9,7 +8,7 @@ prerequisites: "Craft Staff, Craft Epic Staff, Extend Spell, Heighten Spell, Imp
 price: "533,333 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, staff]
 ---
 
 # Staff of Fiery Power

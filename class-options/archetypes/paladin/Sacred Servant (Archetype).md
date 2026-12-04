@@ -10,7 +10,6 @@ replaces:
   - "aura of resolve (8th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Sacred Servant

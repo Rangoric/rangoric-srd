@@ -29,7 +29,6 @@ alignment: "Always neutral"
 advancement: "35-68 HD (Gargantuan); 69-102 HD (Colossal)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Tayellah

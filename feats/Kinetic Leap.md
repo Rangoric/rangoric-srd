@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Athletics 3 ranks, kinetic blast class feature."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/feat]
 ---
 
 # Kinetic Leap

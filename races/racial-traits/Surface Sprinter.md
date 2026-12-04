@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Ratfolk|Ratfolk]]"
 replaces: "darkvision and the base speed of 20 feet"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Surface Sprinter

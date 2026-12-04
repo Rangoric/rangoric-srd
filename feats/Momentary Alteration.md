@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Exposure to alter self spell."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, spelltouched]
+tags: [spelltouched]
 ---
 
 # Momentary Alteration

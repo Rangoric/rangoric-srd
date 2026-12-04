@@ -20,7 +20,7 @@ target: "You"
 duration: "10 minutes/level (D)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell, chaotic, evil, good, lawful]
+tags: [chaotic, evil, good, lawful]
 ---
 
 # Follow Aura

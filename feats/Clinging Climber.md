@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Athletics 3 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Clinging Climber

@@ -12,7 +12,7 @@ range-ft: 10
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/thrown, eastern]
+tags: [item, weapon-group/close, weapon-group/thrown, eastern]
 ---
 
 # Iron Brush

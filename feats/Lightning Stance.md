@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 17, Dodge, Wind Stance, base attack bonus +11."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Lightning Stance

@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, The Eye"
 price: "8,000 gp"
 cost: "4,000 gp + 160 XP"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Brooch of the Wolf
