@@ -5,7 +5,6 @@ race: "Gnome"
 class: ["Hunter"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Gnome Hunter

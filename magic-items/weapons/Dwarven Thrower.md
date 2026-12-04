@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, creator must be a dwarf of at least 10th level"
@@ -9,7 +8,7 @@ price: "60,312 gp"
 cost: "30,312 gp + 2,400 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Dwarven Thrower

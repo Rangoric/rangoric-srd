@@ -6,7 +6,7 @@ price: "2,000 gp"
 weight: "8 tons"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Mastodon (Mount)

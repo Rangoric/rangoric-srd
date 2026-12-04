@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, force hook charge"
@@ -11,7 +9,7 @@ cost: "3,000 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Caver's Bolt

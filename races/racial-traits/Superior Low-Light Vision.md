@@ -5,7 +5,6 @@ race: "variant races (see each race's subtypes)"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Superior Low-Light Vision

@@ -30,7 +30,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/golems/Golem|Golem]]"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Clay Golem

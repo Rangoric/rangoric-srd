@@ -13,7 +13,7 @@ damage-type: "Piercing and slashing"
 special: ["double", "trip"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/flails, weapon-group/spears]
+tags: [item, weapon-group/double, weapon-group/flails, weapon-group/spears]
 ---
 
 # Chain Spear

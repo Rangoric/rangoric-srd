@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Trickery Rod"
 aura: "Moderate illusion"
@@ -11,7 +10,7 @@ price: "88,708 gp"
 cost: "44,354 gp + 3,548 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Trickery

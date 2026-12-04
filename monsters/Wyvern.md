@@ -29,7 +29,6 @@ advancement: "8–10 HD (Huge); 11–21 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Wyvern

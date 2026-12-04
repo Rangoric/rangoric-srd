@@ -6,7 +6,7 @@ price: "2 gp"
 weight: "3 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Rabbit (Animal)

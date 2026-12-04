@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Ghost Touch"
 aura: "Moderate conjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, plane shift"
 price: "+1 bonus"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Ghost Touch

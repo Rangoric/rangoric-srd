@@ -13,7 +13,7 @@ weight-lb: 3
 damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/spears, weapon-group/thrown]
+tags: [item, weapon-group/spears, weapon-group/thrown]
 ---
 
 # Shortspear

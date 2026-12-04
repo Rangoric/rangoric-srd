@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, The Sword, Star of Light, keen edge"
 price: "33,000 gp"
 cost: "15,500 gp + 1,320 XP"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Star Sword

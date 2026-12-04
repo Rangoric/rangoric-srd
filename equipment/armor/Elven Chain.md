@@ -15,7 +15,7 @@ dr-armor-bonus: 3
 damage-reduction: "2/–"
 status: draft
 pi-review: 2026-12-01
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Elven Chain

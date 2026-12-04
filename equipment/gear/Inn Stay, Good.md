@@ -6,7 +6,7 @@ price: "2 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Inn Stay, Good

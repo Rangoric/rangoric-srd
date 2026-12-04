@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Int 13, Combat Expertise, Power Attack."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Harder They Fall

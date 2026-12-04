@@ -1,10 +1,9 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Major Artifact"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, artifact, major]
 ---
 
 # Psicrown of the Crystal Mind

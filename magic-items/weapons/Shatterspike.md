@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation"
 caster-level: 13
 price: "4,315 gp"
@@ -9,7 +8,7 @@ cost: "2,315 gp + 160 XP"
 weight: "4 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Shatterspike

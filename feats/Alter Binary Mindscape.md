@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, ability to cast instigate psychic duel."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/feat]
 ---
 
 # Alter Binary Mindscape

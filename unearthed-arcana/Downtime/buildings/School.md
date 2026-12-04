@@ -5,7 +5,6 @@ resource-create: "58 Goods, 5 Influence, 53 Labor (2,370 gp)"
 rooms: "1 Bell Tower, 2 Classrooms, 1 Common Room, 1 Courtyard, 1 Kitchen, 1 Lavatory, 1 Office, 2 Storages, 1 Workstation"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # School

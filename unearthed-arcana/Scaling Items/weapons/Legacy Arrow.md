@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Specific Weapon"
-slot: "none"
 aura: "Faint transmutation"
 caster-level: 4
 prerequisites: "Craft Magic Arms and Armor, Heighten Spell, clairaudience/clairvoyance, finger of death, summon monster I, true seeing"
@@ -12,7 +10,7 @@ weight: "1/10 lb."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, weapon, slotless]
 ---
 
 # Legacy Arrow

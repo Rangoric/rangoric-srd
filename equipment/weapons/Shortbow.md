@@ -14,7 +14,7 @@ damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/bows]
+tags: [item, weapon-group/bows]
 ---
 
 # Shortbow

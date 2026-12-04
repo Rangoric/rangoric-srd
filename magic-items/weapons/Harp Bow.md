@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint enchantment"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, good hope"
@@ -9,7 +8,7 @@ price: "23,425 gp"
 cost: "11,713 gp + 937 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Harp Bow

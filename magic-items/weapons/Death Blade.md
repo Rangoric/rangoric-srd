@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy and transmutation"
 caster-level: 18
 prerequisites: "Craft Magic Arms and Armor, keen edge, slay living, halt undead"
@@ -9,7 +8,7 @@ price: "133,915 gp"
 cost: "66,958 gp + 5,357 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Death Blade

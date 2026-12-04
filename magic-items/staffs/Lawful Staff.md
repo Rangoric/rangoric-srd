@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate evocation"
 caster-level: 8
 prerequisites: "Craft Staff, align weapon, detect chaos, magic circle against chaos, order's wrath"
@@ -10,7 +9,7 @@ cost: "14,800 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Lawful Staff

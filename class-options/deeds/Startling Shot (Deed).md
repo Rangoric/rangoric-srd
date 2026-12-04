@@ -7,7 +7,6 @@ level: 7
 grit-cost: "0"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Startling Shot

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Con 13, orc or half-orc, Diehard, Endurance, base attack bonus +6."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Deathless Initiate

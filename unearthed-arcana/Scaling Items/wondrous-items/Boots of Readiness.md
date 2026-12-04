@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, haste, moment of prescience"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Boots of Readiness

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, expeditious retreat, keen edge"
@@ -9,7 +8,7 @@ price: "11,320 gp"
 cost: "5,820 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Swift Obsidian Greataxe

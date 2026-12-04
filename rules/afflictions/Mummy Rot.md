@@ -11,7 +11,6 @@ effect: "1d6 Con and 1d6 Cha"
 cure: "only by casting both remove curse and remove disease within 1 minute of each other"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Mummy Rot

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong enchantment"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, irresistible dance"
 price: "32,000 gp"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Plate of Dancing

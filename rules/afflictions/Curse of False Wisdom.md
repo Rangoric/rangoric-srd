@@ -9,7 +9,6 @@ frequency: "1/day"
 effect: "1d6 Wis drain"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Curse of False Wisdom

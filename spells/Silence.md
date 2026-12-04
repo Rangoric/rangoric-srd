@@ -22,7 +22,6 @@ defense: "Will; see text or none (object)"
 spell-resistance: "Yes; see text or no (object)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Silence

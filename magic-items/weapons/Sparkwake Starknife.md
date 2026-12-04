@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 8
 prerequisites: "Craft Magic Arms and Armor, lightning bolt"
@@ -10,7 +9,7 @@ cost: "10,824 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Sparkwake Starknife

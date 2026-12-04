@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dazzling Display, Weapon Focus, any nongood alignment, great renown social talent, proficiency with chosen weapon."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Notorious Vigilante

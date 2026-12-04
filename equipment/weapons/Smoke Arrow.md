@@ -10,7 +10,7 @@ cost-gp: 10
 used-with: "bows"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Smoke Arrow

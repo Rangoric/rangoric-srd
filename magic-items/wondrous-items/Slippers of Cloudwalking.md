@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, wind walk"
@@ -11,7 +9,7 @@ cost: "2,200 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Slippers of Cloudwalking

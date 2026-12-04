@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Drow|Drow]]"
 replaces: "keen senses and poison use"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Blasphemous Covenant

@@ -34,7 +34,6 @@ alignment: "Always chaotic evil"
 advancement: "37-50 HD (Large); 51-65 HD (Huge)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Phane

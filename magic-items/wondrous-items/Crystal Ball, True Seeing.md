@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate divination"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, scrying (plus any additional spells put into item)"
@@ -10,7 +8,7 @@ price: "80,000 gp"
 weight: "7 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Crystal Ball, True Seeing

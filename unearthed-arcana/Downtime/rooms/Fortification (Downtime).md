@@ -7,7 +7,6 @@ time: "30 days"
 size: "As original room"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Fortification

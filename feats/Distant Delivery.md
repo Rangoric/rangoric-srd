@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Phantom class feature, phantom with the deliver touch spells ability."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Distant Delivery

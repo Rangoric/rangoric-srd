@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Strong divination"
 caster-level: 18
 prerequisites: "Craft Rod, the four metamagic feats the rod is to know"
@@ -16,7 +15,7 @@ senses: "120 ft."
 language: "telepathy (Common and eight other languages)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Metamagician's Apprentice

@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-10-24
-tags: [rangoric, rangoric/rule]
 ---
 
 # Concentration (Check)

@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Gruesome Slaughter|Gruesome Slaughter]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Gruesome Slaughter

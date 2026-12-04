@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Star Magic"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/rule]
 ---
 
 # Star Magic

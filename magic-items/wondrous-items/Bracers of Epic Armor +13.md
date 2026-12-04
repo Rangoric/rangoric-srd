@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Wondrous Item"
-slot: "wrists"
 caster-level: 20
 prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, mage armor, creator’s caster level must be twice the bracers’ bonus"
 price: "1,690,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, wondrous-item, wrists]
 ---
 
 # Bracers of Epic Armor +13

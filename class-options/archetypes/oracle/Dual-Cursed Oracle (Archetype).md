@@ -9,7 +9,6 @@ replaces:
   - "mystery spell (2nd, 4th, 6th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Dual-Cursed Oracle

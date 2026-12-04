@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Point Blank Shot, fighter level 6th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Disrupting Shot

@@ -11,7 +11,6 @@ skill-points: "4 + Int modifier"
 race: "[[rangoric-srd/monsters/half-dragons/Half-Dragon|half-dragons]]"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class]
 ---
 
 ## Character Classes

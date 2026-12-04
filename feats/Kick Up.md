@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 12, Skill Focus (Acrobatics), Acrobatics 1 rank; slayer level 1st or swashbuckler level 1st."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Kick Up

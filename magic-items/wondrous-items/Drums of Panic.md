@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate necromancy"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, fear"
@@ -10,7 +8,7 @@ price: "30,000 gp"
 weight: "10 lb. for the pair"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Drums of Panic

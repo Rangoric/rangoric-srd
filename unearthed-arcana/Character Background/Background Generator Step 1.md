@@ -4,7 +4,6 @@ section: "Unearthed Arcana"
 aliases: ["Step 1—Homeland, Family, and Childhood"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/rule]
 ---
 
 # Background Generator Step 1

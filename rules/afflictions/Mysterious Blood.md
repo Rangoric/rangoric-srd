@@ -10,7 +10,6 @@ effect: "1d4 Dex and 1d4 Wis plus confusion for 1 round"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Mysterious Blood

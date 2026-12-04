@@ -8,7 +8,7 @@ price: "485 gp"
 price-with-ritual: "860 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Book of Harms

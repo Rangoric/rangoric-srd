@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong enchantment"
 caster-level: 14
 prerequisites: "Craft Magic Arms and Armor, keen edge, murderous command, rage"
@@ -9,7 +8,7 @@ price: "61,375 gp"
 cost: "30,875 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Warbringer

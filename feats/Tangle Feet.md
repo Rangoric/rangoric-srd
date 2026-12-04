@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dodge, Mobility, Underfoot, goblin, Small size or smaller."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Tangle Feet

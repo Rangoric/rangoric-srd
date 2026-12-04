@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Duergar, two racial spell-like abilities usable once per day."
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Innate Flexibility

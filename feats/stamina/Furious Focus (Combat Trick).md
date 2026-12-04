@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Furious Focus|Furious Focus]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Furious Focus

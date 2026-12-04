@@ -11,7 +11,6 @@ skill-points: "2 + Int modifier"
 race: "[[rangoric-srd/races/Elf|elves]]"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class]
 ---
 
 ## Character Classes

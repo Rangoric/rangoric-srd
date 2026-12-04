@@ -7,7 +7,6 @@ lot: "1"
 settlement: "Crime -1, Law +1"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Jail

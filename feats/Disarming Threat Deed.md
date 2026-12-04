@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Amateur Swashbuckler or panache class feature; Persuasion 2 ranks, Intimidation 2 ranks."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Disarming Threat Deed

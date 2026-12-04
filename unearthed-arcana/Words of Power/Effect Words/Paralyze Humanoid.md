@@ -6,7 +6,6 @@ word-group: "Binding"
 school: "enchantment (compulsion) [mind-affecting]"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/word-of-power]
 ---
 
 # Paralyze Humanoid

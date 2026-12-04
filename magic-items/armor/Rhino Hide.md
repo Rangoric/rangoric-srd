@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate transmutation"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, bull’s strength"
@@ -9,7 +8,7 @@ price: "5,165 gp"
 cost: "2,665 gp + 200 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Rhino Hide

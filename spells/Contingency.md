@@ -17,7 +17,6 @@ target: "You"
 duration: "One day/level (D) or until discharged"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Contingency

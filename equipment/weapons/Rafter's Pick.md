@@ -12,7 +12,7 @@ weight-lb: 8
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/axes]
+tags: [item, weapon-group/axes]
 ---
 
 # Rafter's Pick

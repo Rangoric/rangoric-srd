@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, resist energy, plus either heat metal, chill metal, shocking grasp, or acid arrow"
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Retributive

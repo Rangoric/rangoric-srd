@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "8 sp/oz. of dried petals or dried root"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Echinacea

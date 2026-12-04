@@ -4,7 +4,7 @@ place-kind: site
 region: "[[rangoric-srd/fluff/the-fey-realm/places/Land of Eternal Winter|Land of Eternal Winter]]"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # The Holly King’s Workshop

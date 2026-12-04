@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate illusion"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, eagle’s splendor"
@@ -10,7 +8,7 @@ price: "36,000 gp"
 cost: "18,000 gp + 1,440 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Mask of Beauty

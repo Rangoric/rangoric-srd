@@ -8,7 +8,7 @@ dc: "25"
 price: "80 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Padzahr

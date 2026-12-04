@@ -8,7 +8,6 @@ replaces:
   - "cruelty (3rd, 6th, 9th, 12th)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Fearmonger

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Grapple, Improved Unarmed Strike, Stunning Fist."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Stunning Pin

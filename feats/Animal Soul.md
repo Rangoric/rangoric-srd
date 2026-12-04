@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Animal companion or special mount class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Animal Soul

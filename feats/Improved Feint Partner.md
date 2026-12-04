@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Deception 1 rank, Combat Reflexes, Feint Partner, base attack bonus +6."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Improved Feint Partner

@@ -19,7 +19,6 @@ target: "You"
 duration: "24 hours"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Age Resistance, Lesser

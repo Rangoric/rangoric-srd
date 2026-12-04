@@ -19,7 +19,6 @@ defense: "Will (harmless) and see text"
 spell-resistance: "Yes (harmless) and see text"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Sunder Breaker

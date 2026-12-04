@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 15, Int 13, Combat Expertise, Two-Weapon Fighting."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Two-Weapon Feint

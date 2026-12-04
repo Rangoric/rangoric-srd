@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [actions]
 home: ["[[rangoric-srd/actions/First Aid|First Aid]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # first-aid

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Moderate evocation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, blindness/deafness, daylight, flare"
 price: "+2 bonus"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Glorious

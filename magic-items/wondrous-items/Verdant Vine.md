@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, entangle, plant growth"
@@ -10,7 +8,7 @@ price: "6,000 gp"
 cost: "3,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Verdant Vine

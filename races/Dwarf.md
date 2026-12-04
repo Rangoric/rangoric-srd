@@ -4,7 +4,6 @@ section: "Races"
 race-points: 12
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/race]
 cards:
   - id: dwarf
     name: "Dwarf"

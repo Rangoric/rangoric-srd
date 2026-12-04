@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, levitate"
 price: "1,100 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of Buoyancy

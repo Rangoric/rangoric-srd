@@ -8,7 +8,7 @@ price: "4,305 gp"
 price-with-ritual: "5,955 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Arctic Call

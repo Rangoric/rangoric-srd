@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 sp/oz. of leaves or 6 berries"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Rowan

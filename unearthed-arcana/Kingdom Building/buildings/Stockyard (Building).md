@@ -9,7 +9,6 @@ settlement: "Productivity +1"
 special: "Farms in this hex or adjacent hexes reduce Consumption by 3 instead of 2"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Stockyard

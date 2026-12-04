@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, secret chest"
 price: "2,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Self-loading Blowgun

@@ -30,7 +30,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/humans/Human|Human]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Farmer

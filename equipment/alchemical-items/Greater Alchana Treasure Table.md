@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Equipment"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/overview]
 ---
 
 # Greater Alchana Treasure Table

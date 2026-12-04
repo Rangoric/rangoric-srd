@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate illusion"
 caster-level: 8
 prerequisites: "Craft Staff, ghost sound, mage hand, prestidigitation, silent image"
@@ -10,7 +9,7 @@ cost: "4,400 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Tricks

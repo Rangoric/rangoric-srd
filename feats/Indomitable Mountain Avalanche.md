@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 15, Combat Reflexes, Improved Unarmed Strike, Indomitable Mountain Peak, Indomitable Mountain Style, base attack bonus +9."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Indomitable Mountain Avalanche

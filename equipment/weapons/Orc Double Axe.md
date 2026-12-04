@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["double"]
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/axes, weapon-group/double]
+tags: [item, weapon-group/axes, weapon-group/double]
 ---
 
 # Orc Double Axe

@@ -6,7 +6,7 @@ price: "22 gp"
 weight: "31 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Magus's Kit

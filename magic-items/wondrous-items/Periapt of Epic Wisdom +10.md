@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Wondrous Item"
-slot: "neck"
 caster-level: 20
 prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, commune or legend lore"
 price: "1,000,000 gp"
 weight: "-"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, wondrous-item, neck]
 ---
 
 # Periapt of Epic Wisdom +10

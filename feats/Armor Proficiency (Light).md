@@ -3,7 +3,7 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 cards:
   - id: armor-proficiency-light
     name: "Armor Proficiency (Light)"

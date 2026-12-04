@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, shrink item, unseen servant"
@@ -10,7 +8,7 @@ price: "1,500 gp"
 cost: "750 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Bubble Vault

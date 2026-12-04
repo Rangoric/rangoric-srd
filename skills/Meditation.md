@@ -4,7 +4,7 @@ section: "Skills"
 key-ability: "Wis"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 ---
 
 # Meditation

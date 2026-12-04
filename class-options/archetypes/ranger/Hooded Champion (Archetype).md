@@ -12,7 +12,6 @@ replaces:
   - "improved evasion (16th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Hooded Champion

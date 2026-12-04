@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 21, ogre."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Raging Brute

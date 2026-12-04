@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Weapon"
 caster-level: 22
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, death ward, plane shift, summon monster IX, creator must be able to turn undead"
 price: "3,580,308 gp"
 cost: "to Create: 1,790,308 gp + 45,800 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon]
 ---
 
 # Finaldeath

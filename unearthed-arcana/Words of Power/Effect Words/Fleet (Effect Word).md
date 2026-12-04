@@ -6,7 +6,6 @@ word-group: "Time"
 school: "transmutation"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/word-of-power]
 ---
 
 # Fleet

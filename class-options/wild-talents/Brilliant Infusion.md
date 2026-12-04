@@ -9,7 +9,6 @@ talent-level: 6
 burn: "4"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Brilliant Infusion

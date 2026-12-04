@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Psychic Sensitivity or ability to cast psychic spells."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spirit Sense

@@ -8,7 +8,6 @@ lot: "1"
 special: "The first House you build during the Improvement phase does not count against the total number of buildings you can build during the phase"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # House

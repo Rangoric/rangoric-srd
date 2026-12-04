@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Manual of Gainful Exercise"
 aura: "Strong evocation (if miracle is used)"
@@ -13,7 +11,7 @@ cost: "1,250 gp + 5,100 XP"
 weight: "5 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Manual of Gainful Exercise +1

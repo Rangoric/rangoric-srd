@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Strong varied"
 caster-level: 13
 prerequisites: "Craft Wondrous Item, chain lightning, daylight, detect undead, flaming sphere, lightning bolt, protection from energy, shocking grasp"
@@ -11,7 +9,7 @@ cost: "62,500 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of Electric Radiance

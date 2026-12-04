@@ -11,7 +11,6 @@ defense: "Will partial; see text"
 power-points: "15"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Recall Death

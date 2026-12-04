@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate necromancy"
 caster-level: 10
 prerequisites: "Brew Potion, Craft Wondrous Item, creator must be a witch with the poison steep hex"
@@ -11,7 +9,7 @@ cost: "250 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Bottled Misfortune

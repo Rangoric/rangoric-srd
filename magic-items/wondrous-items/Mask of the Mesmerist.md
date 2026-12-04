@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint divination and illusion"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, aversion, focused scrutiny"
@@ -11,7 +9,7 @@ cost: "12,500 gp"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Mask of the Mesmerist

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Chameleon Power"
 aura: "Faint illusion"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, disguise self, invisibility"
 price: "12,700 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Chameleon Power

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cold simple blast, fire simple blast, or water simple blast; kinetic blast class feature."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/feat]
 ---
 
 # Kinetic Counter

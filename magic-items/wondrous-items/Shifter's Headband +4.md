@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, polymorph"
@@ -10,7 +8,7 @@ price: "17,500 gp"
 cost: "8,750 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Shifter's Headband +4

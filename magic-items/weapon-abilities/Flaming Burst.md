@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong evocation"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor and flame blade, flame strike, or fireball"
 price: "+2 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Flaming Burst

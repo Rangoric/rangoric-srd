@@ -22,7 +22,6 @@ major-items: "—"
 qualities: "insular"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # Creepy Backwoods Hamlet

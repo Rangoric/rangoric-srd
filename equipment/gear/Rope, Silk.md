@@ -6,7 +6,7 @@ price: "10 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Rope, Silk

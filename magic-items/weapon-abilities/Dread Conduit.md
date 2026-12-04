@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong necromancy [Evil]"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, finger of death, soul bind"
 price: "+5 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Dread Conduit

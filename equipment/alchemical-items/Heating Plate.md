@@ -12,7 +12,7 @@ prerequisites:
 price: "1,500 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Heating Plate

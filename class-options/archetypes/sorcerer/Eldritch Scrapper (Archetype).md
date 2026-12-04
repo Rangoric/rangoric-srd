@@ -7,7 +7,6 @@ replaces:
   - "bloodline powers (1st, 9th, 15th)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Eldritch Scrapper

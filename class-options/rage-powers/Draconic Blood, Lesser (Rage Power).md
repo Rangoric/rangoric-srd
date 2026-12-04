@@ -6,7 +6,6 @@ class: ["Barbarian"]
 level: 2
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Draconic Blood, Lesser

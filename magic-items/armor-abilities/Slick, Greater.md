@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Moderate conjuration"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, grease"
 price: "+33,750 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Slick, Greater

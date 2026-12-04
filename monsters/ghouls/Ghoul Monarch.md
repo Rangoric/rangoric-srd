@@ -30,7 +30,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Ghoul Monarch

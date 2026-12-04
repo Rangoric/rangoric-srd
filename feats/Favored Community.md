@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Society 2 ranks, must have lived in the settlement for at least 1 year."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Favored Community

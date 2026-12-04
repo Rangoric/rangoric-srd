@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Dark Dreams"
 caster-level: 17
@@ -9,7 +8,7 @@ prerequisites: "Craft Staff, Craft Wondrous Item, Spell Focus (necromancy), caus
 price: "132,800 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Dark Dreams

@@ -8,7 +8,7 @@ price: "450 gp"
 weight: "450 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Riding Dire Bat, Combat Trained (Mount)

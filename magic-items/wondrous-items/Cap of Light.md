@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint evocation"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, light"
@@ -10,7 +8,7 @@ price: "900 gp"
 cost: "450 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Cap of Light

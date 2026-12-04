@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Spell Resistance"
 aura: "Strong abjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, spell resistance"
 price: "+2 bonus (SR 13), +3 bonus (SR 15), +4 bonus (SR 17), or +5 bonus (SR 19)"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Spell Resistance

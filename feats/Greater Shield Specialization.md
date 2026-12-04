@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Proficiency with selected shield, Greater Shield Focus, Shield Focus, Shield Specialization with selected shield, fighter level 12th."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Shield Specialization

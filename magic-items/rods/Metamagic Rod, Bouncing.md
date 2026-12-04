@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Bouncing Metamagic Rod"
   - "Metamagic, Bouncing"
@@ -12,7 +11,7 @@ price: "11,000 gp"
 cost: "5,500 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Bouncing

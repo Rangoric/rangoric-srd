@@ -5,7 +5,6 @@ resource-create: "41 Goods, 2 Influence, 46 Labor (1,800 gp)"
 rooms: "1 Auditorium, 1 Lavatory, 1 Office, 1 Secret Room, 2 Storages, 1 Storefront"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Theater

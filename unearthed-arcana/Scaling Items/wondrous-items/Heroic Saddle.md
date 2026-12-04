@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate abjuration"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, aid, resistance, shield other"
@@ -12,7 +10,7 @@ weight: "40 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Heroic Saddle

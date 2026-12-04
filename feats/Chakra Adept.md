@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Chakra Initiate, ability to awaken the heart chakra."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Chakra Adept

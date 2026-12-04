@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Moderate evocation [chaotic]"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, chaos hammer, creator must be chaotic"
 price: "+2 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Anarchic

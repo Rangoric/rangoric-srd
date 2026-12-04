@@ -5,7 +5,6 @@ resource-create: "3 Goods, 1 Influence, 4 Labor, 1 Magic (270 gp)"
 rooms: "1 Altar, 1 Statue"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Shrine

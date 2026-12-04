@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate illusion"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, phantasmal killer"
@@ -9,7 +8,7 @@ price: "68,735 gp"
 cost: "34,368 gp + 2,749 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Deep Fey Sword +3

@@ -6,7 +6,7 @@ price: "41 gp"
 weight: "33-1/2 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Bard's Kit

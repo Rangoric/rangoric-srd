@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Elf|Elf]], [[rangoric-srd/races/Gnome|Gnome]], [[ran
 replaces: "low-light vision (half-orc: orc ferocity)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Darkvision

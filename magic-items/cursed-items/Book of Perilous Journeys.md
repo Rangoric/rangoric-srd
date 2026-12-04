@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong conjuration"
 caster-level: 13
 intended-item: "monster almanac"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Book of Perilous Journeys

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 caster-level: 9
 prerequisites: "Craft Rod, The Hound"
 price: "15,000 gp"
 cost: "7,500 gp + 600 XP"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of the Setting Sun

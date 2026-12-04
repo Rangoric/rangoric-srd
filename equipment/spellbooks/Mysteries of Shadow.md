@@ -8,7 +8,7 @@ price: "11,820 gp"
 price-with-ritual: "15,020 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Mysteries of Shadow

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Healing"
 aura: "Moderate conjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, cure serious wounds, lesser restoration, remove bli
 price: "29,600 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Healing

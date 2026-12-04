@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Staff"
-slot: "none"
 aura: "Moderate transmutation"
 caster-level: 10
 prerequisites: "Craft Staff, expeditious retreat, find the path, fly, freedom of movement, longstrider, monkey fish, spider climb, water breathing"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, staff, slotless]
 ---
 
 # Staff of Ways

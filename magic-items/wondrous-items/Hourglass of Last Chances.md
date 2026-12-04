@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate conjuration and transmutation"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, freedom of movement, heal"
@@ -10,7 +8,7 @@ price: "10,000 gp"
 cost: "5,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Hourglass of Last Chances

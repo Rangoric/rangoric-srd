@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 caster-level: 38
 prerequisites: "Craft Rod, Craft Epic Rod, Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, Improved Heighten Spell, improved heightened polymorph, creator must be same alignment as dragon type"
 price: "1,897,400 gp"
 cost: "949,000 gp + 28,968 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Wyrm, Red

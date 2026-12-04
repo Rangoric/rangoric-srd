@@ -4,7 +4,7 @@ place-kind: site
 region: "[[rangoric-srd/fluff/the-fey-realm/places/Cliffs of Madness|Cliffs of Madness]]"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # Sea Cave of the Sisters Three

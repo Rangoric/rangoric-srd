@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Moderate transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, arcane eye, blend, blur, command plants, prying eyes, tree shape, tree stride"
@@ -12,7 +10,7 @@ weight: "4 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Vest of Golden Leaves

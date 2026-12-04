@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Actions"
 status: draft
 pi-review: 2026-10-31
-tags: [rangoric, rangoric/overview]
 ---
 
 # Actions
@@ -19,7 +18,6 @@ skills:                   # the skills that can make the check, if any
   - "[[rangoric-srd/skills/Fieldcraft|Fieldcraft]]"
 provokes: true            # whether it provokes an attack of opportunity
 trained-only: true        # optional: whether it needs training; left out, it can be used untrained
-tags: [rangoric, rangoric/action]
 ```
 
 The text says what the action does, what the check is (if there is one), and any special cases.

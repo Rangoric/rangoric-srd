@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Small size or smaller."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Low Profile

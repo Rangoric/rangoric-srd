@@ -17,7 +17,6 @@ defense: "Will (object)"
 spell-resistance: "Yes (object)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Allfood

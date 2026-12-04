@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Ring"
 aliases:
   - "Energy Immunity"
 caster-level: 20
@@ -9,7 +8,7 @@ prerequisites: "Forge Ring, Forge Epic Ring, protection from energy"
 price: "240,000 gp. Epic"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, ring]
 ---
 
 # Ring of Energy Immunity

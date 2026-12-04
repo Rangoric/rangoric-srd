@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wild shape class feature, Nature 5 ranks."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, wild]
+tags: [wild]
 ---
 
 # Shaping Focus

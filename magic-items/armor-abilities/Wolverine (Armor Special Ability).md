@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Wolverine"
 aura: "Moderate transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, charm person"
 price: "+2 bonus (+2 to Cha), +3 bonus (+4 to Cha)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Wolverine

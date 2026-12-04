@@ -30,7 +30,6 @@ advancement: "By character class"
 level-adjustment: "+7"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Mercane

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint enchantment"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, aid, bless, prayer, shout, Maximize Spell and Enlarge Spell feats"
@@ -11,7 +9,7 @@ cost: "27,000 gp + 2,160 XP"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Orle of Dominion

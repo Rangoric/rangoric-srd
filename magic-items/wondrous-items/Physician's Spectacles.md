@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Faint conjuration and divination"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, delay poison, detect poison, diagnose disease"
@@ -10,7 +8,7 @@ price: "4,900 gp"
 cost: "2,450 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Physician's Spectacles

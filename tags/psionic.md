@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats, skills]
 home: ["[[rangoric-srd/psionics/Psionic Feats|Psionic Feats]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # psionic

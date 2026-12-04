@@ -28,7 +28,6 @@ advancement: "13–18 HD (Gargantuan); 19–36 HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Cachalot Whale

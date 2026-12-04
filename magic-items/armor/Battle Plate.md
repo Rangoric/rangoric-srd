@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate evocation"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, shrink item, magic aura, stoneskin"
 price: "92,650 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Battle Plate

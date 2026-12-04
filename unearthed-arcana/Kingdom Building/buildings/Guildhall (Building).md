@@ -10,7 +10,6 @@ settlement: "Law +1, Productivity +2"
 special: "Base value +1,000 gp"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Guildhall

@@ -12,7 +12,7 @@ weight-lb: 6
 damage-type: "Slashing or bludgeoning"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+tags: [item, weapon-group/heavy-blades]
 ---
 
 # Basket-Hilted Backsword

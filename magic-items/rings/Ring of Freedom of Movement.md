@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Freedom of Movement"
 aura: "Moderate abjuration"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, freedom of movement"
 price: "40,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Freedom of Movement

@@ -9,7 +9,6 @@ talent-level: 5
 burn: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Eyes of the Void, Greater

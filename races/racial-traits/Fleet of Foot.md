@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Halfling|Halfling]]"
 replaces: "slow speed and sure-footed (its Acrobatics and Athletics bonus; the Stealth bonus stays)"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Fleet of Foot

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Combat Expertise."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Improved Trip

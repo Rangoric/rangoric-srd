@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint illusion"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, major image"
@@ -10,7 +8,7 @@ price: "27,600 gp"
 cost: "13,800 gp + 1,104 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Mask of the Orcs

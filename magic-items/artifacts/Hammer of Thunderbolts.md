@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
 aura: "Strong evocation, necromancy, and transmutation"
 caster-level: 20
 weight: "15 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor]
 ---
 
 # Hammer of Thunderbolts

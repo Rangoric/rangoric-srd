@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Ring of Spell Knowledge"
 aura: "Moderate or strong (no school)"
@@ -11,7 +10,7 @@ price: "1,500 gp"
 cost: "750 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Spell Knowledge I

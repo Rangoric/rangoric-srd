@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, beast shape I, bull's strength, cat's grace, neutralize poison, summon monster II or summon nature's ally II"
@@ -11,7 +9,7 @@ cost: "10,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Serpent Belt, Greater

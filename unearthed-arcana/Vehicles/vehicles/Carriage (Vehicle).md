@@ -23,7 +23,7 @@ decks: "2; a lower cab with enough room for four passengers, and an upper deck w
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Land Vehicles|Land Vehicles]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/vehicle]
+tags: [item]
 ---
 
 # Carriage (Vehicle)

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, levitate"
@@ -10,7 +8,7 @@ price: "6,000 gp"
 weight: "4 lb. (for four)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Horseshoes of a Zephyr

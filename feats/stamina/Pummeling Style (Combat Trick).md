@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Pummeling Style|Pummeling Style]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina, obsolete]
+tags: [stamina, obsolete]
 ---
 
 # Pummeling Style

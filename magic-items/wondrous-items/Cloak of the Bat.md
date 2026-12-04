@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, beast shape III, fly"
@@ -10,7 +8,7 @@ price: "26,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Cloak of the Bat

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Two-Weapon Fighting; divine bond (weapon) or sacred weapon class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Dual Enhancement

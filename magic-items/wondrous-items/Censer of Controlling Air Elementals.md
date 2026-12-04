@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, summon monster VI, summon monster IX"
@@ -10,7 +8,7 @@ price: "100,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Censer of Controlling Air Elementals

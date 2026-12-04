@@ -6,7 +6,6 @@ class: ["Oracle"]
 mystery: ["Metal"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Dance of the Blades

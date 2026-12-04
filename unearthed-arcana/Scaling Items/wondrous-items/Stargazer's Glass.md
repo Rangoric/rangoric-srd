@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate divination"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, Reach Spell, clairaudience/clairvoyance, keen sense"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Stargazer's Glass

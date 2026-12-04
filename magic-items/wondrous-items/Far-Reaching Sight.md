@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, true strike"
@@ -10,7 +8,7 @@ price: "4,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Far-Reaching Sight

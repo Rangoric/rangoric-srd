@@ -12,7 +12,7 @@ dc: "14"
 price: "25 gp/8 oz. flask"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Aqua Clarissima

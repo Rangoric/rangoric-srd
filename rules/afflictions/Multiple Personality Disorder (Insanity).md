@@ -8,7 +8,6 @@ onset: "2d6 days"
 effect: "–6 on Will Defense and Wis-based skill checks; multiple personalities"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Multiple Personality Disorder

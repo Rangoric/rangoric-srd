@@ -23,7 +23,6 @@ target: "You"
 duration: "1 hour/level or until discharged; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # False Life

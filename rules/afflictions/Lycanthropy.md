@@ -11,7 +11,6 @@ effect: "target turns into its lycanthrope's animal form under the GM's control 
 cure: "see note"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Lycanthropy

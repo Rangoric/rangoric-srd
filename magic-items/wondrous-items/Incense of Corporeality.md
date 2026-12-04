@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate abjuration"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, dimensional anchor, ghostbane dirge"
@@ -11,7 +9,7 @@ cost: "700 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Incense of Corporeality

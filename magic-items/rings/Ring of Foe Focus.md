@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Forge Ring, shield"
@@ -9,7 +8,7 @@ price: "10,000 gp"
 cost: "5,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Foe Focus

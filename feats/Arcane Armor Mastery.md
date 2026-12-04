@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Arcane Armor Training, Armor Proficiency (Medium), caster level 7th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Arcane Armor Mastery

@@ -4,7 +4,6 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/simple-templates/Simple Templates|Simple Templates]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Entropic Creature

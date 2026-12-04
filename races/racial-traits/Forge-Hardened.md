@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Ifrit|Ifrit]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Forge-Hardened

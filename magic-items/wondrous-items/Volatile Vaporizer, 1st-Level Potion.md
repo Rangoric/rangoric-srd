@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Volatile Vaporizer"
 aura: "Faint transmutation"
@@ -12,7 +10,7 @@ price: "2,200 gp"
 cost: "1,100 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Volatile Vaporizer, 1st-Level Potion

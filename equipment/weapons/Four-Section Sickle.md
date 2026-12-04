@@ -13,7 +13,7 @@ damage-type: "Bludgeoning or slashing"
 special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/flails]
+tags: [item, eastern, weapon-group/flails]
 ---
 
 # Four-Section Sickle

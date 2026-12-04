@@ -19,7 +19,6 @@ defense: "Will or none (object)"
 spell-resistance: "Yes or no (object)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Blacklight

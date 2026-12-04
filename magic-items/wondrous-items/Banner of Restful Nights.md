@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, alarm, endure elements"
@@ -11,7 +9,7 @@ cost: "2,520 gp"
 weight: "7 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Banner of Restful Nights

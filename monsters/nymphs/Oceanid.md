@@ -31,7 +31,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nymphs/Nymphs|Nymphs]]"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/monster]
 ---
 
 # Oceanid

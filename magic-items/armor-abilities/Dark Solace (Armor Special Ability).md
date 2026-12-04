@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Dark Solace"
   - "Solace, Dark"
@@ -11,7 +10,7 @@ prerequisites: "Craft Magic Arms and Armor, desecrate, harm"
 price: "+2 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Dark Solace

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Wizard level 1st."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spell Mastery

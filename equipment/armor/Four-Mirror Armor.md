@@ -15,7 +15,7 @@ speed-20: 15
 weight-lb: 45
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Four-Mirror Armor

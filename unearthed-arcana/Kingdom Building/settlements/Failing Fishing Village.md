@@ -22,7 +22,6 @@ major-items: "—"
 qualities: "rumormongering citizens, superstitious"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # Failing Fishing Village

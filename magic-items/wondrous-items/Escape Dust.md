@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, glitterdust"
@@ -10,7 +8,7 @@ price: "300 gp"
 cost: "150 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Escape Dust

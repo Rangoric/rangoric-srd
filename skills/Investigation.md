@@ -4,7 +4,7 @@ section: "Skills"
 key-ability: "Int"
 status: draft
 pi-review: 2026-10-31
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 ---
 
 # Investigation

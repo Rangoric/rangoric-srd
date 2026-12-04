@@ -5,7 +5,6 @@ bp: "2"
 special: "Shares City Wall"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Watergate

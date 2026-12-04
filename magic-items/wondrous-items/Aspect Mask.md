@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, creator must have animal focus or wild shape class feature"
@@ -10,7 +8,7 @@ price: "6,500 gp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Aspect Mask

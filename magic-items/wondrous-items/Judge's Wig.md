@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate divination"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, discern lies"
@@ -10,7 +8,7 @@ price: "59,200 gp"
 cost: "29,600 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Judge's Wig

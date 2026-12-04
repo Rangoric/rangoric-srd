@@ -29,7 +29,6 @@ alignment: "Usually lawful neutral"
 advancement: "43-52 HD (Large); 53-70 HD (Huge)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Vermiurge

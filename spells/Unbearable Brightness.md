@@ -21,7 +21,6 @@ defense: "None and Reflex partial (see text)"
 spell-resistance: "No and yes (see text)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Unbearable Brightness

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Weapon"
 caster-level: 23
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, animate objects, haste, shield (or shield of faith)"
 price: "5,220,325 gp"
 cost: "to Create: 2,610,325 gp + 52,200 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon]
 ---
 
 # Everwhirling Chain

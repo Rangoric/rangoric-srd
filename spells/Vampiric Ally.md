@@ -16,7 +16,6 @@ defense: "Will (harmless)"
 spell-resistance: "Yes A familiar enchanted with *vampiric ally* becomes a valuable healing asset in combat and an effective weapon against enemies. All of its natural weapons are enhanced with blood drinking properties. Against living creatures, each natural attack that successfully does damage inflicts an additional 1d4 blood drain. Nonliving targets are unaffected."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Vampiric Ally

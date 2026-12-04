@@ -6,7 +6,7 @@ price: "1 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Sheriff's Whistle

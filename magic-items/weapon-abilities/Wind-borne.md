@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, The Bridge of Birds"
 price: "+2 bonus"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Wind-borne

@@ -32,7 +32,6 @@ advancement: "7-8 HD (Small); 9-15 HD (Medium); 16-18 HD (Large)"
 level-adjustment: "+6"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Intellect Devourer, Psionic

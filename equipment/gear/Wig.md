@@ -6,7 +6,7 @@ price: "5 gp–500 gp"
 weight: "1/2–4 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Wig

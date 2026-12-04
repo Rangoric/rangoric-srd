@@ -9,7 +9,6 @@ time: "40 days"
 size: "40-100 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Battle Ring

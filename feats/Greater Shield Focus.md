@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Shield Focus, Shield Proficiency, base attack bonus +1, fighter level 8th."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Shield Focus

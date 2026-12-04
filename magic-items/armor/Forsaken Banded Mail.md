@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate evocation"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, creator cannot be a divine spellcaster"
@@ -9,7 +8,7 @@ price: "25,400 gp"
 cost: "12,900 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Forsaken Banded Mail

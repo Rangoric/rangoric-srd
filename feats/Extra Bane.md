@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Bane class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Extra Bane

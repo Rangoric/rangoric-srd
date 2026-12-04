@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate conjuration"
 caster-level: 7
 prerequisites: "Forge Ring, greater magic fang, summon nature’s ally IV"
@@ -9,7 +8,7 @@ price: "12,880 gp"
 cost: "6,440 gp"
 status: draft
 pi-review: 2026-11-27
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Natural Attunement, Drake

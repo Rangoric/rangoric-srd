@@ -29,7 +29,6 @@ advancement: "—"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/monster]
 ---
 
 # Vulture

@@ -23,7 +23,6 @@ defense: "Will or Will disbelief (if interacted with)"
 spell-resistance: "Yes or No; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Seeming

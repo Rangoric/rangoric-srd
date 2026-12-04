@@ -6,7 +6,7 @@ price: "5 sp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Bucket

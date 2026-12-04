@@ -4,7 +4,7 @@ section: "Skills"
 key-ability: "Wis"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 ---
 
 # Sense Motive

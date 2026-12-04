@@ -8,7 +8,6 @@ replaces:
   - "revelation (3rd, 7th, 15th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Spirit Guide

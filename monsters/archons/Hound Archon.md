@@ -31,7 +31,6 @@ level-adjustment: "+5"
 group: "[[rangoric-srd/monsters/archons/Archon|Archon]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Hound Archon

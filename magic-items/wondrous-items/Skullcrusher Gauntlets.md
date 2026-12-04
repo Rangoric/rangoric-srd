@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Moderate evocation"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, deep slumber, stone fist"
@@ -11,7 +9,7 @@ cost: "7,802 gp"
 weight: "6 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Skullcrusher Gauntlets

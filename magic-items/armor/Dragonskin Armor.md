@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Armor"
 caster-level: 24
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, protection from energy, shapechange"
 price: "564,550 gp"
 cost: "to Create: 283,250 gp + 15,629 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, armor]
 ---
 
 # Dragonskin Armor

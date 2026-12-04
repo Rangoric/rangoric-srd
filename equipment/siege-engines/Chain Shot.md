@@ -9,7 +9,7 @@ weight: "30 lb."
 used-with: ["Cannons", "Fiend's mouth cannons"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-ammunition]
+tags: [item]
 ---
 
 # Chain Shot

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Earth and Stone"
 aura: "Moderate transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, move earth, passwall"
 price: "85,867 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Earth and Stone

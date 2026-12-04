@@ -5,7 +5,6 @@ ability-type: ["Ex"]
 kind: ["weakness"]
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Light Blindness

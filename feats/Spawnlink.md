@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, create spawn monster ability."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spawnlink

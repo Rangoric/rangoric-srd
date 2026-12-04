@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint conjuration and divination"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, guidance, unseen servant"
@@ -10,7 +8,7 @@ price: "9,000 gp"
 cost: "4,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Investigator's Pipe

@@ -28,7 +28,6 @@ alignment: "Always neutral"
 advancement: "25–36 HD (Gargantuan); 37–40 HD (Colossal)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/monster]
 ---
 
 # Doorway Guardian

@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats]
 home: ["[[rangoric-srd/feats/Feats Overview#Style Feats|Feats Overview]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # style

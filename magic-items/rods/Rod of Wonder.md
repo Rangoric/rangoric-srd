@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Wonder"
 aura: "Moderate enchantment"
@@ -10,7 +9,7 @@ prerequisites: "Craft Rod, confusion, creator must be chaotic"
 price: "12,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Wonder

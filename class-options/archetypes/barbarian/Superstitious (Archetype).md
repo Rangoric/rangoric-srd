@@ -8,7 +8,6 @@ replaces:
   - "damage reduction (7th–19th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Superstitious

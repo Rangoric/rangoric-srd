@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Stealth 12 ranks; assassinate advanced slayer talent or assassinate master ninja trick."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Silent Kill

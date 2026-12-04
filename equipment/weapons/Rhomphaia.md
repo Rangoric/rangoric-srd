@@ -13,7 +13,7 @@ damage-type: "Piercing or slashing"
 special: ["reach"]
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
+tags: [item, weapon-group/pole-arms]
 ---
 
 # Rhomphaia

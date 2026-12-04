@@ -9,7 +9,6 @@ will: poor
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/class]
 ---
 
 # Commoner

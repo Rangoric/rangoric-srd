@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong psychoportation"
 manifester-level: 15
 prerequisites: "Craft Universal Item, temporal acceleration"
@@ -9,7 +8,7 @@ price: "43,200 gp"
 weight: "1 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Boots of Temporal Acceleration

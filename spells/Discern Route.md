@@ -26,7 +26,6 @@ target: "One fey crossroad or *doorway*"
 duration: "1 minute"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/spell]
 ---
 
 # Discern Route

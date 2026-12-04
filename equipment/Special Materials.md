@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Equipment"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/overview]
 ---
 
 ## Special Materials

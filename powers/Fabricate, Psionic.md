@@ -15,7 +15,6 @@ power-resistance: "No"
 power-points: "7"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Fabricate, Psionic

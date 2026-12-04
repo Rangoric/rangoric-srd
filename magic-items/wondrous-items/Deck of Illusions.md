@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate illusion"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, major image"
@@ -10,7 +8,7 @@ price: "8,100 gp"
 weight: "1/2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Deck of Illusions

@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong (all schools)"
 caster-level: 19
 prerequisites: "Craft Magic Arms and Armor, dimensional anchor, finger of death, geas/quest, ray of enfeeblement, soul bind, an additional 1,000 gp per HD of the target of the oath must be spent in the ritual"
 price: "+1 to +4 bonus per weapon"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Death Oath

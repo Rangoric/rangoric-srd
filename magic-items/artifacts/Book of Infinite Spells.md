@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
 aura: "Strong (all schools)"
 caster-level: 18
 weight: "3 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor]
 ---
 
 # Book of Infinite Spells

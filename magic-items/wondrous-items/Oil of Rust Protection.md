@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint abjuration"
 caster-level: 5
 prerequisites: "Brew Potion, protection from energy"
@@ -10,7 +8,7 @@ price: "750 gp"
 cost: "375 gp + 30 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Oil of Rust Protection

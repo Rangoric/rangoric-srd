@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "4 gp/oz. dried flowers or leaves; 6 gp/oz. sap; 10gp/pound of wood chips"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Acacia

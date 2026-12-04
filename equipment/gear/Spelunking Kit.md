@@ -6,7 +6,7 @@ price: "174 gp"
 weight: "32 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Spelunking Kit

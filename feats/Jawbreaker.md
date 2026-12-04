@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Unarmed Strike, Stunning Fist, Medicine 6 ranks."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Jawbreaker

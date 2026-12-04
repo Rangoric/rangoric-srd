@@ -12,7 +12,7 @@ hardness: 5
 hp: 1250
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine]
+tags: [item]
 ---
 
 # Siege Tower, Colossal

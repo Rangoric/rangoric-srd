@@ -31,7 +31,6 @@ group: "[[rangoric-srd/monsters/monstrous-centipedes/Monstrous Centipede|Monstro
 aliases: ["Giant Centipede"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Monstrous Centipede, Medium

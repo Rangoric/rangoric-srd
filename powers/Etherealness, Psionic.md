@@ -13,7 +13,6 @@ power-resistance: "Yes (harmless)"
 power-points: "17"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Etherealness, Psionic

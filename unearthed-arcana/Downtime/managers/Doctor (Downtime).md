@@ -5,7 +5,6 @@ wage: "5 gp/day"
 skills: "Medicine, Perception, Sense Motive, Fieldcraft"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Doctor

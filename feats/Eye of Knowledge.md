@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Con 15, 3rd-level rune spell slot."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Eye of Knowledge

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Critical Focus, any two critical feats, 14th-level fighter."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Critical Mastery

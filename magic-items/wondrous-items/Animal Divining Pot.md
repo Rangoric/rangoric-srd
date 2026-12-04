@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, speak with animals"
@@ -11,7 +9,7 @@ cost: "700 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Animal Divining Pot

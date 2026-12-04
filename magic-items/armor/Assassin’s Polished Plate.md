@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate illusion"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, invisibility, silence, slay living"
 price: "68,504 gp; Cost 34,252 gp + 2,740 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Assassin’s Polished Plate

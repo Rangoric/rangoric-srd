@@ -14,7 +14,6 @@ replaces:
   - "armor training (11th, 15th)"
 status: draft
 pi-review: 2026-11-18
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Tactician

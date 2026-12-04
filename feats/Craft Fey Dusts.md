@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Fey Magic, caster level 4th."
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Craft Fey Dusts

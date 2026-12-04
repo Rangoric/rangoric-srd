@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Moderate abjuration"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, stoneskin, creator must be an oread or a creature with the earth subtype"
@@ -11,7 +9,7 @@ cost: "30,000 gp"
 weight: "10 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Stoneskin

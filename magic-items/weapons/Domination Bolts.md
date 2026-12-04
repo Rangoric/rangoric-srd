@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong enchantment"
 caster-level: 17
 prerequisites: "Craft Magic Arms and Armor, dominate monster"
@@ -9,7 +8,7 @@ price: "5,675 gp"
 cost: "2,838 gp + 227 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domination Bolts

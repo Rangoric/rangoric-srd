@@ -3,7 +3,6 @@ srd-type: "monster"
 section: "Monsters"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Child of Yog-Sothoth

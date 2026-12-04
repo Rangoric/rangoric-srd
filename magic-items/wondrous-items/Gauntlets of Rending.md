@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, magic weapon"
@@ -11,7 +9,7 @@ cost: "4,000 gp"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Gauntlets of Rending

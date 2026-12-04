@@ -10,7 +10,6 @@ effect: "1d4 Str and 1d4 Dex"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Ogre Spider Venom

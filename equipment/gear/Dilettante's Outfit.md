@@ -6,7 +6,7 @@ price: "20 gp"
 weight: "8 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Dilettante's Outfit

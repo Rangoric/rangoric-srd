@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Mesmerizing Feint, Deception 10 ranks, hypnotic stare class feature, psychic inception bold stare."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Mesmerizing Feint

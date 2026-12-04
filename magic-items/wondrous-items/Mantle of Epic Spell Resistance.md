@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Wondrous Item"
-slot: "chest"
 caster-level: 29
 prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, spell resistance"
 price: "290,000 gp. Weight: 1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, wondrous-item, chest]
 ---
 
 # Mantle of Epic Spell Resistance

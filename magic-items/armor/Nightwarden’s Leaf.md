@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong transmutation"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, polymorph any object"
 price: "26,750 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Nightwarden’s Leaf

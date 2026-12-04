@@ -29,7 +29,6 @@ advancement: "7–9 HD (Medium); 10–18 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Guardian Amulet Servitor

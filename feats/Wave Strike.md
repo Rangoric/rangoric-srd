@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Weapon expertise class feature or Quick Draw, Deception 1 rank."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Wave Strike

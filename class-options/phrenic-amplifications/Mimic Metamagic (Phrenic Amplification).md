@@ -8,7 +8,6 @@ level: 11
 ability-type: "Ex"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Mimic Metamagic

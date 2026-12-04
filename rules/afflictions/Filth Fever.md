@@ -11,7 +11,6 @@ effect: "1d3 Dex and 1d3 Con"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Filth Fever

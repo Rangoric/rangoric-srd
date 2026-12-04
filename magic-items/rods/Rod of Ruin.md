@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Craft Rod, disintegrate"
@@ -9,7 +8,7 @@ price: "16,000 gp"
 cost: "8,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Ruin

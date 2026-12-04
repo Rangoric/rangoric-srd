@@ -18,7 +18,6 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/constellation]
 ---
 
 # The Jewel of the Sky

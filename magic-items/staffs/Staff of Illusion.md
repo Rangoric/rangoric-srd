@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Illusion"
 aura: "Strong illusion"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, disguise self, major image, mirror image, persisten
 price: "69,333 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Illusion

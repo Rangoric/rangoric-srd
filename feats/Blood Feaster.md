@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Blood Drinker, base attack bonus +6, dhampir."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Blood Feaster

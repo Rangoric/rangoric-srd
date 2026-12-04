@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "X-Ray Vision"
 aura: "Moderate divination"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, true seeing"
 price: "25,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of X-Ray Vision

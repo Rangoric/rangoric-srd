@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Thorny"
 aura: "Faint necromancy"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, inflict light wounds"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Thorny

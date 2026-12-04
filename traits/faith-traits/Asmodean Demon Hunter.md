@@ -6,7 +6,6 @@ aliases:
   - "Demon Hunter (Trait)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/trait]
 ---
 
 # Asmodean Demon Hunter

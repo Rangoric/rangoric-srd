@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Bardic performance class feature, Engineering 5 ranks."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Harmonic Sage

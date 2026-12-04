@@ -29,7 +29,6 @@ advancement: "4 HD (Small); 5–6 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Shocker Lizard

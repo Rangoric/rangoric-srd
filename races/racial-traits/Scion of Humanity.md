@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Aasimar|Aasimar]]"
 replaces: "the Celestial language, and alters the native subtype"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Scion of Humanity

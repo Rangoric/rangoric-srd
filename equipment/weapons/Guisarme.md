@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["reach", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
+tags: [item, weapon-group/pole-arms]
 ---
 
 # Guisarme

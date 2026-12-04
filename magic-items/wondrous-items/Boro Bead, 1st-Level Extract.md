@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Boro Bead"
 aura: "Strong transmutation"
@@ -12,7 +10,7 @@ price: "1,000 gp"
 cost: "500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Boro Bead, 1st-Level Extract

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint abjuration"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, barkskin, resist energy"
@@ -10,7 +8,7 @@ price: "800 gp"
 cost: "400 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Bottled Yeti Fur

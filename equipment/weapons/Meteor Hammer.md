@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 special: ["double", "reach", "trip"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/double, weapon-group/flails]
+tags: [item, eastern, weapon-group/double, weapon-group/flails]
 ---
 
 # Meteor Hammer

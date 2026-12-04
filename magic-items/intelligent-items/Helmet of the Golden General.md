@@ -1,13 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Strong divination"
 caster-level: 13
 prerequisites: "Craft Wondrous Item, the item's performance and teamwork feat, bless, eagle's splendor, prayer, scare, true strike"
 price: "62,000 gp"
 cost: "31,000 gp"
-slot: "head"
 intelligence: 14
 wisdom: 16
 charisma: 14
@@ -17,7 +15,7 @@ senses: "30 ft."
 language: "speech (Common and four other languages)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent, head]
 ---
 
 # Helmet of the Golden General

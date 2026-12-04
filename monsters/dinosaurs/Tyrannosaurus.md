@@ -30,7 +30,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dinosaurs/Dinosaur|Dinosaur]]"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Tyrannosaurus

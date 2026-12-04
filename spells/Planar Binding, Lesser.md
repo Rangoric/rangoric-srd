@@ -22,7 +22,6 @@ defense: "Will"
 spell-resistance: "No and Yes; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Planar Binding, Lesser

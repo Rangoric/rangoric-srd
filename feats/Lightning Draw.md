@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Quick Draw, swashbuckler initiative deed, swashbuckler level 7th."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Lightning Draw

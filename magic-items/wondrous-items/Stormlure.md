@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, lightning bolt, wind wall"
@@ -10,7 +8,7 @@ price: "5,400 gp"
 cost: "2,700 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Stormlure

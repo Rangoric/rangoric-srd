@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base Reflex save +4, base attack bonus +4."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Mite Fighter

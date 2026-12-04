@@ -13,7 +13,7 @@ damage-type: "Bludgeoning or slashing"
 special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/flails]
+tags: [item, weapon-group/flails]
 ---
 
 # Hook Flail

@@ -6,7 +6,6 @@ class: "Barbarian"
 level: 8
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Ferocious Trample

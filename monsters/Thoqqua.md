@@ -30,7 +30,6 @@ advancement: "4–9 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Thoqqua

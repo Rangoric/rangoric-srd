@@ -5,7 +5,6 @@ status: draft
 pi-review: 2026-12-04
 used-as: [srd-type]
 goes-on: [scaling-item notes]
-tags: [rangoric, rangoric/tag]
 ---
 
 # scaling-item

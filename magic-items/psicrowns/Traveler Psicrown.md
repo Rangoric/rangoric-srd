@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Traveler"
 aura: "Strong psychoportation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, astral traveler, psionic dimension door, psionic
 price: "85,500 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Traveler Psicrown

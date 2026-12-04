@@ -29,7 +29,6 @@ advancement: "5-6 HD (Medium); 7-14 HD (Large)"
 level-adjustment: "-"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Folugub

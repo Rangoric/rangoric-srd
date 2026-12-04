@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Back to Back, Perception 5 ranks."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Improved Back to Back

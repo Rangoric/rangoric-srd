@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Intimidation 5 ranks, rage class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Ostentatious Rager

@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [card tag]
 goes-on: [cards]
 home: ["[[rangoric-srd/Card Frontmatter#Character sheets|Card Frontmatter]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # sheet

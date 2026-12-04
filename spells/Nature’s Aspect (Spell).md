@@ -22,7 +22,6 @@ defense: "None"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/spell]
 ---
 
 # Nature’s Aspect

@@ -8,7 +8,6 @@ level: 12
 ability-type: "Su"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Spatial Switch

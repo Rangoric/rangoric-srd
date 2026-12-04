@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Quick Draw, base attack bonus +1."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Quick Stow

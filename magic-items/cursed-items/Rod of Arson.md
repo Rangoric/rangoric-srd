@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong evocation"
 caster-level: 12
 intended-item: "rod of flame extinguishing"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Rod of Arson

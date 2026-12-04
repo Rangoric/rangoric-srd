@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aliases:
   - "Headband of Aerial Agility"
 aura: "Moderate transmutation"
@@ -12,7 +10,7 @@ price: "4,500 gp"
 cost: "2,250 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Headband of Aerial Agility +2

@@ -13,7 +13,7 @@ weight-lb: 4
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/spears, weapon-group/thrown]
+tags: [item, weapon-group/spears, weapon-group/thrown]
 ---
 
 # Pilum

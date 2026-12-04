@@ -6,7 +6,7 @@ replaces: "bonus feat"
 race-points: 4
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait, racial-trait/feat-skill, racial-trait/standard]
+tags: [racial-trait/feat-skill, racial-trait/standard]
 ---
 
 # Focused Study

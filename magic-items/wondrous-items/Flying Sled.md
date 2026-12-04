@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, overland flight, plane shift"
@@ -11,7 +9,7 @@ cost: "40,000 gp"
 weight: "100 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Flying Sled

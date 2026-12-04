@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Str 13, Con 13, rage class feature, Improved Bull Rush, Power Attack, base attack bonus +6."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Raging Throw

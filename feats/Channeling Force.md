@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to cast at least one force spell, channel energy class feature."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Channeling Force

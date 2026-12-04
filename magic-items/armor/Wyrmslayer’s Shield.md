@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, remove fear, shield of faith"
@@ -9,7 +8,7 @@ price: "20,170 gp"
 cost: "10,170 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Wyrmslayer’s Shield

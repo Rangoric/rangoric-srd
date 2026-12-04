@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong transmutation"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, creator must be able to cast the spell contained in the page"
@@ -10,7 +8,7 @@ price: "49,000 gp"
 cost: "24,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Page of Spell Knowledge, 7th-Level Spell

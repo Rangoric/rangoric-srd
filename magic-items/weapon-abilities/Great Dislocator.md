@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Weapon Special Ability"
 aura: "Strong psychoportation"
 manifester-level: 12
 prerequisites: "Craft Psionic Arms and Armor, psionic plane shift"
 price: "+4 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, weapon-ability]
 ---
 
 # Great Dislocator

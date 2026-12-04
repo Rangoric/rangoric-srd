@@ -29,7 +29,6 @@ advancement: "3–6 HD (Tiny)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Homunculus

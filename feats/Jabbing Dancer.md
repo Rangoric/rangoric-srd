@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dodge, Improved Unarmed Strike, Jabbing Style, Mobility; base attack bonus +9, brawler level 5th, or monk level 5th."
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Jabbing Dancer

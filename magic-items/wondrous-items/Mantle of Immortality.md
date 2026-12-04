@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Strong transmutation"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, greater age resistance"
@@ -11,7 +9,7 @@ cost: "25,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Mantle of Immortality

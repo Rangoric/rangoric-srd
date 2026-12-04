@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "5 cp/oz. of flowers, dried or fresh or in macerated oil"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Eyebright

@@ -6,7 +6,7 @@ replaces: "nothing (a base trait of the drow and the vishkanya; added in the jun
 race-points: 1
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/racial-trait, racial-trait/offense, racial-trait/standard]
+tags: [racial-trait/offense, racial-trait/standard]
 ---
 
 # Poison Use

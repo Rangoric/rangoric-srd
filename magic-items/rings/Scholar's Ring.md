@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate conjuration"
 caster-level: 5
 prerequisites: "Forge Ring, comprehend languages, legend lore"
@@ -9,7 +8,7 @@ price: "8,700 gp"
 cost: "4,350 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Scholar's Ring

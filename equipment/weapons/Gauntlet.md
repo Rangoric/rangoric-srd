@@ -12,7 +12,7 @@ weight-lb: 1
 damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/close]
+tags: [item, weapon-group/close]
 ---
 
 # Gauntlet

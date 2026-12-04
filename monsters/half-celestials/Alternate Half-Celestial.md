@@ -31,7 +31,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/half-celestials/Half-Celestial|Half-Celestial]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Alternate Half-Celestial

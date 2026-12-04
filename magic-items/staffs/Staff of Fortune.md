@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Craft Staff, heroic fortune, mass heroic fortune"
@@ -10,7 +9,7 @@ cost: "37,200 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Fortune

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate transmutation"
 caster-level: 3
 prerequisites: "Forge Ring, creator must have 5 ranks of Background (soldier) and at least one teamwork feat"
@@ -9,7 +8,7 @@ price: "11,000 gp"
 cost: "5,500 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Tactical Precision

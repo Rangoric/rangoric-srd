@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint evocation"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, break, shatter"
@@ -11,7 +9,7 @@ cost: "4,000 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Harp of Shattering

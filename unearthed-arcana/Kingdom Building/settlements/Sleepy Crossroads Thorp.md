@@ -21,7 +21,6 @@ major-items: "—"
 qualities: "strategic location"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # Sleepy Crossroads Thorp

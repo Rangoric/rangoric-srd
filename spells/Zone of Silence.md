@@ -16,7 +16,6 @@ area: "5-ft.-radius emanation centered on you"
 duration: "1 hour/level (D)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Zone of Silence

@@ -29,7 +29,6 @@ alignment: "Always neutral"
 advancement: "27-48 HD (Large)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Legendary Tiger

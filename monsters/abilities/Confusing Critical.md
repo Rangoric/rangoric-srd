@@ -5,7 +5,6 @@ ability-type: ["Sp"]
 kind: ["special attack"]
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Confusing Critical

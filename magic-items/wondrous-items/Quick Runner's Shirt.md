@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, haste"
@@ -10,7 +8,7 @@ price: "1,000 gp"
 cost: "500 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Quick Runner's Shirt

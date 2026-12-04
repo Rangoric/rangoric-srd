@@ -11,7 +11,6 @@ replaces:
   - "gun training (5th–17th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Musket Master

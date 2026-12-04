@@ -6,7 +6,7 @@ price: "8 sp"
 weight: "—"
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Signal Whistle

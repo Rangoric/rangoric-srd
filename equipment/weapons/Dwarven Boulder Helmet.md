@@ -21,7 +21,7 @@ armor-row:
   weight-adds: true
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/weapon, weapon-group/close]
+tags: [item, weapon-group/close]
 ---
 
 # Dwarven Boulder Helmet

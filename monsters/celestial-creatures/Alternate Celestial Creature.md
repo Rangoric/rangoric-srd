@@ -4,7 +4,6 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/celestial-creatures/Celestial Creature|Celestial Creature]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Alternate Celestial Creature

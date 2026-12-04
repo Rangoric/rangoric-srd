@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, call spirit"
@@ -11,7 +9,7 @@ cost: "10,000 gp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Magic Talking Board

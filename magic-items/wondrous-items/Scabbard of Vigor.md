@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, greater magic weapon"
@@ -11,7 +9,7 @@ cost: "900 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Scabbard of Vigor

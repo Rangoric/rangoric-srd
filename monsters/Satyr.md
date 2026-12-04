@@ -29,7 +29,6 @@ advancement: "9–10 HD (Medium)"
 level-adjustment: "+2"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Satyr

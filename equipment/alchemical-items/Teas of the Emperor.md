@@ -28,7 +28,7 @@ dc: "21"
 price: "40,500 gp per tea box"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Teas of the Emperor

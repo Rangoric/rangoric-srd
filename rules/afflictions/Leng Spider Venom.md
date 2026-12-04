@@ -10,7 +10,6 @@ effect: "1d4 Con plus confusion for 1 round"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Leng Spider Venom

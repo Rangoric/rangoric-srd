@@ -17,7 +17,6 @@ consumption: "2 (recruitment cost 8 BP)"
 part-of: "[[rangoric-srd/unearthed-arcana/Mass Combat/Mass Combat|Mass Combat]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/army]
 ---
 
 # Hobgoblin Army

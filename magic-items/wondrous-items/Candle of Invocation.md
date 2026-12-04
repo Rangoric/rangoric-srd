@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, gate, creator must be same alignment as candle created"
@@ -10,7 +8,7 @@ price: "8,400 gp"
 weight: "1/2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Candle of Invocation

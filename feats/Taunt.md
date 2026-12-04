@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, Small size or smaller."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Taunt

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Golem Manual"
 aura: "Moderate conjuration, divination, enchantment, and transmutation"
@@ -13,7 +11,7 @@ cost: "2,150 gp + 1,712 XP"
 weight: "5 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Golem Manual, Clay

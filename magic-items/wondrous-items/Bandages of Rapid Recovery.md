@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Faint conjuration (healing)"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, cure light wounds, lesser restoration, stabilize"
@@ -11,7 +9,7 @@ cost: "100 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Bandages of Rapid Recovery

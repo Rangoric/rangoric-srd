@@ -8,7 +8,6 @@ frequency: "1/day"
 effect: "age 1 year"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Curse of the Ages

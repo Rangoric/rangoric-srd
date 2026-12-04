@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Familiar with the share spells ability."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Group Shared Spells

@@ -14,7 +14,7 @@ damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Repeating Crossbow Bolts|Repeating Crossbow Bolts]]"]
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
+tags: [item, weapon-group/crossbows]
 ---
 
 # Heavy Repeating Crossbow

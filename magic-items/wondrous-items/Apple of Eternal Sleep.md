@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate enchantment"
 caster-level: 10
 prerequisites: "Brew Potion, Craft Wondrous Item, creator must be a witch with the eternal slumber grand hex"
@@ -10,7 +8,7 @@ price: "2,500 gp"
 cost: "1,250 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Apple of Eternal Sleep

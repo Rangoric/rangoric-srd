@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong necromancy"
 caster-level: 16
 prerequisites: "Craft Magic Arms and Armor, bestow curse"
 price: "1,600 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Armor of Rage

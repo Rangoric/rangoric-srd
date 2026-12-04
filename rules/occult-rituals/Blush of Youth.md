@@ -8,7 +8,7 @@ level: 7
 casting-time: "7 hours"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/occult-ritual, evil]
+tags: [evil]
 ---
 
 # Blush of Youth

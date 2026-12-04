@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Weapon Special Ability"
 aura: "Strong clairsentience"
 manifester-level: 15
 prerequisites: "Craft Psionic Arms and Armor, bend reality"
 price: "+2 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, weapon-ability]
 ---
 
 # Psibane

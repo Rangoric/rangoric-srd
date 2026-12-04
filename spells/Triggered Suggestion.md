@@ -16,7 +16,6 @@ level:
 duration: "1 day/level or until completed"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Triggered Suggestion

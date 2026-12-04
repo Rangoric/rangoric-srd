@@ -12,7 +12,6 @@ duration: "Up to 1 hour/level; see text"
 power-points: "15"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Time Hop, Mass

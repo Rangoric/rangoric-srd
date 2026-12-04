@@ -13,7 +13,7 @@ weight-lb: 2
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades, weapon-group/thrown]
+tags: [item, weapon-group/heavy-blades, weapon-group/thrown]
 ---
 
 # Rang Blade

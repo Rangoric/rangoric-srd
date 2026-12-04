@@ -10,7 +10,6 @@ effect: "1d2 Str damage"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Tatzlwyrm Poison

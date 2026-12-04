@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, darkvision, deeper darkness"
@@ -10,7 +8,7 @@ price: "1,200 gp"
 cost: "600 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Elixir of Darksight

@@ -10,7 +10,6 @@ effect: "1d4 Con plus nausea"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Tentamort Venom

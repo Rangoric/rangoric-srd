@@ -27,7 +27,6 @@ defense: "See text"
 spell-resistance: "No"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Wall of Stone

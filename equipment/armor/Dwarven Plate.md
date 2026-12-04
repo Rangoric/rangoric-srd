@@ -15,7 +15,7 @@ dr-armor-bonus: 5
 damage-reduction: "5/–"
 status: draft
 pi-review: 2026-12-01
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Dwarven Plate

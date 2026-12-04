@@ -29,7 +29,6 @@ alignment: "Usually chaotic evil"
 advancement: "28–54 HD (Huge); 55–108 HD (Gargantuan)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Gibbering Orb

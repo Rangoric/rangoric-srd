@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Moderate necromancy"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, contagion, remove sickness, stinking cloud, vomit swarm"
@@ -12,7 +10,7 @@ weight: "6 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Filthy Rags

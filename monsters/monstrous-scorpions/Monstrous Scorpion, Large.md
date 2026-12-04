@@ -31,7 +31,6 @@ group: "[[rangoric-srd/monsters/monstrous-scorpions/Monstrous Scorpion|Monstrous
 aliases: ["Giant Scorpion"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Monstrous Scorpion, Large

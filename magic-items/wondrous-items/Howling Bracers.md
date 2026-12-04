@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate enchantment"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, crushing despair, creator must have the raging song class feature"
@@ -11,7 +9,7 @@ cost: "3,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Howling Bracers

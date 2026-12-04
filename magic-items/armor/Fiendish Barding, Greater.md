@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong transmutation [evil]"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, enlarge person, reduce person, unholy aura"
@@ -9,7 +8,7 @@ price: "63,800 gp"
 cost: "31,900 gp + 2,552 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Fiendish Barding, Greater

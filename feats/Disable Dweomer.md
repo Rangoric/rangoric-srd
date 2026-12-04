@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Engineering 5 ranks, Emulation 5 ranks, trapfinding."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Disable Dweomer

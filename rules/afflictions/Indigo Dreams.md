@@ -12,7 +12,6 @@ cure: "2 consecutive misses"
 price: "150 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Indigo Dreams

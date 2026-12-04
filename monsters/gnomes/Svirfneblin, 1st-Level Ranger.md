@@ -31,7 +31,6 @@ level-adjustment: "+1"
 group: "[[rangoric-srd/monsters/gnomes/Gnome|Gnome]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Svirfneblin, 1st-Level Ranger

@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Potion"
 caster-level: 3
 prerequisites: "Brew Potion, enthrall, spellcaster level 6th+"
 price: "1,350 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, potion]
 ---
 
 # Draught of the Nightingale

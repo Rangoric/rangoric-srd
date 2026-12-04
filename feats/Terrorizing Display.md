@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dazzling Display, Demoralizing Lash, Taskmaster, Weapon Focus, Intimidation 10 ranks, hobgoblin, proficiency with selected weapon."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Terrorizing Display

@@ -14,7 +14,7 @@ damage-type: "Bludgeoning, slashing, or piercing"
 special: ["disarm", "grapple", "monk", "reach"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/flails, weapon-group/monk, eastern]
+tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 ---
 
 # Kyoketsu Shoge

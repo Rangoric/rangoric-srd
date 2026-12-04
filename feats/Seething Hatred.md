@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Studied target class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Seething Hatred

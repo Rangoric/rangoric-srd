@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Staff"
 aliases:
   - "Domination"
 caster-level: 21
@@ -9,7 +8,7 @@ prerequisites: "Craft Staff, Craft Epic Staff, Heighten Spell, demand, dominate 
 price: "495,360 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, staff]
 ---
 
 # Staff of Domination

@@ -33,7 +33,6 @@ alignment: "Always chaotic evil"
 advancement: "41-65 HD (Large); 66-84 HD (Huge); 85-110 HD (Gargantuan)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Dream Larva

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy [evil]"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, finger of death"
@@ -9,7 +8,7 @@ price: "23,057 gp"
 cost: "11,528 gp 5 sp + 922 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Nine Lives Stealer

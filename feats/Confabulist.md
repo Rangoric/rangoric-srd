@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Deception 9 ranks, Sense Motive 9 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Confabulist

@@ -5,7 +5,6 @@ ability-type: ["Ex"]
 kind: ["quality", "weakness"]
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Susceptible to Mind-Affecting Effects

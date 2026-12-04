@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, bull's strength, keen edge"
@@ -9,7 +8,7 @@ price: "10,305 gp"
 cost: "5,305 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Rending Claw Blade

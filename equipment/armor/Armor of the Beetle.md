@@ -15,7 +15,7 @@ dr-armor-bonus: 5
 damage-reduction: "4/–"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Armor of the Beetle

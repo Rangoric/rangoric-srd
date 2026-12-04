@@ -7,7 +7,6 @@ level: 19
 panache-cost: "1"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Deadly Stab

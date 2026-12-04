@@ -5,7 +5,6 @@ aliases:
   - "Fragile"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/rule]
 ---
 
 # Fragile

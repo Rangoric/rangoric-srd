@@ -3,7 +3,6 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-10-31
-tags: [rangoric, rangoric/feat]
 ---
 
 # Signature Skill

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Moderate conjuration"
 caster-level: 8
 prerequisites: "Craft Rod, dimension door, knock, explosive runes, creator must be lawful good"
@@ -16,7 +15,7 @@ senses: "30 ft."
 language: "telepathy (Celestial; truespeech)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Harbinger Rod

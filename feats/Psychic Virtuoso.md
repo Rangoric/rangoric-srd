@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Psychic Sensitivity or the ability to cast psychic spells."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/feat]
 ---
 
 # Psychic Virtuoso

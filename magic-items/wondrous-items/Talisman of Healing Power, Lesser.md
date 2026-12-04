@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate conjuration"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, cure critical wounds"
@@ -11,7 +9,7 @@ cost: "1,200 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Talisman of Healing Power, Lesser

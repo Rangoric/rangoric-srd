@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 cp/ 1 oz. of dried root"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Valerian

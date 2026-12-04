@@ -18,7 +18,7 @@ frequency: "1/minute for 2 minutes"
 effect: "nauseated for 1d6 rounds/2d12 nonlethal damage"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Ink of Scribes’ Reprisal

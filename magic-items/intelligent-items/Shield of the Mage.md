@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Moderate divination"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, Scribe Scroll, creator must be an arcane spellcaster of at least 14th level"
@@ -16,7 +15,7 @@ senses: "30 ft."
 language: "telepathy (Common and six other languages)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Shield of the Mage

@@ -5,7 +5,6 @@ option-type: "order"
 class: ["Cavalier"]
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Order of the Eastern Star

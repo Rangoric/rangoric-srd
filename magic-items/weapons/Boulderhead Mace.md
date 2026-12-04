@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, wall of stone"
@@ -10,7 +9,7 @@ cost: "3,562 gp"
 weight: "8 lbs."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Boulderhead Mace

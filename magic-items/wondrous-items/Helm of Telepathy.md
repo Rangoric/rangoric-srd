@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint divination and enchantment"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, detect thoughts, suggestion"
@@ -10,7 +8,7 @@ price: "27,000 gp"
 weight: "3 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Helm of Telepathy

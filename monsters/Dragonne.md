@@ -29,7 +29,6 @@ advancement: "10–12 HD (Large); 13–27 HD (Huge)"
 level-adjustment: "+4 (cohort)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Dragonne

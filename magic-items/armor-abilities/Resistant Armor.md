@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 caster-level: 7
 prerequisites: "9 ranks in Background (armorsmithing), stoneskin"
 price: "+500 gp per application for light armor, +1,000 gp for medium armor, +2,000 gp for heavy armor"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Resistant Armor

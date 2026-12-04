@@ -13,7 +13,7 @@ frequency: "1/minute for 2 minutes"
 effect: "nauseated for 1 minute/1d8 damage"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Belladonna

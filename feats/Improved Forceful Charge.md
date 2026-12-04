@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Forceful Charge, Improved Bull Rush, Power Attack, animal companion."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Forceful Charge

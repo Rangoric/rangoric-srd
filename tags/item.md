@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag, card tag]
 goes-on: [item notes of every kind, item cards]
 home: ["[[rangoric-srd/equipment/Equipment General|Equipment General]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # item

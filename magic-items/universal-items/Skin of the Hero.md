@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong psychometabolism"
 manifester-level: 18
 prerequisites: "Craft Universal Item, bend reality"
@@ -9,7 +8,7 @@ price: "77,500 gp"
 weight: "2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Skin of the Hero

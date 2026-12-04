@@ -9,7 +9,6 @@ level:
 duration: "5 rounds or less; see text"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Delayed Blast Fireball

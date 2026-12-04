@@ -11,7 +11,6 @@ replaces:
   - "call spirit (16th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Fractured Mind

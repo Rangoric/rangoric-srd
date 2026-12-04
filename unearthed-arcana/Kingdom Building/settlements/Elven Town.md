@@ -22,7 +22,6 @@ major-items: "—"
 qualities: "magically attuned, racially intolerant (dwarves, half-orcs, humans)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # Elven Town

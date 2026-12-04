@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Fetchling|Fetchling]]"
 replaces: "nothing (modifies spell-like abilities)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Gloom Shimmer

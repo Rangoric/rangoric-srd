@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 15, Combat Reflexes, Improved Unarmed Strike, Panther Style."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Panther Claw

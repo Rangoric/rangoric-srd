@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Orc."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Born Alone

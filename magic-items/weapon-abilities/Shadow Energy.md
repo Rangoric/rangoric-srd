@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 caster-level: 16
 prerequisites: "Craft Magic Arms and Armor, gaseous form, chill touch"
 price: "+4 bonus"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Shadow Energy

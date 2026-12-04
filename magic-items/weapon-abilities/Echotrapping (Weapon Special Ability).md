@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Echotrapping"
 aura: "Strong divination (plus aura of stored spell)"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, read magic"
 price: "+1 bonus per spell capacity"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Echotrapping

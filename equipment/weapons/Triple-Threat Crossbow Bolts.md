@@ -8,7 +8,7 @@ weight-lb: 1
 quantity: 12
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Triple-Threat Crossbow Bolts

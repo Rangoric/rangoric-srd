@@ -8,7 +8,7 @@ harvest: "Biennial"
 cost: "15 gp/ rosebud (fresh or dried) or 1 gp/petal or 1 oz. dried thorns"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Magirosa

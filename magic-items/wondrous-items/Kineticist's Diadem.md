@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Moderate evocation"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, creator must be a 10th-level kineticist with access to the appropriate element"
@@ -11,7 +9,7 @@ cost: "25,000 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Kineticist's Diadem

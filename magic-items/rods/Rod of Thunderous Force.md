@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Craft Rod, blindness/deafness, wall of force"
@@ -9,7 +8,7 @@ price: "5,400 gp"
 cost: "2,700 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Thunderous Force

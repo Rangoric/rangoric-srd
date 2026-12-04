@@ -2,7 +2,7 @@
 srd-type: "fluff"
 status: draft
 pi-review: 2026-11-28
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # Kokopelli

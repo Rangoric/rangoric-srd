@@ -13,7 +13,7 @@ dc: "36"
 price: "12,000 gp/5 gallon"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Skeletalchymical Baths

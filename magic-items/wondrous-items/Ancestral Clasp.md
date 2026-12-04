@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, paragon surge, creator must be a half-elf"
@@ -11,7 +9,7 @@ cost: "5,000 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Ancestral Clasp

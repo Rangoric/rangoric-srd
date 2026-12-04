@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint divination"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, zone of truth, creator must have 5 ranks of Sense Motive"
@@ -11,7 +9,7 @@ cost: "9,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Stole of Justice

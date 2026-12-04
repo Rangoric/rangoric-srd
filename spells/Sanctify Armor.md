@@ -18,7 +18,7 @@ defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, good]
+tags: [good]
 ---
 
 # Sanctify Armor

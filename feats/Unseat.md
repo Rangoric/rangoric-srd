@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Animal Handling 1 rank, Mounted Combat, Power Attack, Improved Bull Rush, base attack bonus +1."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Unseat

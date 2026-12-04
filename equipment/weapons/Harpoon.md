@@ -14,7 +14,7 @@ damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Harpoon Spear|Harpoon Spear]]"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
+tags: [item, weapon-group/crossbows]
 ---
 
 # Harpoon

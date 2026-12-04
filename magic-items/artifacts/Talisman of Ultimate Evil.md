@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
 aura: "Strong evocation [evil]"
 caster-level: 18
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor]
 ---
 
 # Talisman of Ultimate Evil

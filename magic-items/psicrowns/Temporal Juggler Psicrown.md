@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Temporal Juggler"
 aura: "Strong psychoportation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, temporal acceleration, time hop, timeless body"
 price: "102,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Temporal Juggler Psicrown

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13; base attack bonus +5 or Performance 5 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Battle Cry

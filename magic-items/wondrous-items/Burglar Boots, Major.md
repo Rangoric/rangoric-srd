@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Moderate divination"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, find traps, creator must have at least 12 ranks in Perception"
@@ -11,7 +9,7 @@ cost: "23,000 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Burglar Boots, Major

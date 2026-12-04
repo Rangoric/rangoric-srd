@@ -33,7 +33,6 @@ alignment: "Always lawful evil"
 advancement: "67-80 HD (Large); 81-100 HD (Huge)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Atropal

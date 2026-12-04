@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Specific Weapon"
-slot: "none"
 aura: "Moderate abjuration [good]"
 caster-level: 6
 prerequisites: "Craft Magic Arms and Armor, holy aura, creator must be good"
@@ -12,7 +10,7 @@ weight: "4 lbs."
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, weapon, slotless]
 ---
 
 # Sacred Avenger

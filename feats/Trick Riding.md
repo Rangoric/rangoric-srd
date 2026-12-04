@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Animal Handling 9 ranks, Mounted Combat."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Trick Riding

@@ -8,7 +8,6 @@ onset: "2d6 days"
 effect: "–4 on Will Defense and Cha-based skill checks; no aid from others"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Paranoia

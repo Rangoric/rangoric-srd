@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "No aura (nonmagical)"
 price: "120 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Living Steel Heavy Shield

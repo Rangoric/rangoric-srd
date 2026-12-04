@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Fiendish Bone"
   - "Bone, Fiendish"
@@ -11,7 +10,7 @@ prerequisites: "Craft Magic Arms and Armor, gentle repose, planar ally"
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Fiendish Bone

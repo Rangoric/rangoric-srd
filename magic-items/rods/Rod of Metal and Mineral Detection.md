@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Metal and Mineral Detection"
 aura: "Moderate divination"
@@ -10,7 +9,7 @@ prerequisites: "Craft Rod, locate object"
 price: "10,500 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Metal and Mineral Detection

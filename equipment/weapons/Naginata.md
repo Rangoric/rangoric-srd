@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["reach"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms, eastern]
+tags: [item, weapon-group/pole-arms, eastern]
 ---
 
 # Naginata

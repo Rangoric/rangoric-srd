@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, lay on hands class feature, mercy class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Greater Mercy

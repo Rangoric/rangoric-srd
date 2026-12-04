@@ -6,7 +6,7 @@ price: "20 gp"
 weight: "5–7 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Crab (Animal)

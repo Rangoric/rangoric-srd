@@ -7,7 +7,6 @@ lot: "2"
 settlement: "Corruption +1, Law +1"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Bureau

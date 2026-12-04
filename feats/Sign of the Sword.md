@@ -5,7 +5,7 @@ prerequisites: "Proficiency with all martial weapons, base attack bonus +1."
 feat-type: "General"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, sign]
+tags: [sign]
 ---
 
 # Sign of the Sword

@@ -32,7 +32,6 @@ advancement: "7–8 HD (Small); 9–12 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Lesser Killer Amulet Servitor

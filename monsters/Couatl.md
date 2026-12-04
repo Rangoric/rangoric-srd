@@ -30,7 +30,6 @@ advancement: "13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "+7"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Couatl

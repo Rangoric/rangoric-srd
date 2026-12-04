@@ -10,7 +10,6 @@ replaces:
   - "timeless body (15th)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # World Walker

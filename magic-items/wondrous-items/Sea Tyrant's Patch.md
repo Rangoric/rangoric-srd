@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Strong enchantment"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, mass charm monster, touch of the sea, water breathing"
@@ -10,7 +8,7 @@ price: "70,000 gp"
 cost: "35,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Sea Tyrant's Patch

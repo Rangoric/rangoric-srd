@@ -9,7 +9,6 @@ replaces:
   - "improved uncanny dodge (5th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Brutal Pugilist

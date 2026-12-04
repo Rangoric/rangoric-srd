@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Armor Special Ability"
 aura: "Faint metacreativity"
 manifester-level: 5
 prerequisites: "Craft Psionic Arms and Armor, concealing amorpha"
 price: "+3 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, armor-ability]
 ---
 
 # Gleaming

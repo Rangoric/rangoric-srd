@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Dex 15, Nimble Striker, base attack bonus +10, catfolk, cat’s claws racial trait or Aspect of the Beast (claws of the beast manifestation)."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Claw Pounce

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Greater Grapple, base attack bonus +8."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Sleeper Hold

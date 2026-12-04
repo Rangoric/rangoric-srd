@@ -7,7 +7,7 @@ cost-gp: 0.5
 quantity: 10
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Blowgun Darts

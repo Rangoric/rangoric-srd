@@ -6,7 +6,6 @@ level: 9
 casting-time: "9 hours"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/occult-ritual]
 ---
 
 # Form Blight

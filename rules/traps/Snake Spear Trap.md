@@ -5,7 +5,6 @@ cr: "3"
 trap-type: "mechanical"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/trap]
 ---
 
 # Snake Spear Trap

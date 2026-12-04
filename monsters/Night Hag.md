@@ -30,7 +30,6 @@ advancement: "9–16 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Night Hag

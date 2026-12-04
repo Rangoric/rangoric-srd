@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong transmutation"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, giant form II"
@@ -9,7 +8,7 @@ price: "76,665 gp"
 cost: "38,415 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Giant-Hide Armor, Storm Giant

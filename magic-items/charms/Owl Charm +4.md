@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Charm"
 caster-level: 6
 prerequisites: "Craft Charms and Bracelets, owl’s wisdom"
 price: "16,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, charm]
 ---
 
 # Owl Charm +4

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint abjuration"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, remove fear"
@@ -11,7 +9,7 @@ cost: "225 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Talisman of Warrior's Courage, Lesser

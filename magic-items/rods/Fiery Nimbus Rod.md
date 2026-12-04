@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate evocation"
 caster-level: 6
 prerequisites: "Craft Rod, flame blade, flame strike or fireball, faerie fire"
@@ -9,7 +8,7 @@ price: "22,305 gp"
 cost: "11,305 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Fiery Nimbus Rod

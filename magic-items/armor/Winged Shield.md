@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, fly"
@@ -9,7 +8,7 @@ price: "17,257 gp"
 cost: "8,628 gp and 5 sp + 690 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Winged Shield

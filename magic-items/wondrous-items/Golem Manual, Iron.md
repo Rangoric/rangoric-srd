@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration, enchantment and transmutation"
 caster-level: 16
 prerequisites: "Craft Construct, creator must be caster level 16th, cloudkill, geas/quest, limited wish, polymorph any object"
@@ -11,7 +9,7 @@ cost: "3,500 gp + 5,880 XP"
 weight: "5 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Golem Manual, Iron

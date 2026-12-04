@@ -4,7 +4,7 @@ section: "Skills"
 key-ability: "Wis"
 status: draft
 pi-review: 2026-10-18
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 cards:
   - id: perception-rank
     name: "Perception Rank"

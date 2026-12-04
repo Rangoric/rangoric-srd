@@ -32,7 +32,6 @@ advancement: "By character class (usually psion)"
 level-adjustment: "+1"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Blue

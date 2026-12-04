@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Plant Rod"
 aura: "Moderate divination"
@@ -11,7 +10,7 @@ price: "114,300 gp"
 cost: "57,150 gp + 4,572 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Plant

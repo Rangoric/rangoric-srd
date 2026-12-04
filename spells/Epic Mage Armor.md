@@ -18,7 +18,6 @@ spell-resistance: "Yes (harmless)"
 to-develop: "414,000 gp; 9 days; 16,560 XP. Seed: armor (DC 14). Factor: +16 additional armor bonus (+32 DC)."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Epic Mage Armor

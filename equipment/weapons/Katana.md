@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["deadly"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades, eastern]
+tags: [item, weapon-group/heavy-blades, eastern]
 ---
 
 # Katana

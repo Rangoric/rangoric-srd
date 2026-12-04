@@ -5,7 +5,7 @@ gear-type: "spellcasting and services"
 price: "3 gp per day"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Lawyer, Competent

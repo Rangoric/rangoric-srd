@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Faint enchantment (charm)"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, charm person"
@@ -11,7 +9,7 @@ cost: "1,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Manacles of Cooperation

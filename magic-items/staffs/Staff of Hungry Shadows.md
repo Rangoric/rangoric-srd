@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Strong varies"
 caster-level: 13
 prerequisites: "Craft Staff, darkness, enervation, planar binding, ray of enfeeblement, summon monster V, vampiric touch"
@@ -10,7 +9,7 @@ cost: "34,650 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Hungry Shadows

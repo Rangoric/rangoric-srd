@@ -8,7 +8,7 @@ harvest: "Perennial"
 cost: "5 sp/palm-sized sprig or oz. of seeds; 1 gp/syrup decoction"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Aconite

@@ -6,7 +6,6 @@ class: ["Ranger"]
 ability-type: "Ex"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Sic 'Em

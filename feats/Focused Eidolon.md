@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Shield ally class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Focused Eidolon

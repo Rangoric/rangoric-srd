@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Construct Modification"
 aura: "Strong conjuration"
 caster-level: 18
 cr-increase: "none"
@@ -9,7 +8,7 @@ prerequisites: "Craft Construct, trap the soul, gem worth 20,000 gp to serve as 
 cost: "57,600 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, construct-modification]
 ---
 
 # Rune of Imprisonment

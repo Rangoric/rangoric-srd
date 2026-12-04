@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong transmutation"
 caster-level: 14
 prerequisites: "Craft Wondrous Item, flesh to stone, animate objects"
@@ -10,7 +8,7 @@ price: "14,800 gp"
 weight: "6,000 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Stone Horse, Destrier

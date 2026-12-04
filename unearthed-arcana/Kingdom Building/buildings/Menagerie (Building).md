@@ -7,7 +7,6 @@ lot: "4"
 special: "Increase Loyalty by 1/4 the CR of the highest-CR creature in the Menagerie"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Menagerie

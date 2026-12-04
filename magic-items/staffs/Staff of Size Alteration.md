@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Size Alteration"
 aura: "Faint conjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Staff, enlarge person, mass enlarge person, reduce person,
 price: "30,933 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of Size Alteration

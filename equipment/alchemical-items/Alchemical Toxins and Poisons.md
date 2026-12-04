@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Equipment"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/overview]
 ---
 
 # Alchemical Toxins and Poisons

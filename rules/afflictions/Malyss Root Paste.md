@@ -14,7 +14,6 @@ aliases:
   - "Malyass Root Paste"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Malyss Root Paste

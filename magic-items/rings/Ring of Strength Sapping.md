@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate necromancy"
 caster-level: 7
 prerequisites: "Forge Ring, bull's strength, ray of enfeeblement"
@@ -9,7 +8,7 @@ price: "8,000 gp"
 cost: "4,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Strength Sapping

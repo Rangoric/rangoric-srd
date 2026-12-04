@@ -29,7 +29,6 @@ advancement: "5–16 HD (Huge); 17–32 HD (Gargantuan); 33+ HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Assassin Vine

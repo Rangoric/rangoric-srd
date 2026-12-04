@@ -28,7 +28,6 @@ alignment: "Any (same as creator)"
 advancement: "2–4 HD (Tiny) or as familiar"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Alchemunculus

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Moderate transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, Improved Blind-Fight, darkness"
@@ -10,7 +8,7 @@ price: "12,000 gp"
 cost: "6,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Blind Man's Fold

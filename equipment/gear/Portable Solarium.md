@@ -6,7 +6,7 @@ price: "800 gp"
 weight: "35 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Portable Solarium

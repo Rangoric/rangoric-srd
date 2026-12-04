@@ -20,7 +20,6 @@ defense: "None or Will (harmless, object)"
 spell-resistance: "No or Yes (harmless, object)"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/spell]
 ---
 
 # Fey Curtain

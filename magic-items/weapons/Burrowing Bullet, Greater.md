@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate necromancy"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, symbol of stunning"
 price: "3,447 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Burrowing Bullet, Greater

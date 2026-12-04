@@ -6,7 +6,7 @@ price: "50 gp"
 weight: "75 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Gorthek Saddle

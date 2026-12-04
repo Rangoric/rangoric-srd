@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Detect alignment class feature, caster level 6th."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Eyes of Judgment

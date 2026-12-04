@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Minor Artifact"
 caster-level: 20
 weight: "1/2 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, artifact, minor]
 ---
 
 # Everfull Purse

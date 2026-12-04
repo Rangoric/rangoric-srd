@@ -30,7 +30,6 @@ advancement: "7–10 HD (Large); 11–18 HD (Huge)"
 level-adjustment: "+4 (cohort)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Nightmare (Monster)

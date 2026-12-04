@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Deception or Imitation), Imitation 1 rank, Emulation 1 rank."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Fool Magic

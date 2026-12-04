@@ -10,7 +10,7 @@ spell-failure: 5
 weight-lb: 7
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/shield]
+tags: [item]
 ---
 
 # Light Steel Quickdraw Shield

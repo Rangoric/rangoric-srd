@@ -6,7 +6,6 @@ special: "Can share lot with Castle, Cathedral, Market, Monument, Park, or Town 
 resource-limit: "Settlement must have a building that can create medium magic items"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Everflowing Spring

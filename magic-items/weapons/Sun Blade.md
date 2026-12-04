@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, daylight, creator must be good"
@@ -9,7 +8,7 @@ price: "50,335 gp"
 cost: "25,335 gp + 2,000 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Sun Blade

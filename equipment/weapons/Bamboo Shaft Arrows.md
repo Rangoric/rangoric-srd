@@ -12,7 +12,7 @@ quantity: 10
 used-with: "tube arrow shooters"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, eastern]
+tags: [item, eastern]
 ---
 
 # Bamboo Shaft Arrows

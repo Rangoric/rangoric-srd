@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Weapon"
 caster-level: 21
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, Spell Focus (Necromancy), energy drain"
 price: "478,335 gp"
 cost: "to Create: 239,315 gp + 14,780 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon]
 ---
 
 # Souldrinker

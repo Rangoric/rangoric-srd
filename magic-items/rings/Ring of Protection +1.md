@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Protection"
   - "Ring of Protection"
@@ -11,7 +10,7 @@ prerequisites: "Forge Ring, shield of faith, caster must be of a level at least 
 price: "2,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 cards:
   - id: ring-of-protection-1
     name: "Ring of Protection +1"

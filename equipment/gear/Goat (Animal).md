@@ -6,7 +6,7 @@ price: "1–6 gp"
 weight: "50 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Goat (Animal)

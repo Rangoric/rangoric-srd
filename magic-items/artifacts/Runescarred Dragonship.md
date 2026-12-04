@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Minor Artifact"
 aura: "Strong divination and necromancy"
 caster-level: 13
 weight: "26 tons"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, minor]
 ---
 
 # Runescarred Dragonship

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Moderate conjuration"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, wall of stone"
@@ -9,7 +8,7 @@ price: "16,180 gp"
 cost: "8,180 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Battlement Shield

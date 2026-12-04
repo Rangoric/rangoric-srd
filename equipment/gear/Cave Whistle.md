@@ -6,7 +6,7 @@ price: "20 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Cave Whistle

@@ -11,7 +11,6 @@ effect: "1d4 Str"
 cure: "3 consecutive misses"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Devil Chills

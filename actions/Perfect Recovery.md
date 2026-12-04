@@ -8,7 +8,7 @@ skills:
 provokes: false
 status: draft
 pi-review: 2026-10-31
-tags: [rangoric, rangoric/action, first-aid]
+tags: [first-aid]
 ---
 
 # Perfect Recovery

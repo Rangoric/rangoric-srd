@@ -8,7 +8,7 @@ price-gp: 250
 weight: "20 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-ammunition]
+tags: [item]
 ---
 
 # Smoke Shot

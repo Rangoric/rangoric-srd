@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Martial Versatility, fighter level 16th, human."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Martial Mastery

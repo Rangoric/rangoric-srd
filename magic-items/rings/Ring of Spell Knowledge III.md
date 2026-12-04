@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate or strong (no school)"
 caster-level: 7
 prerequisites: "Forge Ring, creator must be able to cast spells of the spell level to be granted"
@@ -9,7 +8,7 @@ price: "13,500 gp"
 cost: "6,750 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Spell Knowledge III

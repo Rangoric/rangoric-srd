@@ -14,7 +14,6 @@ range: "Personal"
 duration: "2d6 rounds plus 1 round/level"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Necrotic Claws

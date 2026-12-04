@@ -12,7 +12,7 @@ dc: "35"
 price: "300 gp/1 oz"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Potion of Extension

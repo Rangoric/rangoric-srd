@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, divine favor, creator's caster level must be at least triple the belt's bonus (12)"
@@ -10,7 +8,7 @@ price: "32,000 gp"
 cost: "16,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Superior Maneuvers +4

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, bull's strength"
@@ -10,7 +9,7 @@ cost: "2,310 gp"
 weight: "10 lbs."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Lance of Jousting

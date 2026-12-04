@@ -8,7 +8,6 @@ replaces:
   - "AC bonus (4th–18th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Mutagenic Mauler

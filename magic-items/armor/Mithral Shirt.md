@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "No aura (nonmagical)"
 price: "1,100 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Mithral Shirt

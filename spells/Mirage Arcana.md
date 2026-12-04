@@ -17,7 +17,6 @@ area: "One 20-ft. cube/level (S)"
 duration: "Concentration +1 hour/ level (D)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Mirage Arcana

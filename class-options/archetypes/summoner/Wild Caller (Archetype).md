@@ -10,7 +10,6 @@ replaces:
   - "summon monster I (1st–19th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Wild Caller

@@ -11,7 +11,6 @@ replaces:
   - "gun training (5th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Mysterious Stranger

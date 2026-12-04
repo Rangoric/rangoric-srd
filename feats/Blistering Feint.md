@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Expertise, Improved Feint, ifrit."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Blistering Feint

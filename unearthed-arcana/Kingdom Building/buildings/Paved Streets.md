@@ -7,7 +7,6 @@ settlement: "Productivity +2"
 resource-limit: "1 per district"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Paved Streets

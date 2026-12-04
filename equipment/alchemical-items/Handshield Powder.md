@@ -12,7 +12,7 @@ dc: "28"
 price: "330 gp/ounce (one use/hand)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Handshield Powder

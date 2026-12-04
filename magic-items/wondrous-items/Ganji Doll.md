@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate necromancy"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, bestow curse, a piece of the body of the humanoid to be affected"
@@ -11,7 +9,7 @@ cost: "8,000 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Ganji Doll

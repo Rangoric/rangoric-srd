@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint divination"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, blindness/deafness, true strike"
@@ -10,7 +8,7 @@ price: "9,000 gp"
 cost: "4,500 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Veil of Fleeting Glances

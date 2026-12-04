@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, alter self"
@@ -10,7 +8,7 @@ price: "12,175 gp"
 cost: "6,086 gp + 487 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Falcon Spaulders

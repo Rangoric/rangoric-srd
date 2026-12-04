@@ -12,7 +12,7 @@ weight-lb: 1
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/close]
+tags: [item, weapon-group/close]
 ---
 
 # Claws of the Weasel

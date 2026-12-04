@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Fieldcraft 1 rank; base attack bonus +4 or track class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Thrill of the Hunt

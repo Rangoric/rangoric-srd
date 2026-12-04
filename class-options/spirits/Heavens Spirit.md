@@ -5,7 +5,6 @@ option-type: "spirit"
 class: ["Shaman"]
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Heavens Spirit

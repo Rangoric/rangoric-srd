@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Shot on the Run|Shot on the Run]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina, obsolete]
+tags: [stamina, obsolete]
 ---
 
 # Shot on the Run

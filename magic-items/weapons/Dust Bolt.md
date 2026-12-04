@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint transmutation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, cup of dust, summon monster I"
@@ -9,7 +8,7 @@ price: "1,730 gp"
 cost: "880 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Dust Bolt

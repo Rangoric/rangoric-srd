@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 special: ["blocking", "disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/flails, weapon-group/monk, eastern]
+tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 ---
 
 # Sansetsukon

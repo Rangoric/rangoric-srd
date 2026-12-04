@@ -5,7 +5,6 @@ prerequisites: "Skilled Driver with the selected vehicle type."
 feat-type: "General"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Expert Driver

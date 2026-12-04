@@ -10,7 +10,6 @@ effect: "1d2 Str and 1d2 Con"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Fungal Crawler Venom

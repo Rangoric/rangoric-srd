@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 11, Psychic Sensitivity or the ability to cast psychic spells, Medicine 3 ranks."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Psychic Healing

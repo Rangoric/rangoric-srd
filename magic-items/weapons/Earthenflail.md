@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation and transmutation"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, phase door, shatter"
@@ -9,7 +8,7 @@ price: "11,315 gp"
 cost: "5,815 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Earthenflail

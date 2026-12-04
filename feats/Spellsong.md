@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, bardic performance class feature, able to cast 1st-level spells."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spellsong

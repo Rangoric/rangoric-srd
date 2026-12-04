@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Weapon"
 caster-level: 23
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, blasphemy, unholy aura, unholy blight"
 price: "4,650,315 gp"
 cost: "to Create: 2,325,315 gp + 56,500 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon]
 ---
 
 # Unholy Despoiler

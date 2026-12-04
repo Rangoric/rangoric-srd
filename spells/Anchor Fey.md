@@ -16,7 +16,6 @@ defense: "None"
 spell-resistance: "Yes (object)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Anchor Fey

@@ -7,7 +7,6 @@ special: "Defense +1"
 resource-limit: "Land district border"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # City Wall

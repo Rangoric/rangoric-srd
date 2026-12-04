@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint abjuration"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, hide from undead"
@@ -9,7 +8,7 @@ price: "35,650 gp"
 cost: "18,650 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Full Plate of the Corpse

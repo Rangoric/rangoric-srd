@@ -6,7 +6,6 @@ class: ["Oracle"]
 mystery: ["Bones", "Ancestor"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Spirit Walk

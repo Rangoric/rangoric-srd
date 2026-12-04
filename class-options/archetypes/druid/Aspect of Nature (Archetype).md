@@ -7,7 +7,6 @@ replaces:
   - "wild shape (4th)"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Aspect of Nature

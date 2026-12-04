@@ -14,7 +14,7 @@ damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Hand Crossbow Bolts|Hand Crossbow Bolts]]"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
+tags: [item, weapon-group/crossbows]
 ---
 
 # Hand Crossbow

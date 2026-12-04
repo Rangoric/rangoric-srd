@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate enchantment and necromancy"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, geas/quest, suffocation"
@@ -10,7 +8,7 @@ price: "16,000 gp"
 cost: "8,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Serpentine Choker

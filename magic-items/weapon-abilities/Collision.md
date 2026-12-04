@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Weapon Special Ability"
 aura: "Moderate metacreativity"
 manifester-level: 10
 prerequisites: "Craft Psionic Arms and Armor, matter manipulation"
 price: "+2 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, weapon-ability]
 ---
 
 # Collision

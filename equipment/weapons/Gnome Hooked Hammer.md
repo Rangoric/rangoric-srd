@@ -13,7 +13,7 @@ damage-type: "Bludgeoning and piercing"
 special: ["double", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/double]
+tags: [item, weapon-group/double]
 ---
 
 # Gnome Hooked Hammer

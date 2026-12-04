@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Spell Turning"
 aura: "Strong abjuration"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, spell turning"
 price: "100,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Spell Turning

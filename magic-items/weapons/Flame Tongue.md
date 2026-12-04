@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, scorching ray, and flame blade, flame strike, or fireball"
@@ -9,7 +8,7 @@ price: "20,715 gp"
 cost: "10,515 gp + 816 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Flame Tongue

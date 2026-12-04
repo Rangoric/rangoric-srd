@@ -8,7 +8,6 @@ sneak-attack: false
 level: 10
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Unwitting Ally

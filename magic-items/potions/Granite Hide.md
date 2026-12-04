@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Potion"
 caster-level: 7
 prerequisites: "Brew Potion, stoneskin"
 price: "2,350 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, potion]
 ---
 
 # Granite Hide

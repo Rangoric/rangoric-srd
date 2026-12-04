@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint necromancy"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, ray of enfeeblement, vampiric touch"
@@ -10,7 +8,7 @@ price: "3,500 gp"
 cost: "1,750 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Cap of Enervation

@@ -32,7 +32,6 @@ alignment: "Usually chaotic neutral, neutral evil, or chaotic evil"
 advancement: "33-66 HD (Gargantuan); 67-112 HD (Colossal)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Neh-Thalggu (Epic)

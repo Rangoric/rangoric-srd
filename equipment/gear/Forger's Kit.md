@@ -6,7 +6,7 @@ price: "200 gp"
 weight: "6 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Forger's Kit

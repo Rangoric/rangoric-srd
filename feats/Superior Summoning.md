@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Augment Summoning, caster level 3rd."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Superior Summoning

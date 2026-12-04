@@ -30,7 +30,6 @@ advancement: "4–9 HD (Medium)"
 level-adjustment: "+2"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Triton

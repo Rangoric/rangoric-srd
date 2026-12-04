@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel energy class feature; Air, Earth, Fire or Water domain or blessing."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Energy Channel

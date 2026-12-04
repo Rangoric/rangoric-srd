@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Orc|Orc]], [[rangoric-srd/races/Half-Orc|Half-Orc]]"
 replaces: "ferocity (half-orc: orc ferocity)"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Squalid

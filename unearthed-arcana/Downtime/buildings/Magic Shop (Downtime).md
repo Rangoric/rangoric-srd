@@ -5,7 +5,6 @@ resource-create: "40 Goods, 1 Influence, 33 Labor, 1 Magic (1,590 gp)"
 rooms: "1 Furnishings (Storefront), 1 Office, 1 Reliquary, 1 Storage, 1 Storefront, 2 Vaults"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Magic Shop

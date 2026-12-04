@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Strong conjuration and transmutation"
 caster-level: 12
 prerequisites: "Craft Rod, breath of life, deep slumber, heroism, universal formula, creator must have 10 ranks in Alchemy"
@@ -9,7 +8,7 @@ price: "142,000 gp"
 cost: "71,000 gp"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Caduceus Rod

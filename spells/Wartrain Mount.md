@@ -27,7 +27,6 @@ defense: "None"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Wartrain Mount

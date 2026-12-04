@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Flexible Wizardry, Spell Mastery, wizard level 8th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Flexible Wizardry

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Power Attack, base attack bonus +1, sneak attack class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Onslaught

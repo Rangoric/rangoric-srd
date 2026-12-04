@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Theology 6 ranks, Spell Focus (necromancy)."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, metamagic]
+tags: [metamagic]
 ---
 
 # Threnodic Spell

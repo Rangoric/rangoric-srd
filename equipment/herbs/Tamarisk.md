@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 gp/ 1 pound of dried tamarisk bundles"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Tamarisk

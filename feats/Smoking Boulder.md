@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base attack bonus +11, heated rock special ability."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/feat]
 ---
 
 # Smoking Boulder

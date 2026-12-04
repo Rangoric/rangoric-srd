@@ -5,7 +5,6 @@ status: draft
 pi-review: 2026-12-04
 used-as: [srd-type]
 goes-on: [downtime-building notes]
-tags: [rangoric, rangoric/tag]
 ---
 
 # downtime-building

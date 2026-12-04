@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 caster-level: 15
 prerequisites: "Craft Staff, befriend doorway guardian, detect fey doorway, resist energy, nature’s aspect, open doorway, permanency"
 price: "213,333 gp"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of the Fey

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Caster level 1st, see Special."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Expanded Arcana

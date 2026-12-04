@@ -5,7 +5,6 @@ wage: "4 gp/day"
 skills: "Persuasion, Medicine, Society, Theology"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Abbot

@@ -5,7 +5,6 @@ option-type: "emotional focus"
 class: ["Spiritualist"]
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Despair

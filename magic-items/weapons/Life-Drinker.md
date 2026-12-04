@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong necromancy"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, enervation"
@@ -9,7 +8,7 @@ price: "40,320 gp"
 cost: "20,320 gp + 1,600 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Life-Drinker

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Strong abjuration"
 caster-level: 13
 prerequisites: "Forge Ring, elemental aura, resist energy"
@@ -9,7 +8,7 @@ price: "19,500 gp"
 cost: "9,750 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Energy Shroud

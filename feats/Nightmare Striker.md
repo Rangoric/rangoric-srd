@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Unarmed Strike, Nightmare Fist, Nightmare Weaver, Stunning Fist, Medicine 5 ranks, ability to cast faerie fire."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Nightmare Striker

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel energy class feature, Channel Smite, proficiency with your deity's favored weapon."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Guided Hand

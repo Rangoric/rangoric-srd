@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Ferocity racial trait, orc."
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Ferocious Action

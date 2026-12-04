@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong necromancy [evil]"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, contagion"
@@ -9,7 +8,7 @@ price: "52,260 gp"
 cost: "26,130 gp + 2,090 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Demon Armor

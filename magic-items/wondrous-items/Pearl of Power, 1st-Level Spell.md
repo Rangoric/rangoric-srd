@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Pearl of Power"
 aura: "Strong transmutation"
@@ -11,7 +9,7 @@ prerequisites: "Craft Wondrous Item, creator must be able to cast spells of the 
 price: "1,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 cards:
   - id: pearl-of-power-1
     name: "Pearl of Power (1st level)"

@@ -7,7 +7,6 @@ level: 11
 grit-cost: "1 or 2"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Bleeding Wound

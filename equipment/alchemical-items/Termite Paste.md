@@ -12,7 +12,7 @@ dc: "22"
 price: "150 gp/2 oz. vial or globe"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Termite Paste

@@ -5,7 +5,6 @@ resource-create: "200 Goods, 33 Influence, 188 Labor (8,750 gp)"
 rooms: "2 Animal Pens, 1 Courtyard, 4 Defensive Walls, 1 Farmland, 1 Guard Post, 6 Habitats, 1 Hatchery, 1 Kitchen, 1 Lavatory, 2 Offices, 1 Stall, 2 Storages, 1 Storefront"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Menagerie

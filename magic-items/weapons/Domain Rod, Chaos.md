@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Chaos Rod"
 aura: "Moderate evocation"
@@ -11,7 +10,7 @@ price: "74,312 gp"
 cost: "37,156 gp + 2,972 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Chaos

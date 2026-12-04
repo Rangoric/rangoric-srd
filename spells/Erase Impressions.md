@@ -19,7 +19,6 @@ defense: "Will (object)"
 spell-resistance: "Yes (object)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/spell]
 ---
 
 # Erase Impressions

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Great Fortitude."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Great Fortitude

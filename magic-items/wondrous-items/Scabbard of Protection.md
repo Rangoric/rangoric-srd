@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Moderate abjuration"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, mage armor, resist energy"
@@ -10,7 +8,7 @@ price: "31,000 gp"
 cost: "15,500 gp + 1,240 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Scabbard of Protection

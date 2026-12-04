@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 17, Improved Snap Shot, Point Blank Shot, Rapid Shot, Snap Shot, base attack bonus +12."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Greater Snap Shot

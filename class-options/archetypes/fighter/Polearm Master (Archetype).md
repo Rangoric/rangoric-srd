@@ -10,7 +10,6 @@ replaces:
   - "armor mastery (19th)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Polearm Master

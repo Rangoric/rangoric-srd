@@ -9,7 +9,6 @@ replaces:
   - "advanced talents (10th)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Underground Chemist

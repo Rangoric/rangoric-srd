@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Strong abjuration and evocation"
 caster-level: 11
 prerequisites: "Forge Ring, imbue with spell ability, spell turning"
@@ -9,7 +8,7 @@ price: "20,000 gp"
 cost: "10,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Arcane Mastery

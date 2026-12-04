@@ -10,7 +10,6 @@ discount: "Academy, Bardic College, Library, Magical Academy, Military Academy, 
 settlement: "Lore +4, Society +3; increase Lore bonus by 4 for questions relating to one Knowledge or Profession skill"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # University

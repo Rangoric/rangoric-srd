@@ -14,7 +14,7 @@ damage-type: "Slashing"
 special: ["trip"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades, weapon-group/pole-arms]
+tags: [item, weapon-group/heavy-blades, weapon-group/pole-arms]
 ---
 
 # Pole Sword

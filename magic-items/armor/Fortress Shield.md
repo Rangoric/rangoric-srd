@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Moderate conjuration"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, wall of iron"
@@ -9,7 +8,7 @@ price: "19,180 gp"
 cost: "9,680 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Fortress Shield

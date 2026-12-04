@@ -6,7 +6,7 @@ price: "10 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Banquet

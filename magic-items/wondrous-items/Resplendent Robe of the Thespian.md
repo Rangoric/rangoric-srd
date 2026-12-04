@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Strong varied"
 caster-level: 16
 prerequisites: "Craft Wondrous Item, antimagic field, break enchantment, greater heroism, veil"
@@ -11,7 +9,7 @@ cost: "37,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Resplendent Robe of the Thespian

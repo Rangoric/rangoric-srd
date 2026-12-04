@@ -12,7 +12,7 @@ weight-lb: 10
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+tags: [item, weapon-group/heavy-blades]
 ---
 
 # War Cleaver

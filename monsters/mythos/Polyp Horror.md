@@ -31,7 +31,6 @@ level-adjustment: "—"
 aliases: ["Flying Polyp"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Polyp Horror

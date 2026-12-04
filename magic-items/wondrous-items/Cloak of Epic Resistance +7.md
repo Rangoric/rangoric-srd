@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Wondrous Item"
-slot: "shoulders"
 caster-level: 20
 prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, resistance, creator’s caster level must be three times the cloak’s bonus"
 price: "490,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, wondrous-item, shoulders]
 ---
 
 # Cloak of Epic Resistance +7

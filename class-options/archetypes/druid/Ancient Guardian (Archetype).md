@@ -14,7 +14,6 @@ replaces:
   - "a thousand faces (13th)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Ancient Guardian

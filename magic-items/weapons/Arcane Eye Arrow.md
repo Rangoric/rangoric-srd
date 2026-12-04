@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Arrow, Arcane Eye"
 aura: "Moderate divination"
@@ -11,7 +10,7 @@ price: "346 gp"
 cost: "176 gp + 13 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Arcane Eye Arrow

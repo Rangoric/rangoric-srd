@@ -17,7 +17,7 @@ defense: "Will (harmless)"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/spell, evil]
+tags: [evil]
 ---
 
 # Blade of Dark Triumph

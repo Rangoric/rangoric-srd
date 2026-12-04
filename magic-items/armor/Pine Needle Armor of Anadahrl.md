@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, barkskin, plant growth, wall of thorns"
 price: "40,800 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Pine Needle Armor of Anadahrl

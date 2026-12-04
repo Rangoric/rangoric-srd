@@ -6,7 +6,7 @@ replaces: "keen senses and weapon familiarity"
 race-points: 3
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait, racial-trait/movement, racial-trait/standard]
+tags: [racial-trait/movement, racial-trait/standard]
 ---
 
 # Fleet-Footed

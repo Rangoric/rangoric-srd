@@ -18,7 +18,6 @@ defense: "Will (harmless) or Will half, see text"
 spell-resistance: "Yes (harmless) or yes, see text"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Breath of Life

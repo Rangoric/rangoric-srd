@@ -5,7 +5,6 @@ resource-create: "63 Goods, 10 Influence, 56 Labor (2,680 gp)"
 rooms: "2 Animal Pens, 4 Docks, 1 Office, 4 Storages, 1 Workstation"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Waterfront

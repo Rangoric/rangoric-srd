@@ -29,7 +29,6 @@ advancement: "7–16 HD (Large); 17–18 HD (Huge)"
 level-adjustment: "+3 (cohort)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Manticore

@@ -6,7 +6,6 @@ word-group: "Death"
 school: "necromancy [death, evil]"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/word-of-power]
 ---
 
 # Slay

@@ -1,5 +1,5 @@
 ---
-tags: [rangoric, rangoric/overview]
+tags: [overview]
 ---
 
 # Card Frontmatter
@@ -17,7 +17,7 @@ A query card works out a number, such as a character's Strength modifier, from s
 ```yaml
 ---
 srd-type: "magic-item" # Obsidian and website data
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 cards:
   - id: bulls-armor-2 # required: what saved characters store
     name: "Bull's Armor +2" # optional: defaults to the note's file name

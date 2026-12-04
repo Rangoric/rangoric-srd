@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aliases:
   - "Circlet of the Fey"
 caster-level: 3
@@ -12,7 +10,7 @@ cost: "1,000 gp + 80 XP"
 weight: "1 lb"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Circlet of the Fey +1

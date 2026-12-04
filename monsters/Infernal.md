@@ -29,7 +29,6 @@ alignment: "Lawful evil or chaotic evil"
 advancement: "41-50 HD (Large); 51-56 HD (Huge); 57-72 HD (Gargantuan)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Infernal

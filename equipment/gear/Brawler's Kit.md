@@ -6,7 +6,7 @@ price: "9 gp"
 weight: "36-1/2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Brawler's Kit

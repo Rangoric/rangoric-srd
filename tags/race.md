@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [srd-type, card tag]
 goes-on: [race notes, cards]
 home: ["[[rangoric-srd/races/Races Note Rules|Races Note Rules]]", "[[rangoric-srd/races/PC Races|PC Races]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # race

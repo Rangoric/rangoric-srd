@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Unarmed Strike, Snake Style, Acrobatics 3 ranks, Sense Motive 6 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Snake Sidewind

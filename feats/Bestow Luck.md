@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Defiant Luck, Inexplicable Luck, human."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Bestow Luck

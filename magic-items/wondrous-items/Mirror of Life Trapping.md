@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong abjuration"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, imprisonment"
@@ -10,7 +8,7 @@ price: "200,000 gp"
 weight: "50 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Mirror of Life Trapping

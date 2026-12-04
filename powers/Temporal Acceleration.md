@@ -12,7 +12,6 @@ duration: "1 round (in apparent time); see text"
 power-points: "11"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Temporal Acceleration

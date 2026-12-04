@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate conjuration and transmutation"
 caster-level: 9
 prerequisites: "Craft Rod, cure moderate wounds, grove of respite, lesser restoration"
@@ -9,7 +8,7 @@ price: "16,650 gp"
 cost: "8,325 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Sapling Rod

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Strong abjuration"
 caster-level: 14
 prerequisites: "Craft Magic Arms and Armor, shield"
@@ -9,7 +8,7 @@ price: "36,155 gp"
 cost: "18,155 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Quick Block Buckler

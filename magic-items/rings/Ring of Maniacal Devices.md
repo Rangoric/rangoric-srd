@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Forge Ring, fox's cunning, creator must have 5 ranks in the relevant skill"
@@ -9,7 +8,7 @@ price: "5,000 gp"
 cost: "2,500 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Maniacal Devices

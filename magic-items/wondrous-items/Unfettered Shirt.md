@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Moderate abjuration and transmutation"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, cat's grace, freedom of movement"
@@ -10,7 +8,7 @@ price: "10,000 gp"
 cost: "5,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Unfettered Shirt

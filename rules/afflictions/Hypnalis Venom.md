@@ -10,7 +10,6 @@ effect: "1d3 Con and expulsion from the Ethereal Plane"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Hypnalis Venom

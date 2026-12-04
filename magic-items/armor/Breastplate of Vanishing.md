@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, rope trick"
@@ -9,7 +8,7 @@ price: "15,200 gp"
 cost: "9,700 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Breastplate of Vanishing

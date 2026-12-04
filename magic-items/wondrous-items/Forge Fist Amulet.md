@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint evocation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, greater magic fang, and flame blade, flame strike, or fireball"
@@ -11,7 +9,7 @@ cost: "6,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Forge Fist Amulet

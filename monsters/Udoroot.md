@@ -31,7 +31,6 @@ advancement: "7-16 HD (Huge); 17-18 HD (Gargantuan)"
 level-adjustment: "-"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Udoroot

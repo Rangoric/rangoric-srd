@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Strong transmutation"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, form of the dragon III"
@@ -10,7 +8,7 @@ price: "110,000 gp"
 cost: "55,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Eyes of the Dragon

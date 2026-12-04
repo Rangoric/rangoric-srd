@@ -18,7 +18,7 @@ defense: "Will partial (see text)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, evil]
+tags: [evil]
 ---
 
 # Dread Bolt

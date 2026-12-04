@@ -26,7 +26,6 @@ duration: "10 * caster level minute(s)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Dark Whispers

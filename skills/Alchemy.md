@@ -4,7 +4,7 @@ section: "Skills"
 key-ability: "Int"
 status: draft
 pi-review: 2026-11-28
-tags: [rangoric, rangoric/skill, core]
+tags: [core]
 ---
 
 # Alchemy

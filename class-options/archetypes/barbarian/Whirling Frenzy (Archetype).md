@@ -10,7 +10,6 @@ replaces:
   - "mighty rage (20th)"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Whirling Frenzy

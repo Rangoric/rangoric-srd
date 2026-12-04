@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Preservationist alchemist archetype."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat]
 ---
 
 # Planar Preservationist

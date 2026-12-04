@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate conjuration"
 caster-level: 10
 prerequisites: "Forge Ring, dimension door"
@@ -9,7 +8,7 @@ price: "10,800 gp"
 cost: "5,400 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Transposition

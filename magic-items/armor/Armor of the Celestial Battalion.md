@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Armor"
 caster-level: 20
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, creator must be good, magic circle against evil"
 price: "616,300 gp"
 cost: "to Create: 308,300 gp + 16,160 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, armor]
 ---
 
 # Armor of the Celestial Battalion

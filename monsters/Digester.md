@@ -29,7 +29,6 @@ advancement: "9–12 HD (Medium); 13–24 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Digester

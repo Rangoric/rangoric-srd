@@ -29,7 +29,6 @@ advancement: "3–4 HD (Medium); 5–8 HD (Large)"
 level-adjustment: "+2"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Krenshar

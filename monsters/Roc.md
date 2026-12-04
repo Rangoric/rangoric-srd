@@ -29,7 +29,6 @@ advancement: "17–32 HD (Gargantuan); 33–54 HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Roc

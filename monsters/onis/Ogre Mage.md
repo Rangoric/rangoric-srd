@@ -31,7 +31,6 @@ level-adjustment: "+7"
 group: "[[rangoric-srd/monsters/onis/Oni|Oni]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Ogre Mage

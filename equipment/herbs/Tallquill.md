@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "4 cp / 8 stalks, whole or 1 oz. ground seeds (for ink); 2 sp/1 sheet paper"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Tallquill

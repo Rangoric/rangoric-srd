@@ -4,7 +4,6 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/half-dragons/Half-Dragon|Half-Dragon]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Alternate Half-Dragon

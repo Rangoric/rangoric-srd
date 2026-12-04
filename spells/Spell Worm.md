@@ -18,7 +18,6 @@ spell-resistance: "Yes"
 to-develop: "405,000 gp; 9 days; 16,200 XP. Seed: compel (DC 19). Factors: unobtrusive (ad hoc +6 DC), 1-action casting time (+20 DC)."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Spell Worm

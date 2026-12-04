@@ -5,7 +5,6 @@ wage: "3 gp/day"
 skills: "Persuasion, Knowledge (any two), Background (any one profession)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Headmaster

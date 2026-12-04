@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aliases:
   - "Resistant Padding"
 aura: "Faint abjuration"
@@ -12,7 +10,7 @@ price: "12,000 gp"
 cost: "6,000 gp + 480 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Resistant Padding, 1 Element

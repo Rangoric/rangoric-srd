@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Moderate abjuration"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, dimensional anchor"
@@ -10,7 +8,7 @@ price: "28,000 gp"
 weight: "5 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Dimensional Shackles

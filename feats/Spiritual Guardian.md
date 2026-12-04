@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to cast spiritual weapon or spiritual ally, spirit magic class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Spiritual Guardian

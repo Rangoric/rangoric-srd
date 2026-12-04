@@ -6,7 +6,7 @@ replaces: "celestial resistance and skilled"
 race-points: 7
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait, racial-trait/offense, racial-trait/standard]
+tags: [racial-trait/offense, racial-trait/standard]
 ---
 
 # Celestial Crusader

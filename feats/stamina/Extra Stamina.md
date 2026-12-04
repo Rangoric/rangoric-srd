@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Stamina, base attack bonus +5."
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/feat, fighter-bonus, stamina]
+tags: [fighter-bonus, stamina]
 ---
 
 # Extra Stamina

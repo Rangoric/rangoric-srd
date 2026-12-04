@@ -15,7 +15,6 @@ target: "You"
 duration: "1 hour/level (D) or until discharged"
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/spell]
 ---
 
 # Spite

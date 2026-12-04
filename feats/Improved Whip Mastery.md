@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Weapon Focus (whip), Whip Mastery, base attack bonus +5."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Improved Whip Mastery

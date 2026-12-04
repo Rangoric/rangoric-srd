@@ -31,7 +31,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/giants/Giant|Giant]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Cyclops

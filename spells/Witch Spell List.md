@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Spells"
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/overview]
 ---
 
 ## Spell List

@@ -8,7 +8,6 @@ onset: "1d6 days"
 effect: "–4 on Wis- and Cha-based skill checks; no taking 10 or 20; confused under stress"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Schizophrenia

@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 special: ["nonlethal"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/close]
+tags: [item, weapon-group/close]
 ---
 
 # Sap

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, inspire competence bardic performance."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Inspiring Mentor

@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Charm"
 caster-level: 3
 prerequisites: "Craft Charms and Bracelets, good luck"
 price: "4,375 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, charm]
 ---
 
 # Clover Charm

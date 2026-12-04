@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Strong transmutation"
 caster-level: 13
 prerequisites: "Craft Staff, alter self, dragon's breath, fly, form of the dragon II, protection from energy"
@@ -10,7 +9,7 @@ cost: "40,500 gp"
 weight: "7 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Dragon Staff

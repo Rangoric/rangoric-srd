@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Ring"
 aliases:
   - "Weaponbreaking"
 caster-level: 20
@@ -10,7 +9,7 @@ price: "600,000 gp"
 cost: "to Create: 300,000 gp + 16,000 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, ring]
 ---
 
 # Ring of Weaponbreaking

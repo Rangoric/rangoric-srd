@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Wis 13, Int or Cha 13, able to cast 1st-level arcane spells, able to cast 1st-level divine spells."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Theurgy

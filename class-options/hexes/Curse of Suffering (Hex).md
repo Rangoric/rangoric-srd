@@ -7,7 +7,6 @@ class: ["Shaman"]
 spirit: ["Battle", "Life"]
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Curse of Suffering

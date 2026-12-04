@@ -6,7 +6,7 @@ price: "1000 gp"
 weight: "200 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Water Clock

@@ -12,7 +12,7 @@ dc: "20"
 price: "16 gp/ ½ oz"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Lockblight Acid

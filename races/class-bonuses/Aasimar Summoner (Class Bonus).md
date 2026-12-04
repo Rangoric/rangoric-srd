@@ -5,7 +5,6 @@ race: "Aasimar"
 class: ["Summoner"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Aasimar Summoner

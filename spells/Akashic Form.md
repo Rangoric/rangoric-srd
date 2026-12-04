@@ -15,7 +15,6 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/spell]
 ---
 
 # Akashic Form

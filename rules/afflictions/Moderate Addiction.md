@@ -10,7 +10,6 @@ effect: "–2 Con and Str"
 cure: "3 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Moderate Addiction

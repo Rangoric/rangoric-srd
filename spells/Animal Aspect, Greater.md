@@ -25,7 +25,6 @@ defense: "None"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Animal Aspect, Greater

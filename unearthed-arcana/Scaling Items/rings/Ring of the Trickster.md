@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Ring"
-slot: "ring"
 aura: "Faint illusion"
 caster-level: 4
 prerequisites: "Forge Ring, major creation, mirror image, prestidigitation"
@@ -11,7 +9,7 @@ cost: "18,000 gp"
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, ring]
 ---
 
 # Ring of the Trickster

@@ -8,7 +8,6 @@ provokes: true
 trained-only: true
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/action]
 ---
 
 # Pick a Lock

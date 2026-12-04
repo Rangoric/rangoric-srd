@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint evocation"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, daylight"
 price: "1,950 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Breastplate of Blinding

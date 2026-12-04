@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Sneak attack class feature, Critical Focus, any critical feat, base attack bonus +9."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Sneaking Precision

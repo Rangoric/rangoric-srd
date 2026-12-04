@@ -6,7 +6,7 @@ price: "80 gp"
 weight: "10 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Flying Straps, Masterwork

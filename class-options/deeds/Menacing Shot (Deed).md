@@ -7,7 +7,6 @@ level: 15
 grit-cost: "1"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Menacing Shot

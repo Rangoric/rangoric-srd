@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base attack bonus +3, kinetic blast class feature."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/feat]
 ---
 
 # Delay Blast

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 17, Int 3; naga, serpentfolk, or creature that has the constrict special attack as a racial ability; Final Embrace; Final Embrace Horror; base attack bonus +9."
 status: draft
 pi-review: 2026-12-03
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Final Embrace Master

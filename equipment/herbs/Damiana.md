@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "6 gp/oz. of damiana, ground or cut sprigs"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Damiana

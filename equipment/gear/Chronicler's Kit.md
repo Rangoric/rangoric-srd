@@ -6,7 +6,7 @@ price: "40 gp"
 weight: "4-1/2 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Chronicler's Kit

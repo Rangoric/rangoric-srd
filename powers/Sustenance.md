@@ -13,7 +13,6 @@ duration: "Instantaneous"
 power-points: "3"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Sustenance

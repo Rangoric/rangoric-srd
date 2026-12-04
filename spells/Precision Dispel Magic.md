@@ -7,7 +7,6 @@ level:
 targets: "One creature or object, plus one creature or object/5 levels"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Precision Dispel Magic

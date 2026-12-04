@@ -23,7 +23,6 @@ level:
   - "Wit 2"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Cure Moderate Wounds

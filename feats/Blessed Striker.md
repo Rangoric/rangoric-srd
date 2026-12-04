@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base attack bonus +11, ability to cast divine spells, alignment within one step of your deity’s."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Blessed Striker

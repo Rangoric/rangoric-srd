@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Skill Focus (Stealth), Stealth 1 rank."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Owl Style

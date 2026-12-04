@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Spell Focus (conjuration), able to cast summon nature’s ally."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Sunlight Summons

@@ -29,7 +29,6 @@ advancement: "8–10 HD (Medium); 11–18 HD (Large)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Basilisk

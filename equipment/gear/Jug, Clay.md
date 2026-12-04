@@ -6,7 +6,7 @@ price: "3 cp"
 weight: "9 lb."
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Jug, Clay

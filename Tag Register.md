@@ -1,5 +1,5 @@
 ---
-tags: [rangoric, rangoric/overview]
+tags: [overview]
 started: 2026-10-30
 ---
 

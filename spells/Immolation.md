@@ -7,7 +7,6 @@ level:
 area: "a cylinder 10 ft. high and 15 ft. diameter centered on the caster"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Immolation

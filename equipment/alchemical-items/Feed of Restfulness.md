@@ -12,7 +12,7 @@ dc: "16"
 price: "235 gp/1 pound bag (1 meal)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Feed of Restfulness

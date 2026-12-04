@@ -10,7 +10,6 @@ effect: "1d3 Wis and confused 1 round"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Head-Fruit Poison

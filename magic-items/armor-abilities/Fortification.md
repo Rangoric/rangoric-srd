@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Strong abjuration"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, limited wish or miracle"
 price: "varies (see above)"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Fortification

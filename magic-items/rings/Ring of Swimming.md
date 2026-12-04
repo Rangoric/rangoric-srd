@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Swimming"
 aura: "Faint transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, creator must have 2 ranks in the Athletics skill"
 price: "2,500 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Swimming

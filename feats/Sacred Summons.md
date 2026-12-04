@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Aura class feature, ability to cast summon monster."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Sacred Summons

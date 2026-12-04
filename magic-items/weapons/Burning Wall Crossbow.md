@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation [fire]"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, wall of fire"
@@ -9,7 +8,7 @@ price: "32,350 gp"
 cost: "16,175 gp + 1,294 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Burning Wall Crossbow

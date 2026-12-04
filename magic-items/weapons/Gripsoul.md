@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Specific Weapon"
 caster-level: 27
 prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, binding"
 price: "1,856,500 gp"
 cost: "to Create: 934,500 gp + 28,440 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, weapon]
 ---
 
 # Gripsoul

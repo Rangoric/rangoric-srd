@@ -5,7 +5,6 @@ wage: "3 gp/day"
 skills: "Appraise, Society, Linguistics, Background (accountant)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Accountant

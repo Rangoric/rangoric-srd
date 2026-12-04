@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Discovery"
 caster-level: 12
@@ -9,7 +8,7 @@ prerequisites: "Forge Ring, identify"
 price: "5,500 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Discovery

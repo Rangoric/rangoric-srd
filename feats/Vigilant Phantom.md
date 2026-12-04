@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Phantom class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Vigilant Phantom

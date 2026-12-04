@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base Will save +3, Nature 1 rank."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Nature's Embrace

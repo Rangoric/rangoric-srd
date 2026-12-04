@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate transmutation"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, animate objects, mage's faithful hound"
@@ -10,7 +9,7 @@ cost: "32,810 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Guarding Blade

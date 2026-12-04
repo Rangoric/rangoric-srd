@@ -11,7 +11,6 @@ effect: "1d3 Str, 1d3 Dex and fatigued"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Bloodfire Fever

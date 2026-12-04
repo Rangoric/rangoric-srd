@@ -13,7 +13,7 @@ dc: "30"
 price: "60,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Warding Swathe

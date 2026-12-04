@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong necromancy"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, create undead, creator must be a necromancer"
@@ -11,7 +9,7 @@ cost: "10,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Necromancer's Athame

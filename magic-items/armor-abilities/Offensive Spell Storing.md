@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Strong evocation"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, creator must be a caster of at least 12th level"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Offensive Spell Storing

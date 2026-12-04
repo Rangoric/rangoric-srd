@@ -7,7 +7,7 @@ dc: "10"
 price: "1 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Light Detector

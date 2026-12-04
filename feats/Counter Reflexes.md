@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Anticipate Dodge, Dodge, Mobility; base attack bonus +9, brawler level 6th, or monk level 6th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Counter Reflexes

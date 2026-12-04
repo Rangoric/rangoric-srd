@@ -31,7 +31,6 @@ level-adjustment: "+6"
 group: "[[rangoric-srd/monsters/devils/kytons/Kyton|Kyton]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Chain Devil (Kyton)

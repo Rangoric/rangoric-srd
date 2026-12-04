@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Epic Might"
 caster-level: 30
@@ -10,7 +9,7 @@ price: "4,293,432 gp"
 cost: "to Create: 2,151,372 gp + 52,841 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Epic Might

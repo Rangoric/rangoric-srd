@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Strong conjuration"
 caster-level: 17
 intended-item: "bag of holding III"
@@ -14,7 +13,7 @@ senses: "30 ft., blindsense"
 language: "speech (Abyssal)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Chomper

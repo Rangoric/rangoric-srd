@@ -8,7 +8,7 @@ harvest: "Annual"
 cost: "2 gp/oz. of dried resin or 4 oz. dried wood"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Karan

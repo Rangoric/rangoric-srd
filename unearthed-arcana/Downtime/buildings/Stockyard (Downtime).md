@@ -5,7 +5,6 @@ resource-create: "42 Goods, 4 Influence, 37 Labor (1,700 gp)"
 rooms: "4 Animal Pens, 1 Lavatory, 1 Office, 1 Pit, 1 Storage, 1 Workstation"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Stockyard

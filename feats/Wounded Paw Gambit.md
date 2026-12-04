@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Broken Wing Gambit, Deception 5 ranks."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Wounded Paw Gambit

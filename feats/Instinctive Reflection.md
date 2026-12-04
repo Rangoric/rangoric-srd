@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Reflexes."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, metamagic]
+tags: [metamagic]
 ---
 
 # Instinctive Reflection

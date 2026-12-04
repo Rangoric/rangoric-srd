@@ -20,7 +20,6 @@ targets: "One willing living creature/level, no two of which can be more than 30
 duration: "1 minute/level"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Life Pact

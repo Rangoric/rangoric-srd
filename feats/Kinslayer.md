@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Evil alignment, 3 ranks in the skill that identifies creatures of your type."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Kinslayer

@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["monk"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/light-blades, weapon-group/monk]
+tags: [item, eastern, weapon-group/light-blades, weapon-group/monk]
 ---
 
 # Emei Piercer

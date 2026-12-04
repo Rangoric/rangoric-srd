@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Potion"
 caster-level: 11
 prerequisites: "Brew Potion, flesh to stone"
 price: "4,950 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, potion]
 ---
 
 # Eye of the Medusa

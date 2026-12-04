@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Construct Modification"
 aura: "Moderate necromancy"
 caster-level: 7
 cr-increase: "none"
@@ -9,7 +8,7 @@ prerequisites: "Craft Construct, fear"
 cost: "11,200 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, construct-modification]
 ---
 
 # Rune of Terror

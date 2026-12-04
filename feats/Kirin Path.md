@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Kirin Strike, Kirin Style, Improved Unarmed Strike, Arcana 12 ranks, Dungeoneering, Nature, Society or Theology 5 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Kirin Path

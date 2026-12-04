@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, call lightning, inflict moderate wounds, resist energy"
@@ -9,7 +8,7 @@ price: "266,320 gp"
 cost: "133,160 gp + 10,653 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Skysplitter

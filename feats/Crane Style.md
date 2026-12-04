@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dodge, Improved Unarmed Strike, base attack bonus +2 or monk level 1st."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Crane Style

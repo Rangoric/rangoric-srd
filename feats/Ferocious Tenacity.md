@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Ferocity or orc ferocity racial trait, half-orc or orc, rage class feature."
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Ferocious Tenacity

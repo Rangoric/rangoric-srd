@@ -9,7 +9,7 @@ weight: "1 lb."
 range: "10 ft."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Alkali Flask

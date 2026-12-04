@@ -8,7 +8,6 @@ frequency: "1/hour"
 effect: "target must reroll any roll decided by the GM and take the worse result"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Unluck

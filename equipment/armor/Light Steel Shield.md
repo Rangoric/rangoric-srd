@@ -10,7 +10,7 @@ spell-failure: 5
 weight-lb: 6
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/shield]
+tags: [item]
 ---
 
 # Light Steel Shield

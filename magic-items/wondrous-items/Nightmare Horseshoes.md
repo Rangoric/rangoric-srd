@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Moderate conjuration and transmutation"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, burning hands, obscuring mist, stinking cloud"
@@ -11,7 +9,7 @@ cost: "4,500 gp"
 weight: "12 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Nightmare Horseshoes

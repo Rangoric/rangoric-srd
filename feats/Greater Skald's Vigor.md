@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skald's Vigor, Performance 10 ranks."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Greater Skald's Vigor

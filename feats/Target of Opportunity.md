@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Point Blank Shot, base attack bonus +6."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Target of Opportunity

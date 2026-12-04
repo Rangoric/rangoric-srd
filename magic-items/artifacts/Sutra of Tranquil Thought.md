@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psionic Minor Artifact"
 aura: "Strong telepathy"
 manifester-level: 20
 weight: "3 lb"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psionic, artifact, minor]
 ---
 
 # Sutra of Tranquil Thought

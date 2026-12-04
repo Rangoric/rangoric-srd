@@ -8,7 +8,6 @@ settlement: "Lore +1, Productivity +2"
 special: "Increase Stability by 2 during plague events"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Hospital

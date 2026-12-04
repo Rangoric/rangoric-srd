@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint abjuration and evocation"
 caster-level: 3
 prerequisites: "Forge Ring, anticipate peril, bullet shield, creator must have the grit class feature"
@@ -9,7 +8,7 @@ price: "6,840 gp"
 cost: "3,420 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Grit Mastery

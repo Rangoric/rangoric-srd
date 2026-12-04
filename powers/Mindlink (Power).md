@@ -18,7 +18,6 @@ power-resistance: "Yes (harmless)"
 power-points: "1"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Mindlink

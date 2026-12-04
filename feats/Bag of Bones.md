@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Ghoul."
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Bag of Bones

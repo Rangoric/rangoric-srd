@@ -17,7 +17,6 @@ defense: "Will (harmless)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Enlightenment

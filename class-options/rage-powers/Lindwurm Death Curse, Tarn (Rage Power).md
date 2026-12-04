@@ -6,7 +6,6 @@ class: ["Barbarian", "Skald"]
 level: 4
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Lindwurm Death Curse, Tarn

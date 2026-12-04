@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Moderate necromancy"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, cause fear, doom"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Mark of the Grinning Skull

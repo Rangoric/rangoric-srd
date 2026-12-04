@@ -8,7 +8,7 @@ weight-lb: 1
 quantity: 5
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Repeating Crossbow Bolts

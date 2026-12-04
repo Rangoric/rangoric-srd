@@ -12,7 +12,7 @@ weight-lb: 1
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/light-blades]
+tags: [item, weapon-group/close, weapon-group/light-blades]
 ---
 
 # Bayonet

@@ -6,7 +6,7 @@ price: "100 gp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Cheat Sheath

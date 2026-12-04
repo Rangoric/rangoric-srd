@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Moderate necromancy"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, cure serious wounds, vampiric touch"
 price: "+5 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Vampiric, Greater

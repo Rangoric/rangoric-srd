@@ -9,7 +9,6 @@ frequency: "1/hour"
 effect: "1d6 Con"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Ear Seekers

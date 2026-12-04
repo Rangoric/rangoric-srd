@@ -8,7 +8,7 @@ weight-lb: 3
 quantity: 20
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Arrows

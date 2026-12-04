@@ -5,7 +5,6 @@ trait-type: "race"
 race: "[[rangoric-srd/races/Elf|Elf]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/trait]
 ---
 
 # Warrior of Old

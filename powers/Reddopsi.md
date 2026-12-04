@@ -12,7 +12,6 @@ duration: "10 min./level (D)"
 power-points: "13"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Reddopsi

@@ -4,7 +4,6 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/elementals/Elemental|Elemental]]"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/monster]
 ---
 
 # Air Elemental

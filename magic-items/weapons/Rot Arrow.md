@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Arrow, Rot"
 aura: "Moderate transmutation"
@@ -11,7 +10,7 @@ price: "1,696 gp"
 cost: "851 gp + 67 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Rot Arrow

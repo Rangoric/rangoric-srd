@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Horn Rider, base attack bonus +1."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Horn Rider's Charge

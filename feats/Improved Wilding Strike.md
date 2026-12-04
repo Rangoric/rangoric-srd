@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 16, Improved Unarmed Strike, Wilding, Wilding Strike, base attack bonus +11."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Improved Wilding Strike

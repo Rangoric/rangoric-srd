@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong transmutation"
 caster-level: 13
 prerequisites: "Combat Reflexes, Craft Magic Arms and Armor, cat's grace, daze"
@@ -9,7 +8,7 @@ price: "35,320 gp"
 cost: "17,820 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Duelist’s Comate

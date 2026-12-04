@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 19, Persuasion 3 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Ironclad Logic

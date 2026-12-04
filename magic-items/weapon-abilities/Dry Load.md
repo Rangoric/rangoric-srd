@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ammunition Special Ability"
 aura: "Faint abjuration"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, air bubble"
 price: "30 gp per cartridge or 1,500 gp for 50 cartridges"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ammunition-ability]
 ---
 
 # Dry Load

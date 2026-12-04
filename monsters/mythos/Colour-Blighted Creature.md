@@ -5,7 +5,6 @@ group: "[[rangoric-srd/monsters/simple-templates/Simple Templates|Simple Templat
 aliases: ["Colour-Blighted"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Colour-Blighted Creature

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Favored enemy class feature, base attack bonus +6."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Slayer's Knack

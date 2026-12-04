@@ -3,7 +3,6 @@ srd-type: "plane"
 section: "Rules"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/plane]
 ---
 
 # Plane of Earth

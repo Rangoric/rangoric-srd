@@ -10,7 +10,6 @@ effect: "1d2 Dex"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Imp Venom

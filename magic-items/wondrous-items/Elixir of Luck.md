@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate evocation"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, heroic fortune"
@@ -10,7 +8,7 @@ price: "3,600 gp"
 cost: "1,800 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Elixir of Luck

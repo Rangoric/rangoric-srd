@@ -30,7 +30,6 @@ advancement: "16–30 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Retriever

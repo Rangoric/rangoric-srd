@@ -18,7 +18,6 @@ defense: "Will partial"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Cast Out

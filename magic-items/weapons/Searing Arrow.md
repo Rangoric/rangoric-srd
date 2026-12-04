@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, flame blade, flame strike, or fireball"
@@ -9,7 +8,7 @@ price: "1,516 gp"
 cost: "758 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Searing Arrow

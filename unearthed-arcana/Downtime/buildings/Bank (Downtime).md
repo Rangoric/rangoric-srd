@@ -5,7 +5,6 @@ resource-create: "39 Goods, 3 Influence, 35 Labor (1,570 gp)"
 rooms: "1 Guard Post, 2 Offices, 1 Secret Room, 1 Storefront, 2 Vaults"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Bank

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aliases:
   - "Giant-Hide Armor"
 aura: "Strong transmutation"
@@ -11,7 +10,7 @@ price: "39,165 gp"
 cost: "19,665 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Giant-Hide Armor, Ogre

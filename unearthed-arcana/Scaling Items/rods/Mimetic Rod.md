@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Rod"
-slot: "none"
 aura: "Moderate divination"
 caster-level: 7
 prerequisites: "Craft Rod, disguise self, memorize page, tongues"
@@ -12,7 +10,7 @@ weight: "2 lbs."
 scaling: "bauble"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, rod, slotless]
 ---
 
 # Mimetic Rod

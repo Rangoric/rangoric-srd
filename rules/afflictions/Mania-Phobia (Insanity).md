@@ -8,7 +8,6 @@ onset: "1 day"
 effect: "sickened (mania) or shaken (phobia) near its source"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Mania/Phobia

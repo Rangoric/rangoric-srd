@@ -20,7 +20,6 @@ defense: "No or Will"
 spell-resistance: "No or Yes"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/spell]
 ---
 
 # Improved Nap

@@ -12,7 +12,7 @@ weight-lb: 17
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/heavy-blades]
+tags: [item, eastern, weapon-group/heavy-blades]
 ---
 
 # Ghost Head Sword

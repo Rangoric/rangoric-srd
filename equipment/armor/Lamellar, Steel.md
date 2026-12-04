@@ -15,7 +15,7 @@ speed-20: 15
 weight-lb: 35
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Lamellar, Steel

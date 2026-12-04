@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate abjuration or transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, protection from evil"
@@ -11,7 +9,7 @@ cost: "1,100 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Knight's Pennon, Honor

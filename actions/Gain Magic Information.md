@@ -8,7 +8,6 @@ provokes: false
 trained-only: true
 status: draft
 pi-review: 2026-11-25
-tags: [rangoric, rangoric/action]
 ---
 
 # Gain Magic Information

@@ -5,7 +5,6 @@ race: "the Faeries races (see Used by)"
 replaces: "nothing (a base racial trait)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Fey Blood

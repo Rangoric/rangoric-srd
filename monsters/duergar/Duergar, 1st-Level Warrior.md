@@ -31,7 +31,6 @@ level-adjustment: "+1"
 group: "[[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Duergar, 1st-Level Warrior

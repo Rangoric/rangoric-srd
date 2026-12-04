@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Lay on hands class feature or touch of corruption class feature, Improved Unarmed Strike, base attack bonus +6."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Crusader's Fist

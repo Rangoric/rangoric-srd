@@ -14,7 +14,7 @@ damage-type: "Piercing"
 special: ["brace", "monk"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/monk, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
+tags: [item, eastern, weapon-group/monk, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
 ---
 
 # Tiger Fork

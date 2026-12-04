@@ -10,7 +10,6 @@ effect: "1d2 Wis"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Toad Venom

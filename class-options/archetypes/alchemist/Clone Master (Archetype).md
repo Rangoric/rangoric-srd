@@ -9,7 +9,6 @@ replaces:
   - "poison immunity (10th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Clone Master

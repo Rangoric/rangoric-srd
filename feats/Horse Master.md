@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Expert trainer class feature, Animal Handling 6 ranks."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Horse Master

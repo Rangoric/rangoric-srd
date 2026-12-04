@@ -15,7 +15,6 @@ area: "30-ft.-radius burst"
 duration: "Instantaneous, see text"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Judgment Light

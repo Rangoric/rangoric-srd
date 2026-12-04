@@ -10,7 +10,6 @@ effect: "1d4 Dex and 1d4 Con"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Sapphire Jellyfish Venom

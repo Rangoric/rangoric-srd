@@ -23,7 +23,6 @@ defense: "Reflex half (special, see below)"
 spell-resistance: "No (special, see below)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Wreath of Blades

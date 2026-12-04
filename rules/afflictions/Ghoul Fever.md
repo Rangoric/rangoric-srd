@@ -11,7 +11,6 @@ effect: "1d3 Con and 1d3 Dex"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Ghoul Fever

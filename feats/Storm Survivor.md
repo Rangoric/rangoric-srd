@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Nature 2 ranks, Fieldcraft 2 ranks."
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/feat]
 ---
 
 # Storm Survivor

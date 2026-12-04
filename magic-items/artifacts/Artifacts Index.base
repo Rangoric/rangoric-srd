@@ -2,15 +2,18 @@ filters:
   and:
     - file.inFolder("rangoric-srd/magic-items/artifacts")
     - note["srd-type"] == "magic-item"
+formulas:
+  type: note.tags.filter(["epic", "psionic", "wondrous-item", "rod", "ring", "staff", "potion", "charm", "psicrown", "weapon", "armor", "shield", "weapon-ability", "armor-ability", "ammunition-ability", "artifact", "minor", "major", "cursed", "intelligent", "universal", "legendary", "construct-modification", "charm-bracelet"].contains(value)).join(", ")
+  slot: note.tags.filter(["slotless", "head", "forehead", "eyes", "neck", "shoulders", "chest", "body", "waist", "wrists", "hands", "ring", "legs", "feet", "held"].contains(value)).join(", ")
 views:
   - type: table
     name: All artifacts
     groupBy:
-      property: note.item-type
+      property: formula.type
       direction: ASC
     order:
       - file.name
-      - note.slot
+      - formula.slot
       - note.caster-level
       - note.aura
       - note.weight
@@ -21,13 +24,13 @@ views:
     name: Minor artifacts
     filters:
       and:
-        - note["item-type"].contains("Minor")
+        - note.tags.contains("minor")
     groupBy:
-      property: note.item-type
+      property: formula.type
       direction: ASC
     order:
       - file.name
-      - note.slot
+      - formula.slot
       - note.caster-level
       - note.aura
       - note.weight
@@ -38,13 +41,13 @@ views:
     name: Major artifacts
     filters:
       and:
-        - note["item-type"].contains("Major")
+        - note.tags.contains("major")
     groupBy:
-      property: note.item-type
+      property: formula.type
       direction: ASC
     order:
       - file.name
-      - note.slot
+      - formula.slot
       - note.caster-level
       - note.aura
       - note.weight

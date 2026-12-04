@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint necromancy"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, contagion"
@@ -11,7 +9,7 @@ cost: "6,700 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Mantle of Spores

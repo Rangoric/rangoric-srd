@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Actions"
 status: draft
 pi-review: 2026-10-31
-tags: [rangoric, rangoric/overview]
 ---
 
 # First Aid

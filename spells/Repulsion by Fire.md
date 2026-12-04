@@ -11,7 +11,6 @@ area: "Semicircular burst of flames 20 ft. long, centered on the character’s h
 duration: "1 round"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Repulsion by Fire

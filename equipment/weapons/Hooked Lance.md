@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["reach", "trip"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms, eastern]
+tags: [item, weapon-group/pole-arms, eastern]
 ---
 
 # Hooked Lance

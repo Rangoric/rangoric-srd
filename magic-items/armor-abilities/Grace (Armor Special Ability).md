@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Grace"
 aura: "Moderate transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, cat’s grace"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Grace

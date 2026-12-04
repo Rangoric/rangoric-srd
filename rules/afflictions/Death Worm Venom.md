@@ -10,7 +10,6 @@ effect: "1d2 Con"
 cure: "2 misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Death Worm Venom

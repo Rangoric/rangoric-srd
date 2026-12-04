@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Staff of the Abjurer"
   - "Staff of the Conjurer"
@@ -18,7 +17,7 @@ price: "87,975 gp"
 cost: "43,988 gp + 3,519 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # School Staves

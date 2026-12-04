@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Duergar|Duergar]]"
 replaces: "the invisibility spell-like ability"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Twilight-Touched

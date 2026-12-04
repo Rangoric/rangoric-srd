@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/rule]
 ---
 
 # Fey Roads and Doorways

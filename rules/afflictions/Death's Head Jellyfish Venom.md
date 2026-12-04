@@ -10,7 +10,6 @@ effect: "1 Con and 1 Cha"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Death's Head Jellyfish Venom

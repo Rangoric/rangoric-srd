@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint divination"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, delay poison, detect poison, remove disease, see invisibility"
@@ -10,7 +8,7 @@ price: "3,600 gp"
 cost: "1,800 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Noble's Vigilant Pillbox

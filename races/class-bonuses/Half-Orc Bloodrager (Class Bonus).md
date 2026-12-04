@@ -5,7 +5,6 @@ race: "Half-Orc"
 class: ["Bloodrager"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Half-Orc Bloodrager

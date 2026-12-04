@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Dex 13, Weapon Finesse, shifter claws class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Shifter's Edge

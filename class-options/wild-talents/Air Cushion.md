@@ -9,7 +9,6 @@ talent-level: 1
 burn: "0"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Air Cushion

@@ -5,7 +5,6 @@ resource-create: "18 Goods, 13 Influence, 25 Labor, 6 Magic (1,850 gp)"
 teams: "1 Elite Archers, 2 Elite Soldiers, 1 Priest"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Mercenary Company

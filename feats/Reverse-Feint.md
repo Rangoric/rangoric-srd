@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Toughness, base attack bonus +1, orc."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Reverse-Feint

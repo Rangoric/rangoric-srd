@@ -4,7 +4,6 @@ section: "Skills"
 replaced-by: "[[rangoric-srd/skills/Mysticism|Mysticism]]"
 status: replaced
 pi-review: 2026-10-30
-tags: [rangoric, rangoric/overview]
 ---
 
 # Identifying Magic

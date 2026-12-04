@@ -30,7 +30,6 @@ level-adjustment: "—"
 group: "[[rangoric-srd/monsters/spiders/Spider|Spider]]"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/monster]
 ---
 
 # Scarlet Spider

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 19, Blind-Fight, Improved Precise Shot, Point Blank Shot, Precise Shot, base attack bonus +11."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Circuitous Shot

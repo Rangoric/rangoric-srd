@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong necromancy and transmutation"
 caster-level: 18
 prerequisites: "Craft Magic Arms and Armor, forceful hand, finger of death"
 price: "+5 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Crushing

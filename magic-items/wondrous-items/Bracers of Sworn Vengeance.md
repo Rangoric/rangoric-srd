@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Strong evocation"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, shout, creator must be an elf"
@@ -11,7 +9,7 @@ cost: "12,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Bracers of Sworn Vengeance

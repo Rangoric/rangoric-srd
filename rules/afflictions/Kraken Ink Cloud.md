@@ -10,7 +10,6 @@ effect: "1 Str plus nausea"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Kraken Ink Cloud

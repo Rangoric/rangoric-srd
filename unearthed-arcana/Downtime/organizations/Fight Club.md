@@ -5,7 +5,6 @@ resource-create: "5 Goods, 7 Influence, 10 Labor (510 gp)"
 teams: "1 Driver, 1 Guards, 1 Laborers, 1 Lackeys, 1 Scofflaws"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Fight Club

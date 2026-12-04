@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation and necromancy"
 caster-level: 14
 prerequisites: "Craft Magic Arms and Armor, dimensional anchor"
@@ -9,7 +8,7 @@ price: "90,469 gp"
 cost: "46,460 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Demonsorrow Curve Blade

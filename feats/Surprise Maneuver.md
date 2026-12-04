@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Combat Expertise; sneak attack +3d6 or studied strike +3d6."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Surprise Maneuver

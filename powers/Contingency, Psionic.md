@@ -12,7 +12,6 @@ duration: "One day/level (D) or until discharged"
 power-points: "11, XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Contingency, Psionic

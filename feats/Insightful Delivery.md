@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Poison use class feature, studied strike +4d6."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Insightful Delivery

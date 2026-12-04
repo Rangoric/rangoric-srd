@@ -3,7 +3,6 @@ srd-type: "monster"
 section: "Monsters"
 status: draft
 pi-review: 2026-12-01
-tags: [rangoric, rangoric/monster]
 ---
 
 # Animated Object

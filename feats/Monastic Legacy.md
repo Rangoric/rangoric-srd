@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Still mind class feature, Improved Unarmed Strike."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Monastic Legacy

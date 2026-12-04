@@ -6,7 +6,7 @@ price: "30 gp"
 weight: "34 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Inquisitor's Kit

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate divination"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, contact other plane"
@@ -11,7 +9,7 @@ cost: "13,750 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Sensory Deprivation Hood

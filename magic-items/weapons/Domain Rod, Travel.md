@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Travel Rod"
 aura: "Moderate transmutation"
@@ -11,7 +10,7 @@ price: "74,310 gp"
 cost: "37,155 gp + 2,972 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Travel

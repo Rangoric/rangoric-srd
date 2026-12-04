@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Potion"
 caster-level: 7
 prerequisites: "Brew Potion, greater invisibility"
 price: "2,100 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, potion]
 ---
 
 # Potion of Absolute Invisibility

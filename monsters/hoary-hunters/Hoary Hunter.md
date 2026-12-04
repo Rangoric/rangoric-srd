@@ -31,7 +31,6 @@ alignment: "Always neutral evil"
 advancement: "47+ HD (Medium)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Hoary Hunter

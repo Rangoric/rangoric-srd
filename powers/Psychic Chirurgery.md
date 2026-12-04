@@ -16,7 +16,6 @@ power-resistance: "Yes"
 power-points: "17, XP; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Psychic Chirurgery

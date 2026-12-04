@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong transmutation"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, cat's grace, feather fall, and limited wish, wish, or miracle"
@@ -9,7 +8,7 @@ price: "18,910 gp"
 cost: "9,535 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Catskin Leather

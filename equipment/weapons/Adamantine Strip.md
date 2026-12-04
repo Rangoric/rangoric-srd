@@ -6,7 +6,7 @@ category: "accessory"
 cost-gp: 500
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Adamantine Strip

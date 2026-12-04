@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Changeling|Changeling]]"
 replaces: "sea lungs"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Ocean's Daughter

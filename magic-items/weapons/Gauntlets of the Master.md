@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate conjuration"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, forceful hand"
@@ -9,7 +8,7 @@ price: "50,303 gp"
 cost: "25,152 gp + 2,012 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Gauntlets of the Master

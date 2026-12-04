@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Wondrous Item, Background (leatherworking) 4 ranks, alter self, hold person, transformation, coven hex"
@@ -11,7 +9,7 @@ cost: "23,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Iron Collar of the Unbound Coven

@@ -6,7 +6,7 @@ price: "×2 (Medium creature), ×4 (Large creature)"
 weight: "×1 (Medium creature), ×2 (Large creature)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Barding

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "You have at least two other teamwork feats, base attack bonus +10."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, teamwork]
+tags: [fighter-bonus, teamwork]
 ---
 
 # Coordinated Charge

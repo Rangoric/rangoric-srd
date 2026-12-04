@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate enchantment"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, greater heroism"
@@ -11,7 +9,7 @@ cost: "3,000 gp"
 weight: "4 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Torc of the Primal Song

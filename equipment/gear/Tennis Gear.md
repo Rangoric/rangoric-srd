@@ -6,7 +6,7 @@ price: "3 sp"
 weight: "3 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Tennis Gear

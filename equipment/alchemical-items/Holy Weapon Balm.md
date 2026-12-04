@@ -8,7 +8,7 @@ price: "30 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Holy Weapon Balm

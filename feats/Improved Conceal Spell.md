@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Conceal Spell, Skill Focus (Deception or Imitation), Deception 5 ranks, Imitation 5 ranks, Sleight of Hand 10 ranks, ability to cast 3rd-level spells or use a 3rd-level spell-like ability."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Conceal Spell

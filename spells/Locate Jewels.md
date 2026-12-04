@@ -14,7 +14,6 @@ area: "Circle, centered on you, with a radius of 100 ft. + 10 ft./level"
 duration: "1 minute/level"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Locate Jewels

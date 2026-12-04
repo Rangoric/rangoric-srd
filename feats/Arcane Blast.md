@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Arcane spellcaster, caster level 10th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Arcane Blast

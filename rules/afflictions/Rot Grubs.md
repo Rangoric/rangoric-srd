@@ -8,7 +8,6 @@ frequency: "1/round"
 effect: "1d2 Con per grub"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Rot Grubs

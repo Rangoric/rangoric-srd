@@ -12,7 +12,7 @@ weight-lb: 7
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+tags: [item, weapon-group/heavy-blades]
 ---
 
 # Elven Curve Blade

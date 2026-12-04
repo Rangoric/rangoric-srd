@@ -12,7 +12,6 @@ settlement: "Productivity +2"
 resource-limit: "Adjacent to water district border, 1 per settlement"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Waterfront

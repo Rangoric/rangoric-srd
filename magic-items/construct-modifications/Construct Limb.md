@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Construct Modification"
 cr-increase: "none"
 prerequisites: "Craft Construct, Craft Magic Arms and Armor, animate objects, Small or Tiny construct"
 cost: "27,000 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, construct-modification]
 ---
 
 # Construct Limb

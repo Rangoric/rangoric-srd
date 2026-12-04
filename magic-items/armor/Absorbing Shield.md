@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Strong transmutation"
 caster-level: 17
 prerequisites: "Craft Magic Arms and Armor, disintegrate"
@@ -9,7 +8,7 @@ price: "50,170 gp"
 cost: "25,170 gp + 2,000 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Absorbing Shield

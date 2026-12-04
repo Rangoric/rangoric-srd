@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Fieldcraft or Medicine 5 ranks, delayed bomb alchemist discovery."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Implant Bomb

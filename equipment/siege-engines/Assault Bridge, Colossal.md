@@ -9,7 +9,7 @@ price-gp: 250
 hp: 240
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine]
+tags: [item]
 ---
 
 # Assault Bridge, Colossal

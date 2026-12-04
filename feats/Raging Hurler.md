@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Rage class feature, Throw Anything."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Raging Hurler

@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 prerequisites: "Craft Magic Arms and Armor, lesser iron ward or greater iron ward"
 price: "+4 bonus (lesser) or +6 bonus (greater)"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Ironwarded

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Strong abjuration"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, mind blank"
@@ -11,7 +9,7 @@ cost: "7,500 gp"
 weight: "2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Tin Cap

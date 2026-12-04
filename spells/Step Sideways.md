@@ -15,7 +15,6 @@ target: "You"
 duration: "1 round/level"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/spell]
 ---
 
 # Step Sideways

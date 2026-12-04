@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Craft Rod, plant growth, poison"
@@ -9,7 +8,7 @@ price: "18,000 gp"
 cost: "9,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Nettles

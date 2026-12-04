@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Caster level 5th, mental focus class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Rapid Focus Shift

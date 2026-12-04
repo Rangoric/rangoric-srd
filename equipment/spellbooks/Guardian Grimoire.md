@@ -8,7 +8,7 @@ price: "10,665 gp"
 price-with-ritual: "13,665 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Guardian Grimoire

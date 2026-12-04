@@ -6,7 +6,7 @@ price: "3,000 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Keelboat

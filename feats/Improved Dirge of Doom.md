@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to perform dirge of doom."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Dirge of Doom

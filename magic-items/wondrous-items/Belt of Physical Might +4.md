@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Strong transmutation"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, bear's endurance, bull's strength, and/or cat's grace"
@@ -11,7 +9,7 @@ cost: "20,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Belt of Physical Might +4

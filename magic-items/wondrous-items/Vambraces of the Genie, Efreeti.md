@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, endure elements, invisibility, produce flame, pyrotechnics"
@@ -11,7 +9,7 @@ cost: "7,200 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Vambraces of the Genie, Efreeti

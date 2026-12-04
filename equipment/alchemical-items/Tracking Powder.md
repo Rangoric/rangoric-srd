@@ -7,7 +7,7 @@ dc: "25"
 price: "30 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Tracking Powder

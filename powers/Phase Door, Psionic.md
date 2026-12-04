@@ -14,7 +14,6 @@ power-resistance: "No"
 power-points: "13"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Phase Door, Psionic

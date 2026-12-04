@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration and abjuration"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, intellect fortress III, mental barrier III, overland flight, plane shift, thought shield III, tower of iron will II"
@@ -11,7 +9,7 @@ cost: "90,000 gp"
 weight: "2,500 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Flying Skiff

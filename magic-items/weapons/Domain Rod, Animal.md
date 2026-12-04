@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Animal Rod"
 aura: "Moderate transmutation"
@@ -11,7 +10,7 @@ price: "107,800 gp"
 cost: "53,900 gp + 4,312 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Animal

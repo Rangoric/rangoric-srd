@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Deception 1 rank, Sleight of Hand 1 rank."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Manipulative Agility

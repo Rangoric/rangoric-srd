@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to awaken the root chakra."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Chakra Initiate

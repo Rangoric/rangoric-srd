@@ -5,7 +5,6 @@ resource-create: "10 Goods, 13 Influence, 13 Labor, 7 Magic (1,550 gp)"
 teams: "1 Acolyte, 1 Apprentice, 1 Cutpurses, 2 Drivers, 1 Guards, 1 Laborers, 1 Scofflaws"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Vagabonds

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Moderate enchantment"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, order's wrath, creator must be an aasimar or an archon"
@@ -11,7 +9,7 @@ cost: "42,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Halo of Menace

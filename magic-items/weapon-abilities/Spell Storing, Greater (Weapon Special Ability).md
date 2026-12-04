@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Spell Storing, Greater"
 aura: "Strong evocation (plus aura of stored spells)"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, imbue with spell ability"
 price: "+3 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Spell Storing, Greater

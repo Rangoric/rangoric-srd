@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Major Artifact"
 aura: "Overwhelming all"
 caster-level: 30
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, major]
 ---
 
 # Scepter of Pazuzu

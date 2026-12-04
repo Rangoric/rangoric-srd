@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 sp/oz. of dried or liquid resin or one leaf, fresh or dried (price drops to 5cp in warm climes)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Sweetspire

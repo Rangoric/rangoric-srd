@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Elven Battle Training|Elven Battle Training]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Elven Battle Training

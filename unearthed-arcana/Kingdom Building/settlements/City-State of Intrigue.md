@@ -22,7 +22,6 @@ major-items: "3d4"
 qualities: "holy site, notorious, prosperous, rumormongering citizens, strategic location, superstitious"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # City-State of Intrigue

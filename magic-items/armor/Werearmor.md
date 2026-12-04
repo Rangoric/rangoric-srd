@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate enchantment"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, levitate, alter self"
@@ -9,7 +8,7 @@ price: "36,300 gp"
 cost: "18,300 gp + 1,440 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Werearmor

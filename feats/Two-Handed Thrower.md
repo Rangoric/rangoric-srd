@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 15."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Two-Handed Thrower

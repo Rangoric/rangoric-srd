@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aliases:
   - "Horseshoes of Crushing Blows"
 aura: "Faint evocation"
@@ -13,7 +11,7 @@ cost: "2,000 gp"
 weight: "4 lbs. (for four)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Horseshoes of Crushing Blows +1

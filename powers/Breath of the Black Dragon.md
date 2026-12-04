@@ -17,7 +17,6 @@ power-resistance: "Yes"
 power-points: "11"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Breath of the Black Dragon

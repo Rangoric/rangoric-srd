@@ -5,7 +5,7 @@ gear-type: "spellcasting and services"
 price: "Caster level × 5 gp to × 90 gp"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Spellcasting

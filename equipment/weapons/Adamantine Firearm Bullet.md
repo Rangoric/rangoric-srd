@@ -7,7 +7,7 @@ cost-gp: 61
 used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Adamantine Firearm Bullet

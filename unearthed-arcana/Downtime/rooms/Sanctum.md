@@ -7,7 +7,6 @@ time: "6 days"
 size: "1-4 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Sanctum

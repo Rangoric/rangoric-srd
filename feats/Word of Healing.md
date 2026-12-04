@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Lay on hands class feature."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Word of Healing

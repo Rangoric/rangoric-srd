@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Faint psychokinesis"
 manifester-level: 5
 prerequisites: "Craft Universal Item, energy bolt"
 price: "750 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Crawling Tattoo of Energy Bolt

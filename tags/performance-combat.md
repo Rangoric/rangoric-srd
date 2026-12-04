@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats]
 home: ["[[rangoric-srd/rules/Performance Combat#Performance Feats|Performance Combat]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # performance-combat

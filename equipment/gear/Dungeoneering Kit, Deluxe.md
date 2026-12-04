@@ -6,7 +6,7 @@ price: "130 gp"
 weight: "15 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Dungeoneering Kit, Deluxe

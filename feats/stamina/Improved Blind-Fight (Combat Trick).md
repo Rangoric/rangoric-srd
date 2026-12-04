@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Improved Blind-Fight|Improved Blind-Fight]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Improved Blind-Fight

@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Ring"
-slot: "ring"
 aura: "Moderate abjuration"
 caster-level: 9
 prerequisites: "Forge Ring, form of the dragon II, haste, resist energy"
@@ -11,7 +9,7 @@ cost: "66,000 gp"
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, ring]
 ---
 
 # Ring of the Drake (Forest)

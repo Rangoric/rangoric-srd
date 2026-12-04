@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Animal Handling 1 rank, Mounted Combat."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Trample

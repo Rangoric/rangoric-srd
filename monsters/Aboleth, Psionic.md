@@ -10,7 +10,6 @@ special-attacks: "Psi-like abilities, slime"
 feats: "Combat Manifestation, Iron Will, Skill Focus (Perception)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Aboleth, Psionic

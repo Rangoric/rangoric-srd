@@ -8,7 +8,7 @@ price: "15 gp"
 weight: "60 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Cage, Small or Medium

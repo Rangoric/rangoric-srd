@@ -29,7 +29,6 @@ advancement: "13–16 HD (Huge); 17–21 HD (Gargantuan)"
 level-adjustment: "+5"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Treant

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Greater Wild Empathy, Intimidation 5 ranks, Nature 5 ranks, wild empathy class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Intimidate Animals

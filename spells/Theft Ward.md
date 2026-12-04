@@ -17,7 +17,6 @@ target: "One object"
 duration: "1 day"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Theft Ward

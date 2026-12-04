@@ -12,7 +12,7 @@ weight-lb: 18
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+tags: [item, weapon-group/heavy-blades]
 ---
 
 # Executioner's Sword

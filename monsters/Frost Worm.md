@@ -30,7 +30,6 @@ advancement: "17–21 HD (Huge); 22–42 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Frost Worm

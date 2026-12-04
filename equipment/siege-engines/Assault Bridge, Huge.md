@@ -9,7 +9,7 @@ price-gp: 10
 hp: 60
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-engine]
+tags: [item]
 ---
 
 # Assault Bridge, Huge

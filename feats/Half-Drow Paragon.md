@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Drow-blooded and drow magic racial traits, half-elf."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Half-Drow Paragon

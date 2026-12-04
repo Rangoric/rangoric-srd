@@ -15,7 +15,6 @@ target: "You"
 duration: "Up to 1 minute/level; see text"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Elude Time

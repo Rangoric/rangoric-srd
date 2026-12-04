@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dodge, Acrobatics 4 ranks."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/feat, performance, performance-combat]
+tags: [performance, performance-combat]
 ---
 
 # Murderer's Circle

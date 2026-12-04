@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Bane class feature, Two-Weapon Fighting."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Double Bane

@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Spells"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/overview]
 ---
 
 # Summon Monster Lists

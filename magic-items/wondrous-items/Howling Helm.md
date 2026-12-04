@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, speak with animals, summon nature's ally III"
@@ -11,7 +9,7 @@ cost: "11,300 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Howling Helm

@@ -7,7 +7,6 @@ class: ["Witch"]
 race: "[[rangoric-srd/races/Goblin|goblins]]"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Mud Witch

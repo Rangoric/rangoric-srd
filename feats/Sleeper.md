@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Warren Digger, ghoul."
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Sleeper

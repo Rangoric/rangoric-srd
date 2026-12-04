@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "A burrow, climb, fly, or swim speed."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Rapid Movement

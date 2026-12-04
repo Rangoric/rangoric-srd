@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, bleed"
@@ -11,7 +9,7 @@ cost: "500 gp"
 weight: "4 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Robe of Needles

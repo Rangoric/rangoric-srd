@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Deflecting"
 aura: "Moderate abjuration [force]"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, shield"
 price: "+2 to +5 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Deflecting

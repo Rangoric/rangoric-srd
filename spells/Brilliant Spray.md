@@ -10,7 +10,6 @@ targets: "One creature plus one creature/4 levels"
 area: "5 ft. wide to each target"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Brilliant Spray

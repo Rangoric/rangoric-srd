@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Ring"
-slot: "ring"
 aura: "Moderate evocation"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, flaming sphere, protection from energy, scorching ray"
@@ -11,7 +9,7 @@ cost: "23,625 gp"
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, ring]
 ---
 
 # Fivefold Rings of Fire

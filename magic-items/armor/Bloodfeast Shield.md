@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Strong necromancy"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, vampiric touch"
@@ -9,7 +8,7 @@ price: "18,770 gp"
 cost: "9,470 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Bloodfeast Shield

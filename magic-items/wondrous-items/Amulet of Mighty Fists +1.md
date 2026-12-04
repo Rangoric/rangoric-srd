@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aliases:
   - "Amulet of Mighty Fists"
 aura: "Faint evocation"
@@ -11,7 +9,7 @@ prerequisites: "Craft Wondrous Item, greater magic fang, creator’s caster leve
 price: "4,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of Mighty Fists +1

@@ -29,7 +29,6 @@ defense: "None or Will (harmless)"
 spell-resistance: "No or Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Find the Path

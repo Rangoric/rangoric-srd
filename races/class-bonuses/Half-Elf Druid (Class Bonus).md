@@ -5,7 +5,6 @@ race: "Half-Elf"
 class: ["Druid"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Half-Elf Druid

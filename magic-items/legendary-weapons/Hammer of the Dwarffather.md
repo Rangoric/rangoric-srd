@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Legendary Weapon"
 scion-class: "[[rangoric-srd/prestige-classes/Faith Scion|Faith Scion]]"
 aliases: ["Hammer of Dwarven Souls"]
 price: "21,812 gp"
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/magic-item]
+tags: [item, legendary, weapon]
 ---
 
 # Hammer of the Dwarffather

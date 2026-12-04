@@ -10,7 +10,6 @@ effect: "1d4 Wis drain and fatigue"
 cure: "3 consecutive misses or dispel evil, dream, or remove curse"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Animate Dream's Touch

@@ -6,7 +6,7 @@ price: "3 cp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Jungle Coffee

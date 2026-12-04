@@ -31,7 +31,6 @@ level-adjustment: "+1"
 group: "[[rangoric-srd/monsters/planetouched/Planetouched|Planetouched]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Aasimar

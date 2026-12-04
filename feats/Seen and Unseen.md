@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Exile's Path, character level 5th, half-elf."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Seen and Unseen

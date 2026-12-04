@@ -17,7 +17,6 @@ consumption: "1 (recruitment cost 20 BP)"
 part-of: "[[rangoric-srd/unearthed-arcana/Mass Combat/Mass Combat|Mass Combat]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/army]
 ---
 
 # Elite Army Commandos

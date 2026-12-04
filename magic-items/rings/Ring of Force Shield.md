@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Force Shield"
 aura: "Moderate evocation"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, wall of force"
 price: "8,500 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Force Shield

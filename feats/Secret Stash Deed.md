@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Grit class feature or Amateur Gunslinger feat, Sleight of Hand 1 rank."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Secret Stash Deed

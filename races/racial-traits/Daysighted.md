@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Duergar|Duergar]]"
 replaces: "light sensitivity (modifies superior darkvision)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Daysighted

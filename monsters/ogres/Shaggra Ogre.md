@@ -4,7 +4,6 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/ogres/Ogre|Ogre]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/monster]
 ---
 
 # Shaggra Ogre

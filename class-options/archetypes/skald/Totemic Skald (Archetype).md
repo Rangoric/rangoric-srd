@@ -10,7 +10,6 @@ replaces:
   - "improved uncanny dodge (8th)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Totemic Skald

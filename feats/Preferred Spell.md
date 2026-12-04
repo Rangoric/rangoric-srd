@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Mysticism 5 ranks, Heighten Spell."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Preferred Spell

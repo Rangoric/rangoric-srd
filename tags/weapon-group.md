@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [weapons]
 home: ["[[rangoric-srd/equipment/Equipment Weapons#^weapon-groups|Equipment Weapons]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # weapon-group

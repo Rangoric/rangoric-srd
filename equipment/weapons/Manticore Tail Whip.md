@@ -14,7 +14,7 @@ damage-type: "Slashing"
 special: ["reach", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/flails]
+tags: [item, weapon-group/flails]
 ---
 
 # Manticore Tail Whip

@@ -9,7 +9,7 @@ weight-lb: 7
 weight-adds: true
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Bone Armor Spikes

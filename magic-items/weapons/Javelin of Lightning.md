@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, lightning bolt"
@@ -9,7 +8,7 @@ price: "1,500 gp"
 cost: "750 gp + 30 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Javelin of Lightning

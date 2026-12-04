@@ -18,7 +18,6 @@ defense: "Will (object) or None; see text"
 spell-resistance: "Yes (object); see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Telekinesis

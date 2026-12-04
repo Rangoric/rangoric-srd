@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, Linguistics 3 ranks."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Xenoglossy

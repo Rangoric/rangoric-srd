@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, Psychic Adept, Psychic Sensitivity."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Psychic Disciple

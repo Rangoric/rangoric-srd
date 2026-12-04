@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Strong illusion and transmutation"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, dancing lights, dispel magic, wandering star motes, creator must be able to cast 7th-level spells"
@@ -11,7 +9,7 @@ cost: "21,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Necklace of Netted Stars

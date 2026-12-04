@@ -7,7 +7,6 @@ lot: "1"
 resource-limit: "Cannot be adjacent to House, Mansion, or Noble Villa"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Dump

@@ -10,7 +10,7 @@ weight-adds: true
 special: ["hand-not-free"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Locked Gauntlet

@@ -13,7 +13,7 @@ damage-type: "Slashing"
 accessories: ["[[rangoric-srd/equipment/weapons/Adamantine Strip|Adamantine Strip]]", "[[rangoric-srd/equipment/weapons/Cold Iron Strip|Cold Iron Strip]]", "[[rangoric-srd/equipment/weapons/Silver Strip|Silver Strip]]"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
+tags: [item, weapon-group/heavy-blades]
 ---
 
 # Angel's Blade

@@ -15,7 +15,7 @@ dc: "34"
 price: "4,800 gp/gallon"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Temperant Bath, Major

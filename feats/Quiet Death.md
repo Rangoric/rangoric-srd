@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 19, Stealth 10 ranks, rogue level 10th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Quiet Death

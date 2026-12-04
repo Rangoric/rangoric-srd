@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate abjuration"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, dispel magic, plane shift, creator must be 9th level"
@@ -10,7 +9,7 @@ cost: "24,402 gp"
 weight: "1 lbs."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Spirit Blade

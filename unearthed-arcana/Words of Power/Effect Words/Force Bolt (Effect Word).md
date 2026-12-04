@@ -6,7 +6,6 @@ word-group: "Force"
 school: "evocation [force]"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/word-of-power]
 ---
 
 # Force Bolt

@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Divine"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/overview]
 ---
 
 ## Magic Overview

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Faint varied"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, calm emotions, charm person, cure moderate wounds, prayer, shadow weapon"
@@ -10,7 +8,7 @@ price: "8,000 gp"
 cost: "4,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Charm Bracelet

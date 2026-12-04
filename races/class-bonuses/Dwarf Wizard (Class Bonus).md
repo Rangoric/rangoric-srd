@@ -5,7 +5,6 @@ race: "Dwarf"
 class: ["Wizard"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Dwarf Wizard

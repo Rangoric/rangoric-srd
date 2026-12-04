@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [srd-type]
 goes-on: [note-rules notes]
 home: ["[[rangoric-srd/README#Note rules|README]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # note-rules

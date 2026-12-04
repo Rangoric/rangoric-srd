@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Stern gaze class feature, Sense Motive 5 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Insightful Gaze

@@ -13,7 +13,6 @@ effect: "1 extra move action"
 power-points: "Egoist 5, psychic warrior 3"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Hustle

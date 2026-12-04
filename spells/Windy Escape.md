@@ -21,7 +21,6 @@ target: "You"
 duration: "Instantaneous"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Windy Escape

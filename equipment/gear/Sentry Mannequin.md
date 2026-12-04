@@ -6,7 +6,7 @@ price: "30 gp"
 weight: "35 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Sentry Mannequin

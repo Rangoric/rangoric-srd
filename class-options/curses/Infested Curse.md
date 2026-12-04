@@ -6,7 +6,6 @@ class: ["Oracle"]
 race: "[[rangoric-srd/races/Goblin|goblins]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Infested Curse

@@ -6,7 +6,6 @@ class: ["Barbarian"]
 level: 6
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Undead Blood

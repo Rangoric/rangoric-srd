@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Cautious Warrior"
 aura: "Moderate psychometabolism"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, adapt body, body adjustment, defensive precognit
 price: "34,201 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Cautious Warrior Psicrown

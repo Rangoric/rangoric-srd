@@ -5,7 +5,6 @@ resource-create: "32 Goods, 1 Influence, 31 Labor (1,290 gp)"
 rooms: "1 Bedroom, 1 Kitchen, 1 Lavatory, 1 Sewer Access, 1 Sitting Room, 1 Storage"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # House

@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 special: ["double", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/flails]
+tags: [item, weapon-group/double, weapon-group/flails]
 ---
 
 # Dire Flail

@@ -12,7 +12,6 @@ replaces:
   - "bomb 9d6 (17th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Psychonaut

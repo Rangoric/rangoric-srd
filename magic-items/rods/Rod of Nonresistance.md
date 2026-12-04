@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "NonResistance"
 caster-level: 9
@@ -9,7 +8,7 @@ prerequisites: "Craft Rod, Spell Penetration, spell resistance"
 price: "40,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Nonresistance

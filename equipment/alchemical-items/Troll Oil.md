@@ -9,7 +9,7 @@ price: "50 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Troll Oil

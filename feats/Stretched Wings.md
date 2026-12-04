@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Skill Focus (Acrobatics), strix, wing-clipped racial trait."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Stretched Wings

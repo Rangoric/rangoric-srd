@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Craven racial trait or fearless racial trait, halfling."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Courageous Resolve

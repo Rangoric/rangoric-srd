@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Moderate evocation"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, bestow curse"
 price: "2,500 gp"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Spiked Chain of Binding

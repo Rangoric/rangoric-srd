@@ -6,7 +6,7 @@ price: "300 gp"
 weight: "40 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Artificer's Lab, Portable

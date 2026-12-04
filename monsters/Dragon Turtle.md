@@ -30,7 +30,6 @@ advancement: "13–24 HD (Huge); 25–36 HD (Gargantuan)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Dragon Turtle

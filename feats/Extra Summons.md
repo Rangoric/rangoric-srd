@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to cast summon monster as a spell-like ability, summoner 1st."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Extra Summons

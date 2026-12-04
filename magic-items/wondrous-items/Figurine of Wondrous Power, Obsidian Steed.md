@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration and transmutation"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, animate objects, etherealness, fly, plane shift"
 price: "28,500 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Figurine of Wondrous Power, Obsidian Steed

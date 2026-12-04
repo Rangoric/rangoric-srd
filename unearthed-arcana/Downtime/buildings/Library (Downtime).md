@@ -5,7 +5,6 @@ resource-create: "29 Goods, 4 Influence, 28 Labor, 2 Magic (1,460 gp)"
 rooms: "2 Book Repositories, 1 Common Room, 1 Office, 1 Storage"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Library

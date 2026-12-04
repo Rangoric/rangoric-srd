@@ -29,7 +29,6 @@ advancement: "33–60 HD (Colossal)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Monstrous Spider, Colossal

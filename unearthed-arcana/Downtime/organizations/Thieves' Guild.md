@@ -5,7 +5,6 @@ resource-create: "4 Goods, 15 Influence, 12 Labor (770 gp)"
 teams: "2 Cutpurses, 1 Robbers, 1 Scofflaws, 1 Soldiers"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Thieves' Guild

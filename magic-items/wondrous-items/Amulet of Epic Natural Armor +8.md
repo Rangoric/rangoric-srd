@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Wondrous Item"
-slot: "neck"
 caster-level: 20
 prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, barkskin, creator’s caster level must be three times the amulet’s bonus"
 price: "1,280,000 gp"
 weight: "-"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, wondrous-item, neck]
 ---
 
 # Amulet of Epic Natural Armor +8

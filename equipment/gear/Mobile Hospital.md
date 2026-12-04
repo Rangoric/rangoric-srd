@@ -6,7 +6,7 @@ price: "1,000 gp"
 weight: "500 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Mobile Hospital

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate transmutation and divination"
 caster-level: 8
 prerequisites: "Forge Ring, know direction, locate creature, locate object, creator must have at least 4 ranks in both Sense Motive and Society"
@@ -9,7 +8,7 @@ price: "11,000 gp"
 cost: "5,500 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of the Sophisticate

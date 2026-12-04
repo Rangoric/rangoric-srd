@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Wild shape class feature, shifter level 4th."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Shifter's Rush

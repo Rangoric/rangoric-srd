@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Hobgoblin."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Bred Commander

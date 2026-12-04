@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to cast 1st-level spells, favored enemy class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Foebane Magic

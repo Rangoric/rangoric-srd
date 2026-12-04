@@ -19,7 +19,6 @@ defense: "Reflex partial, see text"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/spell]
 ---
 
 # Clashing Rocks

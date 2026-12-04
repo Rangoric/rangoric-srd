@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Rage class feature, Vital Strike, base attack bonus +6."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Furious Finish

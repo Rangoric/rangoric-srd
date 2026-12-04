@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Caster level 1st."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Allied Spellcaster

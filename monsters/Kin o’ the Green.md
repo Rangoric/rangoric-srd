@@ -4,7 +4,6 @@ section: "Monsters"
 aliases: ["Greenkin", "Kin o’ the Green (Template)"]
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Kin o’ the Green

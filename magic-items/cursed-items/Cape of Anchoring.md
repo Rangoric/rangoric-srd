@@ -1,14 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Moderate abjuration"
 caster-level: 9
 intended-item: "cape of the mountebank"
-slot: "shoulders"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed, shoulders]
 ---
 
 # Cape of Anchoring

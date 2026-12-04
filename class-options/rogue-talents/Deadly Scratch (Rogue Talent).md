@@ -9,7 +9,6 @@ level: 2
 race: "Catfolk"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Deadly Scratch

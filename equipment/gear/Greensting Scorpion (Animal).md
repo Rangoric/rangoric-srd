@@ -6,7 +6,7 @@ price: "15 gp"
 weight: "9 oz."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Greensting Scorpion (Animal)

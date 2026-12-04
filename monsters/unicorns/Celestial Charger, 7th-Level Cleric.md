@@ -30,7 +30,6 @@ advancement: "By character class"
 level-adjustment: "+8 (cohort)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Celestial Charger, 7th-Level Cleric

@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Construct Modification"
 cr-increase: "+1"
 prerequisites: "Craft Construct, regenerate"
 cost: "22,750 gp"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/magic-item]
+tags: [item, construct-modification]
 ---
 
 # Bioconstruct Modification

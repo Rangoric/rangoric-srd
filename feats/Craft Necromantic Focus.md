@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Caster level 7th, Craft Wondrous Item, Shadehand."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation, shadetouched]
+tags: [item-creation, shadetouched]
 ---
 
 # Craft Necromantic Focus

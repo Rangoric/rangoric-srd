@@ -12,7 +12,6 @@ duration: "Instantaneous and 1 min./level (D); see text"
 power-points: "17, XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Metafaculty

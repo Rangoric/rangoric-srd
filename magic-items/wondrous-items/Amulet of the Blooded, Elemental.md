@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, elemental aura, resist energy, creator must be a sorcerer of the elemental bloodline"
@@ -11,7 +9,7 @@ cost: "6,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of the Blooded, Elemental

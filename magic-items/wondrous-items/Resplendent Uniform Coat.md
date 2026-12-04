@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Faint enchantment"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, heroism"
@@ -11,7 +9,7 @@ cost: "3,500 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Resplendent Uniform Coat

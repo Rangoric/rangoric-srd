@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Exposure to phantasmal killer spell."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, spelltouched]
+tags: [spelltouched]
 ---
 
 # Live My Nightmare

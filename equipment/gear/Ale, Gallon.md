@@ -6,7 +6,7 @@ price: "2 sp"
 weight: "8 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Ale, Gallon

@@ -5,7 +5,6 @@ wage: "2 gp/day"
 skills: "Appraise, Deception, Intimidation, Society"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Underboss

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Faint divination"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, commune with nature"
@@ -11,7 +9,7 @@ cost: "3,000 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Vest of the Vengeful Tracker

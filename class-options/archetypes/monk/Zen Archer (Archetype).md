@@ -17,7 +17,6 @@ replaces:
   - "tongue of the sun and moon (17th)"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Zen Archer

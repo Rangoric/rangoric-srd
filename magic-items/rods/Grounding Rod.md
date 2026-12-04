@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aura: "Faint abjuration"
 caster-level: 5
 prerequisites: "Craft Rod, dispel magic, lightning bolt, resist energy"
@@ -9,7 +8,7 @@ price: "12,000 gp"
 cost: "6,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Grounding Rod

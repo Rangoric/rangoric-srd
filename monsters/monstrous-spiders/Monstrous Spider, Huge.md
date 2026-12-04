@@ -29,7 +29,6 @@ advancement: "9–15 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Monstrous Spider, Huge

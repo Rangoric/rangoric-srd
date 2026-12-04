@@ -12,7 +12,7 @@ weight-lb: 5
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/natural]
+tags: [item, weapon-group/natural]
 ---
 
 # Serrated Horncaps

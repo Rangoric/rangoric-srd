@@ -12,7 +12,7 @@ weight-lb: 2
 damage-type: "Bludgeoning or piercing"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/hammers]
+tags: [item, weapon-group/close, weapon-group/hammers]
 ---
 
 # Mere Club

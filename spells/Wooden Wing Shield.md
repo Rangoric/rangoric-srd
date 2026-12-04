@@ -17,7 +17,6 @@ duration: "1 round/level or until you move"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Wooden Wing Shield

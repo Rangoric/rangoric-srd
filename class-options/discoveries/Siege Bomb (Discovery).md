@@ -7,7 +7,6 @@ bomb: true
 level: 12
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Siege Bomb

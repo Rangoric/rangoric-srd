@@ -28,7 +28,6 @@ alignment: "Always good"
 advancement: "—"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/monster]
 ---
 
 # Fey Steed

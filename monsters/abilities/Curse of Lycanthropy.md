@@ -5,7 +5,6 @@ ability-type: ["Su"]
 kind: ["attack rider"]
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/monster-ability]
 ---
 
 # Curse of Lycanthropy

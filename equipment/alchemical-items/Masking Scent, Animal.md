@@ -7,7 +7,7 @@ dc: "20"
 price: "25 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Masking Scent, Animal

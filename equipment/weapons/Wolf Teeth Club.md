@@ -12,7 +12,7 @@ weight-lb: 5
 damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/hammers]
+tags: [item, eastern, weapon-group/hammers]
 ---
 
 # Wolf Teeth Club

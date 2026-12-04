@@ -6,7 +6,6 @@ class: "Sorcerer"
 associated-bloodline: "[[rangoric-srd/class-options/bloodlines/Serpentine Bloodline|Serpentine]]"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Envenomed

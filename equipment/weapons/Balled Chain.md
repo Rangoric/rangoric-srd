@@ -13,7 +13,7 @@ damage-type: "Bludgeoning and piercing"
 special: ["double", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/double, weapon-group/flails]
+tags: [item, weapon-group/double, weapon-group/flails]
 ---
 
 # Balled Chain

@@ -7,7 +7,6 @@ level: 4
 casting-time: "40 minutes"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/occult-ritual]
 ---
 
 # Avoidance Ward

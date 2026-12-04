@@ -3,7 +3,6 @@ srd-type: "note-rules"
 section: "Magic Items"
 status: draft
 pi-review: 2026-11-25
-tags: [rangoric, rangoric/note-rules]
 ---
 
 # Magic Items Note Rules
@@ -16,13 +15,11 @@ What the notes in `magic-items` look like. The whole-SRD rules are in the [READM
 | --------------- | -------- | ------------- |
 | `srd-type`      | yes      | `magic-item`  |
 | `section`       | yes      | `Magic Items` |
-| `item-type`     | yes      | `text`        |
 | `price`         | no       | `text`        |
 | `prerequisites` | no       | `text`        |
 | `caster-level`  | no       | `number`      |
 | `aura`          | no       | `text`        |
 | `cost`          | no       | `text`        |
-| `slot`          | no       | `text`        |
 | `weight`        | no       | `text`        |
 
 Headings, in order:

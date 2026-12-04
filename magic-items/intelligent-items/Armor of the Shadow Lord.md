@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Moderate illusion"
 caster-level: 8
 prerequisites: "Craft Magic Arms and Armor, grease, invisibility, silence, creator must have the sneak attack class feature"
@@ -16,7 +15,7 @@ senses: "120 ft., darkvision"
 language: "telepathy (Aklo, Common, and Elven)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Armor of the Shadow Lord

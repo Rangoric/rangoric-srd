@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate evocation"
 caster-level: 9
 prerequisites: "Craft Magic Arms and Armor, light, mage armor, creator must be a bard"
@@ -9,7 +8,7 @@ price: "44,150 gp"
 cost: "22,075 gp + 1,766 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Mail of the Muse

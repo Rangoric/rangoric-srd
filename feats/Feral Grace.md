@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Weapon Finesse, base attack bonus +3, animal companion."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Feral Grace

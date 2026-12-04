@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Deception 4 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # But a Scratch

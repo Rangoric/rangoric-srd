@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate evocation"
 caster-level: 8
 prerequisites: "Craft Staff, fireball, produce flame, scorching ray"
@@ -10,7 +9,7 @@ cost: "6,700 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Ember Staff

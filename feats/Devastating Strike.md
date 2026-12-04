@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Vital Strike, base attack bonus +9."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Devastating Strike

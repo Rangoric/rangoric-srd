@@ -14,7 +14,7 @@ damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/3-Bolt Clip|3-Bolt Clip]]", "[[rangoric-srd/equipment/weapons/5-Bolt Clip|5-Bolt Clip]]", "[[rangoric-srd/equipment/weapons/10-Bolt Clip|10-Bolt Clip]]"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
+tags: [item, weapon-group/crossbows]
 ---
 
 # Repeating Hand Crossbow

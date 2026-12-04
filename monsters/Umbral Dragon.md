@@ -8,7 +8,6 @@ subtypes:
 alignment: "Usually chaotic evil"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/monster]
 ---
 
 # Umbral Dragon

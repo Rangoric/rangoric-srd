@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Throat Pouch, boggard, terrifying croak."
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Sonic Croak

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Critical Focus, ability to cast bestow curse or major curse, caster level 9th."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, critical]
+tags: [critical]
 ---
 
 # Accursed Critical

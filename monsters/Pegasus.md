@@ -29,7 +29,6 @@ advancement: "5–8 HD (Large)"
 level-adjustment: "+2 (cohort)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Pegasus

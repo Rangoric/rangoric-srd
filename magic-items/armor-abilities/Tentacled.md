@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Moderate conjuration (creation)"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, animate dead, black tentacles, gentle repose"
 price: "+4 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Tentacled

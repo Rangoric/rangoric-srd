@@ -18,7 +18,6 @@ target: "5 cubic feet of earth or mud"
 duration: "1 hour/level (D) (see text)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Mud Buddy

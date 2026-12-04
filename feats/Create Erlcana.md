@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Background (herbalist) 13 ranks, Nature 2 ranks, Grow Swathe."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Create Erlcana

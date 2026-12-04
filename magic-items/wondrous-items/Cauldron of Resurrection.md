@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration (healing)"
 caster-level: 13
 prerequisites: "Craft Wondrous Item, resurrection"
@@ -11,7 +9,7 @@ cost: "16,500 gp"
 weight: "35 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Cauldron of Resurrection

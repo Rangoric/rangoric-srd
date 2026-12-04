@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Halfling|Halfling]]"
 replaces: "keen senses"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Low Blow

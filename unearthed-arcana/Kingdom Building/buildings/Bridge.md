@@ -7,7 +7,6 @@ lot: "1"
 special: "Shares the space with a river or Waterway lot"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Bridge

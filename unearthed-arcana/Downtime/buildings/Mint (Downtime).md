@@ -5,7 +5,6 @@ resource-create: "49 Goods, 2 Influence, 45 Labor (1,940 gp)"
 rooms: "1 Artisan's Workshop, 1 Fortification (Vault), 1 Guard Post, 1 Lavatory, 1 Office, 1 Storage, 2 Vaults"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Mint

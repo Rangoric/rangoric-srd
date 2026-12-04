@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Moderate transmutation"
 caster-level: 8
 prerequisites: "Combat Casting, Craft Wondrous Item, creator must be an elf"
@@ -10,7 +8,7 @@ price: "7,500 gp"
 cost: "3,750 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Gloves of Elvenkind

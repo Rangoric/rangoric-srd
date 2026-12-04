@@ -12,7 +12,7 @@ weight-lb: 6
 damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/flails]
+tags: [item, weapon-group/flails]
 ---
 
 # Morningstar

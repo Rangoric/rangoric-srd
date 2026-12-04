@@ -9,7 +9,6 @@ lot: "2"
 discount: "Graveyard, Monument, Shrine"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Temple

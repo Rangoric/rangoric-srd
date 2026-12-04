@@ -13,7 +13,7 @@ dc: "17"
 price: "500 gp/ ¼ oz. vial (12 drops)"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Philter of Kindred Charm

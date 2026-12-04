@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Acrobatics 2 ranks."
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/feat]
 ---
 
 # City Sprinter

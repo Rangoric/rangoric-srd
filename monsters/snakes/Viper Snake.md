@@ -4,7 +4,6 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/snakes/Snake|Snake]]"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Viper Snake

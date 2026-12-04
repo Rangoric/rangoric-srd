@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Caster level 5th, familiar class feature."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Unfettered Familiar

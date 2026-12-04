@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Dominator"
 aura: "Moderate telepathy"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, psionic charm, psionic dominate, psionic suggest
 price: "21,600 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Dominator Psicrown

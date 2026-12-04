@@ -5,7 +5,6 @@ wage: "5 gp/day"
 skills: "Appraise, Deception, Engineering, Society"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-manager]
 ---
 
 # Thieves' Guildmaster

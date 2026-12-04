@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint enchantment"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, doom"
@@ -9,7 +8,7 @@ price: "267gp"
 cost: "128 gp and 5 sp + 10 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Screaming Bolt

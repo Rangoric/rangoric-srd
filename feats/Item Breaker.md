@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Base attack bonus +3, proficiency with the weapon or attack."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Item Breaker

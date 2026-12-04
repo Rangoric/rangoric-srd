@@ -1,13 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Moderate divination"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, comprehend languages, fox's cunning, legend lore, read magic"
 price: "71,300 gp"
 cost: "35,650 gp"
-slot: "headband"
 intelligence: 20
 wisdom: 16
 charisma: 12
@@ -17,7 +15,7 @@ senses: "30 ft."
 language: "telepathy (Common and 10 other languages)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent, forehead, headband]
 ---
 
 # Headband of the Sage

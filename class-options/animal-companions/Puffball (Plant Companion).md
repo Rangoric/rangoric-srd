@@ -8,7 +8,6 @@ speed: "20 ft., fly 60 ft. (average)"
 advancement-level: "4th"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Puffball

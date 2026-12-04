@@ -29,7 +29,6 @@ advancement: "7–8 HD (Large); 9–18 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Otyugh

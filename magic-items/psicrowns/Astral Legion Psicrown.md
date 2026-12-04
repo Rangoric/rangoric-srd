@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Psicrown"
 aliases:
   - "Astral Legion"
 aura: "Strong metacreativity"
@@ -10,7 +9,7 @@ prerequisites: "Craft Psicrown, astral construct"
 price: "50,400 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, psicrown]
 ---
 
 # Astral Legion Psicrown

@@ -13,7 +13,7 @@ level:
 target: "Creatures touched"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, evil]
+tags: [evil]
 ---
 
 # Protection from Good, Communal

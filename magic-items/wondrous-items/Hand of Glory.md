@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Faint varied"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, animate dead, daylight, see invisibility"
@@ -10,7 +8,7 @@ price: "8,000 gp"
 weight: "2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Hand of Glory

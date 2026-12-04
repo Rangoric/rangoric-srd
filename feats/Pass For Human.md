@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Half-elf, half-orc, or halfling (see Special)."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Pass For Human

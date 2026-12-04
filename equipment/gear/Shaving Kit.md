@@ -6,7 +6,7 @@ price: "15 sp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Shaving Kit

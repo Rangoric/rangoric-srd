@@ -12,7 +12,7 @@ damage-type: "Piercing"
 special: ["disarm"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/close, eastern]
+tags: [item, weapon-group/close, eastern]
 ---
 
 # Tekko-Kagi

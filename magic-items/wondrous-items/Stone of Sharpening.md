@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, Craft Magic Arms and Armor, magic weapon"
 price: "30,000 gp"
 weight: "150 lbs. (with mounting hardware)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Stone of Sharpening

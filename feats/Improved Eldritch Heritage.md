@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 15, Eldritch Heritage, character level 11th."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Eldritch Heritage

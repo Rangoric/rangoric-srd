@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat, fighter-bonus, style]
+tags: [fighter-bonus, style]
 ---
 
 # Fox Style

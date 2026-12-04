@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, obscuring mist"
@@ -9,7 +8,7 @@ price: "2,250 gp"
 cost: "1,250 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Mistmail

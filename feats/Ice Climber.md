@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Arctic Adaptation or Mountaineer, Athletics 2 ranks."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Ice Climber

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aliases:
   - "Amulet of Bullet Protection"
 aura: "Faint abjuration"
@@ -11,7 +9,7 @@ prerequisites: "Craft Wondrous Item, divine favor, creator's caster level must b
 price: "1,500 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of Bullet Protection +1

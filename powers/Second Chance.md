@@ -12,7 +12,6 @@ duration: "1 round/level or until discharged"
 power-points: "9"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Second Chance

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Shield"
 aura: "Strong conjuration"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, Turn Undead, death ward, etherealness"
@@ -9,7 +8,7 @@ price: "52,620 gp"
 cost: "26,390 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, shield]
 ---
 
 # Elysian Shield

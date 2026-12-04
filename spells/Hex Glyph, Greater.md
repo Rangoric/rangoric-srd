@@ -13,7 +13,6 @@ defense: "See text"
 spell-resistance: "No (object) and yes (see text)"
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/spell]
 ---
 
 # Hex Glyph, Greater

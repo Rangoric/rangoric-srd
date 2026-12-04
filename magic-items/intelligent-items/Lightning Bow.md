@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Strong evocation"
 caster-level: 17
 prerequisites: "Craft Magic Arms and Armor, call lightning, the willing service of one Huge lightning elemental for at least 100 years"
@@ -16,7 +15,7 @@ senses: "120 ft."
 language: "speech (Auran)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Lightning Bow

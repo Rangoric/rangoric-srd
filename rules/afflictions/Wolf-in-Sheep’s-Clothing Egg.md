@@ -11,7 +11,6 @@ effect: "1d4 Str, then 3d6 damage as the parasite bursts free"
 cure: "3 consecutive misses"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Wolf-in-Sheep’s-Clothing Egg

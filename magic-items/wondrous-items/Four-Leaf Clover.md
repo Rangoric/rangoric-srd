@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, divine favor"
@@ -11,7 +9,7 @@ cost: "1,875 gp"
 weight: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Four-Leaf Clover

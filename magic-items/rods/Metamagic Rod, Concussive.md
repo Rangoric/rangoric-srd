@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Concussive Metamagic Rod"
 aura: "Strong (no school)"
@@ -11,7 +10,7 @@ price: "32,500 gp"
 cost: "16,250 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Concussive

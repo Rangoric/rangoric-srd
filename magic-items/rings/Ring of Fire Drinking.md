@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Fire Drinking"
 caster-level: 6
@@ -9,7 +8,7 @@ prerequisites: "Forge Ring, protection from energy"
 price: "20,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Fire Drinking

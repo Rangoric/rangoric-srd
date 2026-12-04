@@ -9,7 +9,6 @@ replaces:
   - "lore master (7th)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Herald of the Horn

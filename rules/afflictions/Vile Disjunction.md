@@ -10,7 +10,6 @@ effect: "targeted greater dispel magic (CL 18th)"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Vile Disjunction

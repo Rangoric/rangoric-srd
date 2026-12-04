@@ -11,7 +11,7 @@ critical: "x3"
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/light-blades, eastern]
+tags: [item, weapon-group/light-blades, eastern]
 ---
 
 # Kerambit

@@ -6,7 +6,7 @@ price: "1 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Prosthetic, Hand

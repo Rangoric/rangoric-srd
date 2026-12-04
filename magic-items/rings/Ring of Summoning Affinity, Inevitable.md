@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint conjuration [law]"
 caster-level: 5
 prerequisites: "Forge Ring, planar ally or planar binding, creator must be lawful neutral"
@@ -9,7 +8,7 @@ price: "8,100 gp"
 cost: "4,050 gp"
 status: draft
 pi-review: 2026-11-27
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Summoning Affinity, Inevitable

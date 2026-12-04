@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Strong abjuration and conjuration"
 caster-level: 13
 prerequisites: "Craft Wondrous Item, glyph of warding, limited wish or miracle, mage armor or magic vestment"
@@ -11,7 +9,7 @@ cost: "6,000 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Guardian Gorget

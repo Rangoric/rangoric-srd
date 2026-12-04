@@ -15,7 +15,7 @@ damage-type: "Bludgeoning"
 special: ["trip"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/weapon, weapon-group/kobold-tail-attachments]
+tags: [item, weapon-group/kobold-tail-attachments]
 ---
 
 # Kobold Tail Attachment, Sweeper

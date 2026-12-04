@@ -7,7 +7,6 @@ replaces:
   - "domains (1st; domain spell slots)"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Spontaneous Domain Casting

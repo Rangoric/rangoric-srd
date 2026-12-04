@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Combat"
 status: draft
 pi-review: 2026-11-01
-tags: [rangoric, rangoric/overview]
 cards:
   - id: query-cmb
     name: "CMB"

@@ -10,7 +10,7 @@ spell-failure: 5
 weight-lb: 6
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/shield]
+tags: [item]
 ---
 
 # Klar

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aliases:
   - "Graverobber"
 caster-level: 12
@@ -10,7 +9,7 @@ price: "52,853 gp"
 weight: "5 lb"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Staff of the Graverobber

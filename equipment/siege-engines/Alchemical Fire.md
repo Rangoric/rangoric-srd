@@ -9,7 +9,7 @@ weight: "10 lb."
 used-with: ["Catapults", "Trebuchets"]
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/siege-ammunition]
+tags: [item]
 ---
 
 # Alchemical Fire

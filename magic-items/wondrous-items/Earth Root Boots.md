@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Faint transmutation"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, elemental body I"
@@ -11,7 +9,7 @@ cost: "4,000 gp"
 weight: "2 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Earth Root Boots

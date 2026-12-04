@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Shield Focus."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Missile Shield

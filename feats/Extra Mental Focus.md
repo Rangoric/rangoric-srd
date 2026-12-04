@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Mental focus class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Extra Mental Focus

@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Orc|Orc]]"
 replaces: "light sensitivity"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Dayrunner

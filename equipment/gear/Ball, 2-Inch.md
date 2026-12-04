@@ -6,7 +6,7 @@ price: "8 cp"
 weight: "—"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Ball, 2-Inch

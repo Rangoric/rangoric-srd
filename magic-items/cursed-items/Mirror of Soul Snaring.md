@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong necromancy"
 caster-level: 15
 intended-item: "mirror of life trapping, mirror of opposition"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # Mirror of Soul Snaring

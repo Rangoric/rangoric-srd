@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["reach", "nonlethal", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon, weapon-group/flails]
+tags: [item, weapon-group/flails]
 ---
 
 # Whip

@@ -28,7 +28,6 @@ alignment: "Neutral"
 advancement: "2–6 HD (Medium); 7–10 HD (Large)"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Erlmantle

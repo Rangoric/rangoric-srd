@@ -7,7 +7,7 @@ harvest: "Biennial"
 cost: "12 gp/ 1 oz. of root, dried, 20 gp for whole root, fresh"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Caranator

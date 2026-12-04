@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["reach"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/spears]
+tags: [item, eastern, weapon-group/spears]
 ---
 
 # Wolf Spear

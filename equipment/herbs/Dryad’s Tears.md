@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "5 sp/1 pound of berries or 4 oz. fresh leaves; 1 gp/ bottle of Dryad’s tears wine"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Dryad’s Tears

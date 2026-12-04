@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [card tag]
 goes-on: [cards]
 home: ["[[Card Frontmatter]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # query

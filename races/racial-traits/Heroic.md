@@ -6,7 +6,7 @@ replaces: "bonus feat"
 race-points: 4
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/racial-trait, racial-trait/other, racial-trait/standard]
+tags: [racial-trait/other, racial-trait/standard]
 ---
 
 # Heroic

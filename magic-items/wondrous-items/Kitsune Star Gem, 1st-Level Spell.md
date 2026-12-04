@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Kitsune Star Gem"
 aura: "Faint transmutation"
@@ -12,7 +10,7 @@ price: "750 gp"
 cost: "375 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Kitsune Star Gem, 1st-Level Spell

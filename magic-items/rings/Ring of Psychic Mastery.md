@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Strong (no school)"
 caster-level: 14
 prerequisites: "Forge Ring, limited wish"
@@ -9,7 +8,7 @@ price: "50,000 gp"
 cost: "25,000 gp"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Psychic Mastery

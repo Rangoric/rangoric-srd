@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation and necromancy"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, blindness/deafness, daylight, flare, miracle, sunburst"
@@ -9,7 +8,7 @@ price: "51,850 gp"
 cost: "28,100 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Blade of the Rising Sun

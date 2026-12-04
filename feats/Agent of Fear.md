@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Persuasion or Intimidation), frightening appearance class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Agent of Fear

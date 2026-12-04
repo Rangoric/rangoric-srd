@@ -14,7 +14,7 @@ dr-armor-bonus: 0
 damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Silken Web

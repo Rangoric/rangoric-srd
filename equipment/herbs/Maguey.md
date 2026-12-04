@@ -7,7 +7,7 @@ harvest: "Annual"
 cost: "5 gp/oz. of powdered root"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Maguey

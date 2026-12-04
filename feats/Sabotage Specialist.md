@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Skill Focus (Engineering or Sleight of Hand), Engineering 5 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Sabotage Specialist

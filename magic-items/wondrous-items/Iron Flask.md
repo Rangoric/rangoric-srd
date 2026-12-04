@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong conjuration"
 caster-level: 20
 prerequisites: "Craft Wondrous Item, trap the soul"
@@ -10,7 +8,7 @@ price: "170,000 gp (empty)"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Iron Flask

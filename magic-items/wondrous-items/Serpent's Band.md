@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "headband"
 aura: "Moderate conjuration and enchantment"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, animal trance, hypnotism, speak with animals, summon nature's ally V"
@@ -11,7 +9,7 @@ cost: "4,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, forehead, headband]
 ---
 
 # Serpent's Band

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate evocation"
 caster-level: 11
 prerequisites: "Craft Magic Arms and Armor, heal, plane shift"
@@ -9,7 +8,7 @@ price: "35,312 gp"
 cost: "17,812 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Ghoul’s Lament

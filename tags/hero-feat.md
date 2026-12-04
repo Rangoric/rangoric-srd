@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats]
 home: ["[[rangoric-srd/unearthed-arcana/Hero Points#What Uses Hero Points|Hero Points]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # hero-feat

@@ -6,7 +6,7 @@ price: "1 gp–1,000 gp"
 weight: "1–5 lb."
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Puzzle Box

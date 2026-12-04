@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Faint (many schools)"
 caster-level: 4
 prerequisites: "Craft Wondrous Item, bless, cure serious wounds, remove blindness/deafness, remove disease, righteous might, wind walk, and either chaos hammer, holy smite, order's wrath, or unholy blight"
@@ -12,7 +10,7 @@ weight: "1/2 lb."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Strand of Many Prayer Beads

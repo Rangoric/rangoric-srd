@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 13, Diehard, Endurance, half-orc or orc."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Tenacious Survivor

@@ -6,7 +6,7 @@ price: "1 sp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Lamp, Common

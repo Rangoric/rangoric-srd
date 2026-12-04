@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["monk", "performance"]
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/axes]
+tags: [item, weapon-group/axes]
 ---
 
 # Knuckle Axe

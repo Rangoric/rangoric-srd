@@ -4,7 +4,7 @@ section: "Feats"
 feat: "[[rangoric-srd/feats/Strike Back|Strike Back]]"
 status: draft
 pi-review: 2026-12-04
-tags: [rangoric, rangoric/combat-trick, stamina]
+tags: [stamina]
 ---
 
 # Strike Back

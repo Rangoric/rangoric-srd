@@ -12,7 +12,6 @@ price: "150 gp"
 aliases: ["Giant Spider Venom"]
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Medium Spider Venom

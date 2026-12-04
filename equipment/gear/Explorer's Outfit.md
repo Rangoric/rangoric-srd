@@ -6,7 +6,7 @@ price: "10 gp"
 weight: "8 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Explorer's Outfit

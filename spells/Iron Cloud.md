@@ -19,7 +19,6 @@ defense: "See text"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/spell]
 ---
 
 # Iron Cloud

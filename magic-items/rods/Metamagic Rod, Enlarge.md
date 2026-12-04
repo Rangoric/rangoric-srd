@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Metamagic, Enlarge"
 aura: "Strong (no school)"
@@ -10,7 +9,7 @@ prerequisites: "Craft Rod, Enlarge Spell"
 price: "11,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Metamagic Rod, Enlarge

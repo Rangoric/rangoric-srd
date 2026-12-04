@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Second judgment class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Instant Judgment

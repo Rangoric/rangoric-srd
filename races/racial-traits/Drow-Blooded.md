@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Half-Elf|Half-Elf]]"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Drow-Blooded

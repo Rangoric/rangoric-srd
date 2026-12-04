@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Hydraulic push spell-like ability, undine."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Hydraulic Maneuver

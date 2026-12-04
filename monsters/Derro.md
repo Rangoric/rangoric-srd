@@ -30,7 +30,6 @@ advancement: "By character class"
 level-adjustment: "— (+2 if sane)"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Derro

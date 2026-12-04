@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Amateur Swashbuckler feat or panache class feature, Canny Tumble, Acrobatics 7 ranks."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Confounding Tumble Deed

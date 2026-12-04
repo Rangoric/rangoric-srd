@@ -14,7 +14,6 @@ target: "You"
 duration: "1 round/level or until discharged (D)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Twin Form

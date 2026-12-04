@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Charm"
 caster-level: 7
 prerequisites: "Craft Charms and Bracelets, divine favor"
 price: "22,500 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, charm]
 ---
 
 # Luck Charm +3

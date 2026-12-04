@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Turn Undead or Command Undead feat, or another ability to turn or command creatures."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Turning

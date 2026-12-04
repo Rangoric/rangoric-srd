@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Intercept Blow, base attack bonus +6, animal companion."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Improved Intercept Blow

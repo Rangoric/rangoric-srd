@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Rod"
 aliases:
   - "Fortification"
 caster-level: 24
@@ -10,7 +9,7 @@ price: "465,665 gp"
 cost: "to Create: 231,985 gp + 14,634 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, rod]
 ---
 
 # Rod of Fortification

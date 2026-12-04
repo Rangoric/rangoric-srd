@@ -3,7 +3,7 @@ srd-type: "fluff"
 place-kind: region
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/fluff, fluff]
+tags: [fluff]
 ---
 
 # Sands of Time

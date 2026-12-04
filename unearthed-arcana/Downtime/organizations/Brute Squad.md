@@ -5,7 +5,6 @@ resource-create: "7 Goods, 8 Influence, 13 Labor (640 gp)"
 teams: "1 Robbers, 2 Soldiers"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Brute Squad

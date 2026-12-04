@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Healing Rod"
 aura: "Strong conjuration [healing]"
@@ -11,7 +10,7 @@ price: "97,000 gp"
 cost: "48,500 gp + 3,880 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Healing

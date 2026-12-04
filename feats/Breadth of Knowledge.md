@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Exposure to legend lore or vision spell."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, spelltouched]
+tags: [spelltouched]
 ---
 
 # Breadth of Knowledge

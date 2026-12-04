@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Death Rod"
 aura: "Moderate necromancy"
@@ -11,7 +10,7 @@ price: "124,437 gp"
 cost: "62,219 gp + 4,977 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Death

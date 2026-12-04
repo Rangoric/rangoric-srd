@@ -30,7 +30,6 @@ advancement: "By character class"
 level-adjustment: "+3"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Harpy Archer, 7th-Level Fighter

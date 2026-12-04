@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Negating"
 aura: "Moderate abjuration"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, dispel chaos, dispel evil, dispel go
 price: "+2 bonus"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Negating

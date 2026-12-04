@@ -7,7 +7,6 @@ special: "Defense +1; cannot be damaged by siege engines"
 resource-limit: "Land district border"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Moat

@@ -31,7 +31,6 @@ level-adjustment: "+4 (cohort)"
 group: "[[rangoric-srd/monsters/hell-hounds/Hell Hound|Hell Hound]]"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Nessian Warhound

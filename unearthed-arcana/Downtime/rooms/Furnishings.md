@@ -7,7 +7,6 @@ time: "20 days"
 size: "as original room"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Furnishings

@@ -17,7 +17,6 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Touch Injection

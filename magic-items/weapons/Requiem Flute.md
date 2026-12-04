@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Strong evocation [force]"
 caster-level: 13
 prerequisites: "Craft Wondrous Item, mage’s sword, shout"
@@ -9,7 +8,7 @@ price: "165,500 gp"
 cost: "82,750 gp + 6,620 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Requiem Flute

@@ -8,7 +8,6 @@ onset: "3d6 days"
 effect: "becomes chaotic evil; +10 Deception to hide it"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Psychosis

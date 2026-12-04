@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Faint transmutation"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, keen senses"
@@ -10,7 +8,7 @@ price: "6,000 gp"
 cost: "3,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Eyes of Keen Sight

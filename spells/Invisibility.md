@@ -31,7 +31,6 @@ defense: "Will (harmless) or Will (harmless, object)"
 spell-resistance: "Yes (harmless) or Yes (harmless, object)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Invisibility

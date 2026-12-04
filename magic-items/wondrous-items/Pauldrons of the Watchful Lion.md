@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint necromancy"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, Craft Magic Arms and Armor, spectral hand"
@@ -11,7 +9,7 @@ cost: "5,400 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Pauldrons of the Watchful Lion

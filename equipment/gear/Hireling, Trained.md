@@ -5,7 +5,7 @@ gear-type: "spellcasting and services"
 price: "3 sp per day"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Hireling, Trained

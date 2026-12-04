@@ -14,7 +14,6 @@ target: "One creature"
 duration: "1 round/level (D)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Crystalform

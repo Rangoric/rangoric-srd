@@ -14,7 +14,7 @@ damage-type: "Slashing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Razor Disks|Razor Disks]]"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, weapon-group/thrown]
+tags: [item, weapon-group/thrown]
 ---
 
 # Razor Disk Launcher

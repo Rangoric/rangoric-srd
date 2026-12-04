@@ -1,13 +1,12 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Major Artifact"
 aliases:
   - "Flail of Rontra"
 caster-level: 25
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/magic-item]
+tags: [item, artifact, major]
 ---
 
 # Flail of the Earth Mother

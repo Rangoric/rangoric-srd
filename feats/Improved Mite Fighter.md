@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Mite Fighter, base attack bonus +8."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Improved Mite Fighter

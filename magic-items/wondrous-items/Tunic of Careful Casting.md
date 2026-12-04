@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Faint abjuration"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, Combat Casting"
@@ -11,7 +9,7 @@ cost: "2,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Tunic of Careful Casting

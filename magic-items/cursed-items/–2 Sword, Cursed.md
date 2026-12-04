@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Cursed Item"
 aura: "Strong evocation"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, bestow curse, and limited wish or miracle"
 price: "1,500 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, cursed]
 ---
 
 # –2 Sword, Cursed

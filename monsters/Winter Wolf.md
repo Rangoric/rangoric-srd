@@ -30,7 +30,6 @@ advancement: "7–9 HD (Large); 10–18 HD (Huge)"
 level-adjustment: "+3 (cohort)"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/monster]
 ---
 
 # Winter Wolf

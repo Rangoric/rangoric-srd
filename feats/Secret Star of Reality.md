@@ -4,7 +4,7 @@ section: "Feats"
 feat-type: "Item Creation"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Secret Star of Reality

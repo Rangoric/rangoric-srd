@@ -11,7 +11,6 @@ progression: per-hit-die
 race: "[[rangoric-srd/races/Nymph|nymphs]]"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class]
 ---
 
 ## Character Classes

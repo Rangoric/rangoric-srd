@@ -5,7 +5,7 @@ gear-type: "spellcasting and services"
 price: "1 sp per mile"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Ship's Passage

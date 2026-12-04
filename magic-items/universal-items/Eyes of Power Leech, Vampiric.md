@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Strong telepathy"
 manifester-level: 15
 prerequisites: "Craft Universal Item, bend reality, power leech"
 price: "20,160 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Eyes of Power Leech, Vampiric

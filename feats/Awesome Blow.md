@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 25, Power Attack, Improved Bull Rush, size Large or larger."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Awesome Blow

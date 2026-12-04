@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Agile Maneuvers, Improved Steal, Sleight of Hand 3 ranks."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Graceful Steal

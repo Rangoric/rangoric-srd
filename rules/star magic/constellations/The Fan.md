@@ -17,7 +17,6 @@ defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/constellation]
 ---
 
 # The Fan

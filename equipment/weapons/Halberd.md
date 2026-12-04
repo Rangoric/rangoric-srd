@@ -13,7 +13,7 @@ damage-type: "Piercing or slashing"
 special: ["trip", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
+tags: [item, weapon-group/pole-arms]
 ---
 
 # Halberd

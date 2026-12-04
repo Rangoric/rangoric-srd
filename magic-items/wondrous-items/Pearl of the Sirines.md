@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate abjuration and transmutation"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, freedom of movement, water breathing"
 price: "15,300 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Pearl of the Sirines

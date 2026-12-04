@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ability to create 2nd-level extracts, alchemy class feature, inspiration class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Inspired Alchemy

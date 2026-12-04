@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Wondrous Item"
-slot: "belt"
 aliases:
   - "Belt of Epic Strength"
 caster-level: 20
@@ -11,7 +9,7 @@ price: "640,000 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, wondrous-item, waist, belt]
 ---
 
 # Belt of Epic Strength +8

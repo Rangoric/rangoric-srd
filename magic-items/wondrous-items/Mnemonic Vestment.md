@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "body"
 aura: "Strong transmutation"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, mnemonic enhancer, creator must be able to spontaneously cast spells"
@@ -11,7 +9,7 @@ cost: "2,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, body]
 ---
 
 # Mnemonic Vestment

@@ -8,7 +8,7 @@ price: "280 gp"
 price-with-ritual: "655 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Alchemist’s Lab Journal

@@ -14,7 +14,6 @@ effect: "Figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level
 duration: "Permanent (D)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Permanent Image

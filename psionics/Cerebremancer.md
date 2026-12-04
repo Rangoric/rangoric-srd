@@ -7,7 +7,6 @@ ref: poor
 will: good
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/overview]
 ---
 
 ## Psionic Prestige Classes

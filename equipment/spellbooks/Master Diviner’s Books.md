@@ -8,7 +8,7 @@ price: "12,685 gp"
 price-with-ritual: "16,510 gp"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/spellbook]
+tags: [item]
 ---
 
 # Master Diviner’s Books

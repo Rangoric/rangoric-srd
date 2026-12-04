@@ -12,7 +12,7 @@ weight-lb: 12
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/weapon, weapon-group/axes]
+tags: [item, weapon-group/axes]
 ---
 
 # Mattock

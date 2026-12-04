@@ -13,7 +13,7 @@ damage-type: "Bludgeoning and piercing"
 special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/weapon, weapon-group/flails]
+tags: [item, weapon-group/flails]
 ---
 
 # Flindbar

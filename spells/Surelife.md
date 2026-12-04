@@ -14,7 +14,6 @@ target: "You"
 duration: "1 minute/2 levels"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Surelife

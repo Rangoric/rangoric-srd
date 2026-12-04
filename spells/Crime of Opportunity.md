@@ -20,7 +20,6 @@ defense: "Will"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/spell]
 ---
 
 # Crime of Opportunity

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, Point Blank Shot, base attack bonus +9."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, fighter-bonus, critical]
+tags: [fighter-bonus, critical]
 ---
 
 # Impact Critical Shot

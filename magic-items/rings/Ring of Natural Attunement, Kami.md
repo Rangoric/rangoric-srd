@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Forge Ring, commune with nature, summon nature’s ally III"
@@ -9,7 +8,7 @@ price: "7,800 gp"
 cost: "3,900 gp"
 status: draft
 pi-review: 2026-11-27
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Natural Attunement, Kami

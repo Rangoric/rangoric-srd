@@ -15,7 +15,7 @@ damage-type: "Slashing"
 special: ["reach"]
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/weapon, weapon-group/axes]
+tags: [item, weapon-group/axes]
 ---
 
 # Dwarven Longaxe

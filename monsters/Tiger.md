@@ -29,7 +29,6 @@ advancement: "7–12 HD (Large); 13–18 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/monster]
 ---
 
 # Tiger

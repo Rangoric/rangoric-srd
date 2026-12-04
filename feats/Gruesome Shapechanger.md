@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Shapechanger subtype."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat]
 ---
 
 # Gruesome Shapechanger

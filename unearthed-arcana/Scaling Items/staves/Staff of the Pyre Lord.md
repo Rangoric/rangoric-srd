@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Staff"
-slot: "none"
 aura: "Moderate evocation"
 caster-level: 8
 prerequisites: "Craft Staff, Empower Spell, fire storm, fireball, meteor swarm, scorching ray, spark, summon monster VI, summon monster VIII"
@@ -12,7 +10,7 @@ weight: "1 lb."
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, staff, slotless]
 ---
 
 # Staff of the Pyre Lord

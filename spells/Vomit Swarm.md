@@ -14,7 +14,6 @@ effect: "One swarm of spiders"
 duration: "1 round/level"
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/spell]
 ---
 
 # Vomit Swarm

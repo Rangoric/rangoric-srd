@@ -6,7 +6,6 @@ level: 7
 casting-time: "70 minutes"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/occult-ritual]
 ---
 
 # Haunted Communion

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Moderate divination"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, creator must have the studied target class feature"
@@ -10,7 +8,7 @@ price: "8,000 gp"
 cost: "4,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Lenses of the Predator's Gaze

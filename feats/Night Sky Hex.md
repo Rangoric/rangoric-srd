@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Hex class feature; moon, stars or winter patron."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Night Sky Hex

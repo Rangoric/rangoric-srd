@@ -6,7 +6,7 @@ price: "5 gp"
 weight: "10 oz."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Viper Snake (Animal)

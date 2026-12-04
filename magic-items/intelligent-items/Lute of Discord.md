@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Intelligent Item"
 aura: "Moderate enchantment"
 caster-level: 12
 prerequisites: "Craft Wondrous Item, distracting cacophony, echolocation, murderous command"
@@ -16,7 +15,7 @@ senses: "120 ft., darkvision"
 language: "telepathy (Common and four other languages)"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, intelligent]
 ---
 
 # Lute of Discord

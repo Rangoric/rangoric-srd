@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Gnome|Gnome]]"
 replaces: "illusion resistance and obsessive"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Knack with Poison

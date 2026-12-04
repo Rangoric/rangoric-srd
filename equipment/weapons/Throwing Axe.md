@@ -13,7 +13,7 @@ weight-lb: 2
 damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/axes, weapon-group/thrown]
+tags: [item, weapon-group/axes, weapon-group/thrown]
 ---
 
 # Throwing Axe

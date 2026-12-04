@@ -12,7 +12,6 @@ range: "Personal"
 duration: "2 rounds/level (D)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Powershell

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Hero's Fortune."
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/feat, hero-feat]
+tags: [hero-feat]
 ---
 
 # Blood of Heroes

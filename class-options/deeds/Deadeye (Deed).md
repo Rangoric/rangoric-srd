@@ -7,7 +7,6 @@ level: 1
 grit-cost: "1 per range increment beyond the first"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Deadeye

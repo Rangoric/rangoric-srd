@@ -22,7 +22,6 @@ major-items: "2d4"
 qualities: "academic, holy site, prosperous, strategic location, tourist attraction"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/settlement]
 ---
 
 # Capital City

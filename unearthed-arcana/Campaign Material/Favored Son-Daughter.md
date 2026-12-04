@@ -4,7 +4,6 @@ section: "Unearthed Arcana"
 trait-type: "campaign"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/trait]
 ---
 
 # Favored Son/Daughter

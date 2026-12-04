@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Craft Magic Arms and Armor, stinking cloud"
 price: "1,500 gp"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Beaded Armor of Odor

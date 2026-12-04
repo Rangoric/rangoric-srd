@@ -21,7 +21,6 @@ defense: "None (object)"
 spell-resistance: "No (object)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Silent Table

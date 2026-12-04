@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Strong abjuration"
 caster-level: 13
 prerequisites: "Craft Magic Arms and Armor, limited wish or miracle, creator must have the raging song class feature"
@@ -9,7 +8,7 @@ price: "16,600 gp"
 cost: "11,850 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Hero’s Hauberk

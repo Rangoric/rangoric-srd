@@ -13,7 +13,7 @@ dc: "40"
 price: "75,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Elixir of Life, Refined

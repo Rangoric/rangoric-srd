@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Spells"
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/overview]
 ---
 
 ## Magic Overview

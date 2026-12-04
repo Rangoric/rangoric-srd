@@ -3,7 +3,7 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/feat, fighter-bonus, performance-combat]
+tags: [fighter-bonus, performance-combat]
 ---
 
 # Performance Weapon Mastery

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Ring of Inner Fortitude"
 aura: "Moderate conjuration"
@@ -11,7 +10,7 @@ price: "18,000 gp"
 cost: "9,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Inner Fortitude, Minor

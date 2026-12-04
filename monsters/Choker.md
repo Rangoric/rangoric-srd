@@ -29,7 +29,6 @@ advancement: "4–6 HD (Small); 7–12 HD (Medium)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/monster]
 ---
 
 # Choker

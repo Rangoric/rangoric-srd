@@ -19,7 +19,6 @@ defense: "Will disbelief (if interacted with)"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Hide Campsite

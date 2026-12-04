@@ -8,7 +8,6 @@ replaces:
   - "wild shape (6th-level use)"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Pack Lord

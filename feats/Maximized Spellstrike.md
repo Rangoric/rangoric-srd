@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Maximized magic magus arcana, weapon expertise class feature or Quick Draw."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Maximized Spellstrike

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate divination"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, blood biography, heroism, locate creature"
@@ -10,7 +8,7 @@ price: "85,000 gp"
 cost: "42,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Preyfinder

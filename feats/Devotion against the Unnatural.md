@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Animal companion, devotion special ability."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Devotion against the Unnatural

@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong abjuration"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, creator must be able to create alchemical extracts of the extract level to be stored"
@@ -10,7 +8,7 @@ price: "9,000 gp"
 cost: "4,500 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Preserving Flask, 3rd-Level Extract

@@ -10,7 +10,7 @@ spell-failure: 20
 weight-lb: 3
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [item]
 ---
 
 # Spaulders

@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Arcanist level 1st."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Expanded Preparation

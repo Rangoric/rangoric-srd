@@ -9,7 +9,6 @@ settlement: "Productivity +1"
 resource-limit: "Adjacent to water district border"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/kingdom-building]
 ---
 
 # Mill

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, gnome magic racial trait, Haunted Gnome, Haunted Gnome Assault, Arcana 6 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Haunted Gnome Shroud

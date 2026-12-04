@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aliases:
   - "Knowledge Rod"
 aura: "Moderate divination"
@@ -11,7 +10,7 @@ price: "60,308 gp"
 cost: "30,154 gp + 2,413 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Domain Rod, Knowledge

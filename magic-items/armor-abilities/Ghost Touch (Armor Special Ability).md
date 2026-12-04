@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Ghost Touch"
 aura: "Strong transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, etherealness"
 price: "+3 bonus"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Ghost Touch

@@ -16,7 +16,6 @@ duration: "10 minutes/level"
 defense: "None"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Veil of Cobwebs

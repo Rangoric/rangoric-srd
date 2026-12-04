@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aliases:
   - "Feather Token"
 aura: "Strong conjuration"
@@ -11,7 +9,7 @@ prerequisites: "Craft Wondrous Item, major creation"
 price: "50 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Feather Token, Anchor

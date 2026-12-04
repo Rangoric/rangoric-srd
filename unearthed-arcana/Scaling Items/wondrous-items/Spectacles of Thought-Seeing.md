@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Moderate divination"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, detect thoughts, creator must have 10 ranks in Sense Motive"
@@ -11,7 +9,7 @@ cost: "15,250 gp"
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Spectacles of Thought-Seeing

@@ -13,7 +13,7 @@ level:
 target: "Creatures touched"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, chaotic]
+tags: [chaotic]
 ---
 
 # Protection from Law, Communal

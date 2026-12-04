@@ -33,7 +33,6 @@ defense: "Will half (harmless); see text"
 spell-resistance: "Yes (harmless); see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Cure Light Wounds

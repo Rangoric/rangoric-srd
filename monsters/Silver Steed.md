@@ -31,7 +31,6 @@ advancement: "11–16 HD (Large); 17–30 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Silver Steed

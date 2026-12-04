@@ -10,7 +10,6 @@ effect: "1d6 Con"
 cure: "3 consecutive misses"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Pit Fiend Venom

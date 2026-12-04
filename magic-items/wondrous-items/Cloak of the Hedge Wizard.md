@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint, school based on cloak type"
 caster-level: 1
 prerequisites: "Craft Wondrous Item, prestidigitation and any spell the cloak allows the caster to use; the creator must have Spell Focus in the cloak's school of magic"
@@ -11,7 +9,7 @@ cost: "1,250 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Cloak of the Hedge Wizard

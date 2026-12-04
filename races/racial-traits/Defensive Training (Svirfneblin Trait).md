@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Svirfneblin|Svirfneblin]]"
 replaces: "nothing (a standard svirfneblin trait)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Defensive Training

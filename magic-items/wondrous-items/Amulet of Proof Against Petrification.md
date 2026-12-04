@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "neck"
 aura: "Moderate abjuration"
 caster-level: 8
 prerequisites: "Craft Wondrous Item, stone to flesh"
@@ -10,7 +8,7 @@ price: "8,000 gp"
 cost: "4,000 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, neck]
 ---
 
 # Amulet of Proof Against Petrification

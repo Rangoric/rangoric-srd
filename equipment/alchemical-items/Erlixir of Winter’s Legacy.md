@@ -12,7 +12,7 @@ dc: "35"
 price: "104,000 gp; Cost to Create: 52,000 gp"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Erlixir of Winter’s Legacy

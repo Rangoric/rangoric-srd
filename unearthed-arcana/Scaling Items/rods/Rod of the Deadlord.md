@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Rod"
-slot: "none"
 aura: "Moderate necromancy"
 caster-level: 9
 prerequisites: "Craft Rod, bestow curse, enervation, major creation, spectral hand"
@@ -12,7 +10,7 @@ weight: "4 lbs."
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, rod, slotless]
 ---
 
 # Rod of the Deadlord

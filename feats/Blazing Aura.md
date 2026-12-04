@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Inner Flame, Scorching Weapons, character level 13th, ifrit."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Blazing Aura

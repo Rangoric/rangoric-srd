@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Str 13, rage class feature, Power Attack, base attack bonus +12."
 status: draft
 pi-review: 2026-11-07
-tags: [rangoric, rangoric/feat]
 ---
 
 # Raging Brutality

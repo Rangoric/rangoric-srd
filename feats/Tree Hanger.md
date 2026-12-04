@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Acrobatics 1 rank, vanara."
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/feat, fighter-bonus, racial]
+tags: [fighter-bonus, racial]
 ---
 
 # Tree Hanger

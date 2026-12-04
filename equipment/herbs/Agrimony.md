@@ -7,7 +7,7 @@ harvest: "Perennial"
 cost: "5 cp/oz. of dried flowers and leaves"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Agrimony

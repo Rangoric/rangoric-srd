@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate conjuration"
 caster-level: 8
 prerequisites: "Craft Magic Arms and Armor, summon monster I, freedom of movement, spider climb, neutralize poison"
@@ -9,7 +8,7 @@ price: "67,315 gp"
 cost: "33,658 gp + 2,693 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Exterminator

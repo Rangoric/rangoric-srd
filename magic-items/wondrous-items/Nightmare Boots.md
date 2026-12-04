@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "feet"
 aura: "Moderate evocation and transmutation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, burning hands, pyrotechnics"
@@ -11,7 +9,7 @@ cost: "4,250 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, feet]
 ---
 
 # Nightmare Boots

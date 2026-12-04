@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel negative energy class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Command Undead (Feat)

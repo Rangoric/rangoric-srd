@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate conjuration and transmutation"
 caster-level: 8
 prerequisites: "Craft Staff, expeditious excavation, create pit, spiked pit"
@@ -10,7 +9,7 @@ cost: "6,100 gp"
 weight: "4 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Gravedigger's Spade

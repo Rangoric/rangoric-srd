@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Natural Poison Harvester, Alchemy 8 ranks, Fieldcraft 8 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Natural Poison Antitoxin

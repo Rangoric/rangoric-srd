@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Spell-like ability at caster level 10th or higher."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat]
 ---
 
 # Quicken Spell-Like Ability

@@ -5,7 +5,6 @@ resource-create: "5 Goods, 6 Influence, 11 Labor (500 gp)"
 teams: "1 Archers, 1 Laborers, 1 Lackeys"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-organization]
 ---
 
 # Hunting Party

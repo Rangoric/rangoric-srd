@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Ability to acquire an animal companion, eidolon, familiar, or special mount."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat, teamwork]
+tags: [teamwork]
 ---
 
 # Share Healing

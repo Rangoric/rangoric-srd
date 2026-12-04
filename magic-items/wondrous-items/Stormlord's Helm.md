@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Strong transmutation"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, call lightning, control weather"
@@ -11,7 +9,7 @@ cost: "17,500 gp"
 weight: "3 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Stormlord's Helm

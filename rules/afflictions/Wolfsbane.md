@@ -12,7 +12,6 @@ cure: "1 miss"
 price: "500 gp"
 status: draft
 pi-review: 2026-11-30
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Wolfsbane

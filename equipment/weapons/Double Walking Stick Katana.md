@@ -15,7 +15,7 @@ damage-type: "Slashing"
 special: ["double"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades, weapon-group/double, eastern]
+tags: [item, weapon-group/heavy-blades, weapon-group/double, eastern]
 ---
 
 # Double Walking Stick Katana

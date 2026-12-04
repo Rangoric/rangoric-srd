@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Divine"
 status: draft
 pi-review: 2026-11-27
-tags: [rangoric, rangoric/rule]
 ---
 
 # Pantheons

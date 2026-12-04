@@ -15,7 +15,6 @@ range: "Personal"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # True Prognostication

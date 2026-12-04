@@ -12,7 +12,7 @@ attack-bonus: 4
 effect: "nauseated for 1d4 hours"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/herb]
+tags: [item]
 ---
 
 # Larkspur

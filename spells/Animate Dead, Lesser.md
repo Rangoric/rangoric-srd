@@ -22,7 +22,7 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell, evil]
+tags: [evil]
 ---
 
 # Animate Dead, Lesser

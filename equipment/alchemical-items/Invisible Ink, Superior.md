@@ -7,7 +7,7 @@ dc: "25"
 price: "75 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Invisible Ink, Superior

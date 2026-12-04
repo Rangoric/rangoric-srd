@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, hobgoblin."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Warmonger

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Alchemy 4 ranks or Background (herbalist) 3 ranks, Skill Focus in the same skill."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, item-creation]
+tags: [item-creation]
 ---
 
 # Craft Powders & Dusts

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Rod"
 aliases:
   - "Alertness"
 aura: "Moderate abjuration, divination, enchantment, and evocation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Rod, alarm, detect chaos, detect evil, detect good, detect
 price: "85,000 gp"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, rod]
 ---
 
 # Rod of Alertness

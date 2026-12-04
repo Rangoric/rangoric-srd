@@ -7,7 +7,6 @@ time: "14 days"
 size: "8-16 squares"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-room]
 ---
 
 # Nursery

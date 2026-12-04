@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Staff"
 aura: "Moderate transmutation"
 caster-level: 11
 prerequisites: "Craft Staff, animate objects, make whole, mending"
@@ -10,7 +9,7 @@ cost: "24,900 gp"
 weight: "5 lbs."
 status: draft
 pi-review: 2026-11-28
-tags: [rangoric, rangoric/magic-item]
+tags: [item, staff]
 ---
 
 # Animate Staff

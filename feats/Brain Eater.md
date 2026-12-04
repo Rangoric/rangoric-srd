@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ghoul, Int 17."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat]
 ---
 
 # Brain Eater

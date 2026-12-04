@@ -11,7 +11,6 @@ effect: "2d4 Dex and 1d4 Con, sickened until healed/1 Con"
 cure: "1 miss"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Poison Oak (Severe Exposure)

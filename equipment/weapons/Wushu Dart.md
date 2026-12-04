@@ -14,7 +14,7 @@ special: ["monk"]
 quantity: 5
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/monk, weapon-group/thrown, eastern]
+tags: [item, weapon-group/close, weapon-group/monk, weapon-group/thrown, eastern]
 ---
 
 # Wushu Dart

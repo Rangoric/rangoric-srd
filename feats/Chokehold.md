@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Grapple, Improved Unarmed Strike, base attack bonus +6 or monk level 5th."
 status: draft
 pi-review: 2026-11-02
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Chokehold

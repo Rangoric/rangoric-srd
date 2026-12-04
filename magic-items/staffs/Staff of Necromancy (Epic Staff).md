@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Epic Staff"
 aliases:
   - "Staff of Necromancy"
   - "Necromancy"
@@ -11,7 +10,7 @@ price: "1,605,666 gp"
 cost: "to Create: 1,290,156 gp + 14,303 XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item, epic]
+tags: [item, epic, staff]
 ---
 
 # Staff of Necromancy

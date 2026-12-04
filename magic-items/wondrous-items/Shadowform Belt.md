@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "belt"
 aura: "Strong transmutation"
 caster-level: 17
 prerequisites: "Craft Wondrous Item, cat's grace, etherealness"
@@ -10,7 +8,7 @@ price: "110,000 gp"
 cost: "55,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, waist, belt]
 ---
 
 # Shadowform Belt

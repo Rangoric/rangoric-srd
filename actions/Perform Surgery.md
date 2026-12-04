@@ -8,7 +8,6 @@ provokes: false
 trained-only: true
 status: draft
 pi-review: 2026-10-31
-tags: [rangoric, rangoric/action]
 ---
 
 # Perform Surgery

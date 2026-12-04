@@ -1,6 +1,8 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/magic-items")
+formulas:
+  type: note.tags.filter(["epic", "psionic", "wondrous-item", "rod", "ring", "staff", "potion", "charm", "psicrown", "weapon", "armor", "shield", "weapon-ability", "armor-ability", "ammunition-ability", "artifact", "minor", "major", "cursed", "intelligent", "universal", "legendary", "construct-modification", "charm-bracelet"].contains(value)).join(", ")
 views:
   - type: table
     name: "All items"
@@ -9,7 +11,7 @@ views:
         - note["srd-type"] == "magic-item"
     order:
       - file.name
-      - note.item-type
+      - formula.type
       - note.aura
       - note.caster-level
       - note.price
@@ -24,7 +26,7 @@ views:
       and:
         - note["srd-type"] == "magic-item"
     groupBy:
-      property: note.item-type
+      property: formula.type
       direction: ASC
     order:
       - file.name

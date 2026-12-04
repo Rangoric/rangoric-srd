@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Fey Spell Mastery."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Fey Magic

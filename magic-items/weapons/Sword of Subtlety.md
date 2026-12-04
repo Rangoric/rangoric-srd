@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Moderate illusion"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, blur"
@@ -9,7 +8,7 @@ price: "22,310 gp"
 cost: "11,155 gp + 892 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Sword of Subtlety

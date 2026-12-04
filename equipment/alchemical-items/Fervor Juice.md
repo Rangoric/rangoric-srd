@@ -7,7 +7,7 @@ dc: "20"
 price: "50 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Fervor Juice

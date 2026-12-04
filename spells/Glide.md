@@ -23,7 +23,6 @@ target: "You"
 duration: "Until landing or 1 minute/level (D)"
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/spell]
 ---
 
 # Glide

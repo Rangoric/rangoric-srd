@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Gnome, illusion resistance racial trait."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Expanded Resistance

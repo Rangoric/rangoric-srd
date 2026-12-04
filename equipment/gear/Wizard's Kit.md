@@ -6,7 +6,7 @@ price: "21 gp"
 weight: "21 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Wizard's Kit

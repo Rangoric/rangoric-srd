@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["double"]
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/weapon, eastern, weapon-group/heavy-blades, weapon-group/double]
+tags: [item, eastern, weapon-group/heavy-blades, weapon-group/double]
 ---
 
 # Cicada Wing Sword

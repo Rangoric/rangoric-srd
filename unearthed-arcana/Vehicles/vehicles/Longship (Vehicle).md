@@ -24,7 +24,7 @@ decks: "1 (with small cargo area under the deck)"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Water Vehicles|Water Vehicles]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/vehicle]
+tags: [item]
 ---
 
 # Longship (Vehicle)

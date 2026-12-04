@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel negative energy 6d6, evil alignment."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Touch of Evil

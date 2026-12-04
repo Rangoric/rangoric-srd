@@ -31,7 +31,6 @@ level-adjustment: "— (Improved Familiar)"
 group: "[[rangoric-srd/monsters/devils/Devil|Devil]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Imp

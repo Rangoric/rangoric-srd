@@ -32,7 +32,6 @@ advancement: "21–26 HD (Large); 27–60 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Amber Golem

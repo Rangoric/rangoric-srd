@@ -31,7 +31,6 @@ level-adjustment: "+6"
 group: "[[rangoric-srd/monsters/devils/Devil|Devil]]"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/monster]
 ---
 
 # Bearded Devil (Barbazu)

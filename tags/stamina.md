@@ -6,7 +6,6 @@ pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats]
 home: ["[[rangoric-srd/feats/stamina/Stamina|Stamina]]"]
-tags: [rangoric, rangoric/tag]
 ---
 
 # stamina

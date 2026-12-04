@@ -5,7 +5,6 @@ race: "Half-Orc"
 class: ["Magus"]
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/class-bonus]
 ---
 
 # Half-Orc Magus

@@ -13,7 +13,7 @@ damage-type: "Piercing"
 special: ["reach", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/spears]
+tags: [item, weapon-group/spears]
 ---
 
 # Longspear

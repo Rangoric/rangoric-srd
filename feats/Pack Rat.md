@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Ratfolk."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Pack Rat

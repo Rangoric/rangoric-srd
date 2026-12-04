@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 17, Inspiring Mentor, inspire competence bardic performance."
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/feat]
 ---
 
 # Omnipresent Mentor

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aliases:
   - "Clamping"
 aura: "Faint transmutation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, spider climb"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Clamping

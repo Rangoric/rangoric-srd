@@ -20,7 +20,6 @@ targets: "One or more creatures, no two of which can be more than 30 ft. apart"
 duration: "One day/level"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Charm Monster, Mass

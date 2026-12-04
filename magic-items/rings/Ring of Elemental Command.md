@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aliases:
   - "Elemental Command"
 aura: "Strong conjuration"
@@ -10,7 +9,7 @@ prerequisites: "Forge Ring, summon monster VI, all appropriate spells"
 price: "200,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Elemental Command

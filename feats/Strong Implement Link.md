@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Implements class feature."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/feat]
 ---
 
 # Strong Implement Link

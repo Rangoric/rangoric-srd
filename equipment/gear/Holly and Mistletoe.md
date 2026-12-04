@@ -6,7 +6,7 @@ price: "—"
 weight: "—"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Holly and Mistletoe

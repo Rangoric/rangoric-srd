@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 13, Mysticism 1 rank, ability to cast ranger spells."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Fey Spell Versatility

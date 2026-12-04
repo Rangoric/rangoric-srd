@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, chain lightning, shocking grasp"
@@ -12,7 +10,7 @@ weight: "2 lbs."
 scaling: "prize"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Galvanic Gauntlets

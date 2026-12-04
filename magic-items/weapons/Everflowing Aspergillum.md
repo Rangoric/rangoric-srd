@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Weapon"
 aura: "Faint conjuration"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, bless water, create water"
@@ -9,7 +8,7 @@ price: "7,805 gp"
 cost: "3,905 gp"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon]
 ---
 
 # Everflowing Aspergillum

@@ -15,7 +15,6 @@ target: "You"
 duration: "1 hour/level or until triggered, then 1 round/level"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Resurgent Transformation

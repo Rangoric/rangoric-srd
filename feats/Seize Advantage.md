@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Opportune parry and riposte deed."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Seize Advantage

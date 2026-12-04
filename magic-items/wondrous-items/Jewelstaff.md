@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 caster-level: 9
 prerequisites: "Craft Wondrous Item, creator must be a 3rd-level jewel mage"
 price: "24,000 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Jewelstaff

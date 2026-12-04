@@ -13,7 +13,6 @@ effect: "Visual figment that cannot extend beyond a 20-ft. cube + one 10-ft. cub
 duration: "Permanent until triggered, then 1 round/level"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Programmed Image

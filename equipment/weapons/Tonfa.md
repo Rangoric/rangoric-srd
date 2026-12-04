@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 special: ["blocking", "monk"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/close, weapon-group/monk, eastern]
+tags: [item, weapon-group/close, weapon-group/monk, eastern]
 ---
 
 # Tonfa

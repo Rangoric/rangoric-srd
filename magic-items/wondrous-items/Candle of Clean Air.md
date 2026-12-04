@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Moderate abjuration"
 caster-level: 10
 prerequisites: "Craft Wondrous Item, wind wall"
@@ -10,7 +8,7 @@ price: "7,500 gp"
 cost: "3,750 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Candle of Clean Air

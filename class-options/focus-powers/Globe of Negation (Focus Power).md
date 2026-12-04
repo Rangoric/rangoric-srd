@@ -8,7 +8,6 @@ level: 11
 ability-type: "Sp"
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Globe of Negation

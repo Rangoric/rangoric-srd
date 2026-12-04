@@ -4,7 +4,7 @@ section: "Feats"
 feat-type: "General"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, sign]
+tags: [sign]
 ---
 
 # Sign of the Hunter

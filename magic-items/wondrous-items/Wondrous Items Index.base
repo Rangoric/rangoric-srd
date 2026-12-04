@@ -3,19 +3,21 @@ filters:
     - file.inFolder("rangoric-srd/magic-items/wondrous-items")
     - note["srd-type"] == "magic-item"
 formulas:
+  type: note.tags.filter(["epic", "psionic", "wondrous-item", "rod", "ring", "staff", "potion", "charm", "psicrown", "weapon", "armor", "shield", "weapon-ability", "armor-ability", "ammunition-ability", "artifact", "minor", "major", "cursed", "intelligent", "universal", "legendary", "construct-modification", "charm-bracelet"].contains(value)).join(", ")
+  slot: note.tags.filter(["slotless", "head", "forehead", "eyes", "neck", "shoulders", "chest", "body", "waist", "wrists", "hands", "ring", "legs", "feet", "held"].contains(value)).join(", ")
   gp: number(note.price.replace(",", "").replace(" gp", ""))
 views:
   - type: table
     name: By slot
     groupBy:
-      property: note.slot
+      property: formula.slot
       direction: ASC
     order:
       - file.name
       - note.price
       - note.caster-level
       - note.aura
-      - note.item-type
+      - formula.type
     sort:
       - property: formula.gp
         direction: ASC
@@ -25,11 +27,11 @@ views:
     name: All wondrous items
     order:
       - file.name
-      - note.slot
+      - formula.slot
       - note.price
       - note.caster-level
       - note.aura
-      - note.item-type
+      - formula.type
     sort:
       - property: formula.gp
         direction: ASC

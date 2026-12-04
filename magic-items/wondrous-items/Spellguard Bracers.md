@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "wrists"
 aura: "Faint abjuration"
 caster-level: 4
 prerequisites: "Combat Casting, Craft Wondrous Item, warding weapon"
@@ -11,7 +9,7 @@ cost: "2,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, wrists]
 ---
 
 # Spellguard Bracers

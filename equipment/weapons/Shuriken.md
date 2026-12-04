@@ -15,7 +15,7 @@ quantity: 5
 special: ["monk"]
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/monk, weapon-group/thrown, eastern]
+tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 ---
 
 # Shuriken

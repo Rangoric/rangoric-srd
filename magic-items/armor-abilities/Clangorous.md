@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Armor Special Ability"
 aura: "Moderate evocation"
 caster-level: 7
 prerequisites: "Craft Magic Arms and Armor, blindness/deafness, sound burst"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor-ability]
 ---
 
 # Clangorous

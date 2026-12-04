@@ -1,8 +1,6 @@
 ---
 srd-type: "scaling-item"
 section: "Unearthed Arcana"
-item-type: "Wondrous Item"
-slot: "head"
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, air walk, ice crystal teleport, ice storm, summon monster VIII, wind walk"
@@ -11,7 +9,7 @@ cost: "132,000 gp"
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/scaling-item]
+tags: [item, wondrous-item, head]
 ---
 
 # Crystal Tiara

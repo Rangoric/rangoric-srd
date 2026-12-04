@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Cha 15, Skill Focus (Persuasion or Intimidation), Persuasion 5 ranks."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Call Truce

@@ -32,7 +32,6 @@ advancement: "17–24 HD (Large); 25–32 HD (Huge)"
 level-adjustment: "—"
 status: draft
 pi-review: 2026-11-12
-tags: [rangoric, rangoric/monster]
 ---
 
 # Greater Killer Amulet Servitor

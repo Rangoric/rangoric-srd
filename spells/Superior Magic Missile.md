@@ -11,7 +11,6 @@ range: "Long (400 ft. + 40 ft./level)"
 targets: "Up to ten creatures, no two of which can be more than 30 ft. apart"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/spell]
 ---
 
 # Superior Magic Missile

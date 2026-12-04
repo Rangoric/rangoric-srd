@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Faint transmutation [good]"
 caster-level: 5
 prerequisites: "Craft Magic Arms and Armor, creator must be good, fly"
@@ -9,7 +8,7 @@ price: "22,400 gp"
 cost: "12,550 gp + 1,004 XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Celestial Armor

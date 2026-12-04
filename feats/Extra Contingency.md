@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Character level 19th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Extra Contingency

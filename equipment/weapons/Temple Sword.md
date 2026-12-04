@@ -13,7 +13,7 @@ damage-type: "Slashing"
 special: ["monk", "trip"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades, weapon-group/monk]
+tags: [item, weapon-group/heavy-blades, weapon-group/monk]
 ---
 
 # Temple Sword

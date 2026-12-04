@@ -5,7 +5,6 @@ trait-type: "race"
 race: "[[rangoric-srd/races/Halfling|Halfling]]"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/trait]
 ---
 
 # Well-Informed

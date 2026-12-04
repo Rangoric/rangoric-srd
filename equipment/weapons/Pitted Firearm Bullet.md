@@ -8,7 +8,7 @@ cost-note: "Does not include the cost of poison compound."
 used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/weapon]
+tags: [item]
 ---
 
 # Pitted Firearm Bullet

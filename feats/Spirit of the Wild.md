@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Attuned to the Wild, Guardian of the Wild, elf."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, racial]
+tags: [racial]
 ---
 
 # Spirit of the Wild

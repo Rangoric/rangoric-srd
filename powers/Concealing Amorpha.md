@@ -14,7 +14,6 @@ duration: "1 min./level (D)"
 power-points: "3"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Concealing Amorpha

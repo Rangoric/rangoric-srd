@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Amateur Swashbuckler or panache class feature; base attack bonus +3."
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/feat]
 ---
 
 # Pommel Strike Deed

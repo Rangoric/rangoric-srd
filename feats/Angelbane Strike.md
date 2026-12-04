@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Channel Smite, divine caster level 5th, channel negative energy class feature, demon lord patron deity."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Angelbane Strike

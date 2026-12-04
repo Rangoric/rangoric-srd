@@ -11,7 +11,6 @@ effect: "1d4 Str, 1d4 Dex damage"
 cure: "2 consecutive misses"
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/affliction]
 ---
 
 # Seaside Rot

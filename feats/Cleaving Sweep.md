@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 15, Cleave, Improved Trip, Weapon Focus (greataxe), base attack bonus +11."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Cleaving Sweep

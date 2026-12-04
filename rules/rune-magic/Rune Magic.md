@@ -3,7 +3,6 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/overview]
 ---
 
 # Rune Magic

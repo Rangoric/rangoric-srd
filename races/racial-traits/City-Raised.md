@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Half-Orc|Half-Orc]]"
 replaces: "weapon familiarity"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # City-Raised

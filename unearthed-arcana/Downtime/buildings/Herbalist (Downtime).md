@@ -5,7 +5,6 @@ resource-create: "52 Goods, 1 Influence, 48 Labor (2,030 gp)"
 rooms: "1 Artisan's Workshop, 1 Bedroom, 1 Greenhouse, 1 Kitchen, 1 Lavatory, 1 Sitting Room, 1 Storage, 1 Storefront"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Herbalist

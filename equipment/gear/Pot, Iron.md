@@ -6,7 +6,7 @@ price: "8 sp"
 weight: "4 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Pot, Iron

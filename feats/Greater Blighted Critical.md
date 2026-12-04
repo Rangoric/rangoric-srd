@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Blighted Critical, caster level 12th."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, critical]
+tags: [critical]
 ---
 
 # Greater Blighted Critical

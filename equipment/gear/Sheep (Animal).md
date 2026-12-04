@@ -6,7 +6,7 @@ price: "2–20 gp"
 weight: "150 lb."
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Sheep (Animal)

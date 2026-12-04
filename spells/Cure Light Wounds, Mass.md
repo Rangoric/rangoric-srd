@@ -25,7 +25,6 @@ defense: "Will half (harmless) or Will half; see text"
 spell-resistance: "Yes (harmless) or Yes; see text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/spell]
 ---
 
 # Cure Light Wounds, Mass

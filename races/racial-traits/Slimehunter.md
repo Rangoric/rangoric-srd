@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Gillman|Gillman]]"
 replaces: "enchantment resistance"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Slimehunter

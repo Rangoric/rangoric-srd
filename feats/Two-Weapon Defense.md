@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 15, Two-Weapon Fighting."
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Two-Weapon Defense

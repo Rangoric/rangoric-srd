@@ -14,7 +14,6 @@ power-resistance: "No or Yes (object)"
 power-points: "13, XP"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Sequester, Psionic

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 15, Wis 17, Marid Style, Marid Spirit, Elemental Fist, Improved Unarmed Strike, base attack bonus +13 or monk level 11th."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Marid Coldsnap

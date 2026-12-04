@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Strong transmutation"
 caster-level: 15
 prerequisites: "Craft Magic Arms and Armor, Craft Wondrous Item, greater magic fang, insanity"
@@ -11,7 +9,7 @@ cost: "33,500 gp"
 weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Talons of Leng

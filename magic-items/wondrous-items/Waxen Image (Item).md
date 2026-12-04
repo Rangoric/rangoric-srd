@@ -1,10 +1,8 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
 aliases:
   - "Waxen Image"
-slot: "none"
 aura: "Moderate necromancy"
 caster-level: 7
 prerequisites: "Craft Wondrous Item, bestow curse"
@@ -13,7 +11,7 @@ cost: "250 gp"
 weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Waxen Image (Item)

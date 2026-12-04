@@ -5,7 +5,6 @@ option-type: "implement school"
 class: ["Occultist"]
 status: draft
 pi-review: 2026-11-17
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Transmutation Implements

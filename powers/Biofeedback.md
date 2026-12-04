@@ -13,7 +13,6 @@ duration: "1 min./level (D)"
 power-points: "Psion/wilder 3, psychic warrior 1"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/power]
 ---
 
 # Biofeedback

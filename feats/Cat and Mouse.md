@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Deception 5 ranks, Sense Motive 5 ranks, opportune parry and riposte deed."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Cat and Mouse

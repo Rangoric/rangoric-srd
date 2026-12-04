@@ -6,7 +6,6 @@ class: "Battle Herald"
 limited-allies: false
 status: draft
 pi-review: 2026-11-09
-tags: [rangoric, rangoric/class-option]
 ---
 
 # Reveille

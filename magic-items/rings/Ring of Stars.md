@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 caster-level: 5
 prerequisites: "Forge Ring, Star of Revelation, Star of Darkness, darkvision"
 price: "4,000 gp"
 cost: "2,000 gp + 160 XP"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Stars

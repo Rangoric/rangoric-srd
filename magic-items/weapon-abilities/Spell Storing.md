@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aura: "Strong evocation (plus aura of stored spell)"
 caster-level: 12
 prerequisites: "Craft Magic Arms and Armor, creator must be a caster of at least 12th level"
 price: "+1 bonus"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Spell Storing

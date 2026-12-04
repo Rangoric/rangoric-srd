@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "chest"
 aura: "Strong conjuration and necromancy"
 caster-level: 15
 prerequisites: "Craft Wondrous Item, major creation, poison"
@@ -11,7 +9,7 @@ cost: "29,000 gp"
 weight: "4 lbs."
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, chest]
 ---
 
 # Poisoner's Jacket, Greater

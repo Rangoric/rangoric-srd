@@ -14,7 +14,7 @@ effect: "1 hour, +1d2 Str, –2 on defenses against illusions and mind-affecting
 damage: "1d2 Con and 1d2 Wis"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/alchemical-item]
+tags: [item]
 ---
 
 # Pesh

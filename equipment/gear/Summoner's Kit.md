@@ -6,7 +6,7 @@ price: "8 gp"
 weight: "19 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Summoner's Kit

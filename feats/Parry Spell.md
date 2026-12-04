@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Mysticism 15 ranks, Improved Counterspell."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Parry Spell

@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Moderate clairsentience"
 manifester-level: 7
 prerequisites: "Craft Universal Item, creator must have 7 ranks in Investigation"
@@ -9,7 +8,7 @@ price: "10,000 gp"
 weight: "1/2 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Crystal Masks

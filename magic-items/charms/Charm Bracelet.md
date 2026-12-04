@@ -1,12 +1,11 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Charm Bracelet"
 prerequisites: "Craft Charms and Bracelets"
 price: "1,000 gp (1 charm) to 64,000 gp (8 charms)"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/magic-item]
+tags: [item, charm-bracelet]
 ---
 
 # Charm Bracelet

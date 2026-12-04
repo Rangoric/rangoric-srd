@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "shoulders"
 aura: "Faint illusion"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, invisibility, creator must be an elf"
@@ -10,7 +8,7 @@ price: "2,500 gp"
 weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, shoulders]
 ---
 
 # Cloak of Elvenkind

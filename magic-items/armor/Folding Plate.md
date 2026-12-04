@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Specific Armor"
 aura: "Moderate conjuration (summoning)"
 caster-level: 10
 prerequisites: "Craft Magic Arms and Armor, instant summons"
@@ -9,7 +8,7 @@ price: "12,650 gp"
 cost: "7,650 gp"
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/magic-item]
+tags: [item, armor]
 ---
 
 # Folding Plate

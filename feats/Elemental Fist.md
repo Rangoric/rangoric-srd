@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 13, Wis 13, Improved Unarmed Strike, base attack bonus +8."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat, fighter-bonus]
+tags: [fighter-bonus]
 ---
 
 # Elemental Fist

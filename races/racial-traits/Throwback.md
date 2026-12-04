@@ -5,7 +5,6 @@ race: "[[rangoric-srd/races/Gillman|Gillman]]"
 replaces: "aquatic, amphibious, the swim speed and water dependent"
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/racial-trait]
 ---
 
 # Throwback

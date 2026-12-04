@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Ki pool, Endurance."
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/feat]
 ---
 
 # Deny Death

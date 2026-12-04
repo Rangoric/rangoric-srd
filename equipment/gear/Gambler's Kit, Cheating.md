@@ -6,7 +6,7 @@ price: "300 gp"
 weight: "5 lb."
 status: draft
 pi-review: 2026-11-20
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Gambler's Kit, Cheating

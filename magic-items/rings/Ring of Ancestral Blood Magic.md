@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Ring"
 aura: "Moderate transmutation"
 caster-level: 10
 prerequisites: "Endurance, Extend Spell, Forge Ring, creator must have the bloodrage class feature"
@@ -9,7 +8,7 @@ price: "4,000 gp"
 cost: "2,000 gp"
 status: draft
 pi-review: 2026-11-13
-tags: [rangoric, rangoric/magic-item]
+tags: [item, ring]
 ---
 
 # Ring of Ancestral Blood Magic

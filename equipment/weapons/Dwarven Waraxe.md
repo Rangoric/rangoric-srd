@@ -12,7 +12,7 @@ weight-lb: 8
 damage-type: "Slashing"
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/weapon, weapon-group/axes]
+tags: [item, weapon-group/axes]
 ---
 
 # Dwarven Waraxe

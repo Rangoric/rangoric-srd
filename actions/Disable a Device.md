@@ -8,7 +8,6 @@ provokes: true
 trained-only: true
 status: draft
 pi-review: 2026-10-22
-tags: [rangoric, rangoric/action]
 ---
 
 # Disable a Device

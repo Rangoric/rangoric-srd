@@ -6,7 +6,7 @@ price: "5 sp"
 weight: "—"
 status: draft
 pi-review: 2026-11-21
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Inn Stay, Common

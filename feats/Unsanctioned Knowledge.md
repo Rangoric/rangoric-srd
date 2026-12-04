@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Int 13, ability to cast 1st-level paladin spells."
 status: draft
 pi-review: 2026-11-06
-tags: [rangoric, rangoric/feat]
 ---
 
 # Unsanctioned Knowledge

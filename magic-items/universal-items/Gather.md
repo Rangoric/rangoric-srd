@@ -1,14 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Universal Item"
 aura: "Moderate clairsentience"
 manifester-level: 7
 prerequisites: "Craft Universal Item, creator must have 7 ranks in Persuasion"
 price: "10,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, universal]
 ---
 
 # Gather

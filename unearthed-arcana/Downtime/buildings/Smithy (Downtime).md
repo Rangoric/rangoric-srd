@@ -5,7 +5,6 @@ resource-create: "18 Goods, 1 Influence, 17 Labor (730 gp)"
 rooms: "1 Forge, 1 Office, 2 Storages"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/downtime-building]
 ---
 
 # Smithy

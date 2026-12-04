@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "The ability to use a breath weapon or cast an offensive spell with a cone area, Mysticism 15 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat, metamagic]
+tags: [metamagic]
 ---
 
 # Cone Control

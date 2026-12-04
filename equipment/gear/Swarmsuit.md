@@ -6,7 +6,7 @@ price: "20 gp"
 weight: "10 lb."
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/gear]
+tags: [item]
 ---
 
 # Swarmsuit

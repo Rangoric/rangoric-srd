@@ -1,7 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Weapon Special Ability"
 aliases:
   - "Acidic"
 aura: "Moderate evocation"
@@ -10,7 +9,7 @@ prerequisites: "Craft Magic Arms and Armor, acid arrow"
 price: "+1 bonus"
 status: draft
 pi-review: 2026-11-08
-tags: [rangoric, rangoric/magic-item]
+tags: [item, weapon-ability]
 ---
 
 # Corrosive

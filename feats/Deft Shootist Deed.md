@@ -4,7 +4,6 @@ section: "Feats"
 prerequisites: "Grit class feature or Amateur Gunslinger feat, Dodge, Mobility."
 status: draft
 pi-review: 2026-11-10
-tags: [rangoric, rangoric/feat]
 ---
 
 # Deft Shootist Deed

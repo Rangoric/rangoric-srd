@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "eyes"
 aura: "Faint divination"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, beast shape II, guidance"
@@ -10,7 +8,7 @@ price: "8,500 gp"
 cost: "4,250 gp"
 status: draft
 pi-review: 2026-11-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, eyes]
 ---
 
 # Goggles of Elvenkind

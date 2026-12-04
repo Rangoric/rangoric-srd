@@ -1,15 +1,13 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "none"
 aura: "Strong abjuration and transmutation"
 caster-level: 13
 prerequisites: "Craft Wondrous Item, stone to flesh, stoneskin"
 price: "4,000 gp per ounce"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, slotless]
 ---
 
 # Stone Salve

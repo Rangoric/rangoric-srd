@@ -1,8 +1,6 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-item-type: "Wondrous Item"
-slot: "hands"
 aura: "Faint divination and evocation"
 caster-level: 5
 prerequisites: "Craft Wondrous Item, detect undead, searing light, channel positive energy class ability"
@@ -10,7 +8,7 @@ price: "4,000 gp"
 cost: "2,000 gp"
 status: draft
 pi-review: 2026-11-16
-tags: [rangoric, rangoric/magic-item]
+tags: [item, wondrous-item, hands]
 ---
 
 # Ghostvision Gloves
