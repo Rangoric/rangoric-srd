@@ -6,7 +6,7 @@ views:
     name: "All powers"
     filters:
       and:
-        - file.hasTag("rangoric/power")
+        - note["srd-type"] == "power"
     order:
       - file.name
       - note.discipline
@@ -26,7 +26,7 @@ views:
     name: "By discipline"
     filters:
       and:
-        - file.hasTag("rangoric/power")
+        - note["srd-type"] == "power"
     groupBy:
       property: note.discipline
       direction: ASC

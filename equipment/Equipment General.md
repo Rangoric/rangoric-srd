@@ -7,12 +7,12 @@ tags: [rangoric, rangoric/overview]
 cards:
   - id: basic-equipment
     name: "Basic Equipment"
-    tags: [gear]
+    tags: [container]
     decks:
       - id: equipped
         name: "Equipped"
         capacity:
-          - tag: hand
+          - tag: held
             value: 2
           - tag: body
             value: 1
@@ -24,7 +24,7 @@ cards:
             value: 0
   - id: inventory
     name: "Inventory"
-    tags: [gear]
+    tags: [container]
     applies-to-parent: false
     decks:
       - id: carried

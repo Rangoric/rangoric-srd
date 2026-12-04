@@ -6,7 +6,7 @@ views:
     name: "All monsters"
     filters:
       and:
-        - file.hasTag("rangoric/monster")
+        - note["srd-type"] == "monster"
     order:
       - file.name
       - note.size
@@ -25,7 +25,7 @@ views:
     name: "By group"
     filters:
       and:
-        - file.hasTag("rangoric/monster")
+        - note["srd-type"] == "monster"
         - '!note.group.isEmpty()'
     groupBy:
       property: note.group
@@ -43,7 +43,7 @@ views:
     name: "By type"
     filters:
       and:
-        - file.hasTag("rangoric/monster")
+        - note["srd-type"] == "monster"
     groupBy:
       property: note.creature-type
       direction: ASC
@@ -61,7 +61,7 @@ views:
     name: "By challenge rating"
     filters:
       and:
-        - file.hasTag("rangoric/monster")
+        - note["srd-type"] == "monster"
     groupBy:
       property: note.challenge-rating
       direction: ASC
@@ -78,7 +78,7 @@ views:
     name: "Psionic"
     filters:
       and:
-        - file.hasTag("rangoric/monster")
+        - note["srd-type"] == "monster"
         - note.subtypes.contains("Psionic")
     order:
       - file.name
@@ -93,7 +93,7 @@ views:
     name: "Abominations"
     filters:
       and:
-        - file.hasTag("rangoric/monster")
+        - note["srd-type"] == "monster"
         - note["special-qualities"].contains("Abomination traits")
     order:
       - file.name

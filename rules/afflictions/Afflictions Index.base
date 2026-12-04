@@ -2,7 +2,7 @@ filters:
   or:
     - and:
         - file.inFolder("rangoric-srd/rules/afflictions")
-        - file.hasTag("rangoric/affliction")
+        - note["srd-type"] == "affliction"
     - and:
         - note.affliction-type == "drug"
         - file.inFolder("rangoric-srd/equipment/alchemical-items")

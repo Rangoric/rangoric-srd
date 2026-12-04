@@ -6,7 +6,7 @@ views:
     name: "All actions"
     filters:
       and:
-        - file.hasTag("rangoric/action")
+        - note["srd-type"] == "action"
     order:
       - file.name
       - note.action
@@ -20,7 +20,7 @@ views:
     name: "Trained only"
     filters:
       and:
-        - file.hasTag("rangoric/action")
+        - note["srd-type"] == "action"
         - note.trained-only == true
     order:
       - file.name

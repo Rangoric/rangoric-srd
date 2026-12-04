@@ -8,7 +8,7 @@ tags: [rangoric, rangoric/skill, core]
 cards:
   - id: perception-rank
     name: "Perception Rank"
-    tags: [skill]
+    tags: [skill-rank]
     on: Perception
     type: ranks
     magnitude: 1

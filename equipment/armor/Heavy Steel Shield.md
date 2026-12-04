@@ -14,7 +14,7 @@ tags: [rangoric, rangoric/shield]
 cards:
   - id: heavy-steel-shield
     name: "Heavy Steel Shield"
-    tags: [item, armor, hand]
+    tags: [item, shield, held]
     on: Shield
     type: base
     magnitude: 2

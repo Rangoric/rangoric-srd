@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/magic-items/wondrous-items")
-    - file.hasTag("rangoric/magic-item")
+    - note["srd-type"] == "magic-item"
 formulas:
   gp: number(note.price.replace(",", "").replace(" gp", ""))
 views:
