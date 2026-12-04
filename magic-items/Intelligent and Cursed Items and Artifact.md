@@ -534,6 +534,8 @@ All magic items with personalities desire to play an important role in whatever 
 
 Items with personalities are never totally controlled or silenced by the characters that possess them, even though they might never successfully control their possessors. They might be powerless to force their demands, but most remain undaunted and continue to air their wishes and preferences.
 
+Many intelligent items have personalities as quirky and robust as any other NPC. Roll on the following table to determine one or more personality quirks for intelligent items.
+
 **Table: Intelligent Item Personality Quirks**
 
 | d%  | Personality Trait                                                                                                                |
