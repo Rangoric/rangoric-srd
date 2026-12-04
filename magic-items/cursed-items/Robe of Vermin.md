@@ -2,10 +2,10 @@
 srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Cursed Item"
-aura: "Moderate abjuration"
+aura: "Strong abjuration"
 caster-level: 13
 price: "16,500 gp"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -16,4 +16,4 @@ The wearer notices nothing unusual when the robe is donned, other than that it o
 
 The wearer takes a –5 penalty on initiative checks and a –2 penalty on all attack rolls, defenses, and skill checks. If he tries to cast a spell, he must make a Concentration check (DC 20 + spell level) or lose the spell.
 
-Moderate abjuration; CL 13th; Create Wondrous Item, summon swarm, creator must be at least 13th level; Price 16,500 gp.
+Strong abjuration; CL 13th; Create Wondrous Item, summon swarm, creator must be at least 13th level; Price 16,500 gp.

@@ -18,4 +18,4 @@ The quicksilver found in the center of the stone may also be put to another use.
 
 This artifact is not the alchemical [[rangoric-srd/equipment/alchemical-items/Philosopher’s Stone (Alchemical Item)|philosopher’s stone]], the alchana stone that turns metals into mage-silver and mage-gold.
 
-Strong transmutation; CL 20th;Weight 3 lb.
+Strong transmutation; CL 20th; Weight 3 lb.

@@ -5,7 +5,7 @@ item-type: "Minor Artifact"
 aura: "Strong transmutation"
 caster-level: 16
 weight: "1 lb"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -16,4 +16,4 @@ This small adamantine loop and handle are useless to those unable to cast arcane
 
 If the wielder of a talisman establishes control, he need check for maintaining control only every other round thereafter. If control is not established, the sphere moves toward him. Note that while many spells and effects of cancellation have no effect upon a sphere of annihilation, the talisman’s power of control can be suppressed or canceled.
 
-Strong transmutation; CL 16th;Weight 1 lb.
+Strong transmutation; CL 16th; Weight 1 lb.

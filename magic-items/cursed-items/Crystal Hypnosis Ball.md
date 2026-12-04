@@ -2,10 +2,10 @@
 srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Cursed Item"
-aura: "Moderate divination"
+aura: "Strong divination"
 caster-level: 17
 price: "n/a"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -16,4 +16,4 @@ This cursed item is indistinguishable from a normal crystal ball. However, anyon
 
 The user of the device believes that the desired creature or scene was viewed, but actually he came under the influence of a powerful wizard, lich, or even some power or being from another plane. Each further use brings the crystal hypnosis ball gazer deeper under the influence of the controller, either as a servant or a tool. Note that throughout this time, the user remains unaware of his subjugation.
 
-Moderate divination; CL 17th; In effect, this is a minor artifact and cannot be created; Price n/a.
+Strong divination; CL 17th; In effect, this is a minor artifact and cannot be created; Price n/a.
