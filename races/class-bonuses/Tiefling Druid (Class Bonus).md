@@ -11,4 +11,4 @@ pi-review: 2026-11-16
 
 _A [[rangoric-srd/races/Tiefling|tiefling]] [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Druid#^druid-class-bonuses|druid]] level._
 
-Add a +1 bonus on [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] checks made to improve the attitude of [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature|fiendish]] animals.
+Add a +1 bonus on [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] checks made to improve the attitude of [[rangoric-srd/monsters/fiendish-creatures/Alternate Fiendish Creature|fiendish]] animals.
