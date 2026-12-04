@@ -333,7 +333,7 @@ This action is otherwise identical to the cast a spell action described under St
 
 **Casting a Metamagic Spell**: Spontaneous casters must take more time to cast a metamagic spell (one enhanced by a metamagic feat) than a regular spell. If a spell’s normal casting time is 1 standard action, casting a metamagic version of the spell is a full-round action for a spontaneous caster. Note that this isn’t the same as a spell with a 1-round casting time — the spell takes effect in the same round that you begin casting, and you aren’t required to continue the invocations, gestures, and concentration until your next turn. For spells with a longer casting time, it takes an extra full-round action to cast the metamagic spell. ^casting-a-metamagic-spell
 
-Anyone who casts a spell spontaneously can apply the metamagic feats they have to it, but must take more time to spontaneously cast a metamagic version of a spell. Spontaneously casting a metamagic version of a spell with a casting time of 1 standard action is a full-round action, and spells with longer casting times take an extra full-round action to cast.
+Anyone who casts a spell spontaneously can apply the metamagic feats they have to it.
 
 ###### Use Special Ability
 

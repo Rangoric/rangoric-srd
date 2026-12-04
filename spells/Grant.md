@@ -27,4 +27,4 @@ _Transmutation_
 - **Range**: Personal
 - **Duration**: See text
 
-Casting this spell is a free action, like casting a _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell, and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell of 3rd level or lower in the same round, and that spell has a range of Personal, the caster may change that spell’s range to Touch. The spell takes effect on the touched creature instead of you.
+Casting this spell is a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell of 3rd level or lower in the same round, and that spell has a range of Personal, the caster may change that spell’s range to Touch. The spell takes effect on the touched creature instead of you.
