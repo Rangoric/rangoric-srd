@@ -127,15 +127,15 @@ If you attempt to ride a creature that is ill suited as a mount, you take a –5
 
 The following tasks do require checks.
 
-| Task                | Animal Handling DC | Task                    | Animal Handling DC |
-| ------------------- | ------------------ | ----------------------- | ------------------ |
-| Guide with knees    | 5                  | Leap                    | 15                 |
-| Stay in saddle      | 5                  | Spur mount              | 15                 |
-| Fight with warhorse | 10                 | Control mount in battle | 20                 |
-| Cover               | 15                 | Fast mount or dismount  | 20 (1)             |
-| Soft fall           | 15                 |                         |                    |
-| Stand on mount      | 40                 | Attack from cover       | 60                 |
-| Unconscious control | 50                 |                         |                    |
+| Task                | Animal Handling DC | Task                                                                    | Animal Handling DC |
+| ------------------- | ------------------ | ----------------------------------------------------------------------- | ------------------ |
+| Guide with knees    | 5                  | Leap                                                                    | 15                 |
+| Stay in saddle      | 5                  | Spur mount                                                              | 15                 |
+| Fight with warhorse | 10                 | Control mount in battle                                                 | 20                 |
+| Cover               | 15                 | [[rangoric-srd/actions/Fast Mount or Dismount\|Fast mount or dismount]] | 20 (1)             |
+| Soft fall           | 15                 |                                                                         |                    |
+| Stand on mount      | 40                 | Attack from cover                                                       | 60                 |
+| Unconscious control | 50                 |                                                                         |                    |
 
 1 _Armor check penalty applies._
 
@@ -155,7 +155,7 @@ _Spur Mount_: You can spur your mount to greater speed with a move action. A suc
 
 _Control Mount in Battle_: As a move action, you can attempt to control a light horse, pony, heavy horse, or other mount not trained for combat riding while in battle. If you fail the Animal Handling check, you can do nothing else in that round. You do not need to roll for warhorses or warponies.
 
-_Fast Mount or Dismount_: You can attempt to mount or dismount from a mount of up to one size category larger than yourself as a free action, provided that you still have a move action available that round. If you fail the Animal Handling check, mounting or dismounting is a move action. You can’t use fast mount or dismount on a mount more than one size category larger than yourself.
+_Fast Mount or Dismount_: See the [[rangoric-srd/actions/Fast Mount or Dismount|Fast Mount or Dismount]] action.
 
 **Action**: Varies. Mounting or dismounting normally is a move action. Other checks are a move action, a free action, or no action at all, as noted above.
 
