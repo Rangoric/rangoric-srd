@@ -1,5 +1,5 @@
 ---
-srd-type: "armor"
+srd-type: "shield"
 section: "Equipment"
 table-name: "Shield, tower"
 category: "shield"
@@ -12,7 +12,7 @@ weight-lb: 45
 special: ["cover"]
 status: base
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/armor]
+tags: [rangoric, rangoric/shield]
 ---
 
 # Tower Shield

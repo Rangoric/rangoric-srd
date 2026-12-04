@@ -1,9 +1,9 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Magic Items"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Wondrous Items by Slot

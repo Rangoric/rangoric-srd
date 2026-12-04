@@ -1,10 +1,10 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Rules"
 aliases: ["Duel"]
 status: draft
 pi-review: 2026-11-23
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Duels

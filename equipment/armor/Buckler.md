@@ -1,5 +1,5 @@
 ---
-srd-type: "armor"
+srd-type: "shield"
 section: "Equipment"
 table-name: "Buckler"
 category: "shield"
@@ -10,7 +10,7 @@ spell-failure: 5
 weight-lb: 5
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/armor]
+tags: [rangoric, rangoric/shield]
 ---
 
 # Buckler

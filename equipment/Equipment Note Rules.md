@@ -23,11 +23,11 @@ What the notes in `equipment` look like. The whole-SRD rules are in the [README]
 | `srd-type` | yes      | `overview`  |
 | `section`  | yes      | `Equipment` |
 
-## rules
+## rule
 
 | Key        | Required | Values      |
 | ---------- | -------- | ----------- |
-| `srd-type` | yes      | `rules`     |
+| `srd-type` | yes      | `rule`      |
 | `section`  | yes      | `Equipment` |
 
 Headings, in order:

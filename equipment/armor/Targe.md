@@ -1,5 +1,5 @@
 ---
-srd-type: "armor"
+srd-type: "shield"
 section: "Equipment"
 table-name: "Shield, targe"
 category: "shield"
@@ -10,7 +10,7 @@ spell-failure: 5
 weight-lb: 5
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [rangoric, rangoric/shield]
 ---
 
 # Targe

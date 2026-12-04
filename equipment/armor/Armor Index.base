@@ -1,7 +1,9 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/equipment/armor")
-    - file.hasTag("rangoric/armor")
+    - or:
+        - note["srd-type"] == "armor"
+        - note["srd-type"] == "shield"
 views:
   - type: table
     name: "All armor"

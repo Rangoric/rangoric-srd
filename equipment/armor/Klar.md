@@ -1,5 +1,5 @@
 ---
-srd-type: "armor"
+srd-type: "shield"
 section: "Equipment"
 table-name: "Klar"
 category: "shield"
@@ -10,7 +10,7 @@ spell-failure: 5
 weight-lb: 6
 status: draft
 pi-review: 2026-11-22
-tags: [rangoric, rangoric/armor]
+tags: [rangoric, rangoric/shield]
 ---
 
 # Klar

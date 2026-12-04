@@ -1,5 +1,5 @@
 ---
-srd-type: "armor"
+srd-type: "shield"
 section: "Equipment"
 table-name: "Shield, contoured"
 category: "shield"
@@ -10,7 +10,7 @@ spell-failure: 15
 weight-lb: 15
 status: draft
 pi-review: 2026-11-11
-tags: [rangoric, rangoric/armor]
+tags: [rangoric, rangoric/shield]
 ---
 
 # Contoured Shield

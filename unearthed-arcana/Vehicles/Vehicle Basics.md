@@ -1,9 +1,9 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-24
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Vehicle Basics

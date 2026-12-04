@@ -1,5 +1,5 @@
 ---
-srd-type: "armor"
+srd-type: "shield"
 section: "Equipment"
 table-name: "Shield, heavy wooden"
 category: "shield"
@@ -10,7 +10,7 @@ spell-failure: 15
 weight-lb: 10
 status: draft
 pi-review: scanned 2026-10-15
-tags: [rangoric, rangoric/armor]
+tags: [rangoric, rangoric/shield]
 ---
 
 # Heavy Wooden Shield

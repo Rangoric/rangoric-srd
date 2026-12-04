@@ -1,11 +1,11 @@
 ---
-srd-type: "rules"
+srd-type: "rule"
 section: "Equipment"
 aliases:
   - "Fragile"
 status: draft
 pi-review: 2026-11-14
-tags: [rangoric, rangoric/rules]
+tags: [rangoric, rangoric/rule]
 ---
 
 # Fragile
