@@ -17,28 +17,28 @@ To find out what kind of wondrous item a roll produces, roll d% on this table, t
 
 | d%     | Wondrous Item Type        |
 | ------ | ------------------------- |
-| 01–06  | [[#Belt\|Belts]]          |
+| 01–06  | [[#Waist\|Waist]]         |
 | 07–12  | [[#Body\|Body]]           |
 | 13–17  | [[#Chest\|Chest]]         |
 | 18–22  | [[#Eyes\|Eyes]]           |
 | 23–28  | [[#Feet\|Feet]]           |
 | 29–34  | [[#Hands\|Hands]]         |
 | 35–41  | [[#Head\|Head]]           |
-| 42–47  | [[#Headbands\|Headband]]  |
+| 42–47  | [[#Forehead\|Forehead]]   |
 | 48–54  | [[#Neck\|Neck]]           |
 | 55–61  | [[#Shoulders\|Shoulders]] |
 | 62–67  | [[#Wrists\|Wrists]]       |
 | 68–100 | [[#Slotless\|Slotless]]   |
 
-## Belt
+## Waist
 
-The belt category includes belts, scabbards and other items worn on or around the waist.
+The waist slot consists of belts, scabbards and other items worn on or around the waist.
 
-Anyone can use a belt slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
+Anyone can use a waist slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
 
-**Table: Lesser Minor Belt Item**
+**Table: Lesser Minor Waist Item**
 
-| d%     | Lesser Minor Belt Item                                                                 | Price    |
+| d%     | Lesser Minor Waist Item                                                                | Price    |
 | ------ | -------------------------------------------------------------------------------------- | -------- |
 | 01–16  | [[rangoric-srd/magic-items/wondrous-items/Belt of Tumbling\|Belt of tumbling]]         | 800 gp   |
 | 17–28  | [[rangoric-srd/magic-items/wondrous-items/Beneficial Bandolier\|Beneficial bandolier]] | 1,000 gp |
@@ -48,9 +48,9 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 | 71–84  | [[rangoric-srd/magic-items/wondrous-items/Aquatic Cummerbund\|Aquatic cummerbund]]     | 2,600 gp |
 | 85–100 | [[rangoric-srd/magic-items/wondrous-items/Equestrian Belt\|Equestrian belt]]           | 3,200 gp |
 
-**Table: Greater Minor Belt Item**
+**Table: Greater Minor Waist Item**
 
-| d%     | Greater Minor Belt Item                                                                                      | Price    |
+| d%     | Greater Minor Waist Item                                                                                     | Price    |
 | ------ | ------------------------------------------------------------------------------------------------------------ | -------- |
 | 01–18  | [[rangoric-srd/magic-items/wondrous-items/Belt of Giant Strength +2\|Belt of giant strength +2]]             | 4,000 gp |
 | 19–36  | [[rangoric-srd/magic-items/wondrous-items/Belt of Incredible Dexterity +2\|Belt of incredible dexterity +2]] | 4,000 gp |
@@ -60,9 +60,9 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 | 75–84  | [[rangoric-srd/magic-items/wondrous-items/Plague Rat Belt\|Plague rat belt]]                                 | 5,200 gp |
 | 85–100 | [[rangoric-srd/magic-items/wondrous-items/Belt of Foraging\|Belt of foraging]]                               | 6,000 gp |
 
-**Table: Lesser Medium Belt Item**
+**Table: Lesser Medium Waist Item**
 
-| d%     | Lesser Medium Belt Item                                                                                      | Price     |
+| d%     | Lesser Medium Waist Item                                                                                     | Price     |
 | ------ | ------------------------------------------------------------------------------------------------------------ | --------- |
 | 01–04  | [[rangoric-srd/magic-items/wondrous-items/Serpent Belt\|Serpent belt]]                                       | 9,000 gp  |
 | 05–08  | [[rangoric-srd/magic-items/wondrous-items/Monkey Belt\|Monkey belt]]                                         | 9,400 gp  |
@@ -81,9 +81,9 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 | 81–90  | [[rangoric-srd/magic-items/wondrous-items/Belt of Incredible Dexterity +4\|Belt of incredible dexterity +4]] | 16,000 gp |
 | 91–100 | [[rangoric-srd/magic-items/wondrous-items/Belt of Mighty Constitution +4\|Belt of mighty constitution +4]]   | 16,000 gp |
 
-**Table: Greater Medium Belt Item**
+**Table: Greater Medium Waist Item**
 
-| d%     | Greater Medium Belt Item                                                                 | Price     |
+| d%     | Greater Medium Waist Item                                                                | Price     |
 | ------ | ---------------------------------------------------------------------------------------- | --------- |
 | 01–12  | [[rangoric-srd/magic-items/wondrous-items/Monkey Belt, Greater\|Monkey belt, greater]]   | 18,000 gp |
 | 13–26  | [[rangoric-srd/magic-items/wondrous-items/Anaconda's Coils\|Anaconda's coils]]           | 18,500 gp |
@@ -93,9 +93,9 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 | 68–84  | [[rangoric-srd/magic-items/wondrous-items/Elemental Earth Belt\|Elemental earth belt]]   | 24,000 gp |
 | 85–100 | [[rangoric-srd/magic-items/wondrous-items/Sash of Flowing Water\|Sash of flowing water]] | 25,000 gp |
 
-**Table: Lesser Major Belt Item**
+**Table: Lesser Major Waist Item**
 
-| d%     | Lesser Major Belt Item                                                                                       | Price     |
+| d%     | Lesser Major Waist Item                                                                                      | Price     |
 | ------ | ------------------------------------------------------------------------------------------------------------ | --------- |
 | 01–12  | [[rangoric-srd/magic-items/wondrous-items/Merform Belt\|Merform belt]]                                       | 32,000 gp |
 | 13–30  | [[rangoric-srd/magic-items/wondrous-items/Belt of Giant Strength +6\|Belt of giant strength +6]]             | 36,000 gp |
@@ -104,9 +104,9 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 | 67–88  | [[rangoric-srd/magic-items/wondrous-items/Belt of Physical Might +4\|Belt of physical might +4]]             | 40,000 gp |
 | 89–100 | [[rangoric-srd/magic-items/wondrous-items/Belt of Mighty Hurling, Greater\|Belt of mighty hurling, greater]] | 42,000 gp |
 
-**Table: Greater Major Belt Item**
+**Table: Greater Major Waist Item**
 
-| d%     | Greater Major Belt Item                                                                                    | Price      |
+| d%     | Greater Major Waist Item                                                                                   | Price      |
 | ------ | ---------------------------------------------------------------------------------------------------------- | ---------- |
 | 01–25  | [[rangoric-srd/magic-items/wondrous-items/Belt of Stoneskin\|Belt of stoneskin]]                           | 60,000 gp  |
 | 26–55  | [[rangoric-srd/magic-items/wondrous-items/Belt of Physical Perfection +4\|Belt of physical perfection +4]] | 64,000 gp  |
@@ -116,7 +116,7 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 
 ## Body
 
-The body slot consists of robes, vestments, and items that can be worn on or around the body.
+The body slot consists of armor, robes, vestments, and items that can be worn on or around the body.
 
 Anyone can use a body slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
 
@@ -469,7 +469,7 @@ Anyone can use a hand slot wondrous item unless specified otherwise by the item'
 
 ## Head
 
-The head slot consists of caps, circlets, crowns, halos, hats, helms, hoods, laurels, masks, veils, wigs, and other non-headband slot items that can be worn on the head.
+The head slot consists of caps, circlets, crowns, halos, hats, helms, hoods, laurels, masks, veils, wigs, and other non-forehead slot items that can be worn on the head.
 
 Anyone can use a head slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
 
@@ -550,22 +550,22 @@ Anyone can use a head slot wondrous item unless specified otherwise by its descr
 | 84–92  | [[rangoric-srd/magic-items/wondrous-items/Helm of Electric Radiance\|Helm of electric radiance]] | 125,000 gp |
 | 93–100 | [[rangoric-srd/magic-items/wondrous-items/Crown of Heaven\|Crown of heaven]]                     | 150,000 gp |
 
-## Headbands
+## Forehead
 
-The headband slot consists of bands, headbands, phylacteries, and other non-head-slot items that can be worn on the head.
+The forehead slot consists of bands, headbands, phylacteries, and other non-head-slot items that can be worn on the head.
 
 Anyone can use a head slot wondrous item unless specified otherwise by its description. These wondrous items are usually use-activated or triggered by a command word, but details vary from item to item.
 
-**Table: Lesser Minor Headband Item**
+**Table: Lesser Minor Forehead Item**
 
-| d%     | Lesser Minor Headband Item                                                                         | Price    |
+| d%     | Lesser Minor Forehead Item                                                                         | Price    |
 | ------ | -------------------------------------------------------------------------------------------------- | -------- |
 | 01–60  | [[rangoric-srd/magic-items/wondrous-items/Phylactery of Faithfulness\|Phylactery of faithfulness]] | 1,000 gp |
 | 61–100 | [[rangoric-srd/magic-items/wondrous-items/Dead Man's Headband\|Dead man's headband]]               | 3,600 gp |
 
-**Table: Greater Minor Headband Item**
+**Table: Greater Minor Forehead Item**
 
-| d%     | Greater Minor Headband Item                                                                                        | Price    |
+| d%     | Greater Minor Forehead Item                                                                                        | Price    |
 | ------ | ------------------------------------------------------------------------------------------------------------------ | -------- |
 | 01–09  | [[rangoric-srd/magic-items/wondrous-items/Headband of Alluring Charisma +2\|Headband of alluring charisma +2]]     | 4,000 gp |
 | 10–18  | [[rangoric-srd/magic-items/wondrous-items/Headband of Inspired Wisdom +2\|Headband of inspired wisdom +2]]         | 4,000 gp |
@@ -581,9 +581,9 @@ Anyone can use a head slot wondrous item unless specified otherwise by its descr
 | 83–91  | [[rangoric-srd/magic-items/wondrous-items/Headband of Intuition\|Headband of intuition]]                           | 7,000 gp |
 | 92–100 | [[rangoric-srd/magic-items/wondrous-items/Headband of Fortune's Favor\|Headband of fortune's favor]]               | 7,700 gp |
 
-**Table: Lesser Medium Headband Item**
+**Table: Lesser Medium Forehead Item**
 
-| d%     | Lesser Medium Headband Item                                                                                      | Price     |
+| d%     | Lesser Medium Forehead Item                                                                                      | Price     |
 | ------ | ---------------------------------------------------------------------------------------------------------------- | --------- |
 | 01–06  | [[rangoric-srd/magic-items/wondrous-items/Headband of Havoc\|Headband of havoc]]                                 | 8,000 gp  |
 | 07–12  | [[rangoric-srd/magic-items/wondrous-items/Serpent's Band\|Serpent's band]]                                       | 9,000 gp  |
@@ -600,17 +600,17 @@ Anyone can use a head slot wondrous item unless specified otherwise by its descr
 | 86–93  | [[rangoric-srd/magic-items/wondrous-items/Headband of Vast Intelligence +4\|Headband of vast intelligence +4]]   | 16,000 gp |
 | 94–100 | [[rangoric-srd/magic-items/wondrous-items/Shifter's Headband +4\|Shifter's headband +4]]                         | 17,500 gp |
 
-**Table: Greater Medium Headband Item**
+**Table: Greater Medium Forehead Item**
 
-| d%     | Greater Medium Headband Item                                                                         | Price     |
+| d%     | Greater Medium Forehead Item                                                                         | Price     |
 | ------ | ---------------------------------------------------------------------------------------------------- | --------- |
 | 01–30  | [[rangoric-srd/magic-items/wondrous-items/Headband of Arcane Energy\|Headband of arcane energy]]     | 20,000 gp |
 | 31–70  | [[rangoric-srd/magic-items/wondrous-items/Headband of Counterspelling\|Headband of counterspelling]] | 20,000 gp |
 | 71–100 | [[rangoric-srd/magic-items/wondrous-items/Headband of Knucklebones\|Headband of knucklebones]]       | 27,500 gp |
 
-**Table: Lesser Major Headband Item**
+**Table: Lesser Major Forehead Item**
 
-| d%     | Lesser Major Headband Item                                                                                     | Price     |
+| d%     | Lesser Major Forehead Item                                                                                     | Price     |
 | ------ | -------------------------------------------------------------------------------------------------------------- | --------- |
 | 01–09  | [[rangoric-srd/magic-items/wondrous-items/Soulbound Eye\|Soulbound eye]]                                       | 30,000 gp |
 | 10–19  | [[rangoric-srd/magic-items/wondrous-items/Winter Wolf Headband\|Winter wolf headband]]                         | 32,000 gp |
@@ -622,9 +622,9 @@ Anyone can use a head slot wondrous item unless specified otherwise by its descr
 | 82–90  | [[rangoric-srd/magic-items/wondrous-items/Headband of Seduction\|Headband of seduction]]                       | 40,000 gp |
 | 91–100 | [[rangoric-srd/magic-items/wondrous-items/Headband of Aerial Agility +4\|Headband of aerial agility +4]]       | 42,000 gp |
 
-**Table: Greater Major Headband Item**
+**Table: Greater Major Forehead Item**
 
-| d%     | Greater Major Headband Item                                                                                      | Price      |
+| d%     | Greater Major Forehead Item                                                                                      | Price      |
 | ------ | ---------------------------------------------------------------------------------------------------------------- | ---------- |
 | 01–20  | [[rangoric-srd/magic-items/wondrous-items/Headband of Mental Resilience\|Headband of mental resilience]]         | 64,000 gp  |
 | 21–50  | [[rangoric-srd/magic-items/wondrous-items/Headband of Mental Superiority +4\|Headband of mental superiority +4]] | 64,000 gp  |

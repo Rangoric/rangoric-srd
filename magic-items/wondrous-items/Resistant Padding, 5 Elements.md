@@ -8,7 +8,7 @@ price: "39,000 gp"
 cost: "19,500 gp + 1,660 XP"
 status: draft
 pi-review: 2026-11-11
-tags: [item, wondrous-item, body]
+tags: [item, wondrous-item, chest]
 ---
 
 # Resistant Padding, 5 Elements
