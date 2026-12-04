@@ -250,7 +250,7 @@ This school's utility and variety ensures that nearly any campaign's magic becom
 
 ###### Enhance Attribute (Ex)
 
-Once per day, plus one additional time per five class levels, a transmuter using this variant can add a +2 enhancement bonus to any one of his ability scores. This bonus lasts for a number of minutes equal to the transmuter's class level. Using this ability is a free action (and counts as using a [[rangoric-srd/feats/Quicken Spell|quickened]] spell, so it may only be used once per round).
+Once per day, plus one additional time per five class levels, a transmuter using this variant can add a +2 enhancement bonus to any one of his ability scores. This bonus lasts for a number of minutes equal to the transmuter's class level. Using this ability is a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]] (and counts as using a [[rangoric-srd/feats/Quicken Spell|quickened]] spell, so it may only be used once per round).
 
 A transmuter using this variant permanently gives up the ability to obtain a familiar.
 

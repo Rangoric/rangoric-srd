@@ -75,7 +75,7 @@ Spell-Like Abilities: Caster level 24th; attack bonus +10 + spell level. The att
 
 3/day - [[rangoric-srd/spells/Fire Storm|fire storm]], [[rangoric-srd/spells/Incendiary Cloud|incendiary cloud]].
 
-Incorporeal Traits: Can be harmed only by other incorporeal creatures, magic weapons, or magic, with a 50% chance to ignore any Damage from a corporeal source. Can pass through solid objects at will, and own attacks pass through armor. Always moves silently.
+Incorporeal Traits: Can be harmed only by other incorporeal creatures, magic weapons, or magic, taking only half damage from a corporeal source. Can pass through solid objects at will, and own attacks pass through armor. Always moves silently.
 
 Undead Traits: Immune to [[rangoric-srd/rules/Afflictions#Poison|poison]], sleep, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]], [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunning]], [[rangoric-srd/rules/Afflictions#Disease|disease]], death, effects, necromantic effects, mind-affecting effects, and any effect that attacks Fortitude unless it also works on objects. Not subject to critical hits, subdual damage, ability [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]], ability [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]], or [[rangoric-srd/rules/Special Abilities and Conditions#^energy-drained|energy drain]]. Negative energy heals. Not at risk of death from massive damage, but destroyed at 0 hit points or less. Darkvision 60 ft. Cannot be raised; resurrection works only if creature is willing.
 

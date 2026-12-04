@@ -17,7 +17,7 @@ duration: "Instantaneous"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "13"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/power]
 ---
@@ -39,13 +39,12 @@ As the [[rangoric-srd/spells/Confusion|confusion]] spell, except as noted here.
 
 Creatures affected by this power are permanently [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] and constantly behave randomly. Roll on the following table at the beginning the subject’s turn each round to see what the subject does in that round.
 
-| d%     | Behavior                                                                                              |
-| ------ | ----------------------------------------------------------------------------------------------------- |
-| 01–10  | Attack manifester with melee or ranged weapons (or move toward manifester if attack is not possible). |
-| 11–20  | Act normally.                                                                                         |
-| 21–50  | Do nothing but babble incoherently.                                                                   |
-| 51–70  | Flee from manifester at top possible speed.                                                           |
-| 71–100 | Attack nearest creature (for this purpose, a psicrystal counts as part of the subject’s self).        |
+| d%     | Behavior                                                                                       |
+| ------ | ---------------------------------------------------------------------------------------------- |
+| 01–25  | Act normally.                                                                                  |
+| 26–50  | Do nothing but babble incoherently.                                                            |
+| 51–75  | Deal 1d8 points of damage + Str modifier to self with item in hand.                            |
+| 76–100 | Attack nearest creature (for this purpose, a psicrystal counts as part of the subject’s self). |
 
 Only [[rangoric-srd/powers/Psychic Chirurgery|psychic chirurgery]], [[rangoric-srd/powers/Reality Revision|reality revision]], and other similarly extreme measures can restore the subject’s sanity.
 

@@ -77,7 +77,7 @@ Assume Likeness (Su): An unbodied can assume the likeness of any Small, Medium, 
 
 Hide Mind (Su): An unbodied cannot be identified as psionic by divination spells or clairsentience powers.
 
-Incorporeal Traits: An unbodied is harmed only by other incorporeal creatures, magic weapons, powers, spells, spell-like abilities, and supernatural abilities. It has a 50% chance to ignore any damage from a corporeal source, except for force effects or attacks made with ghost touch weapons. It can pass through solid objects, but not force effects, at will. Its attacks ignore natural armor, armor, and shields, but deflection bonuses and force effects work normally against them. An incorporeal creature always moves silently and cannot be heard with [[rangoric-srd/skills/Perception|Perception]] checks if it doesn’t wish to be.
+Incorporeal Traits: An unbodied is harmed only by other incorporeal creatures, magic weapons, powers, spells, spell-like abilities, and supernatural abilities. It takes only half damage from a corporeal source, except for force effects or attacks made with ghost touch weapons. It can pass through solid objects, but not force effects, at will. Its attacks ignore natural armor, armor, and shields, but deflection bonuses and force effects work normally against them. An incorporeal creature always moves silently and cannot be heard with [[rangoric-srd/skills/Perception|Perception]] checks if it doesn’t wish to be.
 
 **Skills:** An unbodied has a +4 racial bonus on Deception and Imitation checks. \*When using its assume likeness ability, an unbodied gets an additional +10 circumstance bonus on Imitation checks. If it can read an opponent’s mind, it gets a further +4 circumstance bonus on Deception and Imitation checks.
 

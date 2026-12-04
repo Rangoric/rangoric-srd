@@ -24,4 +24,4 @@ _Transmutation_
 - **Range**: Personal
 - **Duration**: See text
 
-Casting this spell is a free action, like casting a _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell, and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell in the same round, and if that spell has a range other than Personal, Touch or zero, then that spell is changed to affect all valid targets within a 10 ft.radius burst centered up to 15 ft. from the caster. The changed spell may not be of the highest level that the caster is capable of casting.
+Casting this spell is a [[rangoric-srd/psionics/Power Description Format#New Action Types|swift action]], and it counts toward the normal limit of one _[[rangoric-srd/feats/Quicken Spell|quickened]]_ spell per round. If the caster casts another spell in the same round, and if that spell has a range other than Personal, Touch or zero, then that spell is changed to affect all valid targets within a 10 ft.radius burst centered up to 15 ft. from the caster. The changed spell may not be of the highest level that the caster is capable of casting.
