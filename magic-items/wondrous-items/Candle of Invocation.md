@@ -21,4 +21,4 @@ A cleric whose alignment matches the candle’s operates as if two levels higher
 
 In addition, burning a candle also allows the owner to cast a gate spell, the respondent being of the same alignment as the candle, but the taper is immediately consumed in the process. It is possible to extinguish the candle simply by blowing it out, so users often place it in a lantern to protect it from drafts and the like. Doing this doesn’t interfere with its magical properties.
 
-Strong conjuration; CL 17th; Craft Wondrous Item, gate, creator must be same alignment as candle created; Price 8,400 gp;Weight 1/2 lb.
+Strong conjuration; CL 17th; Craft Wondrous Item, gate, creator must be same alignment as candle created; Price 8,400 gp; Weight 1/2 lb.

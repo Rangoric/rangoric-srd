@@ -5,7 +5,7 @@ item-type: "Wondrous Item"
 slot: "neck"
 aura: "Faint varied"
 caster-level: 5
-prerequisites: "Craft Wondrous Item, animate dead, daylight, detect invisibility"
+prerequisites: "Craft Wondrous Item, animate dead, daylight, see invisibility"
 price: "8,000 gp"
 weight: "2 lb"
 status: draft
@@ -19,4 +19,4 @@ This mummified human hand hangs by a leather cord around a character’s neck (t
 
 Even without a ring, the hand itself allows its wearer to use daylight and see invisibility each once per day.
 
-Faint varied; CL 5th; Craft Wondrous Item, animate dead, daylight, detect invisibility; Price 8,000 gp;Weight 2 lb.
+Faint varied; CL 5th; Craft Wondrous Item, animate dead, daylight, see invisibility; Price 8,000 gp; Weight 2 lb.

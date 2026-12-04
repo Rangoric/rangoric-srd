@@ -581,7 +581,7 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 72–73 | [[rangoric-srd/magic-items/wondrous-items/Magnetic Aketon\|Magnetic Aketon]]                                                               | 5,000        |
 | 74–76 | [[rangoric-srd/magic-items/armor/Sycophant\|Sycophant (+1)]]                                                                               | 5,000        |
 | 77–80 | [[rangoric-srd/magic-items/wondrous-items/Helm of Comprehend Languages and Read Magic\|Helm of Comprehending Languages and Reading Magic]] | 5,200        |
-| 81–85 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +1\|Amulet of Mighty Fists (+1)]]                                         | 6,000        |
+| 81–85 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +1\|Amulet of Mighty Fists (+1)]]                                         | 4,000        |
 | 86–90 | [[rangoric-srd/magic-items/wondrous-items/Boots of Striding and Springing\|Boots of Striding and Springing (+10)]]                         | 6,000        |
 | 91–95 | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Speed\|Horseshoes of Speed (+10)]]                                                 | 6,000        |
 | 96–00 | [[rangoric-srd/magic-items/wondrous-items/Leggings of Speed +10\|Leggings of Speed (+10)]]                                                 | 6,000        |
@@ -623,7 +623,7 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 76    | [[rangoric-srd/magic-items/armor/Woven Assistant\|Woven Assistant]]                                                | 21,386       |
 | 77–78 | [[rangoric-srd/magic-items/armor/Arcane Weave\|Arcane Weave]]                                                      | 23,850       |
 | 79    | [[rangoric-srd/magic-items/armor/Divine Weave\|Divine Weave]]                                                      | 23,850       |
-| 80–81 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +2\|Amulet of Mighty Fists (+2)]]                 | 24,000       |
+| 80–81 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +2\|Amulet of Mighty Fists (+2)]]                 | 16,000       |
 | 82    | [[rangoric-srd/magic-items/wondrous-items/Boots of Striding and Springing\|Boots of Striding & Springing (+30)]]   | 24,000       |
 | 83    | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Speed\|Horseshoes of Speed (+30)]]                         | 24,000       |
 | 84–85 | [[rangoric-srd/magic-items/wondrous-items/Leggings of Speed +30\|Leggings of Speed (+30)]]                         | 24,000       |
@@ -663,12 +663,12 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 49–50 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Natural Armor +5\|Amulet of Natural Armor (+5)]]               | 50,000       |
 | 51–52 | [[rangoric-srd/magic-items/wondrous-items/Bandolier of Venom, Single Strip\|Bandolier of Venom (single)]]          | 50,000       |
 | 53–54 | [[rangoric-srd/magic-items/rings/Ring of Protection +5\|Ring of Protection (+5)]]                                  | 50,000       |
-| 55–56 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +3\|Amulet of Mighty Fists (+3)]]                 | 54,000       |
+| 55–56 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +3\|Amulet of Mighty Fists (+3)]]                 | 36,000       |
 | 57–58 | Mask of the Asherake                                                                                               | 54,000       |
 | 59–60 | [[rangoric-srd/magic-items/wondrous-items/Orle of Dominion\|Orle of Dominion]]                                     | 54,000       |
 | 61–62 | [[rangoric-srd/magic-items/armor/Valkyrie Armor\|Valkyrie Armor]]                                                  | 54,370       |
 | 63–64 | [[rangoric-srd/magic-items/wondrous-items/Owl Gorget\|Owl Gorget]]                                                 | 56,400       |
-| 65–66 | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of Underwater Action]]                   | 57,000       |
+| 65–66 | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of Underwater Action]]                   | 24,000       |
 | 67–68 | [[rangoric-srd/magic-items/armor/Sycophant\|Sycophant (+12)]]                                                      | 60,000       |
 | 69–70 | [[rangoric-srd/magic-items/armor/Fiendish Barding, Greater\|Fiendish Barding, Greater]]                            | 63,800       |
 | 71–72 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +8\|Bracers of Armor (+8)]]                             | 64,000       |
@@ -681,12 +681,12 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 83–84 | [[rangoric-srd/magic-items/wondrous-items/Helm of Teleportation\|Helm of Teleportation]]                           | 73,500       |
 | 85    | [[rangoric-srd/magic-items/armor/Mail of Faith\|Mail of Faith]]                                                    | 81,650       |
 | 86    | [[rangoric-srd/magic-items/armor/Battle Plate\|Battle Plate]]                                                      | 92,650       |
-| 87–88 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +4\|Amulet of Mighty Fists (+4)]]                 | 96,000       |
+| 87–88 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +4\|Amulet of Mighty Fists (+4)]]                 | 64,000       |
 | 89–90 | [[rangoric-srd/magic-items/wondrous-items/Silk Robe of Sunbeams\|Silk Robe of Sunbeams]]                           | 99,150       |
 | 91–92 | [[rangoric-srd/magic-items/wondrous-items/Boots of the Raptor\|Boots of the Raptor]]                               | 100,000      |
 | 93–94 | [[rangoric-srd/magic-items/wondrous-items/Leggings of Mobility\|Leggings of Mobility]]                             | 112,250      |
 | 95–96 | [[rangoric-srd/magic-items/wondrous-items/Helm of Brilliance\|Helm of Brilliance]]                                 | 125,000      |
-| 97–98 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +5\|Amulet of Mighty Fists (+5)]]                 | 150,000      |
+| 97–98 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +5\|Amulet of Mighty Fists (+5)]]                 | 100,000      |
 | 99–00 | [[rangoric-srd/magic-items/wondrous-items/Helm of Eyes\|Helm of Eyes]]                                             | 161,000      |
 
 **Epic Wondrous Armor**

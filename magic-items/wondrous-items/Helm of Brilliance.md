@@ -5,7 +5,7 @@ item-type: "Wondrous Item"
 slot: "head"
 aura: "Strong varied"
 caster-level: 13
-prerequisites: "Craft Wondrous Item, detect undead, fireball, flame blade, light, prismatic spray, protection from energy, wall of fire"
+prerequisites: "Craft Wondrous Item, detect undead, fireball, flame blade, daylight, prismatic spray, protection from energy, wall of fire"
 price: "125,000 gp"
 weight: "3 lb"
 status: draft
@@ -34,4 +34,4 @@ Once all its jewels have lost their magic, the helm loses its powers and the gem
 
 If a creature wearing the helm is damaged by magical fire (after the fire protection is taken into account) and an additional +5 attack against his Will hits, the remaining gems on the helm overload and detonate. Remaining diamonds become prismatic sprays that each randomly target a creature within range (possibly the wearer), rubies become straight-line walls of fire extending outward in a random direction from the helm wearer, and fire opals become fireballs centered on the helm wearer. The opals and the helm itself are destroyed.
 
-Strong varied; CL 13th; Craft Wondrous Item, detect undead, fireball, flame blade, light, prismatic spray, protection from energy, wall of fire; Price 125,000 gp;Weight 3 lb.
+Strong varied; CL 13th; Craft Wondrous Item, detect undead, fireball, flame blade, daylight, prismatic spray, protection from energy, wall of fire; Price 125,000 gp; Weight 3 lb.

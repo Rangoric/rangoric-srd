@@ -19,4 +19,4 @@ These wooden pipes appear ordinary, but if the possessor learns the proper tune,
 
 If the rats are under the control of another creature, add the HD of the controller to the Performance check DC. Once control is assumed, another check is required each round to maintain it if the other creature is actively seeking to reassert its control.
 
-Faint conjuration; CL 2nd; Craft Wondrous Item, charm animal, summon nature’s ally I, wild empathy ability; Price 1,150 gp;Weight 3 lb.
+Faint conjuration; CL 2nd; Craft Wondrous Item, charm animal, summon nature’s ally I, wild empathy ability; Price 1,150 gp; Weight 3 lb.

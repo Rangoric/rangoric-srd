@@ -19,4 +19,4 @@ This well-made tome is always of small size, typically no more than 12 inches ta
 
 A wizard can fill the 1,000 pages of a blessed book with spells without paying the 100 gp per page material cost. This book is never found as randomly generated treasure with spells already inscribed in it.
 
-Moderate transmutation; CL 7th; Craft Wondrous Item, secret page; Price 12,500 gp;Weight 1 lb.
+Moderate transmutation; CL 7th; Craft Wondrous Item, secret page; Price 12,500 gp; Weight 1 lb.

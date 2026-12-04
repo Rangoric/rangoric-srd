@@ -44,4 +44,4 @@ In addition, the robe has several other patches. Roll 4d4 for the number of othe
 
 Multiple items of the same kind are permissible. Once removed, a patch cannot be replaced.
 
-Moderate transmutation; CL 9th; Craft Wondrous Item, fabricate; Price 7,000 gp;Weight 1 lb.
+Moderate transmutation; CL 9th; Craft Wondrous Item, fabricate; Price 7,000 gp; Weight 1 lb.

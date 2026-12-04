@@ -6,7 +6,7 @@ slot: "none"
 aura: "Moderate (many schools)"
 caster-level: 9
 prerequisites: "Craft Wondrous Items and one of the following spells per bead, as appropriate: cure serious wounds, remove blindness/ deafness, or remove disease (healing); righteous might (karma); chaos hammer, holy smite, order’s wrath, or unholy blight (smiting)"
-price: "25,800 gp"
+price: "45,800 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
@@ -16,7 +16,7 @@ tags: [rangoric, rangoric/magic-item]
 
 This item appears to be a normal string of prayer beads until the owner casts a divine spell. Once that occurs, the owner instantly knows the powers of the prayer beads and how to activate them.
 
-Each strand includes two or more special beads, each with a different magic power.
+Each strand includes two or more special beads, each with a different magic power selected from the following list.
 
 | Special Bead Type    | Special Bead Ability                                                                                                                                                                                                                                                                                                    |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -33,4 +33,4 @@ Each special bead can be used once per day, except for the bead of summons, whic
 
 The power of a special bead is lost if it is removed from the strand. Reduce the price of a strand of prayer beads that is missing one or more beads by the following amounts: bead of blessing –600 gp, bead of healing –9,000 gp, bead of karma –20,000 gp, bead of smiting –16,800 gp, bead of summons –20,000 gp, bead of wind walking –46,800 gp.
 
-Moderate (many schools); CL 9th; Craft Wondrous Items and one of the following spells per bead, as appropriate: cure serious wounds, remove blindness/ deafness, or remove disease (healing); righteous might (karma); chaos hammer, holy smite, order’s wrath, or unholy blight (smiting); Price 25,800 gp.
+Moderate (many schools); CL 9th; Craft Wondrous Items and one of the following spells per bead, as appropriate: cure serious wounds, remove blindness/ deafness, or remove disease (healing); righteous might (karma); chaos hammer, holy smite, order’s wrath, or unholy blight (smiting); Price 45,800 gp.

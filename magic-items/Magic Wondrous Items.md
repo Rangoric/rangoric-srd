@@ -41,7 +41,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 15  | [[rangoric-srd/magic-items/wondrous-items/Elixir of Truth\|Elixir of truth]]                                                         | 500 gp       |
 | 16  | [[rangoric-srd/magic-items/wondrous-items/Feather Token, Whip\|Feather token, whip]]                                                 | 500 gp       |
 | 17  | [[rangoric-srd/magic-items/wondrous-items/Dust of Dryness\|Dust of dryness]]                                                         | 850 gp       |
-| 18  | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Gray\|Bag of tricks, gray]]                                                 | 900 gp       |
+| 18  | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Gray\|Bag of tricks, gray]]                                                 | 3,400 gp     |
 | 19  | [[rangoric-srd/magic-items/wondrous-items/Hand of the Mage\|Hand of the mage]]                                                       | 900 gp       |
 | 20  | [[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +1\|Bracers of armor +1]]                                                 | 1,000 gp     |
 | 21  | [[rangoric-srd/magic-items/wondrous-items/Cloak of Resistance +1\|Cloak of resistance +1]]                                           | 1,000 gp     |
@@ -51,7 +51,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 25  | [[rangoric-srd/magic-items/wondrous-items/Elixir of Fire Breath\|Elixir of fire breath]]                                             | 1,100 gp     |
 | 26  | [[rangoric-srd/magic-items/wondrous-items/Pipes of the Sewers\|Pipes of the sewers]]                                                 | 1,150 gp     |
 | 27  | [[rangoric-srd/magic-items/wondrous-items/Dust of Illusion\|Dust of illusion]]                                                       | 1,200 gp     |
-| 28  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]                                       | 1,250 gp     |
+| 28  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]                                       | 2,500 gp     |
 | 29  | [[rangoric-srd/magic-items/wondrous-items/Brooch of Shielding\|Brooch of shielding]]                                                 | 1,500 gp     |
 | 30  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs I\|Necklace of fireballs type I]]                                    | 1,650 gp     |
 | 31  | [[rangoric-srd/magic-items/wondrous-items/Dust of Appearance\|Dust of appearance]]                                                   | 1,800 gp     |
@@ -73,7 +73,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 47  | [[rangoric-srd/magic-items/wondrous-items/Scarab, Golembane\|Scarab, golembane]]                                                     | 2,500 gp     |
 | 48  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs II\|Necklace of fireballs type II]]                                  | 2,700 gp     |
 | 49  | [[rangoric-srd/magic-items/wondrous-items/Stone of Alarm\|Stone of alarm]]                                                           | 2,700 gp     |
-| 50  | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Rust\|Bag of tricks, rust]]                                                 | 3,000 gp     |
+| 50  | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Rust\|Bag of tricks, rust]]                                                 | 8,500 gp     |
 | 51  | [[rangoric-srd/magic-items/wondrous-items/Bead of Force\|Bead of force]]                                                             | 3,000 gp     |
 | 52  | [[rangoric-srd/magic-items/wondrous-items/Chime of Opening\|Chime of opening]]                                                       | 3,000 gp     |
 | 53  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of Speed\|Horseshoes of speed (+10)]]                                           | 6,000 gp     |
@@ -111,11 +111,11 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 85  | [[rangoric-srd/magic-items/wondrous-items/Boots of Striding and Springing\|Boots of striding and springing (+10)]]                   | 6,000 gp     |
 | 86  | [[rangoric-srd/magic-items/wondrous-items/Wind Fan\|Wind fan]]                                                                       | 5,500 gp     |
 | 87  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs V\|Necklace of fireballs type V]]                                    | 5,850 gp     |
-| 88  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +1\|Amulet of mighty fists +1]]                                     | 6,000 gp     |
+| 88  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +1\|Amulet of mighty fists +1]]                                     | 4,000 gp     |
 | 89  | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of a Zephyr\|Horseshoes of a zephyr]]                                           | 6,000 gp     |
 | 90  | [[rangoric-srd/magic-items/wondrous-items/Pipes of Haunting\|Pipes of haunting]]                                                     | 6,000 gp     |
 | 91  | [[rangoric-srd/magic-items/wondrous-items/Gloves of Swimming and Climbing\|Gloves of swimming and climbing]]                         | 6,250 gp     |
-| 92  | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Tan\|Bag of tricks, tan]]                                                   | 6,300 gp     |
+| 92  | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Tan\|Bag of tricks, tan]]                                                   | 16,000 gp    |
 | 93  | [[rangoric-srd/magic-items/wondrous-items/Circlet of Blasting, Minor\|Circlet of blasting, minor]]                                   | 6,480 gp     |
 | 94  | [[rangoric-srd/magic-items/wondrous-items/Horn of Goodness-Evil\|Horn of goodness/evil]]                                             | 6,500 gp     |
 | 95  | [[rangoric-srd/magic-items/wondrous-items/Robe of Useful Items\|Robe of useful items]]                                               | 7,000 gp     |
@@ -158,7 +158,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 27  | [[rangoric-srd/magic-items/wondrous-items/Glove of Storing\|Glove of storing]]                                                       | 10,000 gp    |
 | 28  | [[rangoric-srd/magic-items/wondrous-items/Ioun Stone, Dark Blue Rhomboid\|Ioun stone, dark blue rhomboid]]                           | 10,000 gp    |
 | 29  | [[rangoric-srd/magic-items/wondrous-items/Stone Horse, Courser\|Stone horse, courser]]                                               | 10,000 gp    |
-| 30  | [[rangoric-srd/magic-items/wondrous-items/Cape of the Mountebank\|Cape of the mountebank]]                                           | 10,080 gp    |
+| 30  | [[rangoric-srd/magic-items/wondrous-items/Cape of the Mountebank\|Cape of the mountebank]]                                           | 10,800 gp    |
 | 31  | [[rangoric-srd/magic-items/wondrous-items/Phylactery of Undead Turning\|Phylactery of undead turning]]                               | 11,000 gp    |
 | 32  | [[rangoric-srd/magic-items/wondrous-items/Gauntlet of Rust\|Gauntlet of rust]]                                                       | 11,500 gp    |
 | 33  | [[rangoric-srd/magic-items/wondrous-items/Boots of Speed\|Boots of speed]]                                                           | 12,000 gp    |
@@ -174,7 +174,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 43  | [[rangoric-srd/magic-items/wondrous-items/Stone Horse, Destrier\|Stone horse, destrier]]                                             | 14,800 gp    |
 | 44  | [[rangoric-srd/magic-items/wondrous-items/Belt of Dwarvenkind\|Belt of dwarvenkind]]                                                 | 14,900 gp    |
 | 45  | [[rangoric-srd/magic-items/wondrous-items/Periapt of Wound Closure\|Periapt of wound closure]]                                       | 15,000 gp    |
-| 46  | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                 | 15,100 gp    |
+| 46  | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                 | 15,000 gp    |
 | 47  | [[rangoric-srd/magic-items/wondrous-items/Pearl of the Sirines\|Pearl of the sirines]]                                               | 15,300 gp    |
 | 48  | [[rangoric-srd/magic-items/wondrous-items/Figurine of Wondrous Power, Onyx Dog\|Figurine of wondrous power, onyx dog]]               | 15,500 gp    |
 | 49  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Health +4\|Amulet of health +4]]                                                 | 16,000 gp    |
@@ -207,7 +207,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 76  | [[rangoric-srd/magic-items/wondrous-items/Mask of the Skull\|Mask of the skull]]                                                     | 22,000 gp    |
 | 77  | [[rangoric-srd/magic-items/wondrous-items/Mattock of the Titans\|Mattock of the titans]]                                             | 23,348 gp    |
 | 78  | [[rangoric-srd/magic-items/wondrous-items/Circlet of Blasting, Major\|Circlet of blasting, major]]                                   | 23,760 gp    |
-| 79  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +2\|Amulet of mighty fists +2]]                                     | 24,000 gp    |
+| 79  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +2\|Amulet of mighty fists +2]]                                     | 16,000 gp    |
 | 80  | [[rangoric-srd/magic-items/wondrous-items/Cloak of Displacement, Minor\|Cloak of displacement, minor]]                               | 24,000 gp    |
 | 81  | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of underwater action]]                                     | 24,000 gp    |
 | 82  | [[rangoric-srd/magic-items/wondrous-items/Bracers of Archery, Greater\|Bracers of archery, greater]]                                 | 25,000 gp    |
@@ -216,7 +216,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 85  | [[rangoric-srd/magic-items/wondrous-items/Eyes of Doom\|Eyes of doom]]                                                               | 25,000 gp    |
 | 86  | [[rangoric-srd/magic-items/wondrous-items/Pearl of Power, 5th-Level Spell\|Pearl of power, 5th-level spell]]                         | 25,000 gp    |
 | 87  | [[rangoric-srd/magic-items/wondrous-items/Maul of the Titans\|Maul of the titans]]                                                   | 25,305 gp    |
-| 88  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads]]                                           | 25,800 gp    |
+| 88  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads]]                                           | 45,800 gp    |
 | 89  | [[rangoric-srd/magic-items/wondrous-items/Cloak of the Bat\|Cloak of the bat]]                                                       | 26,000 gp    |
 | 90  | [[rangoric-srd/magic-items/wondrous-items/Iron Bands of Binding\|Iron bands of binding]]                                             | 26,000 gp    |
 | 91  | [[rangoric-srd/magic-items/wondrous-items/Cube of Frost Resistance\|Cube of frost resistance]]                                       | 27,000 gp    |
@@ -269,7 +269,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 33  | [[rangoric-srd/magic-items/wondrous-items/Horn of Valhalla\|Horn of Valhalla]]                                                             | 50,000 gp    |
 | 34  | [[rangoric-srd/magic-items/wondrous-items/Crystal Ball, Detect Thoughts\|Crystal ball with detect thoughts]]                               | 51,000 gp    |
 | 35  | [[rangoric-srd/magic-items/wondrous-items/Carpet of Flying, 6 ft. by 9 ft.\|Carpet of flying, 6 ft. by 9 ft.]]                             | 53,000 gp    |
-| 36  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +3\|Amulet of mighty fists +3]]                                           | 54,000 gp    |
+| 36  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +3\|Amulet of mighty fists +3]]                                           | 36,000 gp    |
 | 37  | [[rangoric-srd/magic-items/wondrous-items/Wings of Flying\|Wings of flying]]                                                               | 54,000 gp    |
 | 38  | [[rangoric-srd/magic-items/wondrous-items/Cloak of Etherealness\|Cloak of etherealness]]                                                   | 55,000 gp    |
 | 39  | [[rangoric-srd/magic-items/wondrous-items/Instant Fortress\|Instant fortress]]                                                             | 55,000 gp    |
@@ -304,9 +304,9 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 68  | [[rangoric-srd/magic-items/wondrous-items/Tome of Understanding +3\|Tome of understanding +3]]                                             | 82,500 gp    |
 | 69  | [[rangoric-srd/magic-items/wondrous-items/Apparatus of the Crab\|Apparatus of the crab]]                                                   | 90,000 gp    |
 | 70  | [[rangoric-srd/magic-items/wondrous-items/Mantle of Spell Resistance\|Mantle of spell resistance]]                                         | 90,000 gp    |
-| 71  | [[#^mirror-of-opposition\|Mirror of opposition]]                                                                                           | 92,000 gp    |
+| 71  | [[rangoric-srd/magic-items/wondrous-items/Mirror of Opposition\|Mirror of opposition]]                                                     | 92,000 gp    |
 | 72  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads, Greater\|Strand of prayer beads, greater]]                               | 95,800 gp    |
-| 73  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +4\|Amulet of mighty fists +4]]                                           | 96,000 gp    |
+| 73  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +4\|Amulet of mighty fists +4]]                                           | 64,000 gp    |
 | 74  | [[rangoric-srd/magic-items/wondrous-items/Eyes of Petrification\|Eyes of petrification]]                                                   | 98,000 gp    |
 | 75  | [[rangoric-srd/magic-items/wondrous-items/Bowl of Commanding Water Elementals\|Bowl of commanding water elementals]]                       | 100,000 gp   |
 | 76  | [[rangoric-srd/magic-items/wondrous-items/Brazier of Commanding Fire Elementals\|Brazier of commanding fire elementals]]                   | 100,000 gp   |
@@ -328,7 +328,7 @@ This is a catch-all category for anything that doesn’t fall into the other gro
 | 92  | [[rangoric-srd/magic-items/wondrous-items/Tome of Leadership and Influence +5\|Tome of leadership and influence +5]]                       | 137,500 gp   |
 | 93  | [[rangoric-srd/magic-items/wondrous-items/Tome of Understanding +5\|Tome of understanding +5]]                                             | 137,500 gp   |
 | 94  | [[rangoric-srd/magic-items/wondrous-items/Efreeti Bottle\|Efreeti bottle]]                                                                 | 145,000 gp   |
-| 95  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +5\|Amulet of mighty fists +5]]                                           | 150,000 gp   |
+| 95  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +5\|Amulet of mighty fists +5]]                                           | 100,000 gp   |
 | 96  | [[rangoric-srd/magic-items/wondrous-items/Chaos Diamond\|Chaos diamond]]                                                                   | 160,000 gp   |
 | 97  | [[rangoric-srd/magic-items/wondrous-items/Cubic Gate\|Cubic gate]]                                                                         | 164,000 gp   |
 | 98  | [[rangoric-srd/magic-items/wondrous-items/Iron Flask\|Iron flask]]                                                                         | 170,000 gp   |

@@ -37,4 +37,4 @@ If the individual freeing the captured creature speaks the command word, the cre
 | 87    | Demon (vrock)         | 100 | Demon (balor) or devil (pit fiend)—equal chance for either |
 | 88    | Demon (hezrou)        |     |                                                            |
 
-Strong conjuration; CL 20th; Craft Wondrous Item, trap the soul; Price 170,000 gp (empty);Weight 1 lb.
+Strong conjuration; CL 20th; Craft Wondrous Item, trap the soul; Price 170,000 gp (empty); Weight 1 lb.

@@ -53,7 +53,7 @@ Anyone can use a belt slot wondrous item unless specified otherwise by its descr
 
 | d%     | Greater Minor Belt Item                                                                                      | Price    |
 | ------ | ------------------------------------------------------------------------------------------------------------ | -------- |
-| 01–18  | Belt of giant strength +2                                                                                    | 4,000 gp |
+| 01–18  | [[rangoric-srd/magic-items/wondrous-items/Belt of Giant Strength +2\|Belt of giant strength +2]]             | 4,000 gp |
 | 19–36  | [[rangoric-srd/magic-items/wondrous-items/Belt of Incredible Dexterity +2\|Belt of incredible dexterity +2]] | 4,000 gp |
 | 37–54  | [[rangoric-srd/magic-items/wondrous-items/Belt of Mighty Constitution +2\|Belt of mighty constitution +2]]   | 4,000 gp |
 | 55–62  | [[rangoric-srd/magic-items/wondrous-items/Belt of Teeth\|Belt of teeth]]                                     | 4,000 gp |
@@ -123,14 +123,14 @@ Anyone can use a body slot wondrous item unless specified otherwise by its descr
 
 **Table: Lesser Minor Body Item**
 
-| d%     | Lesser Minor Body Item                                                                                   | Price     |
-| ------ | -------------------------------------------------------------------------------------------------------- | --------- |
-| 01–20  | [[rangoric-srd/magic-items/wondrous-items/Robe of Infinite Twine\|Robe of infinite twine]]               | 1,000 gp  |
-| 21–35  | [[rangoric-srd/magic-items/wondrous-items/Robe of Needles\|Robe of needles]]                             | 1,000 gp  |
-| 36–60  | [[rangoric-srd/magic-items/wondrous-items/Robe of Bones\|Robe of bones]]                                 | 2,400 gp  |
-| 61–70  | [[rangoric-srd/magic-items/wondrous-items/Bodywrap of Mighty Strikes +1\|Bodywrap of mighty strikes +1]] | 3,000 gp  |
-| 71–80  | [[rangoric-srd/magic-items/wondrous-items/Corset of the Vishkanya\|Corset of the vishkanya]]             | 3,000 gp  |
-| 81–100 | [[rangoric-srd/magic-items/wondrous-items/Vestment, Druid’s\|Druid's vestment]]                          | 10,000 gp |
+| d%     | Lesser Minor Body Item                                                                                   | Price    |
+| ------ | -------------------------------------------------------------------------------------------------------- | -------- |
+| 01–20  | [[rangoric-srd/magic-items/wondrous-items/Robe of Infinite Twine\|Robe of infinite twine]]               | 1,000 gp |
+| 21–35  | [[rangoric-srd/magic-items/wondrous-items/Robe of Needles\|Robe of needles]]                             | 1,000 gp |
+| 36–60  | [[rangoric-srd/magic-items/wondrous-items/Robe of Bones\|Robe of bones]]                                 | 2,400 gp |
+| 61–70  | [[rangoric-srd/magic-items/wondrous-items/Bodywrap of Mighty Strikes +1\|Bodywrap of mighty strikes +1]] | 3,000 gp |
+| 71–80  | [[rangoric-srd/magic-items/wondrous-items/Corset of the Vishkanya\|Corset of the vishkanya]]             | 3,000 gp |
+| 81–100 | [[rangoric-srd/magic-items/wondrous-items/Vestment, Druid’s\|Druid's vestment]]                          | 3,750 gp |
 
 **Table: Greater Minor Body Item**
 
@@ -262,7 +262,7 @@ Anyone can use an eyes slot wondrous item unless specified otherwise by its desc
 | ------ | ---------------------------------------------------------------------------------------------------- | -------- |
 | 01–18  | [[rangoric-srd/magic-items/wondrous-items/Deathwatch Eyes\|Deathwatch eyes]]                         | 2,000 gp |
 | 19–38  | [[rangoric-srd/magic-items/wondrous-items/Eyes of the Eagle\|Eyes of the eagle]]                     | 2,500 gp |
-| 39–58  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]       | 1,250 gp |
+| 39–58  | [[rangoric-srd/magic-items/wondrous-items/Goggles of Minute Seeing\|Goggles of minute seeing]]       | 2,500 gp |
 | 59–72  | [[rangoric-srd/magic-items/wondrous-items/Pirate's Eye Patch\|Pirate's eye patch]]                   | 2,600 gp |
 | 73–87  | [[rangoric-srd/magic-items/wondrous-items/Spectacles of Understanding\|Spectacles of understanding]] | 3,000 gp |
 | 88–100 | [[rangoric-srd/magic-items/wondrous-items/Lens of Detection\|Lenses of detection]]                   | 3,500 gp |
@@ -522,7 +522,7 @@ Anyone can use a head slot wondrous item unless specified otherwise by its descr
 | 35–42  | [[rangoric-srd/magic-items/wondrous-items/Mask of the Skull\|Mask of the skull]]                 | 22,000 gp |
 | 43–50  | [[rangoric-srd/magic-items/wondrous-items/Howling Helm\|Howling helm]]                           | 22,600 gp |
 | 51–62  | [[rangoric-srd/magic-items/wondrous-items/Circlet of Blasting, Major\|Crown of blasting, major]] | 23,760 gp |
-| 63–72  | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of underwater action]] | 57,000 gp |
+| 63–72  | [[rangoric-srd/magic-items/wondrous-items/Helm of Underwater Action\|Helm of underwater action]] | 24,000 gp |
 | 73–79  | [[rangoric-srd/magic-items/wondrous-items/Crown of Conquest\|Crown of conquest]]                 | 24,600 gp |
 | 80–85  | [[rangoric-srd/magic-items/wondrous-items/Batrachian Helm\|Batrachian helm]]                     | 26,000 gp |
 | 86–94  | [[rangoric-srd/magic-items/wondrous-items/Helm of Telepathy\|Helm of telepathy]]                 | 27,000 gp |
@@ -662,7 +662,7 @@ Anyone can use a neck slot wondrous item unless specified otherwise by its descr
 | 01–08  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Elemental Strife\|Amulet of elemental strife]]         | 4,000 gp |
 | 09–15  | [[rangoric-srd/magic-items/wondrous-items/Righteous Fist Amulet\|Righteous fist amulet]]                   | 4,000 gp |
 | 16–26  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs III\|Necklace of fireballs (type III)]]    | 4,350 gp |
-| 27–36  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +1\|Amulet of mighty fists +1]]           | 6,000 gp |
+| 27–36  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +1\|Amulet of mighty fists +1]]           | 4,000 gp |
 | 37–47  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs IV\|Necklace of fireballs (type IV)]]      | 5,400 gp |
 | 48–55  | [[rangoric-srd/magic-items/wondrous-items/Stormlure\|Stormlure]]                                           | 5,400 gp |
 | 56–66  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Fireballs V\|Necklace of fireballs (type V)]]        | 5,850 gp |
@@ -706,7 +706,7 @@ Anyone can use a neck slot wondrous item unless specified otherwise by its descr
 | 01–15  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Natural Armor +3\|Amulet of natural armor +3]]           | 18,000 gp |
 | 16–24  | [[rangoric-srd/magic-items/wondrous-items/Ampoule of False Blood\|Ampoule of false blood]]                   | 20,000 gp |
 | 25–35  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Magecraft\|Amulet of magecraft]]                         | 20,000 gp |
-| 36–50  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +2\|Amulet of mighty fists +2]]             | 24,000 gp |
+| 36–50  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +2\|Amulet of mighty fists +2]]             | 16,000 gp |
 | 51–62  | [[rangoric-srd/magic-items/wondrous-items/Dragonfoe Amulet\|Dragonfoe amulet]]                               | 20,000 gp |
 | 63–67  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Spell Mastery\|Amulet of spell mastery]]                 | 22,000 gp |
 | 68–72  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Bullet Protection +4\|Amulet of bullet protection +4]]   | 24,000 gp |
@@ -722,16 +722,16 @@ Anyone can use a neck slot wondrous item unless specified otherwise by its descr
 | 36–49  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Bullet Protection +5\|Amulet of bullet protection +5]]                                 | 37,500 gp |
 | 50–67  | [[rangoric-srd/magic-items/wondrous-items/Scarab of Protection\|Scarab of protection]]                                                     | 38,000 gp |
 | 68–82  | [[rangoric-srd/magic-items/wondrous-items/Necklace of Netted Stars\|Necklace of netted stars]]                                             | 42,000 gp |
-| 83–100 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +3\|Amulet of mighty fists +3]]                                           | 54,000 gp |
+| 83–100 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +3\|Amulet of mighty fists +3]]                                           | 36,000 gp |
 
 **Table: Greater Major Neck Item**
 
 | d%     | Greater Major Neck Item                                                                            | Price      |
 | ------ | -------------------------------------------------------------------------------------------------- | ---------- |
 | 01–35  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Natural Armor +5\|Amulet of natural armor +5]] | 50,000 gp  |
-| 36–60  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +4\|Amulet of mighty fists +4]]   | 96,000 gp  |
+| 36–60  | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +4\|Amulet of mighty fists +4]]   | 64,000 gp  |
 | 61–85  | [[rangoric-srd/magic-items/wondrous-items/Amulet of the Planes\|Amulet of the planes]]             | 120,000 gp |
-| 86–100 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +5\|Amulet of mighty fists +5]]   | 150,000 gp |
+| 86–100 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +5\|Amulet of mighty fists +5]]   | 100,000 gp |
 
 ## Shoulders
 
@@ -779,7 +779,7 @@ Anyone can use a shoulder slot wondrous item unless specified otherwise by its d
 | 23–25  | [[rangoric-srd/magic-items/wondrous-items/Cocoon Cloak\|Cocoon cloak]]                                     | 10,000 gp |
 | 26–27  | [[rangoric-srd/magic-items/wondrous-items/Pauldrons of the Bull\|Pauldrons of the bull]]                   | 10,000 gp |
 | 28–32  | [[rangoric-srd/magic-items/wondrous-items/Stone Cloak, Minor\|Stone cloak, minor]]                         | 10,000 gp |
-| 33–40  | [[rangoric-srd/magic-items/wondrous-items/Cape of the Mountebank\|Cape of the mountebank]]                 | 10,080 gp |
+| 33–40  | [[rangoric-srd/magic-items/wondrous-items/Cape of the Mountebank\|Cape of the mountebank]]                 | 10,800 gp |
 | 41–45  | [[rangoric-srd/magic-items/wondrous-items/Pauldrons of the Watchful Lion\|Pauldrons of the watchful lion]] | 10,800 gp |
 | 46–52  | [[rangoric-srd/magic-items/wondrous-items/Lion Cloak\|Lion cloak]]                                         | 12,000 gp |
 | 53–54  | [[rangoric-srd/magic-items/wondrous-items/Mantle of Spores\|Mantle of spores]]                             | 13,400 gp |
@@ -1019,7 +1019,7 @@ Anyone can use slotless wondrous items unless specified otherwise by its descrip
 | 82–86 | [[rangoric-srd/magic-items/wondrous-items/Rope of Climbing\|Rope of climbing]]                                                  | 3,000 gp |
 | 87–88 | [[rangoric-srd/magic-items/wondrous-items/Volatile Vaporizer, 2nd-Level Potion\|Volatile vaporizer (2nd)]]                      | 3,000 gp |
 | 89    | [[rangoric-srd/magic-items/wondrous-items/Shrouds of Disintegration\|Shroud of disintegration]]                                 | 6,600 gp |
-| 90–92 | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Gray\|Bag of tricks (gray)]]                                           | 900 gp   |
+| 90–92 | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Gray\|Bag of tricks (gray)]]                                           | 3,400 gp |
 | 93–95 | [[rangoric-srd/magic-items/wondrous-items/Dust of Disappearance\|Dust of disappearance]]                                        | 3,500 gp |
 | 96    | [[rangoric-srd/magic-items/wondrous-items/Dust of Weighty Burdens\|Dust of weighty burdens]]                                    | 3,600 gp |
 | 97    | [[rangoric-srd/magic-items/wondrous-items/Noble's Vigilant Pillbox\|Noble's vigilant pillbox]]                                  | 3,600 gp |
@@ -1108,7 +1108,7 @@ Anyone can use slotless wondrous items unless specified otherwise by its descrip
 | 14    | [[rangoric-srd/magic-items/wondrous-items/Werewhistle\|Werewhistle]]                                                                  | 8,000 gp  |
 | 15–16 | [[rangoric-srd/magic-items/wondrous-items/Deck of Illusions\|Deck of illusions]]                                                      | 8,100 gp  |
 | 17    | [[rangoric-srd/magic-items/wondrous-items/Candle of Invocation\|Candle of invocation]]                                                | 8,400 gp  |
-| 18–19 | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Rust\|Bag of tricks (rust)]]                                                 | 3,000 gp  |
+| 18–19 | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Rust\|Bag of tricks (rust)]]                                                 | 8,500 gp  |
 | 20    | [[rangoric-srd/magic-items/wondrous-items/Boro Bead, 3rd-Level Extract\|Boro bead (3rd)]]                                             | 9,000 gp  |
 | 21    | [[rangoric-srd/magic-items/wondrous-items/Decanter of Endless Water\|Decanter of endless water]]                                      | 9,000 gp  |
 | 22    | [[rangoric-srd/magic-items/wondrous-items/Loathsome Mirror\|Loathsome mirror]]                                                        | 9,000 gp  |
@@ -1155,10 +1155,10 @@ Anyone can use slotless wondrous items unless specified otherwise by its descrip
 | 74    | [[rangoric-srd/magic-items/wondrous-items/Book of the Loremaster\|Book of the loremaster]]                                            | 15,000 gp |
 | 75    | [[rangoric-srd/magic-items/wondrous-items/Cauldron of Plenty\|Cauldron of plenty]]                                                    | 15,000 gp |
 | 76    | [[rangoric-srd/magic-items/wondrous-items/Horn of Judgment\|Horn of judgment]]                                                        | 15,000 gp |
-| 77    | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                  | 15,100 gp |
+| 77    | [[rangoric-srd/magic-items/wondrous-items/Horn of the Tritons\|Horn of the tritons]]                                                  | 15,000 gp |
 | 78    | [[rangoric-srd/magic-items/wondrous-items/Pearl of the Sirines\|Pearl of the sirines]]                                                | 15,300 gp |
 | 79    | [[rangoric-srd/magic-items/wondrous-items/Figurine of Wondrous Power, Onyx Dog\|Figurine of wondrous power (onyx dog)]]               | 15,500 gp |
-| 80–81 | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Tan\|Bag of tricks (tan)]]                                                   | 6,300 gp  |
+| 80–81 | [[rangoric-srd/magic-items/wondrous-items/Bag of Tricks, Tan\|Bag of tricks (tan)]]                                                   | 16,000 gp |
 | 82    | [[rangoric-srd/magic-items/wondrous-items/Boro Bead, 4th-Level Extract\|Boro bead (4th)]]                                             | 16,000 gp |
 | 83    | [[rangoric-srd/magic-items/wondrous-items/Page of Spell Knowledge, 4th-Level Spell\|Page of spell knowledge (4th)]]                   | 16,000 gp |
 | 84–87 | [[rangoric-srd/magic-items/wondrous-items/Pearl of Power, 4th-Level Spell\|Pearl of Power (4th)]]                                     | 16,000 gp |
@@ -1233,7 +1233,7 @@ Anyone can use slotless wondrous items unless specified otherwise by its descrip
 | 78–81  | [[rangoric-srd/magic-items/wondrous-items/Crystal Ball\|Crystal ball]]                                                              | 42,000 gp |
 | 82–83  | Golem manual (stone guardian)                                                                                                       | 44,000 gp |
 | 84–87  | [[rangoric-srd/magic-items/wondrous-items/Drums of Haste\|Drums of haste]]                                                          | 45,000 gp |
-| 88–91  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads (standard)]]                               | 25,800 gp |
+| 88–91  | [[rangoric-srd/magic-items/wondrous-items/Strand of Prayer Beads\|Strand of prayer beads (standard)]]                               | 45,800 gp |
 | 92–94  | [[rangoric-srd/magic-items/wondrous-items/Orb of Storms\|Orb of storms]]                                                            | 48,000 gp |
 | 95–96  | [[rangoric-srd/magic-items/wondrous-items/Page of Spell Knowledge, 7th-Level Spell\|Page of spell knowledge (7th)]]                 | 49,000 gp |
 | 97–100 | [[rangoric-srd/magic-items/wondrous-items/Pearl of Power, 7th-Level Spell\|Pearl of Power (7th)]]                                   | 49,000 gp |

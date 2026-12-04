@@ -8,7 +8,7 @@ aliases:
 aura: "Faint conjuration"
 caster-level: 3
 prerequisites: "Craft Wondrous Item, summon nature’s ally II"
-price: "900 gp"
+price: "3,400 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
@@ -20,7 +20,7 @@ This small sack appears normal and empty. However, anyone reaching into the bag 
 
 Animals produced are always random, and only one may exist at a time. Up to ten animals can be drawn from the bag each week.
 
-Faint conjuration; CL 3rd; Craft Wondrous Item, summon nature’s ally II; Price 900 gp.
+Faint conjuration; CL 3rd; Craft Wondrous Item, summon nature’s ally II; Price 3,400 gp.
 
 | d%     | Animal |
 | ------ | ------ |

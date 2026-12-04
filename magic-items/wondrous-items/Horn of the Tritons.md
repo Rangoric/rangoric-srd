@@ -3,10 +3,10 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Moderate conjuration and transmutation"
-caster-level: 8
+aura: "Moderate conjuration"
+caster-level: 9
 prerequisites: "Craft Wondrous Item, fear, summon monster V, control water, creator must be a triton or get construction aid from a triton"
-price: "15,100 gp"
+price: "15,000 gp"
 weight: "2 lb"
 status: draft
 pi-review: scanned 2026-10-15
@@ -25,4 +25,4 @@ This device is a conch shell that can be blown once per day except by a triton w
 
 Any sounding of a horn of the tritons can be heard by all tritons within a 3-mile radius.
 
-Moderate conjuration and transmutation; CL 8th; Craft Wondrous Item, fear, summon monster V, control water, creator must be a triton or get construction aid from a triton; Price 15,100 gp; Weight 2 lb.
+Moderate conjuration; CL 9th; Craft Wondrous Item, fear, summon monster V, control water, creator must be a triton or get construction aid from a triton; Price 15,000 gp; Weight 2 lb.

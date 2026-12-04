@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 item-type: "Wondrous Item"
 slot: "none"
-aura: "Faint evocation"
+aura: "Moderate evocation"
 caster-level: 6
 prerequisites: "Craft Wondrous Item, daylight"
 price: "13,000 gp"
@@ -14,7 +14,7 @@ tags: [rangoric, rangoric/magic-item]
 
 # Gem of Brightness
 
-This crystal appears to be a long, rough prism. Upon utterance of a command word, the crystal emits bright light of one of three sorts.
+This crystal appears to be a long, rough prism. Upon utterance of a command word, though, the gem's facets suddenly grow highly polished as the crystal emits bright light of one of three sorts.
 
 - One command word causes the gem to shed light as a hooded lantern. This use of the gem does not expend any charges.
 
@@ -24,4 +24,4 @@ This crystal appears to be a long, rough prism. Upon utterance of a command word
 
 A newly created gem of brightness has 50 charges. When all its charges are expended, the gem becomes nonmagical.
 
-Faint evocation; CL 6th; Craft Wondrous Item, daylight; Price 13,000 gp.
+Moderate evocation; CL 6th; Craft Wondrous Item, daylight; Price 13,000 gp.

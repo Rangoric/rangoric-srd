@@ -5,7 +5,7 @@ item-type: "Wondrous Item"
 slot: "wrists"
 aura: "Faint transmutation"
 caster-level: 4
-prerequisites: "Craft Wondrous Item, Craft Magic Arms and Armor"
+prerequisites: "Craft Wondrous Item, Craft Magic Arms and Armor, crafter must be proficient with a longbow or shortbow"
 price: "5,000 gp"
 weight: "1 lb"
 status: draft
@@ -17,4 +17,4 @@ tags: [rangoric, rangoric/magic-item]
 
 These wristbands function as greater bracers of archery, except that they grant a +1 competence bonus on attack rolls and no bonus on damage rolls.
 
-Faint transmutation; CL 4th; Craft Wondrous Item, Craft Magic Arms and Armor; Price 5,000 gp;Weight 1 lb.
+Faint transmutation; CL 4th; Craft Wondrous Item, Craft Magic Arms and Armor, crafter must be proficient with a longbow or shortbow; Price 5,000 gp; Weight 1 lb.

@@ -17,4 +17,4 @@ tags: [rangoric, rangoric/magic-item]
 
 These soft boots enable the wearer to move quietly in virtually any surroundings, granting a +5 competence bonus on Stealth checks.
 
-Faint transmutation; CL 5th; Craft Wondrous Item, creator must be an elf; Price 2,500 gp;Weight 1 lb.
+Faint transmutation; CL 5th; Craft Wondrous Item, creator must be an elf; Price 2,500 gp; Weight 1 lb.

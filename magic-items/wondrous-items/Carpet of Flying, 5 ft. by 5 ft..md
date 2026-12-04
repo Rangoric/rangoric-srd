@@ -7,7 +7,7 @@ aliases:
   - "Carpet of Flying"
 aura: "Moderate transmutation"
 caster-level: 10
-prerequisites: "Craft Wondrous Item, overland flight, permanency"
+prerequisites: "Craft Wondrous Item, overland flight"
 price: "20,000 gp"
 weight: "8 lb"
 status: draft
@@ -25,4 +25,4 @@ This rug is able to fly through the air as if affected by an overland flight spe
 
 A carpet of flying can carry up to double its capacity, but doing so reduces its speed to 30 feet. It has average maneuverability, but a carpet of flying can still hover.
 
-Moderate transmutation; CL 10th; Craft Wondrous Item, overland flight, permanency; Price 20,000 gp; Weight 8 lb.
+Moderate transmutation; CL 10th; Craft Wondrous Item, overland flight; Price 20,000 gp; Weight 8 lb.

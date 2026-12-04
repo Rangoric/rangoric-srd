@@ -17,4 +17,4 @@ tags: [rangoric, rangoric/magic-item]
 
 Any character wearing this footwear may teleport three times per day, exactly as if he had cast the spell of the same name.
 
-Moderate conjuration; CL 9th; Craft Wondrous Item, teleport; Price 49,000 gp;Weight 3 lb.
+Moderate conjuration; CL 9th; Craft Wondrous Item, teleport; Price 49,000 gp; Weight 3 lb.

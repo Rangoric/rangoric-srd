@@ -21,4 +21,4 @@ The wearer of a robe of eyes gains a +10 competence bonus on Investigation check
 
 A light or continual flame spell cast directly on a robe of eyes causes it to be blinded for 1d3 minutes. A daylight spell blinds it for 2d4 minutes.
 
-Moderate divination; CL 11th; Craft Wondrous Item, true seeing; Price 120,000 gp;Weight 1 lb.
+Moderate divination; CL 11th; Craft Wondrous Item, true seeing; Price 120,000 gp; Weight 1 lb.

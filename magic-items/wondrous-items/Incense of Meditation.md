@@ -21,4 +21,4 @@ When a divine spellcaster lights a block of incense of meditation and then spend
 
 Each block of incense burns for 8 hours, and the effects persist for 24 hours.
 
-Moderate enchantment; CL 7th; Craft Wondrous Item, Maximize Spell, bless; Price 4,900 gp;Weight 1 lb.
+Moderate enchantment; CL 7th; Craft Wondrous Item, Maximize Spell, bless; Price 4,900 gp; Weight 1 lb.

@@ -26,4 +26,4 @@ This magic instrument comes in four varieties. Each appears to be normal until s
 
 Summoned barbarians are constructs, not actual people (though they seem to be); they arrive with the starting equipment for barbarians. They attack anyone the possessor of the horn commands them to fight until they or their opponents are slain or until 1 hour has elapsed, whichever comes first.
 
-Strong conjuration; CL 13th; Craft Wondrous Item, summon monster VI; Price 50,000 gp;Weight 2 lb.
+Strong conjuration; CL 13th; Craft Wondrous Item, summon monster VI; Price 50,000 gp; Weight 2 lb.
