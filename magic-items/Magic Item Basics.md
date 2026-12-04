@@ -93,11 +93,12 @@ To determine if an item has the resizing ability, roll d%. A result of 01-70 ind
 
 ##### Magic Items on the Body
 
-Many magic items need to be donned by a character who wants to employ them or benefit from their abilities. It’s possible for a creature with a humanoid-shaped body to wear as many as 14 magic items at the same time. However, each of those items must be worn on (or over) a particular part of the body, known as a “slot.”
+Many magic items need to be donned by a character who wants to employ them or benefit from their abilities. It’s possible for a creature with a humanoid-shaped body to wear as many as 15 magic items at the same time. However, each of those items must be worn on (or over) a particular part of the body, known as a “slot.”
 
 A humanoid-shaped body can be decked out in magic gear consisting of one item from each of the following groups, keyed to which slot on the body the item is worn. A wondrous item’s slot is one of its tags (`slotless` when it has none), and the [[rangoric-srd/magic-items/wondrous-items/Wondrous Items Index.base|Wondrous Items Index]] groups the wondrous items by it.
 
-- **Body**: suits of armor, robes and vestments. Armor usually fits here, so a robe and armor are worn one at a time.
+- **Armor**: suits of armor.
+- **Body**: robes and vestments.
 - **Chest**: mantles, shirts, and vests.
 - **Eyes**: eyes, glasses, and goggles.
 - **Feet**: boots, shoes, and slippers.

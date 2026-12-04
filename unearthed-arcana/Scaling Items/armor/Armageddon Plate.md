@@ -10,7 +10,7 @@ weight: "50 lbs."
 scaling: "wonder"
 status: draft
 pi-review: 2026-11-23
-tags: [item, armor, body]
+tags: [item, armor]
 ---
 
 # Armageddon Plate

@@ -17,7 +17,7 @@ tags: [item]
 cards:
   - id: chain-shirt
     name: "Chain Shirt"
-    tags: [item, armor, body]
+    tags: [item, armor]
     weight: 250
     cost: 10000
     effects:

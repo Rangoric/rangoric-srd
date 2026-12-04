@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/Card Frontmatter#Equipped and carried|Card Frontmatter]]"
 
 # body
 
-The body slot: worn on the body, where armor usually goes (robes and vests too). How slots are named is in the [[rangoric-srd/Tag Register|Tag Register]].
+The body slot: robes and vestments, worn on the body over armor (which has its own slot, `armor`). How slots are named is in the [[rangoric-srd/Tag Register|Tag Register]].
