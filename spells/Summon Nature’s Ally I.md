@@ -19,7 +19,7 @@ duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "No"
 status: draft
-pi-review: scanned 2026-10-15
+pi-review: 2026-12-04
 tags: [rangoric, rangoric/spell]
 ---
 
@@ -36,20 +36,10 @@ _Conjuration (Summoning)_
 - **Defense**: None
 - **Spell Resistance**: No
 
-This spell summons a natural creature. It appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions.
+This spell summons to your side a natural creature (typically an animal, fey, magical beast, outsider with the elemental subtype, or a giant). The summoned ally appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions as you command.
 
-A summoned monster cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities. Creatures cannot be summoned into an environment that cannot support them.
+A summoned monster cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities. Creatures cannot be summoned into an environment that cannot support them. Creatures summoned using this spell cannot use spells or spell-like abilities that duplicate spells that have expensive material components (such as _[[rangoric-srd/spells/Wish|wish]]_).
 
-The spell conjures one of the creatures from the 1st-level list on the accompanying Summon Nature’s Ally table. You choose which kind of creature to summon, and you can change that choice each time you cast the spell. All the creatures on the table are neutral unless otherwise noted.
+The spell conjures one of the creatures from the 1st-level list on the [[rangoric-srd/spells/Summon Nature’s Ally Lists|summon nature’s ally lists]]. You choose which kind of creature to summon, and you can change that choice each time you cast the spell. All the creatures on the lists are neutral unless otherwise noted.
 
-| 1st Level                                                                 |
-| ------------------------------------------------------------------------- |
-| [[rangoric-srd/monsters/dire-animals/Dire Rat\|Dire Rat]]                 |
-| [[rangoric-srd/monsters/Eagle\|Eagle (animal)]]                           |
-| [[rangoric-srd/monsters/Monkey\|Monkey (animal)]]                         |
-| [[rangoric-srd/monsters/Octopus\|Octopus (1) (animal)]]                   |
-| [[rangoric-srd/monsters/Owl\|Owl (animal)]]                               |
-| [[rangoric-srd/monsters/Porpoise\|Porpoise (1) (animal)]]                 |
-| [[rangoric-srd/monsters/snakes/Viper Snake\|Snake, Small viper (animal)]] |
-| [[rangoric-srd/monsters/Wolf\|Wolf (animal)]]                             |
-| 1 _May be summoned only into an aquatic or watery environment._           |
+When you use a summoning spell to summon a creature with an alignment or elemental subtype, it is a spell of that type. All creatures summoned with this spell without alignment subtypes have an alignment that matches yours, regardless of their usual alignment. Summoning these creatures makes the summoning spell's type match your alignment.
