@@ -10,6 +10,7 @@ tags: [rangoric, rangoric/monster]
 
 - [[rangoric-srd/monsters/giant-ants/Giant Ant, Worker|Giant Ant, Worker]]
 - [[rangoric-srd/monsters/giant-ants/Giant Ant, Soldier|Giant Ant, Soldier]]
+- [[rangoric-srd/monsters/giant-ants/Giant Ant, Drone|Giant Ant, Drone]]
 - [[rangoric-srd/monsters/giant-ants/Giant Ant, Queen|Giant Ant, Queen]]
 
 Giant ants are among the hardiest and most adaptable vermin. Soldiers and workers are about 6 feet long, while queens can grow to a length of 9 feet.

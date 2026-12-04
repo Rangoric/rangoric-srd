@@ -27,7 +27,7 @@ duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "No"
 status: draft
-pi-review: scanned 2026-10-15
+pi-review: 2026-12-04
 tags: [rangoric, rangoric/spell]
 ---
 
@@ -46,29 +46,10 @@ _Conjuration (Summoning) \[see text\]_
 
 This spell summons an extraplanar creature (typically an outsider, elemental, or magical beast native to another plane). It appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions.
 
-The spell conjures one of the creatures from the 1st-level list on the accompanying Summon Monster table. You choose which kind of creature to summon, and you can change that choice each time you cast the spell.
+The spell conjures one of the creatures from the 1st-level list on the [[rangoric-srd/spells/Summon Monster Lists|summon monster lists]]. You choose which kind of creature to summon, and you can choose a different one each time you cast the spell.
 
-A summoned monster cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities. Creatures cannot be summoned into an environment that cannot support them.
+A summoned monster cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities. Creatures cannot be summoned into an environment that cannot support them. Creatures summoned using this spell cannot use spells or spell-like abilities that duplicate spells with expensive material components (such as _[[rangoric-srd/spells/Wish|wish]]_).
 
-When you use a summoning spell to summon an air, chaotic, earth, evil, fire, good, lawful, or water creature, it is a spell of that type.
+When you use a summoning spell to summon a creature with an alignment or elemental subtype, it is a spell of that type. Creatures on the lists marked with an “\*” are summoned with the [[rangoric-srd/monsters/celestial-creatures/Celestial Creature|celestial]] template if you are good, and the [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature|fiendish]] template if you are evil. If you are neutral, you may choose which template to apply to the creature. Creatures marked with an “\*” always have an alignment that matches yours, regardless of their usual alignment. Summoning these creatures makes the summoning spell's type match your alignment.
 
 _Arcane Focus_: A tiny bag and a small (not necessarily lit) candle.
-
-| 1st Level                                                                                                                                                                |     |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --- |
-| [[rangoric-srd/monsters/celestial-creatures/Celestial Creature\|Celestial]] [[rangoric-srd/monsters/Dog\|dog]]                                                           | LG  |
-| [[rangoric-srd/monsters/celestial-creatures/Celestial Creature\|Celestial]] [[rangoric-srd/monsters/Owl\|owl]]                                                           | LG  |
-| [[rangoric-srd/monsters/celestial-creatures/Celestial Creature\|Celestial]] [[rangoric-srd/monsters/Giant Fire Beetle\|giant fire beetle]]                               | NG  |
-| [[rangoric-srd/monsters/celestial-creatures/Celestial Creature\|Celestial]] [[rangoric-srd/monsters/Porpoise\|porpoise (1)]]                                             | NG  |
-| [[rangoric-srd/monsters/celestial-creatures/Celestial Creature\|Celestial]] [[rangoric-srd/monsters/Badger\|badger]]                                                     | CG  |
-| [[rangoric-srd/monsters/celestial-creatures/Celestial Creature\|Celestial]] [[rangoric-srd/monsters/Monkey\|monkey]]                                                     | CG  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/dire-animals/Dire Rat\|dire rat]]                                       | LE  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/Raven\|raven]]                                                          | LE  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/monstrous-centipedes/Monstrous Centipede\|monstrous centipede, Medium]] | NE  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/monstrous-scorpions/Monstrous Scorpion\|monstrous scorpion, Small]]     | NE  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/Hawk\|hawk]]                                                            | CE  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/monstrous-spiders/Monstrous Spider\|monstrous spider, Small]]           | CE  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/Octopus\|octopus (1)]]                                                  | CE  |
-| [[rangoric-srd/monsters/fiendish-creatures/Fiendish Creature\|Fiendish]] [[rangoric-srd/monsters/snakes/Viper Snake\|snake, Small viper]]                                | CE  |
-
-1 _May be summoned only into an aquatic or watery environment._

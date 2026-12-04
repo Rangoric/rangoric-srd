@@ -24,20 +24,3 @@ _Conjuration (Summoning) \[see text\]_
 - **Effect**: One or more creatures, no two of which can be more than 30 ft. apart
 
 This spell functions like [[rangoric-srd/spells/Summon Nature’s Ally I|summon nature’s ally I]], except that you can summon one 3rd-level creature, 1d3 2nd-level creatures of the same kind, or 1d4+1 1st-level creatures of the same kind.
-
-When you use a summoning spell to summon an air, chaotic, earth, evil, fire, good, lawful, or water creature, it is a spell of that type.
-
-| 3rd Level                                                                       |
-| ------------------------------------------------------------------------------- |
-| [[rangoric-srd/monsters/Ape\|Ape (animal)]]                                     |
-| [[rangoric-srd/monsters/dire-animals/Dire Weasel\|Dire weasel]]                 |
-| [[rangoric-srd/monsters/dire-animals/Dire Wolf\|Dire wolf]]                     |
-| [[rangoric-srd/monsters/Eagle, Giant\|Eagle, giant (NG)]]                       |
-| [[rangoric-srd/monsters/Lion\|Lion]]                                            |
-| [[rangoric-srd/monsters/Owl, Giant\|Owl, giant (NG)]]                           |
-| [[rangoric-srd/monsters/Satyr\|Satyr (CN; without pipes)]]                      |
-| [[rangoric-srd/monsters/sharks/Shark\|Shark, Large (1) (animal)]]               |
-| [[rangoric-srd/monsters/snakes/Constrictor Snake\|Snake, constrictor (animal)]] |
-| [[rangoric-srd/monsters/snakes/Viper Snake\|Snake, Large viper (animal)]]       |
-| [[rangoric-srd/monsters/Thoqqua\|Thoqqua]]                                      |
-| 1 _May be summoned only into an aquatic or watery environment._                 |
