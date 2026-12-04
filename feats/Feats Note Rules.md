@@ -23,6 +23,20 @@ Headings, in order:
 
 1. `# (name)`
 
+## combat-trick
+
+A trick for a combat feat, in `stamina/` ([[rangoric-srd/feats/stamina/Stamina|Stamina]]). Its file name is `<Feat> (Combat Trick)`.
+
+| Key        | Required | Values         |
+| ---------- | -------- | -------------- |
+| `srd-type` | yes      | `combat-trick` |
+| `section`  | yes      | `Feats`        |
+| `feat`     | yes      | link to feats  |
+
+Headings, in order:
+
+1. `# (name)`
+
 ## overview
 
 | Key        | Required | Values     |
