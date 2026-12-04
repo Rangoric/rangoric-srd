@@ -41,6 +41,7 @@ The folders:
 | `actions`                     | One note per action anyone can take, with its action type or how long it takes (added 2026-10-31)                                                                                                                                                                                                                                |
 | `flavor`                      | Setting and flavor text from the open content sources, a folder per setting, places one note each ([[rangoric-srd/flavor/Flavor Overview\|Flavor Overview]]; added 2026-11-11)                                                                                                                                                   |
 | `languages`                   | One note per language, with its card (added 2026-11-30)                                                                                                                                                                                                                                                                          |
+| `tags`                        | One note per tag name: what it means wherever it is used ([[Tag Register]]; added 2026-12-04)                                                                                                                                                                                                                                    |
 
 Each folder has an Index base.
 
@@ -58,7 +59,7 @@ Notes can add `games: [rogue-like, auto-battler]`.
 
 Notes that define game cards carry a `cards` list. What goes in it is in [[Card Frontmatter]].
 
-Topic tags go in the same `tags` list, lowercase and with no prefix, such as `core`, `flavor`, `knowledge` and `magic` on skills. Rule text capitalizes them ("Knowledge skills", "a Core skill"). The [[Tag Register]] lists every tag, the note that defines it and how many notes carry it.
+Topic tags go in the same `tags` list, lowercase and with no prefix, such as `core`, `flavor`, `knowledge` and `magic` on skills. Rule text capitalizes them ("Knowledge skills", "a Core skill"). Every tag has a note in `tags/` saying what it is for; the [[Tag Register]] lists them and how names are chosen.
 
 ## Decisions to make
 
