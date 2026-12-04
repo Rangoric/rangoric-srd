@@ -72,7 +72,7 @@ A mutant goblin speaks Goblin.
 
 **Mutations**: A mutant goblin gains four of the following mutations, determined randomly when it gains the template. For every 5 Hit Dice it has (5, 10, and so on), it gains another random mutation. (Other possible mutations include tusks, a spiked tail, and gills.)
 
-**Breath Weapon (Su)**: The goblin can spew a line of foul acidic blood (a [[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]]) from its mouth (20-foot line, Reflex DC = 10 + 1/2 Hit Die + its Constitution modifier for half damage, 1d4 points of acid damage per HD, usable every 1d4 rounds). If it has 5 or more HD, the range increases to 30 feet and the damage increases to 1d6 points of acid damage per HD.
+**Breath Weapon (Su)**: The goblin can spew a line of foul acidic blood (a [[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]]) from its mouth (20-foot line, +1/2 Hit Die + its Constitution modifier vs Reflex, a miss halves, 1d4 points of acid damage per HD, usable every 1d4 rounds). If it has 5 or more HD, the range increases to 30 feet and the damage increases to 1d6 points of acid damage per HD.
 
 **Claws (Ex)**: The goblin's hands become claws. It gains a natural claw attack for each hand that deals damage appropriate to its size, and gains the [[rangoric-srd/monsters/abilities/Grab|grab]] ability with its claws.
 
