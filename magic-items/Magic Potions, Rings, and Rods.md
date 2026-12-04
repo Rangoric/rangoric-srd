@@ -179,8 +179,8 @@ A character can only effectively wear two magic rings. A third magic ring doesn�
 | —      | —      | 80–83 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Wizardry (III)]]             | 70,000 gp    |
 | —      | —      | 84–86 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Telekinesis]]                | 75,000 gp    |
 | —      | —      | 87–88 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Regeneration]]               | 90,000 gp    |
-| —      | —      | 89    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Three wishes]]               | 97,950 gp    |
-| —      | —      | 90–92 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Spell turning]]              | 98,280 gp    |
+| —      | —      | 89    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Three wishes]]               | 120,000 gp   |
+| —      | —      | 90–92 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Spell turning]]              | 100,000 gp   |
 | —      | —      | 93–94 | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Wizardry (IV)]]              | 100,000 gp   |
 | —      | —      | 95    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Djinni calling]]             | 125,000 gp   |
 | —      | —      | 96    | [[rangoric-srd/magic-items/Magic Potions, Rings, and Rods\|Elemental command (air)]]    | 200,000 gp   |

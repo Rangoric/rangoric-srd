@@ -457,7 +457,7 @@ Every specific armor and shield, by price:
 | Specific Armor or Shield                                                                                            | Price                                                                     | Type                |
 | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------- |
 | [[rangoric-srd/magic-items/armor/Living Steel Heavy Shield\|Living Steel Heavy Shield]]                             | 120 gp                                                                    | Specific Shield     |
-| [[rangoric-srd/magic-items/armor/Darkwood Buckler\|Darkwood Buckler]]                                               | 205 gp                                                                    | Specific Shield     |
+| [[rangoric-srd/magic-items/armor/Darkwood Buckler\|Darkwood Buckler]]                                               | 203 gp                                                                    | Specific Shield     |
 | [[rangoric-srd/magic-items/armor/Darkwood Shield\|Darkwood Shield]]                                                 | 257 gp                                                                    | Specific Shield     |
 | [[rangoric-srd/magic-items/armor/Backplate of Blurring\|Backplate of Blurring]]                                     | 850 gp                                                                    | Specific Armor      |
 | [[rangoric-srd/magic-items/armor/Mithral Heavy Shield\|Mithral Heavy Shield]]                                       | 1,020 gp                                                                  | Specific Shield     |
@@ -584,7 +584,7 @@ The following specific shields usually are preconstructed with exactly the quali
 
 | Minor  | Medium | Major  | Specific Shield                                                               | Market Price |
 | ------ | ------ | ------ | ----------------------------------------------------------------------------- | ------------ |
-| 01–30  | 01–20  | —      | [[rangoric-srd/magic-items/armor/Darkwood Buckler\|Darkwood buckler]]         | 205 gp       |
+| 01–30  | 01–20  | —      | [[rangoric-srd/magic-items/armor/Darkwood Buckler\|Darkwood buckler]]         | 203 gp       |
 | 31–80  | 21–45  | —      | [[rangoric-srd/magic-items/armor/Darkwood Shield\|Darkwood shield]]           | 257 gp       |
 | 81–95  | 46–70  | —      | [[rangoric-srd/magic-items/armor/Mithral Heavy Shield\|Mithral heavy shield]] | 1,020 gp     |
 | 96–100 | 71–85  | 01–20  | [[rangoric-srd/magic-items/armor/Caster’s Shield\|Caster’s shield]]           | 3,153 gp     |
@@ -1249,6 +1249,7 @@ Every specific weapon, by price:
 | [[rangoric-srd/magic-items/weapons/Frostbite Sling\|Frostbite Sling]]                               | 9,380 gp                                                                               | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Trident of Stability\|Trident of Stability]]                     | 9,815 gp                                                                               | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Trident of Warning\|Trident of Warning]]                         | 10,115 gp                                                                              | Specific Weapon      |
+| [[rangoric-srd/magic-items/weapons/Assassin’s Dagger\|Assassin’s Dagger]]                           | 10,302 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Dagger of Doubling\|Dagger of Doubling]]                         | 10,302 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Rending Claw Blade\|Rending Claw Blade]]                         | 10,305 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Earthenflail\|Earthenflail]]                                     | 11,315 gp                                                                              | Specific Weapon      |
@@ -1268,7 +1269,6 @@ Every specific weapon, by price:
 | [[rangoric-srd/magic-items/weapons/Hero’s Blade\|Hero’s Blade]]                                     | 17,315 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Disarming Blade\|Disarming Blade]]                               | 17,820 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Scabrous Mace\|Scabrous Mace]]                                   | 18,000 gp                                                                              | Specific Weapon      |
-| [[rangoric-srd/magic-items/weapons/Assassin’s Dagger\|Assassin’s Dagger]]                           | 18,302 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Picker Picker\|Picker Picker]]                                   | 18,302 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Silent Dagger\|Silent Dagger]]                                   | 18,302 gp                                                                              | Specific Weapon      |
 | [[rangoric-srd/magic-items/weapons/Martial Gloves +3\|Martial Gloves +3]]                           | 18,303 gp                                                                              | Specific Weapon      |

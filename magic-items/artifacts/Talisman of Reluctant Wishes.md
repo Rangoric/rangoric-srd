@@ -5,7 +5,7 @@ item-type: "Minor Artifact"
 aura: "Strong conjuration"
 caster-level: 20
 weight: "1 lb"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -22,4 +22,4 @@ If he rolls a natural 20, the character finds it impossible to be rid of the tal
 
 Regardless of which reaction results, a talisman of reluctant wishes disappears when its time period expires, leaving behind a 10,000 gp diamond in its stead.
 
-Strong conjuration; CL 20th;Weight 1 lb.
+Strong conjuration; CL 20th; Weight 1 lb.

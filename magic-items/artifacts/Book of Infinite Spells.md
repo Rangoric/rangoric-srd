@@ -5,7 +5,7 @@ item-type: "Minor Artifact"
 aura: "Strong (all schools)"
 caster-level: 18
 weight: "3 lb"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/magic-item]
 ---
@@ -33,4 +33,4 @@ Each time a spell is cast, there is a chance that the energy connected with its 
 
 Treat each spell use as if a scroll were being employed, for purposes of determining casting time, spell failure, and so on.
 
-Strong (all schools); CL 18th;Weight 3 lb.
+Strong (all schools); CL 18th; Weight 3 lb.
