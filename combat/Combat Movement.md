@@ -56,7 +56,7 @@ You can’t move diagonally past a corner (even by taking a 5-foot step). You ca
 
 **Very Small Creature**: A Fine, Diminutive, or Tiny creature can move into or through an occupied square. The creature provokes attacks of opportunity when doing so.
 
-**Square Occupied by Creature Three Sizes Larger or Smaller**: Any creature can move through a square occupied by a creature three size categories larger than it is.
+**Square Occupied by Creature Three Sizes Larger or Smaller**: Any creature can move through a square occupied by a creature three size categories larger than it is. Creatures moving through squares occupied by other creatures provoke attacks of opportunity from those creatures.
 
 A big creature can move through a square occupied by a creature three size categories smaller than it is.
 

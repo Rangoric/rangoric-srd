@@ -71,6 +71,8 @@ When making a melee attack against an adjacent target, your target has cover if 
 
 **Soft Cover**: Creatures, even your enemies, can provide you with cover against ranged attacks, giving you a +4 bonus to AC. However, such soft cover provides no bonus on Reflex Defense, nor does soft cover allow you to make a Stealth check.
 
+**Partial Cover**: If a creature has cover, but more than half the creature is visible, its cover bonus is reduced to a +2 to AC and a +1 bonus on Reflex Defense. This partial cover is subject to the GM’s discretion. ^partial-cover
+
 **Big Creatures and Cover**: Any creature with a space larger than 5 feet (1 square) determines cover against melee attacks slightly differently than smaller creatures do. Such a creature can choose any square that it occupies to determine if an opponent has cover against its melee attacks. Similarly, when making a melee attack against such a creature, you can pick any of the squares it occupies to determine if it has cover against you.
 
 **Total Cover**: If you don’t have line of effect to your target he is considered to have total cover from you. You can’t make an attack against a target that has total cover.

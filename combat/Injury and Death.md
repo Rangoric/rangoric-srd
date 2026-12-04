@@ -28,7 +28,7 @@ When your negative hit point total is equal to or greater than your Constitution
 
 ##### Disabled (0 Hit Points)
 
-When your current hit points drop to exactly 0, you’re disabled. You can only take a single move or standard action each turn (but not both, nor can you take full-round actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after the completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying.
+When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full-round actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after the completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying.
 
 Healing that raises your hit points above 0 makes you fully functional again, just as if you’d never been reduced to 0 or fewer hit points.
 
@@ -96,7 +96,7 @@ When temporary hit points are lost, they cannot be restored as real hit points c
 
 ##### Nonlethal Damage
 
-**Dealing Nonlethal Damage**: Certain attacks deal nonlethal damage. Other effects, such as heat or being exhausted, also deal nonlethal damage. When you take nonlethal damage, keep a running total of how much you’ve accumulated. _Do not deduct the nonlethal damage number from your current hit points_. It is not “real” damage. Instead, when your nonlethal damage equals your current hit points, you’re staggered, and when it exceeds your current hit points, you fall unconscious. It doesn’t matter whether the nonlethal damage equals or exceeds your current hit points because the nonlethal damage has gone up or because your current hit points have gone down.
+**Dealing Nonlethal Damage**: Certain attacks deal nonlethal damage. Other effects, such as heat or being exhausted, also deal nonlethal damage. When you take nonlethal damage, keep a running total of how much you’ve accumulated. _Do not deduct the nonlethal damage number from your current hit points_. It is not “real” damage. Instead, when your nonlethal damage equals your current hit points, you’re staggered, and when it exceeds your current hit points, you fall unconscious. It doesn’t matter whether the nonlethal damage equals or exceeds your current hit points because the nonlethal damage has gone up or because your current hit points have gone down. If a creature’s nonlethal damage is equal to his total maximum hit points (not his current hit points), all further nonlethal damage is treated as lethal damage. This does not apply to creatures with regeneration. Such creatures simply accrue additional nonlethal damage, increasing the amount of time they remain unconscious.
 
 _Nonlethal Damage with a Weapon that Deals Lethal Damage_: You can use a melee weapon that deals lethal damage to deal nonlethal damage instead, but you take a –4 penalty on your attack roll.
 
