@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-04
 used-as: [srd-type, note tag]
 goes-on: [fluff notes]
-home: ["[[rangoric-srd/flavor/Flavor Note Rules|Flavor Note Rules]]", "[[rangoric-srd/flavor/Flavor Overview|Flavor Overview]]"]
+home: ["[[rangoric-srd/fluff/Fluff Note Rules|Fluff Note Rules]]", "[[rangoric-srd/fluff/Fluff Overview|Fluff Overview]]"]
 tags: [rangoric, rangoric/tag]
 ---
 

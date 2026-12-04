@@ -1,0 +1,31 @@
+---
+srd-type: "fluff"
+place-kind: region
+status: draft
+pi-review: 2026-11-11
+tags: [rangoric, rangoric/fluff, fluff]
+---
+
+# Fungal Forest
+
+Located deep beneath the Faerie Forest, the Fungal Forest is a subterranean counterpart to the surface world. The Daoine Sidhe—[[rangoric-srd/races/Deep Fey|deep fey]] warriors who love war-games, chess, and other pastimes that simulate the military and social struggles of their history—rule the region. The deep fey are rumored to be descendants of the Tuatha de Danann and one-time rulers of the region above ground before being defeated by a force of invading mortals that drove them underground. The regional seat travels with the ruling clan as they move from one safe haven to another.
+
+**Distance:** Remote (DC 30)
+
+**Regional Seat:** Clan Dubgaradh of the Daoine Sidhe
+
+**Regent:** King Dubgaradh
+
+**Prominent Features:** [[rangoric-srd/fluff/the-fey-realm/places/The Hovel of Durbin|The Hovel of Durbin]]
+
+**Seasons:** The seasons below ground pass largely unnoticed.
+
+**_Legends & Lore_**
+
+_Common:_ The deep fey are under constant attack by the forces of the Queen of Air and Darkness, who seek to win the subterranean lands and expand their dark monarch’s power.
+
+_Uncommon:_ A river flows from the Big Rock Mountains into the depths of the Fungal Forest, providing a direct route for the forces of the Queen of Air and Darkness into the home of the strong but outnumbered deep fey.
+
+_Rare:_ The deep fey have reinforced their positions in the Fungal Forest with a honeycombed network of concealed deadfalls, narrow choke points, and dead-end false passages to help their fight.
+
+_Obscure:_ Exotic plants and fungi grow in the fungal forest known to contain innate magical deadening qualities.

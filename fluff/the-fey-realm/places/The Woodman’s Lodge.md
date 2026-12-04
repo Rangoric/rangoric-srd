@@ -1,0 +1,28 @@
+---
+srd-type: "fluff"
+place-kind: site
+region: "[[rangoric-srd/fluff/the-fey-realm/places/Land of Eternal Autumn|Land of Eternal Autumn]]"
+status: draft
+pi-review: 2026-11-11
+tags: [rangoric, rangoric/fluff, fluff]
+---
+
+# The Woodman’s Lodge
+
+The Woodman’s Lodge is an enormous, multistoried hunting lodge that appears to have been added onto over the course of several generations. Its many-gabled roof is pierced now and again by numerous chimneys for the fires that warm the warren-like chambers below.
+
+**Distance:** Remote (DC 30) / Distant (DC 20)
+
+**Region:** [[rangoric-srd/fluff/the-fey-realm/places/Land of Eternal Autumn|Land of Eternal Autumn]]
+
+**Personalities:** [[rangoric-srd/fluff/the-fey-realm/personalities/King Finvarra|King Finvarra]]
+
+**_Legends & Lore_**
+
+_Common:_ Strangers are always welcome in the Woodman’s Lodge, and a hearty meal and tankard of ale is always waiting for a visitor with a good tale.
+
+_Uncommon:_ Queen Maeve built The Woodman’s Lodge ages ago, and a _doorway_ linking to her court in the Stormking Mountains is rumored to exist in one of its forgotten rooms.
+
+_Rare:_ -
+
+_Obscure:_ -

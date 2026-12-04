@@ -1,0 +1,14 @@
+---
+srd-type: "fluff"
+status: draft
+pi-review: 2026-11-11
+tags: [rangoric, rangoric/fluff, fluff]
+---
+
+# Queen Nimue
+
+**_AKA “The Lady of the Lake”_**
+
+Nimue, or the Lady of the Lake as she is colloquially known, is a fair-skinned, golden-haired [[rangoric-srd/races/Feeorin|feeorin]] who rules the Pirate Isles and lays claim to portions of the northeastern coast. The Lady of the Lake gets her nickname from her method of travel; she builds most of her fey _doorways_ on the surface of lakes, giving many people the impression that she rises from a lake.
+
+Queen Nimue leads her people along the more righteous path of morality, teaching them to value justice, purity, and strength of character over deceit and corruption. Mortals know she aids those who champion like-minded morals; she is best known for giving Excalibur to Arthur, King of the Britons. Queen Nimue works to actively spread her ideals among fey and mortals, and proactively executes [[rangoric-srd/fluff/the-fey-realm/personalities/Queen Titania|Queen Titania]]’s will in many situations.

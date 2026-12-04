@@ -1,0 +1,28 @@
+---
+srd-type: "fluff"
+place-kind: site
+region: "[[rangoric-srd/fluff/the-fey-realm/places/Fungal Forest|Fungal Forest]]"
+status: draft
+pi-review: 2026-11-11
+tags: [rangoric, rangoric/fluff, fluff]
+---
+
+# The Hovel of Durbin
+
+Few people expect to see a small hovel under the surface of FaerieLand; fewer still expect to find a halfling living in it. Durbin Bristle built his little hovel after finding his escape from the Fungal Forest nigh impossible. His home burrows beneath a small earthen mound literally carpeted most of the year with a variety of mushrooms and truffles. Since making his home in the Fungal Forest, Durbin has discovered many interesting magical, medicinal, and recreational uses for the various subterranean plants and fungi he finds in the forest.
+
+**Distance:** Distant (DC 20) / Nearby (DC 15)
+
+**Region:** [[rangoric-srd/fluff/the-fey-realm/places/Fungal Forest|Fungal Forest]]
+
+**Personalities:** [[rangoric-srd/fluff/the-fey-realm/personalities/Durbin Bristle|Durbin Bristle]]
+
+**_Legends & Lore_**
+
+_Common:_ Lacking most skills for hunting, Durbin finds meat exceptionally hard to come by. Thus, he willingly trades information, homemade wares, or pipeweed for any meat.
+
+_Uncommon:_ Despite being underground for so long, Durbin has developed a magnificent pipeweed he is more than willing to share and trade with visitors.
+
+_Rare:_ Durbin is sometimes under the effects of one ingested fungus or another, which he is convinced provides him with divinations and oracular information. Most often, visitors leave with totally incomprehensible pronouncements from the slightly addled halfling.
+
+_Obscure:_ -

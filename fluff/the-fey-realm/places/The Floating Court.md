@@ -1,0 +1,28 @@
+---
+srd-type: "fluff"
+place-kind: site
+region: "[[rangoric-srd/fluff/the-fey-realm/places/Eerie Swamps|Eerie Swamps]]"
+status: draft
+pi-review: 2026-11-11
+tags: [rangoric, rangoric/fluff, fluff]
+---
+
+# The Floating Court
+
+The Floating Court is a collection of boats and barges lashed together to serve as a floating city. While one might think that this collection of vessels would blend in with the fetid swamps, it instead creates a glorious sight floating among the reeds and trees. The king of the Eerie Swamps calls the Floating Court his home.
+
+**Distance:** Distant (DC 25) / Nearby (DC 20)
+
+**Region:** [[rangoric-srd/fluff/the-fey-realm/places/Eerie Swamps|Eerie Swamps]]
+
+**Personalities:** King Eylwor
+
+**_Legends & Lore_**
+
+_Common:_ The flat-bottomed boats used in the Floating Court are the best choice when seeking transportation through the swamps.
+
+_Uncommon:_ There are a few fey _doorways_ that open into similar smaller floating “boat cities” in other parts of the swamp and mortal worlds.
+
+_Rare:_ An enormous doorway guardian sleeps below the Floating Court, waiting to be summoned by King Eylwor.
+
+_Obscure:_ -

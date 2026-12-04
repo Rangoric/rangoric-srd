@@ -1,0 +1,33 @@
+---
+srd-type: "fluff"
+place-kind: region
+status: draft
+pi-review: 2026-11-11
+tags: [rangoric, rangoric/fluff, fluff]
+---
+
+# Land of Eternal Spring
+
+The gently rolling hills and grassy meadows of the Land of Eternal Spring are filled year-round with freshly sprouted greenery and the subtle perfume of constantly blossoming flowers. Trees here are in a perpetual cycle of blooming buds and bearing fruit. The delicate sounds of birds and young animals are lifted by the calm breezes blowing through the region.
+
+The Land of Eternal Spring is home to the Tuatha de Danann, a warlike [[rangoric-srd/races/Feeorin|feeorin]] clan. Dressed in ceremonial armor and riding their beloved [[rangoric-srd/monsters/Fey Steed|fey steeds]], they can be found skirmishing among the tree-dotted hills. Death in battles here is a temporary state, for the Tuatha de Danann regularly bring their fallen back from the dead to fight another day.
+
+**Distance:** Distant (DC 20)
+
+**Regional Seat:** [[rangoric-srd/fluff/the-fey-realm/places/Market|Market]]
+
+**Regent:** [[rangoric-srd/fluff/the-fey-realm/personalities/Queen Titania|The Faerie Queen Titania]]
+
+**Prominent Features:** [[rangoric-srd/fluff/the-fey-realm/places/Fey Hills|The Fey Hills]], [[rangoric-srd/fluff/the-fey-realm/places/Market|Market]]
+
+**Seasons:** As the name implies, the Land of Eternal Spring is blessed with crisp mornings and sunny days that occasionally are visited by soft showers. The temperature fluctuates only slightly, with the winters being slightly more cool and rainy and the summers being warmer and drier than other times of the year.
+
+**_Legends & Lore_**
+
+_Common:_ Flowers, plants, and trees of all varieties grow in the Land of Eternal Spring. Flowers plucked from their plants here will remain fresh and fragrant for months.
+
+_Uncommon:_ The Meadows of Fertility were once part of this region, but were given to King Mnish of the [[rangoric-srd/monsters/Satyr|satyrs]] by Queen Maeve.
+
+_Rare:_ The satyrs hold Queen Maeve in high regard and will come to her aid without question or hesitation.
+
+_Obscure:_ -
