@@ -3,6 +3,7 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-24
+tags: [obsolete]
 ---
 
 # Treasure Generator
@@ -45,6 +46,8 @@ The first step is to determine the amount of treasure you can budget for an enco
 | 20+                 | 44,000 gp | 67,000 gp | 100,000 gp |
 
 ^treasure-values-by-advancement-speed
+
+**Doesn’t apply yet**: Rangoric has no slow, medium or fast experience progressions; it has one experience table, in [[rangoric-srd/rules/Experience|Experience]]. This table’s columns and the NPC Gear lines on the fast and slow progressions stay until treasure is reworked to match.
 
 _Rangoric’s own Treasure Values per Encounter column, in [[rangoric-srd/rules/Treasure#Using the Treasure Table|Treasure]], is the one the Treasure lines of Rangoric’s monsters multiply (standard, double, triple, incidental and NPC gear are defined in [[rangoric-srd/monsters/Monsters|Monsters]]), and [[rangoric-srd/unearthed-arcana/XP and GP Values by CR|XP and GP Values by CR]] lists the values by CR and advancement speed. This table is the Generator’s own, by average party level and speed._
 

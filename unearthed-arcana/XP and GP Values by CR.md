@@ -3,6 +3,7 @@ srd-type: "rule"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-24
+tags: [obsolete]
 ---
 
 # XP and GP Values by CR
@@ -41,3 +42,5 @@ pi-review: 2026-11-24
 | 23  | 820,000 XP   | 88,000 gp  | 132,000 gp | 198,000 gp |
 | 24  | 1,230,000 XP | 110,000 gp | 165,000 gp | 248,000 gp |
 | 25  | 1,640,000 XP | 138,000 gp | 208,000 gp | 312,000 gp |
+
+**Doesn’t apply yet**: experience awards come from [[rangoric-srd/rules/Experience|Experience]], not the XP column, and Rangoric has no slow, medium or fast experience progressions for the GP columns. This table stays until treasure is reworked to match.

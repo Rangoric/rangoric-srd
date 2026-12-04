@@ -3,6 +3,7 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-24
+tags: [obsolete]
 ---
 
 # Haunts
@@ -61,6 +62,8 @@ Haunts are presented in the following format.
 **Haunt Name**: The haunt's name is followed by its CR.
 
 **XP**: This is the amount of XP to award the PCs for surviving the haunt, as determined by its CR.
+
+**Doesn’t apply yet**: experience awards come from [[rangoric-srd/rules/Experience|Experience]], by the haunt’s CR against each character’s level, not a fixed amount for its CR. The XP lines here stay until they are changed to match.
 
 **Alignment and Area**: This line gives the haunt's alignment and the dimensions of the area it infuses (up to 5 feet per CR). If a haunt is persistent, this is noted here as well.
 

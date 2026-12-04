@@ -3,6 +3,7 @@ srd-type: "rule"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-23
+tags: [obsolete]
 ---
 
 # Staggered Advancement
@@ -30,6 +31,8 @@ Each of the above options can only be selected once per level. Additionally, the
 **Skill Ranks**: Determine the total number of skill ranks you would gain for advancing to the next level in your selected class, and allocate 50% of the skill ranks (rounding down) when you reach the 50% XP tier. When you advance fully to the next level, you can spend the remaining skill ranks.
 
 The following table assumes you are using the medium XP advancement track. If you use the fast or slow XP advancement track, you can use this table as a model from which to extrapolate the XP requirements for each XP tier.
+
+**Doesn’t apply yet**: Rangoric has no XP advancement tracks; it has one experience table, in [[rangoric-srd/rules/Experience|Experience]]. The XP values in this table stay until they are changed to match.
 
 **Table: Staggered Advancement**
 
