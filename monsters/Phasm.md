@@ -74,7 +74,7 @@ If pursued or harassed, a phasm transforms into the most fearsome creature it kn
 
 **Resilient (Ex)**: A phasm has a +4 racial bonus to Fortitude and Reflex Defense (included in the statistics block).
 
-**Alternate Form (Su)**: A phasm can assume any form of Large size or smaller as a standard action. This ability functions as a [[rangoric-srd/spells/Polymorph|polymorph]] spell cast on itself (caster level 15th), except that the phasm does not regain hit points for changing form. A phasm can remain in its alternate form until it chooses to assume a new one or return to its natural form.
+**Alternate Form (Su)**: A phasm can assume any form of Large size or smaller as a standard action. This ability functions as a _[[rangoric-srd/spells/Polymorph, Greater|greater polymorph]]_ spell cast on itself (caster level 15th). A phasm can remain in its alternate form until it chooses to assume a new one or return to its natural form.
 
 **Tremorsense (Ex)**: A phasm can automatically sense the location of anything within 60 feet that is in contact with the ground, so long as it is touching the ground itself.
 
