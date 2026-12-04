@@ -676,6 +676,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 
 ![[rangoric-srd/equipment/weapons/Orc Double Axe]]
 
+![[rangoric-srd/equipment/weapons/Throwing Axe]]
+
 ![[rangoric-srd/equipment/weapons/Widowmaker Axe]]
 
 ![[rangoric-srd/equipment/weapons/Axe-Hammer]]
@@ -685,6 +687,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 ![[rangoric-srd/equipment/weapons/Bardiche]]
 
 ![[rangoric-srd/equipment/weapons/Battle Aspergillum]]
+
+![[rangoric-srd/equipment/weapons/Battleaxe]]
 
 ![[rangoric-srd/equipment/weapons/Dwarven Battlehammer]]
 
@@ -786,6 +790,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 
 ![[rangoric-srd/equipment/weapons/Dueling Cloak]]
 
+![[rangoric-srd/equipment/weapons/Club]]
+
 ![[rangoric-srd/equipment/weapons/Wolf Teeth Club]]
 
 ![[rangoric-srd/equipment/weapons/Iron Comb]]
@@ -820,6 +826,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 
 ![[rangoric-srd/equipment/weapons/Leeching Dagger]]
 
+![[rangoric-srd/equipment/weapons/Punching Dagger]]
+
 ![[rangoric-srd/equipment/weapons/Ribbon Dagger]]
 
 ![[rangoric-srd/equipment/weapons/Ta Mo Dagger]]
@@ -827,6 +835,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 ![[rangoric-srd/equipment/weapons/Triple-Bladed Dagger]]
 
 ![[rangoric-srd/equipment/weapons/Dan Bong]]
+
+![[rangoric-srd/equipment/weapons/Dart]]
 
 ![[rangoric-srd/equipment/weapons/Atlatl Dart]]
 
@@ -849,6 +859,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 ![[rangoric-srd/equipment/weapons/Earth Breaker]]
 
 ![[rangoric-srd/equipment/weapons/Falcata]]
+
+![[rangoric-srd/equipment/weapons/Falchion]]
 
 ![[rangoric-srd/equipment/weapons/Fighting Fan]]
 
@@ -896,9 +908,15 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 
 ![[rangoric-srd/equipment/weapons/Cat Glove]]
 
+![[rangoric-srd/equipment/weapons/Greataxe]]
+
 ![[rangoric-srd/equipment/weapons/Greatbow]]
 
 ![[rangoric-srd/equipment/weapons/Composite Greatbow]]
+
+![[rangoric-srd/equipment/weapons/Greatclub]]
+
+![[rangoric-srd/equipment/weapons/Greatsword]]
 
 ![[rangoric-srd/equipment/weapons/Angel's Blade]]
 
@@ -919,6 +937,10 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 ![[rangoric-srd/equipment/weapons/Gnome Hooked Hammer]]
 
 ![[rangoric-srd/equipment/weapons/Golden Melon Hammer]]
+
+![[rangoric-srd/equipment/weapons/Light Hammer]]
+
+![[rangoric-srd/equipment/weapons/Handaxe]]
 
 ![[rangoric-srd/equipment/weapons/Harpoon]]
 
@@ -1012,6 +1034,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 
 ![[rangoric-srd/equipment/weapons/Longspear]]
 
+![[rangoric-srd/equipment/weapons/Longsword]]
+
 ![[rangoric-srd/equipment/weapons/Lucerne Hammer]]
 
 ![[rangoric-srd/equipment/weapons/Lungchuan Tamo]]
@@ -1019,6 +1043,10 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 ![[rangoric-srd/equipment/weapons/Chained Mace]]
 
 ![[rangoric-srd/equipment/weapons/Double Mace]]
+
+![[rangoric-srd/equipment/weapons/Heavy Mace]]
+
+![[rangoric-srd/equipment/weapons/Light Mace]]
 
 ![[rangoric-srd/equipment/weapons/Ox Head Mace]]
 
@@ -1040,6 +1068,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 
 ![[rangoric-srd/equipment/weapons/Mere Club]]
 
+![[rangoric-srd/equipment/weapons/Morningstar]]
+
 ![[rangoric-srd/equipment/weapons/Naginata]]
 
 ![[rangoric-srd/equipment/weapons/Net]]
@@ -1053,6 +1083,10 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 ![[rangoric-srd/equipment/weapons/Ogre Hook]]
 
 ![[rangoric-srd/equipment/weapons/Pata]]
+
+![[rangoric-srd/equipment/weapons/Heavy Pick]]
+
+![[rangoric-srd/equipment/weapons/Light Pick]]
 
 ![[rangoric-srd/equipment/weapons/Extended Rafter's Pick]]
 
@@ -1114,7 +1148,11 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 
 ![[rangoric-srd/equipment/weapons/Sansetsukon]]
 
+![[rangoric-srd/equipment/weapons/Sap]]
+
 ![[rangoric-srd/equipment/weapons/Sawtooth Sabre]]
+
+![[rangoric-srd/equipment/weapons/Scimitar]]
 
 ![[rangoric-srd/equipment/weapons/Scizore]]
 
@@ -1299,6 +1337,8 @@ Weapons found on Table: Weapons that have special options for the wielder (“yo
 ![[rangoric-srd/equipment/weapons/Dwarven Waraxe]]
 
 ![[rangoric-srd/equipment/weapons/Dwarven Double Waraxe]]
+
+![[rangoric-srd/equipment/weapons/Warhammer]]
 
 ![[rangoric-srd/equipment/weapons/War Maul]]
 

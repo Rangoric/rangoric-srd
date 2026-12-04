@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/gear]
 
 # Rowboat
 
-This 8- to 12-foot-long boat holds two or three Medium passengers. It moves about 1-1/2 miles per hour.
+This 8- to 12-foot-long boat with two oars holds two or three Medium passengers. It moves about 1-1/2 miles per hour.
 
 Price 50 gp; Weight 100 lb.

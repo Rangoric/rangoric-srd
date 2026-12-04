@@ -80,7 +80,7 @@ _All magic armor is masterwork armor (with an armor check penalty 1 less than no
 
 | d%     | Shield                | Shield Cost (1) |
 | ------ | --------------------- | --------------- |
-| 01–10  | Buckler               | +165 gp         |
+| 01–10  | Buckler               | +155 gp         |
 | 11–15  | Shield, light, wooden | +153 gp         |
 | 16–20  | Shield, light, steel  | +159 gp         |
 | 21–30  | Shield, heavy, wooden | +157 gp         |

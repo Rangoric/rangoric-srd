@@ -11,7 +11,7 @@ spell-failure: 15
 speed-30: 30
 speed-20: 20
 weight-lb: 20
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
 ---
@@ -19,3 +19,5 @@ tags: [rangoric, rangoric/armor]
 # Studded Leather
 
 _Light armor._ Cost 25 gp; Armor Bonus +3; Maximum Dex Bonus +5; Armor Check Penalty –1; Arcane Spell Failure 15%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 20 lb. ^stats
+
+Similar to leather armor, this suit is reinforced with small metal studs.

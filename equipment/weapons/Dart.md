@@ -11,7 +11,7 @@ critical: "x2"
 range-ft: 20
 weight-lb: 0.5
 damage-type: "Piercing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/thrown]
 ---
@@ -19,3 +19,5 @@ tags: [rangoric, rangoric/weapon, weapon-group/thrown]
 # Dart
 
 _Simple ranged weapon._ Cost 5 sp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 20 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+
+This thrown weapon is larger than an arrow and shorter than a javelin, with a weighted tip and a shorter range than a javelin. Most darts are wooden shafts with a thick metal point.

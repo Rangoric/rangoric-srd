@@ -11,7 +11,7 @@ spell-failure: 30
 speed-30: 20
 speed-20: 15
 weight-lb: 40
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
 ---
@@ -20,4 +20,4 @@ tags: [rangoric, rangoric/armor]
 
 _Medium armor._ Cost 150 gp; Armor Bonus +5; Maximum Dex Bonus +2; Armor Check Penalty –5; Arcane Spell Failure 30%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 40 lb. ^stats
 
-The suit includes gauntlets.
+Unlike a chain shirt, chainmail covers the legs and arms of the wearer. The suit includes gauntlets.

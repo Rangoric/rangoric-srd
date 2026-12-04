@@ -11,7 +11,7 @@ critical: "x2"
 range-ft: 30
 weight-lb: 2
 damage-type: "Piercing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/spears, weapon-group/thrown]
 ---
@@ -20,4 +20,4 @@ tags: [rangoric, rangoric/weapon, weapon-group/spears, weapon-group/thrown]
 
 _Simple ranged weapon._ Cost 1 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 30 ft.; Weight 2 lb.; Type Piercing. ^stats
 
-Since it is not designed for melee, you are treated as nonproficient with it and take a –4 penalty on attack rolls if you use a javelin as a melee weapon.
+A javelin is a thin throwing spear. Since it is not designed for melee, you are treated as nonproficient with it and take a –4 penalty on attack rolls if you use a javelin as a melee weapon.

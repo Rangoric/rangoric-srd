@@ -15,6 +15,6 @@ Holy water damages undead creatures and evil outsiders almost as if it were acid
 
 A direct hit by a flask of holy water deals 2d4 points of damage to an undead creature or an evil outsider. Each such creature within 5 feet of the point where the flask hits takes 1 point of damage from the splash.
 
-Temples to good deities sell holy water at cost (making no profit).
+Temples to good deities sell holy water at cost (making no profit). Holy water is made using the _[[rangoric-srd/spells/Bless Water|bless water]]_ spell.
 
 Price 25 gp per flask; Weight 1 lb.

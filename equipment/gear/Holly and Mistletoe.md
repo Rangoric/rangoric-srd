@@ -11,4 +11,4 @@ tags: [rangoric, rangoric/gear]
 
 # Holly and Mistletoe
 
-Price —; Weight —.
+Druids commonly use these plants as divine focuses when casting spells. Price —; Weight —.

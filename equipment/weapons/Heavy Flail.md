@@ -20,6 +20,6 @@ tags: [rangoric, rangoric/weapon, weapon-group/flails]
 
 _Martial two-handed melee weapon (disarm, trip)._ Cost 15 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 10 lb.; Type Bludgeoning. ^stats
 
-With a flail, you get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an enemy.
+Similar to a light flail, a heavy flail has a larger metal ball and a longer handle. With a flail, you get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an enemy.
 
 You can also use this weapon to make trip attacks. If you are tripped during your own trip attempt, you can drop the flail to avoid being tripped.

@@ -20,7 +20,7 @@ tags: [rangoric, rangoric/weapon, weapon-group/flails]
 
 _Exotic two-handed melee weapon (reach, disarm, trip)._ Cost 25 gp; Dmg 1d6 (S), 2d4 (M); Critical x2; Weight 10 lb.; Type Piercing. ^stats
 
-A spiked chain has reach, so you can strike opponents 10 feet away with it. In addition, unlike most other weapons with reach, it can be used against an adjacent foe.
+A spiked chain is about 4 feet in length and covered in wicked barbs. Some have metal hoops to use as handgrips. A spiked chain has reach, so you can strike opponents 10 feet away with it. In addition, unlike most other weapons with reach, it can be used against an adjacent foe.
 
 You can make trip attacks with the chain. If you are tripped during your own trip attempt, you can drop the chain to avoid being tripped.
 

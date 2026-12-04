@@ -160,9 +160,9 @@ Each armor, shield and extra has its own note in the `armor` folder, linked from
 | [[rangoric-srd/equipment/armor/Double Plate\|Double plate]]                                    | 3,500 gp  | +12                | 0                 | –8                  | 50%                         | 15 ft. (2)     | 10 ft. (2)     | 100 lb.    |
 | Shields                                                                                        |           |                    |                   |                     |                             |                |                |            |
 | [[rangoric-srd/equipment/armor/Light Wooden Shield\|Shield, light wooden]]                     | 3 gp      | +1                 | —                 | –1                  | 5%                          | —              | —              | 5 lb.      |
+| [[rangoric-srd/equipment/armor/Buckler\|Buckler]]                                              | 5 gp      | +1                 | —                 | –1                  | 5%                          | —              | —              | 5 lb.      |
 | [[rangoric-srd/equipment/armor/Light Steel Shield\|Shield, light steel]]                       | 9 gp      | +1                 | —                 | –1                  | 5%                          | —              | —              | 6 lb.      |
 | [[rangoric-srd/equipment/armor/Klar\|Klar]]                                                    | 12 gp     | +1                 | —                 | –1                  | 5%                          | —              | —              | 6 lb.      |
-| [[rangoric-srd/equipment/armor/Buckler\|Buckler]]                                              | 15 gp     | +1                 | —                 | –1                  | 5%                          | —              | —              | 5 lb.      |
 | [[rangoric-srd/equipment/armor/Targe\|Shield, targe]]                                          | 20 gp     | +1                 | —                 | –1                  | 5%                          | —              | —              | 5 lb.      |
 | [[rangoric-srd/equipment/armor/Light Wooden Quickdraw Shield\|Shield, light wooden quickdraw]] | 53 gp     | +1                 | —                 | –2                  | 5%                          | —              | —              | 6 lb.      |
 | [[rangoric-srd/equipment/armor/Light Steel Quickdraw Shield\|Shield, light steel quickdraw]]   | 59 gp     | +1                 | —                 | –2                  | 5%                          | —              | —              | 7 lb.      |
@@ -427,6 +427,8 @@ Any special benefits or accessories to the types of armor found on Table: Armor 
 ![[rangoric-srd/equipment/armor/Stone Coat]]
 
 ![[rangoric-srd/equipment/armor/Stoneplate]]
+
+![[rangoric-srd/equipment/armor/Studded Leather]]
 
 ![[rangoric-srd/equipment/armor/Studded Web]]
 

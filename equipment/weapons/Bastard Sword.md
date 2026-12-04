@@ -10,7 +10,7 @@ damage-medium: "1d10"
 critical: "19–20/x2"
 weight-lb: 6
 damage-type: "Slashing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
 ---
@@ -19,4 +19,4 @@ tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
 
 _Exotic one-handed melee weapon._ Cost 35 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 6 lb.; Type Slashing. ^stats
 
-A bastard sword is too large to use in one hand without special training; thus, it is an exotic weapon. A character can use a bastard sword two-handed as a martial weapon.
+A bastard sword is about 4 feet in length, making it too large to use in one hand without special training; thus, it is an exotic weapon. A character can use a bastard sword two-handed as a martial weapon.

@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/gear]
 
 # Cleric's Vestments
 
-These ecclesiastical clothes are for performing priestly functions, not for adventuring.
+These ecclesiastical clothes are for performing priestly functions, not for adventuring. Cleric's vestments typically include a cassock, stole, and surplice.
 
 Price 5 gp; Weight 6 lb. ([[rangoric-srd/equipment/Equipment Goods and Services#Weights|less for Small characters]]).

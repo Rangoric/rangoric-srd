@@ -20,6 +20,6 @@ tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
 
 _Martial two-handed melee weapon (reach, trip)._ Cost 9 gp; Dmg 1d6 (S), 2d4 (M); Critical x3; Weight 12 lb.; Type Slashing. ^stats
 
-A guisarme has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe.
+A guisarme is an 8-foot-long shaft with a blade and a hook mounted at the tip. A guisarme has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe.
 
 You can also use it to make trip attacks. If you are tripped during your own trip attempt, you can drop the guisarme to avoid being tripped.

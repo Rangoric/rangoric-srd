@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/gear]
 
 # Saddle, Riding
 
-The standard riding saddle supports a rider.
+If you are knocked unconscious while in a riding saddle, you have a 50% chance to stay in the saddle. The standard riding saddle supports a rider.
 
 Price 10 gp; Weight 25 lb.

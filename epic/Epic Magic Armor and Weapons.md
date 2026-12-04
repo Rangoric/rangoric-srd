@@ -100,7 +100,7 @@ Table: Random Shield Type
 
 | d%     | Shield                    | Shield Cost (1) |
 | ------ | ------------------------- | --------------- |
-| 01–10  | Buckler                   | +165 gp         |
+| 01–10  | Buckler                   | +155 gp         |
 | 11–15  | Shield, light, wooden (2) | +153 gp         |
 | 16–20  | Shield, light, steel (3)  | +159 gp         |
 | 21–30  | Shield, heavy, wooden (2) | +157 gp         |

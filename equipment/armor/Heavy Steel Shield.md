@@ -26,7 +26,7 @@ cards:
 
 _Shield._ Cost 20 gp; Shield Bonus +2; Armor Check Penalty –2; Arcane Spell Failure 15%; Weight 15 lb. ^stats
 
-You strap a shield to your forearm and grip it with your hand. A heavy shield is so heavy that you can’t use your shield hand for anything else.
+You strap a heavy steel shield to your forearm and grip it with your hand. A heavy shield is so heavy that you can’t use your shield hand for anything else. Whether wooden or steel, a heavy shield offers the same basic protection and attack benefits, though the two versions respond differently to some spells and effects (such as _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_).
 
 _Wooden or Steel_: Wooden and steel shields offer the same basic protection, though they respond differently to special attacks.
 
