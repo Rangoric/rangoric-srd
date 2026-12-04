@@ -1,0 +1,38 @@
+filters:
+  and:
+    - file.inFolder("rangoric-srd/feats/stamina")
+views:
+  - type: table
+    name: Combat tricks
+    filters:
+      and:
+        - file.hasTag("rangoric/combat-trick")
+    order:
+      - file.name
+      - feat
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Obsolete
+    filters:
+      and:
+        - file.hasTag("obsolete")
+    order:
+      - file.name
+      - feat
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Stamina feats
+    filters:
+      and:
+        - file.hasTag("rangoric/feat")
+    order:
+      - file.name
+      - prerequisites
+    sort:
+      - property: file.name
+        direction: ASC

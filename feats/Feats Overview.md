@@ -20,7 +20,7 @@ A character can’t use a feat if he or she has lost a prerequisite.
 
 Some feats are general, meaning that no special rules govern them as a group. Others are item creation feats, which allow spellcasters to create magic items of all sorts. A metamagic feat lets a spellcaster prepare and cast a spell with greater effect, albeit as if the spell were a higher spell level than it actually is.
 
-A feat's type is a [[rangoric-srd/Tag Register|tag]] on its note, such as _fighter-bonus_, _metamagic_ or _style_. General feats have no type tag. Epic, divine and wild feats are described in [[rangoric-srd/epic/Epic Feats#Types of Epic Feats|Epic Feats]], psionic and metapsionic feats in [[rangoric-srd/psionics/Psionic Feats|Psionic Feats]], and spelltouched feats in [[rangoric-srd/unearthed-arcana/Spelltouched Feats|Spelltouched Feats]].
+A feat's type is a [[rangoric-srd/Tag Register|tag]] on its note, such as _fighter-bonus_, _metamagic_ or _style_. General feats have no type tag. Epic, divine and wild feats are described in [[rangoric-srd/epic/Epic Feats#Types of Epic Feats|Epic Feats]], psionic and metapsionic feats in [[rangoric-srd/psionics/Psionic Feats|Psionic Feats]], and spelltouched feats in [[rangoric-srd/unearthed-arcana/Spelltouched Feats|Spelltouched Feats]]. A character with the [[rangoric-srd/feats/stamina/Combat Stamina|Combat Stamina]] feat can spend stamina on the combat tricks of their combat feats ([[rangoric-srd/feats/stamina/Stamina|Stamina]]).
 
 ##### Critical Feats
 
