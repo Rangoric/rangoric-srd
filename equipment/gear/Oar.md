@@ -11,4 +11,4 @@ tags: [rangoric, rangoric/gear]
 
 # Oar
 
-Price 2 gp; Weight 10 lb.
+A standard wooden oar used to propel a boat. Price 2 gp; Weight 10 lb.

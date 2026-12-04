@@ -11,7 +11,7 @@ tags: [rangoric, rangoric/gear]
 
 # Sunrod
 
-This 1-foot-long, gold-tipped, iron rod glows brightly when struck. It sheds normal light in a 30-foot radius and increases the light level by one step for an additional 30 feet beyond that area (darkness becomes dim light and dim light becomes normal light). A sunrod does not increase the light level in normal light or bright light. It glows for 6 hours, after which the gold tip is burned out and worthless.
+This 1-foot-long, gold-tipped, iron rod glows brightly when struck as a standard action. It sheds normal light in a 30-foot radius and increases the light level by one step for an additional 30 feet beyond that area (darkness becomes dim light and dim light becomes normal light). A sunrod does not increase the light level in normal light or bright light. It glows for 6 hours, after which the gold tip is burned out and worthless.
 
 It can be made by a character with the [[rangoric-srd/skills/Alchemy|Alchemy]] skill.
 

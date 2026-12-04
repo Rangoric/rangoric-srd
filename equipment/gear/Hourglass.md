@@ -11,4 +11,4 @@ tags: [rangoric, rangoric/gear]
 
 # Hourglass
 
-Price 25 gp; Weight 1 lb.
+The standard hourglass takes 1 hour to empty the sand from the upper chamber. Price 25 gp; Weight 1 lb.

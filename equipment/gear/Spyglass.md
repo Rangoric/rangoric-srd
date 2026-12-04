@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/gear]
 
 # Spyglass
 
-Objects viewed through a spyglass are magnified to twice their size.
+Objects viewed through a spyglass are magnified to twice their size. Characters using a spyglass take a –1 penalty on Perception skill checks per 20 feet of distance to the target, if the target is visible.
 
 Price 1000 gp; Weight 1 lb.

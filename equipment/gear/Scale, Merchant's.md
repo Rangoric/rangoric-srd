@@ -11,6 +11,6 @@ tags: [rangoric, rangoric/gear]
 
 # Scale, Merchant's
 
-A scale grants a +2 circumstance bonus on Appraise checks involving items that are valued by weight, including anything made of precious metals.
+A merchant's scale is a simple lever on a fulcrum, from which two trays hang. A scale grants a +2 circumstance bonus on Appraise checks involving items that are valued by weight, including anything made of precious metals.
 
 Price 2 gp; Weight 1 lb.
