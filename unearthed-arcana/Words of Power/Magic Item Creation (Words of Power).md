@@ -12,4 +12,4 @@ It is possible to create magic items using the words of power system, but since 
 
 A wordcaster can create potions, scrolls, and wands using wordspells. Potions follow the normal rules for potions and cannot contain a wordspell higher than 3rd level. The wordspell must use the _[[rangoric-srd/unearthed-arcana/Words of Power/Target Words/Selected|selected]]_ target word—it targets the drinker of the potion. Potions cannot use meta words.
 
-Wands cannot contain wordspells higher than 4th level. Scrolls can hold wordspells of any level. Note that scrolls and wands cannot use meta words other than _[[rangoric-srd/unearthed-arcana/Words of Power/Meta Words/Boost|boost]]_, and can only use _[[rangoric-srd/unearthed-arcana/Words of Power/Meta Words/Boost|boost]]_ if it increases the level of the effect words in the wordspell.
+Wands and scrolls can hold wordspells of any level. Note that scrolls and wands cannot use meta words other than _[[rangoric-srd/unearthed-arcana/Words of Power/Meta Words/Boost|boost]]_, and can only use _[[rangoric-srd/unearthed-arcana/Words of Power/Meta Words/Boost|boost]]_ if it increases the level of the effect words in the wordspell.

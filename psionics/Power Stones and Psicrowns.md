@@ -71,7 +71,9 @@ Table: Power Stone Levels
 
 ### Psicrowns
 
-A psicrown is a special headband that stores several powers. Unlike dorjes, which can contain a wide variety of powers, each psicrown is of a certain kind and holds specific powers. Unless otherwise stated, a psicrown has power points equal to 50 x its manifester level when created. These power points can be spent only on the powers that are contained in the psicrown.
+A psicrown is a special headband that stores several powers. Unlike dorjes, which can contain a wide variety of powers, each psicrown is of a certain kind and holds specific powers. Unless otherwise stated, a psicrown has power points equal to 10 x its manifester level when created, and holds no more than that. These power points can be spent only on the powers that are contained in the psicrown.
+
+Recharging: Each morning, when a manifester regains his power points, he can also imbue one psicrown with a portion of his power, so long as one or more of the powers in the psicrown is on his power list. He spends power points equal to the cost of the highest-level power in the psicrown, and the psicrown regains that many power points, up to its maximum. A psicrown can’t be imbued more than once per day, and a manifester can’t imbue more than one psicrown per day.
 
 Physical Description: A typical psicrown is large enough to fit on the head of a Medium creature. Some psicrowns are actually crownlike and heavily adorned, while others are simple headbands with crystal centerpieces. All psicrowns weigh less than 1 pound. Most psicrowns are metallic, but one could potentially be composed of any material. Metallic psicrowns have AC 10, 10 hit points, hardness 8, and a break DC of 28. Psicrowns made of psionically reinforced silk have AC 7, 10 hit points, hardness 2, and a break DC of 24. Psicrowns can be made from other, more exotic materials, but all have at least the strength and durability of psicrowns made of psionically reinforced silk.
 
@@ -89,7 +91,7 @@ Activation: Psicrowns use the power trigger activation method, so manifesting a 
 | 98-100 | 69-78  | Discerning watcher | 51,469 gp    |
 | -      | 79-89  | Fiery ruin         | 67,500 gp    |
 | -      | 90-97  | Traveler           | 80,156 gp    |
-| -      | 98-100 | Tempral juggler    | 95,625 gp    |
+| -      | 98-100 | Temporal juggler   | 95,625 gp    |
 
 ###### Psicrown Descriptions
 

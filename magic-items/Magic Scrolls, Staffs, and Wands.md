@@ -922,7 +922,11 @@ Many spells are either arcane or divine, depending on the class of the caster. S
 
 ##### Staffs
 
-A staff is a long shaft of wood that stores several spells. Unlike wands, which can contain a wide variety of spells, each staff is of a certain kind and holds specific spells. A staff has 50 charges when created.
+A staff is a long shaft of wood that stores several spells. Unlike wands, which can contain a wide variety of spells, each staff is of a certain kind and holds specific spells. Staffs usually hold spells grouped by a theme, and some grant other abilities to the wielder. ^recharging-staffs
+
+**Charges**: A staff has 10 charges when created and holds a maximum of 10 charges. Each spell cast from the staff consumes one or more charges. When it runs out of charges, it can’t be used until it is recharged. ^recharging-staff-charges
+
+**Recharging**: Each morning, when a spellcaster prepares spells or regains spell slots, he can also imbue one staff with a portion of his power, so long as one or more of the spells cast by the staff is on his spell list and he is capable of casting at least one of the spells. Imbuing a staff with this power restores one charge to the staff, but the caster must forgo one prepared spell or spell slot of a level equal to the highest-level spell cast by the staff. For example, a 9th-level wizard with a _[[rangoric-srd/magic-items/staffs/Staff of Toxins|staff of toxins]]_ (_stinking cloud_ and _cloudkill_) could imbue the staff with one charge per day by using up one of his 5th-level spells. A staff can’t gain more than one charge per day, and a caster can’t imbue more than one staff per day. Some staffs also regain charges in other ways, as their descriptions say. ^recharging-a-staff
 
 **Physical Description**: A typical staff is 4 feet to 7 feet long and 2 inches to 3 inches thick, weighing about 5 pounds. Most staffs are wood, but a rare few are bone, metal, or even glass. (These are extremely exotic.) Staffs often have a gem or some device at their tip or are shod in metal at one or both ends. Staffs are often decorated with carvings or runes. A typical staff is like a walking stick, quarterstaff, or cudgel. It has AC 7, 10 hit points, hardness 5, and a break DC of 24.
 
@@ -934,27 +938,27 @@ A staff is a long shaft of wood that stores several spells. Unlike wands, which 
 
 | Medium | Major  | Staff                                                                           | Market Price |
 | ------ | ------ | ------------------------------------------------------------------------------- | ------------ |
-| 01–15  | 01–03  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Charming]]         | 16,500 gp    |
-| 16–30  | 04–09  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Fire]]             | 17,750 gp    |
-| 31–40  | 10–11  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Swarming insects]] | 24,750 gp    |
-| 41–60  | 12–17  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Healing]]          | 27,750 gp    |
-| 61–75  | 18–19  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Size alteration]]  | 29,000 gp    |
-| 76–90  | 20–24  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Illumination]]     | 48,250 gp    |
-| 91–95  | 25–31  | [[rangoric-srd/magic-items/weapon-abilities/Frost\|Frost]]                      | 56,250 gp    |
-| 96–100 | 32–38  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Defense]]          | 58,250 gp    |
-| —      | 39–43  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Abjuration]]       | 65,000 gp    |
-| —      | 44–48  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Conjuration]]      | 65,000 gp    |
-| —      | 49–53  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Enchantment]]      | 65,000 gp    |
-| —      | 54–58  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Evocation]]        | 65,000 gp    |
-| —      | 59–63  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Illusion]]         | 65,000 gp    |
-| —      | 64–68  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Necromancy]]       | 65,000 gp    |
-| —      | 69–73  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Transmutation]]    | 65,000 gp    |
-| —      | 74–77  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Divination]]       | 73,500 gp    |
-| —      | 78–82  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Earth and stone]]  | 80,500 gp    |
-| —      | 83–87  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Woodlands]]        | 101,250 gp   |
-| —      | 88–92  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Life]]             | 155,750 gp   |
-| —      | 93–97  | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Passage]]          | 170,500 gp   |
-| —      | 98–100 | [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands\|Power]]            | 211,000 gp   |
+| 01–15  | 01–03  | [[rangoric-srd/magic-items/staffs/Staff of Charming\|Charming]]                 | 16,500 gp    |
+| 16–30  | 04–09  | [[rangoric-srd/magic-items/staffs/Staff of Fire\|Fire]]                         | 17,750 gp    |
+| 31–40  | 10–11  | [[rangoric-srd/magic-items/staffs/Staff of Swarming Insects\|Swarming insects]] | 24,750 gp    |
+| 41–60  | 12–17  | [[rangoric-srd/magic-items/staffs/Staff of Healing\|Healing]]                   | 27,750 gp    |
+| 61–75  | 18–19  | [[rangoric-srd/magic-items/staffs/Staff of Size Alteration\|Size alteration]]   | 29,000 gp    |
+| 76–90  | 20–24  | [[rangoric-srd/magic-items/staffs/Staff of Illumination\|Illumination]]         | 48,250 gp    |
+| 91–95  | 25–31  | [[rangoric-srd/magic-items/staffs/Staff of Frost\|Frost]]                       | 56,250 gp    |
+| 96–100 | 32–38  | [[rangoric-srd/magic-items/staffs/Staff of Defense\|Defense]]                   | 58,250 gp    |
+| —      | 39–43  | [[rangoric-srd/magic-items/staffs/Staff of Abjuration\|Abjuration]]             | 65,000 gp    |
+| —      | 44–48  | [[rangoric-srd/magic-items/staffs/Staff of Conjuration\|Conjuration]]           | 65,000 gp    |
+| —      | 49–53  | [[rangoric-srd/magic-items/staffs/Staff of Enchantment\|Enchantment]]           | 65,000 gp    |
+| —      | 54–58  | [[rangoric-srd/magic-items/staffs/Staff of Evocation\|Evocation]]               | 65,000 gp    |
+| —      | 59–63  | [[rangoric-srd/magic-items/staffs/Staff of Illusion\|Illusion]]                 | 65,000 gp    |
+| —      | 64–68  | [[rangoric-srd/magic-items/staffs/Staff of Necromancy\|Necromancy]]             | 65,000 gp    |
+| —      | 69–73  | [[rangoric-srd/magic-items/staffs/Staff of Transmutation\|Transmutation]]       | 65,000 gp    |
+| —      | 74–77  | [[rangoric-srd/magic-items/staffs/Staff of Divination\|Divination]]             | 73,500 gp    |
+| —      | 78–82  | [[rangoric-srd/magic-items/staffs/Staff of Earth and Stone\|Earth and stone]]   | 80,500 gp    |
+| —      | 83–87  | [[rangoric-srd/magic-items/staffs/Staff of Woodlands\|Woodlands]]               | 101,250 gp   |
+| —      | 88–92  | [[rangoric-srd/magic-items/staffs/Staff of Life\|Life]]                         | 155,750 gp   |
+| —      | 93–97  | [[rangoric-srd/magic-items/staffs/Staff of Passage\|Passage]]                   | 170,500 gp   |
+| —      | 98–100 | [[rangoric-srd/magic-items/staffs/Staff of Power\|Power]]                       | 211,000 gp   |
 
 ###### Staff Descriptions
 
@@ -962,25 +966,17 @@ Staffs use the wielder’s ability score and relevant feats to set the attack bo
 
 This means that staffs are far more potent in the hands of a powerful spellcaster. Because they use the wielder’s ability score to set the spell’s attack bonus, spells from a staff are often harder to resist than ones from other magic items, which use the minimum ability score required to cast the spell. Not only are aspects of the spell dependant on caster level (range, duration, and so on) potentially higher, but spells from a staff are harder to dispel and have a better chance of overcoming a target’s spell resistance.
 
-Furthermore, a staff can hold a spell of any level, unlike a wand, which is limited to spells of 4th level or lower. The minimum caster level of a staff is 8th. Every staff is listed under [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#All Staffs|All Staffs]], below.
-
-###### Recharging Staffs
-
-Some staffs recharge. A recharging staff works like the staffs above, except as follows. Recharging staffs usually hold spells grouped by a theme, and some grant other abilities to the wielder. ^recharging-staffs
-
-**Charges**: A recharging staff has 10 charges when created and holds a maximum of 10 charges. Each spell cast from the staff consumes one or more charges. When it runs out of charges, it can’t be used until it is recharged. ^recharging-staff-charges
-
-**Recharging**: Each morning, when a spellcaster prepares spells or regains spell slots, he can also imbue one recharging staff with a portion of his power, so long as one or more of the spells cast by the staff is on his spell list and he is capable of casting at least one of the spells. Imbuing a staff with this power restores one charge to the staff, but the caster must forgo one prepared spell or spell slot of a level equal to the highest-level spell cast by the staff. For example, a 9th-level wizard with a _[[rangoric-srd/magic-items/staffs/Staff of Toxins|staff of toxins]]_ (_stinking cloud_ and _cloudkill_) could imbue the staff with one charge per day by using up one of his 5th-level spells. A staff can’t gain more than one charge per day, and a caster can’t imbue more than one staff per day. Some staffs also regain charges in other ways, as their descriptions say. ^recharging-a-staff
+Furthermore, a staff can hold a spell of any level. The minimum caster level of a staff is 8th. Every staff is listed under [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#All Staffs|All Staffs]], below.
 
 ###### All Staffs
 
-Every staff, recharging or not, by price, from the [[rangoric-srd/magic-items/staffs/Staffs Index.base|Staffs Index]] (its Recharging and Not recharging views list each kind on its own).
+Every staff, by price, from the [[rangoric-srd/magic-items/staffs/Staffs Index.base|Staffs Index]].
 
 ![[rangoric-srd/magic-items/staffs/Staffs Index.base#All staffs]]
 
 ##### Wands
 
-A wand is a thin baton that contains a single spell of 4th level or lower. Each wand has 50 charges when created, and each charge expended allows the user to use the wand’s spell one time. A wand that runs out of charges is just a stick.
+A wand is a thin baton that contains a single spell of any level. Each wand has 50 charges when created, and each charge expended allows the user to use the wand’s spell one time. A wand that runs out of charges is just a stick.
 
 **Physical Description**: A typical wand is 6 inches to 12 inches long and about 1/4 inch thick, and often weighs no more than 1 ounce. Most wands are wood, but some are bone. A rare few are metal, glass, or even ceramic, but these are quite exotic. Occasionally, a wand has a gem or some device at its tip, and most are decorated with carvings or runes. A typical wand has AC 7, 5 hit points, hardness 5, and a break DC of 16.
 

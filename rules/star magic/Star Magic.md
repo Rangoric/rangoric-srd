@@ -201,7 +201,7 @@ A lens strengthens one star or constellation. Its holder's effective caster leve
 ### Stars in Other Items
 
 - **Potions** can hold a star or a two-star constellation, at a call level of 3rd or lower. The potion records both its caster level and its call level.
-- **Wands** can hold a star or a two-star constellation, at a call level of 4th or lower, recording both levels.
+- **Wands** can hold a star or a two-star constellation of any level, recording both levels.
 - **Staffs** can hold stars and constellations of any level, recording both levels, mixed freely with other arcane spells.
 - **One-use items** made with Craft Wondrous Item (a gem or crystal that calls a star once and is gone) describe their effect in full, so they needn't record a call level.
 - **Rods, rings, weapons and armor** describe their effects in full and need nothing more.

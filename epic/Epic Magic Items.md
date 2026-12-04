@@ -400,7 +400,7 @@ Metamagic (10)
 
 ### Staffs
 
-Staffs have 50 charges when created, and they can’t be recharged.
+Staffs have 10 charges when created, and they recharge as other [[rangoric-srd/magic-items/Magic Scrolls, Staffs, and Wands#Staffs|staffs]] do.
 
 Staffs use the wielder’s ability score and relevant feats to set the attack bonus of their spells in such cases where those values would be higher than the listed values for the staffs.
 
