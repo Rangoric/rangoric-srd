@@ -10,7 +10,7 @@ damage-medium: "1d6"
 critical: "x2"
 weight-lb: 2
 damage-type: "Slashing"
-special: ["trip"]
+special: ["trip", "monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/light-blades, weapon-group/monk, eastern]
@@ -18,8 +18,8 @@ tags: [rangoric, rangoric/weapon, weapon-group/light-blades, weapon-group/monk, 
 
 # Kama
 
-_Exotic light melee weapon (trip)._ Cost 2 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 2 lb.; Type Slashing. ^stats
+_Exotic light melee weapon (trip, monk)._ Cost 2 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 2 lb.; Type Slashing. ^stats
 
-The kama is a special monk weapon. This designation gives a monk wielding a kama special options.
+Similar to a sickle, a kama is a short, curved blade attached to a simple handle. The kama is a special monk weapon. This designation gives a monk wielding a kama special options.
 
 You can use a kama to make trip attacks. If you are tripped during your own trip attempt, you can drop the kama to avoid being tripped.

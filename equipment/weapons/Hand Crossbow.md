@@ -12,7 +12,7 @@ range-ft: 30
 weight-lb: 2
 damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Hand Crossbow Bolts|Hand Crossbow Bolts]]"]
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
 ---
@@ -21,6 +21,6 @@ tags: [rangoric, rangoric/weapon, weapon-group/crossbows]
 
 _Exotic ranged weapon._ Cost 100 gp; Dmg 1d3 (S), 1d4 (M); Critical 19–20/x2; Range Increment 30 ft.; Weight 2 lb.; Type Piercing. ^stats
 
-You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes attacks of opportunity.
+You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes attacks of opportunity. A hand crossbow fires standard crossbow bolts, like those used by light and heavy crossbows.
 
 You can shoot, but not load, a hand crossbow with one hand at no penalty. You can shoot a hand crossbow with each hand, but you take a penalty on attack rolls as if attacking with two light weapons.

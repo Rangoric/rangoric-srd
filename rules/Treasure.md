@@ -254,7 +254,7 @@ What each gem looks like, its value range and its uses in magic are in [[rangori
 | 01–50  | Buckler (203 gp)                                |
 | 51–100 | Shield (257 gp)                                 |
 | 91–100 | Masterwork shield                               |
-| 01–17  | Buckler (165 gp)                                |
+| 01–17  | Buckler (155 gp)                                |
 | 18–40  | Light wooden shield (153 gp)                    |
 | 41–60  | Light steel shield (159 gp)                     |
 | 61–83  | Heavy wooden shield (157 gp)                    |

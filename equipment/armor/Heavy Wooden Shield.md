@@ -8,7 +8,7 @@ armor-bonus: 2
 check-penalty: -2
 spell-failure: 15
 weight-lb: 10
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
 ---
@@ -17,7 +17,7 @@ tags: [rangoric, rangoric/armor]
 
 _Shield._ Cost 7 gp; Shield Bonus +2; Armor Check Penalty –2; Arcane Spell Failure 15%; Weight 10 lb. ^stats
 
-You strap a shield to your forearm and grip it with your hand. A heavy shield is so heavy that you can’t use your shield hand for anything else.
+A heavy wooden shield is essentially the same as a heavy steel shield, except that it responds differently to some spells and effects (such as _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_). You strap a shield to your forearm and grip it with your hand. A heavy shield is so heavy that you can’t use your shield hand for anything else.
 
 _Wooden or Steel_: Wooden and steel shields offer the same basic protection, though they respond differently to special attacks.
 

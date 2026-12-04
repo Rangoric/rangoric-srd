@@ -12,15 +12,16 @@ range-ft: 10
 weight-lb: 0.5
 damage-type: "Piercing"
 quantity: 5
-status: base
+special: ["monk"]
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/monk, weapon-group/thrown, eastern]
 ---
 
 # Shuriken
 
-_Exotic ranged weapon._ Cost 1 gp; Dmg 1 (S), 1d2 (M); Critical x2; Range Increment 10 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+_Exotic ranged weapon (monk)._ Cost 1 gp; Dmg 1 (S), 1d2 (M); Critical x2; Range Increment 10 ft.; Weight 1/2 lb.; Type Piercing. ^stats
 
-A shuriken is a special monk weapon. This designation gives a monk wielding shuriken special options. A shuriken can’t be used as a melee weapon.
+A shuriken is a small piece of metal with sharpened edges, designed for throwing. A shuriken is a special monk weapon. This designation gives a monk wielding shuriken special options. A shuriken can’t be used as a melee weapon.
 
 Although they are thrown weapons, shuriken are treated as ammunition for the purposes of drawing them, crafting masterwork or otherwise special versions of them and what happens to them after they are thrown.

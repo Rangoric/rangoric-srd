@@ -8,7 +8,7 @@ armor-bonus: 1
 check-penalty: -1
 spell-failure: 5
 weight-lb: 6
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
 ---
@@ -17,7 +17,7 @@ tags: [rangoric, rangoric/armor]
 
 _Shield._ Cost 9 gp; Shield Bonus +1; Armor Check Penalty –1; Arcane Spell Failure 5%; Weight 6 lb. ^stats
 
-You strap a shield to your forearm and grip it with your hand. A light shield’s weight lets you carry other items in that hand, although you cannot use weapons with it.
+You strap a light steel shield to your forearm and grip it with your hand. A light shield’s weight lets you carry other items in that hand, although you cannot use weapons with it. Whether wooden or steel, a light shield offers the same basic protection and attack benefits, though the two varieties respond differently to some spells and effects (such as _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_).
 
 _Wooden or Steel_: Wooden and steel shields offer the same basic protection, though they respond differently to special attacks.
 

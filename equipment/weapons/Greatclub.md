@@ -10,7 +10,7 @@ damage-medium: "1d10"
 critical: "x2"
 weight-lb: 8
 damage-type: "Bludgeoning"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/hammers]
 ---
@@ -18,3 +18,5 @@ tags: [rangoric, rangoric/weapon, weapon-group/hammers]
 # Greatclub
 
 _Martial two-handed melee weapon._ Cost 5 gp; Dmg 1d8 (S), 1d10 (M); Critical x2; Weight 8 lb.; Type Bludgeoning. ^stats
+
+This larger, bulkier version of the common club is heavy enough that you can’t wield it with one hand. It may be ornate and carved, reinforced with metal, or a simple branch from a tree. Like simple clubs, greatclubs have many names, such as cudgels, bludgeons, shillelaghs, and more.

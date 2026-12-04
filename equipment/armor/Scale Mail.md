@@ -11,7 +11,7 @@ spell-failure: 25
 speed-30: 20
 speed-20: 15
 weight-lb: 30
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
 ---
@@ -20,4 +20,4 @@ tags: [rangoric, rangoric/armor]
 
 _Medium armor._ Cost 50 gp; Armor Bonus +4; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 25%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
 
-The suit includes gauntlets.
+Scale mail is made up of dozens of small overlapping metal plates. The suit includes gauntlets.

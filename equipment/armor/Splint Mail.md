@@ -11,7 +11,7 @@ spell-failure: 40
 speed-30: 20
 speed-20: 15
 weight-lb: 45
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
 ---
@@ -20,4 +20,4 @@ tags: [rangoric, rangoric/armor]
 
 _Heavy armor._ Cost 200 gp; Armor Bonus +6; Maximum Dex Bonus 0; Armor Check Penalty –7; Arcane Spell Failure 40%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 45 lb. ^stats
 
-The suit includes gauntlets.
+Splint mail is made up of metal strips, like banded mail. The suit includes gauntlets.

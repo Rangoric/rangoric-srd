@@ -10,7 +10,7 @@ damage-medium: "1d10"
 critical: "x3"
 weight-lb: 12
 damage-type: "Piercing or slashing"
-special: ["trip"]
+special: ["trip", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
@@ -18,8 +18,8 @@ tags: [rangoric, rangoric/weapon, weapon-group/pole-arms]
 
 # Halberd
 
-_Martial two-handed melee weapon (trip)._ Cost 10 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 12 lb.; Type Piercing or slashing. ^stats
+_Martial two-handed melee weapon (trip, brace)._ Cost 10 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 12 lb.; Type Piercing or slashing. ^stats
 
-If you use a ready action to set a halberd against a charge, you deal double damage on a successful hit against a charging character.
+A halberd is similar to a 5-foot-long spear, but it also has a small, axe-like head mounted near the tip. If you use a ready action to set a halberd against a charge, you deal double damage on a successful hit against a charging character.
 
 You can use a halberd to make trip attacks. If you are tripped during your own trip attempt, you can drop the halberd to avoid being tripped.

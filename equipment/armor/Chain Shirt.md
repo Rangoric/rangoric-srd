@@ -33,4 +33,4 @@ cards:
 
 _Light armor._ Cost 100 gp; Armor Bonus +4; Maximum Dex Bonus +4; Armor Check Penalty –2; Arcane Spell Failure 20%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 25 lb. ^stats
 
-A chain shirt comes with a steel cap.
+Covering the torso, this shirt is made up of thousands of interlocking metal rings. A chain shirt comes with a steel cap.

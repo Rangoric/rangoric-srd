@@ -10,7 +10,7 @@ damage-medium: "1d8"
 critical: "x2"
 weight-lb: 8
 damage-type: "Bludgeoning"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/hammers]
 ---
@@ -18,3 +18,5 @@ tags: [rangoric, rangoric/weapon, weapon-group/hammers]
 # Heavy Mace
 
 _Simple one-handed melee weapon._ Cost 12 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 8 lb.; Type Bludgeoning. ^stats
+
+A heavy mace has a larger head and a longer handle than a normal mace.

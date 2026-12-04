@@ -20,4 +20,4 @@ tags: [rangoric, rangoric/weapon, weapon-group/heavy-blades]
 
 _Martial two-handed melee weapon (trip)._ Cost 18 gp; Dmg 1d6 (S), 2d4 (M); Critical x4; Weight 10 lb.; Type Piercing or slashing. ^stats
 
-A scythe can be used to make trip attacks. If you are tripped during your own trip attempt, you can drop the scythe to avoid being tripped.
+This weapon consists of a long wooden shaft with protruding handles and a sharp curved blade set at a right angle. Derived from a farm tool used to mow down crops, a scythe requires two hands to use, and is unwieldy but capable of inflicting grievous wounds. Its connotations as a symbol of death due to its association with reaping also make the scythe a particularly intimidating weapon. A scythe can be used to make trip attacks. If you are tripped during your own trip attempt, you can drop the scythe to avoid being tripped.

@@ -10,7 +10,7 @@ damage-medium: "1d4"
 critical: "x3"
 weight-lb: 1
 damage-type: "Piercing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/weapon, weapon-group/close]
 ---
@@ -18,3 +18,5 @@ tags: [rangoric, rangoric/weapon, weapon-group/close]
 # Punching Dagger
 
 _Simple light melee weapon._ Cost 2 gp; Dmg 1d3 (S), 1d4 (M); Critical x3; Weight 1 lb.; Type Piercing. ^stats
+
+A punching dagger’s blade is attached to a horizontal handle that projects out from the fist when held.

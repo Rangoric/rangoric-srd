@@ -11,7 +11,7 @@ spell-failure: 35
 speed-30: 20
 speed-20: 15
 weight-lb: 35
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [rangoric, rangoric/armor]
 ---
@@ -20,4 +20,4 @@ tags: [rangoric, rangoric/armor]
 
 _Heavy armor._ Cost 250 gp; Armor Bonus +6; Maximum Dex Bonus +1; Armor Check Penalty –6; Arcane Spell Failure 35%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 35 lb. ^stats
 
-The suit includes gauntlets.
+Banded mail is made up of overlapping strips of metal, fastened to a leather backing. The suit includes gauntlets.
