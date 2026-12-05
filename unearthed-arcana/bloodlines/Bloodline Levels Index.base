@@ -1,0 +1,23 @@
+filters:
+  and:
+    - file.inFolder("rangoric-srd/unearthed-arcana/bloodlines")
+views:
+  - type: table
+    name: "All notes"
+    order:
+      - file.name
+      - srd-type
+      - status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Bloodlines
+    filters:
+      and:
+        - srd-type == "bloodline"
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: ASC
