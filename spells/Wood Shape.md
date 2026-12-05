@@ -17,6 +17,7 @@ target: "One touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level"
 duration: "Instantaneous"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

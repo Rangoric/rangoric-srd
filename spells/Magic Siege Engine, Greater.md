@@ -20,6 +20,7 @@ target: "One siege engine touched"
 duration: "1 hour/level"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -16,6 +16,7 @@ range: "Long (400 ft. + 40 ft./level)"
 duration: "Concentration (up to 1 round/ level) or instantaneous; see text"
 defense: "Will (object) or None; see text"
 spell-resistance: "Yes (object); see text"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -19,6 +19,7 @@ target: "Touched creature or object"
 duration: "10 minutes/level or instantaneous (see text)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -7,6 +7,7 @@ level:
   - "Psy 6"
   - "Sor/Wiz 6"
   - "Wit 6"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

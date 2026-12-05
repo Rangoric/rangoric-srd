@@ -21,6 +21,7 @@ target: "One haunt"
 duration: "1 minute/level"
 defense: "Will (see text)"
 spell-resistance: "No"
+tags: [school/necromancy, language-dependent]
 status: draft
 pi-review: 2026-11-06
 ---

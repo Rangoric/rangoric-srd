@@ -14,6 +14,7 @@ components:
 duration: "1 minute/level"
 defense: "None; see text"
 spell-resistance: "No"
+tags: [school/transmutation, air, poison]
 status: draft
 pi-review: 2026-11-06
 ---

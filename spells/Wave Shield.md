@@ -18,6 +18,7 @@ casting-time: "1 immediate action"
 range: "Personal"
 target: "You"
 duration: "1 round or until discharged"
+tags: [school/abjuration, water]
 status: draft
 pi-review: 2026-11-06
 ---

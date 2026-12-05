@@ -21,6 +21,7 @@ target: "Creature (Gargantuan or smaller) touched"
 duration: "10 min./level"
 defense: "None"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, air]
 status: draft
 pi-review: scanned 2026-10-15
 ---

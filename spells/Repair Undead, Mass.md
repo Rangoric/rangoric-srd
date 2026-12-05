@@ -14,6 +14,7 @@ targets: "One undead creature/level, no two of which can be more than 30 ft. apa
 duration: "Instantaneous"
 defense: "Will half (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

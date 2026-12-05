@@ -23,6 +23,7 @@ target: "Living creature touched"
 duration: "Instantaneous; see text"
 defense: "Fortitude; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy, poison]
 status: draft
 pi-review: scanned 2026-10-15
 ---

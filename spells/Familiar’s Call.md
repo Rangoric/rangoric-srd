@@ -13,6 +13,7 @@ target: "Your Familiar"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

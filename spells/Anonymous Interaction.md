@@ -20,6 +20,7 @@ target: "One creature/level, no two of which can be more than 30 ft. apart"
 duration: "Permanent (see text)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

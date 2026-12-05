@@ -20,6 +20,7 @@ effect: "Unattended, nonmagical object of nonliving plant matter, up to 1 cu. ft
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

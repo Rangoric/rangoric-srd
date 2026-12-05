@@ -14,6 +14,7 @@ area: "Spread, 25 ft. + 5 ft./2 levels radius spread"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/necromancy, sonic]
 status: draft
 pi-review: 2026-11-10
 ---

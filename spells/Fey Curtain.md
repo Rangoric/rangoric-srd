@@ -18,6 +18,7 @@ target: "Up to 2 creatures/level"
 duration: "10 minutes/level"
 defense: "None or Will (harmless, object)"
 spell-resistance: "No or Yes (harmless, object)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-12
 ---

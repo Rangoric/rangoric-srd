@@ -14,6 +14,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
 ---

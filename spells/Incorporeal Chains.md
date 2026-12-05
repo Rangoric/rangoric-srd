@@ -16,6 +16,7 @@ target: "One incorporeal creature/level, no two of which can be more than 30 ft.
 duration: "Concentration"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-16
 ---

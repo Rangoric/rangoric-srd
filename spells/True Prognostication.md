@@ -13,6 +13,7 @@ components:
 casting-time: "1 standard action"
 range: "Personal"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

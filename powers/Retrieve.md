@@ -13,7 +13,8 @@ duration: "Instantaneous"
 defense: "Will; see text"
 power-resistance: "No"
 power-points: "11"
-status: base
+tags: [discipline/psychoportation, subschool/teleportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

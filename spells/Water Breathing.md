@@ -24,6 +24,7 @@ target: "Living creatures touched"
 duration: "2 hours/level; see text"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -14,6 +14,7 @@ target: "All willing creatures in range"
 duration: "10 minutes/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

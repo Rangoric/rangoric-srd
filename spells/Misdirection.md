@@ -23,6 +23,7 @@ target: "One creature or object, up to a 10-ft. cube in size"
 duration: "1 hour/level"
 defense: "None or Will; see text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

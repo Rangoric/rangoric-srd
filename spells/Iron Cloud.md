@@ -17,6 +17,7 @@ effect: "Cloud that spreads in a 35-ft. radius, 15 ft. high"
 duration: "1 round/level"
 defense: "See text"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
 ---

@@ -11,6 +11,7 @@ casting-time: "1 immediate action"
 range: "Personal"
 target: "You"
 duration: "Instantaneous"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

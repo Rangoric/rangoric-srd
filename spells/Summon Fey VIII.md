@@ -19,6 +19,7 @@ effect: "One or more summoned creatures, no two of which can be more than 30 ft.
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-11
 ---

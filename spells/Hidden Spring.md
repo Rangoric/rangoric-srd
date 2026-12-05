@@ -19,6 +19,7 @@ range: "Touch"
 effect: "A spring of fresh water"
 duration: "Caster level hour(s)"
 spell-resistance: "No"
+tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
 ---

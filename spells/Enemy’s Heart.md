@@ -22,7 +22,7 @@ defense: "None"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-01
-tags: [evil]
+tags: [evil, school/necromancy, death]
 ---
 
 # Enemy’s Heart

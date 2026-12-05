@@ -24,6 +24,7 @@ target: "Weapons that can be thrown"
 duration: "1 minute/level"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

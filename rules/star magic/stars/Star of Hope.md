@@ -15,6 +15,7 @@ area: "10-ft.-radius spread"
 duration: "1 hour/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/star, mind-affecting]
 status: draft
 pi-review: 2026-11-10
 ---

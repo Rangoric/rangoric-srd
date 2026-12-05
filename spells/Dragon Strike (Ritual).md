@@ -18,6 +18,7 @@ duration: "20 rounds (D)"
 defense: "None (see text)"
 spell-resistance: "No"
 to-develop: "450,000 gp; 9 days; 18,000 XP. Seed: summon (DC 14). Factors: summon creature other than outsider (+10 DC), summon CR 14 creature (+24 DC), summon ten creatures (x10 DC), 1-action casting time (+20 DC). Mitigating factors: eleven additional casters contributing 9th-level spell slots (-187 DC), burn 2,000 XP per caster (-240 DC), 3d6 backlash (-3 DC)."
+tags: [school/conjuration, subschool/summoning, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -15,6 +15,7 @@ level:
   - "Psy 5"
 targets: "One creature/level, no two of which can be more than 30 ft. apart"
 duration: "1 round/level"
+tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

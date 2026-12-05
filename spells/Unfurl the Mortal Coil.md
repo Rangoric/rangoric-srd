@@ -16,6 +16,7 @@ target: "Living creature touched"
 duration: "Instantaneous"
 defense: "Fortitude (see text)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

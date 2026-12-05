@@ -6,6 +6,7 @@ level:
   - "Psy 8"
   - "Sor/Wiz 8"
   - "Wit 8"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

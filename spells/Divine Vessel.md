@@ -18,7 +18,7 @@ target: "You"
 duration: "1 round/level (D)"
 status: draft
 pi-review: 2026-11-10
-tags: [chaotic, evil, good, lawful]
+tags: [chaotic, evil, good, lawful, school/transmutation]
 ---
 
 # Divine Vessel

@@ -19,7 +19,7 @@ defense: "See text"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [chaotic]
+tags: [chaotic, school/abjuration]
 ---
 
 # Cloak of Chaos

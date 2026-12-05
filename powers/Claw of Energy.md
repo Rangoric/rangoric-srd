@@ -12,6 +12,7 @@ range: "Personal"
 target: "You"
 duration: "1 round/level"
 power-points: "7"
+tags: [discipline/psychokinesis]
 status: draft
 pi-review: scanned 2026-10-15
 ---

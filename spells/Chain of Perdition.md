@@ -20,6 +20,7 @@ effect: "10-ft. chain"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
 ---

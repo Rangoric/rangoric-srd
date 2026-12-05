@@ -14,6 +14,7 @@ target: "One creature up to 100 lb./level"
 duration: "1 minute/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-11
 ---

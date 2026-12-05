@@ -17,6 +17,7 @@ effect: "Bow or bridge of light"
 duration: "1 minute/level or until discharged (see text)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
 ---

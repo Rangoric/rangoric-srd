@@ -12,7 +12,8 @@ duration: "1 round/level (D)"
 defense: "Reflex"
 power-resistance: "No"
 power-points: "5"
-status: base
+tags: [discipline/metacreativity]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

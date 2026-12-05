@@ -13,6 +13,7 @@ components:
   - "V"
   - "S"
   - "F"
+tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

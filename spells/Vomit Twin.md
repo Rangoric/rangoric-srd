@@ -16,6 +16,7 @@ casting-time: "1 standard action"
 range: "Personal"
 effect: "Creates one ooze duplicate of the caster"
 duration: "1 round/level"
+tags: [school/conjuration, subschool/creation, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

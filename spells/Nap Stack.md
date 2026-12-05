@@ -14,6 +14,7 @@ area: "30-ft.-radius emanation"
 duration: "8 hours"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

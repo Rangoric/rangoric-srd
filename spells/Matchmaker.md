@@ -20,6 +20,7 @@ target: "Two living creatures"
 duration: "Caster level hour(s)"
 defense: "Will partial, see text"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ target: "One summoned creature or eidolon"
 duration: "1 minute/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

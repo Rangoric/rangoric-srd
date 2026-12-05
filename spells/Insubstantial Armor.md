@@ -13,6 +13,7 @@ target: "Armor touched"
 duration: "2 hours/level (D)"
 defense: "Reflex"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

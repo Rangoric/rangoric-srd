@@ -12,6 +12,7 @@ casting-time: "10 minutes/level"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "See text"
 duration: "Instantaneous"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-11
 ---

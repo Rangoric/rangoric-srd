@@ -24,6 +24,7 @@ area: "40-ft.-radius emanation centered on you"
 duration: "24 hours"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

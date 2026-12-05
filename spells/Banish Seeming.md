@@ -16,6 +16,7 @@ target: "One creature or object"
 duration: "Instantaneous and 1 round/level; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
 ---

@@ -19,6 +19,7 @@ target: "1 gallon of water/level"
 duration: "Instantaneous"
 defense: "Fortitude (object)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

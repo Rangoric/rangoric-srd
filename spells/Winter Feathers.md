@@ -19,6 +19,7 @@ target: "Feathered creature touched"
 duration: "24 hours"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

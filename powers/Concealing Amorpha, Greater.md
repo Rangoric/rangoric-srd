@@ -8,7 +8,8 @@ level:
   - "psychic warrior 3"
 duration: "1 round/level (D)"
 power-points: "5"
-status: base
+tags: [discipline/metacreativity, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

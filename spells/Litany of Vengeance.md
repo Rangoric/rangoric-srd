@@ -18,6 +18,7 @@ target: "One creature"
 duration: "1 round"
 defense: "No"
 spell-resistance: "Yes"
+tags: [school/transmutation, language-dependent]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 area: "Circle centered on you, with a radius of 100 feet + 10 feet per level"
 duration: "Caster level hour(s)"
 spell-resistance: "No"
+tags: [school/divination, air]
 status: draft
 pi-review: 2026-11-06
 ---

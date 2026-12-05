@@ -20,6 +20,7 @@ targets: "One Medium or smaller freefalling object or creature/level, no two of 
 duration: "Until landing or 1 round/level"
 defense: "Will (harmless) or Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

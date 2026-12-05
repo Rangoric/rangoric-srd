@@ -18,6 +18,7 @@ targets: "One or more creatures, no two of which can be more than 30 ft. apart"
 duration: "Concentration + 1 hour/level (D)"
 defense: "Will; see text"
 spell-resistance: "Yes; see text"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

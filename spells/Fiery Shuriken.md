@@ -17,6 +17,7 @@ effect: "Two or more fiery shuriken"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

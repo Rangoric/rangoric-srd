@@ -20,6 +20,7 @@ target: "You"
 duration: "1 round/level (D)"
 defense: "None and Will (see text)"
 spell-resistance: "No and yes (see text)"
+tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-06
 ---

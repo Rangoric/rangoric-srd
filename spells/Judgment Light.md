@@ -13,6 +13,7 @@ casting-time: "1 standard action"
 range: "Personal"
 area: "30-ft.-radius burst"
 duration: "Instantaneous, see text"
+tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-10
 ---

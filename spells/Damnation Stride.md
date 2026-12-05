@@ -14,6 +14,7 @@ target: "Self and creatures within a 10-foot-radius burst (see below)"
 duration: "1 minutes/level"
 defense: "Reflex half, see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

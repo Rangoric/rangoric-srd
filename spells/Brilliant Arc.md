@@ -17,6 +17,7 @@ area: "5 ft. wide to the target"
 duration: "Instantaneous"
 defense: "Reflex"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-10
 ---

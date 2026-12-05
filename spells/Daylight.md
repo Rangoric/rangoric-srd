@@ -25,6 +25,7 @@ target: "Object touched"
 duration: "10 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
 ---

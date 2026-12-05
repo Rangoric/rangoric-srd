@@ -14,6 +14,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 duration: "Instantaneous"
 defense: "None or Will (object)"
 spell-resistance: "No or Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

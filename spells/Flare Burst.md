@@ -2,7 +2,6 @@
 srd-type: "spell"
 section: "Spells"
 school: "Evocation"
-subschool: "Light"
 descriptor:
   - "Light"
 level:
@@ -22,6 +21,7 @@ effect: "10-ft.-radius burst of light"
 duration: "Instantaneous"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
 ---

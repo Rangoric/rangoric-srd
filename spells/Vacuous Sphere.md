@@ -13,6 +13,7 @@ area: "10 ft. cube"
 duration: "11 rounds (D)"
 defense: "Reflex partial"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

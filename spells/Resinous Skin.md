@@ -18,6 +18,7 @@ target: "You"
 duration: "10 minutes/level"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -16,6 +16,7 @@ target: "Your familiar or spirit animal"
 duration: "1 hour/level or until expended"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

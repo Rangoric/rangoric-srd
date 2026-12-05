@@ -13,7 +13,8 @@ duration: "10 min./level"
 defense: "Will (harmless, object)"
 power-resistance: "Yes (harmless, object)"
 power-points: "5"
-status: base
+tags: [discipline/metacreativity]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

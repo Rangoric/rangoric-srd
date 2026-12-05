@@ -14,6 +14,7 @@ components:
 duration: "24 hours or until discharged (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

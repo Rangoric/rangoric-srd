@@ -9,6 +9,7 @@ level:
   - "Sum 6"
   - "Travel 7"
   - "Wit 7"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

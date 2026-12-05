@@ -17,6 +17,7 @@ range: "Touch"
 effect: "A horselike wicker construct"
 duration: "Caster level hour(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-07
 ---

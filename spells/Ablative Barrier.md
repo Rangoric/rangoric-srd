@@ -23,6 +23,7 @@ target: "Creature touched"
 duration: "1 hour/level or until discharged"
 defense: "Will (harmless)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, force]
 status: draft
 pi-review: 2026-11-06
 ---

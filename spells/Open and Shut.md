@@ -19,6 +19,7 @@ target: "One door, window, or similar portal no more than 10 feet by 10 feet in 
 duration: "Caster level round(s)"
 defense: "Will disbelief"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

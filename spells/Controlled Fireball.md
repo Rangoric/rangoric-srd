@@ -20,6 +20,7 @@ area: "20-foot-radius spread"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, fire, ruse]
 status: draft
 pi-review: 2026-11-06
 ---

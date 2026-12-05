@@ -19,6 +19,7 @@ effect: "3-ft.-diameter disk of force"
 duration: "1 hour/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

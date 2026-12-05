@@ -19,6 +19,7 @@ targets: "One weapon per level"
 duration: "1 minute/level (see text)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

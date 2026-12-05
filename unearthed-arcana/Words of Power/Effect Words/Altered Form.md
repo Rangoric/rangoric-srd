@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Change"
 school: "transmutation (polymorph)"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-23
 ---

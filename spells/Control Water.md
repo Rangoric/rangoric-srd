@@ -21,6 +21,7 @@ area: "Water in a volume of 10 ft./level by 10 ft./level by 2 ft./level (S)"
 duration: "10 min./level (D)"
 defense: "None; see text"
 spell-resistance: "No"
+tags: [school/transmutation, water]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -22,6 +22,7 @@ target: "One creature or object"
 duration: "Permanent until discharged"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

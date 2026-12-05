@@ -18,6 +18,7 @@ targets: "One weapon or fifty projectiles, all of which must be in contact with 
 duration: "10 min./level"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -21,6 +21,7 @@ effect: "Intelligible sound, usually speech"
 duration: "1 min./level (D)"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
 ---

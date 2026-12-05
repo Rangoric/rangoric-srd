@@ -18,6 +18,7 @@ target: "Two creatures"
 duration: "Instantaneous (bonuses: 1 hour/level)"
 defense: "Fortitude (see text)"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

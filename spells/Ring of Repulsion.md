@@ -14,6 +14,7 @@ area: "Burst, 100 ft. + 10 ft./level radius"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
 ---

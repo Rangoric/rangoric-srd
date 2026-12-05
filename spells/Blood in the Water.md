@@ -2,7 +2,8 @@
 srd-type: "spell"
 section: "Spells"
 school: "Necromancy"
-subschool: "Emotion"
+descriptor:
+  - "Emotion"
 level:
   - "Clr 2"
   - "Mes 2"
@@ -18,6 +19,7 @@ area: "20-ft.-radius emanation centered on you"
 duration: "1 round/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/necromancy, emotion]
 status: draft
 pi-review: 2026-11-06
 ---

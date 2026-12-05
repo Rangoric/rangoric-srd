@@ -25,6 +25,7 @@ target: "One humanoid creature"
 duration: "1 hour/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

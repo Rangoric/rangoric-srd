@@ -25,6 +25,7 @@ area: "20-ft.-radius emanation centered on a point in space"
 duration: "2 hours/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

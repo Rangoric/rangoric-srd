@@ -15,6 +15,7 @@ duration: "Contingent until expended, then instantaneous"
 defense: "None (see text)"
 spell-resistance: "Yes (harmless)"
 to-develop: "468,000 gp; 10 days; 18,720 XP. Seed: life (DC 27). Factor: activates when subject is slain (+25 DC)."
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

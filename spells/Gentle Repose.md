@@ -20,6 +20,7 @@ target: "Corpse touched"
 duration: "One day/level"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

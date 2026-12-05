@@ -12,6 +12,7 @@ level:
   - "Skd 1"
   - "Sor/Wiz 1"
 duration: "10 minutes/level"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ effect: "Javelin-like thorn"
 duration: "1 minute/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

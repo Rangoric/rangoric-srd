@@ -14,6 +14,7 @@ target: "You"
 duration: "1 round/level"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

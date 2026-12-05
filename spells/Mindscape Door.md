@@ -19,6 +19,7 @@ effect: "One illusory portal"
 duration: "10 * caster level minute(s)"
 defense: "Will (see text)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

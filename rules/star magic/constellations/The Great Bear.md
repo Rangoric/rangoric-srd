@@ -19,6 +19,7 @@ area: "40-ft.-radius spread"
 duration: "Concentration + 1 round/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/star, mind-affecting]
 status: draft
 pi-review: 2026-11-10
 ---

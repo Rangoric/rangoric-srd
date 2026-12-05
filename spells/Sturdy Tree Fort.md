@@ -15,6 +15,7 @@ range: "Touch"
 effect: "One large tree and a sturdy wooden house"
 duration: "Caster level hour(s)"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

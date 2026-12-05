@@ -22,6 +22,7 @@ effect: "Translucent wall of sound up to 20 ft. long/level or a ring of sound wi
 duration: "Concentration + 1 round/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

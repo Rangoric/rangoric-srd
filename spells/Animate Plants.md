@@ -14,6 +14,7 @@ targets: "One Large plant per three caster levels or all plants within range; se
 duration: "1 round/level or 1 hour/level; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -19,6 +19,7 @@ effect: "Wall whose area is up to one 10-ft. square/level"
 duration: "1 round /level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

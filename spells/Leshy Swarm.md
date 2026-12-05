@@ -20,6 +20,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "10-ft.-square swarm of leshys"
 duration: "Caster level round(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

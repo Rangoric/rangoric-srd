@@ -14,6 +14,7 @@ target: "One creature/level in a 20-ft.-radius burst centered on you"
 duration: "Caster level round(s)"
 defense: "See text"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

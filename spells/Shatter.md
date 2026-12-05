@@ -24,6 +24,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 duration: "Instantaneous"
 defense: "Will (object); Will (object) or Fortitude half; see text"
 spell-resistance: "Yes (object)"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

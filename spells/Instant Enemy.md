@@ -14,6 +14,7 @@ target: "One creature that is not your favored enemy."
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-06
 ---

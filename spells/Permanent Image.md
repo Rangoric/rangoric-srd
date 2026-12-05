@@ -12,6 +12,7 @@ level:
   - "Sor/Wiz 6"
 effect: "Figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S)"
 duration: "Permanent (D)"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
 ---

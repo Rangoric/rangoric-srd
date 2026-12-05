@@ -20,6 +20,7 @@ target: "Creature touched"
 duration: "1 round/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

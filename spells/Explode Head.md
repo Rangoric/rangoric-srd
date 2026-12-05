@@ -12,6 +12,7 @@ components:
 casting-time: "No action"
 defense: "Reflex"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

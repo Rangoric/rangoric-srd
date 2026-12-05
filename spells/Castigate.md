@@ -21,6 +21,7 @@ target: "One living creature"
 duration: "1 round/level or 1 round; see text"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, emotion, fear, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-10
 ---

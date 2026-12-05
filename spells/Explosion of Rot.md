@@ -15,6 +15,7 @@ area: "10-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Reflex half (see text)"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

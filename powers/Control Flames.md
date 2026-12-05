@@ -14,7 +14,8 @@ duration: "Concentration, up to 1 min./level"
 defense: "See text"
 power-resistance: "No"
 power-points: "1"
-status: base
+tags: [discipline/psychokinesis, fire]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

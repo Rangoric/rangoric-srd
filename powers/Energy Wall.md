@@ -15,6 +15,7 @@ duration: "Concentration + 1 round/ level"
 defense: "Reflex half or Fortitude half; see text"
 power-resistance: "No"
 power-points: "5"
+tags: [discipline/metacreativity, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -13,6 +13,7 @@ components:
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

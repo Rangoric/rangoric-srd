@@ -22,6 +22,7 @@ effect: "10-ft.-diameter sphere"
 duration: "1 round/level"
 defense: "Reflex"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-02
 ---

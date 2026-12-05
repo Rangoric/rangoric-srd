@@ -16,6 +16,7 @@ target: "Creature touched"
 duration: "10 minutes/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration, darkness]
 status: draft
 pi-review: scanned 2026-10-15
 ---

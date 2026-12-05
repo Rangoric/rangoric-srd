@@ -21,6 +21,7 @@ target: "One dead creature touched"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "No"
+tags: [school/necromancy, curse]
 status: draft
 pi-review: 2026-11-06
 ---

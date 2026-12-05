@@ -14,7 +14,8 @@ duration: "10 min./level (D)"
 defense: "None"
 power-resistance: "Yes (harmless, object)"
 power-points: "3"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -17,6 +17,7 @@ target: "1d4 living creatures"
 duration: "1 round/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

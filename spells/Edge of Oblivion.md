@@ -14,6 +14,7 @@ target: "One creature"
 duration: "Instantaneous"
 defense: "Will, Fortitude (see text)"
 spell-resistance: "Yes"
+tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-10
 ---

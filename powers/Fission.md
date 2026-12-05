@@ -10,6 +10,7 @@ range: "Personal"
 effect: "Duplicate of yourself"
 duration: "1 round/level (D)"
 power-points: "13"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: scanned 2026-10-15
 ---

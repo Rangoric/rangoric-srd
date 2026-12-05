@@ -14,6 +14,7 @@ target: "Your familiar or spirit animal; see text"
 duration: "Caster level hour(s)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -20,6 +20,7 @@ target: "One creature, or one object weighing up to 20 lbs./level"
 duration: "Caster level day(s)"
 defense: "None (see text)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ area: "Cone-shaped burst"
 duration: "1 round/level or until discharged; see text"
 defense: "Reflex half; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

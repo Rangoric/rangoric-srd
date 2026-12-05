@@ -15,6 +15,7 @@ area: "A 20-ft.-radius burst centered on you"
 duration: "Instantaneous"
 defense: "Will half (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

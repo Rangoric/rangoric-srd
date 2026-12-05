@@ -15,6 +15,7 @@ target: "You and a touched, neutral creature from another plane, or you and an e
 duration: "1 round/level or until discharged, whichever comes first"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -11,6 +11,7 @@ level:
   - "Sor/Wiz 7"
   - "Wit 7"
 targets: "One or more humanoid creatures, no two of which can be more than 30 ft. apart"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

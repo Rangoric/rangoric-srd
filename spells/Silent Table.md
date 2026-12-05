@@ -19,6 +19,7 @@ area: "5-ft.-diameter emanation centered on an object or a point in space"
 duration: "1 minute/level (D)"
 defense: "None (object)"
 spell-resistance: "No (object)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

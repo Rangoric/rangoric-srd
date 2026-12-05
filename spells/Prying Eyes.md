@@ -19,6 +19,7 @@ effect: "Ten or more levitating eyes"
 duration: "1 hour/level; see text (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

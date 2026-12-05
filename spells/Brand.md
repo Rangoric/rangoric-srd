@@ -16,6 +16,7 @@ target: "Creature touched"
 duration: "1 day/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-10
 ---

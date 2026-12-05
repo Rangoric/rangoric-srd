@@ -17,6 +17,7 @@ effect: "5-ft.-square pillar of positive energy, 20 ft. high"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/healing, light]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -63,6 +63,11 @@
 - Alignment tags: a note with a `descriptor:` list carries the tag `chaotic`, `lawful`, `good` or `evil` for each
   of the Chaotic, Lawful, Good and Evil descriptors in it, and none for one it lacks (Chaos and Law Descriptors,
   2026-11-27; Magic Overview's ^alignment-descriptors; ALIGNMENT).
+- School tags: a note with `school:` or `discipline:` carries `school/<school>` or `discipline/<discipline>`,
+  `subschool/<x>` for each subschool or subdiscipline, and the plain tag for each descriptor but "See text" (the
+  alignment ones are checked above), and none of those tags without its property. A word of power's `school:` is
+  its whole school line ("conjuration (creation) [acid]") (Tags on Everything, 2026-12-05; Magic Overview's
+  ^spell-tags; school_tags).
 - Two-skill feats: one feat names any two skills (Two-Skill Feats, 2026-11-27; SRD Content Rules, Feats), so a
   changed note in feats/ but Reciprocal Knowledge doesn't have a Benefit that is only a bonus on checks with two or
   more skills (and its "10 or more ranks" step-up). A bonus only in a situation ("when dealing with fey"), given to
@@ -770,6 +775,50 @@ def alignment_tags(data):
             + [f'tag {d} without the descriptor {d.capitalize()}' for d in sorted(have - want)])
 
 
+SCHOOL_LINE = re.compile(r'^\s*([a-z]+)\s*(?:\(([^)]*)\))?\s*(?:\[([^\]]*)\])?\s*$', re.I)
+SPELL_DESCRIPTORS = {'acid', 'air', 'cold', 'cold-iron', 'curse', 'darkness', 'death', 'disease', 'earth', 'electricity',
+                     'emotion', 'fear', 'fire', 'force', 'language-dependent', 'light', 'mind-affecting', 'pain',
+                     'poison', 'ruse', 'shadow', 'sonic', 'teleportation', 'transportation', 'water'}
+
+
+def school_tags(data):
+    """A note's school, subschool, discipline and descriptor tags against its properties (Tags on Everything): each
+    value has its tag, and no such tag is there without its value. A word of power's `school:` is its school line."""
+    if 'school' not in data and 'discipline' not in data:
+        return []
+    def slug(v):
+        return re.sub(r'\s+', '-', str(v).strip().lower())
+    def listed(v):
+        return [] if v is None else [str(x) for x in (v if isinstance(v, list) else [v])]
+    def subs(v):
+        v = re.sub(r';\s*see text', '', str(v), flags=re.I)
+        return [x for x in re.split(r',| or ', v) if x.strip()]
+    want = set()
+    if data.get('srd-type') == 'word-of-power':
+        m = SCHOOL_LINE.match(str(data.get('school')))
+        if not m:
+            return [f"school line {data.get('school')!r} not read (Tags on Everything)"]
+        want.add('school/' + slug(m.group(1)))
+        want |= {'subschool/' + slug(x) for x in subs(m.group(2) or '')}
+        desc = [x for x in (m.group(3) or '').split(',') if x.strip()]
+    else:
+        want |= {'school/' + slug(v) for v in listed(data.get('school'))}
+        want |= {'discipline/' + slug(v) for v in listed(data.get('discipline'))}
+        for k in ('subschool', 'subdiscipline'):
+            if data.get(k):
+                want |= {'subschool/' + slug(x) for x in subs(data[k])}
+        desc = listed(data.get('descriptor'))
+    # a word of power's alignment descriptors are in its school line, which alignment_tags doesn't read
+    names = SPELL_DESCRIPTORS | (set(ALIGNMENT.values()) if data.get('srd-type') == 'word-of-power' else set())
+    want |= {slug(x) for x in desc if slug(x) in names}
+    tags = {str(t) for t in listed(data.get('tags'))}
+    have = {t for t in tags if t.split('/')[0] in ('school', 'subschool', 'discipline') and '/' in t
+            or t in names}
+    return ([f'no tag {t} for its school, subschool, discipline or descriptor (Tags on Everything)' for t in sorted(want - have)]
+            + [f'tag {t} without the school, subschool, discipline or descriptor (Tags on Everything)' for t in sorted(have - want)])
+
+
+
 EDITION = re.compile(r"\(3\.5\)"
                      r"|(?<![\d.|])\b3\.[05](?:’s|'s)?(?=[\s’'*]|$)(?! for d)")
 
@@ -1045,6 +1094,7 @@ def rule_problems(rel, data, body):
     out += old_disadvantage(rel, body)
     out += ki_pool(rel, body)
     out += alignment_tags(data)
+    out += school_tags(data)
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)
     out += rage_power_line(data, body)

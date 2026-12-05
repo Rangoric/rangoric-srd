@@ -19,6 +19,7 @@ target: "One creature of your size or smaller"
 duration: "1 round/level or until discharged"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

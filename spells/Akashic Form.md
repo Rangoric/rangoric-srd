@@ -13,6 +13,7 @@ target: "You"
 duration: "24 hours"
 defense: "None"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-16
 ---

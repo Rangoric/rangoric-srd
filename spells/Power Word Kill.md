@@ -19,6 +19,7 @@ target: "One living creature with 100 hp or less"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, death, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

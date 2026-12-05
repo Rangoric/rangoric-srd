@@ -13,6 +13,7 @@ area: "5-ft./level-radius emanation centered on you"
 duration: "3 rounds/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

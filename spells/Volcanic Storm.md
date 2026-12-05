@@ -21,6 +21,7 @@ area: "Cylinder (20-ft. radius, 40 ft. high)"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

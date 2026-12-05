@@ -16,6 +16,7 @@ target: "One willing creature"
 duration: "1 minute/level (D) or until discharged"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

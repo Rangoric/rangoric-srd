@@ -9,7 +9,8 @@ manifesting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 duration: "See spell text"
 power-points: "9"
-status: base
+tags: [discipline/metacreativity, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

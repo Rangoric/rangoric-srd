@@ -18,6 +18,7 @@ components:
 range: "Personal"
 target: "You"
 duration: "1 hour/level"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

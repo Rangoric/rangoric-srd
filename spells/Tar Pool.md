@@ -21,6 +21,7 @@ area: "20-ft.-radius burst"
 duration: "1 round/level"
 defense: "Reflex partial, see text"
 spell-resistance: "No"
+tags: [school/transmutation, earth, fire]
 status: draft
 pi-review: 2026-11-06
 ---

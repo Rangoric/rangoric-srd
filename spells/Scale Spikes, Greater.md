@@ -21,6 +21,7 @@ target: "One living creature/level that is a reptile, has the dragon type, or ha
 duration: "1 hour/level"
 defense: "Fort (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

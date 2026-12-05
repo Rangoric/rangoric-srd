@@ -20,6 +20,7 @@ range: "Personal"
 target: "You"
 duration: "Caster level round(s)"
 spell-resistance: "No"
+tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

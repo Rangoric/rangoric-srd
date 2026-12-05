@@ -12,6 +12,7 @@ duration: "1 round/level (D)"
 defense: "No"
 power-resistance: "No"
 power-points: "5"
+tags: [discipline/telepathy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -16,6 +16,7 @@ target: "One nonmagical ferrous object (or the volume of the object within 3 ft.
 duration: "See text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -18,6 +18,7 @@ area: "90-ft.-radius emanation, centered on you"
 duration: "Concentration + 1 round/level"
 defense: "Will partial; see text"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

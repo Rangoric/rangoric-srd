@@ -13,6 +13,7 @@ effect: "See text"
 duration: "10 minutes/level"
 defense: "See text"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
 ---

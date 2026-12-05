@@ -18,6 +18,7 @@ target: "One creature"
 duration: "1 minute/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy, disease]
 status: draft
 pi-review: 2026-11-06
 ---

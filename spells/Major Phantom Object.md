@@ -15,6 +15,7 @@ effect: "Phantasmal, unattended, nonmagical object, up to 1 cu. ft./level"
 duration: "10 minutes/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

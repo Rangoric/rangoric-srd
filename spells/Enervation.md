@@ -17,6 +17,7 @@ effect: "Ray of negative energy"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

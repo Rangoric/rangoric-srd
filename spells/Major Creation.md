@@ -12,6 +12,7 @@ level:
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 duration: "See text"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

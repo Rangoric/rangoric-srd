@@ -14,7 +14,8 @@ targets: "Up to 2 HD/level of undead creatures, no two of which can be more than
 duration: "1 min./level"
 defense: "Will"
 spell-resistance: "Yes"
-status: base
+tags: [school/necromancy]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

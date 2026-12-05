@@ -16,6 +16,7 @@ area: "One 5-ft. square/2 levels"
 duration: "Caster level round(s)"
 defense: "Reflex (object) and Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

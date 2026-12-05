@@ -15,6 +15,7 @@ target: "One creature you have met"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

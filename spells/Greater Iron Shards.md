@@ -19,6 +19,7 @@ effect: "Ray of needle-like shards of iron"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
 ---

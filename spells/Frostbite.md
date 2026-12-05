@@ -20,6 +20,7 @@ targets: "Creature touched"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -16,6 +16,7 @@ targets: "You plus one additional willing creature touched per two caster levels
 duration: "See text"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -24,6 +24,7 @@ target: "Creature touched"
 duration: "2 hours/level"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

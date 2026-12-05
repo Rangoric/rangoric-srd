@@ -22,6 +22,7 @@ area: "Cylinder (20-ft. radius, 60 ft. high)"
 duration: "1 round/level (D)"
 defense: "Fortitude partial, see text"
 spell-resistance: "Yes"
+tags: [school/evocation, air, fire]
 status: draft
 pi-review: 2026-11-06
 ---

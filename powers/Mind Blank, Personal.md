@@ -13,7 +13,8 @@ range: "Personal"
 target: "You"
 duration: "One day"
 power-points: "Psion/wilder 13, psychic warrior 11"
-status: base
+tags: [discipline/telepathy, mind-affecting]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

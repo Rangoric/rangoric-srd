@@ -23,6 +23,7 @@ effect: "Up to 2 gallons of water/level"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: scanned 2026-10-15
 ---

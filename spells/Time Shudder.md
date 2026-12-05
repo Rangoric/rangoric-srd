@@ -17,6 +17,7 @@ area: "30-ft.-radius emanation centered on you"
 duration: "1 round"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

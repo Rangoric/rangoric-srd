@@ -16,6 +16,7 @@ target: "One creature, or one nonmagical object of up to 100 cu. ft./level"
 duration: "See text"
 defense: "Fortitude (object); see text"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
 ---

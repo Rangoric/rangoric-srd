@@ -19,6 +19,7 @@ target: "One creature"
 duration: "1 or more rounds (see below)"
 defense: "No, see below"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/charm, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-08
 ---

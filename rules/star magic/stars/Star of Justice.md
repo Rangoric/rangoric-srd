@@ -15,6 +15,7 @@ target: "One creature"
 duration: "1 hour or until used"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/star, mind-affecting]
 status: draft
 pi-review: 2026-11-10
 ---

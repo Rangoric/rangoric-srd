@@ -22,6 +22,7 @@ effect: "Cloud spreads in 20-ft. radius, 20 ft. high"
 duration: "1 minute/level (D)"
 defense: "Will partial (see text)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/figment, fear, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

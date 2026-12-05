@@ -19,6 +19,7 @@ effect: "3 peals of a horn"
 duration: "1 round"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

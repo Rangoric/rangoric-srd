@@ -19,6 +19,7 @@ target: "Metal equipment of one creature per two levels, no two of which can be 
 duration: "7 rounds"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation, cold]
 status: draft
 pi-review: scanned 2026-10-15
 ---

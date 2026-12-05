@@ -19,6 +19,7 @@ components:
   - "S"
 casting-time: "1 standard action"
 duration: "1 hour/level"
+tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -17,6 +17,7 @@ range: "Touch"
 target: "Trap touched"
 duration: "Caster level day(s)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

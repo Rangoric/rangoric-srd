@@ -20,6 +20,7 @@ target: "One creature"
 duration: "1 hour/level; see text"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

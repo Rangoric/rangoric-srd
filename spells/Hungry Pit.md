@@ -16,6 +16,7 @@ effect: "10-ft.-by-10-ft. hole, 10 ft. deep/2 levels"
 duration: "1 round + 1 round/level"
 defense: "Reflex; Reflex half; see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -11,6 +11,7 @@ target: "You"
 duration: "1 min./level or until discharged"
 defense: "None and Fortitude; see text"
 power-points: "7"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: 2026-11-15
 ---

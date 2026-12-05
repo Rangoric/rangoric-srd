@@ -16,6 +16,7 @@ casting-time: "10 minutes"
 range: "Personal"
 target: "You"
 duration: "Concentration"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

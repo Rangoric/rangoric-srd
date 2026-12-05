@@ -15,6 +15,7 @@ duration: "1 min./level (D)"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "7, XP"
+tags: [discipline/clairsentience, subschool/scrying]
 status: draft
 pi-review: scanned 2026-10-15
 ---

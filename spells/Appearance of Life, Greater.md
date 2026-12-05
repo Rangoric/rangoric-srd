@@ -21,6 +21,7 @@ target: "One willing undead creature touched"
 duration: "Caster level hour(s)"
 defense: "Will disbelief or Will (see text)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

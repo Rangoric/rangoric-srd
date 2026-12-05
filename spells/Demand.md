@@ -13,6 +13,7 @@ level:
   - "Wit 8"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

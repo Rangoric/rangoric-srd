@@ -4,6 +4,7 @@ section: "Occult Rituals"
 school: "Evocation"
 level: 5
 casting-time: "50 minutes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-17
 ---

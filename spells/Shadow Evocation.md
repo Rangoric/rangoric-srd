@@ -18,6 +18,7 @@ effect: "See text"
 duration: "See text"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -22,6 +22,7 @@ target: "The caster and allies within a 50-ft. burst centered on the caster"
 duration: "1 minute/level or until discharged"
 defense: "None"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

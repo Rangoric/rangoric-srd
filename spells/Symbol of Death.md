@@ -19,6 +19,7 @@ effect: "One symbol"
 duration: "See text"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
 ---

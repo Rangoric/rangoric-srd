@@ -9,6 +9,7 @@ level:
   - "Hun 1"
   - "Skd 1"
   - "Sor/Wiz 1"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

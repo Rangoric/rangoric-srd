@@ -12,6 +12,7 @@ area: "10-ft.-radius emanation centered on you"
 duration: "5 rounds"
 defense: "None"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
 ---

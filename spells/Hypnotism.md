@@ -22,6 +22,7 @@ area: "Several living creatures, no two of which may be more than 30 ft. apart"
 duration: "2d4 rounds (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

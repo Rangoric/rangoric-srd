@@ -21,6 +21,7 @@ area: "One 40-ft. cube/level (S)"
 duration: "2 * caster level hour(s)"
 defense: "Will disbelief (see below)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

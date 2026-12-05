@@ -23,6 +23,7 @@ target: "Living creature touched"
 duration: "Instantaneous"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, disease]
 status: draft
 pi-review: 2026-11-06
 ---

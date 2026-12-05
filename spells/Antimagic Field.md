@@ -19,6 +19,7 @@ area: "10-ft.-radius emanation, centered on you"
 duration: "10 min./level (D)"
 defense: "None"
 spell-resistance: "See text"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

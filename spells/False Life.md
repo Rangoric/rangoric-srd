@@ -21,6 +21,7 @@ casting-time: "1 standard action"
 range: "Personal"
 target: "You"
 duration: "1 hour/level or until discharged; see text"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

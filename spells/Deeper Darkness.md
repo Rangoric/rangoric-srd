@@ -11,6 +11,7 @@ level:
   - "Occ 3"
   - "Sha 3"
 duration: "One day/level (D)"
+tags: [school/evocation, darkness]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -12,6 +12,7 @@ casting-time: "1 standard action"
 range: "Personal"
 target: "You"
 duration: "1d4+1 rounds (apparent time); see text"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

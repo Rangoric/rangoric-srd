@@ -21,6 +21,7 @@ target: "One creature"
 duration: "8 hour(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

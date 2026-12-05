@@ -22,6 +22,7 @@ target: "Stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: scanned 2026-10-15
 ---

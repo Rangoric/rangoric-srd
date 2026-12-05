@@ -25,6 +25,7 @@ target: "All creatures within a 300-ft.-radius burst centered on you"
 duration: "Concentration + 1 round/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/charm, mind-affecting, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

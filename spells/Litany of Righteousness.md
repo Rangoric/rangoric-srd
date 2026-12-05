@@ -20,7 +20,7 @@ defense: "No"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [good]
+tags: [good, school/evocation, language-dependent]
 ---
 
 # Litany of Righteousness

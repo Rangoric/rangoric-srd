@@ -21,6 +21,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One ball of ice and snow"
 duration: "Instantaneous"
 spell-resistance: "Yes"
+tags: [school/evocation, cold, water]
 status: draft
 pi-review: 2026-11-06
 ---

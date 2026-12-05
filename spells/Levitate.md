@@ -24,6 +24,7 @@ target: "You or one willing creature or one object (total weight up to 100 lb./l
 duration: "1 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

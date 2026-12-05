@@ -17,7 +17,7 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-08
-tags: [evil]
+tags: [evil, school/evocation]
 ---
 
 # Unholy Sword

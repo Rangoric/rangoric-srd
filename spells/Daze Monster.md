@@ -18,6 +18,7 @@ level:
   - "Wit 2"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "One living creature of 6 HD or less"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

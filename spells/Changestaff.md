@@ -14,7 +14,8 @@ target: "Your touched staff"
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
-status: base
+tags: [school/transmutation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

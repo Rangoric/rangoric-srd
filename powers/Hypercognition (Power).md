@@ -12,6 +12,7 @@ range: "Personal"
 target: "You"
 duration: "Instantaneous"
 power-points: "15"
+tags: [discipline/clairsentience]
 status: draft
 pi-review: scanned 2026-10-15
 ---

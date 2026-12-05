@@ -19,6 +19,7 @@ area: "Up to two 10-ft. cubes/level (S)"
 duration: "Permanent"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: scanned 2026-10-15
 ---

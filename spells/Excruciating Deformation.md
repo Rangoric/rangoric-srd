@@ -22,7 +22,7 @@ defense: "Fortitude partial"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [evil]
+tags: [evil, school/transmutation, subschool/polymorph, pain]
 ---
 
 # Excruciating Deformation

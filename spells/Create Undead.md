@@ -23,7 +23,7 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [evil]
+tags: [evil, school/necromancy]
 ---
 
 # Create Undead

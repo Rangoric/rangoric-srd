@@ -19,6 +19,7 @@ effect: "30-ft. spread"
 duration: "1 round/level"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/transmutation, cold, darkness]
 status: draft
 pi-review: 2026-11-06
 ---

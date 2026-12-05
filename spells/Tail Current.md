@@ -23,6 +23,7 @@ target: "One or more creatures, no two of which can be more than 120 feet apart"
 duration: "Caster level hour(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
 ---

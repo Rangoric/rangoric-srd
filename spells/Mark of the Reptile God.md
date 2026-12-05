@@ -2,7 +2,8 @@
 srd-type: "spell"
 section: "Spells"
 school: "Transmutation"
-subschool: "Curse"
+descriptor:
+  - "Curse"
 level:
   - "Apl 4"
   - "Clr 4"
@@ -17,6 +18,7 @@ target: "One creature"
 duration: "Permanent"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
 ---

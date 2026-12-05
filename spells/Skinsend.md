@@ -15,6 +15,7 @@ casting-time: "1 minute"
 range: "Personal"
 target: "You"
 duration: "1 hour/level (D)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

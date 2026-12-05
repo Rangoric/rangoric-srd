@@ -25,6 +25,7 @@ targets: "One or more humanoid creatures, no two of which may be more than 30 ft
 duration: "1 round"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

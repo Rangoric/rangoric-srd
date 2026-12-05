@@ -15,6 +15,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 target: "20-ft.-radius spread"
 duration: "Caster level minute(s)"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

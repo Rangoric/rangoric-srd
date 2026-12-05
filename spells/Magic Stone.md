@@ -18,6 +18,7 @@ targets: "Up to three pebbles touched"
 duration: "30 minutes or until discharged"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

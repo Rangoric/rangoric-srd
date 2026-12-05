@@ -11,7 +11,8 @@ duration: "Instantaneous or 1d4 rounds; see text"
 defense: "None"
 power-resistance: "No"
 power-points: "5"
-status: base
+tags: [discipline/psychokinesis]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

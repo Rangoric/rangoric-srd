@@ -20,6 +20,7 @@ casting-time: "1 round"
 range: "Touch"
 target: "Manufactured weapon touched"
 duration: "1 hour/level (D)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

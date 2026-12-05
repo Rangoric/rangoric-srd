@@ -14,6 +14,7 @@ casting-time: "1 swift action"
 range: "Personal"
 target: "You"
 duration: "1 round"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

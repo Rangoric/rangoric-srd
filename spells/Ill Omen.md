@@ -21,6 +21,7 @@ target: "One creature"
 duration: "1 round/level or until discharged"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, curse, mind-affecting]
 status: draft
 pi-review: 2026-11-07
 ---

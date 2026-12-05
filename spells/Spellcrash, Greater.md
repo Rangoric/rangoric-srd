@@ -6,6 +6,7 @@ level:
   - "Clr 8"
   - "Sor/Wiz 8"
   - "Wit 8"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

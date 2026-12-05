@@ -21,7 +21,7 @@ defense: "Fortitude"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [good]
+tags: [good, school/evocation, light]
 ---
 
 # Blinding Ray

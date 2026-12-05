@@ -20,6 +20,7 @@ area: "120-ft.-radius emanation"
 duration: "10 minute/level"
 defense: "Will, see text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/shadow, darkness, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 target: "You plus one willing creature per 2 levels, no two of which can be more than 30 ft. apart"
 duration: "10 * caster level minute(s)"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

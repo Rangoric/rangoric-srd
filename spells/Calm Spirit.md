@@ -15,6 +15,7 @@ target: "One incorporeal undead creature or haunt"
 duration: "1 minute or 1 round/level; see text"
 defense: "Will or none; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -4,6 +4,7 @@ section: "Occult Rituals"
 school: "Divination"
 level: 4
 casting-time: "40 minutes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -18,6 +18,7 @@ target: "A creature you are mounted upon"
 duration: "10 * caster level minute(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

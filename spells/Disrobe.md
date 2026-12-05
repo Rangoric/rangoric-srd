@@ -20,6 +20,7 @@ target: "One creature and its clothes"
 duration: "Instantaneous"
 defense: "See text"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

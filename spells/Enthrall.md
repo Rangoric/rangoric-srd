@@ -25,6 +25,7 @@ targets: "Any number of creatures"
 duration: "1 hour or less"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/charm, language-dependent, mind-affecting, sonic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

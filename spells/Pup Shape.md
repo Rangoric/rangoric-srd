@@ -18,6 +18,7 @@ target: "One animal or magical beast."
 duration: "1 round/level"
 defense: "Fortitude (and Will special, see text)"
 spell-resistance: "Yes"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

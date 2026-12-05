@@ -15,6 +15,7 @@ target: "You plus one additional creature touched per two levels"
 duration: "See text"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
 ---

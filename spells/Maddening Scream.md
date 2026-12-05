@@ -16,7 +16,8 @@ target: "Living creature touched"
 duration: "1d4+1 rounds"
 defense: "None"
 spell-resistance: "Yes"
-status: base
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

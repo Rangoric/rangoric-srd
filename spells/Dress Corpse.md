@@ -15,6 +15,7 @@ range: "Touch"
 target: "Corpse touched"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

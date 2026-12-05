@@ -24,6 +24,7 @@ target: "One object of up to 1 lb./level"
 duration: "Instantaneous"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

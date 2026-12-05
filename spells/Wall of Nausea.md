@@ -19,6 +19,7 @@ effect: "Transparent wall whose area is up to one 10-ft. square/level"
 duration: "1 round/level"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

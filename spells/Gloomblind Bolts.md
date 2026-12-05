@@ -19,6 +19,7 @@ effect: "One or more bolts of energy"
 duration: "Instantaneous"
 defense: "Reflex; see text"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

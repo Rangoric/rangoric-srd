@@ -21,6 +21,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "Will half"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

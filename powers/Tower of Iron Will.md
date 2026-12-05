@@ -14,7 +14,8 @@ duration: "1 round"
 defense: "None (harmless)"
 power-resistance: "Yes (harmless)"
 power-points: "9"
-status: base
+tags: [discipline/telepathy, mind-affecting]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

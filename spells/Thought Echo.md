@@ -14,6 +14,7 @@ target: "Living creature touched"
 duration: "1 minute/level (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-16
 ---

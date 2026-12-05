@@ -15,6 +15,7 @@ target: "You"
 duration: "2 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
 ---

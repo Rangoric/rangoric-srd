@@ -14,6 +14,7 @@ target: "You and touched willing creatures weighing up to 50 lb./level"
 duration: "10 minutes/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-12
 ---

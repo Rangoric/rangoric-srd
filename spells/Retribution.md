@@ -17,7 +17,7 @@ defense: "Fortitude partial"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
-tags: [evil]
+tags: [evil, school/necromancy, pain]
 ---
 
 # Retribution

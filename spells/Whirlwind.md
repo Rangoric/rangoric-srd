@@ -18,6 +18,7 @@ effect: "Cyclone 10 ft. wide at base, 30 ft. wide at top, and 30 ft. tall"
 duration: "1 round/level (D)"
 defense: "Reflex; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, air]
 status: draft
 pi-review: scanned 2026-10-15
 ---

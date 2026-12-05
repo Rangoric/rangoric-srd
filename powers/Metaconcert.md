@@ -13,7 +13,8 @@ range: "20 ft."
 target: "You and up to nine other willing psionic creatures in range"
 duration: "1 min./level (D)"
 power-points: "9"
-status: base
+tags: [discipline/telepathy, mind-affecting]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -13,6 +13,7 @@ target: "One ally"
 duration: "Instantaneous"
 defense: "Will negate (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

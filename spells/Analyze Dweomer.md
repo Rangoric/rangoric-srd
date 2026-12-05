@@ -21,6 +21,7 @@ targets: "One object or creature per caster level"
 duration: "1 round/level (D)"
 defense: "None or Will; see text"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

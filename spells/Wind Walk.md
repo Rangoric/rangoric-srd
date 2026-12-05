@@ -19,6 +19,7 @@ targets: "You and one touched creature per three levels"
 duration: "1 hour/level (D); see text"
 defense: "No and Will (harmless)"
 spell-resistance: "No and Yes (harmless)"
+tags: [school/transmutation, air]
 status: draft
 pi-review: scanned 2026-10-15
 ---

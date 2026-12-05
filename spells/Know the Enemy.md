@@ -18,6 +18,7 @@ target: "You"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ target: "Animal or tree touched"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

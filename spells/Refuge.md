@@ -18,6 +18,7 @@ target: "Object touched"
 duration: "Permanent until discharged"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

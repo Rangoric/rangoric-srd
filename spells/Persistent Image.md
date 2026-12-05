@@ -12,6 +12,7 @@ level:
   - "Skd 5"
   - "Sor/Wiz 5"
 duration: "1 min./level (D)"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
 ---

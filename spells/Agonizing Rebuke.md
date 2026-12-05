@@ -22,6 +22,7 @@ target: "One living creature"
 duration: "1 round/level"
 defense: "Will"
 spell-resistance: "Yes."
+tags: [school/illusion, subschool/phantasm, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

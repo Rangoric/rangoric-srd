@@ -17,6 +17,7 @@ target: "One touched piece of rope from 5 ft. to 30 ft. long"
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

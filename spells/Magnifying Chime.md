@@ -17,6 +17,7 @@ effect: "Disruptive vibrations"
 duration: "1 round/level"
 defense: "Fortitude half (see text)"
 spell-resistance: "Yes"
+tags: [school/transmutation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ components:
   - "V"
 targets: "One or more creatures, no two of which can be more than 30 ft. apart"
 duration: "One day/level"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

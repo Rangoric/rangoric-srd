@@ -14,6 +14,7 @@ target: "One construct"
 duration: "Concentration"
 defense: "None (see text)"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

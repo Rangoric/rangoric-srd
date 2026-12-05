@@ -17,6 +17,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature"
 duration: "Concentration (up to 1 round/level)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

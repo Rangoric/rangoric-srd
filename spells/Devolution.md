@@ -16,6 +16,7 @@ target: "One eidolon"
 duration: "1 round/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

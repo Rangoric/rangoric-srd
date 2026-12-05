@@ -21,6 +21,7 @@ targets: "One creature per two levels, no two of which can be more than 30 ft. a
 duration: "12 hours (D)"
 defense: "Will or Will disbelief (if interacted with)"
 spell-resistance: "Yes or No; see text"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

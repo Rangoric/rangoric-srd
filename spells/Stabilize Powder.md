@@ -15,6 +15,7 @@ target: "1 loaded firearm"
 duration: "Instantaneous"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

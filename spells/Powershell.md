@@ -10,6 +10,7 @@ components:
 casting-time: "1 standard action"
 range: "Personal"
 duration: "2 rounds/level (D)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

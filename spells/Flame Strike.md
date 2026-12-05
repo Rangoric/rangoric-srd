@@ -22,6 +22,7 @@ area: "Cylinder (10-ft. radius, 40 ft. high)"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -18,6 +18,7 @@ effect: "Unattended, nonmagical object of nonliving matter, up to 1 cu. ft./leve
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

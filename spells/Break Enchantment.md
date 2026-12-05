@@ -26,6 +26,7 @@ targets: "Up to one creature per level, all within 30 ft. of each other"
 duration: "Instantaneous"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

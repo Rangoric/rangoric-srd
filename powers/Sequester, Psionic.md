@@ -12,7 +12,8 @@ duration: "One day/level (D)"
 defense: "None or Will (object)"
 power-resistance: "No or Yes (object)"
 power-points: "13, XP"
-status: base
+tags: [discipline/clairsentience]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

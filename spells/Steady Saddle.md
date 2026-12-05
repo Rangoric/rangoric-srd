@@ -18,6 +18,7 @@ target: "Saddle touched"
 duration: "Caster level minute(s)"
 defense: "Will (object)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

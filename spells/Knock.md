@@ -17,6 +17,7 @@ target: "One door, box, or chest with an area of up to 10 sq. ft./level"
 duration: "Instantaneous; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

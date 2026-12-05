@@ -15,6 +15,7 @@ casting-time: "10 minutes"
 range: "Touch"
 target: "Dead creature touched"
 duration: "24 hours"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

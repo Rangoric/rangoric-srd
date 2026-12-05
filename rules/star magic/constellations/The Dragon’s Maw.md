@@ -18,6 +18,7 @@ area: "15-ft.-radius spread"
 duration: "Instantaneous, or 3 or 9 rounds at higher call levels (see text)"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/star, fire]
 status: draft
 pi-review: 2026-11-10
 ---

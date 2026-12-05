@@ -33,6 +33,7 @@ target-or-area: "One spellcaster, creature, or object; or 20-ft.-radius burst"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

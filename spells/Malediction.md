@@ -20,7 +20,7 @@ defense: "Will"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [evil]
+tags: [evil, school/necromancy, death]
 ---
 
 # Malediction

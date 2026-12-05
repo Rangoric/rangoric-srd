@@ -15,7 +15,8 @@ duration: "1 round"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "1"
-status: base
+tags: [discipline/telepathy, subschool/compulsion, mind-affecting]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

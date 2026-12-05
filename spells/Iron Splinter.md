@@ -16,6 +16,7 @@ effect: "One splinter-sized missile of iron"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
 ---

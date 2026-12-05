@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Summoning"
 school: "conjuration (summoning)"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-23
 ---

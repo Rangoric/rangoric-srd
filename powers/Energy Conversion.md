@@ -14,6 +14,7 @@ duration: "10 min./level"
 defense: "None"
 power-resistance: "Yes"
 power-points: "13"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: scanned 2026-10-15
 ---

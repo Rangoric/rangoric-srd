@@ -14,7 +14,8 @@ duration: "Concentration, up to 1 round/level"
 defense: "Will (object); see text"
 power-resistance: "Yes (object)"
 power-points: "5"
-status: base
+tags: [discipline/psychokinesis, force]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

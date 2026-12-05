@@ -17,6 +17,7 @@ target: "One Medium or smaller object"
 duration: "Instantaneous"
 defense: "Fortitude (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

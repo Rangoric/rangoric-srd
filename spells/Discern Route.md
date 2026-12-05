@@ -24,6 +24,7 @@ casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One fey crossroad or *doorway*"
 duration: "1 minute"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-12
 ---

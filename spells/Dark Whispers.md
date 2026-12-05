@@ -24,6 +24,7 @@ range: "Long (400 ft. + 40 ft./level)"
 target: "One creature/level"
 duration: "10 * caster level minute(s)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/shadow, language-dependent, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

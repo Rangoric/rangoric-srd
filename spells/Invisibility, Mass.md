@@ -15,6 +15,7 @@ components:
   - "M"
 range: "Long (400 ft. + 40 ft./level)"
 targets: "Any number of creatures, no two of which can be more than 180 ft. apart"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -23,6 +23,7 @@ target: "You or one gnome touched"
 duration: "See text"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

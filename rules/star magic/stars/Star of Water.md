@@ -13,6 +13,7 @@ target: "One object or spot"
 duration: "1 hour/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -17,6 +17,7 @@ level:
   - "Wit 4"
 target: "One living creature"
 duration: "One day/level"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

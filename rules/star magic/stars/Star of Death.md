@@ -13,6 +13,7 @@ target: "One creature"
 duration: "2 rounds + 1 round/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Electricity"
 school: "evocation [electricity]"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -20,6 +20,7 @@ effect: "Line-shaped gust of severe wind emanating out from you to the extreme o
 duration: "1 round"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation, air]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -18,6 +18,7 @@ area: "10-ft. square/level; see text"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: scanned 2026-10-15
 ---

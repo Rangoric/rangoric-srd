@@ -14,6 +14,7 @@ duration: "Concentration, up to 1 min./level, or 1 round; see text"
 defense: "None"
 power-resistance: "No"
 power-points: "1"
+tags: [discipline/psychokinesis, light]
 status: draft
 pi-review: scanned 2026-10-15
 ---

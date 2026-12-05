@@ -14,6 +14,7 @@ target: "You"
 duration: "1 minute"
 defense: "None"
 spell-resistance: "No"
+tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

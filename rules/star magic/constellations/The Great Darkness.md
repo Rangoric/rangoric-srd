@@ -18,6 +18,7 @@ area: "30-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Reflex half (see text)"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

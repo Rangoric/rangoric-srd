@@ -20,6 +20,7 @@ target: "One creature"
 duration: "Permanent or 1 round/level (see text)"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/divination, curse, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

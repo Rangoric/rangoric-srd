@@ -10,7 +10,8 @@ range: "Personal"
 target: "You"
 duration: "1 round/level (D)"
 power-points: "13"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -15,6 +15,7 @@ range: "Personal"
 target: "You"
 duration: "1 round/level or until you move"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

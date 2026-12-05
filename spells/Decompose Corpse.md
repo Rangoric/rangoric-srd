@@ -22,6 +22,7 @@ target: "One corpse or corporeal undead"
 duration: "Instantaneous or 1 minute; see text"
 defense: "Fortitude (object)"
 spell-resistance: "Yes (object)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ target: "One creature"
 duration: "1 round/level or until discharged (see text)"
 defense: "Reflex partial"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

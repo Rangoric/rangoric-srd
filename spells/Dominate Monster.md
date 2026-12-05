@@ -11,6 +11,7 @@ level:
   - "Sum 6"
   - "Wit 9"
 target: "One creature"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

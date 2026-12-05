@@ -17,6 +17,7 @@ target: "One ropelike object, length up to 50 ft. + 5 ft./level"
 duration: "Caster level minute(s)"
 defense: "Fortitude (object)"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

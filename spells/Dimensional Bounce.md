@@ -17,6 +17,7 @@ targets: "You and touched objects or other touched willing creatures"
 duration: "1 round/level or until discharged"
 defense: "None and Will (object)"
 spell-resistance: "No and yes (object)"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

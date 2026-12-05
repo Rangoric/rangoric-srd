@@ -11,6 +11,7 @@ level:
   - "Sor/Wiz 5"
   - "Sum 5"
   - "Wit 5"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

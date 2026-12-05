@@ -20,6 +20,7 @@ effect: "Monstrously distorted duplicate of you"
 duration: "1 minute/level (D)"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -15,6 +15,7 @@ components:
   - "M"
 defense: "Will half, see text"
 spell-resistance: "Yes, see text"
+tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: 2026-11-06
 ---

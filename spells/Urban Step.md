@@ -19,6 +19,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 target: "Two doors or other portals in range"
 duration: "1 round(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

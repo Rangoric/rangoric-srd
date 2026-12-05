@@ -21,6 +21,7 @@ target: "Creature touched"
 duration: "10 minutes/level or until discharged; see text"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-06
 ---

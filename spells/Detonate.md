@@ -22,6 +22,7 @@ area: "30-ft.-radius spread centered on you"
 duration: "1 round, then instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-06
 ---

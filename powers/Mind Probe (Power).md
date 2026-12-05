@@ -17,6 +17,7 @@ duration: "1 round/level (D)"
 defense: "Will partial; see text"
 power-resistance: "Yes"
 power-points: "9"
+tags: [discipline/telepathy, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

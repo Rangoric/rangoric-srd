@@ -12,6 +12,7 @@ components:
 casting-time: "1 standard action"
 range: "Personal"
 duration: "2d6 rounds plus 1 round/level"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
 ---

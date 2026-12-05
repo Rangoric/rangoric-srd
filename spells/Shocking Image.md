@@ -21,6 +21,7 @@ target: "You"
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "See text"
+tags: [school/illusion, subschool/figment, electricity]
 status: draft
 pi-review: 2026-11-06
 ---

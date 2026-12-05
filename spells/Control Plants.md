@@ -15,7 +15,8 @@ targets: "Up to 2 HD/level of plant creatures, no two of which can be more than 
 duration: "1 min./level"
 defense: "Will"
 spell-resistance: "No"
-status: base
+tags: [school/transmutation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

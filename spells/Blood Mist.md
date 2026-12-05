@@ -18,6 +18,7 @@ area: "60-ft. radius"
 duration: "1 minute/level"
 defense: "Fortitude (see text)"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

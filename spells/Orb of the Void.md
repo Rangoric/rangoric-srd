@@ -16,6 +16,7 @@ effect: "1-ft.-diameter sphere"
 duration: "1 round/level (D)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

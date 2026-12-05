@@ -16,6 +16,7 @@ casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "Your animal companion"
 duration: "1 minute/level"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

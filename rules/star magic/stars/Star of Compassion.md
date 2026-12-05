@@ -13,6 +13,7 @@ target: "One creature touched per round"
 duration: "1 round/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

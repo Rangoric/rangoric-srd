@@ -23,6 +23,7 @@ area: "Cone-shaped burst"
 duration: "1 round/level; see text"
 defense: "Will partial (see text)"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -16,6 +16,7 @@ effect: "A hole in space up to 10 ft. in diameter"
 duration: "Concentration"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, teleportation]
 status: draft
 pi-review: 2026-11-10
 ---

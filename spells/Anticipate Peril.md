@@ -23,6 +23,7 @@ target: "Creature touched"
 duration: "1 minute/level or until activated"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

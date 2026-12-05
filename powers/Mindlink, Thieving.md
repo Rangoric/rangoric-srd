@@ -10,6 +10,7 @@ duration: "10 min./level (D)"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "7"
+tags: [discipline/telepathy, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

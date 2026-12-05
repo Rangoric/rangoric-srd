@@ -14,6 +14,7 @@ effect: "One magically animated cannon"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

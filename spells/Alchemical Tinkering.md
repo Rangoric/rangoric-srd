@@ -15,6 +15,7 @@ target: "Firearm or alchemical item touched"
 duration: "1 minute/level"
 defense: "Fortitude (object)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

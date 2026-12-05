@@ -11,7 +11,8 @@ duration: "Instantaneous"
 defense: "Will or Will (object); see text"
 power-resistance: "Yes or Yes (object); see text"
 power-points: "5"
-status: base
+tags: [discipline/psychokinesis]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

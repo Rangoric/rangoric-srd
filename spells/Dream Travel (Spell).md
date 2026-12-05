@@ -19,6 +19,7 @@ target: "You and one creature/level"
 duration: "1 hour/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

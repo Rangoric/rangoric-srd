@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Destruction"
 school: "evocation [earth]"
+tags: [school/evocation, earth]
 status: draft
 pi-review: 2026-11-23
 ---

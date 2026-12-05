@@ -14,6 +14,7 @@ casting-time: "1 round"
 range: "Personal"
 area: "5-ft.-radius emanation centered on you"
 duration: "1 hour/level (D)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

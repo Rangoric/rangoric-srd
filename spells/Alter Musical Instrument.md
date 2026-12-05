@@ -19,6 +19,7 @@ target: "One musical instrument"
 duration: "1 hour/level (D)"
 defense: "Fortitude (object)"
 spell-resistance: "Yes (object)"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

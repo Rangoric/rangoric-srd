@@ -23,6 +23,7 @@ targets: "Animals or magical beasts with Intelligence 1 or 2"
 duration: "Concentration"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting, sonic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

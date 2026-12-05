@@ -24,6 +24,7 @@ targets: "One or more living creatures (see text)"
 duration: "1 round/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy, emotion, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

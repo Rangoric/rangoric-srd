@@ -17,6 +17,7 @@ target: "One creature"
 duration: "Permanent"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-11
 ---

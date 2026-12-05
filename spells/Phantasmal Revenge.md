@@ -20,6 +20,7 @@ target: "Dead body touched"
 duration: "Instantaneous"
 defense: "Will disbelief then Fortitude partial; see text"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, emotion, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

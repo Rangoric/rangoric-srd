@@ -15,6 +15,7 @@ components:
 casting-time: "1 standard action"
 defense: "Reflex partial (see text)"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

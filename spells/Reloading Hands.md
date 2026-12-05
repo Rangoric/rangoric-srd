@@ -16,6 +16,7 @@ range: "Touch"
 target: "Projectile weapon touched"
 duration: "1 round/caster level (D)"
 defense: "Will (object, harmless); Spell Resistance yes (object, harmless)"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

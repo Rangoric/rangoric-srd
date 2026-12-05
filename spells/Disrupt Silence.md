@@ -17,6 +17,7 @@ area: "10-ft.-radius emanation centered on a creature, object, or point in space
 duration: "Caster level round(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

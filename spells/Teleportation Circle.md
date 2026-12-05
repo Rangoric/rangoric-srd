@@ -17,6 +17,7 @@ effect: "5-ft.-radius circle that teleports those who activate it"
 duration: "10 min./level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -18,6 +18,7 @@ effect: "Flame in your palm"
 duration: "1 min./level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

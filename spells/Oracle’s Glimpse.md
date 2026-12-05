@@ -12,6 +12,7 @@ casting-time: "1 hour"
 area: "Personal"
 duration: "4d12 hours (see text)"
 defense: "Fortitude partial, Will Partial (see text)"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---

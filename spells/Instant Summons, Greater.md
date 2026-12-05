@@ -16,6 +16,7 @@ range: "SeeText"
 target: "Up to one object per 3 caster levels, each weighing 10 lbs. or less whose longest dimension is 6 ft. or less"
 duration: "Permanent or until discharged"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

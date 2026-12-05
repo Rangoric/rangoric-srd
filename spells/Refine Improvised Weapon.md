@@ -19,6 +19,7 @@ target: "One improvised weapon"
 duration: "1 hour/level (D)"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

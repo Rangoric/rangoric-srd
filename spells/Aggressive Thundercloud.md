@@ -21,6 +21,7 @@ effect: "5-ft.-diameter sphere"
 duration: "1 round/level"
 defense: "Reflex"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ area: "20-ft. spread"
 duration: "1 round/level (D)"
 defense: "Reflex; see text"
 spell-resistance: "No"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-02
 ---

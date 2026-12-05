@@ -18,6 +18,7 @@ area: "Several living creatures within a 40-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
 ---

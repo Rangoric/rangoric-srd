@@ -18,6 +18,7 @@ target: "Up to 50 pieces of ammunition, all of which must be together at the tim
 duration: "10 minutes/level"
 defense: "Fortitude (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
 ---

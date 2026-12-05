@@ -16,6 +16,7 @@ effect: "A longsword"
 duration: "5 rounds/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

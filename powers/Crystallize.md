@@ -12,7 +12,8 @@ duration: "Permanent"
 defense: "Fortitude"
 power-resistance: "Yes"
 power-points: "11"
-status: base
+tags: [discipline/metacreativity]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

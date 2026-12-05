@@ -16,6 +16,7 @@ target: "2 creatures/level"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-11
 ---

@@ -8,6 +8,7 @@ level:
   - "Psion/wilder 2"
   - "psychic warrior 2"
 power-points: "3"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: scanned 2026-10-15
 ---

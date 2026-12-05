@@ -6,6 +6,7 @@ descriptor:
   - "Force"
 level:
   - "Sor/Wiz 4"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
 ---

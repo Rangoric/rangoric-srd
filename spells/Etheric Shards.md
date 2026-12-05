@@ -17,6 +17,7 @@ area: "One 10-ft. cube/level"
 duration: "1 hour/level (D)"
 defense: "Reflex partial or Reflex (see text)"
 spell-resistance: "No"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-16
 ---

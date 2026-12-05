@@ -5,6 +5,7 @@ school: "Conjuration"
 subschool: "Healing"
 level: 9
 casting-time: "90 minutes"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-17
 ---

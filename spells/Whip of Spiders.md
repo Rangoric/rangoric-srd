@@ -22,6 +22,7 @@ effect: "Whiplike swarm"
 duration: "1 round/level (D (see text)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

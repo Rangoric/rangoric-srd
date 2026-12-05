@@ -17,6 +17,7 @@ target: "1 willing living creature"
 duration: "1 minute"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -13,6 +13,7 @@ level:
   - "Sha 1"
   - "Tot 1"
 target: "One animal"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

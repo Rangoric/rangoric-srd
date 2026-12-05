@@ -13,6 +13,7 @@ casting-time: "1 standard action"
 range: "You"
 target: "Personal"
 duration: "1 round/level"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -25,6 +25,7 @@ target: "One creature/level"
 duration: "10 minutes/level, then 1 hour/level or until completed (D); see text"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

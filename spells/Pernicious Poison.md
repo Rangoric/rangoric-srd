@@ -21,6 +21,7 @@ target: "Creature touched"
 duration: "10 minute/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-06
 ---

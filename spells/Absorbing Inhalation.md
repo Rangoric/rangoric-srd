@@ -19,6 +19,7 @@ target: "One cloud-like effect, up to one 10-ft. cube/level"
 duration: "1 round/level; see text"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ targets: "Up to four creatures, no two of which can be more than 30 ft. apart"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

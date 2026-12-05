@@ -20,6 +20,7 @@ effect: "Transparent pattern 40 ft. long, 20 ft. high"
 duration: "Concentration + 1 round/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

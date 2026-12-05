@@ -19,6 +19,7 @@ target: "Object touched"
 duration: "1 hour/level or until discharged"
 defense: "Fortitude (object)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

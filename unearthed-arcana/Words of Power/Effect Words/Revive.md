@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Life"
 school: "conjuration (healing)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-23
 ---

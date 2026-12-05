@@ -19,6 +19,7 @@ target: "You"
 duration: "10 minutes/level or until discharged"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

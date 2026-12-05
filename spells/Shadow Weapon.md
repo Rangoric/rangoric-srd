@@ -20,6 +20,7 @@ effect: "One shadow weapon"
 duration: "1 minute/level"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

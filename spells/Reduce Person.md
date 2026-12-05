@@ -22,6 +22,7 @@ target: "One humanoid creature"
 duration: "1 min./level (D)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

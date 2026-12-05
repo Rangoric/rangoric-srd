@@ -16,6 +16,7 @@ target: "S two creatures or objects which must be no more than 60 ft. apart"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes (see text)"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
 ---

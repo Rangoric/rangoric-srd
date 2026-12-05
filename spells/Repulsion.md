@@ -21,6 +21,7 @@ area: "Up to 10-ft.-radius/level emanation centered on you"
 duration: "1 round/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

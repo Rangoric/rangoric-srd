@@ -13,6 +13,7 @@ components:
   - "M/DF"
 area: "Several undead creatures within a 40-ft.-radius burst"
 defense: "Will"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -13,6 +13,7 @@ components:
 casting-time: "1 minute"
 range: "10 miles (see text)"
 duration: "5 rounds"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---

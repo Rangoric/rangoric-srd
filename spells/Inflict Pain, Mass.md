@@ -24,6 +24,7 @@ target: "One creature/level, no two of which can be more than 30 ft. apart."
 duration: "Caster level round(s)"
 defense: "Will partial; see text"
 spell-resistance: "Yes"
+tags: [school/enchantment, mind-affecting, pain]
 status: draft
 pi-review: 2026-11-06
 ---

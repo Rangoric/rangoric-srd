@@ -19,6 +19,7 @@ target: "One creature"
 duration: "1 round"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/calling, language-dependent]
 status: draft
 pi-review: 2026-11-06
 ---

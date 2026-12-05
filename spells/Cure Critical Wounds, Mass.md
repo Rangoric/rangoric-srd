@@ -9,6 +9,7 @@ level:
   - "Healing 8"
   - "Sha 8"
   - "Wit 9"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

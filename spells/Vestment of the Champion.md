@@ -14,6 +14,7 @@ target: "Armor or shield touched"
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -24,6 +24,7 @@ area: "5-ft.-radius emanation centered on you"
 duration: "1 round/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

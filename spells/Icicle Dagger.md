@@ -20,6 +20,7 @@ effect: "One icicle"
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

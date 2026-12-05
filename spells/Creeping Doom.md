@@ -16,6 +16,7 @@ effect: "One swarm of centipedes per two levels"
 duration: "1 min./level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
 ---

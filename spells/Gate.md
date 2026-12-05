@@ -18,6 +18,7 @@ effect: "See text"
 duration: "Instantaneous or concentration (up to 1 round/level); see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
 ---

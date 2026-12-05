@@ -15,6 +15,7 @@ target: "Creature touched"
 duration: "24 hours"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

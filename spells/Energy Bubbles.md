@@ -18,6 +18,7 @@ effect: "Cone"
 duration: "5 rounds + 1 round/level"
 defense: "Reflex half (see text)"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-12
 ---

@@ -20,6 +20,7 @@ effect: "One symbol"
 duration: "See text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination, subschool/scrying, death]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ effect: "Image 1 ft. by 10 ft. by 10 ft."
 duration: "Permanent"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
 ---

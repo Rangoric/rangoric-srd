@@ -23,6 +23,7 @@ target: "One creature"
 duration: "Permanent until triggered, then 1 minute/level"
 defense: "Will disbelief"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

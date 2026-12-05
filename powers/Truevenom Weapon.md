@@ -8,7 +8,8 @@ level:
 range: "Touch"
 target: "Weapon touched"
 power-points: "7"
-status: base
+tags: [discipline/psychometabolism, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

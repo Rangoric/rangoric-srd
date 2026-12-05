@@ -15,6 +15,7 @@ targets: "One creature"
 duration: "1 round/level"
 defense: "Fortitude partial (see text)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-10
 ---

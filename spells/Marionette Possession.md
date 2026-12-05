@@ -19,6 +19,7 @@ target: "One willing creature"
 duration: "10 minutes/level or until you return to your body"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

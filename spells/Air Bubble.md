@@ -21,6 +21,7 @@ target: "One creature or one object no larger than a Large two-handed weapon"
 duration: "1 minute/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

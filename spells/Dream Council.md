@@ -21,6 +21,7 @@ target: "One or more living creatures"
 duration: "See text"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

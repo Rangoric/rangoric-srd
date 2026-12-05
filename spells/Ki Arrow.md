@@ -16,6 +16,7 @@ target: "1 arrow touched"
 duration: "Instantaneous"
 defense: "Fortitude (object)"
 spell-resistance: "Yes (object)"
+tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -5,6 +5,7 @@ school: "Abjuration"
 level:
   - "Sor/Wiz 8"
 defense: "None"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -14,7 +14,8 @@ duration: "Instantaneous"
 defense: "None"
 power-resistance: "No"
 power-points: "3"
-status: base
+tags: [discipline/psychometabolism, acid]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

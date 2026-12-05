@@ -14,6 +14,7 @@ target: "One creature"
 duration: "1 minute/level"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ target: "One living creature that has the dragon type or the reptilian subtype"
 duration: "1 round/level"
 defense: "Fort"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

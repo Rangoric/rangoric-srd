@@ -15,6 +15,7 @@ target: "One construct"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

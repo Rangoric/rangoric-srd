@@ -20,6 +20,7 @@ targets: "One weapon or 20 projectiles, all of which must be together at the tim
 duration: "1 round/level"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

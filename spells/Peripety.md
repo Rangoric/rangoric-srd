@@ -11,6 +11,7 @@ range: "Personal"
 target: "You"
 duration: "12 hours"
 to-develop: "243,000 gp; 5 days; 9,720 XP. Seed: reflect (DC 27)."
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

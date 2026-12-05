@@ -19,6 +19,7 @@ targets: "1 ally/level"
 duration: "1 minute/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

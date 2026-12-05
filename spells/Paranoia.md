@@ -22,6 +22,7 @@ target: "One creature"
 duration: "Caster level round(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

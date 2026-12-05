@@ -11,7 +11,8 @@ range: "Personal"
 target: "You"
 duration: "1 min./level (D)"
 power-points: "15"
-status: base
+tags: [discipline/metacreativity, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -18,6 +18,7 @@ target: "One fire source, up to a 20-foot cube"
 duration: "Instantaneous"
 defense: "Will and Reflex; see text"
 spell-resistance: "No"
+tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

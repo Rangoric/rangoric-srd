@@ -24,6 +24,7 @@ area: "One 10-ft. cube/level (S)"
 duration: "Caster level round(s)"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

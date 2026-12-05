@@ -18,6 +18,7 @@ target-effect-or-area: "See text"
 duration: "Instantaneous or 1 round/level; see text"
 defense: "Reflex half; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, cold]
 status: draft
 pi-review: scanned 2026-10-15
 ---

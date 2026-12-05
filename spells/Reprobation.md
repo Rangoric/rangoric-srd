@@ -20,6 +20,7 @@ target: "One creature of your faith"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
 ---

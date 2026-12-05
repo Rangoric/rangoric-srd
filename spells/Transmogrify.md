@@ -14,6 +14,7 @@ target: "Your eidolon"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

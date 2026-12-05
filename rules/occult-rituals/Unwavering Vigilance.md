@@ -5,6 +5,7 @@ school: "Conjuration"
 subschool: "Teleportation"
 level: 8
 casting-time: "80 minutes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-17
 ---

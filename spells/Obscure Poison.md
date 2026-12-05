@@ -21,6 +21,7 @@ range: "Touch"
 target: "One dose of poison or one venomous creature touched"
 duration: "Caster level hour(s)"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

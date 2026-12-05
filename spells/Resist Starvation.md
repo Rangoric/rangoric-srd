@@ -15,6 +15,7 @@ target: "One living creature touched"
 duration: "Caster level day(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

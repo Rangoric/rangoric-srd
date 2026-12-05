@@ -18,6 +18,7 @@ area: "30-ft.-radius emanation"
 duration: "Concentration + 2 rounds"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/necromancy, mind-affecting, pain]
 status: draft
 pi-review: 2026-11-06
 ---

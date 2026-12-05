@@ -13,6 +13,7 @@ components:
   - "M"
   - "XP"
 casting-time: "1 standard action"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

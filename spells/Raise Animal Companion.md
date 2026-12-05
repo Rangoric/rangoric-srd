@@ -18,6 +18,7 @@ target: "Dead animal companion or bonded mount"
 duration: "Instantaneous"
 defense: "None, see text"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

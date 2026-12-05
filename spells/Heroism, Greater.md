@@ -14,6 +14,7 @@ level:
   - "Sum 6"
   - "Wit 6"
 duration: "1 min./level"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

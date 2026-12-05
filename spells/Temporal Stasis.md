@@ -15,6 +15,7 @@ target: "Creature touched"
 duration: "Permanent"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

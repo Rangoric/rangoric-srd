@@ -18,6 +18,7 @@ area: "Special, see text"
 duration: "1 round/ level"
 defense: "None (see below)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

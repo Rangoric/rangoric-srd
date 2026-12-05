@@ -19,6 +19,7 @@ target: "One object"
 duration: "24 hours or until discharged, then instantaneous"
 defense: "Will (object); see text"
 spell-resistance: "Yes"
+tags: [school/evocation, curse]
 status: draft
 pi-review: 2026-11-06
 ---

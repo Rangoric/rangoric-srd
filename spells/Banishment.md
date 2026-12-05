@@ -20,6 +20,7 @@ targets: "One or more extraplanar creatures, no two of which can be more than 30
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

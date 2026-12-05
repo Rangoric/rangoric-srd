@@ -19,6 +19,7 @@ target: "Object touched"
 duration: "Permanent (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

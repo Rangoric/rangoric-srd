@@ -18,6 +18,7 @@ target: "One creature"
 duration: "1 hr./level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-10
 ---

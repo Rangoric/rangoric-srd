@@ -21,6 +21,7 @@ target: "Creature touched"
 duration: "1 round/level and 1 minute; see text"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/abjuration, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

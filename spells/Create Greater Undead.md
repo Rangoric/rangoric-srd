@@ -11,7 +11,7 @@ level:
   - "Sor/Wiz 8"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [evil]
+tags: [evil, school/necromancy]
 ---
 
 # Create Greater Undead

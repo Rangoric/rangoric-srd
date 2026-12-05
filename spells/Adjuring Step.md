@@ -2,7 +2,8 @@
 srd-type: "spell"
 section: "Spells"
 school: "Abjuration"
-subschool: "Force"
+descriptor:
+  - "Force"
 level:
   - "Alc 1"
   - "Brd 1"
@@ -17,6 +18,7 @@ casting-time: "1 standard action"
 range: "Personal"
 target: "You"
 duration: "1 round/level or until discharged"
+tags: [school/abjuration, force]
 status: draft
 pi-review: 2026-11-06
 ---

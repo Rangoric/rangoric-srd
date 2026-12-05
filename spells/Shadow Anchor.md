@@ -21,6 +21,7 @@ effect: "A shadowy shadow tether"
 duration: "1 round/level (D); see text"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -16,6 +16,7 @@ area: "Cone-shaped emanation"
 duration: "Concentration, up to 10 minutes/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

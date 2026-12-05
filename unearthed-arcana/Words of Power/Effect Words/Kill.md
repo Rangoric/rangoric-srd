@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Power"
 school: "enchantment (compulsion) [death, mind-affecting]"
+tags: [school/enchantment, subschool/compulsion, death, mind-affecting]
 status: draft
 pi-review: 2026-11-23
 ---

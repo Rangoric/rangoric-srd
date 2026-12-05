@@ -18,6 +18,7 @@ target: "One quasi-real wolflike creature"
 duration: "1 hour/level (D) or 1 round/level; see text"
 defense: "None (see description)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

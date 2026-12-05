@@ -19,6 +19,7 @@ casting-time: "1 minute"
 range: "Personal"
 target: "You"
 duration: "Instantaneous"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

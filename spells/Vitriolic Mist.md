@@ -17,6 +17,7 @@ casting-time: "1 standard action"
 range: "Personal"
 target: "You"
 duration: "1 round/level (D)"
+tags: [school/evocation, acid]
 status: draft
 pi-review: 2026-11-06
 ---

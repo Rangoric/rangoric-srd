@@ -19,6 +19,7 @@ range: "Personal"
 target: "You"
 duration: "10 * caster level minute(s)"
 spell-resistance: "No"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

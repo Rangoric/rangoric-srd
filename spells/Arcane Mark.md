@@ -18,6 +18,7 @@ effect: "One personal rune or mark, all of which must fit within 1 sq. ft."
 duration: "Permanent"
 defense: "None"
 spell-resistance: "No"
+tags: [school/universal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

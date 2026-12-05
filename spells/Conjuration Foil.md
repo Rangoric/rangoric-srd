@@ -21,6 +21,7 @@ area: "20-foot radius spread"
 duration: "1 round(s)"
 defense: "Will partial (see text)"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

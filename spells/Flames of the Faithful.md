@@ -14,6 +14,7 @@ target: "Weapon touched"
 duration: "1 round/level"
 defense: "Fortitude (object, harmless)"
 spell-resistance: "Yes (object, harmless)"
+tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -17,6 +17,7 @@ target: "Creature or creatures touched (up to one per level)"
 duration: "1 round/level"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

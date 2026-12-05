@@ -16,6 +16,7 @@ casting-time: "1 standard action"
 range: "Touch"
 target: "You"
 duration: "1 round/level"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

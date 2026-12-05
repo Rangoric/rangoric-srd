@@ -12,6 +12,7 @@ target: "One creature/2 levels"
 duration: "See text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

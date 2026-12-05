@@ -16,6 +16,7 @@ targets: "One target within range"
 duration: "Instantaneous"
 defense: "Reflex for half"
 spell-resistance: "No"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-10
 ---

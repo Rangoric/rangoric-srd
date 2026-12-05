@@ -15,6 +15,7 @@ target: "One Person"
 duration: "Permanent (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -13,6 +13,7 @@ duration: "1 round (see text)"
 defense: "None (harmless)"
 spell-resistance: "None (harmless)"
 to-develop: "639,000 gp; 13 days; 25,560 XP. Seed: transport (to move future you back in time 1 round) (DC 27). Factors: move to time stream (+8 DC), stretch the base temporal effect (ad hoc +8 DC), quickened (+28 DC)."
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

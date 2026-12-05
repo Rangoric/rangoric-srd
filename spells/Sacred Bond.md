@@ -17,6 +17,7 @@ target: "Creature touched"
 duration: "10 minutes/level (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

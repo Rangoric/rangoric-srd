@@ -12,6 +12,7 @@ components:
   - "S"
   - "F"
 range: "Medium (100 ft. + 10 ft./level)"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

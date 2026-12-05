@@ -11,6 +11,7 @@ level:
   - "Sha 2"
 defense: "Reflex partial and Fortitude (see text)"
 spell-resistance: "No"
+tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

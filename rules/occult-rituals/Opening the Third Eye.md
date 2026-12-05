@@ -4,6 +4,7 @@ section: "Occult Rituals"
 school: "Transmutation"
 level: 5
 casting-time: "50 minutes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-17
 ---

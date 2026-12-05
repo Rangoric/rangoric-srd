@@ -15,6 +15,7 @@ components:
   - "F"
 range: "60 ft."
 defense: "Fortitude partial or Reflex (object); see text"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

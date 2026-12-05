@@ -20,6 +20,7 @@ effect: "Single fist-sized blob of sticky mud"
 duration: "Instantaneous"
 defense: "Reflex; see text"
 spell-resistance: "No"
+tags: [school/conjuration, earth]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -15,6 +15,7 @@ area: "Touch"
 duration: "1 hour/level"
 defense: "None (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

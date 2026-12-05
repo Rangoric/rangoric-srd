@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Fear"
 school: "necromancy [fear, mind-affecting]"
+tags: [school/necromancy, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-23
 ---

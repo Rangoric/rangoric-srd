@@ -20,6 +20,7 @@ area: "30-ft. radius"
 duration: "Instantaneous"
 defense: "Reflex partial, see text"
 spell-resistance: "Special, see below"
+tags: [school/evocation, fire, language-dependent]
 status: draft
 pi-review: 2026-11-06
 ---

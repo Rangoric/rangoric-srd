@@ -14,6 +14,7 @@ targets: "One creature or object/level, no two of which can be more than 30 ft. 
 duration: "1 hour/level (D)"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

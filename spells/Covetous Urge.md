@@ -23,6 +23,7 @@ target: "One living creature with 7 HD or fewer"
 duration: "Caster level minute(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, curse, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

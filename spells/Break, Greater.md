@@ -16,6 +16,7 @@ range: "30 ft."
 target: "All Medium or smaller objects in a 30-ft. burst centered on you"
 duration: "Instantaneous"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

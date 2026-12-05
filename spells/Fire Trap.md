@@ -19,6 +19,7 @@ target: "Object touched"
 duration: "Permanent until discharged (D)"
 defense: "Reflex half; see text"
 spell-resistance: "Yes"
+tags: [school/abjuration, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

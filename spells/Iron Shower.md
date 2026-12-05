@@ -17,6 +17,7 @@ effect: "Cylinder (20 ft. radius, 20 ft. tall)"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
 ---

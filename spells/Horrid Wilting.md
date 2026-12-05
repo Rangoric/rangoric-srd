@@ -17,6 +17,7 @@ targets: "Living creatures, no two of which can be more than 60 ft. apart"
 duration: "Instantaneous"
 defense: "Fortitude half"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

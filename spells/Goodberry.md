@@ -17,6 +17,7 @@ targets: "2d4 fresh berries touched"
 duration: "One day/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

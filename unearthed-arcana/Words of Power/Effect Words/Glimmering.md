@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Illusion"
 school: "illusion (figment)"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-23
 ---

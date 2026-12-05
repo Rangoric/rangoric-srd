@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Death"
 school: "necromancy [death, evil]"
+tags: [school/necromancy, death, evil]
 status: draft
 pi-review: 2026-11-23
 ---

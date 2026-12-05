@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Divination"
 school: "divination"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-23
 ---

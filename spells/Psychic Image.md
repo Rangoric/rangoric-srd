@@ -13,6 +13,7 @@ effect: "One shadow duplicate"
 duration: "1 round/level (D)"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: 2026-11-16
 ---

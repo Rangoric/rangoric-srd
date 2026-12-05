@@ -23,6 +23,7 @@ target: "One creature"
 duration: "1 hour/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, emotion]
 status: draft
 pi-review: 2026-11-06
 ---

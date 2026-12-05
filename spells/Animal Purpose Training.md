@@ -27,6 +27,7 @@ target: "One indifferent or friendly animal"
 duration: "1 hour/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

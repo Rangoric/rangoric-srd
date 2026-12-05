@@ -14,6 +14,7 @@ duration: "Instantaneous"
 defense: "Fortitude half"
 spell-resistance: "Yes"
 to-develop: "243,000 gp; 5 days; 9,720 XP. Seed: destroy (DC 29). Factor: reduce casting time by 9 rounds (+18 DC). Mitigating factor: burn 2,000 XP (-20 DC)."
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

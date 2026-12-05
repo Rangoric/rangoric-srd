@@ -21,6 +21,7 @@ targets: "One creature plus one additional creature per four levels, no two of w
 duration: "10 minutes; see text"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

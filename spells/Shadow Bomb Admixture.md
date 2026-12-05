@@ -14,6 +14,7 @@ target: "You"
 duration: "1 round/level"
 defense: "Special, see below"
 spell-resistance: "Special, see below"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-10
 ---

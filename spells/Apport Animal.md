@@ -21,6 +21,7 @@ target: "One touched animal of Tiny or smaller size"
 duration: "Instantaneous or 1 hour/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

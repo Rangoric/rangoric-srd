@@ -18,6 +18,7 @@ effect: "See text"
 duration: "1 round/level or 1 hour/level; see text (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation, earth, water]
 status: draft
 pi-review: 2026-11-02
 ---

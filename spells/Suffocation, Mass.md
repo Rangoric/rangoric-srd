@@ -16,6 +16,7 @@ target: "One living creature/2 levels (no two of which may be more than 30 feet 
 duration: "1 round/level"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ area: "Plants in a 40-ft.-radius spread"
 duration: "1 min./level (D)"
 defense: "Reflex partial; see text"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

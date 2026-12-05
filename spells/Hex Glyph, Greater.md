@@ -11,6 +11,7 @@ components:
   - "M"
 defense: "See text"
 spell-resistance: "No (object) and yes (see text)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
 ---

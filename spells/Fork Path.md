@@ -16,6 +16,7 @@ effect: "Cloud spreads 30 ft. high, 20 ft. wide"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, subschool/calling]
 status: draft
 pi-review: 2026-11-12
 ---

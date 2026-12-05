@@ -11,6 +11,7 @@ range: "Personal"
 target: "You"
 duration: "1 hour/level"
 power-points: "5"
+tags: [discipline/clairsentience]
 status: draft
 pi-review: scanned 2026-10-15
 ---

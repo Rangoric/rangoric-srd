@@ -20,6 +20,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

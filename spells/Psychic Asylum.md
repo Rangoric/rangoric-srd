@@ -17,6 +17,7 @@ range: "Personal"
 target: "You"
 duration: "Instantaneous; see text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

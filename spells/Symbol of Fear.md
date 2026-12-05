@@ -11,6 +11,7 @@ level:
   - "Sor/Wiz 6"
   - "Wit 6"
 defense: "Will"
+tags: [school/necromancy, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

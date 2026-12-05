@@ -20,6 +20,7 @@ target: "Unconscious creature touched"
 duration: "1 hour/level (D)"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-07
 ---

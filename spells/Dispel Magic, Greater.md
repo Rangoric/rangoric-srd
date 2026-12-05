@@ -17,6 +17,7 @@ level:
   - "Spi 6"
   - "Sum 5"
   - "Wit 6"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

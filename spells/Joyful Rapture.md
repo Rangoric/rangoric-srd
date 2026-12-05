@@ -21,6 +21,7 @@ area: "All allies and opponents within a 60-ft.-radius burst centered on you"
 duration: "Instantaneous"
 defense: "No"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/healing, emotion]
 status: draft
 pi-review: 2026-11-06
 ---

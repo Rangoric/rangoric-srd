@@ -24,6 +24,7 @@ target: "One living creature"
 duration: "Instantaneous"
 defense: "Will disbelief (if interacted with), then Fortitude partial; see text"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

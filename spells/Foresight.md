@@ -19,6 +19,7 @@ target: "See text"
 duration: "10 min./level"
 defense: "None or Will (harmless)"
 spell-resistance: "No or Yes (harmless)"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

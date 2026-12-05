@@ -23,6 +23,7 @@ target: "One living creature"
 duration: "1 round (see text)"
 defense: "Fortitude; see text"
 spell-resistance: "Yes"
+tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ area: "One 20-ft. cube"
 duration: "2 hours/level (D)"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

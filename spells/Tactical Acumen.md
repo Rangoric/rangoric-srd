@@ -26,6 +26,7 @@ area: "The caster and all allies within a 30-ft.-radius burst, centered on the c
 duration: "1 round/level (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

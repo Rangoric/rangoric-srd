@@ -17,6 +17,7 @@ target: "One ropelike object, length up to 50 ft. + 5 ft./level; see text"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

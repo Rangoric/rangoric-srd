@@ -20,6 +20,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 area: "Cylinder (10-ft. radius, 40 ft. high)"
 duration: "Caster level round(s)"
 spell-resistance: "No"
+tags: [school/evocation, water]
 status: draft
 pi-review: 2026-11-06
 ---

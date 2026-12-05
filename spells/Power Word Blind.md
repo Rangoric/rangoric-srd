@@ -19,6 +19,7 @@ target: "One creature with 200 hp or less"
 duration: "See text"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

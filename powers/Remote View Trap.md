@@ -14,6 +14,7 @@ duration: "24 hours + 1 hour/level"
 defense: "Will half; see text"
 power-resistance: "No"
 power-points: "11"
+tags: [discipline/clairsentience, electricity]
 status: draft
 pi-review: scanned 2026-10-15
 ---

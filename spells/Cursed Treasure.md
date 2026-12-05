@@ -21,6 +21,7 @@ target: "Unattended object touched"
 duration: "Permanent until discharged, then permanent (see text)"
 defense: "Fortitude (object), then Will (see text)"
 spell-resistance: "Yes"
+tags: [school/necromancy, curse]
 status: draft
 pi-review: 2026-11-06
 ---

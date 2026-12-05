@@ -12,7 +12,8 @@ duration: "10 min./level"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "5"
-status: base
+tags: [discipline/clairsentience]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -17,6 +17,7 @@ effect: "Phantom instrument"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

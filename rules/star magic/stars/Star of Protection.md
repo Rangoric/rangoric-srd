@@ -13,6 +13,7 @@ area: "10-ft.-radius burst"
 duration: "5 rounds + 1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

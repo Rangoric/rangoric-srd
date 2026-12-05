@@ -18,6 +18,7 @@ effect: "Trail of flame that follows the caster's movements; see text"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

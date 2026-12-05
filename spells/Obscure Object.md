@@ -22,6 +22,7 @@ target: "One object touched of up to 100 lb./level"
 duration: "8 hours (D)"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

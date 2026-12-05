@@ -12,7 +12,8 @@ duration: "Instantaneous"
 defense: "None"
 power-resistance: "Yes"
 power-points: "15, XP"
-status: base
+tags: [discipline/metacreativity]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

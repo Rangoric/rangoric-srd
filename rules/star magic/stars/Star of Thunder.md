@@ -13,6 +13,7 @@ area: "10-ft.-radius burst"
 duration: "Instantaneous (see text)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

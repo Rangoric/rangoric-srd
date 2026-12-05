@@ -15,6 +15,7 @@ area: "60-ft. line from you"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration, earth]
 status: draft
 pi-review: scanned 2026-10-15
 ---

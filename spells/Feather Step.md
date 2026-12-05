@@ -18,6 +18,7 @@ target: "One creature"
 duration: "10 minutes/level"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

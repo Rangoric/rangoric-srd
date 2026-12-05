@@ -18,6 +18,7 @@ effect: "One or more 30-ft.-long vertical lines of lightning"
 duration: "1 min./level"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -16,6 +16,7 @@ effect: "1 rumor"
 duration: "Caster level day(s)"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -15,6 +15,7 @@ range: "0 ft."
 area: "2-mile-radius emanation"
 duration: "Permanent"
 spell-resistance: "No"
+tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
 ---

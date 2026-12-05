@@ -10,6 +10,7 @@ level:
   - "Occ 5"
   - "Sha 5"
 range: "Long (400 ft. + 40 ft./level)"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
 ---

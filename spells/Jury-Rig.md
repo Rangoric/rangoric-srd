@@ -21,6 +21,7 @@ target: "One broken object of up to 2 lbs./level"
 duration: "1 round/level"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

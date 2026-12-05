@@ -15,6 +15,7 @@ target: "1 firearm"
 duration: "Instantaneous"
 defense: "Will (object); see text"
 spell-resistance: "Yes (object); see text"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ targets: "One living creature/level, no two of which may be more than 30 ft. apa
 duration: "1 min./level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

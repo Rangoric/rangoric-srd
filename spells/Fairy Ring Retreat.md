@@ -17,6 +17,7 @@ effect: "Extradimensional meadow, up to three 10-ft. cubes/level (S)"
 duration: "2 hours/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

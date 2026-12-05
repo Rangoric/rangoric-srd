@@ -18,6 +18,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 target: "One creature"
 duration: "2 round(s)"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

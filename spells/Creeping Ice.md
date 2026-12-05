@@ -18,6 +18,7 @@ effect: "Anchored plane of ice, up to one 10-ft. square/level"
 duration: "10 minutes/level"
 defense: "Reflex (see text)"
 spell-resistance: "Yes"
+tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

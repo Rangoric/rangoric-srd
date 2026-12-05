@@ -13,6 +13,7 @@ target: "One living creature"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

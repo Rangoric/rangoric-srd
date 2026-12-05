@@ -6,7 +6,8 @@ subdiscipline: "Teleportation"
 level:
   - "Psion/wilder 8"
 power-points: "15"
-status: base
+tags: [discipline/psychoportation, subschool/teleportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

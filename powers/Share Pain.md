@@ -10,7 +10,8 @@ range: "Touch"
 targets: "You and one willing creature, or two willing creatures; see text"
 duration: "1 hour/level (D)"
 power-points: "3"
-status: base
+tags: [discipline/psychometabolism]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

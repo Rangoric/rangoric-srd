@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Divination"
 school: "divination (scrying)"
+tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: 2026-11-23
 ---

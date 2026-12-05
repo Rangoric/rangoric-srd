@@ -18,6 +18,7 @@ area: "Creatures and objects within a 5-ft.-radius burst"
 duration: "1 min./level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
 ---

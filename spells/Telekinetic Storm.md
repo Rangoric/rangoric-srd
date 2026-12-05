@@ -15,6 +15,7 @@ area: "40-ft.-radius burst centered on you"
 duration: "Instantaneous"
 defense: "Fortitude partial (see text)"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-16
 ---

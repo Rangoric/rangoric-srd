@@ -14,7 +14,8 @@ area: "All metal objects within a 40-ft.-radius burst"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes (object; see text)"
-status: base
+tags: [school/transmutation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

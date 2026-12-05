@@ -16,6 +16,7 @@ target: "Living humanoid touched"
 duration: "1d6+2 rounds"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

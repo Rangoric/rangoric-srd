@@ -25,6 +25,7 @@ target: "Creature touched"
 duration: "10 * caster level minute(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

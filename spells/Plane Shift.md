@@ -22,6 +22,7 @@ target: "Creature touched, or up to eight willing creatures joining hands"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

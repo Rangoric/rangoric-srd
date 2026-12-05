@@ -22,6 +22,7 @@ area: "One 10-ft. cube per level"
 duration: "1 day/level"
 defense: "Will disbelief"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

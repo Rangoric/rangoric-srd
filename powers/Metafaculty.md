@@ -10,6 +10,7 @@ range: "Personal"
 target: "You"
 duration: "Instantaneous and 1 min./level (D); see text"
 power-points: "17, XP"
+tags: [discipline/clairsentience]
 status: draft
 pi-review: scanned 2026-10-15
 ---

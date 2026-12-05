@@ -20,6 +20,7 @@ effect: "One symbol"
 duration: "See text"
 defense: "Will partial (harmless)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment, death]
 status: draft
 pi-review: 2026-11-06
 ---

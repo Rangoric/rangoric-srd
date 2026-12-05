@@ -22,6 +22,7 @@ target: "One location (up to a 10-ft. cube/level) or one object"
 duration: "2 hours/level (D)"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

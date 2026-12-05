@@ -19,6 +19,7 @@ target: "One creature or object/level touched"
 duration: "1 hour/level (D)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

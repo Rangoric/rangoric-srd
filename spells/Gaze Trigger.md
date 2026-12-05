@@ -18,6 +18,7 @@ target: "One magic mirror"
 duration: "1 week/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---

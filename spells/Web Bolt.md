@@ -17,6 +17,7 @@ effect: "Fist-sized blob of webbing"
 duration: "1 min./level"
 defense: "Reflex; see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -13,7 +13,8 @@ casting-time: "10 minutes"
 range: "Personal"
 target: "You"
 duration: "Instantaneous"
-status: base
+tags: [school/transmutation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

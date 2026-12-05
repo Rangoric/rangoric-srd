@@ -14,7 +14,8 @@ target: "One item of a volume no greater than 10 cu. ft./level (see text)"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "Yes (object)"
-status: base
+tags: [school/transmutation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

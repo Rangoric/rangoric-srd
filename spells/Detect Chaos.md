@@ -7,6 +7,7 @@ level:
   - "Inq 1"
   - "Sha 1"
   - "Spi 1"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

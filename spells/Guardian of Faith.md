@@ -15,6 +15,7 @@ target: "One ally"
 duration: "1 minute/level"
 defense: "Will (harmless)"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ target: "One creature"
 duration: "1 round"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation, language-dependent, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

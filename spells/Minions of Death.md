@@ -10,6 +10,7 @@ components:
   - "M"
   - "F"
 duration: "Instantaneous (see text)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
 ---

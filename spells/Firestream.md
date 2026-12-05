@@ -17,6 +17,7 @@ area: "20-ft. line"
 duration: "Concentration, up to 1 round/level; see text"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

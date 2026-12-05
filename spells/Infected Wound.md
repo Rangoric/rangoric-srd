@@ -4,6 +4,7 @@ section: "Spells"
 school: "Necromancy"
 level:
   - "Clr 5"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
 ---

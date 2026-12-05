@@ -17,6 +17,7 @@ effect: "20-ft.-radius emanation centered on a creature, object or point in spac
 duration: "1 round/level (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

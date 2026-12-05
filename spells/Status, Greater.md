@@ -15,7 +15,8 @@ duration: "1 hour/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
 target: "Creature touched"
-status: base
+tags: [school/divination]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

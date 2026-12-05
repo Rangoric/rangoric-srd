@@ -14,7 +14,8 @@ target: "Your mount touched"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
-status: base
+tags: [school/conjuration, subschool/healing]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

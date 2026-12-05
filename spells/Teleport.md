@@ -21,6 +21,7 @@ target: "You and touched objects or other touched willing creatures"
 duration: "Instantaneous"
 defense: "None and Will (object)"
 spell-resistance: "No and Yes (object)"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

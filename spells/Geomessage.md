@@ -20,6 +20,7 @@ range: "Touch"
 target: "Surface touched"
 duration: "Caster level day(s)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

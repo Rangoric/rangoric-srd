@@ -16,6 +16,7 @@ target: "One willing creature or object (up to a 2-ft. cube/level) touched"
 duration: "One day/level (D)"
 defense: "None or Will (object)"
 spell-resistance: "No or Yes (object)"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

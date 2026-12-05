@@ -18,6 +18,7 @@ target: "Corpse"
 duration: "Permanent"
 defense: "Will"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

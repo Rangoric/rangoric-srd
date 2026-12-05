@@ -17,6 +17,7 @@ target: "Creature touched"
 duration: "3 rounds"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
 ---

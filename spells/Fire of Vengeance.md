@@ -15,6 +15,7 @@ target: "One creature"
 duration: "See text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

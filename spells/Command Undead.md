@@ -14,7 +14,8 @@ targets: "One undead creature"
 duration: "One day/level"
 defense: "Will; see text"
 spell-resistance: "Yes"
-status: base
+tags: [school/necromancy]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

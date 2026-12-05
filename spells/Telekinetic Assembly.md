@@ -17,6 +17,7 @@ target: "One disassembled siege engine"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

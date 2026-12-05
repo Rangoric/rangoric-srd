@@ -5,6 +5,7 @@ school: "Abjuration"
 level:
   - "Clr 8"
   - "Psy 8"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -17,6 +17,7 @@ effect: "40-ft.-high downdraft of wind in a 100-foot line"
 duration: "Concentration + 1 round"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
 ---

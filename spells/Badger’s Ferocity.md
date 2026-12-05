@@ -18,6 +18,7 @@ target: "One weapon/3 levels"
 duration: "Concentration"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

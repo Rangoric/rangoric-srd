@@ -17,6 +17,7 @@ targets: "One willing undead creature per 3 levels, no two of which can be more 
 duration: "Concentration + 1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

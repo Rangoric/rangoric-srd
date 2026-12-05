@@ -27,6 +27,7 @@ area: "40-ft.-radius emanation centered on you"
 duration: "Concentration, up to 1 minute/level"
 defense: "Will"
 spell-resistance: "No"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

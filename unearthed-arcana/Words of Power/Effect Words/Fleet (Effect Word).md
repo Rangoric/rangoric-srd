@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Time"
 school: "transmutation"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-23
 ---

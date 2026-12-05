@@ -13,6 +13,7 @@ casting-time: "1 swift action"
 range: "Personal"
 target: "You"
 duration: "1 round/level (D)"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
 ---

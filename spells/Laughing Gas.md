@@ -16,6 +16,7 @@ effect: "Gas cloud that spreads 20 ft. high, 30 ft. wide"
 duration: "10 minutes/level"
 defense: "See text"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-10
 ---

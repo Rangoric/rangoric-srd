@@ -14,6 +14,7 @@ range: "Touch"
 target: "One afflicted creature"
 duration: "Instantaneous"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-07
 ---

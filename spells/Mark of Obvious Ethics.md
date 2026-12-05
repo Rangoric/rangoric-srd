@@ -15,6 +15,7 @@ target: "Creature touched"
 duration: "1 day/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination, curse]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -23,6 +23,7 @@ target: "One living creature with 7 HD or less"
 duration: "One day/level or until discharged (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -19,6 +19,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 area: "Dust, earth, sand, or water in one 5-ft. square/level"
 duration: "Caster level round(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/healing, earth, water]
 status: draft
 pi-review: 2026-11-06
 ---

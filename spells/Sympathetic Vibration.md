@@ -17,6 +17,7 @@ target: "One freestanding structure"
 duration: "Up to 1 round/level"
 defense: "None; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

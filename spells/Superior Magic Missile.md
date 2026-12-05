@@ -9,6 +9,7 @@ level:
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 targets: "Up to ten creatures, no two of which can be more than 30 ft. apart"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
 ---

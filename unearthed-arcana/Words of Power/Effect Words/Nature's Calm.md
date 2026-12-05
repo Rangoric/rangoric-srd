@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Animal"
 school: "enchantment (charm) [mind-affecting]"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-23
 ---

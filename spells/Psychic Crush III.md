@@ -14,6 +14,7 @@ target: "One creature"
 duration: "Instantaneous"
 defense: "Will partial and Fortitude partial; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

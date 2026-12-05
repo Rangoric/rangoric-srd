@@ -16,6 +16,7 @@ target: "One arrow or bolt"
 duration: "Instantaneous"
 defense: "Fortitude; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-06
 ---

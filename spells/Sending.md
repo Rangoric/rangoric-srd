@@ -24,6 +24,7 @@ target: "One creature"
 duration: "1 round; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

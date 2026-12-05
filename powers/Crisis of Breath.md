@@ -15,7 +15,8 @@ duration: "1 round/level"
 defense: "Will, Fortitude partial; see text"
 power-resistance: "Yes"
 power-points: "5"
-status: base
+tags: [discipline/telepathy, subschool/compulsion, mind-affecting]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

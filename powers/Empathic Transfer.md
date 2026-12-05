@@ -11,6 +11,7 @@ range: "Touch"
 target: "Willing creature touched"
 duration: "Instantaneous"
 power-points: "3"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: scanned 2026-10-15
 ---

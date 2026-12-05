@@ -17,6 +17,7 @@ effect: "Phantom watchdog"
 duration: "1 hour/caster level or until discharged, then 1 round/caster level; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

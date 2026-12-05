@@ -13,6 +13,7 @@ duration: "Instantaneous"
 defense: "Will (harmless)"
 power-resistance: "Yes (harmless)"
 power-points: "11"
+tags: [discipline/psychometabolism, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

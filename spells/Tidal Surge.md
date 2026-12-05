@@ -17,6 +17,7 @@ area: "Cone-shaped burst or line; see text"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-06
 ---

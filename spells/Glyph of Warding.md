@@ -16,6 +16,7 @@ target-or-area: "Object touched or up to 5 sq. ft./level"
 duration: "Permanent until discharged (D)"
 defense: "See text"
 spell-resistance: "No (object) and Yes; see text"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

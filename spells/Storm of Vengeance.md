@@ -17,6 +17,7 @@ effect: "360-ft.-radius storm cloud"
 duration: "Concentration (maximum 10 rounds) (D)"
 defense: "See text"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
 ---

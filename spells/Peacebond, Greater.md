@@ -16,6 +16,7 @@ target: "Up to one weapon/level, no two of which can be more than 30 ft. apart"
 duration: "Caster level minute(s)"
 defense: "Will (object)"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

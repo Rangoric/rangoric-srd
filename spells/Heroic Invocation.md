@@ -18,6 +18,7 @@ target: "One or more creatures, no two of which can be more than 30 ft. apart"
 duration: "10 minutes /level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

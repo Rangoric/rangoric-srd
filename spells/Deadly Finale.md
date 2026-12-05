@@ -16,6 +16,7 @@ targets: "1 creature/3 levels no two of which can be more than 30 ft. apart"
 duration: "Instantaneous"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

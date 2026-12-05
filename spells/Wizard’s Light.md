@@ -9,6 +9,7 @@ level:
 components:
   - "V"
   - "F"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---
