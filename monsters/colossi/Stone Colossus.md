@@ -76,7 +76,7 @@ Frightful Presence (Ex): The presence attacks all who come within a mile of the 
 
 Horrific Appearance (Su): Once per day, the controlling spirit within a flesh colossus may draw upon the negative energy latent in the construct to transform its countenance into a horrible leering visage: It attacks all within 300 feet who see this at +45 vs Fortitude, and those it hits take 2d4 points of Strength, Dexterity, and Constitution [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]]. The attack bonus is Charisma-based.
 
-Stomp (Ex): As a full-round action, a flesh colossus may stomp upon any adjacent foe (that is, any within the area it threatens). Its attack roll modifier for this special attack is +65 (+75 base, -2 Dex, -8 size). If successful, the stomp deals double damage (8d6 +24) and pins the victim until the colossus chooses to release him or her.
+Stomp (Ex): As a full action, a flesh colossus may stomp upon any adjacent foe (that is, any within the area it threatens). Its attack roll modifier for this special attack is +65 (+75 base, -2 Dex, -8 size). If successful, the stomp deals double damage (8d6 +24) and pins the victim until the colossus chooses to release him or her.
 
 Stench (Ex): All creatures with a sense of smell who come within 300 feet of the construct are attacked at +50 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] (unable to attack, cast spells, concentrate on spells, or do anything else requiring attention, except for a single move or move-equivalent action per round). Those it misses take a -4 circumstance penalty on all attack rolls, defenses, and skill checks for the next 2d6+4 minutes. The attack bonus is Constitution-based.
 

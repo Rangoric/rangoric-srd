@@ -15,7 +15,7 @@ duration: "Concentration, up to 1 round/level; see text"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "7"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 ---
 
@@ -36,4 +36,4 @@ Your brow erupts with an arc of crackling dark energy that connects with your fo
 
 The drain continues in each round you maintain concentration while the subject of the drain remains in range. If the subject is drained to 0 power points, this power ends.
 
-Concentrating to maintain power leech is a full-round action (you can take no other actions aside from a 5-foot step) instead of a standard action.
+Concentrating to maintain power leech is a full action (you can take no other actions aside from a 5-foot step) instead of a standard action.

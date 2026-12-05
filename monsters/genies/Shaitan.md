@@ -73,6 +73,6 @@ Shaitans speak Aquan, Auran, Common, Ignan and Terran.
 
 **Metalmorph (Su)**: As a standard action, a shaitan may touch a single metal object of no more than 10 pounds and transform it into any other metal for 1 day.
 
-**Stone Curse (Su)**: If a shaitan wins a bull rush check by 5 or more and pushes its target into a stone barrier, the target is attacked at +9 vs Reflex, and on a hit is forced into the barrier as if the target had cast _[[rangoric-srd/spells/Meld into Stone|meld into stone]]_ until it exits the stone: as a full-round action, the victim can try to exit, and the curse attacks its Fortitude again at +9; on a miss, it exits. The attack bonuses are Strength-based.
+**Stone Curse (Su)**: If a shaitan wins a bull rush check by 5 or more and pushes its target into a stone barrier, the target is attacked at +9 vs Reflex, and on a hit is forced into the barrier as if the target had cast _[[rangoric-srd/spells/Meld into Stone|meld into stone]]_ until it exits the stone: as a full action, the victim can try to exit, and the curse attacks its Fortitude again at +9; on a miss, it exits. The attack bonuses are Strength-based.
 
 **Stone Glide (Su)**: This functions as the [[rangoric-srd/monsters/elementals/Earth Elemental|earth elemental]]'s [[rangoric-srd/monsters/abilities/Earth Glide|earth glide]] ability, except the shaitan can move through stone, dirt, crystal, or metal.

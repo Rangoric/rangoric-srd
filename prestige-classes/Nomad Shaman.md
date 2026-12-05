@@ -66,12 +66,12 @@ All of the following are class features of the nomad shaman prestige class.
 
 **Spirit Sight (Sp)**: A nomad shaman can use _[[rangoric-srd/spells/See Invisibility|see invisibility]]_ at will. ^nomad-shaman-spirit-sight
 
-**Spirit Walker (Sp)**: At 3rd level, a nomad shaman can send her sight out from her body: she can use the clairvoyance form of _[[rangoric-srd/spells/Clairaudience-Clairvoyance|clairaudience/clairvoyance]]_ as a full-round action a number of times per day equal to her nomad shaman level. ^nomad-shaman-spirit-walker
+**Spirit Walker (Sp)**: At 3rd level, a nomad shaman can send her sight out from her body: she can use the clairvoyance form of _[[rangoric-srd/spells/Clairaudience-Clairvoyance|clairaudience/clairvoyance]]_ as a full action a number of times per day equal to her nomad shaman level. ^nomad-shaman-spirit-walker
 
 **Illuminated Familiar (Su)**: At 5th level, a nomad shaman's [[rangoric-srd/class-options/familiars/Familiars#^familiar-basics|familiar]] gains 2 extra hit points per Hit Die and can cast 0-level spells from its master's list a number of times per day equal to her nomad shaman level. It knows a number of them equal to its Intelligence modifier (minimum 1). ^nomad-shaman-illuminated-familiar
 
 **Words of Wisdom (Ex)**: At 7th level, a nomad shaman can take 10 on any [[rangoric-srd/skills/Society|Society]] check or [[rangoric-srd/skills/Mysticism|Mysticism]] check. ^nomad-shaman-words-of-wisdom
 
-**Craft of the Ancients (Su)**: At 9th level, by giving up a prepared spell or unused spell slot of any level and taking a full-round action, a nomad shaman gains a +7 competence bonus on checks with a skill in which she has no ranks, and she counts as trained in it, for 1 round. ^nomad-shaman-craft-of-the-ancients
+**Craft of the Ancients (Su)**: At 9th level, by giving up a prepared spell or unused spell slot of any level and taking a full action, a nomad shaman gains a +7 competence bonus on checks with a skill in which she has no ranks, and she counts as trained in it, for 1 round. ^nomad-shaman-craft-of-the-ancients
 
 **Master of Destiny (Ex)**: At 10th level, a nomad shaman knows her own fate. She is immune to fear and charm effects and can't be surprised. ^nomad-shaman-master-of-destiny

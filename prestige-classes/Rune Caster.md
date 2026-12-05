@@ -112,7 +112,7 @@ A rune caster may cast a lower-level spell using a higher-level slot if desired.
 
 To cast a spell from an attuned rune, a rune caster must have an Intelligence or Charisma (whichever was the primary attribute of the rune caster’s arcane magic class) and Wisdom equal to 10 + the spell’s level. The attack bonus of rune caster spells is the spell’s level + the Intelligence, Charisma, or Wisdom modifier of the rune caster, whichever is higher.
 
-If a rune caster wishes to use a metamagic feat on one of his rune spells and the spell takes 1 standard action to cast, he must instead spend a full-round action casting the spell. If the spell requires more than a standard action, then an extra full-round action is added to the casting time for the spell.
+If a rune caster wishes to use a metamagic feat on one of his rune spells and the spell takes 1 standard action to cast, he must instead spend a full action casting the spell. If the spell requires more than a standard action, then an extra full action is added to the casting time for the spell.
 
 **Runecasting (Ex)**: At 1st level, in addition to using runes to work magic, rune casters may use the runes to perform a type of divination called runecasting. Runecasting does not actually predict the future but allows the rune caster to look back on what he has done, see what he is doing, and what path he is on. The rune caster may then choose to try to alter this path. It does not give a glimpse of a certain, unchangeable future. Instead, it helps the rune caster puzzle out what is likely to happen on his own, allowing him to take appropriate actions. ^rune-caster-runecasting
 

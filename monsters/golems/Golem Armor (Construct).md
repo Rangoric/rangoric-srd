@@ -77,7 +77,7 @@ In addition to whatever abilities the base creature possesses, golem armor has t
 
 **Magic Immunity (Ex):** Golem armor is immune to all spells, spell-like abilities, and supernatural effects, except for the following: Electricity effects heal the golem of 1 hit point for every 3 points of damage the spell inflicts. A _[[rangoric-srd/spells/Break Enchantment|break enchantment]]_ spell cast on golem armor makes the trapped spirit immediately attack the creator's Will as detailed above, and on a miss the creator regains control. A _[[rangoric-srd/spells/Transmute Metal to Wood|transmute metal to wood]]_ spell attacks the golem armor at +15 vs Fortitude, and on a hit it is stunned for 1-2 rounds.
 
-**Spikes (Ex):** The golem can launch a deadly spike from magazines on its wrists. The spikes inflict 1d8+3 points of damage on a successful ranged attack. The spikes have a range increment of 100 feet. Each launcher holds 10 mithral spikes and reloads automatically, firing at a rate of 1 spike per round. Refilling the spike cartridges takes a full-round action for each launcher.
+**Spikes (Ex):** The golem can launch a deadly spike from magazines on its wrists. The spikes inflict 1d8+3 points of damage on a successful ranged attack. The spikes have a range increment of 100 feet. Each launcher holds 10 mithral spikes and reloads automatically, firing at a rate of 1 spike per round. Refilling the spike cartridges takes a full action for each launcher.
 
 ## Combat (Occupied)
 
@@ -89,7 +89,7 @@ A creature encased within golem armor gains the better of either its or the gole
 
 **Magic Immunity (Ex):** Golem armor is immune to all spells, spell-like abilities, and supernatural effects, except for the following: Electricity effects heal the golem of 1 hit point for every 3 points of damage the spell inflicts. A _[[rangoric-srd/spells/Break Enchantment|break enchantment]]_ spell cast on occupied golem armor attacks the wearer at +15 vs Fortitude, and on a hit forces it out of the armor. A _[[rangoric-srd/spells/Transmute Metal to Wood|transmute metal to wood]]_ spell attacks the golem armor at +15 vs Fortitude, and on a hit it is stunned for 1-2 rounds.
 
-**Spikes (Ex):** The golem can launch a deadly spike from magazines on its wrists. The spikes inflict 1d8+3 points of damage on a successful ranged attack. The spikes have a range increment of 100 feet. Each launcher holds 10 mithral spikes and reloads automatically, firing at a rate of 1 spike per round. Refilling the spike cartridges takes a full-round action for each launcher.
+**Spikes (Ex):** The golem can launch a deadly spike from magazines on its wrists. The spikes inflict 1d8+3 points of damage on a successful ranged attack. The spikes have a range increment of 100 feet. Each launcher holds 10 mithral spikes and reloads automatically, firing at a rate of 1 spike per round. Refilling the spike cartridges takes a full action for each launcher.
 
 **Synchronize (Ex):** The golem is an extension of the body. The combined creature is considered to have the better of the wearer’s or golem’s Strength and Dexterity scores, base attack bonus, number of attacks, and movement rates. All feats and skills, as well as spellcasting abilities of the wearer, are usable normally (though spellcasters not proficient in the use of heavy armors suffer a 20% spell failure).
 

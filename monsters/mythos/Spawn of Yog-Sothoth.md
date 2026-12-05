@@ -70,6 +70,6 @@ Spawn of yog-sothoths speak Aklo.
 
 ### Combat
 
-**Devastation (Ex)**: As a full-round action, the spawn can assault a structure, dealing 4d6+16 points of damage to the structure in that round.
+**Devastation (Ex)**: As a full action, the spawn can assault a structure, dealing 4d6+16 points of damage to the structure in that round.
 
 **Tenuous Natural Invisibility (Ex)**: This functions like natural invisibility, except it is subject to invisibility purge and effects that outline invisible creatures (such as glitterdust and faerie fire). It cannot be dispelled.

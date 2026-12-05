@@ -62,6 +62,6 @@ The notoriety of the army ant swarm is well earned. Constantly on the march, a h
 
 ### Combat
 
-**Cling (Ex)**: If a creature leaves an army ant swarm's square, the swarm suffers 1d6 points of damage to reflect the loss of its numbers as several of the crawling pests continue to cling tenaciously to the victim. A creature with army ants clinging to him takes 3d6 points of damage at the end of his turn each round. As a full-round action, he can try to remove the ants: they attack his Reflex at +7, and on a miss they're removed. High wind or any amount of damage from an area effect destroys all clinging ants. The attack bonus is Dexterity-based.
+**Cling (Ex)**: If a creature leaves an army ant swarm's square, the swarm suffers 1d6 points of damage to reflect the loss of its numbers as several of the crawling pests continue to cling tenaciously to the victim. A creature with army ants clinging to him takes 3d6 points of damage at the end of his turn each round. As a full action, he can try to remove the ants: they attack his Reflex at +7, and on a miss they're removed. High wind or any amount of damage from an area effect destroys all clinging ants. The attack bonus is Dexterity-based.
 
 **Consume (Ex)**: An army ant swarm can rapidly consume any creature it swarms over. Against [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] or [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] targets, an army ant swarm attack deals 6d6 points of damage.

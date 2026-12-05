@@ -35,7 +35,7 @@ Upon manifesting this power, you choose cold, electricity, fire, or sonic. Your 
 
 Should either the primary or secondary foe fall to less than 0 hit points (or should a target completely evade the effect with a special ability or power), the energy current ’s arc randomly retargets another primary and/or secondary foe while the duration lasts. Targeted foes can move normally, possibly moving out of range of the effect, but each round they are targeted and remain in range the current attacks them again, and only a miss halves the damage that round.
 
-Concentrating to maintain energy current is a full-round action. If you take damage while maintaining energy current, you must make a successful [[rangoric-srd/psionics/Psionics#Concentration|Concentration]] check (DC 10 + damage dealt) to avoid losing your concentration on the power.
+Concentrating to maintain energy current is a full action. If you take damage while maintaining energy current, you must make a successful [[rangoric-srd/psionics/Psionics#Concentration|Concentration]] check (DC 10 + damage dealt) to avoid losing your concentration on the power.
 
 Cold: A current of this energy type deals +1 point of damage per die. A cold current attacks Fortitude instead of Reflex.
 

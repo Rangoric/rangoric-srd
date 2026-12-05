@@ -77,6 +77,6 @@ Formian workers fight only to defend their hive-cities, using their mandibled bi
 
 **Peerless Bearer (Ex)**: Workers are able to bear remarkable burdens for their size. They have a +5 racial bonus to Strength when calculating the effects of encumbrance.
 
-**Cure Serious Wounds (Sp)**: Eight workers together can heal a creature’s wounds as though using the [[rangoric-srd/spells/Cure Serious Wounds|cure serious wounds]] spell (caster level 7th). This is a full-round action for all eight workers.
+**Cure Serious Wounds (Sp)**: Eight workers together can heal a creature’s wounds as though using the [[rangoric-srd/spells/Cure Serious Wounds|cure serious wounds]] spell (caster level 7th). This is a full action for all eight workers.
 
-**Make Whole (Sp)**: Three workers together can repair an object as though using the [[rangoric-srd/spells/Make Whole|make whole]] spell (caster level 7th). This is a full-round action for all three workers.
+**Make Whole (Sp)**: Three workers together can repair an object as though using the [[rangoric-srd/spells/Make Whole|make whole]] spell (caster level 7th). This is a full action for all three workers.

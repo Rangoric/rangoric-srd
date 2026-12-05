@@ -114,7 +114,7 @@ Brass dragons would rather talk than fight. If an intelligent creature tries to 
 
 **Move Sand (Sp)**: A young or older brass dragon can move sand to excavate ruins or hide treasures. This functions as move earth, but it only affects sand. The dragon uses his HD in place of his caster level for this effect. This is equivalent to a 5th-level spell.
 
-**Sandstorm (Su)**: An ancient or older brass dragon can create a powerful sandstorm once per day as a full-round action. This storm has a radius of 1 mile and lasts for 1 minute per age category of the dragon. This functions as a [[rangoric-srd/rules/Wilderness, Weather, and Environment#Sandstorms|sandstorm]], except that it is also accompanied by windstorm-level winds.
+**Sandstorm (Su)**: An ancient or older brass dragon can create a powerful sandstorm once per day as a full action. This storm has a radius of 1 mile and lasts for 1 minute per age category of the dragon. This functions as a [[rangoric-srd/rules/Wilderness, Weather, and Environment#Sandstorms|sandstorm]], except that it is also accompanied by windstorm-level winds.
 
 **Sleep Breath (Su)**: Instead of a line of fire, a brass dragon can breathe a cone of sleep gas. The breath attacks the Will of creatures within the cone, and those it hits fall asleep for 1d6 rounds plus 1 round per age category of the dragon.
 

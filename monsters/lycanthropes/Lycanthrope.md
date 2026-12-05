@@ -126,7 +126,7 @@ A character aware of his condition keeps his identity and does not lose control 
 
 #### Changing Form
 
-An afflicted lycanthrope aware of his condition can assume animal or hybrid form as a full-round action with a DC 15 Constitution check, or humanoid form as a full-round action with a DC 20 Constitution check. On nights when the full moon is visible, he gains a +5 morale bonus on Constitution checks to assume animal or hybrid form, and takes a –5 penalty on Constitution checks to assume humanoid form. An involuntary change happens on his next turn after the triggering event. An afflicted lycanthrope reverts to humanoid form automatically with the next sunrise, or after 8 hours of rest, whichever comes first. An afflicted lycanthrope cannot attempt a voluntary change until it becomes aware of its condition.
+An afflicted lycanthrope aware of his condition can assume animal or hybrid form as a full action with a DC 15 Constitution check, or humanoid form as a full action with a DC 20 Constitution check. On nights when the full moon is visible, he gains a +5 morale bonus on Constitution checks to assume animal or hybrid form, and takes a –5 penalty on Constitution checks to assume humanoid form. An involuntary change happens on his next turn after the triggering event. An afflicted lycanthrope reverts to humanoid form automatically with the next sunrise, or after 8 hours of rest, whichever comes first. An afflicted lycanthrope cannot attempt a voluntary change until it becomes aware of its condition.
 
 #### Curing Lycanthropy
 

@@ -64,7 +64,7 @@ Ghonhatines speak Draconic.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Feed|Feed]] (Su)**: By spending a full-round action devouring the body of a dead or [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] creature, a ghonhatine gains 1d8+9 temporary hit points and a +2 bonus on attack and damage rolls for 1 minute. The bonus to hit points is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Feed|Feed]] (Su)**: By spending a full action devouring the body of a dead or [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] creature, a ghonhatine gains 1d8+9 temporary hit points and a +2 bonus on attack and damage rolls for 1 minute. The bonus to hit points is Constitution-based.
 
 **[[rangoric-srd/rules/afflictions/Filth Fever|Filth Fever]] (Ex)**: Disease—injury; attack +15 vs Fortitude; onset 1d3 days; frequency 1 day; effect 1d3 Dex damage and 1d3 Con damage; cure 2 consecutive misses. The attack bonus is Constitution-based.
 

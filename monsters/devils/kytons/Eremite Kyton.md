@@ -79,7 +79,7 @@ Eremite kytons speak Common and Infernal.
 
 **[[rangoric-srd/monsters/abilities/Evisceration|Evisceration]] (Ex)**: When an eremite grapples a foe, it can quickly eviscerate or otherwise surgically alter its victim by excising a bit of flesh or a part of an internal organ as a swift action, causing the victim to take 1d8 points of ability drain—the exact ability score drained is chosen by the eremite. It attacks the victim at +18 vs Fortitude, and a miss resists this effect. The attack bonus is Dexterity-based.
 
-**[[rangoric-srd/monsters/abilities/Graft Flesh|Graft Flesh]] (Su)**: Once per day, an eremite may graft any bit of flesh or bone harvested via its evisceration ability within the previous hour to its own body as a full-round action that provokes an attack of opportunity. Doing so grants the eremite the effects of a heal and a greater restoration spell (caster level 20th).
+**[[rangoric-srd/monsters/abilities/Graft Flesh|Graft Flesh]] (Su)**: Once per day, an eremite may graft any bit of flesh or bone harvested via its evisceration ability within the previous hour to its own body as a full action that provokes an attack of opportunity. Doing so grants the eremite the effects of a heal and a greater restoration spell (caster level 20th).
 
 **Pain (Su)**: Any creature struck by an eremite's natural attacks is attacked at +20 vs Fortitude, and on a hit becomes [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1 round from the pain. As long as a creature is staggered by this effect, it takes a –4 penalty on all defenses against the eremite's spell-like and extraordinary abilities. The attack bonus is Constitution-based.
 
