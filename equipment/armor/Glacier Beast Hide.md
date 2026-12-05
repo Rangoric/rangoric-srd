@@ -22,4 +22,4 @@ tags: [item]
 
 _Medium armor._ Cost 500 gp; Armor Bonus +3; Maximum Dex Bonus +6; Armor Check Penalty –3; Arcane Spell Failure 20%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 25 lb. ^stats
 
-The hide of the legendary glacier beast makes an excellent armor if properly cured and crafted. In addition to its defensive properties, this armor provides its wearer cold resistance 5 due to its excellent heat retention. This armor can be enchanted as any other type of hide armor.
+The hide of the legendary [[rangoric-srd/monsters/Glacier Beast|glacier beast]] makes an excellent armor if properly cured and crafted. In addition to its defensive properties, this armor provides its wearer cold resistance 5 due to its excellent heat retention. This armor can be enchanted as any other type of hide armor.

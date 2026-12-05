@@ -22,4 +22,4 @@ tags: [item]
 
 _Medium armor._ Cost 100 gp; Armor Bonus +4; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 27%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
 
-This intricate set of brigandine armor is made from the scales of a swamp creature. Some of the more obscure types of this armor are patterned in mysterious and often eye-catching designs.
+This intricate set of brigandine armor is made from the scales of the infamous [[rangoric-srd/monsters/Swamp Hellion|swamp hellion]]. Some of the more obscure types of this armor are patterned in mysterious and often eye-catching designs.

@@ -606,7 +606,7 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 40–42 | [[rangoric-srd/magic-items/wondrous-items/Falcon Spaulders\|Falcon Spaulders]]                                     | 12,175       |
 | 43–45 | [[rangoric-srd/magic-items/wondrous-items/Bull’s Helm\|Bull’s Helm]]                                               | 13,155       |
 | 46–48 | [[rangoric-srd/magic-items/armor/Sycophant\|Sycophant (+3)]]                                                       | 15,000       |
-| 49–51 | Mask of the Nightlings                                                                                             | 15,200       |
+| 49–51 | [[rangoric-srd/magic-items/wondrous-items/Mask of the Nightlings\|Mask of the Nightlings]]                         | 15,200       |
 | 52–54 | [[rangoric-srd/magic-items/armor/Chainmail of Harmony\|Chainmail of Harmony]]                                      | 15,800       |
 | 55–57 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +4\|Bracers of Armor (+4)]]                             | 16,000       |
 | 58–59 | [[rangoric-srd/magic-items/wondrous-items/Scabbard of Keen Edges\|Scabbard of Keen Edges]]                         | 16,000       |
@@ -653,7 +653,7 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 31–32 | [[rangoric-srd/magic-items/armor/Werearmor\|Werearmor]]                                                            | 36,300       |
 | 33–34 | [[rangoric-srd/magic-items/armor/Winged Armor\|Winged armor]]                                                      | 38,150       |
 | 35–36 | [[rangoric-srd/magic-items/wondrous-items/Resistant Padding, 5 Elements\|Resistant Padding (5 elements)]]          | 39,000       |
-| 37–38 | Mask of the Dover                                                                                                  | 39,600       |
+| 37–38 | [[rangoric-srd/magic-items/wondrous-items/Mask of the Dover\|Mask of the Dover]]                                   | 39,600       |
 | 39–40 | [[rangoric-srd/magic-items/armor/Sycophant\|Sycophant (+8)]]                                                       | 40,000       |
 | 41–42 | [[rangoric-srd/magic-items/wondrous-items/Mask of the Elves\|Mask of the Elves]]                                   | 43,600       |
 | 43–44 | [[rangoric-srd/magic-items/armor/Mail of the Muse\|Mail of the Muse]]                                              | 44,150       |
@@ -663,7 +663,7 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 51–52 | [[rangoric-srd/magic-items/wondrous-items/Bandolier of Venom, Single Strip\|Bandolier of Venom (single)]]          | 50,000       |
 | 53–54 | [[rangoric-srd/magic-items/rings/Ring of Protection +5\|Ring of Protection (+5)]]                                  | 50,000       |
 | 55–56 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Mighty Fists +3\|Amulet of Mighty Fists (+3)]]                 | 36,000       |
-| 57–58 | Mask of the Asherake                                                                                               | 54,000       |
+| 57–58 | [[rangoric-srd/magic-items/wondrous-items/Mask of the Asherake\|Mask of the Asherake]]                             | 54,000       |
 | 59–60 | [[rangoric-srd/magic-items/wondrous-items/Orle of Dominion\|Orle of Dominion]]                                     | 54,000       |
 | 61–62 | [[rangoric-srd/magic-items/armor/Valkyrie Armor\|Valkyrie Armor]]                                                  | 54,370       |
 | 63–64 | [[rangoric-srd/magic-items/wondrous-items/Owl Gorget\|Owl Gorget]]                                                 | 56,400       |

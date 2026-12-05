@@ -18,8 +18,8 @@ special-attacks: "Sync"
 special-qualities: "Darkvision 60 ft., fast healing 5, spell resistance 20"
 defenses: "Fort 15, Ref 18, Will 19"
 abilities: "Str 14, Dex 14, Con 16, Int 15, Wis 17, Cha 12"
-skills: "Acrobatics +12*, Athletics +12*, Imitation +6, Investigation +7, Perception +11, Stealth +10*"
-skill-ranks: "Acrobatics 7, Athletics 7, Imitation 5, Investigation 5, Perception 5, Stealth 5"
+skills: "Acrobatics +13*, Athletics +13*, Imitation +13, Investigation +13, Perception +14, Stealth +13*"
+skill-ranks: "Acrobatics 8, Athletics 8, Imitation 8, Investigation 8, Perception 8, Stealth 8"
 feats: "Combat Expertise, Improved Disarm, Improved Initiative"
 environment: "Temperate hills"
 organization: "Solitary or team (2–16)"
@@ -47,7 +47,7 @@ pi-review: 2026-12-04
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 20
 - **Defenses**: Fort 15, Ref 18, Will 19
 - **Abilities**: Str 14, Dex 14, Con 16, Int 15, Wis 17, Cha 12
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12\*, [[rangoric-srd/skills/Athletics|Athletics]] +12\*, [[rangoric-srd/skills/Imitation|Imitation]] +6, [[rangoric-srd/skills/Investigation|Investigation]] +7, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +10\*
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13\*, [[rangoric-srd/skills/Athletics|Athletics]] +13\*, [[rangoric-srd/skills/Imitation|Imitation]] +13, [[rangoric-srd/skills/Investigation|Investigation]] +13, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +13\*
 - **Unassigned Flavor Skill Points**: 8
 - **Feats**: [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Temperate hills

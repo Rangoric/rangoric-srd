@@ -17,7 +17,7 @@ special-attacks: "Bad luck, distraction"
 special-qualities: "Low-light vision, mislead, spell resistance 20"
 defenses: "Fort 11, Ref 17, Will 12"
 abilities: "Str 2, Dex 21, Con 12, Int 14, Wis 10, Cha 17"
-skills: "Appraise +6, Deception +7, Intimidation +4, Investigation +3, Linguistics +6, Nature +6, Perception +4, Sleight of Hand +9 (+19 picking locks), Stealth +25"
+skills: "Appraise +6, Deception +7, Intimidation +7, Investigation +6, Linguistics +6, Nature +6, Perception +4, Sleight of Hand +9 (+19 picking locks), Stealth +25"
 skill-ranks: "Appraise 1, Deception 1, Intimidation 1, Investigation 1, Linguistics 1, Nature 1, Perception 1, Sleight of Hand 1, Stealth 1"
 feats: "Dodge"
 environment: "Temperate hills"
@@ -46,7 +46,7 @@ pi-review: 2026-12-04
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], mislead, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 20
 - **Defenses**: Fort 11, Ref 17, Will 12
 - **Abilities**: Str 2, Dex 21, Con 12, Int 14, Wis 10, Cha 17
-- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +6, [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Investigation|Investigation]] +3, [[rangoric-srd/skills/Linguistics|Linguistics]] +6, [[rangoric-srd/skills/Nature|Nature]] +6, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9 (+19 picking locks), [[rangoric-srd/skills/Stealth|Stealth]] +25
+- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +6, [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Investigation|Investigation]] +6, [[rangoric-srd/skills/Linguistics|Linguistics]] +6, [[rangoric-srd/skills/Nature|Nature]] +6, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9 (+19 picking locks), [[rangoric-srd/skills/Stealth|Stealth]] +25
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]]
 - **Environment**: Temperate hills
 - **Organization**: Solitary
@@ -78,4 +78,4 @@ A nagley rarely engages in combat, as its Fine short sword is nearly useless. It
 
 It's simple to introduce a nagley at any time as a comic companion for the party. It typically finds someone interesting after she has just done something impressive, such as winning a battle, casting a spell during trying conditions, or using a skill in an expert manner. The nagley is fairly good-natured in its banter, although it loves to make fun of characters that stumble or screw up in funny ways. It even uses its distraction ability to cause mishaps, although usually only when the repercussions are more funny than dangerous.
 
-The nagley should be played in a way so the party develops an affection for it. It may actually save their lives a time or two. It can use its Intimidation skill to scare off some approaching nightlings, it may open a lock for the party, or it may cause an asherake to fumble, just as it swoops down to grab a PC. The nagley may even sacrifice itself for the party, allowing a powerful villain to kill it and receive its curse.
+The nagley should be played in a way so the party develops an affection for it. It may actually save their lives a time or two. It can use its Intimidation skill to scare off some approaching [[rangoric-srd/monsters/Nightling|nightlings]], it may open a lock for the party, or it may cause an [[rangoric-srd/monsters/Asherake|asherake]] to fumble, just as it swoops down to grab a PC. The nagley may even sacrifice itself for the party, allowing a powerful villain to kill it and receive its curse.
