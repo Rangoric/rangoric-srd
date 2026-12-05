@@ -19,25 +19,25 @@ The table can also be used to budget gear for characters starting above 1st leve
 
 | Character Level | Wealth     |
 | --------------- | ---------- |
-| 2               | 1,000 gp   |
-| 3               | 3,000 gp   |
-| 4               | 6,000 gp   |
-| 5               | 10,500 gp  |
-| 6               | 16,000 gp  |
-| 7               | 23,500 gp  |
-| 8               | 33,000 gp  |
-| 9               | 46,000 gp  |
-| 10              | 62,000 gp  |
-| 11              | 82,000 gp  |
-| 12              | 108,000 gp |
-| 13              | 140,000 gp |
-| 14              | 185,000 gp |
-| 15              | 240,000 gp |
-| 16              | 315,000 gp |
-| 17              | 410,000 gp |
-| 18              | 530,000 gp |
-| 19              | 685,000 gp |
-| 20              | 880,000 gp |
+| 2               | 800 gp     |
+| 3               | 2,400 gp   |
+| 4               | 4,800 gp   |
+| 5               | 8,100 gp   |
+| 6               | 13,000 gp  |
+| 7               | 18,000 gp  |
+| 8               | 25,000 gp  |
+| 9               | 35,000 gp  |
+| 10              | 48,000 gp  |
+| 11              | 64,000 gp  |
+| 12              | 84,000 gp  |
+| 13              | 110,000 gp |
+| 14              | 150,000 gp |
+| 15              | 195,000 gp |
+| 16              | 260,000 gp |
+| 17              | 335,000 gp |
+| 18              | 435,000 gp |
+| 19              | 570,000 gp |
+| 20              | 740,000 gp |
 
 ^character-wealth-by-level
 
@@ -57,8 +57,8 @@ Cross-reference the level of the treasure on the left with the type of treasure.
 
 | Encounter Level | Treasure per Encounter | Encounter Level | Treasure per Encounter |
 | --------------- | ---------------------- | --------------- | ---------------------- |
-| 1               | 300 gp                 | 11              | 7,500 gp               |
-| 2               | 600 gp                 | 12              | 9,800 gp               |
+| 1               | 400 gp                 | 11              | 7,500 gp               |
+| 2               | 650 gp                 | 12              | 9,800 gp               |
 | 3               | 900 gp                 | 13              | 13,000 gp              |
 | 4               | 1,200 gp               | 14              | 17,000 gp              |
 | 5               | 1,600 gp               | 15              | 22,000 gp              |
@@ -68,7 +68,11 @@ Cross-reference the level of the treasure on the left with the type of treasure.
 | 9               | 4,500 gp               | 19              | 61,000 gp              |
 | 10              | 5,800 gp               | 20              | 80,000 gp              |
 
+For a CR below 1, multiply the 1st-level value by the CR.
+
 On average, the PCs should earn one treasure suitable to their level for each encounter they overcome.
+
+**CRPG Treasure**: In a computer game, characters earn more treasure per encounter where their percentage on [[rangoric-srd/rules/Experience#^crpg-experience|Table: CRPG Experience]] is above 100% (1st to 4th level), by that percentage. From 5th level on they earn the value on the table, but a computer game then takes more encounters to a level, so from about 7th level its characters gather more treasure than Tabletop characters of the same level, about 40% more at high levels; much of what they find is random or not for them, and is sold at a loss to buy what they want.
 
 **Table: AVERAGE TREASURE RESULTS**
 

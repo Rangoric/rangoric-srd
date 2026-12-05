@@ -79,7 +79,7 @@ Some GMs might be tempted to reduce the amount or value of the treasure you acqu
 
 If you are creating items for other characters in the party, the increased wealth for the other characters should come out of your increased allotment. Not only does this prevent you from skewing the wealth by level for everyone in the party, but it encourages other characters to learn item creation feats.
 
-**Example**: The Character Wealth By Level table states that an 8th-level character should have about 33,000 gp worth of items. Using the above 25% rule, an 8th-level wizard with Craft Wondrous Item is allowed an additional 8,250 gp worth of crafted wondrous items. If he uses his feat to craft items for the rest of the party, any excess value the other PCs have because of those items should count toward the wizard's additional 8,250 gp worth of crafted items.
+**Example**: The Character Wealth By Level table states that an 8th-level character should have about 25,000 gp worth of items. Using the above 25% rule, an 8th-level wizard with Craft Wondrous Item is allowed an additional 6,250 gp worth of crafted wondrous items. If he uses his feat to craft items for the rest of the party, any excess value the other PCs have because of those items should count toward the wizard's additional 6,250 gp worth of crafted items.
 
 ## Creating Items For Profit
 
