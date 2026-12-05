@@ -11,4 +11,4 @@ You are skilled at using optical tricks to make yourself seem to be where you ar
 
 Prerequisites: [[rangoric-srd/skills/Stealth|Stealth]] 7 ranks, [[rangoric-srd/skills/Performance|Performance]] (dance) 1 rank.
 
-Benefit: You can take a move action to obscure your exact position. Until your next turn, you have concealment. Alternatively, you can take a full-round action to entirely obscure your exact position. Until your next action, you have total concealment.
+Benefit: You can take a move action to obscure your exact position. Until your next turn, you have concealment. Alternatively, you can take a full action to entirely obscure your exact position. Until your next action, you have total concealment.

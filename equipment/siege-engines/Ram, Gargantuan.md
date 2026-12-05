@@ -24,7 +24,7 @@ _Gargantuan [[rangoric-srd/rules/Siege Engines#Close Assault Siege Engines|close
 
 The most basic close assault weapons are iron-shod logs carried by one or more creatures to combine their strength. A ram can be used to deal damage or to make a Strength check against the target's [[rangoric-srd/rules/Siege Engines#Gates|break DC]].
 
-**Ramming Charge**: Rams require momentum to be effective. All creatures using the ram must use the charge action to gain its full effect. Creatures not wishing to charge may make a ram attack as a full-round action, taking a –4 penalty on attack and damage rolls and Strength checks with the ram.
+**Ramming Charge**: Rams require momentum to be effective. All creatures using the ram must use the charge action to gain its full effect. Creatures not wishing to charge may make a ram attack as a full action, taking a –4 penalty on attack and damage rolls and Strength checks with the ram.
 
 **Breaking**: The crew leader makes a Strength check with a +2 bonus, adding +2 for each member of the crew (or equivalent number of larger creatures) assisting. The ram also provides a +4 bonus per size category above Medium.
 

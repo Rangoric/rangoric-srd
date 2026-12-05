@@ -21,4 +21,4 @@ tags: [item, weapon-group/crossbows]
 
 _Exotic ranged weapon._ Cost 350 gp; Dmg 1d3 (S), 1d4 (M); Critical 19-20/x2; Range Increment 30 ft.; Weight 4 lb.; Type Piercing. ^stats
 
-A repeating hand crossbow looks like a miniature version of its repeating cousin. As long as it holds bolts, the wielder can fire a repeating hand crossbow up to his normal number of attacks without reloading. Loading a repeating hand crossbow with a new clip is a full-round action that provokes an attack of opportunity.
+A repeating hand crossbow looks like a miniature version of its repeating cousin. As long as it holds bolts, the wielder can fire a repeating hand crossbow up to his normal number of attacks without reloading. Loading a repeating hand crossbow with a new clip is a full action that provokes an attack of opportunity.

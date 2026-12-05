@@ -7,7 +7,7 @@ category: "ranged"
 cost-gp: 20
 range-ft: 10
 weight-lb: 6
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
 ---
@@ -18,7 +18,7 @@ _Exotic ranged weapon._ Cost 20 gp; Range Increment 10 ft.; Weight 6 lb. ^stats
 
 A net is used to entangle enemies. When you throw a net, you make a ranged touch attack against your target. A net’s maximum range is 10 feet. If you hit, the target is entangled. An entangled creature takes a –2 penalty on attack rolls and a –4 penalty on Dexterity, can move at only half speed, and cannot charge or run. If you control the trailing rope by succeeding on an opposed Strength check while holding it, the entangled creature can move only within the limits that the rope allows. If the entangled creature attempts to cast a spell, it must make a DC 15 Concentration check or be unable to cast the spell. ^net
 
-An entangled creature can escape with a DC 20 Escape Artist check (a full-round action). The net has 5 hit points and can be burst with a DC 25 Strength check (also a full-round action).
+An entangled creature can escape with a DC 20 Escape Artist check (a full action). The net has 5 hit points and can be burst with a DC 25 Strength check (also a full action).
 
 A net is useful only against creatures within one size category of you.
 

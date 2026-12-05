@@ -13,7 +13,7 @@ You generate, store, and project necromantic energy from your body.
 
 **Prerequisites**: [[rangoric-srd/feats/Shadesight|Shadesight]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], Con 15.
 
-**Benefit**: You can generate necromantic energy within your body and release it in a variety of ways. By expending a full-round action and making a Constitution check (DC 15), you generate one charge of necromantic energy. For every 5 points by which the check exceeds the base DC, you generate an additional charge. For each charge generated, you take 1d4 points of [[rangoric-srd/combat/Injury and Death#Nonlethal Damage|nonlethal damage]].
+**Benefit**: You can generate necromantic energy within your body and release it in a variety of ways. By expending a full action and making a Constitution check (DC 15), you generate one charge of necromantic energy. For every 5 points by which the check exceeds the base DC, you generate an additional charge. For each charge generated, you take 1d4 points of [[rangoric-srd/combat/Injury and Death#Nonlethal Damage|nonlethal damage]].
 
 You may hold a number of generated charges equal to your Constitution score but take 2 points of damage per charge held at the start of each round. If you are slain or rendered unconscious while holding charges, the negative energy is released in a 10-foot-radius burst (centered on your body) that deals 1d4 points of damage to all living creatures in the area per charge held. The burst attacks the Fortitude of all creatures in the area at +5, and a miss avoids the damage. As a standard action, you may release up to 5 held charges to generate one or more of the effects detailed below. You may combine charge effects, as long as no more than 5 charges are released in a single action.
 

@@ -22,4 +22,4 @@ _Martial two-handed melee weapon._ Cost 150 gp; Dmg 1d10 (S), 2d6 (M); Critical 
 
 These large greatswords look just like normal greatswords except for the rectangular groove cut into the center of the blade. This groove accepts special slotted metal strips that are fitted to the sword to allow it to bypass damage reduction based on a weapon’s composition. Thus, a character might fit a silver strip into the slot in order to more effectively fight a lycanthrope, or a strip of cold iron when attacking a creature from the lower planes.
 
-It requires a full round action that provokes an attack of opportunity to add or remove a strip from the weapon. The weapon does not gain any special abilities of the metal used in the strip, such as the enhancement bonus of adamantine.
+It requires a full action that provokes an attack of opportunity to add or remove a strip from the weapon. The weapon does not gain any special abilities of the metal used in the strip, such as the enhancement bonus of adamantine.

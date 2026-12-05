@@ -23,4 +23,4 @@ _Exotic ranged weapon._ Cost 80 gp; Dmg 1d8 (S), 1d10 (M); Critical 19-20/x2; Ra
 
 This is a rare heavy crossbow with an extra wide stock. Three heavy bolt grooves run down the length of the stock with an especially wide string release at its base. This allows for up to three bolts to be fired at once. The wielder must make three separate attack rolls—one for each bolt—and all bolts must be fired simultaneously at the same target.
 
-The crossbow is rather bulky and requires two hands to fire as well as load it. Because of its size, small-sized creatures, regardless of strength, must level the weapon upon a sturdy base of some sort, effectively bracing it so that it may be aimed properly. Fully loading the weapon is a full round action and provokes an attack of opportunity.
+The crossbow is rather bulky and requires two hands to fire as well as load it. Because of its size, small-sized creatures, regardless of strength, must level the weapon upon a sturdy base of some sort, effectively bracing it so that it may be aimed properly. Fully loading the weapon is a full action and provokes an attack of opportunity.

@@ -14,7 +14,7 @@ Benefit: To use this feat, you must expend your psionic focus. When you make an 
 
 Manifesting this power is an immediate action.
 
-You cannot use this feat with a touch power whose manifesting time is longer than 1 full-round action.
+You cannot use this feat with a touch power whose manifesting time is longer than 1 full action.
 
 Using this feat increases the power point cost of the power by 6. The power’s total cost cannot exceed your manifester level.
 
