@@ -1,7 +1,7 @@
 ---
 srd-type: "action"
 section: "Actions"
-action: "full-round"
+action: "full"
 skills:
   - "[[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]]"
 provokes: true
@@ -25,7 +25,7 @@ Without a set of [[rangoric-srd/equipment/gear/Thieves' Tools|thieves’ tools]]
 | Very simple lock | 20  | Good lock    | 30  |
 | Average lock     | 25  | Amazing lock | 40  |
 
-**Action**: Opening a lock is a full-round action.
+**Action**: Opening a lock is a full action.
 
 **Untrained**: You cannot pick locks untrained, but you might successfully force them open.
 

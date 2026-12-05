@@ -13,7 +13,7 @@ This folder lists the actions a character can take, in or out of combat, with **
 
 ```yaml
 srd-type: "action"
-action: standard          # standard, move, full-round, swift, immediate, free, none, or a time ("1 minute", "1 hour")
+action: standard          # standard, move, full, swift, immediate, free, none, or a time ("1 minute", "1 hour")
 skills:                   # the skills that can make the check, if any
   - "[[rangoric-srd/skills/Fieldcraft|Fieldcraft]]"
 provokes: true            # whether it provokes an attack of opportunity
@@ -28,7 +28,7 @@ The [[rangoric-srd/actions/Actions Index.base|Actions Index]] lists every action
 
 ## Action types
 
-The action types (standard, move, full-round, swift, immediate and free) are defined in [[rangoric-srd/combat/Combat Actions|Combat Actions]].
+The action types (standard, move, full, swift, immediate and free) are defined in [[rangoric-srd/combat/Combat Actions|Combat Actions]].
 
 ## Where an action's rules live
 

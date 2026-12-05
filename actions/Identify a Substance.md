@@ -1,7 +1,7 @@
 ---
 srd-type: "action"
 section: "Actions"
-action: "full-round"
+action: "full"
 skills:
   - "[[rangoric-srd/skills/Alchemy|Alchemy]]"
 provokes: false
@@ -14,7 +14,7 @@ pi-review: 2026-11-28
 
 A [[rangoric-srd/skills/Alchemy|Alchemy]] action: make a [[rangoric-srd/skills/Alchemy|Alchemy]] check.
 
-_Quick Identification_: A character with Alchemy can identify an alchemical substance or potion in the field as a full-round action, without an alchemical lab or any cost, with a DC 50 check. The character can’t retry this check (or take 20); if he or she fails, the character must identify the substance in an alchemical lab, as normal. ([[rangoric-srd/skills/Mysticism|Mysticism]] identifies potions too.)
+_Quick Identification_: A character with Alchemy can identify an alchemical substance or potion in the field as a full action, without an alchemical lab or any cost, with a DC 50 check. The character can’t retry this check (or take 20); if he or she fails, the character must identify the substance in an alchemical lab, as normal. ([[rangoric-srd/skills/Mysticism|Mysticism]] identifies potions too.)
 
 The DC for analyzing an unknown substance, whether it’s to identify the type of metal in a sword or the stuff that’s dripping off the blade, is based on its rarity and power levels (using the core system standard of minor, medium, and major items).
 

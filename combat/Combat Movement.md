@@ -93,7 +93,7 @@ These rules cover special movement situations.
 
 If movement cost is doubled twice, then each square counts as 4 squares (or as 6 squares if moving diagonally). If movement cost is doubled three times, then each square counts as 8 squares (12 if diagonal) and so on. This is an exception to the general rule that two doublings are equivalent to a tripling.
 
-**Minimum Movement**: Despite penalties to movement, you can take a full-round action to move 5 feet (1 square) in any direction, even diagonally. (This rule doesn’t allow you to move through impassable terrain or to move when all movement is prohibited.) Such movement provokes attacks of opportunity as normal (despite the distance covered, this move isn’t a 5-foot step).
+**Minimum Movement**: Despite penalties to movement, you can take a full action to move 5 feet (1 square) in any direction, even diagonally. (This rule doesn’t allow you to move through impassable terrain or to move when all movement is prohibited.) Such movement provokes attacks of opportunity as normal (despite the distance covered, this move isn’t a 5-foot step).
 
 ##### Big and Little Creatures in Combat
 

@@ -1,7 +1,7 @@
 ---
 srd-type: "action"
 section: "Actions"
-action: "full-round"
+action: "full"
 skills:
   - "[[rangoric-srd/skills/Engineering|Engineering]]"
 provokes: true
@@ -29,7 +29,7 @@ You also can rig simple devices such as saddles or wagon wheels to work normally
 
 1 _If you attempt to leave behind no trace of your tampering, add 5 to the DC._
 
-**Action**: The amount of time needed to make an Engineering check depends on the task, as noted above. Disabling a simple device takes 1 round and is a full-round action. An intricate or complex device requires 1d4 or 2d4 rounds.
+**Action**: The amount of time needed to make an Engineering check depends on the task, as noted above. Disabling a simple device takes 1 round and is a full action. An intricate or complex device requires 1d4 or 2d4 rounds.
 
 **Try Again**: Varies. You can retry if you have missed the check by 4 or less, though you must be aware that you have failed in order to try again.
 

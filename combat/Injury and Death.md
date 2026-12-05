@@ -27,7 +27,7 @@ When your negative hit point total is equal to or greater than your Constitution
 
 ##### Disabled (0 Hit Points)
 
-When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full-round actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after the completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying.
+When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying.
 
 Healing that raises your hit points above 0 makes you fully functional again, just as if you’d never been reduced to 0 or fewer hit points.
 
