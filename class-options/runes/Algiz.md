@@ -13,7 +13,7 @@ _A rune of [[rangoric-srd/class-options/runes/Rune Magic|rune magic]], for the [
 
 Defenders against evil, those who favor Algiz work against the dark forces in the world and protect the good. Those attuned to Algiz stand steadfast against all evil, allowing them to do no wrong without resisting.
 
-**Special Power**: While attuned to this rune, the character may _[[rangoric-srd/spells/Detect Evil|detect evil]]_ within a 60-foot radius as a full-round action.
+**Special Power**: While attuned to this rune, the character may _[[rangoric-srd/spells/Detect Evil|detect evil]]_ within a 60-foot radius as a full action.
 
 **Spells Available** (by level; see [[rangoric-srd/class-options/runes/Rune Magic#The Runes|the runes]]):
 

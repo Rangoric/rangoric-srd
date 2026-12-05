@@ -57,7 +57,7 @@ Loading any firearm provokes attacks of opportunity.
 
 Other rules for loading a firearm depend on whether the firearm is an early firearm or an advanced firearm.
 
-**Early Firearms**: Early firearms are muzzle-loaded, requiring bullets or pellets and black powder to be rammed down the muzzle. If an early firearm has multiple barrels, each barrel must be loaded separately. It is a standard action to load each barrel of a one-handed early firearm and a full-round action to load each barrel of a two-handed early firearm. It takes three full-round actions by one person to load a siege firearm. This can be reduced to two full-round actions if more than one person is loading the cannon.
+**Early Firearms**: Early firearms are muzzle-loaded, requiring bullets or pellets and black powder to be rammed down the muzzle. If an early firearm has multiple barrels, each barrel must be loaded separately. It is a standard action to load each barrel of a one-handed early firearm and a full action to load each barrel of a two-handed early firearm. It takes three full actions by one person to load a siege firearm. This can be reduced to two full actions if more than one person is loading the cannon.
 
 **Advanced Firearms**: Advanced firearms are chamber-loaded. It is a move action to load a one-handed or two-handed advanced firearm to its full capacity.
 

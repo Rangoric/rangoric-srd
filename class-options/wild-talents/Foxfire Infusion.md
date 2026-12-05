@@ -25,4 +25,4 @@ _A [[rangoric-srd/class-options/wild-talents/Wild Talents#Infusion Wild Talents|
 
 Your blast leaves behind flickering flames that reveal the target’s location as per _[[rangoric-srd/spells/Faerie Fire|faerie fire]]_ for 1 minute (or until your next turn if the blast misses its Will). This effect occurs even if the foe doesn’t take damage, as long as the attack overcomes [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] (if any). You can reduce the blast’s damage by half to increase the attack bonus against Will by 2.
 
-A creature can remove the revealing flames early by taking a full-round action to extinguish them.
+A creature can remove the revealing flames early by taking a full action to extinguish them.

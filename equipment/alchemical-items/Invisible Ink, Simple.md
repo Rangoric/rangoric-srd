@@ -12,7 +12,7 @@ tags: [item]
 
 # Invisible Ink, Simple
 
-Invisible ink is a staple of spies, rebels, and secret societies everywhere. Messages written with invisible ink only become visible under specific circumstances. Revealing the secret message with the proper triggering agent is a full-round action per page of text. A successful [[rangoric-srd/skills/Alchemy|Alchemy]] check reveals the message without the proper trigger and takes 1 hour (the DC varies by ink quality).
+Invisible ink is a staple of spies, rebels, and secret societies everywhere. Messages written with invisible ink only become visible under specific circumstances. Revealing the secret message with the proper triggering agent is a full action per page of text. A successful [[rangoric-srd/skills/Alchemy|Alchemy]] check reveals the message without the proper trigger and takes 1 hour (the DC varies by ink quality).
 
 This ink is keyed to a single, fairly common trigger, such as heat or vinegar (DC 20 to reveal without the trigger).
 

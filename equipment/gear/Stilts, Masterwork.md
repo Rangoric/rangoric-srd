@@ -17,6 +17,6 @@ You must use both your hands to walk with stilts. Walking with stilts requires a
 
 Stilts for a Medium creature raise you 2 feet above the ground; stilts for a Small creature raise you 1 foot from the ground. You can use taller stilts, but each additional foot of elevation increases the Acrobatics DCs of using stilts by +5. A stilt has hardness 5 and 10 hit points. If you only have one stilt, your speed drops to 5 feet because you can only hop rather than walk.
 
-**Masterwork Stilts**: These stilts strap to your feet and legs, allowing you to use your hands for other tasks without penalty. Walking on masterwork stilts requires a DC 10 Acrobatics check. Attaching or removing a masterwork stilt is a full-round action.
+**Masterwork Stilts**: These stilts strap to your feet and legs, allowing you to use your hands for other tasks without penalty. Walking on masterwork stilts requires a DC 10 Acrobatics check. Attaching or removing a masterwork stilt is a full action.
 
 Price 5 gp; Weight 10 lb. ([[rangoric-srd/equipment/Equipment Goods and Services#Weights|less for Small characters]]).

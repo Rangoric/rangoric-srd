@@ -315,7 +315,7 @@ Suggested Portfolio Elements: Crafts, knowledge, magic.
 
 Prerequisites: Divine rank 6, Int 29.
 
-Benefit: As a full-round action, the deity can create one or more simple, nonmagical objects with a total weight of up to 50 pounds per divine rank, or with a total volume of 10 cubic feet per rank. If the deity uses this ability on a divinely morphic plane or within its own godly realm, double the volume and weight the deity can create. If the deity’s realm is located on a divinely morphic plane, triple the volume and weight the deity can create there.
+Benefit: As a full action, the deity can create one or more simple, nonmagical objects with a total weight of up to 50 pounds per divine rank, or with a total volume of 10 cubic feet per rank. If the deity uses this ability on a divinely morphic plane or within its own godly realm, double the volume and weight the deity can create. If the deity’s realm is located on a divinely morphic plane, triple the volume and weight the deity can create there.
 
 Notes: For purposes of this ability, a simple object can have no moving parts more complex than a door hinge and must be composed of a single material. The material can be no more valuable than iron (1 sp per pound). Once created, the objects are permanent and nonmagical. If the deity has the appropriate craft [[rangoric-srd/skills/Background#Making Things|Background]], the deity can make a Background check to make things when creating the item to make it a masterwork item.
 
@@ -325,7 +325,7 @@ Suggested Portfolio Elements: Crafts, creation.
 
 Prerequisites: Divine rank 11, Int 29, [[#Create Object|Create Object]] salient divine ability.
 
-Benefit: As a full-round action, the deity can create objects weighing up to 100 pounds per divine rank, or with a volume of 20 cubic feet per rank. If the deity uses this ability on a divinely morphic plane or within its own godly realm, double the volume and weight the deity can create. If the deity’s realm is located on a divinely morphic plane, triple the volume and weight the deity can create there.
+Benefit: As a full action, the deity can create objects weighing up to 100 pounds per divine rank, or with a volume of 20 cubic feet per rank. If the deity uses this ability on a divinely morphic plane or within its own godly realm, double the volume and weight the deity can create. If the deity’s realm is located on a divinely morphic plane, triple the volume and weight the deity can create there.
 
 Notes: This ability works like the Create Object ability, except as noted below. A deity can use this ability to create any kind of nonmagical object.
 
@@ -345,7 +345,7 @@ Suggested Portfolio Elements: Air, wind.
 
 Prerequisites: Base attack bonus +20, Dex 29, [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Far Shot|Far Shot]].
 
-Benefit: The deity can fire a ranged weapon at any target within line of sight and within range of the deity’s personal senses. No range increment applies to the attack. The deity does not incur any attacks of opportunity for firing a bow when threatened. As a full-round action, the deity may fire an arrow at her full base attack bonus at each opponent within 10 feet per divine rank. The deity must have the [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] feat with the type of bow she uses to perform this attack. When shooting a ranged weapon, the deity can ignore any cover bonus to the target’s AC or any miss chance conferred by the target’s concealment.
+Benefit: The deity can fire a ranged weapon at any target within line of sight and within range of the deity’s personal senses. No range increment applies to the attack. The deity does not incur any attacks of opportunity for firing a bow when threatened. As a full action, the deity may fire an arrow at her full base attack bonus at each opponent within 10 feet per divine rank. The deity must have the [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] feat with the type of bow she uses to perform this attack. When shooting a ranged weapon, the deity can ignore any cover bonus to the target’s AC or any miss chance conferred by the target’s concealment.
 
 Suggested Portfolio Elements: Archers, war.
 
@@ -381,7 +381,7 @@ Suggested Portfolio Elements: Art, bards, beauty, dance, love, music, poetry.
 
 Prerequisites: [[rangoric-srd/classes/Fighter|Fighter]] level 20th, [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], Int 13, Dex 13, [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Whirlwind Attack|Whirlwind Attack]], War domain.
 
-Benefit: The deity can make an unlimited number of attacks of opportunity in one round. (The deity still can’t make more than one attack of opportunity against a single opponent in a round.) As a full-round action, the deity may make one melee attack at its full base attack bonus against each opponent within reach. The deity does not incur any attacks of opportunity from this action.
+Benefit: The deity can make an unlimited number of attacks of opportunity in one round. (The deity still can’t make more than one attack of opportunity against a single opponent in a round.) As a full action, the deity may make one melee attack at its full base attack bonus against each opponent within reach. The deity does not incur any attacks of opportunity from this action.
 
 Suggested Portfolio Elements: Justice, vengeance, war.
 
@@ -418,7 +418,7 @@ Suggested Portfolio Elements: Travel, wind.
 
 Prerequisites: Divine rank 16, Int 29, [[#Create Object|Create Object]] salient divine ability, [[#Create Greater Object|Create Greater Object]] salient divine ability.
 
-Benefit: As a full-round action, the deity can create mortal creatures or magic items whose total weight is up to 100 pounds per divine rank, or with a total volume of 20 cubic feet per rank. If the deity uses this ability on a divinely morphic plane or within its own godly realm, double the volume and weight the deity can create. If the deity’s realm is located on a divinely morphic plane, triple the volume and weight the deity can create there.
+Benefit: As a full action, the deity can create mortal creatures or magic items whose total weight is up to 100 pounds per divine rank, or with a total volume of 20 cubic feet per rank. If the deity uses this ability on a divinely morphic plane or within its own godly realm, double the volume and weight the deity can create. If the deity’s realm is located on a divinely morphic plane, triple the volume and weight the deity can create there.
 
 Notes: This ability works like the Create Greater Object ability, except as noted below.  
 A deity can use this ability to create any kind of creature that does not have a divine rank. The deity can create a creature with class levels, but never with more class levels than the deity has itself or the deity’s divine rank, whichever is lower.
@@ -482,7 +482,7 @@ Suggested Portfolio Elements: Fire.
 
 Prerequisites: Cha 29, [[rangoric-srd/skills/Deception|Deception]] 37 ranks, Trickery domain.
 
-Benefit: As a full-round action, the deity can speak and convince others to take some course of action. This works like a [[rangoric-srd/spells/Suggestion, Mass|mass suggestion]] spell cast at a level equal to 10 + the deity’s divine rank, except that it affects up to (10 + divine rank) creatures, no two of which can be more than (10 ×divine rank) feet apart. The attack bonus is the deity’s Charisma modifier + the deity’s divine rank.
+Benefit: As a full action, the deity can speak and convince others to take some course of action. This works like a [[rangoric-srd/spells/Suggestion, Mass|mass suggestion]] spell cast at a level equal to 10 + the deity’s divine rank, except that it affects up to (10 + divine rank) creatures, no two of which can be more than (10 ×divine rank) feet apart. The attack bonus is the deity’s Charisma modifier + the deity’s divine rank.
 
 Suggested Portfolio Elements: Commerce, lies, thieves.
 
@@ -691,7 +691,7 @@ Prerequisites: Water domain.
 
 Benefit: The deity gains a competence bonus on attack, damage, and Armor Class equal to its divine rank if both the deity and its foe are touching the same body of water.  
 The deity gains a swim speed commensurate with its size (see Divine Characteristics).  
-At will, as a full-round action, the deity can create a devastating tidal wave of water. On land, the wave has effects similar to a flash flood: The wave attacks the Fortitude of creatures caught in the water at +5. Large or smaller creatures it hits are swept away, taking 1d6 points of subdual damage per round (1d3 points on a successful [[rangoric-srd/skills/Athletics|Athletics]] check against DC 20). Huge creatures that fail are [[rangoric-srd/rules/Special Abilities and Conditions#^knocked-down|knocked down]], while Gargantuan and Colossal creatures are [[rangoric-srd/rules/Special Abilities and Conditions#^checked|checked]]. The wave destroys all wooden buildings and 25% of the stone buildings it comes into contact with. At sea, the tidal wave capsizes ships and crushes them to splinters. The wave affects a number of miles of coastland up to the deity’s divine rank.  
+At will, as a full action, the deity can create a devastating tidal wave of water. On land, the wave has effects similar to a flash flood: The wave attacks the Fortitude of creatures caught in the water at +5. Large or smaller creatures it hits are swept away, taking 1d6 points of subdual damage per round (1d3 points on a successful [[rangoric-srd/skills/Athletics|Athletics]] check against DC 20). Huge creatures that fail are [[rangoric-srd/rules/Special Abilities and Conditions#^knocked-down|knocked down]], while Gargantuan and Colossal creatures are [[rangoric-srd/rules/Special Abilities and Conditions#^checked|checked]]. The wave destroys all wooden buildings and 25% of the stone buildings it comes into contact with. At sea, the tidal wave capsizes ships and crushes them to splinters. The wave affects a number of miles of coastland up to the deity’s divine rank.  
 When touching water, the deity can automatically sense the location of anything within 10 feet per divine rank that is in contact with the same body of water.
 
 Suggested Portfolio Elements: Water.
@@ -890,7 +890,7 @@ Suggested Portfolio Elements: War.
 ##### Irresistible Performance
 
 Prerequisites: [[rangoric-srd/skills/Performance|Performance]] 37 ranks.  
-Benefit: When the deity sings, plays a musical instrument, tells jokes, recites verse, or engages in any other type of performance as a full-round action, the deity has the option to create any of the following effects. The deity can use this ability a number of times per day equal to its divine rank. It affects up to one creature per divine rank within a burst with a radius of 10 feet per divine rank, centered on the deity.
+Benefit: When the deity sings, plays a musical instrument, tells jokes, recites verse, or engages in any other type of performance as a full action, the deity has the option to create any of the following effects. The deity can use this ability a number of times per day equal to its divine rank. It affects up to one creature per divine rank within a burst with a radius of 10 feet per divine rank, centered on the deity.
 
 - Affected creatures become unable to take actions; instead, they dance, observe the performance with rapt attention, laugh, or applaud at the deity’s option. The affected creatures also suffer a -4 penalty to Armor Class, are hit by every attack against their Reflex Defense, and cannot use shields. The performance attacks each creature’s Will, its attack bonus the deity’s Charisma modifier + the deity’s divine rank, and a miss resists this mind effect. The effects last for as long as the deity performs and for up to 1 round per divine rank thereafter.
 
@@ -1030,7 +1030,7 @@ Suggested Portfolio Elements: Fate, gambling, luck.
 
 ##### Power of Nature
 
-Benefit: The deity can perform any of the following in a radius of one mile per divine rank around the deity, at will, as a full-round action.
+Benefit: The deity can perform any of the following in a radius of one mile per divine rank around the deity, at will, as a full action.
 
 - Create or quell winds to produce anything from still air to tornado force winds.
 

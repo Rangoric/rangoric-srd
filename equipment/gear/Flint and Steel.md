@@ -11,6 +11,6 @@ tags: [item]
 
 # Flint and Steel
 
-Lighting a torch with flint and steel is a full-round action, and lighting any other fire with them takes at least that long.
+Lighting a torch with flint and steel is a full action, and lighting any other fire with them takes at least that long.
 
 Price 1 gp; Weight —.
