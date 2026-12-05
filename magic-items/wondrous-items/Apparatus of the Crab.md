@@ -28,6 +28,6 @@ This item appears to be a large, sealed iron barrel, but it has a secret catch (
 | 9            | Rise/sink in water                                   |
 | 10           | Open/close hatch                                     |
 
-Operating a lever is a full-round action, and no lever may be operated more than once per round. However, since two Medium characters can fit inside, the apparatus can move and attack in the same round. The device can function in water up to 900 feet deep. It holds enough air for a crew of two to survive 1d4+1 hours (twice as long for a single occupant). When activated, the apparatus looks something like a giant lobster.
+Operating a lever is a full action, and no lever may be operated more than once per round. However, since two Medium characters can fit inside, the apparatus can move and attack in the same round. The device can function in water up to 900 feet deep. It holds enough air for a crew of two to survive 1d4+1 hours (twice as long for a single occupant). When activated, the apparatus looks something like a giant lobster.
 
 Strong evocation and transmutation; CL 19th; Craft Wondrous Item, animate objects, continual flame, creator must have 5 ranks in the Engineering skill; Price 90,000 gp; Weight 500 lb.

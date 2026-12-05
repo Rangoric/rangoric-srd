@@ -25,6 +25,6 @@ The pilot also gains these abilities:
 
 - When she casts _[[rangoric-srd/spells/Intellect Fortress I|intellect fortress]]_, _[[rangoric-srd/spells/Mental Barrier I|mental barrier]]_, _[[rangoric-srd/spells/Thought Shield I|thought shield]]_ or _[[rangoric-srd/spells/Tower of Iron Will I|tower of iron will]]_ (any version), the spell affects the skiff's whole crew. It ends for a creature that leaves the skiff before the spell's duration ends.
 - She can aim and fire the skiff's siege engine with her mind, taking the same actions as normal, but can't reload it that way.
-- Once per day, as a full-round action, she can transport the skiff and everyone on board, as _[[rangoric-srd/spells/Plane Shift|plane shift]]_.
+- Once per day, as a full action, she can transport the skiff and everyone on board, as _[[rangoric-srd/spells/Plane Shift|plane shift]]_.
 
 Strong conjuration and abjuration; CL 12th; [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], _[[rangoric-srd/spells/Intellect Fortress III|intellect fortress III]]_, _[[rangoric-srd/spells/Mental Barrier III|mental barrier III]]_, _[[rangoric-srd/spells/Overland Flight|overland flight]]_, _[[rangoric-srd/spells/Plane Shift|plane shift]]_, _[[rangoric-srd/spells/Thought Shield III|thought shield III]]_, _[[rangoric-srd/spells/Tower of Iron Will II|tower of iron will II]]_; Price 180,000 gp; Cost 90,000 gp; Weight 2,500 lb.

@@ -1,7 +1,7 @@
 ---
 srd-type: "magic-item"
 section: "Magic Items"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, epic, artifact, major]
 ---
@@ -23,4 +23,4 @@ This ring is set with a gem of nine facets, each one in-scribed with a different
 | 9    | Wearer gains +5 resistance bonus on defenses |
 | 10   | Wearer may select which facet is active      |
 
-The wearer of the Ring can, with a great deal of mental exertion, attempt to change the active facet away from one he or she does not desire. This requires a full-round action and a Concentration check (DC 50), and deals 2d6 points of nonlethal damage regardless of success. If the check is successful, the new facet is determined randomly. If the Ring is removed, the former wearer takes 2d6 points of nonlethal damage each minute until it is replaced or until his or her nonlethal damage exceeds his or her current hit points (though the nonlethal damage resumes again immediately when the former wearer regains consciousness).
+The wearer of the Ring can, with a great deal of mental exertion, attempt to change the active facet away from one he or she does not desire. This requires a full action and a Concentration check (DC 50), and deals 2d6 points of nonlethal damage regardless of success. If the check is successful, the new facet is determined randomly. If the Ring is removed, the former wearer takes 2d6 points of nonlethal damage each minute until it is replaced or until his or her nonlethal damage exceeds his or her current hit points (though the nonlethal damage resumes again immediately when the former wearer regains consciousness).

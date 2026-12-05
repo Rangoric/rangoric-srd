@@ -11,4 +11,4 @@ tags: [stamina]
 
 _A [[rangoric-srd/feats/stamina/Combat Tricks|combat trick]] for [[rangoric-srd/feats/Deathless Initiate|Deathless Initiate]]._
 
-When you are at 0 or fewer hit points, you can spend 2 stamina points to avoid taking damage when you take both a move and a standard action or a full-round action.
+When you are at 0 or fewer hit points, you can spend 2 stamina points to avoid taking damage when you take both a move and a standard action or a full action.

@@ -29,7 +29,7 @@ A creature must be able to swallow a potion or smear on an oil. Because of this,
 
 Any corporeal creature can imbibe a potion. The potion must be swallowed. Any corporeal creature can use an oil.
 
-A character can carefully administer a potion to an unconscious creature as a full-round action, trickling the liquid down the creature’s throat. Likewise, it takes a full-round action to apply an oil to an unconscious creature.
+A character can carefully administer a potion to an unconscious creature as a full action, trickling the liquid down the creature’s throat. Likewise, it takes a full action to apply an oil to an unconscious creature.
 
 ###### Potion Descriptions
 
@@ -377,7 +377,7 @@ Although all rods are generally scepterlike, their configurations and abilities 
 
 **Metamagic Rods**: Metamagic rods hold the essence of a metamagic feat but do not change the spell slot of the altered spell. All the rods described here are use-activated (but casting spells in a threatened area still draws an attack of opportunity). A caster may only use one metamagic rod on any given spell, but it is permissible to combine a rod with metamagic feats possessed by the rod’s wielder. In this case, only the feats possessed by the wielder adjust the spell slot of the spell being cast.
 
-Possession of a metamagic rod does not confer the associated feat on the owner, only the ability to use the given feat a specified number of times per day. A sorcerer still must take a full-round action when using a metamagic rod, just as if using a metamagic feat he possesses.
+Possession of a metamagic rod does not confer the associated feat on the owner, only the ability to use the given feat a specified number of times per day. A sorcerer still must take a full action when using a metamagic rod, just as if using a metamagic feat he possesses.
 
 _Lesser and Greater Metamagic Rods_: Normal metamagic rods can be used with spells of 6th level or lower. Lesser rods can be used with spells of 3rd level or lower, while greater rods can be used with spells of 9th level or lower.
 
