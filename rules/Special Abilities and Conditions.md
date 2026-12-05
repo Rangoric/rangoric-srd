@@ -522,7 +522,7 @@ A dazed condition typically lasts 1 round. ^dazed
 
 **Deafened**: A deafened character cannot hear. She takes a –4 penalty on initiative checks, automatically fails [[rangoric-srd/skills/Perception|Perception]] checks based on sound, takes a –4 penalty on opposed Perception checks, and has a 20% chance of spell failure when casting spells with verbal components. Characters who remain deafened for a long time grow accustomed to these drawbacks and can overcome some of them. ^deafened
 
-**Disabled**: A character with 0 hit points, or one who has negative hit points but has become [[#^stable|stable]] and conscious, is disabled. A disabled character is [[#^staggered|staggered]] and may take a single move action or standard action each round (but not both, nor can she take full-round actions). She moves at half speed. Taking move actions doesn’t risk further injury, but performing any standard action (or any other action the DM deems strenuous, including some free or swift actions such as casting a quickened spell) deals 1 point of damage after the completion of the act. Unless the action increased the disabled character’s hit points, she is now in negative hit points and dying. ^disabled
+**Disabled**: A character with 0 hit points, or one who has negative hit points but has become [[#^stable|stable]] and conscious, is disabled. A disabled character is [[#^staggered|staggered]] and may take a single move action or standard action each round (but not both, nor can she take full actions). She moves at half speed. Taking move actions doesn’t risk further injury, but performing any standard action (or any other action the DM deems strenuous, including some free or swift actions such as casting a quickened spell) deals 1 point of damage after the completion of the act. Unless the action increased the disabled character’s hit points, she is now in negative hit points and dying. ^disabled
 
 A disabled character with negative hit points recovers hit points naturally if she is being helped. Otherwise, once a day after resting for 8 hours, she makes a [[rangoric-srd/combat/Injury and Death#Stable Characters and Recovery|Constitution check]] to begin recovering hit points naturally; failing it costs her 1 hit point, but doesn’t make her unconscious. Once an unaided character makes this check, she is no longer in danger of losing hit points (even if her current hit points are negative).
 
@@ -547,7 +547,7 @@ Frightened is like [[#^shaken|shaken]], except that the creature must flee if po
 
 **Helpless**: A helpless character is [[#^paralyzed|paralyzed]], held, bound, sleeping, [[#^unconscious|unconscious]], or otherwise completely at an opponent’s mercy. A helpless target is treated as having a Dexterity of 0 (–5 modifier). Melee attacks against a helpless target get a +4 bonus (equivalent to attacking a [[#^prone|prone]] target). Ranged attacks gets no special bonus against helpless targets. Rogues can sneak attack helpless targets. ^helpless
 
-As a full-round action, an enemy can use a melee weapon to deliver a coup de grace to a helpless foe. An enemy can also use a bow or crossbow, provided he is adjacent to the target. The attacker automatically hits and scores a critical hit. (A rogue also gets her sneak attack damage bonus against a helpless foe when delivering a coup de grace.) If the defender survives, the coup de grace attacks his Fortitude with an attack bonus equal to the damage dealt, and on a hit, he dies.
+As a full action, an enemy can use a melee weapon to deliver a coup de grace to a helpless foe. An enemy can also use a bow or crossbow, provided he is adjacent to the target. The attacker automatically hits and scores a critical hit. (A rogue also gets her sneak attack damage bonus against a helpless foe when delivering a coup de grace.) If the defender survives, the coup de grace attacks his Fortitude with an attack bonus equal to the damage dealt, and on a hit, he dies.
 
 Delivering a coup de grace provokes attacks of opportunity.
 
@@ -586,7 +586,7 @@ Shaken is a less severe state of fear than [[#^frightened|frightened]] or [[#^pa
 
 If the character became stable on his own and hasn’t had help, he is still at risk of losing hit points. He makes the same check each hour, but each failed check costs him 1 hit point.
 
-**Staggered**: A character whose nonlethal damage exactly equals his current hit points is staggered. A staggered character may take a single move action or standard action each round (but not both, nor can she take full-round actions). ^staggered
+**Staggered**: A character whose nonlethal damage exactly equals his current hit points is staggered. A staggered character may take a single move action or standard action each round (but not both, nor can she take full actions). A staggered character can still take free, swift, and immediate actions. ^staggered
 
 A character whose current hit points exceed his nonlethal damage is no longer staggered; a character whose nonlethal damage exceeds his hit points becomes unconscious.
 

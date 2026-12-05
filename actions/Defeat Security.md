@@ -1,7 +1,7 @@
 ---
 srd-type: "action"
 section: "Actions"
-action: "full-round"
+action: "full"
 skills:
   - "[[rangoric-srd/skills/Computers|Computers]]"
 provokes: false

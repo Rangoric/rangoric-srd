@@ -43,7 +43,7 @@ A bull rush is a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]]; see [
 
 ##### Charge
 
-Charging is a special full-round action that allows you to move up to twice your speed and attack during the action. However, it carries tight restrictions on how you can move.
+Charging is a special full action that allows you to move up to twice your speed and attack during the action. However, it carries tight restrictions on how you can move.
 
 **Movement During a Charge**: You must move before your attack, not after. You must move at least 10 feet (2 squares) and may move up to double your speed directly toward the designated opponent. You must have a clear path toward the opponent, and nothing can hinder your movement (such as difficult terrain or obstacles). Here’s what it means to have a clear path. First, you must move to the closest space from which you can attack the opponent. (If this space is occupied or otherwise blocked, you can’t charge.) Second, if any line from your starting space to the ending space passes through a square that blocks movement, slows movement, or contains a creature (even an ally), you can’t charge. (Helpless creatures don’t stop a charge.)
 
@@ -85,7 +85,7 @@ A grapple is a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]]; see [[r
 
 ##### Mounted Combat
 
-**Horses in Combat**: Warhorses and warponies can serve readily as combat steeds. Mounts that do not possess combat training, however, are frightened by combat. If you don’t dismount, you must make a DC 20 Animal Handling check each round as a move action to control such a mount. If you succeed, you can perform a standard action after the move action. If you fail, the move action becomes a full round action and you can’t do anything else until your next turn.
+**Horses in Combat**: Warhorses and warponies can serve readily as combat steeds. Mounts that do not possess combat training, however, are frightened by combat. If you don’t dismount, you must make a DC 20 Animal Handling check each round as a move action to control such a mount. If you succeed, you can perform a standard action after the move action. If you fail, the move action becomes a full action and you can’t do anything else until your next turn.
 
 Your mount acts on your initiative count as you direct it. You move at its speed, but the mount uses its action to move.
 

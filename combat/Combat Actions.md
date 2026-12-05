@@ -19,9 +19,9 @@ For almost all purposes, there is no relevance to the end of a round or the begi
 
 ##### Action Types
 
-An action’s type essentially tells you how long the action takes to perform (within the framework of the 6-second combat round) and how movement is treated. There are four types of actions: standard actions, move actions, full-round actions, and free actions.
+An action’s type essentially tells you how long the action takes to perform (within the framework of the 6-second combat round) and how movement is treated. There are six types of actions: standard actions, move actions, full actions, swift actions, immediate actions, and free actions.
 
-In a normal round, you can perform a standard action and a move action, or you can perform a full-round action. You can also perform one or more free actions. You can always take a move action in place of a standard action.
+In a normal round, you can perform a standard action and a move action, or you can perform a full action. You can also perform one swift action and one or more free actions. You can always take a move action in place of a standard action.
 
 In some situations (such as in a surprise round), you may be limited to taking only a single move action or standard action.
 
@@ -31,19 +31,21 @@ In some situations (such as in a surprise round), you may be limited to taking o
 
 You can take a move action in place of a standard action. If you move no actual distance in a round (commonly because you have swapped your move for one or more equivalent actions), you can take one 5-foot step either before, during, or after the action.
 
-**Full-Round Action**: A full-round action consumes all your effort during a round. The only movement you can take during a full-round action is a 5-foot step before, during, or after the action. You can also perform free actions (see below). ^full-round-action
+**Full Action**: A full action consumes all your effort during a round. The only movement you can take during a full action is a 5-foot step before, during, or after the action. You can also perform free and swift actions (see below). ^full-action
 
-Some full-round actions do not allow you to take a 5-foot step.
+Some full actions do not allow you to take a 5-foot step.
 
-Some full-round actions can be taken as standard actions, but only in situations when you are limited to performing only a standard action during your round. The descriptions of specific actions, below, detail which actions allow this option.
+Some full actions can be taken as standard actions, but only in situations when you are limited to performing only a standard action during your round. The descriptions of specific actions, below, detail which actions allow this option.
 
 **Free Action**: Free actions consume a very small amount of time and effort. You can perform one or more free actions while taking another action normally. However, there are reasonable limits on what you can really do for free. ^free-action
 
-Swift and immediate actions are under [[rangoric-srd/combat/Swift Action|Swift Action]] and [[rangoric-srd/combat/Immediate Action|Immediate Action]].
+**Swift Action**: Swift actions are under [[rangoric-srd/combat/Swift Action|Swift Action]].
+
+**Immediate Action**: Immediate actions are under [[rangoric-srd/combat/Immediate Action|Immediate Action]].
 
 **Not an Action**: Some activities are so minor that they are not even considered free actions. They literally don’t take any time at all to do and are considered an inherent part of doing something else. ^not-an-action
 
-**Restricted Activity**: In some situations, you may be unable to take a full round’s worth of actions. In such cases, you are restricted to taking only a single standard action or a single move action (plus free actions as normal). You can’t take a full-round action (though you can start or complete a full-round action by using a standard action; see below). ^restricted-activity
+**Restricted Activity**: In some situations, you may be unable to take a full round’s worth of actions. In such cases, you are restricted to taking only a single standard action or a single move action (plus free and swift actions as normal). You can’t take a full action (though you can start or complete a full action by using a standard action; see below). ^restricted-activity
 
 **Table: Actions in Combat** ^table-actions-in-combat
 
@@ -79,7 +81,7 @@ Swift and immediate actions are under [[rangoric-srd/combat/Swift Action|Swift A
 | Move                                   | Yes                       |
 | Control a frightened mount             | Yes                       |
 | Direct or redirect an active spell     | No                        |
-| Draw a weapon4                         | No                        |
+| Draw a weapon (4)                      | No                        |
 | Load a hand crossbow or light crossbow | Yes                       |
 | Open or close a door                   | No                        |
 | Mount a horse or dismount              | No                        |
@@ -90,7 +92,7 @@ Swift and immediate actions are under [[rangoric-srd/combat/Swift Action|Swift A
 | Ready or loose a shield (4)            | No                        |
 | Retrieve a stored item                 | Yes                       |
 
-| Full-Round Action                        | Attack of Opportunity (1) |
+| Full Action                              | Attack of Opportunity (1) |
 | ---------------------------------------- | ------------------------- |
 | Full attack                              | No                        |
 | Charge (5)                               | No                        |
@@ -114,6 +116,10 @@ Swift and immediate actions are under [[rangoric-srd/combat/Swift Action|Swift A
 | Prepare spell components to cast a spell (6) | No                        |
 | Speak                                        | No                        |
 
+| Swift Action           | Attack of Opportunity (1) |
+| ---------------------- | ------------------------- |
+| Cast a quickened spell | No                        |
+
 | No Action   | Attack of Opportunity (1) |
 | ----------- | ------------------------- |
 | Delay       | No                        |
@@ -130,7 +136,7 @@ Swift and immediate actions are under [[rangoric-srd/combat/Swift Action|Swift A
 
 3 _If the object is being held, carried, or worn by a creature, yes. If not, no._
 
-4 _If you have a base attack bonus of +1 or higher, you can combine one of these actions with a regular move. If you have the Two- Weapon Fighting feat, you can draw two light or one-handed weapons in the time it would normally take you to draw one._
+4 _If you have a base attack bonus of +1 or higher, you can combine one of these actions with a regular move. If you have the Two-Weapon Fighting feat, you can draw two light or one-handed weapons in the time it would normally take you to draw one._
 
 5 _May be taken as a standard action if you are limited to taking only a single action in a round._
 
@@ -170,7 +176,7 @@ Your attack roll is 1d20 + your attack bonus with the weapon you’re using. If 
 
 **Damage Rolls**: If the attack roll result equals or exceeds the target’s AC, the attack hits and you deal damage. Roll the appropriate damage for your weapon. Damage is deducted from the target’s current hit points. ^damage-rolls
 
-**Multiple Attacks**: A character who can make more than one attack per round must use the full attack action (see Full-Round Actions, below) in order to get more than one attack. ^multiple-attacks
+**Multiple Attacks**: A character who can make more than one attack per round must use the full attack action (see Full Actions, below) in order to get more than one attack. ^multiple-attacks
 
 **Shooting or Throwing into a Melee**: If you shoot or throw a ranged weapon at a target engaged in melee with a friendly character, you take a –4 penalty on your attack roll. Two characters are engaged in melee if they are enemies of each other and either threatens the other. (An unconscious or otherwise immobilized character is not considered engaged unless he is actually being attacked.) ^shooting-or-throwing-into-melee
 
@@ -214,7 +220,7 @@ Some spells have an experience point (XP) component and entail an experience poi
 
 **Casting Time**: Most spells have a casting time of 1 standard action. A spell cast in this manner immediately takes effect. ^casting-time
 
-**Attacks of Opportunity**: Generally, if you cast a spell, you provoke attacks of opportunity from threatening enemies. If you take damage from an attack of opportunity, you must make a [[rangoric-srd/rules/Concentration (Check)|Concentration check]] or lose the spell. Spells that require only a free action to cast don’t provoke attacks of opportunity. ^casting-a-spell-and-attacks-of-opportunity
+**Attacks of Opportunity**: Generally, if you cast a spell, you provoke attacks of opportunity from threatening enemies. If you take damage from an attack of opportunity, you must make a [[rangoric-srd/rules/Concentration (Check)|Concentration check]] or lose the spell. Spells that require only a swift action to cast don’t provoke attacks of opportunity. ^casting-a-spell-and-attacks-of-opportunity
 
 **Casting on the Defensive**: Casting a spell while on the defensive does not provoke an attack of opportunity. It does, however, require a [[rangoric-srd/rules/Concentration (Check)|Concentration check]] to pull off. Failure means that you lose the spell. ^casting-on-the-defensive
 
@@ -222,7 +228,7 @@ Some spells have an experience point (XP) component and entail an experience poi
 
 _Touch Attacks_: Touching an opponent with a touch spell is considered to be an armed attack and therefore does not provoke attacks of opportunity. However, the act of casting a spell does provoke an attack of opportunity. Touch attacks come in two types: melee touch attacks and ranged touch attacks. You can score critical hits with either type of attack. Your opponent’s AC against a touch attack does not include any armor bonus, shield bonus, or natural armor bonus. His size modifier, Dexterity modifier, and deflection bonus (if any) all apply normally. ^touch-attacks
 
-_Holding the Charge_: If you don’t discharge the spell in the round when you cast the spell, you can hold the discharge of the spell (hold the charge) indefinitely. You can continue to make touch attacks round after round. You can touch one friend as a standard action or up to six friends as a full-round action. If you touch anything or anyone while holding a charge, even unintentionally, the spell discharges. If you cast another spell, the touch spell dissipates. Alternatively, you may make a normal unarmed attack (or an attack with a natural weapon) while holding a charge. In this case, you aren’t considered armed and you provoke attacks of opportunity as normal for the attack. (If your unarmed attack or natural weapon attack doesn’t provoke attacks of opportunity, neither does this attack.) If the attack hits, you deal normal damage for your unarmed attack or natural weapon and the spell discharges. If the attack misses, you are still holding the charge. ^holding-the-charge
+_Holding the Charge_: If you don’t discharge the spell in the round when you cast the spell, you can hold the discharge of the spell (hold the charge) indefinitely. You can continue to make touch attacks round after round. You can touch one friend as a standard action or up to six friends as a full action. If you touch anything or anyone while holding a charge, even unintentionally, the spell discharges. If you cast another spell, the touch spell dissipates. Alternatively, you may make a normal unarmed attack (or an attack with a natural weapon) while holding a charge. In this case, you aren’t considered armed and you provoke attacks of opportunity as normal for the attack. (If your unarmed attack or natural weapon attack doesn’t provoke attacks of opportunity, neither does this attack.) If the attack hits, you deal normal damage for your unarmed attack or natural weapon and the spell discharges. If the attack misses, you are still holding the charge. ^holding-the-charge
 
 _Ranged Touch Spells in Combat_: Some spells allow you to make a ranged touch attack as part of the casting of the spell. These attacks are made as part of the spell and do not require a separate action. Ranged touch attacks provoke an attack of opportunity, even if the spell that causes the attacks was cast defensively. Unless otherwise noted, ranged touch attacks cannot be held until a later turn. ^ranged-touch-spells-in-combat
 
@@ -238,7 +244,7 @@ Many magic items don’t need to be activated. However, certain magic items need
 
 ###### Use Special Ability
 
-Using a special ability is usually a standard action, but whether it is a standard action, a full-round action, or not an action at all is defined by the ability.
+Using a special ability is usually a standard action, but whether it is a standard action, a full action, or not an action at all is defined by the ability.
 
 **Spell-Like Abilities**: Using a spell-like ability works like casting a spell in that it requires concentration and provokes attacks of opportunity. Spell-like abilities can be disrupted. If your concentration is broken, the attempt to use the ability fails, but the attempt counts as if you had used the ability. The casting time of a spell-like ability is 1 standard action, unless the ability description notes otherwise. ^using-spell-like-abilities
 
@@ -252,9 +258,9 @@ _Using a Spell-Like Ability on the Defensive_: You may attempt to use a spell-li
 
 You can defend yourself as a standard action. You get a +4 dodge bonus to your AC for 1 round. Your AC improves at the start of this action. You can’t combine total defense with fighting defensively or with the benefit of the [[rangoric-srd/feats/Combat Expertise|Combat Expertise]] feat (since both of those require you to declare an attack or full attack). You can’t make attacks of opportunity while using total defense.
 
-###### Start/Complete Full-Round Action
+###### Start/Complete Full Action
 
-The “start full-round action” standard action lets you start undertaking a full-round action, which you can complete in the following round by using another standard action. You can’t use this action to start or complete a full attack, charge, run, or withdraw.
+The “start full action” standard action lets you start undertaking a full action, which you can complete in the following round by using another standard action. You can’t use this action to start or complete a full attack, charge, run, or withdraw.
 
 ##### Move Actions
 
@@ -302,13 +308,13 @@ Mounting or dismounting from a steed requires a move action.
 
 **Fast Mount or Dismount**: See the [[rangoric-srd/actions/Fast Mount or Dismount|Fast Mount or Dismount]] action. ^fast-mount-or-dismount
 
-##### Full-Round Actions
+##### Full Actions
 
-A full-round action requires an entire round to complete. Thus, it can’t be coupled with a standard or a move action, though if it does not involve moving any distance, you can take a 5-foot step.
+A full action requires an entire round to complete. Thus, it can’t be coupled with a standard or a move action, though if it does not involve moving any distance, you can take a 5-foot step.
 
 ###### Full Attack
 
-If you get more than one attack per round because your base attack bonus is high enough, because you fight with two weapons or a double weapon or for some special reason you must use a full-round action to get your additional attacks. You do not need to specify the targets of your attacks ahead of time. You can see how the earlier attacks turn out before assigning the later ones.
+If you get more than one attack per round because your base attack bonus is high enough, because you fight with two weapons or a double weapon or for some special reason you must use a full action to get your additional attacks. You do not need to specify the targets of your attacks ahead of time. You can see how the earlier attacks turn out before assigning the later ones.
 
 The only movement you can take during a full attack is a 5-foot step. You may take the step before, after, or between your attacks.
 
@@ -316,15 +322,15 @@ If you get multiple attacks because your base attack bonus is high enough, you m
 
 **Deciding between an Attack or a Full Attack**: After your first attack, you can decide to take a move action instead of making your remaining attacks, depending on how the first attack turns out and assuming you have not already taken a move action this round. If you’ve already taken a 5-foot step, you can’t use your move action to move any distance, but you could still use a different kind of move action. ^deciding-between-an-attack-or-a-full-attack
 
-**Fighting Defensively as a Full-Round Action**: You can choose to fight defensively when taking a full attack action. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC until the start of your next turn. ^fighting-defensively-as-a-full-round-action
+**Fighting Defensively as a Full Action**: You can choose to fight defensively when taking a full attack action. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC until the start of your next turn. ^fighting-defensively-as-a-full-action
 
 **Cleave**: The extra attack granted by the Cleave feat or Great Cleave feat can be taken whenever they apply. This is an exception to the normal limit to the number of attacks you can take when not using a full attack action. ^cleave
 
 ###### Cast a Spell
 
-A spell that takes 1 round to cast is a full-round action. It comes into effect just before the beginning of your turn in the round after you began casting the spell. You then act normally after the spell is completed.
+A spell that takes 1 round to cast is a full action. It comes into effect just before the beginning of your turn in the round after you began casting the spell. You then act normally after the spell is completed.
 
-A spell that takes 1 minute to cast comes into effect just before your turn 1 minute later (and for each of those 10 rounds, you are casting a spell as a full-round action). These actions must be consecutive and uninterrupted, or the spell automatically fails.
+A spell that takes 1 minute to cast comes into effect just before your turn 1 minute later (and for each of those 10 rounds, you are casting a spell as a full action). These actions must be consecutive and uninterrupted, or the spell automatically fails.
 
 When you begin a spell that takes 1 round or longer to cast, you must continue the invocations, gestures, and concentration from one round to just before your turn in the next round (at least). If you lose concentration after starting the spell and before it is complete, you lose the spell.
 
@@ -332,17 +338,17 @@ You only provoke attacks of opportunity when you begin casting a spell, even tho
 
 This action is otherwise identical to the cast a spell action described under Standard Actions.
 
-**Casting a Metamagic Spell**: Spontaneous casters must take more time to cast a metamagic spell (one enhanced by a metamagic feat) than a regular spell. If a spell’s normal casting time is 1 standard action, casting a metamagic version of the spell is a full-round action for a spontaneous caster. Note that this isn’t the same as a spell with a 1-round casting time — the spell takes effect in the same round that you begin casting, and you aren’t required to continue the invocations, gestures, and concentration until your next turn. For spells with a longer casting time, it takes an extra full-round action to cast the metamagic spell. ^casting-a-metamagic-spell
+**Casting a Metamagic Spell**: Spontaneous casters must take more time to cast a metamagic spell (one enhanced by a metamagic feat) than a regular spell. If a spell’s normal casting time is 1 standard action, casting a metamagic version of the spell is a full action for a spontaneous caster. Note that this isn’t the same as a spell with a 1-round casting time — the spell takes effect in the same round that you begin casting, and you aren’t required to continue the invocations, gestures, and concentration until your next turn. For spells with a longer casting time, it takes an extra full action to cast the metamagic spell. ^casting-a-metamagic-spell
 
 Anyone who casts a spell spontaneously can apply the metamagic feats they have to it.
 
 ###### Use Special Ability
 
-Using a special ability is usually a standard action, but some may be full-round actions, as defined by the ability.
+Using a special ability is usually a standard action, but some may be full actions, as defined by the ability.
 
 ###### Withdraw
 
-Withdrawing from melee combat is a full-round action. When you withdraw, you can move up to double your speed. The square you start out in is not considered threatened by any opponent you can see, and therefore visible enemies do not get attacks of opportunity against you when you move from that square. (Invisible enemies still get attacks of opportunity against you, and you can’t withdraw from combat if you’re blinded.) You can’t take a 5-foot step during the same round in which you withdraw.
+Withdrawing from melee combat is a full action. When you withdraw, you can move up to double your speed. The square you start out in is not considered threatened by any opponent you can see, and therefore visible enemies do not get attacks of opportunity against you when you move from that square. (Invisible enemies still get attacks of opportunity against you, and you can’t withdraw from combat if you’re blinded.) You can’t take a 5-foot step during the same round in which you withdraw.
 
 If, during the process of withdrawing, you move out of a threatened square (other than the one you started in), enemies get attacks of opportunity as normal.
 
@@ -354,7 +360,7 @@ Note that despite the name of this action, you don’t actually have to leave co
 
 ###### Run
 
-You can run as a full-round action. (If you do, you do not also get a 5-foot step.) When you run, you can move up to four times your speed in a straight line (or three times your speed if you’re in heavy armor). You lose any Dexterity bonus to AC unless you have the Run feat
+You can run as a full action. (If you do, you do not also get a 5-foot step.) When you run, you can move up to four times your speed in a straight line (or three times your speed if you’re in heavy armor). You lose any Dexterity bonus to AC unless you have the Run feat.
 
 You can run for a number of rounds equal to your Constitution score, but after that you must make a DC 10 Constitution check to continue running. You must check again each round in which you continue to run, and the DC of this check increases by 1 for each check you have made. When you fail this check, you must stop running. A character who has run to his limit must rest for 1 minute (10 rounds) before running again. During a rest period, a character can move no faster than a normal move action.
 
@@ -364,7 +370,7 @@ A run represents a speed of about 12 miles per hour for an unencumbered human.
 
 ###### Move 5 Feet through Difficult Terrain
 
-In some situations, your movement may be so hampered that you don’t have sufficient speed even to move 5 feet (a single square). In such a case, you may spend a full-round action to move 5 feet (1 square) in any direction, even diagonally. Even though this looks like a 5-foot step, it’s not, and thus it provokes attacks of opportunity normally.
+In some situations, your movement may be so hampered that you don’t have sufficient speed even to move 5 feet (a single square). In such a case, you may spend a full action to move 5 feet (1 square) in any direction, even diagonally. Even though this looks like a 5-foot step, it’s not, and thus it provokes attacks of opportunity normally.
 
 ##### Free Actions
 
@@ -385,6 +391,8 @@ In general, speaking is a free action that you can perform even when it isn’t 
 ###### Cease Concentration on Spell
 
 You can stop concentrating on an active spell as a free action.
+
+##### Swift Actions
 
 ###### Cast a Quickened Spell
 
@@ -408,4 +416,4 @@ Certain feats let you take special actions in combat. Other feats do not require
 
 ###### Use Skill
 
-Most skill uses are standard actions, but some might be move actions, full-round actions, free actions, or something else entirely. The individual skill descriptions tell you what sorts of actions are required to perform skills.
+Most skill uses are standard actions, but some might be move actions, full actions, free actions, or something else entirely. The individual skill descriptions tell you what sorts of actions are required to perform skills.

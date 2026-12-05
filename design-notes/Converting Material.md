@@ -77,6 +77,7 @@ Old skill names become Rangoric's skills:
 - **Tumbling** past a foe is Acrobatics against its CMD ([[rangoric-srd/skills/Acrobatics#Tumbling|Acrobatics]]).
 - **Feint** is the attacker's check against a fixed defense, not an opposed roll ([[rangoric-srd/combat/Combat Special Attacks#Feint|Feint]]).
 - **Dying and stabilizing** use Constitution checks, and death comes at negative Constitution ([[rangoric-srd/combat/Injury and Death#Dying|Injury and Death]]).
+- **A full-round action** is a full action ([[rangoric-srd/combat/Combat Actions#^full-action|Combat Actions]]): "as a full-round action" is "as a full action".
 
 ## Classes
 
