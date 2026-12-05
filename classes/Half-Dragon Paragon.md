@@ -77,9 +77,9 @@ In addition, each half-dragon paragon gains class skills based on its parent dra
 
 **Green:** [[rangoric-srd/skills/Deception|Deception]] (Cha) and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
 
-**Red:** [[rangoric-srd/skills/Appraise|Appraise]] (Int), [[rangoric-srd/skills/Deception|Deception]] (Cha), and [[rangoric-srd/skills/Athletics|Athletics]] (Str).
+**Red:** [[rangoric-srd/skills/Deception|Deception]] (Cha) and [[rangoric-srd/skills/Athletics|Athletics]] (Str).
 
-**Silver:** [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Athletics|Athletics]] (Str), and [[rangoric-srd/skills/Performance|Performance]] (Cha).
+**Silver:** [[rangoric-srd/skills/Deception|Deception]] (Cha) and [[rangoric-srd/skills/Athletics|Athletics]] (Str).
 
 **White:** [[rangoric-srd/skills/Stealth|Stealth]] (Dex) and [[rangoric-srd/skills/Athletics|Athletics]] (Str).
 

@@ -17,7 +17,7 @@ A cavalier who belongs to this order serves only himself, working to further his
 
 **Challenge**: Whenever an order of the cockatrice cavalier issues a challenge, he receives a +1 morale bonus on all melee damage rolls made against the target of his challenge as long as he is the only creature threatening the target (not counting his mount). This bonus increases by +1 for every four levels the cavalier possesses.
 
-**Skills**: An order of the cockatrice cavalier adds [[rangoric-srd/skills/Appraise|Appraise]] (Int) and [[rangoric-srd/skills/Performance|Performance]] (Cha) to his list of class skills. In addition, an order of the cockatrice cavalier adds his Charisma modifier to the DC on another creature's attempt to [[rangoric-srd/skills/Intimidation|demoralize]] him through [[rangoric-srd/skills/Intimidation|Intimidation]] (in addition to his Wisdom modifier, as normal).
+**Skills**: An order of the cockatrice cavalier gains a +2 bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Performance|Performance]] checks. In addition, an order of the cockatrice cavalier adds his Charisma modifier to the DC on another creature's attempt to [[rangoric-srd/skills/Intimidation|demoralize]] him through [[rangoric-srd/skills/Intimidation|Intimidation]] (in addition to his Wisdom modifier, as normal).
 
 ## Order Abilities
 

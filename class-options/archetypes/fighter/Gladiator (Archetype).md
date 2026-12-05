@@ -4,7 +4,6 @@ section: "Class Options"
 option-type: "archetype"
 class: ["Fighter"]
 replaces:
-  - "class skills"
   - "weapon and armor proficiency (heavy armor, tower shields)"
   - "bonus feats (1st–20th)"
   - "bravery (2nd)"
@@ -18,7 +17,7 @@ _A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/c
 
 Most fighters battle out of necessity, with each battle a contest of life and death. Some, however, fight for glory and for the adulation of the crowd. The gladiator is both a cunning warrior and a consummate performer, knowing life and death are balanced not only on a sword's edge, but also on the cheers or jeers of the crowd.
 
-**Skills**: A gladiator gains [[rangoric-srd/skills/Performance|Performance]] (act, comedy, and dance) (Cha) as [[rangoric-srd/classes/Fighter#Class Skills|class skills]].
+**Skills**: A gladiator gains a +2 bonus on [[rangoric-srd/skills/Performance|Performance]] (act, comedy, and dance) checks.
 
 **Weapon and Armor Proficiency**: A gladiator is not [[rangoric-srd/classes/Fighter#^fighter-weapon-and-armor-proficiency|proficient]] with heavy armor or [[rangoric-srd/equipment/armor/Tower Shield|tower shields]]. Instead he gains the [[rangoric-srd/feats/Performance Weapon Mastery|Performance Weapon Mastery]] feat at 1st level as a bonus feat. This bonus feat is in addition to the [[rangoric-srd/classes/Fighter#^fighter-bonus-feats|bonus feat]] a fighter gains at 1st level. Furthermore, a gladiator using [[rangoric-srd/unearthed-arcana/Piecemeal Armor|piecemeal armor]] is considered to be wearing a suit of armor as long as he wearing two or three armor pieces, gaining the +1 to armor bonus but still taking the +5% chance of arcane spell failure if the pieces are mixed.
 

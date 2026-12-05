@@ -11,7 +11,7 @@ pi-review: 2026-11-02
 
 The spiritual power of art and song runs strongly through your family line. This may be the result of ancient pacts made with azata patrons, or even an inheritance from a lillend or trumpet archon ancestor. It could also be the lingering taint of a less savory heritage, such as from a harpy or a forefather driven to madness by the disquieting gibbering of a shoggoth. However it came to be, your family's artistic bent shows itself strongly in your magic.
 
-**Class Skill**: [[rangoric-srd/skills/Performance|Performance]].
+**Class Skill**: none; you gain a +2 bonus on [[rangoric-srd/skills/Performance|Performance]] checks instead.
 
 **Bonus Spells**: _[[rangoric-srd/spells/Ventriloquism|ventriloquism]]_ (3rd), _[[rangoric-srd/spells/Hideous Laughter|hideous laughter]]_ (5th), _[[rangoric-srd/spells/Suggestion|suggestion]]_ (7th), _[[rangoric-srd/spells/Shout|shout]]_ (9th), _[[rangoric-srd/spells/Dominate Person|dominate person]]_ (11th), _mass suggestion_ (13th), _[[rangoric-srd/spells/Power Word Blind|power word blind]]_ (15th), _greater shout_ (17th), _[[rangoric-srd/spells/Wail of the Banshee|wail of the banshee]]_ (19th).
 

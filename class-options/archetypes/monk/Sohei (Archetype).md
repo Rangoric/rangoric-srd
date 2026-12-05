@@ -4,7 +4,6 @@ section: "Class Options"
 option-type: "archetype"
 class: ["Monk"]
 replaces:
-  - "class skills"
   - "weapon and armor proficiency"
   - "stunning fist (1st)"
   - "unarmed strike (4th–20th damage)"
@@ -26,7 +25,7 @@ _A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-opti
 
 The sohei are masters of the horse and the hunt. A monastic soldier, the sohei is equally adept at combat afoot or on horseback.
 
-**Skills**: A sohei gains [[rangoric-srd/skills/Animal Handling|Animal Handling]] as a class skill.
+**Skills**: A sohei gains a +2 bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks.
 
 **Weapon and Armor Proficiency**: A sohei is proficient with all simple and martial weapons and with light armor, instead of a monk's usual weapon and armor proficiencies. This ability alters the monk's [[rangoric-srd/classes/Monk#^monk-weapon-and-armor-proficiency|weapon and armor proficiencies]].
 

@@ -14,4 +14,4 @@ pi-review: 2026-11-06
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex)._
 
-A character with this talent adds Acrobatics, Animal Handling, and Animal Handling to her list of class skills, and gains a +2 bonus on all driving checks.
+A character with this talent adds Acrobatics to her list of class skills, and gains a +2 bonus on Animal Handling checks and on all driving checks.
