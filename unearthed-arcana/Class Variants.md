@@ -3,22 +3,21 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-15
-sweep: failing
-sweep-issues:
-  - "no heading # Class Variants"
 ---
 
-As important as your character's race is, it's (usually) a one-time choice made at the beginning of your character's career. Your selection of class levels, on the other hand, is a recurring decision that is shaped both by personal preference and the realities of the campaign world.
+# Class Variants
 
-The elevel character classes cover many of the basic fantasy archetypes, from rhe ragin warrior to the crafty wizard. But the number of character roles imaginable is essentially infinite, and even when factoring in all the prestige class choices available, you may not be able to find the combination of class features that perfectly captures your mental image of your character.
+As important as your character's race is, it's (usually) a one-time choice made at the beginning of your character's career. Your selection of class levels, on the other hand, is a recurring decision that is shaped both by personal preference and the realities of the campaign world.
 
-Presented here, are a wide variety of options that allow you to tweak the existing character classes without coompletely scrapping them and starting from scratch. Whether they involve swapping one class feature for another or trying a new twist on an old favorite, these variants allow the players and DM to retain the familiarity of existing classes while exploring worlds of difference.
+The eleven character classes cover many of the basic fantasy archetypes, from the raging warrior to the crafty wizard. But the number of character roles imaginable is essentially infinite, and even when factoring in all the prestige class choices available, you may not be able to find the combination of class features that perfectly captures your mental image of your character.
+
+Presented here are a wide variety of options that allow you to tweak the existing character classes without completely scrapping them and starting from scratch. Whether they involve swapping one class feature for another or trying a new twist on an old favorite, these variants allow the players and DM to retain the familiarity of existing classes while exploring worlds of difference.
 
 With your DM's permission, you can use any one of these variant classes in place of the standard class of the same name. Depending on the campaign world, variant classes may exist side by side with standard classes, or they may replace standard classes entirely. For instance, the DM may decide that all monks must choose a fighting style that reflects their original training, or that all barbarians must choose a totem.
 
-Throughout this section and the "New Classes" section "chracter class" is used to refer to any class that mey be taken by a 1st level starting character.
+Throughout this section and the "New Classes" section "character class" is used to refer to any class that may be taken by a 1st level starting character.
 
-### Class Feature Variants
+## Class Feature Variants
 
 Even if you're satisfied playing one of the standard character classes, other options allow you to customize your character. Variant versions of several of the iconic class features common to the character classes are presented below. If you prefer the variant to the standard class feature, ask your game master if he approves of your swapping out your class feature for the variant version.
 
@@ -26,7 +25,7 @@ As with the variant character classes, these variant class features can exist si
 
 Three of these variants are archetypes now: [[rangoric-srd/class-options/archetypes/barbarian/Whirling Frenzy (Archetype)|whirling frenzy]] (barbarian), [[rangoric-srd/class-options/archetypes/druid/Aspect of Nature (Archetype)|aspect of nature]] (druid) and [[rangoric-srd/class-options/archetypes/cleric/Spontaneous Domain Casting (Archetype)|spontaneous domain casting]] (cleric).
 
-##### Turn or Rebuke Undead
+#### Turn or Rebuke Undead
 
 With this variant, clerics and paladins have the class features below, and turning undead uses turning checks and turning damage rather than the [[rangoric-srd/feats/Turn Undead|Turn Undead]] and [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feats.
 
@@ -40,7 +39,7 @@ Each attempt to [[#Turn or Rebuke Undead|turn undead]] spends one use of the cle
 
 Good clerics and paladins and some neutral clerics can channel positive energy, which can halt, drive off (rout), or destroy undead. Evil clerics and some neutral clerics can channel negative energy, which can halt, awe (rebuke), control (command), or bolster undead. Regardless of the effect, the general term for the activity is “turning.” Each turning attempt spends one use of [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]. When attempting to exercise their divine control over these creatures, characters make turning checks.
 
-###### Turning Checks
+##### Turning Checks
 
 Turning undead is a supernatural ability that a character can perform as a standard action. It does not provoke attacks of opportunity. You must present your holy symbol to turn undead. Turning is considered an attack.
 
@@ -74,7 +73,7 @@ You may skip over already turned undead that are still within range, so that you
 | 19–21                | Cleric’s level + 3                               |
 | 22 or higher         | Cleric’s level + 4                               |
 
-###### Evil Clerics and Undead
+##### Evil Clerics and Undead
 
 Evil clerics channel negative energy to rebuke (awe) or command (control) undead rather than channeling positive energy to turn or destroy them. An evil cleric makes the equivalent of a turning check. Undead that would be turned are rebuked instead, and those that would be destroyed are commanded.
 
@@ -86,23 +85,23 @@ Evil clerics channel negative energy to rebuke (awe) or command (control) undead
 
 **Bolstering Undead**: An evil cleric may also bolster undead creatures against turning in advance. He makes a turning check as if attempting to rebuke the undead, but the Hit Dice result on Table: Turning Undead becomes the undead creatures’ effective Hit Dice as far as turning is concerned (provided the result is higher than the creatures’ actual Hit Dice). The bolstering lasts 10 rounds. An evil undead cleric can bolster himself in this manner.
 
-###### Neutral Clerics and Undead
+##### Neutral Clerics and Undead
 
 A cleric of neutral alignment can either turn undead but not rebuke them, or rebuke undead but not turn them. See Turn or Rebuke Undead for more information.
 
 Even if a cleric is neutral, channeling positive energy is a good act and channeling negative energy is evil.
 
-###### Paladins and Undead
+##### Paladins and Undead
 
 Beginning at 4th level, paladins can turn undead as if they were clerics of three levels lower than they actually are.
 
 In the special case of turning undead, both clerics and experienced paladins have the same ability. If the character’s paladin level is 4th or higher, her effective turning level is her cleric level plus her paladin level minus 3.
 
-###### Turning Other Creatures
+##### Turning Other Creatures
 
 Some clerics have the ability to turn creatures other than undead. The turning check result is determined as normal.
 
-###### Turn Resistance
+##### Turn Resistance
 
 Some creatures (usually undead) are less easily affected by the turning ability of clerics or paladins.
 
@@ -110,7 +109,7 @@ Turn resistance is an extraordinary ability.
 
 When resolving a turn, rebuke, command, or bolster attempt, added the appropriate bonus to the creature’s Hit Dice total.
 
-##### Turning Undead Variant: Level Check
+#### Turning Undead Variant: Level Check
 
 The standard rules for [[#Turn or Rebuke Undead|turning]] undead allow a [[rangoric-srd/classes/Cleric|cleric]] to affect a relatively narrow band of undead (up to 4 HD greater than his cleric level). This makes many undead creatures "off limits" for this iconic power of the cleric. This variant changes the cleric's turning check into a battle of personality strength, representing it by a level check that also takes into account the opponents' Charisma scores.
 
@@ -134,7 +133,7 @@ An evil cleric can instead channel negative energy to bolster undead or to dispe
 
 For example, a 3rd-level cleric, faces three [[rangoric-srd/monsters/ghouls/Ghoul|ghouls]] and a ghast. The cleric can turn up to 9 HD of creatures. Two of the ghouls are 10 feet and 15 feet away, respectively. The third ghoul and the ghast are both 20 feet away. His turning attempts affect the closest ghouls first, then the farthest ghoul, and then the ghast. The cleric makes the first turning check. A ghoul has 2 HD, but it also has +2 turn resistance, so it is treated as a 4 HD creature. After adding the ghoul's +1 Charisma modifier, the turning check DC is 15. The cleric rolls a 12, which, with his three cleric levels and +1 Charisma modifier, gives him a result of 16, so the nearest ghoul is halted in place. (If the cleric wants to maintain the effect, he'll have to continue to concentrate on it in later rounds.) He has successfully turned 4 HD worth of creatures, leaving him with 5 HD. This is enough to affect another ghoul, so he makes another turning check against the next closest ghoul. the cleric rolls a 6 against the second ghoul, for a result of 10, so the ghoul is unaffected. Against the third ghoul, his roll is 16 for a result of 20, which beats the DC by at least 5, so the cleric can turn the ghoul if he wishes to do so. Since he knows he can't affect the ghast on this turning attempt—it has 4 HD and 2 turn resistance, and the cleric has only 1 HD of turning left — he chooses to paralyze the third ghoul rather than sending it scurrying back into its burrow where it can gather more allies. (Even if the cleric had failed to affect the third ghoul, he would only have 5 HD left — not enough to affect the ghast thanks to its +2 turn resistance.) On his next turn, the cleric can choose to continue holding the ghouls in place or, if his allies have already destroyed the three ghouls, use another turning attempt against the ghast (which requires a DC 19 turning check).
 
-##### Turning Undead Variant: Planar Banishment
+#### Turning Undead Variant: Planar Banishment
 
 Instead of channeling energy to [[#Turn or Rebuke Undead|turn]] or rebuke undead, with this variant a [[rangoric-srd/classes/Cleric|cleric]] can channel energy to banish [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|outsiders]].
 

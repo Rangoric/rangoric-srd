@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Specialist Wizard Variants"
 ---
 
-### Specialist Wizard Variants
+# Specialist Wizard Variants
 
 | [[#Abjurer Variants\|Abjurer]] [[#Conjurer Variants\|Conjurer]] | [[#Diviner Variants\|Diviner]] [[#Enhanter Variants\|Enchanter]] | [[#Evoker Variants\|Evoker]] [[#Illusionist Variants\|Illusionist]] | \>[[#Necromancer Variants\|Necromancer]] [[#Transmuter Variants\|Transmuter]] |
 | --------------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
@@ -28,19 +25,19 @@ In addition to a description of the variant class's abilities, each entry below 
 
 Although these abilities allow the creation and customization of variant classes, a character cannot, for example, take a few levels of conjurer using the rapid summoning variant and then "multiclass" into regular conjurer levels. These variants all follow the normal rules for multiclassing by specialist wizards.
 
-##### Abjurer Variants
+### Abjurer Variants
 
 Masters of protective magic, abjurers can fill many roles in a campaign, from bodyguard to battlemage to adventurer. Although it lacks offensive options, the school of abjuration provides some of the most effective combat spells in the game. An evoker or transmuter might find it easier to bring down large groups of foes, but an abjurer is far more likely to bring herself and her companions through a fight alive.
 
 In a campaign with a high degree of intrigue or political machinations, the protective abilities of an abjurer can guard against foes both obvious and unexpected, and rival groups of abjurers, all with slightly different powers, might vie for prominence among each nation's schemers and courtiers. In combat-heavy campaigns, realms might employ abjuration specialists to protect against the battle magic of their rivals, and in any campaign, adventurers might come to rely on the skills of an abjurer to protect against the dangers of dungeon and wilderness.
 
-###### Resistance to Energy (Su)
+#### Resistance to Energy (Su)
 
 Once per day, an abjurer using this variant can create a mystical shield that grants herself or any one creature that she touches limited protection against a chosen energy type (acid, cold, electricity, fire, or sonic). The affected creature gains [[rangoric-srd/monsters/abilities/Resistance|resistance]] equal to 5 plus one-half the abjurer's class level against the chosen energy type. Activating this ability is a standard action. Once activated, the protection lasts for 1 hour. This protection overlaps with (and does not stack with) the effects of spells such as [[rangoric-srd/spells/Resist Energy|resist energy]].
 
 An abjurer using this variant permanently gives up the ability to obtain a familiar.
 
-###### Aura of Protection (Ex)
+#### Aura of Protection (Ex)
 
 Once per day, a 5th-level abjurer using this variant can generate a protective aura that shields against both physical and magical attacks. When the abjurer generates this field, she gains a deflection bonus to her Armor Class and a resistance bonus on all saving throws equal to her Intelligence modifier. This ability requires a standard action to activate, and each use protects against only one attack or spell. Once activated, the protective aura lasts for 1 minute or until the abjurer is attacked or required to make a saving throw, whichever comes first.
 
@@ -48,7 +45,7 @@ An abjurer using this variant can use this ability one additional time per day f
 
 An abjurer using this variant does not gain bonus feats for advancing as a wizard.
 
-###### Spontaneous Dispelling (Ex)
+#### Spontaneous Dispelling (Ex)
 
 At 5th level, an abjurer using this variant gains the ability to spontaneously cast the spell [[rangoric-srd/spells/Dispel Magic|dispel magic]]. This ability is similar to the cleric's ability to spontaneously cast cure spells, with a few exceptions. The abjurer can "lose" four or more levels of prepared spells to cast dispel magic. The prepared spells can be of any level or combination of levels as long as the total spell levels add up to four or more (0-level spells don't count). For example, an abjurer using this variant could lose two 2nd-level spells or one 1st-level spell and one 3rd-level spell to cast dispel magic.
 
@@ -58,19 +55,19 @@ An abjurer using this variant can use it in conjunction with a readied action to
 
 An abjurer using this variant does not gain additional spells per day for being a specialist wizard.
 
-##### Conjurer Variants
+### Conjurer Variants
 
 One of the most versatile schools of magic, conjuration offers its disciples an effective solution to nearly any task: simply summon the appropriate monster and let it solve the problem. In combat, high-level conjurers fight from behind wave after wave of summoned foes, and in most battles they simply direct their summoned allies into the conflict. In addition to these vaunted summoning powers, conjuration provides effective combat spells and access to teleportation magic.
 
 While virtually any campaign can benefit from rival groups of conjurers serving diverse agendas, conjurers are particularly effective in combat-heavy campaigns. Campaigns that feature a great deal of long-distance travel or travel between planes also benefit from including diverse groups of conjurers, because their specialty facilitates travel and encourages a thorough understanding of the creatures of the Outer Planes.
 
-###### Rapid Summoning (Ex)
+#### Rapid Summoning (Ex)
 
 Any time a conjurer using this variant casts a [[rangoric-srd/spells/Summon Monster I|summon monster]] spell, its casting time is 1 standard action rather than 1 full round. (Creatures so summoned can only take a standard action in the round they are summoned.) Conjurers using this variant gain the normal benefits from enhancing a summon monster spell with the [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] feat.
 
 A conjurer using this variant permanently gives up the ability to obtain a familiar.
 
-###### Enhanced Summoning (Ex)
+#### Enhanced Summoning (Ex)
 
 At 1st level, a conjurer using this variant gains the [[rangoric-srd/feats/Augment Summoning|Augment Summoning]] feat for free instead of the [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]] feat.
 
@@ -80,7 +77,7 @@ At 10th level, the conjurer's summoned creatures gain an additional +2 bonus to 
 
 A conjurer using this variant does not gain bonus feats for advancing as a wizard.
 
-###### Spontaneous Summoning (Ex)
+#### Spontaneous Summoning (Ex)
 
 Conjurers using this variant can "lose" a prepared spell to cast any [[rangoric-srd/spells/Summon Monster I|summon monster]] spell of a lower level. For example, a conjurer who has prepared [[rangoric-srd/spells/Invisibility, Greater|greater invisibility]] (a 4th-level spell) may lose that spell to cast [[rangoric-srd/spells/Summon Monster I|summon monster I]], [[rangoric-srd/spells/Summon Monster II|summon monster II]], or [[rangoric-srd/spells/Summon Monster III|summon monster III]].
 
@@ -88,13 +85,13 @@ A conjurer using this variant does not gain additional spells per day for being 
 
 _Note:_ Since conjurers using this variant obviously summon monsters frequently, the game master should require the conjurer's player to prepare simple record sheets ahead of time for each monster that the character commonly summons. It is also important to emphasize speedy play on the part of the conjurer and his summoned monsters.
 
-##### Diviner Variants
+### Diviner Variants
 
 Seekers of knowledge, hoarders of lore, and master spies, diviners are perhaps the most underrated specialist wizards. Because they must give up access to only one other school of magic, they are also the most versatile specialists. More than any other specialists, diviners excel at gathering information, and an adventuring party that includes a diviner is much more likely to prepare properly for an adventure.
 
 Many campaigns benefit from featuring more than one type of divination specialist, and diviners can play important parts in any game revolving around information gathering. Campaigns that feature mysteries and detective-style adventures, themes of prophecy and oracles, or large amounts of social interaction and espionage all make excellent forums for a diviner's powers. In campaigns that feature variant diviners with different class abilities, one simple way to add more variety is to make each distinct group of specialists experts in and proponents of a different form of divination. In game terms, this divergence is represented by altering the material components for some divination spells. For example, one group of diviners might favor osteomancy and require a collection of bones to use as components for their spells.
 
-###### Enhanced Awareness (Ex)
+#### Enhanced Awareness (Ex)
 
 A diviner using this variant adds [[rangoric-srd/skills/Sense Motive|Sense Motive]] to her list of class skills. In addition, she gains minor benefits when casting certain divination spells.
 
@@ -106,17 +103,17 @@ Add +1 to the saving throw DCs of the character's divination spells. (This bonus
 
 A diviner using this variant permanently gives up the ability to obtain a familiar.
 
-###### Bonus Feat List
+#### Bonus Feat List
 
 A diviner using this variant gradually grows in awareness and perceptive ability, but at the expense of her metamagic capabilities. The diviner may not select a [[rangoric-srd/feats/Feats Metamagic|metamagic feat]] as a wizard bonus feat (that is, those feats gained at 5th, 10th, 15th, and 20th level). However, the following feats are added to the list of bonus feats available to her at those levels: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], and [[rangoric-srd/feats/Skill Focus|Skill Focus]] ([[rangoric-srd/skills/Perception|Perception]] or [[rangoric-srd/skills/Sense Motive|Sense Motive]] only).
 
-###### Prescience (Ex)
+#### Prescience (Ex)
 
 Gifted with extraordinary insight and perceptive abilities, a diviner using this variant can add an insight bonus equal to her Intelligence modifier to any attack roll, saving throw, skill check, or level check she makes. The diviner can use this ability once per day, plus one additional time per day for every five class levels attained. Using this ability is a free action that can be taken out of turn if needed, but the character must choose to use this ability before the die roll is made.
 
 A diviner using this variant does not gain additional spells per day for being a specialist wizard.
 
-##### Enhanter Variants
+### Enhanter Variants
 
 Charmer, schemer, deceiver, pacifist: an enchanter can be all these and more. As a practitioner of one of the most subtle schools of magic, an enchanter might charm a guard into opening a well-defended gate that fifty warriors couldn't take by force. Good-aligned enchanters use their powers to seek out truth and encourage others onto the path of good, while their evil counterparts bend others' minds at their whim and gather personal power as rapidly as possible.
 
@@ -124,7 +121,7 @@ Campaigns that feature a large amount of social scenarios, political intrigue, o
 
 Players and game masters alike should also consider the ramifications that enchantment spells and similar effects have on a game world. Is casting [[rangoric-srd/spells/Charm Person|charm person]] legal? Is a character legally responsible for actions taken while charmed? Do most of the campaign's inhabitants know that enchantment effects exist? Are there folk remedies that supposedly provide protection against enchantment effects? Do they actually work? Having ready answers to these and similar questions not only adds consistency to the game, but also clarifies and highlights the role of the enchanter.
 
-###### Cohort
+#### Cohort
 
 Upon reaching 6th level, an enchanter using this variant gains the service of a loyal cohort of the player's choice (with the game master's approval). The cohort is a 4th-level character when first gained; after that point, follow the normal rules described in the [[rangoric-srd/feats/Leadership|Leadership]] feat to determine the cohort's level, but treat the enchanter's level as being two lower than normal.
 
@@ -132,13 +129,13 @@ The enchanter doesn't gain any followers from this ability. If the enchanter sel
 
 An enchanter using this variant permanently gives up the ability to obtain a familiar.
 
-###### Social Proficiency (Ex)
+#### Social Proficiency (Ex)
 
 Enchanters using this variant are as proficient at manipulating others through mundane means as they are at influencing their minds magically. Add the following skills to the character's list of wizard class skills: [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Intimidation|Intimidation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]]. The enchanter also gains a +2 competence bonus on checks involving one of these skills (player's choice) every five levels (5th, 10th, 15th, and 20th). This bonus can only be applied once to each skill.
 
 An enchanter using this variant does not gain bonus feats for advancing as a wizard.
 
-###### Extended Enchantment (Su)
+#### Extended Enchantment (Su)
 
 Enchanters using this variant ensnare the minds of others more easily with their magic, and as a result their enchantment spells last longer than those cast by other spellcasters. Once per day, plus one additional time per two class levels gained above 1st, an enchanter using this variant can cast a spell from the enchantment school as if it were enhanced by the [[rangoric-srd/feats/Extend Spell|Extend Spell]] metamagic feat. This enhancement does not affect the spell's level.
 
@@ -146,19 +143,19 @@ This ability cannot be used to extend a spell with a duration of concentration, 
 
 An enchanter using this variant does not gain additional spells per day for being a specialist wizard.
 
-##### Evoker Variants
+### Evoker Variants
 
 Masters of the raw power of magical energy, evokers can turn the tide of a battle with a single powerful spell, leveling groups of foes faster than any other practitioner of magic. Where some wizards focus on careful spell preparation and protective spells to survive combat encounters, evokers simply blast away with powerful energy attacks. Their prodigious offensive abilities ensure that evokers become the center of an adventuring group's battle plan.
 
 Campaigns that include large numbers of wizards aligned to different nations are particularly suitable for variant evokers, since each nation develops unique cadres of evokers to serve in battle. Groups of militant evokers marching in unison with more conventional groups can change the tide of nearly any battle. In addition, campaigns that include themes of primal energy, raw nature, or extreme elemental conditions can all benefit from introducing evokers with variant abilities. Evokers in these sorts of campaigns might explore the raw essence of magic, struggling to harness its energies in new and unique ways.
 
-###### Energy Affinity (Ex)
+#### Energy Affinity (Ex)
 
 Evokers using this variant must choose an energy type (acid, cold, electricity, fire, or sonic). This choice is made upon character creation and cannot be altered thereafter. Any time the character casts an evocation spell with the chosen energy type, she casts the spell as if her caster level were one higher (affecting range, duration, damage, caster level checks, and any other factor influenced by caster level).
 
 An evoker using this variant permanently gives up the ability to obtain a familiar.
 
-###### Energy Substitution (Ex)
+#### Energy Substitution (Ex)
 
 An evoker of 5th level or higher using this variant can substitute energy of one type for another. When casting a spell that has an energy descriptor (acid, cold, electricity, fire, or sonic), the evoker can change the energy descriptor and the spell's effects to energy of a different type.
 
@@ -166,7 +163,7 @@ Using this ability is a free action that must be declared before the spell is ca
 
 An evoker using this variant does not gain bonus feats for advancing as a wizard.
 
-###### Overcome Resistance (Ex)
+#### Overcome Resistance (Ex)
 
 The energy spells of an evoker using this variant can ignore some or all of a target's [[rangoric-srd/monsters/abilities/Resistance|resistance to energy]]. Using this ability is a free action that must be announced before the evoker casts the spell to be affected. Every creature affected by the spell is treated as if its resistance to the spell's energy type was 10 points lower, to a minimum of 0. (This lowered resistance applies only to this spell; other effects with the same energy descriptor must get through the creature's normal resistance.)
 
@@ -176,19 +173,19 @@ An evoker may use this ability one time per day, plus one additional time per da
 
 An evoker using this variant does not gain additional spells per day for being a specialist wizard.
 
-##### Illusionist Variants
+### Illusionist Variants
 
 Illusionists control their surroundings by shaping, distorting, and deceiving the perceptions of others. To some their abilities seem weak, because they only distort and disguise rather than effecting true change, but those affected by an illusionist's spells know better, understanding that their own senses can be turned against them at any time.
 
 Campaigns that deal in deception or that have a high level of social interaction, a fair number of mystery adventures, or even simply suspicious players can benefit from the introduction of variant illusionists. Campaigns featuring multiple types of variant illusionists might give each group or variant an even more distinctive flavor by making each the master of a particular subset of illusion spells. Illusionists from one nation might, for example, have the chains of disbelief variant ability and favor phantasms, while the illusionist thieves of the Guild of Shadows might have the shadow shaper variant ability and favor glamers and shadow magic.
 
-###### Chains of Disbelief (Ex)
+#### Chains of Disbelief (Ex)
 
 Even if a viewer disbelieves an illusion created by an illusionist using this variant and communicates the details of the illusion to other creatures, those other creatures do not receive the normal +4 bonus on their saying throws to disbelieve the illusion. Furthermore, even when presented with incontrovertible proof that the illusion isn't real, creatures must still succeed on a Will saving throw to see objects or creatures that the illusion obscures, although they get a +10 bonus on the saving throw.
 
 An illusionist using this variant permanently gives up the ability to obtain a familiar.
 
-###### Shadow Shaper
+#### Shadow Shaper
 
 An illusionist using this variant has a special bond with the [[rangoric-srd/rules/Planes|Plane of Shadows]], and gains several special abilities as he advances in level.
 
@@ -204,19 +201,19 @@ At 20th level, the illusionist gains the ability to blend into shadows. In any c
 
 An illusionist using this variant does not gain bonus feats for advancing as a wizard.
 
-###### Illusion Mastery (Ex)
+#### Illusion Mastery (Ex)
 
 An illusionist using this variant automatically adds two illusion spells to his spellbook every time he gains a level that grants access to a new spell level. Furthermore, any time the illusionist learns a new illusion spell, he treats that spell as if be had mastered it with the [[rangoric-srd/feats/Spell Mastery|Spell Mastery]] feat.
 
 An illusionist using this variant does not gain additional spells per day for being a specialist wizard.
 
-##### Necromancer Variants
+### Necromancer Variants
 
 Wrapped in mystery and burdened by reputations of evil, necromancers control dangerous energies that rob the living of strength and grant unlife to the dead. The most powerful necromancers command dangerous undead minions and threaten towns, cities, and sometimes even entire kingdoms with their power. Although necromancers make excellent villains and nemeses for a group of adventurers, neutral- and good-aligned necromancers who view themselves as the shepherds of the living and guardians of the dead can also prove valuable allies.
 
 Campaigns that include evil necromancers or groups of undead as antagonists can benefit from the inclusion of variant necromancers. Rival groups of necromancers might view certain types of undead as the only true or "pure" undead and all others as evils that must be destroyed, with each group disagreeing on which types are which. Other factions or groups might have an innate loathing for undead raised by any but themselves.
 
-###### Skeletal Minion
+#### Skeletal Minion
 
 A 1st-level necromancer using this variant can begin play with an undead minion (a human warrior [[rangoric-srd/monsters/skeletons/Skeleton|skeleton]]). Obtaining this minion takes 24 hours and uses up magical materials that cost 100 gp.
 
@@ -226,7 +223,7 @@ At 1st level, the skeleton is completely typical, but it gains power as the necr
 
 A necromancer using this variant permanently gives up the ability to obtain a familiar.
 
-###### Undead Apotheosis (Ex)
+#### Undead Apotheosis (Ex)
 
 As a necromancer using this variant progresses in levels, she gains some of the qualities that typify undead creatures.
 
@@ -238,25 +235,25 @@ At 20th level, the necromancer gains 25% resistance to critical hits, as the lig
 
 A necromancer using this variant does not gain bonus feats for advancing as a wizard.
 
-###### Enhanced Undead (Ex)
+#### Enhanced Undead (Ex)
 
 Any time a necromancer using this variant creates an undead creature (such as with [[rangoric-srd/spells/Animate Dead|animate dead]], [[rangoric-srd/spells/Create Undead|create undead]], or [[rangoric-srd/spells/Create Greater Undead|create greater undead]]), all undead creatures created gain a +4 enhancement bonus to Strength and Dexterity, and two additional hit points per Hit Die. This ability does not affect the number or Hit Dice of animated creatures that the necromancer can create or control.
 
 A necromancer using this variant does not gain additional spells per day for being a specialist wizard.
 
-##### Transmuter Variants
+### Transmuter Variants
 
 Masters of change, transmuters are among the most varied and versatile specialists. Transmutation spells, by their very nature, can change the environment and allow the spellcaster to solve nearly any problem.
 
 This school's utility and variety ensures that nearly any campaign's magic becomes richer with the introduction of variant transmuters. Campaigns in which the magic system is undergoing change benefit from introducing variant transmuters. Likewise, campaigns that include an above-average number of magical cultures or a long history of magical sophistication benefit from alternative traditions of transmutation magic.
 
-###### Enhance Attribute (Ex)
+#### Enhance Attribute (Ex)
 
 Once per day, plus one additional time per five class levels, a transmuter using this variant can add a +2 enhancement bonus to any one of his ability scores. This bonus lasts for a number of minutes equal to the transmuter's class level. Using this ability is a [[rangoric-srd/combat/Swift Action|swift action]] (and counts as using a [[rangoric-srd/feats/Quicken Spell|quickened]] spell, so it may only be used once per round).
 
 A transmuter using this variant permanently gives up the ability to obtain a familiar.
 
-###### Spell Versatility (Ex)
+#### Spell Versatility (Ex)
 
 A 5th-level transmuter using this variant can adapt magic of other schools to his own style of spellcasting. For every five class levels that the transmuter gains, he can select one spell of any spell level that he has access to and treat it as if it were a transmutation spell. This means, for example, that the specialist can learn the spell normally and even prepare it as a bonus spell from the transmutation school. This spell can even be from a school that he has chosen as a prohibited school. Once a spell is chosen to be affected by this ability, it cannot be changed.
 
@@ -264,7 +261,7 @@ For example, a transmutation specialist using this variant has selected abjurati
 
 A transmuter using this variant does not gain bonus feats for advancing as a wizard.
 
-###### Transmutable Memory (Ex)
+#### Transmutable Memory (Ex)
 
 A transmuter using this variant can alter some of his prepared spells in a short amount of time. Once per day, the transmuter can give up a number of prepared spell levels (up to a maximum total equal to half his class level) and prepare different spells in their place, as long as the number of newly prepared spell levels is equal to or less than the number of spell levels given up (0-level spells don't count). For example, a 12th-level transmuter who uses this variant can lose two 1st-level spells and two 2nd-level spells from memory (a total of six spell levels, half the character's class level) and prepare two 3rd-level spells.
 

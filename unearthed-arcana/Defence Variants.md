@@ -3,18 +3,17 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Defence Variants"
 ---
 
-### Armor as Damage Reduction
+# Defence Variants
+
+## Armor as Damage Reduction
 
 In the abstract d20 combat system, a character’s armor defends him by reducing the chance that an attack will deal damage. That system simplifies the realities of battle in order to streamline combat resolution. An attack that fails due to a character’s armor or natural armor doesn’t really fail to connect, but rather fails to connect with enough force to deal any damage. (That’s why touch attacks ignore a character’s armor and natural armor — the touch attack only needs to connect to deliver its effect, and need not actually breach the target’s armor.)
 
 If you’re willing to add a layer of complexity to your combats, consider this variant. In this system, armor reduces the amount of damage dealt by an attack instead of merely turning would-be hits into misses. Armor still prevents some hits outright, but also reduces the deadliness of attacks that do connect. In essence, the system "gives up" some of armor’s ability to turn hits into misses in exchange for a small reduction in damage dealt by any given attack.
 
-##### Armor Damage Reduction Values
+#### Armor Damage Reduction Values
 
 In this system, armor offers two benefits against attacks: a minor bonus to AC, which functions just like the armor bonus in the standard d20 rules but is usually lower in value; and [[rangoric-srd/rules/Special Abilities and Conditions#Damage Reduction|damage reduction]]. See [[rangoric-srd/unearthed-arcana/Defence Variants|Table: Armor and Damage Reduction]] for the armor bonus and DR values for common armor types. (All other armor statistics, such as maximum Dexterity bonus, armor check penalty, and arcane spell failure chance, are unchanged.)
 
@@ -42,19 +41,19 @@ For armors not covered on [[rangoric-srd/unearthed-arcana/Defence Variants|Table
 
 1.  Add any enhancement bonus to this value.
 
-##### Magic Armor
+#### Magic Armor
 
 An armor’s enhancement bonus (if any) increases its armor bonus to AC, but has no effect on the armor’s damage reduction. A +3 chain shirt, for example, adds +5 to AC and grants damage reduction 2/-.
 
-##### Stacking Damage Reduction
+#### Stacking Damage Reduction
 
 The [[rangoric-srd/rules/Special Abilities and Conditions#Damage Reduction|damage reduction]] granted by armor stacks with other damage reduction of the same type (that is, damage reduction that has a dash after the number). A 7th-level barbarian wearing a breastplate has DR 3/- (1/- from his class levels and 2/- from his armor). A fighter wearing full plate armor who is the target of a [[rangoric-srd/spells/Stoneskin|stoneskin]] spell, however, has DR 4/- from the armor and 10/adamantine from the spell.
 
-##### Shields
+#### Shields
 
 Shields function normally in this variant, granting their full shield bonus to AC. Unlike with armor, a shield’s effectiveness is measured wholly by its ability to keep an attack from connecting with your body.
 
-##### Natural Armor
+#### Natural Armor
 
 A creature’s natural armor also provides a modicum of [[rangoric-srd/rules/Special Abilities and Conditions#Damage Reduction|damage reduction]]. Divide the monster’s natural armor bonus (not including any enhancement bonus) by 5 to determine the monster’s damage reduction. The same value is subtracted from the monster’s natural armor bonus to find the monster’s new AC. These calculations are summarized in [[rangoric-srd/unearthed-arcana/Defence Variants|Table: Natural Armor and Damage Reduction]].
 
@@ -80,7 +79,7 @@ Finally, a [[rangoric-srd/monsters/giants/Frost Giant|frost giant]] has a +9 nat
 | 35-39               | 7/-              | 7                           |
 | 40-44               | 8/-              | 8                           |
 
-##### Behind the Curtain: Armor as DR
+#### Behind the Curtain: Armor as DR
 
 It’s pretty easy to see the effect of this variant system: attacks hit more often, but do less damage. What does that really mean?
 
@@ -90,7 +89,7 @@ A mid-level fighter in full plate armor must still be cautious when fighting an 
 
 At higher levels, however, the balance shifts back in favor of monsters that deal large amounts of damage per hit. When facing a Huge earth elemental, a fighter in full plate will be hit 20% more often (due to the 4-point reduction in AC), but his 4 points of damage reduction now only reduces his opponent’s average damage by less than 17%. Advantage: elemental. Thus, high-level characters must be more careful when battling monsters with extreme damage-dealing capability.
 
-##### Combo: Defence Bonus and Damage Reduction
+#### Combo: Defence Bonus and Damage Reduction
 
 You can combine the [[#Defence Bonus|defense bonus]] variant and the armor as damage reduction variant in a variety of ways to create a more complex system.
 
@@ -98,19 +97,19 @@ Using both systems as written, many characters will wear armor even if the armor
 
 If that’s not to your liking, you can rule that a character’s armor bonus overrides his defense bonus, even if the defense bonus is higher. This forces characters to make a tough choice between having a high AC and having damage reduction.
 
-### Armor as Damage Reduction, Second Version
+## Armor as Damage Reduction, Second Version
 
 A second version of [[#Armor as Damage Reduction|armor as damage reduction]]. It gives the standard armors the same armor bonus and damage reduction as Table: Armor and Damage Reduction above, adds values for more armors, and changes how magic armor, critical hits and some weapon qualities work. ^armor-as-dr-arms-and-armor
 
 Encasing one’s body in armor is an important protective measure for an adventurer to embrace. Vorpal, sharpness, and crushing weapons can cause grievous injury with a single swing. The rules presented below serve to augment this protection, providing more incentive to wear armor. Wearing armor gives you both Damage Reduction and Armor Class, as on Table: Second Version Armor and Damage Reduction, below.
 
-##### What Kind of DR?
+#### What Kind of DR?
 
 Wearing armor means keeping track of the various kinds of DR that you have. Each one is different, so it’s important to know what kind of attack you’re facing and what sorts of defenses you have against it. Armor DR only stacks if it’s the same types of DR; the DR granted by the barbarian class ability stacks with armor DR, for instance.
 
 Fine and Diminutive creatures automatically ignore DR from armor—there’s just no way to defend against their attacks: They’re able to easily penetrate the folds and joints in the armor to strike home. That means that a human in plate is susceptible to the strike of a grig, a swarm of bees, and other minute hazards.
 
-##### Armor Class or DR?
+#### Armor Class or DR?
 
 As adventurers equip themselves for the trials and tribulations that lie ahead of them, questions of what stacks with what and how DR and AC interact are liable to arise. Table: Armor Class or Damage Reduction? provides the specifics on how magic and DR interact.
 
@@ -132,7 +131,7 @@ As adventurers equip themselves for the trials and tribulations that lie ahead o
 
 _Example_: A 19th-level barbarian with a base DR of 5/– from his class abilities is wearing _+3 scale mail_ and a [[rangoric-srd/magic-items/rings/Ring of Ironskin|ring of ironskin]]. That makes his DR 7/– or 15/adamantine. During the first round of combat, he’s attacked by two fighters wielding adamantine longswords (where he’ll have his DR 7/–) and a rogue wielding a _+4 short sword_ (where he’ll have his DR 15/adamantine).
 
-##### Enchanted Armor
+#### Enchanted Armor
 
 The base versions of armor have the same qualities as those on [[rangoric-srd/equipment/Equipment Armor|Table: Armor and Shields]]. Adding enchantments to armor makes it better than its nonmagical counterparts, as detailed below.
 
@@ -222,13 +221,13 @@ The standard armors aren’t repeated here; they have the values on Table: Armor
 
 %% end generated %%
 
-##### Critical Hits
+#### Critical Hits
 
 Creatures critically hit while wearing armor keep their DR, reducing the amount of damage they suffer.
 
 **Vorpal/Bludgeoning/Piercing Qualities**: Some weapons have the ability to slice or crush the limbs from opponents on a successful hit. Wearing armor now gives the creature a chance to avoid such pitfalls. The chance to avoid this ability is as follows: Creatures struck must make a saving throw using their base armor DR as a bonus against a DC of 15 (some weapons with these qualities have higher DCs). If the save succeeds, the special quality (but not the damage) is negated. If the save is failed, the usual effects occur. Armor can be hardened and made more resistant with armor qualities.
 
-### Armor as Damage Reduction, Third Version
+## Armor as Damage Reduction, Third Version
 
 As this option significantly revises how the game works, players and GMs should be extremely careful when deciding whether or not to incorporate it into an existing campaign, and should be prepared for an additional layer of complexity and potential slowdowns in gameplay as everyone at the table works on getting up to speed.
 
@@ -240,7 +239,7 @@ The following is an alternative system that allows armor to absorb the damage of
 
 In this system, a creature no longer has an Armor Class. Instead it has a Defense score that a foe's attack roll must meet or exceed to hit the creature. Then any damage is reduced by [[rangoric-srd/rules/Special Abilities and Conditions#Damage Reduction|damage reduction]] based on the creature's armor worn and any natural armor bonus the creature has. Furthermore, armor has a chance of reducing all critical hits to normal hits, by replacing the confirmation roll for critical hits with a critical defense check made by the creature threatened by the critical hit.
 
-##### Defense
+#### Defense
 
 In this alternative system, a creature does not have an Armor Class (AC); it instead has a Defense score. Defense is similar to touch AC in the standard rules, but it also adds the shield bonus (including any enhancement bonus to the shield), and any enhancement bonus to armor.
 
@@ -254,7 +253,7 @@ Defense represents how easy or difficult it is to hit a creature. The shield bon
 
 **Defense and Using a Shield without Proficiency**: When a creature uses a shield it is not proficient with, it takes that shield's armor check penalty as a penalty to the shield bonus, along with the other penalties for using a shield without proficiency. Furthermore, it also takes this penalty to its Flat-Footed Defense, as the shield actually gets in the way instead of defending against incoming attacks.
 
-##### Armor Bonus as Damage Reduction
+#### Armor Bonus as Damage Reduction
 
 Armor in this system keeps all of its normal statistics and qualities, but its armor bonus (including any enhancement bonus added to armor bonus and natural armor bonus) is converted to DR/armor. The DR an armor provides is equal to its total armor bonus with a +1 bonus at 5th level or at 5 Hit Dice, with an increase to that bonus of +1 for every five levels above 5th level, or every 5 Hit Dice over 5 Hit Dice (to a maximum of +4 to DR at 20th level or at 20 or more Hit Dice), provided that the creature wearing the armor is also proficient with the armor.
 
@@ -272,7 +271,7 @@ Armor in this system keeps all of its normal statistics and qualities, but its a
 
 1 _Brilliant energy weapons bypass any DR provided by armor. In addition, DR from armor is halved if a creature is grappled or entangled, and does not apply when a creature is helpless or pinned._
 
-###### Natural Armor Bonus and DR
+##### Natural Armor Bonus and DR
 
 Like a creature's armor bonus, a natural armor bonus is also converted into damage reduction. If a creature is wearing armor and has a natural armor bonus, the creature adds its armor bonus to its natural armor bonus to determine the amount of DR/armor that it has (see Table: Natural Armor Conversion to DR).
 
@@ -308,7 +307,7 @@ For instance, if a creature has natural armor and DR/magic and is wearing adaman
 
 1 _Elementals, oozes, oozelike creatures, and any creature with the amorphous defensive ability._
 
-##### Critical Hits and Defense
+#### Critical Hits and Defense
 
 In this alternative system, when a creature threatens a critical hit, it does not make a critical hit confirmation roll. Instead, the target of that critical hit makes a critical defense check instead. A critical defense check is 1d20 + a bonus equal to the creature's DR + the creature's Dexterity modifier (up to the maximum Dexterity bonus allowed by any armor worn) + the sum of any deflection and shield bonus to Defense.
 
@@ -324,11 +323,11 @@ On a failed critical defense check, the target of the critical hit takes the dam
 
 **Fortification Special Armor Quality**: The _[[rangoric-srd/magic-items/armor-abilities/Fortification|fortification]]_ special armor quality acts in concert with the check, coming into play if the armor check fails.
 
-### Damage Conversion
+## Damage Conversion
 
 In the standard d20 rules, armor reduces the chance of a character taking damage in combat—but that’s the limit of its protection. In this variant, armor not only protects in that manner, but also turns fatal blows into less-threatening hits. Armored characters are often more easily battered into unconsciousness than brought down by lethal damage. It’s a system that works well in campaigns with a great deal of combat between armored foes, but in which magical healing is not common. It’s also ideal in a world where ethical or legal standards dictate that subduing or capturing opponents is preferable to killing them.
 
-##### Armor Damage Conversion
+#### Armor Damage Conversion
 
 Armor, in addition to adding a bonus to AC, also converts lethal damage from physical attacks into nonlethal damage. (Shields provide a shield bonus to AC, as normal, but do not convert damage.)
 
@@ -340,7 +339,7 @@ For example, while wearing +1 full plate (total armor bonus +9), someone is stru
 
 **Natural Armor:** At your option, you can make natural armor work in the same manner. However, this means that almost no defeated monster is truly dead, which may prove problematic (see [[#Behind the Curtain: Damage Conversion|Behind The Curtain: Damage Conversion]]). This rule also interacts strangely with [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] — since all damage dealt to a creature with regeneration is treated as nonlethal damage, a regenerating creature with armor or natural armor actually takes less damage than normal when using this system. In case of regenerating creatures, consider eliminating the rule that natural armor works in the same manner. ^natural-armor-and-damage-conversion
 
-##### Behind the Curtain: Damage Conversion
+#### Behind the Curtain: Damage Conversion
 
 With this system, a character still takes as much damage from a hit as in the normal combat rules. Barring any magical healing delivered during the fight, a battle lasts just as long as in a standard game. Since nonlethal damage goes away faster than lethal damage, though, characters can recuperate from their battles relatively quickly, even without magical healing, making this variant ideal for low-magic campaigns.
 

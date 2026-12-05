@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Complex Skill Checks"
 ---
 
-### Complex Skill Checks
+# Complex Skill Checks
 
 With most skill checks, a single die roll immediately determines whether or not a character succeeds. If a character wants to jump across a chasm or recall a specific piece of information, his success or failure is apparent after a single check.
 
@@ -31,33 +28,33 @@ Like skill checks, ability checks can also be complex.
 
 Complex skill checks are rarely used in situations that call for opposed checks.
 
-##### Behind the Curtain: How Many Successes?
+### Behind the Curtain: How Many Successes?
 
 During play, the game master will encounter additional situations in which complex skill checks may be appropriate. Two questions then arise: How high should the DC be, and how many successes should the task require? The answers to both of those questions depend on how great a chance of success the game master wants the players to have.
 
 Although making these determinations might seem daunting, the system for complex skill checks actually provides the game master a great deal of flexibility. Under the standard rules, game masters have only one tool to represent increasingly difficult tasks: increasing the DC. With complex checks, the game master can also use the number of successful attempts required to achieve overall success to control a skill check's difficulty.
 
-##### Trying Again
+### Trying Again
 
 Complex skill checks can usually be retried. However, like normal skill checks, some complex skill checks have consequences, and those consequences must be taken into account. (For example, a trap that requires a complex [[rangoric-srd/skills/Engineering|Engineering]] check to disarm is triggered if the attempt fails, just as with a normal trap and a normal Engineering check.)
 
 Some skills are virtually useless for a particular task once an attempt to accomplish that task has failed, and this includes complex checks as well as regular skill checks. The [[#Complex Skill Use|Complex Skill Use]] section, below, describes which skills can be used in complex skill checks and which allow retries after failed attempts.
 
-##### Interrupting a Complex Skill Check
+### Interrupting a Complex Skill Check
 
 Most complex skill checks can be interrupted without adversely affecting the result of the check. However, the game master is free to rule that interrupting a specific check affects the result. At the game master's discretion, an interruption can count as one failed roll in the check's progression or can mean that the complex check fails.
 
-##### Aid Another
+### Aid Another
 
 You can use the aid another action normally with complex skill checks. Characters aiding the character making the attempt must roll their aid another attempts each time the character makes a new die roll that is part of the complex skill check.
 
-##### Taking 10 and Taking 20
+### Taking 10 and Taking 20
 
 You can take 10 on a die roll during a complex skill check in any situation when you could take to on a normal check using that skill.
 
 You can't take 20 when making a complex skill check. Taking 20 represents making the same skill check repeatedly until you succeed, but each successful die roll in a complex skill check represents only a portion of the success you must achieve to complete the skill check.
 
-##### Why Complex Checks?
+### Why Complex Checks?
 
 Complex skill checks allow the game master to build suspense in critical situations, add tension to multiple-round tasks during combat, enhance special adventure-specific tasks, and resolve complex activities more quickly.
 
@@ -92,17 +89,17 @@ To determine the likelihood of overall success on a given complex skill check, c
 
 ^table-chance-for-success
 
-##### Complex Skill Use
+### Complex Skill Use
 
 The following section provides general guidelines for using the complex skill check variant with each skill in the d20 game system.
 
-###### Acrobatics
+#### Acrobatics
 
 Since one [[rangoric-srd/skills/Acrobatics|Acrobatics]] check covers movement over a short distance, using the skill does not lend itself to complex skill checks. Situations that call for multiple Acrobatics checks always require multiple simple checks, not one complex check.
 
 Normal use of the [[rangoric-srd/skills/Acrobatics|Acrobatics]] skill does not lend itself to complex skill checks. A character performing a lengthy routine of acrobatics might have to make a complex Acrobatics check to pull off the entire show. The frequency of the checks depends on the complexity of the routine.
 
-###### Animal Handling
+#### Animal Handling
 
 Complex skill checks work well with the extended training times that some uses of the [[rangoric-srd/skills/Animal Handling|Animal Handling]] skill require. When an animal is trained for a general purpose such as combat riding or hunting, it requires several weeks of work and one simple Animal Handling check under the normal rules. With the complex skill checks variant, this use of the skill always involves a complex skill check, with each die roll representing one week of training time. Rolling three failed results during the complex check means that the entire attempt fails and that training must begin again. **Table: Complex Animal Handling Checks**
 
@@ -118,13 +115,13 @@ Complex skill checks work well with the extended training times that some uses o
 
 Normal use of the [[rangoric-srd/skills/Animal Handling|Animal Handling]] skill does not lend itself to complex skill checks. A character performing a lengthy demonstration of difficult or trick riding, or competing in a race, might have to make a complex Animal Handling check to pull off the entire show or finish the race; one roll per round is probably appropriate.
 
-###### Appraise
+#### Appraise
 
 The [[rangoric-srd/skills/Appraise|Appraise]] skill seldom lends itself to complex skill checks. In rare cases, the game master might rule that a relic from a lost civilization or an extremely powerful magic item might require a complex skill check to appraise properly. In these cases, the DC and number of successes required should be determined by the game master specifically for the item in question.
 
 Alternatively, if an item has a common value that is accepted in most of the campaign world but a drastically different value in one small portion of the setting, it might require one simple check to appraise the item's common value and a second, complex check (usually at a higher DC) to assess the item's worth in the specific area.
 
-###### Athletics
+#### Athletics
 
 Because one [[rangoric-srd/skills/Athletics|Athletics]] check covers movement over a short distance, using the skill does not lend itself to complex skill checks. Situations that call for multiple Athletics checks always require multiple simple checks, not one complex check.
 
@@ -138,13 +135,13 @@ The game master might rule that a complex [[rangoric-srd/skills/Athletics|Athlet
 | Rough water     | 4         | 30 minutes | 18  |
 | Stormy water    | 8         | 10 minutes | 25  |
 
-###### Concentration
+#### Concentration
 
 Typical use of the [[rangoric-srd/spells/Magic Overview#Concentration|Concentration]] check never requires a complex skill check, but special circumstances might require complex checks as determined by the game master.
 
 For example, the entrance to an enchanter's laboratory might be magically enhanced with mental barriers to entry and require a complex [[rangoric-srd/spells/Magic Overview#Concentration|Concentration]] check to pass through.
 
-###### Background: Making Things
+#### Background: Making Things
 
 Normal use of the craft [[rangoric-srd/skills/Background#Making Things|Background]] in many ways resembles a complex skill check, though it penalizes the character on each failure (rather than only after three failures).
 
@@ -160,17 +157,17 @@ You can replace the standard [[rangoric-srd/skills/Background#Making Things|Back
 | 20-24        | 7                  |
 | 25 or higher | 10                 |
 
-###### Deception
+#### Deception
 
 Almost all uses of the [[rangoric-srd/skills/Deception|Deception]] skill require only a single roll to indicate whether or not you successfully fool an individual or a small group. However, in certain complicated social situations, a game master might want to speed the game along by requiring one complex Deception check rather than many simple checks.
 
 For example, one of the characters wants to spend several days in a noble's court trying to convince the people there that he and his adventuring companions are more capable than they really are. Rather than roleplay the many individual interactions, the game master decides to simulate this activity with a complex [[rangoric-srd/skills/Deception|Deception]] check. Because the nobles have heard little of the group's exploits, the game master sets the DC at 25 and requires that the player achieve five successful rolls before rolling three failures. Although this is a good simulation of the character interacting with a series of minor NPCs over several days, the game master still decides that interactions with a few individuals (the duke, his chancellor, and one renowned knight in the duke's service) are too important to incorporate into the complex check, and decides that the player should roleplay short encounters with each of the three and make separate, simple Deception checks for each of them.
 
-###### Emulation
+#### Emulation
 
 Normal use of the [[rangoric-srd/skills/Emulation|Emulation]] skill does not lend itself to complex skill checks. However, when a character makes a check to activate a magic item (especially a complicated one, or one with several different functions) for the first time, the game master might find a complex skill check appropriate. In very special cases, this check might require a full round of concentration per roll, but it should usually be part of the action required to activate the item.
 
-###### Engineering
+#### Engineering
 
 Nearly any trap can be made to require a complex [[rangoric-srd/skills/Engineering|Engineering]] check rather than a simple one. If the trap requires a large number of successes (six or more) or if the attempt is ruined by less than three failures, adjust the Challenge Rating of the trap up by 1 or 2 to reflect the greater difficulty of disarming the trap.
 
@@ -185,11 +182,11 @@ A trap that requires a complex skill check may have a higher cost and Challenge 
 | 2 failures          | +500 gp                        | +1                            |
 | 1 failure           | +1,500 gp                      | +1                            |
 
-###### Escape Artist
+#### Escape Artist
 
 Although normal use of the [[rangoric-srd/skills/Escape Artist|Escape Artist]] skill does not lend itself to complex skill checks, a few specific environmental situations might call for a complex Escape Artist check. The most obvious of these and by far the most common is a long, extremely narrow passage that is only wide enough to let a character wiggle through. In this case, each successful roll made in the complex check represents navigating a portion of the passage, and a failed complex check means the character is stuck somewhere within the passage.
 
-###### Fieldcraft
+#### Fieldcraft
 
 Although normal use of the [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] skill does not lend itself to complex skill checks, game masters are free to require complex skill checks to treat particularly virulent strains of a disease or especially effective mixes of certain poisons.
 
@@ -197,17 +194,17 @@ The game master might rule that a complex [[rangoric-srd/skills/Fieldcraft|Field
 
 Since one [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] check represents one attempt to manipulate a rope, using the skill does not lend itself to complex skill checks. Situations that call for multiple Fieldcraft checks always require multiple simple checks, not one complex check.
 
-###### Imitation
+#### Imitation
 
 Although typical use of the [[rangoric-srd/skills/Imitation|Imitation]] skill does not allow retries or lend itself to complex skill checks, game masters might require that the disguised character make a complex Imitation check in the same complicated social situations that require a complex [[#Deception|Deception]], [[#Persuasion|Persuasion]], or [[#Intimidation|Intimidation]] check.
 
 Forgery rarely lends itself to complex checks either, but in unusual situations where a forged document must go through the hands of several individuals, the game master might substitute a complex check for a simple Imitation check.
 
-###### Intimidation
+#### Intimidation
 
 Although typical use of the Intimidation skill does not allow retries or lend itself to complex skill checks, a game master might choose to simulate an unusually complicated series of social encounters with one complex skill check in the same way that [[#Deception|Deception]] and [[#Persuasion|Persuasion]] can be used in such situations.
 
-###### Knowledge
+#### Knowledge
 
 Researching rare or lost knowledge is an excellent use of the complex skill check variant.
 
@@ -215,19 +212,19 @@ To attempt a complex [[rangoric-srd/skills/Knowledge|Knowledge]] check, a charac
 
 Although use of [[rangoric-srd/skills/Mysticism|Mysticism]] does not normally lend itself to complex skill checks, the game master is free to rule that examining a complicated magical effect might require a complex Mysticism check.
 
-###### Linguistics
+#### Linguistics
 
 Complicated books, convoluted essays, or coded documents might require a complex [[rangoric-srd/skills/Linguistics|Linguistics]] check. When a character attempts to decipher an extremely long document, the game master can require one complex skill check rather than a simple skill check for each page. The DCs for complex checks follow the same guidelines that normal Linguistics checks follow (DC 20 for simple messages, DC 25 for standard texts, and DC 30 or higher for intricate, exotic, or very old writing). Succeeding on the complex check requires that the character achieve one successful attempt for every ten pages of the manuscript before failing the check three times.
 
-###### Perception
+#### Perception
 
 Since one [[rangoric-srd/skills/Perception|Perception]] check represents one attempt to notice something, by sight or by hearing, using the skill does not lend itself to complex skill checks. Situations that call for multiple Perception checks always require multiple simple checks, not one complex check.
 
-###### Performance
+#### Performance
 
 Normal use of the [[rangoric-srd/skills/Performance|Performance]] skill does not lend itself to complex skill checks. At the game master's discretion, a few rare and powerful magic instruments might require a complex Performance check to activate.
 
-###### Persuasion
+#### Persuasion
 
 Although typical use of the [[rangoric-srd/skills/Persuasion|Persuasion]] skill does not allow retries or lend itself to complex skill checks, a game master might choose to simulate an unusually long diplomatic session or interactions with multiple small groups for an extended period of time with one complex Persuasion check.
 
@@ -237,19 +234,19 @@ Typically, the [[rangoric-srd/skills/Persuasion|Persuasion]] skill allows charac
 
 In a complex [[rangoric-srd/skills/Persuasion|Persuasion]] check, each die roll represents 2 hours spent pursuing each individual question or lead.
 
-###### Background: Working at a Profession
+#### Background: Working at a Profession
 
 Because each [[rangoric-srd/skills/Background#Working at a Profession|Background]] check with a profession already represents a week of work, using a profession Background does not lend itself to complex skill checks.
 
-###### Investigation
+#### Investigation
 
 At the game master's discretion, certain very well-hidden items might require a complex [[rangoric-srd/skills/Investigation|Investigation]] check to find. Usually this activity represents several individual Investigation attempts made in sequence and is typically better handled by treating each separate attempt as a normal Investigation check.
 
-###### Sense Motive
+#### Sense Motive
 
 Although typical use of the [[rangoric-srd/skills/Sense Motive|Sense Motive]] skill does not allow retries or lend itself to complex skill checks, a game master might choose to simulate an unusually complicated series of social encounters in a deceit-filled environment with a complex skill check like those described under the [[#Deception|Deception]] and [[#Persuasion|Persuasion]] descriptions.
 
-###### Sleight of Hand
+#### Sleight of Hand
 
 Although normal locks require only one [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] check, the game master is free to include locks or a series of locks that requires a complex check to open. (He can also rule that each casting of a [[rangoric-srd/spells/Knock|knock]] spell counts as six successes toward opening a complex lock.) Particulars for complex locks are given in this table: **Table: Complex Open Locks Checks**
 
@@ -267,6 +264,6 @@ Although normal locks require only one [[rangoric-srd/skills/Sleight of Hand|Sle
 
 Normal use of the [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] skill does not lend itself to complex skill checks. A character performing a lengthy demonstration of legerdemain (such as a magic show relying on sleight of hand) might have to make a complex Sleight of Hand check to pull off the entire show, one roll per 15 minutes is probably appropriate.
 
-###### Stealth
+#### Stealth
 
 Normal use of the [[rangoric-srd/skills/Stealth|Stealth]] skill does not lend itself to complex skill checks. In certain unusual situations, a game master might use a complex skill check to simulate navigating an intricate environment such as an urban area while remaining unnoticed (this might mean blending in rather than remaining entirely out of sight in particularly crowded areas). For example, if a character wants to move from one place to another within a large city without being seen by members of the city watch, the game master might use a complex skill check to simulate the character's progress without having to determine the location of every guard or roleplaying each encounter. A complex check can also be used to simulate an unusually long period of moving silently.

@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Generic Classes"
 ---
 
-### Generic Classes
+# Generic Classes
 
 The variety of class options available to characters can seem overwhelming. Though that variety can lead to interesting and exciting combinations, a game master who desires to run a simpler campaign (while still allowing for character variety) can use these "generic" character classes in place of the standard character classes.
 
@@ -16,7 +13,7 @@ The three generic classes here - [[#Warrior|warrior]], [[#Expert|expert]], and [
 
 If you use these generic classes, you shouldn't also use the standard character classes (or variants of those classes). You can still include prestige classes, if you wish to add that level of complexity to your game, but you may have to tweak some prestige class prerequisites that include class features not available to these classes.
 
-##### Saving Throws
+### Saving Throws
 
 Each generic class has one or two good saves and one or two poor saves. At 1st level, the character designates which saves are good or poor. If the character later gains a level in a different class, he designates which saves are good or poor for that class.
 
@@ -24,7 +21,7 @@ For example, a player is creating a 1st-level [[#Warrior|warrior]], a class with
 
 Later, their warrior gains a level of [[#Expert|expert]], a class with two good saves and one poor save. He wants to keep his Reflex save high, so he designates that as a good save. He also decides that he wants his character to become better at resisting enchantments, so he designates Will as his other good save, and Fortitude is left as his poor save.
 
-##### Class Skills
+### Class Skills
 
 Each generic class has a specific number of class skills, as given in the class description. When a character takes his first level in a generic class, he chooses which skills to designate as class skills. Once these are selected, the character can't change his choice of class skills (though if he gains a level in another class, he can choose different skills as class skills for that class).
 
@@ -32,7 +29,7 @@ For example, a [[#Warrior|warrior]] has six class skills. The player wants to pl
 
 When the warrior gains a level of [[#Expert|expert]] a class with twelve class skills, he must choose a new set of class skills. He wants his character to be able to continue purchasing the same skills as class skills, so he starts by designating all the skills he chose for his warrior as class skills. Since his character has taken up life as a thief and second story artist, he adds [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Society|Society]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex) to his list of class skills.
 
-##### Bonus Feats
+### Bonus Feats
 
 Each class gains a bonus feat at 1st level, and additional bonus feats at specific levels throughout the character's career. Each time the character gains a bonus feat, he may select any feat for which he meets the prerequisites. There is no list of bonus feats to select from.
 
@@ -64,7 +61,7 @@ For the purposes of these classes, the following class features can be selected 
 
 You can't recreate all of the standard character classes with these generic versions, particularly classes with complicated, unique, or specialized features such as bardic music, a wizard's familiar, or a druid's wild shape ability. If your game master allows it, you might be able to select other class features in place of one or more feats.
 
-##### Expert
+### Expert
 
 **Table: The Expert**
 
@@ -107,7 +104,7 @@ At first glance, the expert appears similar to the [[rangoric-srd/classes/Rogue|
 
 **Bonus Feats:** The expert gets one bonus feat at 1st level, another at 2nd level, one at 4th level, and another one at every fourth class level thereafter (8th, 12th, and so on).
 
-##### Spellcaster
+### Spellcaster
 
 **Table: The Spellcaster**
 
@@ -181,7 +178,7 @@ A spellcaster must choose at 1st level whether to be an arcane spellcaster or a 
 
 **Multiclassing:** A character can multiclass between arcane spellcaster and divine spellcaster.
 
-##### Warrior
+### Warrior
 
 **Table: The Warrior**
 

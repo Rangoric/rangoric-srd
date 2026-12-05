@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Reducing Level Adjustments"
 ---
 
-### Reducing Level Adjustments
+# Reducing Level Adjustments
 
 When a character with a level adjustment advances in experience, the level adjustment he started with becomes more and more of a burden. Eventually, the benefits of the creature type may come to be eclipsed by those of his class features, and the player may regret his choice of race. Under this variant system, the character can pay an XP cost at certain intervals to decrease the burden of his level adjustment. **Table:Reducing Level Adjustments**
 
@@ -29,7 +26,7 @@ If the level adjustment is greater than +1, this process repeats until the creat
 
 Table: Reducing Level Adjustments gives the levels at which level adjustments are eligible to be reduced for starting level adjustments of +1 to +6. Creatures with a level adjustment of +7 or more retain their full normal level adjustment until reaching epic levels (21st level or higher), and thus aren't included on the table. However, you can follow the pattern described above to determine when such creatures' level adjustments can be decreased.
 
-##### Experience Point Cost
+### Experience Point Cost
 
 Each time a character's level adjustment is eligible to be reduced, the character may pay an XP cost to take advantage of the reduction. The character must pay an amount of XP equal to (his current ECL -1) × 1,000. This amount is immediately deducted from the character's XP total. The deduction should reduce the character's effective character level (ECL) by 1. (If this deduction would not reduce the character's ECL by 1, the character's XP total is set at the maximum of the level below his current ECL instead.) This XP cost can't be reversed in any way, and the payment must be voluntary on the part of the character. The payment must be made immediately upon becoming eligible to reduce the character's level adjustment.
 

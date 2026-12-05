@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Flaws"
 ---
 
-### Character Flaws
+# Flaws
 
 Flaws are like the flip side of feats. Whereas a feat enables a character to be better than normal at performing a task (or even to do something that normal characters can't), a flaw restricts a character's capabilities or imposes a penalty of some sort.
 
@@ -16,7 +13,7 @@ A player may select up to two flaws when creating a character. After 1st level, 
 
 Unlike [[rangoric-srd/unearthed-arcana/Traits|traits]], flaws are entirely negative in their impact on a character's capabilities.
 
-##### Behind the Curtain: Creating Flaws
+### Behind the Curtain: Creating Flaws
 
 You can create new flaws, but be careful: Flaws can unbalance your game. When creating flaws, keep a few issues in mind:
 
@@ -28,58 +25,58 @@ You can create new flaws, but be careful: Flaws can unbalance your game. When cr
 
 - Similarly, a flaw that penalizes a character's Charisma based skill checks only has a significant impact on the party spokesperson - the quiet fighter or barbarian likely won't feel any impact from the penalties.
 
-##### Flaw Descriptions
+### Flaw Descriptions
 
 Each of the flaws described here has a specific game effect. Some flaws can only be taken by a character who meets a special requirement. Each flaw has its own note, shown here in place.
 
-###### Feeble
+#### Feeble
 
 ![[rangoric-srd/traits/flaws/Feeble#Feeble]]
 
-###### Frail
+#### Frail
 
 ![[rangoric-srd/traits/flaws/Frail#Frail]]
 
-###### Inattentive
+#### Inattentive
 
 ![[rangoric-srd/traits/flaws/Inattentive (Flaw)#Inattentive]]
 
-###### Meager Fortitude
+#### Meager Fortitude
 
 ![[rangoric-srd/traits/flaws/Meager Fortitude#Meager Fortitude]]
 
-###### Murky-Eyed
+#### Murky-Eyed
 
 ![[rangoric-srd/traits/flaws/Murky-Eyed#Murky-Eyed]]
 
-###### Noncombatant
+#### Noncombatant
 
 ![[rangoric-srd/traits/flaws/Noncombatant#Noncombatant]]
 
-###### Pathetic
+#### Pathetic
 
 ![[rangoric-srd/traits/flaws/Pathetic#Pathetic]]
 
-###### Poor Reflexes
+#### Poor Reflexes
 
 ![[rangoric-srd/traits/flaws/Poor Reflexes#Poor Reflexes]]
 
-###### Shaky
+#### Shaky
 
 ![[rangoric-srd/traits/flaws/Shaky#Shaky]]
 
-###### Slow
+#### Slow
 
 ![[rangoric-srd/traits/flaws/Slow (Flaw)#Slow]]
 
-###### Unreactive
+#### Unreactive
 
 ![[rangoric-srd/traits/flaws/Unreactive#Unreactive]]
 
-###### Vulnerable
+#### Vulnerable
 
 ![[rangoric-srd/traits/flaws/Vulnerable#Vulnerable]]
 
-###### Weak Will
+#### Weak Will
 
 ![[rangoric-srd/traits/flaws/Weak Will#Weak Will]]

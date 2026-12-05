@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Metamagic Variants"
 ---
 
-### Spontaneous Metamagic
+# Metamagic Variants
 
 One of the more radical concepts recently introduced to the D\&D game is the metamagic feat. These feats allow spellcasters to tinker with their spells' range, area, damage, components required, and even casting time. While such options existed in previous editions of the game, they usually required the caster to use other spells to affect his magic, tather than relying on pure talent.
 
@@ -22,7 +19,7 @@ Instead the "cost" for using a metamagic feat is applied in one of two different
 
 Regardless of the variant you use, metamagic feats that work automatically or never require higher level slots, remain the same as given in the feats' descriptions (except when otherwise noted).
 
-##### Daily Uses
+### Daily Uses
 
 With this variant, a character who selects a metamagic feat gains three daily uses of that feat that she can opt to use "on the fly" without previous preparation, increased spell level, or extended casting time. Tha character must decide when casting the spell if she wishes to apply the effect of one of her metamagic feats to the spell.
 
@@ -36,7 +33,7 @@ Each time a character selects a metamagic feat, she gains three daily uses of th
 
 In this variant system, the [[rangoric-srd/feats/Heighten Spell|Heighten Spell]] feat functions slightly differently from other metamagic feats. You may use the Heighten Spell feat to increase a spell's effective level (for purposes of such factors as save DCs and so on) up to the maximum spell level you are capable of casting. For instance, a 3rd-level cleric could heighten a 0-, or 1st-level spell to 2nd-level, while a 7th-level druid could heighten a 0- through 8th-level spell to 9th level. The spell is treated as a spell of that level for purposes of save DC and similar effects, but doesn't require a higher-level spell slot.
 
-##### Extra Spell Slots
+### Extra Spell Slots
 
 With this variant, a caster mist expend ectra spell slots in order to apply the effects of a metamagic feat. These spell slots must be of a level equal to or higher than that of the spell being modified by the metamagic feat. In essence, the character pays for the metamagic effect by "using up" other spells of the same of higher level. The caster need not prepare the metamagic version of the spell ahead of time, and the spell's actual level and casting time are unchanged from normal.
 
@@ -52,11 +49,11 @@ A caster can apply more than one metamagic feat to a spell, or even the same met
 
 If a caster doesn't have enough remaining spell slots to cast the metamagic spell, she can't apply that metamagic effect to the spell.
 
-##### Combining the Variants
+### Combining the Variants
 
 You could combine the two metamagic variants presented above. Using a combined system, a metamagic-enhanced spell would cost additional slots (as noted in the second variant), but the caster would have a maximum spell level to which she could apply her metamagic feats (as in the first variant). This combined approach limits the immediate effect of metamagic feats in the game (because of the spell level limit) while simultaneously assigning a very real cost to their use (additional spell slots).
 
-##### Behind the Curtain: Spontaneous Metamagic
+### Behind the Curtain: Spontaneous Metamagic
 
 The first variant limits the immediate effect of metamagic feats on a character's power level, just as in the standard rules. A character who picks up [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] can't immediately begin quickening her most powerful spells - she must initially be content using the feat only on her weakest spells. Again as with the standard rules, the variant establishes a default "minimum caster level" for each feat, since the feats are useless until a caster is capable og casting spells of high enough level to take advantage of the metamagic feat.
 
@@ -67,13 +64,13 @@ The second variant is both more and less restrictive than either the standard ve
 
 On the other hand, this variant allows a spellcaster to apply a metamagic feat to her most powerful spells right away. A 9th-level caster whi picks up [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] can quicken even her 5th-level spells - but at a cost of four additional 5th-level spell slots, which few 9th-level spellcasters have. This means that metamagic feats have a more dramatic effect on combat, as characters "juice up" their most powerful spells from the moment they select the feat.
 
-##### House Rule: Metamagic and Sorcerers I
+### House Rule: Metamagic and Sorcerers I
 
 A sorcerer who wants to make better use of his metamagic feats, including the possibility of using [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] can treat a metamagic version of a spell as a unique spell known. He must know any metamagic feats he applies to the spell, and he must know the unmodified version of the spell. For example, a 10the-level sorcerer who knows [[rangoric-srd/spells/Magic Missile|magic missile]] and the Quicken Spell feat can add "quickened magic missile" to his list of spells known, counting as his one 5th-level spell.
 
 _-James Wyatt_
 
-##### House Rule: Metamagic and Sorcerers II
+### House Rule: Metamagic and Sorcerers II
 
 Som players in my game who run sorcerers feel they get short-changed by the rules for metamagic feats. They don't like spending a full-round action to use the few metamagic feats they know, and they especially don't like being no able to use the [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] feat. I came up with a solution that works for me.
 

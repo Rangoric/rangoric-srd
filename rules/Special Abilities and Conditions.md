@@ -16,14 +16,11 @@ cards:
       - on: Dexterity
         type: penalty
         magnitude: -2
-sweep: failing
-sweep-issues:
-  - "no heading # Special Abilities and Conditions"
 ---
 
-## Special Abilities & Conditions
+# Special Abilities and Conditions
 
-### Special Abilities
+## Special Abilities
 
 | |
 | |
@@ -53,7 +50,7 @@ _Antimagic Field_: Does an antimagic field or similar magic suppress the ability
 
 _Attack of Opportunity_: Does using the ability provoke attacks of opportunity the way that casting a spell does?
 
-##### Ability Score Loss
+#### Ability Score Loss
 
 Various attacks cause ability score loss, either ability damage or ability drain. Points lost to ability damage return at the rate of 1 point per day to each damaged ability, and the spells lesser restoration and restoration offset ability damage as well. Ability drain, however, is permanent, though restoration can restore even those lost ability score points.
 
@@ -83,7 +80,7 @@ If a character’s Constitution score drops, recalculate his maximum hit points 
 
 The ability that some creatures have to drain ability scores is a supernatural one, requiring some sort of attack. Such creatures do not drain abilities from enemies when the enemies strike them, even with unarmed attacks or natural weapons.
 
-##### Antimagic
+#### Antimagic
 
 An [[rangoric-srd/spells/Antimagic Field|antimagic field]] spell or effect cancels magic altogether. An antimagic effect has the following powers and characteristics.
 
@@ -103,7 +100,7 @@ An [[rangoric-srd/spells/Antimagic Field|antimagic field]] spell or effect cance
 
 - Wall of force, prismatic wall, and prismatic sphere are not affected by antimagic. Break enchantment, dispel magic, and greater dispel magic spells do not dispel antimagic. Mage’s disjunction has a 1% chance per caster level of destroying an antimagic field. If the antimagic field survives the disjunction, no items within it are disjoined.
 
-##### Blindsight and Blindsense
+#### Blindsight and Blindsense
 
 Some creatures have blindsight, the extraordinary ability to use a nonvisual sense (or a combination of such senses) to operate effectively without vision. Such sense may include sensitivity to vibrations, acute scent, keen hearing, or echolocation. This ability makes invisibility and concealment (even magical darkness) irrelevant to the creature (though it still can’t see ethereal creatures). This ability operates out to a range specified in the creature description.
 
@@ -121,7 +118,7 @@ Some creatures have blindsight, the extraordinary ability to use a nonvisual sen
 
 **Blindsense**: Other creatures have blindsense, a lesser ability that lets the creature notice things it cannot see, but without the precision of blindsight. The creature with blindsense usually does not need to make Perception checks to notice and locate creatures within range of its blindsense ability, provided that it has line of effect to that creature. Any opponent the creature cannot see has total concealment (50% miss chance) against the creature with blindsense, and the blindsensing creature still has the normal miss chance when attacking foes that have concealment. Visibility still affects the movement of a creature with blindsense. A creature with blindsense is still denied its Dexterity bonus to Armor Class against attacks from creatures it cannot see. ^blindsense
 
-##### Breath Weapon
+#### Breath Weapon
 
 A creature attacking with a breath weapon is actually expelling something from its mouth (rather than conjuring it by means of a spell or some other magical effect). Most creatures with breath weapons are limited to a number of uses per day or by a minimum length of time that must pass between uses. Such creatures are usually smart enough to save their breath weapon until they really need it.
 
@@ -137,7 +134,7 @@ A creature attacking with a breath weapon is actually expelling something from i
 
 - Creatures unable to breathe can still use breath weapons. (The term is something of a misnomer.)
 
-##### Charm and Compulsion
+#### Charm and Compulsion
 
 Many abilities and spells can cloud the minds of characters and monsters, leaving them unable to tell friend from foe — or worse yet, deceiving them into thinking that their former friends are now their worst enemies. Two general types of enchantments affect characters and creatures: charms and compulsions.
 
@@ -161,15 +158,15 @@ Compulsion is a different matter altogether. A compulsion overrides the subject�
 
 Regardless of whether a character is charmed or compelled, he won’t volunteer information or tactics that his master doesn’t ask for.
 
-##### Cold Immunity
+#### Cold Immunity
 
 A creature with cold immunity never takes cold damage. It has vulnerability to fire, which means it takes half again as much (+50%) damage as normal from fire, regardless of whether the fire attacks a defense, or if the attack hits or misses.
 
-##### Curses
+#### Curses
 
 Curses are [[rangoric-srd/rules/Afflictions#Curse|afflictions]]; see [[rangoric-srd/rules/Afflictions|Afflictions]].
 
-##### Damage Reduction
+#### Damage Reduction
 
 Some magic creatures have the supernatural ability to instantly heal damage from weapons or to ignore blows altogether as though they were invulnerable.
 
@@ -187,11 +184,11 @@ Sometimes damage reduction is instant healing. Sometimes damage reduction repres
 
 If a creature has damage reduction from more than one source, the two forms of damage reduction do not stack. Instead, the creature gets the benefit of the best damage reduction in a given situation.
 
-##### Darkvision
+#### Darkvision
 
 Darkvision is the extraordinary ability to see with no light source at all, out to a range specified for the creature. Darkvision is black and white only (colors cannot be discerned). It does not allow characters to see anything that they could not see otherwise — invisible objects are still invisible, and illusions are still visible as what they seem to be. Likewise, darkvision subjects a creature to gaze attacks normally. The presence of light does not spoil darkvision.
 
-##### Death Attacks
+#### Death Attacks
 
 In most cases, a death attack attacks the victim’s Fortitude, and a miss avoids the effect, but on a hit, some death attacks kill the character instantly, while others deal a large amount of damage that is likely to kill anyway. Each death attack says which.
 
@@ -203,11 +200,11 @@ In most cases, a death attack attacks the victim’s Fortitude, and a miss avoid
 
 - The spell death ward protects a character against these attacks.
 
-##### Disease
+#### Disease
 
 Diseases are [[rangoric-srd/rules/Afflictions#Disease|afflictions]]: how a disease is caught, runs its course and is cured, and the sample diseases, are in [[rangoric-srd/rules/Afflictions|Afflictions]].
 
-##### Energy Drain and Negative Levels
+#### Energy Drain and Negative Levels
 
 Some spells and a number of undead creatures have the ability to drain away life and energy; this dreadful attack results in “negative levels.” These cause a character to take a number of penalties. Most energy drain attacks require a successful melee attack roll — mere physical contact is not enough. Each successful energy drain attack bestows one or more negative levels on the opponent.
 
@@ -221,7 +218,7 @@ A creature slain by negative levels may rise again, depending on the creature th
 
 A creature gains 5 temporary hit points for each negative level it bestows (though not if the negative level is caused by a spell or similar effect). An energy drain attack that scores a critical hit bestows twice the listed number of negative levels, and so gives twice the temporary hit points. ^energy-drain-hit-points
 
-##### Etherealness
+#### Etherealness
 
 Phase spiders and certain other creatures can exist on the Ethereal Plane. While on the Ethereal Plane, a creature is called ethereal. Unlike incorporeal creatures, ethereal creatures are not present on the Material Plane.
 
@@ -237,7 +234,7 @@ Ethereal creatures move in any direction (including up or down) at will. They do
 
 Ghosts have a power called manifestation that allows them to appear on the Material Plane as incorporeal creatures. Still, they are on the Ethereal Plane, and another ethereal creature can interact normally with a manifesting ghost. Ethereal creatures pass through and operate in water as easily as air. Ethereal creatures do not fall or take falling damage.
 
-##### Evasion and Improved Evasion
+#### Evasion and Improved Evasion
 
 These extraordinary abilities allow the target of an area attack to leap or twist out of the way. Rogues and monks have evasion and improved evasion as class features, but certain other creatures have these abilities, too.
 
@@ -251,7 +248,7 @@ Rogues and monks cannot use evasion in medium or heavy armor. Some creatures wit
 
 Improved evasion is like evasion, except that even when the attack hits, the character takes only half damage.
 
-##### Fast Healing
+#### Fast Healing
 
 A creature with fast healing has the extraordinary ability to regain hit points at an exceptional rate. Except for what is noted here, fast healing is like natural healing.
 
@@ -265,7 +262,7 @@ Fast healing does not restore hit points lost from starvation, thirst, or suffoc
 
 Fast healing does not increase the number of hit points regained when a creature polymorphs.
 
-##### Fear
+#### Fear
 
 Spells, magic items, and certain monsters can affect characters with fear. In most cases, the effect attacks the character’s Will Defense, and a hit means that the character is shaken, frightened, or panicked.
 
@@ -277,11 +274,11 @@ Spells, magic items, and certain monsters can affect characters with fear. In mo
 
 **Becoming Even More Fearful**: Fear effects are cumulative. A shaken character who is made shaken again becomes frightened, and a shaken character who is made frightened becomes panicked instead. A frightened character who is made shaken or frightened becomes panicked instead. ^fear-becoming-even-more-frightful
 
-##### Fire Immunity
+#### Fire Immunity
 
 A creature with fire immunity never takes fire damage. It has vulnerability to cold, which means it takes half again as much (+50%) damage as normal from cold, regardless of whether the cold attacks a defense, or if the attack hits or misses.
 
-##### Gaseous Form
+#### Gaseous Form
 
 Some creatures have the supernatural or spell-like ability to take the form of a cloud of vapor or gas.
 
@@ -295,7 +292,7 @@ Gaseous creatures can’t enter water or other liquid. They are not ethereal or 
 
 Discerning a creature in gaseous form from natural mist requires a DC 15 Perception check. Creatures in gaseous form attempting to hide in an area with mist, smoke, or other gas gain a +20 bonus.
 
-##### Gaze Attacks
+#### Gaze Attacks
 
 While the medusa’s gaze is well known, gaze attacks can also charm, curse, or even kill. Gaze attacks not produced by a spell are supernatural.
 
@@ -317,7 +314,7 @@ Characters using darkvision in complete darkness are affected by a gaze attack n
 
 Unless specified otherwise, a creature with a gaze attack can control its gaze attack and “turn it off ” when so desired.
 
-##### Incorporeality
+#### Incorporeality
 
 Spectres, wraiths, and a few other creatures lack physical bodies. Such creatures are insubstantial and can’t be touched by nonmagical matter or energy. Likewise, they cannot manipulate objects or exert physical force on objects. However, incorporeal beings have a tangible presence that sometimes seems like a physical attack against a corporeal creature.
 
@@ -345,25 +342,25 @@ Incorporeal creatures have no weight and do not set off traps that are triggered
 
 Incorporeal creatures do not leave footprints, have no scent, and make no noise unless they manifest, and even then they only make noise intentionally.
 
-##### Invisibility
+#### Invisibility
 
 ![[rangoric-srd/rules/conditions/Invisibility (Condition)#How Invisibility Works]]
 
-##### Light Blindness
+#### Light Blindness
 
 Abrupt exposure to bright light [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinds]] a creature with light blindness for 1 round. On later rounds, it is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] as long as it remains in the bright light.
 
-##### Light Sensitivity
+#### Light Sensitivity
 
 A creature with light sensitivity is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] in areas of bright light or within the radius of a _[[rangoric-srd/spells/Daylight|daylight]]_ spell.
 
-##### Low-Light Vision
+#### Low-Light Vision
 
 Characters with low-light vision have eyes that are so sensitive to light that they can see twice as far as normal in dim light. Low-light vision is color vision. A spellcaster with low-light vision can read a scroll as long as even the tiniest candle flame is next to her as a source of light.
 
 Characters with low-light vision can see outdoors on a moonlit night as well as they can during the day.
 
-##### Paralysis
+#### Paralysis
 
 Some monsters and spells have the supernatural or spell-like ability to paralyze their victims, immobilizing them through magical means. (Paralysis from a toxin is part of that [[rangoric-srd/rules/Afflictions#Poison|poison]]’s effect.)
 
@@ -371,29 +368,29 @@ A paralyzed character cannot move, speak, or take any physical action. He is roo
 
 A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
 
-##### Poison
+#### Poison
 
 Poisons are [[rangoric-srd/rules/Afflictions#Poison|afflictions]]: how a poison is delivered, applied, made and cured, and the sample poisons, are in [[rangoric-srd/rules/Afflictions|Afflictions]].
 
-##### Polymorph
+#### Polymorph
 
 Polymorph spells, and the abilities that function as one, follow the [[rangoric-srd/spells/Schools of Magic#^polymorph|polymorph rules]] in Schools of Magic.
 
-##### Psionics
+#### Psionics
 
 Telepathy, mental combat and psychic powers — psionics is a catchall word that describes special mental abilities possessed by various creatures. These are spell-like abilities that a creature generates from the power of its mind alone — no other outside magical force or ritual is needed. Each psionic creature’s description contains details on its psionic abilities.
 
 Psionic attacks almost always attack Will Defense. However, not all psionic attacks are mental attacks. Some psionic abilities allow the psionic creature to reshape its own body, heal its wounds, or teleport great distances. Some psionic creatures can see into the future, the past, and the present (in far-off locales) as well as read the minds of others.
 
-##### Rays
+#### Rays
 
 All ray attacks require the attacker to make a successful ranged touch attack against the target. Rays have varying ranges, which are simple maximums. A ray’s attack roll never takes a range penalty. Even if a ray hits, it usually also attacks the target’s Fortitude or Will Defense. Rays never attack Reflex Defense, but if a character’s Dexterity bonus to AC is high, it might be hard to hit her with the ray in the first place.
 
-##### Regeneration
+#### Regeneration
 
 See [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] under the monster abilities.
 
-##### Resistance to Energy
+#### Resistance to Energy
 
 A creature with resistance to energy has the ability (usually extraordinary) to ignore some damage of a certain type per attack, but it does not have total immunity.
 
@@ -401,7 +398,7 @@ Each resistance ability is defined by what energy type it resists and how many p
 
 When resistance completely negates the damage from an energy attack, the attack does not disrupt a spell. This resistance does not stack with the resistance that a spell might provide.
 
-##### Scent
+#### Scent
 
 This extraordinary ability lets a creature detect approaching enemies, sniff out hidden foes, and track by sense of smell.
 
@@ -417,7 +414,7 @@ Water, particularly running water, ruins a trail for air-breathing creatures. Wa
 
 False, powerful odors can easily mask other scents. The presence of such an odor completely spoils the ability to properly detect or identify creatures, and the base Fieldcraft DC to track becomes 20 rather than 10.
 
-##### Spell Resistance
+#### Spell Resistance
 
 Spell resistance is the extraordinary ability to avoid being affected by spells. (Some spells also grant spell resistance.)
 
@@ -433,7 +430,7 @@ A creature with spell resistance cannot impart this power to others by touching 
 
 Spell resistance does not stack. It overlaps.
 
-###### When Spell Resistance Applies
+##### When Spell Resistance Applies
 
 Each spell includes an entry that indicates whether spell resistance applies to the spell. In general, whether spell resistance applies depends on what the spell does:
 
@@ -473,13 +470,13 @@ Abjurations that block or negate attacks are not subject to an attacker’s spel
 
 **Transmutation**: These spells are subject to spell resistance if they transform the target creature. Transmutation spells are not subject to spell resistance if they are targeted on a point in space instead of on a creature. Some transmutations make objects harmful (or more harmful), such as magic stone. Even these spells are not generally subject to spell resistance because they affect the objects, not the creatures against which the objects are used. Spell resistance works against magic stone only if the creature with spell resistance is holding the stones when the cleric casts magic stone on them. ^spell-resistance-and-transmutation
 
-###### Successful Spell Resistance
+##### Successful Spell Resistance
 
 Spell resistance prevents a spell or a spell-like ability from affecting or harming the resistant creature, but it never removes a magical effect from another creature or negates a spell’s effect on another creature. Spell resistance prevents a spell from disrupting another spell.
 
 Against an ongoing spell that has already been cast, a failed check against spell resistance allows the resistant creature to ignore any effect the spell might have. The magic continues to affect others normally.
 
-##### Tremorsense
+#### Tremorsense
 
 A creature with tremorsense automatically senses the location of anything that is in contact with the ground and within range.
 
@@ -487,7 +484,7 @@ If no straight path exists through the ground from the creature to those that it
 
 As long as the other creatures are taking physical actions, including casting spells with somatic components, they’re considered moving; they don’t have to move from place to place for a creature with tremorsense to detect them.
 
-### Conditions
+## Conditions
 
 | |
 | |

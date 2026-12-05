@@ -3,19 +3,16 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-15
-sweep: failing
-sweep-issues:
-  - "no heading # Wilderness, Weather, and Environment"
 ---
 
-## Wilderness, Weather, and Environment
+# Wilderness, Weather, and Environment
 
 | [[#Dungeons\|Dungeons]] | [[#Dungeon Terrain\|Dungeon Terrain]] | [[#Wilderness\|Wilderness]] | [[#Urban Adventures\|Urban Adventures]] | [[#Weather\|Weather]] | [[#The Environment\|Environment]] |
 | ----------------------- | ------------------------------------- | --------------------------- | --------------------------------------- | --------------------- | --------------------------------- |
 
-### Dungeons
+## Dungeons
 
-##### Types of Dungeons
+#### Types of Dungeons
 
 The four basic dungeon types are defined by their current status. Many dungeons are variations on these basic types or combinations of more than one of them. Sometimes old dungeons are used again and again by different inhabitants for different purposes.
 
@@ -37,9 +34,9 @@ Fungi of all sorts thrive in caves, sometimes growing in huge forests of mushroo
 
 Often, a natural cavern complex connects with another type of dungeons, the caves having been discovered when the manufactured dungeon was delved. A cavern complex can connect two otherwise unrelated dungeons, sometimes creating a strange mixed environment. A natural cavern complex joined with another dungeon often provides a route by which subterranean creatures find their way into a manufactured dungeon and populate it.
 
-### Dungeon Terrain
+## Dungeon Terrain
 
-##### Walls
+#### Walls
 
 Sometimes, masonry walls-stones piled on top of each other (usually but not always held in place with mortar)-divide dungeons into corridors and chambers. Dungeon walls can also be hewn from solid rock, leaving them with a rough, chiseled look. Or, dungeon walls can be the smooth, unblemished stone of a naturally occurring cave. Dungeon walls are difficult to break down or through, but they’re generally easy to climb.
 
@@ -72,7 +69,7 @@ Hewn Stone Walls: Such walls usually result when a chamber or passage is tunnele
 
 Unworked Stone Walls: These surfaces are uneven and rarely flat. They are smooth to the touch but filled with tiny holes, hidden alcoves, and ledges at various heights. They’re also usually wet or at least damp, since it’s water that most frequently creates natural caves. When such a wall has an “other side,” the wall is usually at least 5 feet thick. It takes a DC 15 Athletics check to move along an unworked stone wall.
 
-###### Special Walls
+##### Special Walls
 
 Reinforced Walls: These are masonry walls with iron bars on one or both sides of the wall, or placed within the wall to strengthen it. The hardness of a reinforced wall remains the same, but its hit points are doubled and the Strength check DC to break through it is increased by 10.
 
@@ -87,7 +84,7 @@ Magically Treated Walls: These walls are stronger than average, with a greater h
 Walls with Arrow Slits: Walls with arrow slits can be made of any durable material but are most commonly masonry, hewn stone, or wood. Such a wall allows defenders to fire arrows or crossbow bolts at intruders from behind the safety of the wall. Archers behind arrow slits have improved cover that gives them a +8 bonus to Armor Class, a +4 bonus on Reflex Defense, and the benefits of the improved evasion class feature.  
  ^walls-with-arrow-slits
 
-##### Floors
+#### Floors
 
 As with walls, dungeon floors come in many types.
 
@@ -105,7 +102,7 @@ Smooth Stone Floors: Finished and sometimes even polished, smooth floors are fou
 
 Natural Stone Floors: The floor of a natural cave is as uneven as the walls. Caves rarely have flat surfaces of any great size. Rather, their floors have many levels. Some adjacent floor surfaces might vary in elevation by only a foot, so that moving from one to the other is no more difficult than negotiating a stair step, but in other places the floor might suddenly drop off or rise up several feet or more, requiring Athletics checks to get from one surface to the other. Unless a path has been worn and well marked in the floor of a natural cave, it takes 2 squares of movement to enter a square with a natural stone floor, and the DC of Acrobatics checks increases by 5. Running and charging are impossible, except along paths.
 
-###### Special Floors
+##### Special Floors
 
 Slippery: Water, ice, slime, or blood can make any of the dungeon floors described in this section more treacherous. Slippery floors increase the DC of [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks by 5.
 
@@ -121,7 +118,7 @@ Sliding Floors: A sliding floor is a type of trapdoor, designed to be moved and 
 
 Trap Floors: Some floors are designed to become suddenly dangerous. With the application of just the right amount of weight, or the pull of a lever somewhere nearby, spikes protrude from the floor, gouts of steam or flame shoot up from hidden holes, or the entire floor tilts. These strange floors are sometimes found in an arena, designed to make combats more exciting and deadly. Construct these floors as you would any other trap.
 
-##### Doors
+#### Doors
 
 Doors in dungeons are much more than mere entrances and exits. Often they can be encounters all by themselves.  
 Dungeon doors come in three basic types: wooden, stone, and iron.
@@ -197,11 +194,11 @@ Magic Doors: Enchanted by the original builders, a door might speak to explorers
 
 Portcullises: These special doors consist of iron or thick, ironbound, wooden shafts that descend from a recess in the ceiling above an archway. Sometimes a portcullis has crossbars that create a grid, sometimes not. Typically raised by means of a winch or a capstan, a portcullis can be dropped quickly, and the shafts end in spikes to discourage anyone from standing underneath (or from attempting to dive under it as it drops). Once it is dropped, a portcullis locks, unless it is so large that no normal person could lift it anyway. In any event, lifting a typical portcullis requires a DC 25 Strength check.
 
-##### Walls, Doors, and Detect Spells
+#### Walls, Doors, and Detect Spells
 
 Stone walls, iron walls, and iron doors are usually thick enough to block most detect spells, such as [[rangoric-srd/spells/Detect Thoughts|detect thoughts]]. Wooden walls, wooden doors, and stone doors are usually not thick enough to do so. However, a secret stone door built into a wall and as thick as the wall itself (at least 1 foot) does block most detect spells.
 
-##### Rooms
+#### Rooms
 
 Rooms in dungeons vary in shape and size. Although many are simple in construction and appearance, particularly interesting rooms have multiple levels joined by stairs, ramps, or ladders, as well as statuary, altars, pits, chasms, bridges, and more.
 
@@ -223,7 +220,7 @@ Crypt: Although sometimes constructed like a vault, a crypt can also be a series
 
 Those who are worried about undead rising from the grave take the precaution of locking and trapping a crypt from the outside- making the crypt easy to get into but difficult to leave. Those worried about tomb robbers make their crypts difficult to get into. Some builders do both, just to be on the safe side.
 
-##### Corridors
+#### Corridors
 
 All dungeons have rooms, and most have corridors. While most corridors simply connect rooms, sometimes they can be encounter areas in their own right because of traps, guard patrols, and wandering monsters out on the hunt.
 
@@ -233,7 +230,7 @@ Mazes: Usually, passages connect chambers in the simplest and straightest manner
 
 A maze can be used to cut off one area of the dungeon, deflecting intruders away from a protected spot. Generally, though, the far side of a maze holds an important crypt or vault-someplace that the dungeon’s regular inhabitants rarely need to get to.
 
-##### Miscellaneous Features
+#### Miscellaneous Features
 
 Stairs: The usual way to connect different levels of a dungeon is with stairs. Straight stairways, spiral staircases, or stairwells with multiple landings between flights of stairs are all common in dungeons, as are ramps (sometimes with an incline so slight that it can be difficult to notice; [[rangoric-srd/skills/Perception|Perception]] DC 15). Stairs are important accessways, and are sometimes guarded or trapped. Traps on stairs often cause intruders to slide or fall down to the bottom, where a pit, spikes, a pool of acid, or some other danger awaits.
 
@@ -303,7 +300,7 @@ Teleporters: Sometimes useful, sometimes devious, places in a dungeon rigged wit
 
 Altars: Temples-particularly to dark gods-often exist underground. Usually taking the form of a stone block, an altar is the main fixture and central focus of such a temple. Sometimes all the other trappings of the temple are long gone, lost to theft, age, and decay, but the altar survives. Some altars have traps or powerful magic within them. Most take up one or two squares on the grid and provide cover to creatures behind them.
 
-###### Cave-Ins and Collapses (CR 8)
+##### Cave-Ins and Collapses (CR 8)
 
 Cave-ins and collapsing tunnels are extremely dangerous. Not only do dungeon explorers face the danger of being crushed by tons of falling rock, even if they survive they may be buried beneath a pile of rubble or cut off from the only known exit. A cave-in buries anyone in the middle of the collapsing area, and then sliding debris damages anyone in the periphery of the collapse. A typical corridor subject to a cave-in might have a bury zone with a 15-foot radius and a 10-foot-radius slide zone extending beyond the bury zone. A weakened ceiling can be spotted with a DC 20 [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] or DC 20 [[rangoric-srd/skills/Background|Background]] (stonemasonry) check. Remember that Background checks to make things can be made untrained as Intelligence checks. A dwarf can make such a check if he simply passes within 10 feet of a weakened ceiling.
 
@@ -315,7 +312,7 @@ Characters take 1d6 points of nonlethal damage per minute while buried. If such 
 
 Characters who aren’t buried can dig out their friends. In 1 minute, using only her hands, a character can clear rocks and debris equal to five times her heavy load limit. The amount of loose stone that fills a 5-foot-by-5-foot area weighs one ton (2,000 pounds). Armed with an appropriate tool, such as a pick, crowbar, or shovel, a digger can clear loose stone twice as quickly as by hand. You may allow a buried character to free himself with a DC 25 Strength check.
 
-###### Slimes, Molds, and Fungi
+##### Slimes, Molds, and Fungi
 
 In a dungeon’s damp, dark recesses, molds and fungi thrive. While some plants and fungi are monsters and other slime, mold, and fungus is just normal, innocuous stuff, a few varieties are dangerous dungeon encounters. For purposes of spells and other special effects, all slimes, molds, and fungi are treated as plants. Like traps, dangerous slimes and molds have CRs, and characters earn XP for encountering them.
 
@@ -337,9 +334,9 @@ Phosphorescent Fungus (No CR): This strange underground fungus grows in clumps t
 
 Shrieker (No CR): This human-sized purple mushroom emits a piercing sound that lasts for 1d3 rounds whenever there is movement or a light source within 10 feet. This shriek makes it impossible to hear any other sound within 50 feet. The sound attracts nearby creatures that are disposed to investigate it. Some creatures that live near shriekers learn that this noise means there is food or an intruder nearby. A shrieker can also be met as a [[rangoric-srd/monsters/fungi/Shrieker|creature]]. ^shrieker
 
-### Wilderness
+## Wilderness
 
-##### Getting Lost
+#### Getting Lost
 
 There are many ways to get lost in the wilderness. Following an obvious road, trail, or feature such as a stream or shoreline prevents any possibility of becoming lost, but travelers striking off cross-country may become disoriented—especially in conditions of poor visibility or in difficult terrain.
 
@@ -373,7 +370,7 @@ _Conflicting Directions_: It’s possible that several characters may attempt to
 
 **Regaining Your Bearings**: There are several ways to become un-lost. First, if the characters successfully set a new course and follow it to the destination they’re trying to reach, they’re not lost anymore. Second, the characters through random movement might run into an unmistakable landmark. Third, if conditions suddenly improve—the fog lifts or the sun comes up—lost characters may attempt to set a new course, as described above, with a +4 bonus on the Fieldcraft check. Finally, magic may make their course clear.
 
-##### Forest Terrain
+#### Forest Terrain
 
 Forest terrain can be divided into three categories: sparse, medium, and dense. An immense forest could have all three categories within its borders, with more sparse terrain at the outer edge of the forest and dense forest at its heart.
 
@@ -406,7 +403,7 @@ Because any square with undergrowth provides concealment, it’s usually easy fo
 
 The background noise in the forest makes [[rangoric-srd/skills/Perception|Perception]] checks more difficult, increasing the DC of the check by 2 per 10 feet, not 1 (but note that Stealth is also more difficult in undergrowth).
 
-###### Forest Fires (CR 6)
+##### Forest Fires (CR 6)
 
 Most campfire sparks ignite nothing, but if conditions are dry, winds are strong, or the forest floor is dried out and flammable, a forest fire can result. Lightning strikes often set trees afire and start forest fires in this way. Whatever the cause of the fire, travelers can get caught in the conflagration.
 
@@ -424,7 +421,7 @@ Within the bounds of a forest fire, a character faces three dangers: heat damage
 
 **Smoke Inhalation**: Forest fires naturally produce a great deal of smoke. Heavy smoke attacks the Fortitude of a character who breathes it each round (+5, +1 per previous attack), and a character it hits spends that round choking and coughing. A character who chokes for 2 consecutive rounds takes 1d6 points of nonlethal damage. Also, smoke obscures vision, providing concealment to characters within it.
 
-##### Marsh Terrain
+#### Marsh Terrain
 
 Two categories of marsh exist: relatively dry moors and watery swamps. Both are often bordered by lakes (described in Aquatic Terrain, below), which effectively are a third category of terrain found in marshes.
 
@@ -473,7 +470,7 @@ Undergrowth and deep bogs provide plentiful concealment, so it’s easy to hide 
 
 A marsh imposes no penalties on [[rangoric-srd/skills/Perception|Perception]] checks, and using the [[rangoric-srd/skills/Stealth|Stealth]] skill is more difficult in both undergrowth and bogs.
 
-##### Hills Terrain
+#### Hills Terrain
 
 A hill can exist in most other types of terrain, but hills can also dominate the landscape. Hills terrain is divided into two categories: gentle hills and rugged hills. Hills terrain often serves as a transition zone between rugged terrain such as mountains and flat terrain such as plains.
 
@@ -504,7 +501,7 @@ Hiding in hills terrain can be difficult if there isn’t undergrowth around. A 
 
 Hills don’t affect Perception or Stealth checks.
 
-##### Mountain Terrain
+#### Mountain Terrain
 
 The three mountain terrain categories are alpine meadows, rugged mountains, and forbidding mountains. As characters ascend into a mountainous area, they’re likely to face each terrain category in turn, beginning with alpine meadows, extending through rugged mountains, and reaching forbidding mountains near the summit.
 
@@ -548,7 +545,7 @@ As in hills terrain, a ridge or peak provides enough cover to hide from anyone b
 
 It’s easier to hear faraway sounds in the mountains. The DC of [[rangoric-srd/skills/Perception|Perception]] checks increases by 1 per 20 feet between listener and source, not per 10 feet.
 
-###### Avalanches (CR 7)
+##### Avalanches (CR 7)
 
 The combination of high peaks and heavy snowfalls means that avalanches are a deadly peril in many mountainous areas. While avalanches of snow and ice are common, it’s also possible to have an avalanche of rock and soil.
 
@@ -566,7 +563,7 @@ Buried characters take 1d6 points of nonlethal damage per minute. If a buried ch
 
 The typical avalanche has a width of 1d6×100 feet, from one edge of the slide zone to the opposite edge. The bury zone in the center of the avalanche is half as wide as the avalanche’s full width. To determine the precise location of characters in the path of an avalanche, roll 1d6×20; the result is the number of feet from the center of the path taken by the bury zone to the center of the party’s location. Avalanches of snow and ice advance at a speed of 500 feet per round, and rock avalanches travel at a speed of 250 feet per round.
 
-###### Mountain Travel
+##### Mountain Travel
 
 High altitude can be extremely fatiguing—or sometimes deadly—to creatures that aren’t used to it. Cold becomes extreme, and the lack of oxygen in the air can wear down even the most hardy of warriors.
 
@@ -586,7 +583,7 @@ Altitude sickness represents long-term oxygen deprivation, and it affects mental
 
 Creatures acclimated to high altitude receive a +4 competence bonus on Fortitude Defense against high altitude effects and altitude sickness, but eventually even seasoned mountaineers must abandon these dangerous elevations.
 
-##### Desert Terrain
+#### Desert Terrain
 
 Desert terrain exists in warm, temperate, and cold climates, but all deserts share one common trait: little rain. The three categories of desert terrain are tundra (cold deserts), rocky desert (often temperate), and sandy desert (often warm).
 
@@ -620,11 +617,11 @@ The table above describes terrain elements found in each of the three desert cat
 
 The desert imposes neither bonuses nor penalties on [[rangoric-srd/skills/Perception|Perception]] checks. The scarcity of undergrowth or other elements that offer concealment or cover makes hiding more difficult.
 
-###### Sandstorms
+##### Sandstorms
 
 A sandstorm reduces visibility to 1d10×5 feet and provides a –4 penalty on Perception and Investigation checks. A sandstorm deals 1d3 points of nonlethal damage per hour to any creatures caught in the open, and leaves a thin coating of sand in its wake. Driving sand creeps in through all but the most secure seals and seams, to chafe skin and contaminate carried gear.
 
-##### Plains Terrain
+#### Plains Terrain
 
 Plains come in three categories: farms, grasslands, and battlefields. Farms are common in settled areas, of course, while grasslands represent untamed plains. The battlefields where large armies clash are temporary places, usually reclaimed by natural vegetation or the farmer’s plow. Battlefields represent a third terrain category because adventurers tend to spend a lot of time there, not because they’re particularly prevalent.
 
@@ -660,7 +657,7 @@ In farm terrain, trenches are generally irrigation ditches.
 
 Plains terrain provides no bonuses or penalties on [[rangoric-srd/skills/Perception|Perception]] checks. Cover and concealment are not uncommon, so a good place of refuge is often nearby, if not right at hand.
 
-##### Aquatic Terrain
+#### Aquatic Terrain
 
 Aquatic terrain is the least hospitable to most PCs, because they can’t breathe there. Aquatic terrain doesn’t offer the variety that land terrain does. The ocean floor holds many marvels, including undersea analogues of any of the terrain elements described earlier in this section. But if characters find themselves in the water because they were [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rushed]] off the deck of a pirate ship, the tall kelp beds hundreds of feet below them don’t matter.
 
@@ -680,7 +677,7 @@ It’s hard to find cover or concealment to hide underwater (except along the se
 
 _Invisibility_: An [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] creature displaces water and leaves a visible, body-shaped “bubble” where the water was displaced. The creature still has concealment (20% miss chance), but not total concealment (50% miss chance).
 
-###### Underwater Combat
+##### Underwater Combat
 
 Land-based creatures can have considerable difficulty when fighting in water. Water affects a creature’s Armor Class, attack rolls, damage, and movement. In some cases a creature’s opponents may get a bonus on attacks. The effects are summarized in the accompanying table. They apply whenever a character is swimming, walking in chestdeep water, or walking along the bottom.
 
@@ -712,7 +709,7 @@ A creature that cannot breathe water must make a [[rangoric-srd/rules/Concentrat
 
 4 _Creatures flailing about in the water (usually because they failed their Athletics checks) have a hard time fighting effectively. An off-balance creature loses its Dexterity bonus to Armor Class, and opponents gain a +2 bonus on attacks against it._
 
-###### Floods
+##### Floods
 
 In many wilderness areas, river floods are a common occurrence. In spring, an enormous snowmelt can engorge the streams and rivers it feeds. Other catastrophic events such as massive rainstorms or the destruction of a dam can create floods as well.
 
@@ -720,7 +717,7 @@ During a flood, rivers become wider, deeper, and swifter. Assume that a river ri
 
 A river in flood makes Athletics checks one category harder (calm water becomes rough, and rough water becomes stormy). Rivers also become 50% swifter.
 
-### Urban Adventures
+## Urban Adventures
 
 At first glance, a city is much like a dungeon, made up of walls, doors, rooms, and corridors. Adventures that take place in cities have two salient differences from their dungeon counterparts, however. Characters have greater access to resources, and they must contend with law enforcement.
 
@@ -730,17 +727,17 @@ The freedom to retreat and ready access to the marketplace means that the player
 
 Law Enforcement: The other key distinctions between adventuring in a city and delving into a dungeon is that a dungeon is, almost by definition, a lawless place where the only law is that of the jungle: Kill or be killed. A city, on the other hand, is held together by a code of laws, many of which are explicitly designed to prevent the sort of behavior that adventurers engage in all the time: killing and looting. Even so, most cities’ laws recognize monsters as a threat to the stability the city relies on, and prohibitions about murder rarely apply to monsters such as aberrations or evil outsiders. Most evil humanoids, however, are typically protected by the same laws that protect all the citizens of the city. Having an evil alignment is not a crime (except in some severely theocratic cities, perhaps, with the magical power to back up the law); only evil deeds are against the law. Even when adventurers encounter an evildoer in the act of perpetrating some heinous evil upon the populace of the city, the law tends to frown on the sort of vigilante justice that leaves the evildoer dead or otherwise unable to testify at a trial. ^law-enforcement
 
-###### Weapon And Spell Restrictions
+##### Weapon And Spell Restrictions
 
 Different cities have different laws about such issues as carrying weapons in public and restricting spellcasters.
 
 The city’s laws may not affect all characters equally. A monk isn’t hampered at all by a law about peace-bonding weapons, but a cleric is reduced to a fraction of his power if all holy symbols are confiscated at the city’s gates.
 
-##### Urban Features
+#### Urban Features
 
 Walls, doors, poor lighting, and uneven footing: In many ways a city is much like a dungeon. Some new considerations for an urban setting are covered below.
 
-###### Walls and Gates
+##### Walls and Gates
 
 Many cities are surrounded by walls. A typical small city wall is a fortified stone wall 5 feet thick and 20 feet high. Such a wall is fairly smooth, requiring a DC 30 [[rangoric-srd/skills/Athletics|Athletics]] check to scale. The walls are crenellated on one side to provide a low wall for the guards atop it, and there is just barely room for guards to walk along the top of the wall. A typical small city wall has AC 3, hardness 8, and 450 hp per 10-foot section.
 
@@ -757,7 +754,7 @@ Heavy wooden doors, reinforced with iron and bearing good locks ([[rangoric-srd/
 Gates: A typical city gate is a gatehouse with two portcullises and murder holes above the space between them. In towns and some small cities, the primary entry is through iron double doors set into the city wall.  
 Gates are usually open during the day and locked or barred at night. Usually, one gate lets in travelers after sunset and is staffed by guards who will open it for someone who seems honest, presents proper papers, or offers a large enough bribe (depending on the city and the guards). ^gates
 
-###### Guards and Soldiers
+##### Guards and Soldiers
 
 A city typically has full-time military personnel equal to 1% of its adult population, in addition to militia or conscript soldiers equal to 5% of the population. The full-time soldiers are city guards responsible for maintaining order within the city, similar to the role of modern police, and (to a lesser extent) for defending the city from outside assault. Conscript soldiers are called up to serve in case of an attack on the city.
 
@@ -765,7 +762,7 @@ A typical city guard force works on three eight-hour shifts, with 30% of the for
 
 The majority of a city guard force is made up of [[rangoric-srd/classes/Warrior|warriors]], mostly 1st level. Officers include higher-level warriors, fighters, a fair number of clerics, and wizards or sorcerers, as well as multiclass fighter/spellcasters.
 
-###### Siege Engines
+##### Siege Engines
 
 Siege engines are large weapons, temporary structures, or pieces of equipment traditionally used in besieging a castle or fortress.
 
@@ -815,7 +812,7 @@ Siege Tower: This device is a massive wooden tower on wheels or rollers that can
 
 A typical siege tower takes up a space 15 feet across. The creatures inside push it at a speed of 10 feet (and a siege tower can’t run). The eight creatures pushing on the ground floor have total cover, and those on higher floors get improved cover and can fire through arrow slits.
 
-###### City Streets
+##### City Streets
 
 Typical city streets are narrow and twisting. Most streets average 15 to 20 feet wide \[(1d4+1)×5 feet)\], while alleys range from 10 feet wide to only 5 feet. Cobblestones in good condition allow normal movement, but ones in poor repair and heavily rutted dirt streets are considered light rubble, increasing the DC of [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks by 2.
 
@@ -827,7 +824,7 @@ Directing Crowds: It takes a DC 15 [[rangoric-srd/skills/Persuasion|Persuasion]]
 
 If two or more characters are trying to direct a crowd in different directions, they make opposed Persuasion or Intimidation checks to determine whom the crowd listens to. The crowd ignores everyone if none of the characters’ check results beat the DCs given above.
 
-###### Above and beneath the Streets
+##### Above and beneath the Streets
 
 Rooftops: Getting to a roof usually requires climbing a wall (see the Walls section), unless the character can reach a roof by jumping down from a higher window, balcony, or bridge. Flat roofs, common only in warm climates (accumulated snow can cause a flat roof to collapse), are easy to run across. Moving along the peak of a roof requires a DC 20 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check. Moving on an angled roof surface without changing altitude (moving parallel to the peak, in other words) requires a DC 15 Acrobatics check. Moving up and down across the peak of a roof requires a DC 10 Acrobatics check.
 
@@ -835,7 +832,7 @@ Eventually a character runs out of roof, requiring a long jump across to the nex
 
 Sewers: To get into the sewers, most characters open a grate (a full-round action) and jump down 10 feet. Sewers are built exactly like dungeons, except that they’re much more likely to have floors that are slippery or covered with water. Sewers are also similar to dungeons in terms of creatures liable to be encountered therein. Some cities were built atop the ruins of older civilizations, so their sewers sometimes lead to treasures and dangers from a bygone age. ^sewers
 
-###### City Buildings
+##### City Buildings
 
 Most city buildings fall into three categories. The majority of buildings in the city are two to five stories high, built side by side to form long rows separated by secondary or main streets. These row houses usually have businesses on the ground floor, with offices or apartments above.
 
@@ -845,7 +842,7 @@ Finally, small residences, shops, warehouses, or storage sheds are simple, one-s
 
 Most city buildings are made of a combination of stone or clay brick (on the lower one or two stories) and timbers (for the upper stories, interior walls, and floors). Roofs are a mixture of boards, thatch, and slates, sealed with pitch. A typical lower-story wall is 1 foot thick, with AC 3, hardness 8, 90 hp, and an [[rangoric-srd/skills/Athletics|Athletics]] DC of 25. Upper-story walls are 6 inches thick, with AC 3, hardness 5, 60 hp, and an Athletics DC of 21. Exterior doors on most buildings are good wooden doors that are usually kept locked, except on public buildings such as shops and taverns.
 
-###### Buying Buildings
+##### Buying Buildings
 
 Characters might want to buy their own buildings or even construct their own castle. Use the prices in Table: Buildings directly, or as a guide when for extrapolating costs for more exotic structures.
 
@@ -878,13 +875,13 @@ Huge Castle: A huge castle is a particularly large keep with numerous associated
 
 Moat with Bridge: The moat is 15 feet deep and 30 feet wide. The bridge may be a wooden drawbridge or a permanent stone structure.
 
-###### City Lights
+##### City Lights
 
 If a city has main thoroughfares, they are lined with lanterns hanging at a height of 7 feet from building awnings. These lanterns are spaced 60 feet apart, so their illumination is all but continuous. Secondary streets and alleys are not lit; it is common for citizens to hire lantern-bearers when going out after dark.
 
 Alleys can be dark places even in daylight, thanks to the shadows of the tall buildings that surround them. A dark alley in daylight is rarely dark enough to afford true concealment, but it can lend a +2 circumstance bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
-### Weather
+## Weather
 
 Sometimes weather can play an important role in an adventure.
 
@@ -926,7 +923,7 @@ Table: Random Weather is an appropriate weather table for general use, and can b
 | 1 _Temperate includes forest, hills, marsh, mountains, plains, and warm aquatic._                                 |                   |                                         |                                             |            |
 | 2 _Winter is cold, summer is warm, spring and autumn are temperate. Marsh regions are slightly warmer in winter._ |                   |                                         |                                             |            |
 
-###### Rain, Snow, Sleet, and Hail
+##### Rain, Snow, Sleet, and Hail
 
 Bad weather frequently slows or halts travel and makes it virtually impossible to navigate from one spot to another. Torrential downpours and blizzards obscure vision as effectively as a dense fog.
 
@@ -942,7 +939,7 @@ _Sleet_: Essentially frozen rain, sleet has the same effect as rain while fallin
 
 _Hail_: Hail does not reduce visibility, but the sound of falling hail makes Perception checks more difficult (–4 penalty). Sometimes (5% chance) hail can become large enough to deal 1 point of lethal damage (per storm) to anything in the open. Once on the ground, hail has the same effect on movement as snow.
 
-###### Storms
+##### Storms
 
 The combined effects of precipitation (or dust) and wind that accompany all storms reduce visibility ranges by three quarters, imposing a –8 penalty on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]]checks. Storms make ranged weapon attacks impossible, except for those using siege weapons, which have a –4 penalty on attack rolls. They automatically extinguish candles, torches, and similar unprotected flames. They cause protected flames, such as those of lanterns, to dance wildly and have a 50% chance to extinguish these lights. See Table: Wind Effects for possible consequences to creatures caught outside without shelter during such a storm. Storms are divided into the following three types.
 
@@ -964,11 +961,11 @@ _Hurricane_: In addition to very high winds and heavy rain, hurricanes are accom
 
 _Tornado_: One in ten thunderstorms is accompanied by a tornado.
 
-###### Fog
+##### Fog
 
 Whether in the form of a low-lying cloud or a mist rising from the ground, fog obscures all sight, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment (attacks by or against them have a 20% miss chance).
 
-###### Winds
+##### Winds
 
 The wind can create a stinging spray of sand or dust, fan a large fire, heel over a small boat, and blow gases or vapors away. If powerful enough, it can even knock characters down (see Table: Wind Effects), interfere with ranged attacks, or impose penalties on some skill checks.
 
@@ -1020,11 +1017,11 @@ _Knocked Down_: Creatures are knocked prone by the force of the wind. Flying cre
 
 _Blown Away_: Creatures on the ground are knocked prone and rolled 1d4×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Flying creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal damage due to battering and buffeting.
 
-### The Environment
+## The Environment
 
 Environmental hazards specific to one kind of terrain (such as an avalanche, which occurs in the mountains) are described in Wilderness, above. Environmental hazards common to more than one setting are detailed below, and the dangers of a single place, such as bad air or rot grubs, are in the [[rangoric-srd/rules/Hazards|hazards]] rules.
 
-##### Acid Effects
+#### Acid Effects
 
 Corrosive acids deals 1d6 points of damage per round of exposure except in the case of total immersion (such as into a vat of acid), which deals 10d6 points of damage per round. An attack with acid, such as from a hurled vial or a monster’s spittle, counts as a round of exposure.
 
@@ -1032,7 +1029,7 @@ The fumes from most acids are inhaled poisons. The fumes attack the Fortitude of
 
 Creatures immune to acid’s caustic properties might still drown in it if they are totally immersed (see Drowning).
 
-##### Cold Dangers
+#### Cold Dangers
 
 Cold and exposure deal nonlethal damage to the victim. This nonlethal damage cannot be recovered until the character gets out of the cold and warms up again. Once a character is rendered [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] through the accumulation of nonlethal damage, the cold and exposure begins to deal lethal damage at the same rate.
 
@@ -1044,11 +1041,11 @@ A character who takes any nonlethal damage from cold or exposure is beset by fro
 
 Extreme cold (below –20° F) deals 1d6 points of lethal damage per minute (no defense). In addition, the cold attacks a character’s Fortitude (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing metal armor or coming into contact with very cold metal are affected as if by a chill metal spell.
 
-###### Ice Effects
+##### Ice Effects
 
 Characters walking on ice must spend 2 squares of movement to enter a square covered by ice, and the DC for [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks increases by +5. Characters in prolonged contact with ice may run the risk of taking damage from severe cold (see above).
 
-##### Darkness
+#### Darkness
 
 Darkvision allows many characters and monsters to see perfectly well without any light at all, but characters with normal vision (or low-light vision, for that matter) can be rendered completely [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blind]] by putting out the lights. Torches or lanterns can be blown out by sudden gusts of subterranean wind, magical light sources can be dispelled or countered, or magical traps might create fields of impenetrable darkness.
 
@@ -1074,7 +1071,7 @@ A creature blinded by darkness can make a [[rangoric-srd/skills/Perception|Perce
 
 —A creature with the scent ability automatically pinpoints unseen creatures within 5 feet of its location.
 
-##### Falling
+#### Falling
 
 **Falling Damage**: The basic rule is simple: 1d6 points of damage per 10 feet fallen, to a maximum of 20d6. Creatures that take lethal damage from a fall land in a [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] position.
 
@@ -1088,7 +1085,7 @@ A character cannot cast a spell while falling, unless the fall is greater than 5
 
 Characters who deliberately dive into water take no damage on a successful DC 15 [[rangoric-srd/skills/Athletics|Athletics]] check or DC 15 Acrobatics check, so long as the water is at least 10 feet deep for every 30 feet fallen. However, the DC of the check increases by 5 for every 50 feet of the dive.
 
-##### Falling Objects
+#### Falling Objects
 
 Just as characters take damage when they fall more than 10 feet, so too do they take damage when they are hit by falling objects.
 
@@ -1108,7 +1105,7 @@ Dropping an object on a creature requires a ranged touch attack. Such attacks ge
 | Gargantuan      | 8d6    |
 | Colossal        | 10d6   |
 
-##### Heat Dangers
+#### Heat Dangers
 
 Heat deals nonlethal damage that cannot be recovered until the character gets cooled off (reaches shade, survives until nightfall, gets doused in water, is targeted by endure elements, and so forth). Once rendered [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] through the accumulation of nonlethal damage, the character begins to take lethal damage at the same rate.
 
@@ -1122,7 +1119,7 @@ Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals let
 
 Boiling water deals 1d6 points of fire damage, unless the character is fully immersed, in which case it deals 10d6 points of fire damage per round of exposure.
 
-###### Catching on Fire
+##### Catching on Fire
 
 Characters exposed to burning oil, bonfires, and noninstantaneous magic fires might find their clothes, hair, or equipment on fire. Spells with an instantaneous duration don’t normally set a character on fire, since the heat and flame from these come and go in a flash.
 
@@ -1132,7 +1129,7 @@ A character on fire may automatically extinguish the flames by jumping into enou
 
 When the clothes or equipment of the unlucky catch fire, the fire attacks each item’s Reflex Defense at +5. Flammable items it hits take the same amount of damage as the character.
 
-###### Lava Effects
+##### Lava Effects
 
 Lava or magma deals 2d6 points of fire damage per round of exposure, except in the case of total immersion (such as when a character falls into the crater of an active volcano), which deals 20d6 points of fire damage per round.
 
@@ -1140,13 +1137,13 @@ Damage from magma continues for 1d3 rounds after exposure ceases, but this addit
 
 An immunity or resistance to fire serves as an immunity to lava or magma. However, a creature immune to fire might still drown if completely immersed in lava (see Drowning, below).
 
-##### Smoke Effects
+#### Smoke Effects
 
 Heavy smoke attacks the Fortitude of a character who breathes it each round (+5, +1 per previous attack), and a character it hits spends that round choking and coughing. A character who chokes for 2 consecutive rounds takes 1d6 points of nonlethal damage.
 
 Smoke obscures vision, giving concealment (20% miss chance) to characters within it.
 
-##### Starvation and Thirst
+#### Starvation and Thirst
 
 Characters might find themselves without food or water and with no means to obtain them. In normal climates, Medium characters need at least a gallon of fluids and about a pound of decent food per day to avoid starvation. (Small characters need half as much.) In very hot climates, characters need two or three times as much water to avoid dehydration.
 
@@ -1156,7 +1153,7 @@ A character can go without food for 3 days, in growing discomfort. After this ti
 
 Characters who have taken nonlethal damage from lack of food or water are [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. Nonlethal damage from thirst or starvation cannot be recovered until the character gets food or water, as needed—not even magic that restores hit points heals this damage.
 
-##### Suffocation
+#### Suffocation
 
 A character who has no air to breathe can hold her breath for 2 rounds per point of Constitution. If she takes a standard action or a full-round action (such as making an attack) while holding her breath, the remainder of the duration for which she can hold her breath is reduced by 1 round. (Effectively, a character in combat can hold her breath only half as long as normal.) After this period of time, the character must make a DC 10 Constitution check in order to continue holding her breath. The check must be repeated each round, with the DC increasing by +1 for each previous success. ^hold-breath
 
@@ -1166,7 +1163,7 @@ When the character fails one of these Constitution checks, she begins to suffoca
 
 Small characters consume half as much air as Medium characters. A larger volume of air, of course, lasts for a longer time.
 
-##### Water Dangers
+#### Water Dangers
 
 Any character can wade in relatively calm water that isn’t over his head, no check required. Similarly, swimming in calm water only requires skill checks with a DC of 10. Trained swimmers can just take 10. (Remember, however, that armor or heavy gear makes any attempt at swimming much more difficult. See the [[rangoric-srd/skills/Athletics|Athletics]] skill description.)
 
@@ -1176,7 +1173,7 @@ Very deep water is not only generally pitch black, posing a navigational hazard,
 
 Very cold water deals 1d6 points of nonlethal damage from hypothermia per minute of exposure.
 
-###### Drowning
+##### Drowning
 
 A character underwater holds her breath as described under [[rangoric-srd/rules/Wilderness, Weather, and Environment#^hold-breath|Suffocation]].
 

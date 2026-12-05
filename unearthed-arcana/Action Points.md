@@ -3,16 +3,13 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Action Points"
 ---
 
-### Action Points
+# Action Points
 
 Action points give character the means to affect game play in significant ways, by improving important rolls or unlocking special abilities. Each character has a limited number of action points, and once an action point is spent, it is gone for good.
 
-##### Behind the Curtain: Action Points
+### Behind the Curtain: Action Points
 
 Action points give players some control over poor die rolls. Although this has little effect in an average encounter, it makes it a little more likely that characters will survive extremely challenging encounters and less likely that a single character will fall to what would otherwise be a balanced foe because of bad luck. A reserve of action points lets even careful players expose their characters to more risks, heightening the game’s tension and opening the door to even more heroic action. This variant also makes it less likely that an entire adventuring group will fall victim to one powerful effect, such as [[rangoric-srd/spells/Circle of Death|circle of death]] or [[rangoric-srd/spells/Cloudkill|cloudkill]].
 
@@ -24,27 +21,27 @@ For GMs who are worried that action points increase the power level of character
 
 An action point is roughly equivalent to a magic item worth 100 gp per character level (since the higher a character’s level, the more potent the effect).
 
-##### Acquiring Action Points
+### Acquiring Action Points
 
 A beginning (1st-level) character starts the game with 5 action points. A character above 1st level starts the game with a number of action points equal to 5 + 1/2 his current character level.
 
 Every time a character advances, he gains a number of action points equal to 5 + 1/2 his new character level. Some prestige classes might allow a faster rate of accrual, at the GM’s option.
 
-###### Action Points and Existing Games
+#### Action Points and Existing Games
 
 Adding action points to an existing campaign is easy, since characters don’t need to make any special changes. Each character simply gains a number of action points equal to 5 + 1/2 his character level.
 
-###### NPCs and Action Points
+#### NPCs and Action Points
 
 Most NPCs probably shouldn’t have action points, due to the added complexity this would create. In the case of important villains or other significant characters, however, the GM may award them an appropriate number of action points to use against the player characters. A number of action points equal to 1/2 the NPC’s level is a good baseline.
 
-##### Using Action Points
+### Using Action Points
 
 You can spend 1 action point either to [[#Add to a Roll|add to a single d20 roll]], to [[#Special Actions|take a special action]], or to [[rangoric-srd/unearthed-arcana/Action Points|improve the use of a feat]].
 
 You can spend 1 action point in a round. If you spend a point to use a special action (see below), you can’t spend another one in the same round to improve a die roll, and vice versa.
 
-###### Add to a Roll
+#### Add to a Roll
 
 When you spend 1 action point to improve a d20 roll, you add the result of a 1d6 to your d20 roll (including attack rolls, saves, checks, or any other roll of a d20) to help you meet or exceed the target number. You can declare the use of 1 action point to alter a d20 roll after the roll is made, but only before the GM reveals the result of that roll. You can’t use an action point to alter the result of a d20 roll when you are taking 10 or taking 20.
 
@@ -56,7 +53,7 @@ Depending on character level (see table), a character might be able to roll more
 | 8th-14th        | 2d6                      |
 | 15th-20th       | 3d6                      |
 
-###### Special Actions
+#### Special Actions
 
 A character can perform certain tasks by spending an action point. In addition to the actions described below, some prestige classes or feats (see below) might allow the expenditure of action points in order to gain or activate specific abilities, at the GM’s option.
 
@@ -74,7 +71,7 @@ A character can perform certain tasks by spending an action point. In addition t
 
 **Stable:** Any time a character is dying, he can spend 1 action point to become stable at his current hit point total. ^stable
 
-###### Improving Feats
+#### Improving Feats
 
 The use of action points opens up a whole range of possible feats. However, it’s easier on characters simply to improve existing feats to take advantage of action points — that way, characters needn’t spend their precious feat slots simply to gain the ability to use their action points. Below are a few examples of how action points can be used with existing feats. Unless otherwise stated, each effect requires a free action to activate and lasts 1 round.
 

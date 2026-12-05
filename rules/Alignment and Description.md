@@ -3,14 +3,11 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-09
-sweep: failing
-sweep-issues:
-  - "no heading # Alignment and Description"
 ---
 
-## Alignment & Description
+# Alignment and Description
 
-### Alignment
+## Alignment
 
 A creature’s general moral and personal attitudes are represented by its alignment: lawful good, neutral good, chaotic good, lawful neutral, neutral, chaotic neutral, lawful evil, neutral evil, or chaotic evil.
 
@@ -18,7 +15,7 @@ Alignment is a tool for developing your character’s identity. It is not a stra
 
 All creatures have an alignment. Alignment determines the effectiveness of some spells and magic items.
 
-##### Good vs. Evil
+#### Good vs. Evil
 
 Good characters and creatures protect innocent life. Evil characters and creatures debase or destroy innocent life, whether for fun or profit.
 
@@ -32,7 +29,7 @@ Being good or evil can be a conscious choice. For most people, though, being goo
 
 Animals and other creatures incapable of moral action are neutral rather than good or evil. Even deadly vipers and tigers that eat people are neutral because they lack the capacity for morally right or wrong behavior.
 
-##### Law vs. Chaos
+#### Law vs. Chaos
 
 Lawful characters tell the truth, keep their word, respect authority, honor tradition, and judge those who fall short of their duties. Chaotic characters follow their consciences, resent being told what to do, favor new ideas over tradition, and do what they promise if they feel like it.
 
@@ -46,7 +43,7 @@ Devotion to law or chaos may be a conscious choice, but more often it is a perso
 
 Animals and other creatures incapable of moral action are neutral. Dogs may be obedient and cats free-spirited, but they do not have the moral capacity to be truly lawful or chaotic.
 
-##### Alignment Steps
+#### Alignment Steps
 
 Occasionally the rules refer to “steps” when dealing with alignment. In this case, “steps” refers to the number of alignment shifts between the two alignments, as shown on the following diagram. Note that diagonal “steps” count as two steps. For example, a lawful neutral character is one step away from a lawful good alignment, and three steps away from a chaotic evil alignment. A [[rangoric-srd/classes/Cleric|cleric]]’s alignment must be within one step of the alignment of her deity. ^alignment-steps
 
@@ -56,7 +53,7 @@ Occasionally the rules refer to “steps” when dealing with alignment. In this
 | **Neutral** | Lawful Neutral | Neutral      | Chaotic Neutral |
 | **Evil**    | Lawful Evil    | Neutral Evil | Chaotic Evil    |
 
-##### The Nine Alignments
+#### The Nine Alignments
 
 Nine distinct alignments define all the possible combinations of the lawful–chaotic axis with the good–evil axis. Each alignment description below depicts a typical character of that alignment. Remember that individuals vary from this norm, and that a given character may act more or less in accord with his or her alignment from day to day. Use these descriptions as guidelines, not as scripts.
 
@@ -108,7 +105,7 @@ Chaotic evil is sometimes called “demonic” because demons are the epitome of
 
 Chaotic evil represents the destruction not only of beauty and life, but also of the order on which beauty and life depend.
 
-##### Changing Alignments
+#### Changing Alignments
 
 Alignment is a tool, a convenient shorthand you can use to summarize the general attitude of an NPC, region, religion, organization, monster, or even magic item.
 
@@ -118,11 +115,11 @@ It’s best to let players play their characters as they want. If a player is ro
 
 Players who frequently have their characters change alignment should in all likelihood be playing chaotic neutral characters.
 
-### Vital Statistics
+## Vital Statistics
 
 Each race's numbers for this section (adulthood, starting age dice, age categories, maximum age, height and weight) are in its [[rangoric-srd/races/PC Races|race]] note, under Age, Height and Weight.
 
-##### Age
+#### Age
 
 You can choose or randomly generate your character’s age. If you choose it, it must be at least the minimum age for the character’s race and class. Your character’s minimum starting age is the adulthood age of his or her race plus the number of dice indicated for the character’s class group in the race’s starting ages.
 
@@ -148,6 +145,6 @@ When a character reaches venerable age, secretly roll his or her maximum age, wh
 
 The maximum ages are for player characters. Most people in the world at large die from pestilence, accidents, infections, or violence before getting to venerable age.
 
-##### Height and Weight
+#### Height and Weight
 
 Each race gives a base height, height modifier, base weight and weight modifier for each gender. The dice roll given as the height modifier determines the character’s extra height (in inches) beyond the base height. That same number multiplied by the dice roll or quantity given as the weight modifier determines the character’s extra weight beyond the base weight.

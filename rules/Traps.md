@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-24
-sweep: failing
-sweep-issues:
-  - "no heading # Traps"
 ---
 
-## Traps
+# Traps
 
 **Types of Traps**: A trap can be either mechanical or magic in nature. Mechanical traps include pits, arrow traps, falling blocks, water-filled rooms, whirling blades, and anything else that depends on a mechanism to operate. A mechanical trap can be constructed by a PC through successful use of the [[rangoric-srd/skills/Background|Background]] (trapmaking) skill (see Designing a Trap, below, and the skill description).
 
@@ -18,7 +15,7 @@ Spell traps are simply spells that themselves function as traps. Creating a spel
 
 Dangers that belong to a place rather than being built, such as bad air or a cursed pool, are [[rangoric-srd/rules/Hazards|hazards]], not traps. Places where unquiet spirits act like traps are [[rangoric-srd/rules/Haunts|haunts]].
 
-##### Mechanical Traps
+#### Mechanical Traps
 
 Dungeons are frequently equipped with deadly mechanical (nonmagical) traps. A trap typically is defined by its location and triggering conditions, how hard it is to spot before it goes off, how much damage it deals, and whether or not the heroes can defend against it to mitigate its effects. Traps that attack with arrows, sweeping blades, and other types of weaponry make normal attack rolls, with a specific attack bonus dictated by the trap’s design.
 
@@ -26,7 +23,7 @@ A character who comes within 10 feet of a mechanical trap notices that something
 
 Finding the trap itself takes a search: a character who succeeds on an [[rangoric-srd/skills/Investigation|Investigation]] check against the trap's Investigation DC detects it before it is triggered. Beating the DC by 5 or more also gives some indication of what the trap is designed to do.
 
-##### Magic Traps
+#### Magic Traps
 
 Many spells can be used to create dangerous traps. Unless the spell or item description states otherwise, assume the following to be true.
 
@@ -38,11 +35,11 @@ Many spells can be used to create dangerous traps. Unless the spell or item desc
 
 - Magic traps may be disarmed by a character with [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]] with a successful [[rangoric-srd/skills/Engineering|Engineering]] check (DC 25 + spell level).
 
-##### Elements of a Trap
+#### Elements of a Trap
 
 All traps—mechanical or magic—have the following elements: trigger, reset, [[rangoric-srd/skills/Investigation|Investigation]] DC, [[rangoric-srd/skills/Engineering|Engineering]] DC, attack bonus (against Armor Class or a defense, or an onset delay), damage/effect, and Challenge Rating. Some traps may also include optional elements, such as poison or a bypass. These characteristics are described below.
 
-###### Trigger
+##### Trigger
 
 A trap’s trigger determines how it is sprung.
 
@@ -74,7 +71,7 @@ If you want the trap to “see” in the dark, you must either choose the true s
 
 **Duration**: Unless a trap says otherwise, its duration is instantaneous: once triggered, it has its effect and then stops. Some traps have a duration in rounds. Such a trap keeps having its listed effect each round at the top of the initiative order (or on the initiative count when it was triggered, if that was during combat).
 
-###### Reset
+##### Reset
 
 A reset element is the set of conditions under which a trap becomes ready to trigger again.
 
@@ -86,13 +83,13 @@ A reset element is the set of conditions under which a trap becomes ready to tri
 
 **Automatic**: The trap resets itself, either immediately or after a timed interval.
 
-###### Repairing and Resetting Mechanical Traps
+##### Repairing and Resetting Mechanical Traps
 
 Repairing a mechanical trap requires a [[rangoric-srd/skills/Background|Background]] (trapmaking) check against a DC equal to the one for building it. The cost for raw materials is one-fifth of the trap’s original market price. To calculate how long it takes to fix a trap, use the same calculations you would for building it, but use the cost of the raw materials required for repair in place of the market price.
 
 Resetting a trap usually takes only a minute or so. For a trap with a more difficult reset method, you should set the time and labor required.
 
-###### Bypass (Optional Element)
+##### Bypass (Optional Element)
 
 If the builder of a trap wants to be able to move past the trap after it is created or placed, it’s a good idea to build in a bypass mechanism —something that temporarily disarms the trap. Bypass elements are typically used only with mechanical traps; spell traps usually have built-in allowances for the caster to bypass them.
 
@@ -102,7 +99,7 @@ If the builder of a trap wants to be able to move past the trap after it is crea
 
 **Hidden Lock**: A hidden lock combines the features above, requiring a DC 25 Investigation check to locate and a DC 30 Sleight of Hand check to open.
 
-###### Investigation and Engineering DCs
+##### Investigation and Engineering DCs
 
 The builder sets the [[rangoric-srd/skills/Investigation|Investigation]] and [[rangoric-srd/skills/Engineering|Engineering]] DCs for a mechanical trap. For a magic trap, the values depend on the highest-level spell used.
 
@@ -110,7 +107,7 @@ The builder sets the [[rangoric-srd/skills/Investigation|Investigation]] and [[r
 
 **Magic Trap**: The DC for both Investigation and Engineering checks is equal to 25 + the spell level of the highest-level spell used. Only a character with [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]] can attempt an Investigation check or an Engineering check involving a magic trap. These DCs do not affect the trap’s cost or CR.
 
-###### Attack Bonus
+##### Attack Bonus
 
 A trap usually makes an attack roll, either against Armor Class or against a defense ([[rangoric-srd/rules/Saving Throws|Saving Throws]]). Occasionally a trap uses both of these options, or neither (see Never Miss).
 
@@ -136,7 +133,7 @@ A secondary trap, mechanical or magical, at the bottom of a pit can be particula
 
 **Melee Attack Traps**: These traps feature such obstacles as sharp blades that emerge from walls and stone blocks that fall from ceilings. Once again, the builder sets the attack bonus.
 
-###### Damage/Effect
+##### Damage/Effect
 
 The effect of a trap is what happens to those who spring it. Usually this takes the form of either damage or a spell effect, but some traps have special effects.
 
@@ -154,7 +151,7 @@ A melee attack trap can be constructed with a built-in bonus on damage rolls, ju
 
 **Special**: Some traps have miscellaneous features that produce special effects, such as drowning for a water trap or [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]] for poison. Attacks and damage depend on the poison or are set by the builder, as appropriate.
 
-###### Miscellaneous Trap Features
+##### Miscellaneous Trap Features
 
 Some traps include optional features that can make them considerably more deadly. The most common such features are discussed below.
 
@@ -178,17 +175,17 @@ Some traps include optional features that can make them considerably more deadly
 
 **Touch Attack**: This feature applies to any trap that needs only a successful touch attack (melee or ranged) to hit.
 
-##### Sample Traps
+#### Sample Traps
 
 The costs listed for mechanical traps are market prices; those for magic traps are raw material costs. A trap whose name is a link has a note of its own with its full entry, and lists no cost. Caster level and class for the spells used to produce the trap effects are provided in the entries for magic device traps and spell traps. For all other spells used (in triggers, for example), the caster level is assumed to be the minimum required.
 
 Rangers set traps of their own, improvised on the spot and without a CR: the [[rangoric-srd/class-options/ranger-traps/Ranger Traps|ranger traps]].
 
-###### CR 1/3 Traps
+##### CR 1/3 Traps
 
 **[[rangoric-srd/rules/traps/Tripwire Trap|Tripwire Trap]]**: CR 1/3; mechanical; location trigger; automatic reset. Its full entry is in its note.
 
-###### CR 1 Traps
+##### CR 1 Traps
 
 **[[rangoric-srd/rules/traps/Arrow Trap|Arrow Trap]]**: CR 1; mechanical; touch trigger; no reset. Its full entry is in its note.
 
@@ -222,7 +219,7 @@ Rangers set traps of their own, improvised on the spot and without a CR: the [[r
 
 **Swinging Block Trap**: CR 1; mechanical; touch trigger; manual reset; Atk +5 melee (4d6, stone block); Investigation DC 20; Engineering DC 20. Market Price: 500 gp.
 
-###### CR 2 Traps
+##### CR 2 Traps
 
 **[[rangoric-srd/rules/traps/Acid Drop Trap|Acid Drop Trap]]**: CR 2; mechanical; location trigger; no reset. Its full entry is in its note.
 
@@ -258,7 +255,7 @@ Rangers set traps of their own, improvised on the spot and without a CR: the [[r
 
 **Well-Camouflaged Pit Trap**: CR 2; mechanical; location trigger; repair reset; Atk +10 vs Reflex; 10 ft. deep (1d6, fall); Investigation DC 27; Engineering DC 20. Market Price: 4,400 gp.
 
-###### CR 3 Traps
+##### CR 3 Traps
 
 **Acid Arrow Trap**: CR 3; magic device; proximity trigger (alarm); no reset; Atk +2 ranged touch; spell effect (acid arrow, 9th-level wizard, 2d4 acid/round for 4 rounds); Investigation DC 27; Engineering DC 27. Cost: 900 gp, 72 XP.
 
@@ -290,7 +287,7 @@ Rangers set traps of their own, improvised on the spot and without a CR: the [[r
 
 **[[rangoric-srd/rules/traps/Snake Spear Trap|Snake Spear Trap]]**: CR 3; mechanical; location trigger; repair reset. Its full entry is in its note.
 
-###### CR 4 Traps
+##### CR 4 Traps
 
 **Acid Arrow Trap**: CR 4; magic device; visual trigger (true seeing); automatic reset; multiple traps (two simultaneous acid arrow traps); Atk +9 ranged touch and +9 ranged touch; spell effect (acid arrow, 18th-level wizard, 2d4 acid damage for 7 rounds); Investigation DC 27; Engineering DC 27. Cost: 83,500 gp, 4,680 XP. Note: This trap is really two CR 4 acid arrow traps that fire simultaneously, using the same trigger and reset.
 
@@ -322,7 +319,7 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Wall Scythe Trap**: CR 4; mechanical; location trigger; automatic reset; Atk +20 melee (2d4+6/x4, scythe); Investigation DC 20; Engineering DC 20. Market Price: 16,400 gp.
 
-###### CR 5 Traps
+##### CR 5 Traps
 
 **Camouflaged Pit Trap**: CR 5; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 50 ft. deep (5d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Investigation DC 25; Engineering DC 17. Market Price: 8,500 gp.
 
@@ -350,7 +347,7 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Wide-Mouth Spiked Pit Trap**: CR 5; mechanical; location trigger; manual reset; Atk +10 vs Reflex; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Investigation DC 18; Engineering DC 25. Market Price: 9,000 gp.
 
-###### CR 6 Traps
+##### CR 6 Traps
 
 **Flame Strike Trap**: CR 6; magic device; proximity trigger (alarm); no reset; spell effect (flame strike, 8th-level cleric, 10-ft.-radius cylinder, 8d6 fire, +7 vs Reflex half); Investigation DC 30; Engineering DC 30. Cost: 2,000 gp, 160 XP.
 
@@ -364,7 +361,7 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Wyvern Arrow Trap**: CR 6; mechanical; location trigger; no reset; Atk +15 ranged (1d6/x3 plus poison, arrow); poison ([[rangoric-srd/rules/afflictions/Wyvern Poison|wyvern poison]], +7 vs Fortitude); Investigation DC 20; Engineering DC 20. Market Price: 12,000 gp.
 
-###### CR 7 Traps
+##### CR 7 Traps
 
 **Acid Fog Trap**: CR 7; magic device; proximity trigger (alarm); automatic reset; spell effect (acid fog, 11th-level wizard, 2d6/round acid for 11 rounds); Investigation DC 31; Engineering DC 31. Cost: 33,000 gp, 2,640 XP.
 
@@ -384,7 +381,7 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Whirling Poison Blades**: CR 7; mechanical; timed trigger; automatic reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 melee (1d4+4/19–20 plus poison, dagger); poison ([[rangoric-srd/rules/afflictions/Purple Worm Poison|purple worm poison]], +14 vs Fortitude); multiple targets (one target in each of three preselected 5-ft. squares); Investigation DC 20; Engineering DC 20. Market Price: 32,900 gp.
 
-###### CR 8 Traps
+##### CR 8 Traps
 
 **Built-to-Collapse Wall**: CR 8; mechanical; proximity trigger; no reset; Atk +20 melee (8d6, stone blocks); multiple targets (all targets in a 10-ft.-by-10-ft. area); Investigation DC 14; Engineering DC 16. Market Price: 20,000 gp.
 
@@ -410,7 +407,7 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Word of Chaos Trap**: CR 8; magic device; proximity trigger (detect law); automatic reset; spell effect (word of chaos, 13th-level cleric); Investigation DC 32; Engineering DC 32. Cost: 46,000 gp, 3,680 XP.
 
-###### CR 9 Traps
+##### CR 9 Traps
 
 **Black Tentacles Trap**: CR 9; magic device; proximity trigger (alarm); no reset; spell effect (black tentacles, 7th-level wizard, 1d4+7 tentacles, Atk +7 melee \[1d6+4, tentacle\]); multiple targets (up to six tentacles per target in each of two adjacent 5-ft. squares); Investigation DC 29; Engineering DC 29. Cost: 1,400 gp, 112 XP.
 
@@ -438,7 +435,7 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Water-Filled Room**: CR 9; mechanical; location trigger; manual reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (3 rounds); water; Investigation DC 20; Engineering DC 25. Market Price: 27,000 gp.
 
-###### CR 10 Traps
+##### CR 10 Traps
 
 **[[rangoric-srd/rules/traps/Chamber of Blades Trap|Chamber of Blades Trap]]**: CR 10; mechanical; location trigger; repair reset. Its full entry is in its note.
 
@@ -454,7 +451,7 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Water-Filled Room Trap**: CR 10; mechanical; location trigger; automatic reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (5 rounds); liquid; Investigation DC 17; Engineering DC 23. Market Price: 28,000 gp.
 
-###### CR 11 Traps
+##### CR 11 Traps
 
 **Burnt Othur Vapor Trap**: CR 11; mechanical; location trigger; repair reset; gas; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (3 rounds); poison ([[rangoric-srd/rules/afflictions/Burnt Othur Fumes|burnt othur fumes]], +8 vs Fortitude); Investigation DC 21; Engineering DC 21. Market Price: 26,300 gp.
 
@@ -464,11 +461,11 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Wide-Mouth Spiked Pit with Poisoned Spikes**: CR 11; mechanical; location trigger; manual reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 vs Reflex; 70 ft. deep (7d6, fall); multiple targets (all targets within a 10-ft.-by-10-ft. area); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 plus poison each); poison ([[rangoric-srd/rules/afflictions/Giant Wasp Poison|giant wasp poison]], +4 vs Fortitude); Investigation DC 20; Engineering DC 20. Market Price: 14,510 gp.
 
-###### CR 12 Traps
+##### CR 12 Traps
 
 **[[rangoric-srd/rules/traps/Poisoned Pit Trap|Poisoned Pit Trap]]**: CR 12; mechanical; location trigger; manual reset. Its full entry is in its note.
 
-###### CR 13 Traps
+##### CR 13 Traps
 
 **Compacting Room**: CR 13; mechanical; timed trigger; automatic reset; hidden switch bypass (Investigation DC 25); walls move together (12d6, crush); multiple targets (all targets in a 10-ft.-by- 10-ft. room); never miss; onset delay (4 rounds); Investigation DC 20; Engineering DC 22. Market Price: 54,600 gp.
 
@@ -476,43 +473,43 @@ Its curse, as an [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictio
 
 **Poisoned Spiked Pit Trap**: CR 13; mechanical; location trigger; manual reset; hidden lock bypass (Investigation DC 25, Sleight of Hand DC 30); Atk +10 vs Reflex; 50 ft. deep (5d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 plus poison each); poison ([[rangoric-srd/rules/afflictions/Purple Worm Poison|purple worm poison]], +14 vs Fortitude); Investigation DC 16; Engineering DC 25. Market Price: 25,400 gp.
 
-###### CR 14 Traps
+##### CR 14 Traps
 
 **[[rangoric-srd/rules/traps/Harm Trap|Harm Trap]]**: CR 14; magic; touch trigger; no reset. Its full entry is in its note.
 
-###### CR 15 Traps
+##### CR 15 Traps
 
 **[[rangoric-srd/rules/traps/Crushing Stone Trap|Crushing Stone Trap]]**: CR 15; mechanical; location trigger; manual reset. Its full entry is in its note.
 
-###### CR 16 Traps
+##### CR 16 Traps
 
 **Crushing Room**: CR 16; mechanical; location trigger; automatic reset; walls move together (16d6, crush); multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (2 rounds); Investigation DC 22; Engineering DC 20. Market Price: 46,400 gp.
 
 **[[rangoric-srd/rules/traps/Empowered Disintegrate Trap|Empowered Disintegrate Trap]]**: CR 16; magic; visual trigger (true seeing); no reset. Its full entry is in its note.
 
-###### CR 17 Traps
+##### CR 17 Traps
 
 **[[rangoric-srd/rules/traps/Lightning Bolt Gallery Trap|Lightning Bolt Gallery Trap]]**: CR 17; magic; proximity trigger (alarm); no reset. Its full entry is in its note.
 
-###### CR 18 Traps
+##### CR 18 Traps
 
 **[[rangoric-srd/rules/traps/Deadly Spear Trap|Deadly Spear Trap]]**: CR 18; mechanical; visual trigger (true seeing); manual reset. Its full entry is in its note.
 
-###### CR 19 Traps
+##### CR 19 Traps
 
 **[[rangoric-srd/rules/traps/Meteor Swarm Trap|Meteor Swarm Trap]]**: CR 19; magic; visual trigger (true seeing); no reset. Its full entry is in its note.
 
-###### CR 20 Traps
+##### CR 20 Traps
 
 **Destruction Trap**: CR 20; magic device; proximity trigger (alarm); no reset; spell effect (heightened destruction, 19th-level cleric, 190 damage, +13 vs Fortitude partial, 10d6 damage on a miss); Investigation DC 34; Engineering DC 34. Cost: 8,550 gp, 684 XP.
 
-##### Designing a Trap
+#### Designing a Trap
 
 **Mechanical Traps**: Simply select the elements you want the trap to have and add up the adjustments to the trap’s Challenge Rating that those elements require (see Table: CR Modifiers for Mechanical Traps) to arrive at the trap’s final CR. From the CR you can derive the DC of the [[rangoric-srd/skills/Background|Background]] (trapmaking) checks a character must make to construct the trap.
 
 **Magic Traps**: As with mechanical traps, you don’t have to do anything other than decide what elements you want and then determine the CR of the resulting trap (see Table: CR Modifiers for Magic Traps). If a player character wants to design and construct a magic trap, he must have the [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]] feat. In addition, he must be able to cast the spell or spells that the trap requires—or, failing that, he must be able to hire an NPC to cast the spells for him.
 
-###### Challenge Rating of a Trap
+##### Challenge Rating of a Trap
 
 To calculate the Challenge Rating of a trap, add all the CR modifiers (see the tables below) to the base CR for the trap type.
 
@@ -590,7 +587,7 @@ _Multiple Independent Traps_: If two or more traps act independently (they do no
 
 \* _See the note following Table: CR Modifiers for Mechanical Traps._
 
-###### Mechanical Trap Cost
+##### Mechanical Trap Cost
 
 The base cost of a mechanical trap is 1,000 gp. Apply all the modifiers from Table: Cost Modifiers for Mechanical Traps for the various features you’ve added to the trap to get the modified base cost.
 
@@ -645,7 +642,7 @@ After you’ve multiplied the modified base cost by the Challenge Rating, add th
 
 \* _Multiply cost by 20 if trap features automatic reset._
 
-###### Magic Device Trap Cost
+##### Magic Device Trap Cost
 
 Building a magic device trap involves the expenditure of experience points as well as gold pieces, and requires the services of a spellcaster. Table: Cost Modifiers for Magic Device Traps summarizes the cost information for magic device traps. If the trap uses more than one spell (for instance, a sound or visual trigger spell in addition to the main spell effect), the builder must pay for them all (except alarm, which is free unless it must be cast by an NPC; see below).
 
@@ -667,11 +664,11 @@ A magic device trap takes one day to construct per 500 gp of its cost.
 | Material components         | + Cost of all material components x 100 gp                                |
 | XP components               | + Total of XP components x 500 gp                                         |
 
-###### Spell Trap Cost
+##### Spell Trap Cost
 
 A spell trap has a cost only if the builder must hire an NPC spellcaster to cast it.
 
-###### Making DCs for Mechanical Traps
+##### Making DCs for Mechanical Traps
 
 Once you know the Challenge Rating of a trap determine the [[rangoric-srd/skills/Background|Background]] (trapmaking) DC by referring to the table and the modifiers given below.
 

@@ -3,18 +3,17 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-09
-sweep: failing
-sweep-issues:
-  - "no heading # Legendary Weapons & Familiar Items"
 ---
 
-### Legendary Weapons
+# Legendary Weapons & Familiar Items
+
+## Legendary Weapons
 
 This variant is a simple rule system that allows the abilities of weapons to improve along with those of their wielders. A character wielding a legendary weapon — whether that weapon is a sword, axe, bow, or even a magic staff — is eligible for one of the scion prestige classes (see [[#Scions|Scions]], below). As long as the wielder does not adopt the prestige class, the legendary weapon is simply a magic item with a small enhancement bonus (usually +1 or +2, or sometimes as high as +3 for truly powerful legendary weapons). But by taking levels in the prestige class, a character can unlock and utilize the weapon’s more advanced powers. Commonly, the wielder gains access to a suite of weapon-appropriate feats, special abilities tied to the weapon’s purpose, or even magical enhancements to the character’s own skills and abilities.
 
 In every case, the scion prestige class associated with a particular weapon defines which of its abilities the wielder is eligible to benefit from. The sample legendary weapons, [[rangoric-srd/magic-items/legendary-weapons/Drakeblade|Drakeblade]], [[rangoric-srd/magic-items/legendary-weapons/Hammer of the Dwarffather|Hammer of the Dwarffather]], [[rangoric-srd/magic-items/legendary-weapons/Kaiein, the Blazing Staff|Kaiein, the Blazing Staff]] and [[rangoric-srd/magic-items/legendary-weapons/Nightphantom|Nightphantom]], each detail the specific abilities of one weapon. Thus, every scion is different, even with only four variations of the prestige class to choose from.
 
-##### Scions
+#### Scions
 
 Scions come in as many varieties as there are legendary items, but each one falls into one of four distinct groupings based on the intended wielder of the item. Each class has its own note, and each sample weapon is tied to one of these prestige classes (each class note shows its sample weapon at the end).
 
@@ -28,7 +27,7 @@ Scions come in as many varieties as there are legendary items, but each one fall
 
 **Blade and Staff Scions:** Each scion class covers both kinds of legendary weapon (battleblade and battlestaff scions, spellblade and spellstaff scions, and so on). A **staff scion** wields a legendary staff or rod, and a **blade scion** any other legendary weapon. The classes are the same for both, except for one 1st-level feature that differs between blade and staff scions. ^blade-and-staff-scions
 
-###### Rules and Restrictions
+##### Rules and Restrictions
 
 None of the scion prestige classes grant a character any new weapon or armor proficiencies. Thus, it is entirely possible for a scion to be not proficient with his legendary weapon unless he independently takes the necessary weapon proficiency feat. ^scion-proficiency
 
@@ -62,7 +61,7 @@ The level of commitment that a legendary weapon demands from its wielder does no
 
 This restriction does not prevent a scion from taking levels in another class, or from using the abilities already gained as a scion while he does so. Unless the new class in some way violates the scion prerequisites (such as by requiring a different alignment), or the weapon’s description specifies penalties for advancing in another class, then the only drawback to pursuing a different class is that the scion is not gaining new powers from the weapon.
 
-##### Legendary Weapons by Tier
+#### Legendary Weapons by Tier
 
 A second way to run legendary weapons, without the scion prestige classes: the weapon grows in power by tiers as its wielder qualifies for them. ^legendary-weapons-by-tier
 
@@ -105,7 +104,7 @@ _Unbreakable:_ A legendary weapon run by tiers can't be sundered, as under [[ran
 
 **Using Both Ways Together:** The GM can combine the two. Legendary weapons then grow by tier as above, but to gain access to the weapon's power the wielder must take levels in one of the scion prestige classes: those classes open access to the higher tiers, though the wielder must still meet each tier's prerequisites. Instead of letting a player build her own legendary weapon, the GM creates it, and the wielder gains its abilities as she advances in the prestige class, as the sample legendary weapons show.
 
-##### Legends in the Campaign
+#### Legends in the Campaign
 
 The GM should place a legendary weapon into the campaign at a relatively low level, so the chosen character can grow with the weapon and work toward fulfilling its potential. A hero wielding a legendary weapon has an instinct that steers him toward the feats and skills he needs to wield the weapon to its full potential (and the weapon makes things crystal clear once it gains the power of speech). [[#^table-legendary-weapon-tiers|Table: Legendary Weapon Tiers]] shows the typical progression of a legendary weapon in a campaign.
 
@@ -113,13 +112,13 @@ The GM should place a legendary weapon into the campaign at a relatively low lev
 
 **What About Armor?** The same system can apply to armor. Use a character's base attack bonus or access to levels of spells to regulate when he can reach a new tier with the armor. Instead of granting special abilities, grant an increase in the armor bonus, a faster movement rate, or similar benefits that suit the armor's theme.
 
-### Item Familiars
+## Item Familiars
 
 Like the [[#Legendary Weapons|legendary weapons]] rules, the item familiars variant system presents a method by which a character, even a nonspellcaster, can find himself linked to a particular magic item for a large part of his career. These items gradually gain in power and sentience, and often fulfill small roles similar to those of living familiars, but sometimes they become powerful entities in their own right.
 
 To utilize these rules, the character must choose the following new feat.
 
-##### Item Familiar (General)
+#### Item Familiar (General)
 
 Choose a permanent magic item that you possess. You establish a link to that magic item, and the item improves in capability as you gain levels.
 
@@ -129,7 +128,7 @@ Choose a permanent magic item that you possess. You establish a link to that mag
 
 **Special:** If you ever lose the chosen item (have it removed from your possession for a continuous period of more than one day per level) or if the item is destroyed, you automatically lose 200 XP per level as well as all benefits derived from possessing the linked item (plus any resources you put into the item). If you recover the item, you regain these XP. You may replace a lost or destroyed item familiar after you have advanced one level, as if you were gaining an item familiar for the first time.
 
-##### Types Of Item Familiars
+#### Types Of Item Familiars
 
 An item familiar must be a permanent magic item. Typically, it tends to be a magic weapon (such as a sword, axe, or bow), a rod (one that does not depend on charges for its powers), or a ring with a permanent magical power. The GM may allow for various wondrous items to be item familiars, and in such a case can adapt the following rules fairly easily.
 
@@ -141,11 +140,11 @@ In order to be an item familiar, a magic item must:
 
 Keep in mind that the item only needs to meet the basics of this criteria. The magic item may have functions the character cannot currently use, and once the item is linked to the character he can separate from it for short periods of time without any harm.
 
-###### Intelligent Items
+##### Intelligent Items
 
 This variant system does not depend on the item in question being intelligent, but any item familiar created eventually becomes intelligent. Item familiars normally become intelligent gradually, however, which lessens the complexity of the standard rules for intelligent items.
 
-##### Bonding to an Item Familiar
+#### Bonding to an Item Familiar
 
 When a character selects an item and chooses the [[#Item Familiar (General)|Item Familiar]] feat, the character establishes a permanent, supernatural bond to the item familiar. This bond can be suppressed by an antimagic field or similar effect, but it cannot be dispelled.
 
@@ -164,7 +163,7 @@ Use [[rangoric-srd/unearthed-arcana/Legendary Weapons & Familiar Items|Table: It
 | 18th            | Special ability                                                      |
 | 21st or higher  | One additional special ability per three character levels above 20th |
 
-###### Invest Life Energy
+##### Invest Life Energy
 
 A character of 6th level or lower may invest a portion of his life force into his item familiar, receiving bonus XP in return. These XP are actually part of the item, however, so if the item is lost or destroyed, the character loses not only the bonus but a quantity of his existing XP as well.
 
@@ -174,7 +173,7 @@ For example, a 6th-level character with 19,000 XP chooses to invest his item fam
 
 If he then loses the ring, he would lose the 2,000 XP gained from the investiture (the 1,900 XP he received originally plus the bonus 100 XP he earned later), plus an additional 1,400 XP (200 XP per level), for a total loss of 3,400 XP. This loss would reduce his XP total to 18,600 and his character level to 6th.
 
-###### Invest Skill Ranks
+##### Invest Skill Ranks
 
 Whenever a character with an item familiar gains skill points, he may choose to put some or all of those skill points into his item familiar. He assigns the skill points normally, but notes that they now reside in the item familiar. For every 3 ranks he assigns to the item familiar, he gains a +1 bonus that he can apply to any single skill. This bonus can be applied to a skill in which he already has maximum ranks. He can apply multiple bonuses to the same skill, but he may not have more points of bonus in a skill than he has ranks.
 
@@ -192,7 +191,7 @@ For example, a character has just achieved 7th character level, and he takes a l
 
 He uses an asterisk to note that 1 rank for each of six skills resides in his ring. Since that adds up to a total of 6 skill ranks in the ring, he gains two +1 bonuses he can apply to any skill. He decides to assign both bonuses (a total of +2) to his Meditation skill. He only has 1 rank in the cross-class skill Perception. If he had desired, he could have applied a single +1 bonus to that skill, but not both.
 
-###### Invest Spell Slots
+##### Invest Spell Slots
 
 Only spellcasters may choose to use this option. A character with an item familiar may choose to invest a single spell slot in his familiar and gain a bonus spell slot in return. The single spell slot must be of the highest spell level he can cast, and the bonus spell slot is always two levels lower than the slot invested in the item. As the caster gains (or loses) levels, the spell slot invested in the item changes so that it is always of the highest spell level he can cast, and the bonus spell slot also changes accordingly, remaining two levels lower than that.
 
@@ -202,19 +201,19 @@ As with all other investiture options, if the item familiar is lost or destroyed
 
 For example, as a 7th-level wizard, he can cast 4th-level spells. He chooses to invest one 4th-level spell slot in his ring. The ring gains an additional 2nd-level spell slot, which he can use as long as he has the ring in his possession. When he attains 9th level, the spell slot assigned to the ring automatically becomes a 5th-level spell slot, and the bonus slot becomes a 3rd-level spell slot instead of a 2nd-level one.
 
-###### Sapience
+##### Sapience
 
 If a character with an item familiar is at least 7th level, the item gains rudimentary sapience. It gains Intelligence, Wisdom, and Charisma scores. Two of these scores (player’s or GM’s choice) are 10 and one is 12. The item familiar also gains an [[rangoric-srd/magic-items/Intelligent and Cursed Items and Artifact#Item Ego|Ego score]]. This last score should not come into play very often — an item familiar is completely loyal to its master, unless its master radically changes alignment or one or the other is affected by some strange compulsion.
 
-###### Senses
+##### Senses
 
 If a character with an item familiar is at least 7th level, the item can see and hear in a 60-foot radius as if it were a creature. It does not normally make [[rangoric-srd/skills/Perception|Perception]] checks separately from its master, but its master gains the benefit of the [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception) feat while wielding the item.
 
-###### Communication
+##### Communication
 
 If a character with an item familiar is at least 7th level, the item begins to communicate with the master using basic emotions or feelings. The item may try to tell the master of danger, for example, by putting forth a feeling of fear. It can only communicate in this manner while being worn or carried by its master.
 
-###### Special Ability
+##### Special Ability
 
 When an item familiar’s master reaches 10th level, and at every four levels thereafter, the master chooses a new special ability for the item from the following list. Once an ability is chosen, it becomes a permanent part of the item (unless otherwise specified). Some abilities have prerequisites.
 
@@ -252,19 +251,19 @@ _Prerequisite:_ The master must spend the amount of gold pieces given in the Bas
 
 _Prerequisite:_ The item must have an [[#Invest Spell Slots|invested spell slot]] of the appropriate spell level, and the master must have the ability to cast 3rd-level spells.
 
-##### Item Familiar Alignment
+#### Item Familiar Alignment
 
 An item familiar gains its master’s alignment and, if the character changes alignment, it generally changes alignment accordingly. However, if this alignment change would be in direct conflict with the item familiar’s special purpose (if any), the item does not change alignment, and it immediately severs the link between itself and its master. The link can only be reestablished when the master changes to a nonconflicting alignment.
 
 If an item familiar changes to an alignment that would preclude it using some of its powers not tied to a special purpose, the change in alignment takes place, no severing of the link occurs, and the item cannot use those powers until its alignment becomes compatible again. For example, if a neutral good rod has the ability to cast druid cantrips and the rod becomes lawful good, it loses that ability. If a holy avenger item familiar becomes nonlawful, it loses all the abilities it had for being a holy avenger but remains a +2 cold iron longsword and retains its other item familiar abilities.
 
-##### Improving An Item Familiar
+#### Improving An Item Familiar
 
 An item familiar can be improved as other magic items can be. By spending gold pieces (and time and experience points, assuming the character is the one doing the work), a character can add new abilities to his item familiar. If a character links himself to a +1 longsword, for example, it only costs 6,000 gp (or 3,000 gp and 240 XP) to add another +1 of enhancement bonus or, perhaps, a special ability that is equivalent to a +1 bonus (such as spell storing or flaming). The character can accomplish this even without having the requisite item creation feats.
 
 This type of improvement has nothing to do with the master’s character level, though it may affect the item’s eventual [[rangoric-srd/magic-items/Intelligent and Cursed Items and Artifact#Item Ego|Ego score]].
 
-##### Inheriting an Item Familiar
+#### Inheriting an Item Familiar
 
 Sometimes characters die, after which other characters pick up and use their items; this turn of events is an integral part of the d20 game.
 
@@ -280,11 +279,11 @@ _New Owner Is Same or Higher Level:_ The link succeeds. The new owner gains all 
 
 _New Owner Is Lower Level:_ The link partially succeeds. The alignment of the item familiar changes to match that of its new master, and the new owner can use all the item familiar’s special abilities and powers. However, the new master cannot benefit from any invested skill ranks or spell slots until his character level equals or exceeds that of the item familiar’s highest-level previous owner. ^new-owener-is-lower-level
 
-###### True Inheritance
+##### True Inheritance
 
 A character may willingly pass on an item familiar. This transfer can be accomplished while the owner is alive, or it can be stipulated as part of a last will and testament if the owner dies. If a living character willingly passes on an item familiar to a new owner with a matching alignment, an [[rangoric-srd/magic-items/Intelligent and Cursed Items and Artifact#Items Against Characters|Ego contest]] immediately ensues, but the new owner gains a +10 circumstance bonus on the check. If the new owner wins, the item familiar does not force an Ego contest again unless the new owner does something to violate his alignment or to obstruct the item’s special purpose (if any). The item familiar does not actually have a new master until the new owner selects the [[#Item Familiar (General)|Item Familiar]] feat, but it cooperates with its new owner.
 
-##### Awakening Powers and Abilities
+#### Awakening Powers and Abilities
 
 Rather than giving a player free rein to choose an item familiar’s special abilities, the GM may decide to create items with "sleeping" abilities that can only be awakened by having characters link themselves to them. In such cases, the Game Master retains more control over what new abilities and strange items get introduced into his game, but he does limit the likelihood of characters taking the Item Creation feat.
 

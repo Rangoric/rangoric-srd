@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Spell Points"
 ---
 
-### Spell Points
+# Spell Points
 
 The spell point system presented here allows caster to more freely pick and choose which spells they cast each day.
 
@@ -66,13 +63,13 @@ Every spellcaster has a reserve of spell points based on her class and level (se
 
 and so on...
 
-##### Preparing Spells
+### Preparing Spells
 
 With this variant, spellcasters still prepare spells as normal (assuming they normally prepare spells). In effect, casters who prepare spells are setting their list of "spells known" for the day. They need not prepare multiple copies of the same spell, since they can cast any combination of their prepared spells each day (up to the limit of their spell points).
 
 For example, a 4th-level wizard with an Intelligence score of 16, when using the spell point system, would prepare four 0-level spells, four 1st-level spells (three plus her bonus spell for high Int) and three 2nd-level spells (two plus her bonus spell for high Int). These spells make up her entire list of spells that she can cast during the day, though she can cast any combination of them, as long as she has sufficient spell points.
 
-###### Bonus Spell Points and Bonus Spells
+#### Bonus Spell Points and Bonus Spells
 
 Any spellcaster who would normally receive bonus spells for a high ability-score receives bonus spell points instead. In effect, the character can simply cast more of her spells each day.
 
@@ -94,7 +91,7 @@ For class features that grant bonus spells of a nonfixed spell lecel (such as th
 
 For example, a 4th-level fighter/4th-level sorcerer who gains a level of [[rangoric-srd/prestige-classes/Dragon Disciple|dragon disciple]] gets a bonus spell. Since the character is capable of casting 2nd-level spells, she receives 3 bonus spells points (2\*2=4, 4-1=3).
 
-###### Spontaneous Spellcasting
+#### Spontaneous Spellcasting
 
 Characters who cast all their spells spontaneously - such as bards and sorcerers - don't have to prepare spells. They can cast any spell they know by spending the requisite number of spell points.
 
@@ -102,11 +99,11 @@ Characters with the ability to cast a limited nimber of spells spontaneously (su
 
 Under this sytem, the [[rangoric-srd/class-options/domains/Healing Domain|Healing]] domain becomes a relatively poor choice for good-aligned clerics, since they gain less of a benefit for that domain.
 
-###### Regaining Spell Points
+#### Regaining Spell Points
 
 Spellcasters regain lost spell ponts whenever they could normally regain spells. Doing this requires the same amount of rest and preparation or concentration time as normal for the class. Without this period of rest and mental preparation, the caster's mind isn't ready to regain its power. Spell points are not divorced from the body; they are part of it. Using spell points is mentally tiring, and without the requisite preriod of rest, they do not regenerate. Any spell points spelnt within the last 8 hours count against a character's daily limit and aren't regained.
 
-##### Casting Spells
+### Casting Spells
 
 Each spell costs a cetain number of spell points to cast. The higher the level of the spell, the more points it costs. Table: Spell Point Costs describes each spell's cost.  
 **Table: Spell Point Costs**
@@ -136,7 +133,7 @@ For example, even at 7th level, a wizard's [[rangoric-srd/spells/Lightning Bolt|
 
 Similarly, her [[rangoric-srd/spells/Magic Missile|magic missile]] spell only shoots one missile unless she spends extra spell points. An extra 2 spell points increases the caster level from 1st to 3rd, granting her one additional missile. She can spend a maximum of 6 additional spell points in this manner, increasing her effective caster level to 7th for damage purposes and granting her a total of four missiles. If she were 9th level or higher, she could spend a maximum of 8 extra spell points, granting her five missiles (just like a 9th-level caster).
 
-##### Metamagic and Spell Points
+### Metamagic and Spell Points
 
 In the spell point system, a DM has two options for how to adjudicate metamagic effects. In either case, casters need not specially prepare metamagic versions of their spells - they can simply choose to apply the metamagic effect at the time of casting. Doing this does not increase the spells casting time.
 
@@ -152,19 +149,19 @@ The second option is simpler but less flexible. In this option, each selection o
 
 You could even combine these options, allowing a spellcaster with a metamagic feat to use the feat three times per day for free, but any additional uses in the same day would cost extra spell points. Only choose this combination approach if you're comfortable with characters throwing around a lot of metamagic spells.
 
-##### Multiclass Spellcasters
+### Multiclass Spellcasters
 
 A character with nonstacking spellcasting ability from multiple classes (such as a cleric/wizard) has a separate pool of spell points for each spellcasting class. Such characters may only spend spell points on spells granted by that class. Bonus spell points from a high ability score apply to each pool separately, even if the same ability score is tied to more than one spellcasting class. In the rare situations when a character has prepared or knows the same spell in two different slots (such as a druid/ranger preparing [[rangoric-srd/spells/Delay Poison|delay poison]] as both a 2nd-level druid spell and a 1st-level ranger spell), the character can cast the spell using either pool of spell points, but the spell is treated as being cast by a caster of the level of the class from which the spell points are drawn.
 
 For example, a 5th-level cleric/2nd-level bard has 15 spell points (plus bonus spell points for high Wisdom) for his cleric spells and 0 spell points (plus bonus spell points for high Charisma) for his bard spells. When he casts [[rangoric-srd/spells/Cure Moderate Wounds|cure moderate wounds]], the points for that spell must be drawn from his pool of cleric spell points. If he knows [[rangoric-srd/spells/Cure Light Wounds|cure light wounds]] as a bard spell and has also prepared it as a cleric spell, he may cast it either as a cleric or as a bard. As a cleric spell, the spell is cast at 5th level and heals 1d8+5 points of damage; as a bard spell, it is cast at 2nd level and heals 1d8+2 points of damage.
 
-##### Miscellaneous Issues
+### Miscellaneous Issues
 
 When a character would lose a spell slot (such as from being raised from the dead), he instead loses the number of spell points required to cast his highest level spell.
 
 Spells that allow a character to recall or recast a spell don't function in this system. (It doesn't make any sense to have a spell that gives you more spell points, since you're either paying more than you get, getting nothing, or getting more than you paid.) Items that function similarly can work, but differently - they restore a number of spell points required to cast a spell of that level. A Pearl of Power for 3rd-level spells, for instance, would restore 5 spell points to a character's pool of available points when activated.
 
-##### Spell Point Variant: Vitalizing
+### Spell Point Variant: Vitalizing
 
 In the vitalizing system, spellcasters can potentially cast a great number of spells in a day, but every spell cast is a potential burden on the caster's health and vitality. Reaching for and directing magical energy is a dangerous and taxing exercise, at least as difficult as heavy labor or prolonged exertion.
 
@@ -176,7 +173,7 @@ When his spell points drop to one-quarter of his maximum or less, he becomes [[r
 
 For example, a 1st-level cleric with 3 spell points (2 for his level, +1 bonus spell point for high Wisdom) enters a fight by casting [[rangoric-srd/spells/Bless|bless]] on his allies, spending 1 of his 3 spell points. Doing this has no ill effect on him, since he still has more than half his spell points remaining. If, during the fight, he then casts [[rangoric-srd/spells/Divine Favor|divine favor]], spending another spell point, he now becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]], since he has only one-third of his spell points remaining. After the fight, he spontaneously casts [[rangoric-srd/spells/Cure Light Wounds|cure light wounds]] on a wounded party member, spending his last spell point. Not only has he exhausted his spells for the day, but he has [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] his body as well.
 
-###### Recovering Spell Points
+#### Recovering Spell Points
 
 In the vitalizing system, spellcasters must rest to recover their spell points and restore their physical well-being. A character's spell point total is tied directly to his level of fatigue. If an [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] character rests for 1 hour, he becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] - and his spell point total rises to one-third of his maximum (round fractions down). A second hour of rest increases the spellcaster's spell point total to two-thirds of his maximum. It takes another 6 hours of rest to replenish the last one-third of his spell points and shake the physical effects of the spellcasting. Spells that remove fatigue and exhaustion (such as [[rangoric-srd/spells/Heal (Spell)|heal]] and [[rangoric-srd/spells/Restoration|restoration]]) leave the recipient with a spell point total equal to two-thirds of his normal maximum.
 
@@ -184,13 +181,13 @@ As in the standard rules, a spellcaster mist rest for a full 8 hours before prep
 
 **Mundane Fatigue:** If a spellcaster is subject to some other effect that would make him [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] or [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]], he loses spell points accordingly. If he becomes fatigued, his spell point total drops to one-half of his normal maximum (round down), and if her becomes exhausted, his spell point total drops to one-quarter his normal maximum.
 
-###### Optional Vitalizing Variants
+#### Optional Vitalizing Variants
 
 As a further variant of this system, all spellcasters gain bonus spell points based on their Constitution scores rather than the ability score that normally grants bonus spells. This variant reflects the idea that spellcasting power is tied to the caster's physical health. It also essentially requires spellcasters to have two high ability scores, though most spellcasters are happy to have a high Constitution score anyway.
 
 A second optional variant would allow a spellcaster to exceed his normal pool of spell points, but at great personal risk. Doing so successfully requires a [[rangoric-srd/spells/Magic Overview#Concentration|Concentration]] check (DC 20 + spell level). Each time a character casts a spell for which he does not have sufficient spell points and subsequently fails the Concentration check, he takes both lethal and nonlethal damage equal to the level of the spell cast. A desperate (or unwary) spellcaster can literally cast himself into unconsciousness in this manner.
 
-##### BEHIND THE CURTAIN: SPELL POINTS
+### BEHIND THE CURTAIN: SPELL POINTS
 
 The spell point system dramatically expands the versality of a spellcaster. Since she's no longer tied to using a specific number of spell slots, she can much more easily adapt to situations. In effect, spell points make all classes work more like the sorcerer, and make the sorcerer (or bard) work even more like the sorcerer. In general, spellcasters become more powerful - though they aren't capable of casting any spell they couldn't cast before, they are now capable of casting more high-level spells per day and more of whichever spells they need. If a 15th-level cleric needs to cast [[rangoric-srd/spells/Heal (Spell)|heal]] a dozen times during an adventure, he can do that (though not much else).
 
@@ -198,7 +195,7 @@ One balancing factor is the cost for casters to increase the damage dealt by the
 
 If you use this variant, consider adding other game elements that influence (or are influenced by) spell points. These might include magic items that grant (or cost) spell points, feats that grant bonus spell points (or make certains spells cost fewer spell points to cast), special abilites that drain spell points from casters, and so forth.
 
-##### House Rule: Daily Spell List
+### House Rule: Daily Spell List
 
 This variant spontaneous casting system is designed for spellcasters who normally prepare their spells in advance (including clerics, druids, paladins, rangers, and wizards). A spellcaster using this variant prepares the same number of spells per spell level as normal. However, instead of preparing the exact combination of spells that she can cast that day (such as two [[rangoric-srd/spells/Magic Missile|magic missile]] spells and one [[rangoric-srd/spells/Mage Armor|mage armor]] spell for a 2nd-level wizard with Int 14), the spellcaster prepares a list of spells for each spell level from which she can spontaneously cast as she chooses.
 
@@ -212,7 +209,7 @@ In the last 2nd Edition AD\&D campaign I ran, I incorporated this spontaneous ca
 
 _-Andy Collins_
 
-##### House Rule: Simplified NPC Spellcasters
+### House Rule: Simplified NPC Spellcasters
 
 I enjoy running high-level NPC spellcasters because they have the potential to challenge and surprise my players. Sometimes, however, I feel as if I'm not playing the evil wizard or vile cleric up to his potential. These characters are supposed to be incredibly intelligent or at least frighteningly intuitive, yet when I choose their spells before the adventure begins, I can't always anticipate choices my players will make. So I cheat... just a bit.
 
