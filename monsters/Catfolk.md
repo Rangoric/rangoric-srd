@@ -64,7 +64,7 @@ Personal growth is part of catfolk culture, as is expression as a means of perso
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Cat's Luck|Cat's Luck]] (Ex)**: Once per day when an attack targets a catfolk’s Reflex Defense, it can make the attacker roll twice and take the worse result. It must decide to use this ability before the attack is rolled.
+**[[rangoric-srd/monsters/abilities/Cat's Luck|Cat's Luck]] (Ex)**: Once per day when an attack targets a catfolk’s Reflex Defense, it can make the attacker [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the worse result]]. It must decide to use this ability before the attack is rolled.
 
 **[[rangoric-srd/monsters/abilities/Sprinter|Sprinter]] (Ex)**: A catfolk gains a 10-foot racial bonus to its speed when using the charge, run, or withdraw actions.
 

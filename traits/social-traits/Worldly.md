@@ -10,4 +10,4 @@ pi-review: 2026-11-24
 
 **Category**: [[rangoric-srd/traits/Character Traits#Social Traits|social trait]].
 
-You have acquired an unusual breadth of life experience—more than others of your age, race, or culture. Once per day when attempting a skill check for a skill you're untrained in, you can roll twice and take the better result.
+You have acquired an unusual breadth of life experience—more than others of your age, race, or culture. Once per day when attempting a skill check for a skill you're untrained in, you can [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the better result]].

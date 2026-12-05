@@ -41,6 +41,6 @@ This spell harnesses the power of the seasons to protect the target and grant a 
 >
 > _Summer_: The target is surrounded by tiny motes of light. While the spell remains in effect, the target's base speed increases 10 feet. The target may instead increase its base speed by 30 feet for 1 round by reducing the spell's total remaining duration by 1 hour.
 >
-> _Fall_: A cloak of autumn leaves appears on the target. While the spell remains in effect, the target gains a +2 morale bonus on Fortitude Defense. The target can decide to make any attack against its defenses from disease or poison roll twice and take the lower result by reducing the spell's total remaining duration by 1 hour.
+> _Fall_: A cloak of autumn leaves appears on the target. While the spell remains in effect, the target gains a +2 morale bonus on Fortitude Defense. The target can decide to make any attack against its defenses from disease or poison [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the lower result]] by reducing the spell's total remaining duration by 1 hour.
 >
 > _Winter_: A flutter of snow and crisp air surrounds the target. While this spell remains in effect, the target automatically succeeds at Acrobatics skill checks made to avoid falling while moving across slick or narrow surfaces. The target can move freely through difficult terrain for 1 round by reducing the spell's remaining duration by 1 hour. Difficult terrain created by magic affects the target normally.

@@ -16,7 +16,7 @@ _A [[rangoric-srd/class-options/domains/Domains#^subdomains|subdomain]] of the [
 
 This power replaces the [[rangoric-srd/class-options/domains/Trickery Domain#Granted Powers|master's illusion]] power of the [[rangoric-srd/class-options/domains/Trickery Domain|Trickery]] domain.
 
-**Thief of the Gods (Su)**: At 8th level, when you make an [[rangoric-srd/skills/Engineering|Engineering]] or [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] check, you can roll twice and take the higher result. Using this ability is a free action. You can use this ability once per day at 8th level, plus one additional time per day for every 2 levels beyond 8th.
+**Thief of the Gods (Su)**: At 8th level, when you make an [[rangoric-srd/skills/Engineering|Engineering]] or [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] check, you can [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the higher result]]. Using this ability is a free action. You can use this ability once per day at 8th level, plus one additional time per day for every 2 levels beyond 8th.
 
 ## Replacement Domain Spells
 

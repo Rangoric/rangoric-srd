@@ -74,4 +74,4 @@ Adhukaits speak Common and Infernal.
 
 **[[rangoric-srd/monsters/abilities/Dance of Disaster|Dance of Disaster]] (Su)**: Whenever an adhukait hits with a melee attack during a full-attack action, it can move 10 feet before making its next attack. The adhukait's normal speed does not limit this movement—it can move 10 feet after any successful hit among its four attacks, as long as it has another attack to make.
 
-**[[rangoric-srd/monsters/abilities/Dual Mind|Dual Mind]] (Su)**: An adhukait is a single creature with two distinct minds, so a mind-affecting effect that attacks it rolls twice and takes the worse result.
+**[[rangoric-srd/monsters/abilities/Dual Mind|Dual Mind]] (Su)**: An adhukait is a single creature with two distinct minds, so a mind-affecting effect that attacks it [[rangoric-srd/rules/Basics#Fortune and Misfortune|rolls twice and takes the worse result]].

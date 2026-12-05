@@ -18,7 +18,7 @@ _An [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-archetypes|inquisitor]
 
 The world is full of dangerous magic, and many recoil in the face of such power. The spellbreaker, by contrast, learns to recognize and resist certain types of magic, wading through waves of magic to reach her foes.
 
-**Strong-Willed (Ex)**: At 1st level, a spellbreaker is able to stand strong against magical effects that seek to control, compel, or persuade her. A mind-affecting effect that attacks the spellbreaker’s Will rolls twice and takes the worse result. This ability replaces [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-monster-lore|monster lore]].
+**Strong-Willed (Ex)**: At 1st level, a spellbreaker is able to stand strong against magical effects that seek to control, compel, or persuade her. A mind-affecting effect that attacks the spellbreaker’s Will [[rangoric-srd/rules/Basics#Fortune and Misfortune|rolls twice and takes the worse result]]. This ability replaces [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-monster-lore|monster lore]].
 
 **Defense against Magic (Ex)**: At 3rd level, a spellbreaker picks a single [[rangoric-srd/classes/Wizard#^wizard-arcane-school|wizard school]]. She gains a +1 bonus on defenses against arcane spells of that school. Every four levels beyond 3rd, the spellbreaker picks a new school and gains this bonus against arcane spells of that school (to a maximum of five schools of magic at 19th level). Furthermore, each time the spellbreaker picks a new school, the bonuses for the schools she has already chosen increase by 1. This ability replaces all bonus [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-teamwork-feat|teamwork feats]].
 

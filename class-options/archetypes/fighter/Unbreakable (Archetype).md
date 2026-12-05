@@ -36,6 +36,6 @@ The unbreakable is a warrior of indomitable will, unstoppable and implacable onc
 
 **Unlimited Endurance (Ex)**: At 15th level, when an unbreakable is [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]], he only suffers the effects of the fatigued condition instead, but does require 1 hour of rest to reduce this condition to the actual fatigued condition. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4.
 
-**Miraculous Recovery (Ex)**: At 17th level, when an ongoing effect attacks an unbreakable again, it rolls twice and takes the worse roll. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 4.
+**Miraculous Recovery (Ex)**: At 17th level, when an ongoing effect attacks an unbreakable again, it [[rangoric-srd/rules/Basics#Fortune and Misfortune|rolls twice and takes the worse roll]]. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 4.
 
 **Unbreakable Mind (Ex)**: At 20th level, an unbreakable becomes nearly impossible to sway with honeyed words or magic. He gains immunity to mind-affecting effects. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-mastery|weapon mastery]].

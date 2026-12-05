@@ -14,7 +14,7 @@ Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
 Racial Traits:
 
 - Low-Light Vision: Catfolk have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Cat's Luck: Once per day when an effect attacks a catfolk’s Reflex Defense, he can make the attacker roll twice and take the worse result. He must decide to use this ability before the attack is rolled.
+- Cat's Luck: Once per day when an effect attacks a catfolk’s Reflex Defense, he can make the attacker [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the worse result]]. He must decide to use this ability before the attack is rolled.
 - Sprinter: Catfolk have [[rangoric-srd/races/racial-traits/Sprinter|sprinter]].
 - Natural Hunter: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks.
 

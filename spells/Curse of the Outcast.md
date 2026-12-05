@@ -41,4 +41,4 @@ _Enchantment (Compulsion) \[Curse, Emotion, Mind-Affecting\]_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-Everything about the target seems off-putting and grating, and everyone he meets is compelled to see the worst in him. Whenever the target attempts a Deception, Persuasion, Intimidation, or Perform check, he must roll twice and take the lower result. Additionally, each creature he encounters has its initial attitude toward him reduced by one step (helpful becomes friendly, friendly becomes indifferent, and so on).
+Everything about the target seems off-putting and grating, and everyone he meets is compelled to see the worst in him. Whenever the target attempts a Deception, Persuasion, Intimidation, or Perform check, he must [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the lower result]]. Additionally, each creature he encounters has its initial attitude toward him reduced by one step (helpful becomes friendly, friendly becomes indifferent, and so on).
