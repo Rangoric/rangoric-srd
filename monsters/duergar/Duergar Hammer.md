@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "12d8+36 (93 hp)"
+hit-dice: "12d10+36 (105 hp)"
 initiative: "+9"
 speed: "60 ft. (12 squares)"
 armor-class: "25 (+3 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +1 natural, +2 Wis), touch 21, flat-footed 20"
-base-attack: "+9"
+base-attack: "+12"
 cmb: "+14"
-cmd: "33 (37 vs. bull rush or trip)"
-attack: "Unarmed strike +14 melee (2d6+2) or unarmed strike flurry of blows +15 melee (2d6+2) or +2 shuriken +16 ranged (1d2+4) or +2 shuriken flurry of blows +17 ranged (1d2+4)"
-full-attack: "Unarmed strike +14/+9 melee (2d6+2); or unarmed strike flurry of blows +15/+15/+10/+10/+5 melee (2d6+2); or +2 shuriken +16/+11 ranged (1d2+4); or +2 shuriken flurry of blows +17/+17/+12/+12/+7 ranged (1d2+4)"
+cmd: "36 (40 vs. bull rush or trip)"
+attack: "Unarmed strike +17 melee (2d6+2) or unarmed strike flurry of blows +17 melee (2d6+2) or +2 shuriken +19 ranged (1d2+4) or +2 shuriken flurry of blows +19 ranged (1d2+4)"
+full-attack: "Unarmed strike +17/+12/+7 melee (2d6+2); or unarmed strike flurry of blows +17/+17/+17/+12/+7 melee (2d6+2); or +2 shuriken +19/+14/+9 ranged (1d2+4); or +2 shuriken flurry of blows +19/+19/+19/+14/+9 ranged (1d2+4)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (12/day, +8 vs Fortitude), spell-like abilities"
-special-qualities: "Darkvision 120 ft., improved evasion, born in darkness, earth glide, fade from sight, fast movement, gray heart, ki pool (10 points, cold iron, lawful, magic), maneuver training, slow and steady, stability, immunity to disease, paralysis, phantasms and poison, light sensitivity"
-defenses: "Fort 21, Ref 24, Will 21 (+2 vs. spells)"
+special-qualities: "Darkvision 120 ft., improved evasion, born in darkness, earth glide, fade from sight, fast movement, gray heart, ki pool (10 points, cold iron, lawful, magic), slow and steady, stability, immunity to disease, paralysis, phantasms and poison, light sensitivity"
+defenses: "Fort 21, Ref 24, Will 17 (+2 vs. spells)"
 abilities: "Str 14, Dex 20, Con 14, Int 10, Wis 15, Cha 4"
 skills: "Acrobatics +20, Athletics +2 (+14 jumping), Escape Artist +20, Perception +17, Stealth +20"
 skill-ranks: "Acrobatics 12, Athletics 0, Escape Artist 12, Perception 12, Stealth 12"
@@ -36,17 +36,17 @@ pi-review: 2026-11-21
 # Duergar Hammer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 12d8+36 (93 hp)
+- **Hit Dice**: 12d10+36 (105 hp)
 - **Initiative**: +9
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 25 (+3 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +1 natural, +2 Wis), touch 21, flat-footed 20
-- **Base Attack**: +9; **CMB**: +14; **CMD**: 33 (37 vs. bull rush or trip)
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +14 melee (2d6+2) or unarmed strike flurry of blows +15 melee (2d6+2) or +2 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +16 ranged (1d2+4) or +2 shuriken flurry of blows +17 ranged (1d2+4)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +14/+9 melee (2d6+2); or unarmed strike flurry of blows +15/+15/+10/+10/+5 melee (2d6+2); or +2 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +16/+11 ranged (1d2+4); or +2 shuriken flurry of blows +17/+17/+12/+12/+7 ranged (1d2+4)
+- **Base Attack**: +12; **CMB**: +14; **CMD**: 36 (40 vs. bull rush or trip)
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +17 melee (2d6+2) or unarmed strike flurry of blows +17 melee (2d6+2) or +2 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +19 ranged (1d2+4) or +2 shuriken flurry of blows +19 ranged (1d2+4)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +17/+12/+7 melee (2d6+2); or unarmed strike flurry of blows +17/+17/+17/+12/+7 melee (2d6+2); or +2 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +19/+14/+9 ranged (1d2+4); or +2 shuriken flurry of blows +19/+19/+19/+14/+9 ranged (1d2+4)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (12/day, +8 vs Fortitude), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], born in darkness, [[rangoric-srd/monsters/abilities/Earth Glide|earth glide]], fade from sight, [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], gray heart, [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (10 points, cold iron, lawful, magic), maneuver training, slow and steady, stability, immunity to disease, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], phantasms and poison, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
-- **Defenses**: Fort 21, Ref 24, Will 21 (+2 vs. spells)
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], born in darkness, [[rangoric-srd/monsters/abilities/Earth Glide|earth glide]], fade from sight, [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], gray heart, [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (10 points, cold iron, lawful, magic), slow and steady, stability, immunity to disease, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], phantasms and poison, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Defenses**: Fort 21, Ref 24, Will 17 (+2 vs. spells)
 - **Abilities**: Str 14, Dex 20, Con 14, Int 10, Wis 15, Cha 4
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +20, [[rangoric-srd/skills/Athletics|Athletics]] +2 (+14 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +20, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +20
 - **Unassigned Flavor Skill Points**: 12

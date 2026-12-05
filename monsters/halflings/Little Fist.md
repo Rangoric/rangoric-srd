@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "14d8+14 (80 hp)"
+hit-dice: "14d10+14 (94 hp)"
 initiative: "+8"
 speed: "60 ft. (12 squares)"
 armor-class: "29 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +2 natural, +1 size, +5 Wis), touch 25, flat-footed 24"
-base-attack: "+10"
+base-attack: "+14"
 cmb: "+16"
-cmd: "36"
-attack: "+1 unarmed strike +16 melee (1d10+4) or +1 unarmed strike flurry of blows +18 melee (1d10+4) or masterwork shortbow +16 ranged (1d4/×3)"
-full-attack: "+1 unarmed strike +16/+11 melee (1d10+4); or +1 unarmed strike flurry of blows +18/+18/+13/+13/+8 melee (1d10+4); or masterwork shortbow +16/+11 ranged (1d4/×3)"
+cmd: "40"
+attack: "+1 unarmed strike +20 melee (1d10+4) or +1 unarmed strike flurry of blows +20 melee (1d10+4) or masterwork shortbow +20 ranged (1d4/×3)"
+full-attack: "+1 unarmed strike +20/+15/+10 melee (1d10+4); or +1 unarmed strike flurry of blows +20/+20/+20/+15/+10 melee (1d10+4); or masterwork shortbow +20/+15/+10 ranged (1d4/×3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (14/day, +12 vs Fortitude)"
-special-qualities: "Improved evasion, abundant step, diamond body, diamond soul, fast movement, high jump, ki pool (12 points, lawful, magic), maneuver training, purity of body, slow fall 70 ft., wholeness of body, immunity to disease and poison, spell resistance 24"
-defenses: "Fort 22, Ref 25, Will 26 (+2 vs. enchantments, +2 vs. fear)"
+special-qualities: "Improved evasion, abundant step, diamond body, diamond soul, fast movement, high jump, ki pool (12 points, cold iron/silver, lawful, magic), purity of body, slow fall, wholeness of body, immunity to disease and poison, spell resistance 24"
+defenses: "Fort 22, Ref 25, Will 21 (+2 vs. enchantments, +2 vs. fear)"
 abilities: "Str 16, Dex 18, Con 12, Int 11, Wis 20, Cha 10"
 skills: "Acrobatics +20, Athletics +12 (+40 jumping), Perception +20, Performance (wind instruments) +17, Sense Motive +20, Society +16, Stealth +23, Theology +8"
 skill-ranks: "Acrobatics 13, Athletics 6, Perception 12, Performance (wind instruments) 14, Sense Motive 12, Society 13, Stealth 10, Theology 5"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Little Fist
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 14d8+14 (80 hp)
+- **Hit Dice**: 14d10+14 (94 hp)
 - **Initiative**: +8
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 29 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +2 natural, +1 size, +5 Wis), touch 25, flat-footed 24
-- **Base Attack**: +10; **CMB**: +16; **CMD**: 36
-- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +16 melee (1d10+4) or +1 unarmed strike flurry of blows +18 melee (1d10+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortbow|shortbow]] +16 ranged (1d4/×3)
-- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +16/+11 melee (1d10+4); or +1 unarmed strike flurry of blows +18/+18/+13/+13/+8 melee (1d10+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortbow|shortbow]] +16/+11 ranged (1d4/×3)
+- **Base Attack**: +14; **CMB**: +16; **CMD**: 40
+- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +20 melee (1d10+4) or +1 unarmed strike flurry of blows +20 melee (1d10+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortbow|shortbow]] +20 ranged (1d4/×3)
+- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +20/+15/+10 melee (1d10+4); or +1 unarmed strike flurry of blows +20/+20/+20/+15/+10 melee (1d10+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortbow|shortbow]] +20/+15/+10 ranged (1d4/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (14/day, +12 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (12 points, lawful, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 70 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 24
-- **Defenses**: Fort 22, Ref 25, Will 26 (+2 vs. enchantments, +2 vs. fear)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (12 points, cold iron/silver, lawful, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 24
+- **Defenses**: Fort 22, Ref 25, Will 21 (+2 vs. enchantments, +2 vs. fear)
 - **Abilities**: Str 16, Dex 18, Con 12, Int 11, Wis 20, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +20, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+40 jumping), [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Performance|Performance]] (wind instruments) +17, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +20, [[rangoric-srd/skills/Society|Society]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +23, [[rangoric-srd/skills/Theology|Theology]] +8
 - **Unassigned Flavor Skill Points**: 4

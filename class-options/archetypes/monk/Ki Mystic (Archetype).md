@@ -5,7 +5,6 @@ option-type: "archetype"
 class: ["Monk"]
 replaces:
   - "still mind (3rd)"
-  - "ki pool (4th)"
   - "purity of body (5th)"
   - "diamond body (11th)"
   - "diamond soul (13th)"
@@ -20,7 +19,7 @@ _A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-opti
 
 The _ki_ mystic believes that violence is sometimes necessary, but knowing and understanding is the true root of perfection. Through meditation and spiritual visions, a _ki_ mystic can see beyond the veil of reality to the underlying truth of all existence. A _ki_ mystic has the following class features.
 
-**Ki Mystic (Su)**: At 3rd level, a _ki_ mystic gains a [[rangoric-srd/classes/Monk#^monk-ki-pool|pool of *ki* points]] equal to his Wisdom modifier. The pool increases to 1/2 his monk level + his Wisdom modifier + 2 at level 4. If the monk has at least 1 point of _ki_ in his _ki_ pool, he gains a +2 bonus on all [[rangoric-srd/skills/Knowledge|Knowledge skill]] checks. As a swift action, the monk can spend 1 _ki_ point immediately before making an ability, or skill check to gain a +4 insight bonus on the check. This ability replaces [[rangoric-srd/classes/Monk#^monk-still-mind|still mind]].
+**Ki Mystic (Su)**: At 4th level, a _ki_ mystic's [[rangoric-srd/classes/Monk#^monk-ki-pool|*ki* pool]] increases by 2. If the monk has at least 1 point of _ki_ in his _ki_ pool, he gains a +2 bonus on all [[rangoric-srd/skills/Knowledge|Knowledge skill]] checks. As a swift action, the monk can spend 1 _ki_ point immediately before making an ability, or skill check to gain a +4 insight bonus on the check. This ability replaces [[rangoric-srd/classes/Monk#^monk-still-mind|still mind]].
 
 **Mystic Insight (Su)**: At 5th level, a _ki_ mystic becomes apt at giving just the right word of advice in just the nick of time. As an immediate action, the monk can spend 2 _ki_ points to grant an ally within 30 feet the ability to reroll a single attack roll or to make a single attack against its defense reroll, keeping the result better for it. The ally must be able to hear the monk to gain the reroll benefit. This ability replaces [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]].
 

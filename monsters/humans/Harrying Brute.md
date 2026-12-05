@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d8+10 (45 hp)"
+hit-dice: "7d10+10 (52 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+4 armor, +1 Dex, +1 dodge, +1 monk, +3 Wis), touch 16, flat-footed 18"
-base-attack: "+5"
+base-attack: "+7"
 cmb: "—"
 cmd: ""
-attack: "Unarmed strike +10 melee (1d8+4) or masterwork sai +10 melee (1d4+4) or unarmed strike flurry of blows +10 melee (1d8+4) or dagger +6 ranged (1d4+4/19–20)"
-full-attack: "Unarmed strike +10 melee (1d8+4); or masterwork sai +10 melee (1d4+4); or unarmed strike flurry of blows +10/+10/+5 melee (1d8+4); or dagger +6 ranged (1d4+4/19–20)"
+attack: "Unarmed strike +12 melee (1d8+4) or masterwork sai +12 melee (1d4+4) or unarmed strike flurry of blows +12 melee (1d8+4) or dagger +8 ranged (1d4+4/19–20)"
+full-attack: "Unarmed strike +12/+7 melee (1d8+4); or masterwork sai +12/+7 melee (1d4+4); or unarmed strike flurry of blows +12/+12/+7 melee (1d8+4); or dagger +8/+3 ranged (1d4+4/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (7/day, +6 vs Fortitude)"
-special-qualities: "Evasion, fast movement, high jump, ki pool (6 points, magic), maneuver training, purity of body, slow fall 30 ft., wholeness of body, immunity to disease"
-defenses: "Fort 17, Ref 17, Will 19 (+2 vs. enchantments)"
+special-qualities: "Evasion, fast movement, high jump, ki pool (6 points, cold iron/silver, magic), purity of body, slow fall, immunity to disease"
+defenses: "Fort 17, Ref 17, Will 16 (+2 vs. enchantments)"
 abilities: "Str 18, Dex 13, Con 12, Int 10, Wis 16, Cha 8"
 skills: "Acrobatics +10, Athletics +10 (+25 jumping), Intimidation +6, Perception +11, Performance (percussion instruments) +10, Sense Motive +13, Society +5, Theology +6"
 skill-ranks: "Acrobatics 6, Athletics 3, Intimidation 4, Perception 5, Performance (percussion instruments) 7, Sense Motive 7, Society 2, Theology 3"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Harrying Brute
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d8+10 (45 hp)
+- **Hit Dice**: 7d10+10 (52 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+4 armor, +1 Dex, +1 dodge, +1 monk, +3 Wis), touch 16, flat-footed 18
-- **Base Attack**: +5; **CMB**: —; **CMD**:
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +10 melee (1d8+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sai|sai]] +10 melee (1d4+4) or unarmed strike flurry of blows +10 melee (1d8+4) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +6 ranged (1d4+4/19–20)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +10 melee (1d8+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sai|sai]] +10 melee (1d4+4); or unarmed strike flurry of blows +10/+10/+5 melee (1d8+4); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +6 ranged (1d4+4/19–20)
+- **Base Attack**: +7; **CMB**: —; **CMD**:
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +12 melee (1d8+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sai|sai]] +12 melee (1d4+4) or unarmed strike flurry of blows +12 melee (1d8+4) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +8 ranged (1d4+4/19–20)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +12/+7 melee (1d8+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sai|sai]] +12/+7 melee (1d4+4); or unarmed strike flurry of blows +12/+12/+7 melee (1d8+4); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +8/+3 ranged (1d4+4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (7/day, +6 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (6 points, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 30 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
-- **Defenses**: Fort 17, Ref 17, Will 19 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (6 points, cold iron/silver, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
+- **Defenses**: Fort 17, Ref 17, Will 16 (+2 vs. enchantments)
 - **Abilities**: Str 18, Dex 13, Con 12, Int 10, Wis 16, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+25 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Performance|Performance]] (percussion instruments) +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Society|Society]] +5, [[rangoric-srd/skills/Theology|Theology]] +6
 - **Unassigned Flavor Skill Points**: 3

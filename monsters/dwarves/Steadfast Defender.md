@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "9d8+49 (93 hp)"
+hit-dice: "9d10+49 (102 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "22 (+4 armor, +1 deflection, +1 Dex, +2 monk, +4 Wis), touch 18, flat-footed 21"
-base-attack: "+6"
+base-attack: "+9"
 cmb: "+12 (+14 bull rush or trip)"
-cmd: "30 (36 vs. bull rush or trip)"
-attack: "Unarmed strike +9 melee (1d10+3) or masterwork heavy pick +10 melee (1d6+4/×4) or unarmed strike flurry of blows +10 melee (1d10+3) or masterwork shuriken +8 ranged (1d2+3) or masterwork shuriken flurry of blows +8 ranged (1d2+3)"
-full-attack: "Unarmed strike +9/+4 melee (1d10+3); or masterwork heavy pick +10/+5 melee (1d6+4/×4); or unarmed strike flurry of blows +10/+10/+5/+5 melee (1d10+3); or masterwork shuriken +8/+3 ranged (1d2+3); or masterwork shuriken flurry of blows +8/+8/+3/+3 ranged (1d2+3)"
+cmd: "33 (39 vs. bull rush or trip)"
+attack: "Unarmed strike +12 melee (1d10+3) or masterwork heavy pick +13 melee (1d6+4/×4) or unarmed strike flurry of blows +12 melee (1d10+3) or masterwork shuriken +11 ranged (1d2+3) or masterwork shuriken flurry of blows +10 ranged (1d2+3)"
+full-attack: "Unarmed strike +12/+7 melee (1d10+3); or masterwork heavy pick +13/+8 melee (1d6+4/×4); or unarmed strike flurry of blows +12/+12/+7 melee (1d10+3); or masterwork shuriken +11/+6 ranged (1d2+3); or masterwork shuriken flurry of blows +10/+10/+5 ranged (1d2+3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, flurry of blows, stunning fist (9/day, +8 vs Fortitude)"
-special-qualities: "Defensive training (+4 dodge bonus to AC vs. giants), improved evasion, fast movement, high jump, ki pool (8 points, magic), maneuver training, purity of body, slow fall 40 ft., wholeness of body, immunity to disease"
-defenses: "Fort 22, Ref 18, Will 21 (+2 vs. poison, spells, and spell-like abilities; +2 vs. enchantments)"
+special-qualities: "Defensive training (+4 dodge bonus to AC vs. giants), improved evasion, fast movement, high jump, ki pool (8 points, cold iron/silver, magic), purity of body, slow fall, wholeness of body, immunity to disease"
+defenses: "Fort 22, Ref 18, Will 18 (+2 vs. poison, spells, and spell-like abilities; +2 vs. enchantments)"
 abilities: "Str 16, Dex 12, Con 20, Int 10, Wis 18, Cha 6"
 skills: "Acrobatics +11, Appraise +9 (+11 to assess nonmagical metals or gemstones), Athletics +8 (+25 jumping), Dungeoneering +5, Engineering +5, Investigation +0 (+2 to notice unusual stonework), Perception +16, Sense Motive +12, Stealth +9"
 skill-ranks: "Acrobatics 7, Appraise 9, Athletics 2, Dungeoneering 2, Engineering 2, Perception 9, Sense Motive 5, Stealth 5"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Steadfast Defender
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 9d8+49 (93 hp)
+- **Hit Dice**: 9d10+49 (102 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 22 (+4 armor, +1 deflection, +1 Dex, +2 monk, +4 Wis), touch 18, flat-footed 21
-- **Base Attack**: +6; **CMB**: +12 (+14 bull rush or trip); **CMD**: 30 (36 vs. bull rush or trip)
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +9 melee (1d10+3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Pick|heavy pick]] +10 melee (1d6+4/×4) or unarmed strike flurry of blows +10 melee (1d10+3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +8 ranged (1d2+3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] shuriken flurry of blows +8 ranged (1d2+3)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +9/+4 melee (1d10+3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Pick|heavy pick]] +10/+5 melee (1d6+4/×4); or unarmed strike flurry of blows +10/+10/+5/+5 melee (1d10+3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +8/+3 ranged (1d2+3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] shuriken flurry of blows +8/+8/+3/+3 ranged (1d2+3)
+- **Base Attack**: +9; **CMB**: +12 (+14 bull rush or trip); **CMD**: 33 (39 vs. bull rush or trip)
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +12 melee (1d10+3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Pick|heavy pick]] +13 melee (1d6+4/×4) or unarmed strike flurry of blows +12 melee (1d10+3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +11 ranged (1d2+3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] shuriken flurry of blows +10 ranged (1d2+3)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +12/+7 melee (1d10+3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Pick|heavy pick]] +13/+8 melee (1d6+4/×4); or unarmed strike flurry of blows +12/+12/+7 melee (1d10+3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +11/+6 ranged (1d2+3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] shuriken flurry of blows +10/+10/+5 ranged (1d2+3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (9/day, +8 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (8 points, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 40 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
-- **Defenses**: Fort 22, Ref 18, Will 21 (+2 vs. poison, spells, and spell-like abilities; +2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (8 points, cold iron/silver, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
+- **Defenses**: Fort 22, Ref 18, Will 18 (+2 vs. poison, spells, and spell-like abilities; +2 vs. enchantments)
 - **Abilities**: Str 16, Dex 12, Con 20, Int 10, Wis 18, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Appraise|Appraise]] +9 (+11 to assess nonmagical metals or gemstones), [[rangoric-srd/skills/Athletics|Athletics]] +8 (+25 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Engineering|Engineering]] +5, [[rangoric-srd/skills/Investigation|Investigation]] +0 (+2 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +9
 - **Unassigned Flavor Skill Points**: 3

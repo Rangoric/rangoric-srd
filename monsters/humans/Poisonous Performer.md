@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "11d8+7 (60 hp)"
+hit-dice: "11d10+7 (71 hp)"
 initiative: "+8"
 speed: "60 ft. (12 squares)"
 armor-class: "23 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +2 monk, +3 Wis), touch 21, flat-footed 18"
-base-attack: "+8"
+base-attack: "+11"
 cmb: "+12 (+14 trip)"
-cmd: "30 (32 vs. trip)"
-attack: "Unarmed strike +12 melee (1d10+1/19–20) or unarmed strike flurry of blows +13 melee (1d10+1/19–20) or shuriken +12 ranged (1d2+1 plus poison) or shuriken flurry of blows +13 ranged (1d2+1 plus poison)"
-full-attack: "Unarmed strike +12/+7 melee (1d10+1/19–20); or unarmed strike flurry of blows +13/+13/+8/+8/+3 melee (1d10+1/19–20); or shuriken +12/+7 ranged (1d2+1 plus poison); or shuriken flurry of blows +13/+13/+8/+8/+3 ranged (1d2+1 plus poison)"
+cmd: "33 (35 vs. trip)"
+attack: "Unarmed strike +15 melee (1d10+1/19–20) or unarmed strike flurry of blows +15 melee (1d10+1/19–20) or shuriken +15 ranged (1d2+1 plus poison) or shuriken flurry of blows +15 ranged (1d2+1 plus poison)"
+full-attack: "Unarmed strike +15/+10/+5 melee (1d10+1/19–20); or unarmed strike flurry of blows +15/+15/+15/+10/+5 melee (1d10+1/19–20); or shuriken +15/+10/+5 ranged (1d2+1 plus poison); or shuriken flurry of blows +15/+15/+15/+10/+5 ranged (1d2+1 plus poison)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (11/day, +8 vs Fortitude), poison"
-special-qualities: "Improved evasion, diamond body, fast movement, high jump, ki pool (8 points, lawful, magic), maneuver training, purity of body, slow fall 50 ft., wholeness of body, immunity to disease and poison"
-defenses: "Fort 18, Ref 22, Will 21 (+2 vs. enchantments)"
+special-qualities: "Improved evasion, diamond body, fast movement, high jump, ki pool (8 points, cold iron/silver, lawful, magic), purity of body, slow fall, wholeness of body, immunity to disease and poison"
+defenses: "Fort 18, Ref 22, Will 17 (+2 vs. enchantments)"
 abilities: "Str 12, Dex 18, Con 10, Int 13, Wis 17, Cha 10"
 skills: "Acrobatics +17, Athletics +9 (+32 jumping), Deception +16, Linguistics +12, Perception +14, Performance (dance, percussion instruments) +9, Sense Motive +17, Sleight of Hand +9, Stealth +15"
 skill-ranks: "Acrobatics 10, Athletics 5, Deception 13, Linguistics 11, Perception 8, Performance (dance, percussion instruments) 5, Sense Motive 11, Sleight of Hand 2, Stealth 8"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Poisonous Performer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 11d8+7 (60 hp)
+- **Hit Dice**: 11d10+7 (71 hp)
 - **Initiative**: +8
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 23 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +2 monk, +3 Wis), touch 21, flat-footed 18
-- **Base Attack**: +8; **CMB**: +12 (+14 trip); **CMD**: 30 (32 vs. trip)
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +12 melee (1d10+1/19–20) or unarmed strike flurry of blows +13 melee (1d10+1/19–20) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +12 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) or shuriken flurry of blows +13 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +12/+7 melee (1d10+1/19–20); or unarmed strike flurry of blows +13/+13/+8/+8/+3 melee (1d10+1/19–20); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +12/+7 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]]); or shuriken flurry of blows +13/+13/+8/+8/+3 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
+- **Base Attack**: +11; **CMB**: +12 (+14 trip); **CMD**: 33 (35 vs. trip)
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +15 melee (1d10+1/19–20) or unarmed strike flurry of blows +15 melee (1d10+1/19–20) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +15 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) or shuriken flurry of blows +15 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +15/+10/+5 melee (1d10+1/19–20); or unarmed strike flurry of blows +15/+15/+15/+10/+5 melee (1d10+1/19–20); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +15/+10/+5 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]]); or shuriken flurry of blows +15/+15/+15/+10/+5 ranged (1d2+1 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (11/day, +8 vs Fortitude), [[rangoric-srd/monsters/abilities/Poison|poison]]
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (8 points, lawful, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 50 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
-- **Defenses**: Fort 18, Ref 22, Will 21 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (8 points, cold iron/silver, lawful, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
+- **Defenses**: Fort 18, Ref 22, Will 17 (+2 vs. enchantments)
 - **Abilities**: Str 12, Dex 18, Con 10, Int 13, Wis 17, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+32 jumping), [[rangoric-srd/skills/Deception|Deception]] +16, [[rangoric-srd/skills/Linguistics|Linguistics]] +12, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Performance|Performance]] (dance, percussion instruments) +9, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +17, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +15
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (unarmed strike), [[rangoric-srd/feats/Improved Feint|Improved Feint]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception), [[rangoric-srd/feats/Stunning Fist|Stunning Fist]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]

@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "2d8+5 (17 hp)"
+hit-dice: "2d10+5 (19 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+1 Dex, +1 dodge, +2 Wis), touch 14, flat-footed 12"
-base-attack: "+1"
-cmb: "+5"
-cmd: "19"
-attack: "Unarmed strike +5 melee (1d6+4) or masterwork nunchaku +6 melee (1d6+4) or masterwork nunchaku flurry of blows +4 melee (1d6+4) or light crossbow +2 ranged (1d8/19–20)"
-full-attack: "Unarmed strike +5 melee (1d6+4); or masterwork nunchaku +6 melee (1d6+4); or masterwork nunchaku flurry of blows +4/+4 melee (1d6+4); or light crossbow +2 ranged (1d8/19–20)"
+base-attack: "+2"
+cmb: "+6"
+cmd: "20"
+attack: "Unarmed strike +6 melee (1d6+4) or masterwork nunchaku +7 melee (1d6+4) or masterwork nunchaku flurry of blows +6 melee (1d6+4) or light crossbow +3 ranged (1d8/19–20)"
+full-attack: "Unarmed strike +6 melee (1d6+4); or masterwork nunchaku +7 melee (1d6+4); or masterwork nunchaku flurry of blows +6/+6 melee (1d6+4); or light crossbow +3 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (2/day, +3 vs Fortitude)"
 special-qualities: "Evasion"
-defenses: "Fort 15, Ref 14, Will 15"
+defenses: "Fort 15, Ref 14, Will 12"
 abilities: "Str 19, Dex 12, Con 15, Int 8, Wis 14, Cha 10"
 skills: "Acrobatics +5, Deception +1, Intimidation +5, Perception +7, Sense Motive +7, Stealth +5"
 skill-ranks: "Acrobatics 1, Deception 1, Intimidation 2, Perception 2, Sense Motive 2, Stealth 1"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Bullying Brawler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 2d8+5 (17 hp)
+- **Hit Dice**: 2d10+5 (19 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+1 Dex, +1 dodge, +2 Wis), touch 14, flat-footed 12
-- **Base Attack**: +1; **CMB**: +5; **CMD**: 19
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +5 melee (1d6+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +6 melee (1d6+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] nunchaku flurry of blows +4 melee (1d6+4) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +2 ranged (1d8/19–20)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +5 melee (1d6+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +6 melee (1d6+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] nunchaku flurry of blows +4/+4 melee (1d6+4); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +2 ranged (1d8/19–20)
+- **Base Attack**: +2; **CMB**: +6; **CMD**: 20
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +7 melee (1d6+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] nunchaku flurry of blows +6 melee (1d6+4) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +3 ranged (1d8/19–20)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +7 melee (1d6+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] nunchaku flurry of blows +6/+6 melee (1d6+4); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +3 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (2/day, +3 vs Fortitude)
 - **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]]
-- **Defenses**: Fort 15, Ref 14, Will 15
+- **Defenses**: Fort 15, Ref 14, Will 12
 - **Abilities**: Str 19, Dex 12, Con 15, Int 8, Wis 14, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Deception|Deception]] +1, [[rangoric-srd/skills/Intimidation|Intimidation]] +5, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +5
 - **Unassigned Flavor Skill Points**: 2

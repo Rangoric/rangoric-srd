@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Human"]
-hit-dice: "11d8+55 (108 hp)"
+hit-dice: "11d10+55 (119 hp)"
 initiative: "+9"
 speed: "60 ft. (12 squares)"
 armor-class: "34 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +4 monk, +4 Wis, +7 natural), touch 25, flat-footed 28"
-base-attack: "+8"
+base-attack: "+11"
 cmb: "+17 (+21 grapple)"
-cmd: "39 (41 vs. grapple)"
-attack: "Unarmed strike +15 melee (2d8+6/19–20 plus energy drain) or flurry of blows +15 melee (2d8+6/19–20 plus energy drain) or slam +14 melee (1d4+6 plus energy drain)"
-full-attack: "Unarmed strike +15/+10 melee (2d8+6/19–20 plus energy drain); or flurry of blows +15/+15/+10/+10/+5 melee (2d8+6/19–20 plus energy drain); or slam +14 melee (1d4+6 plus energy drain)"
+cmd: "42 (44 vs. grapple)"
+attack: "Unarmed strike +18 melee (2d8+6/19–20 plus energy drain) or flurry of blows +17 melee (2d8+6/19–20 plus energy drain) or slam +17 melee (1d4+6 plus energy drain)"
+full-attack: "Unarmed strike +18/+13/+8 melee (2d8+6/19–20 plus energy drain); or flurry of blows +17/+17/+17/+12/+7 melee (2d8+6/19–20 plus energy drain); or slam +17 melee (1d4+6 plus energy drain)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Blood drain, children of the night, create spawn, dominate (+8 vs Will), energy drain (2 levels, +8 vs Fortitude), flurry of blows, life from a stone, life funnel, steal ki"
-special-qualities: "Darkvision 60 ft., fast healing 5, channel resistance +4, improved evasion, change shape (dire bat or wolf, beast shape II ), fast movement, gaseous form, high jump, ki pool (9 points, cold iron/lawful/magic), life funnel, maneuver training, shadowless, slow fall 50 ft., spider climb, damage reduction 10/magic and silver, immunity to disease and poison, undead traits, resistance to cold 10 and electricity 10, vampire weaknesses"
-defenses: "Fort 20, Ref 24, Will 21 (+2 vs. enchantments)"
+special-qualities: "Darkvision 60 ft., fast healing 5, channel resistance +4, improved evasion, change shape (dire bat or wolf, beast shape II ), fast movement, gaseous form, high jump, ki pool (9 points, cold iron/lawful/magic), life funnel, shadowless, slow fall, spider climb, damage reduction 10/magic and silver, immunity to disease and poison, undead traits, resistance to cold 10 and electricity 10, vampire weaknesses"
+defenses: "Fort 20, Ref 24, Will 17 (+2 vs. enchantments)"
 abilities: "Str 22, Dex 20, Con —, Int 14, Wis 18, Cha 16"
 skills: "Acrobatics +19, Athletics +20 (+43 jumping), Intimidation +17, Perception +32, Sense Motive +26, Society +16, Stealth +27"
 skill-ranks: "Acrobatics 11, Athletics 11, Intimidation 11, Perception 15, Sense Motive 15, Society 11, Stealth 11"
@@ -36,17 +36,17 @@ pi-review: 2026-11-23
 # Enlightened Vampire
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Human)
-- **Hit Dice**: 11d8+55 (108 hp)
+- **Hit Dice**: 11d10+55 (119 hp)
 - **Initiative**: +9
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 34 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +4 monk, +4 Wis, +7 natural), touch 25, flat-footed 28
-- **Base Attack**: +8; **CMB**: +17 (+21 grapple); **CMD**: 39 (41 vs. grapple)
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +15 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]) or flurry of blows +15 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]) or slam +14 melee (1d4+6 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]])
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +15/+10 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]); or flurry of blows +15/+15/+10/+10/+5 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]); or slam +14 melee (1d4+6 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]])
+- **Base Attack**: +11; **CMB**: +17 (+21 grapple); **CMD**: 42 (44 vs. grapple)
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +18 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]) or flurry of blows +17 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]) or slam +17 melee (1d4+6 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]])
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +18/+13/+8 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]); or flurry of blows +17/+17/+17/+12/+7 melee (2d8+6/19–20 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]); or slam +17 melee (1d4+6 plus [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]])
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/monsters/abilities/Blood Drain|Blood drain]], [[rangoric-srd/monsters/vampires/Alternate Vampire#^children-of-the-night|children of the night]], [[rangoric-srd/monsters/abilities/Create Spawn|create spawn]], [[rangoric-srd/monsters/vampires/Alternate Vampire#^dominate|dominate]] (+8 vs Will), [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]] (2 levels, +8 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], life from a stone, life funnel, steal ki
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5, [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (dire bat or wolf, beast shape II ), [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/monsters/vampires/Alternate Vampire#^gaseous-form|gaseous form]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (9 points, cold iron/lawful/magic), life funnel, maneuver training, [[rangoric-srd/monsters/vampires/Alternate Vampire#^shadowless|shadowless]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 50 ft., [[rangoric-srd/monsters/vampires/Alternate Vampire#^spider-climb|spider climb]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic and silver, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10 and electricity 10, [[rangoric-srd/monsters/vampires/Alternate Vampire#^weaknesses|vampire weaknesses]]
-- **Defenses**: Fort 20, Ref 24, Will 21 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5, [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (dire bat or wolf, beast shape II ), [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/monsters/vampires/Alternate Vampire#^gaseous-form|gaseous form]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (9 points, cold iron/lawful/magic), life funnel, [[rangoric-srd/monsters/vampires/Alternate Vampire#^shadowless|shadowless]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/monsters/vampires/Alternate Vampire#^spider-climb|spider climb]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic and silver, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10 and electricity 10, [[rangoric-srd/monsters/vampires/Alternate Vampire#^weaknesses|vampire weaknesses]]
+- **Defenses**: Fort 20, Ref 24, Will 17 (+2 vs. enchantments)
 - **Abilities**: Str 22, Dex 20, Con —, Int 14, Wis 18, Cha 16
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Athletics|Athletics]] +20 (+43 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +17, [[rangoric-srd/skills/Perception|Perception]] +32, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Society|Society]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +27
 - **Unassigned Flavor Skill Points**: 11

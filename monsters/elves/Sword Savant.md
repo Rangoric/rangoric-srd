@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "19d8+19 (108 hp)"
+hit-dice: "19d10+19 (127 hp)"
 initiative: "+5"
 speed: "90 ft. (18 squares)"
 armor-class: "31 (+4 armor, +2 deflection, +5 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 25"
-base-attack: "+14"
+base-attack: "+19"
 cmb: "+24 (+26 trip)"
-cmd: "46 (48 vs. trip)"
-attack: "+3 longsword +23 melee (1d8+10/17–20/×2) or +1 unarmed strike +20 melee (2d8+6) or +1 unarmed strike flurry of blows +23 melee (2d8+6) or +1 shuriken +20 ranged (1d2+6) or +1 shuriken flurry of blows +23 ranged (1d2+6)"
-full-attack: "+3 longsword +23/+18/+13 melee (1d8+10/17–20/×2); or +1 unarmed strike +20/+15/+10 melee (2d8+6); or +1 unarmed strike flurry of blows +23/+23/+18/+18/+13/+13/+8 melee (2d8+6); or +1 shuriken +20/+15/+10 ranged (1d2+6); or +1 shuriken flurry of blows +23/+23/+18/+18/+13/+13/+8 ranged (1d2+6)"
+cmd: "51 (53 vs. trip)"
+attack: "+3 longsword +28 melee (1d8+10/17–20/×2) or +1 unarmed strike +25 melee (2d8+6) or +1 unarmed strike flurry of blows +25 melee (2d8+6) or +1 shuriken +25 ranged (1d2+6) or +1 shuriken flurry of blows +25 ranged (1d2+6)"
+full-attack: "+3 longsword +28/+23/+18/+13 melee (1d8+10/17–20/×2); or +1 unarmed strike +25/+20/+15/+10 melee (2d8+6); or +1 unarmed strike flurry of blows +25/+25/+25/+20/+15/+10 melee (2d8+6); or +1 shuriken +25/+20/+15/+10 ranged (1d2+6); or +1 shuriken flurry of blows +25/+25/+25/+20/+15/+10 ranged (1d2+6)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, quivering palm (1/day, +14 vs Fortitude), stunning fist (19/day, +14 vs Fortitude)"
-special-qualities: "Improved evasion, abundant step, diamond body, diamond soul, empty body, fast movement, high jump, ki pool (16 points, adamantine, lawful, magic), maneuver training, purity of body, slow fall 90 ft., timeless body, wholeness of body, immunity to disease and poison, spell resistance 29"
-defenses: "Fort 24, Ref 29, Will 29 (+4 vs. enchantments)"
+special-qualities: "Improved evasion, abundant step, diamond body, diamond soul, empty body, fast movement, high jump, ki pool (16 points, adamantine, cold iron/silver, lawful, magic), purity of body, slow fall, timeless body, wholeness of body, immunity to disease and poison, spell resistance 29"
+defenses: "Fort 24, Ref 29, Will 24 (+4 vs. enchantments)"
 abilities: "Str 20, Dex 20, Con 10, Int 12, Wis 20, Cha 8"
 skills: "Acrobatics +27, Arcana +6, Athletics +5 (+48 jumping), Intimidation +12, Linguistics +23, Perception +19, Sense Motive +26, Society +14, Stealth +16, Theology +9"
 skill-ranks: "Acrobatics 19, Arcana 2, Athletics 0, Intimidation 10, Linguistics 19, Perception 11, Sense Motive 18, Society 10, Stealth 8, Theology 5"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Sword Savant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 19d8+19 (108 hp)
+- **Hit Dice**: 19d10+19 (127 hp)
 - **Initiative**: +5
 - **Speed**: 90 ft. (18 squares)
 - **Armor Class**: 31 (+4 armor, +2 deflection, +5 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 25
-- **Base Attack**: +14; **CMB**: +24 (+26 trip); **CMD**: 46 (48 vs. trip)
-- **Attack**: +3 [[rangoric-srd/equipment/weapons/Longsword|longsword]] +23 melee (1d8+10/17–20/×2) or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +20 melee (2d8+6) or +1 unarmed strike flurry of blows +23 melee (2d8+6) or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +20 ranged (1d2+6) or +1 shuriken flurry of blows +23 ranged (1d2+6)
-- **Full Attack**: +3 [[rangoric-srd/equipment/weapons/Longsword|longsword]] +23/+18/+13 melee (1d8+10/17–20/×2); or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +20/+15/+10 melee (2d8+6); or +1 unarmed strike flurry of blows +23/+23/+18/+18/+13/+13/+8 melee (2d8+6); or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +20/+15/+10 ranged (1d2+6); or +1 shuriken flurry of blows +23/+23/+18/+18/+13/+13/+8 ranged (1d2+6)
+- **Base Attack**: +19; **CMB**: +24 (+26 trip); **CMD**: 51 (53 vs. trip)
+- **Attack**: +3 [[rangoric-srd/equipment/weapons/Longsword|longsword]] +28 melee (1d8+10/17–20/×2) or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +25 melee (2d8+6) or +1 unarmed strike flurry of blows +25 melee (2d8+6) or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +25 ranged (1d2+6) or +1 shuriken flurry of blows +25 ranged (1d2+6)
+- **Full Attack**: +3 [[rangoric-srd/equipment/weapons/Longsword|longsword]] +28/+23/+18/+13 melee (1d8+10/17–20/×2); or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +25/+20/+15/+10 melee (2d8+6); or +1 unarmed strike flurry of blows +25/+25/+25/+20/+15/+10 melee (2d8+6); or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +25/+20/+15/+10 ranged (1d2+6); or +1 shuriken flurry of blows +25/+25/+25/+20/+15/+10 ranged (1d2+6)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/class-options/ki-powers/Quivering Palm (Ki Power)|quivering palm]] (1/day, +14 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (19/day, +14 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/class-options/ki-powers/Empty Body (Ki Power)|empty body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (16 points, adamantine, lawful, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 90 ft., [[rangoric-srd/classes/Monk#^monk-timeless-body|timeless body]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 29
-- **Defenses**: Fort 24, Ref 29, Will 29 (+4 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/class-options/ki-powers/Empty Body (Ki Power)|empty body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (16 points, adamantine, cold iron/silver, lawful, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/classes/Monk#^monk-timeless-body|timeless body]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 29
+- **Defenses**: Fort 24, Ref 29, Will 24 (+4 vs. enchantments)
 - **Abilities**: Str 20, Dex 20, Con 10, Int 12, Wis 20, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +27, [[rangoric-srd/skills/Arcana|Arcana]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+48 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Linguistics|Linguistics]] +23, [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Society|Society]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +16, [[rangoric-srd/skills/Theology|Theology]] +9
 - **Unassigned Flavor Skill Points**: 1

@@ -9,7 +9,6 @@ replaces:
   - "bonus feat (Dodge, Mobility, Spring Attack)"
   - "evasion (2nd)"
   - "fast movement (3rd)"
-  - "ki pool (4th: speed)"
   - "slow fall (4th–20th)"
   - "high jump (5th)"
   - "improved evasion (9th)"
@@ -31,7 +30,7 @@ Through discipline and training, an ironskin monk hardens his body to withstand 
 
 **Resilience (Ex)**: At 2nd level, an ironskin monk can shake off the physical effects of certain attacks. If an attack against his Fortitude that has a reduced effect on a miss misses him, he instead avoids the effect entirely. This ability can be used only if the monk is wearing light armor or no armor. A [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] monk does not gain the benefits of resilience. This ability replaces [[rangoric-srd/classes/Monk#^monk-evasion|evasion]].
 
-**Ki Pool (Su)**: At 4th level, an ironskin monk can spend 1 point from his _ki_ pool to gain a damage bonus equal to 1/2 his level against objects and constructs for 1 round. This replaces the ability to increase speed with [[rangoric-srd/classes/Monk#^monk-ki-pool|*ki*]].
+**Ki Pool (Su)**: At 4th level, an ironskin monk can spend 1 point from his _ki_ pool to gain a damage bonus equal to 1/2 his level against objects and constructs for 1 round.
 
 **Staggering Blow (Ex)**: At 5th level, an ironskin monk attacking with an unarmed strike can spend 1 point from his _ki_ pool as a free action after a successful critical hit to [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|stagger]] the creature struck for 1 round (vs Fortitude, attack bonus 1/2 the ironskin monk's level + the ironskin monk's Wisdom modifier). This ability replaces [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]].
 

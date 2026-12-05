@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "3d8+3 (20 hp)"
+hit-dice: "3d10+3 (23 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+4 armor, +1 Dex, +1 dodge, +4 Wis), touch 16, flat-footed 18"
-base-attack: "+2"
+base-attack: "+3"
 cmb: "+5"
-cmd: "20"
-attack: "Unarmed strike +5 melee (1d6+2) or nunchaku +4 melee (1d6+2) or unarmed strike flurry of blows +3 melee (1d6+2) or shuriken +3 ranged (1d2+2)"
-full-attack: "Unarmed strike +5 melee (1d6+2); or nunchaku +4 melee (1d6+2); or unarmed strike flurry of blows +3/+3 melee (1d6+2); or shuriken +3 ranged (1d2+2)"
+cmd: "21"
+attack: "Unarmed strike +6 melee (1d6+2) or nunchaku +5 melee (1d6+2) or unarmed strike flurry of blows +5 melee (1d6+2) or shuriken +4 ranged (1d2+2)"
+full-attack: "Unarmed strike +6 melee (1d6+2); or nunchaku +5 melee (1d6+2); or unarmed strike flurry of blows +5/+5 melee (1d6+2); or shuriken +4 ranged (1d2+2)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (3/day, +5 vs Fortitude)"
-special-qualities: "Evasion, fast movement, maneuver training"
-defenses: "Fort 14, Ref 14, Will 17 (+2 vs. enchantments)"
+special-qualities: "Evasion, fast movement, ki pool (5 points, magic)"
+defenses: "Fort 14, Ref 14, Will 15"
 abilities: "Str 14, Dex 13, Con 12, Int 10, Wis 19, Cha 8"
 skills: "Acrobatics +7, Athletics +6 (+10 jumping), Fieldcraft +5, Intimidation +5, Perception +10, Sense Motive +10, Stealth +7"
 skill-ranks: "Acrobatics 3, Athletics 1, Fieldcraft 1, Intimidation 3, Perception 3, Sense Motive 3, Stealth 3"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Vigilant Bodyguard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 3d8+3 (20 hp)
+- **Hit Dice**: 3d10+3 (23 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+4 armor, +1 Dex, +1 dodge, +4 Wis), touch 16, flat-footed 18
-- **Base Attack**: +2; **CMB**: +5; **CMD**: 20
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +5 melee (1d6+2) or [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +4 melee (1d6+2) or unarmed strike flurry of blows +3 melee (1d6+2) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +3 ranged (1d2+2)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +5 melee (1d6+2); or [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +4 melee (1d6+2); or unarmed strike flurry of blows +3/+3 melee (1d6+2); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +3 ranged (1d2+2)
+- **Base Attack**: +3; **CMB**: +5; **CMD**: 21
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+2) or [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +5 melee (1d6+2) or unarmed strike flurry of blows +5 melee (1d6+2) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +4 ranged (1d2+2)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+2); or [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] +5 melee (1d6+2); or unarmed strike flurry of blows +5/+5 melee (1d6+2); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +4 ranged (1d2+2)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (3/day, +5 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], maneuver training
-- **Defenses**: Fort 14, Ref 14, Will 17 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (5 points, magic)
+- **Defenses**: Fort 14, Ref 14, Will 15
 - **Abilities**: Str 14, Dex 13, Con 12, Int 10, Wis 19, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +6 (+10 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +5, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +7
 - **Unassigned Flavor Skill Points**: 3

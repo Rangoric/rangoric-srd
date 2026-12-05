@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "18d8+64 (148 hp)"
+hit-dice: "18d10+64 (166 hp)"
 initiative: "+6"
 speed: "90 ft. (18 squares)"
 armor-class: "31 (+4 armor, +1 deflection, +6 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 24"
-base-attack: "+13"
+base-attack: "+18"
 cmb: "+24 (+26 grapple, +28 trip)"
-cmd: "47 (49 vs. trip)"
-attack: "+2 unarmed strike +21 melee (2d8+4) or masterwork cold iron dagger +20 melee (1d4+2/19–20) or +2 unarmed strike flurry of blows +24 melee (2d8+4) or masterwork cold iron dagger +20 ranged (1d4+2/19–20)"
-full-attack: "+2 unarmed strike +21/+16/+11 melee (2d8+4); or masterwork cold iron dagger +20/+15/+10 melee (1d4+2/19–20); or +2 unarmed strike flurry of blows +24/+24/+19/+19/+14/+14/+9 melee (2d8+4); or masterwork cold iron dagger +20/+15/+10 ranged (1d4+2/19–20)"
+cmd: "52 (54 vs. trip)"
+attack: "+2 unarmed strike +26 melee (2d8+4) or masterwork cold iron dagger +25 melee (1d4+2/19–20) or +2 unarmed strike flurry of blows +26 melee (2d8+4) or masterwork cold iron dagger +25 ranged (1d4+2/19–20)"
+full-attack: "+2 unarmed strike +26/+21/+16/+11 melee (2d8+4); or masterwork cold iron dagger +25/+20/+15/+10 melee (1d4+2/19–20); or +2 unarmed strike flurry of blows +26/+26/+26/+21/+16/+11 melee (2d8+4); or masterwork cold iron dagger +25/+20/+15/+10 ranged (1d4+2/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, quivering palm (1/day, +14 vs Fortitude), stunning fist (18/day, +14 vs Fortitude)"
-special-qualities: "Low-light vision, improved evasion, abundant step, diamond body, diamond soul, elf blood, fast movement, high jump, ki pool (14 points, adamantine, lawful, magic), maneuver training, purity of body, slow fall 90 ft., timeless body, wholeness of body, immunity to disease and poison, spell resistance 28"
-defenses: "Fort 26, Ref 29, Will 28 (+4 vs. enchantments)"
+special-qualities: "Low-light vision, improved evasion, abundant step, diamond body, diamond soul, elf blood, fast movement, high jump, ki pool (14 points, adamantine, cold iron/silver, lawful, magic), purity of body, slow fall, timeless body, wholeness of body, immunity to disease and poison, spell resistance 28"
+defenses: "Fort 26, Ref 29, Will 23 (+4 vs. enchantments)"
 abilities: "Str 14, Dex 22, Con 16, Int 13, Wis 20, Cha 11"
 skills: "Acrobatics +33, Athletics +5 (+47 jumping), Deception +8, Perception +24, Performance (dance) +22, Persuasion +8, Sense Motive +26, Society +8, Stealth +23, Theology +7"
 skill-ranks: "Acrobatics 24, Athletics 3, Deception 5, Perception 16, Performance (dance) 18, Persuasion 5, Sense Motive 18, Society 4, Stealth 14, Theology 3"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Grove Guardian
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 18d8+64 (148 hp)
+- **Hit Dice**: 18d10+64 (166 hp)
 - **Initiative**: +6
 - **Speed**: 90 ft. (18 squares)
 - **Armor Class**: 31 (+4 armor, +1 deflection, +6 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 24
-- **Base Attack**: +13; **CMB**: +24 (+26 grapple, +28 trip); **CMD**: 47 (49 vs. trip)
-- **Attack**: +2 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +21 melee (2d8+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +20 melee (1d4+2/19–20) or +2 unarmed strike flurry of blows +24 melee (2d8+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +20 ranged (1d4+2/19–20)
-- **Full Attack**: +2 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +21/+16/+11 melee (2d8+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +20/+15/+10 melee (1d4+2/19–20); or +2 unarmed strike flurry of blows +24/+24/+19/+19/+14/+14/+9 melee (2d8+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +20/+15/+10 ranged (1d4+2/19–20)
+- **Base Attack**: +18; **CMB**: +24 (+26 grapple, +28 trip); **CMD**: 52 (54 vs. trip)
+- **Attack**: +2 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +26 melee (2d8+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +25 melee (1d4+2/19–20) or +2 unarmed strike flurry of blows +26 melee (2d8+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +25 ranged (1d4+2/19–20)
+- **Full Attack**: +2 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +26/+21/+16/+11 melee (2d8+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +25/+20/+15/+10 melee (1d4+2/19–20); or +2 unarmed strike flurry of blows +26/+26/+26/+21/+16/+11 melee (2d8+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron dagger +25/+20/+15/+10 ranged (1d4+2/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/class-options/ki-powers/Quivering Palm (Ki Power)|quivering palm]] (1/day, +14 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (18/day, +14 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (14 points, adamantine, lawful, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 90 ft., [[rangoric-srd/classes/Monk#^monk-timeless-body|timeless body]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 28
-- **Defenses**: Fort 26, Ref 29, Will 28 (+4 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (14 points, adamantine, cold iron/silver, lawful, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/classes/Monk#^monk-timeless-body|timeless body]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 28
+- **Defenses**: Fort 26, Ref 29, Will 23 (+4 vs. enchantments)
 - **Abilities**: Str 14, Dex 22, Con 16, Int 13, Wis 20, Cha 11
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +33, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+47 jumping), [[rangoric-srd/skills/Deception|Deception]] +8, [[rangoric-srd/skills/Perception|Perception]] +24, [[rangoric-srd/skills/Performance|Performance]] (dance) +22, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +26, [[rangoric-srd/skills/Society|Society]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +23, [[rangoric-srd/skills/Theology|Theology]] +7
 - **Unassigned Flavor Skill Points**: 2
