@@ -14,6 +14,7 @@ replaces:
   - "heavy armor (13th)"
   - "greater spell access (19th)"
   - "true magus (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

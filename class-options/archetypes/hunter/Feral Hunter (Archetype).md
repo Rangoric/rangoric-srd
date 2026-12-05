@@ -14,6 +14,7 @@ replaces:
   - "raise animal companion (10th)"
   - "speak with master (11th)"
   - "greater empathic link (14th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

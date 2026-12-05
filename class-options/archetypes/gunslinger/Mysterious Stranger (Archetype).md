@@ -9,6 +9,7 @@ replaces:
   - "bleeding wound (11th)"
   - "nimble (2nd)"
   - "gun training (5th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

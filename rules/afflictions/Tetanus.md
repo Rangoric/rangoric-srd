@@ -9,6 +9,7 @@ onset: "1d6 days"
 frequency: "1/day"
 effect: "1d4 Dex"
 cure: "2 consecutive misses"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-22
 ---

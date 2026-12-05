@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Bloodrager"]
 replaces:
   - "bloodline (4th–20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

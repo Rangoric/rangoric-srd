@@ -14,7 +14,7 @@ effect: "1 hour, +1d8 temporary hp, +2 on Fortitude Defense, fatigued"
 damage: "1d4 Con and 1d4 Wis"
 status: draft
 pi-review: 2026-11-22
-tags: [item]
+tags: [item, affliction-type/drug]
 ---
 
 # Opium

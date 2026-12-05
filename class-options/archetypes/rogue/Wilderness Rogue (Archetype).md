@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Rogue"]
 replaces:
   - "class skills"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-12-05
 ---

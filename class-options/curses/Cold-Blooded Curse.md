@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "curse"
 class: ["Oracle"]
+tags: [option-type/curse]
 status: draft
 pi-review: 2026-11-24
 ---

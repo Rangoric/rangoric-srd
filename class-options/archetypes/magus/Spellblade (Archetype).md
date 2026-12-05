@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Magus"]
 replaces:
   - "spellstrike (2nd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -10,6 +10,7 @@ effect: "1d2 Str"
 cure: "1 miss"
 price: "200 gp"
 aliases: ["Giant Scorpion Venom"]
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

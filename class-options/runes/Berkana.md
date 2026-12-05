@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "rune"
 class: ["Rune Caster"]
+tags: [option-type/rune]
 status: draft
 pi-review: 2026-11-10
 ---

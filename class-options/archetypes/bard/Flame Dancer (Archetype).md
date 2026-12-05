@@ -8,6 +8,7 @@ replaces:
   - "inspire competence (3rd)"
   - "suggestion (6th)"
   - "dirge of doom (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

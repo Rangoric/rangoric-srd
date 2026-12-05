@@ -2,6 +2,7 @@
 srd-type: "trait"
 section: "Traits"
 trait-type: "regional"
+tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
 ---

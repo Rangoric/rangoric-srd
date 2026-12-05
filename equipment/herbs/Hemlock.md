@@ -13,7 +13,7 @@ frequency: "1/minute for 2 minutes"
 effect: "paralyzed for 1d2 hours/1d2 Con damage and 1d4 Str damage"
 status: draft
 pi-review: 2026-11-15
-tags: [item]
+tags: [item, affliction-type/poison]
 ---
 
 # Hemlock

@@ -8,6 +8,7 @@ replaces:
   - "haunt channeler (3rd)"
   - "location channel (5th)"
   - "connection channel (7th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

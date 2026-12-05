@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Psychic"]
 replaces:
   - "spells"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

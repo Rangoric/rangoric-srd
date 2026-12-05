@@ -6,6 +6,7 @@ class: ["Witch"]
 race: "Half-Elf"
 replaces:
   - "witch’s familiar"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

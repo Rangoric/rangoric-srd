@@ -6,6 +6,7 @@ class: ["Ranger"]
 replaces:
   - "hunter’s bond (4th)"
   - "camouflage (12th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

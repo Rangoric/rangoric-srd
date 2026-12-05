@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "inspiring-command"
 class: ["Battle Herald"]
 limited-allies: false
+tags: [option-type/inspiring-command]
 status: draft
 pi-review: 2026-11-09
 ---

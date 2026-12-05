@@ -12,6 +12,7 @@ replaces:
   - "bravery (2nd)"
   - "weapon training (5th)"
   - "armor training (11th, 15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-18
 ---

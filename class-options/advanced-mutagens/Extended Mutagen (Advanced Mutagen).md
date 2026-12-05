@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "advanced-mutagen"
 class: ["Master Chymist"]
+tags: [option-type/advanced-mutagen]
 status: draft
 pi-review: 2026-11-10
 ---

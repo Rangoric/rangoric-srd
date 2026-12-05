@@ -6,6 +6,7 @@ class: ["Barbarian"]
 replaces:
   - "rage powers (2nd, 6th, 10th, 14th, 18th)"
   - "damage reduction (7th–19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

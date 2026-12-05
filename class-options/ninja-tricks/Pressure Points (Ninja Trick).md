@@ -6,6 +6,7 @@ class: ["Ninja"]
 master: false
 sneak-attack: true
 level: 2
+tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
 ---

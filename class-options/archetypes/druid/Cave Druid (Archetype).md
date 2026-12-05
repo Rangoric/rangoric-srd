@@ -11,6 +11,7 @@ replaces:
   - "trackless step (3rd)"
   - "resist nature’s lure (4th)"
   - "wild shape (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

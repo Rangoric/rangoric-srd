@@ -8,6 +8,7 @@ replaces:
   - "bomb 4d6 (7th)"
   - "bomb 7d6 (13th)"
   - "bomb 8d6 (15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

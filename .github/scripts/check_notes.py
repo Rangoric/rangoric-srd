@@ -73,6 +73,9 @@
   of Giant or Elemental is humanoid or outsider and that subtype; "Augmented X" is `augmented`; "Unknown" and "Any"
   have none (Tags on Everything, 2026-12-05; Monster Types' ^monster-tags; monster_tags). A new subtype gets its
   tag note and a name in MONSTER_SUBTYPES.
+- Family tags: a note with `option-type:`, `trait-type:`, `affliction-type:`, `trap-type:` or `ability-type:`, or
+  a monster ability with `kind:`, carries `<property>/<value>` for each value (`kind` is `ability-kind`; "Ex or Su"
+  is both), and no such tag without its value (Tags on Everything, 2026-12-05; family_tags).
 - Two-skill feats: one feat names any two skills (Two-Skill Feats, 2026-11-27; SRD Content Rules, Feats), so a
   changed note in feats/ but Reciprocal Knowledge doesn't have a Benefit that is only a bonus on checks with two or
   more skills (and its "10 or more ranks" step-up). A bonus only in a situation ("when dealing with fey"), given to
@@ -851,6 +854,27 @@ def monster_tags(data):
             + [f'tag {t} without the creature type or subtype (Tags on Everything)' for t in sorted(have - want)])
 
 
+FAMILY_KEYS = {'option-type': 'option-type', 'trait-type': 'trait-type', 'affliction-type': 'affliction-type',
+               'trap-type': 'trap-type', 'kind': 'ability-kind', 'ability-type': 'ability-type'}
+
+
+def family_tags(data):
+    """A note's family tags against the properties they mirror (Tags on Everything): `<property>/<value>` for each
+    value, and none without it. `kind` counts only on monster abilities."""
+    want = set()
+    for k, fam in FAMILY_KEYS.items():
+        if k not in data or (k == 'kind' and data.get('srd-type') != 'monster-ability'):
+            continue
+        v = data[k]
+        for x in (v if isinstance(v, list) else [v]):
+            want |= {fam + '/' + re.sub(r'\s+', '-', y.strip().lower()) for y in re.split(r'\s+or\s+', str(x)) if y.strip()}
+    tags = data.get('tags') or []
+    tags = {str(t) for t in (tags if isinstance(tags, list) else [tags])}
+    have = {t for t in tags if t.split('/')[0] in FAMILY_KEYS.values() and '/' in t}
+    return ([f'no tag {t} for its {t.split("/")[0]} (Tags on Everything)' for t in sorted(want - have)]
+            + [f'tag {t} without the property it mirrors (Tags on Everything)' for t in sorted(have - want)])
+
+
 EDITION = re.compile(r"\(3\.5\)"
                      r"|(?<![\d.|])\b3\.[05](?:’s|'s)?(?=[\s’'*]|$)(?! for d)")
 
@@ -1128,6 +1152,7 @@ def rule_problems(rel, data, body):
     out += alignment_tags(data)
     out += school_tags(data)
     out += monster_tags(data)
+    out += family_tags(data)
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)
     out += rage_power_line(data, body)

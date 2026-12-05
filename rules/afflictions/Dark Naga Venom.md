@@ -8,6 +8,7 @@ attack-bonus: 9
 frequency: "1 round"
 effect: "sleep for 2d4 minutes"
 cure: "1 miss"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-16
 ---

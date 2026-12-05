@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Cleric"]
 replaces:
   - "domains (1st; domain spell slots)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-30
 ---

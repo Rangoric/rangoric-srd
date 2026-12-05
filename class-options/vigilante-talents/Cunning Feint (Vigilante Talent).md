@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "vigilante-talent"
 class: ["Vigilante"]
+tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -7,6 +7,7 @@ element: ["universal"]
 talent-type: "utility"
 talent-level: 3
 burn: "0"
+tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
 ---

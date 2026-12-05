@@ -9,6 +9,7 @@ replaces:
   - "wild talents (key ability score)"
   - "elemental defense (2nd)"
   - "infusion (5th, 9th, 13th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

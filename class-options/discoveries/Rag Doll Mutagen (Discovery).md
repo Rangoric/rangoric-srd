@@ -5,6 +5,7 @@ option-type: "discovery"
 class: ["Alchemist"]
 bomb: false
 race: "Goblin"
+tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
 ---

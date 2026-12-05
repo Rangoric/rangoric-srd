@@ -7,6 +7,7 @@ replaces:
   - "Scribe Scroll (1st)"
   - "spell kenning (5th, 11th, 17th)"
   - "lore master (7th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -6,6 +6,7 @@ class: ["Sorcerer"]
 replaces:
   - "bloodline arcana (1st)"
   - "bloodline powers (varies)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -3,6 +3,7 @@ srd-type: "trait"
 section: "Traits"
 trait-type: "race"
 race: "[[rangoric-srd/races/Half-Orc|Half-Orc]]"
+tags: [trait-type/race]
 status: draft
 pi-review: 2026-11-24
 ---

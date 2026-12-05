@@ -7,6 +7,7 @@ replaces:
   - "weapon and armor proficiency (heavy armor, tower shields)"
   - "bonus feats (1st–20th)"
   - "bravery (2nd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-18
 ---

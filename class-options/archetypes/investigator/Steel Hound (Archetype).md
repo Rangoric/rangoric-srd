@@ -7,6 +7,7 @@ replaces:
   - "weapon and armor proficiency"
   - "poison lore (2nd; its poison use)"
   - "swift alchemy (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

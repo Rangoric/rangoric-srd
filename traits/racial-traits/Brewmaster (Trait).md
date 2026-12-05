@@ -3,6 +3,7 @@ srd-type: "trait"
 section: "Traits"
 trait-type: "race"
 race: "[[rangoric-srd/races/Dwarf|Dwarf]]"
+tags: [trait-type/race]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -15,6 +15,7 @@ replaces:
   - "trance of three (15th)"
   - "spirit mastery (19th)"
   - "astral beacon (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

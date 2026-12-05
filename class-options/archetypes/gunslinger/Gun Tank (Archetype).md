@@ -9,6 +9,7 @@ replaces:
   - "evasive (15th)"
   - "nimble (2nd)"
   - "bonus feats (4th–20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

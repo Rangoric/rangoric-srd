@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "arcane-school"
 class: ["Wizard"]
 school-type: "universalist"
+tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
 ---

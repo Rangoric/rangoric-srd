@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "subdomain"
 class: ["Cleric", "Druid"]
 domain: ["Earth"]
+tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
 ---

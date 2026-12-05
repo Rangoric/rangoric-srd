@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "vigilante-talent"
 class: ["Vigilante"]
 hidden-strike: true
+tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
 ---

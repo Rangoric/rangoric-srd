@@ -6,6 +6,7 @@ class: ["Rogue", "Ninja"]
 advanced: true
 sneak-attack: false
 level: 10
+tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-08
 ---

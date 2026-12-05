@@ -7,6 +7,7 @@ attack: "+7 vs Fortitude"
 attack-bonus: 7
 effect: "amorphous body and 1 Wis drain per round"
 cure: "3 consecutive misses"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-17
 ---

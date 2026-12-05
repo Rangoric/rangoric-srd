@@ -17,6 +17,7 @@ replaces:
   - "mercy (9th, by oath)"
   - "aura of justice (11th, by oath)"
   - "holy champion (20th, by oath)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -10,6 +10,7 @@ frequency: "1/round for 4 rounds"
 effect: "1 Con, 1 Wis, and confused for 1 round"
 cure: "1 miss"
 price: "100 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

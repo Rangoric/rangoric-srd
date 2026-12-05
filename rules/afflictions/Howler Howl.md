@@ -8,6 +8,7 @@ attack-bonus: 2
 frequency: "1/hour"
 effect: "1 Wis damage"
 cure: "1 miss"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-17
 ---

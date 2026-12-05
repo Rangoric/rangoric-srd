@@ -8,6 +8,7 @@ attack-bonus: 10
 frequency: "1/round for 6 rounds"
 effect: "paralysis for 1d4 rounds plus 1d2 Con"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-24
 ---

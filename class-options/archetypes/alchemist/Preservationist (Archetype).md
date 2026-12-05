@@ -10,6 +10,7 @@ replaces:
   - "poison immunity (10th)"
   - "persistent mutagen (14th)"
   - "discovery (18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

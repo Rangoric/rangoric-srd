@@ -5,6 +5,7 @@ option-type: "hex"
 hex-type: "hex"
 class: ["Witch"]
 race: "[[rangoric-srd/races/Goblin|goblins]]"
+tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-16
 ---

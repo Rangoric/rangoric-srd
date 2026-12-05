@@ -8,6 +8,7 @@ attack-bonus: 8
 frequency: "1/round for 8 rounds"
 effect: "1d2 Con"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-16
 ---

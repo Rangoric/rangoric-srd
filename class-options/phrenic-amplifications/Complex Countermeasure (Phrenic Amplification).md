@@ -8,6 +8,7 @@ amplification-type: "amplification"
 class: ["Psychic"]
 level: 1
 ability-type: "Ex"
+tags: [option-type/phrenic-amplification, ability-type/ex]
 status: draft
 pi-review: 2026-11-17
 ---

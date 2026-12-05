@@ -8,6 +8,7 @@ onset: "1 day"
 frequency: "1/day"
 effect: "–2 Dex, Con, Str and Wis"
 cure: "3 consecutive misses"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-22
 ---

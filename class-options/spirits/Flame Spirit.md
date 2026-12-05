@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "spirit"
 class: ["Shaman"]
+tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
 ---

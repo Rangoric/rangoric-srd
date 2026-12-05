@@ -10,6 +10,7 @@ effect: "1d2 Str"
 cure: "1 miss"
 price: "150 gp"
 aliases: ["Giant Spider Venom"]
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

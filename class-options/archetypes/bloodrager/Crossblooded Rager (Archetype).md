@@ -6,6 +6,7 @@ class: ["Bloodrager"]
 replaces:
   - "bloodline (1st)"
   - "bloodrage (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

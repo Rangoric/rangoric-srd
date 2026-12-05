@@ -6,6 +6,7 @@ class: ["Occultist"]
 implement-school: "Enchantment"
 level: 3
 ability-type: "Sp"
+tags: [option-type/focus-power, ability-type/sp]
 status: draft
 pi-review: 2026-11-17
 ---

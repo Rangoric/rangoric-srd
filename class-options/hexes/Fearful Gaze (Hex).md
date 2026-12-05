@@ -5,6 +5,7 @@ option-type: "hex"
 hex-type: "hex"
 class: ["Shaman"]
 spirit: ["Bones"]
+tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
 ---

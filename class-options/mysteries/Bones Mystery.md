@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "mystery"
 class: ["Oracle"]
+tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
 ---

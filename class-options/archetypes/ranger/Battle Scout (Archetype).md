@@ -7,6 +7,7 @@ replaces:
   - "hunter’s bond (4th)"
   - "favored enemy (5th, 10th, 15th)"
   - "master hunter (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

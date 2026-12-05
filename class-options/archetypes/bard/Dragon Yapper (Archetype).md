@@ -8,6 +8,7 @@ replaces:
   - "fascinate (1st)"
   - "dirge of doom (8th)"
   - "versatile performance (2nd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

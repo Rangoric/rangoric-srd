@@ -9,6 +9,7 @@ onset: "1 day"
 frequency: "1/day"
 effect: "1d2 Str, 1 Con and fatigued"
 cure: "1 miss"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-22
 ---

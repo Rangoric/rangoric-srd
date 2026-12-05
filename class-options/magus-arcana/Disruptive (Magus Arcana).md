@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "magus-arcana"
 class: ["Magus"]
+tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
 ---

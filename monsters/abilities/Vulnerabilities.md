@@ -4,6 +4,7 @@ section: "Monsters"
 aliases: ["Vulnerability to Energy"]
 ability-type: ["Su"]
 kind: ["weakness"]
+tags: [ability-kind/weakness, ability-type/su]
 status: draft
 pi-review: 2026-11-13
 ---

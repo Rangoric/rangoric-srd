@@ -9,6 +9,7 @@ onset: "immediate"
 frequency: "1/day"
 effect: "1d4 Con and fatigued"
 cure: "2 consecutive misses (animals take a –2 penalty on Fortitude Defense against it)"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-22
 ---

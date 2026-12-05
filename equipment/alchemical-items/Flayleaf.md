@@ -14,7 +14,7 @@ effect: "1 hour, +2 on defenses against mind-affecting effects, fatigued"
 damage: "1 Wis"
 status: draft
 pi-review: 2026-11-22
-tags: [item]
+tags: [item, affliction-type/drug]
 ---
 
 # Flayleaf

@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "mercy"
 class: ["Paladin"]
 level: 9
+tags: [option-type/mercy]
 status: draft
 pi-review: 2026-11-02
 ---

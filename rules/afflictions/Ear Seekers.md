@@ -7,6 +7,7 @@ attack-bonus: 5
 onset: "4d6 hours"
 frequency: "1/hour"
 effect: "1d6 Con"
+tags: [affliction-type/infestation]
 status: draft
 pi-review: 2026-11-22
 ---

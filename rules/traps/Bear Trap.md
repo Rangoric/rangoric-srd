@@ -8,7 +8,7 @@ weight: "10 lb."
 gear-type: "tools and skill kits"
 status: draft
 pi-review: 2026-11-13
-tags: [item, gear]
+tags: [item, gear, trap-type/mechanical]
 ---
 
 # Bear Trap

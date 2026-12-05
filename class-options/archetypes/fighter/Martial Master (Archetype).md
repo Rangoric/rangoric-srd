@@ -6,6 +6,7 @@ class: ["Fighter"]
 replaces:
   - "weapon training (5th, 9th, 13th, 17th)"
   - "weapon mastery (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-18
 ---

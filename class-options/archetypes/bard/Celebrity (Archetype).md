@@ -7,6 +7,7 @@ replaces:
   - "inspire courage (1st)"
   - "lore master (5th)"
   - "dirge of doom (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

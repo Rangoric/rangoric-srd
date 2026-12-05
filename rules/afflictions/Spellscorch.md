@@ -9,6 +9,7 @@ frequency: "1/round for 4 rounds"
 effect: "see text"
 cure: "1 miss"
 price: "200 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-21
 ---

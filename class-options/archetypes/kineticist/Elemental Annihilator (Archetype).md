@@ -8,6 +8,7 @@ replaces:
   - "elemental focus (basic utility wild talent)"
   - "wild talents (2nd–20th utility)"
   - "omnikinesis (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

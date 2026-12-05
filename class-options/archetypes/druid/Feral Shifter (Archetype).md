@@ -8,6 +8,7 @@ replaces:
   - "venom immunity (9th)"
   - "a thousand faces (13th)"
   - "timeless body (15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "medium-spirit"
 class: ["Medium"]
+tags: [option-type/medium-spirit]
 status: draft
 pi-review: 2026-11-17
 ---

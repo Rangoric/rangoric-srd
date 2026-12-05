@@ -8,6 +8,7 @@ attack-bonus: 3
 onset: "1 hour"
 effect: "1d4 Dex, sickened until healed"
 cure: "1 miss"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -8,6 +8,7 @@ attack-bonus: 19
 frequency: "1/round for 10 rounds"
 effect: "1 Str plus nausea"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-16
 ---

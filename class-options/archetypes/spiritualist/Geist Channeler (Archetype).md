@@ -7,6 +7,7 @@ replaces:
   - "phantom (1st)"
   - "emotional focus (1st)"
   - "bonded manifestation (3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

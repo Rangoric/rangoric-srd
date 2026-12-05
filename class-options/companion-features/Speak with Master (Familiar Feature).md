@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "companion-feature"
 class: ["Wizard", "Sorcerer", "Witch", "Arcanist"]
+tags: [option-type/companion-feature]
 status: draft
 pi-review: 2026-11-21
 ---

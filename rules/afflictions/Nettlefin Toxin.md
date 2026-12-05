@@ -8,6 +8,7 @@ attack-bonus: 5
 frequency: "1/minute for 4 minutes"
 effect: "paralyzed for 1 minute"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

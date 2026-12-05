@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "aspect"
 class: ["Shifter"]
+tags: [option-type/aspect]
 status: draft
 pi-review: 2026-11-10
 ---

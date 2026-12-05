@@ -7,6 +7,7 @@ replaces:
   - "poison use (2nd)"
   - "poison resistance +4 (5th)"
   - "poison immunity (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

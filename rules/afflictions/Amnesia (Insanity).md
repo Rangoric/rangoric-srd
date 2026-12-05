@@ -5,6 +5,7 @@ affliction-type: "insanity"
 attack: "+10 vs Will"
 attack-bonus: 10
 effect: "–4 on Will Defense and skill checks; loss of memory"
+tags: [affliction-type/insanity]
 status: draft
 pi-review: 2026-11-22
 ---

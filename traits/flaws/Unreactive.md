@@ -2,6 +2,7 @@
 srd-type: "trait"
 section: "Traits"
 trait-type: "flaw"
+tags: [trait-type/flaw]
 status: draft
 pi-review: 2026-12-03
 ---

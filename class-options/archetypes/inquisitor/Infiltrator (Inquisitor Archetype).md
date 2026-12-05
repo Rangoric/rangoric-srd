@@ -8,6 +8,7 @@ replaces:
   - "monster lore (1st)"
   - "track (2nd)"
   - "discern lies (5th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

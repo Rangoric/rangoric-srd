@@ -6,6 +6,7 @@ attack: "+10 vs Will to curse, no defense against its effects"
 attack-bonus: 10
 frequency: "1/hour"
 effect: "target must roll twice and take the worse result on any roll decided by the GM"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-13
 ---

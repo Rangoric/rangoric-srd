@@ -9,6 +9,7 @@ replaces:
   - "woodland stride (2nd)"
   - "trackless step (3rd)"
   - "a thousand faces (13th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

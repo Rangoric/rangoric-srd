@@ -7,6 +7,7 @@ replaces:
   - "slayer talent (2nd)"
   - "stalker (7th)"
   - "slayer talent (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

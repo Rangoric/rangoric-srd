@@ -5,6 +5,7 @@ option-type: "deed"
 class: ["Swashbuckler"]
 level: 15
 panache-cost: "0"
+tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
 ---

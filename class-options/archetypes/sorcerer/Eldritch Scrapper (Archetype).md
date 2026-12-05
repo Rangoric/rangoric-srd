@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Sorcerer"]
 replaces:
   - "bloodline powers (1st, 9th, 15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

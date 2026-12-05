@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "domain"
 class: ["Cleric"]
+tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-10
 ---

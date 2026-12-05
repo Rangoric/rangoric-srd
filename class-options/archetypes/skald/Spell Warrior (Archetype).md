@@ -9,6 +9,7 @@ replaces:
   - "spell kenning (5th)"
   - "dirge of doom (10th)"
   - "master skald (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

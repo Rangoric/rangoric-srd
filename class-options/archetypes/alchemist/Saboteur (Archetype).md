@@ -6,6 +6,7 @@ class: ["Alchemist"]
 race: "Gnome"
 replaces:
   - "mutagen (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

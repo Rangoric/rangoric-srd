@@ -9,6 +9,7 @@ replaces:
   - "burn (1st)"
   - "internal buffer (6th)"
   - "elemental overflow (3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

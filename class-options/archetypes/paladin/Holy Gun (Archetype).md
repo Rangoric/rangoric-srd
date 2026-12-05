@@ -9,6 +9,7 @@ replaces:
   - "smite evil (1st)"
   - "divine bond (5th)"
   - "holy champion (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

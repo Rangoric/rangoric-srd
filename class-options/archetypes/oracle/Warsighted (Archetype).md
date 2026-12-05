@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Oracle"]
 replaces:
   - "revelation (1st, 7th, 11th, 15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

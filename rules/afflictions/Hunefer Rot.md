@@ -9,6 +9,7 @@ onset: "immediate"
 frequency: "1/round"
 effect: "1d6 Con"
 cure: "none; remove disease or similar magic ends it"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-30
 ---

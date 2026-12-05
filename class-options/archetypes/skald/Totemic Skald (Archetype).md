@@ -8,6 +8,7 @@ replaces:
   - "uncanny dodge (4th)"
   - "spell kenning (5th)"
   - "improved uncanny dodge (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

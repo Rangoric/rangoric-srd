@@ -13,6 +13,7 @@ replaces:
   - "quarry (11th)"
   - "camouflage (12th)"
   - "improved quarry (19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

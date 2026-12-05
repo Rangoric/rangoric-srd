@@ -6,6 +6,7 @@ class: ["Magus"]
 replaces:
   - "arcane pool"
   - "magus arcana (3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

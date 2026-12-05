@@ -8,6 +8,7 @@ replaces:
   - "uncanny dodge (2nd)"
   - "improved uncanny dodge (5th)"
   - "bloodline feat (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

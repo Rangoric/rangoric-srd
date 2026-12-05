@@ -7,6 +7,7 @@ replaces:
   - "trapfinding (1st)"
   - "poison lore (2nd)"
   - "poison resistance (2nd–11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

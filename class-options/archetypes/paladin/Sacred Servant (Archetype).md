@@ -8,6 +8,7 @@ replaces:
   - "spells (4th)"
   - "divine bond (5th)"
   - "aura of resolve (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

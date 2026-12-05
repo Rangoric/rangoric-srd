@@ -11,6 +11,7 @@ effect: "1d8 Dex"
 cure: "2 consecutive misses"
 aliases:
   - "The Shakes"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-13
 ---

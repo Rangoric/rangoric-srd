@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "order"
 class: ["Samurai", "Cavalier"]
+tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
 ---

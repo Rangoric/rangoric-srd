@@ -7,6 +7,7 @@ attack: "vs Fortitude (the effect’s attack bonus)"
 frequency: "1/round for 6 rounds"
 effect: "death/1 Con"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-14
 ---

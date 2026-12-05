@@ -6,6 +6,7 @@ attack: "+10 vs Will"
 attack-bonus: 10
 onset: "3d6 days"
 effect: "becomes chaotic evil; +10 Deception to hide it"
+tags: [affliction-type/insanity]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "judgment"
 class: ["Inquisitor"]
+tags: [option-type/judgment]
 status: draft
 pi-review: 2026-11-10
 ---

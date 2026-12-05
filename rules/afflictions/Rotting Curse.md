@@ -7,6 +7,7 @@ attack: "+16 vs Fortitude"
 attack-bonus: 16
 frequency: "1/day"
 effect: "1d6 Con drain plus constant stench"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-23
 ---

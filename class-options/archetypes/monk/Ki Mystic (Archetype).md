@@ -9,6 +9,7 @@ replaces:
   - "diamond body (11th)"
   - "diamond soul (13th)"
   - "empty body (19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

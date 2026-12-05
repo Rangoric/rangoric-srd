@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "eidolon-subtype"
 class: ["Summoner"]
+tags: [option-type/eidolon-subtype]
 status: draft
 pi-review: 2026-11-10
 ---

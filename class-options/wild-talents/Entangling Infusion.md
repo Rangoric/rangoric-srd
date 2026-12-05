@@ -7,6 +7,7 @@ element: ["earth", "water", "wood"]
 talent-type: "substance infusion"
 talent-level: 2
 burn: "2"
+tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -7,6 +7,7 @@ attack: "+13 vs Will"
 attack-bonus: 13
 frequency: "1/day"
 effect: "1 Cha and permanent silence"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-22
 ---

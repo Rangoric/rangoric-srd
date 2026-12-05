@@ -2,6 +2,7 @@
 srd-type: "trait"
 section: "Traits"
 trait-type: "magic"
+tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -7,6 +7,7 @@ replaces:
   - "weapon and armor proficiency"
   - "domains (1st)"
   - "channel energy (3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

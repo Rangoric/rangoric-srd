@@ -8,6 +8,7 @@ replaces:
   - "bonus feat (1st)"
   - "weapon training (5th, 9th, 13th, 17th)"
   - "armor training (7th, 11th, 15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-18
 ---

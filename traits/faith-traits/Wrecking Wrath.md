@@ -2,6 +2,7 @@
 srd-type: "trait"
 section: "Traits"
 trait-type: "religion"
+tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-27
 ---

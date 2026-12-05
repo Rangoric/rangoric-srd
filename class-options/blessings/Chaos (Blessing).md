@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "blessing"
 class: ["Warpriest"]
+tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
 ---

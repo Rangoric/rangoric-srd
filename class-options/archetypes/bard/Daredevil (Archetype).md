@@ -9,6 +9,7 @@ replaces:
   - "versatile performance (2nd)"
   - "well-versed (2nd)"
   - "lore master (5th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

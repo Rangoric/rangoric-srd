@@ -8,6 +8,7 @@ aliases:
 size: "Small"
 speed: "30 ft., burrow 10 ft., climb 10 ft."
 advancement-level: "4th"
+tags: [option-type/animal-companion]
 status: draft
 pi-review: 2026-11-21
 ---

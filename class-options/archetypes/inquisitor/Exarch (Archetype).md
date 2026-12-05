@@ -12,6 +12,7 @@ replaces:
   - "second judgment (8th)"
   - "greater bane (12th)"
   - "third judgment (16th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

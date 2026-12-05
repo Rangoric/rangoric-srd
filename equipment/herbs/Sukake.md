@@ -14,7 +14,7 @@ frequency: "1/minute for 2 minutes"
 effect: "1 Int damage and 1 Wis damage/asleep (unconscious) for 1d4 hours"
 status: draft
 pi-review: 2026-11-15
-tags: [item]
+tags: [item, affliction-type/poison]
 ---
 
 # Sukake

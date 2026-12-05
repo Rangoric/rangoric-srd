@@ -8,6 +8,7 @@ replaces:
   - "mutagen (1st)"
   - "poison resistance (2nd–8th)"
   - "poison immunity (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

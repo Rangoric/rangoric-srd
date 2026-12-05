@@ -8,6 +8,7 @@ replaces:
   - "mystery (class skills)"
   - "mystery spell (2nd, 4th, 6th, 10th, 12th)"
   - "revelation (1st, 3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

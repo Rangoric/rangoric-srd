@@ -7,6 +7,7 @@ replaces:
   - "Throw Anything (1st)"
   - "swift alchemy (3rd)"
   - "swift poisoning (6th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

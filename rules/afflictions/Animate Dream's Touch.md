@@ -8,6 +8,7 @@ attack-bonus: 11
 frequency: "1/day"
 effect: "1d4 Wis drain and fatigue"
 cure: "3 consecutive misses or dispel evil, dream, or remove curse"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-24
 ---

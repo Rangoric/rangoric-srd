@@ -9,6 +9,7 @@ replaces:
   - "danger sense (3rd–18th)"
   - "uncanny dodge (4th)"
   - "improved uncanny dodge (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

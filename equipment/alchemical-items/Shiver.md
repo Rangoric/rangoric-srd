@@ -14,7 +14,7 @@ effect: "sleep 1d4 hours or immune to fear 1d4 minutes (50% each)"
 damage: "1d2 Con"
 status: draft
 pi-review: 2026-11-22
-tags: [item]
+tags: [item, affliction-type/drug]
 ---
 
 # Shiver

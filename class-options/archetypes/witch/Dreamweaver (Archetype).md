@@ -10,6 +10,7 @@ replaces:
   - "hex (2nd)"
   - "hex (6th)"
   - "hex (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

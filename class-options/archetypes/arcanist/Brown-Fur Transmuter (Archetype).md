@@ -7,6 +7,7 @@ replaces:
   - "arcanist exploit (3rd)"
   - "arcanist exploit (9th)"
   - "magical supremacy (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

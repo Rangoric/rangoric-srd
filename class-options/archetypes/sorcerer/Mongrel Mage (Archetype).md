@@ -8,6 +8,7 @@ replaces:
   - "bloodline powers (1st–20th)"
   - "bloodline spells (7th–19th)"
   - "bloodline feats (7th, 13th, 19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

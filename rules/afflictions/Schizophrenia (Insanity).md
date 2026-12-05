@@ -6,6 +6,7 @@ attack: "+6 vs Will"
 attack-bonus: 6
 onset: "1d6 days"
 effect: "–4 on Wis- and Cha-based skill checks; no taking 10 or 20; confused under stress"
+tags: [affliction-type/insanity]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -7,6 +7,7 @@ attack: "+4 vs Will"
 attack-bonus: 4
 frequency: "1/day"
 effect: "staggered (or comatose if already under the evil eye)"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-16
 ---

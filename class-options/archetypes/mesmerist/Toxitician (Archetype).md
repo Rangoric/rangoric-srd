@@ -10,6 +10,7 @@ replaces:
   - "bold stare (3rd–19th)"
   - "touch treatment (3rd)"
   - "glib lie (11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

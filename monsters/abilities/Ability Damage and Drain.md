@@ -4,6 +4,7 @@ section: "Monsters"
 aliases: ["Ability Score Loss"]
 ability-type: ["Su"]
 kind: ["special attack", "attack rider"]
+tags: [ability-kind/special-attack, ability-kind/attack-rider, ability-type/su]
 status: draft
 pi-review: 2026-11-13
 ---

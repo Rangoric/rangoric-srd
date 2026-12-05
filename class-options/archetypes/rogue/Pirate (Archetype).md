@@ -7,6 +7,7 @@ replaces:
   - "trapfinding (1st)"
   - "rogue talent (2nd)"
   - "danger sense (3rd–18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

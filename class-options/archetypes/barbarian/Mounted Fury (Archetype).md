@@ -7,6 +7,7 @@ replaces:
   - "fast movement (1st)"
   - "uncanny dodge (2nd)"
   - "improved uncanny dodge (5th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

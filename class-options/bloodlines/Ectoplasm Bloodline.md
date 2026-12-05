@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "bloodline"
 class: ["Sorcerer"]
+tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-17
 ---

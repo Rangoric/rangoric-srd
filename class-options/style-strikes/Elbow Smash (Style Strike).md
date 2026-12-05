@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "style-strike"
 class: ["Monk"]
+tags: [option-type/style-strike]
 status: draft
 pi-review: 2026-11-02
 ---

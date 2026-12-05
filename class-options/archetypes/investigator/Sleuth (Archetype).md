@@ -6,6 +6,7 @@ class: ["Investigator"]
 replaces:
   - "alchemy (1st)"
   - "swift alchemy (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -7,6 +7,7 @@ replaces:
   - "mystery spell (2nd–18th)"
   - "revelation (3rd)"
   - "final revelation (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

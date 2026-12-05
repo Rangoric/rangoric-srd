@@ -8,6 +8,7 @@ attack-bonus: 7
 frequency: "1/round for 6 rounds"
 effect: "1d3 Con and staggered"
 cure: "2 misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

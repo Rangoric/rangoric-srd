@@ -8,6 +8,7 @@ replaces:
   - "blood casting (4th)"
   - "eschew materials (4th)"
   - "bloodline spells (7th–16th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -9,6 +9,7 @@ onset: "1 minute"
 effect: "unconscious for 1d3 hours"
 cure: "1 miss"
 price: "90 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

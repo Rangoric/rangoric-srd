@@ -6,6 +6,7 @@ class: ["Cleric"]
 replaces:
   - "weapon and armor proficiency"
   - "domains (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -4,6 +4,7 @@ section: "Traits"
 trait-type: "religion"
 aliases:
   - "Demon Hunter (Trait)"
+tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
 ---

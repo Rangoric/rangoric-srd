@@ -6,6 +6,7 @@ attack: "+7 vs Will"
 attack-bonus: 7
 onset: "2d6 days"
 effect: "–4 on Will Defense and Cha-based skill checks; no aid from others"
+tags: [affliction-type/insanity]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -4,6 +4,7 @@ section: "Traits"
 trait-type: "social"
 aliases:
   - "Fast-Talker"
+tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
 ---

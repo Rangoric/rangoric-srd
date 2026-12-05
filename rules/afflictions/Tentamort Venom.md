@@ -8,6 +8,7 @@ attack-bonus: 5
 frequency: "2 rounds"
 effect: "1d4 Con plus nausea"
 cure: "1 miss"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

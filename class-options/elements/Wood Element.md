@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "element"
 class: ["Kineticist"]
+tags: [option-type/element]
 status: draft
 pi-review: 2026-11-16
 ---

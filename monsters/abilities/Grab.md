@@ -4,6 +4,7 @@ section: "Monsters"
 aliases: ["Improved Grab"]
 ability-type: ["Ex"]
 kind: ["attack rider"]
+tags: [ability-kind/attack-rider, ability-type/ex]
 status: draft
 pi-review: 2026-11-13
 ---

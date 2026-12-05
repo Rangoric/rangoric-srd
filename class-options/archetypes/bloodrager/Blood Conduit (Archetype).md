@@ -9,6 +9,7 @@ replaces:
   - "uncanny dodge (2nd)"
   - "improved uncanny dodge (5th)"
   - "indomitable will (14th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

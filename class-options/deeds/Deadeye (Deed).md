@@ -5,6 +5,7 @@ option-type: "deed"
 class: ["Gunslinger"]
 level: 1
 grit-cost: "1 per range increment beyond the first"
+tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
 ---

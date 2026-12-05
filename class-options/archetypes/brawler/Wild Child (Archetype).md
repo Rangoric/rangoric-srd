@@ -8,6 +8,7 @@ replaces:
   - "bonus combat feats (2nd–20th)"
   - "close weapon mastery (5th)"
   - "maneuver training (3rd–19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

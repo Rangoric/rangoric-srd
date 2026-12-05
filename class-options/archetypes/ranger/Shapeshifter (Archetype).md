@@ -8,6 +8,7 @@ replaces:
   - "favored terrain (3rd–18th)"
   - "camouflage (12th)"
   - "master hunter (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

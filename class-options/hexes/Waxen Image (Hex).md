@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "hex"
 hex-type: "major hex"
 class: ["Witch"]
+tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
 ---

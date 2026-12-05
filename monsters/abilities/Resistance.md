@@ -4,6 +4,7 @@ section: "Monsters"
 aliases: ["Resistance to Energy"]
 ability-type: ["Ex"]
 kind: ["defense"]
+tags: [ability-kind/defense, ability-type/ex]
 status: draft
 pi-review: 2026-11-13
 ---

@@ -8,6 +8,7 @@ replaces:
   - "phrenic amplifications (7th)"
   - "telepathic bond (9th)"
   - "telepathy (17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

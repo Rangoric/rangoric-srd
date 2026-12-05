@@ -9,6 +9,7 @@ frequency: "1/minute for 6 minutes"
 effect: "1d2 Str and 1d2 Con"
 cure: "1 miss"
 price: "800 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-15
 ---

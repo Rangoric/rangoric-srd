@@ -9,6 +9,7 @@ replaces:
   - "swift alchemy (3rd)"
   - "swift poisoning (6th)"
   - "instant alchemy (18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

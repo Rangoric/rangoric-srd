@@ -8,6 +8,7 @@ replaces:
   - "arcane bond (1st)"
   - "cantrips"
   - "arcane school (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

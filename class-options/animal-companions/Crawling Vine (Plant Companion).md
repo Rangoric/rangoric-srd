@@ -6,6 +6,7 @@ class: ["Druid"]
 size: "Medium"
 speed: "20 ft., climb 20 ft."
 advancement-level: "4th"
+tags: [option-type/plant-companion]
 status: draft
 pi-review: 2026-11-24
 ---

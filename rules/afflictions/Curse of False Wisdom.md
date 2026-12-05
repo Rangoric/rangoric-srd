@@ -7,6 +7,7 @@ attack: "+21 vs Will"
 attack-bonus: 21
 frequency: "1/day"
 effect: "1d6 Wis drain"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -11,6 +11,7 @@ replaces:
   - "bold stare (7th)"
   - "masterful tricks (12th)"
   - "rule minds (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

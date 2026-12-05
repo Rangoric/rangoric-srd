@@ -19,7 +19,7 @@ frequency: "1/minute for 2 minutes"
 effect: "paralyzed for 1d4 hours/1d2 Con drain"
 status: draft
 pi-review: 2026-11-15
-tags: [item]
+tags: [item, affliction-type/poison]
 ---
 
 # Royalscar Toxin

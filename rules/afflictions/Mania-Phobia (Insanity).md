@@ -6,6 +6,7 @@ attack: "+4 vs Will"
 attack-bonus: 4
 onset: "1 day"
 effect: "sickened (mania) or shaken (phobia) near its source"
+tags: [affliction-type/insanity]
 status: draft
 pi-review: 2026-11-22
 ---

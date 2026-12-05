@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "inquisition"
 class: ["Inquisitor"]
+tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
 ---

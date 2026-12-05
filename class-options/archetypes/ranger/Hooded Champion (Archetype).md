@@ -10,6 +10,7 @@ replaces:
   - "endurance (3rd)"
   - "evasion (9th)"
   - "improved evasion (16th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

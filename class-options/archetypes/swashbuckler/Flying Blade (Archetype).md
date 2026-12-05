@@ -13,6 +13,7 @@ replaces:
   - "perfect thrust (15th)"
   - "swashbuckler weapon training (5th–17th)"
   - "swashbuckler weapon mastery (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

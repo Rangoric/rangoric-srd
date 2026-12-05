@@ -8,6 +8,7 @@ replaces:
   - "greater rage (11th)"
   - "indomitable will (14th)"
   - "mighty rage (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-30
 ---

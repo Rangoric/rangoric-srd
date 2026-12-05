@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "arcane-discovery"
 class: ["Wizard"]
 level: 5
+tags: [option-type/arcane-discovery]
 status: draft
 pi-review: 2026-11-07
 ---

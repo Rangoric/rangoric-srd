@@ -6,6 +6,7 @@ class: ["Brawler"]
 replaces:
   - "martial flexibility (1st)"
   - "AC bonus (4th–18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

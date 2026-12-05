@@ -10,6 +10,7 @@ replaces:
   - "resist nature’s lure (4th)"
   - "venom immunity (9th)"
   - "a thousand faces (13th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

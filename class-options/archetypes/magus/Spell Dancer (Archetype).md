@@ -10,6 +10,7 @@ replaces:
   - "bonus feat (5th)"
   - "medium armor (7th)"
   - "heavy armor (13th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

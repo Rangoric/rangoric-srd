@@ -7,6 +7,7 @@ replaces:
   - "wild empathy (1st)"
   - "resist nature’s lure (4th)"
   - "venom immunity (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

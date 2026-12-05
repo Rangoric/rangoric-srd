@@ -6,6 +6,7 @@ attack: "+7 vs Fortitude"
 attack-bonus: 7
 frequency: "1/round"
 effect: "1d2 Con per grub"
+tags: [affliction-type/infestation]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "cruelty"
 class: ["Antipaladin"]
 level: 9
+tags: [option-type/cruelty]
 status: draft
 pi-review: 2026-11-08
 ---

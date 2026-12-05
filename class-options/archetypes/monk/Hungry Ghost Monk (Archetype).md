@@ -9,6 +9,7 @@ replaces:
   - "wholeness of body (7th)"
   - "diamond body (11th)"
   - "diamond soul (13th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

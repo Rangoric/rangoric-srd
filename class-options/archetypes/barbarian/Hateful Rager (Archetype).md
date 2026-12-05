@@ -9,6 +9,7 @@ replaces:
   - "rage powers (2nd, 8th, 14th, 20th)"
   - "improved uncanny dodge (5th)"
   - "trap sense (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

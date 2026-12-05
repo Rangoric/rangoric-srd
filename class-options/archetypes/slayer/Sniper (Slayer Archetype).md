@@ -6,6 +6,7 @@ class: ["Slayer"]
 replaces:
   - "track (1st)"
   - "slayer talent (2nd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

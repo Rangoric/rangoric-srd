@@ -11,6 +11,7 @@ replaces:
   - "hex (12th)"
   - "hex (18th)"
   - "manifestation (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---
