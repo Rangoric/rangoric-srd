@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Environmental Racial Variants"
 ---
 
-### Environmental Racial Variants
+# Environmental Racial Variants
 
 **[[#Aquatic Races|Aquatic Races]]**  
 [[#Aquatic Dwarves|Aquatic Dwarves]]  

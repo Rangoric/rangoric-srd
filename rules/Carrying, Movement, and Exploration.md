@@ -11,14 +11,11 @@ cards:
       - add-value: Speed
         best-of: [base, enhancement]
         sum-of: [untyped, penalty]
-sweep: failing
-sweep-issues:
-  - "no heading # Carrying, Movement, and Exploration"
 ---
 
-## Carrying, Movement, and Exploration
+# Carrying, Movement, and Exploration
 
-### Carrying Capacity
+## Carrying Capacity
 
 Encumbrance rules determine how much a character’s armor and equipment slow him or her down. Encumbrance comes in two parts: encumbrance by armor and encumbrance by total weight.
 
@@ -84,7 +81,7 @@ Quadrupeds can carry heavier loads than characters can. Instead of the multiplie
 | Medium | +3      | –3            | 20 ft.                 | 15 ft.                 | x4  |
 | Heavy  | +1      | –6            | 20 ft.                 | 15 ft.                 | x3  |
 
-###### Armor and Encumbrance for Other Base Speeds
+##### Armor and Encumbrance for Other Base Speeds
 
 The table below provides reduced speed figures for all base speeds from 5 feet to 120 feet (in 5-foot increments).
 
@@ -99,7 +96,7 @@ The table below provides reduced speed figures for all base speeds from 5 feet t
 | 50 ft.     | 35 ft.        | 110 ft.     | 75 ft.        |
 | 55–60 ft.  | 40 ft.        | 115–120 ft. | 80 ft.        |
 
-### Movement
+## Movement
 
 There are three movement scales, as follows.
 
@@ -119,7 +116,7 @@ _Run (x3)_: Moving three times speed is a running pace for a character in heavy 
 
 _Run (x4)_: Moving four times speed is a running pace for a character in light, medium, or no armor. It represents about 12 miles per hour for an unencumbered human.
 
-##### Tactical Movement
+#### Tactical Movement
 
 Use tactical movement for combat. Characters generally don’t walk during combat—they hustle or run. A character who moves his or her speed and takes some action is hustling for about half the round and doing something else the other half.
 
@@ -131,7 +128,7 @@ In some situations, your movement may be so hampered that you don’t have suffi
 
 You can’t run or [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]] through any square that would hamper your movement.
 
-##### Local Movement
+#### Local Movement
 
 Characters exploring an area use local movement, measured in feet per minute.
 
@@ -141,7 +138,7 @@ Characters exploring an area use local movement, measured in feet per minute.
 
 **Run**: A character can [[rangoric-srd/combat/Combat Actions#Run|run]] for a number of rounds equal to his Constitution score on the local scale without needing to rest.
 
-##### Overland Movement
+#### Overland Movement
 
 Characters covering long distances cross-country use overland movement. Overland movement is measured in miles per hour or miles per day. A day represents 8 hours of actual travel time. For rowed watercraft, a day represents 10 hours of rowing. For a sailing ship, it represents 24 hours.
 
@@ -250,9 +247,9 @@ See Table: Mounts and Vehicles for mounted speeds and speeds for vehicles pulled
 
 2 _Rafts, barges, keelboats, and rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. In addition to 10 hours of being rowed, the vehicle can also float an additional 14 hours, if someone can guide it, so add an additional 42 miles to the daily distance traveled. These vehicles can’t be rowed against any significant current, but they can be pulled upstream by draft animals on the shores._
 
-##### Moving in Three Dimensions
+#### Moving in Three Dimensions
 
-###### Tactical Aerial Movement
+##### Tactical Aerial Movement
 
 A flying creature moves freely within these limits, with no check:
 
@@ -265,7 +262,7 @@ These limits apply only to movement on the creature’s current turn. At the sta
 
 Anything beyond these limits, such as hovering, moving slower, turning sharper or climbing steeper, takes an Acrobatics check; see [[rangoric-srd/skills/Acrobatics#Flying|Flying]]. A creature’s maneuverability and size make those checks easier or harder.
 
-##### Evasion and Pursuit
+#### Evasion and Pursuit
 
 In round-by-round movement, simply counting off squares, it’s impossible for a slow character to get away from a determined fast character without mitigating circumstances. Likewise, it’s no problem for a fast character to get away from a slower one.
 
@@ -273,13 +270,13 @@ When the speeds of the two concerned characters are equal, there’s a simple wa
 
 Sometimes a chase occurs overland and could last all day, with the two sides only occasionally getting glimpses of each other at a distance. In the case of a long chase, an opposed Constitution check made by all parties determines which can keep pace the longest. If the creature being chased rolls the highest, it gets away. If not, the chaser runs down its prey, outlasting it with stamina.
 
-##### Moving Around in Squares
+#### Moving Around in Squares
 
 In general, when the characters aren’t engaged in round-by-round combat, they should be able to move anywhere and in any manner that you can imagine real people could. A 5-foot square, for instance, can hold several characters; they just can’t all fight effectively in that small space. The rules for movement are important for combat, but outside combat they can impose unnecessary hindrances on character activities.
 
-### Exploration
+## Exploration
 
-##### Vision and Light
+#### Vision and Light
 
 Dwarves and half-orcs have darkvision, but everyone else needs light to see by. See Table: Light Sources and Illumination for the radius that a light source illuminates and how long it lasts. The increased entry indicates an area outside the lit radius in which the light level is increased by one step (from darkness to dim light, for example).
 
@@ -318,11 +315,11 @@ Characters with darkvision (dwarves and half-orcs) can see lit areas normally as
 
 3 _The light for a daylight spell is bright light._
 
-##### Breaking and Entering
+#### Breaking and Entering
 
 **When attempting to break an object, you have two choices**: smash it with a weapon or break it with sheer strength.
 
-###### Smashing an Object
+##### Smashing an Object
 
 Smashing a weapon or shield with a slashing or bludgeoning weapon is accomplished by the [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] special attack. Smashing an object is a lot like sundering a weapon or shield, except that your combat maneuver check is opposed by the object’s AC. Generally, you can smash an object only with a bludgeoning or slashing weapon.
 
@@ -358,7 +355,7 @@ Magic items always have defenses. A magic item’s Fortitude, Reflex, and Will D
 
 _Animated Objects_: Animated objects count as creatures for purposes of determining their Armor Class (do not treat them as inanimate objects).
 
-###### Breaking Items
+##### Breaking Items
 
 When a character tries to break something with sudden force rather than by dealing damage, use a Strength check (rather than an attack roll and damage roll, as with the [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] special attack) to see whether he or she succeeds. The DC depends more on the construction of the item than on the material.
 

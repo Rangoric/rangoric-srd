@@ -3,16 +3,13 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Special Ability Types"
 ---
 
-## Magic Overview
+# Special Ability Types
 
-### Special Abilities
+## Special Abilities
 
-###### Spell-Like Abilities
+##### Spell-Like Abilities
 
 Usually, a spell-like ability works just like the spell of that name. A few spell-like abilities are unique; these are explained in the text where they are described.
 
@@ -20,14 +17,14 @@ A spell-like ability has no verbal, somatic, or material component, nor does it 
 
 Spell-like abilities are subject to spell resistance and to being dispelled by dispel magic. They do not function in areas where magic is suppressed or negated. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
 
-###### Supernatural Abilities
+##### Supernatural Abilities
 
 These abilities cannot be disrupted in combat, as spells can, and they generally do not provoke attacks of opportunity. Supernatural abilities are not subject to spell resistance, counterspells, or to being dispelled by dispel magic, and do not function in areas where magic is suppressed or negated.
 
-###### Extraordinary Abilities
+##### Extraordinary Abilities
 
 These abilities cannot be disrupted in combat, as spells can, and they generally do not provoke attacks of opportunity. Effects or areas that negate or disrupt magic have no effect on extraordinary abilities. They are not subject to dispelling, and they function normally in an antimagic field. Indeed, extraordinary abilities do not qualify as magical, though they may break the laws of physics.
 
-###### Natural Abilities
+##### Natural Abilities
 
 This category includes abilities a creature has because of its physical nature. Natural abilities are those not otherwise designated as extraordinary, supernatural, or spell-like.

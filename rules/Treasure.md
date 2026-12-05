@@ -3,16 +3,13 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Treasure"
 ---
 
-## Treasure
+# Treasure
 
 The [[rangoric-srd/rules/Treasure Generator|Treasure Generator]] is a second way to roll a hoard, by treasure type A to I, with its own coin, goods and item tables. Use its tables or the ones here for a reward, not a mix of the two.
 
-##### Character Wealth by Level
+#### Character Wealth by Level
 
 As characters gain levels, the amount of treasure they carry and use increases as well. The game assumes that all characters of equivalent level have roughly equal amounts of treasure and magic items. [[#^character-wealth-by-level|Table: Character Wealth by Level]] lists the amount of treasure each character is expected to have at a specific level. Note that this table assumes a standard fantasy game. Low-fantasy games might award only half this value, while high-fantasy games might double the value. It is assumed that some of this treasure is consumed in the course of an adventure (such as potions and scrolls), and that some of the less useful items are sold for half value so more useful gear can be purchased.
 
@@ -46,13 +43,13 @@ The table can also be used to budget gear for characters starting above 1st leve
 
 _A 1st-level character has only the gear and gold it starts with._
 
-##### Monsters with Treasure
+#### Monsters with Treasure
 
 Every monster has a treasure rating (indicating how much treasure it has, although for some creatures the rating is “None”). The tables found below are used to determine the specifics. After referencing the level and kind of treasure (coins, goods, items) found in the creature’s description, roll on the appropriate row and columns of the proper table.
 
 When generating an encounter dealing with monsters away from their lair, remember that a creature only takes what it can easily carry with it. In the case of a creature that cannot use treasure, that generally means nothing. The monster safeguards or hides its treasure as well as it can, but it leaves it behind when outside the lair.
 
-###### Using the Treasure Table
+##### Using the Treasure Table
 
 Cross-reference the level of the treasure on the left with the type of treasure. The level of the treasure is equal to the CR of the monsters in the encounter. A standard treasure (one that includes coins, goods, and items) requires three rolls, one for each category.
 
@@ -291,7 +288,7 @@ What each gem looks like, its value range and its uses in magic are in [[rangori
 | 89–95  | Musical instrument, masterwork (100 gp)         |
 | 96–100 | Thieves’ tools, masterwork (50 gp)              |
 
-##### Building a Treasure Hoard
+#### Building a Treasure Hoard
 
 While it's often enough to simply tell your players they've found 5,000 gp in gems and 10,000 gp in jewelry, it's generally more interesting to give details. Giving treasure a personality can not only help the verisimilitude of your game, but can sometimes trigger new adventures. The information below can help you randomly determine types of additional treasure—suggested values are given for many of the objects, but feel free to assign values to the objects as you see fit. It's easiest to place the expensive items first—if you wish, you can even randomly roll magic items, using the tables in [[rangoric-srd/magic-items/Magic Item Basics|Magic Item Basics]], to determine what sort of items are present in the hoard. Once you've consumed a sizable portion of the hoard's value, the remainder can simply be loose coins or nonmagical treasure with values arbitrarily assigned as you see fit.
 

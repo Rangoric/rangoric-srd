@@ -160,14 +160,11 @@ cards:
     steps:
       - add-query: query-charisma-modifier
       - at-most: 0
-sweep: failing
-sweep-issues:
-  - "no heading # Ability Scores"
 ---
 
-## Ability Scores
+# Ability Scores
 
-##### Ability Modifiers
+#### Ability Modifiers
 
 Each ability, after changes made because of [[rangoric-srd/races/PC Races|race]], has a modifier ranging from –5 to +5. Table: Ability Modifiers and Bonus Spells shows the modifier for each score. It also shows bonus spells, which you’ll need to know about if your character is a spellcaster.
 
@@ -203,15 +200,15 @@ The modifier is the number you apply to the die roll when your character tries t
 
 etc...
 
-##### Abilities and Spellcasters
+#### Abilities and Spellcasters
 
 The ability that governs bonus spells depends on what type of spellcaster your character is: Intelligence for [[rangoric-srd/classes/Wizard|wizards]]; Wisdom for [[rangoric-srd/classes/Cleric|clerics]], [[rangoric-srd/classes/Druid|druids]], and [[rangoric-srd/classes/Ranger|rangers]]; or Charisma for [[rangoric-srd/classes/Paladin|paladins]], [[rangoric-srd/classes/Sorcerer|sorcerers]], and [[rangoric-srd/classes/Bard|bards]]. In addition to having a high ability score, a spellcaster must be of high enough class level to be able to cast spells of a given spell level. (See the [[rangoric-srd/classes/PC Classes|class descriptions]] for details.)
 
-### The Abilities
+## The Abilities
 
 Each ability partially describes your character and affects some of his or her actions.
 
-##### Strength (Str)
+#### Strength (Str)
 
 Strength measures your character’s muscle and physical power. This ability is especially important for [[rangoric-srd/classes/Fighter|fighters]], [[rangoric-srd/classes/Barbarian|barbarians]], [[rangoric-srd/classes/Paladin|paladins]], [[rangoric-srd/classes/Ranger|rangers]], and [[rangoric-srd/classes/Monk|monks]] because it helps them prevail in combat. Strength also limits the amount of equipment your character can carry.
 
@@ -222,7 +219,7 @@ You apply your character’s Strength modifier to:
 - [[rangoric-srd/skills/Athletics|Athletics]] checks. These are the skills that have Strength as their key ability.
 - Strength checks (for breaking down doors and the like).
 
-##### Dexterity (Dex)
+#### Dexterity (Dex)
 
 Dexterity measures hand-eye coordination, agility, reflexes, and balance. This ability is the most important one for [[rangoric-srd/classes/Rogue|rogues]], but it’s also high on the list for characters who typically wear light or medium armor ([[rangoric-srd/classes/Ranger|rangers]] and [[rangoric-srd/classes/Barbarian|barbarians]]) or no armor at all ([[rangoric-srd/classes/Monk|monks]], [[rangoric-srd/classes/Wizard|wizards]], and [[rangoric-srd/classes/Sorcerer|sorcerers]]), and for anyone who wants to be a skilled archer.
 
@@ -233,7 +230,7 @@ You apply your character’s Dexterity modifier to:
 - Reflex Defense, for avoiding fireballs and other attacks that you can escape by moving quickly.
 - [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]], [[rangoric-srd/skills/Animal Handling|Animal Handling]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. These are the skills that have Dexterity as their key ability.
 
-##### Constitution (Con)
+#### Constitution (Con)
 
 Constitution represents your character’s health and stamina. A Constitution bonus increases a character’s hit points, so the ability is important for all classes.
 
@@ -245,7 +242,7 @@ You apply your character’s Constitution modifier to:
 
 If a character’s Constitution score changes enough to alter his or her Constitution modifier, the character’s hit points also increase or decrease accordingly.
 
-##### Intelligence (Int)
+#### Intelligence (Int)
 
 Intelligence determines how well your character learns and reasons. This ability is important for [[rangoric-srd/classes/Wizard|wizards]] because it affects how many spells they can cast, how hard their spells are to resist, and how powerful their spells can be. It’s also important for any character who wants to have a wide assortment of skills.
 
@@ -259,7 +256,7 @@ A [[rangoric-srd/classes/Wizard|wizard]] gains bonus spells based on her Intelli
 
 An animal has an Intelligence score of 1 or 2. A creature of humanlike intelligence has a score of at least 3.
 
-##### Wisdom (Wis)
+#### Wisdom (Wis)
 
 Wisdom describes a character’s willpower, common sense, perception, and intuition. While Intelligence represents one’s ability to analyze information, Wisdom represents being in tune with and aware of one’s surroundings. Wisdom is the most important ability for [[rangoric-srd/classes/Cleric|clerics]] and [[rangoric-srd/classes/Druid|druids]], and it is also important for [[rangoric-srd/classes/Ranger|rangers]]. If you want your character to have acute senses, put a high score in Wisdom. Every creature has a Wisdom score.
 
@@ -270,7 +267,7 @@ You apply your character’s Wisdom modifier to:
 
 [[rangoric-srd/classes/Cleric|Clerics]], [[rangoric-srd/classes/Druid|druids]], and [[rangoric-srd/classes/Ranger|rangers]] get bonus spells based on their Wisdom scores. The minimum Wisdom score needed to cast a cleric, druid, or ranger spell is 10 + the spell’s level.
 
-##### Charisma (Cha)
+#### Charisma (Cha)
 
 Charisma measures a character’s force of personality, persuasiveness, personal magnetism, ability to lead, and physical attractiveness. This ability represents actual strength of personality, not merely how one is perceived by others in a social setting. Charisma is most important for [[rangoric-srd/classes/Paladin|paladins]], [[rangoric-srd/classes/Sorcerer|sorcerers]], and [[rangoric-srd/classes/Bard|bards]]. It is also important for [[rangoric-srd/classes/Cleric|clerics]], since it affects their [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]. Every creature has a Charisma score.
 

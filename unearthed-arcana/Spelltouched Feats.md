@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Spelltouched Feats"
 ---
 
-### Spelltouched Feats
+# Spelltouched Feats
 
 In this variant, a character who has been the target of a spell sometimes finds that some of its magic rubs off on him or her permanently, leaving an echo of the original spell. A character who has alter self cast on her many times, for example, may develop the spell-like ability to alter her features into the specific form she's most familiar with. Beneficial spells can linger on a character like magic radiation, bestowing an advantage somehow related to the original spell. In contrast, some PCs have a homeopathic reaction to hostile spells; by suffering the effects of a spell, they develop a countermeasure to it.
 
@@ -16,7 +13,7 @@ Such spelltouched characters are a mystery to academic-minded spellcasters, who 
 
 Accordingly, the only way to become eligible to select a spelltouched feat is to have been exposed to (that is, targeted by or otherwise affected by) one of the spells associated with the feat. if the spell allows a save, you must have failed a saving throw against it at least once, whether intentionally or not. After meeting the prerequisite, you may select a spelltouched feat when your character would otherwise qualify for a feat. The exposure is the game-world explanation for your new power, and the feat choice is the trade-off that keeps the game balanced.
 
-##### Behind the Curtain: Spelltouched Feats
+### Behind the Curtain: Spelltouched Feats
 
 Standard feats rarely give your character overtly magical powers. Instead, they represent outstanding natural ability or rigorous training. Some feats such as [[rangoric-srd/feats/Spell Focus|Spell Focus]], [[rangoric-srd/feats/Spell Penetration|Spell Penetration]], and metamagic feats make your existing magic better in some respect, but they don't give you magical power you didn't already have.
 
@@ -48,7 +45,7 @@ Because these feats are variants, they employ other game mechanics rarely seen i
 | Residual Rebound      | Exposure to spell resistance or spell turning                       | If you roll natural 20 on save against targeted spell, effect of spell turns back on caster             |
 | Stench of the Dead    | Exposure to ghoul touch or vampiric touch                           | Carrion stench causes those adjacent to you to become sickened                                          |
 
-##### Spelltouched Feat Descriptions
+### Spelltouched Feat Descriptions
 
 The spelltouched feats described below follow the normal format for feats.
 

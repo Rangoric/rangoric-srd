@@ -213,11 +213,8 @@ cards:
     name: "Penalties"
     row: deck
     deck: penalties
-sweep: failing
-sweep-issues:
-  - "no heading # Character Sheet"
 ---
 
-## Character Sheet
+# Character Sheet
 
 What a character sheet shows, in order. Each section lists numbers worked out from a character's cards, such as ability scores, Armor Class and defenses, or the cards in one of the character's decks, such as feats and gear. How a sheet card is written is in [[rangoric-srd/Card Frontmatter#Character sheets|Card Frontmatter]].

@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Racial Paragon"
 ---
 
-### Racial Paragon Classes
+# Racial Paragon
 
 Each paragon class has its own note: [[rangoric-srd/classes/Drow Paragon|Drow Paragon]], [[rangoric-srd/classes/Dwarf Paragon|Dwarf Paragon]], [[rangoric-srd/classes/Elf Paragon|Elf Paragon]], [[rangoric-srd/classes/Gnome Paragon|Gnome Paragon]], [[rangoric-srd/classes/Half-Dragon Paragon|Half-Dragon Paragon]], [[rangoric-srd/classes/Half-Elf Paragon|Half-Elf Paragon]], [[rangoric-srd/classes/Half-Orc Paragon|Half-Orc Paragon]], [[rangoric-srd/classes/Halfling Paragon|Halfling Paragon]], [[rangoric-srd/classes/Human Paragon|Human Paragon]], [[rangoric-srd/classes/Orc Paragon|Orc Paragon]], [[rangoric-srd/classes/Tiefling Paragon|Tiefling Paragon]].
 
@@ -24,13 +21,13 @@ Like the fighter, the wizard, and the other standard character classes, the raci
 
 It's possible for a powerful magic effect such as [[rangoric-srd/spells/Shapechange|shapechange]], [[rangoric-srd/spells/Reincarnate|reincarnate]], or [[rangoric-srd/spells/Wish|wish]] to change a character's race. If a character has already taken racial paragon levels in his original race, he can never become a paragon of another race. However, such shapechanging and form-altering magics also cause no loss of a paragon's class abilities — the class abilities gained from racial paragon levels are affected no more or less drastically than benefits gained from having levels in any other class.
 
-##### Subraces and Paragon Classes
+### Subraces and Paragon Classes
 
 As a general rule, any subtype of a race (its alternate-trait subtypes, its racial variants, or a monster subrace) can take levels in the race's paragon class unless a specific paragon class exists for the subtype. For example, [[rangoric-srd/monsters/elves/Elf#Aquatic Elf|aquatic elves]], [[rangoric-srd/monsters/elves/Elf#Gray Elf|gray elves]], [[rangoric-srd/monsters/elves/Elf#Wild Elf|wild elves]], and [[rangoric-srd/monsters/elves/Elf#Wood Elf|wood elves]] may all advance as [[rangoric-srd/classes/Elf Paragon|elf paragons]], but [[rangoric-srd/races/Drow|drow elves]] may not, because drow have a [[rangoric-srd/classes/Drow Paragon|separate paragon class]]. If you wanted to further differentiate the elven subraces by creating a paragon class for one or more of the subraces, those subraces could not then take levels of elf paragon.
 
 When deciding whether to create new paragon classes for subraces in your game, consider how different the subrace is from the main race. For instance, the [[rangoric-srd/monsters/elves/Elf#Gray Elf|gray elf]] is very similar to the standard [[rangoric-srd/monsters/elves/Elf|(high) elf]], but both the [[rangoric-srd/monsters/elves/Elf#Wild Elf|wild elf]] and [[rangoric-srd/monsters/elves/Elf#Wood Elf|wood elf]] receive a penalty to Intelligence, suggesting that the [[rangoric-srd/classes/Elf Paragon|elf paragon's]] Intelligence increase at 3rd level might not be appropriate for those races. The [[rangoric-srd/monsters/gnomes/Gnome#Forest Gnome|forest gnome]] is very similar to the standard [[rangoric-srd/monsters/gnomes/Gnome|(rock) gnome]], but the [[rangoric-srd/monsters/gnomes/Gnome#Svirfneblin|svirfneblin]] is so different (including a +3 level adjustment) that it probably deserves its own paragon class.
 
-##### Paragon Classes in Your Game
+### Paragon Classes in Your Game
 
 Like many of the variants rules, racial paragons can be a powerful tool for shaping a campaign world or play experience. Including racial paragons in a campaign is as easy as allowing players to advance in the classes or designing NPCs with class levels from the appropriate paragon class. However, this variant can be more than just another long list of possible classes. By allowing different subsets of the racial paragon classes to be present in your game, you can shape which races are the most influential or numerous in the campaign.
 

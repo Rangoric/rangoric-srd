@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Elemental Racial Variants"
 ---
 
-### Elemental Racial Variants
+# Elemental Racial Variants
 
 **[[#Races Of Air|Races of Air]]**  
 [[#Air Gnomes|Air Gnomes]]  

@@ -3,12 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
-sweep: failing
-sweep-issues:
-  - "no heading # Traits"
 ---
 
-### Traits
+# Traits
 
 Traits are aspects of a character's personality, background, or physique that make him better at some activities and worse at others. In many ways, traits resemble feats: A character can have only a limited number of traits, and each trait provides some benefit. Unlike feats, however, traits always carry a corresponding drawback. In addition to their game effects, traits suggest characteristics about the character's personality that might lead to interesting roleplaying opportunities. Together with a character's class and feat selection, traits offer a way for game mechanics to encourage deeper character backgrounds and consistent roleplaying.
 
@@ -70,13 +67,13 @@ If the game master allows it, players may add traits to their characters after 1
 | 94-96  | Uncivilized          |
 | 97-100 | Roll again twice (2) |
 
-##### Behind the Curtain: Designing Traits
+### Behind the Curtain: Designing Traits
 
 Although this section provides a large number of character traits, a player who wants to create a character with a distinctive personality may ask the game master to design a new trait. If that happens, the game master should keep in mind that the traits variant is only effective if the benefits and the drawbacks of the traits are related. If the drawback and benefit of a trait apply to disparate or unrelated aspects of the game, it becomes too easy for a player to choose a trait for her character that provides a bonus on a commonly attempted ability check or skill check while the corresponding penalty applies to a rarely used or never used aspect of play. For example, a trait that gave a bonus to Armor Class and a penalty on attack rolls would be poor design because spellcasters make very few attack rolls (making the penalty far less severe) yet continuously gain the benefit-of the increased Armor Class.
 
 As long as the game master and player talk about a new trait ahead of time and view it in light of what skills and abilities the character uses most often, this potential pitfall is easy to avoid.
 
-##### Roleplaying of Traits
+### Roleplaying of Traits
 
 If a player creates a character with one or more of the traits described here, she has three basic choices for how that trait affects the character's personality.
 
@@ -92,146 +89,146 @@ Finally, the character might not acknowledge the trait at all. A character might
 
 - The character might know but simply not care.
 
-##### Trait Descriptions
+### Trait Descriptions
 
 Each trait in this section includes a benefit, a drawback, any special limitations regarding its selection by a character, and roleplaying ideas for how to incorporate it into your character's personality. Each trait has its own note, shown here in place.
 
-###### Abrasive
+#### Abrasive
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Abrasive#Abrasive]]
 
-###### Absent Minded
+#### Absent Minded
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Absent Minded#Absent Minded]]
 
-###### Aggressive
+#### Aggressive
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Aggressive#Aggressive]]
 
-###### Brawler
+#### Brawler
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Brawler (Trait)#Brawler]]
 
-###### Cautious
+#### Cautious
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Cautious#Cautious]]
 
-###### Detached
+#### Detached
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Detached#Detached]]
 
-###### Dishonest
+#### Dishonest
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Dishonest#Dishonest]]
 
-###### Distinctive
+#### Distinctive
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Distinctive#Distinctive]]
 
-###### Easygoing
+#### Easygoing
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Easygoing#Easygoing]]
 
-###### Farsighted
+#### Farsighted
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Farsighted#Farsighted]]
 
-###### Focused
+#### Focused
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Focused#Focused]]
 
-###### Hard of Hearing
+#### Hard of Hearing
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Hard of Hearing#Hard of Hearing]]
 
-###### Hardy
+#### Hardy
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Hardy#Hardy]]
 
-###### Honest
+#### Honest
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Honest#Honest]]
 
-###### Illiterate
+#### Illiterate
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Illiterate#Illiterate]]
 
-###### Inattentive
+#### Inattentive
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Inattentive#Inattentive]]
 
-###### Musclebound
+#### Musclebound
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Musclebound#Musclebound]]
 
-###### Nearsighted
+#### Nearsighted
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Nearsighted#Nearsighted]]
 
-###### Nightsighted
+#### Nightsighted
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Nightsighted#Nightsighted]]
 
-###### Passionate
+#### Passionate
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Passionate#Passionate]]
 
-###### Plucky
+#### Plucky
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Plucky#Plucky]]
 
-###### Polite
+#### Polite
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Polite#Polite]]
 
-###### Quick
+#### Quick
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Quick#Quick]]
 
-###### Reckless
+#### Reckless
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Reckless (Alternate)#Reckless]]
 
-###### Relentless
+#### Relentless
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Relentless (Trait)#Relentless]]
 
-###### Saddleborn
+#### Saddleborn
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Saddleborn#Saddleborn]]
 
-###### Skinny
+#### Skinny
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Skinny#Skinny]]
 
-###### Slippery
+#### Slippery
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Slippery (Trait)#Slippery]]
 
-###### Slow
+#### Slow
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Slow (Trait)#Slow]]
 
-###### Specialized
+#### Specialized
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Specialized#Specialized]]
 
-###### Spellgifted
+#### Spellgifted
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Spellgifted#Spellgifted]]
 
-###### Stout
+#### Stout
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Stout (Trait)#Stout]]
 
-###### Suspicious
+#### Suspicious
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Suspicious (Alternate)#Suspicious]]
 
-###### Torpid
+#### Torpid
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Torpid#Torpid]]
 
-###### Uncivilized
+#### Uncivilized
 
 ![[rangoric-srd/traits/benefit-and-drawback-traits/Uncivilized#Uncivilized]]

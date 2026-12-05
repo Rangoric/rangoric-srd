@@ -3,14 +3,11 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-24
-sweep: failing
-sweep-issues:
-  - "no heading # Planes"
 ---
 
-## Planes
+# Planes
 
-##### What Is a Plane?
+#### What Is a Plane?
 
 The planes of existence are different realities with interwoven connections. Except for rare linking points, each plane is effectively its own universe with its own natural laws.
 
@@ -26,7 +23,7 @@ The planes break down into a number of general types: the Material Plane, the Tr
 
 **Demiplanes**: This catch-all category covers all extradimensional spaces that function like planes but have measurable size and limited access. Other kinds of planes are theoretically infinite in size, but a demiplane might be only a few hundred feet across.
 
-##### Planar Traits
+#### Planar Traits
 
 Each plane of existence has its own properties—the natural laws of its universe.
 
@@ -40,7 +37,7 @@ Planar traits are broken down into a number of general areas. All planes have th
 
 **Magic Traits**: Magic works differently from plane to plane, and magic traits set the boundaries for what it can and can’t do.
 
-###### Physical Traits
+##### Physical Traits
 
 The two most important natural laws set by physical traits are how gravity works and how time passes. Other physical traits pertain to the size and shape of a plane and how easily a plane’s nature can be altered.
 
@@ -120,7 +117,7 @@ Even moving an unattended object within a static plane requires a DC 16 Strength
 
 _Sentient_: These planes are ones that respond to a single thought— that of the plane itself. Travelers would find the plane’s landscape changing as a result of what the plane thought of the travelers, either becoming more or less hospitable depending on its reaction.
 
-###### Elemental and Energy Traits
+##### Elemental and Energy Traits
 
 Four basic elements and two types of energy together make up everything. The elements are earth, air, fire, and water. The types of energy are positive and negative.
 
@@ -146,7 +143,7 @@ Major negative-dominant planes are even more severe. Each round, the plane attac
 
 The death ward spell protects a traveler from the damage and [[rangoric-srd/rules/Special Abilities and Conditions|energy drain]] of a negative-dominant plane.
 
-###### Alignment Traits
+##### Alignment Traits
 
 Some planes have a predisposition to a certain alignment. Most of the inhabitants of these planes also have the plane’s particular alignment, even powerful creatures such as deities. In addition, creatures of alignments contrary to the plane have a tougher time dealing with its natives and situations.
 
@@ -172,7 +169,7 @@ The Material Plane is considered mildly neutral-aligned, though it may contain h
 
 A strongly neutral-aligned plane would stand in opposition to all other moral and ethical principles: good, evil, law, and chaos. Such a plane may be more concerned with the balance of the alignments than with accommodating and accepting alternate points of view. In the same fashion as for other strongly aligned planes, strongly neutral-aligned planes apply a –2 circumstance penalty to Intelligence-, Wisdom-, or Charisma-based checks by any creature that isn’t neutral. The penalty is applied twice (once for law/chaos, and once for good/evil), so neutral good, neutral evil, lawful neutral, and chaotic neutral creatures take a –2 penalty and lawful good, chaotic good, chaotic evil, and lawful evil creatures take a –4 penalty.
 
-###### Magic Traits
+##### Magic Traits
 
 A plane’s magic trait describes how magic works on the plane compared to how it works on the Material Plane. Particular locations on a plane (such as those under the direct control of deities) may be pockets where a different magic trait applies.
 
@@ -212,7 +209,7 @@ If a spell is enhanced, certain metamagic feats can be applied to it without cha
 
 **Dead Magic**: These planes have no magic at all. A plane with the dead magic trait functions in all respects like an antimagic field spell. Divination spells cannot detect subjects within a dead magic plane, nor can a spellcaster use teleport or another spell to move in or out. The only exception to the “no magic” rule is permanent planar portals, which still function normally.
 
-##### How Planes Interact
+#### How Planes Interact
 
 **Separate Planes**: Two planes that are separate do not overlap or directly connect to each other. They are like planets in different orbits. The only way to get from one separate plane to the other is to go through a third plane.
 
@@ -220,17 +217,17 @@ If a spell is enhanced, certain metamagic feats can be applied to it without cha
 
 **Coexistent Planes**: If a link between two planes can be created at any point, the two planes are coexistent. These planes overlap each other completely. A coexistent plane can be reached from anywhere on the plane it overlaps. When moving on a coexistent plane, it is often possible to see into or interact with the plane it coexists with.
 
-###### Layered Planes
+##### Layered Planes
 
 Infinities may be broken into smaller infinities, and planes into smaller, related planes. These layers are effectively separate planes of existence, and each layer can have its own planar traits. Layers are connected to each other through a variety of planar gates, natural vortices, paths, and shifting borders.
 
 Access to a layered plane from elsewhere usually happens on a specific layer: the first layer of the plane, which can be either the top layer or the bottom layer, depending on the specific plane. Most fixed access points (such as portals and natural vortices) reach this layer, which makes it the gateway for other layers of the plane. The plane shift spell also deposits the spellcaster on the first layer of the plane.
 
-### Plane Descriptions
+## Plane Descriptions
 
 Each plane has a note of its own, with its traits, listed in [[rangoric-srd/rules/planes/Cosmology|Cosmology]].
 
-##### The Fey Realm
+#### The Fey Realm
 
 The fey realm, like the Astral Plane, is a plane sitting beside the Material Plane and connecting to it via countless distinct points. The two planes are coterminous: they share connections at their edges or termination points, and travel is possible via these connections if one knows the locations of the termination points. These connections are the fey realm’s doorways and fey roads (see [[rangoric-srd/rules/Fey Roads and Doorways|Fey Roads and Doorways]]); its places and lore are setting text, in [[rangoric-srd/fluff/the-fey-realm/The Fey Realm|The Fey Realm]].
 
