@@ -7,13 +7,13 @@ hit-dice: "23d8 + 46 +10 (159 hp)"
 initiative: "+8 (+4 Dex, +4 Improved Initiative)"
 speed: "30 ft."
 armor-class: "47 (+4 Dex, +8 bracers, +3 ring, +2 amulet, +20 insight)"
-base-attack: "+10"
+base-attack: "+11"
 cmb: "+11"
 cmd: "48"
 space-reach: "5 ft./5 ft."
 special-attacks: "Spell-like abilities, engulf, frightful presence"
 special-qualities: "Blindsight 300 ft., SR 36, discorporate, bonus hit points, immunities"
-defenses: "Fort 21, Ref 24, Will 27"
+defenses: "Fort 19, Ref 23, Will 24"
 abilities: "Str 10, Dex 14 (18 with gloves), Con 13 (15 with Ioun stone), Int 20 (26 with headband), Wis 12, Cha 8"
 skills: "Alchemy +31, Arcana +31, Mysticism +31, Society +31, Nature +31, Theology +31, Perception +27, Stealth +28"
 skill-ranks: "Alchemy 23, Arcana 23, Mysticism 23, Nature 23, Perception 23, Society 23, Stealth 23, Theology 23"
@@ -37,13 +37,13 @@ Hit Dice: 23d8 + 46 +10 (159 hp)   
 Initiative: +8 (+4 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 30 ft.      
 AC: 47 (+4 Dex, +8 bracers, +3 ring, +2 amulet, +20 insight)      
-Base Attack: +10; CMB: +11; CMD: 48  
-Attacks: +4 staff +15/+10 melee      
+Base Attack: +11; CMB: +11; CMD: 48  
+Attacks: +4 staff +15/+10/+5 melee      
 Damage: +4 staff 1d6+4     
 Space/Reach: 5 ft./5 ft.      
 Special Attacks: Spell-like abilities, engulf, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities|frightful presence]]      
 Special Qualities: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 300 ft., [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 36, discorporate, bonus hit points, immunities     
-Defenses: Fort 21, Ref 24, Will 27      
+Defenses: Fort 19, Ref 23, Will 24      
 Abilities: Str 10, Dex 14 (18 with gloves), Con 13 (15 with Ioun stone), Int 20 (26 with headband), Wis 12, Cha 8     
 Skills: [[rangoric-srd/skills/Arcana|Arcana]] +31, [[rangoric-srd/skills/Alchemy|Alchemy]] +31, [[rangoric-srd/skills/Mysticism|Mysticism]] +31, [[rangoric-srd/skills/Nature|Nature]] +31, [[rangoric-srd/skills/Perception|Perception]] +27, [[rangoric-srd/skills/Society|Society]] +31, [[rangoric-srd/skills/Stealth|Stealth]] +28, [[rangoric-srd/skills/Theology|Theology]] +31     
 Unassigned Flavor Skill Points: 23     
@@ -71,7 +71,7 @@ Engulf (Ex): A worm that walks can choose to engulf an opponent who is no more t
 
 Spells: The worm that walks can cast any spells it could cast when a living character. It also gains several related abilities.
 
-Frightful Presence (Su): When a worm that walks engulfs a victim, it attacks the Will of witnesses (attack bonus 1/2 the worm’s HD + the worm’s Cha modifier). Those it misses are [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]]. Those who fail by 5 or fewer points are [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]]. Those who fail by 6 to10 points are [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]]. Those who fail by 11 or more points are [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|cowering]]. All these conditions last for 1d4 rounds. Those who have seen a worm use this attack before gain a +5 bonus to their Will Defense against it. The victim of the worm’s engulf attack has a -5 penalty to his or her Will Defense against it.
+Frightful Presence (Su): When a worm that walks engulfs a victim, it attacks the Will of witnesses (attack bonus 1/2 the worm’s HD + the worm’s Cha modifier). Those it misses are [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]]. Those who fail by 5 or fewer points are [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]]. Those who fail by 6 to 10 points are [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]]. Those who fail by 11 or more points are [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|cowering]]. All these conditions last for 1d4 rounds. Those who have seen a worm use this attack before gain a +5 bonus to their Will Defense against it. The victim of the worm’s engulf attack has a -5 penalty to his or her Will Defense against it.
 
 Discorporate (Ex): If gravely threatened, a worm can discorporate as a free action, simply falling into a pile of individual vermin that slither quickly away. So long as any of the component vermin survive, they can breed and create a new body to house the wizard’s intelligence and personality. Discorporating is a dangerous tactic, because once separated, the vermin are treated no differently than other vermin. Also, the worm stands a good chance of losing all its equipment. However, discorporation almost assures that at least one maggot (if not dozens) will manage to crawl away, and so provide for the worm’s continued existence.
 
@@ -105,7 +105,7 @@ Blindsight (Ex): Worms that walk have [[rangoric-srd/monsters/abilities/Blindsig
 
 Spell Resistance (Ex): A worm that walks has [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to its Challenge Rating +10.
 
-Frightful Presence (Su): When a worm that walks engulfs a victim, it attacks the Will of witnesses (attack bonus 1/2 the worm’s HD + the worm’s Cha modifier). Those it misses are [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]]. Those who fail by 5 or fewer points are [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]]. Those who fail by 6 to10 points are [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]]. Those who fail by 11 or more points are [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|cowering]]. All these conditions last for 1d4 rounds. Those who have seen a worm use this attack before gain a +5 bonus to their Will Defense against it. The victim of the worm’s engulf attack has a -5 penalty to his or her Will Defense against it.
+Frightful Presence (Su): When a worm that walks engulfs a victim, it attacks the Will of witnesses (attack bonus 1/2 the worm’s HD + the worm’s Cha modifier). Those it misses are [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]]. Those who fail by 5 or fewer points are [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]]. Those who fail by 6 to 10 points are [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]]. Those who fail by 11 or more points are [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|cowering]]. All these conditions last for 1d4 rounds. Those who have seen a worm use this attack before gain a +5 bonus to their Will Defense against it. The victim of the worm’s engulf attack has a -5 penalty to his or her Will Defense against it.
 
 Discorporate (Ex): If gravely threatened, a worm can discorporate as a free action, simply falling into a pile of individual vermin that slither quickly away. So long as any of the component vermin survive, they can breed and create a new body to house the wizard’s intelligence and personality. Discorporating is a dangerous tactic, because once separated, the vermin are treated no differently than other vermin. Also, the worm stands a good chance of losing all its equipment. However, discorporation almost assures that at least one maggot (if not dozens) will manage to crawl away, and so provide for the worm’s continued existence.
 
