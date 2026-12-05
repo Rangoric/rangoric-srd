@@ -151,7 +151,9 @@ Most of these descriptors have no game effect by themselves, but they govern how
 
 A spell with the chaotic, evil, good or lawful descriptor also carries the matching tag (`chaotic`, `evil`, `good` or `lawful`), so a list can gather every spell of an alignment. ^alignment-descriptors
 
-A language-dependent spell uses intelligible language as a medium for communication. If the target cannot understand or cannot hear what the caster of a language-dependant spell says the spell fails.
+Every spell also carries a tag for its school (`school/conjuration`), one for each subschool (`subschool/creation`) and one for each of its other descriptors (`fire`, `mind-affecting`), so a list can gather every spell of a school, subschool or descriptor. Powers carry the same kind of tags for their discipline (`discipline/telepathy`), subdiscipline (the subschool's tag of the same name) and descriptors. ^spell-tags
+
+A language-dependent spell uses intelligible language as a medium for communication. If the target cannot understand or cannot hear what the caster of a language-dependent spell says the spell fails.
 
 A mind-affecting spell works only against creatures with an Intelligence score of 1 or higher.
 
