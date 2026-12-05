@@ -17,6 +17,6 @@ Choose a type of crossbow (hand, light, or heavy) or a type of one-handed or two
 
 If you have selected this feat for a hand crossbow or light crossbow, you may fire that weapon as many times in a full-attack action as you could attack if you were using a bow.
 
-**Normal**: A character without this feat needs a move action to reload a hand or light crossbow, a standard action to reload a one-handed firearm, or a full-round action to load a heavy crossbow or a two-handed firearm.
+**Normal**: A character without this feat needs a move action to reload a hand or light crossbow, a standard action to reload a one-handed firearm, or a full action to load a heavy crossbow or a two-handed firearm.
 
 **Special**: You can gain Rapid Reload multiple times. Each time you take the feat, it applies to a new type of crossbow or a new type of firearm.

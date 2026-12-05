@@ -13,7 +13,7 @@ You can sense the aura of death and necromantic energy.
 
 **Prerequisites**: Wis 15, has gained a [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels|negative level]] from an undead creature’s attack.
 
-**Benefit**: You can sense the aura of death and necromantic energy in a 20-foot radius centered on you as a full-round action. The longer you concentrate, the more information you reveal.
+**Benefit**: You can sense the aura of death and necromantic energy in a 20-foot radius centered on you as a full action. The longer you concentrate, the more information you reveal.
 
 _1st round_: Presence or absence of corpses of creatures with at least 1/4 Hit Dice within the radius of effect.
 

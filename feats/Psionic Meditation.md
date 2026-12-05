@@ -20,4 +20,4 @@ Prerequisite: Wis 13, Concentration 7 ranks.
 
 Benefit: You can take a move action to become psionically focused.
 
-Normal: A character without this feat must take a full-round action to become psionically focused.
+Normal: A character without this feat must take a full action to become psionically focused.

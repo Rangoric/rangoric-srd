@@ -14,4 +14,4 @@ Prerequisite: Wis 13, manifester level 4th (or 4th level in a psionic class that
 
 Benefit: You can take a move action to become [[rangoric-srd/psionics/Psionics#Psionic Focus|psionically focused]].
 
-Normal: A character without this feat must take a full-round action to become psionically focused.
+Normal: A character without this feat must take a full action to become psionically focused.

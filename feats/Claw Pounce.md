@@ -15,4 +15,4 @@ You can charge and make an attack with your paws.
 
 **Benefit**: When you make a charge, you can make a full attack with your claws.
 
-**Normal**: [[rangoric-srd/combat/Combat Special Attacks#Charge|Charging]] is a special full-round action that limits you to a single attack.
+**Normal**: [[rangoric-srd/combat/Combat Special Attacks#Charge|Charging]] is a special full action that limits you to a single attack.
