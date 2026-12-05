@@ -29,6 +29,7 @@ advancement: "6–9 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/monstrous-scorpions/Monstrous Scorpion|Monstrous Scorpion]]"
 aliases: ["Giant Scorpion"]
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-11-24
 ---

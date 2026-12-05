@@ -27,6 +27,7 @@ challenge-rating: 25
 treasure: "Standard"
 alignment: "Always lawful evil"
 advancement: "51-56 HD (Medium-size); 57-60 HD (Large); 61-66 HD (Huge); 67-70 HD (Gargantuan); 71+ HD (Colossal)"
+tags: [creature-type/undead]
 status: draft
 pi-review: scanned 2026-10-15
 ---

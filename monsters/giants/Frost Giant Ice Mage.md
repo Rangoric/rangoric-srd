@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/giants/Frost Giant|Frost Giant]]"
+tags: [creature-type/humanoid, cold, giant]
 status: draft
 pi-review: 2026-11-16
 ---

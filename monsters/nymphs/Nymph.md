@@ -28,6 +28,7 @@ alignment: "Usually chaotic good"
 advancement: "9–12 HD (Medium)"
 level-adjustment: "+7"
 group: "[[rangoric-srd/monsters/nymphs/Nymphs|Nymphs]]"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-17
 ---

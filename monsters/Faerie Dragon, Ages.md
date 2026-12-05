@@ -25,6 +25,7 @@ challenge-rating: "2"
 treasure: "Double standard (gems, magic)"
 alignment: "Always chaotic good"
 advancement: "Wyrmling to very old (Tiny); ancient to great wyrm (Small)"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-17
 ---

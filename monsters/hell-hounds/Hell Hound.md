@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Always lawful evil"
 advancement: "5-8 HD (Medium); 9-12 HD (Large)"
 level-adjustment: "+3 (cohort)"
+tags: [creature-type/outsider, evil, extraplanar, fire, lawful]
 status: draft
 pi-review: 2026-11-17
 ---

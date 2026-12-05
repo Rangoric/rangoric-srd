@@ -28,6 +28,7 @@ treasure: "Standard (masterwork half-plate, masterwork greatclub, masterwork com
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, human, native, oni, shapechanger]
 status: draft
 pi-review: 2026-11-23
 ---

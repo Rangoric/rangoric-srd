@@ -29,6 +29,7 @@ alignment: "Always chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/shadows/Shadow|Shadow]]"
+tags: [creature-type/undead, incorporeal]
 status: draft
 pi-review: 2026-11-16
 ---

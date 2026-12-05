@@ -28,6 +28,7 @@ treasure: "Double (two +1 scimitars, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

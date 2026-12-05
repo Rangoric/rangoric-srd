@@ -27,6 +27,7 @@ treasure: "Standard (dagger, shortbow with 20 arrows, masterwork panpipes, other
 alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-17
 ---

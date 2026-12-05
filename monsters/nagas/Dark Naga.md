@@ -28,6 +28,7 @@ alignment: "Usually lawful evil"
 advancement: "11–13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -29,6 +29,7 @@ alignment: "Often lawful evil"
 advancement: "By character class"
 level-adjustment: "+4"
 group: "[[rangoric-srd/monsters/giants/Giant|Giant]]"
+tags: [creature-type/humanoid, fire, giant]
 status: draft
 pi-review: 2026-11-15
 ---

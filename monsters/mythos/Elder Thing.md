@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/aberration, aquatic]
 status: draft
 pi-review: 2026-11-24
 ---

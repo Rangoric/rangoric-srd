@@ -28,6 +28,7 @@ treasure: "Standard (+2 quarterstaff, other treasure)"
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, kami, native]
 status: draft
 pi-review: 2026-11-23
 ---

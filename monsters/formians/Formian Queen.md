@@ -29,6 +29,7 @@ alignment: "Always lawful neutral"
 advancement: "25–30 HD (Huge); 31–40 HD (Gargantuan)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/formians/Formian|Formian]]"
+tags: [creature-type/outsider, lawful, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

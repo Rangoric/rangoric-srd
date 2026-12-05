@@ -26,6 +26,7 @@ challenge-rating: 6
 treasure: "None"
 alignment: "Usually neutral evil"
 advancement: "8–11 HD (Large); 12–21 HD (Huge)"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-12-05
 ---

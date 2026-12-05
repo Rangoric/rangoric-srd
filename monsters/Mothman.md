@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-22
 ---

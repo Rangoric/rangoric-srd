@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/magical-beast, aquatic, extraplanar]
 status: draft
 pi-review: 2026-11-22
 ---

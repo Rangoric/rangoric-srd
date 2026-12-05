@@ -26,6 +26,7 @@ challenge-rating: 3
 treasure: "Standard"
 alignment: "Always chaotic evil"
 advancement: "5–6 HD (Medium); 7–12 HD (Large)"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-12-05
 ---

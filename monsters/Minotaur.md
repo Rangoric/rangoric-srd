@@ -27,6 +27,7 @@ treasure: "Standard (greataxe, other treasure)"
 alignment: "Usually chaotic Evil"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-15
 ---

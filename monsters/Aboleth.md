@@ -28,6 +28,7 @@ treasure: "Double"
 alignment: "Usually lawful evil"
 advancement: "9–16 HD (Huge); 17–24 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/aberration, aquatic]
 status: draft
 pi-review: 2026-11-15
 ---

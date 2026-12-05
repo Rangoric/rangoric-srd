@@ -28,6 +28,7 @@ alignment: "Always neutral"
 advancement: "11–15 HD (Large); 16–30 HD (Huge)"
 level-adjustment: "+3 (cohort)"
 group: "[[rangoric-srd/monsters/sphinxes/Sphinx|Sphinx]]"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

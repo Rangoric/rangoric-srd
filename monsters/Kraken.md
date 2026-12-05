@@ -28,6 +28,7 @@ treasure: "Triple"
 alignment: "Usually neutral evil"
 advancement: "21–32 HD (Gargantuan); 33–60 HD (Colossal)"
 level-adjustment: "—"
+tags: [creature-type/magical-beast, aquatic]
 status: draft
 pi-review: 2026-11-15
 ---

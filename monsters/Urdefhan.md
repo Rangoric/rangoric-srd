@@ -28,6 +28,7 @@ treasure: "NPC gear (studded leather, rhoka sword, composite longbow (+4 Str) wi
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-24
 ---

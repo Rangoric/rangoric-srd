@@ -25,6 +25,7 @@ organization: "Solitary"
 challenge-rating: "1/6"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

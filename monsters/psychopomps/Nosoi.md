@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar, psychopomp]
 status: draft
 pi-review: 2026-11-23
 ---

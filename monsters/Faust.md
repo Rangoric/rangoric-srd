@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, goblinoid]
 status: draft
 pi-review: 2026-12-05
 ---

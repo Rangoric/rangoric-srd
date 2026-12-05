@@ -28,6 +28,7 @@ treasure: "NPC gear (studded leather armor, longbow with 20 arrows, longsword, o
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, catfolk]
 status: draft
 pi-review: 2026-11-23
 ---

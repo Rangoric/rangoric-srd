@@ -28,6 +28,7 @@ treasure: "NPC Gear (leather armor, heavy wooden shield, battleaxe, longbow with
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, gnoll]
 status: draft
 pi-review: 2026-11-15
 ---

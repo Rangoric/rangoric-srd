@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "5–7 HD (Medium); 8–15 HD (Large)"
 level-adjustment: "+4"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Always chaotic evil"
 advancement: "16–30 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/construct, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

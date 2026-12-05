@@ -27,6 +27,7 @@ treasure: "NPC gear (studded leather armor, falchion, 4 javelins, other treasure
 alignment: "Often chaotic evil"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/humanoid]
 status: draft
 pi-review: 2026-11-15
 ---

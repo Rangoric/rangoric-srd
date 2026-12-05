@@ -28,6 +28,7 @@ treasure: "Standard (including +1 hide armor, +1 greatclub, and ring of protecti
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -29,6 +29,7 @@ alignment: "Always lawful evil"
 advancement: "13-17 HD (Large); 18-24 HD (Huge)"
 level-adjustment: "+4 (cohort)"
 group: "[[rangoric-srd/monsters/hell-hounds/Hell Hound|Hell Hound]]"
+tags: [creature-type/outsider, evil, extraplanar, fire, lawful]
 status: draft
 pi-review: 2026-11-21
 ---

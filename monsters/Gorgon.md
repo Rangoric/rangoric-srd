@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Always neutral"
 advancement: "9–15 HD (Large); 16–24 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

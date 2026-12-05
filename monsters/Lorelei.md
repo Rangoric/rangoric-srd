@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/aberration, aquatic]
 status: draft
 pi-review: 2026-11-22
 ---

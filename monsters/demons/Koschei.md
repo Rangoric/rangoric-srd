@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/demons/Demon|Demon]]"
+tags: [creature-type/outsider, chaotic, cold, demon, evil, extraplanar]
 status: draft
 pi-review: 2026-11-23
 ---

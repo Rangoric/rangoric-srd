@@ -27,6 +27,7 @@ challenge-rating: 27
 treasure: "Standard"
 alignment: "Usually chaotic evil"
 advancement: "28–54 HD (Huge); 55–108 HD (Gargantuan)"
+tags: [creature-type/aberration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 aliases: ["Deep One (Monster)"]
+tags: [creature-type/monstrous-humanoid, aquatic, deep-one]
 status: draft
 pi-review: 2026-11-24
 ---

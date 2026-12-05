@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar, inevitable, lawful]
 status: draft
 pi-review: 2026-11-23
 ---

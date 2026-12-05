@@ -26,6 +26,7 @@ challenge-rating: 2
 treasure: "Standard"
 alignment: "Always neutral"
 advancement: "5–6 HD (Small); 7–12 HD (Medium)"
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-12-05
 ---

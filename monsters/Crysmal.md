@@ -28,6 +28,7 @@ treasure: "Standard (gems and magic gemstones only)"
 alignment: "Usually neutral"
 advancement: "5–12 HD (Medium); 13–18 HD (Large)"
 level-adjustment: "-"
+tags: [creature-type/outsider, earth, elemental]
 status: draft
 pi-review: 2026-11-16
 ---

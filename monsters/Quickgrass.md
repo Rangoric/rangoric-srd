@@ -26,6 +26,7 @@ challenge-rating: 4
 treasure: "No coins; standard goods (gems only); 25% items"
 alignment: "Always neutral"
 advancement: "7–12 HD (Huge); 13–18 HD (Gargantuan)"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-12-05
 ---

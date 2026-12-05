@@ -28,6 +28,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/fleshwarps/Fleshwarp|Fleshwarp]]"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-22
 ---

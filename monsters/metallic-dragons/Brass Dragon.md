@@ -11,6 +11,7 @@ treasure: "Triple standard"
 alignment: "Always chaotic good"
 advancement: "Wyrmling 5 HD; very young 7 HD; young 9 HD; juvenile 11 HD; young adult 13 HD; adult 15 HD; mature adult 17 HD; old 19 HD; very old 21 HD; ancient 23 HD; wyrm 25 HD; great wyrm 27+ HD"
 level-adjustment: "Wyrmling +2; very young +3; young +4; juvenile +4; others —"
+tags: [creature-type/dragon, fire]
 status: draft
 pi-review: 2026-11-14
 ---

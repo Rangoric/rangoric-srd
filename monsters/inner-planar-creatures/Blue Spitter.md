@@ -28,6 +28,7 @@ challenge-rating: "1/4"
 treasure: "None"
 alignment: "Always neutral"
 advancement: "2–5 HD (Small)"
+tags: [creature-type/magical-beast, aquatic, extraplanar, water]
 status: draft
 pi-review: 2026-12-05
 ---

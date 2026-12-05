@@ -29,6 +29,7 @@ alignment: "Usually lawful evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/hobgoblins/Hobgoblin|Hobgoblin]]"
+tags: [creature-type/humanoid, goblinoid]
 status: draft
 pi-review: 2026-11-16
 ---

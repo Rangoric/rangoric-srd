@@ -26,6 +26,7 @@ challenge-rating: "7"
 treasure: "None"
 alignment: "Always neutral"
 advancement: "25–36 HD (Gargantuan); 37–40 HD (Colossal)"
+tags: [creature-type/fey, incorporeal]
 status: draft
 pi-review: 2026-11-11
 ---

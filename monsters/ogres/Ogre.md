@@ -28,6 +28,7 @@ treasure: "Standard (hide armor, greatclub, 4 javelins, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: 2026-11-15
 ---

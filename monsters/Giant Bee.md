@@ -27,6 +27,7 @@ treasure: "Incidental"
 alignment: "Usually neutral"
 advancement: "4–6 HD (Medium); 7–9 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-11-14
 ---

@@ -6,6 +6,7 @@ size: "Huge"
 creature-type: "Magical Beast"
 subtypes:
   - "Cold"
+tags: [creature-type/magical-beast, cold]
 status: draft
 pi-review: 2026-11-15
 ---

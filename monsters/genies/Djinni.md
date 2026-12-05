@@ -29,6 +29,7 @@ alignment: "Always chaotic good"
 advancement: "8–10 HD (Large); 11–21 (Huge)"
 level-adjustment: "+6"
 group: "[[rangoric-srd/monsters/genies/Genie|Genie]]"
+tags: [creature-type/outsider, air, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

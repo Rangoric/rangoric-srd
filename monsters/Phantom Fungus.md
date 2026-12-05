@@ -27,6 +27,7 @@ treasure: "Incidental"
 alignment: "Always neutral"
 advancement: "5–6 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-11-15
 ---

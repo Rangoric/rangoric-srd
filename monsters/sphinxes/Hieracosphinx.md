@@ -28,6 +28,7 @@ alignment: "Always chaotic evil"
 advancement: "9–14 HD (Large); 15–27 HD (Huge)"
 level-adjustment: "+3 (cohort)"
 group: "[[rangoric-srd/monsters/sphinxes/Sphinx|Sphinx]]"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

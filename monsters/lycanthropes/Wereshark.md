@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
+tags: [creature-type/humanoid, human, shapechanger]
 status: draft
 pi-review: 2026-11-23
 ---

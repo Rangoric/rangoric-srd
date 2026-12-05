@@ -28,6 +28,7 @@ treasure: "Double (masterwork full plate, masterwork greatclub, other treasure)"
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, giant, native, oni, shapechanger]
 status: draft
 pi-review: 2026-11-23
 ---

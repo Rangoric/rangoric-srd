@@ -29,6 +29,7 @@ alignment: "Often lawful evil"
 advancement: "By character class"
 level-adjustment: "+1"
 group: "[[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]]"
+tags: [creature-type/humanoid, dwarf]
 status: draft
 pi-review: 2026-11-21
 ---

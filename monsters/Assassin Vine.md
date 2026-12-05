@@ -27,6 +27,7 @@ treasure: "Incidental"
 alignment: "Always neutral"
 advancement: "5–16 HD (Huge); 17–32 HD (Gargantuan); 33+ HD (Colossal)"
 level-adjustment: "—"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -29,6 +29,7 @@ alignment: "Often chaotic evil"
 advancement: "By character class"
 level-adjustment: "+4"
 group: "[[rangoric-srd/monsters/giants/Giant|Giant]]"
+tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -28,6 +28,7 @@ treasure: "Standard (masterwork spear, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, aquatic, giant, native, oni, shapechanger, water]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -28,6 +28,7 @@ treasure: "NPC gear (trident, heavy crossbow with 10 bolts, other treasure)"
 alignment: "Usually lawful evil"
 advancement: "3–5 HD (Medium), 6–10 HD (Large), or by character class"
 level-adjustment: "+2 (+3 if four-armed)"
+tags: [creature-type/monstrous-humanoid, aquatic]
 status: draft
 pi-review: 2026-11-15
 ---

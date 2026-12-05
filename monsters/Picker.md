@@ -28,6 +28,7 @@ treasure: "Standard coins; standard goods; double items"
 alignment: "Usually chaotic good"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/humanoid, reptilian]
 status: draft
 pi-review: 2026-12-04
 ---

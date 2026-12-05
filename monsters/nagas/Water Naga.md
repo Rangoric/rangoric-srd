@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "9–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
+tags: [creature-type/aberration, aquatic]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -28,6 +28,7 @@ treasure: "Standard (leather armor, masterwork battleaxe, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/magical-beast, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

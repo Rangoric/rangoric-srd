@@ -28,6 +28,7 @@ alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-22
 ---

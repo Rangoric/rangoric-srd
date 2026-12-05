@@ -25,6 +25,7 @@ organization: "Domesticated"
 challenge-rating: "1/2"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

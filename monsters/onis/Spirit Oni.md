@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, native, oni]
 status: draft
 pi-review: 2026-11-23
 ---

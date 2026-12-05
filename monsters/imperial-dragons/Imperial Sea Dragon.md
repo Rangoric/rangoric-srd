@@ -10,6 +10,7 @@ challenge-rating: [4, 6, 8, 9, 11, 12, 13, 15, 16, 17, 18, 20]
 treasure: "Triple"
 alignment: "Usually chaotic good"
 advancement: "Wyrmling 6 HD; very young 8 HD; young 10 HD; juvenile 12 HD; young adult 14 HD; adult 16 HD; mature adult 18 HD; old 20 HD; very old 22 HD; ancient 24 HD; wyrm 26 HD; great wyrm 28+ HD"
+tags: [creature-type/dragon, water]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, sasquatch]
 status: draft
 pi-review: 2026-11-23
 ---

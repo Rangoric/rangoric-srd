@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "6–17 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/sharks/Shark|Shark]]"
+tags: [creature-type/animal, aquatic]
 status: draft
 pi-review: 2026-11-22
 ---

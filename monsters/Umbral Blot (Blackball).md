@@ -27,6 +27,7 @@ challenge-rating: 32
 treasure: "None"
 alignment: "Always neutral"
 advancement: "58-63 HD (Medium-size); 64-79 HD (Large); 80-95 HD (Huge); 96-171 HD (Gargantuan)"
+tags: [creature-type/construct]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -28,6 +28,7 @@ treasure: "Triple"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/aberration, chaotic, evil, great-old-one]
 status: draft
 pi-review: 2026-11-24
 ---

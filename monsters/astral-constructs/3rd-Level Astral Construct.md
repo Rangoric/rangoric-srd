@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Always Neutral"
 advancement: "-"
 level-adjustment: "-"
+tags: [creature-type/construct]
 status: draft
 pi-review: scanned 2026-10-15
 ---

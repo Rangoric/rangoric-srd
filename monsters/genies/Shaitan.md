@@ -29,6 +29,7 @@ alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/genies/Genie|Genie]]"
+tags: [creature-type/outsider, earth, extraplanar]
 status: draft
 pi-review: 2026-11-21
 ---

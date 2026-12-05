@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "By character class"
 level-adjustment: "+5"
+tags: [creature-type/aberration, shapechanger]
 status: draft
 pi-review: 2026-12-05
 ---

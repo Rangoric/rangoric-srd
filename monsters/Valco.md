@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/humanoid, caprine]
 status: draft
 pi-review: 2026-12-05
 ---

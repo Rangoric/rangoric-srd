@@ -26,6 +26,7 @@ challenge-rating: "2"
 treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "5–10 HD (Medium)"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-17
 ---

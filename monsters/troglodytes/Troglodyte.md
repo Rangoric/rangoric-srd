@@ -28,6 +28,7 @@ treasure: "NPC gear (club, 3 javelins, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/humanoid, reptilian]
 status: draft
 pi-review: 2026-11-15
 ---

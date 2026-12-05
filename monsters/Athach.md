@@ -28,6 +28,7 @@ treasure: "Standard (leather armor, heavy shield, heavy mace, other treasure)"
 alignment: "Often chaotic evil"
 advancement: "15–28 HD (Huge)"
 level-adjustment: "+5"
+tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: 2026-11-15
 ---

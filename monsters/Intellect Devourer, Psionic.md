@@ -30,6 +30,7 @@ treasure: "1/2 coins; double goods; standard items"
 alignment: "Always Chaotic Evil"
 advancement: "7-8 HD (Small); 9-15 HD (Medium); 16-18 HD (Large)"
 level-adjustment: "+6"
+tags: [creature-type/aberration, evil, psionic]
 status: draft
 pi-review: 2026-11-15
 ---

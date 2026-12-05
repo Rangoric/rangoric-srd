@@ -30,6 +30,7 @@ size: "Large"
 creature-type: "Giant"
 subtypes:
   - "Shapechanger"
+tags: [creature-type/humanoid, giant, shapechanger]
 status: draft
 pi-review: 2026-11-30
 ---

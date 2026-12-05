@@ -28,6 +28,7 @@ treasure: "NPC gear (leather armor, light wooden shield, short sword, short bow 
 alignment: "Usually neutral evil"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/humanoid, goblinoid]
 status: draft
 pi-review: 2026-11-15
 ---

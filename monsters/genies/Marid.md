@@ -29,6 +29,7 @@ alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/genies/Genie|Genie]]"
+tags: [creature-type/outsider, extraplanar, water]
 status: draft
 pi-review: 2026-11-21
 ---

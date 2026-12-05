@@ -26,6 +26,7 @@ challenge-rating: 3
 treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "By character class"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-12-05
 ---

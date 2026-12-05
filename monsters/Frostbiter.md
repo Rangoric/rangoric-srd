@@ -27,6 +27,7 @@ challenge-rating: 3
 treasure: "None"
 alignment: "Always neutral"
 advancement: "5–6 HD (Small); 7–12 HD (Medium)"
+tags: [creature-type/magical-beast, cold]
 status: draft
 pi-review: 2026-12-05
 ---

@@ -31,6 +31,7 @@ creature-type: "Humanoid"
 subtypes:
   - "Human"
   - "Shapechanger"
+tags: [creature-type/humanoid, human, shapechanger]
 status: draft
 pi-review: 2026-11-30
 ---

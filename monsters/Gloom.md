@@ -27,6 +27,7 @@ challenge-rating: 25
 treasure: "Nonstandard (just its dagger)"
 alignment: "Usually lawful evil"
 advancement: "26+ HD (Medium)"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: scanned 2026-10-15
 ---

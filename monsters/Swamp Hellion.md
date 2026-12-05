@@ -26,6 +26,7 @@ challenge-rating: 8
 treasure: "1/2 coins; 50% goods; standard items"
 alignment: "Always neutral evil"
 advancement: "12–22 HD (Large); 23–36 HD (Huge)"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-12-05
 ---

@@ -31,6 +31,7 @@ treasure: "None"
 alignment: "Always neutral"
 advancement: "16–24 HD (Large); 25–32 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/outsider, air, extraplanar]
 status: draft
 pi-review: scanned 2026-10-15
 ---

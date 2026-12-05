@@ -27,6 +27,7 @@ challenge-rating: 25
 treasure: "Standard"
 alignment: "Always neutral good"
 advancement: "51-150 HD (Colossal)"
+tags: [creature-type/plant]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/magical-beast, cold, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

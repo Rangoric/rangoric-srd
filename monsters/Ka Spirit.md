@@ -27,6 +27,7 @@ challenge-rating: 5
 treasure: "None"
 alignment: "Always lawful evil"
 advancement: "6–15 HD (Medium)"
+tags: [creature-type/undead, incorporeal]
 status: draft
 pi-review: 2026-12-05
 ---

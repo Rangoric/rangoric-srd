@@ -27,6 +27,7 @@ treasure: "Standard coins; standard goods (gems only); standard items"
 alignment: "Often neutral evil"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: scanned 2026-10-15
 ---

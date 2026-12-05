@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually chaotic evil"
 advancement: "21–45 HD (Colossal)"
 level-adjustment: "-"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-15
 ---

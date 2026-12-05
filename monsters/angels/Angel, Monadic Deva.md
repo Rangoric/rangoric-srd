@@ -28,6 +28,7 @@ treasure: "Double (+3 morningstar, other treasure)"
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, angel, aquatic, extraplanar, good]
 status: draft
 pi-review: 2026-11-23
 ---

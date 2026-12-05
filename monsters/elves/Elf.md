@@ -29,6 +29,7 @@ size: "Medium"
 creature-type: "Humanoid"
 subtypes:
   - "Elf"
+tags: [creature-type/humanoid, elf]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/half-fiends/Half-Fiend|Half-Fiend]]"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-24
 ---

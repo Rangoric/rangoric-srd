@@ -28,6 +28,7 @@ treasure: "Triple"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, earth, kami, native]
 status: draft
 pi-review: 2026-11-23
 ---

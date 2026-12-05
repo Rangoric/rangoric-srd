@@ -28,6 +28,7 @@ treasure: "NPC gear (sais [2], other treasure)"
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, kasatha]
 status: draft
 pi-review: 2026-11-23
 ---

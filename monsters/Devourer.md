@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Always neutral evil"
 advancement: "15–24 HD (Large); 25–36 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/undead, extraplanar]
 status: draft
 pi-review: 2026-11-16
 ---

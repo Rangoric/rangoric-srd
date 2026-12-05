@@ -29,6 +29,7 @@ challenge-rating: 15
 treasure: "Double standard"
 alignment: "Usually chaotic evil"
 advancement: "21–22 HD (adult, Huge); 23–26 HD (mature adult, Huge); 27–30 HD (old, Huge); 31–33 HD (very old, Gargantuan); 34–36 HD (ancient, Gargantuan); 37–39 HD (wyrm, Gargantuan); 40 HD (great wyrm, Colossal)"
+tags: [creature-type/dragon, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

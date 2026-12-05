@@ -29,6 +29,7 @@ alignment: "Usually neutral good"
 advancement: "By character class"
 level-adjustment: "+1"
 group: "[[rangoric-srd/monsters/planetouched/Planetouched|Planetouched]]"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-17
 ---

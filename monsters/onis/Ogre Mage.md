@@ -29,6 +29,7 @@ alignment: "Usually lawful evil"
 advancement: "By character class"
 level-adjustment: "+7"
 group: "[[rangoric-srd/monsters/onis/Oni|Oni]]"
+tags: [creature-type/outsider, giant, native, oni, shapechanger]
 status: draft
 pi-review: 2026-11-21
 ---

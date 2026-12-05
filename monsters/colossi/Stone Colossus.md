@@ -26,6 +26,7 @@ challenge-rating: 24
 treasure: "None"
 alignment: "Usually neutral"
 advancement: "65-192 HD (Colossal)"
+tags: [creature-type/construct]
 status: draft
 pi-review: scanned 2026-10-15
 ---

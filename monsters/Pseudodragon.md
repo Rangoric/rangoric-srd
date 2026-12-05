@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Always neutral good"
 advancement: "3–4 HD (Tiny)"
 level-adjustment: "+3"
+tags: [creature-type/dragon]
 status: draft
 pi-review: 2026-11-17
 ---

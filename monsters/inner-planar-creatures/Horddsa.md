@@ -28,6 +28,7 @@ challenge-rating: "1/6"
 treasure: "No coins; standard goods (gems only); no items"
 alignment: "Always neutral"
 advancement: "1–4 HD (Tiny)"
+tags: [creature-type/magical-beast, earth, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

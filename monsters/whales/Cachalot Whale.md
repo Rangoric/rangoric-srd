@@ -26,6 +26,7 @@ organization: "Solitary or pod (6–11)"
 challenge-rating: 7
 advancement: "13–18 HD (Gargantuan); 19–36 HD (Colossal)"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

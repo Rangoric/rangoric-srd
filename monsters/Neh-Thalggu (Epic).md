@@ -30,6 +30,7 @@ challenge-rating: 26
 treasure: "Triple standard"
 alignment: "Usually chaotic neutral, neutral evil, or chaotic evil"
 advancement: "33-66 HD (Gargantuan); 67-112 HD (Colossal)"
+tags: [creature-type/aberration, extraplanar, incorporeal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

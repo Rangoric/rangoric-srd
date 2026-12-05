@@ -29,6 +29,7 @@ treasure: "None"
 alignment: "Usually lawful Evil"
 advancement: "-"
 level-adjustment: "-"
+tags: [creature-type/magical-beast, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -27,6 +27,7 @@ treasure: "Incidental"
 alignment: "Usually neutral"
 advancement: "6 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-15
 ---

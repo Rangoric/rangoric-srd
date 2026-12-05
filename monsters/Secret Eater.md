@@ -27,6 +27,7 @@ challenge-rating: 10
 treasure: "Standard"
 alignment: "Always lawful evil"
 advancement: "By character class"
+tags: [creature-type/humanoid]
 status: draft
 pi-review: 2026-12-05
 ---

@@ -27,6 +27,7 @@ challenge-rating: 7
 treasure: "None"
 alignment: "Usually chaotic evil"
 advancement: "16–20 HD (Huge); 21–35 HD (Gargantuan); 36–60 HD (Colossal)"
+tags: [creature-type/undead, incorporeal]
 status: draft
 pi-review: 2026-12-05
 ---

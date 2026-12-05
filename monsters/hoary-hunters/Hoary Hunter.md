@@ -29,6 +29,7 @@ challenge-rating: 25
 treasure: "None"
 alignment: "Always neutral evil"
 advancement: "47+ HD (Medium)"
+tags: [creature-type/fey, cold]
 status: draft
 pi-review: scanned 2026-10-15
 ---

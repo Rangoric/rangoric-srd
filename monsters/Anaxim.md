@@ -30,6 +30,7 @@ challenge-rating: 22
 treasure: "Standard"
 alignment: "Always lawful neutral"
 advancement: "39-48 HD (Large); 49-55 HD (Huge); 56-70 HD (Gargantuan); 71-140 HD (Colossal)"
+tags: [creature-type/construct, extraplanar, lawful]
 status: draft
 pi-review: scanned 2026-10-15
 ---

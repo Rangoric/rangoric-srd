@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, azata, chaotic, extraplanar, good]
 status: draft
 pi-review: 2026-11-23
 ---

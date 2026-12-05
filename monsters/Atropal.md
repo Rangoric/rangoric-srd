@@ -31,6 +31,7 @@ challenge-rating: 30
 treasure: "Standard"
 alignment: "Always lawful evil"
 advancement: "67-80 HD (Large); 81-100 HD (Huge)"
+tags: [creature-type/undead, evil, extraplanar, lawful]
 status: draft
 pi-review: scanned 2026-10-15
 ---

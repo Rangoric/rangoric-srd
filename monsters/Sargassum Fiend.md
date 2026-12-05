@@ -28,6 +28,7 @@ treasure: "Incidental (1d6 sargassum fiend bulbs, other treasure)"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/plant, aquatic]
 status: draft
 pi-review: 2026-11-22
 ---

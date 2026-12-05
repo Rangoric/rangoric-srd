@@ -29,6 +29,7 @@ alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/half-celestials/Half-Celestial|Half-Celestial]]"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-24
 ---

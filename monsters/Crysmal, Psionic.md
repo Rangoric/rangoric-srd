@@ -30,6 +30,7 @@ treasure: "Double goods (gems only)"
 alignment: "Any lawful"
 advancement: "7-12 HD (Medium); 13-18 HD (Large)"
 level-adjustment: "-"
+tags: [creature-type/outsider, elemental, earth, psionic]
 status: draft
 pi-review: 2026-11-16
 ---

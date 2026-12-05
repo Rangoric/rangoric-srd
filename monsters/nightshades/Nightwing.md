@@ -29,6 +29,7 @@ alignment: "Always chaotic evil"
 advancement: "18–25 HD (Huge); 26–34 HD (Gargantuan)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nightshades/Nightshade|Nightshade]]"
+tags: [creature-type/undead, extraplanar, nightshade]
 status: draft
 pi-review: 2026-11-16
 ---

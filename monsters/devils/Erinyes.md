@@ -29,6 +29,7 @@ alignment: "Always lawful evil"
 advancement: "10–18 HD (Medium)"
 level-adjustment: "+7"
 group: "[[rangoric-srd/monsters/devils/Devil|Devil]]"
+tags: [creature-type/outsider, devil, evil, extraplanar, lawful]
 status: draft
 pi-review: 2026-11-17
 ---

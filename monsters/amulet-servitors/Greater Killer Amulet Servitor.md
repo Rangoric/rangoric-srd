@@ -30,6 +30,7 @@ treasure: "None"
 alignment: "Always neutral"
 advancement: "17–24 HD (Large); 25–32 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/construct]
 status: draft
 pi-review: 2026-11-12
 ---

@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually chaotic evil"
 advancement: "-"
 level-adjustment: "+5"
+tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: scanned 2026-10-15
 ---

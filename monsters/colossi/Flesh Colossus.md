@@ -26,6 +26,7 @@ challenge-rating: 27
 treasure: "None"
 alignment: "Neutral evil or neutral"
 advancement: "None (abilities may vary by level of possessing spirit)"
+tags: [creature-type/construct]
 status: draft
 pi-review: scanned 2026-10-15
 ---

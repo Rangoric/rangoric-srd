@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Lightning Elemental|Lightning Elemental]]"
+tags: [creature-type/outsider, air, elemental, extraplanar]
 status: draft
 pi-review: 2026-11-24
 ---

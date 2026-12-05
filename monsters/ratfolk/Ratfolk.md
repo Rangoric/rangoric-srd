@@ -28,6 +28,7 @@ treasure: "NPC gear (leather armor, light crossbow with 20 bolts, dagger, other 
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, ratfolk]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -30,6 +30,7 @@ treasure: "Double standard plus +4 half-plate armor and Gargantuan +3 adamantine
 alignment: "Always chaotic (any)"
 advancement: "21–30 HD (Huge); 31–60 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/outsider, chaotic, extraplanar]
 status: draft
 pi-review: scanned 2026-10-15
 ---

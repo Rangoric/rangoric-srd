@@ -8,6 +8,7 @@ subtypes:
   - "Psionic"
 special-attacks: "Psi-like abilities, slime"
 feats: "Combat Manifestation, Iron Will, Skill Focus (Perception)"
+tags: [creature-type/aberration, aquatic, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

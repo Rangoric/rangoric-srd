@@ -28,6 +28,7 @@ alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/zombies/Zombie|Zombie]]"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -29,6 +29,7 @@ alignment: "Chaotic neutral"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/gnomes/Gnome|Gnome]]"
+tags: [creature-type/humanoid, gnome]
 status: draft
 pi-review: 2026-11-24
 ---

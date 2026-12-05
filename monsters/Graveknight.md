@@ -28,6 +28,7 @@ treasure: "NPC gear (+1 full plate, +1 greatsword, composite longbow [+8 Str] wi
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead, augmented]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -28,6 +28,7 @@ treasure: "Standard (longspear, light crossbow and 10 bolts, other treasure)"
 alignment: "Usually neutral"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, aquatic]
 status: draft
 pi-review: 2026-11-15
 ---

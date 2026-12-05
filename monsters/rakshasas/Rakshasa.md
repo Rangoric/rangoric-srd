@@ -28,6 +28,7 @@ treasure: "Double (+1 kukri, other treasure)"
 alignment: "Always lawful evil"
 advancement: "By character class"
 level-adjustment: "+7"
+tags: [creature-type/outsider, native, rakshasa, shapechanger]
 status: draft
 pi-review: 2026-11-17
 ---

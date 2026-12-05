@@ -29,6 +29,7 @@ alignment: "Always lawful evil"
 advancement: "11–15 HD (Large); 16–30 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/genies/Genie|Genie]]"
+tags: [creature-type/outsider, extraplanar, fire]
 status: draft
 pi-review: 2026-11-17
 ---

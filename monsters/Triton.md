@@ -28,6 +28,7 @@ treasure: "Standard (masterwork trident, heavy crossbow with 10 bolts, other tre
 alignment: "Usually neutral good"
 advancement: "4–9 HD (Medium)"
 level-adjustment: "+2"
+tags: [creature-type/outsider, native, water]
 status: draft
 pi-review: 2026-11-17
 ---

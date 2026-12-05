@@ -25,6 +25,7 @@ organization: "Solitary or pair"
 challenge-rating: 4
 advancement: "9–12 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -6,6 +6,7 @@ creature-type: "Dragon"
 subtypes:
   - "Extraplanar"
 alignment: "Usually chaotic evil"
+tags: [creature-type/dragon, extraplanar]
 status: draft
 pi-review: 2026-11-10
 ---

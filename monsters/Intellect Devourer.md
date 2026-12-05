@@ -27,6 +27,7 @@ treasure: "Double"
 alignment: "Always Chaotic Evil"
 advancement: "9–15 HD (Medium); 16–18 HD (Large)"
 level-adjustment: "+6"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-15
 ---

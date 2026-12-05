@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/plant, augmented]
 status: draft
 pi-review: 2026-11-24
 ---

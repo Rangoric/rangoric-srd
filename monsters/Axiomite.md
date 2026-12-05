@@ -28,6 +28,7 @@ treasure: "Standard (+1 longsword, other treasure)"
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar, lawful]
 status: draft
 pi-review: 2026-11-24
 ---

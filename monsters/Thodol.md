@@ -27,6 +27,7 @@ challenge-rating: 17
 treasure: "Standard"
 alignment: "Always neutral evil"
 advancement: "17–24 HD (Medium); 25–40 HD (Large); 41–48 HD (Huge)"
+tags: [creature-type/outsider, evil, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

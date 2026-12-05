@@ -28,6 +28,7 @@ alignment: "Always neutral good"
 advancement: "—"
 level-adjustment: "+4 (+6 with irresistible dance)"
 group: "[[rangoric-srd/monsters/sprites/Sprite|Sprite]]"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-17
 ---

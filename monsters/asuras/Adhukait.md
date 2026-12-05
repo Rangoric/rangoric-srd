@@ -28,6 +28,7 @@ treasure: "Standard (2 masterwork kukris, other treasure)"
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, asura, evil, extraplanar, lawful]
 status: draft
 pi-review: 2026-11-23
 ---

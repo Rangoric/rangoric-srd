@@ -28,6 +28,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/snakes/Viper Snake|Viper Snake]]"
+tags: [creature-type/animal]
 status: draft
 pi-review: 2026-11-21
 ---

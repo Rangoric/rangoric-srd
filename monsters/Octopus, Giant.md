@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Usually neutral"
 advancement: "13–24 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/animal, aquatic]
 status: draft
 pi-review: 2026-11-14
 ---

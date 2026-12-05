@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "3 HD (Small)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Earth Elemental|Earth Elemental]]"
+tags: [creature-type/outsider, earth, elemental, extraplanar]
 status: draft
 pi-review: 2026-11-16
 ---

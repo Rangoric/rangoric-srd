@@ -27,6 +27,7 @@ challenge-rating: 8
 treasure: "1/10 coins; 50% goods; 50% items"
 advancement: "17–31 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: scanned 2026-10-15
 ---

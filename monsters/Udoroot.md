@@ -29,6 +29,7 @@ treasure: "1/5 coins; 50% goods; 50% items"
 alignment: "Always neutral"
 advancement: "7-16 HD (Huge); 17-18 HD (Gargantuan)"
 level-adjustment: "-"
+tags: [creature-type/plant, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

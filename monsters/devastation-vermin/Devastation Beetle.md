@@ -26,6 +26,7 @@ challenge-rating: 50
 treasure: "None"
 alignment: "Always neutral"
 advancement: "None"
+tags: [creature-type/vermin]
 status: draft
 pi-review: scanned 2026-10-15
 ---

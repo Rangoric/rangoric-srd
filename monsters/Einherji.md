@@ -28,6 +28,7 @@ treasure: "Triple (+2 scale mail, +2 heavy wooden shield, +2 battleaxe, masterwo
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar]
 status: draft
 pi-review: 2026-11-24
 ---

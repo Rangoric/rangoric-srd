@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Any (same as creator)"
 advancement: "3–6 HD (Tiny)"
 level-adjustment: "—"
+tags: [creature-type/construct]
 status: draft
 pi-review: 2026-11-16
 ---

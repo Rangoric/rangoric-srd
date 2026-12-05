@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/gnolls/Gnoll|Gnoll]]"
+tags: [creature-type/humanoid, gnoll]
 status: draft
 pi-review: 2026-11-23
 ---

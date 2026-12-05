@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Usually neutral"
 advancement: "16–30 HD (Huge); 31–45 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/aberration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

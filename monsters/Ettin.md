@@ -28,6 +28,7 @@ treasure: "Standard (leather armor, 2 flails, 4 javelins, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+5"
+tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: 2026-11-15
 ---

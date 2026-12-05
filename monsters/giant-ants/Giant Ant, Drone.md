@@ -27,6 +27,7 @@ challenge-rating: 3
 treasure: "None"
 advancement: "3–4 HD (Medium); 5–6 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-12-04
 ---

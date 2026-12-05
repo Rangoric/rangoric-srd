@@ -28,6 +28,7 @@ treasure: "NPC gear (+1 breastplate, heavy steel shield, +2 longsword, mwk light
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/plant, augmented]
 status: draft
 pi-review: 2026-11-24
 ---

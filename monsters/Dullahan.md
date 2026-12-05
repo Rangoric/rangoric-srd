@@ -27,6 +27,7 @@ treasure: "Double (+1 full plate, +1 longsword, other treasure)"
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-23
 ---

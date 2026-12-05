@@ -28,6 +28,7 @@ treasure: "NPC gear (leather armor, 4 darts, net, short sword, other treasure)"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, grippli]
 status: draft
 pi-review: 2026-11-23
 ---

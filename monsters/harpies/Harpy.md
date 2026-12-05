@@ -27,6 +27,7 @@ treasure: "Standard (leather armor, morningstar, and other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+3"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-15
 ---

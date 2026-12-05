@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/ratfolk/Ratfolk|Ratfolk]]"
+tags: [creature-type/humanoid, ratfolk]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -28,6 +28,7 @@ treasure: "NPC gear (potion of cure light wounds, mwk quarterstaff, other treasu
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, kitsune, shapechanger]
 status: draft
 pi-review: 2026-11-23
 ---

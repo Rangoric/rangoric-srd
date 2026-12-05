@@ -26,6 +26,7 @@ challenge-rating: 18
 treasure: "None"
 alignment: "Always neutral"
 advancement: "13–20 HD (Huge); 21–30 HD (Gargantuan); 31–36 HD (Colossal)"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-12-05
 ---

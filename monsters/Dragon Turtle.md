@@ -28,6 +28,7 @@ treasure: "Double"
 alignment: "Usually neutral"
 advancement: "13–24 HD (Huge); 25–36 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/dragon, aquatic]
 status: draft
 pi-review: 2026-11-17
 ---

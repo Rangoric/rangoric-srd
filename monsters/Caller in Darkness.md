@@ -30,6 +30,7 @@ treasure: "None"
 alignment: "Always Chaotic Evil"
 advancement: "12-22 HD (Large); 23-33 HD (Huge)"
 level-adjustment: "-"
+tags: [creature-type/undead, incorporeal, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -28,6 +28,7 @@ challenge-rating: 2
 treasure: "None"
 alignment: "Always neutral"
 advancement: "2–6 HD (Small)"
+tags: [creature-type/magical-beast, earth, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

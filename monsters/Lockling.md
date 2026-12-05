@@ -27,6 +27,7 @@ challenge-rating: 5
 treasure: "None"
 alignment: "Always lawful evil"
 advancement: "3–6 HD (Diminutive); 7–9 HD (Tiny)"
+tags: [creature-type/outsider, evil, extraplanar, lawful]
 status: draft
 pi-review: 2026-12-05
 ---

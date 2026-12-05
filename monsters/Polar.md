@@ -26,6 +26,7 @@ challenge-rating: 7
 treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "10–18 HD (Large); 19–27 HD (Huge)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-12-05
 ---

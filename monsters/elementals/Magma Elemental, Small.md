@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Magma Elemental|Magma Elemental]]"
+tags: [creature-type/outsider, earth, elemental, extraplanar, fire]
 status: draft
 pi-review: 2026-11-24
 ---

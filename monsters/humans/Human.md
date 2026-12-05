@@ -5,6 +5,7 @@ size: "Medium"
 creature-type: "Humanoid"
 subtypes:
   - "Human"
+tags: [creature-type/humanoid, human]
 status: draft
 pi-review: 2026-11-24
 ---

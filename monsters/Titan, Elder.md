@@ -29,6 +29,7 @@ challenge-rating: 30
 treasure: "Standard"
 alignment: "Always neutral"
 advancement: "71-140 HD (Colossal)"
+tags: [creature-type/outsider, extraplanar]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually lawful evil"
 advancement: "By character class"
 level-adjustment: "+4"
+tags: [creature-type/monstrous-humanoid, shapechanger]
 status: draft
 pi-review: 2026-12-04
 ---

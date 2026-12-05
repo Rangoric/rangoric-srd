@@ -27,6 +27,7 @@ challenge-rating: 1
 alignment: "Always neutral"
 advancement: "3–4 HD (Medium)"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: scanned 2026-10-15
 ---

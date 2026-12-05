@@ -28,6 +28,7 @@ treasure: "Standard (short sword, 2 daggers, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, skulk]
 status: draft
 pi-review: 2026-11-23
 ---

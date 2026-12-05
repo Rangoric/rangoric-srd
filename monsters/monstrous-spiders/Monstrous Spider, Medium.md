@@ -29,6 +29,7 @@ advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/monstrous-spiders/Monstrous Spider|Monstrous Spider]]"
 aliases: ["Giant Spider"]
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-11-24
 ---

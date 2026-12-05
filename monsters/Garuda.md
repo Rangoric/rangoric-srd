@@ -28,6 +28,7 @@ treasure: "Double (+1 shock composite longbow [+3 Str], other treasure)"
 alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-24
 ---

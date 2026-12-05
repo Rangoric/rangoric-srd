@@ -28,6 +28,7 @@ treasure: "NPC Gear (leather armor, light steel shield, rapier, hand crossbow wi
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, elf]
 status: draft
 pi-review: 2026-11-21
 ---
