@@ -10,6 +10,7 @@ replaces:
   - "trap sense (3rd–18th)"
   - "swift alchemy (4th)"
   - "poison immunity (11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

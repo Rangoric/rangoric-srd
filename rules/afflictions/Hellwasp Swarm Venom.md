@@ -8,6 +8,7 @@ attack-bonus: 10
 frequency: "1/round for 6 rounds"
 effect: "1d6 Dex"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-16
 ---

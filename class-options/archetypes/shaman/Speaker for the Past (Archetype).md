@@ -8,6 +8,7 @@ replaces:
   - "spirit animal (1st)"
   - "wandering spirit (4th, 12th, 20th)"
   - "wandering hex (6th, 14th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

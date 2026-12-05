@@ -10,6 +10,7 @@ replaces:
   - "greater shield ally (12th)"
   - "life bond (14th)"
   - "greater aspect (18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "rage-power"
 class: ["Barbarian"]
 level: 12
+tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -7,6 +7,7 @@ replaces:
   - "uncanny dodge (2nd)"
   - "improved uncanny dodge (5th)"
   - "damage reduction (7th–19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

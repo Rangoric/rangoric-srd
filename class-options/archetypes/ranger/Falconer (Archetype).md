@@ -7,6 +7,7 @@ replaces:
   - "wild empathy (1st)"
   - "hunter’s bond (4th)"
   - "combat style feat (6th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -6,6 +6,7 @@ attack: "+9 vs Will"
 attack-bonus: 9
 onset: "2d6 days"
 effect: "–6 on Will Defense and Wis-based skill checks; multiple personalities"
+tags: [affliction-type/insanity]
 status: draft
 pi-review: 2026-11-22
 ---

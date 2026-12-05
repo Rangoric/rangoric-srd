@@ -12,6 +12,7 @@ replaces:
   - "trance of three (15th)"
   - "spacious soul (18th)"
   - "astral beacon (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

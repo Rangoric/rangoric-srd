@@ -8,6 +8,7 @@ replaces:
   - "class skills"
   - "summon monster I (1st–19th)"
   - "eidolon"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

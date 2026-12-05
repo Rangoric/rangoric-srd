@@ -9,6 +9,7 @@ frequency: "1/minute for 2 minutes"
 effect: "unconscious for 1 minute/unconscious for 2d4 hours"
 cure: "1 miss"
 price: "75 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

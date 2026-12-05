@@ -6,6 +6,7 @@ class: ["Warpriest"]
 replaces:
   - "blessings (1st)"
   - "bonus feats (3rd, 6th, 12th, 15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

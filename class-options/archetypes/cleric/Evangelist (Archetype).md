@@ -8,6 +8,7 @@ replaces:
   - "domains (1st)"
   - "channel energy (1st, 9th, 15th)"
   - "spontaneous casting"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -7,6 +7,7 @@ replaces:
   - "sacred weapon (4th–20th)"
   - "bonus feat (3rd)"
   - "channel energy (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -6,6 +6,7 @@ class: ["Paladin"]
 replaces:
   - "divine health (3rd)"
   - "aura of justice (11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

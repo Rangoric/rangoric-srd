@@ -7,6 +7,7 @@ replaces:
   - "versatile performance (2nd)"
   - "frightening tune (14th)"
   - "deadly performance (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "totem"
 class: ["Totem Mage"]
+tags: [option-type/totem]
 status: draft
 pi-review: 2026-11-10
 ---

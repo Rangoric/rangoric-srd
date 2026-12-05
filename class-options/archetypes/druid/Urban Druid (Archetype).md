@@ -12,6 +12,7 @@ replaces:
   - "wild shape (4th; gained at 8th)"
   - "venom immunity (9th)"
   - "a thousand faces (13th; gained at 6th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -11,6 +11,7 @@ replaces:
   - "high jump (5th)"
   - "improved evasion (9th)"
   - "abundant step (12th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

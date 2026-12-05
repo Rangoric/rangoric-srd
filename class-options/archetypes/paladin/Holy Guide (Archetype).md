@@ -6,6 +6,7 @@ class: ["Paladin"]
 replaces:
   - "mercy (3rd)"
   - "mercy (6th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

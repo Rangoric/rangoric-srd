@@ -7,6 +7,7 @@ replaces:
   - "weapon and armor proficiency"
   - "swashbuckler finesse (1st)"
   - "dodging panache (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

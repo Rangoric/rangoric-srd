@@ -8,6 +8,7 @@ attack-bonus: 15
 frequency: "1/round for 6 rounds"
 effect: "1d4 Str (good-aligned creatures also take 2d8 damage)"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-24
 ---

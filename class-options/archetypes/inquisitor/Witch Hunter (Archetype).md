@@ -10,6 +10,7 @@ replaces:
   - "discern lies (5th)"
   - "exploit weakness (14th)"
   - "true judgment (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -8,6 +8,7 @@ attack-bonus: 10
 frequency: "1/round for 12 rounds"
 effect: "1d4 Wis and susceptibility to lesser geas"
 cure: "3 misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-24
 ---

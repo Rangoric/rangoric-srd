@@ -10,6 +10,7 @@ replaces:
   - "favored terrain (3rd–18th)"
   - "woodland stride (7th)"
   - "swift tracker (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

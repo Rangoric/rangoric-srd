@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "psychic-discipline"
 class: ["Psychic"]
 phrenic-pool-ability: "Wisdom"
+tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
 ---

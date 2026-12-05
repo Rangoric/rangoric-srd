@@ -6,6 +6,7 @@ attack: "+7 vs Will"
 attack-bonus: 7
 frequency: "1/day"
 effect: "age 1 year"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-13
 ---

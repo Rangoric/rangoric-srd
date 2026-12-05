@@ -3,6 +3,7 @@ srd-type: "monster-ability"
 section: "Monsters"
 ability-type: ["Ex"]
 kind: ["sense"]
+tags: [ability-kind/sense, ability-type/ex]
 status: draft
 pi-review: 2026-11-13
 ---

@@ -3,6 +3,7 @@ srd-type: "monster-ability"
 section: "Monsters"
 ability-type: ["Ex"]
 kind: ["quality", "weakness"]
+tags: [ability-kind/quality, ability-kind/weakness, ability-type/ex]
 status: draft
 pi-review: 2026-11-23
 ---

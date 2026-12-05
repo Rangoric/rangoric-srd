@@ -7,6 +7,7 @@ replaces:
   - "weapon and armor proficiency"
   - "mount (1st)"
   - "expert trainer (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -9,6 +9,7 @@ frequency: "1/round for 6 rounds"
 effect: "1 Str drain/1d2 Str"
 cure: "1 miss"
 price: "250 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

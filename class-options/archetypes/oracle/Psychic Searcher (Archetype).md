@@ -6,6 +6,7 @@ class: ["Oracle"]
 replaces:
   - "mystery spell (2nd, 4th, 6th, 8th, 12th, 16th, 18th)"
   - "revelation (3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

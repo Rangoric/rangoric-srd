@@ -10,6 +10,7 @@ frequency: "1/minute for 3 minutes"
 effect: "1d4 Wis/1d2 Wis and confused for 1 minute"
 cure: "2 consecutive misses"
 price: "400 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-16
 ---

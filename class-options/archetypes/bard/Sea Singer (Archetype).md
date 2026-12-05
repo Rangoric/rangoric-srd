@@ -11,6 +11,7 @@ replaces:
   - "inspire competence (3rd)"
   - "suggestion (6th)"
   - "mass suggestion (18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

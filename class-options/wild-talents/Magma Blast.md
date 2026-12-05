@@ -7,6 +7,7 @@ element: ["earth", "fire"]
 talent-type: "composite blast"
 talent-level: "—"
 burn: "2"
+tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
 ---

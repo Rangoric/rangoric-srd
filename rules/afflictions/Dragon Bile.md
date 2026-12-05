@@ -8,6 +8,7 @@ attack-bonus: 16
 frequency: "1/round for 6 rounds"
 effect: "1d3 Str"
 price: "1,500 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

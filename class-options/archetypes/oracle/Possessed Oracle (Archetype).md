@@ -7,6 +7,7 @@ replaces:
   - "oracle's curse (1st)"
   - "mystery spell (4th, 6th, 8th, 10th, 12th, 16th)"
   - "revelation (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

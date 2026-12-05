@@ -15,6 +15,7 @@ replaces:
   - "dual bond (17th)"
   - "spiritual interference (4th)"
   - "greater spiritual interference (12th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

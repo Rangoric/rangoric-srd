@@ -9,6 +9,7 @@ onset: "1 minute"
 frequency: "1/day"
 effect: "1d3 Wis and 1d6 Cha drain"
 cure: "2 consecutive misses"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-22
 ---

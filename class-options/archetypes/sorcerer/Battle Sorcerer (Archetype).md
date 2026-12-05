@@ -11,6 +11,7 @@ replaces:
   - "spells"
 hit-die: "d8"
 bab: medium
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-12-05
 ---

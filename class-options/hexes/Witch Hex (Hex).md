@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "hex"
 hex-type: "hex"
 class: ["Shaman"]
+tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
 ---

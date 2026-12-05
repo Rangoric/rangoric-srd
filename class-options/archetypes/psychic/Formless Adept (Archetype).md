@@ -8,6 +8,7 @@ replaces:
   - "psychic discipline (discipline powers, discipline spells)"
   - "phrenic amplifications (1st, 15th)"
   - "remade self (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

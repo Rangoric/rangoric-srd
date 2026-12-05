@@ -11,6 +11,7 @@ replaces:
   - "superior feint (7th)"
   - "bleeding wound (11th)"
   - "swashbuckler finesse (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -9,6 +9,7 @@ onset: "1 minute"
 frequency: "1/day"
 effect: "1d4 Wis drain (minimum Wis 1)"
 cure: "3 consecutive misses"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-24
 ---

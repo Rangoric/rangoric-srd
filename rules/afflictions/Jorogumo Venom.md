@@ -8,6 +8,7 @@ attack-bonus: 13
 frequency: "1/round for 6 rounds"
 effect: "1d6 Wis"
 cure: "3 misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

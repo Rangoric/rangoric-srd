@@ -6,6 +6,7 @@ class: ["Bard"]
 replaces:
   - "weapon and armor proficiency"
   - "bardic knowledge (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

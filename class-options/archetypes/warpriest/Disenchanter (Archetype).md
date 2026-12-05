@@ -7,6 +7,7 @@ replaces:
   - "bonus feats (3rd–18th)"
   - "bonus feat (6th)"
   - "channel energy (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

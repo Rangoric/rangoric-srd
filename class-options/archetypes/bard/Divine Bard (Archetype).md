@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Bard"]
 replaces:
   - "spells"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-12-05
 ---

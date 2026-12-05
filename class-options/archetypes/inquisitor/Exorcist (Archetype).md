@@ -8,6 +8,7 @@ replaces:
   - "third judgment (16th)"
   - "slayer (17th)"
   - "true judgment (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

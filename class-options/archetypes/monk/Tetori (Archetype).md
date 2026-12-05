@@ -14,6 +14,7 @@ replaces:
   - "timeless body (17th)"
   - "tongue of the sun and moon (17th)"
   - "empty body (19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

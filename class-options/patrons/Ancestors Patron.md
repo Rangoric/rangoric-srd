@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "patron"
 class: ["Witch"]
+tags: [option-type/patron]
 status: draft
 pi-review: 2026-11-07
 ---

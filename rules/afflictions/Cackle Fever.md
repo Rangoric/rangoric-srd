@@ -9,6 +9,7 @@ onset: "1 day"
 frequency: "1/day"
 effect: "1d6 Wis"
 cure: "2 consecutive misses"
+tags: [affliction-type/disease]
 status: draft
 pi-review: 2026-11-13
 ---

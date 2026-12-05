@@ -10,6 +10,7 @@ replaces:
   - "purity of body (5th)"
   - "wholeness of body (7th)"
   - "improved evasion (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

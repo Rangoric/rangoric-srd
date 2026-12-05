@@ -7,6 +7,7 @@ race: "Half-Elf"
 replaces:
   - "mutagen (1st)"
   - "discovery (2nd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

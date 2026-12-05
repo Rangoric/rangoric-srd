@@ -2,6 +2,7 @@
 srd-type: "trait"
 section: "Traits"
 trait-type: "campaign"
+tags: [trait-type/campaign]
 status: draft
 pi-review: 2026-11-24
 ---

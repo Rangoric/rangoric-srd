@@ -7,6 +7,7 @@ attack-bonus: 4
 frequency: "1/day"
 effect: "1d4 Con"
 cure: "any effect that cures disease"
+tags: [affliction-type/infestation]
 status: draft
 pi-review: 2026-11-24
 ---

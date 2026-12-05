@@ -7,6 +7,7 @@ replaces:
   - "hex (4th)"
   - "hex (8th)"
   - "major hex (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

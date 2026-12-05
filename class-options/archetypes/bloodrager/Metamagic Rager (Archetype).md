@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Bloodrager"]
 replaces:
   - "improved uncanny dodge (5th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

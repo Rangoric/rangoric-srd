@@ -13,6 +13,7 @@ replaces:
   - "dirge of doom (8th)"
   - "jack-of-all-trades (10th)"
   - "frightening tune (14th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

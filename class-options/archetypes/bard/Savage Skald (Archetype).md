@@ -9,6 +9,7 @@ replaces:
   - "jack-of-all-trades (10th)"
   - "soothing performance (12th)"
   - "mass suggestion (18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

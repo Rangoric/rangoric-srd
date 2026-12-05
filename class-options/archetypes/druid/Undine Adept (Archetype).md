@@ -11,6 +11,7 @@ replaces:
   - "resist nature’s lure (4th)"
   - "wild shape (4th; gained at 6th)"
   - "venom immunity (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "hunters-trick"
 class: ["Ranger"]
 ability-type: "Ex"
+tags: [option-type/hunters-trick, ability-type/ex]
 status: draft
 pi-review: 2026-11-16
 ---

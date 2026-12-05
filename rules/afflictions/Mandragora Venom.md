@@ -8,6 +8,7 @@ attack-bonus: 5
 frequency: "1/round for 4 rounds"
 effect: "confusion and fatigue"
 cure: "no number of misses, but an “act normally” result on the confusion behavior table ends the effect"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

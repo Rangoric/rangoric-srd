@@ -10,6 +10,7 @@ replaces:
   - "transposition (8th)"
   - "aspect (10th)"
   - "merge forms (16th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

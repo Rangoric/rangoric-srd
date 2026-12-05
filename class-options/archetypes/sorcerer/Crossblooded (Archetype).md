@@ -6,6 +6,7 @@ class: ["Sorcerer"]
 replaces:
   - "bloodline (1st)"
   - "spells"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

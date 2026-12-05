@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "vermin-focus"
 class: ["Hunter"]
+tags: [option-type/vermin-focus]
 status: draft
 pi-review: 2026-11-16
 ---

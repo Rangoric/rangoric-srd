@@ -9,6 +9,7 @@ replaces:
   - "focus weapon (1st)"
   - "bonus feats (3rd, 9th, 12th, 15th)"
   - "channel energy (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

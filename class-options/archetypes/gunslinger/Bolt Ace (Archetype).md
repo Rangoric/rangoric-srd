@@ -13,6 +13,7 @@ replaces:
   - "lightning reload (11th)"
   - "menacing shot (15th)"
   - "gun training (5th–17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

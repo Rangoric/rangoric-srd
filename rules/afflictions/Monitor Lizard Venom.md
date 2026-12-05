@@ -9,6 +9,7 @@ onset: "1 minute"
 frequency: "1/hour for 6 hours"
 effect: "1d2 Dex"
 cure: "1 miss"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-16
 ---

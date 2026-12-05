@@ -6,6 +6,7 @@ class: ["Occultist"]
 implement-school: "Abjuration"
 level: 1
 ability-type: "Su"
+tags: [option-type/focus-power, ability-type/su]
 status: draft
 pi-review: 2026-11-17
 ---

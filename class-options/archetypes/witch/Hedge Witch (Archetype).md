@@ -6,6 +6,7 @@ class: ["Witch"]
 replaces:
   - "hex (4th)"
   - "hex (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

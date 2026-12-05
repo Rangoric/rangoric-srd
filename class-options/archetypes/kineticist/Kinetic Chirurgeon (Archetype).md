@@ -8,6 +8,7 @@ replaces:
   - "metakinesis (5th–17th)"
   - "infusion specialization (5th–17th)"
   - "internal buffer (6th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

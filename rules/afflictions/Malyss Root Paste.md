@@ -12,6 +12,7 @@ cure: "1 miss"
 price: "250 gp"
 aliases:
   - "Malyass Root Paste"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

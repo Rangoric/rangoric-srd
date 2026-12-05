@@ -7,6 +7,7 @@ replaces:
   - "blood sanctuary (3rd)"
   - "bloodline feat (6th)"
   - "bloodline feat (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

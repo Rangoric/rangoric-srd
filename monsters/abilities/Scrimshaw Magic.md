@@ -3,6 +3,7 @@ srd-type: "monster-ability"
 section: "Monsters"
 ability-type: ["Sp"]
 kind: ["quality"]
+tags: [ability-kind/quality, ability-type/sp]
 status: draft
 pi-review: 2026-11-22
 ---

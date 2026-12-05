@@ -9,6 +9,7 @@ onset: "1 minute"
 frequency: "1/day"
 effect: "1d6 Con and 1d6 Cha"
 cure: "only by casting both remove curse and remove disease within 1 minute of each other"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-13
 ---

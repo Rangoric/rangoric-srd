@@ -7,6 +7,7 @@ replaces:
   - "bomb (1st)"
   - "poison resistance +6 (8th)"
   - "poison immunity (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

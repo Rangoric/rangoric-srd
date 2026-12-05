@@ -6,6 +6,7 @@ class: ["Druid"]
 size: "Medium"
 speed: "20 ft., fly 60 ft. (good)"
 advancement-level: "7th"
+tags: [option-type/animal-companion]
 status: draft
 pi-review: 2026-11-21
 ---

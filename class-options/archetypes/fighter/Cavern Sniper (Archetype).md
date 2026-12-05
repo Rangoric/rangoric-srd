@@ -9,6 +9,7 @@ replaces:
   - "bonus feat (1st, 4th)"
   - "bravery (2nd)"
   - "weapon training (5th, 9th, 13th, 17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-18
 ---

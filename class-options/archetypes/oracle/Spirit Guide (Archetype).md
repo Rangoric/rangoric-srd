@@ -6,6 +6,7 @@ class: ["Oracle"]
 replaces:
   - "mystery (class skills)"
   - "revelation (3rd, 7th, 15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

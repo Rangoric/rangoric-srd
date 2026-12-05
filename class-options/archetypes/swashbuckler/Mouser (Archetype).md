@@ -8,6 +8,7 @@ replaces:
   - "menacing swordplay (3rd)"
   - "targeted strike (7th)"
   - "bleeding wound (11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

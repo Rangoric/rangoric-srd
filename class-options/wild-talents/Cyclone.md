@@ -7,6 +7,7 @@ element: ["air"]
 talent-type: "form infusion"
 talent-level: 4
 burn: "3"
+tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
 ---

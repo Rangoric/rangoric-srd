@@ -9,6 +9,7 @@ replaces:
   - "calm spirit (5th)"
   - "see invisibility (7th)"
   - "call spirit (16th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

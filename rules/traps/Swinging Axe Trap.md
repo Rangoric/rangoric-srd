@@ -3,6 +3,7 @@ srd-type: "trap"
 section: "Rules"
 cr: "1"
 trap-type: "mechanical"
+tags: [trap-type/mechanical]
 status: draft
 pi-review: 2026-11-13
 ---

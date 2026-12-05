@@ -14,7 +14,7 @@ effect: "1 hour, +1 caster level; then 1d4 hours, concentration check to cast sp
 damage: "1d2 Con"
 status: draft
 pi-review: 2026-11-22
-tags: [item]
+tags: [item, affliction-type/drug]
 ---
 
 # Aether

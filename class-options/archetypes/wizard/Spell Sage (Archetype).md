@@ -6,6 +6,7 @@ class: ["Wizard"]
 replaces:
   - "arcane bond (1st)"
   - "arcane school (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -13,6 +13,7 @@ replaces:
   - "improved spell recall (11th)"
   - "greater spell combat (14th)"
   - "true magus (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

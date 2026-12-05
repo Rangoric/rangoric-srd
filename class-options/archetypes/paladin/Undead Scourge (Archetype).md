@@ -7,6 +7,7 @@ replaces:
   - "smite evil (1st)"
   - "aura of resolve (8th)"
   - "aura of justice (11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

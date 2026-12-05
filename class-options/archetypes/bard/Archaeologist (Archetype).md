@@ -7,6 +7,7 @@ replaces:
   - "bardic performance (1st)"
   - "versatile performance (2nd)"
   - "well-versed (2nd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

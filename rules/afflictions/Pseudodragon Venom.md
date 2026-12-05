@@ -8,6 +8,7 @@ attack-bonus: 4
 frequency: "1/minute for 10 minutes"
 effect: "sleep for 1 minute"
 cure: "1 miss"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-17
 ---

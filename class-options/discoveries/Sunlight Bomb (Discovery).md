@@ -5,6 +5,7 @@ option-type: "discovery"
 class: ["Alchemist"]
 bomb: true
 level: 10
+tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -9,6 +9,7 @@ replaces:
   - "hex (8th)"
   - "hex (10th)"
   - "hex (12th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

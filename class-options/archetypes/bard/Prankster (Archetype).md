@@ -9,6 +9,7 @@ replaces:
   - "lore master (5th)"
   - "suggestion (6th)"
   - "mass suggestion (18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

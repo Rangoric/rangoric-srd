@@ -3,6 +3,7 @@ srd-type: "monster-ability"
 section: "Monsters"
 ability-type: ["Su"]
 kind: ["quality", "movement"]
+tags: [ability-kind/quality, ability-kind/movement, ability-type/su]
 status: draft
 pi-review: 2026-11-22
 ---

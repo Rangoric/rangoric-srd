@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "social-talent"
 class: ["Vigilante"]
+tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
 ---

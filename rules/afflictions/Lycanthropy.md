@@ -9,6 +9,7 @@ onset: "the next full moon"
 frequency: "the night of every full moon, or whenever the target is injured"
 effect: "target turns into its lycanthrope's animal form under the GM's control until the next morning"
 cure: "see note"
+tags: [affliction-type/curse]
 status: draft
 pi-review: 2026-11-30
 ---

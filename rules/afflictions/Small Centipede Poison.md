@@ -9,6 +9,7 @@ frequency: "1/round for 4 rounds"
 effect: "1 Dex"
 cure: "1 miss"
 price: "90 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

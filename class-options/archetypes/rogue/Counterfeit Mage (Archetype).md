@@ -6,6 +6,7 @@ class: ["Rogue"]
 replaces:
   - "trapfinding (1st)"
   - "rogue talent (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

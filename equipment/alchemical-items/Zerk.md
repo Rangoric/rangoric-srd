@@ -14,7 +14,7 @@ effect: "1 hour, +1 initiative (+1d4 Str while addicted)"
 damage: "1d2 Con"
 status: draft
 pi-review: 2026-11-22
-tags: [item]
+tags: [item, affliction-type/drug]
 ---
 
 # Zerk

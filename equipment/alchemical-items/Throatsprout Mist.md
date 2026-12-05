@@ -19,7 +19,7 @@ frequency: "1/minute for 2 minutes"
 effect: "nauseated for 1d4 rounds and 1d3 Con damage/unconscious and 2d4 Con damage"
 status: draft
 pi-review: 2026-11-15
-tags: [item]
+tags: [item, affliction-type/poison]
 ---
 
 # Throatsprout Mist

@@ -8,6 +8,7 @@ replaces:
   - "class skills"
   - "fast movement (1st)"
   - "rage (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

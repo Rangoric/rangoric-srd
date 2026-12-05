@@ -9,6 +9,7 @@ replaces:
   - "skill points"
   - "domains (1st)"
   - "spells"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

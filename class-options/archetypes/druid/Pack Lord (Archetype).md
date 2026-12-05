@@ -6,6 +6,7 @@ class: ["Druid"]
 replaces:
   - "nature bond (1st)"
   - "wild shape (6th-level use)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

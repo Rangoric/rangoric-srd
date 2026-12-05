@@ -2,6 +2,7 @@
 srd-type: "trait"
 section: "Traits"
 trait-type: "benefit and drawback"
+tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 ---

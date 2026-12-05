@@ -11,7 +11,7 @@ replaces:
 fort: poor
 ref: poor
 will: good
-tags: [obsolete]
+tags: [obsolete, option-type/archetype]
 status: draft
 pi-review: 2026-12-05
 ---

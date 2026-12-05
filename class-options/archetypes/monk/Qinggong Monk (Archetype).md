@@ -15,6 +15,7 @@ replaces:
   - "tongue of the sun and moon (17th)"
   - "empty body (19th)"
   - "perfect self (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -13,6 +13,7 @@ replaces:
   - "nimble (2nd)"
   - "bonus feats (4th–20th)"
   - "gun training (5th, 9th, 17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

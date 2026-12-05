@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "ki-power"
 class: ["Monk"]
 level: 8
+tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
 ---

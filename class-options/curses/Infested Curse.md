@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "curse"
 class: ["Oracle"]
 race: "[[rangoric-srd/races/Goblin|goblins]]"
+tags: [option-type/curse]
 status: draft
 pi-review: 2026-11-24
 ---

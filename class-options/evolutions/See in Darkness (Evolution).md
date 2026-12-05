@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "evolution"
 class: ["Summoner"]
 evolution-cost: 3
+tags: [option-type/evolution]
 status: draft
 pi-review: 2026-11-10
 ---

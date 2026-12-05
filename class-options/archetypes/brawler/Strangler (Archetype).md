@@ -11,6 +11,7 @@ replaces:
   - "knockout (4th)"
   - "awesome blow (16th)"
   - "improved awesome blow (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

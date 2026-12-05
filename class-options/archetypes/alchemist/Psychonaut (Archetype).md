@@ -10,6 +10,7 @@ replaces:
   - "poison immunity (10th)"
   - "bomb 8d6 (15th)"
   - "bomb 9d6 (17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

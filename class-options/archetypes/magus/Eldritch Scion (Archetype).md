@@ -11,6 +11,7 @@ replaces:
   - "knowledge pool (7th)"
   - "improved spell combat (8th)"
   - "greater spell combat (14th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

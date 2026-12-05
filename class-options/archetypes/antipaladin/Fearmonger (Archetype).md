@@ -6,6 +6,7 @@ class: ["Antipaladin"]
 replaces:
   - "touch of corruption (2nd)"
   - "cruelty (3rd, 6th, 9th, 12th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

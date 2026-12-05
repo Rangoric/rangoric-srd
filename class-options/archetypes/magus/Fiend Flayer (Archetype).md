@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Magus"]
 race: "Tiefling"
 replaces: []
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

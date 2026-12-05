@@ -7,6 +7,7 @@ element: ["water"]
 talent-type: "utility"
 talent-level: 1
 burn: "—"
+tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
 ---

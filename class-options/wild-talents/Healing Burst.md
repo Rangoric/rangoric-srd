@@ -7,6 +7,7 @@ element: ["aether", "void", "water", "wood"]
 talent-type: "utility"
 talent-level: 4
 burn: "1"
+tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
 ---

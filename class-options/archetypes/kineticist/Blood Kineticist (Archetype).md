@@ -8,6 +8,7 @@ replaces:
   - "wild talents (6th, 8th utility)"
   - "expanded element (7th)"
   - "omnikinesis (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

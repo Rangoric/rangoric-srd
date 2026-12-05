@@ -2,6 +2,7 @@
 srd-type: "trait"
 section: "Traits"
 trait-type: "bloodline"
+tags: [trait-type/bloodline]
 status: draft
 pi-review: 2026-11-24
 ---

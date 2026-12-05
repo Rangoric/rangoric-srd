@@ -8,6 +8,7 @@ replaces:
   - "spirit (its spirit magic spells)"
   - "hex (2nd)"
   - "hex (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

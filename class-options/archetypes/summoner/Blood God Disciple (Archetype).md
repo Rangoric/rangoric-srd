@@ -6,6 +6,7 @@ class: ["Summoner"]
 race: "Half-Orc"
 replaces:
   - "summon monster I (1st–17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

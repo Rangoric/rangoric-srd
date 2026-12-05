@@ -10,6 +10,7 @@ replaces:
   - "purity of body (5th)"
   - "diamond body (11th)"
   - "quivering palm (15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

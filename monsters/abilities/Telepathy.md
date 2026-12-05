@@ -3,6 +3,7 @@ srd-type: "monster-ability"
 section: "Monsters"
 ability-type: ["Su"]
 kind: ["communication"]
+tags: [ability-kind/communication, ability-type/su]
 status: draft
 pi-review: 2026-11-13
 ---

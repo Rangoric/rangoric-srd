@@ -8,6 +8,7 @@ replaces:
   - "cavalier's charge (3rd)"
   - "mighty charge (11th)"
   - "demanding challenge (12th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

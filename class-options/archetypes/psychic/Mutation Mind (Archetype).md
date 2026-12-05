@@ -6,6 +6,7 @@ class: ["Psychic"]
 replaces:
   - "phrenic amplifications (1st–19th)"
   - "major amplifications (11th–19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

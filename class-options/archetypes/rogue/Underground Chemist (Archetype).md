@@ -7,6 +7,7 @@ replaces:
   - "evasion (2nd)"
   - "rogue talent (4th)"
   - "advanced talents (10th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

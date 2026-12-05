@@ -11,6 +11,7 @@ replaces:
   - "aura of resolve (8th)"
   - "aura of justice (11th)"
   - "aura of faith (14th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

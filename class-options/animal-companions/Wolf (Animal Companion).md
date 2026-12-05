@@ -6,6 +6,7 @@ class: ["Druid"]
 size: "Medium"
 speed: "50 ft."
 advancement-level: "7th"
+tags: [option-type/animal-companion]
 status: draft
 pi-review: 2026-11-21
 ---

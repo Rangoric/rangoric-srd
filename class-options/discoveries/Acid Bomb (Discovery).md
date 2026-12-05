@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "discovery"
 class: ["Alchemist"]
 bomb: true
+tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
 ---

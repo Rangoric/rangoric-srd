@@ -9,6 +9,7 @@ replaces:
   - "ki pool (4th)"
   - "wholeness of body (7th)"
   - "quivering palm (15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

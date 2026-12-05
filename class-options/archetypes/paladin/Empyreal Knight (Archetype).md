@@ -10,6 +10,7 @@ replaces:
   - "channel positive energy (4th)"
   - "special mount (5th)"
   - "holy champion (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

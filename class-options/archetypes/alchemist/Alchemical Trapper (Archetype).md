@@ -7,6 +7,7 @@ race: "Kobold"
 replaces:
   - "discovery (2nd)"
   - "discovery (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

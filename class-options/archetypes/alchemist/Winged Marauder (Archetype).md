@@ -8,6 +8,7 @@ replaces:
   - "class skills"
   - "mutagen (1st)"
   - "persistent mutagen (14th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

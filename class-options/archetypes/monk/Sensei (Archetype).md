@@ -10,6 +10,7 @@ replaces:
   - "evasion (2nd)"
   - "fast movement (3rd)"
   - "improved evasion (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

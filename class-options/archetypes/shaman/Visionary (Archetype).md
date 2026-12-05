@@ -6,6 +6,7 @@ class: ["Shaman"]
 replaces:
   - "wandering spirit (4th, 12th, 20th)"
   - "wandering hex (6th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

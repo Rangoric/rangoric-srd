@@ -10,6 +10,7 @@ frequency: "1/minute for 6 minutes"
 effect: "1d6 Dex, see note"
 cure: "2 consecutive misses"
 price: "2,500 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

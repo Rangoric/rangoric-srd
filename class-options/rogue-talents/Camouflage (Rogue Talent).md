@@ -6,6 +6,7 @@ class: ["Rogue", "Slayer"]
 advanced: false
 sneak-attack: false
 level: 2
+tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-06
 ---

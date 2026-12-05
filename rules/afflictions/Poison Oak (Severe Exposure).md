@@ -9,6 +9,7 @@ onset: "1 hour"
 frequency: "1/hour"
 effect: "2d4 Dex and 1d4 Con, sickened until healed/1 Con"
 cure: "1 miss"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

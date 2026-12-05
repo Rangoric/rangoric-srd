@@ -9,6 +9,7 @@ replaces:
   - "touch treatment (3rd–19th)"
   - "bold stare (3rd–19th)"
   - "glib lie (11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

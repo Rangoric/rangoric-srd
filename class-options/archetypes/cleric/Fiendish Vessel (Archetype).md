@@ -8,6 +8,7 @@ replaces:
   - "alignment"
   - "domains (1st)"
   - "channel energy (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

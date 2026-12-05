@@ -10,6 +10,7 @@ replaces:
   - "well-versed (2nd)"
   - "inspire greatness (9th)"
   - "inspire heroics (15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

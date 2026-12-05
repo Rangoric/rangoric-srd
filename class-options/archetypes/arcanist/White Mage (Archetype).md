@@ -6,6 +6,7 @@ class: ["Arcanist"]
 replaces:
   - "arcanist exploit (1st)"
   - "arcanist exploit (9th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

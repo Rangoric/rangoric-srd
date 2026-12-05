@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Alchemist"]
 replaces:
   - "bomb (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

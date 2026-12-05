@@ -12,6 +12,7 @@ replaces:
   - "abundant step (12th)"
   - "diamond soul (13th)"
   - "empty body (19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

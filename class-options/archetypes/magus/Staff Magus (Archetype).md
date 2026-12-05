@@ -8,6 +8,7 @@ replaces:
   - "medium armor (7th)"
   - "fighter training (10th)"
   - "heavy armor (13th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

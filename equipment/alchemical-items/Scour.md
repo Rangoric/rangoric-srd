@@ -14,7 +14,7 @@ effect: "3 hours, +1d4 Dex, –1d4 Wis"
 damage: "1d6 Con"
 status: draft
 pi-review: 2026-11-22
-tags: [item]
+tags: [item, affliction-type/drug]
 ---
 
 # Scour

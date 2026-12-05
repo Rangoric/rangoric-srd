@@ -7,6 +7,7 @@ element: ["fire"]
 talent-type: "substance infusion"
 talent-level: 7
 burn: "4"
+tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
 ---

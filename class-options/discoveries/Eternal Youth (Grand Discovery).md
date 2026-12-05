@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "grand-discovery"
 class: ["Alchemist"]
 level: 20
+tags: [option-type/grand-discovery]
 status: draft
 pi-review: 2026-11-10
 ---

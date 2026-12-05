@@ -11,6 +11,7 @@ replaces:
   - "bonus feat (12th)"
   - "bonus feat (18th)"
   - "supreme charge (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

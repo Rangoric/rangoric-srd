@@ -9,6 +9,7 @@ replaces:
   - "arcanist exploit (9th)"
   - "arcanist exploit (11th)"
   - "arcanist exploit (15th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

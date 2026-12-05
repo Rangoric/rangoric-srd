@@ -7,6 +7,7 @@ replaces:
   - "favored enemy (1st–20th)"
   - "woodland stride (7th)"
   - "swift tracker (8th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

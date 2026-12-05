@@ -9,6 +9,7 @@ replaces:
   - "bane (5th)"
   - "greater bane (12th)"
   - "true judgment (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

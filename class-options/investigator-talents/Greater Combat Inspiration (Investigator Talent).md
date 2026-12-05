@@ -5,6 +5,7 @@ option-type: "investigator-talent"
 class: ["Investigator"]
 studied: false
 level: 19
+tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
 ---

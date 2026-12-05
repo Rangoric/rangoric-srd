@@ -9,6 +9,7 @@ onset: "1 minute"
 frequency: "1/minute for 4 minutes"
 effect: "1d2 Int"
 cure: "2 misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-22
 ---

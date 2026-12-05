@@ -8,6 +8,7 @@ attack-bonus: 15
 frequency: "1/round for 6 rounds"
 effect: "targeted greater dispel magic (CL 18th)"
 cure: "2 consecutive misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-24
 ---

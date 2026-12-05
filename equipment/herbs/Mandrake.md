@@ -13,7 +13,7 @@ frequency: "1/minute for 2 minutes"
 effect: "asleep (unconscious) for 1d8 hours/1d2 Con drain"
 status: draft
 pi-review: 2026-11-15
-tags: [item]
+tags: [item, affliction-type/poison]
 ---
 
 # Mandrake

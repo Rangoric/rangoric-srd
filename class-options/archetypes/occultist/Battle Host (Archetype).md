@@ -18,6 +18,7 @@ replaces:
   - "binding circles (12th)"
   - "fast circles (16th)"
   - "implement mastery (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

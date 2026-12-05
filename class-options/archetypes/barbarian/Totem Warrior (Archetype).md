@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "archetype"
 class: ["Barbarian"]
 replaces: []
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

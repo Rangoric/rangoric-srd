@@ -12,6 +12,7 @@ replaces:
   - "cruelty (15th)"
   - "aura of depravity (17th)"
   - "unholy champion (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
 ---

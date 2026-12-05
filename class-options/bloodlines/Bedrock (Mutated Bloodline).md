@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "mutated-bloodline"
 class: ["Sorcerer"]
 associated-bloodline: "[[rangoric-srd/class-options/bloodlines/Deep Earth Bloodline|Deep Earth]]"
+tags: [option-type/mutated-bloodline]
 status: draft
 pi-review: 2026-11-15
 ---

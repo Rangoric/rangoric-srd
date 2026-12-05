@@ -8,7 +8,7 @@ trap-type: "mechanical or magic"
 add-on: false
 status: draft
 pi-review: 2026-11-15
-tags: [trap]
+tags: [trap, option-type/ranger-trap, trap-type/mechanical, trap-type/magic, ability-type/ex, ability-type/su]
 ---
 
 # Fire Trap

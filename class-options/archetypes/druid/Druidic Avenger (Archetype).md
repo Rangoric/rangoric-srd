@@ -8,6 +8,7 @@ replaces:
   - "nature bond (1st; animal companion)"
   - "spontaneous casting"
   - "wild empathy (1st)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-12-05
 ---

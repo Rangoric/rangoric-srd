@@ -9,6 +9,7 @@ onset: "1 minute"
 frequency: "1/minute for 6 minutes"
 effect: "1d6 Con and paralyzed for 1 minute"
 price: "6,500 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

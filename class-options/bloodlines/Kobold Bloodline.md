@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "bloodline"
 class: ["Sorcerer"]
 race: "[[rangoric-srd/races/Kobold|kobolds]]"
+tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-10
 ---

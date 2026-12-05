@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "animal-focus"
 class: ["Hunter"]
+tags: [option-type/animal-focus]
 status: draft
 pi-review: 2026-11-09
 ---

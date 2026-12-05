@@ -7,6 +7,7 @@ attack: "+1/2 the fungal creature’s racial Hit Dice + its Constitution modifie
 frequency: "1/round for 6 rounds"
 effect: "1d2 Con and fatigued for 1 minute"
 cure: "2 misses"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-24
 ---

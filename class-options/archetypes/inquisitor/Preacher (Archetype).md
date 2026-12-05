@@ -5,6 +5,7 @@ option-type: "archetype"
 class: ["Inquisitor"]
 replaces:
   - "solo tactics (3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

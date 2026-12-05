@@ -6,6 +6,7 @@ class: ["Spiritualist"]
 replaces:
   - "bonded manifestation (3rd)"
   - "dual bond (17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

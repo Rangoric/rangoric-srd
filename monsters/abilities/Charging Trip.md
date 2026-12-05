@@ -3,6 +3,7 @@ srd-type: "monster-ability"
 section: "Monsters"
 ability-type: ["Ex"]
 kind: ["special attack"]
+tags: [ability-kind/special-attack, ability-type/ex]
 status: draft
 pi-review: 2026-11-23
 ---

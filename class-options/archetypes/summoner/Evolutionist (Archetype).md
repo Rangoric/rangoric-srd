@@ -7,6 +7,7 @@ replaces:
   - "maker’s call (6th)"
   - "transposition (8th)"
   - "greater shield ally (12th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

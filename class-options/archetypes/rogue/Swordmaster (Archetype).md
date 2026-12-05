@@ -7,6 +7,7 @@ race: "Tengu"
 replaces:
   - "class skills"
   - "danger sense (3rd–18th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

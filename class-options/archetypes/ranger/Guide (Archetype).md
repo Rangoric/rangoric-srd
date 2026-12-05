@@ -10,6 +10,7 @@ replaces:
   - "quarry (11th)"
   - "improved evasion (16th)"
   - "improved quarry (19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

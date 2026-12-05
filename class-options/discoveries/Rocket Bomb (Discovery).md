@@ -6,6 +6,7 @@ class: ["Alchemist"]
 bomb: false
 level: 6
 race: "Goblin"
+tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
 ---

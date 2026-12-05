@@ -3,6 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "combat-style"
 class: ["Ranger", "Slayer"]
+tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-02
 ---

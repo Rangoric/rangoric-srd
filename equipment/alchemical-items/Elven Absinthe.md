@@ -14,7 +14,7 @@ effect: "1 hour, +1d4 Cha"
 damage: "1d4 Con"
 status: draft
 pi-review: 2026-11-22
-tags: [item]
+tags: [item, affliction-type/drug]
 ---
 
 # Elven Absinthe

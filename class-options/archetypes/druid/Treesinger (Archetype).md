@@ -8,6 +8,7 @@ replaces:
   - "nature bond (1st)"
   - "wild empathy (1st)"
   - "wild shape (4th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

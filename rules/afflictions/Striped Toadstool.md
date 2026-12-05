@@ -10,6 +10,7 @@ frequency: "1/minute for 4 minutes"
 effect: "1d3 Wis and 1 Int"
 cure: "1 miss"
 price: "180 gp"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

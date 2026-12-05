@@ -12,6 +12,7 @@ cure: "2 consecutive misses"
 price: "5,000 gp"
 aliases:
   - "King's Sleep"
+tags: [affliction-type/poison]
 status: draft
 pi-review: 2026-11-13
 ---

@@ -10,6 +10,7 @@ replaces:
   - "swashbuckler initiative (3rd)"
   - "menacing swordplay (3rd)"
   - "bleeding wound (11th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

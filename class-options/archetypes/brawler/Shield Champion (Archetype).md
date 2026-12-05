@@ -7,6 +7,7 @@ replaces:
   - "weapon and armor proficiency"
   - "maneuver training (3rd–19th)"
   - "brawler's strike (5th–17th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

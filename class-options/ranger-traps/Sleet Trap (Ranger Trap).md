@@ -8,7 +8,7 @@ trap-type: "magic"
 add-on: false
 status: draft
 pi-review: 2026-11-15
-tags: [trap]
+tags: [trap, option-type/ranger-trap, trap-type/magic, ability-type/su]
 ---
 
 # Sleet Trap

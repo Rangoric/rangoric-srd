@@ -10,6 +10,7 @@ replaces:
   - "armor training (3rd, 7th, 15th)"
   - "weapon training (5th, 9th, 13th, 17th)"
   - "armor mastery (19th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-18
 ---

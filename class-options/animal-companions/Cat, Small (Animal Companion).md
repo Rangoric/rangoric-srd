@@ -8,6 +8,7 @@ aliases:
 size: "Small"
 speed: "50 ft."
 advancement-level: "4th"
+tags: [option-type/animal-companion]
 status: draft
 pi-review: 2026-11-21
 ---

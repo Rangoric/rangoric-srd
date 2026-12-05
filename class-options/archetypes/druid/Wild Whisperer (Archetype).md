@@ -8,6 +8,7 @@ replaces:
   - "trackless step (3rd)"
   - "resist nature’s lure (4th)"
   - "wild shape (4th; 6th- and 8th-level uses)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-24
 ---

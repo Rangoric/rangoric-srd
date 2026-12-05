@@ -8,6 +8,7 @@ replaces:
   - "banner (5th)"
   - "mighty charge (11th)"
   - "supreme charge (20th)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -7,6 +7,7 @@ replaces:
   - "class skills"
   - "teamwork feats (3rd–18th)"
   - "hunter tactics (3rd)"
+tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
 ---

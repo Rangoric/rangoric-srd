@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "revelation"
 class: ["Oracle"]
 mystery: ["Battle", "Life"]
+tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
 ---
