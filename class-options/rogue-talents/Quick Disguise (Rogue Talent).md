@@ -18,10 +18,10 @@ A character with this talent can use the items at hand and seemingly innocuous m
 
 The time needed for the character to alter her appearance in this manner is based on the complexity of the disguise, as noted on the following table. The times are cumulative, so if a female character wants to disguise herself as a male of a different race, that takes 2 minutes.
 
-| **Disguise**                           | **Time**            |
-| -------------------------------------- | ------------------- |
-| Minor details only                     | 1 full-round action |
-| Imitation as a different gender        | 1 minute            |
-| Imitation as a different race          | 1 minute            |
-| Imitation as a different age category  | 1 minute            |
-| Imitation as a different size category | 1 minute            |
+| **Disguise**                          | **Time**            |
+| ------------------------------------- | ------------------- |
+| Minor details only                    | 1 full-round action |
+| Disguise as a different gender        | 1 minute            |
+| Disguise as a different race          | 1 minute            |
+| Disguise as a different age category  | 1 minute            |
+| Disguise as a different size category | 1 minute            |

@@ -55,8 +55,8 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **5 Ranks**: Whenever you attempt a Deception, Persuasion, Animal Handling, or Intimidation check, you can attempt a DC 20 Performance check to gain a +2 circumstance bonus on the check.
 
-**10 Ranks**: Whenever you cast a spell with the emotion or language-dependent descriptor, you can attempt a DC 25 Performance check to increase the attack bonus by 1.
+**10 Ranks**: Whenever you cast a spell with the emotion or language-dependent [[rangoric-srd/spells/Magic Overview#^descriptors|descriptor]], you can attempt a DC 25 Performance check to increase the attack bonus by 1.
 
-**15 Ranks**: Whenever you cast a spell with the emotion or language-dependent descriptor, you can attempt a DC 30 Performance check to increase your caster level by 1. You must choose whether to use this ability or the ability unlocked at 10 ranks when casting the spell.
+**15 Ranks**: Whenever you cast a spell with the emotion or language-dependent [[rangoric-srd/spells/Magic Overview#^descriptors|descriptor]], you can attempt a DC 30 Performance check to increase your caster level by 1. You must choose whether to use this ability or the ability unlocked at 10 ranks when casting the spell.
 
 **20 Ranks**: Choose one of the following skills: Deception, Persuasion, or Intimidation. When you attempt a skill check with that skill, you can also attempt a Performance check and use the better result to determine the success of that skill check.
