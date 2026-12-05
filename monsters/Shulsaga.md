@@ -68,7 +68,7 @@ A shulsaga is born genderless. It reaches maturity when it's a century old, and 
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 3rd; concentration +1): 3/day—_[[rangoric-srd/spells/Floating Disk|floating disk]]_ (see below), _[[rangoric-srd/spells/Shield|shield]]_, _[[rangoric-srd/spells/Spiritual Weapon|spiritual weapon]]_.
 
-**[[rangoric-srd/monsters/abilities/Astral Recoil|Astral Recoil]] (Su)**: As a full-round action, a shulsaga that touches a silver cord (such as that created by the spell astral projection) can cause the cord to recoil. The astral projecting creature is attacked at +5 vs Will, and on a hit is snapped back to its body, ending the spell effect but not harming the spellcaster. The attack bonus is Wisdom-based.
+**[[rangoric-srd/monsters/abilities/Astral Recoil|Astral Recoil]] (Su)**: As a full action, a shulsaga that touches a silver cord (such as that created by the spell astral projection) can cause the cord to recoil. The astral projecting creature is attacked at +5 vs Will, and on a hit is snapped back to its body, ending the spell effect but not harming the spellcaster. The attack bonus is Wisdom-based.
 
 **[[rangoric-srd/monsters/abilities/Disk Rider|Disk Rider]] (Su)**: A shulsaga can only use its fly speed in tandem with its floating disk spell-like ability. A shulsaga that casts floating disk can use the spell to its normal effect, or step upon it and use it to fly for the duration of the spell. The disk can support its creator and the creator's equipment (even if this exceeds the load a floating disk can normally bear), but nothing else. Only the disk's caster can ride it in this way. A floating disk cast by a shulsaga is dismissible.
 

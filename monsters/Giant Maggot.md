@@ -60,4 +60,4 @@ Voracious scavengers, giant maggots feed constantly, gorging themselves on the d
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Regurgitate|Regurgitate]] (Ex)**: Once per day, a giant maggot can empty its putrid stomach upon one creature within 5 feet. The filth attacks the target at +3 vs Fortitude, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 minute (or until the target spends a full-round action with at least a gallon of water to wash off the filth). The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Regurgitate|Regurgitate]] (Ex)**: Once per day, a giant maggot can empty its putrid stomach upon one creature within 5 feet. The filth attacks the target at +3 vs Fortitude, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 minute (or until the target spends a full action with at least a gallon of water to wash off the filth). The attack bonus is Constitution-based.

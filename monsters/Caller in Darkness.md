@@ -82,4 +82,4 @@ Undead Traits: A caller in darkness is immune to mind-affecting effects, [[rango
 
 Unnatural Aura (Su): Animals can sense the unnatural presence of a caller in darkness. The aura attacks any animal within 30 feet at +7 vs Will, and on a hit it becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] until it is no longer within 30 feet of the caller in darkness. A panicked creature that is cornered begins cowering. The attack bonus is Charisma-based.
 
-Vulnerability to Sunlight (Ex): Callers in darkness are utterly powerless in natural sunlight (not merely a daylight spell) and flee from it. A caller caught in sunlight cannot attack and can take only a single move action or standard action each turn, but  not both (nor can it take full-round actions).
+Vulnerability to Sunlight (Ex): Callers in darkness are utterly powerless in natural sunlight (not merely a daylight spell) and flee from it. A caller caught in sunlight cannot attack and can take only a single move action or standard action each turn, but  not both (nor can it take full actions).

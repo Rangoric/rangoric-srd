@@ -20,6 +20,6 @@ The user can fold pages to craft a fantastic variety of Small, Medium, and Large
 
 The book contains instructions for making innumerable variations of fantastic creatures, limited only by the user's ingenuity and imagination. For example, the user may fold a Medium gorilla-like animal with two pages, then tear out an additional three pages to construct it with [[rangoric-srd/monsters/animated-objects/Animated Object#Additional Attack (Ex, 1 CP)|additional attack]], [[rangoric-srd/monsters/animated-objects/Animated Object#Grab (Ex, 1 CP)|grab]], and [[rangoric-srd/monsters/animated-objects/Animated Object#Constrict (Ex, 1 CP)|constrict]] abilities, for a total of five pages.
 
-Crafting an origami animal requires a full-round action. Each one lasts for 1 hour before crumbling into useless copper shards. _Tomes of origami animals_ have 50 pages when created, though most have 2d20+10 intact pages when found.
+Crafting an origami animal requires a full action. Each one lasts for 1 hour before crumbling into useless copper shards. _Tomes of origami animals_ have 50 pages when created, though most have 2d20+10 intact pages when found.
 
 Strong transmutation; CL 12th; [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], _[[rangoric-srd/spells/Animate Objects|animate objects]]_; Price 13,500 gp; Cost 7,500 gp; Weight 15 lbs.

@@ -80,7 +80,7 @@ Table: Sea Anemone Species
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Anchored|Anchored]] (Ex)**: As a full-round action, a giant sea anemone can affix itself to a solid surface. While anchored, it cannot move, and it gains a +4 bonus to its CMD on all checks to resist being bull-rushed, dragged, overrun, or repositioned. This bonus increases by +4 for each size category larger the sea anemone is compared to the opponent attempting the maneuver. The creature can unanchor itself as a full-round action.
+**[[rangoric-srd/monsters/abilities/Anchored|Anchored]] (Ex)**: As a full action, a giant sea anemone can affix itself to a solid surface. While anchored, it cannot move, and it gains a +4 bonus to its CMD on all checks to resist being bull-rushed, dragged, overrun, or repositioned. This bonus increases by +4 for each size category larger the sea anemone is compared to the opponent attempting the maneuver. The creature can unanchor itself as a full action.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Sea Anemone Venom|Giant Sea Anemone Venom]]: Tentacle—injury; _attack_ +6 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex damage; _cure_ 2 consecutive misses.
 

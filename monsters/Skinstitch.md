@@ -70,7 +70,7 @@ A skinstitch's stuffing juts out of gaps in the sewing and the mouths and eye-ho
 
 **[[rangoric-srd/monsters/abilities/Nest|Nest]] (Su)**: A skinstitch's body is a haven for a swarm of snakes, spiders, and wasps. Any swarm that shares a space with a skinstitch gains fast healing equal to the swarm's Hit Dice.
 
-**[[rangoric-srd/monsters/abilities/Repair|Repair]] (Ex)**: A skinstitch can repair itself by sewing additional fabric, leather, or hide to its body. Doing so requires at least 1 square foot of material and a full-round action, which restores 1 hit point to the skinstitch.
+**[[rangoric-srd/monsters/abilities/Repair|Repair]] (Ex)**: A skinstitch can repair itself by sewing additional fabric, leather, or hide to its body. Doing so requires at least 1 square foot of material and a full action, which restores 1 hit point to the skinstitch.
 
 ### Construction
 
