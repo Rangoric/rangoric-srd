@@ -1,8 +1,8 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "mutated bloodline"
-class: "Sorcerer"
+option-type: "mutated-bloodline"
+class: ["Sorcerer"]
 associated-bloodline: "[[rangoric-srd/class-options/bloodlines/Dreamspun Bloodline|Dreamspun]]"
 status: draft
 pi-review: 2026-11-15

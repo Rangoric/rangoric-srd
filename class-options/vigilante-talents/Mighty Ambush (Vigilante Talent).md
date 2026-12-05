@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "vigilante talent"
+option-type: "vigilante-talent"
 class: ["Vigilante"]
 hidden-strike: true
 status: draft

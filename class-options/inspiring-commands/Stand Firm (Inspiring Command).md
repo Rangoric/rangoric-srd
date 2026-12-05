@@ -1,8 +1,8 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "inspiring command"
-class: "Battle Herald"
+option-type: "inspiring-command"
+class: ["Battle Herald"]
 limited-allies: false
 status: draft
 pi-review: 2026-11-09

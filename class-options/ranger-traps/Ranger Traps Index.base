@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/class-options/ranger-traps")
-    - note.option-type == "ranger trap"
+    - note.option-type == "ranger-trap"
 views:
   - type: table
     name: "Ranger traps"

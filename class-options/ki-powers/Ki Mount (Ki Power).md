@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "ki-power"
-class: "Monk"
+class: ["Monk"]
 level: 6
 status: draft
 pi-review: 2026-11-02

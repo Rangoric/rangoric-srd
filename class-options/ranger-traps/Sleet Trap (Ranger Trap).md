@@ -1,8 +1,8 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "ranger trap"
-class: "Ranger"
+option-type: "ranger-trap"
+class: ["Ranger"]
 ability-type: "Su"
 trap-type: "magic"
 add-on: false

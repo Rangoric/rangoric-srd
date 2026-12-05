@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "dare"
-class: "Gunslinger, Swashbuckler"
+class: ["Gunslinger", "Swashbuckler"]
 status: draft
 pi-review: 2026-11-10
 ---

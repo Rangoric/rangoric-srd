@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 aliases:
   - "Complex Countermeasures"
-option-type: "phrenic amplification"
+option-type: "phrenic-amplification"
 amplification-type: "amplification"
 class: ["Psychic"]
 level: 1

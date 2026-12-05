@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "deed"
-class: "Gunslinger"
+class: ["Gunslinger"]
 level: 1
 grit-cost: "1 per range increment beyond the first"
 status: draft

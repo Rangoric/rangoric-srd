@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "arcane-discovery"
-class: "Wizard"
+class: ["Wizard"]
 level: 11
 status: draft
 pi-review: 2026-11-07

@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "wild talent"
+option-type: "wild-talent"
 class: ["Kineticist"]
 element: ["water"]
 talent-type: "form infusion"

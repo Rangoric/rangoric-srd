@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "arcane-school"
-class: "Wizard"
+class: ["Wizard"]
 school-type: "universalist"
 status: draft
 pi-review: 2026-11-07

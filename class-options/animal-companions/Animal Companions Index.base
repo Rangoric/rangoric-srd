@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/class-options/animal-companions")
-    - note.option-type == "animal companion"
+    - note.option-type == "animal-companion"
 views:
   - type: table
     name: "Animal companions"

@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "implement school"
+option-type: "implement-school"
 class: ["Occultist"]
 status: draft
 pi-review: 2026-11-17

@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "psychic discipline"
+option-type: "psychic-discipline"
 class: ["Psychic"]
 phrenic-pool-ability: "Charisma"
 status: draft

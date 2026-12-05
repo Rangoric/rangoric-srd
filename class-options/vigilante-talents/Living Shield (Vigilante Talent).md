@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "vigilante talent"
+option-type: "vigilante-talent"
 class: ["Vigilante"]
 status: draft
 pi-review: 2026-11-10

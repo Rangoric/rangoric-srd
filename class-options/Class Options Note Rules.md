@@ -16,9 +16,11 @@ What the notes in `class-options` look like. The whole-SRD rules are in the [REA
 | `srd-type`    | yes      | `class-option`  |
 | `section`     | yes      | `Class Options` |
 | `option-type` | yes      | `text`          |
-| `class`       | yes      |                 |
+| `class`       | yes      | list of `text`  |
 | `level`       | no       | `number`        |
 | `replaces`    | no       | list of `text`  |
+
+A note's `option-type` is kebab-case, like a tag: lowercase words joined by hyphens (`rage-power`, `hunters-trick`).
 
 Headings, in order:
 
