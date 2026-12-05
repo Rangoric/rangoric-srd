@@ -57,6 +57,8 @@ pi-review: 2026-11-22
 - **Advancement**: —
 - **Level Adjustment**: —
 
+_Not to be confused with the [[rangoric-srd/monsters/Giant Anemone|giant anemone]], a Huge animal._
+
 Giant sea anemones are beautiful but deadly ocean-dwelling vermin that rely on camouflage and paralytic toxins to draw in their prey. A sea anemone has a long, cylindrical body that ends in a flat circular disc with a slitlike orifice for both ingesting food and dispelling waste. This disc is surrounded by a thicket of tendrils that vary in thickness from fine, hairlike cilia to thick, swollen appendages. The creature uses all of these tentacles at once when it attacks prey. Like their smaller kin, giant sea anemones come in a broad spectrum of colors—many are known for their brilliant hues.
 
 Giant sea anemones can move at a slow pace by walking along the projections at their bases. More often, however, these predators affix themselves to rock, coral, or sunken objects like ships, then wait for prey to come to them.

@@ -57,6 +57,8 @@ pi-review: 2026-11-22
 - **Advancement**: —
 - **Level Adjustment**: —
 
+_Not to be confused with the [[rangoric-srd/monsters/Bandersnatch (Lurker)|bandersnatch (lurker)]], a Large monstrous humanoid._
+
 Bandersnatches are consummate hunters, and only the deadliest predators or the most cunning intelligent prey offer them sport. Once a bandersnatch has marked a creature for death, it runs it to ground without fear, rest, or remorse.
 
 Bandersnatches rely on speed, shock, and terror to bring down prey. They pace their quarry from a distance, hidden among the trees, then break from cover, savage their target, and dart away again. They drag smaller creatures away to dispatch at leisure, while engaging larger ones in skirmishes until they gradually wear their prey down. An outmatched bandersnatch withdraws at full speed, stopping only to pick off pursuers that distance themselves from their allies. Once its wounds heal, the bandersnatch returns to the scene of its defeat, picks up the trail of its assailants, and eliminates them one by one.
