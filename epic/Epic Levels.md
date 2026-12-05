@@ -18,7 +18,7 @@ Epic Attack Bonus: Similarly, the character’s base attack bonus fractions keep
 Skill Max Ranks: The same as below 20th level, for every skill; see [[rangoric-srd/skills/Skills Overview#Skills Summary|Skills Overview]].
 
 **Feats:** Every character gains one feat (which may be an epic or nonepic feat at the player’s choice) at every level divisible by three. These feats are in addition to any bonus feats granted in the class descriptions.  
-**Ability Increases:** Upon gaining any level divisible by four, a character increases one of his or her ability scores by 1 point. The player chooses which ability score to improve. For multiclass characters, feats and ability increases are gained according to character level, not class level.
+**Ability Increases:** Upon gaining any level divisible by four, a character increases one of his or her ability scores by 2 points, or three different ability scores by 1 point each ([[rangoric-srd/classes/PC Classes#^ability-score-increases|ability score increases]]). The player chooses which ability scores to improve. For multiclass characters, feats and ability increases are gained according to character level, not class level.
 
 An epic level, for one of these bonuses, is a character level gained after both 20th level and the level at which that bonus reached its cap.
 

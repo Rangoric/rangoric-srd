@@ -11,7 +11,7 @@ pi-review: scanned 2026-10-15
 
 Some feats have prerequisites. Your character must have the indicated ability score, class feature, feat, skill, base attack bonus, or other quality designated in order to select or use that feat. A character can gain a feat at the same level at which he or she gains the prerequisite.
 
-A character can’t use a feat if he or she has lost a prerequisite.
+A character can’t use a feat if he or she has lost a prerequisite, but he or she does not lose the feat itself. If, at a later time, the character regains the lost prerequisite, he or she immediately regains full use of the feat that prerequisite enables.
 
 **Virtual Feats**: If you effectively have a feat as a class feature or special ability, you can use that virtual feat as a prerequisite for other feats. If, for example, a class feature or ability says it is the same as [[rangoric-srd/feats/Fey Magic|Fey Magic]], you are considered to have Fey Magic for the purpose of taking [[rangoric-srd/feats/Hypnotizing Magic|Hypnotizing Magic]]. If you ever lose the virtual prerequisite for any reason, you also lose access to any feats you acquired through it. ^virtual-feats
 
@@ -57,11 +57,11 @@ Some magic items similarly incur extra costs in material components or XP, as no
 
 ##### Metamagic Feats
 
-As a spellcaster’s knowledge of magic grows, she can learn to cast spells in ways slightly different from the ways in which the spells were originally designed or learned. Preparing and casting a spell in such a way is harder than normal but, thanks to metamagic feats, at least it is possible. Spells modified by a metamagic feat use a spell slot higher than normal. This does not change the level of the spell, so its attack bonus does not go up.
+As a spellcaster’s knowledge of magic grows, she can learn to cast spells in ways slightly different from the ways in which the spells were originally designed or learned. Preparing and casting a spell in such a way is harder than normal but, thanks to metamagic feats, at least it is possible. Spells modified by a metamagic feat use a spell slot higher than normal. This does not change the level of the spell, so its attack bonus does not go up. Metamagic feats do not affect spell-like abilities.
 
 **Wizards and Divine Spellcasters**: Wizards and divine spellcasters must prepare their spells in advance. During preparation, the character chooses which spells to prepare with metamagic feats (and thus which ones take up higher-level spell slots than normal).
 
-**Spontaneous Casters**: Spontaneous casters, such as sorcerers and bards, choose spells as they cast them. They can choose when they cast their spells whether to apply their metamagic feats to improve them. As with other spellcasters, the improved spell uses up a higher-level spell slot. But because the spontaneous caster has not prepared the spell in a metamagic form in advance, he must apply the metamagic feat on the spot. Therefore, such a character must also take more time to cast a metamagic spell (one enhanced by a metamagic feat) than he does to cast a regular spell. If the spell’s normal casting time is 1 action, casting a metamagic version is a full-round action for a spontaneous caster. (This isn’t the same as a 1-round casting time.) For a spell with a longer casting time, it takes an extra full-round action to cast the spell.
+**Spontaneous Casters**: Spontaneous casters, such as sorcerers and bards, choose spells as they cast them. They can choose when they cast their spells whether to apply their metamagic feats to improve them. As with other spellcasters, the improved spell uses up a higher-level spell slot. But because the spontaneous caster has not prepared the spell in a metamagic form in advance, he must apply the metamagic feat on the spot. Therefore, such a character must also take more time to cast a metamagic spell (one enhanced by a metamagic feat) than he does to cast a regular spell. If the spell’s normal casting time is 1 action, casting a metamagic version is a full-round action for a spontaneous caster. (This isn’t the same as a 1-round casting time.) The only exception is for spells modified by the [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] metamagic feat, which can be cast as normal using the feat. For a spell with a longer casting time, it takes an extra full-round action to cast the spell.
 
 **Spontaneous Casting and Metamagic Feats**: Anyone who casts a spell spontaneously can apply the metamagic feats they have to it.
 

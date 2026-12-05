@@ -54,8 +54,8 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 | Gender | Base Height  | Height Modifier | Base Weight | Weight Modifier |
 | ------ | ------------ | --------------- | ----------- | --------------- |
-| Male   | 3 ft. 0 in.  | +2d4            | 40 lb.      | × 1 lb.         |
-| Female | 2 ft. 10 in. | +2d4            | 35 lb.      | × 1 lb.         |
+| Male   | 3 ft. 0 in.  | +2d4            | 35 lb.      | × 1 lb.         |
+| Female | 2 ft. 10 in. | +2d4            | 30 lb.      | × 1 lb.         |
 
 ### Description
 

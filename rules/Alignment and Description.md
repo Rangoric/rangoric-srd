@@ -16,6 +16,8 @@ A creature’s general moral and personal attitudes are represented by its align
 
 Alignment is a tool for developing your character’s identity. It is not a straitjacket for restricting your character. Each alignment represents a broad range of personality types or personal philosophies, so two characters of the same alignment can still be quite different from each other. In addition, few people are completely consistent.
 
+All creatures have an alignment. Alignment determines the effectiveness of some spells and magic items.
+
 ##### Good vs. Evil
 
 Good characters and creatures protect innocent life. Evil characters and creatures debase or destroy innocent life, whether for fun or profit.
@@ -44,37 +46,47 @@ Devotion to law or chaos may be a conscious choice, but more often it is a perso
 
 Animals and other creatures incapable of moral action are neutral. Dogs may be obedient and cats free-spirited, but they do not have the moral capacity to be truly lawful or chaotic.
 
+##### Alignment Steps
+
+Occasionally the rules refer to “steps” when dealing with alignment. In this case, “steps” refers to the number of alignment shifts between the two alignments, as shown on the following diagram. Note that diagonal “steps” count as two steps. For example, a lawful neutral character is one step away from a lawful good alignment, and three steps away from a chaotic evil alignment. A [[rangoric-srd/classes/Cleric|cleric]]’s alignment must be within one step of the alignment of her deity. ^alignment-steps
+
+|             | **Lawful**     | **Neutral**  | **Chaotic**     |
+| ----------- | -------------- | ------------ | --------------- |
+| **Good**    | Lawful Good    | Neutral Good | Chaotic Good    |
+| **Neutral** | Lawful Neutral | Neutral      | Chaotic Neutral |
+| **Evil**    | Lawful Evil    | Neutral Evil | Chaotic Evil    |
+
 ##### The Nine Alignments
 
 Nine distinct alignments define all the possible combinations of the lawful–chaotic axis with the good–evil axis. Each alignment description below depicts a typical character of that alignment. Remember that individuals vary from this norm, and that a given character may act more or less in accord with his or her alignment from day to day. Use these descriptions as guidelines, not as scripts.
 
-The first six alignments, lawful good through chaotic neutral, are the standard alignments for player characters. The three evil alignments are for monsters and villains.
+The first six alignments, lawful good through chaotic neutral, are the standard alignments for player characters. The three evil alignments are usually for monsters and villains. With the GM’s permission, a player may assign an evil alignment to his PC, but such characters are often a source of disruption and conflict with good and neutral party members. GMs are encouraged to carefully consider how evil PCs might affect the campaign before allowing them.
 
 **Lawful Good, “Crusader”**: A lawful good character acts as a good person is expected or required to act. She combines a commitment to oppose evil with the discipline to fight relentlessly. She tells the truth, keeps her word, helps those in need, and speaks out against injustice. A lawful good character hates to see the guilty go unpunished. ^lawful-good
 
-Lawful good is the best alignment you can be because it combines honor and compassion.
+Lawful good combines honor with compassion.
 
 **Neutral Good, “Benefactor”**: A neutral good character does the best that a good person can do. He is devoted to helping others. He works with kings and magistrates but does not feel beholden to them. ^neutral-good
 
-Neutral good is the best alignment you can be because it means doing what is good without bias for or against order.
+Neutral good means doing what is good and right without bias for or against order.
 
 **Chaotic Good, “Rebel”**: A chaotic good character acts as his conscience directs him with little regard for what others expect of him. He makes his own way, but he’s kind and benevolent. He believes in goodness and right but has little use for laws and regulations. He hates it when people try to intimidate others and tell them what to do. He follows his own moral compass, which, although good, may not agree with that of society. ^chaotic-good
 
-Chaotic good is the best alignment you can be because it combines a good heart with a free spirit.
+Chaotic good combines a good heart with a free spirit.
 
 **Lawful Neutral, “Judge”**: A lawful neutral character acts as law, tradition, or a personal code directs her. Order and organization are paramount to her. She may believe in personal order and live by a code or standard, or she may believe in order for all and favor a strong, organized government. ^lawful-neutral
 
-Lawful neutral is the best alignment you can be because it means you are reliable and honorable without being a zealot.
+Lawful neutral means you are reliable and honorable without being a zealot.
 
 **Neutral, “Undecided”**: A neutral character does what seems to be a good idea. She doesn’t feel strongly one way or the other when it comes to good vs. evil or law vs. chaos. Most neutral characters exhibit a lack of conviction or bias rather than a commitment to neutrality. Such a character thinks of good as better than evil—after all, she would rather have good neighbors and rulers than evil ones. Still, she’s not personally committed to upholding good in any abstract or universal way. ^true-neutral
 
 Some neutral characters, on the other hand, commit themselves philosophically to neutrality. They see good, evil, law, and chaos as prejudices and dangerous extremes. They advocate the middle way of neutrality as the best, most balanced road in the long run.
 
-Neutral is the best alignment you can be because it means you act naturally, without prejudice or compulsion.
+Neutral means you act naturally in any situation, without prejudice or compulsion.
 
 **Chaotic Neutral, “Free Spirit”**: A chaotic neutral character follows his whims. He is an individualist first and last. He values his own liberty but doesn’t strive to protect others’ freedom. He avoids authority, resents restrictions, and challenges traditions. A chaotic neutral character does not intentionally disrupt organizations as part of a campaign of anarchy. To do so, he would have to be motivated either by good (and a desire to liberate others) or evil (and a desire to make those different from himself suffer). A chaotic neutral character may be unpredictable, but his behavior is not totally random. He is not as likely to jump off a bridge as to cross it. ^chaotic-neutral
 
-Chaotic neutral is the best alignment you can be because it represents true freedom from both society’s restrictions and a do-gooder’s zeal.
+Chaotic neutral represents freedom from both society’s restrictions and a do-gooder’s zeal.
 
 **Lawful Evil, “Dominator”**: A lawful evil villain methodically takes what he wants within the limits of his code of conduct without regard for whom it hurts. He cares about tradition, loyalty, and order but not about freedom, dignity, or life. He plays by the rules but without mercy or compassion. He is comfortable in a hierarchy and would like to rule, but is willing to serve. He condemns others not according to their actions but according to race, religion, homeland, or social rank. He is loath to break laws or promises. This reluctance comes partly from his nature and partly because he depends on order to protect himself from those who oppose him on moral grounds. Some lawful evil villains have particular taboos, such as not killing in cold blood (but having underlings do it) or not letting children come to harm (if it can be helped). They imagine that these compunctions put them above unprincipled villains. ^lawful-evil
 
@@ -82,19 +94,29 @@ Some lawful evil people and creatures commit themselves to evil with a zeal like
 
 Lawful evil is sometimes called “diabolical,” because devils are the epitome of lawful evil.
 
-Lawful evil is the most dangerous alignment because it represents methodical, intentional, and frequently successful evil.
+Lawful evil represents methodical, intentional, and organized evil.
 
 **Neutral Evil, “Malefactor”**: A neutral evil villain does whatever she can get away with. She is out for herself, pure and simple. She sheds no tears for those she kills, whether for profit, sport, or convenience. She has no love of order and holds no illusion that following laws, traditions, or codes would make her any better or more noble. On the other hand, she doesn’t have the restless nature or love of conflict that a chaotic evil villain has. ^neutral-evil
 
 Some neutral evil villains hold up evil as an ideal, committing evil for its own sake. Most often, such villains are devoted to evil deities or secret societies.
 
-Neutral evil is the most dangerous alignment because it represents pure evil without honor and without variation.
+Neutral evil represents pure evil without honor and without variation.
 
 **Chaotic Evil, “Destroyer”**: A chaotic evil character does whatever his greed, hatred, and lust for destruction drive him to do. He is hot-tempered, vicious, arbitrarily violent, and unpredictable. If he is simply out for whatever he can get, he is ruthless and brutal. If he is committed to the spread of evil and chaos, he is even worse. Thankfully, his plans are haphazard, and any groups he joins or forms are poorly organized. Typically, chaotic evil people can be made to work together only by force, and their leader lasts only as long as he can thwart attempts to topple or assassinate him. ^chaotic-evil
 
 Chaotic evil is sometimes called “demonic” because demons are the epitome of chaotic evil.
 
-Chaotic evil is the most dangerous alignment because it represents the destruction not only of beauty and life but also of the order on which beauty and life depend.
+Chaotic evil represents the destruction not only of beauty and life, but also of the order on which beauty and life depend.
+
+##### Changing Alignments
+
+Alignment is a tool, a convenient shorthand you can use to summarize the general attitude of an NPC, region, religion, organization, monster, or even magic item.
+
+Certain [[rangoric-srd/classes/PC Classes|character classes]] list repercussions for those who don’t adhere to a specific alignment, and some spells and magic items have different effects on targets depending on alignment, but beyond that it’s generally not necessary to worry too much about whether someone is behaving differently from his stated alignment. In the end, the Game Master is the one who gets to decide if something’s in accordance with its indicated alignment, based on the descriptions given previously and his own opinion and interpretation—the only thing the GM needs to strive for is to be consistent as to what constitutes the difference between alignments like chaotic neutral and chaotic evil. There’s no hard and fast mechanic by which you can measure alignment—unlike hit points or skill ranks or Armor Class, alignment is solely a label the GM controls.
+
+It’s best to let players play their characters as they want. If a player is roleplaying in a way that you, as the GM, think doesn’t fit his alignment, let him know that he’s acting out of alignment and tell him why—but do so in a friendly manner. If a character wants to change his alignment, let him—in most cases, this should amount to little more than a change of personality, or in some cases, no change at all if the alignment change was more of an adjustment to more accurately summarize how a player, in your opinion, is portraying his character. In some cases, changing alignments can impact a character’s abilities—see the class write-ups for details. An _[[rangoric-srd/spells/Atonement|atonement]]_ spell may be necessary to repair damage done by alignment changes arising from involuntary sources or momentary lapses in personality.
+
+Players who frequently have their characters change alignment should in all likelihood be playing chaotic neutral characters.
 
 ### Vital Statistics
 
