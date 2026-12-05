@@ -58,15 +58,3 @@ views:
     sort:
       - property: file.name
         direction: ASC
-  - type: table
-    name: Failing Scaling Items
-    filters:
-      and:
-        - note.sweep == "failing"
-        - file.inFolder("rangoric-srd/unearthed-arcana/Scaling Items")
-    order:
-      - file.name
-      - note.sweep-issues
-    sort:
-      - property: file.name
-        direction: ASC
