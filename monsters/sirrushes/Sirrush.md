@@ -17,8 +17,8 @@ special-attacks: "Pounce, stunning roar"
 special-qualities: "Blindsight 300 ft., DR 10/epic, darkvision 60 ft., fast healing 20, low-light vision, SR 39, scent; acid, cold, electricity, fire, and sonic resistance 10"
 defenses: "Fort 49, Ref 47, Will 37"
 abilities: "Str 42, Dex 40, Con 44, Int 21, Wis 38, Cha 28"
-skills: "Athletics +59 (+83 jumping), Fieldcraft +57, Perception +57, Stealth +58"
-skill-ranks: "Athletics 40, Fieldcraft 40, Perception 40, Stealth 40"
+skills: "Acrobatics +58, Athletics +59 (+83 jumping), Fieldcraft +57, Intimidation +52, Perception +57, Sense Motive +57, Stealth +58"
+skill-ranks: "Acrobatics 40, Athletics 40, Fieldcraft 40, Intimidation 40, Perception 40, Sense Motive 40, Stealth 40"
 feats: "Cleave, Great Cleave, Improved Critical (claw), Improved Initiative, Multiattack, Power Attack, Weapon Focus (bite), Weapon Focus (claw)"
 epic-feats: "Blinding Speed (x4), Overwhelming Critical (claw), Superior Initiative"
 environment: "Any"
@@ -46,8 +46,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 300 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic, darkvision 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 20, low-light vision, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 39, [[rangoric-srd/monsters/abilities/Scent|scent]]; acid, cold, electricity, fire, and [[rangoric-srd/monsters/abilities/Resistance|sonic resistance]] 10
 - **Defenses**: Fort 49, Ref 47, Will 37
 - **Abilities**: Str 42, Dex 40, Con 44, Int 21, Wis 38, Cha 28
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +59 (+83 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +57, [[rangoric-srd/skills/Perception|Perception]] +57, [[rangoric-srd/skills/Stealth|Stealth]] +58
-- **Unspent Skill Points**: 120
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +58, [[rangoric-srd/skills/Athletics|Athletics]] +59 (+83 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +57, [[rangoric-srd/skills/Intimidation|Intimidation]] +52, [[rangoric-srd/skills/Perception|Perception]] +57, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +57, [[rangoric-srd/skills/Stealth|Stealth]] +58
 - **Unassigned Flavor Skill Points**: 40
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x4), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]

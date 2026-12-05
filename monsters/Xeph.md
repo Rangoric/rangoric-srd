@@ -20,8 +20,8 @@ special-attacks: "-"
 special-qualities: "Burst, darkvision 60 ft."
 defenses: "Fort 13, Ref 11, Will 9"
 abilities: "Str 11, Dex 13, Con 12, Int 10, Wis 9, Cha 8"
-skills: "Athletics +4"
-skill-ranks: "Athletics 1"
+skills: "Athletics +4, Intimidation +3"
+skill-ranks: "Athletics 1, Intimidation 1"
 feats: "Weapon Finesse"
 environment: "Warm forest"
 organization: "Team (2-4), squad (11-20 plus 2 3rd-level sergeants and 1 leader of 3rd-6th level), or band (30-100 plus 150% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains)"
@@ -50,8 +50,7 @@ Full **Attack:** Rapier +2 melee (1d6/18-20) or longbow +2 ranged (1d8/x3)   �
 **Special Qualities:** Burst, darkvision 60 ft.     
 **Defenses:** Fort 13, Ref 11, Will 9     
 **Abilities:** Str 11, Dex 13, Con 12, Int 10, Wis 9, Cha 8     
-**Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +4     
-**Unspent Skill Points**: 1
+**Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +3     
 **Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]     
 **Environment:** Warm forest     

@@ -19,8 +19,8 @@ special-attacks: "Spell-like abilities"
 special-qualities: "Cold immunity, fire vulnerability, SR 36, DR 10/epic and cold iron"
 defenses: "Fort 38, Ref 46, Will 41"
 abilities: "Str 38, Dex 33, Con 36, Int 21, Wis 23, Cha 26"
-skills: "Animal Handling +57 (+60 riding), Fieldcraft +55, Intimidation +57, Society +54, Nature +54, Perception +55, Persuasion +57, Investigation +54, Sense Motive +55, Stealth +60"
-skill-ranks: "Animal Handling 46, Fieldcraft 46, Intimidation 46, Investigation 46, Nature 46, Perception 46, Persuasion 46, Sense Motive 46, Society 46, Stealth 46"
+skills: "Animal Handling +57 (+60 riding), Athletics +63, Fieldcraft +55, Intimidation +57, Society +54, Nature +54, Perception +55, Persuasion +57, Investigation +54, Sense Motive +55, Stealth +60"
+skill-ranks: "Animal Handling 46, Athletics 46, Fieldcraft 46, Intimidation 46, Investigation 46, Nature 46, Perception 46, Persuasion 46, Sense Motive 46, Society 46, Stealth 46"
 feats: "Blind-Fight, Cleave, Great Cleave, Improved Critical (longsword), Improved Initiative, Mounted Combat, Power Attack, Ride-by Attack, Spirited Charge, Track, Trample, Weapon Focus (longsword)"
 epic-feats: "Dire Charge, Epic Weapon Focus (longsword), Overwhelming Critical (longsword), Superior Initiative"
 environment: "Any cold"
@@ -48,8 +48,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: Cold immunity, [[rangoric-srd/monsters/abilities/Vulnerabilities|fire vulnerability]], [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 36, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic and cold iron
 - **Defenses**: Fort 38, Ref 46, Will 41
 - **Abilities**: Str 38, Dex 33, Con 36, Int 21, Wis 23, Cha 26
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +57 (+60 riding), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +55, [[rangoric-srd/skills/Intimidation|Intimidation]] +57, [[rangoric-srd/skills/Investigation|Investigation]] +54, [[rangoric-srd/skills/Nature|Nature]] +54, [[rangoric-srd/skills/Perception|Perception]] +55, [[rangoric-srd/skills/Persuasion|Persuasion]] +57, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +55, [[rangoric-srd/skills/Society|Society]] +54, [[rangoric-srd/skills/Stealth|Stealth]] +60
-- **Unspent Skill Points**: 46
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +57 (+60 riding), [[rangoric-srd/skills/Athletics|Athletics]] +63, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +55, [[rangoric-srd/skills/Intimidation|Intimidation]] +57, [[rangoric-srd/skills/Investigation|Investigation]] +54, [[rangoric-srd/skills/Nature|Nature]] +54, [[rangoric-srd/skills/Perception|Perception]] +55, [[rangoric-srd/skills/Persuasion|Persuasion]] +57, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +55, [[rangoric-srd/skills/Society|Society]] +54, [[rangoric-srd/skills/Stealth|Stealth]] +60
 - **Unassigned Flavor Skill Points**: 46
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (longsword), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Ride-By Attack|Ride-by Attack]], [[rangoric-srd/feats/Spirited Charge|Spirited Charge]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Trample|Trample]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword)
 - **Epic Feats**: [[rangoric-srd/feats/Dire Charge|Dire Charge]], [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (longsword), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (longsword), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]

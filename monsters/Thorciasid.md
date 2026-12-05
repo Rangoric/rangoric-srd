@@ -17,8 +17,8 @@ special-attacks: "Ability drain, energy drain, cocoon"
 special-qualities: "DR 10/epic, darkvision 240 ft., scent, SR 34, fire resistance 30"
 defenses: "Fort 31, Ref 35, Will 35"
 abilities: "Str 22, Dex 38, Con 34, Int 25, Wis 29, Cha 31"
-skills: "Athletics +38 (+54 jumping), Deception +42, Escape Artist +46, Fieldcraft +41, Intimidation +42, Perception +41, Persuasion +42, Stealth +46"
-skill-ranks: "Athletics 29, Deception 29, Escape Artist 29, Fieldcraft 29, Intimidation 29, Perception 29, Persuasion 29, Stealth 29"
+skills: "Athletics +38 (+54 jumping), Deception +42, Escape Artist +46, Fieldcraft +41, Intimidation +42, Perception +41, Persuasion +42, Sense Motive +41, Stealth +46"
+skill-ranks: "Athletics 29, Deception 29, Escape Artist 29, Fieldcraft 29, Intimidation 29, Perception 29, Persuasion 29, Sense Motive 29, Stealth 29"
 feats: "Dodge, Expertise, Improved Disarm, Improved Initiative, Mobility, Spring Attack, Weapon Finesse, Weapon Focus (forelimb)"
 epic-feats: "Blinding Speed, Superior Initiative"
 environment: "Any"
@@ -47,8 +47,7 @@ Special Attacks: [[rangoric-srd/monsters/abilities/Ability Damage and Drain|Abil
 Special Qualities: [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic, darkvision 240 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 34, [[rangoric-srd/monsters/abilities/Resistance|fire resistance]] 30      
 Defenses: Fort 31, Ref 35, Will 35      
 Abilities: Str 22, Dex 38, Con 34, Int 25, Wis 29, Cha 31      
-Skills: [[rangoric-srd/skills/Athletics|Athletics]] +38 (+54 jumping), [[rangoric-srd/skills/Deception|Deception]] +42, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +46, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +41, [[rangoric-srd/skills/Intimidation|Intimidation]] +42, [[rangoric-srd/skills/Perception|Perception]] +41, [[rangoric-srd/skills/Persuasion|Persuasion]] +42, [[rangoric-srd/skills/Stealth|Stealth]] +46     
-**Unspent Skill Points**: 29
+Skills: [[rangoric-srd/skills/Athletics|Athletics]] +38 (+54 jumping), [[rangoric-srd/skills/Deception|Deception]] +42, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +46, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +41, [[rangoric-srd/skills/Intimidation|Intimidation]] +42, [[rangoric-srd/skills/Perception|Perception]] +41, [[rangoric-srd/skills/Persuasion|Persuasion]] +42, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +41, [[rangoric-srd/skills/Stealth|Stealth]] +46     
 **Unassigned Flavor Skill Points**: 29
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (forelimb)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      

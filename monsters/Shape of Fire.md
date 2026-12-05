@@ -20,8 +20,8 @@ special-attacks: "Blazefire, create spawn, spell-like abilities"
 special-qualities: "Undead traits, incorporeal traits, turn resistance +6, fire subtype, heat aura, SR 36, DR 10/epic"
 defenses: "Fort 23, Ref 30, Will 36"
 abilities: "Str -, Dex 29, Con -, Int 17, Wis 25, Cha 31"
-skills: "Intimidation +48, Perception +51, Persuasion +48, Investigation +41, Sense Motive +45, Stealth +47"
-skill-ranks: "Intimidation 35, Investigation 35, Perception 35, Persuasion 35, Sense Motive 35, Stealth 35"
+skills: "Intimidation +48, Mysticism +41, Perception +51, Persuasion +48, Investigation +41, Sense Motive +45, Stealth +47"
+skill-ranks: "Intimidation 35, Investigation 35, Mysticism 35, Perception 35, Persuasion 35, Sense Motive 35, Stealth 35"
 feats: "Blind-Fight, Combat Reflexes, Dodge, Expertise, Great Fortitude, Improved Initiative, Mobility, Skill Focus (Perception), Spring Attack, Whirlwind Attack"
 epic-feats: "Blinding Speed, ImprovedCombat Reflexes, Spellcasting Harrier, Superior Initiative"
 environment: "Any"
@@ -50,8 +50,7 @@ Special Attacks: Blazefire, create spawn, spell-like abilities    
 Special Qualities: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead traits]], [[rangoric-srd/rules/Special Abilities and Conditions#Incorporeality|incorporeal traits]], [[rangoric-srd/monsters/abilities/Channel Resistance|turn resistance]] +6, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|fire subtype]], heat aura, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 36, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic      
 Defenses: Fort 23, Ref 30, Will 36      
 Abilities: Str -, Dex 29, Con -, Int 17, Wis 25, Cha 31      
-Skills: [[rangoric-srd/skills/Intimidation|Intimidation]] +48, [[rangoric-srd/skills/Investigation|Investigation]] +41, [[rangoric-srd/skills/Perception|Perception]] +51, [[rangoric-srd/skills/Persuasion|Persuasion]] +48, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +45, [[rangoric-srd/skills/Stealth|Stealth]] +47     
-**Unspent Skill Points**: 35
+Skills: [[rangoric-srd/skills/Intimidation|Intimidation]] +48, [[rangoric-srd/skills/Investigation|Investigation]] +41, [[rangoric-srd/skills/Mysticism|Mysticism]] +41, [[rangoric-srd/skills/Perception|Perception]] +51, [[rangoric-srd/skills/Persuasion|Persuasion]] +48, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +45, [[rangoric-srd/skills/Stealth|Stealth]] +47     
 **Unassigned Flavor Skill Points**: 35
 Feats: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]],  [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Whirlwind Attack|Whirlwind Attack]]      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Improved Combat Reflexes|Improved Combat Reflexes]], [[rangoric-srd/feats/Spellcasting Harrier|Spellcasting Harrier]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
