@@ -180,6 +180,8 @@ _Dodge Bonuses_: Some other AC bonuses represent actively avoiding blows. These 
 
 ##### Hit Points
 
+A creature gains maximum hit points if its first Hit Die roll is for a character class level. Creatures whose first Hit Die comes from an NPC class or from his race roll their first Hit Die normally.
+
 When your hit point total reaches 0, you’re disabled. When it falls below 0, you’re dying, and when it falls far enough, you’re [[rangoric-srd/combat/Injury and Death#^death|dead]].
 
 ##### Speed

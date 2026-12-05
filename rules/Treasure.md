@@ -283,3 +283,43 @@ What each gem looks like, its value range and its uses in magic are in [[rangori
 | 82–88  | Magnifying glass (100 gp)                       |
 | 89–95  | Musical instrument, masterwork (100 gp)         |
 | 96–100 | Thieves’ tools, masterwork (50 gp)              |
+
+##### Building a Treasure Hoard
+
+While it's often enough to simply tell your players they've found 5,000 gp in gems and 10,000 gp in jewelry, it's generally more interesting to give details. Giving treasure a personality can not only help the verisimilitude of your game, but can sometimes trigger new adventures. The information below can help you randomly determine types of additional treasure—suggested values are given for many of the objects, but feel free to assign values to the objects as you see fit. It's easiest to place the expensive items first—if you wish, you can even randomly roll magic items, using the tables in [[rangoric-srd/magic-items/Magic Item Basics|Magic Item Basics]], to determine what sort of items are present in the hoard. Once you've consumed a sizable portion of the hoard's value, the remainder can simply be loose coins or nonmagical treasure with values arbitrarily assigned as you see fit.
+
+**Coins**: Coins in a treasure hoard can consist of copper, silver, gold, and platinum pieces—silver and gold are the most common, but you can divide the coinage as you wish. Coins and their value relative to each other are described in [[rangoric-srd/equipment/Equipment General#Coins|Equipment General]].
+
+**Gems**: Although you can assign any value to a gemstone, some are inherently more valuable than others. Use the value categories below (and their associated gemstones) as guidelines when assigning values to gemstones.
+
+_Low-Quality Gems (10 gp)_: agates; azurite; blue quartz; hematite; lapis lazuli; malachite; obsidian; rhodochrosite; tigereye; turquoise; freshwater (irregular) pearl
+
+_Semi-Precious Gems (50 gp)_: bloodstone; carnelian; chalcedony; chrysoprase; citrine; jasper; moonstone; onyx; peridot; rock crystal (clear quartz); sard; sardonyx; rose, smoky, or star rose quartz; zircon
+
+_Medium Quality Gemstones (100 gp)_: amber; amethyst; chrysoberyl; coral; red or brown-green garnet; jade; jet; white, golden, pink, or silver pearl; red, red-brown, or deep green spinel; tourmaline
+
+_High Quality Gemstones (500 gp)_: alexandrite; aquamarine; violet garnet; black pearl; deep blue spinel; golden yellow topaz
+
+_Jewels (1,000 gp)_: emerald; white, black, or fire opal; blue sapphire; fiery yellow or rich purple corundum; blue or black star sapphire
+
+_Grand Jewels (5,000 gp or more)_: clearest bright green emerald; diamond; jacinth; ruby
+
+**Nonmagical Treasures**: This expansive category includes jewelry, fine clothing, trade goods, alchemical items, masterwork objects, and more. Unlike gemstones, many of these objects have set values, but you can always increase an object's value by having it be bejeweled or of particularly fine craftsmanship. This increase in cost doesn't grant additional abilities—a gem-encrusted masterwork cold iron scimitar worth 40,000 gp functions the same as a typical masterwork cold iron scimitar worth the base price of 330 gp. Listed below are numerous examples of several types of nonmagical treasures, along with typical values.
+
+_Fine Artwork (100 gp or more)_: Although some artwork is composed of precious materials, the value of most paintings, sculptures, works of literature, fine clothing, and the like come from their skill and craftsmanship. Artwork is often bulky or cumbersome to move and fragile to boot, making salvage an adventure in and of itself.
+
+_Jewelry, Minor (50 gp)_: This category includes relatively small pieces of jewelry crafted from materials like brass, bronze, copper, ivory, or even exotic woods, sometimes set with tiny or flawed low-quality gems. Minor jewelry includes rings, bracelets, and earrings.
+
+_Jewelry, Normal (100–500 gp)_: Most jewelry is made of silver, gold, jade, or coral, often ornamented with semi-precious or even medium-quality gemstones. Normal jewelry includes all types of minor jewelry plus armbands, necklaces, and brooches.
+
+_Jewelry, Precious (500 gp or more)_: Truly precious jewelry is crafted from gold, mithral, platinum, or similar rare metals. Such objects include normal jewelry types plus crowns, scepters, pendants, and other large items.
+
+_Masterwork Tools (100–300 gp)_: This category includes masterwork weapons, armor, and skill kits—see the Equipment notes for more details and costs for these items.
+
+_Mundane Gear (up to 1,000 gp)_: There are many valuable items of mundane or alchemical nature detailed in the Equipment notes that can be utilized as treasure. Most of the alchemical items are portable and valuable, but other objects like locks, holy symbols, spyglasses, fine wine, or fine clothing work well as interesting bits of treasure. Trade goods can even serve as treasure—10 pounds of saffron, for example, is worth 150 gp.
+
+_Treasure Maps and Other Intelligence (variable)_: Items like treasure maps, deeds to ships and homes, lists of informants or guard rosters, passwords, and the like can also make fun items of treasure—you can set the value of such items at any amount you wish, and often they can serve double-duty as adventure seeds.
+
+**Magic Items**: Of course, the discovery of a magic item is the true prize for any adventurer. You should take care with the placement of magic items in a hoard—it's generally more satisfying for many players to find a magic item rather than purchase it, so there's no crime in placing items that happen to be those your players can use! An extensive list of magic items (and their costs) is given in [[rangoric-srd/magic-items/Magic Item Basics|Magic Item Basics]].
+
+Although you should generally place items with careful consideration of their likely effects on your campaign, it can be fun and save time to generate magic items in a treasure hoard randomly. You can “purchase” random die rolls of magic items for a treasure hoard at the prices in [[rangoric-srd/rules/Treasure#Using the Treasure Table|Table: Average Treasure Results]] (minor, medium and major magic items), subtracting the indicated amount from your treasure budget and then rolling on the appropriate column of Table: Random Magic Item Generation in [[rangoric-srd/magic-items/Magic Item Basics|Magic Item Basics]] to determine what item is in the treasure hoard. Take care with this approach, though! It's easy, through the luck (or unluck) of the dice to bloat your game with too much treasure or deprive it of the same. Random magic item placement should always be tempered with good common sense by the GM.
