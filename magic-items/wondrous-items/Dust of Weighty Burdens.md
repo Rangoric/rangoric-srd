@@ -16,7 +16,7 @@ tags: [item, wondrous-item, slotless]
 
 Also known as lodestone essence, this coarse gray powder comes in a fragile ceramic flask covered in Terran runes. A newly-crafted flask contains enough powder for 10 applications if poured out carefully, or the whole container can be thrown as a [[rangoric-srd/combat/Combat Special Attacks#Throw Splash Weapon|splash weapon]] with a range increment of 10 feet.
 
-One application of the dust sprinkled over an object increases the target's weight by 100 pounds. Multiple applications stack, and the effect remains until the object is scrubbed clean of the metallic particles (taking a full-round action per application) or it takes 5 points of electricity damage per application.
+One application of the dust sprinkled over an object increases the target's weight by 100 pounds. Multiple applications stack, and the effect remains until the object is scrubbed clean of the metallic particles (taking a full action per application) or it takes 5 points of electricity damage per application.
 
 A creature struck directly with a thrown flask is attacked against its Fortitude at +1 per application remaining in the flask, and on a hit gains [[rangoric-srd/rules/Carrying, Movement, and Exploration#Carrying Capacity|heavy encumbrance]] and is unable to fly for 2d4 rounds. Targets in the splash area are attacked the same way, and on a hit gain [[rangoric-srd/rules/Carrying, Movement, and Exploration#Carrying Capacity|medium encumbrance]] for 2d4 rounds. Scrubbing or electricity damage neutralizes the thrown powder as noted above.
 
