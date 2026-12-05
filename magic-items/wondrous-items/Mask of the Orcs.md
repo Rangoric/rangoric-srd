@@ -13,7 +13,7 @@ tags: [item, wondrous-item, head]
 
 # Mask of the Orcs
 
-Like the asherake, the orcs use their masks to make themselves appear more ferocious in battle. The wearer of an _orcish mask_ is given an illusionary appearance of being one size class larger than he really is. This effect gives the wearer’s attackers a 20% miss chance. Additionally, the mask adds a +6 morale bonus on its wearer’s [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
+Like the [[rangoric-srd/monsters/Asherake|asherake]], the orcs use their masks to make themselves appear more ferocious in battle. The wearer of an _orcish mask_ is given an illusionary appearance of being one size class larger than he really is. This effect gives the wearer’s attackers a 20% miss chance. Additionally, the mask adds a +6 morale bonus on its wearer’s [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
 
 This is one of the [[rangoric-srd/magic-items/Racial Masks|racial masks]].
 

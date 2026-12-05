@@ -49,13 +49,14 @@ Languages work as follows.
 | Adlet              | Adlets                                                                                                                                         | —             |
 | Aklo               | Derros, inhuman or otherworldly monsters, evil fey                                                                                             | —             |
 | Aquan              | Water-based creatures                                                                                                                          | Elven         |
+| Asherake           | [[rangoric-srd/monsters/Asherake\|Asherakes]]                                                                                                  | —             |
 | Auran              | Air-based creatures                                                                                                                            | Draconic      |
 | Boggard            | Boggards                                                                                                                                       | —             |
 | Catfolk            | Catfolk                                                                                                                                        | —             |
 | Celestial          | Good outsiders                                                                                                                                 | Celestial     |
 | Common             | Humans, halflings, half-elves, half-orcs                                                                                                       | Common        |
 | Cyclops            | Cyclopes                                                                                                                                       | —             |
-| Dover              | Dovers                                                                                                                                         | —             |
+| Dover              | [[rangoric-srd/monsters/Dover\|Dover]]                                                                                                         | —             |
 | Draconic           | Kobolds, troglodytes, lizardfolk, dragons                                                                                                      | Draconic      |
 | Drow Sign Language | Drow                                                                                                                                           | None (signed) |
 | Druidic            | Druids (only)                                                                                                                                  | Druidic       |
@@ -69,12 +70,17 @@ Languages work as follows.
 | Gnoll              | Gnolls                                                                                                                                         | Common        |
 | Grimlock           | Grimlocks                                                                                                                                      | —             |
 | Grippli            | Gripplis                                                                                                                                       | —             |
+| Grump              | [[rangoric-srd/monsters/Grumpet\|Grumpets]]                                                                                                    | —             |
 | Halfling           | Halflings                                                                                                                                      | Common        |
 | Ignan              | Fire-based creatures                                                                                                                           | Draconic      |
 | Infernal           | Devils, lawful evil outsiders                                                                                                                  | Infernal      |
+| Ith'n Ya'roo       | [[rangoric-srd/monsters/Ith'n Ya'roo\|Ith'n ya'roo]]                                                                                           | —             |
 | Kasatha            | Kasathas                                                                                                                                       | —             |
+| Knük               | [[rangoric-srd/monsters/Knük\|Knük]]                                                                                                           | —             |
 | Maenad             | Maenads                                                                                                                                        | —             |
+| Nightling          | [[rangoric-srd/monsters/Nightling\|Nightlings]]                                                                                                | —             |
 | Orc                | Orcs                                                                                                                                           | Dwarven       |
+| Picker             | [[rangoric-srd/monsters/Picker\|Pickers]]                                                                                                      | —             |
 | Protean            | Proteans, chaotic neutral outsiders                                                                                                            | —             |
 | Sahuagin           | Sahuagin                                                                                                                                       | —             |
 | Shadow             | Bogies                                                                                                                                         | —             |
@@ -85,8 +91,10 @@ Languages work as follows.
 | Tengu              | Tengus                                                                                                                                         | —             |
 | Terran             | Xorns and other earth-based creatures                                                                                                          | Dwarven       |
 | Undercommon        | Drow                                                                                                                                           | Elven         |
+| Valco              | Valcos                                                                                                                                         | —             |
 | Vanaran            | Vanaras                                                                                                                                        | —             |
 | Vishkanya          | Vishkanyas                                                                                                                                     | —             |
+| Vogel              | [[rangoric-srd/monsters/Vogel\|Vogels]]                                                                                                        | —             |
 | Xeph               | Xephs                                                                                                                                          | —             |
 | Yithian            | Yithians                                                                                                                                       | —             |
 

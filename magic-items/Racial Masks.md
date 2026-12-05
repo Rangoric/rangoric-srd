@@ -17,8 +17,11 @@ Racial masks do not bestow armor bonuses or penalties if used with conventional 
 
 ## The Racial Masks
 
+- _[[rangoric-srd/magic-items/wondrous-items/Mask of the Asherake|mask of the asherake]]_
+- _[[rangoric-srd/magic-items/wondrous-items/Mask of the Dover|mask of the dover]]_
 - _[[rangoric-srd/magic-items/wondrous-items/Mask of the Dwarves|mask of the dwarves]]_
 - _[[rangoric-srd/magic-items/wondrous-items/Mask of the Elves|mask of the elves]]_
 - _[[rangoric-srd/magic-items/wondrous-items/Mask of the Gnomes|mask of the gnomes]]_
 - _[[rangoric-srd/magic-items/wondrous-items/Mask of Humanity|mask of humanity]]_
+- _[[rangoric-srd/magic-items/wondrous-items/Mask of the Nightlings|mask of the nightlings]]_
 - _[[rangoric-srd/magic-items/wondrous-items/Mask of the Orcs|mask of the orcs]]_

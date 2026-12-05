@@ -64,7 +64,7 @@ Shadow-born characters were influenced during gestation and birth by the corrupt
 
 ### Sample Shadow-born
 
-This example uses a gnarl as the base creature.
+This example uses a [[rangoric-srd/monsters/Gnarl|gnarl]] as the base creature.
 
 **Shadow-born Gnarl**
 

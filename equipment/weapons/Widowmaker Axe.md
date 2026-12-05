@@ -19,4 +19,4 @@ tags: [item, weapon-group/axes]
 
 _Martial two-handed melee weapon._ Cost 35 gp; Dmg 1d10 (S), 1d12 (M); Critical 19-20/x3; Weight 25 lb.; Type Slashing. ^stats
 
-A widowmaker is a huge double-bladed axe crafted primarily by humanoids such as hobgoblins. The top portion of each axe blade is extended and barbed, allowing the widowmaker to be used as a piercing weapon, dealing 1d8 points of damage.
+A widowmaker is a huge double-bladed axe crafted primarily by humanoids such as [[rangoric-srd/monsters/Nightling|nightlings]], [[rangoric-srd/monsters/Asherake|asherakes]], and hobgoblins. The top portion of each axe blade is extended and barbed, allowing the widowmaker to be used as a piercing weapon, dealing 1d8 points of damage.
