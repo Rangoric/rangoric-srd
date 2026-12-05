@@ -55,6 +55,7 @@ Languages work as follows.
 | Celestial          | Good outsiders                                                                                                                                 | Celestial     |
 | Common             | Humans, halflings, half-elves, half-orcs                                                                                                       | Common        |
 | Cyclops            | Cyclopes                                                                                                                                       | —             |
+| Dover              | Dovers                                                                                                                                         | —             |
 | Draconic           | Kobolds, troglodytes, lizardfolk, dragons                                                                                                      | Draconic      |
 | Drow Sign Language | Drow                                                                                                                                           | None (signed) |
 | Druidic            | Druids (only)                                                                                                                                  | Druidic       |
