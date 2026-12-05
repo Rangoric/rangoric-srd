@@ -40,6 +40,6 @@ You gain the ability to enter trees and move from inside one tree to inside anot
 | Any coniferous  | 1,000 feet      |
 | All other trees | 500 feet        |
 
-You may move into a tree up to one time per caster level (passing from one tree to another counts only as moving into one tree). The spell lasts until the duration expires or you exit a tree. Each transport is a full-round action.
+You may move into a tree up to one time per caster level (passing from one tree to another counts only as moving into one tree). The spell lasts until the duration expires or you exit a tree. Each transport is a full action.
 
 You can, at your option, remain within a tree without transporting yourself, but you are forced out when the spell ends. If the tree in which you are concealed is chopped down or burned, you are slain if you do not exit before the process is complete.

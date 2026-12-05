@@ -13,7 +13,7 @@ However, this new option comes with a significant cost, particularly for those c
 
 Characters who son't prepare spells in advance (such as bards and sorcerers) have a distict advantage in that they can choose to use their metamagic feats "on the fly"; that is, at the time of casting. The cost is an extended casting time (making [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] a useless option for such characters), but this cost is rarely balanced with that paid by other spellcasters.
 
-The two variant systems descibed below give more variety and options to the metamagic-using spellcaster. With either of these variants, a spellcaster doesn't have to prepare metamagic versions of her spells in advance (if she normally prepares spells) or spend full-round actions to cast metamagic spells (if she doesn't prepare spells). Nor do metamagic spells take up higher-level spell slots.
+The two variant systems descibed below give more variety and options to the metamagic-using spellcaster. With either of these variants, a spellcaster doesn't have to prepare metamagic versions of her spells in advance (if she normally prepares spells) or spend full actions to cast metamagic spells (if she doesn't prepare spells). Nor do metamagic spells take up higher-level spell slots.
 
 Instead the "cost" for using a metamagic feat is applied in one of two different manners. The first applies the cost as additional spell slots. The second restricts the number of times per day the feat can be used.
 
@@ -72,7 +72,7 @@ _-James Wyatt_
 
 ### House Rule: Metamagic and Sorcerers II
 
-Som players in my game who run sorcerers feel they get short-changed by the rules for metamagic feats. They don't like spending a full-round action to use the few metamagic feats they know, and they especially don't like being no able to use the [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] feat. I came up with a solution that works for me.
+Som players in my game who run sorcerers feel they get short-changed by the rules for metamagic feats. They don't like spending a full action to use the few metamagic feats they know, and they especially don't like being no able to use the [[rangoric-srd/feats/Quicken Spell|Quicken Spell]] feat. I came up with a solution that works for me.
 
 I allow sorcerers who know metamagic feats to "reserve" (essentially, prepare) spell slots for use with metamagic feats they know. For example, a 10th-level sorcerer can cast three 5th-level spells and five 4th-level spells per day (plus a buch of lower-level spells). I let him mark any or all of those slots (or any others he has) as reserved for use with particular metamagic feats. He might say that one of his 5th-level spells slots is a [[rangoric-srd/feats/Quicken Spell|Quicken Spells]] slot and two of his 4th-level spells slots are reserved for [[rangoric-srd/feats/Empower Spell|Empower Spell]]. I rule that it takes 15 minutes per spell slot for the sorcerer to reserve these slots.
 

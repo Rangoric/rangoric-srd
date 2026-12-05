@@ -24,6 +24,6 @@ _One of the effect words ([[rangoric-srd/unearthed-arcana/Words of Power/Effect 
 
 **Target Restrictions** selected
 
-The target of a wordspell with this effect word can take one additional move action each turn. This move action can come before, after, or between other actions, but not during a full-round action.
+The target of a wordspell with this effect word can take one additional move action each turn. This move action can come before, after, or between other actions, but not during a full action.
 
 **Boost**: If the target takes a full-attack action, it can, instead of taking an extra move action, make one additional attack at its highest attack bonus.

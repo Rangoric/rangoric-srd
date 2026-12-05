@@ -80,9 +80,9 @@ As large and imprecise weapons, siege engines do not deal sneak attack damage or
 
 **Crew**: This column gives the number of creatures needed to properly use the siege engine, assuming Medium creatures. Some siege engines can be used with a smaller crew, but there are usually consequences such as slower aiming, firing, or movement.
 
-**Aim**: This column gives the number of full-round actions (or move actions if the crew leader has the [[rangoric-srd/feats/Master Siege Engineer|Master Siege Engineer]] feat) required to aim a siege engine. If the siege engine is being controlled by less than its normal crew complement, the number of actions it takes for the crew to aim the siege engine is doubled.
+**Aim**: This column gives the number of full actions (or move actions if the crew leader has the [[rangoric-srd/feats/Master Siege Engineer|Master Siege Engineer]] feat) required to aim a siege engine. If the siege engine is being controlled by less than its normal crew complement, the number of actions it takes for the crew to aim the siege engine is doubled.
 
-**Load**: This column gives the number of full-round actions (or move actions if the crew leader has the Master Siege Engineer feat) required to load a siege engine.
+**Load**: This column gives the number of full actions (or move actions if the crew leader has the Master Siege Engineer feat) required to load a siege engine.
 
 **Speed**: This is how fast the siege engine can be moved with move actions made by its entire crew.
 
@@ -90,9 +90,9 @@ As large and imprecise weapons, siege engines do not deal sneak attack damage or
 
 Ranged siege engines assault structures and people from a distance, by propelling ammunition in some fashion. Siege engines hurl massive projectiles in one of two ways: direct fire or indirect fire. Both take a number of actions to load or aim, and the basic rules are described below.
 
-**Load Ammunition**: In order for a ranged siege engine to fire, it needs to be loaded with ammunition. Loading ammunition takes a number of full-round actions depending on the siege engine (this time can be reduced to move actions if the crew leader has the Master Siege Engineer feat).
+**Load Ammunition**: In order for a ranged siege engine to fire, it needs to be loaded with ammunition. Loading ammunition takes a number of full actions depending on the siege engine (this time can be reduced to move actions if the crew leader has the Master Siege Engineer feat).
 
-**Aiming a Siege Engine**: Ranged siege engines must be aimed in order to attack a desired target (in the case of direct-fire siege engines) or square (in the case of indirect-fire siege engines). Aiming takes a number of full-round actions (or move actions if the crew leader has the Master Siege Engineer feat), with the number depending on the specific siege engine. Aiming a siege engine with a diminished crew doubles the amount of time it takes to aim the siege engine. Each time a new target or square is chosen as the target of a siege engine's attack, that engine must be aimed anew.
+**Aiming a Siege Engine**: Ranged siege engines must be aimed in order to attack a desired target (in the case of direct-fire siege engines) or square (in the case of indirect-fire siege engines). Aiming takes a number of full actions (or move actions if the crew leader has the Master Siege Engineer feat), with the number depending on the specific siege engine. Aiming a siege engine with a diminished crew doubles the amount of time it takes to aim the siege engine. Each time a new target or square is chosen as the target of a siege engine's attack, that engine must be aimed anew.
 
 #### Direct-Fire Ranged Siege Engines
 
@@ -174,7 +174,7 @@ Table: Buildings
 
 ### Gates
 
-Gates serve as the entrances and exits to fortified structures, and are typically the weakest spots in any fortification's defenses. Gates are at least Large, but can be as large as Colossal. It typically takes three full-round actions to open or close a Large gate (up to three creatures can work together to close a Large gate as a full-round action), and larger gates typically take at least a minute to close or open. Gates have ACs based on their size (a Large gate is AC 4, a Huge gate is AC 3, and a Gargantuan or larger gate is AC 0).
+Gates serve as the entrances and exits to fortified structures, and are typically the weakest spots in any fortification's defenses. Gates are at least Large, but can be as large as Colossal. It typically takes three full actions to open or close a Large gate (up to three creatures can work together to close a Large gate as a full action), and larger gates typically take at least a minute to close or open. Gates have ACs based on their size (a Large gate is AC 4, a Huge gate is AC 3, and a Gargantuan or larger gate is AC 0).
 
 Gates can be magically treated. Doing so doubles the hardness and hit points. Magically treating a gate costs 2,000 gp for a Large gate, 4,000 gp for a Huge gate, 8,000 gp for a Gargantuan gate, and 16,000 gp for a Colossal gate. A spellcaster with the [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]] feat can magically treat gates.
 

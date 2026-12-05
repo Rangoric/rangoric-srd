@@ -191,9 +191,9 @@ If the Components line includes F/DF or M/DF, the arcane version of the spell ha
 
 Most spells have a casting time of 1 standard action. Others take 1 round or more, while a few require only a [[rangoric-srd/combat/Swift Action|swift action]].
 
-A spell that takes 1 round to cast is a full-round action. It comes into effect just before the beginning of your turn in the round after you began casting the spell. You then act normally after the spell is completed.
+A spell that takes 1 round to cast is a full action. It comes into effect just before the beginning of your turn in the round after you began casting the spell. You then act normally after the spell is completed.
 
-A spell that takes 1 minute to cast comes into effect just before your turn 1 minute later (and for each of those 10 rounds, you are casting a spell as a full-round action, just as noted above for 1- round casting times). These actions must be consecutive and uninterrupted, or the spell automatically fails.
+A spell that takes 1 minute to cast comes into effect just before your turn 1 minute later (and for each of those 10 rounds, you are casting a spell as a full action, just as noted above for 1- round casting times). These actions must be consecutive and uninterrupted, or the spell automatically fails.
 
 When you begin a spell that takes 1 round or longer to cast, you must continue the concentration from the current round to just before your turn in the next round (at least). If you lose concentration before the casting is complete, you lose the spell.
 
@@ -207,7 +207,7 @@ A spell’s range indicates how far from you it can reach, as defined in the Ran
 
 **Personal**: The spell affects only you.
 
-**Touch**: You must touch a creature or object to affect it. A touch spell that deals damage can score a critical hit just as a weapon can. A touch spell threatens a critical hit on a natural roll of 20 and deals double damage on a successful critical hit. Some touch spells allow you to touch multiple targets. You can touch up to 6 willing targets as part of the casting, but all targets of the spell must be touched in the same round that you finish casting the spell. If the spell allows you to touch targets over multiple rounds, you can touch up to 6 creatures each round as a full-round action.
+**Touch**: You must touch a creature or object to affect it. A touch spell that deals damage can score a critical hit just as a weapon can. A touch spell threatens a critical hit on a natural roll of 20 and deals double damage on a successful critical hit. Some touch spells allow you to touch multiple targets. You can touch up to 6 willing targets as part of the casting, but all targets of the spell must be touched in the same round that you finish casting the spell. If the spell allows you to touch targets over multiple rounds, you can touch up to 6 creatures each round as a full action.
 
 **Close**: The spell reaches as far as 25 feet away from you. The maximum range increases by 5 feet for every two full caster levels.
 

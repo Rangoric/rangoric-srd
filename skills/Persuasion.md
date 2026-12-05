@@ -19,7 +19,7 @@ You can’t influence a creature that doesn’t understand you or has an Intelli
 
 In negotiations, participants roll opposed Persuasion checks, and the winner gains the advantage. Opposed checks also resolve situations when two advocates or diplomats plead opposite cases in a hearing before a third party.
 
-**Action**: Changing others’ attitudes with Persuasion generally takes at least 1 full minute (10 consecutive full-round actions). In some situations, this time requirement may greatly increase. A rushed Persuasion check can be made as a full-round action, but you take a –10 penalty on the check.
+**Action**: Changing others’ attitudes with Persuasion generally takes at least 1 full minute (10 consecutive full actions). In some situations, this time requirement may greatly increase. A rushed Persuasion check can be made as a full action, but you take a –10 penalty on the check.
 
 **Try Again**: You can’t use Persuasion to influence a given creature’s attitude more than once in 24 hours. If a request is refused, more checks don’t change the answer, though other requests can be made.
 

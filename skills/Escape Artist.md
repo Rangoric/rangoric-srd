@@ -32,7 +32,7 @@ _Grappler_: You can make an Escape Artist check against your enemy’s [[rangori
 | Extremely tight space                                                                  | 80                               |
 | Pass through a wall of force                                                           | 120                              |
 
-**Action**: Making an Escape Artist check to escape from rope bindings, manacles, or other restraints (except a grappler) requires 1 minute of work. Escaping from a net or an animate rope, command plants, control plants, or entangle spell is a full-round action. Escaping from a grapple or pin is a standard action. Squeezing through a tight space takes at least 1 minute, maybe longer, depending on how long the space is.
+**Action**: Making an Escape Artist check to escape from rope bindings, manacles, or other restraints (except a grappler) requires 1 minute of work. Escaping from a net or an animate rope, command plants, control plants, or entangle spell is a full action. Escaping from a grapple or pin is a standard action. Squeezing through a tight space takes at least 1 minute, maybe longer, depending on how long the space is.
 
 **Try Again**: Varies. You can make another check after a failed check if you’re squeezing your way through a tight space, making multiple checks. If the situation permits, you can make additional checks, or even take 20, as long as you’re not being actively opposed.
 
@@ -50,7 +50,7 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **5 Ranks**: If you take a –10 penalty, the time required to use this skill is halved; escaping a grapple or pin is a move action, and escaping a net, animate rope, _command plants,_ or control plants spell is a standard action.
 
-**10 Ranks**: You can attempt to escape from any entangling effect as a standard action with an Escape Artist check (DC = 20 + the effect's attack bonus). You can attempt an Escape Artist check as a move action to set the DC for a creature to escape from ropes or bindings; you gain a +10 bonus on the check if you instead attempt it as a full-round action.
+**10 Ranks**: You can attempt to escape from any entangling effect as a standard action with an Escape Artist check (DC = 20 + the effect's attack bonus). You can attempt an Escape Artist check as a move action to set the DC for a creature to escape from ropes or bindings; you gain a +10 bonus on the check if you instead attempt it as a full action.
 
 **15 Ranks**: You can escape any entangling effect (as above) as a move action. As a standard action, you can attempt an Escape Artist check (DC = 30 + the effect's attack bonus) to suppress a _slow_ or paralysis effect for 1 round, plus 1 round for every 5 by which you exceed the DC. This action counts as purely mental for the purpose of being able to take it while paralyzed.
 

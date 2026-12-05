@@ -19,7 +19,7 @@ Medicine can take any [[rangoric-srd/actions/First Aid|First Aid]] action: stabi
 
 **Check**: With a [[rangoric-srd/equipment/gear/Healer's Kit|healer’s kit]], a DC 15 check restores 1d4 hit points to a character who has lost some, up to his or her full normal total. This can be used successfully on a character only once per day. A character can’t benefit from both this and [[rangoric-srd/actions/Treat Deadly Wounds|treat deadly wounds]] in the same day.
 
-**Action**: Full-round action.
+**Action**: Full action.
 
 ## Reviving
 

@@ -852,7 +852,7 @@ Perks are beneficial adjustments to an item, often gained from critical success 
 
 **Impervious**: The item's hardness is 5 higher than usual.
 
-**Inscribed**: The item's bearer can spend a full-round action to inscribe a hidden message up to 25 words long on the item's surface. This message remains invisible until either the next time a creature holds the item or a specific passphrase is spoken. Inscribing a new message erases the previous one.
+**Inscribed**: The item's bearer can spend a full action to inscribe a hidden message up to 25 words long on the item's surface. This message remains invisible until either the next time a creature holds the item or a specific passphrase is spoken. Inscribing a new message erases the previous one.
 
 **Lightweight**: The item weighs half as much as normal.
 

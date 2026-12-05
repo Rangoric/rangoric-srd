@@ -30,7 +30,7 @@ Fieldcraft does not allow you to follow difficult tracks unless you are a ranger
 | 60            | Ignore overland movement penalties of terrain. The character and his or her mount can move at full overland speed regardless of terrain. The character can extend this benefit to one other character for every 5 points by which the check result exceeds 60.                    |
 | 60            | Identify race/kind of creature(s) by tracks (requires the Track feat).                                                                                                                                                                                                            |
 
-**Action**: Varies. A single Fieldcraft check may represent activity over the course of hours or a full day. A Fieldcraft check made to find tracks is at least a full-round action, and it may take even longer.
+**Action**: Varies. A single Fieldcraft check may represent activity over the course of hours or a full day. A Fieldcraft check made to find tracks is at least a full action, and it may take even longer.
 
 **Try Again**: Varies. For getting along in the wild or for gaining the Fortitude Defense bonus noted in the table above, you make a Fieldcraft check once every 24 hours. The result of that check applies until the next check is made. To avoid getting lost, see [[rangoric-srd/rules/Wilderness, Weather, and Environment#Getting Lost|Getting Lost]]. To avoid natural hazards, you make a Fieldcraft check whenever the situation calls for one. Retries to avoid a specific natural hazard are not allowed. For finding tracks, you can retry a failed check after 1 hour (outdoors) or 10 minutes(indoors) of searching.
 
@@ -82,7 +82,7 @@ _Secure a Grappling Hook_: Securing a grappling hook requires a Fieldcraft check
 
 _Bind a Character_: When you bind another character with a rope, any Escape Artist check that the bound character makes is opposed by your Fieldcraft check. You get a +10 bonus on this check because it is easier to bind someone than to escape from bonds. You don’t even make your Fieldcraft check until someone tries to escape.
 
-**Action**: Varies. Throwing a grappling hook is a standard action that provokes an attack of opportunity. Tying a knot, tying a special knot, or tying a rope around yourself one-handed is a full-round action that provokes an attack of opportunity. Splicing two ropes together takes 5 minutes. Binding a character takes 1 minute.
+**Action**: Varies. Throwing a grappling hook is a standard action that provokes an attack of opportunity. Tying a knot, tying a special knot, or tying a rope around yourself one-handed is a full action that provokes an attack of opportunity. Splicing two ropes together takes 5 minutes. Binding a character takes 1 minute.
 
 **Special**: A [[rangoric-srd/equipment/gear/Rope, Silk|silk rope]] helps with Fieldcraft checks, and so does casting [[rangoric-srd/spells/Animate Rope|animate rope]] on the rope you use. These bonuses stack.
 

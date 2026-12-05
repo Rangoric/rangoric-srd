@@ -277,7 +277,7 @@ While the list of actions in this section is long and covers most of the major a
 
 **Standard-Action Supernatural and Spell-Like Abilities Are Advanced Actions**: Typically, these actions are advanced actions that require 2 acts. Supernatural abilities tend not to have a subtype (unless they involve movement or attacking, in which case it might be fitting to grant them those subtypes), and spell-like abilities typically have the complex subtype.
 
-**Full-Round Actions Are Advanced Actions**: Full-round actions are nearly always advanced actions that require a consecutive 3-act commitment. (See the charge advanced action for an example of one that doesn't require 3 acts.)
+**Full Actions Are Advanced Actions**: Full actions are nearly always advanced actions that require a consecutive 3-act commitment. (See the charge advanced action for an example of one that doesn't require 3 acts.)
 
 ## Final Considerations
 

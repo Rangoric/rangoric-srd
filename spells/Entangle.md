@@ -35,6 +35,6 @@ _Transmutation_
 - **Defense**: Reflex partial; see text
 - **Spell Resistance**: No
 
-Grasses, weeds, bushes, and even trees wrap, twist, and entwine about creatures in the area or those that enter the area, holding them fast and causing them to become [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]]. The creature can break free and move half its normal speed by using a full-round action to make a DC 20 Strength check or a DC 20 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check. A creature the spell misses is not entangled but can still move at only half speed through the area. Each round on your turn, the plants once again attempt to entangle all creatures that have avoided or escaped entanglement.
+Grasses, weeds, bushes, and even trees wrap, twist, and entwine about creatures in the area or those that enter the area, holding them fast and causing them to become [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]]. The creature can break free and move half its normal speed by using a full action to make a DC 20 Strength check or a DC 20 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check. A creature the spell misses is not entangled but can still move at only half speed through the area. Each round on your turn, the plants once again attempt to entangle all creatures that have avoided or escaped entanglement.
 
 _Note_: The effects of the spell may be altered somewhat, based on the nature of the entangling plants.

@@ -37,4 +37,4 @@ This spell enables you to make a snare that functions as a magic trap. The snare
 
 If a strong and supple tree is nearby, the snare can be fastened to it. The spell causes the tree to bend and then straighten when the loop is triggered, dealing 1d6 points of damage to the creature trapped and lifting it off the ground by the trapped limb or limbs. If no such tree is available, the cordlike object tightens around the creature, dealing no damage but causing it to be [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]].
 
-The snare is magical. To escape, a trapped creature must make a DC 23 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check or a DC 23 Strength check that is a full-round action. The snare has AC 7 and 5 hit points. A successful escape from the snare breaks the loop and ends the spell.
+The snare is magical. To escape, a trapped creature must make a DC 23 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check or a DC 23 Strength check that is a full action. The snare has AC 7 and 5 hit points. A successful escape from the snare breaks the loop and ends the spell.

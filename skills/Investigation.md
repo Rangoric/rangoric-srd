@@ -28,7 +28,7 @@ Investigation is finding things, working out what they mean, and digging through
 1 _A successful Investigation check can find a footprint or similar sign of a creature’s passage,  
 but it won’t let you find or follow a trail. See the [[rangoric-srd/feats/Track|Track]] feat for the appropriate DC._
 
-**Action**: It takes a full-round action to search a 5-foot-by-5-foot area or a volume of goods 5 feet on a side.
+**Action**: It takes a full action to search a 5-foot-by-5-foot area or a volume of goods 5 feet on a side.
 
 **Special**: Elves and half-elves are better at Investigation checks, and an elf can notice a secret door just by passing near it; see the [[rangoric-srd/races/Elf|elf]] and [[rangoric-srd/races/Half-Elf|half-elf]].
 
@@ -60,7 +60,7 @@ The base DC to analyze a clue is 15, modified by how long ago the clue was left 
 
 **Collecting Evidence**: Where there are laboratories that study evidence, you can collect and prepare a piece of evidence for one with a DC 15 Investigation check. This takes an evidence kit; without one, you take a –4 penalty. If you succeed, the lab can use it. If you fail, the lab takes a –5 penalty on its checks, and if you fail by 5 or more, the evidence can't be used. If you succeed by 10 or more, the lab gets a +2 circumstance bonus on its checks.
 
-**Action**: Analyzing a clue is a full-round action. Collecting evidence takes 1d4 minutes per object.
+**Action**: Analyzing a clue is a full action. Collecting evidence takes 1d4 minutes per object.
 
 **Try Again**: Analyzing a clue again gives nothing new unless another clue turns up. Evidence can't be collected twice unless there's more of it.
 

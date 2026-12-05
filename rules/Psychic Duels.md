@@ -61,7 +61,7 @@ There are three kinds of psychic manifestation: offensive manifestations, defens
 
 #### Offensive Manifestations
 
-_Full-round action._ An offensive manifestation is a direct attack on an opponent, a thought-form creature or both. It can attack a variety of defenses, depending on the MP spent and its creator’s wishes. Creating one takes three steps.
+_Full action._ An offensive manifestation is a direct attack on an opponent, a thought-form creature or both. It can attack a variety of defenses, depending on the MP spent and its creator’s wishes. Creating one takes three steps.
 
 **Step 1, Sensory Effects**: Only the creator’s imagination limits a manifestation’s look, sound, feel and smell, and these sensory effects guide the later choices. For example, a combatant who pictures his offensive manifestation as a giant ball of lava hurled at his opponent might have it attack the opponent’s Reflex Defense rather than AC. Whatever its form, a manifestation’s damage is always untyped, and only defensive manifestations can reduce it.
 
@@ -92,7 +92,7 @@ If the manifestation attacks a defense, the creator can spend more MP to add one
 - **[[rangoric-srd/rules/Special Abilities and Conditions#^blinded|Blinded]] (3 MP)**: Affected creatures are blinded for 1 round, and can’t use offensive manifestations that attack a defense.
 - **[[rangoric-srd/rules/Special Abilities and Conditions#^confused|Confused]] (3 MP)**: Affected creatures are confused for 1 round, which breaks concentration automatically. An affected creature forced to attack the nearest creature attacks its opponent’s thought-form creature if there is one, or the opponent if not. A confused combatant never attacks her own thought-form creature, or the other way round. Only for manifestations that attack Will Defense.
 - **[[rangoric-srd/rules/Special Abilities and Conditions#^dazed|Dazed]] (4 MP)**: Affected creatures are dazed for 1 round. A dazed combatant can go on concentrating on thought-form creatures and creating defensive manifestations, but can’t create thought-form creatures or offensive manifestations. Only for manifestations that attack Will Defense.
-- **[[rangoric-srd/rules/Special Abilities and Conditions#^entangled|Entangled]] (2 MP)**: Affected creatures are entangled until they take a full-round action to end the condition. Only for manifestations that attack Reflex Defense.
+- **[[rangoric-srd/rules/Special Abilities and Conditions#^entangled|Entangled]] (2 MP)**: Affected creatures are entangled until they take a full action to end the condition. Only for manifestations that attack Reflex Defense.
 - **[[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|Nauseated]] (4 MP)**: Affected creatures are nauseated for 1 round. A nauseated combatant can create only defensive manifestations. Only for manifestations that attack Fortitude Defense.
 - **[[rangoric-srd/rules/Special Abilities and Conditions#^shaken|Shaken]] (1 MP)**: Affected creatures are shaken for 1d4 rounds. Only for manifestations that attack Will Defense.
 
@@ -109,7 +109,7 @@ _Action varies._ Defensive manifestations protect a combatant from her opponent�
 
 #### Thought-Form Creatures
 
-_1-round action._ A thought-form creature is a mentally constructed thrall that takes any form its creator wants. Creating one takes 1 full round (as casting a spell with a casting time of 1 round), and it lasts as long as its creator concentrates on its existence as a full-round action; a combatant can have only one thought-form creature at a time. A thought-form creature must attack the opposing thought-form creature if there is one; if not, it can attack its creator’s opponent. It makes its attacks when its creator uses a full-round action to concentrate on it. When a thought-form creature is reduced to 0 or fewer hit points, it disappears and its creator takes damage equal to its psychic backlash. A thought-form creature can be dismissed as a free action.
+_1-round action._ A thought-form creature is a mentally constructed thrall that takes any form its creator wants. Creating one takes 1 full round (as casting a spell with a casting time of 1 round), and it lasts as long as its creator concentrates on its existence as a full action; a combatant can have only one thought-form creature at a time. A thought-form creature must attack the opposing thought-form creature if there is one; if not, it can attack its creator’s opponent. It makes its attacks when its creator uses a full action to concentrate on it. When a thought-form creature is reduced to 0 or fewer hit points, it disappears and its creator takes damage equal to its psychic backlash. A thought-form creature can be dismissed as a free action.
 
 A basic thought-form creature costs 1 MP and has these statistics.
 

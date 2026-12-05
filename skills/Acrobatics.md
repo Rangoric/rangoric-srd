@@ -84,7 +84,7 @@ Obstructed or otherwise treacherous surfaces, such as natural cavern floors or u
 
 _Accelerated Tumbling_: You try to tumble past or through enemies more quickly than normal. By increasing the DC of the check by 10, you can move at your full speed instead of one-half your speed.
 
-_Tumbling while Prone_: You can tumble past or through enemies while [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]], but doing so takes a full-round action to move 5 feet, and the DC increases by 5.
+_Tumbling while Prone_: You can tumble past or through enemies while [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]], but doing so takes a full action to move 5 feet, and the DC increases by 5.
 
 **Action**: Not applicable. Tumbling is part of movement, so an Acrobatics check is part of a move action.
 
@@ -104,7 +104,7 @@ _Athletics Vertical Surface_: The character can climb up to 20 feet (as part of 
 
 _Ignore Falling Damage_: The character can fall from any height and take no damage.
 
-_Special_: A character with 22 or more ranks in Acrobatics gains a +5 dodge bonus when executing the fight defensively standard or full-round action, instead of a +2 bonus (or the +3 bonus from having 2 or more ranks). Increase this dodge bonus by +1 for every 10 additional ranks above 25 the character has. A character with 22 or more ranks in Acrobatics gains a +10 dodge bonus to AC when executing the total defense standard action, instead of a +4 bonus (or the +6 bonus from having 2 or more ranks). Increase this dodge bonus by +2 for every 10 additional ranks above 25 the character has.
+_Special_: A character with 22 or more ranks in Acrobatics gains a +5 dodge bonus when executing the fight defensively standard or full action, instead of a +2 bonus (or the +3 bonus from having 2 or more ranks). Increase this dodge bonus by +1 for every 10 additional ranks above 25 the character has. A character with 22 or more ranks in Acrobatics gains a +10 dodge bonus to AC when executing the total defense standard action, instead of a +4 bonus (or the +6 bonus from having 2 or more ranks). Increase this dodge bonus by +2 for every 10 additional ranks above 25 the character has.
 
 ## Flying
 

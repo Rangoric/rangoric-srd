@@ -42,4 +42,4 @@ You convert a layer of the ground to hot tar. Creatures in the area when the tar
 
 It costs 2 squares of movement to enter a square in the area of effect, and the DC of Acrobatics checks within the area of effect increases by 5. The area is difficult terrain. A creature that moves into or starts its turn in the area takes 2d6 points of fire damage and the tar attacks its Reflex again, entangling it on a hit. A creature that falls prone in the area takes a –4 penalty to its Reflex Defense against the tar and on Strength and Escape Artist checks to escape the tar.
 
-A creature that escapes the tar still takes fire damage from the tar until the spell ends or that creature spends a full-round action removing the tar. A creature with tar on it takes a –4 penalty on Acrobatics and Acrobatics checks made to fly with wings or similar appendages.
+A creature that escapes the tar still takes fire damage from the tar until the spell ends or that creature spends a full action removing the tar. A creature with tar on it takes a –4 penalty on Acrobatics and Acrobatics checks made to fly with wings or similar appendages.
