@@ -28,6 +28,7 @@ treasure: "Standard (chain shirt, mwk longsword, longbow with 20 arrows, other t
 alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/fey, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

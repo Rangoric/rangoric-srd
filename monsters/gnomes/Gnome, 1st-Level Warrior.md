@@ -30,6 +30,7 @@ treasure: "Standard"
 alignment: "Usually neutral good"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/humanoid, gnome]
 status: draft
 pi-review: scanned 2026-10-15
 ---

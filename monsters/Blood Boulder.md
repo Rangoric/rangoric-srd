@@ -26,6 +26,7 @@ challenge-rating: 2
 treasure: "None"
 alignment: "Always neutral"
 advancement: "3 HD (Small); 4–6 HD (Medium)"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-12-05
 ---

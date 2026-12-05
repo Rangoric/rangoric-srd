@@ -28,6 +28,7 @@ treasure: "NPC gear (+1 leather armor, +1 seeking composite longbow [+5 Str] wit
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, native, shapechanger]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -26,6 +26,7 @@ organization: "Solitary or colony (2–5)"
 challenge-rating: 2
 advancement: "7–11 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: scanned 2026-10-15
 ---

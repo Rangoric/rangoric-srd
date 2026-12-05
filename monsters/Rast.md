@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually neutral"
 advancement: "7–12 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar, fire]
 status: draft
 pi-review: 2026-11-17
 ---

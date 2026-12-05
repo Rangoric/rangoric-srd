@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral good"
 advancement: "By character class"
 level-adjustment: "+3"
+tags: [creature-type/humanoid, feline]
 status: draft
 pi-review: 2026-12-05
 ---

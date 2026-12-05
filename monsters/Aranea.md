@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "By character class"
 level-adjustment: "+4"
+tags: [creature-type/magical-beast, shapechanger]
 status: draft
 pi-review: 2026-11-15
 ---

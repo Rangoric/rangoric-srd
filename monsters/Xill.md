@@ -28,6 +28,7 @@ treasure: "Standard (heavy steel shield, 2 short swords, 2 longbows with 40 arro
 alignment: "Always lawful evil"
 advancement: "10–15 HD (Large)"
 level-adjustment: "+4"
+tags: [creature-type/outsider, evil, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

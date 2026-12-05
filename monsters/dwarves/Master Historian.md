@@ -29,6 +29,7 @@ alignment: "Neutral"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dwarves/Dwarf|Dwarf]]"
+tags: [creature-type/humanoid, dwarf]
 status: draft
 pi-review: 2026-11-24
 ---

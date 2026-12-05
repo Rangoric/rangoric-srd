@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/demodands/Demodand|Demodand]]"
+tags: [creature-type/outsider, chaotic, demodand, evil, extraplanar]
 status: draft
 pi-review: 2026-11-23
 ---

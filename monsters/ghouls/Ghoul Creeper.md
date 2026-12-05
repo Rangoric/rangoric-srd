@@ -28,6 +28,7 @@ alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]]"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-21
 ---

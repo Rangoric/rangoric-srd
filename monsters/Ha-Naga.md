@@ -26,6 +26,7 @@ challenge-rating: 22
 treasure: "Standard"
 alignment: "Usually chaotic evil"
 advancement: "21-40 HD (Colossal)"
+tags: [creature-type/aberration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

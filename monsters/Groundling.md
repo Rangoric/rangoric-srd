@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually evil (any)"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-12-05
 ---

@@ -28,6 +28,7 @@ treasure: "NPC gear"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead, augmented]
 status: draft
 pi-review: 2026-11-23
 ---

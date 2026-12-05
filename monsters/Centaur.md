@@ -27,6 +27,7 @@ treasure: "Standard (breastplate, heavy steel shield, longsword, spear, other tr
 alignment: "Usually neutral good"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually neutral good"
 advancement: "13–16 HD (Huge); 17–21 HD (Gargantuan)"
 level-adjustment: "+5"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-11-15
 ---

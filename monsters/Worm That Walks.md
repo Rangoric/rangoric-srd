@@ -28,6 +28,7 @@ treasure: "NPC Gear (+4 leather armor, cloak of resistance +4, staff of charming
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/vermin, augmented]
 status: draft
 pi-review: 2026-11-24
 ---

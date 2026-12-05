@@ -26,6 +26,7 @@ organization: "Colony (8–16)"
 challenge-rating: "1/8"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: scanned 2026-10-15
 ---

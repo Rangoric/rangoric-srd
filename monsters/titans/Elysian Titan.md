@@ -29,6 +29,7 @@ alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/titans/Titan (Group)|Titan (Group)]]"
+tags: [creature-type/outsider, chaotic, extraplanar, good]
 status: draft
 pi-review: 2026-11-24
 ---

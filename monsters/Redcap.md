@@ -27,6 +27,7 @@ treasure: "NPC gear (leather armor, Medium scythe, other treasure)"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -27,6 +27,7 @@ challenge-rating: 28
 treasure: "Standard"
 alignment: "Any"
 advancement: "None"
+tags: [creature-type/fey]
 status: draft
 pi-review: scanned 2026-10-15
 ---

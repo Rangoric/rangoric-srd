@@ -29,6 +29,7 @@ alignment: "Always chaotic evil"
 advancement: "15–20 HD (Huge); 21–42 HD (Gargantuan)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/demons/Demon|Demon]]"
+tags: [creature-type/outsider, chaotic, demon, evil, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

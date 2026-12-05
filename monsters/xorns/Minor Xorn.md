@@ -31,6 +31,7 @@ treasure: "None"
 alignment: "Usually neutral"
 advancement: "4–6 HD (Small)"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar, earth]
 status: draft
 pi-review: scanned 2026-10-15
 ---

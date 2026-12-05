@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/ghosts/Ghost|Ghost]]"
+tags: [creature-type/undead, augmented, incorporeal]
 status: draft
 pi-review: 2026-11-23
 ---

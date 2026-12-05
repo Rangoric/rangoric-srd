@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-23
 ---

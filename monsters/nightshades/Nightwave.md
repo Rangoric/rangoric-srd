@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nightshades/Nightshade|Nightshade]]"
+tags: [creature-type/undead, aquatic, extraplanar, nightshade]
 status: draft
 pi-review: 2026-11-23
 ---

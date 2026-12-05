@@ -28,6 +28,7 @@ treasure: "NPC gear (spear, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/aberration, aquatic]
 status: draft
 pi-review: 2026-11-22
 ---

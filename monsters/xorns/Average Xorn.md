@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "8–14 HD (Medium)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/xorns/Xorn|Xorn]]"
+tags: [creature-type/outsider, earth, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

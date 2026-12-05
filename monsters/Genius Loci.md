@@ -25,6 +25,7 @@ challenge-rating: 30
 treasure: "Standard"
 alignment: "Usually any evil"
 advancement: "None"
+tags: [creature-type/ooze]
 status: draft
 pi-review: scanned 2026-10-15
 ---

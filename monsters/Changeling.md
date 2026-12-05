@@ -28,6 +28,7 @@ treasure: "Gear (quarterstaff, spell component pouch, other treasure)"
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, changeling]
 status: draft
 pi-review: 2026-11-23
 ---

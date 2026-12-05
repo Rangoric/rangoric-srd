@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "11–15 HD (Large); 16–20 HD (Huge)"
 level-adjustment: "+2"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-12-05
 ---

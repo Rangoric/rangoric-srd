@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/lizardfolk/Lizardfolk|Lizardfolk]]"
+tags: [creature-type/humanoid, reptilian]
 status: draft
 pi-review: 2026-11-23
 ---

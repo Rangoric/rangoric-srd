@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Usually lawful neutral"
 advancement: "7–12 HD (Huge)"
 level-adjustment: "+2 (cohort)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

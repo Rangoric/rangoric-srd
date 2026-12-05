@@ -28,6 +28,7 @@ alignment: "Always neutral"
 advancement: "7–9 HD (Large); 10–18 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/oozes/Ooze|Ooze]]"
+tags: [creature-type/ooze]
 status: draft
 pi-review: 2026-11-15
 ---

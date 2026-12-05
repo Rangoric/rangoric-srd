@@ -27,6 +27,7 @@ treasure: "NPC gear (blue whinnis poison [4 doses], Small short sword, other tre
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-22
 ---

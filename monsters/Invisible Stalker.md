@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "8–12 HD (Large); 13–24 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/outsider, air, elemental, extraplanar]
 status: draft
 pi-review: 2026-11-16
 ---

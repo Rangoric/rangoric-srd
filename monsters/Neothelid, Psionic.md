@@ -29,6 +29,7 @@ treasure: "Standard"
 alignment: "Always lawful Evil"
 advancement: "26-45 HD (Colossal)"
 level-adjustment: "-"
+tags: [creature-type/aberration, psionic]
 status: draft
 pi-review: 2026-11-15
 ---

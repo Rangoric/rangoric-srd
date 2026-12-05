@@ -27,6 +27,7 @@ challenge-rating: 9
 treasure: "No coins; double goods (gems only); no items"
 alignment: "Always neutral"
 advancement: "13–18 HD (Large); 19–36 HD (Huge)"
+tags: [creature-type/outsider, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

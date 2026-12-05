@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid, cold]
 status: draft
 pi-review: 2026-11-21
 ---

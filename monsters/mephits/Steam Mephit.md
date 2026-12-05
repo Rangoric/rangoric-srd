@@ -31,6 +31,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "4–6 HD (Small); 7–9 HD (Medium)"
 level-adjustment: "+3 (cohort)"
+tags: [creature-type/outsider, extraplanar, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

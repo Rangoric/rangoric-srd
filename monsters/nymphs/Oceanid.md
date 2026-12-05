@@ -29,6 +29,7 @@ alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nymphs/Nymphs|Nymphs]]"
+tags: [creature-type/fey, water]
 status: draft
 pi-review: 2026-11-22
 ---

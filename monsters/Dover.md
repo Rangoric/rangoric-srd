@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually lawful good"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, canine]
 status: draft
 pi-review: 2026-12-05
 ---

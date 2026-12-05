@@ -28,6 +28,7 @@ treasure: "Standard (mwk chain shirt, mwk light steel shield, mwk composite long
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid, cold]
 status: draft
 pi-review: 2026-11-22
 ---

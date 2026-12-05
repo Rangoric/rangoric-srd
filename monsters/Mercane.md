@@ -28,6 +28,7 @@ treasure: "Double (masterwork Large falchion, other treasure)"
 alignment: "Always lawful neutral"
 advancement: "By character class"
 level-adjustment: "+7"
+tags: [creature-type/outsider, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

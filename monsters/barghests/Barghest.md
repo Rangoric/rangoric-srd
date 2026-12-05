@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Always lawful evil"
 advancement: "Special (see below)"
 level-adjustment: "—"
+tags: [creature-type/outsider, evil, extraplanar, lawful, shapechanger]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/daemons/Daemon|Daemon]]"
+tags: [creature-type/outsider, aquatic, daemon, evil, extraplanar]
 status: draft
 pi-review: 2026-11-23
 ---

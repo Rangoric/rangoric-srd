@@ -28,6 +28,7 @@ alignment: "Always neutral"
 advancement: "11–20 HD (Huge); 21–30 HD (Gargantuan)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dinosaurs/Dinosaur|Dinosaur]]"
+tags: [creature-type/animal]
 status: draft
 pi-review: 2026-11-14
 ---

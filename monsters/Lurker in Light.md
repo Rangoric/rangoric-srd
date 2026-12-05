@@ -28,6 +28,7 @@ treasure: "Standard (dagger, other treasure)"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/fey, extraplanar]
 status: draft
 pi-review: 2026-11-22
 ---

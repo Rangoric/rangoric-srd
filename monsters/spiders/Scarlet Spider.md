@@ -28,6 +28,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/spiders/Spider|Spider]]"
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-11-22
 ---

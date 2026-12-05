@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/magical-beast, fire]
 status: draft
 pi-review: 2026-11-21
 ---

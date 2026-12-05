@@ -29,6 +29,7 @@ alignment: "Usually lawful evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/duergar/Duergar, 1st-Level Warrior|Duergar, 1st-Level Warrior]]"
+tags: [creature-type/humanoid, dwarf]
 status: draft
 pi-review: 2026-11-21
 ---

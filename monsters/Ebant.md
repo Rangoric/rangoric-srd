@@ -26,6 +26,7 @@ challenge-rating: 14
 treasure: "Double standard"
 alignment: "Always evil (any)"
 advancement: "17–24 HD (Huge); 25–48 HD (Gargantuan)"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-12-05
 ---

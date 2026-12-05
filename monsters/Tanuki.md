@@ -28,6 +28,7 @@ treasure: "Standard (masterwork quarterstaff, 4 gulps of sake in a gourd, other 
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

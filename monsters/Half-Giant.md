@@ -29,6 +29,7 @@ treasure: "Standard"
 alignment: "Usually neutral good"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, giant, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

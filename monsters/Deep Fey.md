@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually lawful good"
 advancement: "By character class"
 level-adjustment: "+2"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-12-05
 ---

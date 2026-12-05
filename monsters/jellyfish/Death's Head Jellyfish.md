@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/jellyfish/Jellyfish|Jellyfish]]"
+tags: [creature-type/vermin, aquatic]
 status: draft
 pi-review: 2026-11-22
 ---

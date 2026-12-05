@@ -27,6 +27,7 @@ challenge-rating: 26
 treasure: "Standard"
 alignment: "Lawful evil or chaotic evil"
 advancement: "41-50 HD (Large); 51-56 HD (Huge); 57-72 HD (Gargantuan)"
+tags: [creature-type/outsider]
 status: draft
 pi-review: scanned 2026-10-15
 ---

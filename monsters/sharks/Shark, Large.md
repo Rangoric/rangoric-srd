@@ -28,6 +28,7 @@ organization: "Solitary, school (2–5), or pack (6–11)"
 challenge-rating: 2
 advancement: "8–9 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/animal, aquatic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

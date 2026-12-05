@@ -29,6 +29,7 @@ challenge-rating: 23
 treasure: "Standard"
 alignment: "Chaotic evil"
 advancement: "33-42 HD (Medium-size); 43-55 HD (Huge)"
+tags: [creature-type/undead, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

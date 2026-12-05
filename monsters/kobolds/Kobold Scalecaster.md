@@ -29,6 +29,7 @@ alignment: "Usually lawful neutral"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/kobolds/Kobold|Kobold]]"
+tags: [creature-type/humanoid, reptilian]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Usually neutral"
 advancement: "3 HD (Medium); 4–6 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: 2026-11-14
 ---

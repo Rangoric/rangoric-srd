@@ -28,6 +28,7 @@ alignment: "Usually neutral"
 advancement: "10–13 HD (Huge); 14–27 HD (Gargantuan)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/whales/Whale|Whale]]"
+tags: [creature-type/animal]
 status: draft
 pi-review: 2026-11-14
 ---

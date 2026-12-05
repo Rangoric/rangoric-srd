@@ -27,6 +27,7 @@ challenge-rating: 23
 treasure: "Standard"
 alignment: "Usually lawful neutral"
 advancement: "39-48 HD (Large); 49-58 HD (Huge); 59-66 HD (Gargantuan); 67-135 HD (Colossal)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: scanned 2026-10-15
 ---

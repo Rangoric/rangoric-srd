@@ -27,6 +27,7 @@ challenge-rating: 29
 treasure: "Standard"
 alignment: "Neutral evil"
 advancement: "By character class"
+tags: [creature-type/undead]
 status: draft
 pi-review: scanned 2026-10-15
 ---

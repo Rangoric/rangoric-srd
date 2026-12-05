@@ -11,6 +11,7 @@ treasure: "Triple standard"
 alignment: "Always lawful evil"
 advancement: "Wyrmling 7 HD; very young 9 HD; young 11 HD; juvenile 13 HD; young adult 15 HD; adult 17 HD; mature adult 19 HD; old 21 HD; very old 23 HD; ancient 25 HD; wyrm 27 HD; great wyrm 29+ HD"
 level-adjustment: "Wyrmling +4; very young +4; young +5; others —"
+tags: [creature-type/dragon, earth]
 status: draft
 pi-review: 2026-11-14
 ---

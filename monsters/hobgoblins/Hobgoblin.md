@@ -28,6 +28,7 @@ treasure: "NPC Gear (studded leather armor, light steel shield, longsword, longb
 alignment: "Usually lawful evil"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, goblinoid]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -29,6 +29,7 @@ alignment: "Always lawful good"
 advancement: "3–4 HD (Small)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/archons/Archon|Archon]]"
+tags: [creature-type/outsider, archon, extraplanar, good, lawful]
 status: draft
 pi-review: 2026-11-17
 ---

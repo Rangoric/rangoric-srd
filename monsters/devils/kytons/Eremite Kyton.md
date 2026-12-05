@@ -29,6 +29,7 @@ alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/devils/kytons/Kyton|Kyton]]"
+tags: [creature-type/outsider, evil, extraplanar, kyton, lawful]
 status: draft
 pi-review: 2026-11-23
 ---

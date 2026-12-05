@@ -28,6 +28,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/hydras/Hydra|Hydra]]"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -28,6 +28,7 @@ treasure: "Standard (mostly valuable scrimshaw carvings)"
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/fey, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

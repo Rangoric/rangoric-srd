@@ -26,6 +26,7 @@ challenge-rating: 8
 treasure: "Standard coins; 50% goods; 50% items"
 alignment: "Always neutral"
 advancement: "9–10 HD (Huge); 11–22 HD (Gargantuan); 23–24 HD (Colossal)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-12-05
 ---

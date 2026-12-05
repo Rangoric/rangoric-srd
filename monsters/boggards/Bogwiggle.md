@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/boggards/Boggard|Boggard]]"
+tags: [creature-type/aberration, aquatic]
 status: draft
 pi-review: 2026-11-21
 ---

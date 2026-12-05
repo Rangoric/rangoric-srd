@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/ogres/Ogre|Ogre]]"
+tags: [creature-type/humanoid, aquatic, giant]
 status: draft
 pi-review: 2026-11-23
 ---

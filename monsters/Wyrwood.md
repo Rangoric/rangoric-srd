@@ -27,6 +27,7 @@ treasure: "NPC gear (daggers [2], leather armor, thieves' tools, other treasure)
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/construct]
 status: draft
 pi-review: 2026-11-22
 ---

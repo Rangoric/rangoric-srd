@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Always chaotic evil"
 advancement: "3 HD (Medium)"
 level-adjustment: "—"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-16
 ---

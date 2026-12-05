@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/goblins/Goblin|Goblin]]"
+tags: [creature-type/humanoid, goblinoid]
 status: draft
 pi-review: 2026-11-16
 ---

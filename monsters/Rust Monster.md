@@ -27,6 +27,7 @@ treasure: "Incidental (no metal treasure)"
 alignment: "Always neutral"
 advancement: "6–8 HD (Medium); 9–15 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -26,6 +26,7 @@ challenge-rating: 16
 treasure: "No coins; double goods; double items"
 alignment: "Usually chaotic neutral"
 advancement: "17–28 HD (Large); 29–40 HD (Huge); 41–48 HD (Gargantuan)"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-12-05
 ---

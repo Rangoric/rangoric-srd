@@ -28,6 +28,7 @@ alignment: "Always neutral"
 advancement: "15-21 HD (Large); 22-42 (Huge)"
 level-adjustment: "-"
 group: "[[rangoric-srd/monsters/golems/Golem|Golem]]"
+tags: [creature-type/construct]
 status: draft
 pi-review: 2026-11-16
 ---

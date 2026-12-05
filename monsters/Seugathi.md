@@ -27,6 +27,7 @@ treasure: "Double (masterwork short sword, wand of magic missile [CL 5th, 1d20+3
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-22
 ---

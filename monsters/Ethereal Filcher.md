@@ -27,6 +27,7 @@ treasure: "No coins; standard goods; double items"
 alignment: "Usually neutral"
 advancement: "6–7 HD (Medium); 8–15 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/aberration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

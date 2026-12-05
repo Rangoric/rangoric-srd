@@ -68,6 +68,11 @@
   alignment ones are checked above), and none of those tags without its property. A word of power's `school:` is
   its whole school line ("conjuration (creation) [acid]") (Tags on Everything, 2026-12-05; Magic Overview's
   ^spell-tags; school_tags).
+- Monster tags: a monster note with `creature-type:` carries `creature-type/<type>` and the plain tag for each
+  subtype, and no type or subtype tag without its value. "Dragon (Fire)" is the type and the Fire subtype; a type
+  of Giant or Elemental is humanoid or outsider and that subtype; "Augmented X" is `augmented`; "Unknown" and "Any"
+  have none (Tags on Everything, 2026-12-05; Monster Types' ^monster-tags; monster_tags). A new subtype gets its
+  tag note and a name in MONSTER_SUBTYPES.
 - Two-skill feats: one feat names any two skills (Two-Skill Feats, 2026-11-27; SRD Content Rules, Feats), so a
   changed note in feats/ but Reciprocal Knowledge doesn't have a Benefit that is only a bonus on checks with two or
   more skills (and its "10 or more ranks" step-up). A bonus only in a situation ("when dealing with fey"), given to
@@ -819,6 +824,33 @@ def school_tags(data):
 
 
 
+MONSTER_SUBTYPES = set(['adlet', 'aeon', 'agathion', 'air', 'angel', 'aquatic', 'archon', 'asura', 'augmented', 'avian', 'azata', 'behemoth', 'boggard', 'canine', 'caprine', 'catfolk', 'changeling', 'chaotic', 'clockwork', 'cold', 'daemon', 'dark-folk', 'deep-one', 'demodand', 'demon', 'derro', 'devil', 'dhampir', 'div', 'dwarf', 'earth', 'elemental', 'elf', 'evil', 'extraplanar', 'feline', 'fire', 'giant', 'gnoll', 'gnome', 'goblinoid', 'good', 'great-old-one', 'grippli', 'halfling', 'human', 'incorporeal', 'inevitable', 'kaiju', 'kami', 'kasatha', 'kitsune', 'kyton', 'lawful', 'leshy', 'maenad', 'native', 'nightling', 'nightshade', 'oni', 'orc', 'protean', 'psionic', 'psychopomp', 'qlippoth', 'rakshasa', 'ratfolk', 'reptilian', 'sasquatch', 'shapechanger', 'skulk', 'swarm', 'tengu', 'vanara', 'vishkanya', 'water', 'xeph'])
+
+
+def monster_tags(data):
+    """A monster's type and subtype tags against creature-type: and subtypes: (Tags on Everything)."""
+    if 'creature-type' not in data or data.get('srd-type') != 'monster':   # armies use creature-type otherwise
+        return []
+    def tag(v):
+        v = str(v).strip()
+        if v in ('Unknown', 'Any'):
+            return None
+        return 'augmented' if v.startswith('Augmented') else re.sub(r'\s+', '-', v.lower())
+    m = re.fullmatch(r'\s*([^()]+?)\s*(?:\(([^)]*)\))?\s*', str(data['creature-type']))
+    if not m:
+        return [f"creature-type {data['creature-type']!r} not read (Tags on Everything)"]
+    typ = re.sub(r'\s+', '-', m.group(1).lower())
+    retyped = {'giant': 'humanoid', 'elemental': 'outsider'}   # subtypes in Monster Types (^retyped)
+    subs = data.get('subtypes') or []
+    subs = ([m.group(1)] if typ in retyped else []) + ([m.group(2)] if m.group(2) else []) + [str(x) for x in (subs if isinstance(subs, list) else [subs])]
+    want = {'creature-type/' + retyped.get(typ, typ)} | {t for t in map(tag, subs) if t}
+    tags = data.get('tags') or []
+    tags = {str(t) for t in (tags if isinstance(tags, list) else [tags])}
+    have = {t for t in tags if t.startswith('creature-type/') or t in MONSTER_SUBTYPES}
+    return ([f'no tag {t} for its creature type or subtype (Tags on Everything)' for t in sorted(want - have)]
+            + [f'tag {t} without the creature type or subtype (Tags on Everything)' for t in sorted(have - want)])
+
+
 EDITION = re.compile(r"\(3\.5\)"
                      r"|(?<![\d.|])\b3\.[05](?:’s|'s)?(?=[\s’'*]|$)(?! for d)")
 
@@ -1095,6 +1127,7 @@ def rule_problems(rel, data, body):
     out += ki_pool(rel, body)
     out += alignment_tags(data)
     out += school_tags(data)
+    out += monster_tags(data)
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)
     out += rage_power_line(data, body)

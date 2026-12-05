@@ -27,6 +27,7 @@ challenge-rating: 14
 treasure: "No coins; no goods; standard items"
 alignment: "Always neutral evil"
 advancement: "12–22 HD (Huge); 23–33 HD (Gargantuan)"
+tags: [creature-type/outsider, evil, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

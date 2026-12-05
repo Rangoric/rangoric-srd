@@ -29,6 +29,7 @@ treasure: "Standard"
 alignment: "Always Chaotic Evil"
 advancement: "7-12 HD (Large); 13-18 HD (Huge)"
 level-adjustment: "-"
+tags: [creature-type/monstrous-humanoid, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

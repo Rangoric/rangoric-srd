@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar, shapechanger]
 status: draft
 pi-review: 2026-11-24
 ---

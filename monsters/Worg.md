@@ -27,6 +27,7 @@ treasure: "Incidental"
 alignment: "Usually neutral evil"
 advancement: "5–6 HD (Medium); 7–12 HD (Large)"
 level-adjustment: "+1 (cohort)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

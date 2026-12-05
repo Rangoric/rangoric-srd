@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Always lawful evil"
 advancement: "6–10 HD (Medium)"
 level-adjustment: "—"
+tags: [creature-type/undead, incorporeal]
 status: draft
 pi-review: 2026-11-16
 ---

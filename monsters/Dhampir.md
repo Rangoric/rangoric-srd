@@ -28,6 +28,7 @@ treasure: "NPC gear (chain shirt, rapier, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, dhampir]
 status: draft
 pi-review: 2026-11-23
 ---

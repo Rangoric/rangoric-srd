@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/oozes/Ooze|Ooze]]"
+tags: [creature-type/ooze, swarm]
 status: draft
 pi-review: 2026-11-22
 ---

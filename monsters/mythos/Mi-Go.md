@@ -27,6 +27,7 @@ treasure: "Double"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-11-24
 ---

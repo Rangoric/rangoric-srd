@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Ice Elemental|Ice Elemental]]"
+tags: [creature-type/outsider, air, cold, elemental, extraplanar, water]
 status: draft
 pi-review: 2026-11-24
 ---

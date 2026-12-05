@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/bugbears/Bugbear|Bugbear]]"
+tags: [creature-type/humanoid, goblinoid]
 status: draft
 pi-review: 2026-11-23
 ---

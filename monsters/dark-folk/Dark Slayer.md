@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dark-folk/Dark Folk|Dark Folk]]"
+tags: [creature-type/humanoid, dark-folk]
 status: draft
 pi-review: 2026-11-23
 ---

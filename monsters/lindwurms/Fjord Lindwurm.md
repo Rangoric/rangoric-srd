@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/lindwurms/Lindwurm|Lindwurm]]"
+tags: [creature-type/dragon, aquatic]
 status: draft
 pi-review: 2026-11-21
 ---

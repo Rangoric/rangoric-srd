@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, nightling]
 status: draft
 pi-review: 2026-12-05
 ---

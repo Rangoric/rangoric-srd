@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "8–10 HD (Huge); 11–21 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/dragon]
 status: draft
 pi-review: 2026-11-17
 ---

@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually chaotic good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/dragon]
 status: draft
 pi-review: 2026-11-17
 ---

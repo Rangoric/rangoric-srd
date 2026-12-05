@@ -26,6 +26,7 @@ challenge-rating: 12
 treasure: "No coins; double goods; double items"
 alignment: "Usually neutral good"
 advancement: "7–10 HD (Small)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-12-05
 ---

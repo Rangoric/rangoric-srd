@@ -28,6 +28,7 @@ alignment: "Usually neutral"
 advancement: "4–5 HD (Medium); 6–10 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/snakes/Snake|Snake]]"
+tags: [creature-type/animal]
 status: draft
 pi-review: 2026-11-14
 ---

@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar]
 status: draft
 pi-review: 2026-11-24
 ---

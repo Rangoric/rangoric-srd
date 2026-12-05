@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 aliases: ["Flying Polyp"]
+tags: [creature-type/aberration, air]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Always chaotic evil"
 advancement: "6–9 HD (Large); 11–18 HD (Huge)"
 level-adjustment: "+3 (cohort)"
+tags: [creature-type/outsider, chaotic, evil, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

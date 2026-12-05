@@ -30,6 +30,7 @@ treasure: "Half standard"
 alignment: "Any"
 advancement: "By character class"
 level-adjustment: "+4"
+tags: [creature-type/monstrous-humanoid, incorporeal, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

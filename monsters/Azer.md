@@ -28,6 +28,7 @@ treasure: "Standard (masterwork scale mail, masterwork warhammer, light hammer, 
 alignment: "Always lawful neutral"
 advancement: "By character class"
 level-adjustment: "+4"
+tags: [creature-type/outsider, extraplanar, fire]
 status: draft
 pi-review: 2026-11-17
 ---

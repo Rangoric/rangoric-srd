@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -28,6 +28,7 @@ treasure: "NPC gear (leather armor, spear, sling, other treasure)"
 alignment: "Usually lawful evil"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/humanoid, reptilian]
 status: draft
 pi-review: 2026-11-15
 ---

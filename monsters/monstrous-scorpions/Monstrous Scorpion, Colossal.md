@@ -27,6 +27,7 @@ challenge-rating: 12
 treasure: "1/10 coins; 50% goods; 50% items"
 advancement: "41–60 HD (Colossal)"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: scanned 2026-10-15
 ---

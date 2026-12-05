@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead, incorporeal]
 status: draft
 pi-review: 2026-11-23
 ---

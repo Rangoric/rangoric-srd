@@ -26,6 +26,7 @@ treasure: "None"
 alignment: "As master"
 advancement: "-"
 level-adjustment: "-"
+tags: [creature-type/construct]
 status: draft
 pi-review: scanned 2026-10-15
 ---

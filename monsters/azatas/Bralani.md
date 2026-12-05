@@ -29,6 +29,7 @@ alignment: "Always chaotic good"
 advancement: "8–12 HD (Medium); 13–18 HD (Large)"
 level-adjustment: "+5"
 group: "[[rangoric-srd/monsters/azatas/Azata|Azata]]"
+tags: [creature-type/outsider, azata, chaotic, extraplanar, good, shapechanger]
 status: draft
 pi-review: 2026-11-17
 ---

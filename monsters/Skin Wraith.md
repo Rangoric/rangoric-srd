@@ -28,6 +28,7 @@ challenge-rating: 2
 treasure: "None"
 alignment: "Always neutral evil"
 advancement: "4–6 HD (Medium); 7–9 HD (Large)"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-12-05
 ---

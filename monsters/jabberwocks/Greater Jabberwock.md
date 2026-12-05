@@ -26,6 +26,7 @@ challenge-rating: "15"
 treasure: "None"
 alignment: "Chaotic evil"
 advancement: "20–22 HD (Gargantuan); 23–26 HD (Colossal)"
+tags: [creature-type/dragon, fire]
 status: draft
 pi-review: 2026-11-11
 ---

@@ -27,6 +27,7 @@ treasure: "Standard (club, other treasure)"
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-22
 ---

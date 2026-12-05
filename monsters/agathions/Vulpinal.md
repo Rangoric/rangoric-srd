@@ -28,6 +28,7 @@ treasure: "Standard (masterwork musical instrument, other treasure)"
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, agathion, extraplanar, good]
 status: draft
 pi-review: 2026-11-23
 ---

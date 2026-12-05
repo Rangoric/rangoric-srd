@@ -26,6 +26,7 @@ challenge-rating: 8
 treasure: "Double standard"
 alignment: "Always lawful (any; usually evil)"
 advancement: "By character class"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-12-05
 ---

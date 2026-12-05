@@ -28,6 +28,7 @@ treasure: "NPC gear (dagger, amulet of natural armor +3, belt of mighty constitu
 alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, human]
 status: draft
 pi-review: 2026-11-24
 ---

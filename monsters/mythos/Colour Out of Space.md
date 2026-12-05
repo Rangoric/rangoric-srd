@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/ooze, incorporeal]
 status: draft
 pi-review: 2026-11-24
 ---

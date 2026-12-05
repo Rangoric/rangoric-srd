@@ -31,6 +31,7 @@ treasure: "Standard (nonflammables only)"
 alignment: "Usually evil (any)"
 advancement: "5–6 HD (Small)"
 level-adjustment: "+4"
+tags: [creature-type/outsider, extraplanar, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -28,6 +28,7 @@ alignment: "Always neutral"
 advancement: "11–16 HD (Large); 17–36 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/dire-animals/Dire Animal|Dire Animal]]"
+tags: [creature-type/animal]
 status: draft
 pi-review: 2026-11-14
 ---

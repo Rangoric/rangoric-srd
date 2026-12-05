@@ -28,6 +28,7 @@ treasure: "Double (500 to 2,000 gp in rubies, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, chaotic, evil, extraplanar]
 status: draft
 pi-review: 2026-11-24
 ---

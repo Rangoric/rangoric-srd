@@ -28,6 +28,7 @@ alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/thriae/Thriae|Thriae]]"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-22
 ---

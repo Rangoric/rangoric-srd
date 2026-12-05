@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Mud Elemental|Mud Elemental]]"
+tags: [creature-type/outsider, earth, elemental, extraplanar, water]
 status: draft
 pi-review: 2026-11-24
 ---

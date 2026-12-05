@@ -28,6 +28,7 @@ treasure: "Standard (+1 spear, other treasure)"
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, adlet, cold]
 status: draft
 pi-review: 2026-11-23
 ---

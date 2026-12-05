@@ -27,6 +27,7 @@ treasure: "Double (+3 hide armor, shears, golden thread worth 500 gp, other trea
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-22
 ---

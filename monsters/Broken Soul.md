@@ -28,6 +28,7 @@ treasure: "Standard (+1 longsword, masterwork harp, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, azata, chaotic, extraplanar, evil]
 status: draft
 pi-review: 2026-11-24
 ---

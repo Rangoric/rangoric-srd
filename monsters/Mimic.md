@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Usually neutral"
 advancement: "8–10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/aberration, shapechanger]
 status: draft
 pi-review: 2026-11-15
 ---

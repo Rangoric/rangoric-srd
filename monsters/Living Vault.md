@@ -25,6 +25,7 @@ challenge-rating: 33
 treasure: "Standard (see text)"
 alignment: "Neutral"
 advancement: "None"
+tags: [creature-type/construct]
 status: draft
 pi-review: scanned 2026-10-15
 ---

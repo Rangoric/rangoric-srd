@@ -29,6 +29,7 @@ challenge-rating: 9
 treasure: "Standard"
 alignment: "Always lawful evil"
 advancement: "By character class"
+tags: [creature-type/outsider, evil, extraplanar, lawful]
 status: draft
 pi-review: 2026-12-05
 ---

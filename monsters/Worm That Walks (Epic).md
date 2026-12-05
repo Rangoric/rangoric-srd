@@ -25,6 +25,7 @@ challenge-rating: 26
 treasure: "As character"
 alignment: "Any evil"
 advancement: "As character"
+tags: [creature-type/aberration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

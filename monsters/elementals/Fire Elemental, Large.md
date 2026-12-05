@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "9–15 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Fire Elemental|Fire Elemental]]"
+tags: [creature-type/outsider, elemental, extraplanar, fire]
 status: draft
 pi-review: 2026-11-16
 ---

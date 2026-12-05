@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Usually chaotic neutral"
 advancement: "32+ HD (Colossal)"
 level-adjustment: "—"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-11-15
 ---

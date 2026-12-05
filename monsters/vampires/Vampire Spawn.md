@@ -28,6 +28,7 @@ alignment: "Always evil (any)"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/vampires/Vampire|Vampire]]"
+tags: [creature-type/undead]
 status: draft
 pi-review: scanned 2026-10-15
 ---

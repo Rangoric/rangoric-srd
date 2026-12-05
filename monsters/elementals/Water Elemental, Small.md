@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "3 HD (Small)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Water Elemental|Water Elemental]]"
+tags: [creature-type/outsider, elemental, extraplanar, water]
 status: draft
 pi-review: 2026-11-16
 ---

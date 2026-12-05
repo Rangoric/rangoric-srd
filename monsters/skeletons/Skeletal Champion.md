@@ -28,6 +28,7 @@ alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-23
 ---

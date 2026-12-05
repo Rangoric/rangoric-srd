@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/sahuagin/Sahuagin|Sahuagin]]"
+tags: [creature-type/monstrous-humanoid, aquatic]
 status: draft
 pi-review: 2026-11-15
 ---

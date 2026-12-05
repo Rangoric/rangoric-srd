@@ -28,6 +28,7 @@ treasure: "Standard (+1 banded mail, +1 katana, other treasure)"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, fire, giant, native, oni, shapechanger]
 status: draft
 pi-review: 2026-11-23
 ---

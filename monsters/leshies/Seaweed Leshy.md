@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/leshies/Leshy|Leshy]]"
+tags: [creature-type/plant, aquatic, leshy, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

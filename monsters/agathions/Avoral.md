@@ -29,6 +29,7 @@ alignment: "Always neutral good"
 advancement: "10–14 HD (Medium); 15–21 HD (Large)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/agathions/Agathion|Agathion]]"
+tags: [creature-type/outsider, agathion, extraplanar, good]
 status: draft
 pi-review: 2026-11-17
 ---

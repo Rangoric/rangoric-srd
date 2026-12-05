@@ -27,6 +27,7 @@ treasure: "NPC gear (hide armor, 2 longswords, 2 javelins, shobhad longrifle wit
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-22
 ---

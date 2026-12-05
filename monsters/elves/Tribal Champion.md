@@ -29,6 +29,7 @@ alignment: "Chaotic neutral"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elves/Elf|Elf]]"
+tags: [creature-type/humanoid, elf, human]
 status: draft
 pi-review: 2026-11-24
 ---

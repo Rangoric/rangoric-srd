@@ -28,6 +28,7 @@ treasure: "NPC gear (kukri, 10 shuriken, other treasure)"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, vishkanya]
 status: draft
 pi-review: 2026-11-23
 ---

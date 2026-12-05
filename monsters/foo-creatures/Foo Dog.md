@@ -29,6 +29,7 @@ alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/foo-creatures/Foo Creature|Foo Creature]]"
+tags: [creature-type/outsider, augmented, good, extraplanar]
 status: draft
 pi-review: 2026-11-24
 ---

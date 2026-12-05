@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/clockwork/Clockwork|Clockwork]]"
+tags: [creature-type/construct, clockwork]
 status: draft
 pi-review: 2026-11-22
 ---

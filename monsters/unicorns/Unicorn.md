@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Always chaotic good"
 advancement: "5-8 HD (Large)"
 level-adjustment: "+4 (cohort)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

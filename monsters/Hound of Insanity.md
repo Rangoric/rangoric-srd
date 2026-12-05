@@ -26,6 +26,7 @@ challenge-rating: 5
 treasure: "No coins; 50% goods; 50% items"
 alignment: "Always chaotic evil"
 advancement: "7–10 HD (Large); 11–18 HD (Huge)"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-12-05
 ---

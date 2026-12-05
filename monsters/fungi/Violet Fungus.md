@@ -28,6 +28,7 @@ alignment: "Always neutral"
 advancement: "5–6 HD (Medium)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/fungi/Fungus|Fungus]]"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-11-15
 ---

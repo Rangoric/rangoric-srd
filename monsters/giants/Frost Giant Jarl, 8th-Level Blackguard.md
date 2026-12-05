@@ -30,6 +30,7 @@ treasure: "Standard"
 alignment: "Always chaotic evil"
 advancement: "By character class"
 level-adjustment: "-"
+tags: [creature-type/humanoid, giant, cold]
 status: draft
 pi-review: 2026-11-15
 ---

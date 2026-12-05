@@ -29,6 +29,7 @@ alignment: "Neutral"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/halflings/Halfling|Halfling]]"
+tags: [creature-type/humanoid, halfling]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Always neutral"
 advancement: "3 HD (Medium)"
 level-adjustment: "—"
+tags: [creature-type/plant]
 status: draft
 pi-review: 2026-11-15
 ---

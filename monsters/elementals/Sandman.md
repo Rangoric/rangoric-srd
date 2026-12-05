@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Elemental|Elemental]]"
+tags: [creature-type/outsider, earth, elemental, extraplanar]
 status: draft
 pi-review: 2026-11-24
 ---

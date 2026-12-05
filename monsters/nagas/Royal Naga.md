@@ -29,6 +29,7 @@ alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/nagas/Naga|Naga]]"
+tags: [creature-type/aberration, shapechanger]
 status: draft
 pi-review: 2026-11-22
 ---

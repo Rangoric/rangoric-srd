@@ -27,6 +27,7 @@ treasure: "Double (dagger, masterwork longbow with 20 arrows, other treasure)"
 alignment: "Usually lawful evil"
 advancement: "By character class"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-15
 ---

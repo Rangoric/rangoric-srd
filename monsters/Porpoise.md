@@ -25,6 +25,7 @@ organization: "Solitary, pair, or school (3–20)"
 challenge-rating: "1/2"
 advancement: "3–4 HD (Medium); 5–6 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

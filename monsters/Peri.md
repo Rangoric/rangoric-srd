@@ -28,6 +28,7 @@ treasure: "Triple (+2 flaming burst scimitar, other treasure)"
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, good, native]
 status: draft
 pi-review: 2026-11-24
 ---

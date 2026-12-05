@@ -28,6 +28,7 @@ treasure: "NPC gear (heavy wooden shield, morningstar, 3 javelins)"
 alignment: "Usually neutral"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, reptilian]
 status: draft
 pi-review: 2026-11-15
 ---

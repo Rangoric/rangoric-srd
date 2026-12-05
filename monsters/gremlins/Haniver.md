@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/gremlins/Gremlins|Gremlins]]"
+tags: [creature-type/fey, aquatic]
 status: draft
 pi-review: 2026-11-22
 ---

@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Usually neutral"
 advancement: "5–8 HD (Large); 9–15 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-11-14
 ---

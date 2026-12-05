@@ -28,6 +28,7 @@ treasure: "NPC gear (quarterstaff)"
 alignment: "Usually lawful good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, vanara]
 status: draft
 pi-review: 2026-11-23
 ---

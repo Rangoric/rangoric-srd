@@ -28,6 +28,7 @@ treasure: "NPC gear (masterwork breastplate, heavy steel shield, masterwork rapi
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, elf]
 status: draft
 pi-review: 2026-11-21
 ---

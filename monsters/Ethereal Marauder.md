@@ -29,6 +29,7 @@ treasure: "None"
 alignment: "Always neutral"
 advancement: "3–4 HD (Medium); 5–6 HD (Large)"
 level-adjustment: "—"
+tags: [creature-type/magical-beast, extraplanar]
 status: draft
 pi-review: scanned 2026-10-15
 ---

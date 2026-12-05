@@ -29,6 +29,7 @@ alignment: "Always lawful neutral"
 advancement: "17–28 HD (Large); 29–45 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/inevitables/Inevitable|Inevitable]]"
+tags: [creature-type/outsider, extraplanar, inevitable, lawful]
 status: draft
 pi-review: 2026-11-16
 ---

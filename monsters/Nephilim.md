@@ -28,6 +28,7 @@ treasure: "Double (masterwork breastplate, +1 longsword, 4 masterwork spears, ot
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-24
 ---

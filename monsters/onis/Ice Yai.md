@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, cold, oni, giant, native, shapechanger]
 status: draft
 pi-review: 2026-11-23
 ---

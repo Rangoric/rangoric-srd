@@ -29,6 +29,7 @@ challenge-rating: 8
 treasure: "Standard coins; standard goods; 50% items"
 alignment: "Always neutral"
 advancement: "13–16 HD (Huge); 17–32 HD (Gargantuan); 33–36 HD (Colossal)"
+tags: [creature-type/animal, aquatic]
 status: draft
 pi-review: 2026-12-05
 ---

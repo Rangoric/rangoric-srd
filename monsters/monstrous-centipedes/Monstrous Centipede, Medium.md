@@ -29,6 +29,7 @@ advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/monstrous-centipedes/Monstrous Centipede|Monstrous Centipede]]"
 aliases: ["Giant Centipede"]
+tags: [creature-type/vermin]
 status: draft
 pi-review: 2026-11-24
 ---

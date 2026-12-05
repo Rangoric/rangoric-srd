@@ -27,6 +27,7 @@ treasure: "Standard (+1 composite longbow [+3 Str], other treasure)"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-23
 ---

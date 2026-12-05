@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "7–9 HD (Large); 10–18 HD (Huge)"
 level-adjustment: "+3 (cohort)"
+tags: [creature-type/magical-beast, cold]
 status: draft
 pi-review: 2026-11-21
 ---

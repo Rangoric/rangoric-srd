@@ -7,6 +7,7 @@ subtypes:
   - "Dwarf"
   - "Psionic"
 special-attacks: "Duergar traits, psi-like abilities"
+tags: [creature-type/humanoid, dwarf, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -26,6 +26,7 @@ challenge-rating: 3
 treasure: "None"
 alignment: "Usually neutral evil"
 advancement: "4 HD (Small); 5–7 HD (Medium); 8–9 HD (Large)"
+tags: [creature-type/dragon]
 status: draft
 pi-review: 2026-12-05
 ---

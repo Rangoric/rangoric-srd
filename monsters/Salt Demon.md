@@ -29,6 +29,7 @@ challenge-rating: 10
 treasure: "None"
 alignment: "Always chaotic evil"
 advancement: "8–12 HD (Large); 13–18 HD (Huge)"
+tags: [creature-type/outsider, chaotic, evil, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

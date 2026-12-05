@@ -29,6 +29,7 @@ alignment: "Usually lawful evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/drakes/Drake|Drake]]"
+tags: [creature-type/dragon, earth]
 status: draft
 pi-review: 2026-11-23
 ---

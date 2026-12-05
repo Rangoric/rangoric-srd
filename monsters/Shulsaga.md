@@ -28,6 +28,7 @@ treasure: "Standard (mwk longbow, mwk trident, other treasure)"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar]
 status: draft
 pi-review: 2026-11-24
 ---

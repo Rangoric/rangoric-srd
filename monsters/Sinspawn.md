@@ -27,6 +27,7 @@ treasure: "Standard (ranseur, other treasure)"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/aberration]
 status: draft
 pi-review: 2026-11-22
 ---

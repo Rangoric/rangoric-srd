@@ -28,6 +28,7 @@ treasure: "NPC Gear (leather armor, light wooden shield, morningstar, 3 javelins
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "+1"
+tags: [creature-type/humanoid, goblinoid]
 status: draft
 pi-review: 2026-11-15
 ---

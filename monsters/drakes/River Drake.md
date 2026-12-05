@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/drakes/Drake|Drake]]"
+tags: [creature-type/dragon, aquatic, water]
 status: draft
 pi-review: 2026-11-23
 ---

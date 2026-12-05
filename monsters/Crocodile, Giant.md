@@ -25,6 +25,7 @@ organization: "Solitary or colony (6–11)"
 challenge-rating: 4
 advancement: "8–14 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

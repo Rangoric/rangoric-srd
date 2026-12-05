@@ -29,6 +29,7 @@ alignment: "Usually neutral good"
 advancement: "18–21 HD (Large); 22–42 HD (Huge)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/angels/Angel|Angel]]"
+tags: [creature-type/outsider, angel, extraplanar, good]
 status: draft
 pi-review: 2026-11-17
 ---

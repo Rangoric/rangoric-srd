@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Always lawful good"
 advancement: "13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "+7"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-17
 ---

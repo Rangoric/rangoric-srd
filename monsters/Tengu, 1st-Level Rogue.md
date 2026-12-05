@@ -28,6 +28,7 @@ treasure: "NPC gear (leather armor, dagger, shortbow with 20 arrows, other treas
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, tengu]
 status: draft
 pi-review: 2026-11-21
 ---

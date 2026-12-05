@@ -27,6 +27,7 @@ treasure: "Standard (leather armor, 2 pistols, other treasure)"
 alignment: "Usually neutral evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead]
 status: draft
 pi-review: 2026-11-23
 ---

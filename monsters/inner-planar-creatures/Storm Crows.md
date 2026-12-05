@@ -28,6 +28,7 @@ challenge-rating: "1/2"
 treasure: "None"
 alignment: "Always neutral"
 advancement: "1–3 HD (Fine)"
+tags: [creature-type/magical-beast, air, extraplanar]
 status: draft
 pi-review: 2026-12-05
 ---

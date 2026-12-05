@@ -26,6 +26,7 @@ challenge-rating: 1
 treasure: "None"
 alignment: "Any (same as creator)"
 advancement: "2–4 HD (Tiny) or as familiar"
+tags: [creature-type/construct]
 status: draft
 pi-review: 2026-11-12
 ---

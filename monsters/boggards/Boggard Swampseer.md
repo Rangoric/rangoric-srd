@@ -29,6 +29,7 @@ alignment: "Usually neutral evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/boggards/Boggard|Boggard]]"
+tags: [creature-type/humanoid, boggard]
 status: draft
 pi-review: 2026-11-21
 ---

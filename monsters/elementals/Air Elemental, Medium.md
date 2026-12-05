@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "5–7 HD (Medium)"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/elementals/Air Elemental|Air Elemental]]"
+tags: [creature-type/outsider, air, elemental, extraplanar]
 status: draft
 pi-review: 2026-11-16
 ---

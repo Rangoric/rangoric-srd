@@ -28,6 +28,7 @@ treasure: "Standard (greataxe, leather armor, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/undead, water]
 status: draft
 pi-review: 2026-11-23
 ---

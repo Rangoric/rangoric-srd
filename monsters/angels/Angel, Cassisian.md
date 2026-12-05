@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, angel, extraplanar, good]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -29,6 +29,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/aberration, psionic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

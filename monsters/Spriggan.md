@@ -28,6 +28,7 @@ treasure: "NPC Gear (leather armor, masterwork morningstar, light crossbow with 
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, gnome]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -31,6 +31,7 @@ treasure: "Double standard (nonflammables only) and +3 longspear"
 alignment: "Usually evil (any)"
 advancement: "16–21 HD (Large); 22–45 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/outsider, extraplanar, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

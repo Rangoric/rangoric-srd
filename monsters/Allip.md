@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Usually chaotic evil"
 advancement: "5–12 HD (Medium)"
 level-adjustment: "—"
+tags: [creature-type/undead, incorporeal]
 status: draft
 pi-review: 2026-11-16
 ---

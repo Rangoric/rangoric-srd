@@ -28,6 +28,7 @@ alignment: "Chaotic neutral"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/humans/Human|Human]]"
+tags: [creature-type/humanoid]
 status: draft
 pi-review: 2026-11-24
 ---

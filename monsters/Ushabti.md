@@ -26,6 +26,7 @@ challenge-rating: 3
 treasure: "Double standard"
 alignment: "Always neutral"
 advancement: "3–6 HD (Medium); 7–12 HD (Large)"
+tags: [creature-type/construct]
 status: draft
 pi-review: 2026-12-05
 ---

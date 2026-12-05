@@ -27,6 +27,7 @@ treasure: "None"
 alignment: "Usually chaotic good"
 advancement: "2–3 HD (Diminutive)"
 level-adjustment: "+3 (cohort)"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-12-04
 ---

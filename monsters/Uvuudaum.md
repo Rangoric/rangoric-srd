@@ -30,6 +30,7 @@ challenge-rating: 27
 treasure: "Standard"
 alignment: "Usually neutral evil"
 advancement: "As character class"
+tags: [creature-type/outsider, evil, extraplanar]
 status: draft
 pi-review: scanned 2026-10-15
 ---

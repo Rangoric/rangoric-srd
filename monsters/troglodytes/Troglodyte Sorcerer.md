@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/troglodytes/Troglodyte|Troglodyte]]"
+tags: [creature-type/humanoid, reptilian]
 status: draft
 pi-review: 2026-11-16
 ---

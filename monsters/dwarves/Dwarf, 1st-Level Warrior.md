@@ -30,6 +30,7 @@ treasure: "Standard coins; double goods; standard items"
 alignment: "Often lawful good (Deep: Usually lawful neutral or neutral)"
 advancement: "By character class"
 level-adjustment: "+0"
+tags: [creature-type/humanoid, dwarf]
 status: draft
 pi-review: scanned 2026-10-15
 ---

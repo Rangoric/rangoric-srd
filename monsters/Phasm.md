@@ -29,6 +29,7 @@ treasure: "Standard"
 alignment: "Usually chaotic neutral"
 advancement: "16–21 HD (Huge); 22–45 HD (Gargantuan)"
 level-adjustment: "—"
+tags: [creature-type/aberration, shapechanger]
 status: draft
 pi-review: scanned 2026-10-15
 ---

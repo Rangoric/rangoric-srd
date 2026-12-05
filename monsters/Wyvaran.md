@@ -27,6 +27,7 @@ treasure: "NPC gear (spear, scale mail, holy symbol, other treasure)"
 alignment: "Usually lawful neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/dragon]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Usually chaotic evil"
 advancement: "10–18 HD (Small)"
 level-adjustment: "—"
+tags: [creature-type/aberration, air]
 status: draft
 pi-review: 2026-11-15
 ---

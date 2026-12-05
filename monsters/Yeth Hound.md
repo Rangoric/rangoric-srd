@@ -28,6 +28,7 @@ treasure: "Incidental"
 alignment: "Always neutral evil"
 advancement: "5–6 HD (Medium); 7–9 HD (Large)"
 level-adjustment: "+3 (cohort)"
+tags: [creature-type/outsider, evil, extraplanar]
 status: draft
 pi-review: 2026-11-17
 ---

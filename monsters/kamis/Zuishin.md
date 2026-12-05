@@ -28,6 +28,7 @@ treasure: "Double (+1 composite longbow [+4 Str], +1 halberd, masterwork breastp
 alignment: "Usually lawful good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, kami, native]
 status: draft
 pi-review: 2026-11-23
 ---

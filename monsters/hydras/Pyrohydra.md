@@ -6,6 +6,7 @@ size: "Huge"
 creature-type: "Magical Beast"
 subtypes:
   - "Fire"
+tags: [creature-type/magical-beast, fire]
 status: draft
 pi-review: 2026-11-15
 ---

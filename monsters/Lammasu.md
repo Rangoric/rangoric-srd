@@ -27,6 +27,7 @@ treasure: "Standard"
 alignment: "Always lawful good"
 advancement: "10 HD (Large); 11–21 HD (Huge)"
 level-adjustment: "+5"
+tags: [creature-type/magical-beast]
 status: draft
 pi-review: 2026-11-15
 ---

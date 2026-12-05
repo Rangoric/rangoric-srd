@@ -28,6 +28,7 @@ treasure: "NPC gear (leather armor, morningstar, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/humanoid, boggard]
 status: draft
 pi-review: 2026-11-21
 ---

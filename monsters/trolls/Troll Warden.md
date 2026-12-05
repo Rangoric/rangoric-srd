@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/trolls/Troll|Troll]]"
+tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: 2026-11-16
 ---

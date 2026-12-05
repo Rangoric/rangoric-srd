@@ -28,6 +28,7 @@ treasure: "NPC Gear (leather armor, short sword or aklys, repeating light crossb
 alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "— (+2 if sane)"
+tags: [creature-type/humanoid, derro]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -28,6 +28,7 @@ treasure: "None"
 alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, incorporeal, native]
 status: draft
 pi-review: 2026-11-24
 ---

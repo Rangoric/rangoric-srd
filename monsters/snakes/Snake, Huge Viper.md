@@ -26,6 +26,7 @@ organization: "Solitary"
 challenge-rating: 3
 advancement: "7–18 HD (Huge)"
 level-adjustment: "—"
+tags: [creature-type/animal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

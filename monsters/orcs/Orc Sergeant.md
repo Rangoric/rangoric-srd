@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "By character class"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/orcs/Orc|Orc]]"
+tags: [creature-type/humanoid, orc]
 status: draft
 pi-review: 2026-11-16
 ---

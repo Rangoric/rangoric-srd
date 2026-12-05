@@ -27,6 +27,7 @@ treasure: "Double (+1 dagger, other treasure)"
 alignment: "Usually chaotic evil"
 advancement: "10–13 HD (Large); 14–27 HD (Huge)"
 level-adjustment: "+4"
+tags: [creature-type/monstrous-humanoid]
 status: draft
 pi-review: 2026-11-15
 ---

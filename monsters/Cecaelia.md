@@ -28,6 +28,7 @@ treasure: "Standard (masterwork spear, other treasure)"
 alignment: "Usually chaotic neutral"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/monstrous-humanoid, aquatic]
 status: draft
 pi-review: 2026-11-22
 ---

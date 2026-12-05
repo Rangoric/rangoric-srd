@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "—"
 level-adjustment: "—"
 aliases: ["Deep One Hybrid (cleric 1)"]
+tags: [creature-type/humanoid, deep-one, human]
 status: draft
 pi-review: 2026-11-24
 ---

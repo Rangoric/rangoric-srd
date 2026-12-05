@@ -29,6 +29,7 @@ alignment: "Usually chaotic evil"
 advancement: "9–14 HD (Medium)"
 level-adjustment: "+5"
 group: "[[rangoric-srd/monsters/salamanders/Salamander|Salamander]]"
+tags: [creature-type/outsider, extraplanar, fire]
 status: draft
 pi-review: 2026-11-17
 ---

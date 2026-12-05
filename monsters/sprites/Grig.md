@@ -28,6 +28,7 @@ alignment: "Always neutral good"
 advancement: "2–3 HD (Tiny)"
 level-adjustment: "+3"
 group: "[[rangoric-srd/monsters/sprites/Sprite|Sprite]]"
+tags: [creature-type/fey]
 status: draft
 pi-review: 2026-11-17
 ---

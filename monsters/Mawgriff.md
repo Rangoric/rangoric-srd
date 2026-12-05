@@ -26,6 +26,7 @@ challenge-rating: 4
 treasure: "None"
 alignment: "Always neutral"
 advancement: "6–7 HD (Large); 8–15 HD (Huge)"
+tags: [creature-type/animal]
 status: draft
 pi-review: 2026-12-05
 ---

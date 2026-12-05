@@ -29,6 +29,7 @@ alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
 group: "[[rangoric-srd/monsters/behemoths/Behemoth|Behemoth]]"
+tags: [creature-type/magical-beast, behemoth, earth]
 status: draft
 pi-review: 2026-11-22
 ---

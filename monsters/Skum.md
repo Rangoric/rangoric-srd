@@ -28,6 +28,7 @@ treasure: "NPC gear (trident, other treasure)"
 alignment: "Usually lawful evil"
 advancement: "3–4 HD (Medium); 5–6 HD (Large)"
 level-adjustment: "+3"
+tags: [creature-type/monstrous-humanoid, aquatic]
 status: draft
 pi-review: 2026-11-15
 ---

@@ -28,6 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral good"
 advancement: "—"
 level-adjustment: "—"
+tags: [creature-type/outsider, native]
 status: draft
 pi-review: 2026-11-24
 ---
