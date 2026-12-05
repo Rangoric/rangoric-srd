@@ -18,8 +18,8 @@ special-attacks: "Name eating, name theft"
 special-qualities: "Blindsense 60 ft., darkvision 60 ft., uncanny dodge"
 defenses: "Fort 14, Ref 18, Will 18"
 abilities: "Str 14, Dex 17, Con 8, Int 12, Wis 16, Cha 12"
-skills: "Athletics +11, Perception +12, Sense Motive +12, Stealth +12, Theology +10"
-skill-ranks: "Athletics 6, Perception 6, Sense Motive 6, Stealth 6, Theology 6"
+skills: "Athletics +11, Deception +10, Intimidation +10, Perception +12, Sense Motive +12, Stealth +12, Theology +10"
+skill-ranks: "Athletics 6, Deception 6, Intimidation 6, Perception 6, Sense Motive 6, Stealth 6, Theology 6"
 feats: "Combat Reflexes, Improved Initiative, Power Attack"
 environment: "Warm deserts"
 organization: "Solitary"
@@ -46,8 +46,7 @@ pi-review: 2026-12-05
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/classes/Rogue#^rogue-uncanny-dodge|uncanny dodge]]
 - **Defenses**: Fort 14, Ref 18, Will 18
 - **Abilities**: Str 14, Dex 17, Con 8, Int 12, Wis 16, Cha 12
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +12, [[rangoric-srd/skills/Theology|Theology]] +10
-- **Unspent Skill Points**: 12
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Deception|Deception]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +12, [[rangoric-srd/skills/Theology|Theology]] +10
 - **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Warm deserts

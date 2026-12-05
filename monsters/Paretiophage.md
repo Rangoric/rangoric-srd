@@ -17,8 +17,8 @@ special-attacks: "Brain suck, improved grab, spell-like abilities"
 special-qualities: "Darkvision 60 ft."
 defenses: "Fort 14, Ref 19, Will 18"
 abilities: "Str 12, Dex 16, Con 14, Int 20, Wis 14, Cha 14"
-skills: "Appraise +16, Arcana +16, Imitation +16, Mysticism +16, Perception +13, Society +16, Stealth +14"
-skill-ranks: "Appraise 8, Arcana 8, Imitation 8, Mysticism 8, Perception 8, Society 8, Stealth 8"
+skills: "Appraise +16, Arcana +16, Deception +13, Imitation +16, Investigation +16, Mysticism +16, Perception +13, Sense Motive +13, Society +16, Stealth +14"
+skill-ranks: "Appraise 8, Arcana 8, Deception 8, Imitation 8, Investigation 8, Mysticism 8, Perception 8, Sense Motive 8, Society 8, Stealth 8"
 feats: "Combat Casting, Spell Focus (illusion), Weapon Finesse"
 environment: "Temperate forests"
 organization: "Solitary or group (2–8)"
@@ -45,8 +45,7 @@ pi-review: 2026-12-05
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft.
 - **Defenses**: Fort 14, Ref 19, Will 18
 - **Abilities**: Str 12, Dex 16, Con 14, Int 20, Wis 14, Cha 14
-- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +16, [[rangoric-srd/skills/Arcana|Arcana]] +16, [[rangoric-srd/skills/Imitation|Imitation]] +16, [[rangoric-srd/skills/Mysticism|Mysticism]] +16, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Society|Society]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +14
-- **Unspent Skill Points**: 24
+- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +16, [[rangoric-srd/skills/Arcana|Arcana]] +16, [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Imitation|Imitation]] +16, [[rangoric-srd/skills/Investigation|Investigation]] +16, [[rangoric-srd/skills/Mysticism|Mysticism]] +16, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Society|Society]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (illusion), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate forests
 - **Organization**: Solitary or group (2–8)

@@ -17,8 +17,8 @@ special-attacks: "Flying grapple"
 special-qualities: "Darkvision 60 ft., scent"
 defenses: "Fort 14, Ref 19, Will 15"
 abilities: "Str 16, Dex 19, Con 14, Int 12, Wis 11, Cha 13"
-skills: "Intimidation +10, Investigation +10, Perception +9, Stealth +9"
-skill-ranks: "Intimidation 6, Investigation 6, Perception 6, Stealth 6"
+skills: "Acrobatics +13, Intimidation +10, Investigation +10, Perception +9, Stealth +9"
+skill-ranks: "Acrobatics 6, Intimidation 6, Investigation 6, Perception 6, Stealth 6"
 feats: "Flyby Attack, Improved Initiative, Multiattack"
 environment: "Warm forests"
 organization: "Solitary, patrol (4–9), or crew (20–80 plus 20–160 noncombatant humanoid slaves, 3 5th-level lieutenants, two 7th-level sorcerers, and 1 11th-level priest as captain)"
@@ -46,8 +46,7 @@ pi-review: 2026-12-05
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]]
 - **Defenses**: Fort 14, Ref 19, Will 15
 - **Abilities**: Str 16, Dex 19, Con 14, Int 12, Wis 11, Cha 13
-- **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Investigation|Investigation]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +9
-- **Unspent Skill Points**: 6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Investigation|Investigation]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +9
 - **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]]
 - **Environment**: Warm forests
