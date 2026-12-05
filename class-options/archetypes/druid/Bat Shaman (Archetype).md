@@ -22,7 +22,7 @@ The bat shaman's totem is the agile bat, flitting and turning with incredible sp
 
 **Nature Bond**: A bat shaman who chooses an [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]] must select a bat. If choosing a [[rangoric-srd/classes/Druid#^druid-nature-bond|domain]], the bat shaman must choose from [[rangoric-srd/class-options/domains/Air Domain|Air]], [[rangoric-srd/class-options/domains/Animal Domain|Animal]], [[rangoric-srd/class-options/domains/Darkness Domain|Darkness]] ([[rangoric-srd/class-options/domains/Night Subdomain|Night subdomain]]), and [[rangoric-srd/class-options/domains/Trickery Domain|Trickery]] ([[rangoric-srd/class-options/domains/Deception Subdomain|Deception subdomain]]).
 
-**Wild Empathy (Ex)**: A bat shaman can use [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] with bats as a full-round action with a +4 bonus.
+**Wild Empathy (Ex)**: A bat shaman can use [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] with bats as a full action with a +4 bonus.
 
 **Totem Transformation (Su)**: At 2nd level, a bat shaman may adopt an aspect of the bat while retaining her normal form. This ability functions as the [[rangoric-srd/class-options/archetypes/druid/Ape Shaman (Archetype)|ape shaman ability]], but the druid may select from the following sets of bonuses and abilities: movement (fly speed 30 ft. \[average\]; the druid must be at least 5th level to select this bonus), natural weapons (bite \[1d4 for a Medium shaman\]), or senses ([[rangoric-srd/rules/Special Abilities and Conditions#Blindsight and Blindsense|blindsense]] 20 ft.).
 

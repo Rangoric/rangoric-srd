@@ -38,7 +38,7 @@ In combat, most fighters have some sort of code of honor. Some believe that one 
 
 **Sweeping Prank (Ex)**: At 13th level, as a standard action, a cad can use a dirty trick maneuver against any two adjacent opponents that he can reach, making a separate combat maneuver check against each opponent. He must use the same dirty trick maneuver against each opponent.
 
-At 17th level, the cad can use this ability as a full-round action to attempt a dirty trick maneuver against a number of enemies equal to 2 + his Dexterity bonus (if any). This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 3 and 4.
+At 17th level, the cad can use this ability as a full action to attempt a dirty trick maneuver against a number of enemies equal to 2 + his Dexterity bonus (if any). This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 3 and 4.
 
 **Treacherous Blow (Ex)**: At 15th level, when a cad confirms a [[rangoric-srd/combat/Combat Actions#^critical-hits|critical hit]], he can attempt a dirty trick combat maneuver as part of that attack as an immediate action. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4.
 
