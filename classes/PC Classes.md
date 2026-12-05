@@ -15,6 +15,41 @@ Rangoric adds these classes: [[rangoric-srd/classes/Alchemist|Alchemist]], [[ran
 
 The [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] classes are open only to members of the matching race: [[rangoric-srd/classes/Drow Paragon|Drow Paragon]], [[rangoric-srd/classes/Dwarf Paragon|Dwarf Paragon]], [[rangoric-srd/classes/Elf Paragon|Elf Paragon]], [[rangoric-srd/classes/Gnome Paragon|Gnome Paragon]], [[rangoric-srd/classes/Half-Dragon Paragon|Half-Dragon Paragon]], [[rangoric-srd/classes/Half-Elf Paragon|Half-Elf Paragon]], [[rangoric-srd/classes/Half-Orc Paragon|Half-Orc Paragon]], [[rangoric-srd/classes/Halfling Paragon|Halfling Paragon]], [[rangoric-srd/classes/Human Paragon|Human Paragon]], [[rangoric-srd/classes/Orc Paragon|Orc Paragon]], [[rangoric-srd/classes/Tiefling Paragon|Tiefling Paragon]].
 
+### Character Advancement
+
+Characters gain levels by earning experience points, as described in [[rangoric-srd/rules/Experience|Experience]].
+
+The process of advancing a character works in much the same way as [[rangoric-srd/rules/Making a Character|generating a character]], except that your ability scores, race, and previous choices concerning class, skills, and feats cannot be changed. Adding a level generally gives you new abilities, additional skill points to spend, more hit points, and possibly an ability score increase or additional feat (see Table: Character Advancement). Over time, as your character rises to higher levels, he becomes a truly powerful force in the game world, capable of ruling nations or bringing them to their knees.
+
+When adding new levels of an existing class or adding levels of a new class (see [[#Multiclass Characters]], below), make sure to take the following steps in order. First, select your new class level. You must be able to qualify for this level before any of the following adjustments are made. Second, apply any ability score increases due to gaining a level. Third, integrate all of the level’s class abilities and then roll for additional hit points. Finally, add new skills and feats. For more information on when you gain new feats and ability score increases, see Table: Character Advancement. ^advancement-order
+
+**Table: Character Advancement** ^table-character-advancement
+
+| Character Level | Feats | Ability Score Increase |
+| --------------- | ----- | ---------------------- |
+| 1st             | 1st   | —                      |
+| 2nd             | —     | —                      |
+| 3rd             | 2nd   | —                      |
+| 4th             | —     | 1st                    |
+| 5th             | 3rd   | —                      |
+| 6th             | —     | —                      |
+| 7th             | 4th   | —                      |
+| 8th             | —     | 2nd                    |
+| 9th             | 5th   | —                      |
+| 10th            | —     | —                      |
+| 11th            | 6th   | —                      |
+| 12th            | —     | 3rd                    |
+| 13th            | 7th   | —                      |
+| 14th            | —     | —                      |
+| 15th            | 8th   | —                      |
+| 16th            | —     | 4th                    |
+| 17th            | 9th   | —                      |
+| 18th            | —     | —                      |
+| 19th            | 10th  | —                      |
+| 20th            | —     | 5th                    |
+
+**Ability Score Increases**: At each ability score increase (4th, 8th, 12th, 16th and 20th level), increase one ability score by 2, or three different ability scores by 1 each. ^ability-score-increases
+
 ### Multiclass Characters
 
 A character may add new classes as he or she progresses in level, thus becoming a multiclass character. The class abilities from a character’s different classes combine to determine a multiclass character’s overall abilities. Multiclassing improves a character’s versatility at the expense of focus.

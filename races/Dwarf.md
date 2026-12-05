@@ -103,8 +103,8 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 | Gender | Base Height | Height Modifier | Base Weight | Weight Modifier |
 | ------ | ----------- | --------------- | ----------- | --------------- |
-| Male   | 3 ft. 9 in. | +2d4            | 150 lb.     | × (2d6) lb.     |
-| Female | 3 ft. 7 in. | +2d4            | 120 lb.     | × (2d6) lb.     |
+| Male   | 3 ft. 9 in. | +2d4            | 150 lb.     | × 7 lb.         |
+| Female | 3 ft. 7 in. | +2d4            | 120 lb.     | × 7 lb.         |
 
 ### Description
 

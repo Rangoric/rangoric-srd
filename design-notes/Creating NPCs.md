@@ -13,7 +13,7 @@ The world that the player characters inhabit should be full of rich and vibrant 
 
 ## Step 2: Determine Ability Scores
 
-Once the character's basic concept has been determined, its ability scores must be assigned. Apply the NPC's racial modifiers after the scores have been assigned. For every four levels the NPC has attained, increase one of its scores by 1. If the NPC possesses levels in a PC class, it is considered a heroic NPC and receives better ability scores. These scores can be assigned in any order.
+Once the character's basic concept has been determined, its ability scores must be assigned. Apply the NPC's racial modifiers after the scores have been assigned. For every four levels the NPC has attained, increase one of its scores by 2, or three different scores by 1 each ([[rangoric-srd/classes/PC Classes#^ability-score-increases|ability score increases]]). If the NPC possesses levels in a PC class, it is considered a heroic NPC and receives better ability scores. These scores can be assigned in any order.
 
 **Basic NPCs**: A basic NPC uses the [[rangoric-srd/monsters/Improving Monsters#Ability Score Arrays|nonelite array]].
 
@@ -49,7 +49,7 @@ Once all of the NPC's ranks have been determined, assign class skill bonuses and
 
 ## Step 4: Feats
 
-After skills have been determined, the next step is to assign the NPC's feats. Start by assigning all of the feats granted through class abilities. Next, assign the feats garnered from the NPC's total character level (one feat for every two levels beyond 1st). Remember that humans receive an additional feat at 1st level. For simplified feat choices, select feats from the lists provided for the following character types.
+After skills have been determined, the next step is to assign the NPC's feats. Start by assigning all of the feats granted through class abilities. Next, assign the feats garnered from the NPC's total character level (one feat for every two levels beyond 1st; see [[rangoric-srd/classes/PC Classes#^table-character-advancement|Table: Character Advancement]]). Remember that humans receive an additional feat at 1st level. For simplified feat choices, select feats from the lists provided for the following character types.
 
 **Arcane Caster**: [[rangoric-srd/feats/Arcane Strike|Arcane Strike]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Greater Spell Focus|Greater Spell Focus]], [[rangoric-srd/feats/Greater Spell Penetration|Greater Spell Penetration]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], item creation feats (all), [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], metamagic feats (all), [[rangoric-srd/feats/Spell Focus|Spell Focus]], [[rangoric-srd/feats/Spell Mastery|Spell Mastery]], [[rangoric-srd/feats/Spell Penetration|Spell Penetration]], and [[rangoric-srd/feats/Toughness|Toughness]].
 
