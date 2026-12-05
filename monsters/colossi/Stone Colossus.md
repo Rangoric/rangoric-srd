@@ -18,8 +18,8 @@ special-attacks: "Shatter"
 special-qualities: "Construct traits, magic immunity, antimagic field, DR 10/Epic and adamantine"
 defenses: "Fort 31, Ref 28, Will 31"
 abilities: "Str 70, Dex 5, Con -, Int 7, Wis 10, Cha 1"
-skills: "Athletics +97 (+101 jumping)"
-skill-ranks: "Athletics 64"
+skills: "Athletics +65 (+69 jumping), Perception +35"
+skill-ranks: "Athletics 32, Perception 32"
 environment: "Any"
 organization: "Solitary"
 challenge-rating: 24
@@ -45,7 +45,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct traits]], magic immunity, [[rangoric-srd/spells/Antimagic Field|antimagic field]], [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/Epic and adamantine
 - **Defenses**: Fort 31, Ref 28, Will 31
 - **Abilities**: Str 70, Dex 5, Con -, Int 7, Wis 10, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +97 (+101 jumping)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +65 (+69 jumping), [[rangoric-srd/skills/Perception|Perception]] +35
 - **Unassigned Flavor Skill Points**: 64
 - **Climate/Terrain**: Any
 - **Organization**: Solitary

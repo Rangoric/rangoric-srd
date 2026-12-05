@@ -18,8 +18,8 @@ special-attacks: "Breath weapon"
 special-qualities: "Construct traits, magic immunity, antimagic field, rustproof, DR 20/Epic and adamantine"
 defenses: "Fort 42, Ref 40, Will 43"
 abilities: "Str 80, Dex 7, Con -,Int 9, Wis 12, Cha 1"
-skills: "Athletics +134 (+142 jumping)"
-skill-ranks: "Athletics 96"
+skills: "Athletics +86 (+94 jumping), Perception +52"
+skill-ranks: "Athletics 48, Perception 48"
 environment: "Any"
 organization: "Solitary"
 challenge-rating: 23
@@ -45,7 +45,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct traits]], magic immunity, [[rangoric-srd/spells/Antimagic Field|antimagic field]], rustproof, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 20/Epic and adamantine
 - **Defenses**: Fort 42, Ref 40, Will 43
 - **Abilities**: Str 80, Dex 7, Con -,Int 9, Wis 12, Cha 1
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +134 (+142 jumping)
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +86 (+94 jumping), [[rangoric-srd/skills/Perception|Perception]] +52
 - **Unassigned Flavor Skill Points**: 96
 - **Climate/Terrain**: Any
 - **Organization**: Solitary

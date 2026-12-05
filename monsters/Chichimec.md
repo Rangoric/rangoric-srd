@@ -21,8 +21,8 @@ special-attacks: "Spell-like abilities, summon air elemental, Charisma drain"
 special-qualities: "Abomination traits, fast healing 10, SR 33, DR 10/ good and epic, electricity immunity"
 defenses: "Fort 32, Ref 32, Will 27"
 abilities: "Str 34, Dex 25, Con 24, Int 12, Wis 14, Cha 30"
-skills: "Athletics +42 (+24 jumping), Intimidation +40, Theology +31, Perception +38, Persuasion +40, Investigation +31, Sense Motive +32, Stealth +37"
-skill-ranks: "Athletics 27, Intimidation 27, Investigation 27, Perception 27, Persuasion 27, Sense Motive 27, Stealth 27, Theology 27"
+skills: "Acrobatics +37, Athletics +42 (+24 jumping), Intimidation +40, Theology +31, Perception +38, Persuasion +40, Investigation +31, Sense Motive +32, Stealth +37"
+skill-ranks: "Acrobatics 27, Athletics 27, Intimidation 27, Investigation 27, Perception 27, Persuasion 27, Sense Motive 27, Stealth 27, Theology 27"
 feats: "Dodge, Flyby Attack, Improved Bull Rush, Mobility, Multiattack, Power Attack, Skill Focus (Perception)"
 epic-feats: "Blinding Speed (x 2), Epic Toughness"
 environment: "Any"
@@ -51,8 +51,7 @@ Special Attacks: Spell-like abilities, summon [[rangoric-srd/monsters/elementals
 Special Qualities: Abomination traits, [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 33, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/ good and epic, electricity immunity      
 Defenses: Fort 32, Ref 32, Will 27      
 Abilities: Str 34, Dex 25, Con 24, Int 12, Wis 14, Cha 30      
-Skills: [[rangoric-srd/skills/Athletics|Athletics]] +42 (+24 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +40, [[rangoric-srd/skills/Investigation|Investigation]] +31, [[rangoric-srd/skills/Perception|Perception]] +38, [[rangoric-srd/skills/Persuasion|Persuasion]] +40, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +32, [[rangoric-srd/skills/Stealth|Stealth]] +37, [[rangoric-srd/skills/Theology|Theology]] +31     
-**Unspent Skill Points**: 27
+Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +37, [[rangoric-srd/skills/Athletics|Athletics]] +42 (+24 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +40, [[rangoric-srd/skills/Investigation|Investigation]] +31, [[rangoric-srd/skills/Perception|Perception]] +38, [[rangoric-srd/skills/Persuasion|Persuasion]] +40, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +32, [[rangoric-srd/skills/Stealth|Stealth]] +37, [[rangoric-srd/skills/Theology|Theology]] +31     
 **Unassigned Flavor Skill Points**: 27
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x 2), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]]     
