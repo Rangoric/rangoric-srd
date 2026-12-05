@@ -992,11 +992,11 @@ A battle sorcerer knows fewer spells per spell level than a standard [[rangoric-
 
 #### Simple Variant
 
-A [[rangoric-srd/classes/Sorcerer|sorcerer]] or [[rangoric-srd/classes/Wizard|wizard]] might desire a more durable companion to accompany him on excursions into the wilderness.
+An [[rangoric-srd/class-options/bloodlines/Arcane Bloodline|arcane bloodline sorcerer]] or [[rangoric-srd/classes/Wizard|wizard]] might desire a more durable companion to accompany him on excursions into the wilderness.
 
 ###### Gain
 
-Animal companion (as [[rangoric-srd/classes/Druid|druid]]; treat sorcerer or wizard as a druid ofhalf his class level).
+Animal companion (as [[rangoric-srd/classes/Druid|druid]]; treat sorcerer or wizard as a druid of half his class level).
 
 ###### Lose
 
