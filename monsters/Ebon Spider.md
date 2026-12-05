@@ -19,8 +19,8 @@ special-attacks: "Nightmare, poison, web"
 special-qualities: "Darkvision 60 ft., freedom of movement, low-light vision, profane infusion"
 defenses: "Fort 26, Ref 29, Will 21"
 abilities: "Str 24, Dex 22, Con 16, Int 14, Wis 12, Cha 15"
-skills: "Athletics +32*, Perception +18, Stealth +19"
-skill-ranks: "Athletics 14, Perception 14, Stealth 14"
+skills: "Athletics +32*, Fieldcraft +18, Perception +18, Stealth +19"
+skill-ranks: "Athletics 14, Fieldcraft 14, Perception 14, Stealth 14"
 feats: "Dodge, Improved Critical (bite), Iron Will, Mobility, Spring Attack"
 environment: "Temperate forests"
 organization: "Solitary or cluster (2–5)"
@@ -47,8 +47,7 @@ pi-review: 2026-12-05
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., freedom of movement, [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], profane infusion
 - **Defenses**: Fort 26, Ref 29, Will 21
 - **Abilities**: Str 24, Dex 22, Con 16, Int 14, Wis 12, Cha 15
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +32\*, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +19
-- **Unspent Skill Points**: 14
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +32\*, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +18, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +19
 - **Unassigned Flavor Skill Points**: 14
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]]
 - **Environment**: Temperate forests

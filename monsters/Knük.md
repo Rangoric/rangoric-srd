@@ -18,8 +18,8 @@ special-attacks: "—"
 special-qualities: "Low-light vision"
 defenses: "Fort 12, Ref 12, Will 12"
 abilities: "Str 13, Dex 16, Con 13, Int 10, Wis 13, Cha 8"
-skills: "Perception +2"
-skill-ranks: "Perception 1"
+skills: "Athletics +5, Perception +2"
+skill-ranks: "Athletics 1, Perception 1"
 feats: "Multiweapon Fighting (B), Run"
 environment: "Temperate forests"
 organization: "Solitary, pair, patrol (3–6 plus 1 3rd-level leader), troop (11–18 plus 2 3rd-level sergeants, 1 3rd-level priest, and 1 5th-level lieutenant), or colony (21–120 plus 50% noncombatants, plus 1 3rd-level sergeant per 5 adults, 1 3rd-level priest per 20 adults, 5 5th-level lieutenants, 2 7th-level captains, and 1 9th-level priest)"
@@ -47,8 +47,7 @@ pi-review: 2026-12-05
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]]
 - **Defenses**: Fort 12, Ref 12, Will 12
 - **Abilities**: Str 13, Dex 16, Con 13, Int 10, Wis 13, Cha 8
-- **Skills**: [[rangoric-srd/skills/Perception|Perception]] +2
-- **Unspent Skill Points**: 1
+- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Perception|Perception]] +2
 - **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Multiweapon Fighting|Multiweapon Fighting]] (B), [[rangoric-srd/feats/Run|Run]]
 - **Environment**: Temperate forests

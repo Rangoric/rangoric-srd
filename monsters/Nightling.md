@@ -18,8 +18,8 @@ special-attacks: "Spell-like abilities"
 special-qualities: "Darkvision 60 ft., light sensitivity"
 defenses: "Fort 16, Ref 12, Will 11"
 abilities: "Str 19, Dex 12, Con 17, Int 12, Wis 11, Cha 12"
-skills: "Animal Handling +7, Athletics +10, Perception +6"
-skill-ranks: "Animal Handling 3, Athletics 3, Perception 3"
+skills: "Animal Handling +7, Athletics +10, Fieldcraft +6, Perception +6"
+skill-ranks: "Animal Handling 3, Athletics 3, Fieldcraft 3, Perception 3"
 feats: "Mounted Combat, Power Attack"
 environment: "Temperate forests"
 organization: "Solitary, raiding party (5–12 plus 1 5th-level sergeant), or platoon (10–60 plus 25% mounted and 150% noncombatants, 1 5th-level sergeant per 10 soldiers, 2 7th-level sorcerers, and 1 10th-level captain)"
@@ -47,8 +47,7 @@ pi-review: 2026-12-05
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 16, Ref 12, Will 11
 - **Abilities**: Str 19, Dex 12, Con 17, Int 12, Wis 11, Cha 12
-- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Perception|Perception]] +6
-- **Unspent Skill Points**: 3
+- **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +6
 - **Feats**: [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate forests
 - **Organization**: Solitary, raiding party (5–12 plus 1 5th-level sergeant), or platoon (10–60 plus 25% mounted and 150% noncombatants, 1 5th-level sergeant per 10 soldiers, 2 7th-level sorcerers, and 1 10th-level captain)
