@@ -56,6 +56,10 @@ Dice rolls are described with expressions such as “3d4+3,” which means “ro
 
 **d%**: Percentile dice work a little differently. You generate a number between 1 and 100 by rolling two different ten-sided dice. One (designated before you roll) is the tens digit. The other is the ones digit. Two 0s represent 100.
 
+#### Fortune and Misfortune
+
+**Fortune** on a d20 roll means rolling it twice and taking the better result; **misfortune** means rolling it twice and taking the worse. Each source adds one more roll: with two sources of fortune, roll three times and take the highest. Fortune and misfortune on the same roll cancel one for one, and what is left over applies: two fortune and one misfortune is one fortune. An effect that has a roll made twice, taking the better (or worse) result, is fortune (or misfortune). A reroll made after seeing the roll, such as rerolling a natural 1, is not fortune or misfortune: it stays a reroll, as its effect says. ^fortune-and-misfortune
+
 #### Rounding Fractions
 
 In general, if you wind up with a fraction, round down, even if the fraction is one-half or larger.
