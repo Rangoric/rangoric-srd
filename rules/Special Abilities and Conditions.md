@@ -580,6 +580,8 @@ Shaken is a less severe state of fear than [[#^frightened|frightened]] or [[#^pa
 
 **Sickened**: The character takes a –2 penalty on all attack rolls, weapon damage rolls, defenses, skill checks, and ability checks. ^sickened
 
+**Spent**: Maximum hit points lowered for a time; see [[rangoric-srd/rules/conditions/Spent (Condition)|spent]]. ^spent
+
 **Stable**: A character who was [[#^dying|dying]] but who has stopped losing hit points and still has negative hit points is stable. The character is no longer dying, but is still [[#^unconscious|unconscious]]. If the character has become stable because of aid from another character (such as a [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] check or magical healing), then the character no longer loses hit points. Each hour, he makes a [[rangoric-srd/combat/Injury and Death#Stable Characters and Recovery|Constitution check]] to become conscious and [[#^disabled|disabled]] (even though his hit points are still negative). ^stable
 
 If the character became stable on his own and hasn’t had help, he is still at risk of losing hit points. He makes the same check each hour, but each failed check costs him 1 hit point.

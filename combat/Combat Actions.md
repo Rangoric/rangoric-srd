@@ -206,7 +206,7 @@ A psychic spellcaster provides thought and emotion components instead of verbal 
 
 To cast a spell with a material (M), focus (F), or divine focus (DF) component, you have to have the proper materials, as described by the spell. Unless these materials are elaborate preparing these materials is a free action. For material components and focuses whose costs are not listed, you can assume that you have them if you have your spell component pouch.
 
-Some spells have an experience point (XP) component and entail an experience point cost to you. No spell can restore the lost XP. You cannot spend so much XP that you lose a level, so you cannot cast the spell unless you have enough XP to spare. However, you may, on gaining enough XP to achieve a new level, immediately spend the XP on casting the spell rather than keeping it to advance a level. The XP are expended when you cast the spell, whether or not the casting succeeds.
+Some spells have an experience point (XP) component and entail an experience point cost to you; see [[rangoric-srd/spells/Magic Overview#^xp-cost|XP Cost]].
 
 **Concentration**: You must concentrate to cast a spell. If you can’t concentrate you can’t cast a spell. If you start casting a spell but something interferes with your concentration you must make a Concentration check or lose the spell. The check’s DC depends on what is threatening your concentration (see [[rangoric-srd/rules/Concentration (Check)|Concentration (Check)]]). If you fail, the spell fizzles with no effect. If you prepare spells, it is lost from preparation. If you cast at will, it counts against your daily limit of spells even though you did not cast it successfully. ^concentration
 
