@@ -75,21 +75,6 @@ Headings, in order:
 
 1. `# (name)`
 
-## class-option
-
-The runes and totems, which move to `class-options` later; this kind goes with them.
-
-| Key           | Required | Values                      |
-| ------------- | -------- | --------------------------- |
-| `srd-type`    | yes      | `class-option`              |
-| `section`     | yes      | `Class Options`             |
-| `option-type` | yes      | `rune`, `totem`             |
-| `class`       | yes      | `Rune Caster`, `Totem Mage` |
-
-Headings, in order:
-
-1. `# (name)`
-
 ## rule
 
 | Key        | Required | Values  |

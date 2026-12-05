@@ -93,7 +93,7 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 - **folk tales**: the folklore and myths of one people or region, and where its uncommon place names come from.
 - **heraldry**: coats of arms, noble houses, their lines and their badges
 - **poisons**: poisons, their sources, signs and antidotes
-- **runes**: the twenty-four runes of [[rangoric-srd/rules/rune-magic/Rune Magic|rune magic]], what each means, and how they are learned and inscribed.
+- **runes**: the twenty-four runes of [[rangoric-srd/class-options/runes/Rune Magic|rune magic]], what each means, and how they are learned and inscribed.
 
 ## Making Things
 

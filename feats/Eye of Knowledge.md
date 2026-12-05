@@ -16,4 +16,4 @@ Seeking knowledge and comprehension of the deeper mysteries of the runes, you pe
 
 **Penalty**: You are missing one eye. This imposes a –2 penalty on all [[rangoric-srd/skills/Investigation|Investigation]] and [[rangoric-srd/skills/Perception|Perception]] checks in addition to a –2 penalty on all attack rolls. Unless you cover up the empty socket, you take a –2 penalty on all Charisma checks and all Charisma-based skill checks as well.
 
-**Special**: It’s part of [[rangoric-srd/rules/rune-magic/Rune Magic|rune magic]].
+**Special**: It’s part of [[rangoric-srd/class-options/runes/Rune Magic|rune magic]].

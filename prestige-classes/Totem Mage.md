@@ -15,7 +15,7 @@ pi-review: 2026-11-10
 
 ### Totem Mage
 
-Totem mages spend their days trying to enhance their connection with their totems through meditation and mimicry of the totem, or merely roaming the wilderness. They are mostly found in the regions their totems naturally inhabit. They practice [[rangoric-srd/rules/totem-magic/Totem Magic|totem magic]].
+Totem mages spend their days trying to enhance their connection with their totems through meditation and mimicry of the totem, or merely roaming the wilderness. They are mostly found in the regions their totems naturally inhabit. They practice [[rangoric-srd/class-options/totems/Totem Magic|totem magic]].
 
 **Hit Die**: d8.
 
@@ -62,7 +62,7 @@ All of the following are class features of the totem mage prestige class.
 
 **Weapon and Armor Proficiency**: Totem mages gain proficiency with simple weapons and light armor.
 
-**Totem Link (Su)**: A totem mage must choose a single animal to link to, and this must be the same animal she chose for the [[rangoric-srd/feats/Totem Link|Totem Link]] feat. Once the character becomes a totem mage, she gains enlarged spell selections and some special abilities based on her totem. Once chosen, a totem cannot be changed short of taking the Totem Link feat again with another animal and starting all over again, taking levels in totem mage with the second totem. The totems are [[rangoric-srd/rules/totem-magic/totems/Bear (Totem)|Bear]], [[rangoric-srd/rules/totem-magic/totems/Boar (Totem)|Boar]], [[rangoric-srd/rules/totem-magic/totems/Cat (Totem)|Cat]], [[rangoric-srd/rules/totem-magic/totems/Dog (Totem)|Dog]], [[rangoric-srd/rules/totem-magic/totems/Eagle (Totem)|Eagle]], [[rangoric-srd/rules/totem-magic/totems/Horse (Totem)|Horse]], [[rangoric-srd/rules/totem-magic/totems/Insect (Totem)|Insect]], [[rangoric-srd/rules/totem-magic/totems/Rat (Totem)|Rat]], [[rangoric-srd/rules/totem-magic/totems/Wolf (Totem)|Wolf]]. ^totem-mage-totem-link
+**Totem Link (Su)**: A totem mage must choose a single animal to link to, and this must be the same animal she chose for the [[rangoric-srd/feats/Totem Link|Totem Link]] feat. Once the character becomes a totem mage, she gains enlarged spell selections and some special abilities based on her totem. Once chosen, a totem cannot be changed short of taking the Totem Link feat again with another animal and starting all over again, taking levels in totem mage with the second totem. The totems are [[rangoric-srd/class-options/totems/Bear (Totem)|Bear]], [[rangoric-srd/class-options/totems/Boar (Totem)|Boar]], [[rangoric-srd/class-options/totems/Cat (Totem)|Cat]], [[rangoric-srd/class-options/totems/Dog (Totem)|Dog]], [[rangoric-srd/class-options/totems/Eagle (Totem)|Eagle]], [[rangoric-srd/class-options/totems/Horse (Totem)|Horse]], [[rangoric-srd/class-options/totems/Insect (Totem)|Insect]], [[rangoric-srd/class-options/totems/Rat (Totem)|Rat]], [[rangoric-srd/class-options/totems/Wolf (Totem)|Wolf]]. ^totem-mage-totem-link
 
 **Spells per Day**: Totem mages are able to cast divine spells by channeling power through their totem. This energy comes from the very source of the totem, essentially the spirit of the species of the totem. Bear totem mages may call on the Great Bear, for example. The spirits that grant these abilities are not gods, but are the true incarnation of the totem. Totem mages can’t spontaneously cast _cure_ or _inflict_ spells. ^totem-mage-spells-per-day
 
