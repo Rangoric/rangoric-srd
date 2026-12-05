@@ -72,42 +72,42 @@ Though the rules on when to use wild magic are deliberately vague to give the GM
 
 **Table: Wild Magic Surge**
 
-| d%    | Surge Effect                                                                                                                                                                   |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01–02 | The caster takes 1d6 points of damage per spell level.                                                                                                                         |
-| 03–04 | The caster is affected by a _[[rangoric-srd/spells/Slow\|slow]]_ spell for 5 rounds.                                                                                           |
-| 05    | The spell takes effect at a random location within the spell's range.                                                                                                          |
-| 06    | The caster is confused for 1 round (as _[[rangoric-srd/spells/Confusion\|confusion]]_).                                                                                        |
-| 07    | The caster takes 1 point of Constitution bleed.                                                                                                                                |
-| 08    | The caster takes 1 point of ability bleed that matches her spellcasting ability score (determine randomly if the creature isn't a spellcaster).                                |
-| 09–10 | The caster is dazed for 1 round (as _[[rangoric-srd/spells/Daze Monster\|daze monster]]_).                                                                                     |
-| 11–12 | The spell deals half as much damage as normal.                                                                                                                                 |
-| 13    | The caster takes 1d4 points of bleed damage.                                                                                                                                   |
-| 14    | The caster falls asleep for 1 minute (as _[[rangoric-srd/spells/Sleep\|sleep]]_).                                                                                              |
-| 15–16 | The caster can't cast or concentrate on spells for 1 round.                                                                                                                    |
-| 17    | The caster is affected by _[[rangoric-srd/spells/Reduce Person\|reduce person]]_ for 1 minute.                                                                                 |
-| 18–19 | The caster becomes sickened for 5 rounds.                                                                                                                                      |
-| 20    | A _[[rangoric-srd/spells/Zone of Truth\|zone of truth]]_ appears, centered on the caster.                                                                                      |
-| 21–29 | The caster is affected as if targeted by the spell.                                                                                                                            |
-| 30–32 | All targets of the spell are affected by _[[rangoric-srd/spells/Restoration, Lesser\|lesser restoration]]_.                                                                    |
-| 33–38 | All targets of the spell are healed of 1d8+1 points of damage. This is a positive energy effect.                                                                               |
-| 39–43 | The spell's area or the targets of the spell become affected by _[[rangoric-srd/spells/Silence\|silence]]_ for 3 rounds.                                                       |
-| 44–50 | All targets of the spell become invisible for 1 round (as _[[rangoric-srd/spells/Invisibility\|invisibility]]_).                                                               |
-| 51–58 | The area of the spell is filled with _[[rangoric-srd/spells/Daylight\|daylight]]_.                                                                                             |
-| 59–64 | A _[[rangoric-srd/spells/Shatter\|shatter]]_ spell affects a 5-foot radius around each target of the spell (or the spell's area).                                              |
-| 65–71 | The spell's area is coated in _[[rangoric-srd/spells/Grease\|grease]]_.                                                                                                        |
-| 72–74 | One random tree or animal targeted by the spell or in the spell's area is affected by _[[rangoric-srd/spells/Awaken\|awaken]]_.                                                |
-| 75–78 | An instrument appears adjacent to each target (as _[[rangoric-srd/spells/Summon Instrument\|summon instrument]]_).                                                             |
-| 79–80 | Every door within 100 feet of the caster is affected by a _[[rangoric-srd/spells/Knock\|knock]]_ spell.                                                                        |
-| 81–83 | The caster teleports to a square of her choice adjacent to the spell's target or within the spell's area.                                                                      |
-| 84–86 | The next spell targeting the caster is turned back, as _[[rangoric-srd/spells/Spell Turning\|spell turning]]_.                                                                 |
-| 87–90 | The caster gains 2d6 temporary hit points that last 1 hour and don't stack with any other temporary hit points.                                                                |
-| 91–92 | A random creature from the _[[rangoric-srd/spells/Summon Monster I\|summon monster I]]_ list is summoned in a square adjacent to the caster. It is under the caster's control. |
-| 93–95 | The caster is affected by _[[rangoric-srd/spells/Tongues\|tongues]]_ for 10 minutes.                                                                                           |
-| 96–97 | The caster is affected by _[[rangoric-srd/spells/Haste\|haste]]_ for 5 rounds.                                                                                                 |
-| 98    | The spell is extended.                                                                                                                                                         |
-| 99    | The spell is maximized.                                                                                                                                                        |
-| 100   | The spell slot used to cast the spell is not expended.                                                                                                                         |
+| d%    | Surge Effect                                                                                                                                                                                                                           |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–02 | The caster takes 1d6 points of damage per spell level.                                                                                                                                                                                 |
+| 03–04 | The caster is affected by a _[[rangoric-srd/spells/Slow\|slow]]_ spell for 5 rounds.                                                                                                                                                   |
+| 05    | The spell takes effect at a random location within the spell's range.                                                                                                                                                                  |
+| 06    | The caster is confused for 1 round (as _[[rangoric-srd/spells/Confusion\|confusion]]_).                                                                                                                                                |
+| 07    | The caster takes 1 point of Constitution bleed.                                                                                                                                                                                        |
+| 08    | The caster takes 1 point of ability bleed that matches her spellcasting ability score (determine randomly if the creature isn't a spellcaster).                                                                                        |
+| 09–10 | The caster is dazed for 1 round (as _[[rangoric-srd/spells/Daze Monster\|daze monster]]_).                                                                                                                                             |
+| 11–12 | The spell deals half as much damage as normal.                                                                                                                                                                                         |
+| 13    | The caster takes 1d4 points of bleed damage.                                                                                                                                                                                           |
+| 14    | The caster falls asleep for 1 minute (as _[[rangoric-srd/spells/Sleep\|sleep]]_).                                                                                                                                                      |
+| 15–16 | The caster can't cast or concentrate on spells for 1 round.                                                                                                                                                                            |
+| 17    | The caster is affected by _[[rangoric-srd/spells/Reduce Person\|reduce person]]_ for 1 minute.                                                                                                                                         |
+| 18–19 | The caster becomes sickened for 5 rounds.                                                                                                                                                                                              |
+| 20    | A _[[rangoric-srd/spells/Zone of Truth\|zone of truth]]_ appears, centered on the caster.                                                                                                                                              |
+| 21–29 | The caster is affected as if targeted by the spell.                                                                                                                                                                                    |
+| 30–32 | All targets of the spell are affected by _[[rangoric-srd/spells/Restoration, Lesser\|lesser restoration]]_.                                                                                                                            |
+| 33–38 | All targets of the spell are healed of 1d8+1 points of damage. This is a positive energy effect.                                                                                                                                       |
+| 39–43 | The spell's area or the targets of the spell become affected by _[[rangoric-srd/spells/Silence\|silence]]_ for 3 rounds.                                                                                                               |
+| 44–50 | All targets of the spell become invisible for 1 round (as _[[rangoric-srd/spells/Invisibility\|invisibility]]_).                                                                                                                       |
+| 51–58 | The area of the spell is filled with _[[rangoric-srd/spells/Daylight\|daylight]]_.                                                                                                                                                     |
+| 59–64 | A _[[rangoric-srd/spells/Shatter\|shatter]]_ spell affects a 5-foot radius around each target of the spell (or the spell's area).                                                                                                      |
+| 65–71 | The spell's area is coated in _[[rangoric-srd/spells/Grease\|grease]]_.                                                                                                                                                                |
+| 72–74 | One random tree or animal targeted by the spell or in the spell's area is affected by _[[rangoric-srd/spells/Awaken\|awaken]]_.                                                                                                        |
+| 75–78 | An instrument appears adjacent to each target (as _[[rangoric-srd/spells/Summon Instrument\|summon instrument]]_).                                                                                                                     |
+| 79–80 | Every door within 100 feet of the caster is affected by a _[[rangoric-srd/spells/Knock\|knock]]_ spell.                                                                                                                                |
+| 81–83 | The caster teleports to a square of her choice adjacent to the spell's target or within the spell's area.                                                                                                                              |
+| 84–86 | The next spell targeting the caster is turned back, as _[[rangoric-srd/spells/Spell Turning\|spell turning]]_.                                                                                                                         |
+| 87–90 | The caster gains 2d6 temporary hit points that last 1 hour and don't stack with any other temporary hit points.                                                                                                                        |
+| 91–92 | A random creature from the _[[rangoric-srd/spells/Summon Monster I\|summon monster I]]_ [[rangoric-srd/spells/Summon Monster Lists#1st Level\|list]] is summoned in a square adjacent to the caster. It is under the caster's control. |
+| 93–95 | The caster is affected by _[[rangoric-srd/spells/Tongues\|tongues]]_ for 10 minutes.                                                                                                                                                   |
+| 96–97 | The caster is affected by _[[rangoric-srd/spells/Haste\|haste]]_ for 5 rounds.                                                                                                                                                         |
+| 98    | The spell is extended.                                                                                                                                                                                                                 |
+| 99    | The spell is maximized.                                                                                                                                                                                                                |
+| 100   | The spell slot used to cast the spell is not expended.                                                                                                                                                                                 |
 
 **Table: Universal Surge Effects**
 
