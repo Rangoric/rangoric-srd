@@ -4,10 +4,12 @@ section: "Tags"
 status: draft
 pi-review: 2026-12-05
 used-as: [note tag]
-goes-on: [spells]
-home: ["[[rangoric-srd/spells/Magic Overview#^descriptors|Magic Overview]]"]
+goes-on: [spells, monsters]
+home: ["[[rangoric-srd/spells/Magic Overview#^descriptors|Magic Overview]]", "[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^water|Monster Types, Subtypes, and Special Abilities]]"]
 ---
 
 # water
 
 Has the water descriptor; the tag always matches the note's `descriptor:` list (on a word of power, its school line).
+
+On a monster, it is the water subtype; there the tag always matches the note's `subtypes:` (Wilson 2026-12-05: the same thing takes the same tag).

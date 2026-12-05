@@ -9,6 +9,8 @@ pi-review: scanned 2026-10-15
 
 ## Types, Subtypes, and Special Abilities
 
+A monster carries a tag for its type (`creature-type/dragon`) and one for each subtype (`fire`, `extraplanar`), so a list can gather every monster of a type or subtype. A subtype that is also a spell descriptor, such as fire or evil, takes the same tag the descriptor does. ^monster-tags
+
 **Aberration Type**: An aberration has a bizarre anatomy, strange abilities, an alien mindset, or any combination of the three. ^aberration
 
 _Features_: An aberration has the following features.
