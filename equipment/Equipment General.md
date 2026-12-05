@@ -109,6 +109,6 @@ The value of metal ore depends on its grade—how much of it is valuable metal o
 
 ##### Selling Loot
 
-In general, a character can sell something for half its listed price.
+In general, a character can sell something for half its listed price, including weapons, armor, gear, and magic items. This also includes character-created items.
 
 Trade goods are the exception to the half-price rule. A trade good, in this sense, is a valuable good that can be easily exchanged almost as if it were cash itself.
