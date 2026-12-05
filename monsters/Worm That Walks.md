@@ -98,7 +98,7 @@ The epic worm that walks is a different creature: [[rangoric-srd/monsters/Worm T
 
 **Special Attacks (Su)**: A worm that walks retains all of the base creature's special attacks. It also gains the following additional special attacks.
 
-**Discorporate (Su)**: A worm that walks can collapse into a shapeless swarm of worms as a free action. All held, worn, and carried items fall and its Strength score drops to 1. The worm that walks functions as a true swarm while discorporated, with a reach of 0 feet (its space remains unchanged). While discorporated, the worm that walks loses all of its defensive abilities and gains all of the standard swarm traits. It loses its slam attacks and all special abilities and special attacks, but can make a swarm attack that deals damage equal to its engulf attack. A worm that walks can reform into its true form (including equipping all gear in reach) as a full-round action as long as it has at least 1 hit point. ^discorporate
+**Discorporate (Su)**: A worm that walks can collapse into a shapeless swarm of worms as a free action. All held, worn, and carried items fall and its Strength score drops to 1. The worm that walks functions as a true swarm while discorporated, with a reach of 0 feet (its space remains unchanged). While discorporated, the worm that walks loses all of its defensive abilities and gains all of the standard swarm traits. It loses its slam attacks and all special abilities and special attacks, but can make a swarm attack that deals damage equal to its engulf attack. A worm that walks can reform into its true form (including equipping all gear in reach) as a full action as long as it has at least 1 hit point. ^discorporate
 
 | HD         | Engulf Damage       |
 | ---------- | ------------------- |

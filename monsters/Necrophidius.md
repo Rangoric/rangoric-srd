@@ -66,7 +66,7 @@ A typical necrophidius is 10 feet long and weighs 200 pounds.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Dance of Death|Dance of Death]] (Ex)**: A necrophidius can entrance opponents by swaying back and forth as a full-round action. All creatures within 30 feet who can see the necrophidius when it uses its dance of death are attacked at +5 vs Will, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 2d4 rounds. This is a mind-affecting effect. The attack bonus is Constitution-based and includes a +4 racial bonus.
+**[[rangoric-srd/monsters/abilities/Dance of Death|Dance of Death]] (Ex)**: A necrophidius can entrance opponents by swaying back and forth as a full action. All creatures within 30 feet who can see the necrophidius when it uses its dance of death are attacked at +5 vs Will, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 2d4 rounds. This is a mind-affecting effect. The attack bonus is Constitution-based and includes a +4 racial bonus.
 
 **[[rangoric-srd/monsters/abilities/Paralysis|Paralysis]] (Su)**: Any living creature that is bitten by a necrophidius is attacked at +3 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 1d4 rounds. The attack bonus is Constitution-based and includes a +2 racial bonus.
 

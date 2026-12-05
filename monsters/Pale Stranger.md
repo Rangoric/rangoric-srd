@@ -71,4 +71,4 @@ Pale strangers speak Common.
 
 **[[rangoric-srd/monsters/abilities/Stranger's Luck|Stranger's Luck]] (Su)**: A pale stranger gains a +3 luck bonus to AC and has no chance of misfire when using firearms.
 
-**[[rangoric-srd/monsters/abilities/Stranger's Shot|Stranger's Shot]] (Ex)**: As a full-round action, a pale stranger can take careful aim with one of its firearms and take a single, ruinous shot. This single shot always resolves as a touch attack, regardless of the actual range. If the pale stranger threatens a critical hit with this shot, it automatically confirms the critical hit. Regardless of whether the shot is a critical hit or not, it deals +6d6 points of damage.
+**[[rangoric-srd/monsters/abilities/Stranger's Shot|Stranger's Shot]] (Ex)**: As a full action, a pale stranger can take careful aim with one of its firearms and take a single, ruinous shot. This single shot always resolves as a touch attack, regardless of the actual range. If the pale stranger threatens a critical hit with this shot, it automatically confirms the critical hit. Regardless of whether the shot is a critical hit or not, it deals +6d6 points of damage.

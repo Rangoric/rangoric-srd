@@ -43,7 +43,7 @@ A creature created with _[[rangoric-srd/spells/Shadow Conjuration|shadow conjura
 
 **Special Qualities (Su)**: A shadow lord gains the following special quality.
 
-_Planar Thinning_: Once per day as a full-round action, a shadow lord can thin the barriers between the Material Plane and [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]], making it considerably easier for creatures to cross between the two. This functions like the planar travel aspect of the _[[rangoric-srd/spells/Gate|gate]]_ spell (caster level equal to the shadow lord's Hit Dice). This planar thinning is immediately dispelled if in an area of normal or bright light.
+_Planar Thinning_: Once per day as a full action, a shadow lord can thin the barriers between the Material Plane and [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]], making it considerably easier for creatures to cross between the two. This functions like the planar travel aspect of the _[[rangoric-srd/spells/Gate|gate]]_ spell (caster level equal to the shadow lord's Hit Dice). This planar thinning is immediately dispelled if in an area of normal or bright light.
 
 **Ability Scores**: Dex +4, Cha +4.
 

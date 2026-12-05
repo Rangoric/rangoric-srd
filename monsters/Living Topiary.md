@@ -69,7 +69,7 @@ Living topiarys speak Common and Sylvan (can't speak any language).
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Assimilate|Assimilate]] (Ex)**: As a full-round action, a living topiary can consume undergrowth or bushy plant matter it's currently touching and incorporate that material into its form. It can do this at a rate of 5 cubic feet per round, healing 1d8 points of damage each time. If the topiary is at maximum hit points, this ability has no effect.
+**[[rangoric-srd/monsters/abilities/Assimilate|Assimilate]] (Ex)**: As a full action, a living topiary can consume undergrowth or bushy plant matter it's currently touching and incorporate that material into its form. It can do this at a rate of 5 cubic feet per round, healing 1d8 points of damage each time. If the topiary is at maximum hit points, this ability has no effect.
 
 **Hedge Stride (Sp)**: This ability functions as tree stride, but rather than allowing for teleportation from tree to tree, it permits the living topiary to teleport from one area of brush or hedges to another area of similar vegetation within 1,500 feet.
 

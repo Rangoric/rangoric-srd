@@ -66,7 +66,7 @@ Intellect devourers understand Common but must be in possession of a body to spe
 
 This is the psionic intellect devourer, with psi-like abilities; the [[rangoric-srd/monsters/Intellect Devourer|standard intellect devourer]] has spell-like abilities instead.
 
-Body Thief (Su): When an intellect devourer overcomes a lone victim, it consumes the victim’s brain and enters the skull. As a full-round action that provokes attacks of opportunity, the devourer can merge its form with that of a [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] creature of Small size or larger. The devourer cannot merge its body with that of a creature immune to extra damage from critical hits.
+Body Thief (Su): When an intellect devourer overcomes a lone victim, it consumes the victim’s brain and enters the skull. As a full action that provokes attacks of opportunity, the devourer can merge its form with that of a [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] creature of Small size or larger. The devourer cannot merge its body with that of a creature immune to extra damage from critical hits.
 
 When an intellect devourer completes its merging, it psionically consumes the brain of the victim (which kills it if it is not already dead). The devourer can exit the body at any time as a standard action, bursting the victim’s skull and resuming its normal form.
 

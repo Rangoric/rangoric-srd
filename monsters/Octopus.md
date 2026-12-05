@@ -66,6 +66,6 @@ These bottom-dwelling sea creatures are dangerous only to their prey. If disturb
 
 **Ink Cloud (Ex)**: An octopus can emit a 10-foot-radius sphere of ink once per minute as a free action. The ink provides total concealment in water, and persists for 1 minute.
 
-**Jet (Ex)**: An octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line while jetting, and does not provoke attacks of opportunity when it does so.
+**Jet (Ex)**: An octopus can jet backward once per round as a full action, at a speed of 200 feet. It must move in a straight line while jetting, and does not provoke attacks of opportunity when it does so.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Octopus Venom|Octopus Venom]]: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1 Str; _cure_ 1 miss.
