@@ -41,4 +41,4 @@ An oracle with the battle mystery can choose from any of the following [[rangori
 
 ## Final Revelation
 
-Upon reaching 20th level, you become an avatar of battle. You can take a full-attack action and move up to your speed as a full-round action (you can move before or after the attacks). Whenever you score a critical hit, you can ignore any DR the target might possess. You gain a +4 insight bonus to your AC for the purpose of confirming critical hits against you. When you are below 0 hit points, you do not die until your negative total is in excess of twice your Constitution score. ^battle-final-revelation
+Upon reaching 20th level, you become an avatar of battle. You can take a full-attack action and move up to your speed as a full action (you can move before or after the attacks). Whenever you score a critical hit, you can ignore any DR the target might possess. You gain a +4 insight bonus to your AC for the purpose of confirming critical hits against you. When you are below 0 hit points, you do not die until your negative total is in excess of twice your Constitution score. ^battle-final-revelation

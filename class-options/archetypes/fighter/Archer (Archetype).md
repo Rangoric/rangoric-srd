@@ -30,7 +30,7 @@ At 11th level, he may also choose from the following combat maneuvers: [[rangori
 
 **Evasive Archer (Ex)**: At 13th level, an archer gains a +2 dodge bonus to AC against ranged attacks. This bonus increases to +4 at 17th level. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 3.
 
-**Volley (Ex)**: At 17th level, as a full-round action, an archer can make a single bow attack at his highest base attack bonus against any number of creatures in a 15-foot- radius burst, making separate attack and damage rolls for each creature. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 4.
+**Volley (Ex)**: At 17th level, as a full action, an archer can make a single bow attack at his highest base attack bonus against any number of creatures in a 15-foot- radius burst, making separate attack and damage rolls for each creature. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 4.
 
 **Ranged Defense (Ex)**: At 19th level, an archer gains [[rangoric-srd/rules/Special Abilities and Conditions#Damage Reduction|DR 5/—]] against ranged attacks. In addition, as an immediate action, he can catch an arrow fired at him and shoot it any target he chooses, as if he had the [[rangoric-srd/feats/Snatch Arrows|Snatch Arrows]] feat. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-mastery|armor mastery]].
 

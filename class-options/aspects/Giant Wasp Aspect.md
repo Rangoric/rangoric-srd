@@ -21,6 +21,6 @@ At 8th level, this fly speed increases to 60 feet (average), and you gain a stin
 
 > _Wasp Venom (Ex)_ Sting—injury; attack half your shifter level + your Constitution modifier vs Fortitude; frequency 1/round for 4 rounds; effect 1d3 Dex damage; cure 2 consecutive misses.
 
-At 15th level, your fly speed increases to 80 feet (good), and you can attempt to gain control of a mindless swarm as a full-round action. To gain control of the swarm, you must succeed at a Charisma check against a DC of 10 + the swarm’s CR. You can direct the swarm to disperse, remain in a designated location, or attack an opponent. This control lasts for a number of rounds equal to half your shifter level.
+At 15th level, your fly speed increases to 80 feet (good), and you can attempt to gain control of a mindless swarm as a full action. To gain control of the swarm, you must succeed at a Charisma check against a DC of 10 + the swarm’s CR. You can direct the swarm to disperse, remain in a designated location, or attack an opponent. This control lasts for a number of rounds equal to half your shifter level.
 
 **Alternate Natural Attacks**: Sting (P)

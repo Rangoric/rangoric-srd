@@ -12,4 +12,4 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Witch#^witch-grand-hex|grand hex]] (Su)._
 
-Once per day the witch can, as a full round action, touch a dead creature and bring it back to life. This functions as _[[rangoric-srd/spells/Resurrection|resurrection]]_, but it does not require a material component.
+Once per day the witch can, as a full action, touch a dead creature and bring it back to life. This functions as _[[rangoric-srd/spells/Resurrection|resurrection]]_, but it does not require a material component.
