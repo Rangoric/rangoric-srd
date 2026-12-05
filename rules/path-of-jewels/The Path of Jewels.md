@@ -46,7 +46,7 @@ The schools and spell descriptors each gem is attuned to, for [[rangoric-srd/pre
 | Amber                  | Conjuration   | electricity           |
 | Amethyst               | Enchantment   | sonic                 |
 | Aquamarine             | —             | cold, lawful          |
-| Bloodstone (Hematite)  | —             | fear                  |
+| Bloodstone             | —             | fear                  |
 | Carnelian              | —             | fire                  |
 | Chalcedony             | —             | lawful                |
 | Chrysoberyl            | —             | teleportation         |
