@@ -3,6 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: scanned 2026-10-15
+sweep: failing
+sweep-issues:
+  - "no heading # Flaws"
 ---
 
 ### Character Flaws

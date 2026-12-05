@@ -22,3 +22,27 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: table
+    name: Failing afflictions
+    filters:
+      and:
+        - note.sweep == "failing"
+        - file.inFolder("rangoric-srd/rules/afflictions")
+    order:
+      - file.name
+      - note.sweep-issues
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Failing star magic
+    filters:
+      and:
+        - note.sweep == "failing"
+        - file.inFolder("rangoric-srd/rules/star magic")
+    order:
+      - file.name
+      - note.sweep-issues
+    sort:
+      - property: file.name
+        direction: ASC

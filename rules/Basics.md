@@ -38,6 +38,9 @@ cards:
     tags: [query]
     steps:
       - add-scalar: xp
+sweep: failing
+sweep-issues:
+  - "no heading # Basics"
 ---
 
 ## Basics

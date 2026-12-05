@@ -11,6 +11,9 @@ cards:
       - add-value: Speed
         best-of: [base, enhancement]
         sum-of: [untyped, penalty]
+sweep: failing
+sweep-issues:
+  - "no heading # Carrying, Movement, and Exploration"
 ---
 
 ## Carrying, Movement, and Exploration

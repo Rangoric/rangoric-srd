@@ -3,6 +3,9 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-15
+sweep: failing
+sweep-issues:
+  - "no heading # Wilderness, Weather, and Environment"
 ---
 
 ## Wilderness, Weather, and Environment

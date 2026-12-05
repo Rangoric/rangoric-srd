@@ -213,6 +213,9 @@ cards:
     name: "Penalties"
     row: deck
     deck: penalties
+sweep: failing
+sweep-issues:
+  - "no heading # Character Sheet"
 ---
 
 ## Character Sheet

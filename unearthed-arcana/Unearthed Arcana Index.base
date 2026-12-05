@@ -22,3 +22,51 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: table
+    name: Failing Downtime
+    filters:
+      and:
+        - note.sweep == "failing"
+        - file.inFolder("rangoric-srd/unearthed-arcana/Downtime")
+    order:
+      - file.name
+      - note.sweep-issues
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Failing Words of Power
+    filters:
+      and:
+        - note.sweep == "failing"
+        - file.inFolder("rangoric-srd/unearthed-arcana/Words of Power")
+    order:
+      - file.name
+      - note.sweep-issues
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Failing Kingdom Building
+    filters:
+      and:
+        - note.sweep == "failing"
+        - file.inFolder("rangoric-srd/unearthed-arcana/Kingdom Building")
+    order:
+      - file.name
+      - note.sweep-issues
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Failing Scaling Items
+    filters:
+      and:
+        - note.sweep == "failing"
+        - file.inFolder("rangoric-srd/unearthed-arcana/Scaling Items")
+    order:
+      - file.name
+      - note.sweep-issues
+    sort:
+      - property: file.name
+        direction: ASC
