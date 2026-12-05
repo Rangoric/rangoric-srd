@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "cruelty"
-class: "Antipaladin"
+class: ["Antipaladin"]
 level: 12
 status: draft
 pi-review: 2026-11-08

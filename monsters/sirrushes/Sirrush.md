@@ -21,7 +21,7 @@ skills: "Athletics +59 (+83 jumping), Fieldcraft +57, Perception +57, Stealth +5
 skill-ranks: "Athletics 40, Fieldcraft 40, Perception 40, Stealth 40"
 feats: "Cleave, Great Cleave, Improved Critical (claw), Improved Initiative, Multiattack, Power Attack, Weapon Focus (bite), Weapon Focus (claw)"
 epic-feats: "Blinding Speed (x4), Overwhelming Critical (claw), Superior Initiative"
-limate-terrain: "Any"
+environment: "Any"
 organization: "Solitary, pair, or pack (4-9 sirrushes and 1-2 three-headed sirrushes)"
 challenge-rating: 24
 treasure: "Standard"
@@ -51,7 +51,7 @@ pi-review: scanned 2026-10-15
 - **Unassigned Flavor Skill Points**: 40
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x4), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
-- **limate/Terrain**: Any
+- **Environment**: Any
 - **Organization**: Solitary, pair, or pack (4-9 sirrushes and 1-2 three-headed sirrushes)
 - **Challenge Rating**: 24
 - **Treasure**: Standard

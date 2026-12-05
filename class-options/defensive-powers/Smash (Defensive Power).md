@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "defensive-power"
-class: "Stalwart Defender"
+class: ["Stalwart Defender"]
 status: draft
 pi-review: 2026-11-02
 ---

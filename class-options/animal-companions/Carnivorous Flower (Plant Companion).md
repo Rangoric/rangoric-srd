@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "plant companion"
+option-type: "plant-companion"
 class: ["Druid"]
 size: "Small"
 speed: "30 ft., climb 10 ft."

@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "rage-power"
-class: "Barbarian"
+class: ["Barbarian"]
 level: 6
 status: draft
 pi-review: 2026-11-06

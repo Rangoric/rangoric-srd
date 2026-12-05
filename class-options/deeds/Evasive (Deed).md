@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "deed"
-class: "Swashbuckler"
+class: ["Swashbuckler"]
 level: 11
 panache-cost: "0"
 status: draft

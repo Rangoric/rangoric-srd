@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "animal companion"
+option-type: "animal-companion"
 class: ["Druid"]
 aliases:
   - "Crocodile (Alligator)"

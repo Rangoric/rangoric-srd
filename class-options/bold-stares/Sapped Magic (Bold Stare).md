@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "bold stare"
+option-type: "bold-stare"
 class: ["Mesmerist"]
 level: 3
 ability-type: "Su"

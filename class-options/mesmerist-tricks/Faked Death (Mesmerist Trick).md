@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "mesmerist trick"
+option-type: "mesmerist-trick"
 trick-type: "masterful trick"
 class: ["Mesmerist"]
 level: 12

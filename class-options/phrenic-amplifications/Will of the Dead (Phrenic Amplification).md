@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "phrenic amplification"
+option-type: "phrenic-amplification"
 amplification-type: "amplification"
 class: ["Psychic"]
 level: 1

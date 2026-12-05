@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "animal companion"
+option-type: "animal-companion"
 class: ["Druid"]
 size: "Medium"
 speed: "20 ft., fly 60 ft. (good)"

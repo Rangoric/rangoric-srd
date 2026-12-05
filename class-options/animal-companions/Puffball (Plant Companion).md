@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "plant companion"
+option-type: "plant-companion"
 class: ["Druid"]
 size: "Small"
 speed: "20 ft., fly 60 ft. (average)"

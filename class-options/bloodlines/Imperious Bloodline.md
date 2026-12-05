@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "bloodline"
-class: "Sorcerer"
+class: ["Sorcerer"]
 race: "[[rangoric-srd/races/Human|humans]]"
 status: draft
 pi-review: 2026-11-15

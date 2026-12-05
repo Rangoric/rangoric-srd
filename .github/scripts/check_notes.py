@@ -723,6 +723,16 @@ def rage_power_line(data, body):
     return [] if m.group(1) == want else ['first line doesn\'t name the classes in `class` (Class Options Note Rules)']
 
 
+def option_type_kebab(data):
+    """A class option's `option-type` is kebab-case, like a tag (Class Options Note Rules; Wilson, 2026-12-05)."""
+    ot = data.get('option-type')
+    if data.get('srd-type') != 'class-option' or not isinstance(ot, str):
+        return []
+    if re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', ot):
+        return []
+    return [f'option-type not kebab-case: {show(ot)} (Class Options Note Rules)']
+
+
 ALIGNMENT = {'Chaotic': 'chaotic', 'Lawful': 'lawful', 'Good': 'good', 'Evil': 'evil'}
 
 
@@ -1018,6 +1028,7 @@ def rule_problems(rel, data, body):
     out += spell_list(rel, body)
     out += race_perks(rel, data, body)
     out += rage_power_line(data, body)
+    out += option_type_kebab(data)
     if 'all' in README_RULES:
         apply_table(README_RULES['all']['keys'], data, out)
     if 'all' in folder:

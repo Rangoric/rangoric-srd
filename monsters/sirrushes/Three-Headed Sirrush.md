@@ -22,7 +22,7 @@ skills: "Acrobatics +65, Athletics +66 (+102 jumping), Fieldcraft +64, Intimidat
 skill-ranks: "Acrobatics 45, Athletics 45, Fieldcraft 45, Intimidation 45, Investigation 45, Perception 45, Stealth 45"
 feats: "Cleave, Great Cleave, Improved Critical (claw), Improved Initiative, Multiattack, Power Attack, Weapon Focus (bite), Weapon Focus (claw)"
 epic-feats: "Blinding Speed (x6), Overwhelming Critical (claw), Superior Initiative"
-limate-terrain: "Anye"
+environment: "Any"
 organization: "Solitary, pair, or pack (1-2 three-headed sirrushes and 4-9 sirrushes)."
 challenge-rating: 28
 treasure: "Standard"
@@ -52,7 +52,7 @@ pi-review: scanned 2026-10-15
 - **Unassigned Flavor Skill Points**: 45
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x6), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
-- **limate/Terrain**: Anye
+- **Environment**: Any
 - **Organization**: Solitary, pair, or pack (1-2 three-headed sirrushes and 4-9 sirrushes).
 - **Challenge Rating**: 28
 - **Treasure**: Standard

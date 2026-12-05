@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "deed"
-class: "Gunslinger"
+class: ["Gunslinger"]
 level: 11
 grit-cost: "1"
 status: draft

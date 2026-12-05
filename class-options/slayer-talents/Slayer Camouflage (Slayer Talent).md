@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "slayer-talent"
-class: "Slayer"
+class: ["Slayer"]
 advanced: true
 sneak-attack: false
 level: 10

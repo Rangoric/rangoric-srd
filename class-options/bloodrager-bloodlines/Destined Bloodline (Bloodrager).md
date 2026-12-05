@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "bloodline"
-class: "Bloodrager"
+class: ["Bloodrager"]
 status: draft
 pi-review: 2026-11-09
 ---

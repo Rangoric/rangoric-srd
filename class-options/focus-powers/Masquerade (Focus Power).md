@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "focus power"
+option-type: "focus-power"
 class: ["Occultist"]
 implement-school: "Illusion"
 level: 7

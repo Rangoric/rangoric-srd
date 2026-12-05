@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "emotional focus"
+option-type: "emotional-focus"
 class: ["Spiritualist"]
 status: draft
 pi-review: 2026-11-17

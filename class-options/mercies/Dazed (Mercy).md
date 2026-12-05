@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "mercy"
-class: "Paladin"
+class: ["Paladin"]
 level: 6
 status: draft
 pi-review: 2026-11-02

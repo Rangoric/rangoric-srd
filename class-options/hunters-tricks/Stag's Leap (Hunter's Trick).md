@@ -1,7 +1,7 @@
 ---
 srd-type: "class-option"
 section: "Class Options"
-option-type: "hunter's trick"
+option-type: "hunters-trick"
 class: ["Ranger"]
 ability-type: "Ex"
 status: draft
