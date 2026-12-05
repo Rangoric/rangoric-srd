@@ -256,7 +256,7 @@ _Features_: A construct has the following features.
 
 - No good saving throws.
 
-- Skill points equal to 2 + Int modifier (minimum 1) per Hit Die, if the construct has an Intelligence score. Most constructs are mindless; they gain no feats, and get skill points as [[#^mindless|mindless creatures]] do. Constructs have no class skills, whatever their Intelligence.
+- Skill points equal to 2 + Int modifier (minimum 1) per Hit Die, if the construct has an Intelligence score. Most constructs are mindless; they gain no feats, and get skill points as [[#^mindless|mindless creatures]] do. A construct with an Intelligence score has its listed skills as class skills; a mindless construct's one skill is a class skill, as for any mindless creature.
 
 _Traits_: A construct possesses the following traits (unless otherwise noted in a creature’s entry).
 
