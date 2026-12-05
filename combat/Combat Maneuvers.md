@@ -153,7 +153,7 @@ If your attack is successful, you may take one item from your opponent. You must
 
 You can attempt to sunder an item held or worn by your opponent as part of an attack action in place of a melee attack. If you do not have the [[rangoric-srd/feats/Improved Sunder|Improved Sunder]] feat, or a similar ability, attempting to sunder an item provokes an attack of opportunity from the target of your maneuver.
 
-If your attack is successful, you deal damage to the item normally. Damage that exceeds the item's hardness is subtracted from its hit points. An item reduced to 0 hit points is destroyed. See Table: Common Armor, Weapon, and Shield Hardness and Hit Points.
+If your attack is successful, you deal damage to the item normally. Damage that exceeds the item's hardness is subtracted from its hit points. If an item has equal to or less than half its total hit points remaining, it gains the [[rangoric-srd/rules/conditions/Broken (Condition)|broken]] condition. If the damage you deal would reduce the item to less than 0 hit points, you can choose to destroy it. If you do not choose to destroy it, the item is left with only 1 hit point and the broken condition. See Table: Common Armor, Weapon, and Shield Hardness and Hit Points.
 
 **Table: Common Armor, Weapon, and Shield Hardness and Hit Points** ^table-hardness-and-hit-points
 

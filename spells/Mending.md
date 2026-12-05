@@ -18,9 +18,9 @@ level:
 components:
   - "V"
   - "S"
-casting-time: "1 standard action"
+casting-time: "10 minutes"
 range: "10 ft."
-target: "One object of up to 1 lb."
+target: "One object of up to 1 lb./level"
 duration: "Instantaneous"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
@@ -34,13 +34,11 @@ _Transmutation_
 
 - **Level**: Brd 0, Clr 0, Drd 0, Hun 0, Occ 0, Psy 0, Sha 0, Skd 0, Sor/Wiz 0, Spi 0, Sum 0, Wit 0
 - **Components**: V, S
-- **Casting Time**: 1 standard action
+- **Casting Time**: 10 minutes
 - **Range**: 10 ft.
-- **Target**: One object of up to 1 lb.
+- **Target**: One object of up to 1 lb./level
 - **Duration**: Instantaneous
 - **Defense**: Will (harmless, object)
 - **Spell Resistance**: Yes (harmless, object)
 
-Mending repairs small breaks or tears in objects (but not warps, such as might be caused by a warp wood spell). It will weld broken metallic objects such as a ring, a chain link, a medallion, or a slender dagger, providing but one break exists.
-
-Ceramic or wooden objects with multiple breaks can be invisibly rejoined to be as strong as new. A hole in a leather sack or a wineskin is completely healed over by mending. The spell can repair a magic item, but the item’s magical abilities are not restored. The spell cannot mend broken magic rods, staffs, or wands, nor does it affect creatures (including constructs).
+This spell repairs damaged objects, restoring 1d4 hit points to the object. If the object has the [[rangoric-srd/rules/conditions/Broken (Condition)|broken]] condition, this condition is removed if the object is restored to at least half its original hit points. All of the pieces of an object must be present for this spell to function. Magic items can be repaired by this spell, but you must have a caster level equal to or higher than that of the object. Magic items that are destroyed (at 0 hit points or less) can be repaired with this spell, but this spell does not restore their magic abilities. This spell does not affect creatures (including constructs). This spell has no effect on objects that have been warped or otherwise transmuted, but it can still repair damage done to such items.
