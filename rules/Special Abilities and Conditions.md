@@ -16,6 +16,9 @@ cards:
       - on: Dexterity
         type: penalty
         magnitude: -2
+sweep: failing
+sweep-issues:
+  - "no heading # Special Abilities and Conditions"
 ---
 
 ## Special Abilities & Conditions

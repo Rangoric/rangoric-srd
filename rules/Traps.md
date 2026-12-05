@@ -3,6 +3,9 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-24
+sweep: failing
+sweep-issues:
+  - "no heading # Traps"
 ---
 
 ## Traps

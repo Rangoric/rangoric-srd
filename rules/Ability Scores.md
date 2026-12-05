@@ -160,6 +160,9 @@ cards:
     steps:
       - add-query: query-charisma-modifier
       - at-most: 0
+sweep: failing
+sweep-issues:
+  - "no heading # Ability Scores"
 ---
 
 ## Ability Scores

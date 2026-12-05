@@ -3,6 +3,9 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: scanned 2026-10-15
+sweep: failing
+sweep-issues:
+  - "no heading # Special Ability Types"
 ---
 
 ## Magic Overview

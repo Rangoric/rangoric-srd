@@ -3,6 +3,9 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-09
+sweep: failing
+sweep-issues:
+  - "no heading # Alignment and Description"
 ---
 
 ## Alignment & Description

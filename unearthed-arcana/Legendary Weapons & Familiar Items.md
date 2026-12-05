@@ -3,6 +3,9 @@ srd-type: "overview"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-09
+sweep: failing
+sweep-issues:
+  - "no heading # Legendary Weapons & Familiar Items"
 ---
 
 ### Legendary Weapons
