@@ -48,6 +48,7 @@ _Note_: The market price of an advanced golem (a golem with more Hit Dice than t
 - [[rangoric-srd/monsters/golems/Ice Golem|Ice Golem]]
 - [[rangoric-srd/monsters/golems/Iron Golem|Iron Golem]]
 - [[rangoric-srd/monsters/golems/Junk Golem|Junk Golem]]
+- [[rangoric-srd/monsters/golems/Mirror Fiend|Mirror Fiend]]
 - [[rangoric-srd/monsters/golems/Mithral Golem|Mithral Golem]]
 - [[rangoric-srd/monsters/golems/Stone Golem|Stone Golem]]
 - [[rangoric-srd/monsters/golems/Wax Golem|Wax Golem]]

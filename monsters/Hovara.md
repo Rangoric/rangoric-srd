@@ -59,7 +59,7 @@ pi-review: 2026-12-05
 
 The hovara are a cruel race of slave traders and wizards. A hovara looks somewhat like a [[rangoric-srd/monsters/Manta Ray|manta ray]] adapted to the air instead of the water. They have silent air jets under their wings that serve to keep them aloft and provide propulsion. Their mouth is puckered with sharp teeth, and two fleshy mandibles shoot off from either side. Their tail is quite dexterous, and is used to cast their foul spells. They have no hands, thumbs, or claws with which to grip objects, but they make up for this with their powerful telekinesis abilities.
 
-The hovara make their living by kidnapping members of other races and selling them on the black market. Hovara travel in small bands looking for good slave material. When they find something that pleases them, they attack, attempting to disable, subdue, and immobilize their opponents. These victims are then carried off by the hovara and placed in cages mounted on wagons driven by mawgriffs to be transported to the market for sale.
+The hovara make their living by kidnapping members of other races and selling them on the black market. Hovara travel in small bands looking for good slave material. When they find something that pleases them, they attack, attempting to disable, subdue, and immobilize their opponents. These victims are then carried off by the hovara and placed in cages mounted on wagons driven by [[rangoric-srd/monsters/Mawgriff|mawgriffs]] to be transported to the market for sale.
 
 It is rumored that the hovara were created by [[rangoric-srd/monsters/Paretiophage|paretiophages]] specifically to provide them with a steady supply of slaves. This probably isn't true, although the hovara do sell many slaves to this evil race.
 
