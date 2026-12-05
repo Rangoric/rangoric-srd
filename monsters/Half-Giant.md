@@ -19,8 +19,8 @@ special-attacks: "Psi-like abilities"
 special-qualities: "Fire acclimated, Giant’s stature, low-light vision"
 defenses: "Fort 14, Ref 9, Will 9"
 abilities: "Str 15, Dex 9, Con 14, Int 10, Wis 9, Cha 8"
-skills: "Perception +3"
-skill-ranks: "Perception 1"
+skills: "Athletics +6, Perception +3"
+skill-ranks: "Athletics 1, Perception 1"
 feats: "Weapon Focus (greatsword)"
 environment: "Warm desert"
 organization: "Team (2-4), squad (11-20 plus 2 3rd-level sergeants and 1 leader of 3rd-6th level), or band (30-100 plus 150% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains)"
@@ -49,8 +49,7 @@ Full **Attack:** Large greatsword +4 melee (3d6+3/19-20) or Large javelin +0 ran
 **Special Qualities:** Fire acclimated, Giant’s stature, low-light vision     
 **Defenses:** Fort 14, Ref 9, Will 9     
 **Abilities:** Str 15, Dex 9, Con 14, Int 10, Wis 9, Cha 8     
-**Skills:** [[rangoric-srd/skills/Perception|Perception]] +3     
-**Unspent Skill Points**: 1
+**Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Perception|Perception]] +3     
 **Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greatsword)     
 **Environment:** Warm desert     

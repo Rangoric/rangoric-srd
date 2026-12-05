@@ -17,8 +17,8 @@ special-attacks: "Pounce, improved grab, rake 4d6+15"
 special-qualities: "SR 34, DR 10/epic"
 defenses: "Fort 41, Ref 48, Will 32"
 abilities: "Str 32, Dex 48, Con 34, Int 14, Wis 32, Cha 19"
-skills: "Athletics +48 (+76 jumping), Perception +48, Stealth +44"
-skill-ranks: "Athletics 34, Perception 34, Stealth 34"
+skills: "Acrobatics +56, Athletics +48 (+76 jumping), Perception +48, Stealth +44"
+skill-ranks: "Acrobatics 34, Athletics 34, Perception 34, Stealth 34"
 feats: "Combat Reflexes, Improved Initiative, Iron Will, Track, Weapon Focus (bite), Weapon Focus (claw), Weapon Finesse"
 epic-feats: "Epic Toughness (x2), Epic Weapon Focus (bite), Epic Weapon Focus (claw), Superior Initiative,"
 environment: "Any temperate or cold land"
@@ -47,8 +47,7 @@ Special Attacks: [[rangoric-srd/monsters/abilities/Pounce|Pounce]], [[rangoric-s
 Special Qualities: [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 34, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic      
 Defenses: Fort 41, Ref 48, Will 32      
 Abilities: Str 32, Dex 48, Con 34, Int 14, Wis 32, Cha 19      
-Skills: [[rangoric-srd/skills/Athletics|Athletics]] +48 (+76 jumping), [[rangoric-srd/skills/Perception|Perception]] +48, [[rangoric-srd/skills/Stealth|Stealth]] +44     
-**Unspent Skill Points**: 34
+Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +56, [[rangoric-srd/skills/Athletics|Athletics]] +48 (+76 jumping), [[rangoric-srd/skills/Perception|Perception]] +48, [[rangoric-srd/skills/Stealth|Stealth]] +44     
 **Unassigned Flavor Skill Points**: 34
 Feats: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]     
 Epic Feats: [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x2), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (bite), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]],     

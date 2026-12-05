@@ -20,8 +20,8 @@ special-attacks: "Extract brains (ranged attack), poison, spells"
 special-qualities: "Dimensional travel, DR 10/epic, incorporeal traits, amorphous physiology, manifest maw, SR 30, darkvision 60 ft."
 defenses: "Fort 26, Ref 24, Will 33"
 abilities: "Str -, Dex 19, Con 22, Int 20, Wis 20, Cha 17"
-skills: "Arcana +40, Mysticism +40, Theology +40, Investigation +40, Stealth +39"
-skill-ranks: "Arcana 32, Investigation 32, Mysticism 32, Stealth 32, Theology 32"
+skills: "Arcana +40, Intimidation +38, Mysticism +40, Perception +40, Psychic +40, Theology +40, Investigation +40, Stealth +39"
+skill-ranks: "Arcana 32, Intimidation 32, Investigation 32, Mysticism 32, Perception 32, Psychic 32, Stealth 32, Theology 32"
 feats: "Blind-Fight, Combat Reflexes, Dodge, Eschew Materials, Expertise, Improved Initiative, Maximize Spell, Mobility, Power Attack, Spring Attack"
 epic-feats: "Superior Initiative"
 environment: "Any"
@@ -50,8 +50,7 @@ Special Attacks: Extract brains (ranged attack), [[rangoric-srd/monsters/abiliti
 Special Qualities: Dimensional travel, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic, [[rangoric-srd/rules/Special Abilities and Conditions#Incorporeality|incorporeal traits]], amorphous physiology, manifest maw, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 30, darkvision 60 ft.     
 Defenses: Fort 26, Ref 24, Will 33      
 Abilities: Str -, Dex 19, Con 22, Int 20, Wis 20, Cha 17      
-Skills: [[rangoric-srd/skills/Arcana|Arcana]] +40, [[rangoric-srd/skills/Investigation|Investigation]] +40, [[rangoric-srd/skills/Mysticism|Mysticism]] +40, [[rangoric-srd/skills/Stealth|Stealth]] +39, [[rangoric-srd/skills/Theology|Theology]] +40     
-**Unspent Skill Points**: 96
+Skills: [[rangoric-srd/skills/Arcana|Arcana]] +40, [[rangoric-srd/skills/Intimidation|Intimidation]] +38, [[rangoric-srd/skills/Investigation|Investigation]] +40, [[rangoric-srd/skills/Mysticism|Mysticism]] +40, [[rangoric-srd/skills/Perception|Perception]] +40, [[rangoric-srd/skills/Psychic (Skill)|Psychic]] +40, [[rangoric-srd/skills/Stealth|Stealth]] +39, [[rangoric-srd/skills/Theology|Theology]] +40     
 **Unassigned Flavor Skill Points**: 32
 Feats: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Maximize Spell|Maximize Spell]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]]      
 Epic Feats: [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      

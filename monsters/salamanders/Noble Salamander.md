@@ -21,8 +21,8 @@ special-attacks: "Constrict 2d8+3 plus 1d8 fire, heat, improved grab, spell-like
 special-qualities: "Damage reduction 15/magic, darkvision 60 ft., immunity to fire, vulnerability to cold"
 defenses: "Fort 22, Ref 20, Will 21"
 abilities: "Str 22, Dex 13, Con 16, Int 16, Wis 15, Cha 15"
-skills: "Background (blacksmithing) +25, Deception +20, Intimidation +20, Perception +26, Persuasion +20, Stealth +15"
-skill-ranks: "Background (blacksmithing) 15, Deception 15, Intimidation 15, Perception 15, Persuasion 15, Stealth 15"
+skills: "Appraise +21, Arcana +21, Background (blacksmithing) +25, Deception +20, Intimidation +20, Perception +26, Persuasion +20, Sense Motive +20, Society +21, Stealth +15, Tactics +21"
+skill-ranks: "Appraise 15, Arcana 15, Background (blacksmithing) 15, Deception 15, Intimidation 15, Perception 15, Persuasion 15, Sense Motive 15, Society 15, Stealth 15, Tactics 15"
 feats: "Cleave, Great Cleave, Multiattack, Power Attack, Skill Focus (Background [blacksmithing]), Skill Focus (Perception)"
 environment: "Elemental Plane of Fire"
 organization: "Solitary, pair, or noble party (9–14)"
@@ -50,8 +50,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Damage Reduction|Damage reduction]] 15/magic, darkvision 60 ft., immunity to fire, [[rangoric-srd/monsters/abilities/Vulnerabilities|vulnerability to cold]]
 - **Defenses**: Fort 22, Ref 20, Will 21
 - **Abilities**: Str 22, Dex 13, Con 16, Int 16, Wis 15, Cha 15
-- **Skills**: [[rangoric-srd/skills/Background|Background]] (blacksmithing) +25, [[rangoric-srd/skills/Deception|Deception]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Persuasion|Persuasion]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +15
-- **Unspent Skill Points**: 75
+- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +21, [[rangoric-srd/skills/Arcana|Arcana]] +21, [[rangoric-srd/skills/Background|Background]] (blacksmithing) +25, [[rangoric-srd/skills/Deception|Deception]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +20, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Persuasion|Persuasion]] +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +20, [[rangoric-srd/skills/Society|Society]] +21, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Tactics|Tactics]] +21
 - **Unassigned Flavor Skill Points**: 15
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Background \[blacksmithing\]), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Elemental Plane of Fire

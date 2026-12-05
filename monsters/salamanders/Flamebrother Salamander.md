@@ -21,8 +21,8 @@ special-attacks: "Constrict 1d4 plus 1d6 fire, heat, improved grab"
 special-qualities: "Darkvision 60 ft., immunity to fire, vulnerability to cold"
 defenses: "Fort 16, Ref 15, Will 16"
 abilities: "Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13"
-skills: "Background (blacksmithing) +9, Perception +12, Stealth +12"
-skill-ranks: "Background (blacksmithing) 4, Perception 4, Stealth 4"
+skills: "Acrobatics +8, Appraise +9, Background (blacksmithing) +9, Deception +8, Engineering +9, Fieldcraft +9, Intimidation +8, Perception +12, Sense Motive +9, Stealth +12"
+skill-ranks: "Acrobatics 4, Appraise 4, Background (blacksmithing) 4, Deception 4, Engineering 4, Fieldcraft 4, Intimidation 4, Perception 4, Sense Motive 4, Stealth 4"
 feats: "Multiattack, Skill Focus (Perception)"
 environment: "Elemental Plane of Fire"
 organization: "Solitary, pair, or cluster (3–5)"
@@ -50,8 +50,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: Darkvision 60 ft., immunity to fire, [[rangoric-srd/monsters/abilities/Vulnerabilities|vulnerability to cold]]
 - **Defenses**: Fort 16, Ref 15, Will 16
 - **Abilities**: Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13
-- **Skills**: [[rangoric-srd/skills/Background|Background]] (blacksmithing) +9, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +12
-- **Unspent Skill Points**: 28
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Appraise|Appraise]] +9, [[rangoric-srd/skills/Background|Background]] (blacksmithing) +9, [[rangoric-srd/skills/Deception|Deception]] +8, [[rangoric-srd/skills/Engineering|Engineering]] +9, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +12
 - **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Elemental Plane of Fire

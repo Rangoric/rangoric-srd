@@ -17,8 +17,8 @@ special-attacks: "Frightful howl, savage 15d6+25"
 special-qualities: "Blindsight 240 ft., DR 10/epic, darkvision 60 ft., fast healing 10, lowlight vision, SR 32, scent, acid, cold, electricity, fire, and sonic resistance 20"
 defenses: "Fort 51, Ref 45, Will 35"
 abilities: "Str 30, Dex 38, Con 47, Int 18, Wis 32, Cha 19"
-skills: "Athletics +51 (+71 jumping), Fieldcraft +52, Perception +58, Stealth +55"
-skill-ranks: "Athletics 38, Fieldcraft 38, Perception 38, Stealth 38"
+skills: "Acrobatics +55, Athletics +51 (+71 jumping), Fieldcraft +52, Intimidation +45, Perception +58, Stealth +55"
+skill-ranks: "Acrobatics 38, Athletics 38, Fieldcraft 38, Intimidation 38, Perception 38, Stealth 38"
 feats: "Great Fortitude, Improved Bull Rush, Improved Critical (claw), Improved Critical (bite), Improved Initiative, Improved Trip, Iron Will, Multiattack, Skill Focus (Perception), Weapon Focus (claw), Weapon Focus (bite)"
 epic-feats: "Blinding Speed (x2)"
 environment: "Any"
@@ -47,8 +47,7 @@ Special Attacks: Frightful howl, savage 15d6+25    
 Special Qualities: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 240 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic, darkvision 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, lowlight vision, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 32, [[rangoric-srd/monsters/abilities/Scent|scent]], acid, cold, electricity, fire, and [[rangoric-srd/monsters/abilities/Resistance|sonic resistance]] 20      
 Defenses: Fort 51, Ref 45, Will 35      
 Abilities: Str 30, Dex 38, Con 47, Int 18, Wis 32, Cha 19      
-Skills: [[rangoric-srd/skills/Athletics|Athletics]] +51 (+71 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +52, [[rangoric-srd/skills/Perception|Perception]] +58, [[rangoric-srd/skills/Stealth|Stealth]] +55     
-**Unspent Skill Points**: 76
+Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +55, [[rangoric-srd/skills/Athletics|Athletics]] +51 (+71 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +52, [[rangoric-srd/skills/Intimidation|Intimidation]] +45, [[rangoric-srd/skills/Perception|Perception]] +58, [[rangoric-srd/skills/Stealth|Stealth]] +55     
 **Unassigned Flavor Skill Points**: 38
 Feats: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)      
 Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x2)      

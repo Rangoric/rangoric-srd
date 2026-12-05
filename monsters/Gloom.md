@@ -17,8 +17,8 @@ special-attacks: "Fear gaze, sneak attack +13d6"
 special-qualities: "Blindsight 60 ft., opportunist, quiescence, spell-like abilities, SR 35, DR 10/epic"
 defenses: "Fort 27, Ref 42, Will 31"
 abilities: "Str 32, Dex 46, Con 29, Int 26, Wis 25, Cha 30"
-skills: "Acrobatics +46, Athletics +39, Deception +38, Fieldcraft +35, Intimidation +38, Perception +35, Stealth +66"
-skill-ranks: "Acrobatics 25, Athletics 25, Deception 25, Fieldcraft 25, Intimidation 25, Perception 25, Stealth 25"
+skills: "Acrobatics +46, Athletics +39, Deception +38, Escape Artist +46, Fieldcraft +35, Intimidation +38, Perception +35, Sense Motive +35, Sleight of Hand +46, Stealth +66"
+skill-ranks: "Acrobatics 25, Athletics 25, Deception 25, Escape Artist 25, Fieldcraft 25, Intimidation 25, Perception 25, Sense Motive 25, Sleight of Hand 25, Stealth 25"
 feats: "Dodge, Improved Initiative, Improved Critical (dagger), Mobility, Spring Attack, Weapon Finesse, Weapon Focus (dagger)"
 epic-feats: "Sneak Attack of Opportunity, Superior Initiative"
 environment: "Any urban"
@@ -47,8 +47,7 @@ Special Attacks: Fear [[rangoric-srd/monsters/abilities/Gaze|gaze]], sneak attac
 Special Qualities: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., opportunist, quiescence, spell-like abilities, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 35, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic      
 Defenses: Fort 27, Ref 42, Will 31      
 Abilities: Str 32, Dex 46, Con 29, Int 26, Wis 25, Cha 30      
-Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +46, [[rangoric-srd/skills/Athletics|Athletics]] +39, [[rangoric-srd/skills/Deception|Deception]] +38, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +35, [[rangoric-srd/skills/Intimidation|Intimidation]] +38, [[rangoric-srd/skills/Perception|Perception]] +35, [[rangoric-srd/skills/Stealth|Stealth]] +66     
-**Unspent Skill Points**: 75
+Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +46, [[rangoric-srd/skills/Athletics|Athletics]] +39, [[rangoric-srd/skills/Deception|Deception]] +38, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +46, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +35, [[rangoric-srd/skills/Intimidation|Intimidation]] +38, [[rangoric-srd/skills/Perception|Perception]] +35, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +35, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +46, [[rangoric-srd/skills/Stealth|Stealth]] +66     
 **Unassigned Flavor Skill Points**: 25
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (dagger), [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (dagger)      
 Epic Feats: [[rangoric-srd/feats/Sneak Attack of Opportunity|Sneak Attack of Opportunity]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      

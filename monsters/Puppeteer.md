@@ -19,8 +19,8 @@ special-attacks: "Enthrall, psi-like abilities"
 special-qualities: "Blindsight 60 ft., host protection, telepathy 20 ft."
 defenses: "Fort 12, Ref 14, Will 15"
 abilities: "Str 1, Dex 15, Con 11, Int 14, Wis 16, Cha 14"
-skills: "Perception +7, Sense Motive +7, Stealth +22"
-skill-ranks: "Perception 1, Sense Motive 1, Stealth 1"
+skills: "Deception +6, Perception +7, Sense Motive +7, Stealth +22"
+skill-ranks: "Deception 1, Perception 1, Sense Motive 1, Stealth 1"
 feats: "Iron Will"
 environment: "Underground"
 organization: "Solitary or pack (2-8)"
@@ -48,8 +48,7 @@ Full **Attack:** Bite +4 melee (1d2-5)   
 **Special Qualities:** [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., host protection, [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 20 ft.      
 **Defenses:** Fort 12, Ref 14, Will 15     
 **Abilities:** Str 1, Dex 15, Con 11, Int 14, Wis 16, Cha 14     
-**Skills:** [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +22     
-**Unspent Skill Points**: 1
+**Skills:** [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +22     
 **Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Iron Will|Iron Will]]     
 **Environment:** Underground     

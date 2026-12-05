@@ -21,8 +21,8 @@ special-attacks: "—"
 special-qualities: "All-around vision, earth glide, damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, resistance to electricity 10, tremorsense 60 ft."
 defenses: "Fort 15, Ref 13, Will 13"
 abilities: "Str 15, Dex 10, Con 15, Int 10, Wis 11, Cha 10"
-skills: "Fieldcraft +6 (+8 following tracks or underground), Intimidation +6, Dungeoneering +6, Perception +10, Investigation +10, Stealth +10"
-skill-ranks: "Dungeoneering 3, Fieldcraft 3, Intimidation 3, Investigation 3, Perception 3, Stealth 3"
+skills: "Appraise +6, Fieldcraft +6 (+8 following tracks or underground), Intimidation +6, Dungeoneering +6, Perception +10, Investigation +10, Sense Motive +6, Stealth +10"
+skill-ranks: "Appraise 3, Dungeoneering 3, Fieldcraft 3, Intimidation 3, Investigation 3, Perception 3, Sense Motive 3, Stealth 3"
 feats: "Multiattack, Toughness"
 environment: "Elemental Plane of Earth"
 organization: "Solitary, pair, or cluster (3–5)"
@@ -50,8 +50,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: All-around vision, earth glide, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities|resistance to electricity]] 10, [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft.
 - **Defenses**: Fort 15, Ref 13, Will 13
 - **Abilities**: Str 15, Dex 10, Con 15, Int 10, Wis 11, Cha 10
-- **Skills**: [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6 (+8 following tracks or underground), [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Investigation|Investigation]] +10, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +10
-- **Unspent Skill Points**: 6
+- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +6, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6 (+8 following tracks or underground), [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Investigation|Investigation]] +10, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Elemental Plane of Earth

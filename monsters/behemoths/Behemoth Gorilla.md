@@ -20,8 +20,8 @@ special-attacks: "Rend 8d8+20"
 special-qualities: "Scent, SR 30"
 defenses: "Fort 34, Ref 30, Will 26"
 abilities: "Str 31, Dex 26, Con 35 Int 6, Wis 15, Cha 12"
-skills: "Acrobatics +32, Athletics +34 (+42 climbing, +46 jumping), Intimidation +25, Perception +26, Stealth +24"
-skill-ranks: "Acrobatics 21, Athletics 21, Intimidation 21, Perception 21, Stealth 21"
+skills: "Acrobatics +32, Athletics +34 (+42 climbing, +46 jumping), Fieldcraft +26, Intimidation +25, Perception +26, Stealth +24"
+skill-ranks: "Acrobatics 21, Athletics 21, Fieldcraft 21, Intimidation 21, Perception 21, Stealth 21"
 feats: "Dodge, Endurance, Improved Initiative, Iron Will, Mobility, Power Attack, Spring Attack"
 epic-feats: "Epic Toughness"
 environment: "Warm forest and warm mountains"
@@ -49,8 +49,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Scent|Scent]], [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 30
 - **Defenses**: Fort 34, Ref 30, Will 26
 - **Abilities**: Str 31, Dex 26, Con 35 Int 6, Wis 15, Cha 12
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +32, [[rangoric-srd/skills/Athletics|Athletics]] +34 (+42 climbing, +46 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +24
-- **Unspent Skill Points**: 21
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +32, [[rangoric-srd/skills/Athletics|Athletics]] +34 (+42 climbing, +46 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +26, [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +24
 - **Unassigned Flavor Skill Points**: 21
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]]
 - **Epic Feats**: [[rangoric-srd/feats/Epic Toughness|Epic Toughness]]

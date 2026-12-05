@@ -18,8 +18,8 @@ full-attack: "2 spinning blades +43 (2d6+12/19-20(plus 1d6 on critical)) melee, 
 space-reach: "5 ft./5 ft."
 special-attacks: "Rend 4d6+18, sonic blast, spell-like abilities, summon iron golem"
 special-qualities: "Abomination traits, magic immunity, construct traits, fast healing 15, SR 34, damage reduction 10/chaotic and epic and adamantine"
-skills: "Athletics +53 (+65 jumping)"
-skill-ranks: "Athletics 38"
+skills: "Athletics +53 (+65 jumping), Perception +46"
+skill-ranks: "Athletics 38, Perception 38"
 feats: "Blind-Fight, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (blade), Improved Initiative, Improved Sunder, Power Attack, Weapon Focus (blade)"
 epic-feats: "Devastating Critical (blade), Epic Toughness, Epic Weapon Focus (blade), Overwhelming Critical (blade)"
 defenses: "Fort 22, Ref 29, Will 27"
@@ -48,8 +48,7 @@ Full Attack: 2 spinning blades +43 (2d6+12/19-20(plus 1d6 on critical)) melee, 2
 Space/Reach: 5 ft./5 ft.     
 Special Attacks: Rend 4d6+18, sonic blast, spell-like abilities, summon [[rangoric-srd/monsters/golems/Iron Golem|iron golem]]     
 Special Qualities: Abomination traits, magic immunity, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct traits]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 15, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 34, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/chaotic and epic and adamantine    
-Skills: [[rangoric-srd/skills/Athletics|Athletics]] +53 (+65 jumping)    
-**Unspent Skill Points**: 38
+Skills: [[rangoric-srd/skills/Athletics|Athletics]] +53 (+65 jumping), [[rangoric-srd/skills/Perception|Perception]] +46    
 **Unassigned Flavor Skill Points**: 38
 Feats: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (blade), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (blade)    
 Epic Feats: [[rangoric-srd/feats/Devastating Critical|Devastating Critical]] (blade), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]], [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (blade), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (blade)    

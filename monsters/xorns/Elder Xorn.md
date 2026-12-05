@@ -21,8 +21,8 @@ special-attacks: "—"
 special-qualities: "All-around vision, earth glide, damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, resistance to electricity 10, tremorsense 60 ft."
 defenses: "Fort 23, Ref 19, Will 19"
 abilities: "Str 25, Dex 10, Con 19, Int 10, Wis 11, Cha 10"
-skills: "Fieldcraft +18 (+20 following tracks or underground), Intimidation +18, Dungeoneering +18, Perception +22, Investigation +22, Stealth +14"
-skill-ranks: "Dungeoneering 15, Fieldcraft 15, Intimidation 15, Investigation 15, Perception 15, Stealth 15"
+skills: "Appraise +18, Fieldcraft +18 (+20 following tracks or underground), Intimidation +18, Dungeoneering +18, Perception +22, Investigation +22, Sense Motive +18, Stealth +14"
+skill-ranks: "Appraise 15, Dungeoneering 15, Fieldcraft 15, Intimidation 15, Investigation 15, Perception 15, Sense Motive 15, Stealth 15"
 feats: "Awesome Blow, Cleave (B), Great Cleave, Improved Bull Rush, Multiattack, Power Attack, Toughness"
 environment: "Elemental Plane of Earth"
 organization: "Solitary, pair, or party (6–11)"
@@ -50,8 +50,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: All-around vision, earth glide, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities|resistance to electricity]] 10, [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft.
 - **Defenses**: Fort 23, Ref 19, Will 19
 - **Abilities**: Str 25, Dex 10, Con 19, Int 10, Wis 11, Cha 10
-- **Skills**: [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +18, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +18 (+20 following tracks or underground), [[rangoric-srd/skills/Intimidation|Intimidation]] +18, [[rangoric-srd/skills/Investigation|Investigation]] +22, [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Stealth|Stealth]] +14
-- **Unspent Skill Points**: 30
+- **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +18, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +18, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +18 (+20 following tracks or underground), [[rangoric-srd/skills/Intimidation|Intimidation]] +18, [[rangoric-srd/skills/Investigation|Investigation]] +22, [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Unassigned Flavor Skill Points**: 15
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave (B)]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]]
 - **Environment**: Elemental Plane of Earth

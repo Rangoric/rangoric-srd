@@ -19,8 +19,8 @@ special-attacks: "-"
 special-qualities: "Repletion, resilience, resistance"
 defenses: "Fort 13, Ref 10, Will 9"
 abilities: "Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 6"
-skills: "Athletics +5"
-skill-ranks: "Athletics 1"
+skills: "Athletics +5, Intimidation +2"
+skill-ranks: "Athletics 1, Intimidation 1"
 feats: "Weapon Focus (warhammer)"
 environment: "Any"
 organization: "Congregate (2-4), squad (11-20 plus 2 3rdlevel sergeants and 1 leader of 3rd-6th level), or band (30-100 plus 150% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5thlevel lieutenants, and 3 7thlevel captains)"
@@ -49,8 +49,7 @@ Full **Attack:** Warhammer +3 melee (1d8+1/x3) or longbow +1 ranged (1d8/x3)  
 **Special Qualities:** Repletion, resilience, resistance     
 **Defenses:** Fort 13, Ref 10, Will 9     
 **Abilities:** Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 6     
-**Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +5     
-**Unspent Skill Points**: 1
+**Skills:** [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +2     
 **Unassigned Flavor Skill Points:** 1     
 **Feats:** [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (warhammer)     
 **Environment:** Any     

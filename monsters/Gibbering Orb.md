@@ -17,8 +17,8 @@ special-attacks: "Gibbering, improved grab, swallow whole, eye rays, spell-like 
 special-qualities: "All-around vision, flight, amorphous, SR 37, DR 10/epic"
 defenses: "Fort 31, Ref 31, Will 34"
 abilities: "Str 32, Dex 35, Con 27, Int 40, Wis 24, Cha 22"
-skills: "Athletics +41 (+23 jumping), Escape Artist +42, Arcana +45, Linguistics (any five), Perception +37, Investigation +45, Stealth +34"
-skill-ranks: "Arcana 27, Athletics 27, Escape Artist 27, Investigation 27, Perception 27, Stealth 27"
+skills: "Acrobatics +42, Athletics +41 (+23 jumping), Dungeoneering +45, Escape Artist +42, Arcana +45, Fieldcraft +37, Intimidation +36, Linguistics (any five), Mysticism +45, Nature +45, Perception +37, Investigation +45, Psionics +45, Psychic +45, Sense Motive +37, Society +45, Stealth +34, Theology +45"
+skill-ranks: "Acrobatics 27, Arcana 27, Athletics 27, Dungeoneering 27, Escape Artist 27, Fieldcraft 27, Intimidation 27, Investigation 27, Mysticism 27, Nature 27, Perception 27, Psionics 27, Psychic 27, Sense Motive 27, Society 27, Stealth 27, Theology 27"
 feats: "Flyby Attack, Improved Initiative, Improved Critical (bite), Iron Will, Multiattack, Weapon Focus (eye ray), Weapon Focus (bite)"
 epic-feats: "Epic Fortitude, Polyglot, Superior Initiative"
 environment: "Any land and underground"
@@ -47,8 +47,7 @@ Special Attacks: Gibbering, [[rangoric-srd/monsters/abilities/Grab|improved grab
 Special Qualities: All-around vision, flight, amorphous, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 37, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 10/epic      
 Defenses: Fort 31, Ref 31, Will 34      
 Abilities: Str 32, Dex 35, Con 27, Int 40, Wis 24, Cha 22      
-Skills: [[rangoric-srd/skills/Arcana|Arcana]] +45, [[rangoric-srd/skills/Athletics|Athletics]] +41 (+23 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +42, [[rangoric-srd/skills/Investigation|Investigation]] +45, Linguistics (any five), [[rangoric-srd/skills/Perception|Perception]] +37, [[rangoric-srd/skills/Stealth|Stealth]] +34     
-**Unspent Skill Points**: 297
+Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +42, [[rangoric-srd/skills/Arcana|Arcana]] +45, [[rangoric-srd/skills/Athletics|Athletics]] +41 (+23 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +45, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +42, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +37, [[rangoric-srd/skills/Intimidation|Intimidation]] +36, [[rangoric-srd/skills/Investigation|Investigation]] +45, Linguistics (any five), [[rangoric-srd/skills/Mysticism|Mysticism]] +45, [[rangoric-srd/skills/Nature|Nature]] +45, [[rangoric-srd/skills/Perception|Perception]] +37, [[rangoric-srd/skills/Psionics (Skill)|Psionics]] +45, [[rangoric-srd/skills/Psychic (Skill)|Psychic]] +45, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +37, [[rangoric-srd/skills/Society|Society]] +45, [[rangoric-srd/skills/Stealth|Stealth]] +34, [[rangoric-srd/skills/Theology|Theology]] +45     
 **Unassigned Flavor Skill Points**: 27
 Feats: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (eye ray), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)      
 Epic Feats: [[rangoric-srd/feats/Epic Fortitude|Epic Fortitude]], [[rangoric-srd/feats/Polyglot|Polyglot]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      

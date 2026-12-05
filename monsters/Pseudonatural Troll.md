@@ -19,8 +19,8 @@ special-attacks: "Constant insight, improved grab, rend 4d8+25, rotting constric
 special-qualities: "DR 5/epic, SR 30, acid and electricity resistance 20, regeneration 5 (acid or fire), scent, spell-like abilities, darkvision 90 ft."
 defenses: "Fort 26, Ref 19, Will 18"
 abilities: "Str 45, Dex 24, Con 33, Int 6, Wis 19, Cha 6"
-skills: "Athletics +26 (+38 jumping), Perception +16, Stealth +16"
-skill-ranks: "Athletics 6, Perception 6, Stealth 6"
+skills: "Acrobatics +16, Athletics +26 (+38 jumping), Fieldcraft +13, Intimidation +7, Perception +16, Stealth +16"
+skill-ranks: "Acrobatics 6, Athletics 6, Fieldcraft 6, Intimidation 6, Perception 6, Stealth 6"
 feats: "Iron Will, Skill Focus (Perception), Track"
 environment: "Any"
 organization: "Solitary or gang (2-4)"
@@ -48,8 +48,7 @@ Special Attacks: Constant insight, [[rangoric-srd/monsters/abilities/Grab|improv
 Special Qualities: [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 5/epic, [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] 30, [[rangoric-srd/monsters/abilities/Resistance|acid and electricity resistance]] 20, [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid or fire), [[rangoric-srd/monsters/abilities/Scent|scent]], spell-like abilities, darkvision 90 ft.      
 Defenses: Fort 26, Ref 19, Will 18      
 Abilities: Str 45, Dex 24, Con 33, Int 6, Wis 19, Cha 6      
-Skills: [[rangoric-srd/skills/Athletics|Athletics]] +26 (+38 jumping), [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +16     
-**Unspent Skill Points**: 18
+Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Athletics|Athletics]] +26 (+38 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +13, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Perception|Perception]] +16, [[rangoric-srd/skills/Stealth|Stealth]] +16     
 **Unassigned Flavor Skill Points**: 6
 Feats: [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Track|Track]]      
 Climate/Terrain: Any      

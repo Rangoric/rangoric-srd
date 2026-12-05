@@ -19,8 +19,8 @@ special-attacks: "Positive energy lash, animate objects"
 special-qualities: "Darkvision 60 ft., flight, immunity to fire"
 defenses: "Fort 14, Ref 13, Will 14"
 abilities: "Str 13, Dex 10, Con 13, Int 7, Wis 12, Cha 14"
-skills: "Escape Artist +6, Fieldcraft +7 (+9 with bindings), Perception +7, Stealth +6"
-skill-ranks: "Escape Artist 3, Fieldcraft 3, Perception 3, Stealth 3"
+skills: "Acrobatics +6, Escape Artist +6, Fieldcraft +7 (+9 with bindings), Perception +7, Sense Motive +7, Stealth +6"
+skill-ranks: "Acrobatics 3, Escape Artist 3, Fieldcraft 3, Perception 3, Sense Motive 3, Stealth 3"
 feats: "Improved Initiative, Multiattack"
 environment: "Positive Energy Plane"
 organization: "Solitary (1 plus at least 1 animated object)"
@@ -48,8 +48,7 @@ pi-review: scanned 2026-10-15
 - **Special Qualities**: Darkvision 60 ft., flight, immunity to fire
 - **Defenses**: Fort 14, Ref 13, Will 14
 - **Abilities**: Str 13, Dex 10, Con 13, Int 7, Wis 12, Cha 14
-- **Skills**: [[rangoric-srd/skills/Escape Artist|Escape Artist]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7 (+9 with bindings), [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +6
-- **Unspent Skill Points**: 6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7 (+9 with bindings), [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +6
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]]
 - **Environment**: Positive Energy Plane
