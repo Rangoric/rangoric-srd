@@ -57,7 +57,7 @@ pi-review: 2026-12-05
 
 The polar is a large and ferocious feline, similar in appearance to a saber-toothed tiger, but equipped with talon-like claws. Its most dangerous feature is not at all evident on first glance. The polar broadcasts a strong field of mental energy that polarizes the brain waves of any creature within 30 feet, shorting out its mind until the polar moves out of range. If more than one of these creatures is encountered, the effects are amplified, making it more and more difficult to resist their effects.
 
-It is postulated that the polar is a distant relative of the vapor bore and the displacer beast. Polars are highly feared, and are generally the top predators in their ecosystem. They are extremely territorial, and often competing prides fight over rights to a particular area. Also, due to the nature of these beasts, they are highly resistant to mental attacks.
+It is postulated that the polar is a distant relative of the [[rangoric-srd/monsters/Vapor Bore|vapor bore]] and the displacer beast. Polars are highly feared, and are generally the top predators in their ecosystem. They are extremely territorial, and often competing prides fight over rights to a particular area. Also, due to the nature of these beasts, they are highly resistant to mental attacks.
 
 It is somewhat of a mystery as to how these creatures generate their psychic fields. If one of them is killed, the field around the beast stops instantly, and no unusual organs exist in their anatomies that could produce such an effect. A polar requires a large supply of meat to survive, and it almost always consumes the brain of any creature it kills.
 
