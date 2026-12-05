@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "15d8+20 (91 hp)"
+hit-dice: "15d10+20 (106 hp)"
 initiative: "+7"
 speed: "70 ft. (14 squares)"
 armor-class: "28 (+4 armor, +1 deflection, +3 Dex, +1 dodge, +3 monk, +2 natural, +4 Wis), touch 22, flat-footed 24"
-base-attack: "+11"
+base-attack: "+15"
 cmb: "+19 (+21 trip)"
-cmd: "37 (41 vs. bull rush, 43 vs. trip)"
-attack: "+1 unarmed strike +16 melee (2d6+5/19–20) or improvised thrown weapon +15 ranged (1d8+4/19–20)"
-full-attack: "+1 unarmed strike +16/+11/+6 melee (2d6+5/19–20); or improvised thrown weapon +15 ranged (1d8+4/19–20)"
+cmd: "41 (45 vs. bull rush, 47 vs. trip)"
+attack: "+1 unarmed strike +20 melee (2d6+5/19–20) or improvised thrown weapon +19 ranged (1d8+4/19–20)"
+full-attack: "+1 unarmed strike +20/+15/+10 melee (2d6+5/19–20); or improvised thrown weapon +19 ranged (1d8+4/19–20)"
 space-reach: "5 ft./5 ft."
-special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, flurry of blows, quivering palm (1/day, +11 vs Fortitude), stunning fist (15/day, +11 vs Fortitude)"
-special-qualities: "Defensive training (+4 dodge bonus to AC vs. giants), improved evasion, abundant step, diamond body, diamond soul, fast movement, high jump, ki pool (13 points, lawful, magic), maneuver training, purity of body, slow fall 70 ft., wholeness of body, immunity to disease and poison, spell resistance 25"
-defenses: "Fort 23, Ref 25, Will 26 (+2 vs. enchantments, +2 vs. poison, spells, and spell-like abilities)"
+special-attacks: "+1 on attack rolls against goblinoid and orc humanoids, flurry of blows, stunning fist (15/day, +11 vs Fortitude)"
+special-qualities: "Defensive training (+4 dodge bonus to AC vs. giants), improved evasion, abundant step, diamond body, diamond soul, fast movement, high jump, ki pool (13 points, cold iron/silver, lawful, magic), purity of body, slow fall, wholeness of body, immunity to disease and poison, spell resistance 25"
+defenses: "Fort 23, Ref 25, Will 22 (+2 vs. enchantments, +2 vs. poison, spells, and spell-like abilities)"
 abilities: "Str 18, Dex 17, Con 12, Int 12, Wis 18, Cha 8"
 skills: "Acrobatics +16, Appraise +19 (+21 to assess nonmagical metals or gemstones), Athletics +11 (+42 jumping), Background (carpentry) +21, Dungeoneering +6, Engineering +6, Investigation +1 (+3 to notice unusual stonework), Perception +22, Sense Motive +19, Society +8, Stealth +11"
 skill-ranks: "Acrobatics 10, Appraise 15, Athletics 4, Background (carpentry) 17, Dungeoneering 2, Engineering 2, Perception 15, Sense Motive 12, Society 4, Stealth 5"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Improvised Hurler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 15d8+20 (91 hp)
+- **Hit Dice**: 15d10+20 (106 hp)
 - **Initiative**: +7
 - **Speed**: 70 ft. (14 squares)
 - **Armor Class**: 28 (+4 armor, +1 deflection, +3 Dex, +1 dodge, +3 monk, +2 natural, +4 Wis), touch 22, flat-footed 24
-- **Base Attack**: +11; **CMB**: +19 (+21 trip); **CMD**: 37 (41 vs. bull rush, 43 vs. trip)
-- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +16 melee (2d6+5/19–20) or improvised thrown weapon +15 ranged (1d8+4/19–20)
-- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +16/+11/+6 melee (2d6+5/19–20); or improvised thrown weapon +15 ranged (1d8+4/19–20)
+- **Base Attack**: +15; **CMB**: +19 (+21 trip); **CMD**: 41 (45 vs. bull rush, 47 vs. trip)
+- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +20 melee (2d6+5/19–20) or improvised thrown weapon +19 ranged (1d8+4/19–20)
+- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +20/+15/+10 melee (2d6+5/19–20); or improvised thrown weapon +19 ranged (1d8+4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], [[rangoric-srd/class-options/ki-powers/Quivering Palm (Ki Power)|quivering palm]] (1/day, +11 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (15/day, +11 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (13 points, lawful, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 70 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 25
-- **Defenses**: Fort 23, Ref 25, Will 26 (+2 vs. enchantments, +2 vs. poison, spells, and spell-like abilities)
+- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (15/day, +11 vs Fortitude)
+- **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (13 points, cold iron/silver, lawful, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 25
+- **Defenses**: Fort 23, Ref 25, Will 22 (+2 vs. enchantments, +2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 18, Dex 17, Con 12, Int 12, Wis 18, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Appraise|Appraise]] +19 (+21 to assess nonmagical metals or gemstones), [[rangoric-srd/skills/Athletics|Athletics]] +11 (+42 jumping), [[rangoric-srd/skills/Background|Background]] (carpentry) +21, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +6, [[rangoric-srd/skills/Engineering|Engineering]] +6, [[rangoric-srd/skills/Investigation|Investigation]] +1 (+3 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +22, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +19, [[rangoric-srd/skills/Society|Society]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +11
 - **Unassigned Flavor Skill Points**: 7

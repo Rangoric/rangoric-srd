@@ -3,19 +3,19 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "15d8+45 (112 hp)"
+hit-dice: "15d10+45 (127 hp)"
 initiative: "+3"
 speed: "80 ft. (16 squares)"
 armor-class: "25 (+1 armor, +1 deflection, +3 Dex, +5 monk, +5 Wis), touch 24, flat-footed 22"
-base-attack: "+11"
+base-attack: "+15"
 cmb: "+18 (+22 to trip)"
-cmd: "38 (40 vs. trip)"
-attack: "Unarmed +15 melee (2d10+3/19–20 plus 1d6 electricity) or unarmed flurry of blows +17 melee (2d10+3/19–20 plus 1d6 electricity) or kama +14 melee (1d6+3) or kama flurry of blows +16 melee (1d6+3) or +1 sling +15 ranged (1d4+4)"
-full-attack: "Unarmed +15/+10/+5 melee (2d10+3/19–20 plus 1d6 electricity); or unarmed flurry of blows +17/+17/+12/+12/+7/+7 melee (2d10+3/19–20 plus 1d6 electricity); or kama +14/+9/+4 melee (1d6+3); or kama flurry of blows +16/+16/+11/+11/+6/+6 melee (1d6+3); or +1 sling +15 ranged (1d4+4)"
+cmd: "42 (44 vs. trip)"
+attack: "Unarmed +19 melee (2d10+3/19–20 plus 1d6 electricity) or unarmed flurry of blows +19 melee (2d10+3/19–20 plus 1d6 electricity) or kama +18 melee (1d6+3) or kama flurry of blows +18 melee (1d6+3) or +1 sling +19 ranged (1d4+4)"
+full-attack: "Unarmed +19/+14/+9 melee (2d10+3/19–20 plus 1d6 electricity); or unarmed flurry of blows +19/+19/+19/+14/+9 melee (2d10+3/19–20 plus 1d6 electricity); or kama +18/+13/+8 melee (1d6+3); or kama flurry of blows +18/+18/+18/+13/+8 melee (1d6+3); or +1 sling +19 ranged (1d4+4)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Flurry of blows, quivering palm (+12 vs Fortitude), stunning fist (16/day, +12 vs Fortitude, fatigued, sickened, staggered)"
-special-qualities: "Improved evasion, abundant step, fast movement, high jump, ki pool (12 points, lawful, magic), maneuver training, slow fall 70 ft., wholeness of body, immunity to disease and poison, spell resistance 25"
-defenses: "Fort 22, Ref 23, Will 25 (+2 vs. enchantment)"
+special-attacks: "Flurry of blows, stunning fist (16/day, +12 vs Fortitude, fatigued, sickened, staggered)"
+special-qualities: "Improved evasion, abundant step, fast movement, high jump, ki pool (12 points, cold iron/silver, lawful, magic), slow fall, wholeness of body, immunity to disease and poison, spell resistance 25"
+defenses: "Fort 22, Ref 23, Will 21 (+2 vs. enchantment)"
 abilities: "Str 17, Dex 16, Con 14, Int 10, Wis 20, Cha 8"
 skills: "Acrobatics +25, Athletics +10 (+45 jumping), Escape Artist +10, Fieldcraft +6, Medicine +10, Perception +23, Background (gardener) +16, Sense Motive +20, Society +5, Stealth +20, Theology +5"
 skill-ranks: "Acrobatics 19, Athletics 4, Escape Artist 4, Fieldcraft 1, Medicine 2, Perception 15, Background (gardener) 15, Sense Motive 12, Society 2, Stealth 14, Theology 2"
@@ -35,17 +35,17 @@ pi-review: 2026-11-24
 # Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 15d8+45 (112 hp)
+- **Hit Dice**: 15d10+45 (127 hp)
 - **Initiative**: +3
 - **Speed**: 80 ft. (16 squares)
 - **Armor Class**: 25 (+1 armor, +1 deflection, +3 Dex, +5 monk, +5 Wis), touch 24, flat-footed 22
-- **Base Attack**: +11; **CMB**: +18 (+22 to trip); **CMD**: 38 (40 vs. trip)
-- **Attack**: Unarmed +15 melee (2d10+3/19–20 plus 1d6 electricity) or unarmed flurry of blows +17 melee (2d10+3/19–20 plus 1d6 electricity) or [[rangoric-srd/equipment/weapons/Kama|kama]] +14 melee (1d6+3) or kama flurry of blows +16 melee (1d6+3) or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +15 ranged (1d4+4)
-- **Full Attack**: Unarmed +15/+10/+5 melee (2d10+3/19–20 plus 1d6 electricity); or unarmed flurry of blows +17/+17/+12/+12/+7/+7 melee (2d10+3/19–20 plus 1d6 electricity); or [[rangoric-srd/equipment/weapons/Kama|kama]] +14/+9/+4 melee (1d6+3); or kama flurry of blows +16/+16/+11/+11/+6/+6 melee (1d6+3); or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +15 ranged (1d4+4)
+- **Base Attack**: +15; **CMB**: +18 (+22 to trip); **CMD**: 42 (44 vs. trip)
+- **Attack**: Unarmed +19 melee (2d10+3/19–20 plus 1d6 electricity) or unarmed flurry of blows +19 melee (2d10+3/19–20 plus 1d6 electricity) or [[rangoric-srd/equipment/weapons/Kama|kama]] +18 melee (1d6+3) or kama flurry of blows +18 melee (1d6+3) or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +19 ranged (1d4+4)
+- **Full Attack**: Unarmed +19/+14/+9 melee (2d10+3/19–20 plus 1d6 electricity); or unarmed flurry of blows +19/+19/+19/+14/+9 melee (2d10+3/19–20 plus 1d6 electricity); or [[rangoric-srd/equipment/weapons/Kama|kama]] +18/+13/+8 melee (1d6+3); or kama flurry of blows +18/+18/+18/+13/+8 melee (1d6+3); or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +19 ranged (1d4+4)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/class-options/ki-powers/Quivering Palm (Ki Power)|quivering palm]] (+12 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (16/day, +12 vs Fortitude, fatigued, sickened, staggered)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (12 points, lawful, magic), maneuver training, [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 70 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 25
-- **Defenses**: Fort 22, Ref 23, Will 25 (+2 vs. enchantment)
+- **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (16/day, +12 vs Fortitude, fatigued, sickened, staggered)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (12 points, cold iron/silver, lawful, magic), [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 25
+- **Defenses**: Fort 22, Ref 23, Will 21 (+2 vs. enchantment)
 - **Abilities**: Str 17, Dex 16, Con 14, Int 10, Wis 20, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +25, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+45 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Medicine|Medicine]] +10, [[rangoric-srd/skills/Perception|Perception]] +23, [[rangoric-srd/skills/Background|Background]] (gardener) +16, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +20, [[rangoric-srd/skills/Society|Society]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +20, [[rangoric-srd/skills/Theology|Theology]] +5
 - **Unassigned Flavor Skill Points**: 7

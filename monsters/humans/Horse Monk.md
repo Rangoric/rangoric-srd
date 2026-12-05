@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "16d8+16 (91 hp)"
+hit-dice: "16d10+16 (107 hp)"
 initiative: "+2"
 speed: "80 ft. (16 squares)"
 armor-class: "26 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +4 monk, +3 Wis), touch 22, flat-footed 23"
-base-attack: "+12"
+base-attack: "+16"
 cmb: "+20 (+22 trip)"
-cmd: "38 (40 vs. trip)"
-attack: "+1 unarmed strike +17 melee (2d8+5) or +1 spear +17 melee (1d8+7/×3) or +1 unarmed strike flurry of blows +19 melee (2d8+5) or blowgun +15 ranged (1d2)"
-full-attack: "+1 unarmed strike +17/+12/+7 melee (2d8+5); or +1 spear +17/+12/+7 melee (1d8+7/×3); or +1 unarmed strike flurry of blows +19/+19/+14/+14/+9/+9/+5 melee (2d8+5); or blowgun +15/+10/+5 ranged (1d2)"
+cmd: "42 (44 vs. trip)"
+attack: "+1 unarmed strike +21 melee (2d8+5) or +1 spear +21 melee (1d8+7/×3) or +1 unarmed strike flurry of blows +21 melee (2d8+5) or blowgun +19 ranged (1d2)"
+full-attack: "+1 unarmed strike +21/+16/+11/+6 melee (2d8+5); or +1 spear +21/+16/+11/+6 melee (1d8+7/×3); or +1 unarmed strike flurry of blows +21/+21/+21/+16/+11/+6 melee (2d8+5); or blowgun +19/+14/+9/+4 ranged (1d2)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, quivering palm (1/day, +11 vs Fortitude), stunning fist (16/day, +11 vs Fortitude)"
-special-qualities: "Improved evasion, abundant step, diamond body, diamond soul, fast movement, high jump, ki pool (11 points, adamantine, lawful, magic), maneuver training, purity of body, slow fall 80 ft., wholeness of body, immunity to disease and poison, spell resistance 26"
-defenses: "Fort 24, Ref 25, Will 26 (+2 vs. enchantments)"
+special-qualities: "Improved evasion, abundant step, diamond body, diamond soul, fast movement, high jump, ki pool (11 points, adamantine, cold iron/silver, lawful, magic), purity of body, slow fall, wholeness of body, immunity to disease and poison, spell resistance 26"
+defenses: "Fort 24, Ref 25, Will 21 (+2 vs. enchantments)"
 abilities: "Str 18, Dex 14, Con 12, Int 10, Wis 16, Cha 12"
 skills: "Acrobatics +15, Animal Handling +21, Arcana +1, Athletics +12 (+48 jumping), Deception +11, Fieldcraft +8, Imitation +3, Intimidation +12, Perception +21, Persuasion +5, Sense Motive +13, Society +5, Stealth +17"
 skill-ranks: "Acrobatics 10, Animal Handling 16, Arcana 1, Athletics 5, Deception 7, Fieldcraft 2, Imitation 2, Intimidation 8, Perception 15, Persuasion 1, Sense Motive 7, Society 2, Stealth 12"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Horse Monk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 16d8+16 (91 hp)
+- **Hit Dice**: 16d10+16 (107 hp)
 - **Initiative**: +2
 - **Speed**: 80 ft. (16 squares)
 - **Armor Class**: 26 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +4 monk, +3 Wis), touch 22, flat-footed 23
-- **Base Attack**: +12; **CMB**: +20 (+22 trip); **CMD**: 38 (40 vs. trip)
-- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +17 melee (2d8+5) or +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +17 melee (1d8+7/×3) or +1 unarmed strike flurry of blows +19 melee (2d8+5) or [[rangoric-srd/equipment/weapons/Blowgun|blowgun]] +15 ranged (1d2)
-- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +17/+12/+7 melee (2d8+5); or +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +17/+12/+7 melee (1d8+7/×3); or +1 unarmed strike flurry of blows +19/+19/+14/+14/+9/+9/+5 melee (2d8+5); or [[rangoric-srd/equipment/weapons/Blowgun|blowgun]] +15/+10/+5 ranged (1d2)
+- **Base Attack**: +16; **CMB**: +20 (+22 trip); **CMD**: 42 (44 vs. trip)
+- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +21 melee (2d8+5) or +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +21 melee (1d8+7/×3) or +1 unarmed strike flurry of blows +21 melee (2d8+5) or [[rangoric-srd/equipment/weapons/Blowgun|blowgun]] +19 ranged (1d2)
+- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +21/+16/+11/+6 melee (2d8+5); or +1 [[rangoric-srd/equipment/weapons/Spear|spear]] +21/+16/+11/+6 melee (1d8+7/×3); or +1 unarmed strike flurry of blows +21/+21/+21/+16/+11/+6 melee (2d8+5); or [[rangoric-srd/equipment/weapons/Blowgun|blowgun]] +19/+14/+9/+4 ranged (1d2)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/class-options/ki-powers/Quivering Palm (Ki Power)|quivering palm]] (1/day, +11 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (16/day, +11 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (11 points, adamantine, lawful, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 80 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 26
-- **Defenses**: Fort 24, Ref 25, Will 26 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/class-options/ki-powers/Diamond Soul (Ki Power)|diamond soul]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (11 points, adamantine, cold iron/silver, lawful, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 26
+- **Defenses**: Fort 24, Ref 25, Will 21 (+2 vs. enchantments)
 - **Abilities**: Str 18, Dex 14, Con 12, Int 10, Wis 16, Cha 12
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +21, [[rangoric-srd/skills/Arcana|Arcana]] +1, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+48 jumping), [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8, [[rangoric-srd/skills/Imitation|Imitation]] +3, [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Perception|Perception]] +21, [[rangoric-srd/skills/Persuasion|Persuasion]] +5, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Society|Society]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +17
 - **Unassigned Flavor Skill Points**: 10

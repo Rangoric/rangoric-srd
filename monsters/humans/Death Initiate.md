@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d8+4d8+22 (88 hp)"
+hit-dice: "9d10+4d8+22 (97 hp)"
 initiative: "+5"
 speed: "60 ft. (12 squares)"
 armor-class: "25 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +2 monk, +2 natural, +2 Wis), touch 21, flat-footed 19"
-base-attack: "+9"
+base-attack: "+12"
 cmb: "+13"
-cmd: "31"
-attack: "Unarmed strike +15 melee (1d10+1 plus 1d6 electricity) or masterwork quarterstaff +11 melee (1d6+1) or flurry of blows (unarmed strike) +16 melee (1d10+1 plus 1d6 electricity) or +1 shuriken +16 ranged (1d2+2) or flurry of blows (+1 shuriken) +17 ranged (1d2+1)"
-full-attack: "Unarmed strike +15/+10 melee (1d10+1 plus 1d6 electricity); or masterwork quarterstaff +11/+6 melee (1d6+1); or flurry of blows (unarmed strike) +16/+16/+11/+11/+6 melee (1d10+1 plus 1d6 electricity); or +1 shuriken +16/+11 ranged (1d2+2); or flurry of blows (+1 shuriken) +17/+17/+12/+12/+7 ranged (1d2+1)"
+cmd: "34"
+attack: "Unarmed strike +18 melee (1d10+1 plus 1d6 electricity) or masterwork quarterstaff +14 melee (1d6+1) or flurry of blows (unarmed strike) +18 melee (1d10+1 plus 1d6 electricity) or +1 shuriken +19 ranged (1d2+2) or flurry of blows (+1 shuriken) +19 ranged (1d2+1)"
+full-attack: "Unarmed strike +18/+13/+8 melee (1d10+1 plus 1d6 electricity); or masterwork quarterstaff +14/+9/+4 melee (1d6+1); or flurry of blows (unarmed strike) +18/+18/+13/+8 melee (1d10+1 plus 1d6 electricity); or +1 shuriken +19/+14/+9 ranged (1d2+2); or flurry of blows (+1 shuriken) +19/+19/+14/+9 ranged (1d2+1)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Death attack (+6 vs Fortitude), flurry of blows, sneak attack +2d6, stunning fist (10/day, +8 vs Fortitude), true death (DC 19)"
-special-qualities: "Improved evasion, uncanny dodge, fast movement, hidden weapons, high jump, ki pool (8 points, magic), maneuver training, poison use, slow fall 40 ft., wholeness of body, immunity to disease"
-defenses: "Fort 19, Ref 26, Will 20 (+2 vs. enchantments or poison)"
+special-qualities: "Improved evasion, uncanny dodge, fast movement, hidden weapons, high jump, ki pool (8 points, cold iron/silver, magic), poison use, slow fall, wholeness of body, immunity to disease"
+defenses: "Fort 19, Ref 26, Will 17 (+2 vs. enchantments or poison)"
 abilities: "Str 12, Dex 21, Con 12, Int 14, Wis 14, Cha 8"
 skills: "Acrobatics +21, Athletics +11 (+32 jumping), Deception +6, Imitation +6, Intimidation +7, Nature +5, Perception +18, Persuasion +2, Sense Motive +12, Society +8, Stealth +21, Theology +6"
 skill-ranks: "Acrobatics 13, Athletics 7, Deception 4, Imitation 4, Intimidation 5, Nature 3, Perception 13, Persuasion 3, Sense Motive 7, Society 3, Stealth 13, Theology 1"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Death Initiate
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d8+4d8+22 (88 hp)
+- **Hit Dice**: 9d10+4d8+22 (97 hp)
 - **Initiative**: +5
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 25 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +2 monk, +2 natural, +2 Wis), touch 21, flat-footed 19
-- **Base Attack**: +9; **CMB**: +13; **CMD**: 31
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +15 melee (1d10+1 plus 1d6 electricity) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +11 melee (1d6+1) or flurry of blows (unarmed strike) +16 melee (1d10+1 plus 1d6 electricity) or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +16 ranged (1d2+2) or flurry of blows (+1 shuriken) +17 ranged (1d2+1)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +15/+10 melee (1d10+1 plus 1d6 electricity); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +11/+6 melee (1d6+1); or flurry of blows (unarmed strike) +16/+16/+11/+11/+6 melee (1d10+1 plus 1d6 electricity); or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +16/+11 ranged (1d2+2); or flurry of blows (+1 shuriken) +17/+17/+12/+12/+7 ranged (1d2+1)
+- **Base Attack**: +12; **CMB**: +13; **CMD**: 34
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +18 melee (1d10+1 plus 1d6 electricity) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +14 melee (1d6+1) or flurry of blows (unarmed strike) +18 melee (1d10+1 plus 1d6 electricity) or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +19 ranged (1d2+2) or flurry of blows (+1 shuriken) +19 ranged (1d2+1)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +18/+13/+8 melee (1d10+1 plus 1d6 electricity); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +14/+9/+4 melee (1d6+1); or flurry of blows (unarmed strike) +18/+18/+13/+8 melee (1d10+1 plus 1d6 electricity); or +1 [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +19/+14/+9 ranged (1d2+2); or flurry of blows (+1 shuriken) +19/+19/+14/+9 ranged (1d2+1)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/prestige-classes/Assassin|Death attack]] (+6 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], [[rangoric-srd/prestige-classes/Assassin|sneak attack]] +2d6, [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (10/day, +8 vs Fortitude), [[rangoric-srd/prestige-classes/Assassin|true death]] (DC 19)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/prestige-classes/Assassin|uncanny dodge]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/prestige-classes/Assassin|hidden weapons]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (8 points, magic), maneuver training, [[rangoric-srd/prestige-classes/Assassin|poison use]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 40 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
-- **Defenses**: Fort 19, Ref 26, Will 20 (+2 vs. enchantments or poison)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/prestige-classes/Assassin|uncanny dodge]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/prestige-classes/Assassin|hidden weapons]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (8 points, cold iron/silver, magic), [[rangoric-srd/prestige-classes/Assassin|poison use]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
+- **Defenses**: Fort 19, Ref 26, Will 17 (+2 vs. enchantments or poison)
 - **Abilities**: Str 12, Dex 21, Con 12, Int 14, Wis 14, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +11 (+32 jumping), [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Imitation|Imitation]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +18, [[rangoric-srd/skills/Persuasion|Persuasion]] +2, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Society|Society]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +21, [[rangoric-srd/skills/Theology|Theology]] +6
 - **Unassigned Flavor Skill Points**: 13

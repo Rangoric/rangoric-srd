@@ -3,18 +3,18 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "5d8+8 (30 hp)"
+hit-dice: "2d8+3d10+8 (33 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+3 Dex, +1 dodge, +2 Wis, +2 natural), touch 16, flat-footed 14"
-base-attack: "+3"
+base-attack: "+4"
 cmb: "+7"
-cmd: "22"
-attack: "Unarmed strike +6 melee (1d6+3) or flurry of blows +5 melee (1d6+3)"
-full-attack: "Unarmed strike +6 melee (1d6+3); or flurry of blows +5/+5 melee (1d6+3)"
+cmd: "23"
+attack: "Unarmed strike +7 melee (1d6+3) or flurry of blows +7 melee (1d6+3)"
+full-attack: "Unarmed strike +7 melee (1d6+3); or flurry of blows +7/+7 melee (1d6+3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (3/day, +3 vs Fortitude)"
-special-qualities: "Darkvision 60 ft., evasion, channel resistance +4, fast movement, maneuver training, damage reduction 5/slashing, undead traits"
+special-qualities: "Darkvision 60 ft., evasion, channel resistance +4, fast movement, ki pool (3 points, magic), damage reduction 5/slashing, undead traits"
 defenses: "Fort 13, Ref 16, Will 18"
 abilities: "Str 17, Dex 16, Con —, Int 12, Wis 15, Cha 10"
 skills: "Acrobatics +11, Athletics +11, Intimidation +8, Perception +10, Sense Motive +8, Stealth +11, Theology +6"
@@ -35,16 +35,16 @@ pi-review: 2026-11-23
 # Zombie Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 5d8+8 (30 hp)
+- **Hit Dice**: 2d8+3d10+8 (33 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+3 Dex, +1 dodge, +2 Wis, +2 natural), touch 16, flat-footed 14
-- **Base Attack**: +3; **CMB**: +7; **CMD**: 22
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+3) or flurry of blows +5 melee (1d6+3)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+3); or flurry of blows +5/+5 melee (1d6+3)
+- **Base Attack**: +4; **CMB**: +7; **CMD**: 23
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +7 melee (1d6+3) or flurry of blows +7 melee (1d6+3)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +7 melee (1d6+3); or flurry of blows +7/+7 melee (1d6+3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (3/day, +3 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Monk#^monk-evasion|evasion]], [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], maneuver training, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/slashing, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Monk#^monk-evasion|evasion]], [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (3 points, magic), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/slashing, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
 - **Defenses**: Fort 13, Ref 16, Will 18
 - **Abilities**: Str 17, Dex 16, Con —, Int 12, Wis 15, Cha 10
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +11, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +11, [[rangoric-srd/skills/Theology|Theology]] +6

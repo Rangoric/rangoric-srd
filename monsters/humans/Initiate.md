@@ -3,19 +3,19 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d10+4 (15 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 Dex, +1 dodge, +2 Wis), touch 15, flat-footed 12"
-base-attack: "+1"
-cmb: "+3"
-cmd: "18"
-attack: "Unarmed strike +3 melee (1d6+2) or unarmed strike flurry of blows +2 melee (1d6+2) or masterwork shortspear +4 melee (1d6+2) or masterwork light crossbow +4 ranged (1d8/19–20) or masterwork shortspear +4 ranged (1d6+2)"
-full-attack: "Unarmed strike +3 melee (1d6+2); or unarmed strike flurry of blows +2/+2 melee (1d6+2); or masterwork shortspear +4 melee (1d6+2); or masterwork light crossbow +4 ranged (1d8/19–20); or masterwork shortspear +4 ranged (1d6+2)"
+base-attack: "+2"
+cmb: "+4"
+cmd: "19"
+attack: "Unarmed strike +4 melee (1d6+2) or unarmed strike flurry of blows +4 melee (1d6+2) or masterwork shortspear +5 melee (1d6+2) or masterwork light crossbow +5 ranged (1d8/19–20) or masterwork shortspear +5 ranged (1d6+2)"
+full-attack: "Unarmed strike +4 melee (1d6+2); or unarmed strike flurry of blows +4/+4 melee (1d6+2); or masterwork shortspear +5 melee (1d6+2); or masterwork light crossbow +5 ranged (1d8/19–20); or masterwork shortspear +5 ranged (1d6+2)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (2/day, +3 vs Fortitude)"
 special-qualities: "Evasion"
-defenses: "Fort 14, Ref 15, Will 15"
+defenses: "Fort 14, Ref 15, Will 12"
 abilities: "Str 15, Dex 14, Con 12, Int 10, Wis 15, Cha 8"
 skills: "Acrobatics +7, Athletics +6, Escape Artist +7, Perception +7, Sense Motive +7, Stealth +6"
 skill-ranks: "Acrobatics 2, Athletics 1, Escape Artist 2, Perception 2, Sense Motive 2, Stealth 1"
@@ -35,17 +35,17 @@ pi-review: 2026-11-24
 # Initiate
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d10+4 (15 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 Dex, +1 dodge, +2 Wis), touch 15, flat-footed 12
-- **Base Attack**: +1; **CMB**: +3; **CMD**: 18
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +3 melee (1d6+2) or unarmed strike flurry of blows +2 melee (1d6+2) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +4 melee (1d6+2) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d8/19–20) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +4 ranged (1d6+2)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +3 melee (1d6+2); or unarmed strike flurry of blows +2/+2 melee (1d6+2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +4 melee (1d6+2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d8/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +4 ranged (1d6+2)
+- **Base Attack**: +2; **CMB**: +4; **CMD**: 19
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +4 melee (1d6+2) or unarmed strike flurry of blows +4 melee (1d6+2) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +5 melee (1d6+2) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +5 ranged (1d8/19–20) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +5 ranged (1d6+2)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +4 melee (1d6+2); or unarmed strike flurry of blows +4/+4 melee (1d6+2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +5 melee (1d6+2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +5 ranged (1d8/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +5 ranged (1d6+2)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (2/day, +3 vs Fortitude)
 - **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]]
-- **Defenses**: Fort 14, Ref 15, Will 15
+- **Defenses**: Fort 14, Ref 15, Will 12
 - **Abilities**: Str 15, Dex 14, Con 12, Int 10, Wis 15, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +6
 - **Unassigned Flavor Skill Points**: 2

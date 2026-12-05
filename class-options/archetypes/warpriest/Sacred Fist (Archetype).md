@@ -28,7 +28,7 @@ Unlike many warpriests, sacred fists leave behind armor and shield and instead r
 
 These bonuses to AC apply even against touch attacks or when the sacred fist is flat-footed. He loses these bonuses when he is immobilized or [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]], when he wears any armor, when he carries a shield, or when he carries a medium or heavy load.
 
-**Flurry of Blows (Ex)**: At 1st level, a sacred fist can make a flurry of blows attack as a full-attack action. This ability works like the [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|monk ability of the same name]]. This ability replaces [[rangoric-srd/classes/Warpriest#^warpriest-sacred-weapon|sacred weapon]].
+**Flurry of Blows (Ex)**: At 1st level, a sacred fist can make a flurry of blows attack as a full-attack action. This ability works like the [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|monk ability of the same name]], using his warpriest level as his monk level. This ability replaces [[rangoric-srd/classes/Warpriest#^warpriest-sacred-weapon|sacred weapon]].
 
 **Unarmed Strike**: At 1st level, a sacred fist gains [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]] as a bonus feat. He uses his warpriest levels as monk levels for determining the amount of damage dealt with an [[rangoric-srd/classes/Monk#^monk-unarmed-strike|unarmed strike]]. This ability replaces [[rangoric-srd/classes/Warpriest#^warpriest-focus-weapon|focus weapon]].
 

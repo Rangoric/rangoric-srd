@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "12d8+18 (75 hp)"
+hit-dice: "12d10+18 (87 hp)"
 initiative: "+2"
 speed: "70 ft. (14 squares)"
 armor-class: "23 (+2 armor, +1 deflection, +2 Dex, +3 monk, +5 Wis), touch 21, flat-footed 21"
-base-attack: "+9"
+base-attack: "+12"
 cmb: "+15 (+17 trip)"
-cmd: "33 (35 vs. trip)"
-attack: "Masterwork quarterstaff +13 melee (1d6+3) or +1 unarmed strike +13 melee (2d6+4) or +1 unarmed strike flurry of blows +14 melee (2d6+3) or shuriken +11 ranged (1d2+3) or shuriken flurry of blows +12 ranged (1d2+3)"
-full-attack: "Masterwork quarterstaff +13/+8 melee (1d6+3); or +1 unarmed strike +13/+8 melee (2d6+4); or +1 unarmed strike flurry of blows +14/+14/+9/+9/+4 melee (2d6+3); or shuriken +11/+6 ranged (1d2+3); or shuriken flurry of blows +12/+12/+7/+7/+2 ranged (1d2+3)"
+cmd: "36 (38 vs. trip)"
+attack: "Masterwork quarterstaff +16 melee (1d6+3) or +1 unarmed strike +16 melee (2d6+4) or +1 unarmed strike flurry of blows +16 melee (2d6+3) or shuriken +14 ranged (1d2+3) or shuriken flurry of blows +14 ranged (1d2+3)"
+full-attack: "Masterwork quarterstaff +16/+11/+6 melee (1d6+3); or +1 unarmed strike +16/+11/+6 melee (2d6+4); or +1 unarmed strike flurry of blows +16/+16/+16/+11/+6 melee (2d6+3); or shuriken +14/+9/+4 ranged (1d2+3); or shuriken flurry of blows +14/+14/+14/+9/+4 ranged (1d2+3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (12/day, +11 vs Fortitude)"
-special-qualities: "Improved evasion, abundant step, diamond body, fast movement, high jump, ki pool (13 points, lawful, magic), maneuver training, purity of body, slow fall 60 ft., wholeness of body, immunity to disease and poison"
-defenses: "Fort 20, Ref 21, Will 24 (+2 vs. enchantments)"
+special-qualities: "Improved evasion, abundant step, diamond body, fast movement, high jump, ki pool (13 points, cold iron/silver, lawful, magic), purity of body, slow fall, wholeness of body, immunity to disease and poison"
+defenses: "Fort 20, Ref 21, Will 20 (+2 vs. enchantments)"
 abilities: "Str 16, Dex 15, Con 12, Int 10, Wis 20, Cha 8"
 skills: "Acrobatics +15, Athletics +11 (+39 jumping), Linguistics +12, Perception +20, Sense Motive +18, Society +6, Stealth +15, Theology +7"
 skill-ranks: "Acrobatics 10, Athletics 5, Linguistics 12, Perception 12, Sense Motive 10, Society 3, Stealth 10, Theology 4"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Swift Brawler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 12d8+18 (75 hp)
+- **Hit Dice**: 12d10+18 (87 hp)
 - **Initiative**: +2
 - **Speed**: 70 ft. (14 squares)
 - **Armor Class**: 23 (+2 armor, +1 deflection, +2 Dex, +3 monk, +5 Wis), touch 21, flat-footed 21
-- **Base Attack**: +9; **CMB**: +15 (+17 trip); **CMD**: 33 (35 vs. trip)
-- **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +13 melee (1d6+3) or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +13 melee (2d6+4) or +1 unarmed strike flurry of blows +14 melee (2d6+3) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +11 ranged (1d2+3) or shuriken flurry of blows +12 ranged (1d2+3)
-- **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +13/+8 melee (1d6+3); or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +13/+8 melee (2d6+4); or +1 unarmed strike flurry of blows +14/+14/+9/+9/+4 melee (2d6+3); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +11/+6 ranged (1d2+3); or shuriken flurry of blows +12/+12/+7/+7/+2 ranged (1d2+3)
+- **Base Attack**: +12; **CMB**: +15 (+17 trip); **CMD**: 36 (38 vs. trip)
+- **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +16 melee (1d6+3) or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +16 melee (2d6+4) or +1 unarmed strike flurry of blows +16 melee (2d6+3) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +14 ranged (1d2+3) or shuriken flurry of blows +14 ranged (1d2+3)
+- **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]] +16/+11/+6 melee (1d6+3); or +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +16/+11/+6 melee (2d6+4); or +1 unarmed strike flurry of blows +16/+16/+16/+11/+6 melee (2d6+3); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +14/+9/+4 ranged (1d2+3); or shuriken flurry of blows +14/+14/+14/+9/+4 ranged (1d2+3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (12/day, +11 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (13 points, lawful, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 60 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
-- **Defenses**: Fort 20, Ref 21, Will 24 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-improved-evasion|Improved evasion]], [[rangoric-srd/class-options/ki-powers/Abundant Step (Ki Power)|abundant step]], [[rangoric-srd/class-options/ki-powers/Diamond Body (Ki Power)|diamond body]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (13 points, cold iron/silver, lawful, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
+- **Defenses**: Fort 20, Ref 21, Will 20 (+2 vs. enchantments)
 - **Abilities**: Str 16, Dex 15, Con 12, Int 10, Wis 20, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +11 (+39 jumping), [[rangoric-srd/skills/Linguistics|Linguistics]] +12, [[rangoric-srd/skills/Perception|Perception]] +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Society|Society]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +7
 - **Unassigned Flavor Skill Points**: 3

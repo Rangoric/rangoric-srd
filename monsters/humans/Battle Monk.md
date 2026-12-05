@@ -3,21 +3,21 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "5d8+10 (32 hp)"
+hit-dice: "5d10+10 (37 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+1 armor, +2 Dex, +1 dodge, +1 monk, +4 Wis), touch 18, flat-footed 16"
-base-attack: "+3"
+base-attack: "+5"
 cmb: "+6"
-cmd: "22"
-attack: "Unarmed strike +5 melee (1d8+1) or unarmed strike flurry of blows +5 melee (1d8+1) or kama +5 melee (1d6+1) or kama flurry of blows +5 melee (1d6+1) or masterwork light crossbow +6 ranged (1d8/19–20)"
-full-attack: "Unarmed strike +5 melee (1d8+1); or unarmed strike flurry of blows +5/+5 melee (1d8+1); or kama +5 melee (1d6+1); or kama flurry of blows +5/+5 melee (1d6+1); or masterwork light crossbow +6 ranged (1d8/19–20)"
+cmd: "24"
+attack: "Unarmed strike +7 melee (1d8+1) or unarmed strike flurry of blows +7 melee (1d8+1) or kama +7 melee (1d6+1) or kama flurry of blows +7 melee (1d6+1) or masterwork light crossbow +8 ranged (1d8/19–20)"
+full-attack: "Unarmed strike +7 melee (1d8+1); or unarmed strike flurry of blows +7/+7 melee (1d8+1); or kama +7 melee (1d6+1); or kama flurry of blows +7/+7 melee (1d6+1); or masterwork light crossbow +8 ranged (1d8/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (5/day, +6 vs Fortitude, fatigued)"
-special-qualities: "Evasion, fast movement, high jump, ki pool (6 points, magic), maneuver training, slow fall 20 ft., immunity to disease"
-defenses: "Fort 16, Ref 17, Will 19 (+2 vs. enchantment)"
+special-qualities: "Evasion, fast movement, ki pool (6 points, magic), slow fall, immunity to disease"
+defenses: "Fort 16, Ref 17, Will 16 (+2 vs. enchantment)"
 abilities: "Str 13, Dex 14, Con 12, Int 10, Wis 18, Cha 8"
-skills: "Acrobatics +10, Athletics +7 (+16 jumping), Escape Artist +7, Perception +12, Sense Motive +12, Stealth +10"
+skills: "Acrobatics +10, Athletics +7 (+11 jumping), Escape Artist +7, Perception +12, Sense Motive +12, Stealth +10"
 skill-ranks: "Acrobatics 5, Athletics 3, Escape Artist 2, Perception 5, Sense Motive 5, Stealth 5"
 feats: "Blind-Fight, Combat Reflexes, Deflect Arrows, Dodge, Improved Unarmed Strike, Scorpion Style, Stunning Fist, Weapon Finesse"
 environment: "Any"
@@ -35,19 +35,19 @@ pi-review: 2026-11-24
 # Battle Monk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 5d8+10 (32 hp)
+- **Hit Dice**: 5d10+10 (37 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+1 armor, +2 Dex, +1 dodge, +1 monk, +4 Wis), touch 18, flat-footed 16
-- **Base Attack**: +3; **CMB**: +6; **CMD**: 22
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +5 melee (1d8+1) or unarmed strike flurry of blows +5 melee (1d8+1) or [[rangoric-srd/equipment/weapons/Kama|kama]] +5 melee (1d6+1) or kama flurry of blows +5 melee (1d6+1) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +6 ranged (1d8/19–20)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +5 melee (1d8+1); or unarmed strike flurry of blows +5/+5 melee (1d8+1); or [[rangoric-srd/equipment/weapons/Kama|kama]] +5 melee (1d6+1); or kama flurry of blows +5/+5 melee (1d6+1); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +6 ranged (1d8/19–20)
+- **Base Attack**: +5; **CMB**: +6; **CMD**: 24
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +7 melee (1d8+1) or unarmed strike flurry of blows +7 melee (1d8+1) or [[rangoric-srd/equipment/weapons/Kama|kama]] +7 melee (1d6+1) or kama flurry of blows +7 melee (1d6+1) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +7 melee (1d8+1); or unarmed strike flurry of blows +7/+7 melee (1d8+1); or [[rangoric-srd/equipment/weapons/Kama|kama]] +7 melee (1d6+1); or kama flurry of blows +7/+7 melee (1d6+1); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (5/day, +6 vs Fortitude, fatigued)
-- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (6 points, magic), maneuver training, [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 20 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
-- **Defenses**: Fort 16, Ref 17, Will 19 (+2 vs. enchantment)
+- **Special Qualities**: [[rangoric-srd/classes/Monk#^monk-evasion|Evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (6 points, magic), [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
+- **Defenses**: Fort 16, Ref 17, Will 16 (+2 vs. enchantment)
 - **Abilities**: Str 13, Dex 14, Con 12, Int 10, Wis 18, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +7 (+16 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +7 (+11 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deflect Arrows|Deflect Arrows]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Scorpion Style|Scorpion Style]], [[rangoric-srd/feats/Stunning Fist|Stunning Fist]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any

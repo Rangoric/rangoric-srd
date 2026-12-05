@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "11d8+66 (119 hp)"
+hit-dice: "11d10+66 (130 hp)"
 initiative: "+8"
 speed: "60 ft. (12 squares)"
 armor-class: "22 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +2 monk, +2 Wis), touch 20, flat-footed 17"
-base-attack: "+8"
+base-attack: "+11"
 cmb: "+15 (+17 grapple and trip)"
-cmd: "32"
-attack: "+1 unarmed strike +14 melee (1d10+5) or +1 unarmed strike flurry of blows +14 melee (1d10+5) or masterwork javelin +13 ranged (1d6+4)"
-full-attack: "+1 unarmed strike +14/+9 melee (1d10+5); or +1 unarmed strike flurry of blows +14/+14/+9/+9/+4 melee (1d10+5); or masterwork javelin +13 ranged (1d6+4)"
+cmd: "35"
+attack: "+1 unarmed strike +17 melee (1d10+5) or +1 unarmed strike flurry of blows +16 melee (1d10+5) or masterwork javelin +16 ranged (1d6+4)"
+full-attack: "+1 unarmed strike +17/+12/+7 melee (1d10+5); or +1 unarmed strike flurry of blows +16/+16/+16/+11/+6 melee (1d10+5); or masterwork javelin +16 ranged (1d6+4)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (11/day, +7 vs Fortitude)"
-special-qualities: "Darkvision 60 ft., improved evasion, fast movement, high jump, maneuver training, ki pool (7 points, cold iron/lawful/magic), slow fall 50 ft., wholeness of body (11 hit points), immunity to disease and poison"
-defenses: "Fort 23, Ref 23, Will 21 (+2 vs. enchantments)"
+special-qualities: "Darkvision 60 ft., improved evasion, fast movement, high jump, ki pool (7 points, cold iron/lawful/magic), slow fall, wholeness of body (11 hit points), immunity to disease and poison"
+defenses: "Fort 23, Ref 23, Will 17 (+2 vs. enchantments)"
 abilities: "Str 18, Dex 18, Con 18, Int 10, Wis 14, Cha 8"
 skills: "Acrobatics +18, Athletics +4 (+27 jumping), Escape Artist +18, Intimidation +13, Stealth +22"
 skill-ranks: "Acrobatics 11, Athletics 0, Escape Artist 11, Intimidation 11, Stealth 15"
@@ -36,17 +36,17 @@ pi-review: 2026-11-16
 # Hobgoblin Paragon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 11d8+66 (119 hp)
+- **Hit Dice**: 11d10+66 (130 hp)
 - **Initiative**: +8
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 22 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +2 monk, +2 Wis), touch 20, flat-footed 17
-- **Base Attack**: +8; **CMB**: +15 (+17 grapple and trip); **CMD**: 32
-- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +14 melee (1d10+5) or +1 unarmed strike flurry of blows +14 melee (1d10+5) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Javelin|javelin]] +13 ranged (1d6+4)
-- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +14/+9 melee (1d10+5); or +1 unarmed strike flurry of blows +14/+14/+9/+9/+4 melee (1d10+5); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Javelin|javelin]] +13 ranged (1d6+4)
+- **Base Attack**: +11; **CMB**: +15 (+17 grapple and trip); **CMD**: 35
+- **Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +17 melee (1d10+5) or +1 unarmed strike flurry of blows +16 melee (1d10+5) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Javelin|javelin]] +16 ranged (1d6+4)
+- **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Unarmed Strike|unarmed strike]] +17/+12/+7 melee (1d10+5); or +1 unarmed strike flurry of blows +16/+16/+16/+11/+6 melee (1d10+5); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Javelin|javelin]] +16 ranged (1d6+4)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (11/day, +7 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], maneuver training, [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (7 points, cold iron/lawful/magic), [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 50 ft., [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]] (11 hit points), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
-- **Defenses**: Fort 23, Ref 23, Will 21 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (7 points, cold iron/lawful/magic), [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]] (11 hit points), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
+- **Defenses**: Fort 23, Ref 23, Will 17 (+2 vs. enchantments)
 - **Abilities**: Str 18, Dex 18, Con 18, Int 10, Wis 14, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +18, [[rangoric-srd/skills/Athletics|Athletics]] +4 (+27 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +22
 - **Unassigned Flavor Skill Points**: 11

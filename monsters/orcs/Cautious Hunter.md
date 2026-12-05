@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "10d8+25 (73 hp)"
+hit-dice: "10d10+25 (83 hp)"
 initiative: "+5"
 speed: "60 ft. (12 squares)"
 armor-class: "21 (+2 armor, +1 Dex, +1 dodge, +2 monk, +2 natural, +3 Wis), touch 17, flat-footed 19"
-base-attack: "+7"
+base-attack: "+10"
 cmb: "+14 (+17 bull rush)"
-cmd: "28 (30 vs. bull rush)"
-attack: "Unarmed strike +11 melee (1d10+4) or masterwork falchion +12 melee (2d4+6/18–20) or unarmed strike flurry of blows +12 melee (1d10+4) or heavy crossbow +8 ranged (1d10/19–20)"
-full-attack: "Unarmed strike +11/+6 melee (1d10+4); or masterwork falchion +12/+7 melee (2d4+6/18–20); or unarmed strike flurry of blows +12/+12/+7/+7 melee (1d10+4); or heavy crossbow +8 ranged (1d10/19–20)"
+cmd: "31 (33 vs. bull rush)"
+attack: "Unarmed strike +14 melee (1d10+4) or masterwork falchion +15 melee (2d4+6/18–20) or unarmed strike flurry of blows +14 melee (1d10+4) or heavy crossbow +11 ranged (1d10/19–20)"
+full-attack: "Unarmed strike +14/+9 melee (1d10+4); or masterwork falchion +15/+10 melee (2d4+6/18–20); or unarmed strike flurry of blows +14/+14/+9 melee (1d10+4); or heavy crossbow +11 ranged (1d10/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Flurry of blows, stunning fist (10/day, +8 vs Fortitude)"
-special-qualities: "Darkvision 60 ft., see invisibility, improved evasion, orc ferocity, fast movement, high jump, ki pool (10 points, lawful, magic), maneuver training, orc blood, purity of body, slow fall 50 ft., weapon familiarity, wholeness of body, immunity to disease"
-defenses: "Fort 19, Ref 18, Will 20 (+2 vs. enchantments)"
+special-qualities: "Darkvision 60 ft., see invisibility, improved evasion, orc ferocity, fast movement, high jump, ki pool (10 points, cold iron/silver, lawful, magic), orc blood, purity of body, slow fall, weapon familiarity, wholeness of body, immunity to disease"
+defenses: "Fort 19, Ref 18, Will 16 (+2 vs. enchantments)"
 abilities: "Str 18, Dex 12, Con 14, Int 10, Wis 16, Cha 8"
 skills: "Acrobatics +6, Athletics +12 (+34 jumping), Fieldcraft +8, Intimidation +9, Perception +12, Sense Motive +16, Society +4, Stealth +19"
 skill-ranks: "Acrobatics 2, Athletics 5, Fieldcraft 2, Intimidation 7, Perception 6, Sense Motive 10, Society 1, Stealth 15"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Cautious Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 10d8+25 (73 hp)
+- **Hit Dice**: 10d10+25 (83 hp)
 - **Initiative**: +5
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 21 (+2 armor, +1 Dex, +1 dodge, +2 monk, +2 natural, +3 Wis), touch 17, flat-footed 19
-- **Base Attack**: +7; **CMB**: +14 (+17 bull rush); **CMD**: 28 (30 vs. bull rush)
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +11 melee (1d10+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Falchion|falchion]] +12 melee (2d4+6/18–20) or unarmed strike flurry of blows +12 melee (1d10+4) or [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +8 ranged (1d10/19–20)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +11/+6 melee (1d10+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Falchion|falchion]] +12/+7 melee (2d4+6/18–20); or unarmed strike flurry of blows +12/+12/+7/+7 melee (1d10+4); or [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +8 ranged (1d10/19–20)
+- **Base Attack**: +10; **CMB**: +14 (+17 bull rush); **CMD**: 31 (33 vs. bull rush)
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +14 melee (1d10+4) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Falchion|falchion]] +15 melee (2d4+6/18–20) or unarmed strike flurry of blows +14 melee (1d10+4) or [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +11 ranged (1d10/19–20)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +14/+9 melee (1d10+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Falchion|falchion]] +15/+10 melee (2d4+6/18–20); or unarmed strike flurry of blows +14/+14/+9 melee (1d10+4); or [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +11 ranged (1d10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|Flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (10/day, +8 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., _[[rangoric-srd/spells/See Invisibility|see invisibility]]_, [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (10 points, lawful, magic), maneuver training, [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 50 ft., [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
-- **Defenses**: Fort 19, Ref 18, Will 20 (+2 vs. enchantments)
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., _[[rangoric-srd/spells/See Invisibility|see invisibility]]_, [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (10 points, cold iron/silver, lawful, magic), [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/races/Half-Orc|weapon familiarity]], [[rangoric-srd/class-options/ki-powers/Wholeness of Body (Ki Power)|wholeness of body]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
+- **Defenses**: Fort 19, Ref 18, Will 16 (+2 vs. enchantments)
 - **Abilities**: Str 18, Dex 12, Con 14, Int 10, Wis 16, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+34 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8, [[rangoric-srd/skills/Intimidation|Intimidation]] +9, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +16, [[rangoric-srd/skills/Society|Society]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +19
 - **Unassigned Flavor Skill Points**: 10

@@ -4,19 +4,19 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "4d8+4 (25 hp)"
+hit-dice: "4d10+4 (29 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +1 Dex, +1 dodge, +1 monk, +1 size, +3 Wis), touch 17, flat-footed 19"
-base-attack: "+3"
+base-attack: "+4"
 cmb: "+4"
-cmd: "19"
-attack: "Unarmed strike +6 melee (1d6+1) or +1 kama +6 melee (1d4+2) or unarmed strike flurry of blows +5 melee (1d6+1) or shuriken +5 ranged (1d1+1) or shuriken flurry of blows +4 ranged (1d1+1)"
-full-attack: "Unarmed strike +6 melee (1d6+1); or +1 kama +6 melee (1d4+2); or unarmed strike flurry of blows +5/+5 melee (1d6+1); or shuriken +5 ranged (1d1+1); or shuriken flurry of blows +4/+4 ranged (1d1+1)"
+cmd: "20"
+attack: "Unarmed strike +7 melee (1d6+1) or +1 kama +7 melee (1d4+2) or unarmed strike flurry of blows +7 melee (1d6+1) or shuriken +6 ranged (1d1+1) or shuriken flurry of blows +6 ranged (1d1+1)"
+full-attack: "Unarmed strike +7 melee (1d6+1); or +1 kama +7 melee (1d4+2); or unarmed strike flurry of blows +7/+7 melee (1d6+1); or shuriken +6 ranged (1d1+1); or shuriken flurry of blows +6/+6 ranged (1d1+1)"
 space-reach: "5 ft./5 ft."
 special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids, flurry of blows, stunning fist (4/day, +5 vs Fortitude)"
-special-qualities: "Low-light vision, defensive training (+4 dodge bonus to AC vs. giants), evasion, fast movement, ki pool (5 points, magic), maneuver training, slow fall 20 ft."
-defenses: "Fort 15, Ref 16, Will 18 (+2 vs. enchantments and illusions)"
+special-qualities: "Low-light vision, defensive training (+4 dodge bonus to AC vs. giants), evasion, fast movement, ki pool (5 points, magic), slow fall"
+defenses: "Fort 15, Ref 16, Will 15 (+2 vs. enchantments and illusions)"
 abilities: "Str 12, Dex 13, Con 10, Int 12, Wis 16, Cha 12"
 skills: "Acrobatics +8, Athletics +6, Deception +5, Perception +12, Stealth +12"
 skill-ranks: "Acrobatics 4, Athletics 2, Deception 1, Perception 6, Stealth 4"
@@ -36,17 +36,17 @@ pi-review: 2026-11-24
 # Spry Ambusher
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 4d8+4 (25 hp)
+- **Hit Dice**: 4d10+4 (29 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +1 Dex, +1 dodge, +1 monk, +1 size, +3 Wis), touch 17, flat-footed 19
-- **Base Attack**: +3; **CMB**: +4; **CMD**: 19
-- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+1) or +1 [[rangoric-srd/equipment/weapons/Kama|kama]] +6 melee (1d4+2) or unarmed strike flurry of blows +5 melee (1d6+1) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +5 ranged (1d1+1) or shuriken flurry of blows +4 ranged (1d1+1)
-- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +6 melee (1d6+1); or +1 [[rangoric-srd/equipment/weapons/Kama|kama]] +6 melee (1d4+2); or unarmed strike flurry of blows +5/+5 melee (1d6+1); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +5 ranged (1d1+1); or shuriken flurry of blows +4/+4 ranged (1d1+1)
+- **Base Attack**: +4; **CMB**: +4; **CMD**: 20
+- **Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +7 melee (1d6+1) or +1 [[rangoric-srd/equipment/weapons/Kama|kama]] +7 melee (1d4+2) or unarmed strike flurry of blows +7 melee (1d6+1) or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +6 ranged (1d1+1) or shuriken flurry of blows +6 ranged (1d1+1)
+- **Full Attack**: [[rangoric-srd/equipment/weapons/Unarmed Strike|Unarmed strike]] +7 melee (1d6+1); or +1 [[rangoric-srd/equipment/weapons/Kama|kama]] +7 melee (1d4+2); or unarmed strike flurry of blows +7/+7 melee (1d6+1); or [[rangoric-srd/equipment/weapons/Shuriken|shuriken]] +6 ranged (1d1+1); or shuriken flurry of blows +6/+6 ranged (1d1+1)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (4/day, +5 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Monk#^monk-evasion|evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (5 points, magic), maneuver training, [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 20 ft.
-- **Defenses**: Fort 15, Ref 16, Will 18 (+2 vs. enchantments and illusions)
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Monk#^monk-evasion|evasion]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (5 points, magic), [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]]
+- **Defenses**: Fort 15, Ref 16, Will 15 (+2 vs. enchantments and illusions)
 - **Abilities**: Str 12, Dex 13, Con 10, Int 12, Wis 16, Cha 12
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Deception|Deception]] +5, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +12
 - **Unassigned Flavor Skill Points**: 4

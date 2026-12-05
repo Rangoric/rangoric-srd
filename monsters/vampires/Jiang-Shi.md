@@ -4,21 +4,21 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid"]
-hit-dice: "5d8++25 (51 hp)"
+hit-dice: "5d10+25 (56 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+6 Dex, +1 dodge, +3 natural, +1 monk, +4 Wis), touch 22, flat-footed 18"
-base-attack: "+3"
+base-attack: "+5"
 cmb: "+8 (+12 grapple)"
-cmd: "28 (can't be tripped)"
-attack: "Claw +9 melee (1d8+3/19–20 plus grab) or bite +9 melee (1d6+3)"
-full-attack: "2 claws +9 melee (1d8+3/19–20 plus grab) and bite +9 melee (1d6+3)"
+cmd: "30 (can't be tripped)"
+attack: "Claw +11 melee (1d8+3/19–20 plus grab) or bite +11 melee (1d6+3)"
+full-attack: "2 claws +11 melee (1d8+3/19–20 plus grab) and bite +11 melee (1d6+3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Brutal claws, drain chi (+5 vs Fortitude), flurry of blows, stunning fist (5/day, +6 vs Fortitude)"
-special-qualities: "Blindsight 60 ft. (breathing creatures only), darkvision 60 ft., fast healing 5, channel resistance +4, evasion, prayer scroll, fast movement, high jump, ki pool (6 points, magic), maneuver training, purity of body, slow fall 20 ft., still mind, damage reduction 10/magic and slashing, immunity to disease and spell completion and spell trigger effects, undead traits, resistance to cold 20, jiang-shi weaknesses"
-defenses: "Fort 18, Ref 21, Will 19"
+special-qualities: "Blindsight 60 ft. (breathing creatures only), darkvision 60 ft., fast healing 5, channel resistance +4, evasion, prayer scroll, fast movement, ki pool (6 points, magic), purity of body, slow fall, still mind, damage reduction 10/magic and slashing, immunity to disease and spell completion and spell trigger effects, undead traits, resistance to cold 20, jiang-shi weaknesses"
+defenses: "Fort 18, Ref 21, Will 16"
 abilities: "Str 16, Dex 23, Con —, Int 12, Wis 18, Cha 16"
-skills: "Acrobatics +25, Athletics +11 (+16 jumping), Escape Artist +14, Perception +23, Sense Motive +12, Stealth +22"
+skills: "Acrobatics +25, Athletics +11 (+11 jumping), Escape Artist +14, Perception +23, Sense Motive +12, Stealth +22"
 skill-ranks: "Acrobatics 8, Athletics 5, Escape Artist 5, Perception 7, Sense Motive 7, Stealth 5"
 feats: "Combat Reflexes, Deflect Arrows, Dodge, Improved Initiative, Improved Unarmed Strike, Mobility, Power Attack, Skill Focus (Acrobatics, Perception), Spring Attack, Stunning Fist, Toughness, Weapon Finesse"
 environment: "Any"
@@ -36,19 +36,19 @@ pi-review: 2026-11-23
 # Jiang-Shi
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid)
-- **Hit Dice**: 5d8++25 (51 hp)
+- **Hit Dice**: 5d10+25 (56 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+6 Dex, +1 dodge, +3 natural, +1 monk, +4 Wis), touch 22, flat-footed 18
-- **Base Attack**: +3; **CMB**: +8 (+12 grapple); **CMD**: 28 (can't be tripped)
-- **Attack**: Claw +9 melee (1d8+3/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or bite +9 melee (1d6+3)
-- **Full Attack**: 2 claws +9 melee (1d8+3/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and bite +9 melee (1d6+3)
+- **Base Attack**: +5; **CMB**: +8 (+12 grapple); **CMD**: 30 (can't be tripped)
+- **Attack**: Claw +11 melee (1d8+3/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or bite +11 melee (1d6+3)
+- **Full Attack**: 2 claws +11 melee (1d8+3/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and bite +11 melee (1d6+3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/monsters/vampires/Jiang-Shi#^brutal-claws|Brutal claws]], [[rangoric-srd/monsters/vampires/Jiang-Shi#^drain-chi|drain chi]] (+5 vs Fortitude), [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]] (5/day, +6 vs Fortitude)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft. (breathing creatures only), [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5, [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/classes/Monk#^monk-evasion|evasion]], [[rangoric-srd/monsters/vampires/Jiang-Shi#^prayer-scroll|prayer scroll]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/class-options/ki-powers/High Jump (Ki Power)|high jump]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (6 points, magic), maneuver training, [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] 20 ft., [[rangoric-srd/classes/Monk#^monk-still-mind|still mind]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic and slashing, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and spell completion and spell trigger effects, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 20, [[rangoric-srd/monsters/vampires/Jiang-Shi#^weaknesses|jiang-shi weaknesses]]
-- **Defenses**: Fort 18, Ref 21, Will 19
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft. (breathing creatures only), [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5, [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/classes/Monk#^monk-evasion|evasion]], [[rangoric-srd/monsters/vampires/Jiang-Shi#^prayer-scroll|prayer scroll]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], [[rangoric-srd/classes/Monk#^monk-ki-pool|ki pool]] (6 points, magic), [[rangoric-srd/classes/Monk#^monk-purity-of-body|purity of body]], [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]], [[rangoric-srd/classes/Monk#^monk-still-mind|still mind]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic and slashing, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and spell completion and spell trigger effects, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 20, [[rangoric-srd/monsters/vampires/Jiang-Shi#^weaknesses|jiang-shi weaknesses]]
+- **Defenses**: Fort 18, Ref 21, Will 16
 - **Abilities**: Str 16, Dex 23, Con —, Int 12, Wis 18, Cha 16
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +25, [[rangoric-srd/skills/Athletics|Athletics]] +11 (+16 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +14, [[rangoric-srd/skills/Perception|Perception]] +23, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +22
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +25, [[rangoric-srd/skills/Athletics|Athletics]] +11 (+11 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +14, [[rangoric-srd/skills/Perception|Perception]] +23, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Stealth|Stealth]] +22
 - **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deflect Arrows|Deflect Arrows]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Acrobatics, Perception), [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Stunning Fist|Stunning Fist]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any
