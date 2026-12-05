@@ -15,6 +15,6 @@ tags: [item]
 
 _Remedy_
 
-This herbal salve can be applied directly to the skin to prevent the effects of contact poisons. If a creature touches a contact poison, but you apply the salve within 1 round of contact, the poison rolls its attack twice and uses the lower result.
+This herbal salve can be applied directly to the skin to prevent the effects of contact poisons. If a creature touches a contact poison, but you apply the salve within 1 round of contact, the poison [[rangoric-srd/rules/Basics#Fortune and Misfortune|rolls its attack twice and uses the lower result]].
 
 **Construction**: [[rangoric-srd/skills/Alchemy|Alchemy]] DC 15; Price 15 gp.

@@ -12,6 +12,6 @@ tags: [item]
 
 # Antiplague
 
-If you drink a vial of this foul-tasting, milky tonic, you gain a +5 alchemical bonus on Fortitude Defense against disease for the next hour. If already infected, the disease rolls twice (without the +5 bonus) when it attacks you that day and takes the worse result.
+If you drink a vial of this foul-tasting, milky tonic, you gain a +5 alchemical bonus on Fortitude Defense against disease for the next hour. If already infected, the disease [[rangoric-srd/rules/Basics#Fortune and Misfortune|rolls twice (without the +5 bonus) when it attacks you that day and takes the worse result]].
 
 [[rangoric-srd/skills/Alchemy|Alchemy]] DC 25; Price 50 gp/vial.

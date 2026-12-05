@@ -13,7 +13,7 @@ tags: [item, ring]
 
 # Ring of Battle Prowess
 
-When this ring is worn, it increases the chance that attacks are successful. Whenever the character makes an attack while wearing this ring, roll two dice for each attack, and take the more favorable result. This power does not enact until it has been worn continuously for at least 24 hours.
+When this ring is worn, it increases the chance that attacks are successful. Whenever the character makes an attack while wearing this ring, [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll two dice for each attack, and take the more favorable result]]. This power does not enact until it has been worn continuously for at least 24 hours.
 
 A _ring of battle prowess_ can only function twice per day for up to three rounds per activation.
 

@@ -37,4 +37,4 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **15 Ranks**: When you fail a Knowledge check, you can reroll the check at a –10 penalty. The competence bonus above also applies to defenses against exceptional, spell-like, or supernatural abilities used by creatures you identify.
 
-**20 Ranks**: Whenever you attempt a Knowledge check, you can roll twice and take the better result.
+**20 Ranks**: Whenever you attempt a Knowledge check, you can [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the better result]].

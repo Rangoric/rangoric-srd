@@ -208,7 +208,7 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **5 Ranks**: When using Background checks to earn income, you earn gold pieces equal to the result of your check each week.
 
-**10 Ranks**: When attempting Background checks with a profession, you can roll twice and take the better result. When answering questions about your profession, you can always take 10.
+**10 Ranks**: When attempting Background checks with a profession, you can [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the better result]]. When answering questions about your profession, you can always take 10.
 
 **15 Ranks**: You can attempt checks to earn income once per day instead of once per week.
 

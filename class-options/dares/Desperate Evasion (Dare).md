@@ -11,4 +11,4 @@ pi-review: 2026-11-10
 
 _A [[rangoric-srd/class-options/dares/Dares|dare]] (Ex) for gunslingers and swashbucklers._
 
-While this dare is active, you gain the [[rangoric-srd/classes/Rogue#^rogue-evasion|evasion]] class feature. If you already have this class feature, while this dare is active attacks against your Reflex roll twice and take the lower result. You regain 1 grit or panache point when two attacks miss your Reflex while using this dare.
+While this dare is active, you gain the [[rangoric-srd/classes/Rogue#^rogue-evasion|evasion]] class feature. If you already have this class feature, while this dare is active attacks against your Reflex [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the lower result]]. You regain 1 grit or panache point when two attacks miss your Reflex while using this dare.

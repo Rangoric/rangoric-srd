@@ -18,7 +18,7 @@ Metal represents firmness, rigidity, persistence, strength, determination, and e
 
 Whenever you cast a spell that deals hit point damage, you deal extra damage to creatures made of metal or wearing medium or heavy metal armor. Affected creatures take additional damage equal to 1/2 your wizard level. This bonus damage is not increased by Empower Spell or similar effects. This bonus only applies once to a spell, not once per missile or ray, and cannot be split between multiple missiles or rays. The damage is of the same type as the spell.
 
-**Metal Rending (Su)**: At 20th level, whenever you cast a spell on a creature made of metal or wearing medium or heavy armor, you can roll twice to penetrate the creature's spell resistance and take the better result.
+**Metal Rending (Su)**: At 20th level, whenever you cast a spell on a creature made of metal or wearing medium or heavy armor, you can [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice to penetrate the creature's spell resistance and take the better result]].
 
 **Iron Skin (Su)**: You gain a +2 armor bonus to your Armor Class for 10 minutes; this bonus increases by +1 for every 5 caster levels (maximum +6 at 20th level). You can use this ability a number of times per day equal to 3 + your Intelligence bonus.
 

@@ -106,7 +106,7 @@ Each graven guardian gains a special ability from two domains assigned during co
 
 **[[rangoric-srd/class-options/domains/Liberation Domain|Liberation]] (Su)**: _Unfettered_ —The graven guardian gains a +4 bonus to its CMD.
 
-**[[rangoric-srd/class-options/domains/Luck Domain|Luck]] (Su)**: _Lucky_ —Once per day, the graven guardian may make an attack against its defense roll twice and take the worse of the two results as the actual result.
+**[[rangoric-srd/class-options/domains/Luck Domain|Luck]] (Su)**: _Lucky_ —Once per day, the graven guardian may make an attack against its defense [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the worse of the two results]] as the actual result.
 
 **[[rangoric-srd/class-options/domains/Madness Domain|Madness]] (Su)**: _[[rangoric-srd/spells/Confusion|Confusion]]_ —The graven guardian can cast _[[rangoric-srd/spells/Confusion|confusion]]_ once per day as a spell-like ability.
 

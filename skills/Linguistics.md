@@ -110,7 +110,7 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **15 Ranks**: You can decipher magical writings (as read magic) by succeeding at a Linguistics check (DC = 25 + caster level). If you identify a written magical trap in this way, you gain a +2 circumstance bonus on Engineering checks to disarm it.
 
-**20 Ranks**: You can attempt to decipher magical or nonmagical text at a rate of one page per round. If you instead spend 1 minute per page, roll twice and take the better result.
+**20 Ranks**: You can attempt to decipher magical or nonmagical text at a rate of one page per round. If you instead spend 1 minute per page, [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the better result]].
 
 ## Occult Unlocks
 
