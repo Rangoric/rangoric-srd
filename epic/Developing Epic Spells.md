@@ -15,24 +15,36 @@ The final Casting DC is the most significant gauge of the epic spell’s power. 
 
 An epic spell developed by an arcane spellcaster is arcane, and an epic spell developed by a divine spellcaster is divine. A character who can cast both divine and arcane epic spells chooses whether a particular spell he or she develops will be arcane or divine. If that same caster uses the heal or life seed in an epic spell, that spell is always considered divine. All the epic spells described here can be developed independently by a character who spends the necessary time, money, and experience points. Alternatively, a character can use those spells as a starting point when creating customized versions of the spells.
 
-| Seed         | Base Casting DC | Seed      | Base Casting DC |
-| ------------ | --------------- | --------- | --------------- |
-| Afflict      | 14              | Energy    | 19              |
-| Animate      | 25              | Foresee   | 17              |
-| Animate dead | 23              | Fortify   | 17              |
-| Armor        | 14              | Heal\*    | 25              |
-| Banish       | 27              | Life\*    | 27              |
-| Compel       | 19              | Reflect   | 27              |
-| Conceal      | 17              | Reveal    | 19              |
-| Conjure      | 21              | Slay      | 25              |
-| Contact      | 23              | Summon    | 14              |
-| Delude       | 14              | Transform | 21              |
-| Destroy      | 29              | Transport | 27              |
-| Dispel       | 19              | Ward      | 14              |
+| Seed         | Base Casting DC | Fields                              |
+| ------------ | --------------- | ----------------------------------- |
+| Afflict      | 14              | Nature, Psychic                     |
+| Animate      | 25              | Nature, Dungeoneering               |
+| Animate dead | 23              | Theology                            |
+| Armor        | 14              | Arcana                              |
+| Banish       | 27              | Theology                            |
+| Compel       | 19              | Arcana, Theology, Psionics, Psychic |
+| Conceal      | 17              | Arcana                              |
+| Conjure      | 21              | Arcana                              |
+| Contact      | 23              | Theology, Psionics, Psychic         |
+| Delude       | 14              | Arcana, Psionics, Psychic           |
+| Destroy      | 29              | Arcana                              |
+| Dispel       | 19              | Arcana                              |
+| Energy       | 19              | Arcana, Nature                      |
+| Foresee      | 17              | Psionics, Psychic, Society          |
+| Fortify      | 17              | Theology, Nature, Dungeoneering     |
+| Heal         | 25              | Theology, Nature                    |
+| Life         | 27              | Theology, Nature                    |
+| Reflect      | 27              | Arcana, Psionics                    |
+| Reveal       | 19              | Psionics, Psychic, Society          |
+| Slay         | 25              | Theology                            |
+| Summon       | 14              | Theology, Nature                    |
+| Transform    | 21              | Arcana, Nature                      |
+| Transport    | 27              | Theology, Psionics, Society         |
+| Ward         | 14              | Arcana, Theology, Dungeoneering     |
 
-\*Spellcasters without at least 21 ranks in Theology or Nature may not use heal or life spell seeds.
+Fields: Each seed belongs to one or more [[rangoric-srd/skills/Knowledge|Knowledge skills]], its fields, shown in the table and in its description. You can use a seed in an epic spell you develop only if you have 21 ranks in one of its fields. ^seed-fields
 
-Resource Cost: The development of an epic spell uses up raw materials costing a number of gold pieces equal to 9,000 xthe final Casting DC of the epic spell being developed.
+Resource Cost: The development of an epic spell uses up raw materials costing a number of gold pieces equal to 9,000 x the final Casting DC of the epic spell being developed.
 
 Development Time: Developing an epic spell takes one day for each 50,000 gp in resources required to develop the spell, rounded up to whole days.
 
@@ -68,7 +80,7 @@ Approval: This is the final step, and it’s critically important. The epic spel
 
 ###### Epic Psionic Seeds
 
-Psionic characters can acquire epic powers.  Generally, all the epic spell rules work for epic powers as well, except as noted below for displays.
+Psionic characters can acquire epic powers. Generally, all the epic spell rules work for epic powers as well, except as noted below for displays.
 
 Psionic characters take the Epic Manifestation feat, which works just like the Epic Spellcasting feat. The prerequisites for this feat are 21 ranks of Psionics and the ability to manifest 9th-level psionic powers.
 
@@ -178,12 +190,13 @@ Table: Additional Participants in Rituals
 
 ### Seed Descriptions
 
-Each seed description hereafter follows the same format used for 0- to 9th-level spells. An additional line, Casting DC, indicates the base DC of the casting check required to cast an epic spell with this seed.
+Each seed description hereafter follows the same format used for 0- to 9th-level spells. An additional line, Casting DC, indicates the base DC of the casting check required to cast an epic spell with this seed, and Fields names the Knowledge skills that open it.
 
-###### Seed:Afflict
+###### Seed: Afflict
 
 Enchantment (Compulsion) \[Fear, Mind-Affecting\]  
 Casting DC: 14  
+Fields: Nature, Psychic  
 Components: V, S  
 Casting Time: 1 standard action  
 Range: 300 ft.  
@@ -194,10 +207,11 @@ Spell Resistance: Yes
 
 Afflicts the target with a -2 morale penalty on attack rolls, checks, and defenses. For each additional -1 penalty assessed on either the target’s attack rolls, checks, or defenses, increase the Casting DC by +2. A character may also develop a spell with this seed that afflicts the target with a -1 penalty on caster level checks, a -1 penalty to an ability score, a -1 penalty to spell resistance, or a -1 penalty to some other aspect of the target. For each additional -1 penalty assessed in one of the above categories, increase the Casting DC by +4. This seed can afflict a character’s ability scores to the point where they reach 0, except for Constitution where 1 is the minimum. If a factor is applied to increase the duration of this seed, ability score penalties instead become ability damage. If a factor is applied to make the duration permanent, any ability score penalties become permanent ability drain. Finally, by increasing the Casting DC by +2, one of the target’s senses can be afflicted: sight, smell, hearing, taste, touch, or a special sense the target possesses. If the spell hits the target’s defense, the sense selected doesn’t function for the spell’s duration, with all attendant penalties that apply for losing the specified sense.
 
-###### Seed:Animate
+###### Seed: Animate
 
 Transmutation  
 Casting DC: 25  
+Fields: Nature, Dungeoneering  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 300 ft.  
@@ -208,10 +222,11 @@ Spell Resistance: No
 
 This seed can imbue inanimate objects with mobility and a semblance of life (not actual life). The animated object attacks whomever or whatever the caster initially designates. The animated object can be of any nonmagical material. The caster can also animate part of a larger mass of raw matter, such as a volume of water in the ocean, part of a stony wall, or the earth itself, as long as the volume of material does not exceed 20 cubic feet. For each additional 10 cubic feet of matter animated, increase the Casting DC by +1, up to 1,000 cubic feet. For each additional 100 cubic feet of matter animated after the first 1,000 cubic feet, increase the Casting DC by +1. For each additional Hit Die granted to an animated object of a given size, increase the Casting DC by +2. To animate attended objects (objects carried or worn by another creature), increase the Casting DC by +10.
 
-###### Seed:Animate Dead
+###### Seed: Animate Dead
 
 Necromancy \[Evil\]  
 Casting DC: 23  
+Fields: Theology  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Touch  
@@ -238,6 +253,7 @@ Type of Undead: All types of undead can be created with the animate dead seed, a
 
 Conjuration (Creation) \[Force\]  
 Casting DC: 14  
+Fields: Arcana  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Touch  
@@ -252,6 +268,7 @@ This seed grants a creature additional armor, providing a +4 bonus to Armor Clas
 
 Abjuration  
 Casting DC: 27  
+Fields: Theology  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 75 ft.  
@@ -266,6 +283,7 @@ This seed forces extraplanar creatures out of the caster’s home plane. The cas
 
 Enchantment (Compulsion) \[Mind-Affecting\]  
 Casting DC: 19  
+Fields: Arcana, Theology, Psionics, Psychic  
 Components: V, M  
 Casting Time: 1 minute  
 Range: 75 ft.  
@@ -280,6 +298,7 @@ This seed compels a target to follow a course of activity. At the basic level of
 
 Illusion (Glamer)  
 Casting DC: 17  
+Fields: Arcana  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Personal or touch  
@@ -294,6 +313,7 @@ This seed can conceal a creature or object touched from sight, even from darkvis
 
 Conjuration (Creation)  
 Casting DC: 21  
+Fields: Arcana  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 0 ft.  
@@ -310,6 +330,7 @@ The conjure seed can be used in conjunction with the life and fortify seeds for 
 
 Divination  
 Casting DC: 23  
+Fields: Theology, Psionics, Psychic  
 Components: V, S  
 Casting Time: 1 minute  
 Range: See text  
@@ -326,6 +347,7 @@ At the base Casting DC of 20, a caster can also use the contact seed to imbue an
 
 Illusion (Figment)  
 Casting DC: 14  
+Fields: Arcana, Psionics, Psychic  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 12,000 ft.  
@@ -340,6 +362,7 @@ A spell developed with the delude seed creates the visual illusion of an object,
 
 Transmutation  
 Casting DC: 29  
+Fields: Arcana  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 12,000 ft.  
@@ -354,6 +377,7 @@ This seed deals 20d6 points of damage to the target. The damage is of no particu
 
 Abjuration  
 Casting DC: 19  
+Fields: Arcana  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 300 ft.  
@@ -368,6 +392,7 @@ This seed can end ongoing spells that have been cast on a creature or object, te
 
 Evocation \[Acid, Fire, Electricity, Cold, or Sonic\]  
 Casting DC: 19  
+Fields: Arcana, Nature  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 300 ft. or touched creature or object of 2,000 lb. or less  
@@ -384,6 +409,7 @@ The caster can also use the energy seed to create a spell that carefully release
 
 Divination  
 Casting DC: 17  
+Fields: Psionics, Psychic, Society  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Personal  
@@ -396,6 +422,7 @@ The caster can foretell the immediate future, or gain information about specific
 
 Transmutation  
 Casting DC: 17 (see text)  
+Fields: Theology, Nature, Dungeoneering  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Touch  
@@ -430,6 +457,7 @@ A special use of the fortify seed grants the target a permanent +1 year to its c
 
 Conjuration (Healing)  
 Casting DC: 25  
+Fields: Theology, Nature  
 Components: V, S, DF  
 Casting Time: 1 minute  
 Range: Touch  
@@ -442,12 +470,13 @@ Spells developed with the heal seed channel positive energy into a creature to w
 
 Against undead, the influx of positive energy causes the loss of all but 1d4 hit points if it hits the undead’s Fortitude.
 
-An epic caster with 21 ranks in Arcana, Nature, or Theology can cast a spell developed with a special version of the heal seed that flushes negative energy into the subject, healing undead completely but causing the loss of all but 1d4 hit points in living creatures if it hits their Fortitude. Alternatively, a living target whose Fortitude it hits could gain four negative levels for the next 8 hours. For each additional negative level bestowed, increase the Casting DC by +4, and for each extra hour the negative levels persist, increase the Casting DC by +2. If the subject has at least as many negative levels as Hit Dice, it dies. If the subject survives and the negative levels persist for 24 hours or longer, they attack its Fortitude again, and on a hit they become [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent]].
+An epic caster can cast a spell developed with a special version of the heal seed that flushes negative energy into the subject, healing undead completely but causing the loss of all but 1d4 hit points in living creatures if it hits their Fortitude. Alternatively, a living target whose Fortitude it hits could gain four negative levels for the next 8 hours. For each additional negative level bestowed, increase the Casting DC by +4, and for each extra hour the negative levels persist, increase the Casting DC by +2. If the subject has at least as many negative levels as Hit Dice, it dies. If the subject survives and the negative levels persist for 24 hours or longer, they attack its Fortitude again, and on a hit they become [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent]].
 
 ###### Seed: Life
 
 Conjuration (Healing)  
 Casting DC: 27  
+Fields: Theology, Nature  
 Components: V, S, DF  
 Casting Time: 1 minute  
 Range: Touch  
@@ -458,7 +487,7 @@ Spell Resistance: Yes (harmless)
 
 A spell developed with the life seed will restore life and complete vigor to any deceased creature. The condition of the remains is not a factor. So long as some small portion of the creature’s body still exists, it can be returned to life, but the portion receiving the spell must have been part of the creature’s body at the time of death. (The remains of a creature hit by a disintegrate spell count as a small portion of its body.) The creature can have been dead for no longer than two hundred years. For each additional ten years, increase the Casting DC by +1. The creature is immediately restored to full hit points, vigor, and health, with no loss of prepared spells. However, the subject gains one [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent negative level]], as with _[[rangoric-srd/spells/Resurrection|resurrection]]_ (or loses 1 point of Constitution if the subject was 1st level). The life seed cannot revive someone who has died of old age.
 
-An epic caster with 21 ranks in Arcana, Nature, or Theology can cast a spell developed with a special version of the life seed that gives actual life to normally inanimate objects. You can give inanimate plants and animals a soul, personality, and humanlike sentience. To succeed, the awakening attacks your Will, its attack bonus the target’s Hit Dice (or the Hit Dice a plant will have once it comes to life), and must miss.
+An epic caster can cast a spell developed with a special version of the life seed that gives actual life to normally inanimate objects. You can give inanimate plants and animals a soul, personality, and humanlike sentience. To succeed, the awakening attacks your Will, its attack bonus the target’s Hit Dice (or the Hit Dice a plant will have once it comes to life), and must miss.
 
 The newly living object, intelligent animal, or sentient plant is friendly toward the caster. An object or plant has characteristics as if it were an animated object, except that its Intelligence, Wisdom, and Charisma scores are all 3d6. Animated objects and plants gain the ability to move their limbs, projections, roots, carved legs and arms, or other appendages, and have senses similar to a human’s. A newly intelligent animal gets 3d6 Intelligence, +1d3 Charisma, and +2 HD. Objects, animals, and plants speak one language that the caster knows, plus one additional language that he or she knows per point of Intelligence bonus (if any).
 
@@ -466,6 +495,7 @@ The newly living object, intelligent animal, or sentient plant is friendly towar
 
 Abjuration  
 Casting DC: 27  
+Fields: Arcana, Psionics  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Personal  
@@ -482,6 +512,7 @@ If the reflect seed is used against a melee attack or ranged attack, five such a
 
 Divination  
 Casting DC: 19 (see text)  
+Fields: Psionics, Psychic, Society  
 Components: V, S  
 Casting Time: 1 minute  
 Range: See text  
@@ -500,6 +531,7 @@ The reveal seed can also be used to develop spells that will do any one of the f
 
 Necromancy \[Death\]  
 Casting DC: 25  
+Fields: Theology  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 300 ft.  
@@ -514,6 +546,7 @@ A spell developed using the slay seed snuffs out the life force of a living crea
 
 Conjuration (Summoning)  
 Casting DC: 14  
+Fields: Theology, Nature  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 75 ft.  
@@ -532,6 +565,7 @@ Finally, by increasing the Casting DC by +60, the caster can summon a unique ind
 
 Transmutation  
 Casting DC: 21  
+Fields: Arcana, Nature  
 Components: V, S  
 Casting Time: 1 minute  
 Range: 300 ft.  
@@ -550,8 +584,9 @@ The transform seed can also change its target into someone specific. To transfor
 
 ###### Seed: Transport
 
-Conjuration\[Teleportation\]  
+Conjuration \[Teleportation\]  
 Casting DC: 27  
+Fields: Theology, Psionics, Society  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Touch  
@@ -568,6 +603,7 @@ As a special use of the transport seed, a caster can develop a spell that tempor
 
 Abjuration  
 Casting DC: 14  
+Fields: Arcana, Theology, Dungeoneering  
 Components: V, S  
 Casting Time: 1 minute  
 Range: Touch  

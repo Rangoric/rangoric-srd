@@ -67,7 +67,7 @@ Level of an Epic Spell: Epic spells are considered 10th level for the purpose of
 
 Attack Bonus of an Epic Spell: 10 + key ability modifier.
 
-##### Dispelling,epic Spells,and Antimagic Field
+##### Dispelling, Epic Spells, and Antimagic Field
 
 A lucky nonepic spellcaster casting greater dispel magic might be able to dispel an epic spell. The game mechanics do not change, and epic spells do not occupy any privileged position allowing them to resist being dispelled other than their presumably high caster level. Likewise, epic spells using the dispel seed can dispel nonepic spells. Such epic spells use the same game mechanic: The check to dispel is 1d20 + a specified number (usually dispeller’s level), and the DC is 11 + the spellcaster’s level.
 
@@ -79,7 +79,7 @@ Each epic spell description follows the same format used for 0- to 9th-level spe
 
 Casting DC: This is the DC of the Mysticism check required to cast the epic spell. When casting an epic spell, you gain a +5 bonus on your Mysticism check if the base seed of the epic spell is from your arcane school specialty or primary psionic discipline. You take a –15 penalty if the epic spell seed is from your prohibited arcane school.
 
-To Develop: The first part of this entry shows the resources in gold, time, and experience points a character must expend to develop the spell shown. If the character expends the resources, he or she develops the spell if he or she has access to all the seeds. Spells containing the life or heal seed are typically only available to those with 21 or more ranks in Theology or Nature. The rest of the development entry details the seeds and factors used to create the epic spell. This information is provided as an example for characters when they attempt to create and develop their own unique epic spells.
+To Develop: The first part of this entry shows the resources in gold, time, and experience points a character must expend to develop the spell shown. If the character expends the resources, he or she develops the spell if he or she has access to all the seeds. Which seeds a caster has access to is set by each seed's [[rangoric-srd/epic/Developing Epic Spells#^seed-fields|fields]]. The rest of the development entry details the seeds and factors used to create the epic spell. This information is provided as an example for characters when they attempt to create and develop their own unique epic spells.
 
 - [[rangoric-srd/spells/Animus Blast|Animus Blast]]
 - [[rangoric-srd/spells/Animus Blizzard|Animus Blizzard]]

@@ -25,6 +25,8 @@ You can also use a Knowledge skill to identify creatures (see [[rangoric-srd/ski
 
 **Untrained**: An untrained Knowledge skill check is simply an Intelligence check. Without actual training, you know only common knowledge (DC 10 or lower).
 
+**Epic Seeds**: 21 ranks in a Knowledge skill opens the epic seeds of that field; see [[rangoric-srd/epic/Developing Epic Spells#^seed-fields|Developing Epic Spells]].
+
 ## Unlocks
 
 You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill]] or a class feature such as the [[rangoric-srd/classes/Rogue#^rogue-edge|rogue’s edge]]; see [[rangoric-srd/skills/Skills Overview#^skill-unlocks|Skill Unlocks]]. These are shared by every Knowledge skill. Each Knowledge skill counts as its own skill for them, so a Signature Skill in Arcana gives Arcana’s unlocks only.
