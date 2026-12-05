@@ -60,6 +60,8 @@ Dice rolls are described with expressions such as “3d4+3,” which means “ro
 
 **Fortune** on a d20 roll means rolling it twice and taking the better result; **misfortune** means rolling it twice and taking the worse. Each source adds one more roll: with two sources of fortune, roll three times and take the highest. Fortune and misfortune on the same roll cancel one for one, and what is left over applies: two fortune and one misfortune is one fortune. An effect that has a roll made twice, taking the better (or worse) result, is fortune (or misfortune). A reroll made after seeing the roll, such as rerolling a natural 1, is not fortune or misfortune: it stays a reroll, as its effect says. ^fortune-and-misfortune
 
+**Trading a Roll**: Counting what is left after fortune and misfortune cancel, each source of fortune after the first can give the roller a +2 bonus on the roll instead of one more roll, and each source of misfortune after the first can give it a –5 penalty on the roll instead of one more roll. The roller chooses, source by source, and these bonuses and penalties stack. ^trading-a-roll
+
 #### Rounding Fractions
 
 In general, if you wind up with a fraction, round down, even if the fraction is one-half or larger.
