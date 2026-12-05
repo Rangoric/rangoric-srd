@@ -183,7 +183,7 @@ A spell’s components are what you must do or possess to cast it. The Component
 
 If the Components line includes F/DF or M/DF, the arcane version of the spell has a focus component or a material component (the abbreviation before the slash) and the divine version has a divine focus component (the abbreviation after the slash).
 
-**XP Cost (XP)**: Some powerful spells entail an experience point cost to you. No spell can restore the XP lost in this manner. You cannot spend so much XP that you lose a level, so you cannot cast the spell unless you have enough XP to spare. However, you may, on gaining enough XP to attain a new level, use those XP for casting a spell rather than keeping them and advancing a level. The XP are treated just like a material component—expended when you cast the spell, whether or not the casting succeeds.
+**XP Cost (XP)**: Some powerful spells entail an experience point cost to you. No spell can restore the XP lost in this manner. You cannot spend so much XP that you lose a level, so you cannot cast the spell unless you have enough XP to spare. However, you may, on gaining enough XP to attain a new level, use those XP for casting a spell rather than keeping them and advancing a level. The XP are treated just like a material component—expended when you cast the spell, whether or not the casting succeeds. ^xp-cost
 
 **Thought and Emotion**: A psychic spellcaster provides thought and emotion components in place of verbal and somatic ones; see [[rangoric-srd/spells/Magic Overview#^psychic-components|Psychic Components]].
 
