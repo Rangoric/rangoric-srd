@@ -93,6 +93,6 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **10 Ranks**: You can create a disguise in 1d3 rounds. If you take the full normal amount of time to create your disguise, you take no penalty for disguising your gender, race, or age category.
 
-**15 Ranks**: You can create a disguise as a full-round action.
+**15 Ranks**: You can create a disguise as a full action.
 
-**20 Ranks**: You can create a disguise as a standard action, or as a full-round action combined with a Deception check to create a diversion to hide.
+**20 Ranks**: You can create a disguise as a standard action, or as a full action combined with a Deception check to create a diversion to hide.

@@ -40,6 +40,6 @@ With a clear view of the night sky, you can work out your position by the stars 
 
 Plotting a course between worlds or star systems uses how familiar the destination is instead: DC 10 for one you visit often, 15 for one you’ve seldom visited, and 25 for one you don’t know. The GM can change these by 5 to 10 for what you know about the route and how hard it is.
 
-**Action**: A full-round action for a check on the way; plotting a long course takes at least 10 minutes.
+**Action**: A full action for a check on the way; plotting a long course takes at least 10 minutes.
 
 **Special**: You can take 10. You can take 20 only to work out your position, not when traveling.

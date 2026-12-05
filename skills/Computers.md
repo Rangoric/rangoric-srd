@@ -30,7 +30,7 @@ See the [[rangoric-srd/actions/Defeat Security|Defeat Security]] action.
 
 ## Defending a System
 
-**Check**: If you’re a system’s administrator (even of your own computer) and it alerts you to an intruder, you can make an opposed Computers check to cut off the intruder’s session (a full-round action), or another opposed check to learn where the intruder is working from (1 minute, and the intruder must stay connected the whole time). Shutting the system down also stops them, if you can.
+**Check**: If you’re a system’s administrator (even of your own computer) and it alerts you to an intruder, you can make an opposed Computers check to cut off the intruder’s session (a full action), or another opposed check to learn where the intruder is working from (1 minute, and the intruder must stay connected the whole time). Shutting the system down also stops them, if you can.
 
 ## Degrading Programming
 
@@ -74,6 +74,6 @@ Faced with an unfamiliar device, you can work out its main purpose. This doesn�
 
 ## For Every Use
 
-**Action**: At least a full-round action. Times for longer tasks are given above and in its actions.
+**Action**: At least a full action. Times for longer tasks are given above and in its actions.
 
 **Try Again**: Usually. You can take 10, and you can take 20 except when failing has a cost, such as defeating or defending security.

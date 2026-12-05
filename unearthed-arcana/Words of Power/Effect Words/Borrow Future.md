@@ -24,6 +24,6 @@ _One of the effect words ([[rangoric-srd/unearthed-arcana/Words of Power/Effect 
 
 **Target Restrictions** selected
 
-The target of a wordspell with this effect word takes either a standard action and a move action or a full-round action immediately after a wordspell with this effect word is cast (maximum once per round). The target skips its next turn, but any effects that would occur on its turn or spell effects that would expire on its turn occur normally. The target is not helpless on its next turn, but can take no actions.
+The target of a wordspell with this effect word takes either a standard action and a move action or a full action immediately after a wordspell with this effect word is cast (maximum once per round). The target skips its next turn, but any effects that would occur on its turn or spell effects that would expire on its turn occur normally. The target is not helpless on its next turn, but can take no actions.
 
 **Boost**: Instead of losing its next turn, the target of a wordspell with this effect word is staggered on its next turn.

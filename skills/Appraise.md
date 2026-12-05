@@ -15,7 +15,7 @@ Appraising a rare or exotic item requires a successful check against DC 15, 20, 
 
 A [[rangoric-srd/equipment/gear/Magnifying Glass|magnifying glass]] helps with Appraise checks on small or highly detailed items, such as a gem, and a [[rangoric-srd/equipment/gear/Scale, Merchant's|merchant’s scale]] helps with items valued by weight, including anything made of precious metals. These bonuses stack.
 
-**Action**: Appraising an item takes 1 minute (ten consecutive full-round actions).
+**Action**: Appraising an item takes 1 minute (ten consecutive full actions).
 
 **Try Again**: No. You cannot try again on the same object, regardless of success.
 
@@ -33,7 +33,7 @@ The character can sense magical auras in objects.
 | ------------ | --- |
 | Detect magic | 50  |
 
-_Detect Magic_: The character can sense if an item has a magical aura. He or she can then use [[rangoric-srd/skills/Mysticism|Mysticism]] to learn more about the item as if he or she had already cast detect magic on the item. This requires a full-round action.
+_Detect Magic_: The character can sense if an item has a magical aura. He or she can then use [[rangoric-srd/skills/Mysticism|Mysticism]] to learn more about the item as if he or she had already cast detect magic on the item. This requires a full action.
 
 ## Unlocks
 

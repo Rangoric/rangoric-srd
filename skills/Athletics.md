@@ -97,7 +97,7 @@ A creature with a climb speed is better at climbing and always climbs carefully;
 
 ### Advanced Uses
 
-_Rapid Climbing_: A character can climb his or her speed as a move-equivalent action, or double his or her speed as a full-round action (requiring two Athletics checks), but the character takes a -20 penalty on his or her check.
+_Rapid Climbing_: A character can climb his or her speed as a move-equivalent action, or double his or her speed as a full action (requiring two Athletics checks), but the character takes a -20 penalty on his or her check.
 
 _Special_: The [[rangoric-srd/feats/Legendary Climber|Legendary Climber]] feat removes the penalties for accelerated and rapid climbing.
 
@@ -177,7 +177,7 @@ Halflings are better at jumping; see the [[rangoric-srd/races/Halfling|halfling]
 
 ## Swimming
 
-**Check**: Make an Athletics check once per round while you are in the water. Success means you may swim at up to one-half your speed (as a full-round action) or at one-quarter your speed (as a move action). If you fail by 4 or less, you make no progress through the water. If you fail by 5 or more, you go underwater.
+**Check**: Make an Athletics check once per round while you are in the water. Success means you may swim at up to one-half your speed (as a full action) or at one-quarter your speed (as a move action). If you fail by 4 or less, you make no progress through the water. If you fail by 5 or more, you go underwater.
 
 If you are underwater, either because you failed an Athletics check or because you are swimming underwater intentionally, you must [[rangoric-srd/rules/Wilderness, Weather, and Environment#^hold-breath|hold your breath]]. If you fail the Constitution check to keep holding your breath, you begin to [[rangoric-srd/rules/Wilderness, Weather, and Environment#Drowning|drown]].
 
@@ -195,7 +195,7 @@ even if you aren’t otherwise being threatened or distracted._
 
 Each hour that you swim, you must make a DC 20 Athletics check or take 1d6 points of nonlethal damage from fatigue.
 
-**Action**: A successful Athletics check allows you to swim one-quarter of your speed as a move action or one-half your speed as a full-round action.
+**Action**: A successful Athletics check allows you to swim one-quarter of your speed as a move action or one-half your speed as a full action.
 
 **Special**: Athletics checks are subject to double the normal armor check penalty and encumbrance penalty.
 
@@ -213,7 +213,7 @@ _Athletics up Waterfall_: This use of the skill allows a character to swim an an
 | -------------- | -------------- |
 | Speed swimming | -20            |
 
-_Speed Swimming_: By taking a -20 penalty on the check, a character can swim his or her speed as a move-equivalent action, or double his or her speed as a full-round action.
+_Speed Swimming_: By taking a -20 penalty on the check, a character can swim his or her speed as a move-equivalent action, or double his or her speed as a full action.
 
 ## Unlocks
 

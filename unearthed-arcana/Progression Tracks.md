@@ -75,7 +75,7 @@ Healthy—Weakened—Impaired—Staggered—Immobile—Dead
 
 **Impaired**: A character impaired by Strength poison experiences rapid muscle atrophy. She takes an additional –2 penalty on the affected Strength-based rolls, and is always considered to be carrying at least a heavy load.
 
-**Staggered**: A character staggered by Strength poison is so weakened that she suffers the effects of the staggered condition (except she can take a full-round action if it is purely mental).
+**Staggered**: A character staggered by Strength poison is so weakened that she suffers the effects of the staggered condition (except she can take a full action if it is purely mental).
 
 **Immobile**: A character rendered immobile by Strength poison cannot move her body at all. She is helpless and can take only purely mental actions.
 
@@ -89,7 +89,7 @@ Healthy—Sluggish—Stiffened—Staggered—Immobile—Dead
 
 **Stiffened**: A character stiffened by Dexterity poison feels numb and stiff. He is considered flat-footed and is denied his Dexterity bonus to AC, even if he has uncanny dodge. He can't make attacks of opportunity.
 
-**Staggered**: A character staggered by Dexterity poison is so slowed and stiffened that he gains all the effects of the staggered condition (except that he can take a full-round action if it is purely mental).
+**Staggered**: A character staggered by Dexterity poison is so slowed and stiffened that he gains all the effects of the staggered condition (except that he can take a full action if it is purely mental).
 
 **Immobile**: A character rendered immobile by Dexterity poison cannot move his body at all. He is helpless and can take only purely mental actions.
 

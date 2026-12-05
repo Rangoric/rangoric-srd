@@ -14,7 +14,7 @@ components:
   - "V"
   - "S"
   - "M"
-casting-time: "1 full-round action; see text"
+casting-time: "1 full action; see text"
 range: "Touch"
 target: "Living creature touched"
 duration: "Concentration/1 minute per HD of the subject; see text"
@@ -31,7 +31,7 @@ _Necromancy \[Death, Evil\]_
 
 - **Level**: Apl 2, Clr 2, Adept 2, Wit 2
 - **Components**: V, S, M (the target creature’s heart)
-- **Casting Time**: 1 full-round action; see text
+- **Casting Time**: 1 full action; see text
 - **Range**: Touch
 - **Target**: Living creature touched
 - **Duration**: Concentration/1 minute per HD of the subject; see text

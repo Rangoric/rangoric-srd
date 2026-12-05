@@ -19,7 +19,7 @@ If the check succeeds, you understand the general content of a piece of writing 
 
 Both the Linguistics check and (if necessary) the Wisdom check are made secretly, so that you can’t tell whether the conclusion you draw is true or false.
 
-**Action**: Deciphering the equivalent of a single page of script takes 1 minute (ten consecutive full-round actions).
+**Action**: Deciphering the equivalent of a single page of script takes 1 minute (ten consecutive full actions).
 
 **Try Again**: No.
 
