@@ -37,6 +37,6 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Target**: You
 - **Duration**: 10 minutes/level or until discharged
 
-Your mind is able to correlate information effectively. When attempting an Appraise, Knowledge, Linguistics, or Mysticism check, you can roll twice and take the higher result. If you have an ability that allows you to roll twice, you cannot use that ability and this benefit on the same roll.
+Your mind is able to correlate information effectively. When attempting an Appraise, Knowledge, Linguistics, or Mysticism check, you can [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the higher result]].
 
 The spell is discharged once you have used its benefit a number of times equal to your caster level.

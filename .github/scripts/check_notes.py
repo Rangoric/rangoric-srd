@@ -91,6 +91,10 @@
   and the notes exempt from Note rules says 3.5's "shadowy illumination", "shadowy light", "clearly
   illuminat...", "clear illumination", "dim illumination", "dimly illuminat...", "bright illumination" or
   "clearly lit" (OLD_LIGHT). Plain description ("a dimly lit dimension") doesn't match.
+- Disadvantage: Basics' Fortune and Misfortune is the one name for rolling a d20 twice and taking the
+  better or worse result (Rerolls, RR 3, 2026-12-05), so no note but unearthed-arcana/ says "**disadvantage**",
+  "with disadvantage", "disadvantage on" an attack, roll or check, or "has/have/gains/gives/grants/takes
+  disadvantage" (OLD_DISADVANTAGE). Plain English ("at a disadvantage") doesn't match.
 - Ability damage: ability damage is always temporary (Temporary Ability Damage, TAD 1, 2026-11-29;
   Ability Damaged in rules/Special Abilities and Conditions), so no note under the README's Note rules
   but design-notes/Converting Material says "temporary Strength damage" (or another ability's),
@@ -650,6 +654,21 @@ def old_light(rel, body):
     return [f"3.5's light term (use Vision and Light's levels): {m.group(0)}" for m in OLD_LIGHT.finditer(body)]
 
 
+OLD_DISADVANTAGE = re.compile(
+    r'\*\*disadvantage\*\*|\bwith disadvantage\b|\bdisadvantage on (?:(?:the|its|his|her|an?|that|this) )?(?:attack|roll|check)'
+    r'|\b(?:has|have|gains?|gives?|grants?|takes?) disadvantage\b', re.I)
+
+
+def old_disadvantage(rel, body):
+    """"Disadvantage" as a game term (Rerolls, RR 3, workshop #529): Basics' Fortune and Misfortune is the one name
+    for rolling twice and taking the worse. unearthed-arcana/, kept as printed, may have it."""
+    if rel.startswith('unearthed-arcana/'):
+        return []
+    text = re.sub(r'<!--.*?-->|%%.*?%%', '', strip_code(body), flags=re.S)
+    return [f"disadvantage as a game term (use misfortune: Basics, Fortune and Misfortune): {m.group(0)}"
+            for m in OLD_DISADVANTAGE.finditer(text)]
+
+
 OLD_ABILITY_DAMAGE = re.compile(
     r'\b[Tt]emporary\s+(?:Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma|Str|Dex|Con|Int|Wis|Cha)\b'
     r'|\b[Tt]emporary\s+ability\s+damage\b|\(temporary\s+damage,|\b[Pp]ermanent\s+ability\s+damage\b')
@@ -1023,6 +1042,7 @@ def rule_problems(rel, data, body):
     out += old_affliction(rel, body)
     out += old_light(rel, body)
     out += old_ability_damage(rel, body)
+    out += old_disadvantage(rel, body)
     out += ki_pool(rel, body)
     out += alignment_tags(data)
     out += spell_list(rel, body)
