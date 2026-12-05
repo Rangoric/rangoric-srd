@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-23
-tags: [obsolete]
 ---
 
 # Taxation
@@ -14,9 +13,7 @@ Taxes manifest in many ways and from many sources, and go by different names: du
 
 When and how much to tax varies based on the nature of the campaign. Generally, paying taxes should happen between adventures, such as when the PCs enter a new city or return to their regular base of operations. A good rule is for the GM to tax the party once per character level for an amount roughly equal to a single encounter's total treasure value at their APL. The GM could also split this amount into multiple taxes or fees over the course of that character level.
 
-For example, a party of 3rd-level PCs on the Medium track should be taxed about 800 gp. If the party's wealth is higher than the normal [[rangoric-srd/rules/Treasure#^character-wealth-by-level|wealth by level]] guidelines and the PCs don't show discretion about this excess, authorities notice this and actively work to separate the PCs from more of their treasure. The GM should shower the PCs with flattery and promises of favors in the future so they don't feel punished for success.
-
-**Doesn’t apply yet**: Rangoric has no Medium track; it has one experience table, in [[rangoric-srd/rules/Experience|Experience]]. This example stays until treasure is reworked to match.
+For example, a party of 3rd-level PCs should be taxed about 900 gp. If the party's wealth is higher than the normal [[rangoric-srd/rules/Treasure#^character-wealth-by-level|wealth by level]] guidelines and the PCs don't show discretion about this excess, authorities notice this and actively work to separate the PCs from more of their treasure. The GM should shower the PCs with flattery and promises of favors in the future so they don't feel punished for success.
 
 This section also gives advice on using alternatives to taxation as adventure hooks. Instead of forcing the PCs to pay taxes, the local authorities can request that the PCs complete appropriate services or quests.
 

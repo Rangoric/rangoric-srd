@@ -3,6 +3,7 @@ srd-type: "rule"
 section: "Unearthed Arcana"
 status: draft
 pi-review: 2026-11-23
+tags: [obsolete]
 ---
 
 # Scaling Items
@@ -47,6 +48,8 @@ Since scaling items improve as characters level up, they effectively add wealth 
 | 20th  | 44,000 gp   | 132,000 gp  | 264,000 gp   |
 
 ^value-of-scaling-items
+
+**Doesn’t apply yet**: these values are 5%, 15% and 30% of an earlier [[rangoric-srd/rules/Treasure#^character-wealth-by-level|Table: Character Wealth by Level]], and the scaling items' crafting costs come from them. They stay until they are reworked to match.
 
 **Per Character**: If you apply the scaling item treasure reduction for each character, do so after dividing up shares of treasure for the characters. Reduce the treasure received by a character with a scaling item by the percentage listed for the item's category (5% for baubles, 15% for prizes, and 30% for wonders). If the character has multiple scaling items, combine the percentages before adjusting the amount of treasure.
 

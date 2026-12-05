@@ -61,4 +61,6 @@ Keep a list of the CRs of all the monsters, traps, obstacles, and roleplaying en
 | 5th             | 90%                       |
 | 6th and higher  | 70%                       |
 
+^crpg-experience
+
 **Story Awards**: Feel free to award Story Awards when players conclude a major storyline or make an important accomplishment. These awards should be worth double the amount of experience points for a CR equal to the average level of the party. Particularly long or difficult story arcs might award even more, at your discretion as GM.

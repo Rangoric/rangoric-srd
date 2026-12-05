@@ -229,7 +229,7 @@ Special senses and resistances to certain energy types are common in creatures o
 
 ## Step 9: Treasure
 
-A creature should have an amount of treasure appropriate to its CR. See [[rangoric-srd/unearthed-arcana/XP and GP Values by CR|Table: XP and GP Values by CR]] for a list of treasure totals based on CR; Rangoric’s own treasure per encounter is [[rangoric-srd/rules/Treasure#Using the Treasure Table|Treasure Values per Encounter]]. For some creatures, their treasure consists of the loot from their recent meals strewn across their lairs, while for others it consists of a greed-fueled hoard or even gear it uses in combat. Make sure to account for any weapons or armor that the creature is using, as determined by step 7.
+A creature should have an amount of treasure appropriate to its CR. See [[rangoric-srd/rules/Treasure#Using the Treasure Table|Table: Treasure Values per Encounter]] for a list of treasure totals based on CR. For some creatures, their treasure consists of the loot from their recent meals strewn across their lairs, while for others it consists of a greed-fueled hoard or even gear it uses in combat. Make sure to account for any weapons or armor that the creature is using, as determined by step 7.
 
 ## Step 10: Details
 

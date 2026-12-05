@@ -3,7 +3,6 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-24
-tags: [obsolete]
 ---
 
 # Treasure Generator
@@ -18,38 +17,7 @@ Use the two following steps to figure out how much treasure to award characters 
 
 ## Step 1: Determine Treasure Budget
 
-The first step is to determine the amount of treasure you can budget for an encounter. Start by determining the overall Challenge Rating of the encounter and the advancement rate of the group. Refer to the [[#^treasure-values-by-advancement-speed|Treasure Values by Advancement Speed table]] to determine the base value of the treasure for an encounter in terms of gold pieces. You might wish to award greater treasures than what the value indicates. In such a case, hold back on awarding treasure for a number of encounters, in effect "banking" the value for one larger reward. Alternatively, you might decide to simply have a game with a higher amount of treasure in general, increasing all the base values by 50% or more.
-
-**Table: Treasure Values by Advancement Speed**
-
-| Average Party Level | Slow      | Medium    | Fast       |
-| ------------------- | --------- | --------- | ---------- |
-| 1                   | 170 gp    | 260 gp    | 400 gp     |
-| 2                   | 350 gp    | 550 gp    | 800 gp     |
-| 3                   | 550 gp    | 800 gp    | 1,200 gp   |
-| 4                   | 750 gp    | 1,150 gp  | 1,700 gp   |
-| 5                   | 1,000 gp  | 1,550 gp  | 2,300 gp   |
-| 6                   | 1,350 gp  | 2,000 gp  | 3,000 gp   |
-| 7                   | 1,750 gp  | 2,600 gp  | 3,900 gp   |
-| 8                   | 2,200 gp  | 3,350 gp  | 5,000 gp   |
-| 9                   | 2,850 gp  | 4,250 gp  | 6,400 gp   |
-| 10                  | 3,650 gp  | 5,450 gp  | 8,200 gp   |
-| 11                  | 4,650 gp  | 7,000 gp  | 10,500 gp  |
-| 12                  | 6,000 gp  | 9,000 gp  | 13,500 gp  |
-| 13                  | 7,750 gp  | 11,600 gp | 17,500 gp  |
-| 14                  | 10,000 gp | 15,000 gp | 22,000 gp  |
-| 15                  | 13,000 gp | 19,500 gp | 29,000 gp  |
-| 16                  | 16,500 gp | 25,000 gp | 38,000 gp  |
-| 17                  | 22,000 gp | 32,000 gp | 48,000 gp  |
-| 18                  | 28,000 gp | 41,000 gp | 62,000 gp  |
-| 19                  | 35,000 gp | 53,000 gp | 79,000 gp  |
-| 20+                 | 44,000 gp | 67,000 gp | 100,000 gp |
-
-^treasure-values-by-advancement-speed
-
-**Doesn’t apply yet**: Rangoric has no slow, medium or fast experience progressions; it has one experience table, in [[rangoric-srd/rules/Experience|Experience]]. This table’s columns and the NPC Gear lines on the fast and slow progressions stay until treasure is reworked to match.
-
-_Rangoric’s own Treasure Values per Encounter column, in [[rangoric-srd/rules/Treasure#Using the Treasure Table|Treasure]], is the one the Treasure lines of Rangoric’s monsters multiply (standard, double, triple, incidental and NPC gear are defined in [[rangoric-srd/monsters/Monsters|Monsters]]), and [[rangoric-srd/unearthed-arcana/XP and GP Values by CR|XP and GP Values by CR]] lists the values by CR and advancement speed. This table is the Generator’s own, by average party level and speed._
+The first step is to determine the amount of treasure you can budget for an encounter. Start by determining the overall Challenge Rating of the encounter. Refer to [[rangoric-srd/rules/Treasure#Using the Treasure Table|Table: Treasure Values per Encounter]] in [[rangoric-srd/rules/Treasure|Treasure]] to determine the base value of the treasure for an encounter in terms of gold pieces. You might wish to award greater treasures than what the value indicates. In such a case, hold back on awarding treasure for a number of encounters, in effect "banking" the value for one larger reward. Alternatively, you might decide to simply have a game with a higher amount of treasure in general, increasing all the base values by 50% or more.
 
 After determining the base value of an encounter depending on its CR, next check the treasure line in the individual stat blocks for all creatures involved. In the case of mixed groups of enemies, use the most generous treasure entry. The treasure entry for the creatures involved affects the overall reward of the encounter as follows.
 
@@ -66,8 +34,6 @@ After determining the base value of an encounter depending on its CR, next check
 ### NPC Gear
 
 Creatures with this treasure type have a different treasure value. Discard the base treasure value and look up the value for each individual creature on the [[#^npc-gear|NPC Gear table]]. Each creature's treasure should be determined individually. If a creature with this treasure type is part of a mixed group, deduct this value from the base treasure value for the rest of the creatures in the group.
-
-If your campaign uses the fast experience progression, treat the NPCs as one level higher when determining the treasure value. If your campaign is using the slow experience progression, treat the NPC as one level lower when determining treasure value.
 
 **Table: NPC Gear**
 
