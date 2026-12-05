@@ -25,7 +25,7 @@ Discovered by early alchemical experimenters, these materials are now the produc
 Rarely do these solutions, mixtures and distillations of various exotic substances have any active properties on their own, but when they are used in lieu of material components they affect the casting of a spell in much the same way as a metamagic feat. Because most spells were not designed with these material components in mind, the casting is a bit more lengthy and involved than usual, although the solutions themselves are stored in the caster’s spell component pouch and are no more cumbersome than other material components.
 
 - Metalchemponents allow the caster to cast spells using the following metamagic feats without previous preparation: Empower Spell, Enlarge Spell, Extend Spell, Maximize Spell.
-- A spellcaster untrained in a particular metamagic feat but using metalchemponents increases the casting time of a spell as if the spell were being metamagicked spontaneously—one-action spells take a full-round action to cast and full-round spells take two full-round actions to cast.
+- A spellcaster untrained in a particular metamagic feat but using metalchemponents increases the casting time of a spell as if the spell were being metamagicked spontaneously—one-action spells take a full action to cast and full-action spells take two full actions to cast.
 - A spellcaster trained with the appropriate metamagic feat can spontaneously use these to cast the enhanced spell without incurring the usual time penalty.
 - The metalchemponents are consumed in the casting of the spell. Unless otherwise indicated, metalchemponents can be applied to a spell even if that spell does not normally require material components.
 

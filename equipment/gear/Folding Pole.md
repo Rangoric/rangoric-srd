@@ -11,6 +11,6 @@ tags: [item]
 
 # Folding Pole
 
-This hinged pole can be unfolded and locked in place with sliding pins, creating a [[rangoric-srd/equipment/gear/Pole, 10-Foot|10-foot pole]]. When collapsed, it is only 3 feet long. Assembling or collapsing the pole is a full-round action. The hinges and pins mean it is not as strong as a one-piece pole, and is best used for probing rather than vaulting or climbing.
+This hinged pole can be unfolded and locked in place with sliding pins, creating a [[rangoric-srd/equipment/gear/Pole, 10-Foot|10-foot pole]]. When collapsed, it is only 3 feet long. Assembling or collapsing the pole is a full action. The hinges and pins mean it is not as strong as a one-piece pole, and is best used for probing rather than vaulting or climbing.
 
 Price 2 sp; Weight 10 lb.

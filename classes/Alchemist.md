@@ -115,7 +115,7 @@ The discoveries are listed in [[rangoric-srd/class-options/discoveries/Discoveri
 
 **Persistent Mutagen (Su)**: At 14th level, the effects of a mutagen last for 1 hour per level. ^alchemist-persistent-mutagen
 
-**Instant Alchemy (Ex)**: At 18th level, an alchemist can create alchemical items with almost supernatural speed. He can create any alchemical item as a full-round action if he succeeds at the [[rangoric-srd/skills/Alchemy|Alchemy]] check and has the appropriate resources at hand to fund the creation. He can apply poison to a weapon as an immediate action. ^alchemist-instant-alchemy
+**Instant Alchemy (Ex)**: At 18th level, an alchemist can create alchemical items with almost supernatural speed. He can create any alchemical item as a full action if he succeeds at the [[rangoric-srd/skills/Alchemy|Alchemy]] check and has the appropriate resources at hand to fund the creation. He can apply poison to a weapon as an immediate action. ^alchemist-instant-alchemy
 
 **Grand Discovery (Su)**: At 20th level, the alchemist makes a grand discovery. He immediately learns two normal discoveries, but also learns a third discovery chosen from the list below, representing a truly astounding alchemical breakthrough of significant import. For many alchemists, the promise of one of these grand discoveries is the primary goal of their experiments and hard work. ^alchemist-grand-discovery
 
