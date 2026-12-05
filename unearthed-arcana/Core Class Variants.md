@@ -14,9 +14,6 @@ pi-review: scanned 2026-10-15
 [[#Simple Variant|Simple Variant]]
 
 [[#Bard Variants|Bard]]  
-[[#Bard Variant: Bardic Sage|Bardic Sage]]  
-[[#Divine Bard|Divine Bard]]  
-[[#Savage Bard|Savage Bard]]  
 [[#Simple Variant|Simple Variant]]
 
 [[#Cleric Variants|Cleric]]  
@@ -24,7 +21,6 @@ pi-review: scanned 2026-10-15
 [[#Simple Variant|Simple Variant]]
 
 [[#Druid Variants|Druid]]  
-[[#Druidic Avenger|Druidic Avenger]]  
 [[#Simple Variant|Simple Variant]]
 
 [[#Fighter Variants|Fighter]]  
@@ -46,11 +42,9 @@ pi-review: scanned 2026-10-15
 [[#Simple Variant|Simple Variant]]
 
 [[#Rogue Variants|Rogue]]  
-[[#Wilderness Rogue|Wilderness Rogue]]  
 [[#Simple Variant|Simple Variant]]
 
 [[#Sorcerer Variants|Sorcerer]]  
-[[#Battle Sorcerer|Battle Sorcerer]]  
 [[#Simple Variant|Simple Variant]]
 
 [[#Wizard Variants|Wizard]]  
@@ -58,6 +52,8 @@ pi-review: scanned 2026-10-15
 [[#Simple Variant|Simple Variant]]
 
 This section presents sixteen variant versions of the standard character classes, along with several additional variants created by swapping one or more class features for features of other classes.
+
+Six of these variants are archetypes now: [[rangoric-srd/class-options/archetypes/bard/Bardic Sage (Archetype)|bardic sage]], [[rangoric-srd/class-options/archetypes/bard/Divine Bard (Archetype)|divine bard]] and [[rangoric-srd/class-options/archetypes/bard/Savage Bard (Archetype)|savage bard]] (bard), [[rangoric-srd/class-options/archetypes/druid/Druidic Avenger (Archetype)|druidic avenger]] (druid), [[rangoric-srd/class-options/archetypes/rogue/Wilderness Rogue (Archetype)|wilderness rogue]] (rogue) and [[rangoric-srd/class-options/archetypes/sorcerer/Battle Sorcerer (Archetype)|battle sorcerer]] (sorcerer).
 
 Each fully detailed variant has entries for one or more of the following topics. If an entry does not appear, use the material for the standard class.
 
@@ -87,9 +83,9 @@ Changes, additions, or subtractions to the class's special features, including s
 
 ##### Multiclassing And Variant Classes
 
-Multiclassing between variants of the same class is a tricky subject. In cases where a single class offers a variety of paths (such as the [[#Totem Barbarian|totem barbarian]] or the monk [[#Fighting Styles|fighting styles]]), the easiest solution is simply to bar multiclassing between different versions of the same class (just as a character can't multiclass between different versions of specialist wizards). For variants that are wholly separate from the character class - such as the [[#Bard Variant: Bardic Sage|bardic sage]] or the [[#Urban Ranger|urban ranger]] - multiclassing, even into multiple variants of the same class, is probably okay. Identical class features should stack if gained from multiple versions of the same class (except for spellcasting, which is always separate).
+Multiclassing between variants of the same class is a tricky subject. In cases where a single class offers a variety of paths (such as the [[#Totem Barbarian|totem barbarian]] or the monk [[#Fighting Styles|fighting styles]]), the easiest solution is simply to bar multiclassing between different versions of the same class (just as a character can't multiclass between different versions of specialist wizards). For variants that are wholly separate from the character class - such as the [[rangoric-srd/class-options/archetypes/bard/Bardic Sage (Archetype)|bardic sage]] or the [[#Urban Ranger|urban ranger]] - multiclassing, even into multiple variants of the same class, is probably okay. Identical class features should stack if gained from multiple versions of the same class (except for spellcasting, which is always separate).
 
-Under no circumstances does spellcasting ability from multiple classes (even variants of the same class) stack. A character with levels of bard and levels of [[#Bard Variant: Bardic Sage|bardic sage]] has two separate caster levels and two separate sets of spells per day, even though the classes are very similar.
+Under no circumstances does spellcasting ability from multiple classes (even variants of the same class) stack. A character with levels of bard and levels of [[rangoric-srd/class-options/archetypes/bard/Bardic Sage (Archetype)|bardic sage]] has two separate caster levels and two separate sets of spells per day, even though the classes are very similar.
 
 #### Simple Variants
 
@@ -196,122 +192,6 @@ Rage, greater rage, indomitable will, tireless rage, mighty rage.
 
 ## Bard Variants
 
-### Bard Variant: Bardic Sage
-
-The bardic sage focuses his efforts on learning, research, and the power of knowledge.
-
-##### Alignment
-
-The bardic sage must be neutral good, neutral, or neutral evil. The true pursuit of knowledge cares little for ethical extremes. A bardic sage who becomes chaotic or lawful cannot progress in levels as a bardic sage, though he retains all his bardic sage abilities.
-
-##### Base Save Bonuses
-
-The bardic sage has good will saves, but has poor Fortitude and Reflex saves.
-
-#### Class Features
-
-The bardic sage has all the standard [[rangoric-srd/classes/Bard|bard]] class features, except as noted below.
-
-##### Spellcasting
-
-A bardic sage learns and casts spells as a normal [[rangoric-srd/classes/Bard|bard]], with a few exceptions. In addition to the normal number of spells known, a bardic sage knows one divination spell of each spell level he is capable of casting. For example, a 1st-level bardic sage knows four 0-level bard spells plus one 0-level bard spell of the divination school (such as [[rangoric-srd/spells/Detect Magic|detect magic]], [[rangoric-srd/spells/Know Direction|know direction]], or [[rangoric-srd/spells/Read Magic|read magic]]). The bardic sage's number of spells per day does not change.
-
-To learn or cast a spell, a bardic sage must have an intelligence score (not Charisma score) equal to at least 10 + the spell level. All other spellcasting factors, including bonus spells and save DCs, are still determined using the bardic sage's Charisma score. Add the following spells to the bardic sage's class spell list: 
-
-1st - [[rangoric-srd/spells/Detect Chaos|detect chaos]]/[[rangoric-srd/spells/Detect Evil|evil]]/[[rangoric-srd/spells/Detect Good|good]]/[[rangoric-srd/spells/Detect Law|law]]; 
-
-2nd - [[rangoric-srd/spells/Zone of Truth|zone of truth]]; 
-
-3rd - [[rangoric-srd/spells/Arcane Sight|arcane sight]]; 
-
-4th - [[rangoric-srd/spells/Analyze Dweomer|analyze dweomer]] (lowered from 6th), [[rangoric-srd/spells/Sending|sending]]; 
-
-5th - [[rangoric-srd/spells/Contact Other Plane|contact other plane]], [[rangoric-srd/spells/Scrying, Greater|greater scrying]] (lowered from 6th); 
-
-6th - [[rangoric-srd/spells/True Seeing|true seeing]], [[rangoric-srd/spells/Vision|vision]].
-
-##### Bardic Knowledge
-
-A bardic sage gains a +2 bonus on all [[rangoric-srd/classes/Bard|bardic knowledge]] checks.
-
-##### Bardic Music
-
-A bardic sage's powers of inspiration are not as persistent as those of a traditional [[rangoric-srd/classes/Bard|bard]]. His ability to inspire courage, inspire greatness, or inspire heroics lasts only 3 rounds after the ally can no longer hear the bardic sage sing, rather than the normal 5 rounds.
-
-### Divine Bard
-
-Not all [[rangoric-srd/classes/Bard|bards]] are arcanists; some derive their special powers from a divine tradition. In many primitive cultures, the divine bard takes the place of the [[rangoric-srd/classes/Cleric|cleric]] or the [[rangoric-srd/classes/Adept|adept]] as the guide of the people's religious beliefs.
-
-#### Class Features
-
-The divine bard has all the standard [[rangoric-srd/classes/Bard|bard]] class features, except as noted below.
-
-##### Spellcasting
-
-A divine bard learns and casts spells as a normal [[rangoric-srd/classes/Bard|bard]], with some minor exceptions. A divine bard's spells are divine spells, not arcane spells.
-
-To learn or cast a spell, a divine bard must have a Wisdom score (not Charisma score) equal to at least 10 + the spell level. All other Spellcasting factors, including bonus spells and save DCs, are still determined using the divine bard's Charisma score.
-
-Like druids, paladins, and rangers, divine bards need not designate a specific deity as the source of their spells. However, a divine bard can't cast spells of an alignment that doesn't match his. Thus, divine bards cannot cast lawful spells (since bards can't be lawful). Neutral divine bards can't cast any spells associated with an alignment (and are thus relatively rare).
-
-Add the following spells to the divine bard's class spell list: 
-
-0 - [[rangoric-srd/spells/Create Water|create water]], [[rangoric-srd/spells/Cure Minor Wounds|cure minor wounds]]; 
-
-1st - [[rangoric-srd/spells/Detect Evil|detect evil]]/[[rangoric-srd/spells/Detect Good|good]]/l[[rangoric-srd/spells/Detect Law|aw]], [[rangoric-srd/spells/Protection from Evil|protection from evil]]/[[rangoric-srd/spells/Protection from Good|good]]/[[rangoric-srd/spells/Protection from Law|law]]; 
-
-2nd - [[rangoric-srd/spells/Consecrate|consecrate]], [[rangoric-srd/spells/Desecrate|desecrate]], [[rangoric-srd/spells/Gentle Repose|gentle repose]]; 
-
-3rd - [[rangoric-srd/spells/Magic Circle against Evil|magic circle against evil]]/[[rangoric-srd/spells/Magic Circle against Good|good]]/[[rangoric-srd/spells/Magic Circle against Law|law]], [[rangoric-srd/spells/Prayer|prayer]]; 
-
-4th - [[rangoric-srd/spells/Remove Disease|remove disease]], [[rangoric-srd/spells/Speak with Dead|speak with dead]], [[rangoric-srd/spells/Sending|sending]]; 
-
-5th - [[rangoric-srd/spells/Divination|divination]], [[rangoric-srd/spells/Restoration|restoration]]; 
-
-6th - [[rangoric-srd/spells/Commune|commune]], [[rangoric-srd/spells/Hallow|hallow]], [[rangoric-srd/spells/Unhallow|unhallow]], [[rangoric-srd/spells/Raise Dead|raise dead]].
-
-### Savage Bard
-
-The savage bard is a warrior at heart, though his arcane powers strike fear into the enemies of his tribe. Savage bards often multi-class as [[rangoric-srd/classes/Barbarian|barbarians]] to improve their combat prowess.
-
-##### Alignment
-
-A savage bard must be chaotic in alignment. A savage bard who becomes nonchaotic cannot progress in levels as a bard, though he retains all his bard abilities.
-
-##### Base Save Bonuses
-
-A savage bard has good Fortitude and Will saves, but has poor Reflex saves.
-
-##### Class Skills
-
-A savage bard adds [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] to his list of class skills.
-
-#### Class Features
-
-The savage bard has all the standard [[rangoric-srd/classes/Bard|bard]] class features, except as noted below.
-
-##### Illiteracy
-
-A savage bard is illiterate, just as a [[rangoric-srd/classes/Barbarian|barbarian]] is. An illiterate savage bard cannot use or scribe scrolls.
-
-##### Spellcasting
-
-Remove the following spells from the savage bard's class spell list: [[rangoric-srd/spells/Calm Emotions|calm emotions]], [[rangoric-srd/spells/Comprehend Languages|comprehend languages]], [[rangoric-srd/spells/Detect Secret Doors|detect secret doors]], [[rangoric-srd/spells/Erase|erase]], [[rangoric-srd/spells/Spells P to R|prestidigitation]], [[rangoric-srd/spells/Read Magic|read magic]], [[rangoric-srd/spells/Sepia Snake Sigil|sepia snake sigil]], [[rangoric-srd/spells/Summon Monster I|summon monster]] (I through VI).
-
-Add the following spells to the savage bard's class spell list: 
-
-1st - [[rangoric-srd/spells/Calm Animals|calm animals]], [[rangoric-srd/spells/Detect Snares and Pits|detect snares and pits]], [[rangoric-srd/spells/Endure Elements|endure elements]], [[rangoric-srd/spells/Summon Nature’s Ally I|summon nature's ally I]]; 
-
-2nd - [[rangoric-srd/spells/Bull’s Strength|bull's strength]], [[rangoric-srd/spells/Pass without Trace|pass without trace]], [[rangoric-srd/spells/Summon Nature’s Ally II|summon nature's ally II]]; 
-
-3rd - [[rangoric-srd/spells/Snare|snare]], [[rangoric-srd/spells/Summon Nature’s Ally III|summon nature's ally III]]; 
-
-4th - [[rangoric-srd/spells/Insect Plague|insect plague]], [[rangoric-srd/spells/Summon Nature’s Ally IV|summon nature's ally IV]]; 
-
-5th - [[rangoric-srd/spells/Commune with Nature|commune with nature]], [[rangoric-srd/spells/Summon Nature’s Ally V|summon nature's ally V]]; 
-
-6th - [[rangoric-srd/spells/Creeping Doom|creeping doom]], [[rangoric-srd/spells/Reincarnate|reincarnate]], [[rangoric-srd/spells/Summon Nature’s Ally VI|summon nature's ally VI]].
-
 ### Simple Variant
 
 A rare [[rangoric-srd/classes/Bard|bard]] might display a special link to nature and the mysterious world of the fey. Such characters tend to be more aloof and less inspiring than standard bards.
@@ -395,44 +275,6 @@ Smite evil, if the cleric would normally channel positive energy, or smite good,
 Turn undead.
 
 ## Druid Variants
-
-### Druidic Avenger
-
-The druidic avenger channels her inner fury to wreak vengeance upon those who injure the natural world. This comes at a price, however, since the avenger must give up some of her own sensitivity to nature.
-
-##### Class Skills
-
-Add [[rangoric-srd/skills/Intimidation|Intimidation]] to the avenger's list of class skills. Eliminate [[rangoric-srd/skills/Persuasion|Persuasion]] from the avenger's list of class skills.
-
-#### Class Features
-
-The druidic avenger has all the standard [[rangoric-srd/classes/Druid|druid]] class features, except as noted below.
-
-##### Animal Companion
-
-An avenger does not gain the service of an animal companion.
-
-##### Fast Movement (Ex)
-
-A druidic avenger's base land speed is faster than the norm for her race by 10 feet. This ability is identical to the [[rangoric-srd/classes/Barbarian|barbarian]] ability of the same name.
-
-##### Rage (Ex)
-
-An avenger can enter a furious rage, identical to that of a [[rangoric-srd/classes/Barbarian|barbarian]]. An avenger can use this ability once per day at 1st level, and one additional time per day for every five levels above 1st.
-
-An avenger does not gain the greater rage, indomitable will, or mighty rage abilities.
-
-##### Spontaneous Casting
-
-An avenger cannot channel stored spell energy into [[rangoric-srd/spells/Summon Nature’s Ally I|summoning]] spells.
-
-##### Tireless Rage (Ex)
-
-At 17th level and higher, an avenger no longer becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end of her rage.
-
-##### Wild Empathy
-
-A druidic avenger takes a -4 penalty on wild empathy checks.
 
 ### Simple Variant
 
@@ -928,24 +770,6 @@ Combat style, improved combat style, combat style mastery.
 
 ## Rogue Variants
 
-### Wilderness Rogue
-
-The wilderness rogue prefers to put her skills to use in the great outdoors, rather than in cramped alleys and dungeon corridors. In many ways, she is similar to the traditional ranger, though with less combat savvy and with none of the ranger's divine link to the natural world.
-
-##### Class Skills
-
-Remove the following rogue class skills from the wilderness rogue's class skill list: [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Imitation|Imitation]].
-
-Add the following skills to the wilderness rogue's class skill list: [[rangoric-srd/skills/Society|Society]], [[rangoric-srd/skills/Nature|Nature]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]].
-
-#### Class Features
-
-The wilderness rogue has all the standard [[rangoric-srd/classes/Rogue|rogue]] class features, except as noted below.
-
-##### Special Abilities
-
-Add woodland stride (as the 7th-level [[rangoric-srd/classes/Ranger|ranger]] ability), camouflage (as the 13th-level [[rangoric-srd/classes/Ranger|ranger]] ability) and hide in plain sight (as the 17th-level [[rangoric-srd/classes/Ranger|ranger]] ability, requires the rogue to already have the camouflage ability) to the list of special abilities that can be chosen by the wilderness rogue.
-
 ### Simple Variant
 
 The [[rangoric-srd/classes/Rogue|rogue]] who favors martial training over stealth and cunning can profit if she chooses her fights carefully.
@@ -959,38 +783,6 @@ Bonus feats (as [[rangoric-srd/classes/Fighter|fighter]]).
 Sneak attack.
 
 ## Sorcerer Variants
-
-### Battle Sorcerer
-
-The battle sorcerer is no weak arcanist, hiding behind the fighters. Instead, she is a capable physical combatant who mixes magical prowess with fighting skill.
-
-##### Hit Die
-
-d8.
-
-##### Base Attack Bonus
-
-The battle sorcerer uses the base attack bonus progression of the [[rangoric-srd/classes/Cleric|cleric]].
-
-##### Class Skills
-
-Remove [[rangoric-srd/skills/Deception|Deception]] from the battle sorcerer's class skill list. Add [[rangoric-srd/skills/Intimidation|Intimidation]] to the battle sorcerer's class skill list.
-
-#### Class Features
-
-The battle sorcerer has all the standard [[rangoric-srd/classes/Sorcerer|sorcerer]] class features, except as noted below.
-
-##### Weapon and Armor Proficiency
-
-At 1st level, a battle sorcerer gains proficiency with any light or one-handed martial weapon of the character's choice. She also gains proficiency with [[rangoric-srd/feats/Armor Proficiency (Light)|light armor]].
-
-##### Spellcasting
-
-A battle sorcerer can cast sorcerer spells derived from her class levels of battle sorcerer while in light armor without the normal arcane spell failure chance.
-
-A battle sorcerer has fewer daily spell slots than a standard [[rangoric-srd/classes/Sorcerer|sorcerer]]. Subtract one spell per day from each spell level on Table: The Sorcerer (to a minimum of zero spells per day). For example, a 1st-level battle sorcerer may cast four 0-level spells and two 1st-level spells per day (plus bonus spells, if any).
-
-A battle sorcerer knows fewer spells per spell level than a standard [[rangoric-srd/classes/Sorcerer|sorcerer]]. Subtract one spell known from each spell level on Table: Sorcerer Spells Known (to a minimum of one spell per spell level). For example, a 4th-level battle sorcerer knows five 0-level spells, two 1st-level spells, and one 2nd-level spell. When she reaches 5th level, the battle sorcerer learns one additional 1st-level spell, but doesn't learn an additional 2nd-level spell (since two minus one is one).
 
 ### Simple Variant
 
