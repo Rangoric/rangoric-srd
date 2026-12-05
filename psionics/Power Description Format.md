@@ -113,9 +113,9 @@ Visual: The manifester’s eyes burn like points of silver fire while the power 
 
 Most powers have a manifesing time of 1 standard action. Others take 1 round or more, while a few require only a free action.
 
-A power that takes 1 round to manifest requires a full-round action. It comes into effect just before the beginning of your turn in the round after you began manifesting the power. You then act normally after the power is completed.
+A power that takes 1 round to manifest requires a full action. It comes into effect just before the beginning of your turn in the round after you began manifesting the power. You then act normally after the power is completed.
 
-A power that takes 1 minute to manifest comes into effect just before your turn 1 minute later (and for each of those 10 rounds, you are manifesting a power as a full-round action, as noted above for 1-round manifesting times). These actions must be consecutive and uninterrupted, or the power points are lost and the power fails.
+A power that takes 1 minute to manifest comes into effect just before your turn 1 minute later (and for each of those 10 rounds, you are manifesting a power as a full action, as noted above for 1-round manifesting times). These actions must be consecutive and uninterrupted, or the power points are lost and the power fails.
 
 When you use a power that takes 1 round or longer to manifest, you must continue the concentration from the current round to just before your turn in the next round (at least). If you lose concentration before the manifesting time is complete, the power points are lost and the power fails.
 
@@ -207,7 +207,7 @@ Subjects, Effects, and Areas: If the power affects creatures directly the result
 
 Touch Powers and Holding the Charge: In most cases, if you don’t discharge a touch power on the round you manifest it, you can hold the charge (postpone the discharge of the power) indefinitely. You can make touch attacks round after round. If you touch anything with your hand while holding a charge, the power discharges. If you manifest another power, the touch power dissipates.
 
-Some touch powers allow you to touch multiple targets as part of the power. You can’t hold the charge of such a power; you must touch all the targets of the power in the same round that you finish manifesting the power. You can touch one friend (or yourself) as a standard action or as many as six friends as a full round action.
+Some touch powers allow you to touch multiple targets as part of the power. You can’t hold the charge of such a power; you must touch all the targets of the power in the same round that you finish manifesting the power. You can touch one friend (or yourself) as a standard action or as many as six friends as a full action.
 
 Discharge: Occasionally a power lasts for a set duration or until triggered or discharged.
 

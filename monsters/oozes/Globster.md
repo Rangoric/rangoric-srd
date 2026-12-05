@@ -64,7 +64,7 @@ Globsters usually wash up on a beach or float to the shore to feed on terrestria
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Create Spawn|Create Spawn]] (Ex)**: When a globster eats a living creature, it only digests a small portion of the remains. As the undigested remains accumulate inside of it, the globster grows more and more bloated. As a full-round action that does not provoke attacks of opportunity, a globster can regurgitate these foul remains along with portions of its own mass. Doing so causes the globster 1d6 points of damage, but creates a new, fully grown globster that immediately attacks the nearest non-globster target. A globster can create spawn up to once per day, though only after it has fed upon at least four Medium-sized creatures (or the equivalent number of creatures of other sizes).
+**[[rangoric-srd/monsters/abilities/Create Spawn|Create Spawn]] (Ex)**: When a globster eats a living creature, it only digests a small portion of the remains. As the undigested remains accumulate inside of it, the globster grows more and more bloated. As a full action that does not provoke attacks of opportunity, a globster can regurgitate these foul remains along with portions of its own mass. Doing so causes the globster 1d6 points of damage, but creates a new, fully grown globster that immediately attacks the nearest non-globster target. A globster can create spawn up to once per day, though only after it has fed upon at least four Medium-sized creatures (or the equivalent number of creatures of other sizes).
 
 **[[rangoric-srd/monsters/abilities/Decompose|Decompose]] (Ex)**: A slain globster decays into a mass of goo in the span of 24 hours. However, the corpse retains the creature's stench aura for 1d10 days after its death.
 

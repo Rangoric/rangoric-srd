@@ -61,7 +61,7 @@ Junk golems are assembled from trash and spare parts, and often leave trails of 
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Discorporate|Discorporate]] (Ex)**: A junk golem can break apart into its constituent pieces as a standard action, becoming a swarming mass of Tiny parts. It gains the swarm subtype, its space changes to 10 feet, and its reach changes to 0. In this form, it gains a swarm attack that deals 1d6 points of damage and inflicts disease, but loses its slam attacks. It can revert back to its normal form as a full-round action.
+**[[rangoric-srd/monsters/abilities/Discorporate|Discorporate]] (Ex)**: A junk golem can break apart into its constituent pieces as a standard action, becoming a swarming mass of Tiny parts. It gains the swarm subtype, its space changes to 10 feet, and its reach changes to 0. In this form, it gains a swarm attack that deals 1d6 points of damage and inflicts disease, but loses its slam attacks. It can revert back to its normal form as a full action.
 
 **[[rangoric-srd/monsters/abilities/Disease|Disease]] (Ex)**: [[rangoric-srd/rules/afflictions/Tetanus|Tetanus]]: Slam—injury; _attack_ +2 vs Fortitude; _onset_ 1d6 days; _frequency_ 1 day; _effect_ 1d4 Dex damage. Each time someone takes Dex damage from tetanus, there's a 50% chance his jaw muscles stiffen, preventing speech and the use of spells with verbal components for 24 hours; _cure_ 2 consecutive misses. The attack bonus is Constitution-based.
 

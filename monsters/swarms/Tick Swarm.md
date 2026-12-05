@@ -62,6 +62,6 @@ Tick swarms are merciless blights, able to quickly reduce the larger animal life
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Cling|Cling]] (Ex)**: If a creature leaves a tick swarm's square, the swarm takes 1d6 points of damage to reflect the loss of its numbers as several ticks cling to the victim. A creature with ticks clinging to it takes swarm damage at the end of its turn each round. As a full round action, the creature can try to remove the ticks: they attack its Reflex at +10, and on a miss they're removed. At least 10 points of damage from any area effect destroys all clinging ticks. The attack bonus is Dexterity-based.
+**[[rangoric-srd/monsters/abilities/Cling|Cling]] (Ex)**: If a creature leaves a tick swarm's square, the swarm takes 1d6 points of damage to reflect the loss of its numbers as several ticks cling to the victim. A creature with ticks clinging to it takes swarm damage at the end of its turn each round. As a full action, the creature can try to remove the ticks: they attack its Reflex at +10, and on a miss they're removed. At least 10 points of damage from any area effect destroys all clinging ticks. The attack bonus is Dexterity-based.
 
 **[[rangoric-srd/monsters/abilities/Disease|Disease]] (Ex)**: [[rangoric-srd/rules/afflictions/Bubonic Plague|Bubonic Plague]]: Bite—injury; _attack_ +11 vs Fortitude; _onset_ 1 days; _frequency_ 1/day; _effect_ 1d3 Con damage, 1d3 Cha damage, fatigue; _cure_ 2 consecutive misses. The attack bonus is Constitution-based.

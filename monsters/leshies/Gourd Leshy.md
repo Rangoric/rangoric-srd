@@ -71,7 +71,7 @@ Gourd leshys speak Druidic and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 2nd; concentration +4): Constant—_[[rangoric-srd/spells/Pass without Trace|pass without trace]]_.
 
-**Ensnare (Ex)**: The seeds and slam attack of a gourd leshy attack the target at +2 vs Reflex, and on a hit entangle it in vines for 2d4 rounds. The target can attempt to burst these entangling vines before the duration expires with a DC 12 Strength check as a full-round action. The attack bonus and the burst DC are Constitution-based.
+**Ensnare (Ex)**: The seeds and slam attack of a gourd leshy attack the target at +2 vs Reflex, and on a hit entangle it in vines for 2d4 rounds. The target can attempt to burst these entangling vines before the duration expires with a DC 12 Strength check as a full action. The attack bonus and the burst DC are Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Keepsake|Keepsake]] (Su)**: Gourd leshys can pop off the top of their heads and store a single Fine-sized object such as a dagger or potion inside. While within the leshy's head, the item is warded by nondetection. In addition, after 24 hours, the item within is cleaned and polished, and, if damaged, repaired as if by a mending spell. Both spell effects have a caster level equal to twice the leshy's Hit Dice (CL 2nd for most gourd leshys).
 

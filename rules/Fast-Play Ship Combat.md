@@ -13,7 +13,7 @@ When ships themselves become a part of a combat, things get more unusual. The fo
 
 **Starting Combat**: When combat begins, allow the PCs (and important NPC allies) to roll initiative as normal—the ship itself moves and attacks on the captain's initiative result. If any of the ships in the battle rely on sails to move, randomly determine what direction the wind is blowing by rolling 1d8 and following the guidelines for missed [[rangoric-srd/combat/Combat Special Attacks#Throw Splash Weapon|splash weapons]].
 
-**Movement**: On the captain's initiative count, the ship can move its current speed in a single round as a move-equivalent action for the captain (or double its speed as a full-round action), as long as it has its minimum crew complement. The ship can increase or decrease its speed by 30 feet each round, up to its maximum speed. Alternatively, the captain can change direction (up to one side of a square at a time) as a standard action. A ship can only change direction at the start of a turn.
+**Movement**: On the captain's initiative count, the ship can move its current speed in a single round as a move-equivalent action for the captain (or double its speed as a full action), as long as it has its minimum crew complement. The ship can increase or decrease its speed by 30 feet each round, up to its maximum speed. Alternatively, the captain can change direction (up to one side of a square at a time) as a standard action. A ship can only change direction at the start of a turn.
 
 ## Attacks
 

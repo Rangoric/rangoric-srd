@@ -106,7 +106,7 @@ Underworld dragons speak Common and Draconic; adult and older underworld dragons
 
 **Change Shape (Su)**: A young or older underworld dragon can assume any humanoid form three times per day as if using polymorph.
 
-**Lava Eruption (Su)**: As a full-round action, a great wyrm underworld dragon can burrow through the ground up to twice its burrow speed. At the end of that movement, if the underworld dragon has use of its breath weapon, it can emerge from the ground spouting lava in a 30-foot-radius burst, dealing damage as the breath weapon.
+**Lava Eruption (Su)**: As a full action, a great wyrm underworld dragon can burrow through the ground up to twice its burrow speed. At the end of that movement, if the underworld dragon has use of its breath weapon, it can emerge from the ground spouting lava in a 30-foot-radius burst, dealing damage as the breath weapon.
 
 **Smoke Vision (Ex)**: A very young and older underworld dragon can see perfectly in smoky conditions (such as those created by pyrotechnics).
 

@@ -33,7 +33,7 @@ To manifest a power, you must concentrate. If something interrupts your concentr
 
 Merely holding a reservoir of psionic power points in mind gives psionic characters a special energy. Psionic characters can put that energy to work without paying a power point cost: they can become psionically focused.
 
-If you have 1 or more power points available, you can meditate to attempt to become psionically focused. The check is 1d20 + your manifester level + your Constitution modifier against DC 20. If you have levels in a psionic class that doesn’t manifest powers (such as the soulknife or the pyrokineticist), you can use your level in that class instead. A [[rangoric-srd/skills/Meditation|Meditation]] check can be used in its place. Meditating is a full-round action that provokes attacks of opportunity.
+If you have 1 or more power points available, you can meditate to attempt to become psionically focused. The check is 1d20 + your manifester level + your Constitution modifier against DC 20. If you have levels in a psionic class that doesn’t manifest powers (such as the soulknife or the pyrokineticist), you can use your level in that class instead. A [[rangoric-srd/skills/Meditation|Meditation]] check can be used in its place. Meditating is a full action that provokes attacks of opportunity.
 
 When you are psionically focused, you can expend your focus on any single Concentration check you make thereafter; the check is treated as if you rolled a 15. You can also expend your focus to gain the benefit of a psionic feat; many psionic feats are activated in this way.
 

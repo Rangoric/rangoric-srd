@@ -73,7 +73,7 @@ Fungus leshys speak Druidic and Sylvan.
 
 **Puffball (Ex)**: A fungus leshy can spit a puffball as a standard action. If it hits, this attack deals 1 point of damage (this damage is not modified by Strength) and affects the target struck (but not adjacent targets) with the fungus leshy's spores. The puffball has a range increment of 20 feet.
 
-**[[rangoric-srd/monsters/abilities/Spores (Fungus Leshy)|Spores]] (Ex)**: A fungus leshy is riddled with molds and spores. Anytime a fungus leshy takes damage, a cloud of spores bursts from its body, which attacks all adjacent creatures at +4 vs Fortitude; on a hit their vision is reduced to 10 feet for 1 minute. Spending a full-round action to wash one's eyes with water ends this effect. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Spores (Fungus Leshy)|Spores]] (Ex)**: A fungus leshy is riddled with molds and spores. Anytime a fungus leshy takes damage, a cloud of spores bursts from its body, which attacks all adjacent creatures at +4 vs Fortitude; on a hit their vision is reduced to 10 feet for 1 minute. Spending a full action to wash one's eyes with water ends this effect. The attack bonus is Constitution-based.
 
 ### Creation
 

@@ -50,11 +50,11 @@ But the breath aspect is more than just raw destructive power. It also represent
 
 With the proxy staff created, the dragon mage then attunes it to another staff within his trove. This process requires 24 hours, during which the dragon mage, the proxy staff, and the staff to be attuned must all remain within 100 feet of the dragon mage’s trove. At the end of the required time, the proxy staff is attuned and the magical staff may be returned to its place in the trove.
 
-Once a staff is attuned to the proxy, the dragon mage spends a full-round action to activate the powers of the attuned staff. From that point on, the proxy staff acts as if it were the attuned staff and remains so until the dragon mage activates another attuned staff or chooses to end the effect.
+Once a staff is attuned to the proxy, the dragon mage spends a full action to activate the powers of the attuned staff. From that point on, the proxy staff acts as if it were the attuned staff and remains so until the dragon mage activates another attuned staff or chooses to end the effect.
 
 For every staff, after the first, activated in a given day, there is a 10% chance that a flare of energy through the trovebond destroys the just-activated staff. Dragons never destroy one of their staffs in this way.
 
-**Distant Scrolls (Su)** ([[rangoric-srd/prestige-classes/dragon-mage/Dragon Mage (Breath)|breath]], 5th level): The dragon mage may use this ability to cast a spell from his trove as if he were physically holding it. Activating this ability requires a full-round action, after which the spell from the scroll is cast as normal. ^dragon-mage-distant-scrolls
+**Distant Scrolls (Su)** ([[rangoric-srd/prestige-classes/dragon-mage/Dragon Mage (Breath)|breath]], 5th level): The dragon mage may use this ability to cast a spell from his trove as if he were physically holding it. Activating this ability requires a full action, after which the spell from the scroll is cast as normal. ^dragon-mage-distant-scrolls
 
 **Return to Trove (Sp)** ([[rangoric-srd/prestige-classes/dragon-mage/Dragon Mage (Breath)|breath]], 10th level): This ability may only be activated once per week. As a standard action, the dragon mage returns to its [[rangoric-srd/rules/dragon-magic/Dragon Magic#The Trove|trove]] instantly, and without error. The ability works across planes and through magical and physical barriers—it cannot be thwarted through any known mundane or magical means. The dragon mage can take himself and up to 100 pounds of objects/creatures per dragon mage level. Use of this ability immediately reduces the value of the trove by 5,000 gp. ^dragon-mage-return-to-trove
 
