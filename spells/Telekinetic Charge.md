@@ -18,6 +18,7 @@ target: "One willing creature"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
 ---

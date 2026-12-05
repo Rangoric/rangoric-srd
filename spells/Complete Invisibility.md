@@ -2,10 +2,11 @@
 srd-type: "spell"
 section: "Spells"
 school: "Illusion"
-subschool: "Glamour"
+subschool: "Glamer"
 level:
   - "Sor/Wiz 7"
 duration: "1 round/level"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-10
 ---

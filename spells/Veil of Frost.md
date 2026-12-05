@@ -14,6 +14,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 area: "5-ft. radius/level or creature touched (see text)"
 duration: "10 minutes/level"
 defense: "None"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-10
 ---

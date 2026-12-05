@@ -22,6 +22,7 @@ target: "One creature or object"
 duration: "24 hours"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

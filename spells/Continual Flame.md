@@ -21,6 +21,7 @@ effect: "Magical, heatless flame"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
 ---

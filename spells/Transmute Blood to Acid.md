@@ -18,6 +18,7 @@ target: "One living creature"
 duration: "Concentration (maximum 1 round/5 levels)"
 defense: "Fortitude half"
 spell-resistance: "Yes"
+tags: [school/transmutation, acid, pain]
 status: draft
 pi-review: 2026-11-06
 ---

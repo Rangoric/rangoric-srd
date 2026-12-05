@@ -23,6 +23,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 duration: "1 round/level (D) and concentration + 3 rounds; see text"
 defense: "None or Will disbelief (if interacted with); see text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/figment, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

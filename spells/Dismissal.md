@@ -22,6 +22,7 @@ target: "One extraplanar creature"
 duration: "Instantaneous"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

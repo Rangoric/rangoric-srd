@@ -22,6 +22,7 @@ target: "One creature"
 duration: "Caster level minute(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/abjuration, air]
 status: draft
 pi-review: 2026-11-06
 ---

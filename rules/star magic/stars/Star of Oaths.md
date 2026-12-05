@@ -13,6 +13,7 @@ target: "One creature"
 duration: "Until the deed is done or 2 hours"
 defense: "Will (harmless)"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

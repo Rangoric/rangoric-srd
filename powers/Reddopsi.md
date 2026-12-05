@@ -10,7 +10,8 @@ range: "Personal"
 target: "You"
 duration: "10 min./level (D)"
 power-points: "13"
-status: base
+tags: [discipline/psychokinesis]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

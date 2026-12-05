@@ -21,6 +21,7 @@ area: "80-ft.-radius spread (S)"
 duration: "1 round"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/evocation, earth]
 status: draft
 pi-review: scanned 2026-10-15
 ---

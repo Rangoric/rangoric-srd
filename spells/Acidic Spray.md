@@ -18,6 +18,7 @@ effect: "60-ft. line"
 duration: "Instantaneous"
 defense: "Reflex partial (see text)"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
 ---

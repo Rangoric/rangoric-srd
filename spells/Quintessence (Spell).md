@@ -22,6 +22,7 @@ target: "Creature or object touched"
 duration: "10 * caster level minute(s)"
 defense: "Will and Will disbelief; see text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -29,6 +29,7 @@ target: "You or a creature or object weighing no more than 100 lb./level"
 duration: "1 min./level (D)"
 defense: "Will (harmless) or Will (harmless, object)"
 spell-resistance: "Yes (harmless) or Yes (harmless, object)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

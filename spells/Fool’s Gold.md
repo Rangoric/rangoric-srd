@@ -18,6 +18,7 @@ target: "Objects touched"
 duration: "Caster level hour(s)"
 defense: "None or Will disbelief (see text)"
 spell-resistance: "No"
+tags: [school/illusion]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -20,6 +20,7 @@ range: "Long (400 ft. + 40 ft./level)"
 target: "Yourself and one animal companion, familiar, or spirit animal within range"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ effect: "Translucent wall 20 ft. long/level or a translucent ring with a radius 
 duration: "Concentration + 1 round/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

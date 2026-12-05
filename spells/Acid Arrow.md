@@ -20,6 +20,7 @@ effect: "One arrow of acid"
 duration: "1 round + 1 round per three levels"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: scanned 2026-10-15
 ---

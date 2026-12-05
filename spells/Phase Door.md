@@ -16,6 +16,7 @@ effect: "Ethereal 5 ft. by 8 ft. opening, 10 ft. deep + 5 ft. deep per three lev
 duration: "One usage per two levels"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

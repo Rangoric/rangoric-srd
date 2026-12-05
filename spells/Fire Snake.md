@@ -20,6 +20,7 @@ area: "See text"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

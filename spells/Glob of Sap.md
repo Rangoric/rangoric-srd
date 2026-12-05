@@ -16,6 +16,7 @@ targets: "Up to five creatures, no two of which can be more than 15 ft. apart"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-10
 ---

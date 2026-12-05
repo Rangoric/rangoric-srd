@@ -14,6 +14,7 @@ target: "Weapon touched"
 duration: "1 minute/level"
 defense: "Will (harmless, object), see text"
 spell-resistance: "Yes (harmless, object), see text"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

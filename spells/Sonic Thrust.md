@@ -18,6 +18,7 @@ target: "See text"
 duration: "Instantaneous"
 defense: "Will (object) or none (see text)"
 spell-resistance: "Yes (object) (see text)"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

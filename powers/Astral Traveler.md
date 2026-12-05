@@ -13,7 +13,8 @@ duration: "See text"
 defense: "Will (harmless)"
 power-resistance: "Yes (harmless)"
 power-points: "1"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

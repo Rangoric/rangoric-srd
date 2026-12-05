@@ -18,6 +18,7 @@ target: "One mirror"
 duration: "1 hour/level (D)"
 defense: "Yes (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

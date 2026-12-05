@@ -17,6 +17,7 @@ effect: "Ghostly hand"
 duration: "1 hour/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

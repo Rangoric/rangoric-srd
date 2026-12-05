@@ -14,6 +14,7 @@ targets: "One Gargantuan, Huge, or Large plant per three caster levels"
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

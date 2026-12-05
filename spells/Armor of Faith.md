@@ -5,6 +5,7 @@ school: "Abjuration"
 level:
   - "Clr 6"
   - "Pal 4"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

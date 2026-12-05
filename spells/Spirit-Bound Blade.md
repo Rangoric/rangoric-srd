@@ -15,6 +15,7 @@ target: "Weapon touched"
 duration: "1 minute/level"
 defense: "Will (harmless, object)"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -18,6 +18,7 @@ effect: "Cloud spreads in 20-ft. radius, 20 ft. high"
 duration: "Caster level round(s)"
 defense: "Fortitude (see text)"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

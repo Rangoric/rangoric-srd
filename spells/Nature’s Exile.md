@@ -18,6 +18,7 @@ target: "Creature touched"
 duration: "Permanent"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
 ---

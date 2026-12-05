@@ -14,6 +14,7 @@ area: "20-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

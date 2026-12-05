@@ -18,6 +18,7 @@ target: "Creature touched"
 duration: "1 minute/level"
 defense: "Will disbelief (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

@@ -15,6 +15,7 @@ target: "You"
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-16
 ---

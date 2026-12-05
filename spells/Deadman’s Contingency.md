@@ -19,6 +19,7 @@ range: "Personal"
 target: "You"
 duration: "Up to 1 hour/level plus 1d6 rounds (D); see text"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

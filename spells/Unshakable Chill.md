@@ -20,6 +20,7 @@ target: "One creature"
 duration: "10 minutes/level; see text"
 defense: "Fortitude (see text)"
 spell-resistance: "Yes"
+tags: [school/necromancy, cold]
 status: draft
 pi-review: 2026-11-06
 ---

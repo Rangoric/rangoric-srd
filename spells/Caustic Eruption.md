@@ -16,6 +16,7 @@ area: "30-ft.-radius burst"
 duration: "Instantaneous and 2 rounds; see text"
 defense: "Reflex half (see text)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
 ---

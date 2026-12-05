@@ -14,6 +14,7 @@ target: "One skull"
 duration: "Permanent until discharged"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-07
 ---

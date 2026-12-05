@@ -20,6 +20,7 @@ target: "One creature"
 duration: "1 round/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

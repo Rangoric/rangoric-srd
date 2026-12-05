@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Concealing"
 school: "illusion (glamer)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-23
 ---

@@ -17,6 +17,7 @@ target: "One creature of your same race"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

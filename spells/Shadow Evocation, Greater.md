@@ -5,7 +5,8 @@ school: "Illusion"
 subschool: "Shadow"
 level:
   - "Sor/Wiz 8"
-status: base
+tags: [school/illusion, subschool/shadow]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

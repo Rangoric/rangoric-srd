@@ -21,6 +21,7 @@ target: "Creature touched"
 duration: "1 round/level (D)"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

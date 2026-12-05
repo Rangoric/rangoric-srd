@@ -25,6 +25,7 @@ target: "One creature"
 duration: "Concentration, up to 1 minute/level (D)"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

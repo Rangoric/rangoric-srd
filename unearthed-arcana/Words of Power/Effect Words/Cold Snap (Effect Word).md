@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Cold"
 school: "evocation [cold]"
+tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-23
 ---

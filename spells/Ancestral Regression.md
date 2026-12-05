@@ -19,6 +19,7 @@ target: "Willing drow touched"
 duration: "24 hours (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

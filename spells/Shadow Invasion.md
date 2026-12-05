@@ -16,6 +16,7 @@ range: "30 ft."
 area: "30-ft. radius emanation centered on you"
 duration: "1 round/level (D); see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

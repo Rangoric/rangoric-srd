@@ -14,6 +14,7 @@ effect: "Wall 4 ft./level wide, 2 ft./level high"
 duration: "10 min./level (D)"
 defense: "See text"
 spell-resistance: "See text"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

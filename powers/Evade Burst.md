@@ -11,7 +11,8 @@ range: "Personal"
 target: "You"
 duration: "Instantaneous"
 power-points: "Psion/wilder 13, psychic warrior 5"
-status: base
+tags: [discipline/psychometabolism]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

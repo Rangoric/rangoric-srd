@@ -22,6 +22,7 @@ area: "Cone-shaped burst or line"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -23,6 +23,7 @@ target: "Up to one natural or manufactured weapon per 3 caster levels"
 duration: "10 * caster level minute(s)"
 defense: "Will (object)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

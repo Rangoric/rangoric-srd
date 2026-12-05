@@ -21,6 +21,7 @@ range: "Up to 1 mile/level, see text"
 target: "See text"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

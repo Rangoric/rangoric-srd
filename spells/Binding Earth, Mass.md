@@ -9,6 +9,7 @@ level:
   - "Hun 6"
   - "Wit 6"
 target: "One creature or object/level, no two of which can be more than 30 ft. apart"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

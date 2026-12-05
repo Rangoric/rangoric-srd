@@ -18,6 +18,7 @@ target: "Page touched, up to 3 sq. ft. in size"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

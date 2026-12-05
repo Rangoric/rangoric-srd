@@ -19,6 +19,7 @@ area: "One 5-ft. square/level (S); the area must be a stone surface"
 duration: "1 day/level or until triggered"
 defense: "Reflex half (see below)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

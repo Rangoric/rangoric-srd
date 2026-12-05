@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Wall"
 school: "evocation [fire]"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-23
 ---

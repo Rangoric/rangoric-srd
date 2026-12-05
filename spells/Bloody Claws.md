@@ -16,6 +16,7 @@ target: "Living creature touched"
 duration: "1 minute/level"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

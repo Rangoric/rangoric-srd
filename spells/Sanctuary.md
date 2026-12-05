@@ -17,6 +17,7 @@ target: "Creature touched"
 duration: "1 round/level"
 defense: "Will"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

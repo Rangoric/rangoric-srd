@@ -15,6 +15,7 @@ area: "500-ft.-radius spread"
 duration: "5 rounds/level"
 defense: "Reflex half (see text)"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

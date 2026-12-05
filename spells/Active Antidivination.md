@@ -13,6 +13,7 @@ area: "Personal"
 duration: "1 hour/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

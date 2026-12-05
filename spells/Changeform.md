@@ -4,6 +4,7 @@ section: "Spells"
 school: "Transmutation"
 level:
   - "Sor/Wiz 7"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

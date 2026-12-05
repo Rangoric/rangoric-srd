@@ -16,6 +16,7 @@ effect: "Call the spirit of a single deceased humanoid creature"
 duration: "Concentration"
 defense: "Will; see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-06
 ---

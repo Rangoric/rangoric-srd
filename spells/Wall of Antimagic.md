@@ -13,6 +13,7 @@ effect: "Wall whose area is up to one 10ft. square/level or a sphere or hemisphe
 duration: "1 minute/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

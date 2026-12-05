@@ -18,6 +18,7 @@ target: "Creature touched or all creatures within 5 ft.; see text"
 duration: "1 minute/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation, force, light]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -12,7 +12,8 @@ duration: "Concentration, up to 10 min./level"
 defense: "None"
 power-resistance: "No"
 power-points: "3"
-status: base
+tags: [discipline/clairsentience]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -19,6 +19,7 @@ target: "You"
 duration: "1 minute/level"
 defense: "Will disbelieve (on hit; see below)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

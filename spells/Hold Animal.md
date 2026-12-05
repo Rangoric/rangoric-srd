@@ -17,6 +17,7 @@ components:
   - "V"
   - "S"
 target: "One animal"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

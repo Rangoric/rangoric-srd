@@ -13,6 +13,7 @@ target: "You and Your Familiar"
 duration: "1 round/level"
 defense: "Will (harmless), special (see below)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

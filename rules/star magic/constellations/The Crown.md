@@ -21,6 +21,7 @@ target: "One creature/round"
 duration: "2 rounds/level"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/star, mind-affecting]
 status: draft
 pi-review: 2026-11-10
 ---

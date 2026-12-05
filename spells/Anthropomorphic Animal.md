@@ -18,6 +18,7 @@ target: "Animal touched"
 duration: "1 hour/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

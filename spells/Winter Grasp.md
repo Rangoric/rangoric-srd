@@ -20,6 +20,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 area: "20-ft.-radius spread"
 duration: "Caster level round(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, cold, water]
 status: draft
 pi-review: 2026-11-06
 ---

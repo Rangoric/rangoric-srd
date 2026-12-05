@@ -12,6 +12,7 @@ level:
   - "Sha 3"
   - "Spi 3"
   - "Wit 4"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

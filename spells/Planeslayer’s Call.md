@@ -18,6 +18,7 @@ targets: "Allies within a 40-ft.-radius burst centered on you"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-06
 ---

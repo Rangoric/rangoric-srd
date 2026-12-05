@@ -19,6 +19,7 @@ effect: "20-ft.-radius grove"
 duration: "2 hours/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -22,6 +22,7 @@ effect: "5 ft.–10 ft. diameter web sphere or 5 ft.–20 ft. hemisphere"
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

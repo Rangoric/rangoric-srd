@@ -13,6 +13,7 @@ target: "One ally"
 duration: "1 round/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---

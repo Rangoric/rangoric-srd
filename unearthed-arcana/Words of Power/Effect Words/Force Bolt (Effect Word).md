@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Force"
 school: "evocation [force]"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-23
 ---

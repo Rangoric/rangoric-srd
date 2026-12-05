@@ -5,6 +5,7 @@ school: "Enchantment"
 subschool: "Compulsion"
 level: 4
 casting-time: "40 minutes"
+tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-17
 ---

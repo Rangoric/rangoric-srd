@@ -12,6 +12,7 @@ target: "One object or creature restraining you"
 duration: "Instantaneous"
 defense: "Fortitude half (object)"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
 ---

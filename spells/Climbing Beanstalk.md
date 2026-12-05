@@ -15,6 +15,7 @@ casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "5-ft. square of climbable beanstalks"
 duration: "Instantaneous"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

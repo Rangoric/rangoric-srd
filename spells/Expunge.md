@@ -15,7 +15,7 @@ range: "Personal"
 duration: "See text"
 status: draft
 pi-review: 2026-11-10
-tags: [good, evil]
+tags: [good, evil, school/evocation]
 ---
 
 # Expunge

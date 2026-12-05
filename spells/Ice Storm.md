@@ -24,6 +24,7 @@ area: "Cylinder (20-ft. radius, 40 ft. high)"
 duration: "1 full round"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, cold]
 status: draft
 pi-review: scanned 2026-10-15
 ---

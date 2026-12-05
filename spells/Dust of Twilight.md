@@ -19,6 +19,7 @@ target: "Creatures and objects in a 10-ft. spread"
 duration: "Instantaneous"
 defense: "Fortitude (fatigue only)"
 spell-resistance: "No"
+tags: [school/conjuration, darkness]
 status: draft
 pi-review: 2026-11-06
 ---

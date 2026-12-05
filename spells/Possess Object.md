@@ -15,6 +15,7 @@ target: "One object; see text"
 duration: "1 hour/level or until you return to your body"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ effect: "A needle-like shard of iron"
 duration: "1 round/2 levels"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
 ---

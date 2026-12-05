@@ -9,6 +9,7 @@ level:
   - "Drd 2"
   - "Hun 2"
 target: "Up to three boulders touched"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

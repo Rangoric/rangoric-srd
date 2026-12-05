@@ -24,6 +24,7 @@ targets: "One willing living creature per three levels, no two of which may be m
 duration: "Concentration + 1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

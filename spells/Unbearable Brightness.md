@@ -19,6 +19,7 @@ area: "30-ft.-radius emanation centered on you"
 duration: "1 round/level"
 defense: "None and Reflex partial (see text)"
 spell-resistance: "No and yes (see text)"
+tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
 ---

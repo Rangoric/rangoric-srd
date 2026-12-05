@@ -17,6 +17,7 @@ area: "40-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Fortitude half (see text)"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -20,6 +20,7 @@ area: "10-ft.-radius emanation from touched creature"
 duration: "10 * caster level minute(s)"
 defense: "Will"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

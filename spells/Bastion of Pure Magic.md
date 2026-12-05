@@ -13,6 +13,7 @@ range: "Touch"
 area: "15 ft. diameter emanation centered on the caster"
 effect: "One charged gem"
 duration: "See text"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

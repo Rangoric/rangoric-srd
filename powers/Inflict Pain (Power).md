@@ -16,6 +16,7 @@ duration: "1 round/level"
 defense: "Will partial; see text"
 power-resistance: "Yes"
 power-points: "3"
+tags: [discipline/telepathy, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

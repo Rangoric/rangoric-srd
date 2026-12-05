@@ -11,7 +11,8 @@ duration: "Permanent; see text"
 defense: "None"
 power-resistance: "No"
 power-points: "9, XP"
-status: base
+tags: [discipline/metacreativity]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

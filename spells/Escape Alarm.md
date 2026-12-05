@@ -22,6 +22,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 area: "Ten 10-foot cubes/level"
 duration: "24 hour(s)"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

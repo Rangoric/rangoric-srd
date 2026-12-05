@@ -13,7 +13,8 @@ range: "Personal"
 effect: "20-ft. cone of light emanating from you"
 duration: "10 min./level (D)"
 power-points: "1"
-status: base
+tags: [discipline/psychokinesis, light]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

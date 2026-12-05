@@ -23,6 +23,7 @@ casting-time: "1 standard action"
 range: "Personal"
 target: "You"
 duration: "1 minute/level"
+tags: [school/divination, air, earth, fire, water]
 status: draft
 pi-review: 2026-11-06
 ---

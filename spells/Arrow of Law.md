@@ -19,7 +19,7 @@ defense: "Will partial (see text)"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [lawful]
+tags: [lawful, school/evocation]
 ---
 
 # Arrow of Law

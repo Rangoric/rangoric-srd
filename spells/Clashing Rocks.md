@@ -17,6 +17,7 @@ effect: "See text"
 duration: "Instantaneous"
 defense: "Reflex partial, see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-02
 ---

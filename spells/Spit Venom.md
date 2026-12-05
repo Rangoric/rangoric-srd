@@ -18,6 +18,7 @@ effect: "One stream of venom"
 duration: "Instantaneous; see text"
 defense: "Fortitude partial"
 spell-resistance: "No"
+tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

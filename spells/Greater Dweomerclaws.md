@@ -14,6 +14,7 @@ target: "Your Familiar"
 duration: "2 rounds/level (d)"
 defense: "Will (harmless)"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -16,6 +16,7 @@ effect: "Food and water to sustain three humans or one horse/level for 24 hours"
 duration: "24 hours; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

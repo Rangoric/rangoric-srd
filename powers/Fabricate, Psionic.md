@@ -13,7 +13,8 @@ duration: "Instantaneous"
 defense: "None"
 power-resistance: "No"
 power-points: "7"
-status: base
+tags: [discipline/metacreativity, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

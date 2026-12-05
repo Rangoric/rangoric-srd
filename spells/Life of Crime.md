@@ -23,6 +23,7 @@ target: "One living creature"
 duration: "Permanent"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, curse, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

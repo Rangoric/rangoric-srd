@@ -12,7 +12,8 @@ duration: "10 min./level (D)"
 defense: "None"
 power-resistance: "See text"
 power-points: "11"
-status: base
+tags: [discipline/psychokinesis]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

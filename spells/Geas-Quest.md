@@ -19,6 +19,7 @@ level:
 casting-time: "10 minutes"
 target: "One living creature"
 defense: "None"
+tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

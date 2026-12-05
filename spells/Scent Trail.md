@@ -15,6 +15,7 @@ targets: "One creature/level, no two of which can be more than 30 ft. apart"
 duration: "1 hour/level"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

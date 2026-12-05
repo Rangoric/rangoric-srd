@@ -19,6 +19,7 @@ target: "One doorway"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-12
 ---

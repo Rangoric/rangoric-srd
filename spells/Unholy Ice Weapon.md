@@ -15,7 +15,7 @@ components:
   - "M"
 status: draft
 pi-review: 2026-11-06
-tags: [evil]
+tags: [evil, school/transmutation, cold, water]
 ---
 
 # Unholy Ice Weapon

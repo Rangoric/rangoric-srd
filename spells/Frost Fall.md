@@ -2,7 +2,8 @@
 srd-type: "spell"
 section: "Spells"
 school: "Evocation"
-subschool: "Cold"
+descriptor:
+  - "Cold"
 level:
   - "Drd 2"
   - "Hun 2"
@@ -18,6 +19,7 @@ area: "5-foot radius burst"
 duration: "1 round/2 levels"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

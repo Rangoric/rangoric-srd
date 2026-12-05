@@ -17,6 +17,7 @@ casting-time: "1 minute"
 range: "Personal"
 target: "You"
 duration: "1 day/level (D)"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

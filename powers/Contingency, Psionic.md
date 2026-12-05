@@ -10,7 +10,8 @@ range: "Personal"
 target: "You"
 duration: "One day/level (D) or until discharged"
 power-points: "11, XP"
-status: base
+tags: [discipline/clairsentience]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

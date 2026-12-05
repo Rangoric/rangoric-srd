@@ -19,6 +19,7 @@ target: "One object of no more than 10 cu. ft./level"
 duration: "Caster level day(s)"
 defense: "None (object) or Will disbelief (if interacted with)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

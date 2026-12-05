@@ -15,6 +15,7 @@ target: "One dead creature touched"
 duration: "Instantaneous"
 defense: "Will partial; see text"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

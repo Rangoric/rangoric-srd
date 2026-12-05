@@ -14,6 +14,7 @@ range: "40 ft."
 area: "40-ft.-radius emanation centered on you"
 duration: "Caster level minute(s)"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

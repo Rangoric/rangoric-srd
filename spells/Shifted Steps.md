@@ -27,6 +27,7 @@ target: "One creature or object up to 10 feet across"
 duration: "Concentration + 1 round/level"
 defense: "Will and Will disbelief (if interacted with); see text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ area: "20-ft.-radius burst"
 duration: "1 round/level"
 defense: "Will"
 spell-resistance: "None"
+tags: [school/necromancy, emotion, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

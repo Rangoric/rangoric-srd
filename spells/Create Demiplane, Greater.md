@@ -18,6 +18,7 @@ effect: "Extradimensional demiplane, up to 20 10-ft. cubes/level (S)"
 duration: "1 day/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

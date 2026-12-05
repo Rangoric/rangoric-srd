@@ -19,6 +19,7 @@ effect: "Whirlpool 50 ft. deep, 30 ft. wide at top, and 5 ft. wide at base"
 duration: "1 round/level (D)"
 defense: "Reflex, see text"
 spell-resistance: "Yes"
+tags: [school/evocation, water]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ target: "One living creature"
 duration: "1 minute/level (see below)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/healing, emotion]
 status: draft
 pi-review: 2026-11-06
 ---

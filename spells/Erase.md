@@ -17,6 +17,7 @@ target: "One scroll or two pages"
 duration: "Instantaneous"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

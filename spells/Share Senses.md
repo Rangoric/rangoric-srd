@@ -18,6 +18,7 @@ target: "Your familiar"
 duration: "1 minute/level (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: 2026-11-06
 ---

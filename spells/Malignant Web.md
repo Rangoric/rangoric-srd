@@ -4,6 +4,7 @@ section: "Spells"
 school: "Conjuration"
 level:
   - "Sor/Wiz 7"
+tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -19,6 +19,7 @@ effect: "10-ft. hand"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -15,6 +15,7 @@ target: "One creature"
 duration: "Instantaneous and 1 minute"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy, pain]
 status: draft
 pi-review: 2026-11-10
 ---

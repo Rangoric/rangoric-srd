@@ -10,7 +10,8 @@ range: "Touch"
 targets: "You and one touched willing creature of your type and your size or smaller"
 duration: "1 min./level (D)"
 power-points: "15, XP"
-status: base
+tags: [discipline/psychometabolism]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

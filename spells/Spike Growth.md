@@ -16,6 +16,7 @@ area: "One 20-ft. square/level"
 duration: "1 hour/level (D)"
 defense: "Reflex partial"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

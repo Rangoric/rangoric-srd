@@ -10,7 +10,8 @@ components:
   - "V"
 range: "10 ft."
 effect: "10-ft.-radius sphere centered on you"
-status: base
+tags: [school/abjuration]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

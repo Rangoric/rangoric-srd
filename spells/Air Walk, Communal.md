@@ -20,6 +20,7 @@ target: "Creatures touched"
 duration: "10 min./level"
 defense: "None"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
 ---

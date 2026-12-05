@@ -16,7 +16,7 @@ effect: "Lance of light"
 duration: "1 round + 1 round/level (D)"
 status: draft
 pi-review: 2026-11-06
-tags: [good]
+tags: [good, school/evocation, light]
 ---
 
 # Light Lance

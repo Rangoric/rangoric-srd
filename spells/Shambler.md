@@ -16,6 +16,7 @@ effect: "Three or more shambling mounds, no two of which can be more than 30 ft.
 duration: "Seven days or seven months (D); see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

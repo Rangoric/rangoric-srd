@@ -14,6 +14,7 @@ level:
   - "Sor/Wiz 4"
   - "Wit 4"
 duration: "1 day/level or until completed"
+tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

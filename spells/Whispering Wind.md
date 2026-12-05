@@ -21,6 +21,7 @@ area: "10-ft.-radius spread"
 duration: "No more than 1 hour/level or until discharged (destination is reached)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, air]
 status: draft
 pi-review: scanned 2026-10-15
 ---

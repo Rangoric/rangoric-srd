@@ -22,6 +22,7 @@ target: "Creature touched"
 duration: "10 minutes/level (D)"
 defense: "Reflex (harmless)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-02
 ---

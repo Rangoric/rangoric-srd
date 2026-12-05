@@ -17,6 +17,7 @@ duration: "1 min./level"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "1"
+tags: [discipline/telepathy, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

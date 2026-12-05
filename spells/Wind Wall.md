@@ -27,6 +27,7 @@ effect: "Wall up to 10 ft./level long and 5 ft./level high (S)"
 duration: "1 round/level"
 defense: "None; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, air]
 status: draft
 pi-review: scanned 2026-10-15
 ---

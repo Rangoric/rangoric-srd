@@ -14,6 +14,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 target: "Your animal companion"
 duration: "1 round; see text"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

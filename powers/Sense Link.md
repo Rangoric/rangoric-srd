@@ -12,6 +12,7 @@ range: "Medium (100 ft. + 10 ft./level)"
 target: "One willing creature"
 duration: "Concentration, up to 1min./level"
 power-points: "1"
+tags: [discipline/telepathy, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

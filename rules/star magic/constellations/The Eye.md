@@ -16,6 +16,7 @@ target: "You"
 duration: "10 min./level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

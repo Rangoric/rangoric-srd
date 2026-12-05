@@ -19,6 +19,7 @@ effect: "Ray"
 duration: "1 min./level"
 defense: "Fortitude partial; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -24,6 +24,7 @@ effect: "20-ft.-radius sphere centered on fire source"
 duration: "2 hours/level; see below (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, fire, light]
 status: draft
 pi-review: 2026-11-06
 ---

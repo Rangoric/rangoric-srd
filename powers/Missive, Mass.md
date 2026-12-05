@@ -15,7 +15,8 @@ effect: "Mental message delivered to subjects"
 defense: "Will (harmless)"
 power-resistance: "Yes (harmless)"
 power-points: "3"
-status: base
+tags: [discipline/telepathy, mind-affecting, language-dependent]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

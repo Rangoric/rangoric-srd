@@ -21,6 +21,7 @@ effect: "One called elemental or outsider of 6 HD or less"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
 ---

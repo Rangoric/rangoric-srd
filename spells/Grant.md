@@ -12,6 +12,7 @@ components:
 casting-time: "See text"
 range: "Personal"
 duration: "See text"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

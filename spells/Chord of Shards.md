@@ -14,6 +14,7 @@ area: "Cone-shaped burst"
 duration: "Instantaneous"
 defense: "Reflex"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -14,6 +14,7 @@ effect: "Ray"
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "Yes (object)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

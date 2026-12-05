@@ -21,6 +21,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

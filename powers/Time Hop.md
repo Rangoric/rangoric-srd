@@ -12,7 +12,8 @@ duration: "1 round/level; see text"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "5"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

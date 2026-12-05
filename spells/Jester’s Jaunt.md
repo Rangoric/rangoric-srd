@@ -16,6 +16,7 @@ target: "One living creature"
 duration: "Instantiations"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

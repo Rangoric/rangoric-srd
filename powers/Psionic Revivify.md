@@ -16,7 +16,7 @@ power-resistance: "Yes (harmless)"
 power-points: "9, XP"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [good]
+tags: [good, discipline/psychometabolism, subschool/healing]
 ---
 
 # Psionic Revivify

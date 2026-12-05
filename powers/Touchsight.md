@@ -10,6 +10,7 @@ range: "Personal; see text"
 target: "You"
 duration: "1 min./level (D)"
 power-points: "5"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -22,6 +22,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

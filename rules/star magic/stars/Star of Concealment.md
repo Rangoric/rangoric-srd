@@ -13,6 +13,7 @@ target: "You and one creature or object/level, touching"
 duration: "5 min./level"
 defense: "Will (harmless)"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

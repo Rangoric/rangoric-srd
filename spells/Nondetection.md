@@ -29,6 +29,7 @@ target: "Creature or object touched"
 duration: "1 hour/level"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

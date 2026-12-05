@@ -21,7 +21,7 @@ defense: "See text"
 spell-resistance: "See text"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [good]
+tags: [good, school/abjuration]
 ---
 
 # Dispel Evil

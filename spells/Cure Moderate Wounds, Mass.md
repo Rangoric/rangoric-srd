@@ -12,6 +12,7 @@ level:
   - "Sha 6"
   - "Skd 6"
   - "Wit 7"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

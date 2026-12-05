@@ -18,6 +18,7 @@ targets: "Up to three vermin, no two of which can be more than 30 ft. apart"
 duration: "1 min./level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

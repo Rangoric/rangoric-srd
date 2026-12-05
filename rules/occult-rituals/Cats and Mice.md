@@ -5,6 +5,7 @@ school: "Transmutation"
 subschool: "Polymorph"
 level: 5
 casting-time: "50 minutes"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-17
 ---

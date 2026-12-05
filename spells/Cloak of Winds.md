@@ -22,6 +22,7 @@ target: "One living creature"
 duration: "1 minute/level"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration, air]
 status: draft
 pi-review: 2026-11-06
 ---

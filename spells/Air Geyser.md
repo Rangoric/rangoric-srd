@@ -21,6 +21,7 @@ target: "One creature or object up to Large size"
 duration: "Instantaneous"
 defense: "Reflex partial (see text)"
 spell-resistance: "Yes"
+tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
 ---

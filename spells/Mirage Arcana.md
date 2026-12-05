@@ -15,6 +15,7 @@ components:
 casting-time: "1 standard action"
 area: "One 20-ft. cube/level (S)"
 duration: "Concentration +1 hour/ level (D)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

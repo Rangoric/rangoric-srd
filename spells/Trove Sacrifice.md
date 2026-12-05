@@ -14,6 +14,7 @@ targets: "Self"
 duration: "1 round/level (D)"
 defense: "No"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

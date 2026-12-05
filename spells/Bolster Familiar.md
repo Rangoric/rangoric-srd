@@ -14,6 +14,7 @@ target: "Your Familiar"
 duration: "1 hour/level (d)"
 defense: "Will (harmless)"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
 ---

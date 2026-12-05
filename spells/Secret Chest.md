@@ -20,6 +20,7 @@ target: "One chest and up to 1 cu. ft. of goods/caster level"
 duration: "Sixty days or until discharged"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
 ---

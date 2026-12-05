@@ -10,7 +10,8 @@ range: "Touch"
 targets: "Willing creature touched, or up to eight willing creatures joining hands"
 duration: "Instantaneous"
 power-points: "9"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

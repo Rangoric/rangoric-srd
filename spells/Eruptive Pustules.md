@@ -18,6 +18,7 @@ target: "You"
 duration: "1 minute/level (D)"
 defense: "Fortitude partial (see text)"
 spell-resistance: "Yes"
+tags: [school/transmutation, acid]
 status: draft
 pi-review: 2026-11-06
 ---

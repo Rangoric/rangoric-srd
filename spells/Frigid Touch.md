@@ -19,6 +19,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

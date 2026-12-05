@@ -16,6 +16,7 @@ area: "20-ft.-radius burst centered on you"
 duration: "Instantaneous"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-10
 ---

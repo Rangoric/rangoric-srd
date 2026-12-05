@@ -21,6 +21,7 @@ area: "5-foot-radius emanation centered on you"
 duration: "1 round/level"
 defense: "Reflex half (special, see below)"
 spell-resistance: "No (special, see below)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

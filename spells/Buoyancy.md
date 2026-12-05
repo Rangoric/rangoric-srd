@@ -17,6 +17,7 @@ targets: "One Medium or smaller object or creature/level, no two of which can be
 duration: "Up to 1 round/level (see text)"
 defense: "Will (harmless) or Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

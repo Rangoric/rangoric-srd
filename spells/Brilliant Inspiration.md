@@ -16,6 +16,7 @@ target: "One living creature"
 duration: "1 round/level and special (see below)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation, language-dependent]
 status: draft
 pi-review: 2026-11-06
 ---

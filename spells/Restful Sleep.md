@@ -15,6 +15,7 @@ target: "One creature/level, no two of which can be more than 30 ft. apart"
 duration: "8 hours or 24 hours; see text"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

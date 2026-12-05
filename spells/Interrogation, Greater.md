@@ -19,7 +19,7 @@ defense: "Fortitude"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
-tags: [evil]
+tags: [evil, school/necromancy, pain]
 ---
 
 # Interrogation, Greater

@@ -24,6 +24,7 @@ effect: "Up to four lights, all within a 10- ft.-radius area"
 duration: "1 minute (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
 ---

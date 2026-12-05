@@ -17,6 +17,7 @@ target: "One creature"
 duration: "3 rounds"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/transmutation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

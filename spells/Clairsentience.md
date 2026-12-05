@@ -6,6 +6,7 @@ level:
   - "Brd 5"
   - "Skd 5"
   - "Sor/Wiz 5"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---

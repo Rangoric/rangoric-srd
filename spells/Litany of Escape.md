@@ -19,6 +19,7 @@ target: "One willing creature that is grappled"
 duration: "Instantaneous"
 defense: "No"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation, language-dependent]
 status: draft
 pi-review: 2026-11-06
 ---

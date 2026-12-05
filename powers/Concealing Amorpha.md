@@ -12,7 +12,8 @@ range: "0 ft."
 effect: "Quasi-real amorphous film centered on you"
 duration: "1 min./level (D)"
 power-points: "3"
-status: base
+tags: [discipline/metacreativity, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -16,6 +16,7 @@ target: "Up to 3 creatures, no two of which can be more than 30 ft. apart"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

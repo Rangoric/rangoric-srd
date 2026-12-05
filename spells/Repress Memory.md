@@ -18,6 +18,7 @@ range: "Personal"
 target: "You"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

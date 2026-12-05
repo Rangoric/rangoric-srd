@@ -17,6 +17,7 @@ target: "Object touched"
 duration: "Instantaneous"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
 ---

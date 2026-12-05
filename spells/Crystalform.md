@@ -12,6 +12,7 @@ casting-time: "1 standard action"
 range: "Touch"
 target: "One creature"
 duration: "1 round/level (D)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

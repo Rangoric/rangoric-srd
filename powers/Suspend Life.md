@@ -11,7 +11,8 @@ range: "Personal"
 target: "You"
 duration: "Permanent unless ended or dismissed; see text"
 power-points: "11"
-status: base
+tags: [discipline/psychometabolism]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -12,6 +12,7 @@ target: "One portal, up to 20 sq. ft./level"
 duration: "1 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

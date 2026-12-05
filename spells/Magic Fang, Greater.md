@@ -12,6 +12,7 @@ level:
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One living creature"
 duration: "1 hour/level"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

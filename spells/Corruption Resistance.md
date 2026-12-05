@@ -23,7 +23,7 @@ defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
-tags: [chaotic, evil, good, lawful]
+tags: [chaotic, evil, good, lawful, school/abjuration]
 ---
 
 # Corruption Resistance

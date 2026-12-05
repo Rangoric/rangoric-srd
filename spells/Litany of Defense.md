@@ -16,6 +16,7 @@ target: "You"
 duration: "1 round"
 defense: "No"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

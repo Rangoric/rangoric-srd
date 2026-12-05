@@ -23,6 +23,7 @@ effect: "Fog spreads in 20-ft. radius, 20 ft. high"
 duration: "1 round/level"
 defense: "Fortitude (see text)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

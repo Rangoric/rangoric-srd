@@ -17,6 +17,7 @@ target: "One touched object weighing no more than 10 lbs."
 duration: "Permanent until discharged (D)"
 defense: "Will partial; see text"
 spell-resistance: "No"
+tags: [school/abjuration, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

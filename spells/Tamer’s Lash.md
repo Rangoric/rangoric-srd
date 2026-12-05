@@ -20,6 +20,7 @@ effect: "A whip of magical sound"
 duration: "Caster level round(s)"
 defense: "Will partial (see text)"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

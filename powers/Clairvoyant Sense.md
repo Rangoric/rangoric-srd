@@ -13,7 +13,8 @@ duration: "1 min./level (D)"
 defense: "None"
 power-resistance: "No"
 power-points: "3"
-status: base
+tags: [discipline/clairsentience, subschool/scrying]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

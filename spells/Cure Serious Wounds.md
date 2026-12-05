@@ -22,6 +22,7 @@ level:
   - "Spi 3"
   - "Tot 4"
   - "Wit 4"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

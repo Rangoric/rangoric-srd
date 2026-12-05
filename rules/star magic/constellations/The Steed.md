@@ -17,6 +17,7 @@ effect: "One horse/2 levels"
 duration: "One journey (see text)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

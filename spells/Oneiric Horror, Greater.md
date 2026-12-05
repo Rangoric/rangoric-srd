@@ -21,6 +21,7 @@ target: "One living creature"
 duration: "Caster level round(s)"
 defense: "Will, Fortitude, see text"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

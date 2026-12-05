@@ -13,6 +13,7 @@ target: "One object/level, all within a 40-ft.-radius"
 duration: "1 round/level"
 defense: "Will (object)"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -18,6 +18,7 @@ area: "10-ft.-radius spherical emanation centered on you"
 duration: "Concentration"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/abjuration, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

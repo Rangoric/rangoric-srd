@@ -19,6 +19,7 @@ effect: "Ray"
 duration: "Instantaneous"
 defense: "Fortitude partial (object)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

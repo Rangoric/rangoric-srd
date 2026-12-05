@@ -26,6 +26,7 @@ target: "Creature touched"
 duration: "Permanent"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/necromancy, curse]
 status: draft
 pi-review: scanned 2026-10-15
 ---

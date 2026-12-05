@@ -18,6 +18,7 @@ area: "10-ft.-radius spread"
 duration: "Instantaneous"
 defense: "Reflex (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-12
 ---

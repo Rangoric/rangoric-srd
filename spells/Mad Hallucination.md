@@ -19,6 +19,7 @@ target: "One humanoid creature"
 duration: "5 minute/level (maximum 1 hour)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm]
 status: draft
 pi-review: 2026-11-06
 ---

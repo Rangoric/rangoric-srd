@@ -21,6 +21,7 @@ target: "One willing creature"
 duration: "1 round/level"
 defense: "None and Fortitude (see text)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

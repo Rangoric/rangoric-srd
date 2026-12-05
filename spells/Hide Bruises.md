@@ -23,6 +23,7 @@ target: "One creature touched"
 duration: "10 * caster level minute(s)"
 defense: "None and Will disbelief (see text)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ target: "One creature or object"
 duration: "Concentration, up to 1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-16
 ---

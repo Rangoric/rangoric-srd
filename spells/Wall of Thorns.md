@@ -17,6 +17,7 @@ effect: "Wall of thorny brush, up to one 10-ft. cube/level (S)"
 duration: "10 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

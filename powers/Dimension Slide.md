@@ -11,7 +11,8 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 target: "You; see text"
 duration: "Instantaneous"
 power-points: "5"
-status: base
+tags: [discipline/psychoportation, subschool/teleportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

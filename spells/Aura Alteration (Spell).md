@@ -19,6 +19,7 @@ target: "One object or willing creature"
 duration: "1 day/level (D)"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes"
+tags: [school/illusion]
 status: draft
 pi-review: 2026-11-16
 ---

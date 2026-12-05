@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Body"
 school: "abjuration"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-23
 ---

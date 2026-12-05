@@ -17,6 +17,7 @@ area: "A 20-ft.-radius emanation centered on a creature, object, or point in spa
 duration: "1 round/level (D)"
 defense: "Will or none (object)"
 spell-resistance: "Yes or no (object)"
+tags: [school/evocation, darkness]
 status: draft
 pi-review: scanned 2026-10-15
 ---

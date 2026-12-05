@@ -20,6 +20,7 @@ target: "Any number of living creatures, no two of which can be more than 30 ft.
 duration: "Caster level hour(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, emotion]
 status: draft
 pi-review: 2026-11-08
 ---

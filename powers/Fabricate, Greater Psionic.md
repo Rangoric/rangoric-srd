@@ -7,7 +7,8 @@ level:
   - "Shaper 6"
 target: "Up to 100 cu. ft./level"
 power-points: "11"
-status: base
+tags: [discipline/metacreativity, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

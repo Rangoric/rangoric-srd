@@ -19,6 +19,7 @@ target: "One creature"
 duration: "10 minutes/level; see text"
 defense: "Fortitude (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

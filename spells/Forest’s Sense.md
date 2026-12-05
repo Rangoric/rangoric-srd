@@ -16,6 +16,7 @@ target: "One creature"
 duration: "1 minute/level (D); see text"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: 2026-11-06
 ---

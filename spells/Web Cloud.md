@@ -15,6 +15,7 @@ effect: "Cloud spreads in 20-ft. radius, 20 ft. high"
 duration: "1 minute/level"
 defense: "Reflex partial; see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

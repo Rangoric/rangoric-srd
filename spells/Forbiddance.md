@@ -17,6 +17,7 @@ area: "60-ft. cube/level (S)"
 duration: "Permanent"
 defense: "See text"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -19,6 +19,7 @@ target: "One evil creature without the evil subtype"
 duration: "1 round/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

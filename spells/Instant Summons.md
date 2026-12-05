@@ -17,6 +17,7 @@ target: "One object weighing 10 lb. or less whose longest dimension is 6 ft. or 
 duration: "Permanent until discharged"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
 ---

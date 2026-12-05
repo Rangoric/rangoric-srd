@@ -16,6 +16,7 @@ area: "5 ft./level"
 duration: "10 minutes per level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
 ---

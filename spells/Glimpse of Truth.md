@@ -25,6 +25,7 @@ target: "You"
 duration: "1 round(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

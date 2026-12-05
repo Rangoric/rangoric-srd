@@ -18,6 +18,7 @@ effect: "10-ft.-deep wave 10 ft. wide/level and 2 ft. tall/level"
 duration: "5 rounds"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-06
 ---

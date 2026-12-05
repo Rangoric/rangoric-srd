@@ -17,7 +17,7 @@ defense: "Will partial"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [good]
+tags: [good, school/conjuration, subschool/healing, mind-affecting]
 ---
 
 # Blaze of Glory

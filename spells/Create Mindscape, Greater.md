@@ -18,6 +18,7 @@ target: "One creature/level"
 duration: "Caster level day(s)"
 defense: "Will disbelief; see text"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

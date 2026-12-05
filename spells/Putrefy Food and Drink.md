@@ -15,6 +15,7 @@ target: "1 cu. ft./level of food and water or one potion; see text"
 duration: "Instantaneous"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-07
 ---

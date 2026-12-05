@@ -20,6 +20,7 @@ target: "Living creature"
 duration: "See text"
 defense: "Will disbelief, then Fortitude or Will (see text)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -22,6 +22,7 @@ target: "One living creature"
 duration: "1 min./level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/necromancy, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

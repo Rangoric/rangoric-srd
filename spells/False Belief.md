@@ -19,6 +19,7 @@ range: "Touch"
 target: "Willing creature touched"
 duration: "Caster level hour(s)"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

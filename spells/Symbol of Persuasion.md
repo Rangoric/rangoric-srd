@@ -12,6 +12,7 @@ level:
   - "Sor/Wiz 6"
   - "Wit 6"
 defense: "Will"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

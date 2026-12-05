@@ -20,6 +20,7 @@ target: "Living creature touched"
 duration: "Instantaneous"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
 ---

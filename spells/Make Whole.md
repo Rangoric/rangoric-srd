@@ -9,6 +9,7 @@ level:
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One object of up to 10 cu. ft./level or one construct creature of any size"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

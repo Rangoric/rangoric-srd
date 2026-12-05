@@ -19,6 +19,7 @@ effect: "20-ft.-radius sphere centered on your location"
 duration: "2 hours/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

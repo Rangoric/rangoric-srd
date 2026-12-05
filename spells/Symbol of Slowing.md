@@ -11,6 +11,7 @@ components:
   - "V"
   - "S"
   - "M"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

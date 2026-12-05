@@ -16,6 +16,7 @@ effect: "5 ft. by 8 ft. opening, 10 ft. deep plus 5 ft. deep per three additiona
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

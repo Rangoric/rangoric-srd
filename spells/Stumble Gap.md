@@ -15,6 +15,7 @@ effect: "See text"
 duration: "1 round + 1 round/level"
 defense: "Reflex partial"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -15,6 +15,7 @@ range: "Touch"
 target: "One willing petitioner"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

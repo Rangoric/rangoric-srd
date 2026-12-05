@@ -12,6 +12,7 @@ casting-time: "1 standard action"
 range: "Touch"
 target: "Your melee weapon"
 duration: "Instantaneous"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-09
 ---

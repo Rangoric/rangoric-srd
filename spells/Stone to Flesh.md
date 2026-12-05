@@ -17,6 +17,7 @@ target: "One petrified creature or a cylinder of stone from 1 ft. to 3 ft. in di
 duration: "Instantaneous"
 defense: "Fortitude (object); see text"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

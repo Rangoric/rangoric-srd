@@ -13,6 +13,7 @@ casting-time: "1 round"
 range: "Personal"
 target: "You"
 duration: "1 hour/level (D) or until discharged"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
 ---

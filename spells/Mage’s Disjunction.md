@@ -14,6 +14,7 @@ area: "All magical effects and magic items within a 40-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Will (object)"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

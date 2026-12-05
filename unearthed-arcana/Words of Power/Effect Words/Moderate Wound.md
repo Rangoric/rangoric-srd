@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Wounding"
 school: "necromancy"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-23
 ---

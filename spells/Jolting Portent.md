@@ -2,7 +2,8 @@
 srd-type: "spell"
 section: "Spells"
 school: "Evocation"
-subschool: "Electricity"
+descriptor:
+  - "Electricity"
 level:
   - "Clr 7"
 components:
@@ -15,6 +16,7 @@ target: "One creature"
 duration: "1 round/level (D) see text"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -16,6 +16,7 @@ target: "One metal item of up to 1 sq. ft."
 duration: "Instantaneous"
 defense: "Yes (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -12,7 +12,8 @@ duration: "Concentration, up to 1 min./level"
 defense: "Fortitude"
 power-resistance: "Yes"
 power-points: "7"
-status: base
+tags: [discipline/psychokinesis]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

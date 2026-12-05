@@ -2,7 +2,7 @@
 srd-type: "spell"
 section: "Spells"
 school: "Illusion"
-subschool: "Glamour"
+subschool: "Glamer"
 level:
   - "Drd 2"
   - "Hun 2"
@@ -17,6 +17,7 @@ target: "1 creature"
 duration: "10 min./level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-10
 ---

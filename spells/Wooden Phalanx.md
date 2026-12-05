@@ -15,6 +15,7 @@ effect: "Three or more wood golems, no two of which can be more than 30 ft. apar
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

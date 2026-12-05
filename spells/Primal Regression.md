@@ -19,6 +19,7 @@ target: "One creature/2 levels, no two of which can be more than 30 feet apart"
 duration: "Caster level minute(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

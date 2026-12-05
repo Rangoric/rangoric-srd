@@ -22,6 +22,7 @@ target: "One living creature"
 duration: "Permanent (D)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

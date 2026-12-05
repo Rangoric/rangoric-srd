@@ -20,6 +20,7 @@ target: "One touched object of up to 1 lb. and 1 cu. ft."
 duration: "Instantaneous or 1 hour/level"
 defense: "Will (object)"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

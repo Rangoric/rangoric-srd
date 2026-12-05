@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Teleportation"
 school: "conjuration (teleportation)"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-23
 ---

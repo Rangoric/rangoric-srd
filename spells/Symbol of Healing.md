@@ -20,6 +20,7 @@ effect: "One symbol"
 duration: "See text"
 defense: "Will half (harmless) (see text)"
 spell-resistance: "Yes (harmless) (see text)"
+tags: [school/conjuration, subschool/healing, death]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -22,6 +22,7 @@ effect: "Transfer consciousness to any object bearing your likeness"
 duration: "Concentration"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

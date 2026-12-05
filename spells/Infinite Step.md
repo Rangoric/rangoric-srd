@@ -6,6 +6,7 @@ descriptor:
   - "Teleportation"
 level:
   - "Sor/Wiz 7"
+tags: [school/transmutation, teleportation]
 status: draft
 pi-review: 2026-11-10
 ---

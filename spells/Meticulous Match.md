@@ -20,6 +20,7 @@ target: "Two objects touched"
 duration: "Instantaneous"
 defense: "Fort (object)"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

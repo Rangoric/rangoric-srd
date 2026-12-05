@@ -21,6 +21,7 @@ target: "One creature"
 duration: "Caster level round(s)"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

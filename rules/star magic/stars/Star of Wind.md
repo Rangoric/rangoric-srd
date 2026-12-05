@@ -13,6 +13,7 @@ target: "You and one creature/level, all within a 15-ft.-radius"
 duration: "1 round/level"
 defense: "Reflex (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

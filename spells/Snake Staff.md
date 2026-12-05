@@ -17,6 +17,7 @@ target: "1 or more pieces of wood, no two of which can be more than 30 ft. apart
 duration: "1 round/level"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -24,6 +24,7 @@ target: "One living creature and special; see text"
 duration: "1 round/level"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/pattern, light, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -20,6 +20,7 @@ effect: "Fog spreads in 20-ft. radius"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/illusion, subschool/shadow, darkness]
 status: draft
 pi-review: 2026-11-06
 ---

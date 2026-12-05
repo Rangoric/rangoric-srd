@@ -18,6 +18,7 @@ effect: "Feast for one creature/level"
 duration: "1 hour plus 12 hours; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

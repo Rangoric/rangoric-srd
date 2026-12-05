@@ -12,6 +12,7 @@ level:
 range: "Personal"
 target: "You"
 duration: "10 minutes/level (D)"
+tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ level:
   - "Sum 2"
   - "Wit 2"
 effect: "One or more summoned creatures, no two of which can be more than 30 ft. apart"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
 ---

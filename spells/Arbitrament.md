@@ -15,6 +15,7 @@ target: "Non-neutral creatures in a 40-ft.-radius spread centered on you"
 duration: "Instantaneous"
 defense: "Will partial, see text"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

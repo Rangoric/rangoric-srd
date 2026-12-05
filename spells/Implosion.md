@@ -15,6 +15,7 @@ targets: "One corporeal creature/round"
 duration: "Concentration (up to 4 rounds)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -12,6 +12,7 @@ duration: "Instantaneous and 1 hour; see text"
 defense: "Fortitude half"
 power-resistance: "Yes"
 power-points: "17"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: scanned 2026-10-15
 ---

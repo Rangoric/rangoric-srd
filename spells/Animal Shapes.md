@@ -17,6 +17,7 @@ targets: "Up to one willing creature per level, all within 30 ft. of each other"
 duration: "1 hour/level (D)"
 defense: "None; see text"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
 ---

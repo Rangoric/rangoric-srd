@@ -24,6 +24,7 @@ effect: "One swarm of poisonous frogs"
 duration: "Concentration + 2 rounds"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

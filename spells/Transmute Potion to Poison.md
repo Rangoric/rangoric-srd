@@ -13,6 +13,7 @@ range: "Personal"
 target: "You"
 effect: "1d4 Con damage"
 duration: "1 round then 1 minute/level; see text"
+tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -13,6 +13,7 @@ casting-time: "1 standard action"
 range: "Personal"
 target: "You"
 duration: "Up to 1 minute/level; see text"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

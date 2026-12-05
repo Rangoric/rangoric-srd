@@ -14,6 +14,7 @@ area: "Allies within a 30-ft.-radius burst centered on you"
 duration: "1 minute/level or until discharged"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

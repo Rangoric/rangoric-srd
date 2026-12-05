@@ -22,6 +22,7 @@ area: "Cone-shaped burst"
 duration: "Instantaneous; see text"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

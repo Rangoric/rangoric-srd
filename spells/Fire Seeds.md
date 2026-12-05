@@ -21,6 +21,7 @@ targets: "Up to four touched acorns or up to eight touched holly berries"
 duration: "10 min./level or until used"
 defense: "None or Reflex half; see text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

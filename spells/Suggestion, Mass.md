@@ -16,6 +16,7 @@ level:
   - "Wit 6"
 range: "Medium (100 ft. + 10 ft./level)"
 targets: "One creature/level, no two of which can be more than 30 ft. apart"
+tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

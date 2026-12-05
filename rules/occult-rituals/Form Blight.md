@@ -4,6 +4,7 @@ section: "Occult Rituals"
 school: "Necromancy"
 level: 9
 casting-time: "9 hours"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-17
 ---

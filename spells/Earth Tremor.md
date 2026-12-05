@@ -20,6 +20,7 @@ area: "30-ft. line, 20-ft. cone-shaped spread, or 10-ft.-radius spread (see text
 duration: "Instantaneous"
 defense: "Reflex half (see text)"
 spell-resistance: "No"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

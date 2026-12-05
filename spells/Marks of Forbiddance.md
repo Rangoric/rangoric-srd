@@ -15,6 +15,7 @@ targets: "One enemy and one ally"
 duration: "1 round/level"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/abjuration, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

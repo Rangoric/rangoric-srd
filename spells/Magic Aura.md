@@ -21,6 +21,7 @@ target: "One touched object weighing up to 5 lb./level"
 duration: "One day/level (D)"
 defense: "None; see text"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

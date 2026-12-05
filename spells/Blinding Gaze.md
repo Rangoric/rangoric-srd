@@ -14,6 +14,7 @@ targets: "One creature/round"
 duration: "1 round/level"
 defense: "Will partial (see text)"
 spell-resistance: "Yes"
+tags: [school/enchantment, fire]
 status: draft
 pi-review: 2026-11-10
 ---

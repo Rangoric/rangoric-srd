@@ -9,7 +9,8 @@ level:
   - "Psion/wilder 8"
 defense: "Will partial; see text"
 power-points: "15"
-status: base
+tags: [discipline/clairsentience, death, mind-affecting]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

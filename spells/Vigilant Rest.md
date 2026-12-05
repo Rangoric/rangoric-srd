@@ -25,6 +25,7 @@ target: "1 living creature touched"
 duration: "8 hour(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

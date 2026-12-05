@@ -27,6 +27,7 @@ target: "Creature or object of up to 1 cu. ft./level touched"
 duration: "Instantaneous or 10 min./level; see text"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

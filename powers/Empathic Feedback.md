@@ -13,6 +13,7 @@ range: "Personal"
 target: "You"
 duration: "10 min./level"
 power-points: "Psion/wilder 7, psychic warrior 5"
+tags: [discipline/telepathy, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

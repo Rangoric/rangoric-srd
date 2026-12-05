@@ -16,6 +16,7 @@ target: "You"
 duration: "1 round/level"
 defense: "Fortitude partial; see text"
 spell-resistance: "No"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

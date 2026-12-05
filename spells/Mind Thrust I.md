@@ -14,6 +14,7 @@ target: "One creature"
 duration: "Instantaneous"
 defense: "Will half"
 spell-resistance: "Yes"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

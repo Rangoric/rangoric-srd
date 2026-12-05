@@ -18,6 +18,7 @@ target: "All allies within range"
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion, mind-affecting, language-dependent]
 status: draft
 pi-review: 2026-11-10
 ---

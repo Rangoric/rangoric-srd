@@ -13,6 +13,7 @@ target: "One creature/level, all within a 20-ft.-radius"
 duration: "1 round/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

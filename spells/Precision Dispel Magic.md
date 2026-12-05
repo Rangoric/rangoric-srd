@@ -5,6 +5,7 @@ school: "Abjuration"
 level:
   - "Sor/Wiz 4"
 targets: "One creature or object, plus one creature or object/5 levels"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

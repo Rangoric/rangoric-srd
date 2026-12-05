@@ -5,6 +5,7 @@ school: "Illusion"
 subschool: "Shadow"
 level:
   - "Wit 7"
+tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: 2026-11-07
 ---

@@ -14,6 +14,7 @@ duration: "Instantaneous"
 defense: "Will"
 power-resistance: "Yes"
 power-points: "17, XP; see text"
+tags: [discipline/telepathy, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

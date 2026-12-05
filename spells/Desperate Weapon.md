@@ -22,6 +22,7 @@ range: "Personal"
 effect: "One-handed improvised weapon"
 duration: "Caster level minute(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -13,6 +13,7 @@ target: "One undead creature touched (see text)"
 duration: "Instantaneous"
 defense: "Will half (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

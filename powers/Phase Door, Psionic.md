@@ -12,7 +12,8 @@ duration: "One usage per two levels"
 defense: "None"
 power-resistance: "No"
 power-points: "13"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

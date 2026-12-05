@@ -18,6 +18,7 @@ target: "Living creature touched"
 duration: "Instantaneous and 1 minute/level (see text)"
 defense: "Fortitude or Reflex half (see text)"
 spell-resistance: "Yes"
+tags: [school/necromancy, acid, death]
 status: draft
 pi-review: 2026-11-06
 ---

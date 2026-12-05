@@ -25,6 +25,7 @@ area: "Creatures in a 20-ft.-radius spread"
 duration: "Concentration, up to 1 round/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

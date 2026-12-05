@@ -27,7 +27,7 @@ defense: "Will"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [evil]
+tags: [evil, school/illusion, subschool/glamer, fear]
 ---
 
 # Vision of Hell

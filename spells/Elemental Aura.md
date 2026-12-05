@@ -21,6 +21,7 @@ target: "You"
 duration: "1 round/level (D)"
 defense: "Reflex half; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-02
 ---

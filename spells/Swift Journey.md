@@ -22,6 +22,7 @@ targets: "One creature/level, no two of which can be more than 30 ft. apart."
 duration: "12 hours (D)"
 defense: "No"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

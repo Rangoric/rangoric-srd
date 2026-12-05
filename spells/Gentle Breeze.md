@@ -2,7 +2,8 @@
 srd-type: "spell"
 section: "Spells"
 school: "Evocation"
-subschool: "Air"
+descriptor:
+  - "Air"
 level:
   - "Drd 1"
   - "Hun 1"
@@ -18,6 +19,7 @@ target: "One creature or object"
 duration: "1 hour (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
 ---

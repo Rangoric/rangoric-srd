@@ -30,6 +30,7 @@ target: "One living creature with 5 or fewer HD"
 duration: "1d4 rounds or 1 round; see text"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/necromancy, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

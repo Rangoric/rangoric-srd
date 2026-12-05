@@ -15,6 +15,7 @@ casting-time: "1 standard action"
 range: "Touch"
 target: "One object"
 duration: "1 day"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

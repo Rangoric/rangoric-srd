@@ -9,7 +9,8 @@ level:
   - "Shaper 9"
 duration: "Instantaneous"
 power-points: "17, XP"
-status: base
+tags: [discipline/metacreativity, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

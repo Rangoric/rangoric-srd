@@ -5,6 +5,7 @@ school: "Abjuration"
 level:
   - "Sor/Wiz 5"
 duration: "3 rounds/level (D)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

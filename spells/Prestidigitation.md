@@ -19,6 +19,7 @@ target-effect-or-area: "See text"
 duration: "1 hour"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/universal]
 status: draft
 pi-review: scanned 2026-10-15
 ---

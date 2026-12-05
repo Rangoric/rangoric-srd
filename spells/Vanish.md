@@ -20,6 +20,7 @@ target: "Creature touched"
 duration: "1 round/level (up to 5 rounds) (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

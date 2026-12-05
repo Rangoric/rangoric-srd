@@ -13,6 +13,7 @@ target: "You"
 duration: "3 rounds"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

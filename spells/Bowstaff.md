@@ -16,6 +16,7 @@ target: "One weapon (bow)"
 duration: "1 round/level (D)"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

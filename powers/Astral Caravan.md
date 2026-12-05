@@ -10,6 +10,7 @@ range: "Personal"
 targets: "You and touched willing creatures"
 duration: "See text"
 power-points: "5"
+tags: [discipline/psychoportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

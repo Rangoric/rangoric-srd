@@ -14,7 +14,8 @@ duration: "1 min./level (D)"
 defense: "Reflex (object)"
 power-resistance: "Yes (object)"
 power-points: "15"
-status: base
+tags: [discipline/psychokinesis, force]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

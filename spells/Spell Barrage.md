@@ -9,6 +9,7 @@ components:
 casting-time: "1 round"
 range: "Personal"
 duration: "1 round"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -21,6 +21,7 @@ area: "Cylinder (40-ft. radius, 20 ft. high)"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

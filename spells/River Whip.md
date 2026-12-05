@@ -18,6 +18,7 @@ effect: "Whip of water"
 duration: "1 minute/level (D) or until discharged (see text)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-06
 ---

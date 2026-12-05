@@ -12,7 +12,8 @@ duration: "Permanent"
 defense: "None"
 power-resistance: "No"
 power-points: "3"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

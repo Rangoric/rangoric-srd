@@ -23,6 +23,7 @@ area: "40-ft.-radius emanation"
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

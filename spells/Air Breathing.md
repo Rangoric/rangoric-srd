@@ -23,6 +23,7 @@ target: "Living aquatic creatures touched"
 duration: "2 hours/level; see text"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

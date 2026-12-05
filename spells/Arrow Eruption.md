@@ -17,6 +17,7 @@ area: "30-ft.-radius burst"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

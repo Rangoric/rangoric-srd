@@ -18,6 +18,7 @@ target: "One or more creatures"
 duration: "Permanent"
 defense: "Will partial (see text)"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

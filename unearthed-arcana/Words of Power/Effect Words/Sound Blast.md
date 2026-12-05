@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Sonic"
 school: "evocation [sonic]"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-23
 ---

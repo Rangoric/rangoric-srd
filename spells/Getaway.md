@@ -21,6 +21,7 @@ targets: "You and one willing creature/2 levels, all of which must be within 30 
 duration: "1 hour/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

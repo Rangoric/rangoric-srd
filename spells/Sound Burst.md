@@ -19,6 +19,7 @@ area: "10-ft.-radius spread"
 duration: "Instantaneous"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

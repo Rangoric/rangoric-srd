@@ -18,6 +18,7 @@ target: "One creature or unattended object (see text)"
 duration: "1 round/level"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -18,6 +18,7 @@ targets: "Up to five creatures, no two of which can be more than 15 ft. apart"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -16,6 +16,7 @@ target: "One sheathed or slung weapon"
 duration: "1 minute/level"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

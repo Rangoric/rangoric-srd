@@ -17,6 +17,7 @@ effect: "1-ft.-diameter/level sphere, centered around creatures or objects"
 duration: "1 min./level (D)"
 defense: "Reflex (object)"
 spell-resistance: "Yes (object)"
+tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

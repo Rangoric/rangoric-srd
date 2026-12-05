@@ -17,6 +17,7 @@ area: "20-ft.-radius emanation centered on you"
 duration: "1 round/level"
 defense: "Fortitude (thrown out only)"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

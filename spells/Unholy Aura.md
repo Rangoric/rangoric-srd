@@ -19,7 +19,7 @@ defense: "See text"
 spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
-tags: [evil]
+tags: [evil, school/abjuration]
 ---
 
 # Unholy Aura

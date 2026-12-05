@@ -14,6 +14,7 @@ area: "60foot spread centered on the caster"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -15,6 +15,7 @@ target: "One creature/4 levels, no two of which can be more than 30 ft. apart"
 duration: "1 round/level"
 defense: "Will (harmless), but see below"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -14,6 +14,7 @@ components:
   - "V"
   - "S"
 targets: "Up to three elementals or outsiders, totaling no more than 12 HD, no two of which can be more than 30 ft. apart when they appear"
+tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
 ---

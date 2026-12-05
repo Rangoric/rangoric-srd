@@ -15,6 +15,7 @@ target: "Object touched, weighing up to 5 lbs./level"
 duration: "Instantaneous"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

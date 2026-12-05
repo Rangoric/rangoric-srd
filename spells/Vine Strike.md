@@ -20,6 +20,7 @@ target: "You"
 duration: "Caster level minute(s)"
 defense: "Reflex (see text)"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

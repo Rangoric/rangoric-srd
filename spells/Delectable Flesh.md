@@ -18,6 +18,7 @@ target: "All creatures in a 15-foot-radius burst centered on a single living cre
 duration: "Caster level minute(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation, subschool/polymorph, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

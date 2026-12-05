@@ -18,6 +18,7 @@ effect: "One poisonous stinger"
 duration: "Instantaneous"
 defense: "Fortitude partial (see text)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
 ---

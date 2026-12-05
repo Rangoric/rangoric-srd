@@ -16,6 +16,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

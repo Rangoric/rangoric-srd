@@ -23,6 +23,7 @@ targets: "Animals within 30 ft. of each other"
 duration: "1 min./level"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

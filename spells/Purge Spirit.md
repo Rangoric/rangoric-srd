@@ -18,6 +18,7 @@ target: "One creature or haunt"
 duration: "Instantaneous"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

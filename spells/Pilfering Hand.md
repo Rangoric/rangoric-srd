@@ -23,6 +23,7 @@ target: "One object"
 duration: "See text"
 defense: "None"
 spell-resistance: "Yes (object)"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
 ---

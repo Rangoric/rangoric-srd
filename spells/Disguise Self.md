@@ -23,6 +23,7 @@ casting-time: "1 standard action"
 range: "Personal"
 target: "You"
 duration: "10 min./level (D)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -17,6 +17,7 @@ target: "One creature"
 duration: "1d4 rounds and instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

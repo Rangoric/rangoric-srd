@@ -14,7 +14,8 @@ duration: "Instantaneous"
 defense: "Fortitude"
 power-resistance: "Yes"
 power-points: "13"
-status: base
+tags: [discipline/psychoportation, teleportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

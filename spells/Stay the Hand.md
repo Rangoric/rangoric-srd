@@ -17,6 +17,7 @@ target: "One creature"
 duration: "1 round/level and special; see text"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

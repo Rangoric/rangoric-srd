@@ -16,6 +16,7 @@ area: "Up to one 10-ft. cube per two levels (S)"
 duration: "1 round/level (D)"
 defense: "None; see text"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

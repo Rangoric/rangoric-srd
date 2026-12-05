@@ -10,6 +10,7 @@ level:
   - "Sor/Wiz 9"
   - "Wit 9"
 targets: "One or more creatures, no two of which can be more than 30 ft. apart"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

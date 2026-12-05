@@ -20,6 +20,7 @@ target: "Lava wall whose area is up to one 5-ft. square/level (S)"
 duration: "1 round/level (D)"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, earth, fire]
 status: draft
 pi-review: 2026-11-06
 ---

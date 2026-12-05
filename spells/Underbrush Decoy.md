@@ -14,6 +14,7 @@ target: "One non-creature plant of size Tiny, Small, or Medium"
 duration: "1 round(s)"
 defense: "Will (object)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

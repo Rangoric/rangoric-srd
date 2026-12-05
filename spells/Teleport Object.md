@@ -11,6 +11,7 @@ range: "Touch"
 target: "One touched object of up to 50 lb./level and 3 cu. ft./level"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

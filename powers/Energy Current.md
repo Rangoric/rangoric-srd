@@ -14,6 +14,7 @@ duration: "Concentration, up to 1 round/level"
 defense: "Reflex half or Fortitude half; see text"
 power-resistance: "Yes"
 power-points: "9"
+tags: [discipline/psychokinesis]
 status: draft
 pi-review: scanned 2026-10-15
 ---

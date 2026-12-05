@@ -18,6 +18,7 @@ target: "Dead creature touched"
 duration: "Instantaneous"
 defense: "None (see text)"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

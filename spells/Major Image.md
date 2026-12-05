@@ -13,6 +13,7 @@ level:
   - "Skd 3"
   - "Sor/Wiz 3"
 duration: "Concentration + 3 rounds"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
 ---

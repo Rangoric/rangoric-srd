@@ -28,6 +28,7 @@ area: "Cone-shaped emanation"
 duration: "Concentration, up to 1 min./level (D)"
 defense: "Will; see text"
 spell-resistance: "No"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

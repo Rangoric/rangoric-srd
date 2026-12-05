@@ -6,6 +6,7 @@ level:
   - "Clr 8"
   - "Sha 8"
   - "Wit 9"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

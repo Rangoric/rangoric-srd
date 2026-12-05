@@ -18,6 +18,7 @@ target: "One melee weapon"
 duration: "1 round/level (see text)"
 defense: "Fortitude (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

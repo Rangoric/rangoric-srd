@@ -24,6 +24,7 @@ target: "One willing living creature"
 duration: "Permanent until discharged (see text)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

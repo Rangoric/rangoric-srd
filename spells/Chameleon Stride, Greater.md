@@ -14,6 +14,7 @@ casting-time: "1 standard action"
 range: "5 ft."
 area: "Allies in a 10-ft.-radius emanation centered on you"
 duration: "1 minute/level (see text)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
 ---

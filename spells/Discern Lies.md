@@ -20,6 +20,7 @@ targets: "One creature/level, no two of which can be more than 30 ft. apart"
 duration: "Concentration, up to 1 round/level"
 defense: "Will"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

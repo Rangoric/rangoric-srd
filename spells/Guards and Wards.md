@@ -16,6 +16,7 @@ area: "Up to 200 sq. ft./level (S)"
 duration: "2 hours/level (D)"
 defense: "See text"
 spell-resistance: "See text"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

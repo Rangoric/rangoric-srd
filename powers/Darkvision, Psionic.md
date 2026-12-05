@@ -11,7 +11,8 @@ range: "Personal"
 target: "You"
 duration: "1 hour/level"
 power-points: "Psion/wilder 5, psychic warrior 3"
-status: base
+tags: [discipline/clairsentience]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

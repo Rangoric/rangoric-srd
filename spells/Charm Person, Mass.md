@@ -22,6 +22,7 @@ target: "One or more humanoid creatures, no two of which can be more than 30 ft.
 duration: "Caster level hour(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

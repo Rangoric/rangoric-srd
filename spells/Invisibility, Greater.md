@@ -24,6 +24,7 @@ components:
 target: "You or creature touched"
 duration: "1 round/level (D)"
 defense: "Will (harmless)"
+tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
 ---

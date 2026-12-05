@@ -19,6 +19,7 @@ area: "One slashing melee weapon touched"
 duration: "1 round/level or until discharged"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

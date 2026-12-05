@@ -20,6 +20,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One called fey with 6 Hit Dice or fewer"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-06
 ---

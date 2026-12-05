@@ -10,6 +10,7 @@ range: "Personal"
 target: "You"
 duration: "1 min./level (D) for a creature; 1 hour/level (D) for an object"
 power-points: "17, XP"
+tags: [discipline/psychometabolism]
 status: draft
 pi-review: scanned 2026-10-15
 ---

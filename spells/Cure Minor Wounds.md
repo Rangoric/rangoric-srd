@@ -9,6 +9,7 @@ level:
   - "Drd 0"
   - "Hun 0"
   - "Tot 0"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

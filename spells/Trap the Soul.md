@@ -18,6 +18,7 @@ target: "One creature"
 duration: "Permanent; see text"
 defense: "See text"
 spell-resistance: "Yes; see text"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -19,6 +19,7 @@ target: "Fifty projectiles, all of which must be in contact with each other at t
 duration: "10 min./level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

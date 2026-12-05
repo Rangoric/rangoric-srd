@@ -21,6 +21,7 @@ target: "One Medium or smaller animal"
 duration: "1 day/level or until message is delivered"
 defense: "None (see text)"
 spell-resistance: "No"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

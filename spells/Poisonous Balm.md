@@ -21,6 +21,7 @@ target: "One creature"
 duration: "Instantaneous, then 1 hour or until triggered plus 6 rounds; see text"
 defense: "Will partial, then Fortitude (see text)"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/healing, poison, ruse]
 status: draft
 pi-review: 2026-11-06
 ---

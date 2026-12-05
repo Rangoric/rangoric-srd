@@ -19,6 +19,7 @@ effect: "20-ft.-square structure"
 duration: "2 hours/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

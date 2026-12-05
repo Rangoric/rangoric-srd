@@ -17,6 +17,7 @@ target: "Creature touched"
 duration: "10 * caster level minute(s)"
 defense: "Will"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

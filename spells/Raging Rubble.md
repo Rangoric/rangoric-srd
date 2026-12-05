@@ -23,6 +23,7 @@ effect: "One swarm of stones"
 duration: "Concentration + 2 rounds"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

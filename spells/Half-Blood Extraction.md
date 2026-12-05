@@ -22,6 +22,7 @@ target: "Willing half-orc touched"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

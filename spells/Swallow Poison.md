@@ -16,6 +16,7 @@ range: "Personal"
 target: "You"
 duration: "1 hour/level or until discharged"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

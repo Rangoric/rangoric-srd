@@ -17,6 +17,7 @@ target: "Several living creatures within a 15-ft. radius burst"
 duration: "1 hour"
 defense: "Will*"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
 ---

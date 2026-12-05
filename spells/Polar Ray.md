@@ -16,7 +16,8 @@ effect: "Ray"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
-status: base
+tags: [school/evocation, cold]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

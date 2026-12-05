@@ -15,7 +15,8 @@ duration: "Instantaneous"
 defense: "Fortitude partial; see text"
 power-resistance: "Yes"
 power-points: "13"
-status: base
+tags: [discipline/telepathy, mind-affecting, death]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

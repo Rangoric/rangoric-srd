@@ -14,6 +14,7 @@ area: "20-ft.-radius burst"
 duration: "Instantaneous or 1d6 rounds; see text"
 defense: "Will partial, see text"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

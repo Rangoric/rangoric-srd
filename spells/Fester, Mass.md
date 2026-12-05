@@ -15,6 +15,7 @@ target: "One creature/level, no two of which can be more than 30 ft. apart"
 duration: "1 round/level or 1 round; see text"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-07
 ---

@@ -19,6 +19,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One quasi-real carriage, horses, and driver"
 duration: "Caster level hour(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

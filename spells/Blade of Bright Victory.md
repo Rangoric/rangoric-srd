@@ -17,7 +17,7 @@ defense: "Will (harmless)"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [good]
+tags: [good, school/transmutation]
 ---
 
 # Blade of Bright Victory

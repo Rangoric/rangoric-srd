@@ -11,6 +11,7 @@ components:
   - "S"
 casting-time: "1 standard action"
 effect: "One summoned creature"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -16,6 +16,7 @@ area: "Cone-shaped burst"
 duration: "Instantaneous"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

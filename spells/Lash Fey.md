@@ -14,6 +14,7 @@ effect: "Cloud that spreads in 10 ft. radius, 5 ft. high"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
 ---

@@ -13,6 +13,7 @@ duration: "Permanent"
 defense: "None"
 spell-resistance: "Yes"
 to-develop: "468,000 gp; 10 days; 18,720 XP. Seed: ward (DC 14). Factor: permanent 5 DC). Mitigating factor: increase casting time by 9 minutes (-18 DC)."
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

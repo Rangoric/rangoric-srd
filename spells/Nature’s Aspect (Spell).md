@@ -20,6 +20,7 @@ area: "All allies within 50 ft."
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-11
 ---

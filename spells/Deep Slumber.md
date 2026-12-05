@@ -15,6 +15,7 @@ level:
   - "Sor/Wiz 3"
   - "Wit 3"
 range: "Close (25 ft. + 5 ft./2 levels)"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

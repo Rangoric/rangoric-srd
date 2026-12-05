@@ -19,6 +19,7 @@ target: "You and one creature"
 duration: "Caster level round(s)"
 defense: "Will disbelief"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

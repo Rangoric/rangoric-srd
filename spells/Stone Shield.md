@@ -24,6 +24,7 @@ effect: "Stone wall whose area is one 5-ft. square"
 duration: "1 round"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -10,7 +10,8 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 targets: "All willing creatures in range"
 duration: "Up to 1 hour/level; see text"
 power-points: "15"
-status: base
+tags: [discipline/psychoportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

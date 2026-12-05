@@ -20,6 +20,7 @@ target: "One elemental or outsider with 6 HD or less"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "No and Yes; see text"
+tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
 ---

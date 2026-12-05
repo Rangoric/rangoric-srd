@@ -26,6 +26,7 @@ area: "Circle, centered on you, with a radius of 400 ft. + 40 ft./level"
 duration: "1 min./level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
 ---

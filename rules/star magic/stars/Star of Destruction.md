@@ -14,6 +14,7 @@ area: "10-ft.-radius emanation centered on you"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

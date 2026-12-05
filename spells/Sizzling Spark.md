@@ -17,6 +17,7 @@ targets: "One creature"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity, fire]
 status: draft
 pi-review: 2026-11-10
 ---

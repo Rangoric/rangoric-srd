@@ -27,6 +27,7 @@ targets: "One living creature per three levels, no two of which can be more than
 duration: "1 round/level or 1 round; see text for cause fear"
 defense: "Will partial"
 spell-resistance: "Yes"
+tags: [school/necromancy, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

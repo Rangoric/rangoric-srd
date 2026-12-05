@@ -19,6 +19,7 @@ effect: "5-ft.-diameter sphere of air"
 duration: "1 round/level"
 defense: "Fortitude (object) or Reflex; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
 ---

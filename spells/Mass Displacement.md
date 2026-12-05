@@ -15,6 +15,7 @@ targets: "Any number of creatures, no two of which can be more than 180 ft. apar
 duration: "1 round/level (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-11
 ---

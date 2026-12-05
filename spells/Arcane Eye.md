@@ -20,6 +20,7 @@ effect: "Magical sensor"
 duration: "1 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: scanned 2026-10-15
 ---

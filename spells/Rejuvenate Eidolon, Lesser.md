@@ -15,6 +15,7 @@ target: "Eidolon touched"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-10
 ---

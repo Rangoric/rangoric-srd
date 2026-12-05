@@ -19,6 +19,7 @@ target: "One object or one 5-ft. square"
 duration: "1 minute/level (D)"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

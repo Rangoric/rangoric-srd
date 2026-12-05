@@ -19,6 +19,7 @@ effect: "Dragon-shaped fireworks"
 duration: "1 round/level"
 defense: "Reflex"
 spell-resistance: "Yes"
+tags: [school/transmutation, fire, light]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -16,6 +16,7 @@ area: "10-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/conjuration, acid]
 status: draft
 pi-review: 2026-11-06
 ---

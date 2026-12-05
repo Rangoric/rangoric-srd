@@ -16,6 +16,7 @@ area: "10-ft.-radius emanation centered on you"
 duration: "10 minutes/level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/abjuration, emotion]
 status: draft
 pi-review: 2026-11-06
 ---

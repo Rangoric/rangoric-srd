@@ -19,6 +19,7 @@ area: "Several ally creatures, no two of which may be more than 25 ft. apart"
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-10
 ---

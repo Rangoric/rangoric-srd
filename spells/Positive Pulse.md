@@ -19,6 +19,7 @@ area: "5-ft.-radius burst"
 duration: "Instantaneous plus 1 round (see text)"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

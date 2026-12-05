@@ -14,6 +14,7 @@ effect: "Fog spreads in 20-ft. radius, 20 ft. high"
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

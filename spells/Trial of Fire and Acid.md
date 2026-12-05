@@ -20,6 +20,7 @@ target: "Creature touched"
 duration: "1 round/level"
 defense: "Fortitude half (see text)"
 spell-resistance: "No"
+tags: [school/evocation, acid, fire]
 status: draft
 pi-review: 2026-11-06
 ---

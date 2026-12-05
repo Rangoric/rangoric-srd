@@ -10,7 +10,8 @@ duration: "1 round/level (D)"
 defense: "Fortitude"
 power-resistance: "Yes"
 power-points: "5"
-status: base
+tags: [discipline/psychometabolism]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

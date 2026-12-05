@@ -15,6 +15,7 @@ range: "0 ft."
 effect: "2d4 berries + 2 berries/level"
 duration: "Caster level day(s)"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

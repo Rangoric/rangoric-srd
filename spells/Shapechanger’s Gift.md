@@ -17,6 +17,7 @@ target: "Willing living creature touched"
 duration: "10 * caster level minute(s)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

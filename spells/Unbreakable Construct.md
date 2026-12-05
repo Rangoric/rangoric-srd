@@ -15,6 +15,7 @@ target: "One construct"
 duration: "1 round/level"
 defense: "Will (harmless)"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

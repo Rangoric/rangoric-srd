@@ -12,6 +12,7 @@ range: "Personal"
 target: "You"
 duration: "Instantaneous and up to one day; see text"
 power-points: "9"
+tags: [discipline/psychokinesis, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

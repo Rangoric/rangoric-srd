@@ -13,7 +13,8 @@ duration: "Instantaneous"
 defense: "Fortitude"
 power-resistance: "Yes"
 power-points: "7"
-status: base
+tags: [discipline/psychometabolism]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

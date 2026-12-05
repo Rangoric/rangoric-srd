@@ -20,6 +20,7 @@ range: "Touch"
 target: "Your animal companion, familiar, or fiendish servant"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

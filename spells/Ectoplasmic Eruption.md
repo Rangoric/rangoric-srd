@@ -14,6 +14,7 @@ area: "30-ft.-radius burst"
 duration: "1 round/level"
 defense: "Reflex half and Will partial; see text"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
 ---

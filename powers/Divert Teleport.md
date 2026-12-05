@@ -14,7 +14,8 @@ duration: "10 min./level (D)"
 defense: "Will (foils diversion)"
 power-resistance: "Yes (foils diversion)"
 power-points: "13"
-status: base
+tags: [discipline/psychoportation, subschool/teleportation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

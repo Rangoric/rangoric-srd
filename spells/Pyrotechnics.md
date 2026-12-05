@@ -20,6 +20,7 @@ target: "One fire source, up to a 20-ft. cube"
 duration: "1d4+1 rounds, or 1d4+1 rounds after creatures leave the smoke cloud; see text"
 defense: "Will or Fortitude; see text"
 spell-resistance: "Yes or No; see text"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

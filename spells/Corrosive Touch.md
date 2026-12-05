@@ -19,6 +19,7 @@ target: "Creature or object touched"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
 ---

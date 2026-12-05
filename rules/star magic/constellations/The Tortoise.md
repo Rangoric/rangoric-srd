@@ -16,6 +16,7 @@ effect: "A vision of the future"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

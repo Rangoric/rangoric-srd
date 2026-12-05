@@ -22,6 +22,7 @@ target: "Non-allied creatures within a 30-ft. emanation"
 duration: "1 minute/level (D) and instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

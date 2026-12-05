@@ -15,7 +15,8 @@ area: "Four 40-ft.-radius spreads; see text"
 duration: "Instantaneous"
 defense: "None or Reflex half; see text"
 spell-resistance: "Yes"
-status: base
+tags: [school/evocation, fire]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

@@ -20,6 +20,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 duration: "Instantaneous or 1 round/level; see text"
 defense: "Fortitude partial"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

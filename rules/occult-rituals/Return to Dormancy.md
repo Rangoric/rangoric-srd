@@ -7,6 +7,7 @@ descriptor:
   - "Mind-Affecting"
 level: 8
 casting-time: "80 minutes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-17
 ---

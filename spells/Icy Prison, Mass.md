@@ -15,6 +15,7 @@ target: "One creature/level, no two of which can be more than 30 ft. apart."
 duration: "1 minute/level; see text"
 defense: "Reflex partial"
 spell-resistance: "Yes"
+tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ target: "Three or more rays"
 duration: "3 rounds"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -23,6 +23,7 @@ effect: "Burst of light"
 duration: "Instantaneous"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
 ---

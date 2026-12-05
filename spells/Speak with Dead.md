@@ -22,6 +22,7 @@ target: "One dead creature"
 duration: "1 min./level"
 defense: "Will; see text"
 spell-resistance: "No"
+tags: [school/necromancy, language-dependent]
 status: draft
 pi-review: scanned 2026-10-15
 ---

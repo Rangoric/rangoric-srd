@@ -22,6 +22,7 @@ target: "One touched object weighing no more than 10 lb."
 duration: "One day/level (D)"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

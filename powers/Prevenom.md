@@ -11,7 +11,8 @@ range: "Personal"
 target: "You"
 duration: "1 min./level or until discharged"
 power-points: "1"
-status: base
+tags: [discipline/psychometabolism, subschool/creation]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

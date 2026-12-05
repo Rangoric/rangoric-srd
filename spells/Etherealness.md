@@ -11,6 +11,7 @@ range: "Touch; see text"
 targets: "You and one other touched creature per three levels"
 duration: "1 min./level (D)"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

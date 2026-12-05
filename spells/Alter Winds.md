@@ -19,6 +19,7 @@ area: "Immobile 10-ft.-radius emanation"
 duration: "1 hour/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ targets: "Up to one touched creature/ level"
 duration: "1 hour/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
 ---

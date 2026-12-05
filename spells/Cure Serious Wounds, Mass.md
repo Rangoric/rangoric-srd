@@ -8,6 +8,7 @@ level:
   - "Drd 8"
   - "Sha 7"
   - "Wit 8"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
 ---

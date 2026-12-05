@@ -18,6 +18,7 @@ range: "Personal"
 target: "You"
 duration: "Caster level minute(s)"
 spell-resistance: "No"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

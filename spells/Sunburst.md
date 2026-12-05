@@ -19,6 +19,7 @@ area: "80-ft.-radius burst"
 duration: "Instantaneous"
 defense: "Reflex partial; see text"
 spell-resistance: "Yes"
+tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
 ---

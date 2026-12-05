@@ -17,6 +17,7 @@ casting-time: "10 minutes"
 range: "SeeText"
 duration: "Caster level hour(s)"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -17,6 +17,7 @@ area: "40-ft.-radius spread"
 duration: "Caster level round(s)"
 defense: "Reflex or partial (see text)"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
 ---

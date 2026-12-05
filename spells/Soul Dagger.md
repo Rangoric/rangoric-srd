@@ -14,6 +14,7 @@ range: "Personal"
 duration: "1 round/level"
 defense: "Fortitude partial"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
 ---

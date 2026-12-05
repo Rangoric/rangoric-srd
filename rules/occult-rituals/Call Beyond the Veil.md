@@ -5,6 +5,7 @@ school: "Conjuration"
 subschool: "Calling"
 level: 6
 casting-time: "60 minutes"
+tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-17
 ---

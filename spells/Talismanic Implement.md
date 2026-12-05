@@ -12,6 +12,7 @@ target: "You"
 duration: "1 hour/level (D) or until discharged"
 defense: "None"
 spell-resistance: "No"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
 ---

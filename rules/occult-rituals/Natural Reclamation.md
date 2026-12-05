@@ -4,6 +4,7 @@ section: "Occult Rituals"
 school: "Conjuration"
 level: 5
 casting-time: "50 minutes"
+tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-17
 ---

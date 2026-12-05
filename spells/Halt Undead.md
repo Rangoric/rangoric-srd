@@ -15,6 +15,7 @@ targets: "Up to three undead creatures, no two of which can be more than 30 ft. 
 duration: "1 round/level"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -20,6 +20,7 @@ area: "120-ft. line"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
 ---

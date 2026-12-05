@@ -16,6 +16,7 @@ target: "You and touched objects or other touched willing creatures"
 duration: "1 round"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

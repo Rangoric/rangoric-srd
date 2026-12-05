@@ -19,6 +19,7 @@ effect: "One symbol"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration, force]
 status: draft
 pi-review: 2026-11-06
 ---

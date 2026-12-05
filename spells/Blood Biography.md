@@ -23,6 +23,7 @@ target: "One creature's blood or one bloodstain"
 duration: "Instantaneous"
 defense: "Will (see text)"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

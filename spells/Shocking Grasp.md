@@ -18,6 +18,7 @@ target: "Creature or object touched"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
 ---

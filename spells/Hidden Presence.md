@@ -22,6 +22,7 @@ target: "Up to one creature per 3 caster levels"
 duration: "Caster level minute(s)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

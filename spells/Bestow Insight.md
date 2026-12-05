@@ -20,6 +20,7 @@ casting-time: "1 standard action"
 range: "Touch"
 target: "One creature touched"
 duration: "1 minute/level"
+tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-06
 ---

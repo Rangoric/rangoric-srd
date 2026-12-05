@@ -11,7 +11,8 @@ duration: "See text"
 defense: "None; see text"
 power-resistance: "Yes"
 power-points: "15, XP"
-status: base
+tags: [discipline/clairsentience]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

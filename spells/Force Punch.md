@@ -19,6 +19,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
 ---

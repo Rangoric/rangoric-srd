@@ -14,6 +14,7 @@ area: "30-ft.-radius emanation centered on you"
 duration: "Concentration + 1 round/level"
 defense: "Will (harmless)"
 spell-resistance: "No"
+tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-08
 ---

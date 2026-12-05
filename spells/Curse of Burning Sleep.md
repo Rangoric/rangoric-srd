@@ -20,6 +20,7 @@ target: "One creature"
 duration: "Permanent until triggered (see text)"
 defense: "Will (see text)"
 spell-resistance: "Yes"
+tags: [school/transmutation, curse, fire]
 status: draft
 pi-review: 2026-11-06
 ---

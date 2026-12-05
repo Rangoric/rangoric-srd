@@ -18,6 +18,7 @@ effect: "Sandstorm in 20-ft. radius, 20 ft. high"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes (see text)"
+tags: [school/evocation, air, earth]
 status: draft
 pi-review: 2026-11-06
 ---

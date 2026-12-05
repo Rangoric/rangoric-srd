@@ -20,6 +20,7 @@ area: "5-ft.-radius burst"
 duration: "Instantaneous (see text)"
 defense: "Reflex partial (see text)"
 spell-resistance: "See text"
+tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
 ---

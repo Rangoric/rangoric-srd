@@ -19,6 +19,7 @@ area: "One living creature/level within a 40-ft.-radius spread"
 duration: "Instantaneous"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy, death, sonic]
 status: draft
 pi-review: scanned 2026-10-15
 ---

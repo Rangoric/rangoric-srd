@@ -26,6 +26,7 @@ target: "Creature touched"
 duration: "10 min./level"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

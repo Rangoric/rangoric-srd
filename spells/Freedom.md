@@ -14,6 +14,7 @@ target: "One creature"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -18,6 +18,7 @@ target: "See text"
 duration: "Caster level minute(s)"
 defense: "Will; see text"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

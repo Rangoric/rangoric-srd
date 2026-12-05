@@ -18,6 +18,7 @@ range: "Touch"
 target: "Unattended Tiny or Small object"
 duration: "Caster level minute(s)"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -20,6 +20,7 @@ area: "120-ft. line"
 duration: "1 round/level"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -14,6 +14,7 @@ duration: "One day"
 defense: "Will (harmless)"
 power-resistance: "Yes (harmless)"
 power-points: "15"
+tags: [discipline/telepathy, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

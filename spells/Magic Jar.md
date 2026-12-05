@@ -17,6 +17,7 @@ target: "One creature"
 duration: "1 hour/level or until you return to your body"
 defense: "Will; see text"
 spell-resistance: "Yes"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

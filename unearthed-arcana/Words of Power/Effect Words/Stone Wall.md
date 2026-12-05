@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Wall"
 school: "conjuration (creation)"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-23
 ---

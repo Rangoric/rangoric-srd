@@ -4,6 +4,7 @@ section: "Unearthed Arcana"
 word-type: "effect"
 word-group: "Acid"
 school: "conjuration (creation) [acid]"
+tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-23
 ---

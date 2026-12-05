@@ -18,6 +18,7 @@ area: "30-ft. cube/level (S)"
 duration: "24 hours (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

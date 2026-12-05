@@ -13,7 +13,7 @@ level:
 target: "Creatures touched"
 status: draft
 pi-review: 2026-11-06
-tags: [chaotic]
+tags: [chaotic, school/abjuration]
 ---
 
 # Protection from Law, Communal

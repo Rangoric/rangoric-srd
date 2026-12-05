@@ -10,6 +10,7 @@ level:
   - "Hun 5"
   - "Tot 5"
 effect: "One or more creatures, no two of which can be more than 30 ft. apart"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
 ---

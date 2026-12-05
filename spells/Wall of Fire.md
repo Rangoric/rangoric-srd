@@ -24,6 +24,7 @@ effect: "Opaque sheet of flame up to 20 ft. long/level or a ring of fire with a 
 duration: "Concentration + 1 round/level"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
 ---

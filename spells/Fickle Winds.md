@@ -16,6 +16,7 @@ targets: "One or more Medium creatures/level, no two of which can be more than 3
 duration: "1 minute/level (D)"
 defense: "None (see text)"
 spell-resistance: "Yes"
+tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
 ---

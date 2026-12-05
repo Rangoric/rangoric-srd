@@ -19,7 +19,7 @@ defense: "None"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
-tags: [good]
+tags: [good, school/evocation]
 ---
 
 # Cleansing

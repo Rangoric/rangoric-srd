@@ -12,6 +12,7 @@ casting-time: "1 standard action"
 range: "Personal"
 targets: "You and your mount"
 duration: "1 round/level (D); see text"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

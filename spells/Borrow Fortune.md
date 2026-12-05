@@ -12,6 +12,7 @@ casting-time: "1 immediate action"
 range: "Personal"
 target: "You"
 duration: "Instantaneous; see text"
+tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
 ---

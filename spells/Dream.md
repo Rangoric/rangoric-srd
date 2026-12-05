@@ -23,6 +23,7 @@ target: "One living creature touched"
 duration: "See text"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

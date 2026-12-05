@@ -21,6 +21,7 @@ target: "You or one creature"
 duration: "1–4 hours (see text)"
 defense: "No or Will"
 spell-resistance: "No or Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-12
 ---

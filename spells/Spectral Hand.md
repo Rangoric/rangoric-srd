@@ -18,6 +18,7 @@ effect: "One spectral hand"
 duration: "1 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
 ---

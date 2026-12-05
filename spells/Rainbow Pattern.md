@@ -21,6 +21,7 @@ effect: "Colorful lights with a 20-ft.-radius spread"
 duration: "Concentration +1 round/ level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

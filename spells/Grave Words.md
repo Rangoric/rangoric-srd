@@ -17,6 +17,7 @@ target: "One dead creature"
 duration: "1 round"
 defense: "None"
 spell-resistance: "No"
+tags: [school/necromancy, language-dependent]
 status: draft
 pi-review: 2026-11-16
 ---

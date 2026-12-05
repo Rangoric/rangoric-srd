@@ -16,6 +16,7 @@ area: "30-ft.-radius spread centered on you"
 duration: "1 round"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
 ---

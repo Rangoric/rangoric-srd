@@ -19,6 +19,7 @@ range: "Touch"
 target: "One willing creature and one object touched"
 duration: "Caster level day(s)"
 spell-resistance: "No"
+tags: [school/transmutation, shadow]
 status: draft
 pi-review: 2026-11-06
 ---

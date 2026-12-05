@@ -25,6 +25,7 @@ target: "You"
 duration: "1 round/level"
 defense: "Fortitude (see text)"
 spell-resistance: "Yes"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

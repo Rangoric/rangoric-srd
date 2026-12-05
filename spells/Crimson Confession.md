@@ -15,6 +15,7 @@ range: "Touch"
 duration: "Permanent and 1 hour/level (see text)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
 ---

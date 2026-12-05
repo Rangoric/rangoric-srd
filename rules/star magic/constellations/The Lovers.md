@@ -17,6 +17,7 @@ target: "Two willing creatures"
 duration: "Permanent"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/star]
 status: draft
 pi-review: 2026-11-10
 ---

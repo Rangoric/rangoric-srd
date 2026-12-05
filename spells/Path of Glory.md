@@ -16,6 +16,7 @@ area: "Four 5-ft. squares/level (see text)"
 duration: "1 round/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

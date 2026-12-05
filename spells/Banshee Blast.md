@@ -20,6 +20,7 @@ area: "Cone-shaped burst"
 duration: "Instantaneous and 1 round/level (see text)"
 defense: "Reflex half and Will (see text)"
 spell-resistance: "Yes"
+tags: [school/necromancy, death, fear, mind-affecting, sonic]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -15,6 +15,7 @@ targets: "You plus one willing creature/3 levels, no two of which can be more th
 duration: "1 minute/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

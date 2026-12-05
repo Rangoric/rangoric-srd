@@ -25,6 +25,7 @@ effect: "One invisible, mindless, shapeless servant"
 duration: "1 hour/level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

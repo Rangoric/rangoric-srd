@@ -17,6 +17,7 @@ target: "One creature"
 duration: "See text"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

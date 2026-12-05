@@ -20,6 +20,7 @@ target: "One living creature"
 duration: "See text"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

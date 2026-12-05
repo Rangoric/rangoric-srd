@@ -12,6 +12,7 @@ level:
   - "Sum 6"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature/level, no two of which can be more than 30 ft. apart"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

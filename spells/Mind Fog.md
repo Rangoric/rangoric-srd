@@ -23,6 +23,7 @@ effect: "Fog spreads in 20-ft. radius, 20 ft. high"
 duration: "30 minutes and 2d6 rounds; see text"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
 ---

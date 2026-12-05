@@ -6,6 +6,7 @@ level:
   - "Sor/Wiz 4"
 defense: "Reflex, Fortitude (see text)"
 spell-resistance: "No"
+tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-10
 ---

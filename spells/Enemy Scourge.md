@@ -15,6 +15,7 @@ target: "Caster"
 duration: "1 round/ 2 levels"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
 ---

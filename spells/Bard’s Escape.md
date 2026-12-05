@@ -16,6 +16,7 @@ target: "You and up to 1 willing creature/2 caster levels, no two of which can b
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
 ---

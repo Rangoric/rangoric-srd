@@ -18,6 +18,7 @@ target: "Willing creature touched"
 duration: "1 hour/level (D)"
 defense: "None"
 spell-resistance: "Yes"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

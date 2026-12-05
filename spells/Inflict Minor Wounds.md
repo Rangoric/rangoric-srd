@@ -5,7 +5,8 @@ school: "Necromancy"
 level:
   - "Clr 0"
 defense: "Will"
-status: base
+tags: [school/necromancy]
+status: draft
 pi-review: scanned 2026-10-15
 ---
 

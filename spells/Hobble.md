@@ -22,6 +22,7 @@ target: "One creature/level, no two of which can be more than 20 feet apart"
 duration: "Caster level round(s)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

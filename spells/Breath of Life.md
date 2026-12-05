@@ -16,6 +16,7 @@ target: "Creature touched"
 duration: "Instantaneous"
 defense: "Will (harmless) or Will half, see text"
 spell-resistance: "Yes (harmless) or yes, see text"
+tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -19,6 +19,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One humanoid creature"
 duration: "1 round(s)"
 spell-resistance: "Yes"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

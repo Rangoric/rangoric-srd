@@ -19,6 +19,7 @@ area: "40 ft./level radius cylinder 40 ft. high"
 duration: "10 min./level"
 defense: "Fortitude"
 spell-resistance: "No"
+tags: [school/transmutation, air]
 status: draft
 pi-review: scanned 2026-10-15
 ---

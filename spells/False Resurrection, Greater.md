@@ -21,7 +21,7 @@ duration: "Permanent"
 spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
-tags: [evil, lawful]
+tags: [evil, lawful, school/conjuration, subschool/calling, ruse]
 ---
 
 # False Resurrection, Greater

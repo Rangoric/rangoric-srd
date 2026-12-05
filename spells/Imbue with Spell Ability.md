@@ -17,6 +17,7 @@ target: "Creature touched; see text"
 duration: "Permanent until discharged (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -18,6 +18,7 @@ area: "2-mile-radius circle, centered on you; see text"
 duration: "4d12 hours; see text"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

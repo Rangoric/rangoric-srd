@@ -8,7 +8,7 @@ level: 9
 casting-time: "9 hours (only during the new moon)"
 status: draft
 pi-review: 2026-11-17
-tags: [evil]
+tags: [evil, school/necromancy]
 ---
 
 # Welcome the Blighted Soul

@@ -18,6 +18,7 @@ area: "Dirt in a 5-ft. cube"
 duration: "Instantaneous"
 defense: "See text"
 spell-resistance: "No"
+tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-02
 ---

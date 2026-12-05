@@ -23,6 +23,7 @@ target: "One Fine object"
 duration: "Instantaneous"
 defense: "Fortitude (object)"
 spell-resistance: "Yes (object)"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -21,6 +21,7 @@ target: "One touched book or written work"
 duration: "Permanent or until discharged; until released or 1d4 days + one day/level; see text"
 defense: "Reflex"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation, force]
 status: draft
 pi-review: scanned 2026-10-15
 ---

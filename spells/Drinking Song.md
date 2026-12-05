@@ -16,6 +16,7 @@ target: "All living creatures within range"
 duration: "Concentration"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: 2026-11-10
 ---

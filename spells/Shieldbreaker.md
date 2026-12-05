@@ -7,6 +7,7 @@ descriptor:
 level:
   - "Sor/Wiz 5"
 defense: "Fortitude (object, see text)"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
 ---

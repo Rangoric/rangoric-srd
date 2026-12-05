@@ -12,6 +12,7 @@ casting-time: "1 standard action"
 range: "Personal"
 effect: "One swarm of spiders"
 duration: "1 round/level"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-07
 ---

@@ -9,6 +9,7 @@ level:
   - "Sor/Wiz 4"
   - "Sum 4"
 target: "One humanoid creature/level, no two of which can be more than 30 ft. apart"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

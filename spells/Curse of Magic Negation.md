@@ -22,6 +22,7 @@ target: "One creature"
 duration: "10 minute/level"
 defense: "Will"
 spell-resistance: "No"
+tags: [school/abjuration, curse]
 status: draft
 pi-review: 2026-11-06
 ---

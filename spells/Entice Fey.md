@@ -17,6 +17,7 @@ range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One or two called fey, totaling no more than 12 Hit Dice, which can't appear more than 30 ft. apart"
 duration: "Instantaneous"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-06
 ---

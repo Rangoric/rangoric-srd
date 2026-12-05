@@ -9,6 +9,7 @@ level:
 range: "20 ft."
 area: "Semicircular burst of flames 20 ft. long, centered on the character’s hands"
 duration: "1 round"
+tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-10
 ---

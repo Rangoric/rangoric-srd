@@ -15,6 +15,7 @@ target: "One animal sculpture"
 duration: "10 minutes/level"
 defense: "None"
 spell-resistance: "No (harmless)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

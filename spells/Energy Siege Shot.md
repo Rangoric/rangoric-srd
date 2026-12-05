@@ -18,6 +18,7 @@ target: "One Large siege engine"
 duration: "10 minute/level"
 defense: "Fortitude (harmless, object)"
 spell-resistance: "Yes (harmless/object)"
+tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
 ---

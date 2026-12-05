@@ -15,6 +15,7 @@ area: "120-ft.-radius emanation centered on you"
 duration: "1 minute/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -14,6 +14,7 @@ effect: "One summoned creature"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
 ---

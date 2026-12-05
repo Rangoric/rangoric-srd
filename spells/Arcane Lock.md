@@ -15,6 +15,7 @@ target: "The door, chest, or portal touched, up to 30 sq. ft./level in size"
 duration: "Permanent"
 defense: "None"
 spell-resistance: "No"
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

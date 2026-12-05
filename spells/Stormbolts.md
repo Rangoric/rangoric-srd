@@ -21,6 +21,7 @@ area: "A 30-ft.-radius spread, centered on you"
 duration: "Instantaneous"
 defense: "Fortitude partial"
 spell-resistance: "Yes"
+tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
 ---

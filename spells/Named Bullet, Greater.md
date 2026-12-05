@@ -20,6 +20,7 @@ target: "One piece of ammunition or one thrown weapon"
 duration: "10 minutes/level or until discharged"
 defense: "Will (harmless, object)"
 spell-resistance: "Yes (harmless, object)"
+tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
 ---

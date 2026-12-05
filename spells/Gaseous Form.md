@@ -22,6 +22,7 @@ target: "Willing corporeal creature touched"
 duration: "2 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

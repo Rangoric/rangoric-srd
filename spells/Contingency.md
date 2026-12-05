@@ -15,6 +15,7 @@ casting-time: "At least 10 minutes; see text"
 range: "Personal"
 target: "You"
 duration: "One day/level (D) or until discharged"
+tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

@@ -18,6 +18,7 @@ area: "One 5-foot square"
 duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
 ---

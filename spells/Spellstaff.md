@@ -15,6 +15,7 @@ target: "Wooden quarterstaff touched"
 duration: "Permanent until discharged (D)"
 defense: "Will (object)"
 spell-resistance: "Yes (object)"
+tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

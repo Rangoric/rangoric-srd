@@ -18,6 +18,7 @@ target: "One dose of poison or one venomous creature"
 duration: "Permanent until discharged (D)"
 defense: "Fortitude"
 spell-resistance: "Yes"
+tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-30
 ---

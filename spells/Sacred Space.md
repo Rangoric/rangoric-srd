@@ -19,7 +19,7 @@ defense: "None"
 spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
-tags: [good]
+tags: [good, school/evocation]
 ---
 
 # Sacred Space

@@ -18,6 +18,7 @@ target: "You"
 duration: "1 min./level (D)"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
 ---

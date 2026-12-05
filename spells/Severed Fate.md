@@ -14,6 +14,7 @@ target: "One living creature"
 duration: "10 minutes/level"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-06
 ---

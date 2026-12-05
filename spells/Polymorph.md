@@ -16,6 +16,7 @@ target: "Living creature touched"
 duration: "1 min./level (D)"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
 ---

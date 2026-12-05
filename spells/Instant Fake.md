@@ -23,6 +23,7 @@ target: "One object weighing no more than 1 lb./level"
 duration: "Caster level minute(s)"
 defense: "Will disbelief (if interacted with)"
 spell-resistance: "No"
+tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
 ---

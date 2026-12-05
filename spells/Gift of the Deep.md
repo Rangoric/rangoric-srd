@@ -16,6 +16,7 @@ target: "One non-mutated sahuagin/level, no two of which can be more than 30 ft.
 duration: "1 minute/level (D)"
 defense: "Fortitude negate (harmless)"
 spell-resistance: "Yes (harmless)"
+tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
 ---

@@ -28,6 +28,7 @@ target: "You"
 duration: "1 round/level"
 defense: "See text"
 spell-resistance: "See text"
+tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

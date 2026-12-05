@@ -25,6 +25,7 @@ targets: "One creature/level"
 duration: "10 min./level"
 defense: "None"
 spell-resistance: "No"
+tags: [school/transmutation, language-dependent]
 status: draft
 pi-review: scanned 2026-10-15
 ---

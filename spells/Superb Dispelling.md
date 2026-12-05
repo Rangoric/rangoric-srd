@@ -13,6 +13,7 @@ duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
 to-develop: "531,000 gp; 11 days; 21,240 XP. Seed: dispel (DC 19). Factors: additional +30 to dispel check (+30 DC), 1-action casting time (+20 DC). Mitigating factor: 10d6 backlash (-10 DC)."
+tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
 ---

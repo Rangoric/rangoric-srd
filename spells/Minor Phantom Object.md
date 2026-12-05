@@ -18,6 +18,7 @@ effect: "Phantasmal, unattended, nonmagical object of nonliving plant matter, up
 duration: "10 minutes/level (D)"
 defense: "Will"
 spell-resistance: "Yes"
+tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
 ---

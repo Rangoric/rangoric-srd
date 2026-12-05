@@ -18,6 +18,7 @@ effect: "A demiplane on the Ethereal Plane centered on your location"
 duration: "Instantaneous"
 defense: "None"
 spell-resistance: "No"
+tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
 ---

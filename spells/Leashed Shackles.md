@@ -18,6 +18,7 @@ target: "One creature"
 duration: "1 minute/level"
 defense: "Reflex"
 spell-resistance: "Yes"
+tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
 ---
