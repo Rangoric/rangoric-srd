@@ -145,7 +145,7 @@ Beneath the spell name is a line giving the [[rangoric-srd/spells/Schools of Mag
 
 Appearing on the same line as the school and subschool, when applicable, is a descriptor that further categorizes the spell in some way. Some spells have more than one descriptor.
 
-The descriptors are acid, air, chaotic, cold, cold iron, curse, darkness, death, disease, earth, electricity, emotion, evil, fear, fire, force, good, language-dependent, lawful, light, mind-affecting, pain, poison, shadow, sonic, and water.
+The descriptors are acid, air, chaotic, cold, cold iron, curse, darkness, death, disease, earth, electricity, emotion, evil, fear, fire, force, good, language-dependent, lawful, light, mind-affecting, pain, poison, shadow, sonic, and water. ^descriptors
 
 Most of these descriptors have no game effect by themselves, but they govern how the spell interacts with other spells, with special abilities, with unusual creatures, with alignment, and so on.
 

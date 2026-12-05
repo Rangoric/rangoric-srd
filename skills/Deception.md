@@ -48,16 +48,16 @@ The master of a [[rangoric-srd/class-options/familiars/Familiars|snake familiar]
 
 The character can implant a nonmagical suggestion in a target, display a false alignment, or disguise his or her surface thoughts.
 
-| Task                       | DC  |
-| -------------------------- | --- |
-| Display false alignment    | 70  |
-| Imitation surface thoughts | 100 |
+| Task                      | DC  |
+| ------------------------- | --- |
+| Display false alignment   | 70  |
+| Disguise surface thoughts | 100 |
 
 _Instill Suggestion in Target_: This is identical to the effect of the suggestion spell, except that it is nonmagical and lasts for only 10 minutes. It can be sensed as if it were an enchantment effect (Sense Motive DC 25).
 
 _Display False Alignment_: The character can fool alignment-sensing effects by displaying a false alignment of his or her choice. Once set, a false alignment remains as long as the character remains conscious and awake. Setting or changing a false alignment requires a full-round action.
 
-_Imitation Surface Thoughts_: The character can fool spells such as detect thoughts (or similar effects) by displaying false surface thoughts. While the character can’t completely mask the presence of his or her thoughts, he or she can change his or her apparent Intelligence score (and thus the character’s apparent mental strength) by as much as 10 points and can place any thought in his or her “surface thoughts” to be read by such spells or effects. If a character attempts to use Sense Motive to detect his or her surface thoughts (see the Sense Motive skill description), this becomes an opposed check (though any result lower than 100 automatically fails).
+_Disguise Surface Thoughts_: The character can fool spells such as detect thoughts (or similar effects) by displaying false surface thoughts. While the character can’t completely mask the presence of his or her thoughts, he or she can change his or her apparent Intelligence score (and thus the character’s apparent mental strength) by as much as 10 points and can place any thought in his or her “surface thoughts” to be read by such spells or effects. If a character attempts to use Sense Motive to detect his or her surface thoughts (see the Sense Motive skill description), this becomes an opposed check (though any result lower than 100 automatically fails).
 
 ## Unlocks
 
