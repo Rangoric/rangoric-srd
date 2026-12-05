@@ -17,7 +17,7 @@ Cavaliers of the order of the seal are a secretive order, each charged with the 
 
 **Challenge**: An order of the seal cavalier can make a free [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] or [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] combat maneuver anytime he takes the full-attack action against the target of his challenge. This free combat maneuver does not provoke an attack of opportunity.
 
-**Skills**: An order of the seal cavalier adds [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex) and [[rangoric-srd/skills/Linguistics|Linguistics]] (Int) to his list of class skills. Whenever the cavalier uses [[rangoric-srd/skills/Deception|Deception]] to conceal information about his sworn charge, he receives a competence bonus equal to 1/2 his cavalier level (minimum +1).
+**Skills**: An order of the seal cavalier adds [[rangoric-srd/skills/Engineering|Engineering]] (Int) and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex) to his list of class skills, and gains a +2 bonus on [[rangoric-srd/skills/Linguistics|Linguistics]] checks. Whenever the cavalier uses [[rangoric-srd/skills/Deception|Deception]] to conceal information about his sworn charge, he receives a competence bonus equal to 1/2 his cavalier level (minimum +1).
 
 ## Order Abilities
 

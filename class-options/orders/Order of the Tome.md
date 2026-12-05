@@ -17,7 +17,7 @@ Knowledge is the stepping stone of both truth and power. The members of this ord
 
 **Challenge**: Whenever an order of the tome cavalier issues a challenge, he receives a +2 bonus on all defenses against spells or spell-like abilities cast by the subject of his challenge and a +2 bonus on all [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks involving the subject of his challenge.
 
-**Skills**: An order of the tome cavalier adds [[rangoric-srd/skills/Arcana|Arcana]], [[rangoric-srd/skills/Theology|Theology]], and [[rangoric-srd/skills/Linguistics|Linguistics]] to his list of class skills. Furthermore, he can use Linguistics untrained. If he has ranks in Linguistics, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1).
+**Skills**: An order of the tome cavalier adds [[rangoric-srd/skills/Arcana|Arcana]] and [[rangoric-srd/skills/Theology|Theology]] to his list of class skills, and gains a +2 bonus on [[rangoric-srd/skills/Linguistics|Linguistics]] checks. Furthermore, he can use Linguistics untrained. If he has ranks in Linguistics, he receives a bonus on the check equal to 1/2 his cavalier level (minimum +1).
 
 ## Order Abilities
 

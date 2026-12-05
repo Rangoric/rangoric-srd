@@ -10,4 +10,4 @@ pi-review: 2026-11-24
 
 **Category**: [[rangoric-srd/traits/Character Traits#Social Traits|social trait]].
 
-You share a close bond with animals. You gain a +1 bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks, and Animal Handling is always a class skill for you.
+You share a close bond with animals. You gain a +1 bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks, and another +2 bonus on Animal Handling checks.

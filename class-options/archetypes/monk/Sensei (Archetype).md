@@ -20,7 +20,7 @@ _A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-opti
 
 The sensei is a revered teacher who imparts lessons on the oneness of mind, body, and spirit, along with occasional correction that is subtle and swift. Rather than using wisdom for his own benefit alone, he uses it to better those around him.
 
-**Skills**: A sensei gains [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Linguistics|Linguistics]], and all [[rangoric-srd/skills/Knowledge|Knowledge skills]] as class skills.
+**Skills**: A sensei gains [[rangoric-srd/skills/Persuasion|Persuasion]] and all [[rangoric-srd/skills/Knowledge|Knowledge skills]] as class skills, and a +2 bonus on [[rangoric-srd/skills/Linguistics|Linguistics]] checks.
 
 **Advice (Ex)**: A sensei's advice is identical to [[rangoric-srd/classes/Bard#^bardic-music|bardic performance]] (using oratory), allowing him to [[rangoric-srd/classes/Bard#^inspire-courage|inspire courage]] at 1st level, [[rangoric-srd/classes/Bard#^inspire-competence|inspire competence]] at 3rd level, and [[rangoric-srd/classes/Bard#^inspire-greatness|inspire greatness]] at 9th level, as a [[rangoric-srd/classes/Bard|bard]] of the sensei's level, usable a total number of rounds per day equal to his level + his Wisdom modifier (minimum 1). This ability replaces [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], and [[rangoric-srd/classes/Monk#^monk-improved-evasion|improved evasion]].
 

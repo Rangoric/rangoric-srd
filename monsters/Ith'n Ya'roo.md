@@ -99,7 +99,7 @@ Ith'n ya'roo characters possess the following racial traits.
 
 - Racial Hit Dice: An ith'n ya'roo begins with seven levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 7d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
 
-- Racial Skills: An ith'n ya'roo's monstrous humanoid levels give it skill points equal to 7 x (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Appraise|Appraise]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Perception|Perception]]. It has a +6 racial bonus on Athletics checks to jump.
+- Racial Skills: An ith'n ya'roo's monstrous humanoid levels give it skill points equal to 7 x (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Perception|Perception]]. It has a +6 racial bonus on Athletics checks to jump.
 
 - Racial Feats: An ith'n ya'roo's monstrous humanoid levels give it three feats.
 

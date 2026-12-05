@@ -97,7 +97,7 @@ Nightling characters possess the following racial traits.
 
 - Racial Hit Dice: A nightling begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +3, Ref +1, and Will +1.
 
-- Racial Skills: Nightlings' humanoid levels give them skill points equal to 3 x (2 + Int modifier, minimum 1). Their class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Animal Handling|Animal Handling]].
+- Racial Skills: Nightlings' humanoid levels give them skill points equal to 3 x (2 + Int modifier, minimum 1). Their class skills are [[rangoric-srd/skills/Athletics|Athletics]] and [[rangoric-srd/skills/Perception|Perception]].
 
 - Racial Feats: Nightlings' humanoid levels give them two feats.
 

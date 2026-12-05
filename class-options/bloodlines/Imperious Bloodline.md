@@ -14,7 +14,7 @@ A scion of forgotten kings, with a lineage rich with the dust of ancient empires
 
 **Race**: a bloodline of [[rangoric-srd/races/Human|human]] sorcerers, from the human's racial options.
 
-**Class Skill**: [[rangoric-srd/skills/Performance|Performance]] (oratory).
+**Class Skill**: none; you gain a +2 bonus on [[rangoric-srd/skills/Performance|Performance]] (oratory) checks instead.
 
 **Bonus Spells**: _[[rangoric-srd/spells/Moment of Greatness|moment of greatness]]_ (3rd), _[[rangoric-srd/spells/Eagle’s Splendor|eagle's splendor]]_ (5th), _[[rangoric-srd/spells/Heroism|heroism]]_ (7th), _[[rangoric-srd/spells/Threefold Aspect|threefold aspect]]_ (9th), _[[rangoric-srd/spells/Command, Greater|greater command]]_ (11th), _[[rangoric-srd/spells/Repulsion|repulsion]]_ (13th), _[[rangoric-srd/spells/Age Resistance, Greater|greater age resistance]]_ (15th), _[[rangoric-srd/spells/Prediction of Failure|prediction of failure]]_ (17th), _[[rangoric-srd/spells/Overwhelming Presence|overwhelming presence]]_ (19th).
 
@@ -26,7 +26,7 @@ A scion of forgotten kings, with a lineage rich with the dust of ancient empires
 
 You draw upon ancestors both legendary and forgotten.
 
-**Student of Humanity (Ex)**: At 1st level, you gain [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Society|Society]], and [[rangoric-srd/skills/Linguistics|Linguistics]] as class skills. In addition, when using these skills to learn, study, or gather information about humans, you add an insight bonus equal to your Charisma bonus on such checks.
+**Student of Humanity (Ex)**: At 1st level, you gain [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Society|Society]] as class skills and a +2 bonus on [[rangoric-srd/skills/Linguistics|Linguistics]] checks. In addition, when using these three skills to learn, study, or gather information about humans, you add an insight bonus equal to your Charisma bonus on such checks.
 
 **Heroic Echo (Su)**: At 3rd level, when you receive a morale bonus from any spell, spell-like ability, or magic item, including those you cast on yourself, that bonus increases by +1. At 9th level, this ability also applies to competence bonuses. If you receive a morale effect (or a competence effect at 9th level) that affects an area or multiple targets, as an immediate action you can share your increased bonus with all other recipients. This increase to other participants lasts a number of rounds equal to your Charisma bonus. You can use this ability once per day, plus one time per three levels after 3rd.
 

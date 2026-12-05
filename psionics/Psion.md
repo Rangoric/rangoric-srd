@@ -32,7 +32,7 @@ Kineticist (Psychokinesis): [[rangoric-srd/skills/Meditation|Meditation]]\* (Wis
 
 Egoist (Psychometabolism): [[rangoric-srd/skills/Meditation|Meditation]]\* (Wis), [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex) and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis).
 
-Nomad (Psychoportation): [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Animal Handling|Animal Handling]] (Cha), and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis).
+Nomad (Psychoportation): [[rangoric-srd/skills/Athletics|Athletics]] (Str) and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis).
 
 Telepath (Telepathy): [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
 
