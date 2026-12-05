@@ -31,7 +31,7 @@ Every name the SRD uses to sort its notes and cards, and what it is for. Each na
 
 ## Candidates for later
 
-From [[Working Folder/brainstorming/Future Ideas|Future Ideas]] (Tags). None of these are decided:
+Every note is to get its tags (Wilson, 2026-12-05). Spells, occult rituals, stars, constellations and words of power have tags for their school, subschool and descriptors, and powers for their discipline, subdiscipline and descriptors; still to come:
 
-- Spell schools, subschools and the other descriptors: fire, mind-affecting, and the rest (the alignment descriptors are tags since 2026-11-26).
-- Monster types and subtypes, and psionic disciplines.
+- Monster types and subtypes (`creature-type/dragon`).
+- Class option types, trait types, affliction and trap types, and monster ability kinds.
