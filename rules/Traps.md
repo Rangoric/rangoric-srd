@@ -648,7 +648,7 @@ Building a magic device trap involves the expenditure of experience points as we
 
 The costs derived from Table: Cost Modifiers for Magic Device Traps assume that the builder is casting the necessary spells himself (or perhaps some other PC is providing the spells for free). If an NPC spellcaster must be hired to cast them those costs must be factored in as well.
 
-A magic device trap takes one day to construct per 500 gp of its cost.
+A magic device trap is built by the [[rangoric-srd/rules/Crafting|Crafting]] rules for magic items.
 
 **Table: COST MODIFIERS FOR MAGIC DEVICE TRAPS**
 
