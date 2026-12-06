@@ -99,7 +99,7 @@ Every subject the SRD uses is listed here. A new subject goes on the list with a
 
 **Check**: You can practice your trade and make a decent living, earning about half your check result in gold pieces per week of dedicated work. You know how to use the tools of your trade, how to perform the craft’s daily tasks, how to supervise untrained helpers, and how to handle common problems. (Untrained laborers and assistants earn an average of 1 silver piece per day.)
 
-The basic function of a craft Background, however, is to allow you to make an item of the appropriate type. The DC depends on the complexity of the item to be created. The DC, your check results, and the price of the item determine how long it takes to make a particular item. The item’s finished price also determines the cost of raw materials.
+The basic function of a craft Background, however, is to allow you to make an item of the appropriate type. The DC depends on the complexity of the item to be created. The item’s price and DC determine how long it takes to make, and its price the cost of raw materials, as [[rangoric-srd/rules/Crafting|Crafting]] describes.
 
 In some cases, the fabricate spell can be used to achieve the results of a Background check with no actual check involved. However, you must make an appropriate Background check when using the spell to make articles requiring a high degree of craftsmanship.
 
@@ -109,22 +109,11 @@ When casting the spell minor creation, you must succeed on an appropriate Backgr
 
 All crafts require [[rangoric-srd/equipment/gear/Artisan's Tools|artisan’s tools]] to give the best chance of success: improvised tools make the check harder, and masterwork tools make it easier.
 
-To determine how much time and money it takes to make an item, follow these steps.
+You make an item following the [[rangoric-srd/rules/Crafting|Crafting]] rules, with the making DC from the table below.
 
-1.  Find the item’s price. Put the price in silver pieces (1 gp = 10 sp).
-2.  Find the DC from the table below.
-3.  Pay one-third of the item’s price for the cost of raw materials.
-4.  Make an appropriate Background check representing one week’s work. If the check succeeds, multiply your check result by the DC. If the result × the DC equals the price of the item in sp, then you have completed the item. (If the result × the DC equals double or triple the price of the item in silver pieces, then you’ve completed the task in one-half or one-third of the time. Other multiples of the DC reduce the time in the same manner.) If the result × the DC doesn’t equal the price, then it represents the progress you’ve made this week. Record the result and make a new Background check for the next week. Each week, you make more progress until your total reaches the price of the item in silver pieces.
+_Creating Masterwork Items_: You can make a masterwork item—a weapon, suit of armor, shield, or tool that conveys a bonus on its use through its exceptional craftsmanship, not through being magical. Its masterwork component costs 300 gp for a weapon or 150 gp for a suit of armor or a shield; see [[rangoric-srd/rules/Crafting#^crafting-masterwork|Crafting]] for making one.
 
-If you fail a check by 4 or less, you make no progress this week.
-
-If you fail by 5 or more, you ruin half the raw materials and have to pay half the original raw material cost again.
-
-_Progress by the Day_: You can make checks by the day instead of by the week. In this case your progress (check result × DC) is in copper pieces instead of silver pieces.
-
-_Creating Masterwork Items_: You can make a masterwork item—a weapon, suit of armor, shield, or tool that conveys a bonus on its use through its exceptional craftsmanship, not through being magical. To create a masterwork item, you create the masterwork component as if it were a separate item in addition to the standard item. The masterwork component has its own price (300 gp for a weapon or 150 gp for a suit of armor or a shield) and a making DC of 20. Once both the standard component and the masterwork component are completed, the masterwork item is finished. Note: The cost you pay for the masterwork component is one-third of the given amount, just as it is for the cost in raw materials.
-
-_Repairing Items_: Generally, you can repair an item by making checks against the same DC that it took to make the item in the first place. The cost of repairing an item is one-fifth of the item’s price.
+_Repairing Items_: You can repair an item; see [[rangoric-srd/rules/Crafting#^crafting-repairing|Crafting]].
 
 When you use a craft Background to make a particular sort of item, the DC for checks involving the creation of that item are typically as given on the following table.
 
@@ -146,9 +135,9 @@ When you use a craft Background to make a particular sort of item, the DC for ch
 
 1 _Traps have their own rules for construction._
 
-**Action**: Does not apply. Background checks to make things are made by the day or week (see above).
+**Action**: Does not apply. Background checks to make things are made each crafting session ([[rangoric-srd/rules/Crafting#Sessions|Crafting]]).
 
-**Try Again**: Yes, but each time you miss by 5 or more, you ruin half the raw materials and have to pay half the original raw material cost again.
+**Try Again**: Yes; see [[rangoric-srd/rules/Crafting#Failing|Crafting]] for what a failed check costs.
 
 **Special**: Dwarves are better at Background checks related to stone or metal; see the [[rangoric-srd/races/Dwarf|dwarf]].
 
@@ -156,17 +145,7 @@ Antitoxin and other remedies are made with [[rangoric-srd/skills/Medicine|Medici
 
 Alchemical items are made with [[rangoric-srd/skills/Alchemy|Alchemy]] instead.
 
-You may voluntarily add +10 to the indicated DC to craft an item. This allows you to create the item more quickly (since you’ll be multiplying this higher DC by your Background check result to determine progress). You must decide whether to increase the DC before you make each weekly or daily check.
-
-### Advanced Uses
-
-The character can craft items more quickly than normal.
-
-| Task           | DC                |
-| -------------- | ----------------- |
-| Quick creation | +10 or more to DC |
-
-_Quick Creation_: A character can voluntarily increase the DC of crafting an item by any multiple of 10. This allows the character to create an item more quickly (since he or she will be multiplying this higher DC by his or her skill check result to determine progress). The character must decide the increase to the DC before making the check.
+To make an item faster, raise its DC ([[rangoric-srd/rules/Crafting#^crafting-working-faster|Working Faster]]).
 
 ## Working at a Profession
 
@@ -196,11 +175,11 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 ### Making
 
-**5 Ranks**: When determining your weekly progress, double the result of your Background check before multiplying the result by the item's DC.
+**5 Ranks**: A successful check makes 50% more progress.
 
 **10 Ranks**: You do not ruin any of your raw materials unless you fail a check by 10 or more.
 
-**15 Ranks**: When you determine your progress, the result of your check is how much work you complete each day in silver pieces.
+**15 Ranks**: A successful check makes 100% more progress, instead of 50%.
 
 **20 Ranks**: You can craft magic armor, magic weapons, magic rings, and wondrous items that fall under your craft subject using the normal rules for making things.
 

@@ -926,9 +926,9 @@ These cursed items have no creation prerequisites or price. Instead, each names 
 
 ##### Cursed Items (Alternate)
 
-A magic item creation check that fails by 5 or more rolls on the Cursed Item Drawbacks table below to find the curse, and the last table names a specific cursed item by roll.
+A magic item that comes out cursed when it is made ([[rangoric-srd/rules/Crafting#^crafting-cursed-items|Crafting]]) rolls on the Cursed Item Drawbacks table below to find the curse, and the last table names a specific cursed item by roll.
 
-Cursed items are any magic items with some sort of potentially negative impact on the user. Occasionally, they mix bad with good, forcing characters to make difficult choices. Cursed items are almost never made intentionally. Instead, they are the result of rushed work, inexperienced crafters, or a lack of proper components. While many of these items still function, they either do not work as intended or come with serious drawbacks. When a magic item creation skill check fails by 5 or more, roll on Cursed Items Drawbacks table to determine the type of curse possessed by the item.
+Cursed items are any magic items with some sort of potentially negative impact on the user. Occasionally, they mix bad with good, forcing characters to make difficult choices. Cursed items are almost never made intentionally. Instead, they are the result of rushed work, inexperienced crafters, or a lack of proper components. While many of these items still function, they either do not work as intended or come with serious drawbacks. When a magic item comes out cursed ([[rangoric-srd/rules/Crafting#^crafting-cursed-items|Crafting]]), roll on Cursed Items Drawbacks table to determine the type of curse possessed by the item.
 
 **Identifying Cursed Items**: Cursed items are identified like any other magic item, with one exception: unless the check made to identify the item exceeds the DC by 10 or more, the curse is not detected. If the check is not made by 10 or more, but still succeeds, all that is revealed is the item crafter’s original intent. If the item is known to be cursed, the nature of the curse can be determined using the standard DC to identify the item.
 

@@ -11,7 +11,7 @@ pi-review: scanned 2026-10-15
 
 To create magic items, spellcasters use special feats. They invest time, money, and their own personal energy (in the form of experience points) in an item’s creation.
 
-Note that all items have prerequisites in their descriptions. These prerequisites must be met for the item to be created. Most of the time, they take the form of spells that must be known by the item’s creator (although access through another magic item or spellcaster is allowed).
+Note that all items have prerequisites in their descriptions. Spell and power prerequisites must be met for the item to be created, and a missing prerequisite of another kind makes it harder to create ([[rangoric-srd/rules/Crafting#The DC|Crafting]]). Most of the time, they take the form of spells that must be known by the item’s creator (although access through another magic item or spellcaster is allowed).
 
 While item creation costs are handled in detail below, note that normally the two primary factors are the caster level of the creator and the level of the spell or spells put into the item. A creator can create an item at a lower caster level than her own, but never lower than the minimum level needed to cast the needed spell. Using metamagic feats, a caster can place spells in items at a higher level than normal.
 
@@ -21,11 +21,7 @@ Armor, shields, weapons, and items with a value independent of their magically e
 
 In addition, some items cast or replicate spells with costly material components or with XP components. For these items, the market price equals the base price plus an extra price for the spell component costs. Each XP in the component costs adds 5 gp to the market price. The cost to create these items is the magic supplies cost and the base XP cost (both determined by the base price) plus the costs for the components. Descriptions of these items include an entry that gives the total cost of creating the item.
 
-The creator also needs a fairly quiet, comfortable, and well-lit place in which to work. Any place suitable for preparing spells is suitable for making items. Creating an item requires one day per 1,000 gp in the item’s base price, with a minimum of at least one day. Potions are an exception to this rule; they always take just one day to brew. The character must spend the gold and XP at the beginning of the construction process.
-
-The caster works for 8 hours each day. He cannot rush the process by working longer each day. But the days need not be consecutive, and the caster can use the rest of his time as he sees fit.
-
-A character can work on only one item at a time. If a character starts work on a new item, all materials used and XP spent on the under-construction item are wasted.
+The creator also needs a fairly quiet, comfortable, and well-lit place in which to work. Any place suitable for preparing spells is suitable for making items. Creating an item takes crafting sessions, as [[rangoric-srd/rules/Crafting|Crafting]] describes. The character must spend the gold and XP at the beginning of the construction process.
 
 The secrets of creating artifacts are long lost.
 
@@ -138,8 +134,6 @@ If spells are involved in the prerequisites for making the armor, the creator mu
 
 Creating some armor may entail other prerequisites beyond or other than spellcasting. See the individual descriptions for details.
 
-Crafting magic armor requires one day for each 1,000 gp value of the base price.
-
 **Item Creation Feat Required**: Craft Magic Arms and Armor.
 
 ##### Creating Magic Weapons
@@ -158,8 +152,6 @@ Creating magic double-headed weapons is treated as creating two weapons when det
 
 Creating some weapons may entail other prerequisites beyond or other than spellcasting. See the individual descriptions for details.
 
-Crafting a magic weapon requires one day for each 1,000 gp value of the base price.
-
 **Item Creation Feat Required**: Craft Magic Arms and Armor.
 
 ##### Creating Potions
@@ -172,8 +164,6 @@ The creator must have prepared the spell to be placed in the potion (or must kno
 
 If casting the spell would reduce the caster’s XP total, he pays the XP cost upon beginning the brew in addition to the XP cost for making the potion itself. Material components are consumed when he begins working, but a focus is not. (A focus used in brewing a potion can be reused.) The act of brewing triggers the prepared spell, making it unavailable for casting until the character has rested and regained spells. (That is, that spell slot is expended from his currently prepared spells, just as if it had been cast.)
 
-Brewing a potion requires one day.
-
 **Item Creation Feat Required**: Brew Potion.
 
 ##### Creating Rings
@@ -183,8 +173,6 @@ To create a magic ring, a character needs a heat source. He also needs a supply 
 Rings that duplicate spells with costly material or XP components add in the value of 50 x the spell’s component cost. Having a spell with a costly component as a prerequisite does not automatically incur this cost. The act of working on the ring triggers the prepared spells, making them unavailable for casting during each day of the ring’s creation. (That is, those spell slots are expended from his currently prepared spells, just as if they had been cast.)
 
 Creating some rings may entail other prerequisites beyond or other than spellcasting. See the individual descriptions for details.
-
-Forging a ring requires one day for each 1,000 gp of the base price.
 
 **Item Creation Feat Required**: Forge Ring.
 
@@ -196,8 +184,6 @@ If spells are involved in the prerequisites for making the rod, the creator must
 
 Creating some rods may entail other prerequisites beyond or other than spellcasting. See the individual descriptions for details.
 
-Crafting a rod requires one day for each 1,000 gp of the base price.
-
 **Item Creation Feat Required**: Craft Rod.
 
 ##### Creating Scrolls
@@ -207,8 +193,6 @@ To create a scroll, a character needs a supply of choice writing materials, the 
 All writing implements and materials used to scribe a scroll must be fresh and unused. A character must pay the full cost for scribing each spell scroll no matter how many times she previously has scribed the same spell.
 
 The creator must have prepared the spell to be scribed (or must know the spell, in the case of a sorcerer or bard) and must provide any material component or focus the spell requires. If casting the spell would reduce the caster’s XP total, she pays the cost upon beginning the scroll in addition to the XP cost for making the scroll itself. Likewise, a material component is consumed when she begins writing, but a focus is not. (A focus used in scribing a scroll can be reused.) The act of writing triggers the prepared spell, making it unavailable for casting until the character has rested and regained spells. (That is, that spell slot is expended from her currently prepared spells, just as if it had been cast.)
-
-Scribing a scroll requires one day per each 1,000 gp of the base price.
 
 **Item Creation Feat Required**: Scribe Scroll.
 
@@ -224,8 +208,6 @@ The creator must have prepared the spells to be stored (or must know the spell, 
 
 Creating a few staffs may entail other prerequisites beyond spellcasting. See the individual descriptions for details.
 
-Crafting a staff requires one day for each 1,000 gp of the base price.
-
 **Item Creation Feat Required**: Craft Staff.
 
 ##### Creating Wands
@@ -233,8 +215,6 @@ Crafting a staff requires one day for each 1,000 gp of the base price.
 To create a magic wand, a character needs a small supply of materials, the most obvious being a baton or the pieces of the wand to be assembled. The cost for the materials is subsumed in the cost for creating the wand—375 gp x the level of the spell x the level of the caster. Wands are always fully charged (50 charges) when created.
 
 The creator must have prepared the spell to be stored (or must know the spell, in the case of a sorcerer or bard) and must provide any focuses the spell requires. Fifty of each needed material component are required, one for each charge. If casting the spell would reduce the caster’s XP total, she pays the cost (multiplied by 50) upon beginning the wand in addition to the XP cost for making the wand itself. Likewise, material components are consumed when she begins working, but focuses are not. (A focus used in creating a wand can be reused.) The act of working on the wand triggers the prepared spell, making it unavailable for casting during each day devoted to the wand’s creation. (That is, that spell slot is expended from her currently prepared spells, just as if it had been cast.)
-
-Crafting a wand requires one day per each 1,000 gp of the base price.
 
 **Item Creation Feat Required**: Craft Wand.
 
@@ -245,8 +225,6 @@ To create a wondrous item, a character usually needs some sort of equipment or t
 If spells are involved in the prerequisites for making the item, the creator must have prepared the spells to be cast (or must know the spells, in the case of a sorcerer or bard) but need not provide any material components or focuses the spells require, nor are any XP costs inherent in a prerequisite spell incurred in the creation of the item. The act of working on the item triggers the prepared spells, making them unavailable for casting during each day of the item’s creation. (That is, those spell slots are expended from his currently prepared spells, just as if they had been cast.)
 
 Creating some items may entail other prerequisites beyond or other than spellcasting. See the individual descriptions for details.
-
-Crafting a wondrous item requires one day for each 1,000 gp of the base price.
 
 **Item Creation Feat Required**: Craft Wondrous Item.
 

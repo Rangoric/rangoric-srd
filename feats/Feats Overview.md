@@ -39,7 +39,7 @@ An item creation feat lets a spellcaster create a magic item of a certain type. 
 
 Using an item creation feat also requires access to a laboratory or magical workshop, special tools, and so on. A character generally has access to what he or she needs unless unusual circumstances apply.
 
-**Time**: The time to create a magic item depends on the feat and the cost of the item. The minimum time is one day.
+**Time**: Creating a magic item takes crafting sessions, as [[rangoric-srd/rules/Crafting|Crafting]] describes.
 
 **Item Cost**: Brew Potion, Craft Wand, and Scribe Scroll create items that directly reproduce spell effects, and the power of these items depends on their caster level—that is, a spell from such an item has the power it would have if cast by a spellcaster of that level. The price of these items (and thus the XP cost and the cost of the raw materials) also depends on the caster level. The caster level must be high enough that the spellcaster creating the item can cast the spell at that level. To find the final price in each case, multiply the caster level by the spell level, then multiply the result by a constant, as shown below:
 

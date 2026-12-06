@@ -14,7 +14,7 @@ pi-review: 2026-11-28
 
 A [[rangoric-srd/skills/Alchemy|Alchemy]] action: make a [[rangoric-srd/skills/Alchemy|Alchemy]] check.
 
-You make alchemical items following the [[rangoric-srd/skills/Background#Making Things|Background]] rules for time, raw materials and progress, with Alchemy checks. The DC for checks involving the creation of these items is as given on the following table.
+You make alchemical items following the [[rangoric-srd/rules/Crafting|Crafting]] rules for time, raw materials and progress, with Alchemy checks. The DC for checks involving the creation of these items is as given on the following table.
 
 | Item                                        | Making DC |
 | ------------------------------------------- | --------- |
