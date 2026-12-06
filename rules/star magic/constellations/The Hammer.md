@@ -35,6 +35,6 @@ _[[rangoric-srd/rules/star magic/Star Magic|Constellation]]_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-The target can work long hours without tiring or losing focus. When it works out its week's progress with [[rangoric-srd/skills/Background#Making Things|Background]], it doubles its check result before multiplying it by the item's DC.
+The target can work long hours without tiring or losing focus. When it makes a check to make things ([[rangoric-srd/rules/Crafting|Crafting]]), a success makes twice the progress.
 
-**Higher call levels**: The multiplier goes up by 1 for each call level above 5th: at the 8th call level, the result is multiplied by 5.
+**Higher call levels**: The multiplier goes up by 1 for each call level above 5th: at the 8th call level, a success makes 5 times the progress.

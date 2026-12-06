@@ -49,6 +49,6 @@ The character needs a supply of materials to create magic _dust_, the most obvio
 
 The creator must have prepared the spells to be cast (or must know the spells, in the case of a sorcerer or bard) and must provide any material components or focuses the spell requires. Fifty of each needed component are required—one for each charge. If casting the spell would reduce the caster’s XP total, he pays the cost (multiplied by 50) upon beginning the _dust_ in addition to the XP cost for making the _dust_ itself. Likewise, material components are consumed when he begins working, but focuses are not. (A focus used in creating a _dust_ can be reused.) The act of working on the _dust_ triggers the prepared spell, making it unavailable for casting during each day devoted to the dust’s creation. (That is, the spell slot is expended from his currently prepared spells, just as if it had been cast.)
 
-Crafting a _dust_ requires one day for each 1,000 gp of its price, and at least 2 days.
+Crafting a _dust_ follows the [[rangoric-srd/rules/Crafting|Crafting]] rules, and takes at least 2 days.
 
 **Item Creation Feat Required**: [[rangoric-srd/feats/Craft Fey Dusts|Craft Fey Dusts]]

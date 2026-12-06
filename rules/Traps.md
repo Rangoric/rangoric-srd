@@ -684,4 +684,4 @@ Once you know the Challenge Rating of a trap determine the [[rangoric-srd/skills
 | Proximity trigger     | +5                                     |
 | Automatic reset       | +5                                     |
 
-**Making the Checks**: To determine how much progress a character makes on building a trap each week, that character makes a Background (trapmaking) check. See [[rangoric-srd/skills/Background#Making Things|Background]] for details on making things and the circumstances that can affect them.
+**Making the Checks**: To determine how much progress a character makes on building a trap each session, that character makes a Background (trapmaking) check. See [[rangoric-srd/rules/Crafting|Crafting]] for details on making things and the circumstances that can affect them.

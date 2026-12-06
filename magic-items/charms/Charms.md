@@ -25,7 +25,7 @@ If spells are involved in the prerequisites for making the _charm_, the creator 
 
 Creating some _charms_ may entail other prerequisites beyond or other than spellcasting.
 
-Crafting a _charm_ requires one day for each 1,000 gp value of the completed _charm_.
+Crafting a _charm_ follows the [[rangoric-srd/rules/Crafting|Crafting]] rules.
 
 **Item Creation Feat Required**: [[rangoric-srd/feats/Craft Charms and Bracelets|Craft Charms and Bracelets]].
 

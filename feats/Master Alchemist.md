@@ -14,4 +14,4 @@ Your mastery of alchemy is nearly supernatural.
 
 **Benefit**: You gain a +2 bonus on Alchemy checks, and you make mundane alchemical items much faster. When making poisons, you can make a number of doses equal to your Intelligence modifier (minimum 1) at once; the extra doses take no more time but do cost more raw materials.
 
-When you make alchemical items or poisons with Alchemy, use the item’s price in gp as its value in sp to work out your progress (don’t multiply it by 10).
+When you make alchemical items or poisons with Alchemy, your base progress for a session is doubled (20 gp for 8 hours; see [[rangoric-srd/rules/Crafting|Crafting]]).
