@@ -9,7 +9,7 @@ pi-review: 2026-11-21
 
 Standard constructs can be modified to enhance their base abilities, alter their appearance or function, or perform a variety of tasks beyond the intentions of their basic designs. Performing a modification provides a construct's creator with a simple way to create a unique construct. A modification can only be performed while the construct is inanimate or nonfunctioning.
 
-Performing modifications on one's own construct requires the [[rangoric-srd/feats/Craft Construct|Craft Construct]] feat, and the creator must pay any additional crafting requirements and/or costs associated with the modification. Completing a modification requires 1 day per 1,000 gp of the modification's base price (minimum 1 day).
+Performing modifications on one's own construct requires the [[rangoric-srd/feats/Craft Construct|Craft Construct]] feat, and the creator must pay any additional crafting requirements and/or costs associated with the modification. Completing a modification follows the [[rangoric-srd/rules/Crafting|Crafting]] rules, using its base price.
 
 ## Basic Modifications
 

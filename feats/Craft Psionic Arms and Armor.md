@@ -12,7 +12,7 @@ You can create psionic weapons, armor, and shields.
 
 Prerequisite: Manifester level 5th.
 
-Benefit: You can create any psionic weapon, armor, or shield whose prerequisites you meet. Enhancing a weapon, suit of armor, or shield takes one day for each 1,000 gp in the price of its psionic features. To enhance a weapon, you must spend 1/25 of its features’ total price in XP and use up raw materials costing one-half of this total price.
+Benefit: You can create any psionic weapon, armor, or shield whose prerequisites you meet. To enhance a weapon, you must spend 1/25 of its features’ total price in XP and use up raw materials costing one-half of this total price.
 
 The weapon, armor, or shield to be enhanced must be a masterwork item that you provide. Its cost is not included in the above cost.
 

@@ -102,7 +102,7 @@ The character must have access to a source of necromantic energy while he is cre
 
 The formula for creating necromantic focuses is as follows. Each +1 bonus provided costs 2,000 gp. This cost is multiplied by 3 for each additional time this bonus is provided per day. Focuses providing additional ability enhancements must provide at least a +2 bonus for each ability enhancement, and cost an additional 10,000 gp for each enhancement.
 
-Crafting a necromantic focus requires one day for each 1,000 gp value of the completed focus.
+Crafting a necromantic focus follows the [[rangoric-srd/rules/Crafting|Crafting]] rules.
 
 **Item Creation Feat Required**: [[rangoric-srd/feats/Craft Necromantic Focus|Craft Necromantic Focus]].
 
