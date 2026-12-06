@@ -169,8 +169,6 @@ If an augmentable power is incorporated into a dorje at a higher manifester leve
 
 The creator must know the power or powers to be imprinted in the dorje (or must have the power available in some other form). If manifesting the power would reduce the manifester’s experience point total, she pays the cost (multiplied by 50) upon beginning the dorje in addition to the experience point cost for making the dorje itself. The act of working on the dorje costs a number of power points per day equal to the power point cost of the power that is being embedded in the crystal of the dorje.
 
-Crafting a dorje requires one day for each 1,000 gp of the base price.
-
 Item Creation Feat Required: [[rangoric-srd/feats/Craft Dorje|Craft Dorje]].
 
 ###### Creating Power Stones
@@ -182,8 +180,6 @@ To create a power stone, a character needs a supply of incense and fine etching 
 All materials used to imprint a power stone must be fresh and unused. A character must pay the full cost for encoding each power stone no matter how many times she previously has imprinted the same power.
 
 The creator must know the power or powers to be imprinted in the power stone (or must have the power available in some other form). If manifesting the power would reduce the manifester’s experience point total, she pays the cost upon beginning the power stone in addition to the experience point cost for making the power stone itself. The act of encoding triggers the power as if it had been manifested, costing the character an appropriate number of power points.
-
-Encoding a power stone requires one day for each 1,000 gp of the base price.
 
 Item Creation Feat Required: [[rangoric-srd/feats/Imprint Stone|Imprint Stone]].
 
@@ -201,8 +197,6 @@ Alternatively, if you want to have a higher manifester level in the psicrown, yo
 
 The creator must know the power or powers to be imprinted in the psicrown (or must have the power available in some other form). If any of the powers has an XP cost, the creator must provide XP equal to 10 x that cost. This expense is in addition to the experience point cost for making the psicrown itself. The act of working on a psicrown costs a number of power points per day equal to the cost of manifesting each of the powers associated with the psicrown once per day.
 
-Crafting a psicrown requires one day for each 1,000 gp of the base price.
-
 Item Creation Feat Required: [[rangoric-srd/feats/Craft Psicrown|Craft Psicrown]].
 
 ###### Creating Psionic Tattoos
@@ -217,8 +211,6 @@ The user of the psionic tattoo is both the manifester and the target; therefore,
 
 The creator must know the power to be placed in the psionic tattoo (or must have the power available in some other form). If manifesting the power would reduce the manifester’s XP total, he pays the XP cost upon beginning the scribing in addition to the experience point cost for making the psionic tattoo itself. The act of scribing triggers the power as if it had been manifested, costing the character an appropriate number of power points.
 
-Scribing a psionic tattoo requires one day.
-
 Item Creation Feat Required: [[rangoric-srd/feats/Scribe Tattoo|Scribe Tattoo]].
 
 ###### Creating Universal Items
@@ -226,8 +218,6 @@ Item Creation Feat Required: [[rangoric-srd/feats/Scribe Tattoo|Scribe Tattoo]].
 To create a universal item, a character usually needs some sort of equipment or tools to work on the item. He also needs a supply of materials, the most obvious being the item itself or the pieces of the item to be assembled. The cost for the materials is subsumed in the cost for creating the item. Universal item costs are difficult to formularize. Refer to [[rangoric-srd/magic-items/Creating Magic Items#^table-estimating-values|Table: Estimating Magic Item Gold Piece Values]] and use the given item prices as a guideline. Creating an item costs half the market value listed.
 
 If powers are involved in the prerequisites for making the item, the creator must know the power to be placed in the item (or must have the power available in some other form). Any experience point cost for a prerequisite power is not incurred by the creator of the item. The act of working on the item requires a payment of power points appropriate to the power or powers associated with the item during each day of the item’s creation.
-
-Crafting a universal item requires one day for each 1,000 gp of the base price.
 
 Item Creation Feat Required: [[rangoric-srd/feats/Craft Universal Item|Craft Universal Item]].
 

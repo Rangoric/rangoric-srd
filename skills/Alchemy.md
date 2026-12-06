@@ -25,9 +25,9 @@ See the [[rangoric-srd/actions/Augment Alchemy|Augment Alchemy]] action.
 
 ## For Every Use
 
-**Action**: Does not apply. Alchemy checks to make things are made by the day or week (see [[rangoric-srd/skills/Background#Making Things|Background]]).
+**Action**: Does not apply. Alchemy checks to make things are made each crafting session ([[rangoric-srd/rules/Crafting#Sessions|Crafting]]).
 
-**Try Again**: Yes, but each time you miss by 5 or more, you ruin half the raw materials and have to pay half the original raw material cost again.
+**Try Again**: Yes; see [[rangoric-srd/rules/Crafting#Failing|Crafting]] for what a failed check costs.
 
 **Special**: Gnomes are better at Alchemy checks; see the [[rangoric-srd/races/Gnome|gnome]].
 
@@ -37,10 +37,10 @@ Alchemy is also how [[rangoric-srd/actions/Disguise or Detect a Gem's Value|a ge
 
 You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill]] or a class feature such as the [[rangoric-srd/classes/Rogue#^rogue-edge|rogue’s edge]]; see [[rangoric-srd/skills/Skills Overview#^skill-unlocks|Skill Unlocks]].
 
-**5 Ranks**: When determining your weekly progress, double the result of your Alchemy check before multiplying the result by the item's DC.
+**5 Ranks**: A successful check makes 50% more progress.
 
 **10 Ranks**: You do not ruin any of your raw materials unless you fail a check by 10 or more.
 
-**15 Ranks**: When you determine your progress, the result of your check is how much work you complete each day in silver pieces.
+**15 Ranks**: A successful check makes 100% more progress, instead of 50%.
 
 **20 Ranks**: You can make potions, and wondrous items that are alchemical (dusts, elixirs, unguents), using the normal rules for making things.
