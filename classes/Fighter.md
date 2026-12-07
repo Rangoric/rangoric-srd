@@ -123,6 +123,8 @@ Upon reaching 4th level, and every four levels thereafter (8th, 12th, and so on)
 
 In addition, a fighter can also move at his normal speed while wearing medium armor. At 7th level, a fighter can move at his normal speed while wearing heavy armor. ^fighter-armor-training
 
+Beginning at 7th level, a fighter can choose an [[rangoric-srd/class-options/advanced-armor-training/Advanced Armor Training|advanced armor training]] option instead of increasing the benefits of his armor training.
+
 **Weapon Training (Ex)**: Starting at 5th level, a fighter can select one group of weapons from the [[rangoric-srd/equipment/Equipment Weapons#^weapon-groups|weapon groups]]. Whenever he attacks with a weapon from this group, he gains a +1 bonus on attack and damage rolls.
 
 Every four levels thereafter (9th, 13th, and 17th), a fighter becomes further trained in another group of weapons. He gains a +1 bonus on attack and damage rolls when using a weapon from this group. In addition, the bonuses granted by previous weapon groups increase by +1 each. For example, when a fighter reaches 9th level, he receives a +1 bonus on attack and damage rolls with one weapon group and a +2 bonus on attack and damage rolls with the weapon group selected at 5th level. Bonuses granted from overlapping groups do not stack. Take the highest bonus granted for a weapon if it resides in two or more groups.
