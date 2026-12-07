@@ -1,0 +1,18 @@
+---
+srd-type: "feat"
+section: "Feats"
+prerequisites: "Shield Focus, base attack bonus +6 or fighter level 4th."
+status: draft
+pi-review: 2026-12-07
+tags: [fighter-bonus, shield-mastery]
+---
+
+# Defended Movement
+
+You deftly block attacks with your shield while moving through battle.
+
+**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th.
+
+**Benefit**: You gain a +2 bonus to your AC against attacks of opportunity.
+
+**Special**: Defended Movement counts as both [[rangoric-srd/feats/Dodge|Dodge]] and [[rangoric-srd/feats/Mobility|Mobility]] for the purposes of feats that have Dodge and Mobility as prerequisites.

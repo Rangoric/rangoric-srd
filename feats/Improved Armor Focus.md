@@ -1,0 +1,18 @@
+---
+srd-type: "feat"
+section: "Feats"
+prerequisites: "Armor Focus, base attack bonus +6, proficiency with selected armor."
+status: draft
+pi-review: 2026-12-07
+tags: [fighter-bonus]
+---
+
+# Improved Armor Focus
+
+Your mastery makes the most of your armor.
+
+**Prerequisites**: [[rangoric-srd/feats/Armor Focus|Armor Focus]], base attack bonus +6, proficiency with selected armor.
+
+**Benefit**: The armor check penalty of the selected armor decreases by 1 (to a minimum of 0). You also use your character level in place of your base attack bonus for the purpose of [[rangoric-srd/feats/Feats Overview#^armor-mastery-feats|armor mastery feat]] prerequisites.
+
+**Special**: You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of armor.
