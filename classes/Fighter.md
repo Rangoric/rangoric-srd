@@ -129,6 +129,8 @@ Every four levels thereafter (9th, 13th, and 17th), a fighter becomes further tr
 
 A fighter also adds this bonus to any [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]] checks made with weapons from this group. This bonus also applies to the fighter's Combat Maneuver Defense when defending against disarm and sunder attempts made against weapons from this group. ^fighter-weapon-training
 
+Beginning at 9th level, a fighter can choose an [[rangoric-srd/class-options/advanced-weapon-training/Advanced Weapon Training|advanced weapon training]] option instead of a new weapon group.
+
 **Armor Mastery (Ex)**: At 19th level, a fighter gains DR 5/— whenever he is wearing armor or using a shield. ^fighter-armor-mastery
 
 **Weapon Mastery (Ex)**: At 20th level, a fighter chooses one weapon, such as the longsword, greataxe, or longbow. Any attacks made with that weapon automatically confirm all critical threats and have their damage multiplier increased by 1 (×2 becomes ×3, for example). In addition, he cannot be disarmed while wielding a weapon of this type. ^fighter-weapon-mastery
