@@ -21,7 +21,7 @@ hp: 50
 ammunition: "10 gp, 50 lb. per stone"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Catapult, Light

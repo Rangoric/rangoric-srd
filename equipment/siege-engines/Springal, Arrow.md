@@ -18,7 +18,7 @@ speed: "0 ft."
 ammunition: "20 gp, 10 lb. per use"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Springal, Arrow

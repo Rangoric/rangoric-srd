@@ -12,7 +12,7 @@ hardness: 5
 hp: 240
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Siege Tower, Huge

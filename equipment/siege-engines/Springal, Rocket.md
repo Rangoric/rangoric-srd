@@ -19,7 +19,7 @@ firearm: "siege"
 ammunition: "500 gp, 30 lb. per use"
 status: draft
 pi-review: 2026-11-24
-tags: [item, weapon-group/firearms]
+tags: [item, weapon-group/firearms, weapon-group/siege-engines]
 ---
 
 # Springal, Rocket

@@ -13,7 +13,7 @@ hardness: 5
 hp: 30
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Gallery, Large

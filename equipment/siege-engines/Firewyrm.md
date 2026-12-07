@@ -19,7 +19,7 @@ hp: 140
 ammunition: "400 gp, 40 lb. per use"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Firewyrm

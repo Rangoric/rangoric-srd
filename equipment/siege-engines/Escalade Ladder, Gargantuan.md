@@ -12,7 +12,7 @@ hardness: 5
 hp: 80
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Escalade Ladder, Gargantuan
