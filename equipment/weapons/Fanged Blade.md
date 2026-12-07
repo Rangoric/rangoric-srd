@@ -13,6 +13,23 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: fanged-blade
+    name: "Fanged Blade"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    weight: 30
+    cost: 45000
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
+    effects:
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: self
 ---
 
 # Fanged Blade

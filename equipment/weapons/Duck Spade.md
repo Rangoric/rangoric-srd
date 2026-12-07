@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades]
+cards:
+  - id: duck-spade
+    name: "Duck Spade"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    weight: 30
+    cost: 1500
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Duck Spade

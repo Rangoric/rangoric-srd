@@ -13,6 +13,19 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/hammers]
+cards:
+  - id: earth-breaker
+    name: "Earth Breaker"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 140
+    cost: 4000
+    die-count: 2
+    die-sides: 6
+    multiplier: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Earth Breaker

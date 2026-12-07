@@ -12,9 +12,25 @@ range-ft: 110
 weight-lb: 3
 damage-type: "Piercing"
 ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
+cards:
+  - id: composite-longbow
+    name: "Composite Longbow"
+    tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
+    uses: 2
+    counts-as: longbow
+    strength-rating: 0
+    weight: 30
+    cost: 10000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    range: 110
+    damage-types: [piercing]
+    attack-query: query-weapon-composite-attack
+    damage-query: query-weapon-composite-damage
 ---
 
 # Composite Longbow

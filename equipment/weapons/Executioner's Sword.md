@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: executioners-sword
+    name: "Executioner's Sword"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
+    uses: 2
+    weight: 180
+    cost: 7500
+    die-count: 1
+    die-sides: 12
+    multiplier: 4
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Executioner's Sword

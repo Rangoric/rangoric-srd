@@ -14,6 +14,18 @@ special: ["fragile"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: dogslicer
+    name: "Dogslicer"
+    tags: [item, weapon, held, martial, light-weapon, melee, fragile, weapon-group/light-blades]
+    weight: 10
+    cost: 800
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Dogslicer

@@ -14,6 +14,18 @@ special: ["disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: deggar
+    name: "Deggar"
+    tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
+    weight: 20
+    cost: 400
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Deggar

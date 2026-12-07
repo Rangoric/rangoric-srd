@@ -19,6 +19,36 @@ special: ["scatter"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+cards:
+  - id: culverin
+    name: "Culverin"
+    tags: [item, weapon, held, exotic, two-handed, ranged, projectile, scatter, weapon-group/firearms]
+    uses: 2
+    weight: 400
+    cost: 400000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Near"
+            die-count: 2
+            die-sides: 8
+            multiplier: 4
+            range: 30
+            range-max: 30
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            defense: query-ac-touch
+          - name: "Far"
+            die-count: 2
+            die-sides: 8
+            multiplier: 4
+            range: 30
+            range-max: 150
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
 ---
 
 # Culverin

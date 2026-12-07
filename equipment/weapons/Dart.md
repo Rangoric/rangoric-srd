@@ -14,6 +14,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
+cards:
+  - id: dart
+    name: "Dart"
+    tags: [item, weapon, held, simple, ranged, thrown, weapon-group/thrown]
+    weight: 5
+    cost: 50
+    die-count: 1
+    die-sides: 4
+    range: 20
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Dart

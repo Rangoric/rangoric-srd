@@ -13,6 +13,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+cards:
+  - id: elephant-axe
+    name: "Elephant Axe"
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/axes]
+    uses: 2
+    weight: 250
+    cost: 4000
+    die-count: 1
+    die-sides: 12
+    multiplier: 4
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Elephant Axe

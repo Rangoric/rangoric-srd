@@ -13,6 +13,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: fixed-razor
+    name: "Fixed Razor"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
+    weight: 5
+    cost: 30
+    die-count: 1
+    die-sides: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Fixed Razor

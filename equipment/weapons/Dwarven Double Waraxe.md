@@ -15,6 +15,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/axes]
+cards:
+  - id: dwarven-double-waraxe
+    name: "Dwarven Double Waraxe"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/axes]
+    weight: 120
+    cost: 6000
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Dwarven Double Waraxe

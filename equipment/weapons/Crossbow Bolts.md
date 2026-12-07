@@ -6,9 +6,15 @@ category: "ammunition"
 cost-gp: 1
 weight-lb: 1
 quantity: 10
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: crossbow-bolts
+    name: "Crossbow Bolts"
+    tags: [item, weapon]
+    weight: 10
+    cost: 100
 ---
 
 # Crossbow Bolts

@@ -15,6 +15,22 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+cards:
+  - id: composite-greatbow
+    name: "Composite Greatbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
+    uses: 2
+    counts-as: greatbow
+    strength-rating: 0
+    weight: 50
+    cost: 32500
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    range: 100
+    damage-types: [piercing]
+    attack-query: query-weapon-composite-attack
+    damage-query: query-weapon-composite-damage
 ---
 
 # Composite Greatbow

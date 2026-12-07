@@ -14,6 +14,31 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/flails]
+cards:
+  - id: double-chained-axe
+    name: "Double-Chained Axe"
+    tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, double, weapon-group/axes, weapon-group/flails]
+    uses: 2
+    weight: 200
+    cost: 3000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Double-Chained Axe

@@ -14,6 +14,17 @@ special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+cards:
+  - id: flail
+    name: "Flail"
+    tags: [item, weapon, held, martial, one-handed, melee, disarm, trip, weapon-group/flails]
+    weight: 50
+    cost: 800
+    die-count: 1
+    die-sides: 8
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Flail

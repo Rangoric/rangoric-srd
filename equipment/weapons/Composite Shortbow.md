@@ -15,6 +15,22 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
+cards:
+  - id: composite-shortbow
+    name: "Composite Shortbow"
+    tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
+    uses: 2
+    counts-as: shortbow
+    strength-rating: 0
+    weight: 20
+    cost: 7500
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    range: 70
+    damage-types: [piercing]
+    attack-query: query-weapon-composite-attack
+    damage-query: query-weapon-composite-damage
 ---
 
 # Composite Shortbow

@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Crossbow Bolts|Crossbow Bolts]]"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: double-crossbow
+    name: "Double Crossbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    uses: 2
+    weight: 180
+    cost: 30000
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    range: 80
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Double Crossbow

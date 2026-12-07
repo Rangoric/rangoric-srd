@@ -13,6 +13,19 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+cards:
+  - id: dwarven-battlehammer
+    name: "Dwarven Battlehammer"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 200
+    cost: 4000
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Dwarven Battlehammer

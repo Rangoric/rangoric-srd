@@ -14,6 +14,50 @@ damage-type: "Piercing or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+cards:
+  - id: elven-long-knife
+    name: "Elven Long Knife"
+    tags: [item, weapon, held, exotic, light-weapon, weapon-group/light-blades, weapon-group/thrown]
+    weight: 20
+    cost: 4000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee, piercing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            threat: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Melee, slashing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            threat: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, piercing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            threat: 3
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, slashing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            threat: 3
+            range: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Elven Long Knife

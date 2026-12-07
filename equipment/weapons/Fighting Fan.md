@@ -13,6 +13,29 @@ special: ["distracting", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, eastern]
+cards:
+  - id: fighting-fan
+    name: "Fighting Fan"
+    tags: [item, weapon, held, exotic, light-weapon, melee, distracting, monk, weapon-group/close, weapon-group/monk]
+    cost: 500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 4
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 4
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Fighting Fan

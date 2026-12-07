@@ -16,6 +16,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/hammers]
+cards:
+  - id: dwarven-longhammer
+    name: "Dwarven Longhammer"
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/hammers]
+    uses: 2
+    weight: 200
+    cost: 7000
+    die-count: 2
+    die-sides: 6
+    multiplier: 3
+    reach: 10
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Dwarven Longhammer

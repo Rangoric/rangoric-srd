@@ -8,6 +8,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: entangling-shot-cartridge
+    name: "Entangling Shot Cartridge"
+    tags: [item, weapon]
+    cost: 4000
 ---
 
 # Entangling Shot Cartridge

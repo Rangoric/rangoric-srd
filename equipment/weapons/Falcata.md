@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: falcata
+    name: "Falcata"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
+    weight: 40
+    cost: 1800
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Falcata

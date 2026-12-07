@@ -8,6 +8,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: dragons-breath-cartridge
+    name: "Dragon's Breath Cartridge"
+    tags: [item, weapon]
+    cost: 4000
 ---
 
 # Dragon's Breath Cartridge
