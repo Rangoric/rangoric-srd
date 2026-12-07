@@ -16,6 +16,18 @@ special: ["disarm", "nonlethal", "reach", "trip"]
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/flails]
+cards:
+  - id: training-whip
+    name: "Training Whip"
+    tags: [item, weapon, held, exotic, one-handed, melee, disarm, nonlethal, reach, trip, weapon-group/flails]
+    weight: 20
+    cost: 500
+    die-count: 1
+    die-sides: 3
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Training Whip

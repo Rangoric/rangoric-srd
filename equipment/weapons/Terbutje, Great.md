@@ -13,6 +13,32 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: terbutje-great
+    name: "Terbutje, Great"
+    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
+    weight: 40
+    cost: 1200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Terbutje, Great

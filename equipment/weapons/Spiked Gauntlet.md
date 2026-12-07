@@ -13,6 +13,17 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+cards:
+  - id: spiked-gauntlet
+    name: "Spiked Gauntlet"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    weight: 10
+    cost: 500
+    die-count: 1
+    die-sides: 4
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Spiked Gauntlet

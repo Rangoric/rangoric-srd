@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: weighted-greatsword
+    name: "Weighted Greatsword"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
+    uses: 2
+    weight: 120
+    cost: 8000
+    die-count: 2
+    die-sides: 8
+    threat: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Weighted Greatsword

@@ -15,6 +15,31 @@ special: ["disarm"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/hammers, weapon-group/thrown]
+cards:
+  - id: wahaika
+    name: "Wahaika"
+    tags: [item, weapon, held, exotic, one-handed, disarm, weapon-group/hammers, weapon-group/thrown]
+    weight: 30
+    cost: 300
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            range: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Wahaika

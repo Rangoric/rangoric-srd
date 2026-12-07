@@ -13,6 +13,20 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+cards:
+  - id: widowmaker-axe
+    name: "Widowmaker Axe"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
+    uses: 2
+    weight: 250
+    cost: 3500
+    die-count: 1
+    die-sides: 12
+    threat: 2
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Widowmaker Axe

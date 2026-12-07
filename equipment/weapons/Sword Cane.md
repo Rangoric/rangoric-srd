@@ -13,6 +13,17 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: sword-cane
+    name: "Sword Cane"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/light-blades]
+    weight: 40
+    cost: 4500
+    die-count: 1
+    die-sides: 6
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Sword Cane

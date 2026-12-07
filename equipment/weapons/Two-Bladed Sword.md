@@ -11,9 +11,34 @@ critical: "19–20/x2"
 weight-lb: 10
 damage-type: "Slashing"
 special: ["double"]
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades, weapon-group/double]
+cards:
+  - id: two-bladed-sword
+    name: "Two-Bladed Sword"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
+    uses: 2
+    weight: 100
+    cost: 10000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Two-Bladed Sword

@@ -14,6 +14,18 @@ special: ["distracting", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+cards:
+  - id: urumi
+    name: "Urumi"
+    tags: [item, weapon, held, exotic, one-handed, melee, distracting, monk, weapon-group/flails, weapon-group/monk]
+    weight: 60
+    cost: 3000
+    die-count: 1
+    die-sides: 8
+    threat: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Urumi

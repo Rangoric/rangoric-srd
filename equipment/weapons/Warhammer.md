@@ -13,6 +13,18 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
+cards:
+  - id: warhammer
+    name: "Warhammer"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/hammers]
+    weight: 50
+    cost: 1200
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Warhammer

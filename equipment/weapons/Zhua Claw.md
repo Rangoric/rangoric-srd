@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+cards:
+  - id: zhua-claw
+    name: "Zhua Claw"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
+    uses: 2
+    weight: 70
+    cost: 1500
+    die-count: 1
+    die-sides: 8
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Zhua Claw

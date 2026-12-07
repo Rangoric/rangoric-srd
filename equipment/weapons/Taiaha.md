@@ -14,6 +14,29 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/double, weapon-group/hammers]
+cards:
+  - id: taiaha
+    name: "Taiaha"
+    tags: [item, weapon, held, exotic, one-handed, melee, double, weapon-group/double, weapon-group/hammers]
+    weight: 80
+    cost: 1000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Taiaha

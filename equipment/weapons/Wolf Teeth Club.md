@@ -13,6 +13,19 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
+cards:
+  - id: wolf-teeth-club
+    name: "Wolf Teeth Club"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 50
+    cost: 800
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [bludgeoning, piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Wolf Teeth Club

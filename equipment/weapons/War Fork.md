@@ -13,6 +13,19 @@ damage-type: "Piercing and slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: war-fork
+    name: "War Fork"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
+    uses: 2
+    weight: 150
+    cost: 2000
+    die-count: 1
+    die-sides: 12
+    threat: 2
+    damage-types: [piercing, slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # War Fork

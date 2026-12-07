@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+cards:
+  - id: water-parting-blade
+    name: "Water Parting Blade"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/heavy-blades]
+    uses: 2
+    weight: 30
+    cost: 1200
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Water Parting Blade

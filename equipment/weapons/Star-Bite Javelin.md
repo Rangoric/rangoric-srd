@@ -14,6 +14,20 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+cards:
+  - id: star-bite-javelin
+    name: "Star-Bite Javelin"
+    tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears]
+    weight: 30
+    cost: 31000
+    die-count: 2
+    die-sides: 6
+    threat: 2
+    multiplier: 3
+    range: 20
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Star-Bite Javelin

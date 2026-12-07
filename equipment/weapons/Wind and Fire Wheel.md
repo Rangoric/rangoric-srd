@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades]
+cards:
+  - id: wind-and-fire-wheel
+    name: "Wind and Fire Wheel"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades]
+    weight: 20
+    cost: 1600
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Wind and Fire Wheel

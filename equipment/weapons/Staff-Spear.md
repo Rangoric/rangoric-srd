@@ -14,6 +14,29 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/spears]
+cards:
+  - id: staff-spear
+    name: "Staff-Spear"
+    tags: [item, weapon, held, simple, two-handed, melee, double, weapon-group/double, weapon-group/spears]
+    uses: 2
+    weight: 50
+    cost: 4500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Staff-Spear

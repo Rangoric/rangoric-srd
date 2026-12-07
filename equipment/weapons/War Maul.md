@@ -13,6 +13,19 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+cards:
+  - id: war-maul
+    name: "War Maul"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 300
+    cost: 7500
+    die-count: 2
+    die-sides: 8
+    multiplier: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # War Maul

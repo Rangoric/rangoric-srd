@@ -14,6 +14,17 @@ special: ["disarm"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: swordbreaker-dagger
+    name: "Swordbreaker Dagger"
+    tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
+    weight: 30
+    cost: 1000
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Swordbreaker Dagger

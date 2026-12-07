@@ -14,6 +14,17 @@ special: ["blocking", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, eastern]
+cards:
+  - id: tonfa
+    name: "Tonfa"
+    tags: [item, weapon, held, martial, light-weapon, melee, blocking, monk, weapon-group/close, weapon-group/monk]
+    weight: 10
+    cost: 100
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Tonfa

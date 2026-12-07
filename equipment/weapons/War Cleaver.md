@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: war-cleaver
+    name: "War Cleaver"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
+    uses: 2
+    weight: 100
+    cost: 5000
+    die-count: 2
+    die-sides: 4
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # War Cleaver

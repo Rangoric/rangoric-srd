@@ -13,6 +13,15 @@ special: ["disarm"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, eastern]
+cards:
+  - id: tekko-kagi
+    name: "Tekko-Kagi"
+    tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/close]
+    die-count: 1
+    die-sides: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Tekko-Kagi
