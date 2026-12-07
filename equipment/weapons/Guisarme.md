@@ -14,6 +14,20 @@ special: ["reach", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: guisarme
+    name: "Guisarme"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, trip, weapon-group/pole-arms]
+    uses: 2
+    weight: 120
+    cost: 900
+    die-count: 2
+    die-sides: 4
+    multiplier: 3
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Guisarme

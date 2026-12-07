@@ -14,6 +14,29 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/pole-arms]
+cards:
+  - id: horse-hacking-polearm
+    name: "Horse Hacking Polearm"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/double, weapon-group/pole-arms]
+    uses: 2
+    weight: 80
+    cost: 3000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 4
+            damage-types: [bludgeoning, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Horse Hacking Polearm

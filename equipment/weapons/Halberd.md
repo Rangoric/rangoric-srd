@@ -14,6 +14,31 @@ special: ["trip", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: halberd
+    name: "Halberd"
+    tags: [item, weapon, held, martial, two-handed, melee, trip, brace, weapon-group/pole-arms]
+    uses: 2
+    weight: 120
+    cost: 1000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Halberd

@@ -15,6 +15,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: hollow-arrows
+    name: "Hollow Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 2500
 ---
 
 # Hollow Arrows

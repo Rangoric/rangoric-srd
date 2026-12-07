@@ -13,6 +13,17 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers, weapon-group/monk]
+cards:
+  - id: iron-pipe
+    name: "Iron Pipe"
+    tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers, weapon-group/monk]
+    weight: 20
+    cost: 500
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Iron Pipe

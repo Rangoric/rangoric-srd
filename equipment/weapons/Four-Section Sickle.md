@@ -14,6 +14,31 @@ special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
+cards:
+  - id: four-section-sickle
+    name: "Four-Section Sickle"
+    tags: [item, weapon, held, exotic, two-handed, melee, disarm, trip, double, weapon-group/flails]
+    uses: 2
+    weight: 110
+    cost: 1200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 2
+            die-sides: 4
+            multiplier: 3
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 2
+            die-sides: 4
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Four-Section Sickle

@@ -14,6 +14,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: javelin
+    name: "Javelin"
+    tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears, weapon-group/thrown]
+    weight: 20
+    cost: 100
+    die-count: 1
+    die-sides: 6
+    range: 30
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Javelin

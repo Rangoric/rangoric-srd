@@ -14,6 +14,19 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+cards:
+  - id: hooked-axe
+    name: "Hooked Axe"
+    tags: [item, weapon, held, exotic, two-handed, melee, trip, weapon-group/axes]
+    uses: 2
+    weight: 150
+    cost: 3500
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Hooked Axe

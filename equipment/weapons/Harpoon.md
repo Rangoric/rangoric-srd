@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Harpoon Spear|Harpoon Spear]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: harpoon
+    name: "Harpoon"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    uses: 2
+    weight: 150
+    cost: 10000
+    die-count: 1
+    die-sides: 12
+    threat: 2
+    range: 60
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Harpoon

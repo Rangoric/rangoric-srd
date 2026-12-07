@@ -12,6 +12,12 @@ used-with: "crossbows"
 status: draft
 pi-review: 2026-11-24
 tags: [item]
+cards:
+  - id: heartstake-bolts
+    name: "Heartstake Bolts"
+    tags: [item, weapon]
+    weight: 30
+    cost: 10000
 ---
 
 # Heartstake Bolts

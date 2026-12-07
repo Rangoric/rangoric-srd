@@ -15,6 +15,19 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Hand Crossbow Bolts|Hand Crossbow
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: hand-crossbow
+    name: "Hand Crossbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    weight: 20
+    cost: 10000
+    die-count: 1
+    die-sides: 4
+    threat: 2
+    range: 30
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Hand Crossbow

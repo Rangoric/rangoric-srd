@@ -14,6 +14,20 @@ special: ["performance", "reach"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/flails]
+cards:
+  - id: flying-blade
+    name: "Flying Blade"
+    tags: [item, weapon, held, exotic, two-handed, melee, performance-weapon, reach, weapon-group/flails]
+    uses: 2
+    weight: 120
+    cost: 4000
+    die-count: 1
+    die-sides: 12
+    multiplier: 3
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Flying Blade

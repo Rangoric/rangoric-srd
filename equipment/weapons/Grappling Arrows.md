@@ -15,6 +15,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: grappling-arrows
+    name: "Grappling Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 5000
 ---
 
 # Grappling Arrows

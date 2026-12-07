@@ -13,6 +13,30 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/thrown, eastern]
+cards:
+  - id: iron-brush
+    name: "Iron Brush"
+    tags: [item, weapon, held, martial, light-weapon, weapon-group/close, weapon-group/thrown]
+    cost: 200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 3
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Iron Brush

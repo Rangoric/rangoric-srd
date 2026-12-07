@@ -11,6 +11,12 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+cards:
+  - id: flutegun
+    name: "Flutegun"
+    tags: [item, weapon, held, exotic, weapon-group/thrown]
+    weight: 30
+    cost: 1500
 ---
 
 # Flutegun

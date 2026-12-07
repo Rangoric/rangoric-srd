@@ -14,6 +14,31 @@ special: ["double", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/double]
+cards:
+  - id: gnome-hooked-hammer
+    name: "Gnome Hooked Hammer"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-group/double]
+    uses: 2
+    weight: 60
+    cost: 2000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            multiplier: 4
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Gnome Hooked Hammer

@@ -13,6 +13,17 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+cards:
+  - id: horse-halberd
+    name: "Horse Halberd"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/pole-arms]
+    weight: 20
+    cost: 500
+    die-count: 1
+    die-sides: 6
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Horse Halberd

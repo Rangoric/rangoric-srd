@@ -13,6 +13,32 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+cards:
+  - id: heavy-pick
+    name: "Heavy Pick"
+    tags: [item, weapon, held, melee, weapon-group/axes]
+    weight: 60
+    cost: 800
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "One-handed"
+            tags: [martial, one-handed]
+            die-count: 1
+            die-sides: 6
+            multiplier: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 1
+            die-sides: 6
+            multiplier: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Heavy Pick

@@ -15,6 +15,35 @@ special: ["reach", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails, weapon-group/thrown]
+cards:
+  - id: flying-weight
+    name: "Flying Weight"
+    tags: [item, weapon, held, exotic, two-handed, finesse, reach, trip, disarm, weapon-group/flails, weapon-group/thrown]
+    uses: 2
+    weight: 15
+    cost: 500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            reach: 15
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            range: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Flying Weight

@@ -15,6 +15,12 @@ used-with: "crossbows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: hollow-crossbow-bolts
+    name: "Hollow Crossbow Bolts"
+    tags: [item, weapon]
+    weight: 10
+    cost: 2500
 ---
 
 # Hollow Crossbow Bolts

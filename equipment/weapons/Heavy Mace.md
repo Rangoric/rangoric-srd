@@ -13,6 +13,17 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
+cards:
+  - id: heavy-mace
+    name: "Heavy Mace"
+    tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers]
+    weight: 80
+    cost: 1200
+    die-count: 1
+    die-sides: 8
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Heavy Mace

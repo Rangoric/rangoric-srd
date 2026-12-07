@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Crossbow Bolts|Crossbow Bolts]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: heavy-crossbow
+    name: "Heavy Crossbow"
+    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
+    uses: 2
+    weight: 80
+    cost: 5000
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    range: 120
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Heavy Crossbow

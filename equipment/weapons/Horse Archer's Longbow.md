@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+cards:
+  - id: horse-archers-longbow
+    name: "Horse Archer's Longbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
+    uses: 2
+    weight: 30
+    cost: 13500
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    range: 120
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-bow-damage
 ---
 
 # Horse Archer's Longbow

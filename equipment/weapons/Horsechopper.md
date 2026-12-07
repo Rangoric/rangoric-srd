@@ -14,6 +14,33 @@ special: ["reach", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: horsechopper
+    name: "Horsechopper"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, trip, weapon-group/pole-arms]
+    uses: 2
+    weight: 120
+    cost: 1000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            reach: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            reach: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Horsechopper

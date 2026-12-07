@@ -14,6 +14,20 @@ special: ["reach"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: glaive
+    name: "Glaive"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 100
+    cost: 800
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Glaive

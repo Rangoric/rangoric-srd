@@ -15,6 +15,22 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+cards:
+  - id: horse-archers-composite-shortbow
+    name: "Horse Archer's Composite Shortbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
+    uses: 2
+    counts-as: horse-archers-shortbow
+    strength-rating: 0
+    weight: 20
+    cost: 13500
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    range: 90
+    damage-types: [piercing]
+    attack-query: query-weapon-composite-attack
+    damage-query: query-weapon-composite-damage
 ---
 
 # Horse Archer's Composite Shortbow

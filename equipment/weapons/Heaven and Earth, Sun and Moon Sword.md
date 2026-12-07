@@ -14,6 +14,31 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades, weapon-group/double]
+cards:
+  - id: heaven-and-earth-sun-and-moon-sword
+    name: "Heaven and Earth, Sun and Moon Sword"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
+    uses: 2
+    weight: 100
+    cost: 12000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Heaven and Earth, Sun and Moon Sword

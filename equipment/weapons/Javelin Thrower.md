@@ -9,6 +9,12 @@ weight-lb: 2
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+cards:
+  - id: javelin-thrower
+    name: "Javelin Thrower"
+    tags: [item, weapon, held, simple, weapon-group/thrown]
+    weight: 20
+    cost: 200
 ---
 
 # Javelin Thrower
