@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.inFolder("rangoric-srd/class-options/masterpieces")
+views:
+  - type: table
+    name: "All notes"
+    order:
+      - file.name
+      - note.srd-type
+      - note.performance
+      - note.ranks
+      - note.spell-level
+      - note.status
+    sort:
+      - property: note.ranks
+        direction: ASC
+      - property: file.name
+        direction: ASC
