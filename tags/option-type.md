@@ -49,6 +49,7 @@ Written `option-type/<value>`. The values:
 - `option-type/judgment`
 - `option-type/ki-power`
 - `option-type/magus-arcana`
+- `option-type/masterpiece`
 - `option-type/medium-spirit`
 - `option-type/mercy`
 - `option-type/mesmerist-trick`
