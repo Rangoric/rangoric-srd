@@ -15,7 +15,7 @@ attack: "+1 light mace +10 melee (1d6) or +1 blowgun +11 ranged (1d2+1)"
 full-attack: "+1 light mace +10/+5 melee (1d6); or +1 blowgun +11/+6 ranged (1d2+1)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 29 rounds/day (move action; countersong, dirge of doom, distraction, fascinate, inspire competence +3, inspire courage +2, inspire greatness, suggestion)"
-special-qualities: "Bardic knowledge +5, jack-of-all-trades (use any skill), lore master 1/day, versatile performance (act, keyboard, oratory)"
+special-qualities: "Bardic knowledge +5, jack-of-all-trades (use any skill), lore master 1/day, versatile performance (act, keyboard instruments, oratory)"
 defenses: "Fort 14, Ref 19, Will 19 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 8, Dex 14, Con 12, Int 10, Wis 14, Cha 24"
 skills: "Arcana +11, Background (medium) +13, Deception +21, Imitation +10, Mysticism +10, Perception +15, Performance (act) +19, Performance (keyboard instruments) +23, Performance (oratory) +19, Persuasion +20, Sense Motive +10, Sleight of Hand +10, Society +9, Theology +13"
@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Light Mace|light mace]] +10/+5 melee (1d6); or +1 [[rangoric-srd/equipment/weapons/Blowgun|blowgun]] +11/+6 ranged (1d2+1)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 29 rounds/day (move action; countersong, dirge of doom, distraction, fascinate, inspire competence +3, inspire courage +2, inspire greatness, suggestion)
-- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +5, [[rangoric-srd/classes/Bard#^bard-jack-of-all-trades|jack-of-all-trades]] (use any skill), [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (act, keyboard, oratory)
+- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +5, [[rangoric-srd/classes/Bard#^bard-jack-of-all-trades|jack-of-all-trades]] (use any skill), [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (act, keyboard instruments, oratory)
 - **Defenses**: Fort 14, Ref 19, Will 19 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 8, Dex 14, Con 12, Int 10, Wis 14, Cha 24
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +11, [[rangoric-srd/skills/Background|Background]] (medium) +13, [[rangoric-srd/skills/Deception|Deception]] +21, [[rangoric-srd/skills/Imitation|Imitation]] +10, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Performance|Performance]] (act) +19, [[rangoric-srd/skills/Performance|Performance]] (keyboard instruments) +23, [[rangoric-srd/skills/Performance|Performance]] (oratory) +19, [[rangoric-srd/skills/Persuasion|Persuasion]] +20, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +10, [[rangoric-srd/skills/Society|Society]] +9, [[rangoric-srd/skills/Theology|Theology]] +13

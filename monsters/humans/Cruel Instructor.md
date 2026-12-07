@@ -15,7 +15,7 @@ attack: "Masterwork club +6 melee (1d6–1)"
 full-attack: "Masterwork club +6/+1 melee (1d6–1)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 24 rounds/day (move action; countersong, dirge of doom, distraction, fascinate, inspire competence +3, inspire courage +2, inspire greatness, suggestion)"
-special-qualities: "Misdirection, bardic knowledge +4, lore master 1/day, versatile performance (keyboard, oratory)"
+special-qualities: "Misdirection, bardic knowledge +4, lore master 1/day, versatile performance (keyboard instruments, oratory)"
 defenses: "Fort 13, Ref 17, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 8, Dex 12, Con 10, Int 14, Wis 14, Cha 18"
 skills: "Appraise +14, Arcana +15, Deception +14, Dungeoneering +10, Emulation +18, Engineering +10, Intimidation +10, Linguistics +13, Mysticism +14, Nature +10, Perception +9, Performance (keyboard instruments) +17, Performance (oratory) +24, Background (educator) +6, Sense Motive +9, Society +18, Stealth +13, Theology +13"
@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Club|club]] +6/+1 melee (1d6–1)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 24 rounds/day (move action; countersong, dirge of doom, distraction, fascinate, inspire competence +3, inspire courage +2, inspire greatness, suggestion)
-- **Special Qualities**: _[[rangoric-srd/spells/Misdirection|Misdirection]]_, [[rangoric-srd/classes/Bard|bardic knowledge]] +4, [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (keyboard, oratory)
+- **Special Qualities**: _[[rangoric-srd/spells/Misdirection|Misdirection]]_, [[rangoric-srd/classes/Bard|bardic knowledge]] +4, [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (keyboard instruments, oratory)
 - **Defenses**: Fort 13, Ref 17, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 8, Dex 12, Con 10, Int 14, Wis 14, Cha 18
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +14, [[rangoric-srd/skills/Arcana|Arcana]] +15, [[rangoric-srd/skills/Deception|Deception]] +14, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +10, [[rangoric-srd/skills/Emulation|Emulation]] +18, [[rangoric-srd/skills/Engineering|Engineering]] +10, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Linguistics|Linguistics]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +14, [[rangoric-srd/skills/Nature|Nature]] +10, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Performance|Performance]] (keyboard instruments) +17, [[rangoric-srd/skills/Performance|Performance]] (oratory) +24, [[rangoric-srd/skills/Background|Background]] (educator) +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Society|Society]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +13, [[rangoric-srd/skills/Theology|Theology]] +13

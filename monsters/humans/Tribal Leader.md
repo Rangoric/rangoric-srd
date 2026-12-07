@@ -15,7 +15,7 @@ attack: "+2 spear +14 melee (1d8+5/19–20/×3) or +2 spear +14 ranged (1d8+4/19
 full-attack: "+2 spear +14/+9 melee (1d8+5/19–20/×3); or +2 spear +14/+9 ranged (1d8+4/19–20/×3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 32 rounds/day (swift action; countersong, dirge of doom, distraction, fascinate, inspire competence +4, inspire courage +3, inspire greatness, soothing performance, suggestion)"
-special-qualities: "See invisibility, bardic knowledge +6, jack-of-all-trades (use any skill), lore master 2/day, versatile performance (oratory, percussion, dance)"
+special-qualities: "See invisibility, bardic knowledge +6, jack-of-all-trades (use any skill), lore master 2/day, versatile performance (oratory, percussion instruments, dance)"
 defenses: "Fort 15, Ref 20, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 14, Dex 14, Con 12, Int 10, Wis 10, Cha 19"
 skills: "Arcana +10, Deception +16, Dungeoneering +10, Emulation +15, Intimidation +4, Knowledge +10, Mysticism +10, Nature +15, Perception +10, Performance (dance, oratory, percussion instruments) +23, Persuasion +7, Sense Motive +10, Society +15, Stealth +14, Theology +10"
@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +2 [[rangoric-srd/equipment/weapons/Spear|spear]] +14/+9 melee (1d8+5/19–20/×3); or +2 [[rangoric-srd/equipment/weapons/Spear|spear]] +14/+9 ranged (1d8+4/19–20/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 32 rounds/day (swift action; countersong, dirge of doom, distraction, fascinate, inspire competence +4, inspire courage +3, inspire greatness, soothing performance, suggestion)
-- **Special Qualities**: _[[rangoric-srd/spells/See Invisibility|See invisibility]]_, [[rangoric-srd/classes/Bard|bardic knowledge]] +6, [[rangoric-srd/classes/Bard#^bard-jack-of-all-trades|jack-of-all-trades]] (use any skill), [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 2/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (oratory, percussion, dance)
+- **Special Qualities**: _[[rangoric-srd/spells/See Invisibility|See invisibility]]_, [[rangoric-srd/classes/Bard|bardic knowledge]] +6, [[rangoric-srd/classes/Bard#^bard-jack-of-all-trades|jack-of-all-trades]] (use any skill), [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 2/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (oratory, percussion instruments, dance)
 - **Defenses**: Fort 15, Ref 20, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 14, Dex 14, Con 12, Int 10, Wis 10, Cha 19
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +10, [[rangoric-srd/skills/Deception|Deception]] +16, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +10, [[rangoric-srd/skills/Emulation|Emulation]] +15, [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Knowledge|Knowledge]] +10, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Nature|Nature]] +15, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Performance|Performance]] (dance, oratory, percussion instruments) +23, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +10, [[rangoric-srd/skills/Society|Society]] +15, [[rangoric-srd/skills/Stealth|Stealth]] +14, [[rangoric-srd/skills/Theology|Theology]] +10
