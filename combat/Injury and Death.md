@@ -3,6 +3,61 @@ srd-type: "overview"
 section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  # Hit point states. An override that changes when a character dies replaces
+  # query-dead-at; the four states are never overridden, so exactly one holds.
+  - id: query-dead-at
+    name: "Dead At"
+    tags: [query]
+    steps:
+      - subtract-query: query-constitution
+  - id: query-constitution-gone
+    name: "No Constitution Left"
+    tags: [query]
+    steps:
+      - subtract-query: query-constitution
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+  - id: query-is-dead
+    name: "Dead"
+    tags: [query]
+    steps:
+      - add-query: query-current-hit-points
+      - subtract-query: query-dead-at
+      - multiply: -1
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+      - add-query: query-constitution-gone
+      - at-most: 1
+  - id: query-is-healthy
+    name: "Healthy"
+    tags: [query]
+    steps:
+      - add-query: query-current-hit-points
+      - at-least: 0
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-is-dying
+    name: "Dying"
+    tags: [query]
+    steps:
+      - subtract-query: query-current-hit-points
+      - at-least: 0
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-is-disabled
+    name: "Disabled"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-is-healthy
+      - subtract-query: query-is-dying
+      - subtract-query: query-is-dead
+      - at-least: 0
 ---
 
 ## Combat
@@ -27,7 +82,7 @@ When your negative hit point total is equal to or greater than your Constitution
 
 ##### Disabled (0 Hit Points)
 
-When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying.
+When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying. ^disabled
 
 Healing that raises your hit points above 0 makes you fully functional again, just as if you’d never been reduced to 0 or fewer hit points.
 
@@ -35,7 +90,7 @@ You can also become disabled when recovering from dying. In this case, it’s a 
 
 ##### Dying
 
-When your character’s hit point total is negative, but not equal to or greater than his Constitution score, he’s dying.
+When your character’s hit point total is negative, but not equal to or greater than his Constitution score, he’s dying. ^dying
 
 A dying character immediately falls unconscious and can take no actions.
 
