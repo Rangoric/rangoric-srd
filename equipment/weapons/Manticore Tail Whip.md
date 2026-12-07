@@ -15,6 +15,19 @@ special: ["reach", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
+cards:
+  - id: manticore-tail-whip
+    name: "Manticore Tail Whip"
+    tags: [item, weapon, held, exotic, one-handed, melee, reach, disarm, trip, weapon-group/flails]
+    weight: 20
+    cost: 5000
+    die-count: 1
+    die-sides: 3
+    threat: 2
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Manticore Tail Whip

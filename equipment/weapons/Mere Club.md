@@ -13,6 +13,28 @@ damage-type: "Bludgeoning or piercing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/close, weapon-group/hammers]
+cards:
+  - id: mere-club
+    name: "Mere Club"
+    tags: [item, weapon, held, simple, one-handed, melee, weapon-group/close, weapon-group/hammers]
+    weight: 20
+    cost: 200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 4
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Mere Club

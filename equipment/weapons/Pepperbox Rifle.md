@@ -18,6 +18,36 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+cards:
+  - id: pepperbox-rifle
+    name: "Pepperbox Rifle"
+    tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
+    uses: 2
+    weight: 150
+    cost: 700000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Near"
+            die-count: 1
+            die-sides: 10
+            multiplier: 4
+            range: 80
+            range-max: 400
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            defense: query-ac-touch
+          - name: "Far"
+            die-count: 1
+            die-sides: 10
+            multiplier: 4
+            range: 80
+            range-max: 800
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
 ---
 
 # Pepperbox Rifle

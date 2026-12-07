@@ -14,6 +14,20 @@ special: ["reach", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears]
+cards:
+  - id: longspear
+    name: "Longspear"
+    tags: [item, weapon, held, simple, two-handed, melee, reach, brace, weapon-group/spears]
+    uses: 2
+    weight: 90
+    cost: 500
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Longspear

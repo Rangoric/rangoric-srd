@@ -14,6 +14,19 @@ special: ["double", "reach", "trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/flails]
+cards:
+  - id: meteor-hammer
+    name: "Meteor Hammer"
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, double, reach, trip, weapon-group/double, weapon-group/flails]
+    uses: 2
+    weight: 100
+    cost: 1000
+    die-count: 1
+    die-sides: 8
+    reach: 10
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Meteor Hammer

@@ -14,6 +14,17 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/close]
+cards:
+  - id: madu-leather
+    name: "Madu, Leather"
+    tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/close]
+    weight: 50
+    cost: 4000
+    die-count: 1
+    die-sides: 4
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Madu, Leather

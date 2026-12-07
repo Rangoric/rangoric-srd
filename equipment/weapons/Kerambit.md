@@ -12,6 +12,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, eastern]
+cards:
+  - id: kerambit
+    name: "Kerambit"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    cost: 200
+    die-count: 1
+    die-sides: 3
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kerambit

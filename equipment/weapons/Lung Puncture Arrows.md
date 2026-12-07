@@ -16,6 +16,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: lung-puncture-arrows
+    name: "Lung Puncture Arrows"
+    tags: [item, weapon]
+    weight: 20
+    cost: 400
 ---
 
 # Lung Puncture Arrows

@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+cards:
+  - id: light-pick
+    name: "Light Pick"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/axes]
+    weight: 30
+    cost: 400
+    die-count: 1
+    die-sides: 4
+    multiplier: 4
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Light Pick

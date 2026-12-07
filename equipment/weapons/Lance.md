@@ -11,9 +11,23 @@ critical: "x3"
 weight-lb: 10
 damage-type: "Piercing"
 special: ["reach"]
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears]
+cards:
+  - id: lance
+    name: "Lance"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
+    uses: 2
+    weight: 100
+    cost: 1000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Lance

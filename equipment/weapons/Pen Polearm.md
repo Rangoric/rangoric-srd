@@ -14,6 +14,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+cards:
+  - id: pen-polearm
+    name: "Pen Polearm"
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 50
+    cost: 1500
+    die-count: 1
+    die-sides: 6
+    threat: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Pen Polearm

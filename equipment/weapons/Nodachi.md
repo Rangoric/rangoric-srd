@@ -14,6 +14,31 @@ special: ["brace"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/pole-arms, eastern]
+cards:
+  - id: nodachi
+    name: "Nodachi"
+    tags: [item, weapon, held, martial, two-handed, melee, brace, weapon-group/heavy-blades, weapon-group/pole-arms]
+    uses: 2
+    weight: 80
+    cost: 6000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 10
+            threat: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 10
+            threat: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Nodachi

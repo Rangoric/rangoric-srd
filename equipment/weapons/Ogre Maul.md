@@ -13,6 +13,33 @@ damage-type: "Bludgeoning or piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+cards:
+  - id: ogre-maul
+    name: "Ogre Maul"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 500
+    cost: 7000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 2
+            die-sides: 8
+            threat: 2
+            multiplier: 3
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Piercing"
+            die-count: 2
+            die-sides: 8
+            threat: 2
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Ogre Maul

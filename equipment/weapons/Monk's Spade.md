@@ -14,6 +14,53 @@ special: ["double", "monk", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
+cards:
+  - id: monks-spade
+    name: "Monk's Spade"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, monk, trip, disarm, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
+    uses: 2
+    weight: 110
+    cost: 3000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end, bludgeoning"
+            die-count: 1
+            die-sides: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "First end, piercing"
+            die-count: 1
+            die-sides: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "First end, slashing"
+            die-count: 1
+            die-sides: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end, bludgeoning"
+            die-count: 2
+            die-sides: 4
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end, piercing"
+            die-count: 2
+            die-sides: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end, slashing"
+            die-count: 2
+            die-sides: 4
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Monk's Spade

@@ -14,6 +14,32 @@ special: ["blocking", "distracting", "monk", "trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+cards:
+  - id: nine-section-whip
+    name: "Nine-Section Whip"
+    tags: [item, weapon, held, melee, blocking, distracting, monk, trip, weapon-group/flails, weapon-group/monk]
+    weight: 30
+    cost: 800
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Two-handed"
+            tags: [exotic, two-handed]
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Nine-Section Whip

@@ -10,9 +10,18 @@ damage-medium: "1d4"
 critical: "x2"
 weight-lb: "special"
 damage-type: "Piercing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+cards:
+  - id: light-spiked-shield-bash
+    name: "Light Spiked Shield"
+    tags: [weapon, martial, light-weapon, melee, weapon-group/close]
+    die-count: 1
+    die-sides: 4
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Light Spiked Shield

@@ -11,9 +11,34 @@ critical: "x3"
 weight-lb: 15
 damage-type: "Slashing"
 special: ["double"]
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes, weapon-group/double]
+cards:
+  - id: orc-double-axe
+    name: "Orc Double Axe"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/axes, weapon-group/double]
+    uses: 2
+    weight: 150
+    cost: 6000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Orc Double Axe

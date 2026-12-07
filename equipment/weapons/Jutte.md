@@ -14,6 +14,17 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
+cards:
+  - id: jutte
+    name: "Jutte"
+    tags: [item, weapon, held, martial, light-weapon, melee, disarm, monk, weapon-group/monk]
+    weight: 10
+    cost: 800
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Jutte

@@ -15,6 +15,19 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Kestros Dart|Kestros Dart]]"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
+cards:
+  - id: kestros
+    name: "Kestros"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
+    weight: 10
+    cost: 100
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    range: 50
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kestros

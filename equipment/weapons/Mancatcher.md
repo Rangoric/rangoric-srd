@@ -13,6 +13,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: mancatcher
+    name: "Mancatcher"
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 100
+    cost: 1500
+    die-count: 1
+    die-sides: 2
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
+    defense: query-ac-touch
 ---
 
 # Mancatcher

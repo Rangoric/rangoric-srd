@@ -14,6 +14,17 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/close]
+cards:
+  - id: madu-steel
+    name: "Madu, Steel"
+    tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/close]
+    weight: 60
+    cost: 5000
+    die-count: 1
+    die-sides: 4
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Madu, Steel
