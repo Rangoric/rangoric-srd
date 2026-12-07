@@ -14,6 +14,7 @@ What kind of class option a note is (an archetype, a rage power, a hex); the tag
 
 Written `option-type/<value>`. The values:
 
+- `option-type/advanced-armor-training`
 - `option-type/advanced-mutagen`
 - `option-type/animal-companion`
 - `option-type/animal-focus`
