@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Heroism Subdomain|Heroism]], [[rangoric-srd/class-options/domains/Honor Subdomain|Honor]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Chivalry Subdomain|Chivalry]], [[rangoric-srd/class-options/domains/Heroism Subdomain|Heroism]], [[rangoric-srd/class-options/domains/Honor Subdomain|Honor]].
 
 ## Granted Powers
 

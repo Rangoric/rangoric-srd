@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Construct Subdomain|Construct]], [[rangoric-srd/class-options/domains/Toil Subdomain|Toil]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Construct Subdomain|Construct]], [[rangoric-srd/class-options/domains/Industry Subdomain|Industry]], [[rangoric-srd/class-options/domains/Toil Subdomain|Toil]].
 
 ## Granted Powers
 

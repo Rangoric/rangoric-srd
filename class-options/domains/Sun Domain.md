@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Day Subdomain|Day]], [[rangoric-srd/class-options/domains/Light Subdomain|Light]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Day Subdomain|Day]], [[rangoric-srd/class-options/domains/Light Subdomain|Light]], [[rangoric-srd/class-options/domains/Revelation Subdomain|Revelation]].
 
 ## Granted Powers
 

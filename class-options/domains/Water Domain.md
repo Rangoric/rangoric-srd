@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]], which a druid can also take through her [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Ice Subdomain|Ice]], [[rangoric-srd/class-options/domains/Oceans Subdomain|Oceans]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Flotsam Subdomain|Flotsam]], [[rangoric-srd/class-options/domains/Flowing Subdomain|Flowing]], [[rangoric-srd/class-options/domains/Ice Subdomain|Ice]], [[rangoric-srd/class-options/domains/Oceans Subdomain|Oceans]], [[rangoric-srd/class-options/domains/Rivers Subdomain|Rivers]].
 
 ## Granted Powers
 

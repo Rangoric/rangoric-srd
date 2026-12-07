@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Loss Subdomain|Loss]], [[rangoric-srd/class-options/domains/Night Subdomain|Night]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Loss Subdomain|Loss]], [[rangoric-srd/class-options/domains/Moon Subdomain|Moon]], [[rangoric-srd/class-options/domains/Night Subdomain|Night]], [[rangoric-srd/class-options/domains/Shadow Subdomain|Shadow]].
 
 ## Granted Powers
 

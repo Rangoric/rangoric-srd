@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Memory Subdomain|Memory]], [[rangoric-srd/class-options/domains/Thought Subdomain|Thought]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Aeon Subdomain|Aeon]], [[rangoric-srd/class-options/domains/Education Subdomain|Education]], [[rangoric-srd/class-options/domains/Espionage Subdomain|Espionage]], [[rangoric-srd/class-options/domains/Memory Subdomain|Memory]], [[rangoric-srd/class-options/domains/Thought Subdomain|Thought]].
 
 ## Granted Powers
 

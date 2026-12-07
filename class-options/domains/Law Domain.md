@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Archon Subdomain|Archon]], [[rangoric-srd/class-options/domains/Devil Subdomain|Devil]], [[rangoric-srd/class-options/domains/Inevitable Subdomain|Inevitable]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Archon Subdomain|Archon]], [[rangoric-srd/class-options/domains/Devil Subdomain|Devil]], [[rangoric-srd/class-options/domains/Inevitable Subdomain|Inevitable]], [[rangoric-srd/class-options/domains/Judgment Subdomain|Judgment]], [[rangoric-srd/class-options/domains/Kyton Subdomain|Kyton]], [[rangoric-srd/class-options/domains/Legislation Subdomain|Legislation]], [[rangoric-srd/class-options/domains/Loyalty Subdomain|Loyalty]], [[rangoric-srd/class-options/domains/Slavery Subdomain|Slavery]], [[rangoric-srd/class-options/domains/Sovereignty Subdomain|Sovereignty]], [[rangoric-srd/class-options/domains/Tyranny Subdomain|Tyranny]].
 
 ## Granted Powers
 

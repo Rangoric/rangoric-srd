@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Ferocity Subdomain|Ferocity]], [[rangoric-srd/class-options/domains/Resolve Subdomain|Resolve]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Competition Subdomain|Competition]], [[rangoric-srd/class-options/domains/Ferocity Subdomain|Ferocity]], [[rangoric-srd/class-options/domains/Fist Subdomain|Fist]], [[rangoric-srd/class-options/domains/Resolve Subdomain|Resolve]].
 
 ## Granted Powers
 

@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Blood Subdomain|Blood]], [[rangoric-srd/class-options/domains/Tactics Subdomain|Tactics]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Blood Subdomain|Blood]], [[rangoric-srd/class-options/domains/Duels Subdomain|Duels]], [[rangoric-srd/class-options/domains/Tactics Subdomain|Tactics]].
 
 ## Granted Powers
 

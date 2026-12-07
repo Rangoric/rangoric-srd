@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Murder Subdomain|Murder]], [[rangoric-srd/class-options/domains/Undead Subdomain|Undead]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Murder Subdomain|Murder]], [[rangoric-srd/class-options/domains/Plague Subdomain|Plague]], [[rangoric-srd/class-options/domains/Psychopomp Subdomain|Psychopomp]], [[rangoric-srd/class-options/domains/Shadow Subdomain|Shadow]], [[rangoric-srd/class-options/domains/Undead Subdomain|Undead]].
 
 ## Granted Powers
 

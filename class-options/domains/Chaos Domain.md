@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Azata Subdomain|Azata]], [[rangoric-srd/class-options/domains/Demon Subdomain|Demon]], [[rangoric-srd/class-options/domains/Protean Subdomain|Protean]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Azata Subdomain|Azata]], [[rangoric-srd/class-options/domains/Demodand Subdomain|Demodand]], [[rangoric-srd/class-options/domains/Demon Subdomain|Demon]], [[rangoric-srd/class-options/domains/Entropy Subdomain|Entropy]], [[rangoric-srd/class-options/domains/Protean Subdomain|Protean]], [[rangoric-srd/class-options/domains/Revelry Subdomain|Revelry]], [[rangoric-srd/class-options/domains/Riot Subdomain|Riot]], [[rangoric-srd/class-options/domains/Whimsy Subdomain|Whimsy]].
 
 ## Granted Powers
 

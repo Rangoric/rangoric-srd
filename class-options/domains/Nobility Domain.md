@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Leadership Subdomain|Leadership]], [[rangoric-srd/class-options/domains/Martyr Subdomain|Martyr]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Aristocracy Subdomain|Aristocracy]], [[rangoric-srd/class-options/domains/Leadership Subdomain|Leadership]], [[rangoric-srd/class-options/domains/Martyr Subdomain|Martyr]].
 
 ## Granted Powers
 

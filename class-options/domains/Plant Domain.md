@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]], which a druid can also take through her [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Decay Subdomain|Decay]], [[rangoric-srd/class-options/domains/Growth Subdomain|Growth]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Decay Subdomain|Decay]], [[rangoric-srd/class-options/domains/Growth Subdomain|Growth]], [[rangoric-srd/class-options/domains/Leshy Subdomain|Leshy]].
 
 ## Granted Powers
 

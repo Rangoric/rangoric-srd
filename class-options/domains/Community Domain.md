@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Family Subdomain|Family]], [[rangoric-srd/class-options/domains/Home Subdomain|Home]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Cooperation Subdomain|Cooperation]], [[rangoric-srd/class-options/domains/Education Subdomain|Education]], [[rangoric-srd/class-options/domains/Family Subdomain|Family]], [[rangoric-srd/class-options/domains/Home Subdomain|Home]].
 
 ## Granted Powers
 

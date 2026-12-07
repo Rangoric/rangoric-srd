@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Agathion Subdomain|Agathion]], [[rangoric-srd/class-options/domains/Archon Subdomain|Archon]], [[rangoric-srd/class-options/domains/Azata Subdomain|Azata]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Agathion Subdomain|Agathion]], [[rangoric-srd/class-options/domains/Archon Subdomain|Archon]], [[rangoric-srd/class-options/domains/Azata Subdomain|Azata]], [[rangoric-srd/class-options/domains/Friendship Subdomain|Friendship]], [[rangoric-srd/class-options/domains/Redemption Subdomain|Redemption]].
 
 ## Granted Powers
 

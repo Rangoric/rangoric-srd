@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Catastrophe Subdomain|Catastrophe]], [[rangoric-srd/class-options/domains/Rage Subdomain|Rage]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Catastrophe Subdomain|Catastrophe]], [[rangoric-srd/class-options/domains/Hatred Subdomain|Hatred]], [[rangoric-srd/class-options/domains/Rage Subdomain|Rage]], [[rangoric-srd/class-options/domains/Torture Subdomain|Torture]].
 
 ## Granted Powers
 

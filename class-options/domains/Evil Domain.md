@@ -12,7 +12,7 @@ pi-review: 2026-11-07
 
 _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
-**Subdomains**: [[rangoric-srd/class-options/domains/Daemon Subdomain|Daemon]], [[rangoric-srd/class-options/domains/Demon Subdomain|Demon]], [[rangoric-srd/class-options/domains/Devil Subdomain|Devil]].
+**Subdomains**: [[rangoric-srd/class-options/domains/Cannibalism Subdomain|Cannibalism]], [[rangoric-srd/class-options/domains/Corruption Subdomain|Corruption]], [[rangoric-srd/class-options/domains/Daemon Subdomain|Daemon]], [[rangoric-srd/class-options/domains/Demodand Subdomain|Demodand]], [[rangoric-srd/class-options/domains/Demon Subdomain|Demon]], [[rangoric-srd/class-options/domains/Devil Subdomain|Devil]], [[rangoric-srd/class-options/domains/Fear Subdomain|Fear]], [[rangoric-srd/class-options/domains/Kyton Subdomain|Kyton]], [[rangoric-srd/class-options/domains/Plague Subdomain|Plague]].
 
 ## Granted Powers
 
