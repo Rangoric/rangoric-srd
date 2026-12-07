@@ -1,0 +1,18 @@
+---
+srd-type: "feat"
+section: "Feats"
+prerequisites: "Base attack bonus +1, proficiency with selected armor."
+status: draft
+pi-review: 2026-12-07
+tags: [fighter-bonus]
+---
+
+# Armor Focus
+
+Your familiarity with a specific type of armor increases the amount of protection you receive from it.
+
+**Prerequisites**: Base attack bonus +1, proficiency with selected armor.
+
+**Benefit**: Select one type of armor, such as chain shirt or splint mail. The AC bonus granted by the selected armor increases by 1.
+
+**Special**: You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of armor. The Armor Focus feat counts as the [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature for the purpose of [[rangoric-srd/feats/Feats Overview#^armor-mastery-feats|armor mastery feat]] prerequisites and determines what types of armor you can use with armor mastery feats.

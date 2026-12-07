@@ -1,0 +1,18 @@
+---
+srd-type: "feat"
+section: "Feats"
+prerequisites: "Shield Focus, base attack bonus +6 or fighter level 4th, proficiency with bucklers."
+status: draft
+pi-review: 2026-12-07
+tags: [fighter-bonus, shield-mastery]
+---
+
+# Unhindering Shield
+
+You are accustomed to fighting with your shield.
+
+**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th, [[rangoric-srd/feats/Shield Proficiency|proficiency with bucklers]].
+
+**Benefit**: You still gain a buckler’s bonus to AC even if you use your shield hand for some other purpose. When you wield a buckler, your shield hand is considered free for the purposes of casting spells, wielding weapons, and using any other abilities that require you to have a free hand or interact with your shield, such as the swashbuckler’s [[rangoric-srd/class-options/deeds/Precise Strike (Deed)|precise strike]] deed or the [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]] feat.
+
+**Special**: A [[rangoric-srd/classes/Monk|monk]] with this feat is not considered to be using a shield for the purposes of his [[rangoric-srd/classes/Monk#^monk-ac-bonus|AC bonus]], [[rangoric-srd/classes/Monk#^monk-fast-movement|fast movement]], or [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|flurry of blows]].
