@@ -15,6 +15,19 @@ ammunition: ["[[rangoric-srd/equipment/weapons/3-Bolt Clip|3-Bolt Clip]]", "[[ra
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: repeating-hand-crossbow
+    name: "Repeating Hand Crossbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    weight: 40
+    cost: 35000
+    die-count: 1
+    die-sides: 4
+    threat: 2
+    range: 30
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Repeating Hand Crossbow

@@ -15,6 +15,19 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/pole-arms]
+cards:
+  - id: pole-sword
+    name: "Pole Sword"
+    tags: [item, weapon, held, exotic, two-handed, melee, trip, weapon-group/heavy-blades, weapon-group/pole-arms]
+    uses: 2
+    weight: 50
+    cost: 1000
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Pole Sword

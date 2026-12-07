@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/natural]
+cards:
+  - id: serrated-horncaps
+    name: "Serrated Horncaps"
+    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/natural]
+    weight: 50
+    cost: 7500
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Serrated Horncaps

@@ -9,6 +9,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: pitted-firearm-bullet
+    name: "Pitted Firearm Bullet"
+    tags: [item, weapon]
+    cost: 500
 ---
 
 # Pitted Firearm Bullet

@@ -14,6 +14,17 @@ special: ["monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/monk, eastern]
+cards:
+  - id: siangham
+    name: "Siangham"
+    tags: [item, weapon, held, exotic, light-weapon, melee, monk, weapon-group/monk]
+    weight: 10
+    cost: 300
+    die-count: 1
+    die-sides: 6
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Siangham

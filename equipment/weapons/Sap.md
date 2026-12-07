@@ -14,6 +14,17 @@ special: ["nonlethal"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+cards:
+  - id: sap
+    name: "Sap"
+    tags: [item, weapon, held, martial, light-weapon, melee, nonlethal, weapon-group/close]
+    weight: 20
+    cost: 100
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Sap

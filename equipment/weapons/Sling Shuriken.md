@@ -13,6 +13,12 @@ quantity: 20
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: sling-shuriken
+    name: "Sling Shuriken"
+    tags: [item, weapon]
+    weight: 60
+    cost: 500
 ---
 
 # Sling Shuriken

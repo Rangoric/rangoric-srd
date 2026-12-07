@@ -14,6 +14,17 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: sica
+    name: "Sica"
+    tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/light-blades]
+    weight: 20
+    cost: 1000
+    die-count: 1
+    die-sides: 6
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Sica

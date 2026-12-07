@@ -9,6 +9,12 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: powder-horn
+    name: "Powder Horn"
+    tags: [item, weapon]
+    weight: 10
+    cost: 300
 ---
 
 # Powder Horn

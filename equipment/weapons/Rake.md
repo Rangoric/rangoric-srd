@@ -13,6 +13,31 @@ damage-type: "Bludgeoning or piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/monk, weapon-group/pole-arms]
+cards:
+  - id: rake
+    name: "Rake"
+    tags: [item, weapon, held, simple, two-handed, melee, weapon-group/monk, weapon-group/pole-arms]
+    uses: 2
+    weight: 70
+    cost: 1000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Rake

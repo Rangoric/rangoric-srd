@@ -14,6 +14,17 @@ special: ["trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: sickle
+    name: "Sickle"
+    tags: [item, weapon, held, simple, light-weapon, melee, trip, weapon-group/light-blades]
+    weight: 20
+    cost: 600
+    die-count: 1
+    die-sides: 6
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Sickle

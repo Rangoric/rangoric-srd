@@ -14,6 +14,18 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: shotel
+    name: "Shotel"
+    tags: [item, weapon, held, exotic, one-handed, melee, performance-weapon, weapon-group/heavy-blades]
+    weight: 30
+    cost: 3000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Shotel

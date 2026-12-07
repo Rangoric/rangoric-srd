@@ -14,6 +14,17 @@ special: ["blocking", "distracting", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
+cards:
+  - id: rope-dart
+    name: "Rope Dart"
+    tags: [item, weapon, held, exotic, ranged, thrown, blocking, distracting, monk, weapon-group/monk, weapon-group/thrown]
+    cost: 100
+    die-count: 1
+    die-sides: 4
+    range: 20
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Rope Dart

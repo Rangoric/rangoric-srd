@@ -14,6 +14,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: pilum
+    name: "Pilum"
+    tags: [item, weapon, held, martial, ranged, thrown, weapon-group/spears, weapon-group/thrown]
+    weight: 40
+    cost: 500
+    die-count: 1
+    die-sides: 8
+    range: 20
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Pilum

@@ -14,6 +14,17 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/flails]
+cards:
+  - id: scorpion-whip
+    name: "Scorpion Whip"
+    tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/flails]
+    weight: 30
+    cost: 500
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Scorpion Whip

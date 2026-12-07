@@ -13,6 +13,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: ring-blade
+    name: "Ring Blade"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
+    weight: 40
+    cost: 2500
+    die-count: 1
+    die-sides: 6
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Ring Blade

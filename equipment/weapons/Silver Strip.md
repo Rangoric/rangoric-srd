@@ -7,6 +7,11 @@ cost-gp: 200
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: silver-strip
+    name: "Silver Strip"
+    tags: [item, weapon]
+    cost: 20000
 ---
 
 # Silver Strip

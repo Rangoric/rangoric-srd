@@ -18,6 +18,35 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+cards:
+  - id: pistol
+    name: "Pistol"
+    tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    weight: 40
+    cost: 100000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Near"
+            die-count: 1
+            die-sides: 8
+            multiplier: 4
+            range: 20
+            range-max: 20
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            defense: query-ac-touch
+          - name: "Far"
+            die-count: 1
+            die-sides: 8
+            multiplier: 4
+            range: 20
+            range-max: 100
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
 ---
 
 # Pistol

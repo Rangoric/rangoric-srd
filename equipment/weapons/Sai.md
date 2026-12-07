@@ -15,6 +15,31 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/monk, eastern]
+cards:
+  - id: sai
+    name: "Sai"
+    tags: [item, weapon, held, exotic, light-weapon, disarm, monk, weapon-group/monk]
+    weight: 10
+    cost: 100
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Sai

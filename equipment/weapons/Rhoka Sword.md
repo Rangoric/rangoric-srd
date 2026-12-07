@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: rhoka-sword
+    name: "Rhoka Sword"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
+    weight: 60
+    cost: 2500
+    die-count: 1
+    die-sides: 8
+    threat: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Rhoka Sword

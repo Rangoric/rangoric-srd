@@ -14,6 +14,17 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/close]
+cards:
+  - id: scizore
+    name: "Scizore"
+    tags: [item, weapon, held, martial, one-handed, melee, performance-weapon, weapon-group/close]
+    weight: 30
+    cost: 2000
+    die-count: 1
+    die-sides: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Scizore

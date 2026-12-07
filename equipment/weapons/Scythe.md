@@ -14,6 +14,31 @@ special: ["trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: scythe
+    name: "Scythe"
+    tags: [item, weapon, held, martial, two-handed, melee, trip, weapon-group/heavy-blades]
+    uses: 2
+    weight: 100
+    cost: 1800
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 2
+            die-sides: 4
+            multiplier: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 2
+            die-sides: 4
+            multiplier: 4
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Scythe

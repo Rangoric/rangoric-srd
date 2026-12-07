@@ -13,6 +13,30 @@ damage-type: "Piercing or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades]
+cards:
+  - id: snake-ring
+    name: "Snake Ring"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades]
+    weight: 20
+    cost: 1400
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Snake Ring

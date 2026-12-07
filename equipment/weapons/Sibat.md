@@ -15,6 +15,50 @@ special: ["grapple"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/spears, weapon-group/thrown, eastern]
+cards:
+  - id: sibat
+    name: "Sibat"
+    tags: [item, weapon, held, martial, one-handed, grapple, weapon-group/spears, weapon-group/thrown]
+    weight: 20
+    cost: 200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee, piercing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Melee, slashing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, piercing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, slashing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            range: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Sibat
