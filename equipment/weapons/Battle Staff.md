@@ -24,13 +24,13 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: ""
+          - name: "First end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: ""
+          - name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]
