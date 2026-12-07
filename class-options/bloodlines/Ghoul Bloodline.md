@@ -16,9 +16,9 @@ Your connection to the hungering undead shapes your magic.
 
 **Class Skill**: [[rangoric-srd/skills/Stealth|Stealth]].
 
-**Bonus Spells**: _[[rangoric-srd/spells/Ray of Enfeeblement|Ray of enfeeblement]]_ (3rd), _[[rangoric-srd/spells/Feast of Ashes|feast of ashes]]_ (5th), _[[rangoric-srd/spells/Vampiric Touch|vampiric touch]]_ (7th), _[[rangoric-srd/spells/Fear|fear]]_ (9th), _[[rangoric-srd/spells/Hungry Earth|hungry earth]]_ (11th), _[[rangoric-srd/spells/Move Earth|move earth]]_ (13th), _[[rangoric-srd/spells/Control Undead|control undead]]_ (15th), _[[rangoric-srd/spells/Unholy Aura|unholy aura]]_ (17th), _[[rangoric-srd/spells/Wail of the Banshee|wail of the banshee]]_ (19th). _[[rangoric-srd/spells/Wail of the Banshee|wail of the banshee]]_ (19th).
+**Bonus Spells**: _[[rangoric-srd/spells/Ray of Enfeeblement|ray of enfeeblement]]_ (3rd), _[[rangoric-srd/spells/Feast of Ashes|feast of ashes]]_ (5th), _[[rangoric-srd/spells/Vampiric Touch|vampiric touch]]_ (7th), _[[rangoric-srd/spells/Fear|fear]]_ (9th), _[[rangoric-srd/spells/Hungry Earth|hungry earth]]_ (11th), _[[rangoric-srd/spells/Move Earth|move earth]]_ (13th), _[[rangoric-srd/spells/Control Undead|control undead]]_ (15th), _[[rangoric-srd/spells/Unholy Aura|unholy aura]]_ (17th), _[[rangoric-srd/spells/Wail of the Banshee|wail of the banshee]]_ (19th).
 
-**Bonus Feats**: [[rangoric-srd/feats/Arcane Strike|Arcane Strike]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Theology), [[rangoric-srd/feats/Spell Focus|Spell Focus]] (necromancy), [[rangoric-srd/feats/Toughness|Toughness]], Warren Digger, [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]].
+**Bonus Feats**: [[rangoric-srd/feats/Arcane Strike|Arcane Strike]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Theology), [[rangoric-srd/feats/Spell Focus|Spell Focus]] (necromancy), [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Warren Digger|Warren Digger]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]].
 
 **Bloodline Arcana**: Whenever you cast a spell of the necromancy school that deals hit point damage, you are healed of 1 hit point per spell level.
 

@@ -85,8 +85,6 @@ A wizard can add additional magic abilities to her bonded object as if she has t
 
 If a bonded object is damaged, it is restored to full hit points the next time the wizard prepares her spells. If the object of an arcane bond is lost or destroyed, it can be replaced after 1 week in a special ritual that costs 200 gp per wizard level plus the cost of the masterwork item. This ritual takes 8 hours to complete. Items replaced in this way do not possess any of the additional enchantments of the previous bonded item. A wizard can designate an existing magic item as her bonded item. This functions in the same way as replacing a lost or destroyed item except that the new magic item retains its abilities while gaining the benefits and drawbacks of becoming a bonded item. ^wizard-familiar
 
-If a wizard’s familiar is dismissed, lost, or dies, it can be replaced 1 week later through a specialized ritual that costs 200 gp per wizard level. The ritual takes 8 hours to complete. (Other familiars follow the rule in [[rangoric-srd/class-options/familiars/Familiars#^familiar-loss|Familiars]].) ^wizard-familiar-replacement
-
 **Arcane School**: At 1st level, a wizard chooses an arcane school, or takes the universalist school; see Arcane School, below. ^wizard-arcane-school-feature
 
 **Cantrips**: Wizards can prepare a number of cantrips, or 0-level spells, each day, as noted on Table: Wizard under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again. A wizard can prepare a cantrip from an opposition school, but it uses up two of her available slots (see Arcane School, below). ^wizard-cantrips
