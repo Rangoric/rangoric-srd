@@ -4,8 +4,6 @@ section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
 cards:
-  # Hit point states. An override that changes when a character dies replaces
-  # query-dead-at; the four states are never overridden, so exactly one holds.
   - id: query-dead-at
     name: "Dead At"
     tags: [query]
@@ -101,6 +99,8 @@ A dying character loses 1 hit point every round. This continues until the charac
 When your character’s current hit points drop to a negative amount equal to his Constitution score or lower, or if he takes massive damage (see above), he’s dead. A character can also die from taking ability damage or suffering an ability drain that reduces his Constitution to 0. ^death
 
 A creature with no Constitution score, such as a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct]] or an [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]] creature, doesn’t go through dying: its type says when it’s destroyed.
+
+The Dead At, Dead, Dying, Disabled and Healthy queries follow these rules from current hit points and Constitution. A rule that changes when a creature dies changes Dead At or No Constitution Left, never the four states, so exactly one of them always holds. They don't yet cover stable characters, who read as dying, or creatures with no Constitution score, who read as dead.
 
 ##### Stable Characters and Recovery
 
