@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/close]
+cards:
+  - id: sword-gauntlet
+    name: "Sword Gauntlet"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades, weapon-group/close]
+    weight: 30
+    cost: 5500
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Sword Gauntlet

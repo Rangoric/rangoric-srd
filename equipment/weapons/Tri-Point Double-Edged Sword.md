@@ -14,6 +14,20 @@ special: ["monk", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
+cards:
+  - id: tri-point-double-edged-sword
+    name: "Tri-Point Double-Edged Sword"
+    tags: [item, weapon, held, martial, two-handed, melee, monk, reach, weapon-group/monk]
+    uses: 2
+    weight: 140
+    cost: 1200
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Tri-Point Double-Edged Sword

@@ -13,6 +13,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-23
 tags: [item, eastern]
+cards:
+  - id: whistling-arrows
+    name: "Whistling Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 200
 ---
 
 # Whistling Arrows

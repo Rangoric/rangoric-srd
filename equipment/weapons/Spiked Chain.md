@@ -14,6 +14,19 @@ special: ["reach", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+cards:
+  - id: spiked-chain
+    name: "Spiked Chain"
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, disarm, trip, weapon-group/flails]
+    uses: 2
+    weight: 100
+    cost: 2500
+    die-count: 2
+    die-sides: 4
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Spiked Chain

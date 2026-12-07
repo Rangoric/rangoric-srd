@@ -13,6 +13,12 @@ quantity: 10
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: spiked-bullets
+    name: "Spiked Bullets"
+    tags: [item, weapon]
+    weight: 50
+    cost: 50
 ---
 
 # Spiked Bullets

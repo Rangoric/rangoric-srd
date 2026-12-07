@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: terbutje
+    name: "Terbutje"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    weight: 20
+    cost: 500
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Terbutje

@@ -15,6 +15,30 @@ quantity: 5
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, weapon-group/thrown, eastern]
+cards:
+  - id: wushu-dart
+    name: "Wushu Dart"
+    tags: [item, weapon, held, martial, light-weapon, monk, weapon-group/close, weapon-group/monk, weapon-group/thrown]
+    cost: 100
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 3
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Wushu Dart

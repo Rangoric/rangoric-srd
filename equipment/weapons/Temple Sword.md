@@ -14,6 +14,18 @@ special: ["monk", "trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk]
+cards:
+  - id: temple-sword
+    name: "Temple Sword"
+    tags: [item, weapon, held, exotic, one-handed, melee, monk, trip, weapon-group/heavy-blades, weapon-group/monk]
+    weight: 30
+    cost: 3000
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Temple Sword

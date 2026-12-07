@@ -14,6 +14,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/spears]
+cards:
+  - id: wolf-spear
+    name: "Wolf Spear"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
+    uses: 2
+    weight: 200
+    cost: 2000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Wolf Spear

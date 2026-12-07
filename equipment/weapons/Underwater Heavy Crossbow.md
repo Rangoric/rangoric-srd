@@ -14,6 +14,20 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: underwater-heavy-crossbow
+    name: "Underwater Heavy Crossbow"
+    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
+    uses: 2
+    weight: 80
+    cost: 10000
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    range: 120
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Underwater Heavy Crossbow

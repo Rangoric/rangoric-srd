@@ -14,6 +14,18 @@ special: ["reach", "nonlethal", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+cards:
+  - id: whip
+    name: "Whip"
+    tags: [item, weapon, held, exotic, one-handed, melee, finesse, reach, nonlethal, disarm, trip, weapon-group/flails]
+    weight: 20
+    cost: 100
+    die-count: 1
+    die-sides: 3
+    reach: 15
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Whip

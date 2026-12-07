@@ -15,6 +15,31 @@ special: ["brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: trident
+    name: "Trident"
+    tags: [item, weapon, held, martial, one-handed, brace, weapon-group/spears, weapon-group/thrown]
+    weight: 40
+    cost: 1500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 8
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 8
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Trident

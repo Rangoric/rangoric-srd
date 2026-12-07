@@ -14,6 +14,30 @@ special: ["disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: triple-bladed-dagger
+    name: "Triple-Bladed Dagger"
+    tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
+    weight: 30
+    cost: 4500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 6
+            threat: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 6
+            threat: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Triple-Bladed Dagger

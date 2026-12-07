@@ -13,6 +13,19 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/hammers, eastern]
+cards:
+  - id: tetsubo
+    name: "Tetsubo"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 100
+    cost: 2000
+    die-count: 1
+    die-sides: 10
+    multiplier: 4
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Tetsubo

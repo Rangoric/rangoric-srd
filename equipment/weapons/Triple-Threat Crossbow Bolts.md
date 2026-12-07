@@ -9,6 +9,12 @@ quantity: 12
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: triple-threat-crossbow-bolts
+    name: "Triple-Threat Crossbow Bolts"
+    tags: [item, weapon]
+    weight: 10
+    cost: 300
 ---
 
 # Triple-Threat Crossbow Bolts

@@ -13,6 +13,19 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+cards:
+  - id: two-handed-mace
+    name: "Two-Handed Mace"
+    tags: [item, weapon, held, simple, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 150
+    cost: 2000
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Two-Handed Mace

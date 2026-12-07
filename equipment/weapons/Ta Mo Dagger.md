@@ -14,6 +14,33 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades, weapon-group/thrown]
+cards:
+  - id: ta-mo-dagger
+    name: "Ta Mo Dagger"
+    tags: [item, weapon, held, simple, light-weapon, finesse, weapon-group/light-blades, weapon-group/thrown]
+    weight: 20
+    cost: 600
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Ta Mo Dagger

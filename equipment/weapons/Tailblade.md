@@ -13,6 +13,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: tailblade
+    name: "Tailblade"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    weight: 5
+    cost: 1100
+    die-count: 1
+    die-sides: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Tailblade

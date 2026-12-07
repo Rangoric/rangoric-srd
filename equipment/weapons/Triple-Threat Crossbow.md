@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Triple-Threat Crossbow Bolts|Trip
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: triple-threat-crossbow
+    name: "Triple-Threat Crossbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    uses: 2
+    weight: 150
+    cost: 8000
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    range: 100
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Triple-Threat Crossbow

@@ -14,6 +14,16 @@ special: ["performance", "trip"]
 status: draft
 pi-review: 2026-11-21
 tags: [item]
+cards:
+  - id: throwing-shield
+    name: "Throwing Shield"
+    tags: [item, weapon, held, exotic, ranged, thrown, performance-weapon, trip]
+    die-count: 1
+    die-sides: 6
+    range: 20
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Throwing Shield

@@ -14,6 +14,31 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes, weapon-group/thrown]
+cards:
+  - id: throwing-axe
+    name: "Throwing Axe"
+    tags: [item, weapon, held, martial, light-weapon, weapon-group/axes, weapon-group/thrown]
+    weight: 20
+    cost: 800
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            range: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Throwing Axe

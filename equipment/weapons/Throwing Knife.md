@@ -14,6 +14,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: throwing-knife
+    name: "Throwing Knife"
+    tags: [item, weapon, held, simple, ranged, thrown, weapon-group/light-blades]
+    weight: 5
+    cost: 100
+    die-count: 1
+    die-sides: 3
+    range: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Throwing Knife

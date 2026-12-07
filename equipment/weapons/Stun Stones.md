@@ -14,6 +14,12 @@ quantity: 20
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: stun-stones
+    name: "Stun Stones"
+    tags: [item, weapon]
+    weight: 50
+    cost: 100
 ---
 
 # Stun Stones

@@ -12,6 +12,16 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: wire-garrote
+    name: "Wire Garrote"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    cost: 20
+    die-count: 1
+    die-sides: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Wire Garrote

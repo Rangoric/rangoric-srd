@@ -13,6 +13,30 @@ damage-type: "Slashing or piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+cards:
+  - id: straightsword
+    name: "Straightsword"
+    tags: [item, weapon, held, martial, one-handed, melee, finesse, weapon-group/heavy-blades]
+    weight: 20
+    cost: 2000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Straightsword

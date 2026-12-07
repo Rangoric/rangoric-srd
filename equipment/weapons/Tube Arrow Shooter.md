@@ -15,6 +15,18 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Bamboo Shaft Arrows|Bamboo Shaft 
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows, eastern]
+cards:
+  - id: tube-arrow-shooter
+    name: "Tube Arrow Shooter"
+    tags: [item, weapon, held, martial, ranged, projectile, weapon-group/crossbows]
+    weight: 5
+    cost: 300
+    die-count: 1
+    die-sides: 4
+    range: 40
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Tube Arrow Shooter
