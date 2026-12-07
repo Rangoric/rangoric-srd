@@ -3,6 +3,59 @@ srd-type: "overview"
 section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-dead-at
+    name: "Dead At"
+    tags: [query]
+    steps:
+      - subtract-query: query-constitution
+  - id: query-constitution-gone
+    name: "No Constitution Left"
+    tags: [query]
+    steps:
+      - subtract-query: query-constitution
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+  - id: query-is-dead
+    name: "Dead"
+    tags: [query]
+    steps:
+      - add-query: query-current-hit-points
+      - subtract-query: query-dead-at
+      - multiply: -1
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+      - add-query: query-constitution-gone
+      - at-most: 1
+  - id: query-is-healthy
+    name: "Healthy"
+    tags: [query]
+    steps:
+      - add-query: query-current-hit-points
+      - at-least: 0
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-is-dying
+    name: "Dying"
+    tags: [query]
+    steps:
+      - subtract-query: query-current-hit-points
+      - at-least: 0
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-is-disabled
+    name: "Disabled"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-is-healthy
+      - subtract-query: query-is-dying
+      - subtract-query: query-is-dead
+      - at-least: 0
 ---
 
 ## Combat
@@ -27,7 +80,7 @@ When your negative hit point total is equal to or greater than your Constitution
 
 ##### Disabled (0 Hit Points)
 
-When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying.
+When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying. ^disabled
 
 Healing that raises your hit points above 0 makes you fully functional again, just as if you’d never been reduced to 0 or fewer hit points.
 
@@ -35,7 +88,7 @@ You can also become disabled when recovering from dying. In this case, it’s a 
 
 ##### Dying
 
-When your character’s hit point total is negative, but not equal to or greater than his Constitution score, he’s dying.
+When your character’s hit point total is negative, but not equal to or greater than his Constitution score, he’s dying. ^dying
 
 A dying character immediately falls unconscious and can take no actions.
 
@@ -46,6 +99,8 @@ A dying character loses 1 hit point every round. This continues until the charac
 When your character’s current hit points drop to a negative amount equal to his Constitution score or lower, or if he takes massive damage (see above), he’s dead. A character can also die from taking ability damage or suffering an ability drain that reduces his Constitution to 0. ^death
 
 A creature with no Constitution score, such as a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct]] or an [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]] creature, doesn’t go through dying: its type says when it’s destroyed.
+
+The Dead At, Dead, Dying, Disabled and Healthy queries follow these rules from current hit points and Constitution. A rule that changes when a creature dies changes Dead At or No Constitution Left, never the four states, so exactly one of them always holds. They don't yet cover stable characters, who read as dying, or creatures with no Constitution score, who read as dead.
 
 ##### Stable Characters and Recovery
 
