@@ -1,0 +1,16 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+caster-level: 20
+prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, resistance, creator’s caster level must be three times the cloak’s bonus"
+price: "810,000 gp"
+weight: "1 lb"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, wondrous-item, shoulders]
+---
+
+# Cloak of Epic Resistance +9
+
+These garments offer magic protection in the form of a +6 or higher resistance bonus on all defenses (Fortitude, Reflex, and Will).  
+Caster Level: 20th; Prerequisites: Craft Wondrous Item, Craft Epic Wondrous Item, resistance, creator’s caster level must be three times the cloak’s bonus; Market Price: 810,000 gp; Weight: 1 lb.

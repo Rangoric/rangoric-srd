@@ -51,7 +51,7 @@ Special Qualities: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special 
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +56 (+68 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +44, [[rangoric-srd/skills/Perception|Perception]] +43, [[rangoric-srd/skills/Theology|Theology]] +35     
 Unassigned Flavor Skill Points: 32     
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)      
-Epic Feats: [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Epic Fortitude|Epic Fortitude]], [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw)      
+Epic Feats: [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Epic Fortitude|Epic Fortitude]], [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw)      
 Defenses: Fort 24, Ref 28, Will 34      
 Abilities: Str 52, Dex 27, Con -, Int 10, Wis 22, Cha 28      
 Climate/Terrain: Any      

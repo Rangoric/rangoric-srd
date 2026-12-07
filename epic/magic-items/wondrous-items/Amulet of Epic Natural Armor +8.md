@@ -1,0 +1,16 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+caster-level: 20
+prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, barkskin, creator’s caster level must be three times the amulet’s bonus"
+price: "1,280,000 gp"
+weight: "-"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, wondrous-item, neck]
+---
+
+# Amulet of Epic Natural Armor +8
+
+This amulet toughens the wearer’s body and flesh, giving him or her an enhancement bonus to his or her natural armor of +6 or higher, depending on the type of amulet.  
+Caster Level: 20th; Prerequisites: Craft Wondrous Item, Craft Epic Wondrous Item, barkskin, creator’s caster level must be three times the amulet’s bonus; Market Price: 1,280,000 gp; Weight: -.

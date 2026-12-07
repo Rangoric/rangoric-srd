@@ -21,7 +21,7 @@ Skills: [[rangoric-srd/skills/Deception|Deception]] 21 ranks, [[rangoric-srd/ski
 
 Feats: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception).
 
-Epic Feat: [[rangoric-srd/feats/Polyglot|Polyglot]].
+Epic Feat: [[rangoric-srd/epic/feats/Polyglot|Polyglot]].
 
 Special: Must have successfully spent one month using the Imitation skill to pose as someone else.
 

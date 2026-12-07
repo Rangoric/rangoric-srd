@@ -40,7 +40,7 @@ pi-review: scanned 2026-10-15
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|Elemental]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
 - **Hit Dice**: 64d8+576 (944 hp)
-- **Initiative**: +22 (+14 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])
+- **Initiative**: +22 (+14 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 50 ft.
 - **Armor Class**: 64 (-8 size, +14 Dex, +48 natural)
 - **Base Attack**: +48; **CMB**: +67; **CMD**: 92
@@ -54,7 +54,7 @@ pi-review: scanned 2026-10-15
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +24 (+32 jumping), [[rangoric-srd/skills/Perception|Perception]] +64
 - **Unassigned Flavor Skill Points**: 64
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]],  [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)
-- **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Dire Charge|Dire Charge]], [[rangoric-srd/feats/Epic Prowess|Epic Prowess]], (x2), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x4), [[rangoric-srd/feats/Epic Will|Epic Will]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
+- **Epic Feats**: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Dire Charge|Dire Charge]], [[rangoric-srd/epic/feats/Epic Prowess|Epic Prowess]], (x2), [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]] (x4), [[rangoric-srd/epic/feats/Epic Will|Epic Will]], [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]
 - **Climate/Terrain**: Any land
 - **Organization**: Solitary
 - **Challenge Rating**: 35

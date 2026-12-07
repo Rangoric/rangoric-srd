@@ -19,7 +19,7 @@ Skills: [[rangoric-srd/skills/Persuasion|Persuasion]] 9 ranks and either [[rango
 
 Feats: [[rangoric-srd/feats/Leadership|Leadership]].
 
-Epic Feats: [[rangoric-srd/feats/Epic Leadership|Epic Leadership]].
+Epic Feats: [[rangoric-srd/epic/feats/Epic Leadership|Epic Leadership]].
 
 Spells: Ability to cast 5th-level divine spells.
 

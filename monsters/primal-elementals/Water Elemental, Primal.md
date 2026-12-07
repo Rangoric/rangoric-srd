@@ -54,7 +54,7 @@ pi-review: scanned 2026-10-15
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +32 (+26 jumping, +40 swimming), [[rangoric-srd/skills/Perception|Perception]] +64
 - **Unassigned Flavor Skill Points**: 64
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]],  [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (slam), [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)
-- **Epic Feats**: [[rangoric-srd/feats/Devastating Critical|Devastating Critical]] (slam), [[rangoric-srd/feats/Epic Prowess|Epic Prowess]] (x2), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x6), [[rangoric-srd/feats/Epic Will|Epic Will]], [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (slam)
+- **Epic Feats**: [[rangoric-srd/epic/feats/Devastating Critical|Devastating Critical]] (slam), [[rangoric-srd/epic/feats/Epic Prowess|Epic Prowess]] (x2), [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]] (x6), [[rangoric-srd/epic/feats/Epic Will|Epic Will]], [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (slam)
 - **Climate/Terrain**: Any land
 - **Organization**: Solitary
 - **Challenge Rating**: 35

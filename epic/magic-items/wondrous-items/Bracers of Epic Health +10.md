@@ -1,0 +1,16 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+caster-level: 20
+prerequisites: "Craft Wondrous Item, Craft Epic Wondrous Item, endurance"
+price: "1,000,000 gp"
+weight: "1 lb"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, wondrous-item, wrists]
+---
+
+# Bracers of Epic Health +10
+
+These grant the wearer an enhancement bonus of +8 or higher to Constitution.  
+Caster Level: 20th; Prerequisites: Craft Wondrous Item, Craft Epic Wondrous Item, endurance; Market Price: 1,000,000 gp; Weight: 1 lb.

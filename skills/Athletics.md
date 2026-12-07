@@ -99,7 +99,7 @@ A creature with a climb speed is better at climbing and always climbs carefully;
 
 _Rapid Climbing_: A character can climb his or her speed as a move-equivalent action, or double his or her speed as a full action (requiring two Athletics checks), but the character takes a -20 penalty on his or her check.
 
-_Special_: The [[rangoric-srd/feats/Legendary Climber|Legendary Climber]] feat removes the penalties for accelerated and rapid climbing.
+_Special_: The [[rangoric-srd/epic/feats/Legendary Climber|Legendary Climber]] feat removes the penalties for accelerated and rapid climbing.
 
 ## Jumping
 

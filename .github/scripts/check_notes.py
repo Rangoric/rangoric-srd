@@ -77,7 +77,7 @@
   a monster ability with `kind:`, carries `<property>/<value>` for each value (`kind` is `ability-kind`; "Ex or Su"
   is both), and no such tag without its value (Tags on Everything, 2026-12-05; family_tags).
 - Two-skill feats: one feat names any two skills (Two-Skill Feats, 2026-11-27; SRD Content Rules, Feats), so a
-  changed note in feats/ but Reciprocal Knowledge doesn't have a Benefit that is only a bonus on checks with two or
+  changed note in feats/ (or epic/feats/) but Reciprocal Knowledge doesn't have a Benefit that is only a bonus on checks with two or
   more skills (and its "10 or more ranks" step-up). A bonus only in a situation ("when dealing with fey"), given to
   others, or beside another benefit doesn't match (TWO_SKILL).
 - Languages: Linguistics' table ("Table: Common Languages and Their Alphabets") holds every language a note names
@@ -219,7 +219,7 @@ FEAT_LINK = re.compile(r'\[\[([^\]|\\#]+)(#[^\]|\\]*)?(\\?\|)([^\]]*)\]\]')
 FEAT_TAG = re.compile(r'^(.*?)( \([A-Z]{1,3}\))?$')   # Feats Compiled's "(E)", "(P)"...
 feat_names, feat_replaced = set(), set()
 for f in files:
-    if f.startswith('feats/') and f.endswith('.md'):
+    if f.startswith(('feats/', 'epic/feats/')) and f.endswith('.md'):
         n = f.rsplit('/', 1)[-1][:-3]
         head = read(f).split('\n---', 1)[0]
         (feat_replaced if re.search(r'^replaced-by:', head, re.M) else feat_names).add(n)
@@ -233,7 +233,7 @@ def feat_link_problems(body):
     used = set()
     for k in range(len(links) - 1):
         (n1, a), (n2, b) = links[k], links[k + 1]
-        if a.group(1) == b.group(1) and a.group(1).startswith(PREFIX + 'feats/') and n2 - n1 <= 2:
+        if a.group(1) == b.group(1) and a.group(1).startswith((PREFIX + 'feats/', PREFIX + 'epic/feats/')) and n2 - n1 <= 2:
             name = a.group(4) + ' ' + b.group(4)
             if name in feat_names and name not in (a.group(4), b.group(4)):
                 out.append(a.group(0) + ' ' + b.group(0))
@@ -244,7 +244,7 @@ def feat_link_problems(body):
         tgt, label = m.group(1), m.group(4)
         base = tgt.rsplit('/', 1)[-1]
         name = FEAT_TAG.match(label).group(1)
-        to_feats = tgt.startswith(PREFIX + 'feats/')
+        to_feats = tgt.startswith((PREFIX + 'feats/', PREFIX + 'epic/feats/'))
         if tgt == PREFIX + 'feats/Feats All' and label != 'Feats All' and (name in feat_names or name in feat_replaced):
             out.append(m.group(0))
         elif to_feats and base in feat_overviews and name in feat_names and name != base:
@@ -700,7 +700,7 @@ KI_POOL_NOTE = 'rules/Ki Pool.md'
 KI_POOL_REPEAT = re.compile(r'ki\s+pool\s+is\s+replenished\s+each\s+morning|ki\s+points\s+replenish\s+at\s+the\s+start\s+of'
                             r'\s+each\s+day|levels\s+in\s+another\s+class\s+that\s+grants\s+points\s+to\s+a\s+ki\s+pool', re.I)
 KI_POOL_CLASS_LINK = re.compile(r'\[\[rangoric-srd/classes/(?:Monk#\^monk-ki-pool|Ninja#\^ninja-ki-pool)(?:\\?\|([^\]]*))?\]\]')
-KI_POOL_ANY = ('feats/', 'magic-items/', 'equipment/', 'rules/', 'skills/', 'spells/')
+KI_POOL_ANY = ('feats/', 'magic-items/', 'epic/feats/', 'epic/magic-items/', 'equipment/', 'rules/', 'skills/', 'spells/')
 
 
 def ki_pool(rel, body):
@@ -913,7 +913,8 @@ TWO_SKILL = {
 
 def two_skill_feat(rel, body):
     """A feat whose whole Benefit is a bonus on two or more skills (Two-Skill Feats): it's Reciprocal Knowledge."""
-    if not rel.startswith('feats/') or rel.count('/') != 1 or rel == 'feats/Reciprocal Knowledge.md':
+    if not (rel.startswith('feats/') and rel.count('/') == 1 or rel.startswith('epic/feats/') and rel.count('/') == 2) \
+            or rel == 'feats/Reciprocal Knowledge.md':
         return []
     m = TWO_SKILL['benefit'].search(body)
     if not m:

@@ -1,0 +1,14 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+caster-level: 20
+weight: "1/2 lb"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, artifact, minor]
+---
+
+# Everfull Purse
+
+This leather belt pouch has the power to turn a single gold coin into many overnight. If a single gold piece is placed in the everfull purse at sunset, it will be replaced at sunrise by 25 gold pieces. The purse has no effect if more than one gold piece is left within, or if anything other than gold is placed within.  
+Caster Level: 20th; Weight: 1/2 lb.

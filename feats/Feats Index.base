@@ -51,18 +51,6 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: epic
-    filters:
-      and:
-        - note["srd-type"] == "feat"
-        - file.hasTag("epic")
-    order:
-      - file.name
-      - prerequisites
-    sort:
-      - property: file.name
-        direction: ASC
-  - type: table
     name: divine
     filters:
       and:

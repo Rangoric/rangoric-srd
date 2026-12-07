@@ -1,7 +1,7 @@
 ---
 srd-type: "overview"
 section: "Epic"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 ---
 
@@ -286,21 +286,21 @@ Items with personalities are never totally controlled or silenced by the charact
 
 Minor artifacts are not necessarily unique items, but rather magic items that no longer can be made by common mortal means-even by the hands of epic creators. Such items have no established market price. Below is a selection of known minor artifacts.
 
-- [[rangoric-srd/magic-items/artifacts/Everfull Purse|Everfull Purse]]
-- [[rangoric-srd/magic-items/artifacts/Libram of Gainful Conjuration|Libram of Gainful Conjuration]]
-- [[rangoric-srd/magic-items/artifacts/Libram of Ineffable Damnation|Libram of Ineffable Damnation]]
-- [[rangoric-srd/magic-items/artifacts/Libram of Silver Magic|Libram of Silver Magic]]
-- [[rangoric-srd/magic-items/artifacts/Manual of Puissant Skill at Arms|Manual of Puissant Skill at Arms]]
-- [[rangoric-srd/magic-items/artifacts/Manual of Stealthy Pilfering|Manual of Stealthy Pilfering]]
-- [[rangoric-srd/magic-items/artifacts/Rogue’s Dice|Rogue’s Dice]]
+- [[rangoric-srd/epic/magic-items/artifacts/Everfull Purse|Everfull Purse]]
+- [[rangoric-srd/epic/magic-items/artifacts/Libram of Gainful Conjuration|Libram of Gainful Conjuration]]
+- [[rangoric-srd/epic/magic-items/artifacts/Libram of Ineffable Damnation|Libram of Ineffable Damnation]]
+- [[rangoric-srd/epic/magic-items/artifacts/Libram of Silver Magic|Libram of Silver Magic]]
+- [[rangoric-srd/epic/magic-items/artifacts/Manual of Puissant Skill at Arms|Manual of Puissant Skill at Arms]]
+- [[rangoric-srd/epic/magic-items/artifacts/Manual of Stealthy Pilfering|Manual of Stealthy Pilfering]]
+- [[rangoric-srd/epic/magic-items/artifacts/Rogue’s Dice|Rogue’s Dice]]
 
 #### Major Artifacts
 
-- [[rangoric-srd/magic-items/artifacts/Axe of the Dwarvish Lords|Axe of the Dwarvish Lords]]
-- [[rangoric-srd/magic-items/artifacts/Codex of the Infinite Planes|Codex of the Infinite Planes]]
-- [[rangoric-srd/magic-items/artifacts/Cup and Talisman of the Demigod|Cup and Talisman of the Demigod]]
-- [[rangoric-srd/magic-items/artifacts/Eye of the Orc|Eye of the Orc]]
-- [[rangoric-srd/magic-items/artifacts/Golem Armor|Golem Armor]]
-- [[rangoric-srd/magic-items/artifacts/Invulnerable Coat|Invulnerable Coat]]
-- [[rangoric-srd/magic-items/artifacts/Iron Gauntlet of War|Iron Gauntlet of War]]
-- [[rangoric-srd/magic-items/artifacts/Ring of Nine Facets|Ring of Nine Facets]]
+- [[rangoric-srd/epic/magic-items/artifacts/Axe of the Dwarvish Lords|Axe of the Dwarvish Lords]]
+- [[rangoric-srd/epic/magic-items/artifacts/Codex of the Infinite Planes|Codex of the Infinite Planes]]
+- [[rangoric-srd/epic/magic-items/artifacts/Cup and Talisman of the Demigod|Cup and Talisman of the Demigod]]
+- [[rangoric-srd/epic/magic-items/artifacts/Eye of the Orc|Eye of the Orc]]
+- [[rangoric-srd/epic/magic-items/artifacts/Golem Armor|Golem Armor]]
+- [[rangoric-srd/epic/magic-items/artifacts/Invulnerable Coat|Invulnerable Coat]]
+- [[rangoric-srd/epic/magic-items/artifacts/Iron Gauntlet of War|Iron Gauntlet of War]]
+- [[rangoric-srd/epic/magic-items/artifacts/Ring of Nine Facets|Ring of Nine Facets]]

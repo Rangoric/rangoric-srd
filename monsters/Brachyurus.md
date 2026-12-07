@@ -51,7 +51,7 @@ Abilities: Str 30, Dex 38, Con 47, Int 18, Wis 32, Cha 19    
 Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +55, [[rangoric-srd/skills/Athletics|Athletics]] +51 (+71 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +52, [[rangoric-srd/skills/Intimidation|Intimidation]] +45, [[rangoric-srd/skills/Perception|Perception]] +58, [[rangoric-srd/skills/Stealth|Stealth]] +55     
 **Unassigned Flavor Skill Points**: 38
 Feats: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)      
-Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x2)      
+Epic Feats: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]] (x2)      
 Climate/Terrain: Any      
 Organization: Solitary, pair, or pack (5-10).      
 Challenge Rating: 23      

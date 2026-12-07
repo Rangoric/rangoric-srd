@@ -45,19 +45,19 @@ pi-review: scanned 2026-10-15
 
 Standard epic rings are described below.
 
-- [[rangoric-srd/magic-items/rings/Ring of Adamant Law|Ring of Adamant Law]]
-- [[rangoric-srd/magic-items/rings/Ring of Chaotic Fury|Ring of Chaotic Fury]]
-- [[rangoric-srd/magic-items/rings/Ring of Energy Immunity|Ring of Energy Immunity]]
-- [[rangoric-srd/magic-items/rings/Ring of Protection +6|Ring of Protection (Epic Ring)]]
-- [[rangoric-srd/magic-items/rings/Ring of Epic Wizardry V|Ring of Epic Wizardry]]
-- [[rangoric-srd/magic-items/rings/Ring of Ineffable Evil|Ring of Ineffable Evil]]
-- [[rangoric-srd/magic-items/rings/Ring of Ironskin|Ring of Ironskin]]
-- [[rangoric-srd/magic-items/rings/Ring of Rapid Healing|Ring of Rapid Healing]]
-- [[rangoric-srd/magic-items/rings/Ring of Sequestering|Ring of Sequestering]]
-- [[rangoric-srd/magic-items/rings/Ring of Universal Energy Immunity|Ring of Universal Energy Immunity]]
-- [[rangoric-srd/magic-items/rings/Ring of Greater Universal Energy Resistance|Ring of Greater Universal Energy Resistance]]
-- [[rangoric-srd/magic-items/rings/Ring of Virtuous Good|Ring of Virtuous Good]]
-- [[rangoric-srd/magic-items/rings/Ring of Weaponbreaking|Ring of Weaponbreaking]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Adamant Law|Ring of Adamant Law]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Chaotic Fury|Ring of Chaotic Fury]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Energy Immunity|Ring of Energy Immunity]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Protection +6|Ring of Protection (Epic Ring)]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Epic Wizardry V|Ring of Epic Wizardry]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Ineffable Evil|Ring of Ineffable Evil]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Ironskin|Ring of Ironskin]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Rapid Healing|Ring of Rapid Healing]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Sequestering|Ring of Sequestering]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Universal Energy Immunity|Ring of Universal Energy Immunity]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Greater Universal Energy Resistance|Ring of Greater Universal Energy Resistance]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Virtuous Good|Ring of Virtuous Good]]
+- [[rangoric-srd/epic/magic-items/rings/Ring of Weaponbreaking|Ring of Weaponbreaking]]
 
 Epic Psionics: This special crystal ring comes in a variety of types useful only to psionic characters (characters who have power points per day). The wearer’s total power points per day are increased, depending on the ring. The points granted are not bonus points-while the ring is worn, it actually increases the wearer’s points per day, but a night’s rest is required before gaining access to the increased power point per day total. (Power points are not actually stored in the ring, as would be the case for a crystal capacitor. Instead, the ring grants power points by magnifying the manifester’s own power.)  
 A ring of epic psionics V increases the wearer’s daily power points by 43 points, a ring of epic psionics VI grants 63 power points, a ring of epic psionics VII grants 87 power points, a ring of epic psionics VIII grants 115 points, and a ring of epic psionics IX grants 147 power points.  
@@ -97,22 +97,22 @@ Manifester Level: 23rd (epic psionics V), 26th (epic psionics VI), 29th (epic ps
 
 Standard epic rods are described below.
 
-- [[rangoric-srd/magic-items/rods/Rod of Besiegement|Rod of Besiegement]]
-- [[rangoric-srd/magic-items/rods/Rod of Epic Absorption|Rod of Epic Absorption]]
-- [[rangoric-srd/magic-items/rods/Rod of Epic Cancellation|Rod of Epic Cancellation]]
-- [[rangoric-srd/magic-items/rods/Rod of Epic Might|Rod of Epic Might]]
-- [[rangoric-srd/magic-items/rods/Rod of Epic Negation|Rod of Epic Negation]]
-- [[rangoric-srd/magic-items/rods/Rod of Epic Rulership|Rod of Epic Rulership]]
-- [[rangoric-srd/magic-items/rods/Rod of Epic Spellcaster|Rod of Epic Spellcaster]]
-- [[rangoric-srd/magic-items/rods/Rod of Epic Splendor|Rod of Epic Splendor]]
-- [[rangoric-srd/magic-items/rods/Rod of Excellent Magic|Rod of Excellent Magic]]
-- [[rangoric-srd/magic-items/rods/Rod of Fortification|Rod of Fortification]]
-- [[rangoric-srd/magic-items/rods/Rod of Invulnerability|Rod of Invulnerability]]
-- [[rangoric-srd/magic-items/rods/Rod of Nightmares|Rod of Nightmares]]
-- [[rangoric-srd/magic-items/rods/Rod of Paradise|Rod of Paradise]]
-- [[rangoric-srd/magic-items/rods/Rod of The Path|Rod of The Path]]
-- [[rangoric-srd/magic-items/rods/Rod of Restless Death|Rod of Restless Death]]
-- [[rangoric-srd/magic-items/rods/Rod of Wyrm, White|Rod of Wyrm]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Besiegement|Rod of Besiegement]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Epic Absorption|Rod of Epic Absorption]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Epic Cancellation|Rod of Epic Cancellation]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Epic Might|Rod of Epic Might]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Epic Negation|Rod of Epic Negation]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Epic Rulership|Rod of Epic Rulership]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Epic Spellcaster|Rod of Epic Spellcaster]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Epic Splendor|Rod of Epic Splendor]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Excellent Magic|Rod of Excellent Magic]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Fortification|Rod of Fortification]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Invulnerability|Rod of Invulnerability]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Nightmares|Rod of Nightmares]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Paradise|Rod of Paradise]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of The Path|Rod of The Path]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Restless Death|Rod of Restless Death]]
+- [[rangoric-srd/epic/magic-items/rods/Rod of Wyrm, White|Rod of Wyrm]]
 
 ### Scrolls
 
@@ -424,19 +424,19 @@ Staffs use the wielder’s ability score and relevant feats to set the attack bo
 
 Standard epic staffs are described below.
 
-- [[rangoric-srd/magic-items/staffs/Staff of Cosmos|Staff of Cosmos]]
-- [[rangoric-srd/magic-items/staffs/Staff of Domination|Staff of Domination]]
-- [[rangoric-srd/magic-items/staffs/Staff of Fiery Power|Staff of Fiery Power]]
-- [[rangoric-srd/magic-items/staffs/Staff of the Hierophants (Epic)|Staff of the Hierophants]]
-- [[rangoric-srd/magic-items/staffs/Staff of Mighty Force|Staff of Mighty Force]]
-- [[rangoric-srd/magic-items/staffs/Staff of Nature’s Fury|Staff of Nature’s Fury]]
-- [[rangoric-srd/magic-items/staffs/Staff of Necromancy (Epic Staff)|Staff of Necromancy (Epic Staff)]]
-- [[rangoric-srd/magic-items/staffs/Staff of Planar Might|Staff of Planar Might]]
-- [[rangoric-srd/magic-items/staffs/Staff of Prism|Staff of Prism]]
-- [[rangoric-srd/magic-items/staffs/Staff of Rapid Barrage|Staff of Rapid Barrage]]
-- [[rangoric-srd/magic-items/staffs/Staff of Spheres|Staff of Spheres]]
-- [[rangoric-srd/magic-items/staffs/Staff of Walls|Staff of Walls]]
-- [[rangoric-srd/magic-items/staffs/Staff of Winter|Staff of Winter]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Cosmos|Staff of Cosmos]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Domination|Staff of Domination]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Fiery Power|Staff of Fiery Power]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of the Hierophants (Epic)|Staff of the Hierophants]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Mighty Force|Staff of Mighty Force]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Nature’s Fury|Staff of Nature’s Fury]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Necromancy (Epic Staff)|Staff of Necromancy (Epic Staff)]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Planar Might|Staff of Planar Might]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Prism|Staff of Prism]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Rapid Barrage|Staff of Rapid Barrage]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Spheres|Staff of Spheres]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Walls|Staff of Walls]]
+- [[rangoric-srd/epic/magic-items/staffs/Staff of Winter|Staff of Winter]]
 
 ### Wondrous Items
 
@@ -490,19 +490,25 @@ Anyone can use a wondrous item unless specified otherwise in the item’s descri
 
 Standard epic wondrous items are described below.
 
-- [[rangoric-srd/magic-items/wondrous-items/Amulet of Epic Natural Armor +6|Amulet of Epic Natural Armor]]
-- [[rangoric-srd/magic-items/wondrous-items/Belt of Epic Strength +8|Belt of Epic Strength]]
-- [[rangoric-srd/magic-items/wondrous-items/Boots of Swiftness|Boots of Swiftness]]
-- [[rangoric-srd/magic-items/wondrous-items/Bracers of Epic Armor +11|Bracers of Epic Armor]]
-- [[rangoric-srd/magic-items/wondrous-items/Bracers of Epic Health +8|Bracers of Epic Health]]
-- [[rangoric-srd/magic-items/wondrous-items/Bracers of Relentless Might|Bracers of Relentless Might]]
-- [[rangoric-srd/magic-items/wondrous-items/Cabinet of Feasting|Cabinet of Feasting]]
-- [[rangoric-srd/magic-items/wondrous-items/Cloak of Epic Charisma +8|Cloak of Epic Charisma]]
-- [[rangoric-srd/magic-items/wondrous-items/Cloak of Epic Resistance +6|Cloak of Epic Resistance]]
-- [[rangoric-srd/magic-items/wondrous-items/Gate Key|Gate Key]]
-- [[rangoric-srd/magic-items/wondrous-items/Gloves of Epic Dexterity +8|Gloves of Epic Dexterity]]
-- [[rangoric-srd/magic-items/wondrous-items/Headband of Epic Intellect +8|Headband of Epic Intellect]]
-- [[rangoric-srd/magic-items/wondrous-items/Horseshoes of the Peerless Steed|Horseshoes of the Peerless Steed]]
-- [[rangoric-srd/magic-items/wondrous-items/Mantle of Epic Spell Resistance|Mantle of Epic Spell Resistance]]
-- [[rangoric-srd/magic-items/wondrous-items/Mantle of Great Stealth|Mantle of Great Stealth]]
-- [[rangoric-srd/magic-items/wondrous-items/Periapt of Epic Wisdom +8|Periapt of Epic Wisdom]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Amulet of Epic Natural Armor +6|Amulet of Epic Natural Armor]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Belt of Epic Strength +8|Belt of Epic Strength]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Boots of Swiftness|Boots of Swiftness]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Epic Armor +11|Bracers of Epic Armor]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Epic Health +8|Bracers of Epic Health]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Relentless Might|Bracers of Relentless Might]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Cabinet of Feasting|Cabinet of Feasting]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Cloak of Epic Charisma +8|Cloak of Epic Charisma]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Cloak of Epic Resistance +6|Cloak of Epic Resistance]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Gate Key|Gate Key]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Gloves of Epic Dexterity +8|Gloves of Epic Dexterity]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Headband of Epic Intellect +8|Headband of Epic Intellect]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Horseshoes of the Peerless Steed|Horseshoes of the Peerless Steed]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Mantle of Epic Spell Resistance|Mantle of Epic Spell Resistance]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Mantle of Great Stealth|Mantle of Great Stealth]]
+- [[rangoric-srd/epic/magic-items/wondrous-items/Periapt of Epic Wisdom +8|Periapt of Epic Wisdom]]
+
+### All Epic Magic Items
+
+Every epic magic item, from the [[rangoric-srd/epic/Epic Index.base|Epic Index]]:
+
+![[rangoric-srd/epic/Epic Index.base#Magic items]]

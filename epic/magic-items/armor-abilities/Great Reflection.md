@@ -1,0 +1,15 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+caster-level: 25
+prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, spell turning"
+price: "+10 bonus"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, armor-ability]
+---
+
+# Great Reflection
+
+Any time its bearer of this shield is targeted with a spell, it automatically reflects the spell back at the caster (as the spell turning spell). The wearer can lower or raise this effect as a free action (thus allowing beneficial spells in as desired).  
+Caster Level: 25th; Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, spell turning; Market Price: +10 bonus.

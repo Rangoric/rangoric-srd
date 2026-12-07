@@ -40,7 +40,7 @@ pi-review: scanned 2026-10-15
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^cold|Cold]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]])   
 
 Hit Dice: 35d12 (227 hp)      
-Initiative: +17 (+9 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +17 (+9 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: Fly 60 ft. (perfect)      
 AC: 48 (-1 size, +9 Dex, +10 deflection, +20 insight)      
 Base Attack: +17; CMB: —; CMD: 68     
@@ -54,7 +54,7 @@ Abilities: Str -, Dex 29, Con -, Int 17, Wis 25, Cha 31    
 Skills: [[rangoric-srd/skills/Intimidation|Intimidation]] +48, [[rangoric-srd/skills/Investigation|Investigation]] +41, [[rangoric-srd/skills/Mysticism|Mysticism]] +41, [[rangoric-srd/skills/Perception|Perception]] +51, [[rangoric-srd/skills/Persuasion|Persuasion]] +48, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +45, [[rangoric-srd/skills/Stealth|Stealth]] +47     
 **Unassigned Flavor Skill Points**: 35
 Feats: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]],  [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Whirlwind Attack|Whirlwind Attack]]      
-Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Improved Combat Reflexes|Improved Combat Reflexes]], [[rangoric-srd/feats/Spellcasting Harrier|Spellcasting Harrier]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
+Epic Feats: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Improved Combat Reflexes|Improved Combat Reflexes]], [[rangoric-srd/epic/feats/Spellcasting Harrier|Spellcasting Harrier]], [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any      
 Organization: Solitary or gang (2-5)      
 Challenge Rating: 26      

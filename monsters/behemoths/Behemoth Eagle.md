@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
 - **Hit Dice**: 21d8+126 (220 hp)
-- **Initiative**: +20 (+12 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])
+- **Initiative**: +20 (+12 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 20 ft., fly 160 ft. (poor)
 - **Armor Class**: 24 (+12 Dex, -8 size, +10 natural)
 - **Base Attack**: +21; **CMB**: +36; **CMD**: 58
@@ -53,7 +53,7 @@ pi-review: scanned 2026-10-15
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +36, [[rangoric-srd/skills/Athletics|Athletics]] +31 (+25 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +28, [[rangoric-srd/skills/Investigation|Investigation]] +27, [[rangoric-srd/skills/Mysticism|Mysticism]] +27, [[rangoric-srd/skills/Nature|Nature]] +27, [[rangoric-srd/skills/Perception|Perception]] +42, [[rangoric-srd/skills/Persuasion|Persuasion]] +27, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +28, [[rangoric-srd/skills/Society|Society]] +27, [[rangoric-srd/skills/Theology|Theology]] +27
 - **Unassigned Flavor Skill Points**: 21
 - **Feats**: [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
-- **Epic Feats**: [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
+- **Epic Feats**: [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]
 - **Environment**: Any forest, hill, mountains, and plains
 - **Organization**: Solitary or pair
 - **Challenge Rating**: 18

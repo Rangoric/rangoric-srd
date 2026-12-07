@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]    
 
 Hit Dice: 57d10 +120 (433 hp)      
-Initiative: +18 (+10 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +18 (+10 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: Fly 90 ft. (perfect)      
 AC: 40 (+10 Dex, +20 natural)      
 Base Attack: +42; CMB: +42; CMD: 62 (can't be tripped)     
@@ -51,7 +51,7 @@ Abilities: Str 10, Dex 30, Con -, Int 14, Wis 30, Cha 30    
 Skills: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +76, [[rangoric-srd/skills/Perception|Perception]] +86, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +86, [[rangoric-srd/skills/Stealth|Stealth]] +86     
 Unassigned Flavor Skill Points: 57     
 Feats: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Sense Motive), [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Skill Focus|Skill Focus]] ([[rangoric-srd/skills/Fieldcraft|Fieldcraft]]), [[rangoric-srd/feats/Track|Track]]     
-Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Epic Prowess|Epic Prowess]] (x3), [[rangoric-srd/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Perception|Perception]]), [[rangoric-srd/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Sense Motive|Sense Motive]]), [[rangoric-srd/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Stealth|Stealth]]), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x5), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]     
+Epic Feats: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Epic Prowess|Epic Prowess]] (x3), [[rangoric-srd/epic/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Perception|Perception]]), [[rangoric-srd/epic/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Sense Motive|Sense Motive]]), [[rangoric-srd/epic/feats/Epic Skill Focus|Epic Skill Focus]] ([[rangoric-srd/skills/Stealth|Stealth]]), [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]] (x5), [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]     
 Climate/Terrain: Any      
 Organization: Solitary      
 Challenge Rating: 32      

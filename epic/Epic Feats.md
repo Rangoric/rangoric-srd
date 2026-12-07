@@ -39,9 +39,9 @@ Psionic characters can acquire epic “psionically flavored” feats.  Some fea
 
 ###### In Alphabetical Order
 
-Every feat with the tag _epic_, from the [[rangoric-srd/feats/Feats Index.base|Feats Index]]:
+Every feat with the tag _epic_, from the [[rangoric-srd/epic/Epic Index.base|Epic Index]]:
 
-![[rangoric-srd/feats/Feats Index.base#epic]]
+![[rangoric-srd/epic/Epic Index.base#epic]]
 
 Non-epic feats from the same section:
 

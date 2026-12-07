@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]    
 
 Hit Dice: 60d10+620 (950 hp)      
-Initiative: +15 (+7 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +15 (+7 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 30 ft.      
 AC: 55 (-2 size, +7 Dex, +40 natural)      
 Base Attack: +60; CMB: +73; CMD: 91 (95 vs. trip)     
@@ -51,7 +51,7 @@ Abilities: Str 32, Dex 25, Con 29, Int 4, Wis 19, Cha 10    
 Skills: [[rangoric-srd/skills/Perception|Perception]] +73     
 Unassigned Flavor Skill Points: 60     
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]],  [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (tail)  
-Epic Feats: [[rangoric-srd/feats/Devastating Critical|Devastating Critical]] (bite), [[rangoric-srd/feats/Epic Endurance|Epic Endurance]], [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x4), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (bite), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (tail), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (bite), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]  
+Epic Feats: [[rangoric-srd/epic/feats/Devastating Critical|Devastating Critical]] (bite), [[rangoric-srd/epic/feats/Epic Endurance|Epic Endurance]], [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]] (x4), [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (bite), [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (tail), [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (bite), [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]  
 Climate/Terrain: Any sunny land      
 Organization: Solitary or pair      
 Challenge Rating: 28      

@@ -19,7 +19,7 @@ Skills: [[rangoric-srd/skills/Theology|Theology]] 21 ranks.
 
 Feats: [[rangoric-srd/feats/Spell Focus|Spell Focus]] (Conjuration).
 
-Epic Feats: [[rangoric-srd/feats/Energy Resistance|Energy Resistance]].
+Epic Feats: [[rangoric-srd/epic/feats/Energy Resistance|Energy Resistance]].
 
 Spells: Ability to cast gate plus any planar ally or planar binding spell.
 

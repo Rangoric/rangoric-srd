@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
 - **Hit Dice**: 45d10+855 (1,102 hp)
-- **Initiative**: +25 (+17 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])
+- **Initiative**: +25 (+17 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 120 ft.
 - **Armor Class**: 50 (+17 Dex, -1 size, +24 natural)
 - **Base Attack**: +45; **CMB**: +64; **CMD**: 91 (95 vs. trip)
@@ -51,7 +51,7 @@ pi-review: scanned 2026-10-15
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +65, [[rangoric-srd/skills/Athletics|Athletics]] +66 (+102 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +64, [[rangoric-srd/skills/Intimidation|Intimidation]] +59, [[rangoric-srd/skills/Investigation|Investigation]] +56, [[rangoric-srd/skills/Mysticism|Mysticism]] +56, [[rangoric-srd/skills/Perception|Perception]] +64, [[rangoric-srd/skills/Persuasion|Persuasion]] +59, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +64, [[rangoric-srd/skills/Stealth|Stealth]] +65
 - **Unassigned Flavor Skill Points**: 45
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
-- **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x6), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
+- **Epic Feats**: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]] (x6), [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or pack (1-2 three-headed sirrushes and 4-9 sirrushes).
 - **Challenge Rating**: 28

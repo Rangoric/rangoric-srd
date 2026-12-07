@@ -1,0 +1,13 @@
+---
+srd-type: "feat"
+section: "Epic"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item-creation, epic]
+---
+
+# Craft Epic Staff
+
+Prerequisites: [[rangoric-srd/feats/Craft Staff|Craft Staff]], [[rangoric-srd/skills/Arcana|Arcana]] 32 ranks, [[rangoric-srd/skills/Mysticism|Mysticism]] 32 ranks.
+
+Benefit: The character can craft staffs that exceed the normal limits for such items.

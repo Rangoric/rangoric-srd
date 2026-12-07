@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 
 - Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^cold|Cold]])
 - **Hit Dice**: 46d6+598 (759 hp)
-- **Initiative**: +19 (+11 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])
+- **Initiative**: +19 (+11 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 30 ft.
 - **Armor Class**: 46 (+11 Dex, +15 insight, +10 natural)
 - **Base Attack**: +23; **CMB**: +37; **CMD**: 73
@@ -52,7 +52,7 @@ pi-review: scanned 2026-10-15
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +57 (+60 riding), [[rangoric-srd/skills/Athletics|Athletics]] +63, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +55, [[rangoric-srd/skills/Intimidation|Intimidation]] +57, [[rangoric-srd/skills/Investigation|Investigation]] +54, [[rangoric-srd/skills/Nature|Nature]] +54, [[rangoric-srd/skills/Perception|Perception]] +55, [[rangoric-srd/skills/Persuasion|Persuasion]] +57, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +55, [[rangoric-srd/skills/Society|Society]] +54, [[rangoric-srd/skills/Stealth|Stealth]] +60
 - **Unassigned Flavor Skill Points**: 46
 - **Feats**: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (longsword), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Ride-By Attack|Ride-by Attack]], [[rangoric-srd/feats/Spirited Charge|Spirited Charge]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Trample|Trample]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longsword)
-- **Epic Feats**: [[rangoric-srd/feats/Dire Charge|Dire Charge]], [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (longsword), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (longsword), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
+- **Epic Feats**: [[rangoric-srd/epic/feats/Dire Charge|Dire Charge]], [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (longsword), [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (longsword), [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]
 - **Climate/Terrain**: Any cold
 - **Organization**: Solitary or company (2-5)
 - **Challenge Rating**: 25

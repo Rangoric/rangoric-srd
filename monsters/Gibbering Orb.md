@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]   
 
 Hit Dice: 27d8+216 (337 hp)      
-Initiative: +20 (+12 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +20 (+12 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 5 ft., fly 20 ft. (good)      
 AC: 48 (+12 Dex, -2 size, +16 natural armor, +12 insight)      
 Base Attack: +20; CMB: +33 (+37 grapple); CMD: 67 (can't be tripped)     
@@ -51,7 +51,7 @@ Abilities: Str 32, Dex 35, Con 27, Int 40, Wis 24, Cha 22    
 Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +42, [[rangoric-srd/skills/Arcana|Arcana]] +45, [[rangoric-srd/skills/Athletics|Athletics]] +41 (+23 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +45, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +42, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +37, [[rangoric-srd/skills/Intimidation|Intimidation]] +36, [[rangoric-srd/skills/Investigation|Investigation]] +45, Linguistics (any five), [[rangoric-srd/skills/Mysticism|Mysticism]] +45, [[rangoric-srd/skills/Nature|Nature]] +45, [[rangoric-srd/skills/Perception|Perception]] +37, [[rangoric-srd/skills/Psionics (Skill)|Psionics]] +45, [[rangoric-srd/skills/Psychic (Skill)|Psychic]] +45, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +37, [[rangoric-srd/skills/Society|Society]] +45, [[rangoric-srd/skills/Stealth|Stealth]] +34, [[rangoric-srd/skills/Theology|Theology]] +45     
 **Unassigned Flavor Skill Points**: 27
 Feats: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (eye ray), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)      
-Epic Feats: [[rangoric-srd/feats/Epic Fortitude|Epic Fortitude]], [[rangoric-srd/feats/Polyglot|Polyglot]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
+Epic Feats: [[rangoric-srd/epic/feats/Epic Fortitude|Epic Fortitude]], [[rangoric-srd/epic/feats/Polyglot|Polyglot]], [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any land and underground     
 Organization: Solitary      
 Challenge Rating: 27      

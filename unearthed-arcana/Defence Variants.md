@@ -122,14 +122,14 @@ As adventurers equip themselves for the trials and tribulations that lie ahead o
 | Bracers (1)      | _[[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +1\|bracers of armor]] +10_              | Adds to Armor Class        |
 | Natural armor    | _[[rangoric-srd/magic-items/wondrous-items/Amulet of Natural Armor +1\|amulet of natural armor]] +6_ | Adds to Armor Class        |
 | Damage reduction | Barbarian ability                                                                                    | Stacks with armor DR       |
-| Magic item       | _[[rangoric-srd/magic-items/rings/Ring of Ironskin\|ring of ironskin]]_                              | Separate; DR 15/adamantine |
+| Magic item       | _[[rangoric-srd/epic/magic-items/rings/Ring of Ironskin\|ring of ironskin]]_                         | Separate; DR 15/adamantine |
 | Spell            | _[[rangoric-srd/spells/Mage Armor\|mage armor]]_                                                     | Adds to Armor Class (2)    |
 
 1 _Wearing bracers adds to Armor Class, making a creature tougher to hit but not adding any other bonus that actual armor grants under these rules. Bracers of armor +5 don’t grant the DR that chainmail does, for instance; they only add +5 to Armor Class._
 
 2 _Spells work (and stack) as they always do; as both bracers of armor and mage armor provide an armor bonus, their effects don’t stack with each other or with wearing armor that grants AC of +4 or better._
 
-_Example_: A 19th-level barbarian with a base DR of 5/– from his class abilities is wearing _+3 scale mail_ and a [[rangoric-srd/magic-items/rings/Ring of Ironskin|ring of ironskin]]. That makes his DR 7/– or 15/adamantine. During the first round of combat, he’s attacked by two fighters wielding adamantine longswords (where he’ll have his DR 7/–) and a rogue wielding a _+4 short sword_ (where he’ll have his DR 15/adamantine).
+_Example_: A 19th-level barbarian with a base DR of 5/– from his class abilities is wearing _+3 scale mail_ and a [[rangoric-srd/epic/magic-items/rings/Ring of Ironskin|ring of ironskin]]. That makes his DR 7/– or 15/adamantine. During the first round of combat, he’s attacked by two fighters wielding adamantine longswords (where he’ll have his DR 7/–) and a rogue wielding a _+4 short sword_ (where he’ll have his DR 15/adamantine).
 
 #### Enchanted Armor
 

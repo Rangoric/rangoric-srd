@@ -1125,7 +1125,7 @@ Minor artifacts are not necessarily unique items. Even so, they are magic items 
 
 ###### Minor Artifact Descriptions
 
-Every minor artifact, grouped by type (epic minor, minor and psionic minor) and listed alphabetically, from the [[rangoric-srd/magic-items/artifacts/Artifacts Index.base|Artifacts Index]] (its All artifacts view lists every artifact).
+Every minor artifact, grouped by type (minor and psionic minor) and listed alphabetically, from the [[rangoric-srd/magic-items/artifacts/Artifacts Index.base|Artifacts Index]] (its All artifacts view lists every artifact).
 
 ![[rangoric-srd/magic-items/artifacts/Artifacts Index.base#Minor artifacts]]
 
@@ -1137,6 +1137,6 @@ Unlike all other magic items, major artifacts are not easily destroyed. Each sho
 
 ###### Major Artifact Descriptions
 
-Every major artifact, grouped by type (epic major, major and psionic major) and listed alphabetically, from the [[rangoric-srd/magic-items/artifacts/Artifacts Index.base|Artifacts Index]] (its All artifacts view lists every artifact).
+Every major artifact, grouped by type (major and psionic major) and listed alphabetically, from the [[rangoric-srd/magic-items/artifacts/Artifacts Index.base|Artifacts Index]] (its All artifacts view lists every artifact).
 
 ![[rangoric-srd/magic-items/artifacts/Artifacts Index.base#Major artifacts]]
