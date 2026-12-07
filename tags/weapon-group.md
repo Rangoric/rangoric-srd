@@ -3,8 +3,8 @@ srd-type: "tag"
 section: "Tags"
 status: draft
 pi-review: 2026-12-04
-used-as: [note tag]
-goes-on: [weapons]
+used-as: [note tag, card tag]
+goes-on: [weapons, weapon cards]
 home: ["[[rangoric-srd/equipment/Equipment Weapons#^weapon-groups|Equipment Weapons]]"]
 ---
 

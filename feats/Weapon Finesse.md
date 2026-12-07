@@ -5,6 +5,13 @@ prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: weapon-finesse
+    name: "Weapon Finesse"
+    tags: [feat, fighter-bonus]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
 ---
 
 # Weapon Finesse

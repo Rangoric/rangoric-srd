@@ -191,7 +191,7 @@ A weapon is an item card with one or more attacks. Each attack is a card in the 
   attack-query: query-weapon-melee-attack
   damage-query: query-weapon-strength-damage
 - id: dagger
-  tags: [item, weapon, held, simple, light]
+  tags: [item, weapon, held, simple, light-weapon, weapon-group/light-blades, weapon-group/thrown]
   decks:
     - id: attacks
       cards: # piercing shown; a dagger deals piercing or slashing, so it also has Melee and Thrown slashing cards

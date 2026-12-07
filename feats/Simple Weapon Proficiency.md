@@ -7,6 +7,10 @@ cards:
   - id: simple-weapon-proficiency
     name: "Simple Weapon Proficiency"
     tags: [proficiency]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: [simple]
 ---
 
 # Simple Weapon Proficiency
