@@ -23,7 +23,7 @@ A feat's type is a [[rangoric-srd/Tag Register|tag]] on its note, such as _fight
 
 ##### Armor Mastery Feats
 
-A feat with the tag _armor-mastery_ requires the fighter’s [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature; [[rangoric-srd/feats/Armor Focus|Armor Focus]] counts as armor training for them. Armor mastery feats count as combat feats for all purposes, including which classes can select them as bonus feats, so they also carry the _fighter-bonus_ tag. You gain the benefits of an armor mastery feat only while wearing armor with which you are proficient and only while wearing a type of armor that matches the feat’s armor proficiency prerequisite, if any. Armor mastery feats without armor proficiency prerequisites can be used while wearing any suit of armor. They are not the fighter’s [[rangoric-srd/classes/Fighter#^fighter-armor-mastery|armor mastery]] class feature. ^armor-mastery-feats
+A feat with the tag _armor-mastery_ requires the fighter’s [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature; [[rangoric-srd/feats/Armor Focus|Armor Focus]] counts as armor training for them. Armor mastery feats count as combat feats for all purposes, including which classes can select them as bonus feats, so they also carry the _fighter-bonus_ tag. You gain the benefits of an armor mastery feat only while wearing armor with which you are proficient and only while wearing a type of armor that matches the feat’s armor proficiency prerequisite, if any. Armor mastery feats without armor proficiency prerequisites can be used while wearing any suit of armor. ^armor-mastery-feats
 
 ##### Critical Feats
 
@@ -87,7 +87,7 @@ A feat with the tag _performance_ is used when you make a [[rangoric-srd/rules/P
 
 ##### Shield Mastery Feats
 
-A feat with the tag _shield-mastery_ requires [[rangoric-srd/feats/Shield Focus|Shield Focus]]. Characters with the fighter’s [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature can ignore the Shield Focus prerequisite of shield mastery feats. Shield mastery feats count as combat feats for all purposes, including which classes can select them as bonus feats, so they also carry the _fighter-bonus_ tag. You gain the benefits of a shield mastery feat only while wielding a shield with which you are proficient. They are not the [[rangoric-srd/class-options/archetypes/fighter/Shielded Fighter (Archetype)|shielded fighter]]’s shield mastery. ^shield-mastery-feats
+A feat with the tag _shield-mastery_ requires [[rangoric-srd/feats/Shield Focus|Shield Focus]]. Characters with the fighter’s [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature can ignore the Shield Focus prerequisite of shield mastery feats. Shield mastery feats count as combat feats for all purposes, including which classes can select them as bonus feats, so they also carry the _fighter-bonus_ tag. You gain the benefits of a shield mastery feat only while wielding a shield with which you are proficient. ^shield-mastery-feats
 
 ##### Stare Feats
 
@@ -97,9 +97,13 @@ A feat with the tag _stare_ adds an effect to the [[rangoric-srd/classes/Mesmeri
 
 A feat with the tag _style_ sets a fighting stance. As a swift action, you can enter the stance of a style feat you have. You can't enter a stance before combat begins, but once you do, it lasts until you end it (a free action) or enter another. You can be in only one style's stance at a time. Feats that build on a style feat often work only "while using" that style, meaning while you are in its stance. ^style-feats
 
+##### Targeting Feats
+
+A feat with the tag _targeting_ aims a ranged attack to hinder a foe rather than only to hurt it, such as [[rangoric-srd/feats/Ranged Disarm|disarming]] or [[rangoric-srd/feats/Ranged Trip|tripping]] it from afar. Attacks made with targeting feats count as called shots for effects that modify called shots. ^targeting-feats
+
 ##### Weapon Mastery Feats
 
-A feat with the tag _weapon-mastery_ takes a high level of martial skill. Weapon mastery feats count as combat feats for all purposes, including which classes can select them as bonus feats, so they also carry the _fighter-bonus_ tag. You gain the benefits of a weapon mastery feat only while wielding a weapon that belongs to a [[rangoric-srd/equipment/Equipment Weapons#^weapon-groups|weapon group]] you have selected with the fighter’s [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature (an “appropriate weapon”), and any effect of these feats related to attacks applies only to attacks from such weapons unless the feat says otherwise. Characters who lack the weapon training class feature can access weapon mastery feats by taking the [[rangoric-srd/feats/Martial Focus|Martial Focus]] feat. They are not the fighter’s [[rangoric-srd/classes/Fighter#^fighter-weapon-mastery|weapon mastery]] class feature. ^weapon-mastery-feats
+A feat with the tag _weapon-mastery_ takes a high level of martial skill. Weapon mastery feats count as combat feats for all purposes, including which classes can select them as bonus feats, so they also carry the _fighter-bonus_ tag. You gain the benefits of a weapon mastery feat only while wielding a weapon that belongs to a [[rangoric-srd/equipment/Equipment Weapons#^weapon-groups|weapon group]] you have selected with the fighter’s [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature (an “appropriate weapon”), and any effect of these feats related to attacks applies only to attacks from such weapons unless the feat says otherwise. Characters who lack the weapon training class feature can access weapon mastery feats by taking the [[rangoric-srd/feats/Martial Focus|Martial Focus]] feat. ^weapon-mastery-feats
 
 ### Feat Descriptions
 
