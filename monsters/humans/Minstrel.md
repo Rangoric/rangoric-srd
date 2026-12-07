@@ -14,7 +14,7 @@ attack: "Masterwork rapier +6 melee (1d6+1/18–20) or +1 light crossbow +7 rang
 full-attack: "Masterwork rapier +6 melee (1d6+1/18–20); or +1 light crossbow +7 ranged (1d8+1/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 24 rounds/day (countersong, distraction, fascinate [+7 vs Will], inspire competence +2, inspire courage +2, suggestion [+7 vs Will])"
-special-qualities: "Bardic knowledge +3, lore master 1/day, versatile performance (oratory, string)"
+special-qualities: "Bardic knowledge +3, lore master 1/day, versatile performance (oratory, string instruments)"
 defenses: "Fort 12, Ref 17, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 12, Dex 14, Con 10, Int 13, Wis 8, Cha 18"
 skills: "Acrobatics +10, Deception +18, Linguistics +10, Mysticism +10, Perception +8, Performance (oratory) +16, Performance (sing) +16, Performance (string instruments) +21, Persuasion +18, Sense Motive +13, Sleight of Hand +11, Society +9, Stealth +10"
@@ -45,7 +45,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Rapier|rapier]] +6 melee (1d6+1/18–20); or +1 [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +7 ranged (1d8+1/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 24 rounds/day (countersong, distraction, fascinate \[+7 vs Will\], inspire competence +2, inspire courage +2, suggestion \[+7 vs Will\])
-- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +3, [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (oratory, string)
+- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +3, [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (oratory, string instruments)
 - **Defenses**: Fort 12, Ref 17, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 12, Dex 14, Con 10, Int 13, Wis 8, Cha 18
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Deception|Deception]] +18, [[rangoric-srd/skills/Linguistics|Linguistics]] +10, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Performance|Performance]] (oratory) +16, [[rangoric-srd/skills/Performance|Performance]] (sing) +16, [[rangoric-srd/skills/Performance|Performance]] (string instruments) +21, [[rangoric-srd/skills/Persuasion|Persuasion]] +18, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +11, [[rangoric-srd/skills/Society|Society]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +10

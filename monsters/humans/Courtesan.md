@@ -15,7 +15,7 @@ attack: "+1 returning dagger +9 melee (1d4/19–20) or masterwork whip +9 melee 
 full-attack: "+1 returning dagger +9/+4 melee (1d4/19–20); or masterwork whip +9/+4 melee (1d3–1 nonlethal); or +1 returning dagger +12/+7 ranged (1d4/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 31 rounds/day (move action; countersong, dirge of doom, distraction, fascinate, inspire competence +4, inspire courage +3, inspire greatness, soothing performance, suggestion)"
-special-qualities: "Bardic knowledge +6, jack-of-all-trades (use any skill), lore master 2/day, versatile performance (dance, string, wind)"
+special-qualities: "Bardic knowledge +6, jack-of-all-trades (use any skill), lore master 2/day, versatile performance (dance, string instruments, wind instruments)"
 defenses: "Fort 16, Ref 20, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 9, Dex 14, Con 14, Int 12, Wis 10, Cha 20"
 skills: "Appraise +10, Arcana +10, Background (courtesan) +16, Escape Artist +10, Knowledge +11, Mysticism +10, Perception +13, Performance (dance) +29, Performance (string instruments) +25, Performance (wind instruments) +23, Sense Motive +12, Sleight of Hand +12, Society +17, Stealth +17"
@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +1 returning dagger +9/+4 melee (1d4/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Whip|whip]] +9/+4 melee (1d3–1 nonlethal); or +1 returning dagger +12/+7 ranged (1d4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 31 rounds/day (move action; countersong, dirge of doom, distraction, fascinate, inspire competence +4, inspire courage +3, inspire greatness, soothing performance, suggestion)
-- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +6, [[rangoric-srd/classes/Bard#^bard-jack-of-all-trades|jack-of-all-trades]] (use any skill), [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 2/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (dance, string, wind)
+- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +6, [[rangoric-srd/classes/Bard#^bard-jack-of-all-trades|jack-of-all-trades]] (use any skill), [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 2/day, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (dance, string instruments, wind instruments)
 - **Defenses**: Fort 16, Ref 20, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 9, Dex 14, Con 14, Int 12, Wis 10, Cha 20
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +10, [[rangoric-srd/skills/Arcana|Arcana]] +10, [[rangoric-srd/skills/Background|Background]] (courtesan) +16, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +10, [[rangoric-srd/skills/Knowledge|Knowledge]] +11, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Performance|Performance]] (dance) +29, [[rangoric-srd/skills/Performance|Performance]] (string instruments) +25, [[rangoric-srd/skills/Performance|Performance]] (wind instruments) +23, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +12, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +12, [[rangoric-srd/skills/Society|Society]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +17

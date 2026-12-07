@@ -15,7 +15,7 @@ attack: "Masterwork club +10 melee (1d6+4) or claw +8 melee (1d4+4) or bite +3 m
 full-attack: "Masterwork club +10 melee (1d6+4) and bite +3 melee (1d4+2); or 2 claws +8 melee (1d4+4) and bite +3 melee (1d4+2); or javelin +5 ranged (1d6+4)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 12 rounds/day (countersong, distraction, fascinate [+4 vs Will], inspire competence +2, inspire courage +1)"
-special-qualities: "Bardic knowledge +2, hold breath, versatile performance (percussion)"
+special-qualities: "Bardic knowledge +2, hold breath, versatile performance (percussion instruments)"
 defenses: "Fort 17, Ref 16, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 18, Dex 12, Con 15, Int 9, Wis 8, Cha 14"
 skills: "Acrobatics +14, Athletics +16, Intimidation +15, Perception +8, Performance (percussion instruments) +14"
@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Club|club]] +10 melee (1d6+4) and bite +3 melee (1d4+2); or 2 claws +8 melee (1d4+4) and bite +3 melee (1d4+2); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +5 ranged (1d6+4)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 12 rounds/day ([[rangoric-srd/classes/Bard#^countersong|countersong]], [[rangoric-srd/classes/Bard#^bard-distraction|distraction]], [[rangoric-srd/classes/Bard#^bard-fascinate|fascinate]] \[+4 vs Will\], [[rangoric-srd/classes/Bard#^inspire-competence|inspire competence]] +2, [[rangoric-srd/classes/Bard#^inspire-courage|inspire courage]] +1)
-- **Special Qualities**: [[rangoric-srd/classes/Bard#^bardic-knowledge|Bardic knowledge]] +2, [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (percussion)
+- **Special Qualities**: [[rangoric-srd/classes/Bard#^bardic-knowledge|Bardic knowledge]] +2, [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (percussion instruments)
 - **Defenses**: Fort 17, Ref 16, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 18, Dex 12, Con 15, Int 9, Wis 8, Cha 14
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +16, [[rangoric-srd/skills/Intimidation|Intimidation]] +15, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Performance|Performance]] (percussion instruments) +14

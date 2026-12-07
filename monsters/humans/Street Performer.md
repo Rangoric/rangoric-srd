@@ -15,7 +15,7 @@ attack: "Dagger +1 melee (1d4/19–20) or dagger +3 ranged (1d4/19–20)"
 full-attack: "Dagger +1 melee (1d4/19–20); or dagger +3 ranged (1d4/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 9 rounds/day (countersong, distraction, fascinate, inspire courage +1)"
-special-qualities: "Bardic knowledge +1, versatile performance (wind)"
+special-qualities: "Bardic knowledge +1, versatile performance (wind instruments)"
 defenses: "Fort 11, Ref 15, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 10, Dex 14, Con 13, Int 8, Wis 12, Cha 17"
 skills: "Acrobatics +5, Animal Handling +8, Deception +7, Perception +5, Performance (wind instruments) +11, Persuasion +8, Sense Motive +5, Sleight of Hand +7, Society +4, Stealth +5"
@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +1 melee (1d4/19–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +3 ranged (1d4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 9 rounds/day (countersong, distraction, fascinate, inspire courage +1)
-- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +1, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (wind)
+- **Special Qualities**: [[rangoric-srd/classes/Bard|Bardic knowledge]] +1, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (wind instruments)
 - **Defenses**: Fort 11, Ref 15, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 10, Dex 14, Con 13, Int 8, Wis 12, Cha 17
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Performance|Performance]] (wind instruments) +11, [[rangoric-srd/skills/Persuasion|Persuasion]] +8, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +7, [[rangoric-srd/skills/Society|Society]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +5

@@ -15,7 +15,7 @@ attack: "Masterwork scimitar +7 melee (1d6+3/18–20) or javelin +4 ranged (1d6+
 full-attack: "Masterwork scimitar +7 melee (1d6+3/18–20); or javelin +4 ranged (1d6+3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 12 rounds/day (countersong, distraction, inspire competence +2, inspire courage +1, inspiring blow)"
-special-qualities: "Darkvision 60 ft., ferocity, bardic knowledge +2, versatile performance (percussion), weapon familiarity, light sensitivity"
+special-qualities: "Darkvision 60 ft., ferocity, bardic knowledge +2, versatile performance (percussion instruments), weapon familiarity, light sensitivity"
 defenses: "Fort 11, Ref 16, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 17, Dex 12, Con 8, Int 12, Wis 8, Cha 14"
 skills: "Arcana +10, Deception +9, Intimidation +9, Mysticism +8, Perception +6, Performance (percussion instruments) +14, Sense Motive +6"
@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +7 melee (1d6+3/18–20); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +4 ranged (1d6+3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 12 rounds/day ([[rangoric-srd/classes/Bard#^countersong|countersong]], [[rangoric-srd/classes/Bard#^bard-distraction|distraction]], [[rangoric-srd/classes/Bard#^inspire-competence|inspire competence]] +2, [[rangoric-srd/classes/Bard#^inspire-courage|inspire courage]] +1, [[rangoric-srd/class-options/archetypes/bard/Savage Skald (Archetype)|inspiring blow]])
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Bard#^bardic-knowledge|bardic knowledge]] +2, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (percussion), [[rangoric-srd/races/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Bard#^bardic-knowledge|bardic knowledge]] +2, [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (percussion instruments), [[rangoric-srd/races/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 11, Ref 16, Will 14 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 17, Dex 12, Con 8, Int 12, Wis 8, Cha 14
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +10, [[rangoric-srd/skills/Deception|Deception]] +9, [[rangoric-srd/skills/Intimidation|Intimidation]] +9, [[rangoric-srd/skills/Mysticism|Mysticism]] +8, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Performance|Performance]] (percussion instruments) +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6

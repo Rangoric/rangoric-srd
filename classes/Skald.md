@@ -132,7 +132,7 @@ If an ally has her own rage class ability (such as [[rangoric-srd/classes/Barbar
 
 **Versatile Performance (Ex)**: At 2nd level, a skald can choose one type of [[rangoric-srd/skills/Performance|Performance]] skill associated with the skald class. He can use his bonus in that skill in place of his bonus in the associated skills listed below. When substituting in this way, the skald uses his total Performance skill bonus, including class skill bonus, in place of the associated skill's bonus, whether or not he has ranks in that skill or if it is a class skill. At 7th level, and every 5 levels thereafter, the skald can select an additional type of Performance to substitute. ^skald-versatile-performance
 
-The types of Performance and their associated skills are: Oratory (Persuasion, Sense Motive), Percussion (Animal Handling, Intimidation), Sing (Deception, Sense Motive), String (Deception, Persuasion), and Wind (Animal Handling, Persuasion).
+The types of Performance and their associated skills are: Oratory (Persuasion, Sense Motive), Percussion Instruments (Animal Handling, Intimidation), Sing (Deception, Sense Motive), String Instruments (Deception, Persuasion), and Wind Instruments (Animal Handling, Persuasion).
 
 **Well-Versed (Ex)**: At 2nd level, the skald becomes resistant to sonic effects. The skald gains a +4 bonus on defenses against [[rangoric-srd/classes/Bard#^bardic-music|bardic performance]], as well as all sonic or language-dependent effects. ^skald-well-versed
 

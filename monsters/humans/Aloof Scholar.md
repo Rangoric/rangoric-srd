@@ -15,7 +15,7 @@ attack: "Masterwork dagger +6 melee (1d4–1/19–20)"
 full-attack: "Masterwork dagger +6/+1 melee (1d4–1/19–20)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Bardic performance 25 rounds/day (move action; countersong, distraction, fascinate, inspire competence +3, inspire courage +2, suggestion)"
-special-qualities: "Live to tell the tale (1/day), bardic knowledge +4, deep pockets (200 gp), elven magic, lore master 1/day, master scribe, pathfinding, versatile performance (keyboard, oratory)"
+special-qualities: "Live to tell the tale (1/day), bardic knowledge +4, deep pockets (200 gp), elven magic, lore master 1/day, master scribe, pathfinding, versatile performance (keyboard instruments, oratory)"
 defenses: "Fort 16, Ref 19, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)"
 abilities: "Str 8, Dex 14, Con 14, Int 12, Wis 12, Cha 16"
 skills: "Arcana +17, Linguistics +13, Mysticism +12, Perception +13, Performance (keyboard instruments) +13, Performance (oratory) +18, Background (scribe) +9, Society +17, Stealth +12, Theology +17"
@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +6/+1 melee (1d4–1/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 25 rounds/day (move action; countersong, distraction, fascinate, inspire competence +3, inspire courage +2, suggestion)
-- **Special Qualities**: [[rangoric-srd/prestige-classes/Wandering Chronicler|Live to tell the tale]] (1/day), [[rangoric-srd/classes/Bard|bardic knowledge]] +4, [[rangoric-srd/prestige-classes/Wandering Chronicler|deep pockets]] (200 gp), elven magic, [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/prestige-classes/Wandering Chronicler|master scribe]], [[rangoric-srd/prestige-classes/Wandering Chronicler|pathfinding]], [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (keyboard, oratory)
+- **Special Qualities**: [[rangoric-srd/prestige-classes/Wandering Chronicler|Live to tell the tale]] (1/day), [[rangoric-srd/classes/Bard|bardic knowledge]] +4, [[rangoric-srd/prestige-classes/Wandering Chronicler|deep pockets]] (200 gp), elven magic, [[rangoric-srd/classes/Bard#^bard-lore-master|lore master]] 1/day, [[rangoric-srd/prestige-classes/Wandering Chronicler|master scribe]], [[rangoric-srd/prestige-classes/Wandering Chronicler|pathfinding]], [[rangoric-srd/classes/Bard#^bard-versatile-performance|versatile performance]] (keyboard instruments, oratory)
 - **Defenses**: Fort 16, Ref 19, Will 18 (+4 vs. bardic performance, language-dependent, and sonic)
 - **Abilities**: Str 8, Dex 14, Con 14, Int 12, Wis 12, Cha 16
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +17, [[rangoric-srd/skills/Linguistics|Linguistics]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +12, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Performance|Performance]] (keyboard instruments) +13, [[rangoric-srd/skills/Performance|Performance]] (oratory) +18, [[rangoric-srd/skills/Background|Background]] (scribe) +9, [[rangoric-srd/skills/Society|Society]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +12, [[rangoric-srd/skills/Theology|Theology]] +17

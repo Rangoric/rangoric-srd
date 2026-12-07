@@ -173,7 +173,7 @@ Each masterpiece says how many rounds of bardic performance it uses. The bard sp
 
 **Versatile Performance (Ex)**: At 2nd level, a bard can choose one type of [[rangoric-srd/skills/Performance|Performance]] skill. He can use his bonus in that skill in place of his bonus in associated skills. When substituting in this way, the bard uses his total Performance skill bonus, including class skill bonus, in place of its associated skill's bonus, whether or not he has ranks in that skill or if it is a class skill. At 6th level, and every 4 levels thereafter, the bard can select an additional type of Performance to substitute. ^bard-versatile-performance
 
-The types of Performance and their associated skills are: Act (Deception, Imitation), Comedy (Deception, Intimidation), Dance (Acrobatics), Keyboard Instruments (Intimidation, Persuasion), Oratory (Persuasion, Sense Motive), Percussion (Animal Handling, Intimidation), Sing (Deception, Sense Motive), String (Deception, Persuasion), and Wind (Animal Handling, Persuasion).
+The types of Performance and their associated skills are: Act (Deception, Imitation), Comedy (Deception, Intimidation), Dance (Acrobatics), Keyboard Instruments (Intimidation, Persuasion), Oratory (Persuasion, Sense Motive), Percussion Instruments (Animal Handling, Intimidation), Sing (Deception, Sense Motive), String Instruments (Deception, Persuasion), and Wind Instruments (Animal Handling, Persuasion).
 
 **Well-Versed (Ex)**: At 2nd level, the bard becomes resistant to the bardic performance of others, and to sonic effects in general. The bard gains a +4 bonus on defenses against bardic performance, sonic, and language-dependent effects. ^bard-well-versed
 
