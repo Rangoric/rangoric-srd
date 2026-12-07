@@ -11,6 +11,12 @@ weight-lb: 1
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/thrown, eastern]
+cards:
+  - id: poisoned-sand-tube
+    name: "Poisoned Sand Tube"
+    tags: [item, weapon, held, martial, weapon-group/thrown]
+    weight: 10
+    cost: 100
 ---
 
 # Poisoned Sand Tube

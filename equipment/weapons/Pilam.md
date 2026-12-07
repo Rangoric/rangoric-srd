@@ -14,6 +14,33 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: pilam
+    name: "Pilam"
+    tags: [item, weapon, held, simple, one-handed, weapon-group/spears, weapon-group/thrown]
+    weight: 40
+    cost: 200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            range: 20
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Pilam

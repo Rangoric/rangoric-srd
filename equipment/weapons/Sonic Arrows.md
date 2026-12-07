@@ -16,6 +16,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: sonic-arrows
+    name: "Sonic Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 1000
 ---
 
 # Sonic Arrows

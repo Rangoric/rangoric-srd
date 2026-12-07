@@ -14,6 +14,33 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: rhomphaia
+    name: "Rhomphaia"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 100
+    cost: 1500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 2
+            die-sides: 4
+            multiplier: 3
+            reach: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 2
+            die-sides: 4
+            multiplier: 3
+            reach: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Rhomphaia

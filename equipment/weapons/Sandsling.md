@@ -10,6 +10,12 @@ weight-lb: 1
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+cards:
+  - id: sandsling
+    name: "Sandsling"
+    tags: [item, weapon, held, simple, weapon-group/thrown]
+    weight: 10
+    cost: 200
 ---
 
 # Sandsling

@@ -14,6 +14,33 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/thrown]
+cards:
+  - id: rang-blade
+    name: "Rang Blade"
+    tags: [item, weapon, held, exotic, one-handed, weapon-group/heavy-blades, weapon-group/thrown]
+    weight: 20
+    cost: 12000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            range: 30
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Rang Blade

@@ -15,6 +15,19 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Razor Disks|Razor Disks]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+cards:
+  - id: razor-disk-launcher
+    name: "Razor Disk Launcher"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
+    weight: 20
+    cost: 100
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    range: 30
+    damage-types: [slashing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Razor Disk Launcher

@@ -13,6 +13,35 @@ damage-type: "Bludgeoning, piercing, or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: poleaxe
+    name: "Poleaxe"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
+    uses: 2
+    weight: 120
+    cost: 2000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 8
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 8
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Poleaxe

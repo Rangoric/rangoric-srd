@@ -14,6 +14,19 @@ special: ["blocking", "disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+cards:
+  - id: sansetsukon
+    name: "Sansetsukon"
+    tags: [item, weapon, held, martial, two-handed, melee, blocking, disarm, monk, weapon-group/flails, weapon-group/monk]
+    uses: 2
+    weight: 30
+    cost: 800
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Sansetsukon

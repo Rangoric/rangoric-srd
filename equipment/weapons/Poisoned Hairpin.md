@@ -13,6 +13,17 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: poisoned-hairpin
+    name: "Poisoned Hairpin"
+    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
+    weight: 1
+    cost: 1500
+    die-count: 1
+    die-sides: 2
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Poisoned Hairpin

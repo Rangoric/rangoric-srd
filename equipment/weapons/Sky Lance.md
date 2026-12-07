@@ -13,6 +13,19 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+cards:
+  - id: sky-lance
+    name: "Sky Lance"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/spears]
+    uses: 2
+    weight: 100
+    cost: 106000
+    die-count: 1
+    die-sides: 12
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Sky Lance

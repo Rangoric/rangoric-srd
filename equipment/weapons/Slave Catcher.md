@@ -15,6 +15,39 @@ special: ["double", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/thrown]
+cards:
+  - id: slave-catcher
+    name: "Slave Catcher"
+    tags: [item, weapon, held, exotic, two-handed, double, trip, disarm, weapon-group/double, weapon-group/flails, weapon-group/thrown]
+    uses: 2
+    weight: 80
+    cost: 2500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end, melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 15
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end, melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Slave Catcher

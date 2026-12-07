@@ -11,6 +11,11 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: smoke-arrow
+    name: "Smoke Arrow"
+    tags: [item, weapon]
+    cost: 1000
 ---
 
 # Smoke Arrow

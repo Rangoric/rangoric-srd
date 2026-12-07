@@ -14,6 +14,31 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: shortspear
+    name: "Shortspear"
+    tags: [item, weapon, held, simple, one-handed, weapon-group/spears, weapon-group/thrown]
+    weight: 30
+    cost: 100
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            range: 20
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Shortspear

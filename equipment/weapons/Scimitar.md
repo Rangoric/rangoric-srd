@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: scimitar
+    name: "Scimitar"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    weight: 40
+    cost: 1500
+    die-count: 1
+    die-sides: 6
+    threat: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Scimitar

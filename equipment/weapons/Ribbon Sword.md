@@ -14,6 +14,19 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+cards:
+  - id: ribbon-sword
+    name: "Ribbon Sword"
+    tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/heavy-blades]
+    uses: 2
+    weight: 30
+    cost: 1500
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Ribbon Sword

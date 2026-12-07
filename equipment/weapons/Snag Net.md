@@ -12,6 +12,15 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
+cards:
+  - id: snag-net
+    name: "Snag Net"
+    tags: [item, weapon, held, exotic, ranged, thrown, trip, weapon-group/thrown]
+    weight: 100
+    cost: 3000
+    range: 10
+    attack-query: query-weapon-ranged-attack
+    defense: query-ac-touch
 ---
 
 # Snag Net

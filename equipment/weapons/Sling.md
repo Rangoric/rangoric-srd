@@ -14,6 +14,17 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Sling Bullets|Sling Bullets]]", "
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
+cards:
+  - id: sling
+    name: "Sling"
+    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/thrown]
+    weight: 0
+    die-count: 1
+    die-sides: 4
+    range: 50
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Sling

@@ -13,6 +13,20 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+cards:
+  - id: pike
+    name: "Pike"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
+    uses: 2
+    weight: 130
+    cost: 700
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    reach: 15
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Pike

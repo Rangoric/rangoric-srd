@@ -9,6 +9,12 @@ quantity: 10
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: sling-bullets
+    name: "Sling Bullets"
+    tags: [item, weapon]
+    weight: 50
+    cost: 10
 ---
 
 # Sling Bullets

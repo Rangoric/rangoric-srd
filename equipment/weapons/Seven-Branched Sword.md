@@ -16,6 +16,19 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
+cards:
+  - id: seven-branched-sword
+    name: "Seven-Branched Sword"
+    tags: [item, weapon, held, exotic, two-handed, melee, disarm, monk, weapon-group/heavy-blades, weapon-group/monk]
+    uses: 2
+    weight: 70
+    cost: 5000
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Seven-Branched Sword

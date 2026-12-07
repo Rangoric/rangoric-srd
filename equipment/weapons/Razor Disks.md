@@ -9,6 +9,12 @@ quantity: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: razor-disks
+    name: "Razor Disks"
+    tags: [item, weapon]
+    weight: 10
+    cost: 500
 ---
 
 # Razor Disks

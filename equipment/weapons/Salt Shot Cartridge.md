@@ -8,6 +8,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: salt-shot-cartridge
+    name: "Salt Shot Cartridge"
+    tags: [item, weapon]
+    cost: 1200
 ---
 
 # Salt Shot Cartridge

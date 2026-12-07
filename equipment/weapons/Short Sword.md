@@ -10,9 +10,21 @@ damage-medium: "1d6"
 critical: "19–20/x2"
 weight-lb: 2
 damage-type: "Piercing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: short-sword
+    name: "Short Sword"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    weight: 20
+    cost: 1000
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Short Sword

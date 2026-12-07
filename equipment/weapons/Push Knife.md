@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/close]
+cards:
+  - id: push-knife
+    name: "Push Knife"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    weight: 5
+    cost: 100
+    die-count: 1
+    die-sides: 3
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Push Knife

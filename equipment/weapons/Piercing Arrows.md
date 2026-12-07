@@ -16,6 +16,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: piercing-arrows
+    name: "Piercing Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 200
 ---
 
 # Piercing Arrows

@@ -19,6 +19,34 @@ special: ["scatter"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+cards:
+  - id: shotgun
+    name: "Shotgun"
+    tags: [item, weapon, held, exotic, two-handed, ranged, projectile, scatter, weapon-group/firearms]
+    uses: 2
+    weight: 120
+    cost: 500000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Near"
+            die-count: 1
+            die-sides: 8
+            range: 20
+            range-max: 100
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            defense: query-ac-touch
+          - name: "Far"
+            die-count: 1
+            die-sides: 8
+            range: 20
+            range-max: 200
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
 ---
 
 # Shotgun

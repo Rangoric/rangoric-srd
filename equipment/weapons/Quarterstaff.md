@@ -13,6 +13,28 @@ special: ["double", "monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/double, weapon-group/monk]
+cards:
+  - id: quarterstaff
+    name: "Quarterstaff"
+    tags: [item, weapon, held, simple, two-handed, melee, double, monk, weapon-group/double, weapon-group/monk]
+    uses: 2
+    weight: 40
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Quarterstaff

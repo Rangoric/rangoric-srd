@@ -6,9 +6,15 @@ category: "ammunition"
 cost-gp: 1
 weight-lb: 1
 quantity: 5
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: repeating-crossbow-bolts
+    name: "Repeating Crossbow Bolts"
+    tags: [item, weapon]
+    weight: 10
+    cost: 100
 ---
 
 # Repeating Crossbow Bolts

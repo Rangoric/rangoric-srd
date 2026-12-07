@@ -14,6 +14,17 @@ special: ["disarm", "trip", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
+cards:
+  - id: shang-gou
+    name: "Shang Gou"
+    tags: [item, weapon, held, martial, light-weapon, melee, disarm, trip, monk, weapon-group/monk]
+    weight: 10
+    cost: 600
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Shang Gou

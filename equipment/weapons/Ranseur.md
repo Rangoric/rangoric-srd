@@ -14,6 +14,20 @@ special: ["reach", "disarm"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: ranseur
+    name: "Ranseur"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, disarm, weapon-group/pole-arms]
+    uses: 2
+    weight: 120
+    cost: 1000
+    die-count: 2
+    die-sides: 4
+    multiplier: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Ranseur

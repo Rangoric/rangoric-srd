@@ -10,9 +10,21 @@ damage-medium: "1d6"
 critical: "18–20/x2"
 weight-lb: 2
 damage-type: "Piercing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: rapier
+    name: "Rapier"
+    tags: [item, weapon, held, martial, one-handed, melee, finesse, weapon-group/light-blades]
+    weight: 20
+    cost: 2000
+    die-count: 1
+    die-sides: 6
+    threat: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Rapier

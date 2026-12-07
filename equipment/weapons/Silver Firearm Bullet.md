@@ -8,6 +8,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: silver-firearm-bullet
+    name: "Silver Firearm Bullet"
+    tags: [item, weapon]
+    cost: 2500
 ---
 
 # Silver Firearm Bullet

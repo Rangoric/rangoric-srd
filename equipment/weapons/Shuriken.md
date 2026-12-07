@@ -16,6 +16,18 @@ special: ["monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
+cards:
+  - id: shuriken
+    name: "Shuriken"
+    tags: [item, weapon, held, exotic, ranged, thrown, monk, weapon-group/monk, weapon-group/thrown]
+    weight: 5
+    cost: 100
+    die-count: 1
+    die-sides: 2
+    range: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Shuriken
