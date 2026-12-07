@@ -28,7 +28,7 @@ treasure: "Standard"
 alignment: "Usually neutral"
 advancement: "—"
 level-adjustment: "—"
-group: "[[rangoric-srd/monsters/leshies/Leshy|Leshy]]"
+group: "[[rangoric-srd/monsters/leshys/Leshy|Leshy]]"
 tags: [creature-type/plant, leshy, shapechanger]
 status: draft
 pi-review: 2026-11-22
