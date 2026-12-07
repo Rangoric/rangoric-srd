@@ -263,8 +263,9 @@ views:
   - type: table
     name: "Wizard"
     filters:
-      and:
+      or:
         - file.inFolder("rangoric-srd/class-options/archetypes/wizard")
+        - note.class.contains("Wizard")
     order:
       - file.name
       - note.race
