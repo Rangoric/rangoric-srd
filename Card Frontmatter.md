@@ -68,7 +68,7 @@ cards:
 - **`name`**: optional; defaults to the note's file name.
 - **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags: a name means the same thing on a card as on a note (a `feat` card is a feat).
 - **Tags match exactly**, case and spelling: `held` and `Held` are different tags.
-- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`) or a limit (`on`, `limit`, `to`). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `for` or `for-tags` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), and `for` or `for-tags` makes it count only for some attacks ([[#Weapons]]).
+- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`), a limit (`on`, `limit`, `to`) or an override (`override`, see `overrides` below). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `for`, `for-tags` or `override` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), and `for` or `for-tags` makes it count only for some attacks ([[#Weapons]]).
 - **`steps`**: a query card's list of steps, each a map with one key naming its action and where its number comes from:
   - `add`, `subtract`, `multiply` or `divide` a whole number (`add: 10`);
   - the same with `-query` and a query card's id (`add-query: query-dexterity`);
@@ -91,6 +91,26 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-template: power-attack
+  ```
+
+- **`overrides`**: on a query card, the id of a shared query it stands in for. A card on a character switches it on with an effect `override: <its id>`, which counts like any effect (not while carried, and with `for` or `for-tags` only for the attacks it matches). The override's own `prerequisites` must also hold, checked each time the shared query is asked, not only when a card is added. Asking the shared query then gives the highest of its own answer and every override's that is switched on and met; a tie with the shared answer keeps the shared answer, so an override only ever raises a value; two tied overrides give the same answer, and the breakdown names the one whose card comes first on the character. `prerequisites` on a query card are read only on an override; on any other query card they are never checked. Build an override from the existing parts with `add-query` steps, never from the query it overrides: an override reading its own shared query, directly or through other queries or its prerequisites, is `query_cycle`. An empty `overrides`, or one that isn't text, is `bad_override`; one naming no usable query card is `unknown_query`, and one naming another override is `bad_override`; each skips the card. An `override` effect naming a card without `overrides`, or beside bonus or limit keys in the same effect, is `bad_override`; the card loads, and that effect does nothing:
+
+  ```yaml
+  - id: unarmored-defense
+    override: query-ac-unarmored-defense
+  - id: query-ac-unarmored-defense
+    name: "Unarmored Defense AC"
+    tags: [query]
+    overrides: query-ac
+    prerequisites:
+      - query: query-armor-worn
+        maximum: 0
+    steps:
+      - add-value: AC
+        best-of: [base, natural-armor, deflection]
+        sum-of: [dodge, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-wisdom-bonus
   ```
 
 - **`scalars`**: optional list of maps, the numbers every card made from the template keeps track of in play (charges, uses spent, coins). They change in play on their own, not through the card's values. Each has `id` (the same rule as card ids, unique in the list), optional `start` (a whole number, default 0) and optional `max` (a query card's id: spending counts up toward its answer instead of down to 0). A bad entry is `bad_scalars` and skips the card; a `max` naming no usable query card is reported with the query card problems (`unknown_query`). Adding a card may start a declared scalar at another value (a wand found with 37 charges). The `new-character` card's `scalars` are the character's own, `max` included; a character made before one was declared starts it at its `start`:
@@ -249,6 +269,8 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 | `applies-to-parent`                | `false` for a card that only holds things: queries don't see it or its contents ([[#Equipped and carried]]).                                                                                                                                                                                                                        |
 | `row`                              | On a sheet's row card: `value` (show a query's answer), `deck` (list a deck's cards) or `attacks` (list a deck's weapons' attacks) ([[#Character sheets]]).                                                                                                                                                                         |
 | `query`                            | A query card's id: what a `row: value` row shows, or what a prerequisites entry checks.                                                                                                                                                                                                                                             |
+| `overrides`                        | On a query card: the shared query it stands in for, while a card switches it on and its prerequisites hold; the highest answer wins ([[#Rules]]).                                                                                                                                                                                   |
+| `override`                         | In an effect: the override query card a card switches on (`override: query-ac-unarmored-defense`).                                                                                                                                                                                                                                  |
 | `deck`                             | On a `row: deck` or `row: attacks` row: the id of the character deck it lists.                                                                                                                                                                                                                                                      |
 | `die-count`, `die-sides`           | Damage dice for a Medium weapon, whole numbers from 1 (`die-count: 2`, `die-sides: 6` is 2d6; `die-sides: 1` is a fixed number). On an effect: extra dice ([[#Weapons]]).                                                                                                                                                           |
 | `threat`                           | How many faces of the d20 threaten a critical: 1 is 20 only (default), 2 is 19-20, 3 is 18-20. Counting faces makes Improved Critical a multiply.                                                                                                                                                                                   |
@@ -271,7 +293,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 `rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
-It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, and `unknown_template`, a `count-cards-by-template` step naming no card.
+It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step naming no card, and `bad_override`.
 
 ## Later
 
