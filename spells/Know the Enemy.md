@@ -36,4 +36,4 @@ _Divination_
 - **Defense**: None
 - **Spell Resistance**: No
 
-You commune with the divine, reflecting on one type of creature you encountered in the last day. You may make a Knowledge check regarding that creature type with a +10 insight bonus.
+You commune with the divine, reflecting on one type of creature you encountered in the last day. You may make a check to [[rangoric-srd/skills/Identifying Creatures|identify]] that creature type with a +10 insight bonus.
