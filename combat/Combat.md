@@ -87,7 +87,6 @@ cards:
     tags: [query]
     steps:
       - add-query: query-melee
-      - add-query: query-weapon-finesse
       - add-query: query-weapon-nonproficient
       - add-value: Attack
         best-of: [enhancement, luck, morale]
@@ -138,28 +137,6 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-template: martial-weapon-proficiency
-      - at-most: 1
-  - id: query-weapon-finesse
-    name: "Weapon Finesse"
-    tags: [query]
-    steps:
-      - add-query: query-dexterity-modifier
-      - subtract-query: query-strength-modifier
-      - at-least: 0
-      - multiply-query: query-weapon-finesse-allowed
-  - id: query-weapon-finesse-allowed
-    name: "Weapon Finesse Allowed"
-    tags: [query]
-    steps:
-      - count-subject-tags: light-weapon
-      - count-subject-tags: finesse
-      - at-most: 1
-      - multiply-query: query-has-weapon-finesse
-  - id: query-has-weapon-finesse
-    name: "Has Weapon Finesse"
-    tags: [query]
-    steps:
-      - count-cards-by-template: weapon-finesse
       - at-most: 1
   - id: query-weapon-strength-damage
     name: "Damage"

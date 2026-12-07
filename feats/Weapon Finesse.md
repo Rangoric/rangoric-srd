@@ -12,6 +12,23 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+    effects:
+      - override: query-weapon-melee-attack-finesse
+        for-tags: [light-weapon]
+      - override: query-weapon-melee-attack-finesse
+        for-tags: [finesse]
+  - id: query-weapon-melee-attack-finesse
+    name: "Melee Attack (Weapon Finesse)"
+    tags: [query]
+    overrides: query-weapon-melee-attack
+    steps:
+      - add-query: query-melee
+      - subtract-query: query-strength-modifier
+      - add-query: query-dexterity-modifier
+      - add-query: query-weapon-nonproficient
+      - add-value: Attack
+        best-of: [enhancement, luck, morale]
+        sum-of: [untyped, penalty]
 ---
 
 # Weapon Finesse

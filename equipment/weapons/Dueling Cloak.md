@@ -17,6 +17,7 @@ cards:
     weight: 30
     cost: 1500
     range: 10
+    range-max: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
 ---

@@ -418,6 +418,16 @@ cards:
     type: base
     magnitude: 1
     for: duck-blade
+  - id: exotic-weapon-proficiency-dueling-cloak
+    name: "Exotic Weapon Proficiency (Dueling Cloak)"
+    tags: [feat, fighter-bonus]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dueling-cloak
   - id: exotic-weapon-proficiency-dwarven-battlehammer
     name: "Exotic Weapon Proficiency (Dwarven Battlehammer)"
     tags: [feat, fighter-bonus]
@@ -950,6 +960,16 @@ cards:
     type: base
     magnitude: 1
     for: kyoketsu-shoge
+  - id: exotic-weapon-proficiency-lasso
+    name: "Exotic Weapon Proficiency (Lasso)"
+    tags: [feat, fighter-bonus]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: lasso
   - id: exotic-weapon-proficiency-light-repeating-crossbow
     name: "Exotic Weapon Proficiency (Light Repeating Crossbow)"
     tags: [feat, fighter-bonus]
