@@ -327,7 +327,7 @@ Smashing a weapon or shield with a slashing or bludgeoning weapon is accomplishe
 
 **Hardness**: Each object has hardness—a number that represents how well it resists damage. Whenever an object takes damage, subtract its hardness from the damage. Only damage in excess of its hardness is deducted from the object’s hit points (see Table: Common Armor, Weapon, and Shield Hardness and Hit Points; Table: Substance Hardness and Hit Points; and Table: Object Hardness and Hit Points).
 
-**Hit Points**: An object’s hit point total depends on what it is made of and how big it is (see Table: Common Armor, Weapon, and Shield Hardness and Hit Points; Table: Substance Hardness and Hit Points; and Table: Object Hardness and Hit Points). Objects that take damage equal to or greater than half their total hit points gain the [[rangoric-srd/rules/conditions/Broken (Condition)|broken]] condition. When an object’s hit points reach 0, it’s ruined.
+**Hit Points**: An object’s hit point total depends on what it is made of and how big it is (see Table: Common Armor, Weapon, and Shield Hardness and Hit Points; Table: Substance Hardness and Hit Points; and Table: Object Hardness and Hit Points). When an object’s hit points reach 0, it’s ruined.
 
 Very large objects have separate hit point totals for different sections.
 
@@ -345,7 +345,7 @@ _Magic Armor, Shields, and Weapons_: Each +1 of enhancement bonus adds 2 to the 
 
 _Vulnerability to Certain Attacks_: Certain attacks are especially successful against some objects. In such cases, attacks deal double their normal damage and may ignore the object’s hardness.
 
-_Damaged Objects_: A damaged object remains functional with the broken condition until the item’s hit points are reduced to 0, at which point it is destroyed.
+_Damaged Objects_: A damaged object remains functional with the [[rangoric-srd/rules/conditions/Broken (Condition)|broken]] condition until the item’s hit points are reduced to 0, at which point it is destroyed.
 
 Damaged (but not destroyed) objects can be repaired with the [[rangoric-srd/skills/Background#Making Things|Craft]] skill and a number of spells.
 

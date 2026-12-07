@@ -69,7 +69,7 @@ A caryatid column stands 7 feet tall and weighs 1,500 pounds. Caryatid columns a
 - _[[rangoric-srd/spells/Transmute Mud to Rock|Transmute mud to rock]]_ immediately heals any and all damage currently suffered by a caryatid column.
 - A _[[rangoric-srd/spells/Stone to Flesh|stone to flesh]]_ spell does not actually change the column's structure but negates its damage reduction and immunity to magic for 1 round.
 
-**[[rangoric-srd/monsters/abilities/Shatter Weapons|Shatter Weapons]] (Ex)**: Whenever a character strikes a caryatid column with a weapon (magical or nonmagical), the weapon takes 3d6 points of damage. Apply the weapon's hardness normally. Weapons that take any amount of damage in excess of their hardness gain the broken quality.
+**[[rangoric-srd/monsters/abilities/Shatter Weapons|Shatter Weapons]] (Ex)**: Whenever a character strikes a caryatid column with a weapon (magical or nonmagical), the weapon takes 3d6 points of damage. Apply the weapon's hardness normally. Weapons that take any amount of damage in excess of their hardness gain the [[rangoric-srd/rules/conditions/Broken (Condition)|broken]] condition.
 
 **[[rangoric-srd/monsters/abilities/Statue|Statue]] (Ex)**: A caryatid column can stand perfectly still, emulating a statue (usually one that is holding up the ceiling, like a carved column). An observer must succeed at a DC 20 Perception check to notice the caryatid column is alive. If a caryatid column initiates combat from this pose, it gains a +6 bonus on its initiative check.
 

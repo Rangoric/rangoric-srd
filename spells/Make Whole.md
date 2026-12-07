@@ -6,6 +6,7 @@ level:
   - "Clr 2"
   - "Occ 2"
   - "Psy 2"
+  - "Sor/Wiz 2"
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One object of up to 10 cu. ft./level or one construct creature of any size"
@@ -18,7 +19,7 @@ pi-review: scanned 2026-10-15
 
 _Transmutation_
 
-- **Level**: Clr 2, Occ 2, Psy 2
+- **Level**: Clr 2, Occ 2, Psy 2, Sor/Wiz 2
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One object of up to 10 cu. ft./level or one construct creature of any size
