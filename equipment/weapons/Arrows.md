@@ -6,9 +6,15 @@ category: "ammunition"
 cost-gp: 1
 weight-lb: 3
 quantity: 20
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: arrows
+    name: "Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 100
 ---
 
 # Arrows

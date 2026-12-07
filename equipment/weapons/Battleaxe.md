@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+cards:
+  - id: battleaxe
+    name: "Battleaxe"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/axes]
+    weight: 60
+    cost: 1000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Battleaxe

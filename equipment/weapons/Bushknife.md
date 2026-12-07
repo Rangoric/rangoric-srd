@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: bushknife
+    name: "Bushknife"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    weight: 40
+    cost: 1000
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Bushknife

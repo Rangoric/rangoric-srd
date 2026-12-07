@@ -11,6 +11,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: black-powder
+    name: "Black Powder"
+    tags: [item, weapon]
+    cost: 1000
 ---
 
 # Black Powder

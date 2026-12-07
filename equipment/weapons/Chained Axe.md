@@ -14,6 +14,19 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/flails]
+cards:
+  - id: chained-axe
+    name: "Chained Axe"
+    tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/axes, weapon-group/flails]
+    uses: 2
+    weight: 150
+    cost: 1500
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Chained Axe

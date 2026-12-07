@@ -15,6 +15,18 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Atlatl Dart|Atlatl Dart]]"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
+cards:
+  - id: atlatl
+    name: "Atlatl"
+    tags: [item, weapon, held, martial, ranged, projectile, weapon-group/thrown]
+    weight: 20
+    cost: 200
+    die-count: 1
+    die-sides: 6
+    range: 50
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Atlatl

@@ -15,6 +15,41 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: bane-spear
+    name: "Bane Spear"
+    tags: [item, weapon, held, exotic, two-handed, double, weapon-group/double, weapon-group/spears, weapon-group/thrown]
+    uses: 2
+    weight: 70
+    cost: 5000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end, melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            range: 20
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end, melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Bane Spear

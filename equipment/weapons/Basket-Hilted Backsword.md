@@ -13,6 +13,30 @@ damage-type: "Slashing or bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: basket-hilted-backsword
+    name: "Basket-Hilted Backsword"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    weight: 60
+    cost: 2000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 6
+            threat: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 4
+            threat: 3
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Basket-Hilted Backsword

@@ -14,6 +14,20 @@ special: ["blocking", "brace", "disarm", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: bill
+    name: "Bill"
+    tags: [item, weapon, held, martial, two-handed, melee, blocking, brace, disarm, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 110
+    cost: 1100
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Bill

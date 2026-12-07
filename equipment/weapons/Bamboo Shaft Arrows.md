@@ -13,6 +13,12 @@ used-with: "tube arrow shooters"
 status: draft
 pi-review: 2026-11-23
 tags: [item, eastern]
+cards:
+  - id: bamboo-shaft-arrows
+    name: "Bamboo Shaft Arrows"
+    tags: [item, weapon]
+    weight: 5
+    cost: 100
 ---
 
 # Bamboo Shaft Arrows

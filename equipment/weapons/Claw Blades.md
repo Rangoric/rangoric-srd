@@ -13,6 +13,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: claw-blades
+    name: "Claw Blades"
+    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
+    weight: 20
+    cost: 30500
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Claw Blades

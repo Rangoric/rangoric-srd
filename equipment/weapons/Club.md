@@ -13,6 +13,30 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers, weapon-group/thrown]
+cards:
+  - id: club
+    name: "Club"
+    tags: [item, weapon, held, simple, one-handed, weapon-group/hammers, weapon-group/thrown]
+    weight: 30
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            range: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Club

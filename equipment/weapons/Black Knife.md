@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: black-knife
+    name: "Black Knife"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
+    weight: 5
+    cost: 200
+    die-count: 1
+    die-sides: 3
+    threat: 2
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Black Knife

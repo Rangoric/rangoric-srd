@@ -8,6 +8,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: adamantine-firearm-bullet
+    name: "Adamantine Firearm Bullet"
+    tags: [item, weapon]
+    cost: 6100
 ---
 
 # Adamantine Firearm Bullet

@@ -10,6 +10,12 @@ used-with: "slaver's crossbows"
 status: draft
 pi-review: 2026-11-16
 tags: [item]
+cards:
+  - id: bolas-bolts
+    name: "Bolas Bolts"
+    tags: [item, weapon]
+    weight: 40
+    cost: 2000
 ---
 
 # Bolas Bolts

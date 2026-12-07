@@ -15,6 +15,18 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Blowgun Darts|Blowgun Darts]]"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/thrown]
+cards:
+  - id: blowgun
+    name: "Blowgun"
+    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/thrown]
+    weight: 10
+    cost: 200
+    die-count: 1
+    die-sides: 2
+    range: 20
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Blowgun

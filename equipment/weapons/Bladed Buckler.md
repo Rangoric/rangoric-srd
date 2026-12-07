@@ -13,6 +13,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: bladed-buckler
+    name: "Bladed Buckler"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
+    weight: 60
+    cost: 2000
+    die-count: 1
+    die-sides: 6
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Bladed Buckler

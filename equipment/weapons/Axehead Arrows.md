@@ -14,6 +14,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: axehead-arrows
+    name: "Axehead Arrows"
+    tags: [item, weapon]
+    weight: 70
+    cost: 500
 ---
 
 # Axehead Arrows

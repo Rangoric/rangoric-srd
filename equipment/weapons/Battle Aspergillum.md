@@ -13,6 +13,17 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/hammers]
+cards:
+  - id: battle-aspergillum
+    name: "Battle Aspergillum"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/hammers]
+    weight: 40
+    cost: 500
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Battle Aspergillum

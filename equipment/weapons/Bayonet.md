@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/light-blades]
+cards:
+  - id: bayonet
+    name: "Bayonet"
+    tags: [item, weapon, held, simple, two-handed, melee, weapon-group/close, weapon-group/light-blades]
+    uses: 2
+    weight: 10
+    cost: 500
+    die-count: 1
+    die-sides: 6
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Bayonet

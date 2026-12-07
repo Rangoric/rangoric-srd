@@ -14,6 +14,19 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: chainblade
+    name: "Chainblade"
+    tags: [item, weapon, held, exotic, one-handed, melee, reach, weapon-group/heavy-blades]
+    weight: 60
+    cost: 30000
+    die-count: 1
+    die-sides: 8
+    threat: 4
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Chainblade

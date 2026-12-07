@@ -12,6 +12,19 @@ damage-type: "Piercing and slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+cards:
+  - id: battering-axe
+    name: "Battering Axe"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes]
+    uses: 2
+    weight: 400
+    cost: 20000
+    die-count: 3
+    die-sides: 6
+    multiplier: 3
+    damage-types: [piercing, slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Battering Axe

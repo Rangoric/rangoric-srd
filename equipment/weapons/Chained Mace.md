@@ -14,6 +14,17 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
+cards:
+  - id: chained-mace
+    name: "Chained Mace"
+    tags: [item, weapon, held, simple, one-handed, melee, trip, disarm, weapon-group/flails]
+    weight: 120
+    cost: 7500
+    die-count: 1
+    die-sides: 8
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Chained Mace

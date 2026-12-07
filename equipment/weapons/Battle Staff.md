@@ -13,6 +13,29 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+cards:
+  - id: battle-staff
+    name: "Battle Staff"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 150
+    cost: 1000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: ""
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: ""
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Battle Staff

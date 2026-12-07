@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: buckler-blade
+    name: "Buckler-Blade"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
+    weight: 60
+    cost: 3000
+    die-count: 1
+    die-sides: 4
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Buckler-Blade
