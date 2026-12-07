@@ -14,6 +14,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/pole-arms]
+cards:
+  - id: extended-rafters-pick
+    name: "Extended Rafter's Pick"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/axes, weapon-group/pole-arms]
+    uses: 2
+    weight: 80
+    cost: 25000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Extended Rafter's Pick

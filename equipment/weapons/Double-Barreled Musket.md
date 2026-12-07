@@ -18,6 +18,36 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+cards:
+  - id: double-barreled-musket
+    name: "Double-Barreled Musket"
+    tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
+    uses: 2
+    weight: 110
+    cost: 250000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Near"
+            die-count: 1
+            die-sides: 12
+            multiplier: 4
+            range: 40
+            range-max: 40
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            defense: query-ac-touch
+          - name: "Far"
+            die-count: 1
+            die-sides: 12
+            multiplier: 4
+            range: 40
+            range-max: 200
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
 ---
 
 # Double-Barreled Musket

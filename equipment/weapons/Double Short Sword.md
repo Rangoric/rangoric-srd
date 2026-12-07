@@ -14,6 +14,31 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/double]
+cards:
+  - id: double-short-sword
+    name: "Double Short Sword"
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, double, weapon-group/heavy-blades, weapon-group/double]
+    uses: 2
+    weight: 50
+    cost: 3000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Double Short Sword

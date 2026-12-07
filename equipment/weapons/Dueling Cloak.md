@@ -10,6 +10,15 @@ weight-lb: 3
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+cards:
+  - id: dueling-cloak
+    name: "Dueling Cloak"
+    tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    weight: 30
+    cost: 1500
+    range: 10
+    attack-query: query-weapon-ranged-attack
+    defense: query-ac-touch
 ---
 
 # Dueling Cloak

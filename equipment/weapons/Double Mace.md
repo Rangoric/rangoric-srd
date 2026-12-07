@@ -14,6 +14,29 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/hammers]
+cards:
+  - id: double-mace
+    name: "Double Mace"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
+    uses: 2
+    weight: 220
+    cost: 7000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Double Mace

@@ -14,6 +14,18 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades, weapon-group/monk]
+cards:
+  - id: emei-piercer
+    name: "Emei Piercer"
+    tags: [item, weapon, held, exotic, light-weapon, melee, finesse, monk, weapon-group/light-blades, weapon-group/monk]
+    weight: 5
+    cost: 200
+    die-count: 1
+    die-sides: 3
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Emei Piercer

@@ -14,6 +14,18 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
+cards:
+  - id: double-chicken-saber
+    name: "Double Chicken Saber"
+    tags: [item, weapon, held, martial, one-handed, melee, disarm, monk, weapon-group/heavy-blades, weapon-group/monk]
+    weight: 30
+    cost: 1200
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Double Chicken Saber

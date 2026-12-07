@@ -22,6 +22,17 @@ armor-row:
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/close]
+cards:
+  - id: dwarven-boulder-helmet
+    name: "Dwarven Boulder Helmet"
+    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/close]
+    weight: 100
+    cost: 2000
+    die-count: 1
+    die-sides: 4
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Dwarven Boulder Helmet

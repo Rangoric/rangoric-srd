@@ -13,6 +13,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: flight-arrows
+    name: "Flight Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 200
 ---
 
 # Flight Arrows

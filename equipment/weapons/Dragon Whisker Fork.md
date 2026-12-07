@@ -15,6 +15,32 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: dragon-whisker-fork
+    name: "Dragon Whisker Fork"
+    tags: [item, weapon, held, martial, two-handed, trip, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
+    uses: 2
+    weight: 70
+    cost: 2000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 2
+            die-sides: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 2
+            die-sides: 4
+            range: 20
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Dragon Whisker Fork

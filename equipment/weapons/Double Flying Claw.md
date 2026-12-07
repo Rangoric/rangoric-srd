@@ -14,6 +14,17 @@ special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
+cards:
+  - id: double-flying-claw
+    name: "Double Flying Claw"
+    tags: [item, weapon, held, exotic, one-handed, melee, disarm, trip, double, weapon-group/flails]
+    weight: 40
+    cost: 1800
+    die-count: 1
+    die-sides: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Double Flying Claw

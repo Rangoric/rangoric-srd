@@ -14,6 +14,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+cards:
+  - id: dwarven-charge-breaker-pike
+    name: "Dwarven Charge Breaker Pike"
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/spears]
+    uses: 2
+    weight: 10
+    cost: 7000
+    die-count: 2
+    die-sides: 4
+    multiplier: 3
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Dwarven Charge Breaker Pike

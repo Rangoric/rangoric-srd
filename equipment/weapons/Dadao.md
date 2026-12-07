@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+cards:
+  - id: dadao
+    name: "Dadao"
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    weight: 50
+    cost: 2500
+    die-count: 1
+    die-sides: 6
+    threat: 2
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Dadao

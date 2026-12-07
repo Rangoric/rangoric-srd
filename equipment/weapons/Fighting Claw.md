@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: fighting-claw
+    name: "Fighting Claw"
+    tags: [item, weapon, held, simple, one-handed, melee, weapon-group/close]
+    weight: 20
+    cost: 500
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Fighting Claw

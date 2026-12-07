@@ -12,6 +12,13 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: flask-launcher
+    name: "Flask Launcher"
+    tags: [item, weapon, held, martial, weapon-group/crossbows]
+    uses: 2
+    weight: 80
+    cost: 5000
 ---
 
 # Flask Launcher

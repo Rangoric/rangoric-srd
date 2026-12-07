@@ -14,6 +14,29 @@ special: ["double", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/double, weapon-group/flails]
+cards:
+  - id: dire-flail
+    name: "Dire Flail"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, disarm, trip, weapon-group/double, weapon-group/flails]
+    uses: 2
+    weight: 100
+    cost: 9000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Dire Flail

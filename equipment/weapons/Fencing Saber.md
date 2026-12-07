@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: fencing-saber
+    name: "Fencing Saber"
+    tags: [item, weapon, held, martial, light-weapon, melee, finesse, weapon-group/light-blades]
+    weight: 30
+    cost: 2000
+    die-count: 1
+    die-sides: 6
+    threat: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Fencing Saber

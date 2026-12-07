@@ -14,6 +14,31 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: elven-light-spear
+    name: "Elven Light Spear"
+    tags: [item, weapon, held, exotic, one-handed, finesse, weapon-group/spears, weapon-group/thrown]
+    weight: 40
+    cost: 1500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 8
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 8
+            range: 20
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Elven Light Spear

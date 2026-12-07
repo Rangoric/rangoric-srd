@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+cards:
+  - id: double-headed-axe
+    name: "Double-Headed Axe"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
+    uses: 2
+    weight: 150
+    cost: 4000
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Double-Headed Axe

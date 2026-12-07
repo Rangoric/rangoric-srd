@@ -14,6 +14,29 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
+cards:
+  - id: dragon-head-chain
+    name: "Dragon Head Chain"
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, trip, disarm, double, weapon-group/flails]
+    uses: 2
+    weight: 30
+    cost: 1000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 4
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Dragon Head Chain

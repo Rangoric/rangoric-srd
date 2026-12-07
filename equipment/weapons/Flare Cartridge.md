@@ -8,6 +8,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: flare-cartridge
+    name: "Flare Cartridge"
+    tags: [item, weapon]
+    cost: 1000
 ---
 
 # Flare Cartridge

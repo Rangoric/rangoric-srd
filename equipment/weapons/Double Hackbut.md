@@ -18,6 +18,36 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+cards:
+  - id: double-hackbut
+    name: "Double Hackbut"
+    tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
+    uses: 2
+    weight: 180
+    cost: 400000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Near"
+            die-count: 2
+            die-sides: 12
+            multiplier: 4
+            range: 50
+            range-max: 50
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            defense: query-ac-touch
+          - name: "Far"
+            die-count: 2
+            die-sides: 12
+            multiplier: 4
+            range: 50
+            range-max: 250
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
 ---
 
 # Double Hackbut

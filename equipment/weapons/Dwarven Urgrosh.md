@@ -14,6 +14,31 @@ special: ["double", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/double]
+cards:
+  - id: dwarven-urgrosh
+    name: "Dwarven Urgrosh"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, brace, weapon-group/double]
+    uses: 2
+    weight: 120
+    cost: 5000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Dwarven Urgrosh

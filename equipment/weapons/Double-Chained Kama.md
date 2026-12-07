@@ -16,6 +16,31 @@ special: ["double", "monk", "reach", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/monk, eastern]
+cards:
+  - id: double-chained-kama
+    name: "Double-Chained Kama"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, monk, reach, trip, disarm, weapon-group/double, weapon-group/flails, weapon-group/monk]
+    uses: 2
+    weight: 40
+    cost: 800
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            reach: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            reach: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Double-Chained Kama

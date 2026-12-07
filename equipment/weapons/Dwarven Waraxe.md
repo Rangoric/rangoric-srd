@@ -10,9 +10,35 @@ damage-medium: "1d10"
 critical: "x3"
 weight-lb: 8
 damage-type: "Slashing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+cards:
+  - id: dwarven-waraxe
+    name: "Dwarven Waraxe"
+    tags: [item, weapon, held, melee, weapon-group/axes]
+    weight: 80
+    cost: 3000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Dwarven Waraxe

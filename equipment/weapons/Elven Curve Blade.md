@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: elven-curve-blade
+    name: "Elven Curve Blade"
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, weapon-group/heavy-blades]
+    uses: 2
+    weight: 70
+    cost: 8000
+    die-count: 1
+    die-sides: 10
+    threat: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Elven Curve Blade

@@ -14,6 +14,50 @@ damage-type: "Piercing or slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+cards:
+  - id: dagger
+    name: "Dagger"
+    tags: [item, weapon, held, simple, light-weapon, weapon-group/light-blades, weapon-group/thrown]
+    weight: 10
+    cost: 200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee, piercing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Melee, slashing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, piercing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, slashing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            range: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Dagger
