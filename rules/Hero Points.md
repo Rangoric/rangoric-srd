@@ -1,6 +1,6 @@
 ---
 srd-type: "rule"
-section: "Unearthed Arcana"
+section: "Rules"
 status: draft
 pi-review: 2026-11-13
 ---
@@ -9,7 +9,7 @@ pi-review: 2026-11-13
 
 There are moments in any struggle that influence the outcome. Does the brave warrior lay low the villain before he can finish casting a devastating spell? Does the sly rogue avoid detection as she sneaks into the giant chieftain’s lair? Does the pious cleric finish casting her healing spell before the rain of arrows ends the life of her companions? Just a few die rolls decide each of these critical moments, and while failure is always a possibility, true heroes find a way to succeed, despite the odds. Hero points represent this potential for greatness. They give heroes the chance to succeed even when the dice turn against them.
 
-Hero points are an optional rule. [[rangoric-srd/unearthed-arcana/Action Points|Action points]] are a similar optional rule that fills much the same role.
+Hero points are an optional rule.
 
 Hero points are only awarded to player characters. NPCs, [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companions]], [[rangoric-srd/class-options/familiars/Familiars|familiars]], cohorts, and mounts do not receive hero points. Unlike other points in the game, hero points do not renew over time or with rest. Once spent, they are gone forever. Hero points are awarded as a character gains levels or whenever a character accomplishes a truly heroic feat. The GM is the final arbiter on the award and use of hero points.
 
@@ -38,8 +38,6 @@ Each character begins play with 1 hero point, regardless of her level. In additi
 **Heroic Acts**: Whenever a character performs an exceptionally heroic act, she can be awarded a hero point. This might include anything from slaying an evil dragon when the rest of the group has fled to rescuing townsfolk from a burning building despite being terribly wounded. It does not have to be related to combat. Convincing the reticent king to send troops to help with a bandit problem or successfully jumping a wide chasm might earn a character a hero point, depending on the circumstances. A hero point should only be awarded if the character involved did not spend a hero point to accomplish the task.
 
 **Return from the Dead**: When a character dies, she does not lose any hero points she has accumulated. If she died with no hero points remaining, she gains 1 hero point when she is brought back from the dead through powerful magic, such as _[[rangoric-srd/spells/Raise Dead|raise dead]]_ or _[[rangoric-srd/spells/Resurrection|resurrection]]_.
-
-**Maximum Hero Points**: Characters can have no more than 3 hero points at any one time. Excess hero points are lost. ^hero-points-maximum
 
 ### Using Hero Points
 
