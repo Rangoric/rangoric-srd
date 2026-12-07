@@ -572,6 +572,8 @@ Pathfinder Campaign Setting: Heaven Unleashed © 2016, Paizo Inc.; Authors: Judy
 
 Pathfinder Campaign Setting: Hell Unleashed © 2015, Paizo Inc.; Authors: F. Wesley Schneider and Jerome Virnich.
 
+Pathfinder Campaign Setting: Horror Realms © 2016, Paizo Inc.; Author: Thurston Hillman, Tim Hitchcock, James Jacobs, Patrick Renie, David N. Ross, and Linda Zayas-Palmer.
+
 Pathfinder Campaign Setting: Horsemen of the Apocalypse: Book of the Damned, Vol. 3 © 2011, Paizo Publishing, LLC; Author: Todd Stewart.
 
 Pathfinder Campaign Setting: Inner Sea Bestiary © 2012, Paizo Publishing, LLC; Authors: Jim Groves, James Jacobs, Rob McCreary, Erik Mona, Jason Nelson, Patrick Renie, F. Wesley Schneider, James L. Sutter, Russ Taylor, and Greg A. Vaughan.
@@ -963,6 +965,8 @@ Pathfinder Player Companion: Faiths & Philosophies © 2013, Paizo Publishing, LL
 Pathfinder Player Companion: Familiar Folio © 2015, Paizo Inc.; Authors: Will McCardell, Philip Minchin, Mark Seifter, and Jerome Virnich.
 
 Pathfinder Player Companion: Giant Hunter's Handbook © 2014, Paizo Inc.; Authors: Alexander Augunas, Luis Loza, Ron Lundeen, and David Ross.
+
+Pathfinder Player Companion: Goblins of Golarion. © 2011, Paizo Publishing, LLC; Author: James Jacobs, Hal Maclean, and Richard Pett.
 
 Pathfinder Player Companion: Halflings of Golarion. Copyright 2010, Paizo Publishing, LLC; Authors: Hal MacLean and Amber E. Scott.
 
