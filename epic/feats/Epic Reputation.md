@@ -1,0 +1,11 @@
+---
+srd-type: "feat"
+section: "Epic"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [epic]
+---
+
+# Epic Reputation
+
+Benefit: The character gains a +4 bonus on Deception, Persuasion, Intimidation, and Performance checks.

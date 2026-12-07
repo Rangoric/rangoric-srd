@@ -1,0 +1,13 @@
+---
+srd-type: "feat"
+section: "Epic"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [fighter-bonus, epic]
+---
+
+# Superior Initiative
+
+Prerequisite: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]].
+
+Benefit: The character gets a +8 bonus on initiative checks. This bonus overlaps (does not stack with) the bonus from Improved Initiative.

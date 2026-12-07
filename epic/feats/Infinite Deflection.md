@@ -1,0 +1,13 @@
+---
+srd-type: "feat"
+section: "Epic"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [fighter-bonus, epic]
+---
+
+# Infinite Deflection
+
+Prerequisites: Dex 25, [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deflect Arrows|Deflect Arrows]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]].
+
+Benefit: The character may perform any number of deflections each round, as the Deflect Arrows feat.

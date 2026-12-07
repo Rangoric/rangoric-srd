@@ -206,23 +206,23 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 41–44 | [[rangoric-srd/magic-items/weapon-abilities/Undead Creator, Major\|Undead Creator, Major]]                                | +5                    |
 | 44–47 | [[rangoric-srd/magic-items/weapon-abilities/Vampiric, Greater\|Vampiric, Greater]]                                        | +5                    |
 | 48–50 | [[rangoric-srd/magic-items/weapon-abilities/Vorpal\|Vorpal]]                                                              | +5                    |
-| 51–53 | [[rangoric-srd/magic-items/weapon-abilities/Acidic Blast\|Acidic Blast]]                                                  | +6                    |
-| 54–56 | [[rangoric-srd/magic-items/weapon-abilities/Distant Shot (Epic Weapon Special Ability)\|Distant Shot]]                    | +6                    |
+| 51–53 | [[rangoric-srd/epic/magic-items/weapon-abilities/Acidic Blast\|Acidic Blast]]                                             | +6                    |
+| 54–56 | [[rangoric-srd/epic/magic-items/weapon-abilities/Distant Shot (Epic Weapon Special Ability)\|Distant Shot]]               | +6                    |
 | 57–59 | [[rangoric-srd/magic-items/armor-abilities/Echotrapping (Armor Special Ability)\|Echotrapping]]                           | +6                    |
-| 60–63 | [[rangoric-srd/magic-items/weapon-abilities/Fiery Blast\|Fiery Blast]]                                                    | +6                    |
-| 64–67 | [[rangoric-srd/magic-items/weapon-abilities/Icy Blast\|Icy Blast]]                                                        | +6                    |
-| 68–70 | [[rangoric-srd/magic-items/weapon-abilities/Lightning Blast\|Lightning Blast]]                                            | +6                    |
-| 71–73 | [[rangoric-srd/magic-items/weapon-abilities/Mighty Disruption\|Mighty Disruption]]                                        | +6                    |
-| 74–77 | [[rangoric-srd/magic-items/weapon-abilities/Sonic Blast\|Sonic Blast]]                                                    | +6                    |
+| 60–63 | [[rangoric-srd/epic/magic-items/weapon-abilities/Fiery Blast\|Fiery Blast]]                                               | +6                    |
+| 64–67 | [[rangoric-srd/epic/magic-items/weapon-abilities/Icy Blast\|Icy Blast]]                                                   | +6                    |
+| 68–70 | [[rangoric-srd/epic/magic-items/weapon-abilities/Lightning Blast\|Lightning Blast]]                                       | +6                    |
+| 71–73 | [[rangoric-srd/epic/magic-items/weapon-abilities/Mighty Disruption\|Mighty Disruption]]                                   | +6                    |
+| 74–77 | [[rangoric-srd/epic/magic-items/weapon-abilities/Sonic Blast\|Sonic Blast]]                                               | +6                    |
 | 78–80 | [[rangoric-srd/magic-items/weapon-abilities/Sync\|Sync]]                                                                  | +6                    |
-| 81–84 | [[rangoric-srd/magic-items/weapon-abilities/Triple-Throw\|Triple-Throw]]                                                  | +6                    |
-| 85–87 | [[rangoric-srd/magic-items/weapon-abilities/Unerring Accuracy\|Unerring Accuracy]]                                        | +6                    |
+| 81–84 | [[rangoric-srd/epic/magic-items/weapon-abilities/Triple-Throw\|Triple-Throw]]                                             | +6                    |
+| 85–87 | [[rangoric-srd/epic/magic-items/weapon-abilities/Unerring Accuracy\|Unerring Accuracy]]                                   | +6                    |
 | 88–90 | [[rangoric-srd/magic-items/armor-abilities/Dread (Armor Special Ability)\|Dread]]                                         | +7                    |
-| 91–92 | [[rangoric-srd/magic-items/weapon-abilities/Anarchic Power\|Anarchic Power]]                                              | +8                    |
-| 93–94 | [[rangoric-srd/magic-items/weapon-abilities/Axiomatic Power\|Axiomatic Power]]                                            | +8                    |
-| 95–96 | [[rangoric-srd/magic-items/weapon-abilities/Everdancing\|Everdancing]]                                                    | +8                    |
-| 97–98 | [[rangoric-srd/magic-items/weapon-abilities/Holy Power\|Holy Power]]                                                      | +8                    |
-| 99–00 | [[rangoric-srd/magic-items/weapon-abilities/Unholy Power\|Unholy Power]]                                                  | +8                    |
+| 91–92 | [[rangoric-srd/epic/magic-items/weapon-abilities/Anarchic Power\|Anarchic Power]]                                         | +8                    |
+| 93–94 | [[rangoric-srd/epic/magic-items/weapon-abilities/Axiomatic Power\|Axiomatic Power]]                                       | +8                    |
+| 95–96 | [[rangoric-srd/epic/magic-items/weapon-abilities/Everdancing\|Everdancing]]                                               | +8                    |
+| 97–98 | [[rangoric-srd/epic/magic-items/weapon-abilities/Holy Power\|Holy Power]]                                                 | +8                    |
+| 99–00 | [[rangoric-srd/epic/magic-items/weapon-abilities/Unholy Power\|Unholy Power]]                                             | +8                    |
 
 **Bane Weapons**
 
@@ -337,20 +337,20 @@ _This is an optional set of random tables._ They roll among the special abilitie
 
 **Weapons by Class**
 
-| Class             | Weapons                                                                                                                                                                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Assassins         | [[rangoric-srd/magic-items/weapons/Assassin’s Dagger\|Assassin’s Dagger]], [[rangoric-srd/magic-items/weapons/Dagger of Venom\|Dagger of Venom]], [[rangoric-srd/magic-items/weapons/Shadow Dagger\|Shadow Dagger]], [[rangoric-srd/magic-items/weapons/Silent Dagger\|Silent Dagger]]       |
-| Barbarians        | [[rangoric-srd/magic-items/weapons/Axe of the Berserker\|Axe of the Berserker]], [[rangoric-srd/magic-items/weapons/Chaosbringer\|Chaosbringer]]                                                                                                                                             |
-| Bards             | [[rangoric-srd/magic-items/weapons/Flute Sword\|Flute Sword]], [[rangoric-srd/magic-items/weapons/Harp Bow\|Harp Bow]], [[rangoric-srd/magic-items/weapons/Requiem Flute\|Requiem Flute]], [[rangoric-srd/magic-items/weapons/Slapstick\|Slapstick]]                                         |
-| Blackguards       | [[rangoric-srd/magic-items/weapons/Unholy Despoiler\|Unholy Despoiler]], [[rangoric-srd/magic-items/weapons/Unholy Vindicator\|Unholy Vindicator]]                                                                                                                                           |
-| Clerics           | [[rangoric-srd/magic-items/weapons/Death Blade\|Death Blade]], [[rangoric-srd/magic-items/weapons/Domain Rod, Air\|Domain Rods]], [[rangoric-srd/magic-items/weapons/Finaldeath\|Finaldeath]], [[rangoric-srd/magic-items/weapons/Scabrous Mace\|Scabrous Mace]]                             |
-| Druids            | [[rangoric-srd/magic-items/weapons/Elemental Fork\|Elemental Fork]], [[rangoric-srd/magic-items/weapons/Staff of the Summoner\|Staff of the Summoner]], [[rangoric-srd/magic-items/weapons/Stormcaller\|Stormcaller]], [[rangoric-srd/magic-items/weapons/Sylvan Scimitar\|Sylvan Scimitar]] |
-| Fighters          | [[rangoric-srd/magic-items/weapons/Shatterspike\|Shatterspike]], [[rangoric-srd/magic-items/weapons/Sword of Power\|Sword of Power]]                                                                                                                                                         |
-| Monks             | [[rangoric-srd/magic-items/weapons/Gauntlets of the Master\|Gauntlets of the Master]], [[rangoric-srd/magic-items/weapons/Martial Gloves +1\|Martial Gloves]]                                                                                                                                |
-| Paladins          | [[rangoric-srd/magic-items/weapons/Hammer of the Sun\|Hammer of the Sun]], [[rangoric-srd/magic-items/weapons/Holy Avenger\|Holy Avenger]], [[rangoric-srd/magic-items/weapons/Holy Devastator\|Holy Devastator]], [[rangoric-srd/magic-items/weapons/Soulcleanser\|Soulcleanser]]           |
-| Rangers           | [[rangoric-srd/magic-items/weapons/Razor of Flensing\|Razor of Flensing]], [[rangoric-srd/magic-items/weapons/Trickle Sword\|Trickle Sword]]                                                                                                                                                 |
-| Rogues            | [[rangoric-srd/magic-items/weapons/Backstabber\|Backstabber Sword]], [[rangoric-srd/magic-items/weapons/Dagger of Venom\|Dagger of Venom]], [[rangoric-srd/magic-items/weapons/Picker Picker\|Picker Picker]], [[rangoric-srd/magic-items/weapons/Sword of Subtlety\|Sword of Subtlety]]     |
-| Sorcerers/Wizards | [[rangoric-srd/magic-items/weapons/Dagger of Souls\|Dagger of Souls]], [[rangoric-srd/magic-items/weapons/School Staves\|School Staves]]                                                                                                                                                     |
+| Class             | Weapons                                                                                                                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Assassins         | [[rangoric-srd/magic-items/weapons/Assassin’s Dagger\|Assassin’s Dagger]], [[rangoric-srd/magic-items/weapons/Dagger of Venom\|Dagger of Venom]], [[rangoric-srd/magic-items/weapons/Shadow Dagger\|Shadow Dagger]], [[rangoric-srd/magic-items/weapons/Silent Dagger\|Silent Dagger]]        |
+| Barbarians        | [[rangoric-srd/magic-items/weapons/Axe of the Berserker\|Axe of the Berserker]], [[rangoric-srd/epic/magic-items/weapons/Chaosbringer\|Chaosbringer]]                                                                                                                                         |
+| Bards             | [[rangoric-srd/magic-items/weapons/Flute Sword\|Flute Sword]], [[rangoric-srd/magic-items/weapons/Harp Bow\|Harp Bow]], [[rangoric-srd/magic-items/weapons/Requiem Flute\|Requiem Flute]], [[rangoric-srd/magic-items/weapons/Slapstick\|Slapstick]]                                          |
+| Blackguards       | [[rangoric-srd/epic/magic-items/weapons/Unholy Despoiler\|Unholy Despoiler]], [[rangoric-srd/magic-items/weapons/Unholy Vindicator\|Unholy Vindicator]]                                                                                                                                       |
+| Clerics           | [[rangoric-srd/magic-items/weapons/Death Blade\|Death Blade]], [[rangoric-srd/magic-items/weapons/Domain Rod, Air\|Domain Rods]], [[rangoric-srd/epic/magic-items/weapons/Finaldeath\|Finaldeath]], [[rangoric-srd/magic-items/weapons/Scabrous Mace\|Scabrous Mace]]                         |
+| Druids            | [[rangoric-srd/magic-items/weapons/Elemental Fork\|Elemental Fork]], [[rangoric-srd/magic-items/weapons/Staff of the Summoner\|Staff of the Summoner]], [[rangoric-srd/magic-items/weapons/Stormcaller\|Stormcaller]], [[rangoric-srd/magic-items/weapons/Sylvan Scimitar\|Sylvan Scimitar]]  |
+| Fighters          | [[rangoric-srd/magic-items/weapons/Shatterspike\|Shatterspike]], [[rangoric-srd/magic-items/weapons/Sword of Power\|Sword of Power]]                                                                                                                                                          |
+| Monks             | [[rangoric-srd/magic-items/weapons/Gauntlets of the Master\|Gauntlets of the Master]], [[rangoric-srd/magic-items/weapons/Martial Gloves +1\|Martial Gloves]]                                                                                                                                 |
+| Paladins          | [[rangoric-srd/magic-items/weapons/Hammer of the Sun\|Hammer of the Sun]], [[rangoric-srd/magic-items/weapons/Holy Avenger\|Holy Avenger]], [[rangoric-srd/epic/magic-items/weapons/Holy Devastator\|Holy Devastator]], [[rangoric-srd/magic-items/weapons/Soulcleanser\|Soulcleanser]]       |
+| Rangers           | [[rangoric-srd/magic-items/weapons/Razor of Flensing\|Razor of Flensing]], [[rangoric-srd/magic-items/weapons/Trickle Sword\|Trickle Sword]]                                                                                                                                                  |
+| Rogues            | [[rangoric-srd/epic/magic-items/weapons/Backstabber\|Backstabber Sword]], [[rangoric-srd/magic-items/weapons/Dagger of Venom\|Dagger of Venom]], [[rangoric-srd/magic-items/weapons/Picker Picker\|Picker Picker]], [[rangoric-srd/magic-items/weapons/Sword of Subtlety\|Sword of Subtlety]] |
+| Sorcerers/Wizards | [[rangoric-srd/magic-items/weapons/Dagger of Souls\|Dagger of Souls]], [[rangoric-srd/magic-items/weapons/School Staves\|School Staves]]                                                                                                                                                      |
 
 ## Armor and Shields
 
@@ -516,7 +516,7 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 1–10  | [[rangoric-srd/magic-items/armor-abilities/Spell Absorption (Armor Special Ability)\|Absorption, Spell]]            | +4                  |
 | 11–20 | [[rangoric-srd/magic-items/armor-abilities/Deflecting (Armor Special Ability)\|Deflecting (+3)]]                    | +4                  |
 | 21–30 | [[rangoric-srd/magic-items/armor-abilities/Echotrapping (Armor Special Ability)\|Echotrapping]]                     | +4                  |
-| 31–40 | [[rangoric-srd/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                           | +4                  |
+| 31–40 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                      | +4                  |
 | 41–50 | [[rangoric-srd/magic-items/armor-abilities/Phoenix (Armor Special Ability)\|Phoenix]]                               | +4                  |
 | 51–60 | [[rangoric-srd/magic-items/armor-abilities/Shifting, Greater\|Shifting, Greater]]                                   | +4                  |
 | 61–70 | [[rangoric-srd/magic-items/armor-abilities/Solace, Greater (Armor Special Ability)\|Solace, Greater]]               | +4                  |
@@ -532,25 +532,25 @@ _This is an optional set of random tables._ They roll among the special abilitie
 | 6–10  | [[rangoric-srd/magic-items/armor-abilities/Deflecting (Armor Special Ability)\|Deflecting (+4)]]                          | +5                  |
 | 11–15 | [[rangoric-srd/magic-items/armor-abilities/Echotrapping (Armor Special Ability)\|Echotrapping]]                           | +5                  |
 | 16–20 | [[rangoric-srd/magic-items/armor-abilities/Fortification\|Fortification, heavy]]                                          | +5                  |
-| 21–25 | [[rangoric-srd/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                                 | +5                  |
-| 26–30 | [[rangoric-srd/magic-items/armor-abilities/Negating\|Negating]]                                                           | +5                  |
+| 21–25 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                            | +5                  |
+| 26–30 | [[rangoric-srd/epic/magic-items/armor-abilities/Negating\|Negating]]                                                      | +5                  |
 | 31–35 | [[rangoric-srd/magic-items/armor-abilities/Spell Reflection, Greater (Armor Special Ability)\|Reflection, Greater Spell]] | +5                  |
 | 36–40 | [[rangoric-srd/magic-items/armor-abilities/Spell Resistance (Armor Special Ability)\|Spell Resistance (19)]]              | +5                  |
-| 41–44 | [[rangoric-srd/magic-items/armor-abilities/Acid Warding\|Acid Warding]]                                                   | +6                  |
-| 44–49 | [[rangoric-srd/magic-items/armor-abilities/Cold Warding\|Cold Warding]]                                                   | +6                  |
+| 41–44 | [[rangoric-srd/epic/magic-items/armor-abilities/Acid Warding\|Acid Warding]]                                              | +6                  |
+| 44–49 | [[rangoric-srd/epic/magic-items/armor-abilities/Cold Warding\|Cold Warding]]                                              | +6                  |
 | 50–54 | [[rangoric-srd/magic-items/armor-abilities/Echotrapping (Armor Special Ability)\|Echotrapping]]                           | +6                  |
-| 55–60 | [[rangoric-srd/magic-items/armor-abilities/Fire Warding\|Fire Warding]]                                                   | +6                  |
-| 61–64 | [[rangoric-srd/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                                 | +6                  |
-| 65–69 | [[rangoric-srd/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (21)]]                          | +6                  |
-| 70–75 | [[rangoric-srd/magic-items/armor-abilities/Infinite Arrow Deflection\|Infinite Arrow Deflection]]                         | +6                  |
-| 76–80 | [[rangoric-srd/magic-items/armor-abilities/Lightning Warding\|Lightning Warding]]                                         | +6                  |
-| 81–87 | [[rangoric-srd/magic-items/armor-abilities/Sonic Warding\|Sonic Warding]]                                                 | +6                  |
-| 88–89 | [[rangoric-srd/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                                 | +7                  |
-| 90–91 | [[rangoric-srd/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (23)]]                          | +7                  |
-| 92–94 | [[rangoric-srd/magic-items/armor-abilities/Exceptional Arrow Deflection\|Exceptional Arrow Deflection]]                   | +8                  |
-| 95–97 | [[rangoric-srd/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (25)]]                          | +8                  |
-| 98–99 | [[rangoric-srd/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (27)]]                          | +9                  |
-| 00    | [[rangoric-srd/magic-items/armor-abilities/Great Reflection\|Great Reflection]]                                           | +10                 |
+| 55–60 | [[rangoric-srd/epic/magic-items/armor-abilities/Fire Warding\|Fire Warding]]                                              | +6                  |
+| 61–64 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                            | +6                  |
+| 65–69 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (21)]]                     | +6                  |
+| 70–75 | [[rangoric-srd/epic/magic-items/armor-abilities/Infinite Arrow Deflection\|Infinite Arrow Deflection]]                    | +6                  |
+| 76–80 | [[rangoric-srd/epic/magic-items/armor-abilities/Lightning Warding\|Lightning Warding]]                                    | +6                  |
+| 81–87 | [[rangoric-srd/epic/magic-items/armor-abilities/Sonic Warding\|Sonic Warding]]                                            | +6                  |
+| 88–89 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Invulnerability\|Great Invulnerability]]                            | +7                  |
+| 90–91 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (23)]]                     | +7                  |
+| 92–94 | [[rangoric-srd/epic/magic-items/armor-abilities/Exceptional Arrow Deflection\|Exceptional Arrow Deflection]]              | +8                  |
+| 95–97 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (25)]]                     | +8                  |
+| 98–99 | [[rangoric-srd/epic/magic-items/armor-abilities/Great Spell Resistance\|Great Spell Resistance (27)]]                     | +9                  |
+| 00    | [[rangoric-srd/epic/magic-items/armor-abilities/Great Reflection\|Great Reflection]]                                      | +10                 |
 
 ## Wondrous Armor
 
@@ -690,24 +690,24 @@ _This is an optional set of random tables._ They roll among the special abilitie
 
 **Epic Wondrous Armor**
 
-| d%    | Item                                                                                                             | Market Price |
-| ----- | ---------------------------------------------------------------------------------------------------------------- | ------------ |
-| 1–6   | [[rangoric-srd/magic-items/wondrous-items/Horseshoes of the Peerless Steed\|Horseshoes of the Peerless Steed]]   | 217,000      |
-| 7–12  | [[rangoric-srd/magic-items/wondrous-items/Boots of Swiftness\|Boots of Swiftness]]                               | 256,000      |
-| 13–18 | [[rangoric-srd/magic-items/rings/Ring of Ironskin\|Ring of Ironskin]]                                            | 400,000      |
-| 19–25 | [[rangoric-srd/magic-items/rings/Ring of Weaponbreaking\|Ring of Weaponbreaking]]                                | 600,000      |
-| 26–30 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Epic Natural Armor +6\|Amulet of Epic Natural Armor (+6)]]   | 720,000      |
-| 31–35 | [[rangoric-srd/magic-items/rings/Ring of Protection +6\|Ring of Epic Protection (+6)]]                           | 720,000      |
-| 36–40 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Epic Natural Armor +7\|Amulet of Epic Natural Armor (+7)]]   | 980,000      |
-| 41–45 | [[rangoric-srd/magic-items/rings/Ring of Protection +7\|Ring of Epic Protection (+7)]]                           | 980,000      |
-| 46–50 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Epic Armor +11\|Bracers of Epic Armor (+11)]]               | 1,210,000    |
-| 51–55 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Epic Natural Armor +8\|Amulet of Epic Natural Armor (+8)]]   | 1,280,000    |
-| 56–60 | [[rangoric-srd/magic-items/rings/Ring of Protection +8\|Ring of Epic Protection (+8)]]                           | 1,280,000    |
-| 61–65 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Epic Armor +12\|Bracers of Epic Armor (+12)]]               | 1,440,000    |
-| 66–70 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Epic Natural Armor +9\|Amulet of Epic Natural Armor (+9)]]   | 1,620,000    |
-| 71–75 | [[rangoric-srd/magic-items/rings/Ring of Protection +9\|Ring of Epic Protection (+9)]]                           | 1,620,000    |
-| 76–80 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Epic Armor +13\|Bracers of Epic Armor (+13)]]               | 1,690,000    |
-| 81–85 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Epic Armor +14\|Bracers of Epic Armor (+14)]]               | 1,960,000    |
-| 86–90 | [[rangoric-srd/magic-items/wondrous-items/Amulet of Epic Natural Armor +10\|Amulet of Epic Natural Armor (+10)]] | 2,000,000    |
-| 91–95 | [[rangoric-srd/magic-items/rings/Ring of Protection +10\|Ring of Epic Protection (+10)]]                         | 2,000,000    |
-| 96–00 | [[rangoric-srd/magic-items/wondrous-items/Bracers of Epic Armor +15\|Bracers of Epic Armor (+15)]]               | 2,250,000    |
+| d%    | Item                                                                                                                  | Market Price |
+| ----- | --------------------------------------------------------------------------------------------------------------------- | ------------ |
+| 1–6   | [[rangoric-srd/epic/magic-items/wondrous-items/Horseshoes of the Peerless Steed\|Horseshoes of the Peerless Steed]]   | 217,000      |
+| 7–12  | [[rangoric-srd/epic/magic-items/wondrous-items/Boots of Swiftness\|Boots of Swiftness]]                               | 256,000      |
+| 13–18 | [[rangoric-srd/epic/magic-items/rings/Ring of Ironskin\|Ring of Ironskin]]                                            | 400,000      |
+| 19–25 | [[rangoric-srd/epic/magic-items/rings/Ring of Weaponbreaking\|Ring of Weaponbreaking]]                                | 600,000      |
+| 26–30 | [[rangoric-srd/epic/magic-items/wondrous-items/Amulet of Epic Natural Armor +6\|Amulet of Epic Natural Armor (+6)]]   | 720,000      |
+| 31–35 | [[rangoric-srd/epic/magic-items/rings/Ring of Protection +6\|Ring of Epic Protection (+6)]]                           | 720,000      |
+| 36–40 | [[rangoric-srd/epic/magic-items/wondrous-items/Amulet of Epic Natural Armor +7\|Amulet of Epic Natural Armor (+7)]]   | 980,000      |
+| 41–45 | [[rangoric-srd/epic/magic-items/rings/Ring of Protection +7\|Ring of Epic Protection (+7)]]                           | 980,000      |
+| 46–50 | [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Epic Armor +11\|Bracers of Epic Armor (+11)]]               | 1,210,000    |
+| 51–55 | [[rangoric-srd/epic/magic-items/wondrous-items/Amulet of Epic Natural Armor +8\|Amulet of Epic Natural Armor (+8)]]   | 1,280,000    |
+| 56–60 | [[rangoric-srd/epic/magic-items/rings/Ring of Protection +8\|Ring of Epic Protection (+8)]]                           | 1,280,000    |
+| 61–65 | [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Epic Armor +12\|Bracers of Epic Armor (+12)]]               | 1,440,000    |
+| 66–70 | [[rangoric-srd/epic/magic-items/wondrous-items/Amulet of Epic Natural Armor +9\|Amulet of Epic Natural Armor (+9)]]   | 1,620,000    |
+| 71–75 | [[rangoric-srd/epic/magic-items/rings/Ring of Protection +9\|Ring of Epic Protection (+9)]]                           | 1,620,000    |
+| 76–80 | [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Epic Armor +13\|Bracers of Epic Armor (+13)]]               | 1,690,000    |
+| 81–85 | [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Epic Armor +14\|Bracers of Epic Armor (+14)]]               | 1,960,000    |
+| 86–90 | [[rangoric-srd/epic/magic-items/wondrous-items/Amulet of Epic Natural Armor +10\|Amulet of Epic Natural Armor (+10)]] | 2,000,000    |
+| 91–95 | [[rangoric-srd/epic/magic-items/rings/Ring of Protection +10\|Ring of Epic Protection (+10)]]                         | 2,000,000    |
+| 96–00 | [[rangoric-srd/epic/magic-items/wondrous-items/Bracers of Epic Armor +15\|Bracers of Epic Armor (+15)]]               | 2,250,000    |

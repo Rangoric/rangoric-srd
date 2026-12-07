@@ -53,7 +53,7 @@ pi-review: scanned 2026-10-15
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +32, [[rangoric-srd/skills/Athletics|Athletics]] +34 (+42 climbing, +46 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +26, [[rangoric-srd/skills/Intimidation|Intimidation]] +25, [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +24
 - **Unassigned Flavor Skill Points**: 21
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]]
-- **Epic Feats**: [[rangoric-srd/feats/Epic Toughness|Epic Toughness]]
+- **Epic Feats**: [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]]
 - **Environment**: Warm forest and warm mountains
 - **Organization**: Solitary or company (5-8)
 - **Challenge Rating**: 19

@@ -52,7 +52,7 @@ Special Qualities: Abomination traits, magic immunity, [[rangoric-srd/monsters/M
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +53 (+65 jumping), [[rangoric-srd/skills/Perception|Perception]] +46    
 **Unassigned Flavor Skill Points**: 38
 Feats: [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (blade), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Sunder|Improved Sunder]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (blade)    
-Epic Feats: [[rangoric-srd/feats/Devastating Critical|Devastating Critical]] (blade), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]], [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (blade), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (blade)    
+Epic Feats: [[rangoric-srd/epic/feats/Devastating Critical|Devastating Critical]] (blade), [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]], [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (blade), [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (blade)    
 Defenses: Fort 22, Ref 29, Will 27     
 Abilities: Str 35, Dex 25, Con -, Int 10, Wis 20, Cha 20     
 Climate/Terrain: Any     

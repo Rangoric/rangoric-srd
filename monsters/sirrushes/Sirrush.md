@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
 - **Hit Dice**: 40d10+680 (900 hp)
-- **Initiative**: +23 (+15 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])
+- **Initiative**: +23 (+15 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 90 ft.
 - **Armor Class**: 44 (+15 Dex, -1 size, +20 natural)
 - **Base Attack**: +40; **CMB**: +57; **CMD**: 82 (86 vs. trip)
@@ -50,7 +50,7 @@ pi-review: scanned 2026-10-15
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +58, [[rangoric-srd/skills/Athletics|Athletics]] +59 (+83 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +57, [[rangoric-srd/skills/Intimidation|Intimidation]] +52, [[rangoric-srd/skills/Perception|Perception]] +57, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +57, [[rangoric-srd/skills/Stealth|Stealth]] +58
 - **Unassigned Flavor Skill Points**: 40
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
-- **Epic Feats**: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x4), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]
+- **Epic Feats**: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]] (x4), [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (claw), [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]
 - **Environment**: Any
 - **Organization**: Solitary, pair, or pack (4-9 sirrushes and 1-2 three-headed sirrushes)
 - **Challenge Rating**: 24

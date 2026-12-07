@@ -1,0 +1,15 @@
+---
+srd-type: "feat"
+section: "Epic"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [fighter-bonus, epic]
+---
+
+# Improved Stunning Fist
+
+Prerequisite: Dex 19, Wis 19, [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Stunning Fist|Stunning Fist]].
+
+Benefit: Add +2 to the DC of the character’s stunning attack.
+
+Special: This feat may be taken multiple times. Its effects stack.

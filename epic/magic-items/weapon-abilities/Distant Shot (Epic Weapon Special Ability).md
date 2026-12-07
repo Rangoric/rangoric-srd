@@ -1,0 +1,17 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+aliases:
+  - "Distant Shot"
+caster-level: 21
+prerequisites: "Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, discern location"
+price: "+6 bonus"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, weapon-ability]
+---
+
+# Distant Shot
+
+A distant shot weapon can be used against any target within line of sight at no penalty for range.  
+Caster Level: 21st; Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, discern location; Market Price: +6 bonus.

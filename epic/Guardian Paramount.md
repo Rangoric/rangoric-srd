@@ -21,7 +21,7 @@ Skills: [[rangoric-srd/skills/Perception|Perception]] 10 ranks.
 
 Feats: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]., [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 
-Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]].
+Epic Feats: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]].
 
 Special: Uncanny dodge, evasion.
 

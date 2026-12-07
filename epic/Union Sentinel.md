@@ -23,7 +23,7 @@ Skills: [[rangoric-srd/skills/Persuasion|Persuasion]] 5 ranks, [[rangoric-srd/sk
 
 Feats: [[rangoric-srd/feats/Improved Disarm|Improved Disarm]]., [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 
-Epic Feats: [[rangoric-srd/feats/Armor Skin|Armor Skin]].
+Epic Feats: [[rangoric-srd/epic/feats/Armor Skin|Armor Skin]].
 
 Special: Must reside in a demiplane-city.
 

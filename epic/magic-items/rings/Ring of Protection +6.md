@@ -1,0 +1,17 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+aliases:
+  - "Ring of Protection (Epic Ring)"
+caster-level: 20
+prerequisites: "Forge Ring, Forge Epic Ring, shield of faith, creator’s caster level must be three times the ring’s bonus"
+price: "720,000 gp"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, ring]
+---
+
+# Ring of Protection +6
+
+This ring offers continual magical protection in the form of a deflection bonus to Armor Class of +6 or higher.  
+Caster Level: 20th: Prerequisites: Forge Ring, Forge Epic Ring, shield of faith, creator’s caster level must be three times the ring’s bonus; Market Price: 720,000 gp.

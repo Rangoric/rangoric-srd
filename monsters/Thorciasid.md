@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]    
 
 Hit Dice: 29d8+348 (478 hp)      
-Initiative: +22 (+14 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +22 (+14 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 70 ft.      
 AC: 42 (+14 Dex, +18 natural)      
 Base Attack: +21; CMB: +27 (+29 disarm); CMD: 52 (54 vs. disarm, can't be tripped)     
@@ -51,7 +51,7 @@ Abilities: Str 22, Dex 38, Con 34, Int 25, Wis 29, Cha 31    
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +38 (+54 jumping), [[rangoric-srd/skills/Deception|Deception]] +42, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +46, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +41, [[rangoric-srd/skills/Intimidation|Intimidation]] +42, [[rangoric-srd/skills/Perception|Perception]] +41, [[rangoric-srd/skills/Persuasion|Persuasion]] +42, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +41, [[rangoric-srd/skills/Stealth|Stealth]] +46     
 **Unassigned Flavor Skill Points**: 29
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (forelimb)      
-Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
+Epic Feats: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any      
 Organization: Solitary, pair, or infestation (4-7)      
 Challenge Rating: 22      

@@ -1,7 +1,7 @@
 ---
 srd-type: "overview"
 section: "Epic"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 ---
 
@@ -211,17 +211,17 @@ Table: Armor Special Abilities
 
 Most magic armor and shields only have enhancement bonuses. Such items can also have special abilities, such as those detailed below and nonepic abilities. Armor or a shield with a special ability must have at least a +1 enhancement bonus.
 
-- [[rangoric-srd/magic-items/armor-abilities/Acid Warding|Acid Warding]]
-- [[rangoric-srd/magic-items/armor-abilities/Cold Warding|Cold Warding]]
-- [[rangoric-srd/magic-items/armor-abilities/Exceptional Arrow Deflection|Exceptional Arrow Deflection]]
-- [[rangoric-srd/magic-items/armor-abilities/Fire Warding|Fire Warding]]
-- [[rangoric-srd/magic-items/armor-abilities/Great Invulnerability|Great Invulnerability]]
-- [[rangoric-srd/magic-items/armor-abilities/Great Reflection|Great Reflection]]
-- [[rangoric-srd/magic-items/armor-abilities/Great Spell Resistance|Great Spell Resistance]]
-- [[rangoric-srd/magic-items/armor-abilities/Infinite Arrow Deflection|Infinite Arrow Deflection]]
-- [[rangoric-srd/magic-items/armor-abilities/Lightning Warding|Lightning Warding]]
-- [[rangoric-srd/magic-items/armor-abilities/Negating|Negating]]
-- [[rangoric-srd/magic-items/armor-abilities/Sonic Warding|Sonic Warding]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Acid Warding|Acid Warding]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Cold Warding|Cold Warding]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Exceptional Arrow Deflection|Exceptional Arrow Deflection]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Fire Warding|Fire Warding]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Great Invulnerability|Great Invulnerability]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Great Reflection|Great Reflection]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Great Spell Resistance|Great Spell Resistance]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Infinite Arrow Deflection|Infinite Arrow Deflection]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Lightning Warding|Lightning Warding]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Negating|Negating]]
+- [[rangoric-srd/epic/magic-items/armor-abilities/Sonic Warding|Sonic Warding]]
 
 ##### Specific Armors and Shields
 
@@ -235,13 +235,13 @@ Most magic armor and shields only have enhancement bonuses. Such items can also 
 | 83-93  | Antimagic armor                  | 871,500 gp   |
 | 94-100 | Bulwark of the great dragon      | 1,612,980 gp |
 
-- [[rangoric-srd/magic-items/armor/Antimagic Armor|Antimagic Armor]]
-- [[rangoric-srd/magic-items/armor/Armor of the Abyssal Horde|Armor of the Abyssal Horde]]
-- [[rangoric-srd/magic-items/armor/Armor of the Celestial Battalion|Armor of the Celestial Battalion]]
-- [[rangoric-srd/magic-items/armor/Bulwark of the Great Dragon|Bulwark of the Great Dragon]]
-- [[rangoric-srd/magic-items/armor/Dragonskin Armor|Dragonskin Armor]]
-- [[rangoric-srd/magic-items/armor/Shapeshifter’s Armor|Shapeshifter’s Armor]]
-- [[rangoric-srd/magic-items/armor/Warlord’s Breastplate|Warlord’s Breastplate]]
+- [[rangoric-srd/epic/magic-items/armor/Antimagic Armor|Antimagic Armor]]
+- [[rangoric-srd/epic/magic-items/armor/Armor of the Abyssal Horde|Armor of the Abyssal Horde]]
+- [[rangoric-srd/epic/magic-items/armor/Armor of the Celestial Battalion|Armor of the Celestial Battalion]]
+- [[rangoric-srd/epic/magic-items/armor/Bulwark of the Great Dragon|Bulwark of the Great Dragon]]
+- [[rangoric-srd/epic/magic-items/armor/Dragonskin Armor|Dragonskin Armor]]
+- [[rangoric-srd/epic/magic-items/armor/Shapeshifter’s Armor|Shapeshifter’s Armor]]
+- [[rangoric-srd/epic/magic-items/armor/Warlord’s Breastplate|Warlord’s Breastplate]]
 
 ### Weapons
 
@@ -475,11 +475,11 @@ Table: Specific Weapons
 
 Most magic weapons only have enhancement bonuses. They can also have special abilities, such as those detailed below and nonepic abilities. A weapon with a special ability must have at least a +1 enhancement bonus.
 
-- [[rangoric-srd/magic-items/weapon-abilities/Acidic Blast|Acidic Blast]]
-- [[rangoric-srd/magic-items/weapon-abilities/Anarchic Power|Anarchic Power]]
-- [[rangoric-srd/magic-items/weapon-abilities/Axiomatic Power|Axiomatic Power]]
-- [[rangoric-srd/magic-items/weapon-abilities/Distant Shot (Epic Weapon Special Ability)|Distant Shot (Epic Weapon Special Ability)]]
-- [[rangoric-srd/magic-items/weapon-abilities/Dread|Dread]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Acidic Blast|Acidic Blast]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Anarchic Power|Anarchic Power]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Axiomatic Power|Axiomatic Power]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Distant Shot (Epic Weapon Special Ability)|Distant Shot (Epic Weapon Special Ability)]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Dread|Dread]]
 
 |       |                      |        |                     |
 | ----- | -------------------- | ------ | ------------------- |
@@ -501,28 +501,28 @@ Most magic weapons only have enhancement bonuses. They can also have special abi
 | 51–54 | Humanoids, human     | 99-100 | Vermin              |
 | 55–57 | Humanoids, reptilian |        |                     |
 
-- [[rangoric-srd/magic-items/weapon-abilities/Everdancing|Everdancing]]
-- [[rangoric-srd/magic-items/weapon-abilities/Fiery Blast|Fiery Blast]]
-- [[rangoric-srd/magic-items/weapon-abilities/Holy Power|Holy Power]]
-- [[rangoric-srd/magic-items/weapon-abilities/Icy Blast|Icy Blast]]
-- [[rangoric-srd/magic-items/weapon-abilities/Lightning Blast|Lightning Blast]]
-- [[rangoric-srd/magic-items/weapon-abilities/Mighty Disruption|Mighty Disruption]]
-- [[rangoric-srd/magic-items/weapon-abilities/Sonic Blast|Sonic Blast]]
-- [[rangoric-srd/magic-items/weapon-abilities/Triple-Throw|Triple-Throw]]
-- [[rangoric-srd/magic-items/weapon-abilities/Unerring Accuracy|Unerring Accuracy]]
-- [[rangoric-srd/magic-items/weapon-abilities/Unholy Power|Unholy Power]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Everdancing|Everdancing]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Fiery Blast|Fiery Blast]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Holy Power|Holy Power]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Icy Blast|Icy Blast]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Lightning Blast|Lightning Blast]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Mighty Disruption|Mighty Disruption]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Sonic Blast|Sonic Blast]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Triple-Throw|Triple-Throw]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Unerring Accuracy|Unerring Accuracy]]
+- [[rangoric-srd/epic/magic-items/weapon-abilities/Unholy Power|Unholy Power]]
 
 ###### Specific Weapons
 
-- [[rangoric-srd/magic-items/weapons/Backstabber|Backstabber]]
-- [[rangoric-srd/magic-items/weapons/Chaosbringer|Chaosbringer]]
-- [[rangoric-srd/magic-items/weapons/Elven Greatbow|Elven Greatbow]]
-- [[rangoric-srd/magic-items/weapons/Everwhirling Chain|Everwhirling Chain]]
-- [[rangoric-srd/magic-items/weapons/Finaldeath|Finaldeath]]
-- [[rangoric-srd/magic-items/weapons/Gripsoul|Gripsoul]]
-- [[rangoric-srd/magic-items/weapons/Holy Devastator|Holy Devastator]]
-- [[rangoric-srd/magic-items/weapons/Mace of Ruin|Mace of Ruin]]
-- [[rangoric-srd/magic-items/weapons/Quarterstaff of Alacrity|Quarterstaff of Alacrity]]
-- [[rangoric-srd/magic-items/weapons/Souldrinker|Souldrinker]]
-- [[rangoric-srd/magic-items/weapons/Stormbrand|Stormbrand]]
-- [[rangoric-srd/magic-items/weapons/Unholy Despoiler|Unholy Despoiler]]
+- [[rangoric-srd/epic/magic-items/weapons/Backstabber|Backstabber]]
+- [[rangoric-srd/epic/magic-items/weapons/Chaosbringer|Chaosbringer]]
+- [[rangoric-srd/epic/magic-items/weapons/Elven Greatbow|Elven Greatbow]]
+- [[rangoric-srd/epic/magic-items/weapons/Everwhirling Chain|Everwhirling Chain]]
+- [[rangoric-srd/epic/magic-items/weapons/Finaldeath|Finaldeath]]
+- [[rangoric-srd/epic/magic-items/weapons/Gripsoul|Gripsoul]]
+- [[rangoric-srd/epic/magic-items/weapons/Holy Devastator|Holy Devastator]]
+- [[rangoric-srd/epic/magic-items/weapons/Mace of Ruin|Mace of Ruin]]
+- [[rangoric-srd/epic/magic-items/weapons/Quarterstaff of Alacrity|Quarterstaff of Alacrity]]
+- [[rangoric-srd/epic/magic-items/weapons/Souldrinker|Souldrinker]]
+- [[rangoric-srd/epic/magic-items/weapons/Stormbrand|Stormbrand]]
+- [[rangoric-srd/epic/magic-items/weapons/Unholy Despoiler|Unholy Despoiler]]

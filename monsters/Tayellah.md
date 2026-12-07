@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]    
 
 Hit Dice: 34d10+448 (635 hp)      
-Initiative: +27 (+19 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +27 (+19 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 100 ft.      
 AC: 44 (+19 Dex, -4 size, +15 insight, +4 natural)      
 Base Attack: +34; CMB: +49 (+53 grapple); CMD: 93     
@@ -51,7 +51,7 @@ Abilities: Str 32, Dex 48, Con 34, Int 14, Wis 32, Cha 19    
 Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +56, [[rangoric-srd/skills/Athletics|Athletics]] +48 (+76 jumping), [[rangoric-srd/skills/Perception|Perception]] +48, [[rangoric-srd/skills/Stealth|Stealth]] +44     
 **Unassigned Flavor Skill Points**: 34
 Feats: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]     
-Epic Feats: [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x2), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (bite), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw), [[rangoric-srd/feats/Superior Initiative|Superior Initiative]],     
+Epic Feats: [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]] (x2), [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (bite), [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (claw), [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]],     
 Climate/Terrain: Any temperate or cold land      
 Organization: Solitary or pair      
 Challenge Rating: 24      

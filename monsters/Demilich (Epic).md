@@ -51,7 +51,7 @@ Abilities: Str 10, Dex 16 (with gloves), Con -, Int 39 (with headband), Wis 24, 
 Skills: [[rangoric-srd/skills/Alchemy|Alchemy]] +38, [[rangoric-srd/skills/Arcana|Arcana]] +38, [[rangoric-srd/skills/Deception|Deception]] +29, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +38, [[rangoric-srd/skills/Emulation|Emulation]] +29, [[rangoric-srd/skills/Engineering|Engineering]] +38, [[rangoric-srd/skills/Intimidation|Intimidation]] +29, [[rangoric-srd/skills/Investigation|Investigation]] +38, [[rangoric-srd/skills/Linguistics|Linguistics]] +38, [[rangoric-srd/skills/Medicine|Medicine]] +38, [[rangoric-srd/skills/Mysticism|Mysticism]] +40, [[rangoric-srd/skills/Nature|Nature]] +38, [[rangoric-srd/skills/Perception|Perception]] +31, [[rangoric-srd/skills/Psionics (Skill)|Psionics]] +38, [[rangoric-srd/skills/Psychic (Skill)|Psychic]] +38, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +31, [[rangoric-srd/skills/Society|Society]] +38, [[rangoric-srd/skills/Stealth|Stealth]] +39, [[rangoric-srd/skills/Theology|Theology]] +38  
 **Unassigned Flavor Skill Points**: 21
 Feats: [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], [[rangoric-srd/feats/Enlarge Spell|Enlarge Spell]], [[rangoric-srd/feats/Heighten Spell|Heighten Spell]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Maximize Spell|Maximize Spell]], [[rangoric-srd/feats/Quicken Spell|Quicken Spell]], [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]], [[rangoric-srd/feats/Spell Penetration|Spell Penetration]], [[rangoric-srd/feats/Toughness|Toughness]]      
-Epic Feats: [[rangoric-srd/feats/Automatic Quicken Spell|Automatic Quicken Spell]], [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Improved Spell Capacity|Improved Spell Capacity]] (10th), [[rangoric-srd/feats/Tenacious Magic|Tenacious Magic]] (any)      
+Epic Feats: [[rangoric-srd/epic/feats/Automatic Quicken Spell|Automatic Quicken Spell]], [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Improved Spell Capacity|Improved Spell Capacity]] (10th), [[rangoric-srd/epic/feats/Tenacious Magic|Tenacious Magic]] (any)      
 Climate/Terrain: Any      
 Organization: Solitary      
 Challenge Rating: 29      
@@ -147,7 +147,7 @@ Skills: Demiliches receive a +20 racial bonus on [[rangoric-srd/skills/Stealth|
 
 Feats: Same as the lich.
 
-Epic Feats: Demiliches gain the feats [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Tenacious Magic|Tenacious Magic]], and [[rangoric-srd/feats/Automatic Quicken Spell|Automatic Quicken Spell]].
+Epic Feats: Demiliches gain the feats [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Tenacious Magic|Tenacious Magic]], and [[rangoric-srd/epic/feats/Automatic Quicken Spell|Automatic Quicken Spell]].
 
 Climate/Terrain: Same as the lich.
 

@@ -1,0 +1,22 @@
+---
+srd-type: "magic-item"
+section: "Epic"
+aliases:
+  - "Spheres"
+caster-level: 21
+prerequisites: "Craft Staff, Craft Epic Staff, freezing sphere, resilient sphere, telekinetic sphere"
+price: "243,600 gp"
+status: draft
+pi-review: scanned 2026-10-15
+tags: [item, epic, staff]
+---
+
+# Staff of Spheres
+
+This staff allows use of the following spells.
+
+- Freezing sphere (1 charge, DC 19)
+- Resilient sphere (1 charge, DC 16)
+- Telekinetic sphere (1 charge, DC 22)
+
+Caster Level: 21st; Prerequisites: Craft Staff, Craft Epic Staff, freezing sphere, resilient sphere, telekinetic sphere; Market Price: 243,600 gp.

@@ -53,7 +53,7 @@ Abilities: Str 53, Dex 37, Con 39, Int 20, Wis 23, Cha 34    
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +68 (+76 jumping), [[rangoric-srd/skills/Deception|Deception]] +59, [[rangoric-srd/skills/Imitation|Imitation]] +52, [[rangoric-srd/skills/Intimidation|Intimidation]] +59, [[rangoric-srd/skills/Perception|Perception]] +59, [[rangoric-srd/skills/Persuasion|Persuasion]] +54, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +32, [[rangoric-srd/skills/Stealth|Stealth]] +38     
 Unassigned Flavor Skill Points: 44     
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)      
-Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/feats/Devastating Critical|Devastating Critical]] (slam), [[rangoric-srd/feats/Overwhelming Critical|Overwhelming Critical]] (slam)      
+Epic Feats: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]], [[rangoric-srd/epic/feats/Devastating Critical|Devastating Critical]] (slam), [[rangoric-srd/epic/feats/Overwhelming Critical|Overwhelming Critical]] (slam)      
 Climate/Terrain: Any      
 Organization: Solitary      
 Challenge Rating: 29      

@@ -49,7 +49,7 @@ Abilities: Str 10, Dex 14 (18 with gloves), Con 13 (15 with Ioun stone), Int 20 
 Skills: [[rangoric-srd/skills/Arcana|Arcana]] +31, [[rangoric-srd/skills/Alchemy|Alchemy]] +31, [[rangoric-srd/skills/Mysticism|Mysticism]] +31, [[rangoric-srd/skills/Nature|Nature]] +31, [[rangoric-srd/skills/Perception|Perception]] +27, [[rangoric-srd/skills/Society|Society]] +31, [[rangoric-srd/skills/Stealth|Stealth]] +28, [[rangoric-srd/skills/Theology|Theology]] +31     
 Unassigned Flavor Skill Points: 23     
 Feats: [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Craft Staff|Craft Staff]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], [[rangoric-srd/feats/Heighten Spell|Heighten Spell]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Maximize Spell|Maximize Spell]], [[rangoric-srd/feats/Quicken Spell|Quicken Spell]], [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]], [[rangoric-srd/feats/Spell Penetration|Spell Penetration]], [[rangoric-srd/feats/Toughness|Toughness]]      
-Epic Feats: [[rangoric-srd/feats/Improved Spell Capacity|Improved Spell Capacity]] (10th), [[rangoric-srd/feats/Improved Spell Capacity|Improved Spell Capacity]] (11th)      
+Epic Feats: [[rangoric-srd/epic/feats/Improved Spell Capacity|Improved Spell Capacity]] (10th), [[rangoric-srd/epic/feats/Improved Spell Capacity|Improved Spell Capacity]] (11th)      
 Climate/Terrain: Any      
 Organization: Solitary      
 Challenge Rating: 26      

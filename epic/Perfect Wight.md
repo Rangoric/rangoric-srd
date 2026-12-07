@@ -17,7 +17,7 @@ To qualify to become a perfect wight, a character must fulfill all the following
 
 Skills: [[rangoric-srd/skills/Stealth|Stealth]] 21 ranks.
 
-Epic Feats: [[rangoric-srd/feats/Self-Concealment|Self-Concealment]].
+Epic Feats: [[rangoric-srd/epic/feats/Self-Concealment|Self-Concealment]].
 
 Special: Sneak attack +10d6.
 

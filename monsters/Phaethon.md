@@ -41,7 +41,7 @@ pi-review: scanned 2026-10-15
 Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^evil|Evil]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]])   
 
 Hit Dice: 62d8+806 (1,362 hp)      
-Initiative: +15 (+7 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +15 (+7 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 120 ft., burrow 120 ft.      
 AC: 47 (-4 size, +7 Dex, +34 natural)      
 Base Attack: +62; CMB: +90 (+94 grapple); CMD: 107     
@@ -55,7 +55,7 @@ Abilities: Str 58, Dex 25, Con 36, Int 8, Wis 18, Cha 39    
 Skills: [[rangoric-srd/skills/Athletics|Athletics]] +89 (+125 jumping), [[rangoric-srd/skills/Background|Background]] (blacksmithing, stonemasonry) +64, [[rangoric-srd/skills/Intimidation|Intimidation]] +79, [[rangoric-srd/skills/Investigation|Investigation]] +64, [[rangoric-srd/skills/Perception|Perception]] +75, [[rangoric-srd/skills/Society|Society]] +64, [[rangoric-srd/skills/Stealth|Stealth]] +60     
 **Unassigned Flavor Skill Points**: 62
 Feats: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), Sunder, [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (slam)      
-Epic Feats: [[rangoric-srd/feats/Blinding Speed|Blinding Speed]] (x5), [[rangoric-srd/feats/Epic Toughness|Epic Toughness]] (x3), [[rangoric-srd/feats/Epic Weapon Focus|Epic Weapon Focus]] (slam), [[rangoric-srd/feats/Epic Will|Epic Will]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
+Epic Feats: [[rangoric-srd/epic/feats/Blinding Speed|Blinding Speed]] (x5), [[rangoric-srd/epic/feats/Epic Toughness|Epic Toughness]] (x3), [[rangoric-srd/epic/feats/Epic Weapon Focus|Epic Weapon Focus]] (slam), [[rangoric-srd/epic/feats/Epic Will|Epic Will]], [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any      
 Organization: Solitary, or in company of 1-10 elder fire elementals      
 Challenge Rating: 34      

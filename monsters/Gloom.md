@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]    
 
 Hit Dice: 25d8+225 (337 hp)      
-Initiative: +26 (+18 Dex, +8 [[rangoric-srd/feats/Superior Initiative|Superior Initiative]])      
+Initiative: +26 (+18 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 30 ft.      
 AC: 40 (+18 Dex, +12 insight)      
 Base Attack: +25; CMB: +36; CMD: 77     
@@ -51,7 +51,7 @@ Abilities: Str 32, Dex 46, Con 29, Int 26, Wis 25, Cha 30    
 Skills: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +46, [[rangoric-srd/skills/Athletics|Athletics]] +39, [[rangoric-srd/skills/Deception|Deception]] +38, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +46, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +35, [[rangoric-srd/skills/Intimidation|Intimidation]] +38, [[rangoric-srd/skills/Perception|Perception]] +35, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +35, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +46, [[rangoric-srd/skills/Stealth|Stealth]] +66     
 **Unassigned Flavor Skill Points**: 25
 Feats: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (dagger), [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (dagger)      
-Epic Feats: [[rangoric-srd/feats/Sneak Attack of Opportunity|Sneak Attack of Opportunity]], [[rangoric-srd/feats/Superior Initiative|Superior Initiative]]      
+Epic Feats: [[rangoric-srd/epic/feats/Sneak Attack of Opportunity|Sneak Attack of Opportunity]], [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]]      
 Climate/Terrain: Any urban      
 Organization: Solitary      
 Challenge Rating: 25      

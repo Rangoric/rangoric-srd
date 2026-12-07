@@ -19,7 +19,7 @@ Base Attack Bonus: +23.
 
 Feats: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (deity’s favored weapon).
 
-Epic Feat: [[rangoric-srd/feats/Great Smiting|Great Smiting]].
+Epic Feat: [[rangoric-srd/epic/feats/Great Smiting|Great Smiting]].
 
 Skills: [[rangoric-srd/skills/Theology|Theology]] 7 ranks.
 
