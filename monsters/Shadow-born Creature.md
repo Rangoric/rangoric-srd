@@ -38,7 +38,7 @@ Ordinary creatures and monsters that have the dubious fortune of being born in t
 
 **Special Qualities**: A shadow-born creature retains all of the base creature’s extraordinary, supernatural, and spell-like abilities, plus darkvision. Shadow-born creatures gain fey traits granting them resistance to illusion and enchantment spells. This imparts them with a +1 racial bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
 
-**Defenses**: Each of the base creature’s defenses increases by +1.
+**Defenses**: Each of the base creature’s defenses increases by +1 in addition to ability score bonus changes.
 
 **Abilities**: Increase from the base creature as follows: Str +2, Dex +4, Con +2, Int +4, Wis +4, Cha +4.
 
@@ -69,21 +69,22 @@ This example uses a [[rangoric-srd/monsters/Gnarl|gnarl]] as the base creature.
 **Shadow-born Gnarl**
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 10d8+50 (95 hp)
+- **Hit Dice**: 10d8+60 (105 hp)
 - **Initiative**: +10 (+6 Dex, +4 Improved Initiative)
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 26 (–1 size, +6 Dex, +11 natural), touch 15, flat-footed 20
-- **Base Attack**: +7; **CMB**: +16; **CMD**: 32
-- **Attack**: Claw +18 melee (1d6+8)
-- **Full Attack**: 2 claws +18 melee (1d6+8) and bite +16 melee (2d6+4)
-- **Space/Reach**: 10 ft./15 ft.
+- **Base Attack**: +10; **CMB**: +19; **CMD**: 35
+- **Attack**: Claw +17 melee (1d6+8)
+- **Full Attack**: 2 claws +17 melee (1d6+8) and bite +15 melee (2d6+4)
+- **Space/Reach**: 10 ft./10 ft. (15 ft. with claws)
 - **Special Attacks**: Improved grab, spell-like abilities
 - **Special Qualities**: Darkvision 60 ft., fey traits
-- **Defenses**: Fort 19, Ref 22, Will 18
+- **Defenses**: Fort 20, Ref 24, Will 20
 - **Abilities**: Str 26, Dex 22, Con 22, Int 12, Wis 15, Cha 10
-- **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +22*, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +21*
-- **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]]
-- **Environment**: Any hills or mountains
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Athletics|Athletics]] +21\*, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +15, [[rangoric-srd/skills/Perception|Perception]] +21, [[rangoric-srd/skills/Stealth|Stealth]] +15\*
+- **Unassigned Flavor Skill Points**: 10
+- **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Multiattack|Multiattack]]
+- **Environment**: Temperate mountains
 - **Organization**: Solitary or hunting party (2–5)
 - **Challenge Rating**: 9
 - **Treasure**: Standard
@@ -98,8 +99,8 @@ A shadow-born gnarl is quite familiar with the innate abilities it has gained fr
 
 **Fey Traits (Su)**: The corrupted magic of the shadowed reaches has granted the gnarl a resistance to illusion and enchantment spells. This imparts them with a +1 racial bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
 
-**Improved Grab (Ex)**: If a gnarl hits an opponent with a claw attack, it can attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold, the gnarl typically lifts victims into the air.
+**Improved Grab (Ex)**: To use this ability, a gnarl must hit a smaller opponent with a claw attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold, the gnarl typically lifts victims into the air.
 
-**Skills**: Gnarls receive a +8 terrain bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and on [[rangoric-srd/skills/Stealth|Stealth]] checks while in mountains or hills (included in the stat block, marked \*).
+**Skills**: \*Gnarls have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. \*They have a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks while in mountainous or hilly terrain.
 
 **Spell-Like Abilities (Sp)**: At will—_[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_; 1/day—_[[rangoric-srd/spells/Bad Luck|bad luck]]_, _[[rangoric-srd/spells/Disrobe|disrobe]]_, _[[rangoric-srd/spells/Fitful Sleep|fitful sleep]]_, _[[rangoric-srd/spells/Antilife Filter|anti-life filter]]_, _sleepless curse_. These abilities are as the spells cast by a 10th level sorcerer (attack bonus +0 + spell level).
