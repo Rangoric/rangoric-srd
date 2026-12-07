@@ -28,5 +28,6 @@ Written `weapon-group/<value>`. The values:
 - `weapon-group/monk`
 - `weapon-group/natural`
 - `weapon-group/pole-arms`
+- `weapon-group/siege-engines`
 - `weapon-group/spears`
 - `weapon-group/thrown`

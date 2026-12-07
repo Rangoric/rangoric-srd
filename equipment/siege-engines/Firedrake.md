@@ -19,7 +19,7 @@ hp: 70
 ammunition: "200 gp, 20 lb. per use"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Firedrake

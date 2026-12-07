@@ -21,7 +21,7 @@ hp: 50
 ammunition: "15 gp, 60 lb. per use"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Trebuchet, Light

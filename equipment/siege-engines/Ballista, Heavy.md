@@ -19,7 +19,7 @@ hp: 100
 ammunition: "30 gp, 20 lb. per bolt"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Ballista, Heavy

@@ -17,7 +17,7 @@ pi-review: 2026-11-18
 
 _A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/class-options/archetypes/Archetypes|archetype]]._
 
-Devoted to the perfection of a single weapon, the weapon master's meditations upon his favored weapon border on the obsessive, but none can deny his consummate skill. The weapon master must select a single type of weapon (such as longsword or shortbow). All of his abilities apply to that weapon type.
+Devoted to the perfection of a single weapon, the weapon master's meditations upon his favored weapon border on the obsessive, but none can deny his consummate skill. The weapon master must select a single type of weapon (such as longsword or shortbow). All of his abilities apply to that weapon type. A weapon master can take the [[rangoric-srd/feats/Advanced Weapon Training (Feat)|Advanced Weapon Training]] feat beginning at 4th level (see its Special).
 
 **Weapon Guard (Ex)**: At 2nd level, a weapon master gains a +1 bonus to [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] against [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] and [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] attempts while wielding his chosen weapon. This bonus also applies to defenses against any effect that targets his chosen weapon (for example, _[[rangoric-srd/spells/Grease|grease]]_, _[[rangoric-srd/spells/Heat Metal|heat metal]]_, _[[rangoric-srd/spells/Shatter|shatter]]_, _[[rangoric-srd/spells/Warp Wood|warp wood]]_). The bonus increases by +1 for every four levels beyond 2nd. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]].
 

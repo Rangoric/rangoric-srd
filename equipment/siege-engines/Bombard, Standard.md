@@ -22,7 +22,7 @@ hp: 140
 ammunition: "35 gp, 30 lb. per ball"
 status: draft
 pi-review: 2026-11-24
-tags: [item, weapon-group/firearms]
+tags: [item, weapon-group/firearms, weapon-group/siege-engines]
 ---
 
 # Bombard, Standard

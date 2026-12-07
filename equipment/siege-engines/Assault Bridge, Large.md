@@ -10,7 +10,7 @@ price-gp: 1
 hp: 40
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Assault Bridge, Large

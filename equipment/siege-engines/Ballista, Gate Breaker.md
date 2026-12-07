@@ -19,7 +19,7 @@ hp: 200
 ammunition: "50 gp, 30 lb. per bolt"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Ballista, Gate Breaker

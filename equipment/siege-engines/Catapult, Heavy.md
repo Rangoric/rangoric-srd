@@ -20,7 +20,7 @@ hp: 200
 ammunition: "25 gp, 90 lb. per stone"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Catapult, Heavy

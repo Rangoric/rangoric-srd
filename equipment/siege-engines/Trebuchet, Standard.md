@@ -20,7 +20,7 @@ hp: 100
 ammunition: "30 gp, 110 lb. per use"
 status: draft
 pi-review: 2026-11-24
-tags: [item]
+tags: [item, weapon-group/siege-engines]
 ---
 
 # Trebuchet, Standard
