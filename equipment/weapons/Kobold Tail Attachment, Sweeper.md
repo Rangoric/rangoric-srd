@@ -16,6 +16,17 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
+cards:
+  - id: kobold-tail-attachment-sweeper
+    name: "Kobold Tail Attachment, Sweeper"
+    tags: [item, weapon, held, exotic, light-weapon, melee, trip, weapon-group/kobold-tail-attachments]
+    weight: 30
+    cost: 700
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kobold Tail Attachment, Sweeper

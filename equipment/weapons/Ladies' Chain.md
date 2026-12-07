@@ -13,6 +13,16 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
+cards:
+  - id: ladies-chain
+    name: "Ladies' Chain"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/flails]
+    cost: 500
+    die-count: 1
+    die-sides: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Ladies' Chain

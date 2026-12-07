@@ -14,6 +14,33 @@ special: ["reach", "double", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/flails]
+cards:
+  - id: mother-and-son-hammer
+    name: "Mother and Son Hammer"
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, double, trip, disarm, weapon-group/double, weapon-group/flails]
+    uses: 2
+    weight: 70
+    cost: 700
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            reach: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            reach: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Mother and Son Hammer

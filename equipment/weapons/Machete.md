@@ -14,6 +14,31 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+cards:
+  - id: machete
+    name: "Machete"
+    tags: [item, weapon, held, simple, one-handed, weapon-group/light-blades, weapon-group/thrown]
+    weight: 20
+    cost: 500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 6
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            range: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Machete

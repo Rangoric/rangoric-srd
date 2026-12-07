@@ -14,6 +14,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: penetrating-arrows
+    name: "Penetrating Arrows"
+    tags: [item, weapon]
+    weight: 90
+    cost: 300
 ---
 
 # Penetrating Arrows

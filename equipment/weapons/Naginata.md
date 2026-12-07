@@ -14,6 +14,20 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/pole-arms, eastern]
+cards:
+  - id: naginata
+    name: "Naginata"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 90
+    cost: 3500
+    die-count: 1
+    die-sides: 8
+    multiplier: 4
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Naginata

@@ -14,6 +14,32 @@ special: ["deadly"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades, eastern]
+cards:
+  - id: katana
+    name: "Katana"
+    tags: [item, weapon, held, melee, deadly, weapon-group/heavy-blades]
+    weight: 60
+    cost: 5000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Katana

@@ -14,6 +14,31 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+cards:
+  - id: nine-teeth-hook
+    name: "Nine Teeth Hook"
+    tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/pole-arms]
+    uses: 2
+    weight: 30
+    cost: 1800
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 6
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Nine Teeth Hook

@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Bolas Bolts|Bolas Bolts]]"]
 status: draft
 pi-review: 2026-11-16
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: light-slavers-crossbow
+    name: "Light Slaver's Crossbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    uses: 2
+    weight: 60
+    cost: 25000
+    die-count: 1
+    die-sides: 4
+    threat: 2
+    range: 40
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Light Slaver's Crossbow

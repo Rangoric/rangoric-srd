@@ -13,6 +13,19 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+cards:
+  - id: jump-spear
+    name: "Jump Spear"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/spears]
+    uses: 2
+    weight: 70
+    cost: 800
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Jump Spear

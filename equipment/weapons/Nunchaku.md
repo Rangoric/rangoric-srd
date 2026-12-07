@@ -14,6 +14,17 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+cards:
+  - id: nunchaku
+    name: "Nunchaku"
+    tags: [item, weapon, held, exotic, light-weapon, melee, disarm, monk, weapon-group/flails, weapon-group/monk]
+    weight: 20
+    cost: 200
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Nunchaku

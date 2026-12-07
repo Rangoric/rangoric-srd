@@ -15,6 +15,46 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
+cards:
+  - id: lungchuan-tamo
+    name: "Lungchuan Tamo"
+    tags: [item, weapon, held, martial, light-weapon, monk, weapon-group/monk, weapon-group/thrown]
+    weight: 10
+    cost: 500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee, piercing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Melee, slashing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, piercing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown, slashing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Lungchuan Tamo

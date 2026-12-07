@@ -9,6 +9,12 @@ quantity: 10
 status: draft
 pi-review: 2026-11-21
 tags: [item]
+cards:
+  - id: kestros-dart
+    name: "Kestros Dart"
+    tags: [item, weapon]
+    weight: 50
+    cost: 500
 ---
 
 # Kestros Dart

@@ -13,6 +13,17 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/flails]
+cards:
+  - id: morningstar
+    name: "Morningstar"
+    tags: [item, weapon, held, simple, one-handed, melee, weapon-group/flails]
+    weight: 60
+    cost: 800
+    die-count: 1
+    die-sides: 8
+    damage-types: [bludgeoning, piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Morningstar

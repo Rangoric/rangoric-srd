@@ -15,6 +15,65 @@ special: ["disarm", "grapple", "monk", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+cards:
+  - id: kyoketsu-shoge
+    name: "Kyoketsu Shoge"
+    tags: [item, weapon, held, exotic, two-handed, disarm, grapple, monk, reach, weapon-group/flails, weapon-group/monk]
+    uses: 2
+    weight: 10
+    cost: 600
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee, bludgeoning"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            reach: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Melee, slashing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            reach: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Melee, piercing"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            reach: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown, bludgeoning"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 20
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown, slashing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 20
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown, piercing"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 20
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Kyoketsu Shoge

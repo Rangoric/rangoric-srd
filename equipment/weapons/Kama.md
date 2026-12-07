@@ -14,6 +14,17 @@ special: ["trip", "monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades, weapon-group/monk, eastern]
+cards:
+  - id: kama
+    name: "Kama"
+    tags: [item, weapon, held, exotic, light-weapon, melee, trip, monk, weapon-group/light-blades, weapon-group/monk]
+    weight: 20
+    cost: 200
+    die-count: 1
+    die-sides: 6
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kama

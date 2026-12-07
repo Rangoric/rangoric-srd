@@ -16,6 +16,18 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
+cards:
+  - id: nine-ring-broadsword
+    name: "Nine-Ring Broadsword"
+    tags: [item, weapon, held, martial, one-handed, melee, monk, weapon-group/heavy-blades, weapon-group/monk]
+    weight: 40
+    cost: 1500
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Nine-Ring Broadsword

@@ -9,6 +9,14 @@ weight-lb: 5
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
+cards:
+  - id: lasso
+    name: "Lasso"
+    tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    weight: 50
+    cost: 10
+    attack-query: query-weapon-ranged-attack
+    defense: query-ac-touch
 ---
 
 # Lasso

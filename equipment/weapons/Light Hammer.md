@@ -14,6 +14,31 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers, weapon-group/thrown]
+cards:
+  - id: light-hammer
+    name: "Light Hammer"
+    tags: [item, weapon, held, martial, light-weapon, weapon-group/hammers, weapon-group/thrown]
+    weight: 20
+    cost: 100
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            range: 20
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Light Hammer

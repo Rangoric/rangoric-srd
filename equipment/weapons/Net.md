@@ -10,6 +10,16 @@ weight-lb: 6
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
+cards:
+  - id: net
+    name: "Net"
+    tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    weight: 60
+    cost: 2000
+    range: 10
+    range-max: 10
+    attack-query: query-weapon-ranged-attack
+    defense: query-ac-touch
 ---
 
 # Net

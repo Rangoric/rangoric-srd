@@ -12,6 +12,12 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Blowgun Darts|Blowgun Darts]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+cards:
+  - id: mini-blowgun
+    name: "Mini Blowgun"
+    tags: [item, weapon, held, exotic, weapon-group/thrown]
+    weight: 3
+    cost: 50
 ---
 
 # Mini Blowgun

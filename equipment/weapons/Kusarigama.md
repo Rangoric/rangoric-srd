@@ -14,6 +14,31 @@ special: ["reach", "double", "trip", "monk", "grapple"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+cards:
+  - id: kusarigama
+    name: "Kusarigama"
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, double, trip, monk, grapple, weapon-group/flails, weapon-group/monk]
+    uses: 2
+    weight: 30
+    cost: 1200
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 3
+            reach: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            reach: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Kusarigama

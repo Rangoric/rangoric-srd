@@ -14,6 +14,19 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: ogre-hook
+    name: "Ogre Hook"
+    tags: [item, weapon, held, martial, two-handed, melee, trip, weapon-group/pole-arms]
+    uses: 2
+    weight: 100
+    cost: 2400
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Ogre Hook

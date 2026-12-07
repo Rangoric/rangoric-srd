@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Repeating Crossbow Bolts|Repeatin
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
+cards:
+  - id: light-repeating-crossbow
+    name: "Light Repeating Crossbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    uses: 2
+    weight: 60
+    cost: 25000
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    range: 80
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-no-strength-damage
 ---
 
 # Light Repeating Crossbow

@@ -10,9 +10,18 @@ damage-medium: "1d3"
 critical: "x2"
 weight-lb: "special"
 damage-type: "Bludgeoning"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+cards:
+  - id: light-shield-bash
+    name: "Light Shield"
+    tags: [weapon, martial, light-weapon, melee, weapon-group/close]
+    die-count: 1
+    die-sides: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Light Shield

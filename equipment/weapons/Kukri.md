@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: kukri
+    name: "Kukri"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    weight: 20
+    cost: 800
+    die-count: 1
+    die-sides: 4
+    threat: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kukri

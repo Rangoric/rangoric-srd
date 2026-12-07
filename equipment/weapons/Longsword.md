@@ -16,9 +16,15 @@ tags: [item, weapon-group/heavy-blades]
 cards:
   - id: longsword
     name: "Longsword"
-    tags: [item, weapon, held]
+    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
     weight: 40
     cost: 1500
+    die-count: 1
+    die-sides: 8
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Longsword

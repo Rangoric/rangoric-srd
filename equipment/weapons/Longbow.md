@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
+cards:
+  - id: longbow
+    name: "Longbow"
+    tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
+    uses: 2
+    weight: 30
+    cost: 7500
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    range: 100
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-bow-damage
 ---
 
 # Longbow

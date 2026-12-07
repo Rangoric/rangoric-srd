@@ -14,6 +14,18 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes, weapon-group/light-blades]
+cards:
+  - id: pata
+    name: "Pata"
+    tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/axes, weapon-group/light-blades]
+    weight: 30
+    cost: 1400
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Pata

@@ -13,6 +13,19 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
+cards:
+  - id: mattock
+    name: "Mattock"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
+    uses: 2
+    weight: 120
+    cost: 1200
+    die-count: 2
+    die-sides: 4
+    multiplier: 4
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Mattock

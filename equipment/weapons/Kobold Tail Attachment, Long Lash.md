@@ -14,6 +14,18 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
+cards:
+  - id: kobold-tail-attachment-long-lash
+    name: "Kobold Tail Attachment, Long Lash"
+    tags: [item, weapon, held, exotic, light-weapon, melee, reach, weapon-group/kobold-tail-attachments]
+    weight: 10
+    cost: 1500
+    die-count: 1
+    die-sides: 6
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kobold Tail Attachment, Long Lash

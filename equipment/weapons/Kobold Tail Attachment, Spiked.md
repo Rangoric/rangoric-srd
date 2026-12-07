@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
+cards:
+  - id: kobold-tail-attachment-spiked
+    name: "Kobold Tail Attachment, Spiked"
+    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
+    weight: 20
+    cost: 300
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kobold Tail Attachment, Spiked

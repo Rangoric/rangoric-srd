@@ -8,6 +8,11 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: metal-cartridge
+    name: "Metal Cartridge"
+    tags: [item, weapon]
+    cost: 1500
 ---
 
 # Metal Cartridge

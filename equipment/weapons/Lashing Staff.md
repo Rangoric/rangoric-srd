@@ -13,6 +13,18 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
+cards:
+  - id: lashing-staff
+    name: "Lashing Staff"
+    tags: [item, weapon, held, simple, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 50
+    cost: 300
+    die-count: 1
+    die-sides: 8
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Lashing Staff

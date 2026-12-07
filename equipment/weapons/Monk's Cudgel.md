@@ -13,6 +13,18 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers, weapon-group/monk]
+cards:
+  - id: monks-cudgel
+    name: "Monk's Cudgel"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers, weapon-group/monk]
+    uses: 2
+    weight: 130
+    cost: 1200
+    die-count: 2
+    die-sides: 4
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Monk's Cudgel

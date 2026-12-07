@@ -13,6 +13,17 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
+cards:
+  - id: kobold-tail-attachment-pounder
+    name: "Kobold Tail Attachment, Pounder"
+    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
+    weight: 40
+    cost: 100
+    die-count: 1
+    die-sides: 8
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Kobold Tail Attachment, Pounder
