@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/feats/Feats Overview#Shield Mastery Feats|Feats Overview]
 
 # shield-mastery
 
-A shield mastery feat: needs Shield Focus (or armor training), and works only with a shield you are proficient with.
+A shield mastery feat: needs Shield Focus (or armor training), and works only with a shield you are proficient with. Not the shielded fighter's shield mastery.
