@@ -32,4 +32,4 @@ _Enchantment_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-You curse the target, preventing it from drawing upon the powers of destiny. The target is shaken and cannot use [[rangoric-srd/unearthed-arcana/Hero Points|hero points]] for the duration of the spell. This effect can be removed by _dispel magic, remove curse_, or other similar effects.
+You curse the target, preventing it from drawing upon the powers of destiny. The target is shaken and cannot use [[rangoric-srd/rules/Hero Points|hero points]] for the duration of the spell. This effect can be removed by _dispel magic, remove curse_, or other similar effects.
