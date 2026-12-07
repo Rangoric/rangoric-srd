@@ -14,6 +14,18 @@ special: ["brace"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/spears]
+cards:
+  - id: boar-spear
+    name: "Boar Spear"
+    tags: [item, weapon, held, simple, two-handed, melee, brace, weapon-group/spears]
+    uses: 2
+    weight: 80
+    cost: 500
+    die-count: 1
+    die-sides: 8
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Boar Spear

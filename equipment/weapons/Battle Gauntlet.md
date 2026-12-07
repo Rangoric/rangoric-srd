@@ -13,6 +13,17 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: battle-gauntlet
+    name: "Battle Gauntlet"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
+    weight: 50
+    cost: 2500
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Battle Gauntlet

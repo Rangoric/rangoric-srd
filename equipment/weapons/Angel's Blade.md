@@ -14,6 +14,19 @@ accessories: ["[[rangoric-srd/equipment/weapons/Adamantine Strip|Adamantine Stri
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: angels-blade
+    name: "Angel's Blade"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
+    uses: 2
+    weight: 80
+    cost: 15000
+    die-count: 2
+    die-sides: 6
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Angel's Blade

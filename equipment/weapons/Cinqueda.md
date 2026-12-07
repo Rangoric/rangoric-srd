@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: cinqueda
+    name: "Cinqueda"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    weight: 30
+    cost: 1500
+    die-count: 2
+    die-sides: 3
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Cinqueda

@@ -8,6 +8,12 @@ weight-lb: 2
 status: draft
 pi-review: 2026-11-21
 tags: [item]
+cards:
+  - id: atlatl-dart
+    name: "Atlatl Dart"
+    tags: [item, weapon]
+    weight: 20
+    cost: 100
 ---
 
 # Atlatl Dart

@@ -15,6 +15,18 @@ special: ["nonlethal", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
+cards:
+  - id: bolas
+    name: "Bolas"
+    tags: [item, weapon, held, exotic, ranged, thrown, nonlethal, trip, weapon-group/thrown]
+    weight: 20
+    cost: 500
+    die-count: 1
+    die-sides: 4
+    range: 10
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Bolas

@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+cards:
+  - id: bloodaxe
+    name: "Bloodaxe"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes]
+    uses: 2
+    weight: 200
+    cost: 5000
+    die-count: 2
+    die-sides: 8
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Bloodaxe

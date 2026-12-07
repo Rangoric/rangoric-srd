@@ -14,6 +14,20 @@ special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: bardiche
+    name: "Bardiche"
+    tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 140
+    cost: 1300
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Bardiche

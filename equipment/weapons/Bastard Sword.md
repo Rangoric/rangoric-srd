@@ -13,6 +13,32 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: bastard-sword
+    name: "Bastard Sword"
+    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
+    weight: 60
+    cost: 3500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Bastard Sword

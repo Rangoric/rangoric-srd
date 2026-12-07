@@ -15,6 +15,17 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/spears, weapon-group/thrown]
+cards:
+  - id: amentum
+    name: "Amentum"
+    tags: [item, weapon, held, martial, ranged, thrown, performance-weapon, weapon-group/spears, weapon-group/thrown]
+    weight: 10
+    die-count: 1
+    die-sides: 6
+    range: 50
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Amentum

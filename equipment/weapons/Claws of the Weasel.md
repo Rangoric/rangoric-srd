@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: claws-of-the-weasel
+    name: "Claws of the Weasel"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    weight: 10
+    cost: 500
+    die-count: 1
+    die-sides: 4
+    multiplier: 4
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Claws of the Weasel

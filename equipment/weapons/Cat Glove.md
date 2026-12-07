@@ -13,6 +13,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: cat-glove
+    name: "Cat Glove"
+    tags: [item, weapon, held, exotic, light-weapon, melee, finesse, weapon-group/close]
+    weight: 20
+    cost: 500
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Cat Glove

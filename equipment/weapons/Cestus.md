@@ -14,6 +14,30 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk]
+cards:
+  - id: cestus
+    name: "Cestus"
+    tags: [item, weapon, held, simple, light-weapon, melee, monk, weapon-group/close, weapon-group/monk]
+    weight: 10
+    cost: 500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Cestus

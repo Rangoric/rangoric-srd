@@ -8,6 +8,11 @@ quantity: 10
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: blowgun-darts
+    name: "Blowgun Darts"
+    tags: [item, weapon]
+    cost: 50
 ---
 
 # Blowgun Darts

@@ -14,6 +14,29 @@ special: ["blocking", "double", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/monk, eastern]
+cards:
+  - id: bo-staff
+    name: "Bo Staff"
+    tags: [item, weapon, held, exotic, two-handed, melee, blocking, double, monk, weapon-group/double, weapon-group/monk]
+    uses: 2
+    weight: 30
+    cost: 100
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Bo Staff

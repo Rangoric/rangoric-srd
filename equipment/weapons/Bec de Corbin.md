@@ -14,6 +14,33 @@ special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: bec-de-corbin
+    name: "Bec de Corbin"
+    tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 120
+    cost: 1500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            reach: 10
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            reach: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Bec de Corbin

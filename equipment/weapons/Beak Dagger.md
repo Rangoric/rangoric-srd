@@ -14,6 +14,38 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+cards:
+  - id: beak-dagger
+    name: "Beak Dagger"
+    tags: [item, weapon, held, simple, light-weapon, weapon-group/light-blades, weapon-group/thrown]
+    weight: 10
+    cost: 4000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 4
+            threat: 2
+            range: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
+    effects:
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: self
 ---
 
 # Beak Dagger

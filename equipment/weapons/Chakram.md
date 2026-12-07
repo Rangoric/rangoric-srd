@@ -14,6 +14,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
+cards:
+  - id: chakram
+    name: "Chakram"
+    tags: [item, weapon, held, martial, ranged, thrown, weapon-group/thrown]
+    weight: 10
+    cost: 100
+    die-count: 1
+    die-sides: 8
+    range: 30
+    damage-types: [slashing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Chakram

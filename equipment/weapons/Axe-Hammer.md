@@ -13,6 +13,31 @@ damage-type: "Bludgeoning and slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/hammers]
+cards:
+  - id: axe-hammer
+    name: "Axe-Hammer"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes, weapon-group/hammers]
+    uses: 2
+    weight: 80
+    cost: 5500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: ""
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [bludgeoning, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: ""
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [bludgeoning, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Axe-Hammer

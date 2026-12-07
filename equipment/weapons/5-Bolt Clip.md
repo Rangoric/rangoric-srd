@@ -9,6 +9,12 @@ quantity: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: 5-bolt-clip
+    name: "5-Bolt Clip"
+    tags: [item, weapon]
+    weight: 10
+    cost: 100
 ---
 
 # 5-Bolt Clip

@@ -19,6 +19,34 @@ special: ["scatter"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+cards:
+  - id: blunderbuss
+    name: "Blunderbuss"
+    tags: [item, weapon, held, exotic, two-handed, ranged, projectile, scatter, weapon-group/firearms]
+    uses: 2
+    weight: 80
+    cost: 200000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Near"
+            die-count: 1
+            die-sides: 8
+            range: 10
+            range-max: 10
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            defense: query-ac-touch
+          - name: "Far"
+            die-count: 1
+            die-sides: 8
+            range: 10
+            range-max: 50
+            damage-types: [bludgeoning, piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
 ---
 
 # Blunderbuss

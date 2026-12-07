@@ -14,6 +14,18 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
+cards:
+  - id: boomerang
+    name: "Boomerang"
+    tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    weight: 30
+    cost: 300
+    die-count: 1
+    die-sides: 6
+    range: 30
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Boomerang

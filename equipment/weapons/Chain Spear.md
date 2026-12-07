@@ -14,6 +14,29 @@ special: ["double", "trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/spears]
+cards:
+  - id: chain-spear
+    name: "Chain Spear"
+    tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-group/double, weapon-group/flails, weapon-group/spears]
+    uses: 2
+    weight: 130
+    cost: 1500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [piercing, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end"
+            die-count: 1
+            die-sides: 6
+            damage-types: [piercing, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Chain Spear

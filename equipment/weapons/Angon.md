@@ -14,6 +14,19 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+cards:
+  - id: angon
+    name: "Angon"
+    tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears]
+    weight: 30
+    cost: 200
+    die-count: 2
+    die-sides: 4
+    threat: 2
+    range: 20
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Angon

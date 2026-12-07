@@ -13,6 +13,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: blunt-arrows
+    name: "Blunt Arrows"
+    tags: [item, weapon]
+    weight: 30
+    cost: 200
 ---
 
 # Blunt Arrows

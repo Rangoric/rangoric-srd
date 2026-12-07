@@ -14,6 +14,17 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close, weapon-group/monk]
+cards:
+  - id: brass-knuckles
+    name: "Brass Knuckles"
+    tags: [item, weapon, held, simple, light-weapon, melee, finesse, monk, weapon-group/close, weapon-group/monk]
+    weight: 10
+    cost: 100
+    die-count: 1
+    die-sides: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Brass Knuckles

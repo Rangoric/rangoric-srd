@@ -16,6 +16,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: alchemical-arrows
+    name: "Alchemical Arrows"
+    tags: [item, weapon]
+    weight: 10
+    cost: 5000
 ---
 
 # Alchemical Arrows

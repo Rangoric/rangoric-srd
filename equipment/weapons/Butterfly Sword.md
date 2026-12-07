@@ -14,6 +14,18 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, weapon-group/monk, eastern]
+cards:
+  - id: butterfly-sword
+    name: "Butterfly Sword"
+    tags: [item, weapon, held, martial, light-weapon, melee, monk, weapon-group/light-blades, weapon-group/monk]
+    weight: 10
+    cost: 2000
+    die-count: 1
+    die-sides: 4
+    threat: 2
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Butterfly Sword

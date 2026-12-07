@@ -13,6 +13,29 @@ damage-type: "Bludgeoning or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+cards:
+  - id: bladestaff
+    name: "Bladestaff"
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/heavy-blades]
+    uses: 2
+    weight: 80
+    cost: 2000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 2
+            die-sides: 4
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Bladestaff

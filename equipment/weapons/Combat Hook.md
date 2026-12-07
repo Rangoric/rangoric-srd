@@ -14,6 +14,18 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+cards:
+  - id: combat-hook
+    name: "Combat Hook"
+    tags: [item, weapon, held, exotic, one-handed, melee, trip, weapon-group/close]
+    weight: 30
+    cost: 1000
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Combat Hook

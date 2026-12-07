@@ -13,6 +13,17 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/close]
+cards:
+  - id: bracerblade
+    name: "Bracerblade"
+    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades, weapon-group/close]
+    weight: 40
+    cost: 2000
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Bracerblade
