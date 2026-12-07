@@ -7,6 +7,10 @@ cards:
   - id: martial-weapon-proficiency
     name: "Martial Weapon Proficiency"
     tags: [proficiency]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: [martial]
 ---
 
 # Martial Weapon Proficiency
