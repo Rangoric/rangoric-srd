@@ -15,6 +15,44 @@ special: ["reach", "double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/pole-arms, weapon-group/thrown]
+cards:
+  - id: heaven-lotus-phoenix-tail-polearm
+    name: "Heaven Lotus Phoenix Tail Polearm"
+    tags: [item, weapon, held, exotic, two-handed, reach, double, weapon-group/double, weapon-group/pole-arms, weapon-group/thrown]
+    uses: 2
+    weight: 110
+    cost: 15000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "First end, melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            reach: 10
+            damage-types: [piercing, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Thrown"
+            tags: [ranged, thrown]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            range: 20
+            damage-types: [piercing, slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Second end, melee"
+            tags: [melee]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            reach: 10
+            damage-types: [piercing, slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Heaven Lotus Phoenix Tail Polearm

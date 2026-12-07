@@ -16,6 +16,20 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
+cards:
+  - id: halfling-sling-staff
+    name: "Halfling Sling Staff"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
+    uses: 2
+    weight: 30
+    cost: 2000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    range: 80
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Halfling Sling Staff

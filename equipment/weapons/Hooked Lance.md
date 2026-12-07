@@ -14,6 +14,20 @@ special: ["reach", "trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms, eastern]
+cards:
+  - id: hooked-lance
+    name: "Hooked Lance"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, trip, weapon-group/pole-arms]
+    uses: 2
+    weight: 100
+    cost: 300
+    die-count: 1
+    die-sides: 8
+    multiplier: 4
+    reach: 10
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Hooked Lance

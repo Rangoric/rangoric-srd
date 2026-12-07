@@ -13,6 +13,18 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+cards:
+  - id: handaxe
+    name: "Handaxe"
+    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/axes]
+    weight: 30
+    cost: 600
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Handaxe

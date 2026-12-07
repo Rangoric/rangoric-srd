@@ -13,6 +13,18 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
+cards:
+  - id: greatclub
+    name: "Greatclub"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
+    uses: 2
+    weight: 80
+    cost: 500
+    die-count: 1
+    die-sides: 10
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Greatclub

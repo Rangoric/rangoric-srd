@@ -14,6 +14,18 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+cards:
+  - id: halfling-slingstick
+    name: "Halfling Slingstick"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
+    weight: 10
+    cost: 1000
+    die-count: 1
+    die-sides: 4
+    range: 50
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Halfling Slingstick

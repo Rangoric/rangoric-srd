@@ -14,6 +14,19 @@ special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+cards:
+  - id: heavy-flail
+    name: "Heavy Flail"
+    tags: [item, weapon, held, martial, two-handed, melee, disarm, trip, weapon-group/flails]
+    uses: 2
+    weight: 100
+    cost: 1500
+    die-count: 1
+    die-sides: 10
+    threat: 2
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Heavy Flail

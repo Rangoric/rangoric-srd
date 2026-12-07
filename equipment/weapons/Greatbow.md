@@ -15,6 +15,20 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+cards:
+  - id: greatbow
+    name: "Greatbow"
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
+    uses: 2
+    weight: 50
+    cost: 25000
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    range: 90
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-bow-damage
 ---
 
 # Greatbow

@@ -10,9 +10,18 @@ damage-medium: "1d6"
 critical: "x2"
 weight-lb: "special"
 damage-type: "Piercing"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+cards:
+  - id: heavy-spiked-shield-bash
+    name: "Heavy Spiked Shield"
+    tags: [weapon, martial, one-handed, melee, weapon-group/close]
+    die-count: 1
+    die-sides: 6
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Heavy Spiked Shield

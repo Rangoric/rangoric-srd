@@ -14,6 +14,18 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+cards:
+  - id: hokk
+    name: "Hokk"
+    tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/axes]
+    weight: 30
+    cost: 1000
+    die-count: 1
+    die-sides: 6
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Hokk

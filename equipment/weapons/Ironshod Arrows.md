@@ -16,6 +16,12 @@ used-with: "composite longbows (strength rating +2 or more)"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: ironshod-arrows
+    name: "Ironshod Arrows"
+    tags: [item, weapon]
+    weight: 200
+    cost: 1000
 ---
 
 # Ironshod Arrows

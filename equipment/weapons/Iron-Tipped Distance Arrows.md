@@ -13,6 +13,12 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-23
 tags: [item, eastern]
+cards:
+  - id: iron-tipped-distance-arrows
+    name: "Iron-Tipped Distance Arrows"
+    tags: [item, weapon]
+    weight: 40
+    cost: 100
 ---
 
 # Iron-Tipped Distance Arrows

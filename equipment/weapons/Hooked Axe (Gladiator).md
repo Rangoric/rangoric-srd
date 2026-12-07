@@ -14,6 +14,18 @@ special: ["disarm", "performance", "trip"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
+cards:
+  - id: hooked-axe-gladiator
+    name: "Hooked Axe (Gladiator)"
+    tags: [item, weapon, held, exotic, one-handed, melee, disarm, performance-weapon, trip, weapon-group/axes]
+    weight: 70
+    cost: 2000
+    die-count: 1
+    die-sides: 8
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Hooked Axe (Gladiator)

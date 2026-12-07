@@ -14,6 +14,20 @@ special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+cards:
+  - id: glaive-guisarme
+    name: "Glaive-Guisarme"
+    tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
+    uses: 2
+    weight: 100
+    cost: 1200
+    die-count: 1
+    die-sides: 10
+    multiplier: 3
+    reach: 10
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Glaive-Guisarme

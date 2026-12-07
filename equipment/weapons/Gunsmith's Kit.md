@@ -9,6 +9,12 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+cards:
+  - id: gunsmiths-kit
+    name: "Gunsmith's Kit"
+    tags: [item, weapon]
+    weight: 20
+    cost: 1500
 ---
 
 # Gunsmith's Kit

@@ -14,6 +14,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+cards:
+  - id: hunga-munga
+    name: "Hunga Munga"
+    tags: [item, weapon, held, martial, ranged, thrown, weapon-group/light-blades, weapon-group/thrown]
+    weight: 30
+    cost: 400
+    die-count: 1
+    die-sides: 6
+    range: 15
+    damage-types: [piercing]
+    attack-query: query-weapon-ranged-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Hunga Munga

@@ -13,6 +13,17 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+cards:
+  - id: gauntlet
+    name: "Gauntlet"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    weight: 10
+    cost: 200
+    die-count: 1
+    die-sides: 3
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Gauntlet

@@ -14,6 +14,31 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
+cards:
+  - id: hook-flail
+    name: "Hook Flail"
+    tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/flails]
+    uses: 2
+    weight: 200
+    cost: 1500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Bludgeoning"
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Hook Flail

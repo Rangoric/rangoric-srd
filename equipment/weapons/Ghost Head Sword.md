@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+cards:
+  - id: ghost-head-sword
+    name: "Ghost Head Sword"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
+    uses: 2
+    weight: 170
+    cost: 8000
+    die-count: 1
+    die-sides: 10
+    threat: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Ghost Head Sword

@@ -14,6 +14,30 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/light-blades]
+cards:
+  - id: gladius
+    name: "Gladius"
+    tags: [item, weapon, held, martial, light-weapon, melee, performance-weapon, weapon-group/light-blades]
+    weight: 30
+    cost: 1500
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 6
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
 ---
 
 # Gladius

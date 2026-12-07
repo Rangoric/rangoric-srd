@@ -8,6 +8,12 @@ weight-lb: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: harpoon-spear
+    name: "Harpoon Spear"
+    tags: [item, weapon]
+    weight: 50
+    cost: 500
 ---
 
 # Harpoon Spear

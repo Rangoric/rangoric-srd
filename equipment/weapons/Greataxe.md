@@ -13,6 +13,19 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+cards:
+  - id: greataxe
+    name: "Greataxe"
+    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
+    uses: 2
+    weight: 120
+    cost: 2000
+    die-count: 1
+    die-sides: 12
+    multiplier: 3
+    damage-types: [slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-two-handed-damage
 ---
 
 # Greataxe

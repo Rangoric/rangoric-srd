@@ -13,6 +13,17 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
+cards:
+  - id: iron-flute
+    name: "Iron Flute"
+    tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers]
+    weight: 10
+    cost: 500
+    die-count: 1
+    die-sides: 4
+    damage-types: [bludgeoning]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Iron Flute

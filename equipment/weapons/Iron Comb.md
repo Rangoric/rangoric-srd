@@ -13,6 +13,18 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/close]
+cards:
+  - id: iron-comb
+    name: "Iron Comb"
+    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    weight: 10
+    cost: 200
+    die-count: 1
+    die-sides: 4
+    multiplier: 3
+    damage-types: [piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Iron Comb

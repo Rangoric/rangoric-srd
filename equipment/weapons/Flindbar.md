@@ -14,6 +14,17 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-16
 tags: [item, weapon-group/flails]
+cards:
+  - id: flindbar
+    name: "Flindbar"
+    tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/flails]
+    weight: 60
+    cost: 900
+    die-count: 1
+    die-sides: 8
+    damage-types: [bludgeoning, piercing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
 ---
 
 # Flindbar

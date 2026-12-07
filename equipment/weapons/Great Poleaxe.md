@@ -14,6 +14,33 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/pole-arms]
+cards:
+  - id: great-poleaxe
+    name: "Great Poleaxe"
+    tags: [item, weapon, held, martial, two-handed, melee, reach, double, weapon-group/axes, weapon-group/pole-arms]
+    uses: 2
+    weight: 250
+    cost: 5000
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - name: "Piercing"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            reach: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - name: "Slashing"
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            reach: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
 ---
 
 # Great Poleaxe
