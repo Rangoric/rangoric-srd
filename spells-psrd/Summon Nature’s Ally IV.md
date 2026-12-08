@@ -11,7 +11,7 @@ rangoric: "[[rangoric-srd/spells/Summon Nature’s Ally IV|Summon Nature’s All
 ~~_Effect_:~~
 ~~One or more creatures, no two of which can be more than 30 ft. apart~~
 | 1st Level | Subtype |
-| ------------------------------------------------------------------------- | :---------: |
+|---------------------------------------------------------------------------|:-----------:|
 | Dire rat | — |
 | Dog | — |
 | Dolphin | — |

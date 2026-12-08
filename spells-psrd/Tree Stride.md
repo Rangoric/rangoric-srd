@@ -10,5 +10,3 @@ rangoric: "[[rangoric-srd/spells/Tree Stride|Tree Stride]]"
 
 …
 | ~~All other trees~~ | ~~500 feet~~ |
-
-… Each transport is a ~~full~~ ==full-round== action.

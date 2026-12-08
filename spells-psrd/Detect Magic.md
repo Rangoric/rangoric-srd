@@ -4,7 +4,7 @@ rangoric: "[[rangoric-srd/spells/Detect Magic|Detect Magic]]"
 
 # Detect Magic
 
-… ~~If the items or creatures bearing the auras are in line of sight, you can make [[rangoric-srd/skills/Mysticism|Mysticism]] checks to determine the school of magic involved in each.~~ ~~(Make one check per aura; DC 15 + spell level, or 15 + half caster level for a nonspell effect.)~~ If the items or creatures bearing the auras are in line of sight, you can make Knowledge (arcana) skill checks to determine the school of magic involved in each. (Make one check per aura: DC 15 + spell level, or 15 + 1/2 caster level for a nonspell effect.) If the aura emanates from a magic item, you can attempt to identify its properties (see Spellcraft).
+… ~~If the items or creatures bearing the auras are in line of sight, you can make [[rangoric-srd/skills/Mysticism|Mysticism]] checks to determine the school of magic involved in each.~~ ~~(Make one check per aura; DC 15 + spell level, or 15 + half caster level for a nonspell effect.)~~ If the items or creatures bearing the auras are in line of sight, you can make Knowledge (arcana) skill checks to determine the school of magic involved in each. (Make one check per aura: DC 15 + spell level, or 15 + 1/2 caster level for a nonspell effect.) If the aura emanates from a magic item, you can attempt to identify its properties (see Mysticism).
 
 …
 An aura's power depends on a spell's functioning spell level or an item's caster ~~level.~~ ==level; see the accompanying table.==

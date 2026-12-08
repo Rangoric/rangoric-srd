@@ -20,6 +20,6 @@ The ~~subject's Will Defense modifier~~ ==difficulty of the save== depends on ~~
 …
 | \*You must have some sort of connection to a creature of which you have no knowledge. | |
 
-… ~~(Attacks against your defenses always hit, for example.)~~ (You always fail Reflex and Will saving throws, for example.)
+… ~~(Attacks against your defenses always hit, for example.)~~ (You always fail Reflex and Will Defense, for example.)
 
 Creatures who don't sleep (such as ~~elves, but not half-elves)~~ ==outsiders)== or dream are immune to this spell.

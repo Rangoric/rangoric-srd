@@ -13,6 +13,6 @@ rangoric: "[[rangoric-srd/spells/Fire Shield|Fire Shield]]"
 
 When casting this spell, you appear to immolate yourself, but the flames are thin and wispy, ~~giving off~~ ==increasing the== light ~~equal~~ ==level within 10 feet by one step, up== to ~~only half the illumination of a~~ normal ~~torch (10 feet).~~ ==light.== The color of the flames is ~~determined randomly (50% chance of either color)-blue~~ ==blue== or green if the chill shield is cast, violet or ~~blue~~ ==red== if the warm shield is employed. …
 
-… If such an attack allows a Reflex save for half damage, you take no damage on a successful saving throw.
+… If such an attack allows a Reflex Defense for half damage, you take no damage on a miss.
 
-… ~~If such an attack attacks Reflex for half damage, you take no damage when it misses.~~ ~~If such an attack attacks Reflex for half damage, you take no damage when it misses.~~ If such an attack allows a Reflex save for half damage, you take no damage on a successful saving throw.
+… ~~If such an attack attacks Reflex for half damage, you take no damage when it misses.~~ ~~If such an attack attacks Reflex for half damage, you take no damage when it misses.~~ If such an attack allows a Reflex Defense for half damage, you take no damage on a miss.

@@ -10,6 +10,4 @@ rangoric: "[[rangoric-srd/spells/Magic Circle against Evil|Magic Circle against 
 
 … A creature capable of any form of dimensional travel (astral projection, blink, dimension door, etherealness, gate, plane shift, shadow walk, teleport, and similar abilities) can simply leave the circle through ~~that~~ ==such== means. …
 
-… Drawing the diagram by hand takes 10 minutes and requires a DC 20 ~~Mysticism~~ ==Spellcraft== check. …
-
 … ~~However,~~ The creature itself cannot disturb the diagram either directly or indirectly, as noted above.

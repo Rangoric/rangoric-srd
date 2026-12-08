@@ -6,7 +6,7 @@ rangoric: "[[rangoric-srd/spells/Reincarnate|Reincarnate]]"
 
 - **Component text**: oils worth 1,000 gp; ~~Rare oils and unguents worth a total of least 1,000 gp, spread over the remains.~~
 
-With this spell, you bring back a dead creature in another body, provided that its death occurred no more than ~~one~~ ==1== week before the casting of the spell and the subject's soul is free and willing to return. If the subject's soul is not willing to return, the spell does not work; therefore, ~~the spell hits~~ a subject that wants to return ~~automatically.~~ ==receives no saving throw.==
+… If the subject's soul is not willing to return, the spell does not work; therefore, ~~the spell hits~~ a subject that wants to return ~~automatically.~~ ==receives no defense.==
 
 … First eliminate the subject's racial adjustments (since it is no longer ==necessarily== of his previous race) and then apply the adjustments found below to its remaining ability scores. … A character who died with spells prepared has a 50% chance of losing any given spell upon being reincarnated. A spellcasting creature that doesn't prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell.
 

@@ -8,6 +8,4 @@ rangoric: "[[rangoric-srd/spells/Helping Hand|Helping Hand]]"
 
 ## Distance
 
-… If the subject does so, the hand points in your direction, indicating the most ~~direct~~ ==direct,== feasible route. …
-
 … If the spell expires while the subject is en route to you, the hand disappears; the subject must then rely on ~~her~~ ==its== own devices to locate you.

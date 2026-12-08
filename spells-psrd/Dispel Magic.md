@@ -11,7 +11,7 @@ rangoric: "[[rangoric-srd/spells/Dispel Magic|Dispel Magic]]"
 
 ~~Target or Area:~~ ~~One spellcaster, creature, or object; or 20-ft.-radius burst Duration:~~ ~~Instantaneous Defense:~~ ~~None Spell Resistance:~~ ~~No~~ ~~You can use dispel magic to end ongoing spells that have been cast on a creature or object, to temporarily suppress the magical abilities of a magic item, to end ongoing spells (or at least their effects) within an area, or to counter another spellcaster’s spell.~~ You can use _dispel magic_ to end one ongoing spell that has been cast on a creature or object, to temporarily suppress the magical abilities of a magic item, or to counter another spellcaster's spell. … ~~_Note_:~~ …
 
-You choose to use dispel magic in one of ~~three~~ ==two== ways: a targeted ~~dispel, an area dispel,~~ ==dispel== or a ~~counterspell:~~ ==counterspell.==
+You choose to use dispel magic in one of ~~three~~ ==two== ways: a targeted dispel ~~an area dispel,~~ or a ~~counterspell:~~ ==counterspell.==
 
 … ~~You make a dispel check (1d20 + your caster level, maximum +10) against the spell or against each ongoing spell currently in effect on the object or creature.~~ ~~The DC for this dispel check is 11 + the spell’s caster level.~~ ~~If you succeed on a particular check, that spell is dispelled; if you fail, that spell remains in effect.~~ You make one dispel check (1d20 + your caster level) and compare that to the spell with highest caster level (DC = 11 + the spell's caster level). If successful, that spell ends. If not, compare the same result to the spell with the next highest caster level. Repeat this process until you have dispelled one spell affecting the target, or you have failed to dispel every spell.
 
