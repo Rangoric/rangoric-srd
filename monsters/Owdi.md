@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+9"
 speed: "50 ft. (10 squares)"
 armor-class: "22 (–1 size, +5 Dex, +8 natural), touch 14, flat-footed 17"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Owdi
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +9
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 22 (–1 size, +5 Dex, +8 natural), touch 14, flat-footed 17

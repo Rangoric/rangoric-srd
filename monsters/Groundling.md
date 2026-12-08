@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "3d10+6 (22 hp)"
+hit-dice: "3d10+6 (36 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), burrow 15 ft."
 armor-class: "16 (+1 size, +1 Dex, +4 natural), touch 12, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Groundling
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 3d10+6 (22 hp)
+- **Hit Dice**: 3d10+6 (36 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), burrow 15 ft.
 - **Armor Class**: 16 (+1 size, +1 Dex, +4 natural), touch 12, flat-footed 15

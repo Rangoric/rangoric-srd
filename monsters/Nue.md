@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+5 Dex, +1 dodge, +9 natural, –1 size), touch 15, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Nue
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+5 Dex, +1 dodge, +9 natural, –1 size), touch 15, flat-footed 18

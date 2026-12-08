@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Lawful"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+5 Dex, +1 dodge, +6 natural, –1 size), touch 15, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Hellcat (Bezekira)
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Lawful)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+5 Dex, +1 dodge, +6 natural, –1 size), touch 15, flat-footed 15

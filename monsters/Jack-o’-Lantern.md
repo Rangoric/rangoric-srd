@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "–2"
 speed: "15 ft. (3 squares)"
 armor-class: "11 (–2 Dex, +3 natural), touch 8, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Jack-o’-Lantern
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: –2
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 11 (–2 Dex, +3 natural), touch 8, flat-footed 11

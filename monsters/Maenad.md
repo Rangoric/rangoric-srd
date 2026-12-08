@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 Dex, +1 dodge, +5 natural), touch 15, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-17
 # Maenad
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 Dex, +1 dodge, +5 natural), touch 15, flat-footed 15

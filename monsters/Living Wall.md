@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "3d10+30 (46 hp)"
+hit-dice: "3d10+30 (60 hp)"
 initiative: "–4"
 speed: "10 ft. (2 squares)"
 armor-class: "12 (–4 Dex, +7 natural, –1 size), touch 5, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Living Wall
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 3d10+30 (46 hp)
+- **Hit Dice**: 3d10+30 (60 hp)
 - **Initiative**: –4
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 12 (–4 Dex, +7 natural, –1 size), touch 5, flat-footed 12

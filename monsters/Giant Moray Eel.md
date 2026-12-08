@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "7d8+21 (52 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+6"
 speed: "swim 30 ft."
 armor-class: "19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Giant Moray Eel
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 7d8+21 (52 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +6
 - **Speed**: swim 30 ft.
 - **Armor Class**: 19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "12 (+1 Dex, +1 natural), touch 11, flat-footed 11"
@@ -13,7 +13,7 @@ cmd: "14 (18 vs. trip)"
 attack: "Bite +3 melee (1d6+2 plus grab) or tongue +3 melee touch (grab)"
 full-attack: "Bite +3 melee (1d6+2 plus grab); or tongue +3 melee touch (grab)"
 space-reach: "5 ft./5 ft. (15 ft. with tongue)"
-special-attacks: "Pull (tongue, 5 feet), swallow whole (1d4 bludgeoning damage, AC 10, 1 hp), tongue"
+special-attacks: "Pull (tongue, 5 feet), swallow whole (1d4 bludgeoning damage, AC 10, 2 hp), tongue"
 special-qualities: "Low-light vision, scent"
 defenses: "Fort 16, Ref 16, Will 9"
 abilities: "Str 15, Dex 13, Con 16, Int 1, Wis 8, Cha 6"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Giant Frog
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 12 (+1 Dex, +1 natural), touch 11, flat-footed 11
@@ -43,7 +43,7 @@ pi-review: 2026-11-21
 - **Attack**: Bite +3 melee (1d6+2 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tongue +3 melee touch (grab)
 - **Full Attack**: Bite +3 melee (1d6+2 plus [[rangoric-srd/monsters/abilities/Grab|grab]]); or tongue +3 melee touch (grab)
 - **Space/Reach**: 5 ft./5 ft. (15 ft. with tongue)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Pull|Pull]] (tongue, 5 feet), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (1d4 bludgeoning damage, AC 10, 1 hp), tongue
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Pull|Pull]] (tongue, 5 feet), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (1d4 bludgeoning damage, AC 10, 2 hp), tongue
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]]
 - **Defenses**: Fort 16, Ref 16, Will 9
 - **Abilities**: Str 15, Dex 13, Con 16, Int 1, Wis 8, Cha 6

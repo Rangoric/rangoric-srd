@@ -5,7 +5,7 @@ size: "Medium"
 creature-type: "Aberration"
 subtypes:
   - "Shapechanger"
-hit-dice: "15d8+30 (97 hp)"
+hit-dice: "15d8+30 (150 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+2 Dex, +5 natural), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Phasm
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger|Shapechanger]])
-- **Hit Dice**: 15d8+30 (97 hp)
+- **Hit Dice**: 15d8+30 (150 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+2 Dex, +5 natural), touch 12, flat-footed 15

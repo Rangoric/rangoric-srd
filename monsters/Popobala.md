@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Shapechanger"]
-hit-dice: "18d10+126 (225 hp)"
+hit-dice: "18d10+126 (306 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), climb 30 ft., fly 80 ft. (average)"
 armor-class: "29 (+6 Dex, +1 dodge, +12 natural), touch 17, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Popobala
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Shapechanger)
-- **Hit Dice**: 18d10+126 (225 hp)
+- **Hit Dice**: 18d10+126 (306 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), climb 30 ft., fly 80 ft. (average)
 - **Armor Class**: 29 (+6 Dex, +1 dodge, +12 natural), touch 17, flat-footed 22

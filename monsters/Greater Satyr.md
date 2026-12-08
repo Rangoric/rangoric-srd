@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "4d6+12 (28 hp)"
+hit-dice: "4d6+12 (36 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: 2026-11-17
 # Greater Satyr
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+12 (28 hp)
+- **Hit Dice**: 4d6+12 (36 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15

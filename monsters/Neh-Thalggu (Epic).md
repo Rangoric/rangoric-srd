@@ -6,7 +6,7 @@ creature-type: "Aberration"
 subtypes:
   - "Extraplanar"
   - "Incorporeal"
-hit-dice: "32d8+192 (336 hp)"
+hit-dice: "32d8+192 (448 hp)"
 initiative: "+12 (+4 Dex, +8 Superior Initiative)"
 speed: "60 ft. or via dimension door"
 armor-class: "35 (-2 size, +4 Dex, +3 deflection, +20 insight)"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 
 Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]])    
 
-Hit Dice: 32d8+192 (336 hp)      
+Hit Dice: 32d8+192 (448 hp)      
 Initiative: +12 (+4 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 60 ft. or via dimension door      
 AC: 35 (-2 size, +4 Dex, +3 deflection, +20 insight)      

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "2d10+5 (16 hp)"
+hit-dice: "2d10+5 (25 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "10, touch 10, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Petitioner
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 2d10+5 (16 hp)
+- **Hit Dice**: 2d10+5 (25 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 10, touch 10, flat-footed 10

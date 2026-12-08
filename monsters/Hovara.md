@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares), fly 60 ft. (good)"
 armor-class: "18 (+1 size, +5 Dex, +2 natural), touch 16, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Hovara
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares), fly 60 ft. (good)
 - **Armor Class**: 18 (+1 size, +5 Dex, +2 natural), touch 16, flat-footed 13

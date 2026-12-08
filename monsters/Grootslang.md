@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
-hit-dice: "21d10+168 (283 hp)"
+hit-dice: "21d10+168 (378 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), swim 30 ft."
 armor-class: "31 (+4 Dex, +1 dodge, +20 natural, –4 size), touch 11, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Grootslang
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 21d10+168 (283 hp)
+- **Hit Dice**: 21d10+168 (378 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), swim 30 ft.
 - **Armor Class**: 31 (+4 Dex, +1 dodge, +20 natural, –4 size), touch 11, flat-footed 26

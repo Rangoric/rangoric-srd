@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8 (9 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+4 Dex, +1 natural), touch 14, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Weasel
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8 (9 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+4 Dex, +1 natural), touch 14, flat-footed 11

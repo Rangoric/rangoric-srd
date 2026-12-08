@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), fly 20 ft. (poor)"
 armor-class: "12 (+1 Dex, +2 natural, –1 size), touch 10, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Water Strider
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), fly 20 ft. (poor)
 - **Armor Class**: 12 (+1 Dex, +2 natural, –1 size), touch 10, flat-footed 11

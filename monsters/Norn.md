@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Fey"
-hit-dice: "20d6+200 (270 hp)"
+hit-dice: "20d6+200 (320 hp)"
 initiative: "+16"
 speed: "40 ft. (8 squares) (30 ft. with armor)"
 armor-class: "33 (+7 armor, +2 Dex, +10 insight, +5 natural, –1 size), touch 21, flat-footed 31"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Norn
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 20d6+200 (270 hp)
+- **Hit Dice**: 20d6+200 (320 hp)
 - **Initiative**: +16
 - **Speed**: 40 ft. (8 squares) (30 ft. with armor)
 - **Armor Class**: 33 (+7 armor, +2 Dex, +10 insight, +5 natural, –1 size), touch 21, flat-footed 31

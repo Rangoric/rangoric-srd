@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "5d8+5 (27 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+4"
 speed: "5 ft. (1 square), fly 30 ft. (good)"
 armor-class: "19 (+4 Dex, +5 natural), touch 14, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Grumpet
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 5d8+5 (27 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +4
 - **Speed**: 5 ft. (1 square), fly 30 ft. (good)
 - **Armor Class**: 19 (+4 Dex, +5 natural), touch 14, flat-footed 15

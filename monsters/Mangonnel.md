@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Dragon"
-hit-dice: "3d12+6 (25 hp)"
+hit-dice: "3d12+6 (42 hp)"
 initiative: "+4"
 speed: "10 ft. (2 squares), fly 50 ft. (average), swim 60 ft."
 armor-class: "20 (+1 size, +4 Dex, +5 natural), touch 15, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Mangonnel
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 3d12+6 (25 hp)
+- **Hit Dice**: 3d12+6 (42 hp)
 - **Initiative**: +4
 - **Speed**: 10 ft. (2 squares), fly 50 ft. (average), swim 60 ft.
 - **Armor Class**: 20 (+1 size, +4 Dex, +5 natural), touch 15, flat-footed 16

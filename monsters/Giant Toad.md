@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), swim 15 ft."
 armor-class: "14 (+1 Dex, +4 natural, –1 size), touch 10, flat-footed 13"
@@ -13,7 +13,7 @@ cmd: "18 (22 vs. trip)"
 attack: "Bite +5 melee (1d6+6 plus grab)"
 full-attack: "Bite +5 melee (1d6+6 plus grab)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Swallow whole (1d4 bludgeoning, AC 12, 2 hp)"
+special-attacks: "Swallow whole (1d4 bludgeoning, AC 12, 3 hp)"
 special-qualities: "Low-light vision, scent, poison skin"
 defenses: "Fort 16, Ref 16, Will 10"
 abilities: "Str 19, Dex 13, Con 16, Int 1, Wis 8, Cha 6"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Toad
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), swim 15 ft.
 - **Armor Class**: 14 (+1 Dex, +4 natural, –1 size), touch 10, flat-footed 13
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +5 melee (1d6+6 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +5 melee (1d6+6 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d4 bludgeoning, AC 12, 2 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d4 bludgeoning, AC 12, 3 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Poison Skin|poison skin]]
 - **Defenses**: Fort 16, Ref 16, Will 10
 - **Abilities**: Str 19, Dex 13, Con 16, Int 1, Wis 8, Cha 6

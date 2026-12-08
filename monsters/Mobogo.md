@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "13d10+65 (136 hp)"
+hit-dice: "13d10+65 (195 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 30 ft. (poor), swim 40 ft."
 armor-class: "24 (+2 Dex, +14 natural, –2 size), touch 10, flat-footed 22"
@@ -14,7 +14,7 @@ cmd: "36 (40 vs. trip)"
 attack: "Bite +20 melee (2d6+9) or slam +20 melee (1d8+9) ortongue +20 (1d6+9 plus grab and pull)"
 full-attack: "Bite +20 melee (2d6+9) and 2 slams +20 melee (1d8+9) ortongue +20 (1d6+9 plus grab and pull)"
 space-reach: "15 ft./15 ft. (45 ft. with tongue)"
-special-attacks: "Crush (+11 vs Reflex, 2d8+13), pull (tongue, 5 ft.), swallow whole (2d6+13 bludgeoning damage, AC 17, 13 hp), vile croak, spell-like abilities"
+special-attacks: "Crush (+11 vs Reflex, 2d8+13), pull (tongue, 5 ft.), swallow whole (2d6+13 bludgeoning damage, AC 17, 19 hp), vile croak, spell-like abilities"
 special-qualities: "Darkvision 60 ft., low-light vision, regeneration 5 (acid, cold, or fire), amphibious, swamp stride"
 defenses: "Fort 23, Ref 20, Will 18"
 abilities: "Str 28, Dex 15, Con 21, Int 6, Wis 15, Cha 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Mobogo
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 13d10+65 (136 hp)
+- **Hit Dice**: 13d10+65 (195 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (poor), swim 40 ft.
 - **Armor Class**: 24 (+2 Dex, +14 natural, –2 size), touch 10, flat-footed 22
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +20 melee (2d6+9) or slam +20 melee (1d8+9) ortongue +20 (1d6+9 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Pull|pull]])
 - **Full Attack**: Bite +20 melee (2d6+9) and 2 slams +20 melee (1d8+9) ortongue +20 (1d6+9 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Pull|pull]])
 - **Space/Reach**: 15 ft./15 ft. (45 ft. with tongue)
-- **Special Attacks**: Crush (+11 vs Reflex, 2d8+13), pull ([[rangoric-srd/monsters/abilities/Tongue|tongue]], 5 ft.), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+13 bludgeoning damage, AC 17, 13 hp), [[rangoric-srd/monsters/abilities/Vile Croak|vile croak]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: Crush (+11 vs Reflex, 2d8+13), pull ([[rangoric-srd/monsters/abilities/Tongue|tongue]], 5 ft.), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+13 bludgeoning damage, AC 17, 19 hp), [[rangoric-srd/monsters/abilities/Vile Croak|vile croak]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid, cold, or fire), [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Swamp Stride|swamp stride]]
 - **Defenses**: Fort 23, Ref 20, Will 18
 - **Abilities**: Str 28, Dex 15, Con 21, Int 6, Wis 15, Cha 16

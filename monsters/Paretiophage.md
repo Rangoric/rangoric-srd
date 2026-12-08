@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "8d8+16 (52 hp)"
+hit-dice: "8d8+16 (80 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+3 Dex, +6 bracers of armor), touch 13, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Paretiophage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 8d8+16 (52 hp)
+- **Hit Dice**: 8d8+16 (80 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+3 Dex, +6 [[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +6|bracers of armor]]), touch 13, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "6d10+24 (57 hp)"
+hit-dice: "6d10+24 (84 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares), fly 60 ft. (average)"
 armor-class: "18 (+2 Dex, +8 natural, –2 size), touch 10, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Owl, Giant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+24 (57 hp)
+- **Hit Dice**: 6d10+24 (84 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares), fly 60 ft. (average)
 - **Armor Class**: 18 (+2 Dex, +8 natural, –2 size), touch 10, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
-hit-dice: "20d10+180 (290 hp)"
+hit-dice: "20d10+180 (380 hp)"
 initiative: "–2"
 speed: "fly 200 ft. (average)"
 armor-class: "30 (–2 Dex, +30 natural, –8 size), touch 0, flat-footed 30"
@@ -13,7 +13,7 @@ cmd: "57 (59 vs. bull rush, can't be tripped)"
 attack: "Bite +33 melee (4d6+21 plus 2d6 electricity and grab) or tail slap +33 melee (4d6+10)"
 full-attack: "Bite +33 melee (4d6+21 plus 2d6 electricity and grab) and tail slap +28 melee (4d6+10)"
 space-reach: "30 ft./30 ft."
-special-attacks: "Capsize, swallow whole (6d6 acid damage, AC 25, 29 hp)"
+special-attacks: "Capsize, swallow whole (6d6 acid damage, AC 25, 38 hp)"
 special-qualities: "Darkvision 60 ft., low-light vision, carrier, no breath, starflight, immunity to cold, electricity and fire"
 defenses: "Fort 33, Ref 20, Will 17"
 abilities: "Str 52, Dex 7, Con 29, Int 2, Wis 12, Cha 5"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Oma
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 20d10+180 (290 hp)
+- **Hit Dice**: 20d10+180 (380 hp)
 - **Initiative**: –2
 - **Speed**: fly 200 ft. (average)
 - **Armor Class**: 30 (–2 Dex, +30 natural, –8 size), touch 0, flat-footed 30
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +33 melee (4d6+21 plus 2d6 electricity and [[rangoric-srd/monsters/abilities/Grab|grab]]) or tail slap +33 melee (4d6+10)
 - **Full Attack**: Bite +33 melee (4d6+21 plus 2d6 electricity and [[rangoric-srd/monsters/abilities/Grab|grab]]) and tail slap +28 melee (4d6+10)
 - **Space/Reach**: 30 ft./30 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Capsize|Capsize]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 acid damage, AC 25, 29 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Capsize|Capsize]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 acid damage, AC 25, 38 hp)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Carrier|carrier]], [[rangoric-srd/monsters/abilities/No Breath|no breath]], [[rangoric-srd/monsters/abilities/Starflight|starflight]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, electricity and fire
 - **Defenses**: Fort 33, Ref 20, Will 17
 - **Abilities**: Str 52, Dex 7, Con 29, Int 2, Wis 12, Cha 5

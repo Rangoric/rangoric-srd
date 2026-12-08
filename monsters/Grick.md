@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "5d8+5 (27 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Grick
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 5d8+5 (27 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "9d8+45 (85 hp)"
+hit-dice: "9d8+45 (117 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (–1 size, +5 natural), touch 9, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Gutwrench
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 9d8+45 (85 hp)
+- **Hit Dice**: 9d8+45 (117 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (–1 size, +5 natural), touch 9, flat-footed 14

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Shapechanger"]
-hit-dice: "7d8+21 (52 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares)"
 armor-class: "16 (+1 Dex, +5 natural), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Mimic
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Shapechanger)
-- **Hit Dice**: 7d8+21 (52 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 16 (+1 Dex, +5 natural), touch 11, flat-footed 15

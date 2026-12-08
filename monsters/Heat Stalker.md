@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
 subtypes: ["Cold"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+4"
 speed: "50 ft. (10 squares)"
 armor-class: "18 (+4 Dex, +4 natural), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Heat Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Cold)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +4
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 18 (+4 Dex, +4 natural), touch 14, flat-footed 14

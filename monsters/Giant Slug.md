@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Vermin"
-hit-dice: "12d8+48 (102 hp)"
+hit-dice: "12d8+48 (144 hp)"
 initiative: "–4"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (–4 Dex, +16 natural, –2 size), touch 4, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Giant Slug
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 12d8+48 (102 hp)
+- **Hit Dice**: 12d8+48 (144 hp)
 - **Initiative**: –4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (–4 Dex, +16 natural, –2 size), touch 4, flat-footed 20

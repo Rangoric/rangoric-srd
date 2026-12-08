@@ -90,7 +90,7 @@ This example uses a [[rangoric-srd/monsters/Pegasus|pegasus]] as the base creatu
 **High Fey Pegasus**
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d12+16 (42 hp)
+- **Hit Dice**: 4d12+16 (64 hp)
 - **Initiative**: +7
 - **Speed**: 60 ft. (12 squares), fly 120 ft. (average)
 - **Armor Class**: 21 (–1 size, +7 Dex, +5 natural), touch 16, flat-footed 14

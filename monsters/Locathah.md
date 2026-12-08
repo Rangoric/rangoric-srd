@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d8 (9 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 60 ft."
 armor-class: "13 (+1 Dex, +2 natural), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Locathah
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Aquatic)
-- **Hit Dice**: 2d8 (9 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 60 ft.
 - **Armor Class**: 13 (+1 Dex, +2 natural), touch 11, flat-footed 12

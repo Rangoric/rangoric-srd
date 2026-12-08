@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+8 natural, –1 size), touch 9, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Hippopotamus
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+8 natural, –1 size), touch 9, flat-footed 17

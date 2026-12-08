@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Native"]
-hit-dice: "19d10+133 (237 hp)"
+hit-dice: "19d10+133 (323 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "29 (+3 deflection, +6 Dex, +1 dodge, +11 natural, –2 size), touch 18, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Manitou
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native)
-- **Hit Dice**: 19d10+133 (237 hp)
+- **Hit Dice**: 19d10+133 (323 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 29 (+3 deflection, +6 Dex, +1 dodge, +11 natural, –2 size), touch 18, flat-footed 22

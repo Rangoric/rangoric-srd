@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "5d12 (32 hp)"
+hit-dice: "5d12 (60 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "16 (+4 Dex, +2 deflection), touch 16, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Ka Spirit
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 5d12 (32 hp)
+- **Hit Dice**: 5d12 (60 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 16 (+4 Dex, +2 deflection), touch 16, flat-footed 12

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "3d10+20 (36 hp)"
+hit-dice: "3d10+20 (50 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+3 Dex, +2 natural), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Necrophidius
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 3d10+20 (36 hp)
+- **Hit Dice**: 3d10+20 (50 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+3 Dex, +2 natural), touch 13, flat-footed 12

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+1 size, +1 Dex, +3 natural), touch 12, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Helirax
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+1 size, +1 Dex, +3 natural), touch 12, flat-footed 14

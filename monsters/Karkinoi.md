@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "8d10+32 (76 hp)"
+hit-dice: "8d10+32 (112 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), swim 40 ft.; sideways scuttle"
 armor-class: "19 (+10 natural, –1 size), touch 9, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Karkinoi
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 8d10+32 (76 hp)
+- **Hit Dice**: 8d10+32 (112 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), swim 40 ft.; sideways scuttle
 - **Armor Class**: 19 (+10 natural, –1 size), touch 9, flat-footed 19

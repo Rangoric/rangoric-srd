@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Nightling"]
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+1 Dex, +3 natural, +2 leather armor), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Nightling
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Nightling)
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+1 Dex, +3 natural, +2 leather armor), touch 11, flat-footed 15

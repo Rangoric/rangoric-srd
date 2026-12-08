@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Cold"]
-hit-dice: "16d10+160 (248 hp)"
+hit-dice: "16d10+160 (320 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "21 (–2 size, +1 Dex, +12 natural), touch 9, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Glacier Beast
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Cold)
-- **Hit Dice**: 16d10+160 (248 hp)
+- **Hit Dice**: 16d10+160 (320 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 21 (–2 size, +1 Dex, +12 natural), touch 9, flat-footed 20

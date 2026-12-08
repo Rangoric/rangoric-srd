@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "9d10+27 (76 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "20 (+4 Dex, +6 natural), touch 14, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Mothman
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 9d10+27 (76 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 20 (+4 Dex, +6 natural), touch 14, flat-footed 16

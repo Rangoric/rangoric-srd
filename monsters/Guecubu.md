@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Earth"]
-hit-dice: "11d8+55 (104 hp)"
+hit-dice: "11d8+55 (143 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), burrow 15 ft.; earth glide"
 armor-class: "21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Guecubu
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Earth)
-- **Hit Dice**: 11d8+55 (104 hp)
+- **Hit Dice**: 11d8+55 (143 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), burrow 15 ft.; earth glide
 - **Armor Class**: 21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16

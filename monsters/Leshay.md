@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "50d6+650 (825 hp)"
+hit-dice: "50d6+650 (950 hp)"
 initiative: "+21 (+17 Dex, +4 Improved Initiative)"
 speed: "40 ft."
 armor-class: "52 (+17 Dex, +20 insight, +5 natural armor)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]    
 
-Hit Dice: 50d6+650 (825 hp)      
+Hit Dice: 50d6+650 (950 hp)      
 Initiative: +21 (+17 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 40 ft.      
 AC: 52 (+17 Dex, +20 insight, +5 natural armor)      

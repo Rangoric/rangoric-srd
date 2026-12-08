@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+4"
 speed: "swim 40 ft."
 armor-class: "25 (+4 Dex, +13 natural, –2 size), touch 12, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Lukwata
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +4
 - **Speed**: swim 40 ft.
 - **Armor Class**: 25 (+4 Dex, +13 natural, –2 size), touch 12, flat-footed 21

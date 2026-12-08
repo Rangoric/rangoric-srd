@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "17 (+3 Dex, +4 natural), touch 13, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Peryton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 17 (+3 Dex, +4 natural), touch 13, flat-footed 14

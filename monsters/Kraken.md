@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "20d10+180 (290 hp)"
+hit-dice: "20d10+180 (380 hp)"
 initiative: "+4"
 speed: "10 ft. (2 squares), swim 40 ft., jet 280 ft."
 armor-class: "32 (+26 natural, –4 size), touch 6, flat-footed 32"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Kraken
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 20d10+180 (290 hp)
+- **Hit Dice**: 20d10+180 (380 hp)
 - **Initiative**: +4
 - **Speed**: 10 ft. (2 squares), swim 40 ft., jet 280 ft.
 - **Armor Class**: 32 (+26 natural, –4 size), touch 6, flat-footed 32

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+1"
 speed: "fly 20 ft. (perfect)"
 armor-class: "12 (+1 deflection, +1 Dex), touch 12, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Poltergeist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +1
 - **Speed**: fly 20 ft. (perfect)
 - **Armor Class**: 12 (+1 deflection, +1 Dex), touch 12, flat-footed 11

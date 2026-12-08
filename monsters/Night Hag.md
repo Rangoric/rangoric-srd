@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "8d10+48 (92 hp)"
+hit-dice: "8d10+48 (128 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+4 Dex, +11 natural), touch 14, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Night Hag
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 8d10+48 (92 hp)
+- **Hit Dice**: 8d10+48 (128 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+4 Dex, +11 natural), touch 14, flat-footed 21

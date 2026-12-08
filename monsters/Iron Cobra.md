@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Construct"
-hit-dice: "1d10+10 (15 hp)"
+hit-dice: "1d10+10 (20 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+2 Dex, +7 natural, +1 size), touch 13, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Iron Cobra
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 1d10+10 (15 hp)
+- **Hit Dice**: 1d10+10 (20 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+2 Dex, +7 natural, +1 size), touch 13, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "12d8+48 (102 hp)"
+hit-dice: "12d8+48 (144 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), swim 60 ft."
 armor-class: "21 (+3 Dex, +1 dodge, +7 natural), touch 14, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Iku-Turso
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 12d8+48 (102 hp)
+- **Hit Dice**: 12d8+48 (144 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), swim 60 ft.
 - **Armor Class**: 21 (+3 Dex, +1 dodge, +7 natural), touch 14, flat-footed 17

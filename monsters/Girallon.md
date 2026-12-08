@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "7d10+35 (73 hp)"
+hit-dice: "7d10+35 (105 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "18 (+3 Dex, +6 natural, –1 size), touch 12, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Girallon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 7d10+35 (73 hp)
+- **Hit Dice**: 7d10+35 (105 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 18 (+3 Dex, +6 natural, –1 size), touch 12, flat-footed 15

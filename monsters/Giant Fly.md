@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), climb 20 ft., fly 60 ft. (good)"
 armor-class: "13 (+3 Dex), touch 13, flat-footed 10"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Fly
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), climb 20 ft., fly 60 ft. (good)
 - **Armor Class**: 13 (+3 Dex), touch 13, flat-footed 10

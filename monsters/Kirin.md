@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Air"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+6"
 speed: "60 ft. (12 squares), fly 120 ft. (good)"
 armor-class: "20 (+6 Dex, +5 natural, –1 size), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Kirin
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Air)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +6
 - **Speed**: 60 ft. (12 squares), fly 120 ft. (good)
 - **Armor Class**: 20 (+6 Dex, +5 natural, –1 size), touch 15, flat-footed 14

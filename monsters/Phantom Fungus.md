@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "15 (+5 natural), touch 10, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Phantom Fungus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 15 (+5 natural), touch 10, flat-footed 15

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Plant"
-hit-dice: "31d8+279 (418 hp)"
+hit-dice: "31d8+279 (527 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), fly 30 ft. (perfect)"
 armor-class: "37 (–1 Dex, +36 natural, –8 size), touch 1, flat-footed 37"
@@ -13,7 +13,7 @@ cmd: "56 (can't be tripped)"
 attack: "Bite +32 melee (6d6+16/19–20 plus grab) or tentacle +32 melee (3d8+8/19–20 plus grab)"
 full-attack: "Bite +32 melee (6d6+16/19–20 plus grab) and 4 tentacles +27 melee (3d8+8/19–20 plus grab)"
 space-reach: "30 ft./30 ft. (60 ft. with tentacle)"
-special-attacks: "Spore cough, constrict (3d8+16), swallow whole (20d8 acid, AC 28, 41 hp)"
+special-attacks: "Spore cough, constrict (3d8+16), swallow whole (20d8 acid, AC 28, 52 hp)"
 special-qualities: "Blindsight 240 ft., low-light vision, fast healing 10, grasping tendrils, damage reduction 10/epic, plant traits, resistance to acid 30"
 defenses: "Fort 36, Ref 21, Will 29"
 abilities: "Str 42, Dex 9, Con 29, Int 18, Wis 28, Cha 29"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Mu Spore
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 31d8+279 (418 hp)
+- **Hit Dice**: 31d8+279 (527 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), fly 30 ft. (perfect)
 - **Armor Class**: 37 (–1 Dex, +36 natural, –8 size), touch 1, flat-footed 37
@@ -43,7 +43,7 @@ pi-review: 2026-11-15
 - **Attack**: Bite +32 melee (6d6+16/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tentacle +32 melee (3d8+8/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +32 melee (6d6+16/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 4 tentacles +27 melee (3d8+8/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 30 ft./30 ft. (60 ft. with tentacle)
-- **Special Attacks**: Spore cough, [[rangoric-srd/monsters/abilities/Constrict|constrict]] (3d8+16), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (20d8 acid, AC 28, 41 hp)
+- **Special Attacks**: Spore cough, [[rangoric-srd/monsters/abilities/Constrict|constrict]] (3d8+16), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (20d8 acid, AC 28, 52 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 240 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, grasping tendrils, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/epic, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 30
 - **Defenses**: Fort 36, Ref 21, Will 29
 - **Abilities**: Str 42, Dex 9, Con 29, Int 18, Wis 28, Cha 29

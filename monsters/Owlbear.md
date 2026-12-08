@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "5d10+20 (47 hp)"
+hit-dice: "5d10+20 (70 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+1 Dex, +5 natural, –1 size), touch 10, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Owlbear
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 5d10+20 (47 hp)
+- **Hit Dice**: 5d10+20 (70 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+1 Dex, +5 natural, –1 size), touch 10, flat-footed 14

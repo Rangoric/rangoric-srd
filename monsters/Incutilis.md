@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "4d8 (18 hp)"
+hit-dice: "4d8 (32 hp)"
 initiative: "+6"
 speed: "5 ft. (1 square), climb 5 ft., swim 60 ft."
 armor-class: "17 (+2 Dex, +3 natural, +2 size), touch 14, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Incutilis
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 4d8 (18 hp)
+- **Hit Dice**: 4d8 (32 hp)
 - **Initiative**: +6
 - **Speed**: 5 ft. (1 square), climb 5 ft., swim 60 ft.
 - **Armor Class**: 17 (+2 Dex, +3 natural, +2 size), touch 14, flat-footed 15

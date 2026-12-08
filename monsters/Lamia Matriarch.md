@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Shapechanger"]
-hit-dice: "12d10+36 (102 hp)"
+hit-dice: "12d10+36 (156 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), climb 40 ft., swim 40 ft."
 armor-class: "21 (+4 Dex, +8 natural, –1 size), touch 13, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Lamia Matriarch
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Shapechanger)
-- **Hit Dice**: 12d10+36 (102 hp)
+- **Hit Dice**: 12d10+36 (156 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), climb 40 ft., swim 40 ft.
 - **Armor Class**: 21 (+4 Dex, +8 natural, –1 size), touch 13, flat-footed 17

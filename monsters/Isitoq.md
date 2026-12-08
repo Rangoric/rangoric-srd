@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Undead"
-hit-dice: "2d8 (9 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square), fly 60 ft. (perfect)"
 armor-class: "15 (+1 Dex, +4 size), touch 15, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Isitoq
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8 (9 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square), fly 60 ft. (perfect)
 - **Armor Class**: 15 (+1 Dex, +4 size), touch 15, flat-footed 14

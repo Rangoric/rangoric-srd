@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "11d10+44 (104 hp)"
+hit-dice: "11d10+44 (154 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 90 ft. (good)"
 armor-class: "24 (+4 armor, +5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Jyoti
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 11d10+44 (104 hp)
+- **Hit Dice**: 11d10+44 (154 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (good)
 - **Armor Class**: 24 (+4 armor, +5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "1d10–1 (4 hp)"
+hit-dice: "1d10–1 (9 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+1 size, +2 Dex, +2 leather armor), touch 13, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-12-04
 # Picker
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian), 1st-level [[rangoric-srd/classes/Warrior|warrior]]
-- **Hit Dice**: 1d10–1 (4 hp)
+- **Hit Dice**: 1d10–1 (9 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+1 size, +2 Dex, +2 leather armor), touch 13, flat-footed 13

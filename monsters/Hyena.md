@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Hyena
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

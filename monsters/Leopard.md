@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "15 (+4 Dex, +1 natural), touch 14, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Leopard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 15 (+4 Dex, +1 natural), touch 14, flat-footed 11

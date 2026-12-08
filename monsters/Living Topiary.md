@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+2 Dex, +4 natural), touch 12, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Living Topiary
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+2 Dex, +4 natural), touch 12, flat-footed 14

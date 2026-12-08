@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares), climb 30 ft."
 armor-class: "14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Solifugid
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares), climb 30 ft.
 - **Armor Class**: 14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "6d10+24 (57 hp)"
+hit-dice: "6d10+24 (84 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 50 ft. (clumsy)"
 armor-class: "17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Manticore
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+24 (57 hp)
+- **Hit Dice**: 6d10+24 (84 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (clumsy)
 - **Armor Class**: 17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15

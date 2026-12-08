@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), fly 30 ft. (poor)"
 armor-class: "12 (+1 natural, +1 size), touch 11, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Giant Fire Beetle
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (poor)
 - **Armor Class**: 12 (+1 natural, +1 size), touch 11, flat-footed 12

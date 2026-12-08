@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "4d8+8 (26 hp)"
+hit-dice: "4d8+8 (40 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), fly 30 ft. (clumsy)"
 armor-class: "15 (+1 Dex, +4 natural), touch 11, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Necrocraft
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 4d8+8 (26 hp)
+- **Hit Dice**: 4d8+8 (40 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (clumsy)
 - **Armor Class**: 15 (+1 Dex, +4 natural), touch 11, flat-footed 14

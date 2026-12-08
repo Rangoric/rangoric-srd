@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "25d8+225 (337 hp)"
+hit-dice: "25d8+225 (425 hp)"
 initiative: "+26 (+18 Dex, +8 Superior Initiative)"
 speed: "30 ft."
 armor-class: "40 (+18 Dex, +12 insight)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]    
 
-Hit Dice: 25d8+225 (337 hp)      
+Hit Dice: 25d8+225 (425 hp)      
 Initiative: +26 (+18 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 30 ft.      
 AC: 40 (+18 Dex, +12 insight)      

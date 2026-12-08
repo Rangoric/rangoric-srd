@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "8d8+48 (84 hp)"
+hit-dice: "8d8+48 (112 hp)"
 initiative: "+10"
 speed: "40 ft. (8 squares)"
 armor-class: "22 (+6 Dex, +5 natural, +1 size), touch 17, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Intellect Devourer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 8d8+48 (84 hp)
+- **Hit Dice**: 8d8+48 (112 hp)
 - **Initiative**: +10
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 22 (+6 Dex, +5 natural, +1 size), touch 17, flat-footed 16

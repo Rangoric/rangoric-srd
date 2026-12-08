@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "27d8+216 (337 hp)"
+hit-dice: "27d8+216 (432 hp)"
 initiative: "+20 (+12 Dex, +8 Superior Initiative)"
 speed: "5 ft., fly 20 ft. (good)"
 armor-class: "48 (+12 Dex, -2 size, +16 natural armor, +12 insight)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]   
 
-Hit Dice: 27d8+216 (337 hp)      
+Hit Dice: 27d8+216 (432 hp)      
 Initiative: +20 (+12 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 5 ft., fly 20 ft. (good)      
 AC: 48 (+12 Dex, -2 size, +16 natural armor, +12 insight)      

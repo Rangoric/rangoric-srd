@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "11d8+66 (115 hp)"
+hit-dice: "11d8+66 (154 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "23 (–2 Dex, +19 natural, –4 size), touch 4, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Snapping Turtle
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 11d8+66 (115 hp)
+- **Hit Dice**: 11d8+66 (154 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 23 (–2 Dex, +19 natural, –4 size), touch 4, flat-footed 23

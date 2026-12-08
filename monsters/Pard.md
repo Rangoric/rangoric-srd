@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+7"
 speed: "120 ft. (24 squares)"
 armor-class: "20 (+7 Dex, +1 dodge, +2 natural), touch 18, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Pard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +7
 - **Speed**: 120 ft. (24 squares)
 - **Armor Class**: 20 (+7 Dex, +1 dodge, +2 natural), touch 18, flat-footed 12

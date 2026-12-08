@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "8d8+48 (84 hp)"
+hit-dice: "8d8+48 (112 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares)"
 armor-class: "20 (–1 Dex, +13 natural, –2 size), touch 7, flat-footed 20"
@@ -13,7 +13,7 @@ cmd: "24"
 attack: "Vines +11 melee (1d6+7 plus grab and pull)"
 full-attack: "3 vines +11 melee (1d6+7 plus grab and pull)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Constrict (1d6+7), hallucinatory spores, pull (vine, 5 feet), strangle, swallow whole (2d6+7 bludgeoning damage, AC 16, 8 hp), vines"
+special-attacks: "Constrict (1d6+7), hallucinatory spores, pull (vine, 5 feet), strangle, swallow whole (2d6+7 bludgeoning damage, AC 16, 11 hp), vines"
 special-qualities: "Blindsight 60 ft., plant traits, spell resistance 18, vulnerable to electricity"
 defenses: "Fort 22, Ref 13, Will 15"
 abilities: "Str 25, Dex 8, Con 23, Int 7, Wis 12, Cha 10"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Hangman Tree
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 8d8+48 (84 hp)
+- **Hit Dice**: 8d8+48 (112 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 20 (–1 Dex, +13 natural, –2 size), touch 7, flat-footed 20
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Vines +11 melee (1d6+7 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Pull|pull]])
 - **Full Attack**: 3 vines +11 melee (1d6+7 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Pull|pull]])
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Constrict|Constrict]] (1d6+7), [[rangoric-srd/monsters/abilities/Hallucinatory Spores|hallucinatory spores]], [[rangoric-srd/monsters/abilities/Pull|pull]] (vine, 5 feet), [[rangoric-srd/monsters/abilities/Strangle|strangle]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+7 bludgeoning damage, AC 16, 8 hp), [[rangoric-srd/monsters/abilities/Vines|vines]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Constrict|Constrict]] (1d6+7), [[rangoric-srd/monsters/abilities/Hallucinatory Spores|hallucinatory spores]], [[rangoric-srd/monsters/abilities/Pull|pull]] (vine, 5 feet), [[rangoric-srd/monsters/abilities/Strangle|strangle]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+7 bludgeoning damage, AC 16, 11 hp), [[rangoric-srd/monsters/abilities/Vines|vines]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 18, vulnerable to electricity
 - **Defenses**: Fort 22, Ref 13, Will 15
 - **Abilities**: Str 25, Dex 8, Con 23, Int 7, Wis 12, Cha 10

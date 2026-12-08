@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "15d12+3 (100 hp)"
+hit-dice: "15d12+3 (183 hp)"
 initiative: "+5 (Int)"
 speed: "0 ft."
 armor-class: "7 (–2 size, –5 Dex, +6 deflection, –2 object), touch 7, flat-footed 7; or 1 (–2 size, –5 Dex, –2 object), touch 1, flat-footed 1"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Hearth Horror
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 15d12+3 (100 hp)
+- **Hit Dice**: 15d12+3 (183 hp)
 - **Initiative**: +5 (Int)
 - **Speed**: 0 ft.
 - **Armor Class**: 7 (–2 size, –5 Dex, +6 deflection, –2 object), touch 7, flat-footed 7; or 1 (–2 size, –5 Dex, –2 object), touch 1, flat-footed 1

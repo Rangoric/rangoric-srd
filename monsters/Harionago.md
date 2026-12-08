@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "14d8+84 (147 hp)"
+hit-dice: "14d8+84 (196 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+5 Dex, +10 natural), touch 15, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Harionago
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 14d8+84 (147 hp)
+- **Hit Dice**: 14d8+84 (196 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+5 Dex, +10 natural), touch 15, flat-footed 20

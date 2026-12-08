@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Dragon"
-hit-dice: "17d12+102 (212 hp)"
+hit-dice: "17d12+102 (306 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 100 ft. (poor), swim 50 ft."
 armor-class: "28 (+2 Dex, +18 natural, –2 size), touch 10, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Gorynych
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 17d12+102 (212 hp)
+- **Hit Dice**: 17d12+102 (306 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 100 ft. (poor), swim 50 ft.
 - **Armor Class**: 28 (+2 Dex, +18 natural, –2 size), touch 10, flat-footed 26

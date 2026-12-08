@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "3d10+6 (22 hp)"
+hit-dice: "3d10+6 (36 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+1 Dex, +5 natural), touch 11, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Juvenile Seps
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 3d10+6 (22 hp)
+- **Hit Dice**: 3d10+6 (36 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+1 Dex, +5 natural), touch 11, flat-footed 15

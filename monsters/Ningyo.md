@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 40 ft."
 armor-class: "13 (+1 Dex, +1 natural, +1 size), touch 12, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Ningyo
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 40 ft.
 - **Armor Class**: 13 (+1 Dex, +1 natural, +1 size), touch 12, flat-footed 12

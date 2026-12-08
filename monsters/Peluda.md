@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
-hit-dice: "11d12+55 (126 hp)"
+hit-dice: "11d12+55 (187 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "24 (+1 Dex, +14 natural, –1 size), touch 10, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Peluda
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 11d12+55 (126 hp)
+- **Hit Dice**: 11d12+55 (187 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 24 (+1 Dex, +14 natural, –1 size), touch 10, flat-footed 23

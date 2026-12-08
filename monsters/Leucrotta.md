@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "6d10+24 (57 hp)"
+hit-dice: "6d10+24 (84 hp)"
 initiative: "+5"
 speed: "60 ft. (12 squares), climb 30 ft."
 armor-class: "18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Leucrotta
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+24 (57 hp)
+- **Hit Dice**: 6d10+24 (84 hp)
 - **Initiative**: +5
 - **Speed**: 60 ft. (12 squares), climb 30 ft.
 - **Armor Class**: 18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17

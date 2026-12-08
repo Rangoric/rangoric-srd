@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "4d8+28 (46 hp)"
+hit-dice: "4d8+28 (60 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), swim 20 ft."
 armor-class: "19 (+3 Dex, +6 natural), touch 13, flat-footed 16"
@@ -13,7 +13,7 @@ cmd: "16 (can't be tripped)"
 attack: "Bite +7 melee (1d4 plus grab)"
 full-attack: "6 bites +7 melee (1d4 plus grab)"
 space-reach: "5 ft./5 ft."
-special-attacks: "Blood drain, engulf (6d4 damage plus 2 Con damage, AC 13, hp 4), gibbering, ground manipulation, spittle (+6 ranged touch)"
+special-attacks: "Blood drain, engulf (6d4 damage plus 2 Con damage, AC 13, hp 6), gibbering, ground manipulation, spittle (+6 ranged touch)"
 special-qualities: "All-around vision, darkvision 60 ft., amorphous, damage reduction 5/bludgeoning, immunity to critical hits and precision damage"
 defenses: "Fort 18, Ref 14, Will 15"
 abilities: "Str 10, Dex 17, Con 24, Int 4, Wis 13, Cha 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Gibbering Mouther
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 4d8+28 (46 hp)
+- **Hit Dice**: 4d8+28 (60 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), swim 20 ft.
 - **Armor Class**: 19 (+3 Dex, +6 natural), touch 13, flat-footed 16
@@ -43,7 +43,7 @@ pi-review: 2026-11-15
 - **Attack**: Bite +7 melee (1d4 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: 6 bites +7 melee (1d4 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Blood Drain|Blood drain]], [[rangoric-srd/monsters/abilities/Engulf|engulf]] (6d4 damage plus 2 Con damage, AC 13, hp 4), gibbering, ground manipulation, spittle (+6 ranged touch)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Blood Drain|Blood drain]], [[rangoric-srd/monsters/abilities/Engulf|engulf]] (6d4 damage plus 2 Con damage, AC 13, hp 6), gibbering, ground manipulation, spittle (+6 ranged touch)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/All-Around Vision|All-around vision]], [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/bludgeoning, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to critical hits and precision damage
 - **Defenses**: Fort 18, Ref 14, Will 15
 - **Abilities**: Str 10, Dex 17, Con 24, Int 4, Wis 13, Cha 12

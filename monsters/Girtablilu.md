@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "10d10+50 (105 hp)"
+hit-dice: "10d10+50 (150 hp)"
 initiative: "+6"
 speed: "50 ft. (10 squares)"
 armor-class: "22 (+2 armor, +2 Dex, +1 dodge, +8 natural, –1 size), touch 12, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Girtablilu
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 10d10+50 (105 hp)
+- **Hit Dice**: 10d10+50 (150 hp)
 - **Initiative**: +6
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 22 (+2 armor, +2 Dex, +1 dodge, +8 natural, –1 size), touch 12, flat-footed 19

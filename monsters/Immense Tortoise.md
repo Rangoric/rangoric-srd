@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Animal"
-hit-dice: "11d8+77 (126 hp)"
+hit-dice: "11d8+77 (165 hp)"
 initiative: "–2"
 speed: "20 ft. (4 squares)"
 armor-class: "25 (–2 Dex, +25 natural, –8 size), touch 0, flat-footed 25"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Immense Tortoise
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 11d8+77 (126 hp)
+- **Hit Dice**: 11d8+77 (165 hp)
 - **Initiative**: –2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 25 (–2 Dex, +25 natural, –8 size), touch 0, flat-footed 25

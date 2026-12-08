@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic", "Extraplanar"]
-hit-dice: "7d10+28 (66 hp)"
+hit-dice: "7d10+28 (98 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "16 (–1 Dex, +7 natural), touch 9, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Grodair
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic, Extraplanar)
-- **Hit Dice**: 7d10+28 (66 hp)
+- **Hit Dice**: 7d10+28 (98 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 16 (–1 Dex, +7 natural), touch 9, flat-footed 16

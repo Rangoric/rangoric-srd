@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "-1"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (-2 size, -1 Dex, +13 natural), touch 7, flatfooted 20"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Gray Glutton
 
 Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]     
-**Hit Dice:** 9d10+36 (85 hp)     
+**Hit Dice:** 9d10+36 (126 hp)     
 **Initiative:** -1     
 **Speed:** 40 ft. (8 squares)     
 **Armor Class:** 20 (-2 size, -1 Dex, +13 natural), touch 7, flatfooted 20     

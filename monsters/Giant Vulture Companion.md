@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "4d8+8 (26 hp)"
+hit-dice: "4d8+8 (40 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), fly 50 ft. (average)"
 armor-class: "19 (+3 Dex, +6 natural), touch 13, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Vulture Companion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 4d8+8 (26 hp)
+- **Hit Dice**: 4d8+8 (40 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), fly 50 ft. (average)
 - **Armor Class**: 19 (+3 Dex, +6 natural), touch 13, flat-footed 16

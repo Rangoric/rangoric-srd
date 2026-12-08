@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "4d8+16 (34 hp)"
+hit-dice: "4d8+16 (48 hp)"
 initiative: "+2"
 speed: "5 ft. (1 square)"
 armor-class: "14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12"
@@ -14,7 +14,7 @@ cmd: "17 (can't be tripped)"
 attack: "Tentacle +3 melee (2d6+1 plus grab and poison)"
 full-attack: "Tentacles +3 melee (2d6+1 plus grab and poison)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Swallow whole (1d6+1 bludgeoning damage, AC 11, 3 hp), poison"
+special-attacks: "Swallow whole (1d6+1 bludgeoning damage, AC 11, 4 hp), poison"
 special-qualities: "Blindsight 30 ft., amorphous, anchored, sightless, immunity to gaze attacks, mind-affecting effects, poison and vision-based effects"
 defenses: "Fort 18, Ref 13, Will 11"
 abilities: "Str 12, Dex 15, Con 18, Int —, Wis 10, Cha 2"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Sea Anemone
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 4d8+16 (34 hp)
+- **Hit Dice**: 4d8+16 (48 hp)
 - **Initiative**: +2
 - **Speed**: 5 ft. (1 square)
 - **Armor Class**: 14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Tentacle +3 melee (2d6+1 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Full Attack**: Tentacles +3 melee (2d6+1 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d6+1 bludgeoning damage, AC 11, 3 hp), [[rangoric-srd/monsters/abilities/Poison|poison]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d6+1 bludgeoning damage, AC 11, 4 hp), [[rangoric-srd/monsters/abilities/Poison|poison]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 30 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Anchored|anchored]], [[rangoric-srd/monsters/abilities/Sightless|sightless]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to gaze attacks, mind-affecting effects, poison and vision-based effects
 - **Defenses**: Fort 18, Ref 13, Will 11
 - **Abilities**: Str 12, Dex 15, Con 18, Int —, Wis 10, Cha 2

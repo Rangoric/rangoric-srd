@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), fly 40 ft. (poor)"
 armor-class: "15 (+2 Dex, +4 natural, –1 size), touch 11, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Juvenile Rukh
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), fly 40 ft. (poor)
 - **Armor Class**: 15 (+2 Dex, +4 natural, –1 size), touch 11, flat-footed 13

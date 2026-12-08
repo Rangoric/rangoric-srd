@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares), climb 5 ft., fly 40 ft. (poor)"
 armor-class: "19 (+1 Dex, +10 natural, –2 size), touch 9, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Lurker Above
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares), climb 5 ft., fly 40 ft. (poor)
 - **Armor Class**: 19 (+1 Dex, +10 natural, –2 size), touch 9, flat-footed 18

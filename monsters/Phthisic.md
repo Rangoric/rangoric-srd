@@ -5,7 +5,7 @@ size: "Large"
 creature-type: "Monstrous Humanoid"
 subtypes:
   - "Psionic"
-hit-dice: "6d8+30 (57 hp)"
+hit-dice: "6d8+30 (78 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (-1 size, +1 Dex, +8 natural), touch 10, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Phthisic
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Psionic)     
-**Hit Dice:** 6d8+30 (57 hp)     
+**Hit Dice:** 6d8+30 (78 hp)     
 **Initiative:** +5     
 **Speed:** 30 ft. (6 squares)     
 **Armor Class:** 18 (-1 size, +1 Dex, +8 natural), touch 10, flat-footed 17     

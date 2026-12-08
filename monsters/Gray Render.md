@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "8d10+56 (100 hp)"
+hit-dice: "8d10+56 (136 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+1 Dex, +11 natural, –1 size), touch 10, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Gray Render
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+56 (100 hp)
+- **Hit Dice**: 8d10+56 (136 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+1 Dex, +11 natural, –1 size), touch 10, flat-footed 20

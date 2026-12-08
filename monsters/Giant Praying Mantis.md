@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), climb 30 ft., fly 40 ft. (poor)"
 armor-class: "15 (+1 Dex, +5 natural, –1 size), touch 10, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Giant Praying Mantis
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), climb 30 ft., fly 40 ft. (poor)
 - **Armor Class**: 15 (+1 Dex, +5 natural, –1 size), touch 10, flat-footed 14

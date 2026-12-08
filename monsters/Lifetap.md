@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "12d8+36 (90 hp)"
+hit-dice: "12d8+36 (132 hp)"
 initiative: "+10"
 speed: "Fly 50 ft. (perfect) (10 squares)"
 armor-class: "23 (+6 Dex, +7 deflection), touch 23, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Lifetap
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 12d8+36 (90 hp)
+- **Hit Dice**: 12d8+36 (132 hp)
 - **Initiative**: +10
 - **Speed**: Fly 50 ft. (perfect) (10 squares)
 - **Armor Class**: 23 (+6 Dex, +7 deflection), touch 23, flat-footed 17

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+9 armor, –1 size), touch 9, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Giant Phantom Armor
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+9 armor, –1 size), touch 9, flat-footed 18

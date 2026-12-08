@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "1d10+2 (7 hp)"
+hit-dice: "1d10+2 (12 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square), swim 50 ft."
 armor-class: "13 (+1 Dex, +2 natural), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Merfolk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Aquatic)
-- **Hit Dice**: 1d10+2 (7 hp)
+- **Hit Dice**: 1d10+2 (12 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square), swim 50 ft.
 - **Armor Class**: 13 (+1 Dex, +2 natural), touch 11, flat-footed 12

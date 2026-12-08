@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square), swim 20 ft."
 armor-class: "11 (+1 Dex), touch 11, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Giant Leech
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square), swim 20 ft.
 - **Armor Class**: 11 (+1 Dex), touch 11, flat-footed 10

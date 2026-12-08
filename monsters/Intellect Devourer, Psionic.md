@@ -6,7 +6,7 @@ creature-type: "Aberration"
 subtypes:
   - "Evil"
   - "Psionic"
-hit-dice: "6d8+15 (42 hp)"
+hit-dice: "6d8+15 (63 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+1 size, +5 Dex, +5 natural), touch 16, flat-footed 16"
@@ -38,7 +38,7 @@ pi-review: 2026-11-15
 # Intellect Devourer, Psionic
 
 Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^evil|Evil]], Psionic)     
-**Hit Dice:** 6d8+15 (42 hp)     
+**Hit Dice:** 6d8+15 (63 hp)     
 **Initiative:** +5     
 **Speed:** 40 ft. (8 squares)     
 **Armor Class:** 21 (+1 size, +5 Dex, +5 natural), touch 16, flat-footed 16     

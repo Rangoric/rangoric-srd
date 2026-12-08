@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid"]
-hit-dice: "10d10+80 (139 hp)"
+hit-dice: "10d10+80 (180 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+10 armor, +1 Dex, +4 natural), touch 11, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Graveknight
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid)
-- **Hit Dice**: 10d10+80 (139 hp)
+- **Hit Dice**: 10d10+80 (180 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+10 armor, +1 Dex, +4 natural), touch 11, flat-footed 24

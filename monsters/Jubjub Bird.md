@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "20d10+120 (230 hp)"
+hit-dice: "20d10+120 (320 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares), fly 20 ft. (poor)"
 armor-class: "31 (+2 Dex, +1 dodge, +20 natural, –2 size), touch 11, flat-footed 28"
@@ -13,7 +13,7 @@ cmd: "48"
 attack: "Bite +31 melee (3d6+19/19–20/×3 plus grab) or talon +31 melee (1d8+13)"
 full-attack: "Bite +31 melee (3d6+19/19–20/×3 plus grab) and 2 talons +31 melee (1d8+13)"
 space-reach: "15 ft./15 ft. (20 ft. with bite)"
-special-attacks: "Deadly bite, shriek, swallow whole (3d6+19 bludgeoning plus 2d6 acid damage, AC 20, 23 hp)"
+special-attacks: "Deadly bite, shriek, swallow whole (3d6+19 bludgeoning plus 2d6 acid damage, AC 20, 32 hp)"
 special-qualities: "Darkvision 60 ft., low-light vision, scent, fast healing 10, adaptive defense, planar acclimation, immunity to acid, spell resistance 26"
 defenses: "Fort 28, Ref 24, Will 21"
 abilities: "Str 37, Dex 15, Con 22, Int 2, Wis 16, Cha 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Jubjub Bird
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 20d10+120 (230 hp)
+- **Hit Dice**: 20d10+120 (320 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares), fly 20 ft. (poor)
 - **Armor Class**: 31 (+2 Dex, +1 dodge, +20 natural, –2 size), touch 11, flat-footed 28
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +31 melee (3d6+19/19–20/×3 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or talon +31 melee (1d8+13)
 - **Full Attack**: Bite +31 melee (3d6+19/19–20/×3 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 talons +31 melee (1d8+13)
 - **Space/Reach**: 15 ft./15 ft. (20 ft. with bite)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Deadly Bite|Deadly bite]], [[rangoric-srd/monsters/abilities/Shriek|shriek]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (3d6+19 bludgeoning plus 2d6 acid damage, AC 20, 23 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Deadly Bite|Deadly bite]], [[rangoric-srd/monsters/abilities/Shriek|shriek]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (3d6+19 bludgeoning plus 2d6 acid damage, AC 20, 32 hp)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, [[rangoric-srd/monsters/abilities/Adaptive Defense|adaptive defense]], [[rangoric-srd/monsters/abilities/Planar Acclimation|planar acclimation]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 26
 - **Defenses**: Fort 28, Ref 24, Will 21
 - **Abilities**: Str 37, Dex 15, Con 22, Int 2, Wis 16, Cha 13

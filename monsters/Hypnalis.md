@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "7d10+21 (59 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "17 (+2 Dex, +5 natural), touch 12, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Hypnalis
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 7d10+21 (59 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 17 (+2 Dex, +5 natural), touch 12, flat-footed 15

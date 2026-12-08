@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "9d10+18 (67 hp)"
+hit-dice: "9d10+18 (108 hp)"
 initiative: "+3"
 speed: "60 ft. (12 squares)"
 armor-class: "20 (+3 Dex, +1 dodge, +7 natural, –1 size), touch 13, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Lamia
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 9d10+18 (67 hp)
+- **Hit Dice**: 9d10+18 (108 hp)
 - **Initiative**: +3
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 20 (+3 Dex, +1 dodge, +7 natural, –1 size), touch 13, flat-footed 16

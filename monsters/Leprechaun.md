@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "4d6+4 (18 hp)"
+hit-dice: "4d6+4 (28 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (+3 Dex, +1 size), touch 14, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Leprechaun
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+4 (18 hp)
+- **Hit Dice**: 4d6+4 (28 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (+3 Dex, +1 size), touch 14, flat-footed 11

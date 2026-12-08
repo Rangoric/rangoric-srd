@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Animal"
-hit-dice: "1d8–2 (2 hp)"
+hit-dice: "1d8–2 (6 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+3 Dex, +1 natural, +4 size), touch 17, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Hedgehog
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8–2 (2 hp)
+- **Hit Dice**: 1d8–2 (6 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+3 Dex, +1 natural, +4 size), touch 17, flat-footed 15

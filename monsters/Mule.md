@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Mule
 
 - Large Animal
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12

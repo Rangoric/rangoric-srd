@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Shapechanger"]
-hit-dice: "14d6+56 (105 hp)"
+hit-dice: "14d6+56 (140 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+2 Dex, +1 dodge, +12 natural), touch 13, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Ijiraq
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Shapechanger)
-- **Hit Dice**: 14d6+56 (105 hp)
+- **Hit Dice**: 14d6+56 (140 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+2 Dex, +1 dodge, +12 natural), touch 13, flat-footed 22

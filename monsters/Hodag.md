@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "8d10+16 (60 hp)"
+hit-dice: "8d10+16 (96 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), burrow 15 ft."
 armor-class: "19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Hodag
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+16 (60 hp)
+- **Hit Dice**: 8d10+16 (96 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), burrow 15 ft.
 - **Armor Class**: 19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17

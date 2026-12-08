@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+1 Dex, +12 natural, –2 size), touch 9, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Mastodon
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+1 Dex, +12 natural, –2 size), touch 9, flat-footed 20

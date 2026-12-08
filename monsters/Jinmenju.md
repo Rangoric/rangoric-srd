@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "13d8+91 (149 hp)"
+hit-dice: "13d8+91 (195 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares)"
 armor-class: "25 (–1 Dex, +18 natural, –2 size), touch 7, flat-footed 25"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Jinmenju
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 13d8+91 (149 hp)
+- **Hit Dice**: 13d8+91 (195 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 25 (–1 Dex, +18 natural, –2 size), touch 7, flat-footed 25

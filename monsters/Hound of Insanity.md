@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Hound of Insanity
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15
