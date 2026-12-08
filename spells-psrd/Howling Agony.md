@@ -1,0 +1,41 @@
+---
+srd-type: "spell"
+section: "Spell"
+summary: "Screaming pain limits the target's actions."
+school: "Necromancy"
+descriptor:
+  - "death"
+  - "pain"
+level:
+  - "Arcanist 3"
+  - "Bloodrager 3"
+  - "Inquisitor 2"
+  - "Sorcerer 3"
+  - "Witch 3"
+  - "Wizard 3"
+components:
+  - "V"
+  - "S"
+  - "M"
+target: "one living creature/level, no two of which can be more than 30 ft. apart"
+saving-throw: "Fortitude negates"
+spell-resistance: "yes"
+casting-time: "1 standard action"
+range: "close (25 ft. + 5 ft./2 levels)"
+duration: "1 round/level"
+tags: [srd, srd/spell]
+---
+
+# Howling Agony
+
+- **School**: Necromancy \[death, pain\]
+- **Level**: Arcanist: 3; Bloodrager: 3; Inquisitor: 2; Sorcerer: 3; Witch: 3; Wizard: 3
+- **Casting time**: 1 standard action
+- **Components**: V, S, M (a needle and a dried eyeball)
+- **Range**: close (25 ft. + 5 ft./2 levels)
+- **Target**: one living creature/level, no two of which can be more than 30 ft. apart
+- **Duration**: 1 round/level
+- **Saving throw**: Fortitude negates
+- **Spell resistance**: yes
+
+You send wracking pains through the targets' bodies. Because of the pain, affected creatures take a –2 penalty to AC, attacks, melee damage rolls, and Reflex saving throws, and must succeed at a concentration check (DC equal to the DC of this spell) to cast spells. However, if an affected creature spends a move action screaming as loudly as possible, it can act without any other penalties for the remainder of its turn. “Screaming,” for the purposes of this spell, includes any vocalization of pain or its telepathic equivalent; creatures that cannot scream (such as creatures without the natural ability to communicate or vocalize) suffer the full effect of the spell.

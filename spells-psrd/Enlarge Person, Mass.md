@@ -1,0 +1,38 @@
+---
+srd-type: "spell"
+section: "Spell"
+summary: "1 humanoid creature/level doubles in size."
+school: "Transmutation"
+level:
+  - "Arcanist 4"
+  - "Bloodrager 4"
+  - "Magus 4"
+  - "Sorcerer 4"
+  - "Summoner 3"
+  - "Wizard 4"
+components:
+  - "V"
+  - "S"
+  - "M"
+target: "One humanoid creature/level, no two of which can be more than 30 ft. apart"
+saving-throw: "Fortitude negates"
+spell-resistance: "yes"
+casting-time: "1 round"
+range: "close (25 ft. + 5 ft./2 levels)"
+duration: "1 min./level (D)"
+tags: [srd, srd/spell]
+---
+
+# Enlarge Person, Mass
+
+- **School**: Transmutation
+- **Level**: Arcanist: 4; Bloodrager: 4; Magus: 4; Sorcerer: 4; Summoner: 3; Wizard: 4
+- **Casting time**: 1 round
+- **Components**: V, S, M (powdered iron)
+- **Range**: close (25 ft. + 5 ft./2 levels)
+- **Target**: One humanoid creature/level, no two of which can be more than 30 ft. apart
+- **Duration**: 1 min./level (D)
+- **Saving throw**: Fortitude negates
+- **Spell resistance**: yes
+
+This spell functions like *[[path srd 3.5/spells/Enlarge Person|enlarge person]]*, except that it affects multiple creatures.

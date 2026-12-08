@@ -1,0 +1,38 @@
+---
+srd-type: "spell"
+section: "Spell"
+summary: "You take the form of a Diminutive to Huge animal or a Tiny to Large magical beast."
+school: "Transmutation"
+subschool: "polymorph"
+level:
+  - "Alchemist 6"
+  - "Arcanist 6"
+  - "Magus 6"
+  - "Sorcerer 6"
+  - "Wizard 6"
+components:
+  - "V"
+  - "S"
+  - "M"
+target: "you"
+casting-time: "1 standard action"
+range: "personal"
+duration: "1 min./level (D)"
+tags: [srd, srd/spell]
+---
+
+# Beast Shape IV
+
+- **School**: Transmutation (polymorph)
+- **Level**: Alchemist: 6; Arcanist: 6; Magus: 6; Sorcerer: 6; Wizard: 6
+- **Casting time**: 1 standard action
+- **Components**: V, S, M (a piece of the creature whose form you plan to assume)
+- **Range**: personal
+- **Target**: you
+- **Duration**: 1 min./level (D)
+
+This spell functions as *[[path srd 3.5/spells/Beast Shape III|beast shape III]]* except that it also allows you to assume the form of a Tiny or Large creature of the magical beast type. If the form you assume has any of the following abilities, you gain the listed ability: burrow 60 feet, climb 90 feet, fly 120 feet (good maneuverability), swim 120 feet, blindsense 60 feet, darkvision 90 feet, low-light vision, scent, tremorsense 60 feet, breath weapon, constrict, ferocity, grab, jet, poison, pounce, rake, rend, roar, spikes, trample, trip, and web. If the creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If the creature has vulnerability to an element, you gain that vulnerability.
+
+*Tiny magical beast*: If the form you take is that of a Tiny magical beast, you gain a –2 penalty to your Strength, a +8 size bonus to your Dexterity, and a +3 natural armor bonus.
+
+*Large magical beast*: If the form you take is that of a Large magical beast, you gain a +6 size bonus to your Strength, a –2 penalty on your Dexterity, a +2 size bonus to your Constitution, and a +6 natural armor bonus.
