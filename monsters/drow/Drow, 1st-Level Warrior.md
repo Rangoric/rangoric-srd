@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "1d10 (5 hp)"
+hit-dice: "1d10 (10 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 armor, +2 Dex, +1 shield), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Drow, 1st-Level Warrior
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 1d10 (5 hp)
+- **Hit Dice**: 1d10 (10 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 armor, +2 Dex, +1 shield), touch 12, flat-footed 13

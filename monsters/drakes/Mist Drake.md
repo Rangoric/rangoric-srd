@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
 subtypes: ["Air"]
-hit-dice: "6d12+18 (57 hp)"
+hit-dice: "6d12+18 (90 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 80 ft. (average)"
 armor-class: "19 (+2 Dex, +1 dodge, +7 natural, –1 size), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Mist Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Air)
-- **Hit Dice**: 6d12+18 (57 hp)
+- **Hit Dice**: 6d12+18 (90 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 80 ft. (average)
 - **Armor Class**: 19 (+2 Dex, +1 dodge, +7 natural, –1 size), touch 12, flat-footed 16

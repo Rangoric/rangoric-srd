@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demodand", "Evil", "Extraplanar"]
-hit-dice: "25d10+125 (262 hp)"
+hit-dice: "25d10+125 (375 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), fly 50 ft. (average)"
 armor-class: "32 (+7 Dex, +15 natural), touch 17, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Shaggy Demodand
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demodand, Evil, Extraplanar)
-- **Hit Dice**: 25d10+125 (262 hp)
+- **Hit Dice**: 25d10+125 (375 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), fly 50 ft. (average)
 - **Armor Class**: 32 (+7 Dex, +15 natural), touch 17, flat-footed 25

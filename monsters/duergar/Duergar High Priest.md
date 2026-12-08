@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "13d8+39 (101 hp)"
+hit-dice: "13d8+39 (143 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares); freedom of movement"
 armor-class: "31 (+9 armor, +4 deflection, +8 natural), touch 14, flat-footed 31"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Duergar High Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 13d8+39 (101 hp)
+- **Hit Dice**: 13d8+39 (143 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares); freedom of movement
 - **Armor Class**: 31 (+9 armor, +4 deflection, +8 natural), touch 14, flat-footed 31

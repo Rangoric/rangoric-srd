@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Aeon", "Extraplanar"]
-hit-dice: "11d10+88 (148 hp)"
+hit-dice: "11d10+88 (198 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), fly 40 ft. (poor)"
 armor-class: "27 (+2 deflection, +6 Dex, +9 natural), touch 18, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Akhana
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aeon, Extraplanar)
-- **Hit Dice**: 11d10+88 (148 hp)
+- **Hit Dice**: 11d10+88 (198 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (poor)
 - **Armor Class**: 27 (+2 deflection, +6 Dex, +9 natural), touch 18, flat-footed 21

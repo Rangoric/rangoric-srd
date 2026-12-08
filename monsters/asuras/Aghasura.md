@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Asura", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "14d10+84 (161 hp)"
+hit-dice: "14d10+84 (224 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares), swim 30 ft. (35 ft., swim 20 ft. in armor)"
 armor-class: "23 (+6 armor, +3 Dex, +6 natural, –2 size), touch 11, flat-footed 20"
@@ -14,7 +14,7 @@ cmd: "41 (can't be tripped)"
 attack: "Masterwork scimitar +26 melee (2d6+12/15–20 plus poison) or masterwork scimitar +26 melee (2d6+12/15–20 plus poison) or bite +24 melee (2d8+6 plus grab and poison)"
 full-attack: "Masterwork scimitar +26/+21/+16 melee (2d6+12/15–20 plus poison) and masterwork scimitar +26 melee (2d6+12/15–20 plus poison) and bite +19 melee (2d8+6 plus grab and poison)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Dual wielder, infused weapons, swallow whole (2d6+12 acid damage, AC 13, 16 hp), poison, spell-like abilities"
+special-attacks: "Dual wielder, infused weapons, swallow whole (2d6+12 acid damage, AC 13, 22 hp), poison, spell-like abilities"
 special-qualities: "Darkvision 60 ft., scent, regeneration 5 (good weapons, good spells), attraction (50 ft.), elusive (75 ft.), telepathy 100 ft., damage reduction 10/good, immunity to curse effects, disease and poison, resistance to acid 10 and electricity 10, spell resistance 22"
 defenses: "Fort 25, Ref 19, Will 21"
 abilities: "Str 34, Dex 17, Con 23, Int 11, Wis 14, Cha 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Aghasura
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Asura, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 14d10+84 (161 hp)
+- **Hit Dice**: 14d10+84 (224 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares), swim 30 ft. (35 ft., swim 20 ft. in armor)
 - **Armor Class**: 23 (+6 armor, +3 Dex, +6 natural, –2 size), touch 11, flat-footed 20
@@ -44,7 +44,7 @@ pi-review: 2026-11-23
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +26 melee (2d6+12/15–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +26 melee (2d6+12/15–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) or bite +24 melee (2d8+6 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +26/+21/+16 melee (2d6+12/15–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) and [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +26 melee (2d6+12/15–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) and bite +19 melee (2d8+6 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Dual Wielder|Dual wielder]], [[rangoric-srd/monsters/abilities/Infused Weapons (Aghasura)|infused weapons]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+12 acid damage, AC 13, 16 hp), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Dual Wielder|Dual wielder]], [[rangoric-srd/monsters/abilities/Infused Weapons (Aghasura)|infused weapons]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+12 acid damage, AC 13, 22 hp), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (good weapons, good spells), attraction (50 ft.), elusive (75 ft.), [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/good, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to curse effects, disease and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10 and electricity 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 22
 - **Defenses**: Fort 25, Ref 19, Will 21
 - **Abilities**: Str 34, Dex 17, Con 23, Int 11, Wis 14, Cha 18

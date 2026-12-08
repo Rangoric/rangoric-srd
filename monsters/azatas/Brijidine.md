@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Azata", "Chaotic", "Earth", "Extraplanar", "Fire", "Good"]
-hit-dice: "19d10+152 (256 hp)"
+hit-dice: "19d10+152 (342 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "32 (+4 deflection, +5 Dex, +13 natural), touch 19, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Brijidine
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Azata, Chaotic, Earth, Extraplanar, Fire, Good)
-- **Hit Dice**: 19d10+152 (256 hp)
+- **Hit Dice**: 19d10+152 (342 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 32 (+4 deflection, +5 Dex, +13 natural), touch 19, flat-footed 27

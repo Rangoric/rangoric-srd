@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic", "Behemoth", "Water"]
-hit-dice: "29d10+232 (391 hp)"
+hit-dice: "29d10+232 (522 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), swim 200 ft."
 armor-class: "37 (–1 Dex, +36 natural, –8 size), touch 1, flat-footed 37"
@@ -14,7 +14,7 @@ cmd: "64 (66 vs. sunder)"
 attack: "Bite +39 melee (6d6+18/19–20 plus grab) or claw +39 melee (3d6+18) or tail slap +39 melee (4d6+9 plus trip) or water jet +20 ranged (4d8+18/19–20 plus stun and push)"
 full-attack: "Bite +39 melee (6d6+18/19–20 plus grab) and 2 claws +39 melee (3d6+18) and tail slap +34 melee (4d6+9 plus trip); or water jet +20 ranged (4d8+18/19–20 plus stun and push)"
 space-reach: "30 ft./20 ft."
-special-attacks: "Capsize (DC 25), fast swallow, push (water jet, 20 ft.), rend (2 claws, 3d6+18), ruinous, swallow whole (4d6+27 bludgeoning, AC 28, 39 hp), spell-like abilities"
+special-attacks: "Capsize (DC 25), fast swallow, push (water jet, 20 ft.), rend (2 claws, 3d6+18), ruinous, swallow whole (4d6+27 bludgeoning, AC 28, 52 hp), spell-like abilities"
 special-qualities: "Blindsense 60 ft., darkvision 60 ft., regeneration 20 (miracle or wish), unstoppable, amphibious, damage reduction 15/epic, immunity to ability damage, aging, bleed, cold, disease, energy drain, fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison and polymorph, spell resistance 31, vulnerable to miracles and wishes"
 defenses: "Fort 34, Ref 27, Will 24"
 abilities: "Str 47, Dex 8, Con 27, Int 3, Wis 16, Cha 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Thalassic Behemoth
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic, Behemoth, Water)
-- **Hit Dice**: 29d10+232 (391 hp)
+- **Hit Dice**: 29d10+232 (522 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), swim 200 ft.
 - **Armor Class**: 37 (–1 Dex, +36 natural, –8 size), touch 1, flat-footed 37
@@ -45,7 +45,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +39 melee (6d6+18/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or claw +39 melee (3d6+18) or tail slap +39 melee (4d6+9 plus [[rangoric-srd/monsters/abilities/Trip|trip]]) or water jet +20 ranged (4d8+18/19–20 plus stun and [[rangoric-srd/monsters/abilities/Push|push]])
 - **Full Attack**: Bite +39 melee (6d6+18/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 claws +39 melee (3d6+18) and tail slap +34 melee (4d6+9 plus [[rangoric-srd/monsters/abilities/Trip|trip]]); or water jet +20 ranged (4d8+18/19–20 plus stun and [[rangoric-srd/monsters/abilities/Push|push]])
 - **Space/Reach**: 30 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Capsize|Capsize]] (DC 25), [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Push|push]] (water jet, 20 ft.), [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 3d6+18), [[rangoric-srd/monsters/abilities/Ruinous|ruinous]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+27 bludgeoning, AC 28, 39 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Capsize|Capsize]] (DC 25), [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Push|push]] (water jet, 20 ft.), [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 3d6+18), [[rangoric-srd/monsters/abilities/Ruinous|ruinous]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+27 bludgeoning, AC 28, 52 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 20 (miracle or wish), [[rangoric-srd/monsters/abilities/Unstoppable|unstoppable]], [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/epic, immunity to ability damage, aging, bleed, cold, disease, [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]], fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison and polymorph, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 31, [[rangoric-srd/monsters/abilities/Vulnerable to Miracles and Wishes|vulnerable to miracles and wishes]]
 - **Defenses**: Fort 34, Ref 27, Will 24
 - **Abilities**: Str 47, Dex 8, Con 27, Int 3, Wis 16, Cha 14

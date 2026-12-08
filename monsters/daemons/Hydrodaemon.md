@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Aquatic", "Daemon", "Evil", "Extraplanar"]
-hit-dice: "10d10+40 (95 hp)"
+hit-dice: "10d10+40 (140 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 40 ft. (average; see glide, below), swim 60 ft."
 armor-class: "20 (+2 Dex, +9 natural, –1 size), touch 11, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Hydrodaemon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aquatic, Daemon, Evil, Extraplanar)
-- **Hit Dice**: 10d10+40 (95 hp)
+- **Hit Dice**: 10d10+40 (140 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (average; see glide, below), swim 60 ft.
 - **Armor Class**: 20 (+2 Dex, +9 natural, –1 size), touch 11, flat-footed 18

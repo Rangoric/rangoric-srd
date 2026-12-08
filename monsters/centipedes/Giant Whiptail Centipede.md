@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Vermin"
-hit-dice: "4d8+20 (38 hp)"
+hit-dice: "4d8+20 (52 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "15 (+7 natural, –2 size), touch 8, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Whiptail Centipede
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 4d8+20 (38 hp)
+- **Hit Dice**: 4d8+20 (52 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 15 (+7 natural, –2 size), touch 8, flat-footed 15

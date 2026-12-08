@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/astral-constructs/Astral Construct (Monster)|Astral Construct (Monster)]]"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "16d10+30 (118 hp)"
+hit-dice: "16d10+30 (190 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "29 (+1 Dex, +19 natural, -1 size), touch 10, flat-footed 28"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # 8th-Level Astral Construct
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 16d10+30 (118 hp)
+- **Hit Dice**: 16d10+30 (190 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 29 (+1 Dex, +19 natural, -1 size), touch 10, flat-footed 28

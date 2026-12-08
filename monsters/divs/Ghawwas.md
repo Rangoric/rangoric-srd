@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Aquatic", "Div", "Evil", "Extraplanar"]
-hit-dice: "14d10+84 (161 hp)"
+hit-dice: "14d10+84 (224 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), swim 80 ft."
 armor-class: "26 (+2 Dex, +15 natural, –1 size), touch 11, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Ghawwas
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aquatic, Div, Evil, Extraplanar)
-- **Hit Dice**: 14d10+84 (161 hp)
+- **Hit Dice**: 14d10+84 (224 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), swim 80 ft.
 - **Armor Class**: 26 (+2 Dex, +15 natural, –1 size), touch 11, flat-footed 24

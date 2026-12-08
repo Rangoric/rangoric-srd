@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+2 Dex, +7 natural, –1 size), touch 11, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Parasaurolophus
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+2 Dex, +7 natural, –1 size), touch 11, flat-footed 16

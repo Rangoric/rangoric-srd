@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Div", "Evil", "Extraplanar"]
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+2 Dex, +6 natural), touch 12, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Aghash
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Div, Evil, Extraplanar)
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+2 Dex, +6 natural), touch 12, flat-footed 16

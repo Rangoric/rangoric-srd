@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "10d10+20 (79 hp)"
+hit-dice: "10d10+20 (120 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "25 (+10 armor, +1 Dex, +4 shield), touch 11, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Drow Demonic Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 10d10+20 (79 hp)
+- **Hit Dice**: 10d10+20 (120 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 25 (+10 armor, +1 Dex, +4 shield), touch 11, flat-footed 24

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Dragon"
 subtypes: ["Cold"]
-hit-dice: "3d12+3 (22 hp)"
+hit-dice: "3d12+3 (39 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), fly 90 ft. (perfect)"
 armor-class: "18 (+5 Dex, +1 natural, +2 size), touch 17, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Shadow Drake
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Cold)
-- **Hit Dice**: 3d12+3 (22 hp)
+- **Hit Dice**: 3d12+3 (39 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), fly 90 ft. (perfect)
 - **Armor Class**: 18 (+5 Dex, +1 natural, +2 size), touch 17, flat-footed 13

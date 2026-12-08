@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Angel", "Extraplanar", "Good"]
-hit-dice: "15d10+90 (172 hp)"
+hit-dice: "15d10+90 (240 hp)"
 initiative: "+8"
 speed: "50 ft. (10 squares), fly 100 ft. (good)"
 armor-class: "29 (+4 Dex, +15 natural; +4 deflection vs. evil), touch 14, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Angel, Astral Deva
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Angel, Extraplanar, Good)
-- **Hit Dice**: 15d10+90 (172 hp)
+- **Hit Dice**: 15d10+90 (240 hp)
 - **Initiative**: +8
 - **Speed**: 50 ft. (10 squares), fly 100 ft. (good)
 - **Armor Class**: 29 (+4 Dex, +15 natural; +4 deflection vs. evil), touch 14, flat-footed 25

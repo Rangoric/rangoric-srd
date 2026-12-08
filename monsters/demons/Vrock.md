@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "9d10+63 (112 hp)"
+hit-dice: "9d10+63 (153 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 50 ft. (average)"
 armor-class: "22 (+2 Dex, +11 natural, –1 size), touch 11, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Vrock
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 9d10+63 (112 hp)
+- **Hit Dice**: 9d10+63 (153 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (average)
 - **Armor Class**: 22 (+2 Dex, +11 natural, –1 size), touch 11, flat-footed 20

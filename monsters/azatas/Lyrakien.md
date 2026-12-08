@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Azata", "Chaotic", "Extraplanar", "Good"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 80 ft. (perfect)"
 armor-class: "16 (+4 Dex, +2 size), touch 16, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Lyrakien
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Azata, Chaotic, Extraplanar, Good)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 80 ft. (perfect)
 - **Armor Class**: 16 (+4 Dex, +2 size), touch 16, flat-footed 12

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "25d10+40 (177 hp)"
+hit-dice: "25d10+40 (290 hp)"
 initiative: "+8"
 speed: "60 ft. (12 squares), fly 100 ft. (average), swim 60 ft."
 armor-class: "34 (+4 Dex, +2 dodge, +20 natural, –2 size), touch 14, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Dragon
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 25d10+40 (177 hp)
+- **Hit Dice**: 25d10+40 (290 hp)
 - **Initiative**: +8
 - **Speed**: 60 ft. (12 squares), fly 100 ft. (average), swim 60 ft.
 - **Armor Class**: 34 (+4 Dex, +2 dodge, +20 natural, –2 size), touch 14, flat-footed 28

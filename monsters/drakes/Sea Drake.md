@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
 subtypes: ["Aquatic"]
-hit-dice: "7d12+28 (73 hp)"
+hit-dice: "7d12+28 (112 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), fly 60 ft. (average), swim 60 ft."
 armor-class: "19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Sea Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Aquatic)
-- **Hit Dice**: 7d12+28 (73 hp)
+- **Hit Dice**: 7d12+28 (112 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (average), swim 60 ft.
 - **Armor Class**: 19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17

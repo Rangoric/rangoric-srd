@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "16d10+176 (264 hp)"
+hit-dice: "16d10+176 (336 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "32 (+4 deflection, +4 Dex, +15 natural, –1 size), touch 17, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Marilith
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 16d10+176 (264 hp)
+- **Hit Dice**: 16d10+176 (336 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 32 (+4 deflection, +4 Dex, +15 natural, –1 size), touch 17, flat-footed 28

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Pachycephalosaurus
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15

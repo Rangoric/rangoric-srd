@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
-hit-dice: "1d8+2 (6 hp)"
+hit-dice: "1d8+2 (10 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), swim 20 ft."
 armor-class: "15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Compsognathus
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+2 (6 hp)
+- **Hit Dice**: 1d8+2 (10 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), swim 20 ft.
 - **Armor Class**: 15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13

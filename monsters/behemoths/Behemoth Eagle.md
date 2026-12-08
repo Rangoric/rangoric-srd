@@ -6,7 +6,7 @@ size: "Colossal"
 creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
-hit-dice: "21d8+126 (220 hp)"
+hit-dice: "21d8+126 (294 hp)"
 initiative: "+20 (+12 Dex, +8 Superior Initiative)"
 speed: "20 ft., fly 160 ft. (poor)"
 armor-class: "24 (+12 Dex, -8 size, +10 natural)"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Behemoth Eagle
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 21d8+126 (220 hp)
+- **Hit Dice**: 21d8+126 (294 hp)
 - **Initiative**: +20 (+12 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 20 ft., fly 160 ft. (poor)
 - **Armor Class**: 24 (+12 Dex, -8 size, +10 natural)

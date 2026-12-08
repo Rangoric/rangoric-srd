@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d8+12d10+57 (136 hp)"
+hit-dice: "3d8+12d10+57 (201 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "27 (+11 armor, +1 deflection, +1 Dex, +4 natural), touch 12, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Bugbear Tyrant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d8+12d10+57 (136 hp)
+- **Hit Dice**: 3d8+12d10+57 (201 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 27 (+11 armor, +1 deflection, +1 Dex, +4 natural), touch 12, flat-footed 26

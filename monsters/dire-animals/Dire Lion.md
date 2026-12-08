@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "8d8+24 (60 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+2 Dex, +4 natural, –1 size), touch 11, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Lion
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 8d8+24 (60 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+2 Dex, +4 natural, –1 size), touch 11, flat-footed 13

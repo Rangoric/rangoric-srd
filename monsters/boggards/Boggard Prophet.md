@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "3d8+4d6+32 (59 hp)"
+hit-dice: "3d8+4d6+32 (80 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "13 (+1 deflection, –1 Dex, +3 natural), touch 10, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Prophet
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 3d8+4d6+32 (59 hp)
+- **Hit Dice**: 3d8+4d6+32 (80 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 13 (+1 deflection, –1 Dex, +3 natural), touch 10, flat-footed 13

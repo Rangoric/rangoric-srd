@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "8d8+16 (55 hp)"
+hit-dice: "8d8+16 (80 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +4 Dex), touch 15, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Drow Master Scout
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 8d8+16 (55 hp)
+- **Hit Dice**: 8d8+16 (80 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +4 Dex), touch 15, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/colossi/Colossus|Colossus]]"
 size: "Colossal"
 creature-type: "Construct"
-hit-dice: "64d10 (432 hp)"
+hit-dice: "64d10 (640 hp)"
 initiative: "-3 (Dex)"
 speed: "40 ft. (can’t run)"
 armor-class: "44 (-8 size, -3 Dex, +45 natural)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Stone Colossus
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 64d10 (432 hp)
+- **Hit Dice**: 64d10 (640 hp)
 - **Initiative**: -3 (Dex)
 - **Speed**: 40 ft. (can’t run)
 - **Armor Class**: 44 (-8 size, -3 Dex, +45 natural)

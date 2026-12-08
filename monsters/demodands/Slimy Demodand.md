@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demodand", "Evil", "Extraplanar"]
-hit-dice: "21d10+126 (241 hp)"
+hit-dice: "21d10+126 (336 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), fly 60 ft. (average), 20 ft., fly 40 ft. (average) in armor"
 armor-class: "30 (+6 armor, +3 Dex, +11 natural), touch 13, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Slimy Demodand
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demodand, Evil, Extraplanar)
-- **Hit Dice**: 21d10+126 (241 hp)
+- **Hit Dice**: 21d10+126 (336 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (average), 20 ft., fly 40 ft. (average) in armor
 - **Armor Class**: 30 (+6 armor, +3 Dex, +11 natural), touch 13, flat-footed 27

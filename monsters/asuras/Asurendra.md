@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Asura", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "22d10+264 (385 hp)"
+hit-dice: "22d10+264 (484 hp)"
 initiative: "+12"
 speed: "50 ft. (10 squares), climb 50 ft., fly 50 ft. (perfect), swim 50 ft."
 armor-class: "35 (+5 deflection, +8 Dex, +1 dodge, +3 insight, +10 natural, –2 size), touch 25, flat-footed 26"
@@ -14,7 +14,7 @@ cmd: "64"
 attack: "Bite +33 melee (2d6+13 plus grab and poison) or claw +33 melee (2d6+13 plus curse)"
 full-attack: "Bite +33 melee (2d6+13 plus grab and poison) and 6 claws +33 melee (2d6+13 plus curse)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Curse of false wisdom, spirit blades (+29, 3d6+7/19-20), swallow whole (4d6+19 bludgeoning plus 4d8+12 acid damage, AC 15, 38 hp), poison, spell-like abilities"
+special-attacks: "Curse of false wisdom, spirit blades (+29, 3d6+7/19-20), swallow whole (4d6+19 bludgeoning plus 4d8+12 acid damage, AC 15, 48 hp), poison, spell-like abilities"
 special-qualities: "All-around vision, darkvision 60 ft., low-light vision, scent, true seeing, regeneration 10 (good weapons, good spells), dimensional lock (20 ft., enemies only), elusive (100 ft.), telepathy 100 ft., damage reduction 15/chaotic and good, immunity to curse effects, disease, flanking, poison and polymorph, resistance to acid 10 and electricity 10, spell resistance 31"
 defenses: "Fort 35, Ref 27, Will 30"
 abilities: "Str 36, Dex 26, Con 34, Int 25, Wis 25, Cha 31"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Asurendra
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Asura, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 22d10+264 (385 hp)
+- **Hit Dice**: 22d10+264 (484 hp)
 - **Initiative**: +12
 - **Speed**: 50 ft. (10 squares), climb 50 ft., fly 50 ft. (perfect), swim 50 ft.
 - **Armor Class**: 35 (+5 deflection, +8 Dex, +1 dodge, +3 insight, +10 natural, –2 size), touch 25, flat-footed 26
@@ -44,7 +44,7 @@ pi-review: 2026-11-23
 - **Attack**: Bite +33 melee (2d6+13 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]]) or claw +33 melee (2d6+13 plus [[rangoric-srd/monsters/abilities/Curse|curse]])
 - **Full Attack**: Bite +33 melee (2d6+13 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]]) and 6 claws +33 melee (2d6+13 plus [[rangoric-srd/monsters/abilities/Curse|curse]])
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Curse|Curse]] of false wisdom, [[rangoric-srd/monsters/abilities/Spirit Blades|spirit blades]] (+29, 3d6+7/19-20), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+19 bludgeoning plus 4d8+12 acid damage, AC 15, 38 hp), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Curse|Curse]] of false wisdom, [[rangoric-srd/monsters/abilities/Spirit Blades|spirit blades]] (+29, 3d6+7/19-20), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+19 bludgeoning plus 4d8+12 acid damage, AC 15, 48 hp), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/All-Around Vision|All-around vision]], [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], true seeing, [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 10 (good weapons, good spells), [[rangoric-srd/spells/Dimensional Lock|dimensional lock]] (20 ft., enemies only), elusive (100 ft.), [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/chaotic and good, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to curse effects, disease, flanking, poison and polymorph, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10 and electricity 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 31
 - **Defenses**: Fort 35, Ref 27, Will 30
 - **Abilities**: Str 36, Dex 26, Con 34, Int 25, Wis 25, Cha 31

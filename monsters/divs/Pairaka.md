@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Div", "Evil", "Extraplanar", "Shapechanger"]
-hit-dice: "9d10+27 (76 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares), fly 50 ft. (good)"
 armor-class: "23 (+5 Dex, +8 natural), touch 15, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Pairaka
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Div, Evil, Extraplanar, Shapechanger)
-- **Hit Dice**: 9d10+27 (76 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (good)
 - **Armor Class**: 23 (+5 Dex, +8 natural), touch 15, flat-footed 18

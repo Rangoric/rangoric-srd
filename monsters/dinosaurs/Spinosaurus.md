@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "20d8+80 (170 hp)"
+hit-dice: "20d8+80 (240 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), swim 30 ft."
 armor-class: "24 (+2 Dex, +16 natural, –4 size), touch 8, flat-footed 22"
@@ -13,7 +13,7 @@ cmd: "43"
 attack: "Bite +23 melee (2d8+12/19–20 plus grab) or claw +23 melee (2d6+12)"
 full-attack: "Bite +23 melee (2d8+12/19–20 plus grab) and 2 claws +23 melee (2d6+12)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Pounce, swallow whole (2d8+12, AC 18, 17 hp)"
+special-attacks: "Pounce, swallow whole (2d8+12, AC 18, 24 hp)"
 special-qualities: "Low-light vision, scent, hold breath"
 defenses: "Fort 26, Ref 26, Will 19"
 abilities: "Str 34, Dex 15, Con 18, Int 2, Wis 13, Cha 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Spinosaurus
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 20d8+80 (170 hp)
+- **Hit Dice**: 20d8+80 (240 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), swim 30 ft.
 - **Armor Class**: 24 (+2 Dex, +16 natural, –4 size), touch 8, flat-footed 22
@@ -44,7 +44,7 @@ pi-review: 2026-11-21
 - **Attack**: Bite +23 melee (2d8+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or claw +23 melee (2d6+12)
 - **Full Attack**: Bite +23 melee (2d8+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 claws +23 melee (2d6+12)
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Pounce|Pounce]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+12, AC 18, 17 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Pounce|Pounce]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+12, AC 18, 24 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]]
 - **Defenses**: Fort 26, Ref 26, Will 19
 - **Abilities**: Str 34, Dex 15, Con 18, Int 2, Wis 13, Cha 13

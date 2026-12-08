@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Angel", "Extraplanar", "Good"]
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "24 (+3 Dex, +11 natural; +4 deflection vs. evil), touch 13, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Angel, Movanic Deva
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Angel, Extraplanar, Good)
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 24 (+3 Dex, +11 natural; +4 deflection vs. evil), touch 13, flat-footed 21

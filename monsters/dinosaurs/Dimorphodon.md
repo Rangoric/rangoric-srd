@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), fly 30 ft. (average)"
 armor-class: "14 (+3 Dex, +1 natural), touch 13, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Dimorphodon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), fly 30 ft. (average)
 - **Armor Class**: 14 (+3 Dex, +1 natural), touch 13, flat-footed 11

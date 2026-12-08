@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares)"
 armor-class: "23 (–1 Dex, +16 natural, –2 size), touch 7, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Behemoth Hippopotamus
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 23 (–1 Dex, +16 natural, –2 size), touch 7, flat-footed 23

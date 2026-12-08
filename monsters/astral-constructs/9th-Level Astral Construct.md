@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/astral-constructs/Astral Construct (Monster)|Astral Construct (Monster)]]"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "19d10+40 (144 hp)"
+hit-dice: "19d10+40 (230 hp)"
 initiative: "+0"
 speed: "50 ft. (10 squares)"
 armor-class: "33 (+25 natural, -2 size), touch 8, flatfooted 33"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # 9th-Level Astral Construct
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 19d10+40 (144 hp)
+- **Hit Dice**: 19d10+40 (230 hp)
 - **Initiative**: +0
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 33 (+25 natural, -2 size), touch 8, flatfooted 33

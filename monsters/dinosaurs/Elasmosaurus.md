@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "10d8+60 (105 hp)"
+hit-dice: "10d8+60 (140 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), swim 50 ft."
 armor-class: "20 (+2 Dex, +1 dodge, +9 natural, –2 size), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Elasmosaurus
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 10d8+60 (105 hp)
+- **Hit Dice**: 10d8+60 (140 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), swim 50 ft.
 - **Armor Class**: 20 (+2 Dex, +1 dodge, +9 natural, –2 size), touch 11, flat-footed 17

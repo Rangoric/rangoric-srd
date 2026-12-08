@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "3d8+3d10+24 (53 hp)"
+hit-dice: "3d8+3d10+24 (78 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "18 (+4 armor, +1 Dex, +3 natural), touch 11, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 3d8+3d10+24 (53 hp)
+- **Hit Dice**: 3d8+3d10+24 (78 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 18 (+4 armor, +1 Dex, +3 natural), touch 11, flat-footed 17

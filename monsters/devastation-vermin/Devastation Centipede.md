@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/devastation-vermin/Devastation Vermin|Devastation Vermin]]"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "128d8+1,152 (1,728 hp)"
+hit-dice: "128d8+1,152 (2,176 hp)"
 initiative: "+13 (Dex)"
 speed: "80 ft."
 armor-class: "55 (-8 size, +13 Dex, +40 natural)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Devastation Centipede
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 128d8+1,152 (1,728 hp)
+- **Hit Dice**: 128d8+1,152 (2,176 hp)
 - **Initiative**: +13 (Dex)
 - **Speed**: 80 ft.
 - **Armor Class**: 55 (-8 size, +13 Dex, +40 natural)

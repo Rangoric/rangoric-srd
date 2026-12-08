@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/devastation-vermin/Devastation Vermin|Devastation Vermin]]"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "128d8+1,408 (1,984 hp)"
+hit-dice: "128d8+1,408 (2,432 hp)"
 initiative: "+12 (Dex)"
 speed: "100 ft."
 armor-class: "60 (-8 size, +12 Dex, +46 natural)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Devastation Scorpion
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 128d8+1,408 (1,984 hp)
+- **Hit Dice**: 128d8+1,408 (2,432 hp)
 - **Initiative**: +12 (Dex)
 - **Speed**: 100 ft.
 - **Armor Class**: 60 (-8 size, +12 Dex, +46 natural)

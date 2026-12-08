@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
 subtypes: ["Air", "Behemoth"]
-hit-dice: "33d10+264 (445 hp)"
+hit-dice: "33d10+264 (594 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares), fly 200 ft. (good)"
 armor-class: "40 (+5 Dex, +1 dodge, +32 natural, –8 size), touch 8, flat-footed 34"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Tempest Behemoth
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Air, Behemoth)
-- **Hit Dice**: 33d10+264 (445 hp)
+- **Hit Dice**: 33d10+264 (594 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares), fly 200 ft. (good)
 - **Armor Class**: 40 (+5 Dex, +1 dodge, +32 natural, –8 size), touch 8, flat-footed 34

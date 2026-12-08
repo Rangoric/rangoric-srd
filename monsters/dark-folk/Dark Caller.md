@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dark Folk"]
-hit-dice: "8d8+16 (52 hp)"
+hit-dice: "8d8+16 (80 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Dark Caller
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dark Folk)
-- **Hit Dice**: 8d8+16 (52 hp)
+- **Hit Dice**: 8d8+16 (80 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 13

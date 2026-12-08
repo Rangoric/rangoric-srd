@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "8d10+30 (74 hp)"
+hit-dice: "8d10+30 (110 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+1 Dex, +2 dodge, +8 natural, –1 size), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Steed
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 8d10+30 (74 hp)
+- **Hit Dice**: 8d10+30 (110 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+1 Dex, +2 dodge, +8 natural, –1 size), touch 12, flat-footed 17

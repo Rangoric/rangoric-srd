@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Archon", "Extraplanar", "Good", "Lawful"]
-hit-dice: "6d10+6 (39 hp)"
+hit-dice: "6d10+6 (66 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+9 natural; +2 deflection vs. evil), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Hound Archon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Archon, Extraplanar, Good, Lawful)
-- **Hit Dice**: 6d10+6 (39 hp)
+- **Hit Dice**: 6d10+6 (66 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+9 natural; +2 deflection vs. evil), touch 10, flat-footed 19

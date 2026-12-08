@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "10d10+60 (115 hp)"
+hit-dice: "10d10+60 (160 hp)"
 initiative: "+11"
 speed: "30 ft. (6 squares), fly 60 ft. (average)"
 armor-class: "23 (+7 Dex, +7 natural, –1 size), touch 16, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Leukodaemon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 10d10+60 (115 hp)
+- **Hit Dice**: 10d10+60 (160 hp)
 - **Initiative**: +11
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (average)
 - **Armor Class**: 23 (+7 Dex, +7 natural, –1 size), touch 16, flat-footed 16

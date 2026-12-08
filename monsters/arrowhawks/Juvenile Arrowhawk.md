@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Air"
   - "Extraplanar"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+5"
 speed: "Fly 60 ft. (perfect) (12 squares)"
 armor-class: "20 (+1 size, +5 Dex, +4 natural), touch 16, flat-footed 15"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Juvenile Arrowhawk
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^air|Air]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +5
 - **Speed**: Fly 60 ft. (perfect) (12 squares)
 - **Armor Class**: 20 (+1 size, +5 Dex, +4 natural), touch 16, flat-footed 15

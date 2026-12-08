@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "14d10+84 (161 hp)"
+hit-dice: "14d10+84 (224 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "32 (+5 Dex, +18 natural, –1 size), touch 14, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Ice Devil (Gelugon)
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 14d10+84 (161 hp)
+- **Hit Dice**: 14d10+84 (224 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 32 (+5 Dex, +18 natural, –1 size), touch 14, flat-footed 27

@@ -6,7 +6,7 @@ size: "Huge"
 creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
-hit-dice: "21d8+252 (366 hp)"
+hit-dice: "21d8+252 (420 hp)"
 initiative: "+12 (+8 Dex, +4 Improved Initiative)"
 speed: "60 ft., climb 30 ft."
 armor-class: "38 (+8 Dex, -2 size, +22 natural)"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Behemoth Gorilla
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 21d8+252 (366 hp)
+- **Hit Dice**: 21d8+252 (420 hp)
 - **Initiative**: +12 (+8 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])
 - **Speed**: 60 ft., climb 30 ft.
 - **Armor Class**: 38 (+8 Dex, -2 size, +22 natural)

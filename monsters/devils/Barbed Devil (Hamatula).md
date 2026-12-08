@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "12d10+72 (138 hp)"
+hit-dice: "12d10+72 (192 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+6 Dex, +10 natural), touch 16, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Barbed Devil (Hamatula)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 12d10+72 (138 hp)
+- **Hit Dice**: 12d10+72 (192 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+6 Dex, +10 natural), touch 16, flat-footed 20

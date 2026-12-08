@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "20d10+260 (370 hp)"
+hit-dice: "20d10+260 (460 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "36 (+4 deflection, +7 Dex, +16 natural, –1 size), touch 20, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Balor
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 20d10+260 (370 hp)
+- **Hit Dice**: 20d10+260 (460 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 36 (+4 deflection, +7 Dex, +16 natural, –1 size), touch 20, flat-footed 29

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "18d8+72 (153 hp)"
+hit-dice: "18d8+72 (216 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+1 Dex, +14 natural, –4 size), touch 7, flat-footed 20"
@@ -13,7 +13,7 @@ cmd: "39"
 attack: "Bite +20 melee (4d6+22/19–20 plus grab)"
 full-attack: "Bite +20 melee (4d6+22/19–20 plus grab)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Swallow whole (2d8+11, AC 17, hp 15)"
+special-attacks: "Swallow whole (2d8+11, AC 17, hp 21)"
 special-qualities: "Low-light vision, scent, powerful bite"
 defenses: "Fort 25, Ref 22, Will 20"
 abilities: "Str 32, Dex 13, Con 19, Int 2, Wis 15, Cha 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Tyrannosaurus
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 18d8+72 (153 hp)
+- **Hit Dice**: 18d8+72 (216 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+1 Dex, +14 natural, –4 size), touch 7, flat-footed 20
@@ -44,7 +44,7 @@ pi-review: 2026-11-14
 - **Attack**: Bite +20 melee (4d6+22/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +20 melee (4d6+22/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+11, AC 17, hp 15)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+11, AC 17, hp 21)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], powerful bite
 - **Defenses**: Fort 25, Ref 22, Will 20
 - **Abilities**: Str 32, Dex 13, Con 19, Int 2, Wis 15, Cha 10

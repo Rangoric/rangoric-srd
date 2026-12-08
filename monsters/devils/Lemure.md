@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "14 (+4 natural), touch 10, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Lemure
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 14 (+4 natural), touch 10, flat-footed 14

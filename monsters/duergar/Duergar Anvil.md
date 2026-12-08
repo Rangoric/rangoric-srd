@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "2d10+6 (20 hp)"
+hit-dice: "2d10+6 (26 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+2 Dex, +1 dodge, +2 Wis), touch 15, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Duergar Anvil
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 2d10+6 (20 hp)
+- **Hit Dice**: 2d10+6 (26 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+2 Dex, +1 dodge, +2 Wis), touch 15, flat-footed 12

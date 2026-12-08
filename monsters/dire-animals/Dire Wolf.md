@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Wolf
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12

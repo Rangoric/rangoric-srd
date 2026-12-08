@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "3d8+2d12+30 (61 hp)"
+hit-dice: "3d8+2d12+30 (78 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "15 (+4 armor, +3 natural, –2 rage), touch 8, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Savage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 3d8+2d12+30 (61 hp)
+- **Hit Dice**: 3d8+2d12+30 (78 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 15 (+4 armor, +3 natural, –2 rage), touch 8, flat-footed 15

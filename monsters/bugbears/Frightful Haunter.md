@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "8d8+24 (60 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+7"
 speed: "fly 40 ft. (perfect)"
 armor-class: "16 (+3 deflection, +3 Dex), touch 16, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Frightful Haunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 8d8+24 (60 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +7
 - **Speed**: fly 40 ft. (perfect)
 - **Armor Class**: 16 (+3 deflection, +3 Dex), touch 16, flat-footed 13

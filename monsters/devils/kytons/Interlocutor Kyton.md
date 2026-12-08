@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Kyton", "Lawful"]
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "26 (+3 Dex, +1 dodge, +13 natural, –1 size), touch 13, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Interlocutor Kyton
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Kyton, Lawful)
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 26 (+3 Dex, +1 dodge, +13 natural, –1 size), touch 13, flat-footed 22

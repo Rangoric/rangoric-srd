@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "15d8+45 (112 hp)"
+hit-dice: "15d8+45 (165 hp)"
 initiative: "+6"
 speed: "swim 60 ft."
 armor-class: "23 (+2 Dex, +15 natural, –4 size), touch 8, flat-footed 21"
@@ -14,7 +14,7 @@ cmd: "37"
 attack: "Bite +17 melee (4d10+15/19–20 plus grab)"
 full-attack: "Bite +17 melee (4d10+15/19–20 plus grab)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Swallow whole (2d6+15 damage, AC 17, 11 hp)"
+special-attacks: "Swallow whole (2d6+15 damage, AC 17, 16 hp)"
 special-qualities: "Blindsense 30 ft, keen scent"
 defenses: "Fort 24, Ref 23, Will 18"
 abilities: "Str 30, Dex 15, Con 17, Int 1, Wis 12, Cha 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-14
 # Dire Shark
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 15d8+45 (112 hp)
+- **Hit Dice**: 15d8+45 (165 hp)
 - **Initiative**: +6
 - **Speed**: swim 60 ft.
 - **Armor Class**: 23 (+2 Dex, +15 natural, –4 size), touch 8, flat-footed 21
@@ -45,7 +45,7 @@ pi-review: 2026-11-14
 - **Attack**: Bite +17 melee (4d10+15/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +17 melee (4d10+15/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d6+15 damage, AC 17, 11 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d6+15 damage, AC 17, 16 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft, [[rangoric-srd/monsters/abilities/Keen Scent|keen scent]]
 - **Defenses**: Fort 24, Ref 23, Will 18
 - **Abilities**: Str 30, Dex 15, Con 17, Int 1, Wis 12, Cha 10

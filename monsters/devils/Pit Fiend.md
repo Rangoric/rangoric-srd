@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "20d10+240 (350 hp)"
+hit-dice: "20d10+240 (440 hp)"
 initiative: "+13"
 speed: "40 ft. (8 squares), fly 60 ft. (average)"
 armor-class: "38 (+9 Dex, +20 natural, –1 size), touch 18, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Pit Fiend
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 20d10+240 (350 hp)
+- **Hit Dice**: 20d10+240 (440 hp)
 - **Initiative**: +13
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (average)
 - **Armor Class**: 38 (+9 Dex, +20 natural, –1 size), touch 18, flat-footed 29

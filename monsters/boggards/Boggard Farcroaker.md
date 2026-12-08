@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "5d8+10 (32 hp)"
+hit-dice: "5d8+10 (50 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "15 (+2 armor, +3 natural), touch 10, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Farcroaker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 5d8+10 (32 hp)
+- **Hit Dice**: 5d8+10 (50 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 15 (+2 armor, +3 natural), touch 10, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Angel", "Extraplanar", "Good"]
-hit-dice: "17d10+136 (229 hp)"
+hit-dice: "17d10+136 (306 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 90 ft. (good)"
 armor-class: "32 (+4 Dex, +19 natural, –1 size; +4 deflection vs. evil), touch 13, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Angel, Planetar
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Angel, Extraplanar, Good)
-- **Hit Dice**: 17d10+136 (229 hp)
+- **Hit Dice**: 17d10+136 (306 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (good)
 - **Armor Class**: 32 (+4 Dex, +19 natural, –1 size; +4 deflection vs. evil), touch 13, flat-footed 28

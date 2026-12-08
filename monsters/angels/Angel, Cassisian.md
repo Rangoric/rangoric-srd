@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Angel", "Extraplanar", "Good"]
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "+0"
 speed: "fly 60 ft. (perfect)"
 armor-class: "14 (+3 natural, +1 size; +2 deflection vs. evil), touch 11, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Angel, Cassisian
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Angel, Extraplanar, Good)
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: +0
 - **Speed**: fly 60 ft. (perfect)
 - **Armor Class**: 14 (+3 natural, +1 size; +2 deflection vs. evil), touch 11, flat-footed 14

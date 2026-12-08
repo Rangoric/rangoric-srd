@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "3d8+1d10+16 (34 hp)"
+hit-dice: "3d8+1d10+16 (50 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "16 (+2 armor, +1 Dex, +3 natural), touch 11, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Brute
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 3d8+1d10+16 (34 hp)
+- **Hit Dice**: 3d8+1d10+16 (50 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 16 (+2 armor, +1 Dex, +3 natural), touch 11, flat-footed 15

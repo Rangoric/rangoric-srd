@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
 subtypes: ["Earth"]
-hit-dice: "9d12+45 (103 hp)"
+hit-dice: "9d12+45 (153 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), burrow 20 ft., fly 60 ft. (average)"
 armor-class: "21 (+2 Dex, +10 natural, –1 size), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Desert Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Earth)
-- **Hit Dice**: 9d12+45 (103 hp)
+- **Hit Dice**: 9d12+45 (153 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), burrow 20 ft., fly 60 ft. (average)
 - **Armor Class**: 21 (+2 Dex, +10 natural, –1 size), touch 11, flat-footed 19

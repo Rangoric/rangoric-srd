@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+7"
 speed: "60 ft. (12 squares)"
 armor-class: "15 (+3 Dex, +1 natural, +1 size), touch 14, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Velociraptor
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +7
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 15 (+3 Dex, +1 natural, +1 size), touch 14, flat-footed 12

@@ -6,7 +6,7 @@ aliases:
   - "Killer Amulet Servitor, Lesser"
 size: "Small"
 creature-type: "Construct"
-hit-dice: "6d10+10 (43 hp)"
+hit-dice: "6d10+10 (70 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15"
@@ -38,7 +38,7 @@ pi-review: 2026-11-12
 # Lesser Killer Amulet Servitor
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 6d10+10 (43 hp)
+- **Hit Dice**: 6d10+10 (70 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15

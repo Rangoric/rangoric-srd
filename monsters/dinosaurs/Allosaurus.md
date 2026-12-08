@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "11d8+44 (93 hp)"
+hit-dice: "11d8+44 (132 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares)"
 armor-class: "19 (+1 Dex, +10 natural, –2 size), touch 9, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Allosaurus
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 11d8+44 (93 hp)
+- **Hit Dice**: 11d8+44 (132 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 19 (+1 Dex, +10 natural, –2 size), touch 9, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "2d10+20 (31 hp)"
+hit-dice: "2d10+20 (40 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+2 Dex, +2 dodge, +2 natural), touch 14, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Servant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 2d10+20 (31 hp)
+- **Hit Dice**: 2d10+20 (40 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+2 Dex, +2 dodge, +2 natural), touch 14, flat-footed 12

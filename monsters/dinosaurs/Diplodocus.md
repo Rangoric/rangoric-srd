@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Animal"
-hit-dice: "20d8+100 (190 hp)"
+hit-dice: "20d8+100 (260 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+2 Dex, +21 natural, –8 size), touch 4, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Diplodocus
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 20d8+100 (190 hp)
+- **Hit Dice**: 20d8+100 (260 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+2 Dex, +21 natural, –8 size), touch 4, flat-footed 23

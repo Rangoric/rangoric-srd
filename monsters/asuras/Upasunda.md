@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Asura", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "12d10+48 (114 hp)"
+hit-dice: "12d10+48 (168 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares)"
 armor-class: "24 (+7 Dex, +1 dodge, +3 insight, +3 natural), touch 21, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Upasunda
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Asura, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 12d10+48 (114 hp)
+- **Hit Dice**: 12d10+48 (168 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 24 (+7 Dex, +1 dodge, +3 insight, +3 natural), touch 21, flat-footed 16

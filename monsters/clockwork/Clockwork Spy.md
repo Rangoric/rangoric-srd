@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "1d10 (5 hp)"
+hit-dice: "1d10 (10 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 30 ft. (clumsy)"
 armor-class: "15 (+1 Dex, +2 dodge, +2 size), touch 15, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Spy
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 1d10 (5 hp)
+- **Hit Dice**: 1d10 (10 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (clumsy)
 - **Armor Class**: 15 (+1 Dex, +2 dodge, +2 size), touch 15, flat-footed 12

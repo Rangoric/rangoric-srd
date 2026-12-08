@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares), fly 60 ft. (perfect)"
 armor-class: "17 (+4 Dex, +2 natural, +1 size), touch 15, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Accuser Devil
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (perfect)
 - **Armor Class**: 17 (+4 Dex, +2 natural, +1 size), touch 15, flat-footed 13

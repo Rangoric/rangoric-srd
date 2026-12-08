@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Archon", "Extraplanar", "Good", "Lawful"]
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "+4"
 speed: "fly 60 ft. (perfect)"
 armor-class: "15 (+4 natural, +1 size; +2 deflect vs. evil), touch 11, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Lantern Archon
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Archon, Extraplanar, Good, Lawful)
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: +4
 - **Speed**: fly 60 ft. (perfect)
 - **Armor Class**: 15 (+4 natural, +1 size; +2 deflect vs. evil), touch 11, flat-footed 15

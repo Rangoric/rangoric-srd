@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "19d10+228 (332 hp)"
+hit-dice: "19d10+228 (418 hp)"
 initiative: "+10"
 speed: "40 ft. (8 squares), fly 60 ft. (perfect)"
 armor-class: "35 (+6 Dex, +1 dodge, +19 natural, –1 size), touch 16, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Vrolikai
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 19d10+228 (332 hp)
+- **Hit Dice**: 19d10+228 (418 hp)
 - **Initiative**: +10
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (perfect)
 - **Armor Class**: 35 (+6 Dex, +1 dodge, +19 natural, –1 size), touch 16, flat-footed 28

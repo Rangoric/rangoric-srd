@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "5d8+5 (31 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+9 armor, +2 deflection, +1 Dex, +2 shield), touch 13, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Drow Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 5d8+5 (31 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+9 armor, +2 deflection, +1 Dex, +2 shield), touch 13, flat-footed 23

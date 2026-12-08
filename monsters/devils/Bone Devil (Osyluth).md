@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "10d10+50 (105 hp)"
+hit-dice: "10d10+50 (150 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "25 (+5 Dex, +11 natural, –1 size), touch 14, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Bone Devil (Osyluth)
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 10d10+50 (105 hp)
+- **Hit Dice**: 10d10+50 (150 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 25 (+5 Dex, +11 natural, –1 size), touch 14, flat-footed 20

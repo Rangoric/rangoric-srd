@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "17d10+119 (212 hp)"
+hit-dice: "17d10+119 (289 hp)"
 initiative: "+7"
 speed: "90 ft. (18 squares), fly 90 ft. (good)"
 armor-class: "29 (+7 Dex, +1 dodge, +12 natural, –1 size), touch 17, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Astradaemon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 17d10+119 (212 hp)
+- **Hit Dice**: 17d10+119 (289 hp)
 - **Initiative**: +7
 - **Speed**: 90 ft. (18 squares), fly 90 ft. (good)
 - **Armor Class**: 29 (+7 Dex, +1 dodge, +12 natural, –1 size), touch 17, flat-footed 21

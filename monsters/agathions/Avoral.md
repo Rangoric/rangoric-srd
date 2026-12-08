@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Agathion", "Extraplanar", "Good"]
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "25 (+6 Dex, +1 dodge, +8 natural), touch 17, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Avoral
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Agathion, Extraplanar, Good)
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 25 (+6 Dex, +1 dodge, +8 natural), touch 17, flat-footed 18

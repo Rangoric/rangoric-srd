@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d8+8d10+33 (90 hp)"
+hit-dice: "3d8+8d10+33 (137 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+5 armor, +1 deflection, +2 Dex, +1 dodge, +5 natural, +1 shield), touch 14, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Bugbear Ambusher
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d8+8d10+33 (90 hp)
+- **Hit Dice**: 3d8+8d10+33 (137 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+5 armor, +1 deflection, +2 Dex, +1 dodge, +5 natural, +1 shield), touch 14, flat-footed 22

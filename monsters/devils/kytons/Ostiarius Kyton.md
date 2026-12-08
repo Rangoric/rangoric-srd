@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Kyton", "Lawful"]
-hit-dice: "7d10+14 (52 hp)"
+hit-dice: "7d10+14 (84 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+2 Dex, +2 natural, +4 shield), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ostiarius Kyton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Kyton, Lawful)
-- **Hit Dice**: 7d10+14 (52 hp)
+- **Hit Dice**: 7d10+14 (84 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+2 Dex, +2 natural, +4 shield), touch 12, flat-footed 16

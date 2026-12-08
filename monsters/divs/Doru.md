@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Div", "Evil", "Extraplanar"]
-hit-dice: "3d10 (16 hp)"
+hit-dice: "3d10 (30 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 40 ft. (perfect)"
 armor-class: "18 (+3 Dex, +3 natural, +2 size), touch 15, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Doru
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Div, Evil, Extraplanar)
-- **Hit Dice**: 3d10 (16 hp)
+- **Hit Dice**: 3d10 (30 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 40 ft. (perfect)
 - **Armor Class**: 18 (+3 Dex, +3 natural, +2 size), touch 15, flat-footed 15

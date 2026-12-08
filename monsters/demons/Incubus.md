@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "8d10+32 (76 hp)"
+hit-dice: "8d10+32 (112 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 50 ft. (average)"
 armor-class: "18 (+2 Dex, +6 natural), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Incubus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 8d10+32 (76 hp)
+- **Hit Dice**: 8d10+32 (112 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (average)
 - **Armor Class**: 18 (+2 Dex, +6 natural), touch 12, flat-footed 16

@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Air"
   - "Extraplanar"
-hit-dice: "15d8+45 (112 hp)"
+hit-dice: "15d8+45 (165 hp)"
 initiative: "+5"
 speed: "Fly 60 ft. (perfect) (12 squares)"
 armor-class: "22 (–1 size, +5 Dex, +8 natural), touch 14, flat-footed 17"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Elder Arrowhawk
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^air|Air]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 15d8+45 (112 hp)
+- **Hit Dice**: 15d8+45 (165 hp)
 - **Initiative**: +5
 - **Speed**: Fly 60 ft. (perfect) (12 squares)
 - **Armor Class**: 22 (–1 size, +5 Dex, +8 natural), touch 14, flat-footed 17

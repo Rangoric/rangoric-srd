@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "14d8+56 (119 hp)"
+hit-dice: "14d8+56 (168 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (–1 Dex, +14 natural, –2 size), touch 7, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Triceratops
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 14d8+56 (119 hp)
+- **Hit Dice**: 14d8+56 (168 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (–1 Dex, +14 natural, –2 size), touch 7, flat-footed 21

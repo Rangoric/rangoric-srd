@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "9d10+36 (90 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+10 armor, +1 deflection, +1 natural, –1 size), touch 10, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Duergar Captain
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 9d10+36 (90 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+10 armor, +1 deflection, +1 natural, –1 size), touch 10, flat-footed 20

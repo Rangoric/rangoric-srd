@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "18d10+216 (315 hp)"
+hit-dice: "18d10+216 (396 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 80 ft. (good)"
 armor-class: "36 (+8 Dex, +19 natural, –1 size), touch 17, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Immolation Devil
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 18d10+216 (315 hp)
+- **Hit Dice**: 18d10+216 (396 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 80 ft. (good)
 - **Armor Class**: 36 (+8 Dex, +19 natural, –1 size), touch 17, flat-footed 28

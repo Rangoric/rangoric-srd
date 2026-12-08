@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Azata", "Chaotic", "Extraplanar", "Good"]
-hit-dice: "7d10+35 (73 hp)"
+hit-dice: "7d10+35 (105 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 70 ft. (average)"
 armor-class: "20 (+3 Dex, +8 natural, –1 size), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Lillend
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Azata, Chaotic, Extraplanar, Good)
-- **Hit Dice**: 7d10+35 (73 hp)
+- **Hit Dice**: 7d10+35 (105 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 70 ft. (average)
 - **Armor Class**: 20 (+3 Dex, +8 natural, –1 size), touch 12, flat-footed 17

@@ -6,7 +6,7 @@ aliases:
   - "Killer Amulet Servitor, Greater"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "16d10+30 (118 hp)"
+hit-dice: "16d10+30 (190 hp)"
 initiative: "–1"
 speed: "40 ft. (8 squares)"
 armor-class: "26 (–1 size, –1 Dex, +18 natural), touch 8, flat-footed 26"
@@ -38,7 +38,7 @@ pi-review: 2026-11-12
 # Greater Killer Amulet Servitor
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 16d10+30 (118 hp)
+- **Hit Dice**: 16d10+30 (190 hp)
 - **Initiative**: –1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 26 (–1 size, –1 Dex, +18 natural), touch 8, flat-footed 26

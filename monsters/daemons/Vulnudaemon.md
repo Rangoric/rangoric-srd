@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "6d10+6 (39 hp)"
+hit-dice: "6d10+6 (66 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 Dex, +3 natural, +1 size), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Vulnudaemon
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 6d10+6 (39 hp)
+- **Hit Dice**: 6d10+6 (66 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 Dex, +3 natural, +1 size), touch 14, flat-footed 14

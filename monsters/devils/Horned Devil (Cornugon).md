@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "15d10+135 (217 hp)"
+hit-dice: "15d10+135 (285 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 50 ft. (average)"
 armor-class: "35 (+8 Dex, +18 natural, –1 size), touch 17, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Horned Devil (Cornugon)
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 15d10+135 (217 hp)
+- **Hit Dice**: 15d10+135 (285 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (average)
 - **Armor Class**: 35 (+8 Dex, +18 natural, –1 size), touch 17, flat-footed 27

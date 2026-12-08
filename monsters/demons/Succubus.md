@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "8d10+40 (84 hp)"
+hit-dice: "8d10+40 (120 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 50 ft. (average)"
 armor-class: "20 (+3 Dex, +7 natural), touch 13, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Succubus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 8d10+40 (84 hp)
+- **Hit Dice**: 8d10+40 (120 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (average)
 - **Armor Class**: 20 (+3 Dex, +7 natural), touch 13, flat-footed 17

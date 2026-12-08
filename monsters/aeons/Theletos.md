@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Aeon", "Extraplanar"]
-hit-dice: "9d10+27 (76 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 30 ft. (poor)"
 armor-class: "20 (+2 deflection, +2 Dex, +1 dodge, +5 natural), touch 15, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Theletos
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aeon, Extraplanar)
-- **Hit Dice**: 9d10+27 (76 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (poor)
 - **Armor Class**: 20 (+2 deflection, +2 Dex, +1 dodge, +5 natural), touch 15, flat-footed 17
