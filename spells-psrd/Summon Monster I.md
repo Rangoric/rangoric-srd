@@ -1,53 +1,14 @@
 ---
-system: "path srd 3.5"
-srd-type: "spell"
-section: "Spell"
-summary: "(Evil creatures only.) Summons extraplanar creature to fight for you."
-school: "Conjuration"
-subschool: "summoning"
-level:
-  - "Antipaladin 1"
-  - "Arcanist 1"
-  - "Bard 1"
-  - "Cleric 1"
-  - "Oracle 1"
-  - "Skald 1"
-  - "Sorcerer 1"
-  - "Summoner 1"
-  - "Warpriest 1"
-  - "Witch 1"
-  - "Wizard 1"
-components:
-  - "V"
-  - "S"
-  - "F"
-  - "DF"
-effect: "one summoned creature"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 round"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
+rangoric: "[[rangoric-srd/spells/Summon Monster I|Summon Monster I]]"
 ---
 
 # Summon Monster I
 
-- **School**: Conjuration (summoning) \[see text\]
-- **Level**: Antipaladin: 1; Arcanist: 1; Bard: 1; Cleric: 1; Oracle: 1; Skald: 1; Sorcerer: 1; Summoner: 1; Warpriest: 1; Witch: 1; Wizard: 1
-- **Casting time**: 1 round
-- **Components**: V, S, F/DF (a tiny bag and a small candle)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Effect**: one summoned creature
-- **Duration**: 1 round/level (D)
-- **Saving throw**: none
-- **Spell resistance**: no
+- **Component text**: a tiny bag and a small candle; ~~A tiny bag and a small (not necessarily lit) candle.~~
 
-This spell summons an extraplanar creature (typically an outsider, elemental, or magical beast native to another plane). It appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions. The spell conjures one of the creatures from the 1st Level list on Table 10–1. You choose which kind of creature to summon, and you can choose a different one each time you cast the spell.
+… ~~The spell conjures one of the creatures from the 1st-level list on the [[rangoric-srd/spells/Summon Monster Lists|summon monster lists]].~~ The spell conjures one of the creatures from the 1st Level list on Table 10–1. …
 
-A summoned monster cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities. Creatures cannot be summoned into an environment that cannot support them. Creatures summoned using this spell cannot use spells or spell-like abilities that duplicate spells with expensive material components (such as _[[path srd 3.5/spells/Wish|wish]]_).
-
-When you use a summoning spell to summon a creature with an alignment or elemental subtype, it is a spell of that type. Creatures on Table 10–1 marked with an “\*” are summoned with the celestial template, if you are good, and the fiendish template, if you are evil. If you are neutral, you may choose which template to apply to the creature. Creatures marked with an “\*” always have an alignment that matches yours, regardless of their usual alignment. Summoning these creatures makes the summoning spell's type match your alignment.
+… Creatures on ~~the lists~~ ==Table 10-1== marked with an "" are summoned with the celestial ~~template~~ ==template,== if you are good, and the fiendish ~~template~~ ==template,== if you are evil. …
 
 | 1st Level                                                                                                                                                     |    Subtype    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----------: |

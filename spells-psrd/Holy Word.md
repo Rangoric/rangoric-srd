@@ -1,61 +1,23 @@
 ---
-system: "path srd 3.5"
-srd-type: "spell"
-section: "Spell"
-summary: "Kills, paralyzes, blinds, or deafens nongood subjects."
-school: "Evocation"
-descriptor:
-  - "good"
-  - "sonic"
-level:
-  - "Cleric 7"
-  - "Inquisitor 6"
-  - "Oracle 7"
-  - "Warpriest 7"
-components:
-  - "V"
-area: "nongood creatures in a 40-ft.-radius spread centered on you"
-saving-throw: "Will partial"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "40 ft."
-duration: "instantaneous"
-tags: [srd, srd/spell]
+rangoric: "[[rangoric-srd/spells/Holy Word|Holy Word]]"
 ---
 
 # Holy Word
 
-- **School**: Evocation \[good, sonic\]
-- **Level**: Cleric: 7; Inquisitor: 6; Oracle: 7; Warpriest: 7
-- **Casting time**: 1 standard action
-- **Components**: V
-- **Range**: 40 ft.
-- **Area**: nongood creatures in a 40-ft.-radius spread centered on you
-- **Duration**: instantaneous
-- **Saving throw**: Will partial
-- **Spell resistance**: yes
+- **Saving throw / Defense**: Will partial ~~None or Will; see text~~
 
-Any nongood creature within the area of a _holy word_ spell suffers the following ill effects.
+~~Any nongood creature within the area that hears the holy word suffers the following ill effects.~~ Any nongood creature within the area of a _holy word_ spell suffers the following ill effects.
 
 ## HD
 
-| HD                     | Effect                               |
-| ---------------------- | ------------------------------------ |
-| Equal to caster level  | Deafened                             |
-| Up to caster level –1  | Blinded, deafened                    |
-| Up to caster level –5  | Paralyzed, blinded, deafened         |
-| Up to caster level –10 | Killed, paralyzed, blinded, deafened |
+… ~~These effects hit automatically, with no attack against a defense.~~ A successful Will save reduces or eliminates these effects. Creatures affected by multiple effects make only one save and apply the result to all the effects.
 
-The effects are cumulative and concurrent. A successful Will save reduces or eliminates these effects. Creatures affected by multiple effects make only one save and apply the result to all the effects.
+… Save negates.
 
-_Deafened_: The creature is deafened for 1d4 rounds. Save negates.
+… Save reduces the blinded effect to 1d4 rounds.
 
-_Blinded_: The creature is blinded for 2d4 rounds. Save reduces the blinded effect to 1d4 rounds.
+… Save reduces the paralyzed effect to 1 round.
 
-_Paralyzed_: The creature is paralyzed and helpless for 1d10 minutes. Save reduces the paralyzed effect to 1 round.
+… Save negates. If the save is successful, the creature instead takes 3d6 points of damage + 1 point per caster level (maximum +25).
 
-_Killed_: Living creatures die. Undead creatures are destroyed. Save negates. If the save is successful, the creature instead takes 3d6 points of damage + 1 point per caster level (maximum +25).
-
-Furthermore, if you are on your home plane when you cast this spell, nongood extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether the creatures hear the _holy word_ or not. The banishment effect allows a Will save (at a –4 penalty) to negate.
-
-Creatures whose HD exceed your caster level are unaffected by _holy word_.
+… ~~This effect takes place regardless of whether the creatures hear the holy word.~~ ~~The banishment effect attacks Will, with a –4 penalty to the creature’s Will Defense, and a miss negates it.~~ This effect takes place regardless of whether the creatures hear the _holy word_ or not. The banishment effect allows a Will save (at a –4 penalty) to negate.

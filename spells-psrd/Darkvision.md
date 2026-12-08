@@ -1,43 +1,26 @@
 ---
-system: "path srd 3.5"
-srd-type: "spell"
-section: "Spell"
-summary: "See 60 ft. in total darkness."
-school: "Transmutation"
-level:
-  - "Alchemist 2"
-  - "Antipaladin 2"
-  - "Arcanist 2"
-  - "Hunter 3"
-  - "Hunter 3"
-  - "Ranger 3"
-  - "Sorcerer 2"
-  - "Wizard 2"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "creature touched"
-saving-throw: "Will negates (harmless)"
-spell-resistance: "yes (harmless)"
-casting-time: "1 standard action"
-range: "touch"
-duration: "1 hour/level"
-tags: [srd, srd/spell]
+rangoric: "[[rangoric-srd/spells/Darkvision|Darkvision]]"
 ---
 
 # Darkvision
 
-- **School**: Transmutation
-- **Level**: Alchemist: 2; Antipaladin: 2; Arcanist: 2; Hunter: 3; Hunter: 3; Ranger: 3; Sorcerer: 2; Wizard: 2
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (either a pinch of dried carrot or an agate)
-- **Range**: touch
-- **Target**: creature touched
-- **Duration**: 1 hour/level
-- **Saving throw**: Will negates (harmless)
-- **Spell resistance**: yes (harmless)
+- **Level**: Rgr 3 ~~—~~; Sor/Wiz 2 ~~—~~
+- **Components**: V, S, M ~~(none)~~
+- **Casting time**: 1 standard action ~~(none)~~
+- **Range**: touch ~~(none)~~
+- **Target**: creature touched ~~(none)~~
+- **Duration**: 1 hour/level ~~(none)~~
+- **Saving throw / Defense**: Will negates (harmless) ~~(none)~~
+- **Spell resistance**: yes (harmless) ~~(none)~~
 
-The subject gains the ability to see 60 feet even in total darkness. Darkvision is black and white only but otherwise like normal sight.
-
-_Darkvision_ can be made permanent with a _[[path srd 3.5/spells/Permanency|permanency]]_ spell.
+- ~~**Level**: Alc 2, Apl 2, Hun 3, Med 2, Occ 2, Psy 2, Rgr 3, Sor/Wiz 2~~
+- ~~**Components**: V, S, M~~
+- ~~**Casting Time**: 1 standard action~~
+- ~~**Range**: Touch~~
+- ~~**Target**: Creature touched~~
+- ~~**Duration**: 1 hour/level~~
+- ~~**Defense**: Will (harmless)~~
+  ~~-~~
+- ~~**Spell Resistance**: Yes (harmless)~~
+  …
+  ~~Darkvision does not grant one the ability to see in magical darkness.~~

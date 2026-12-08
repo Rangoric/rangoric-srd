@@ -1,40 +1,10 @@
 ---
-system: "path srd 3.5"
-srd-type: "spell"
-section: "Spell"
-summary: "Negates sound in 20-ft. radius."
-school: "Illusion"
-subschool: "glamer"
-level:
-  - "Antipaladin 2"
-  - "Bard 2"
-  - "Cleric 2"
-  - "Inquisitor 2"
-  - "Oracle 2"
-  - "Skald 2"
-  - "Warpriest 2"
-components:
-  - "V"
-  - "S"
-area: "20-ft.-radius emanation centered on a creature, object, or point in space"
-saving-throw: "Will negates; see text or none (object)"
-spell-resistance: "yes; see text or no (object)"
-casting-time: "1 round"
-range: "long (400 ft. + 40 ft./level)"
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
+rangoric: "[[rangoric-srd/spells/Silence|Silence]]"
 ---
 
 # Silence
 
-- **School**: Illusion (glamer)
-- **Level**: Antipaladin: 2; Bard: 2; Cleric: 2; Inquisitor: 2; Oracle: 2; Skald: 2; Warpriest: 2
-- **Casting time**: 1 round
-- **Components**: V, S
-- **Range**: long (400 ft. + 40 ft./level)
-- **Area**: 20-ft.-radius emanation centered on a creature, object, or point in space
-- **Duration**: 1 round/level (D)
-- **Saving throw**: Will negates; see text or none (object)
-- **Spell resistance**: yes; see text or no (object)
+- **Casting time**: 1 round ~~1 standard action~~
+- **Duration**: 1 round/level (D) ~~1 min./level (D)~~
 
-Upon the casting of this spell, complete silence prevails in the affected area. All sound is stopped: Conversation is impossible, spells with verbal components cannot be cast, and no noise whatsoever issues from, enters, or passes through the area. The spell can be cast on a point in space, but the effect is stationary unless cast on a mobile object. The spell can be centered on a creature, and the effect then radiates from the creature and moves as it moves. An unwilling creature can attempt a Will save to negate the spell and can use spell resistance, if any. Items in a creature's possession or magic items that emit sound receive the benefits of saves and spell resistance, but unattended objects and points in space do not. Creatures in an area of a _silence_ spell are immune to sonic or language-based attacks, spells, and effects.
+… ~~The spell attacks an unwilling creature’s Will, and a miss negates it; the creature can also use spell resistance, if any.~~ ~~Items in a creature’s possession or magic items that emit sound get the benefits of defenses and spell resistance, but unattended objects and points in space do not.~~ ~~This spell provides a defense against sonic or language-based attacks.~~ An unwilling creature can attempt a Will save to negate the spell and can use spell resistance, if any. Items in a creature's possession or magic items that emit sound receive the benefits of saves and spell resistance, but unattended objects and points in space do not. Creatures in an area of a _silence_ spell are immune to sonic or language-based attacks, spells, and effects.
