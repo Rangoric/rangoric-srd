@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "12d10+36 (102 hp)"
+hit-dice: "12d10+36 (156 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+4 armor, +1 Dex), touch 11, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Chieftain
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 12d10+36 (102 hp)
+- **Hit Dice**: 12d10+36 (156 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+4 armor, +1 Dex), touch 11, flat-footed 14

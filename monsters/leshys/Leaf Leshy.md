@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Plant"
 subtypes: ["Leshy", "Shapechanger"]
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), climb 10 ft., fly 10 ft. (clumsy); glide"
 armor-class: "13 (+1 armor, +1 Dex, +1 size), touch 12, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Leaf Leshy
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Leshy, Shapechanger)
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), climb 10 ft., fly 10 ft. (clumsy); glide
 - **Armor Class**: 13 (+1 armor, +1 Dex, +1 size), touch 12, flat-footed 12

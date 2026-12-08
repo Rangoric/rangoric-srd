@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "17d8+51 (131 hp)"
+hit-dice: "17d8+51 (187 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+12 armor, +2 deflection, +1 Dex, +1 natural), touch 13, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Herald of Armageddon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 17d8+51 (131 hp)
+- **Hit Dice**: 17d8+51 (187 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+12 armor, +2 deflection, +1 Dex, +1 natural), touch 13, flat-footed 25

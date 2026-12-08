@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "6d10+12 (45 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +3 Dex, +1 shield), touch 13, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Monster Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 6d10+12 (45 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +3 Dex, +1 shield), touch 13, flat-footed 15

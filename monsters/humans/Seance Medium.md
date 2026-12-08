@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d8+10 (58 hp)"
+hit-dice: "10d8+10 (90 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+1 deflection, +2 Dex), touch 13, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Seance Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d8+10 (58 hp)
+- **Hit Dice**: 10d8+10 (90 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+1 deflection, +2 Dex), touch 13, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "20d6+145 (217 hp)"
+hit-dice: "20d6+145 (265 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (+4 armor, +4 deflection, +2 Dex, +1 dodge, +9 natural), touch 17, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Arisen Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 20d6+145 (217 hp)
+- **Hit Dice**: 20d6+145 (265 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (+4 armor, +4 deflection, +2 Dex, +1 dodge, +9 natural), touch 17, flat-footed 27

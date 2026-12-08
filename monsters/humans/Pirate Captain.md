@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "7d10+5d8+19 (80 hp)"
+hit-dice: "7d10+5d8+19 (129 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+5 armor, +6 Dex), touch 16, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Pirate Captain
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 7d10+5d8+19 (80 hp)
+- **Hit Dice**: 7d10+5d8+19 (129 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+5 armor, +6 Dex), touch 16, flat-footed 15

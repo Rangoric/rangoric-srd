@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "1d10+3 (8 hp)"
+hit-dice: "1d10+3 (13 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+6 armor, +1 Dex), touch 11, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Foot Soldier
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 1d10+3 (8 hp)
+- **Hit Dice**: 1d10+3 (13 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+6 armor, +1 Dex), touch 11, flat-footed 16

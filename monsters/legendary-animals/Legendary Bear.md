@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/legendary-animals/Legendary Animal|Legendary Animal]]"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "20d8+140 (230 hp)"
+hit-dice: "20d8+140 (300 hp)"
 initiative: "+6 (+2 Dex, +4 Improved Initiative)"
 speed: "50 ft."
 armor-class: "21 (-1 size, +2 Dex, +10 natural)"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Legendary Bear
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 20d8+140 (230 hp)
+- **Hit Dice**: 20d8+140 (300 hp)
 - **Initiative**: +6 (+2 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])
 - **Speed**: 50 ft.
 - **Armor Class**: 21 (-1 size, +2 Dex, +10 natural)

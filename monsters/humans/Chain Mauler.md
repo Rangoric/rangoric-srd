@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "14d8+42 (108 hp)"
+hit-dice: "14d8+42 (154 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +1 deflection, +5 Dex, +1 natural), touch 16, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Chain Mauler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 14d8+42 (108 hp)
+- **Hit Dice**: 14d8+42 (154 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +1 deflection, +5 Dex, +1 natural), touch 16, flat-footed 16

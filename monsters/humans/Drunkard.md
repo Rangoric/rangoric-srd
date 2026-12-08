@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "1d6+2d10+9 (23 hp)"
+hit-dice: "1d6+2d10+9 (35 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+2 armor), touch 10, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Drunkard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 1d6+2d10+9 (23 hp)
+- **Hit Dice**: 1d6+2d10+9 (35 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+2 armor), touch 10, flat-footed 12

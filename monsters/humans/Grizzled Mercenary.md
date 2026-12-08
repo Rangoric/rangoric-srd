@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+8 armor), touch 10, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Grizzled Mercenary
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+8 armor), touch 10, flat-footed 18

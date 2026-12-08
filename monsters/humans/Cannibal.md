@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d12+12 (25 hp)"
+hit-dice: "2d12+12 (36 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "13 (+4 armor, +1 Dex, –2 rage), touch 9, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Cannibal
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d12+12 (25 hp)
+- **Hit Dice**: 2d12+12 (36 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 13 (+4 armor, +1 Dex, –2 rage), touch 9, flat-footed 12

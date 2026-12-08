@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "11d8+22 (75 hp)"
+hit-dice: "11d8+22 (110 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+7 armor, –1 Dex, +1 natural, +3 shield), touch 9, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fire Cleric
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 11d8+22 (75 hp)
+- **Hit Dice**: 11d8+22 (110 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+7 armor, –1 Dex, +1 natural, +3 shield), touch 9, flat-footed 20

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "4d8+8 (26 hp)"
+hit-dice: "4d8+8 (40 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "9 (–1 Dex), touch 9, flat-footed 9"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Prisoner
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 4d8+8 (26 hp)
+- **Hit Dice**: 4d8+8 (40 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 9 (–1 Dex), touch 9, flat-footed 9

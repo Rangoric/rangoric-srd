@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "8d10+36 (80 hp)"
+hit-dice: "8d10+36 (116 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+10 armor, +2 Dex, +3 shield), touch 12, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Sellsword
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 8d10+36 (80 hp)
+- **Hit Dice**: 8d10+36 (116 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+10 armor, +2 Dex, +3 shield), touch 12, flat-footed 23

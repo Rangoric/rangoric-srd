@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d10+10 (52 hp)"
+hit-dice: "7d10+10 (80 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+4 armor, +1 Dex, +1 dodge, +1 monk, +3 Wis), touch 16, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Harrying Brute
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d10+10 (52 hp)
+- **Hit Dice**: 7d10+10 (80 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+4 armor, +1 Dex, +1 dodge, +1 monk, +3 Wis), touch 16, flat-footed 18

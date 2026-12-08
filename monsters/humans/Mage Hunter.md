@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "19d10+86 (195 hp)"
+hit-dice: "19d10+86 (276 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares)"
 armor-class: "34 (+10 armor, +3 deflection, +5 Dex, +1 dodge, +5 natural), touch 19, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mage Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 19d10+86 (195 hp)
+- **Hit Dice**: 19d10+86 (276 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 34 (+10 armor, +3 deflection, +5 Dex, +1 dodge, +5 natural), touch 19, flat-footed 28

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "8d8+4 (40 hp)"
+hit-dice: "8d8+4 (68 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+5 armor, +3 Dex, +1 dodge, +1 shield), touch 14, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Princess
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 8d8+4 (40 hp)
+- **Hit Dice**: 8d8+4 (68 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+5 armor, +3 Dex, +1 dodge, +1 shield), touch 14, flat-footed 16

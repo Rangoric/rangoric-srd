@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+9 armor), touch 10, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Turnkey
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+9 armor), touch 10, flat-footed 19

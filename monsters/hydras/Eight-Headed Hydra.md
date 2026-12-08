@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "8d10+40 (84 hp)"
+hit-dice: "8d10+40 (120 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "18 (+1 Dex, +9 natural, –2 size), touch 9, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Eight-Headed Hydra
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+40 (84 hp)
+- **Hit Dice**: 8d10+40 (120 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 18 (+1 Dex, +9 natural, –2 size), touch 9, flat-footed 17

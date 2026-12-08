@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "12d10+26 (92 hp)"
+hit-dice: "12d10+26 (146 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+9 armor, –1 Dex, +4 shield), touch 9, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Saint
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 12d10+26 (92 hp)
+- **Hit Dice**: 12d10+26 (146 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+9 armor, –1 Dex, +4 shield), touch 9, flat-footed 22

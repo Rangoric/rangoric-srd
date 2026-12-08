@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "16d10+56 (148 hp)"
+hit-dice: "16d10+56 (216 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (+11 armor, +1 deflection, +1 Dex, +1 natural, +4 shield), touch 12, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mounted Paragon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 16d10+56 (148 hp)
+- **Hit Dice**: 16d10+56 (216 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 28 (+11 armor, +1 deflection, +1 Dex, +1 natural, +4 shield), touch 12, flat-footed 27

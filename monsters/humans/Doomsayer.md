@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "3d6 (10 hp)"
+hit-dice: "3d6 (18 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "11 (+2 armor, –1 Dex), touch 9, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Doomsayer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 3d6 (10 hp)
+- **Hit Dice**: 3d6 (18 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 11 (+2 armor, –1 Dex), touch 9, flat-footed 11

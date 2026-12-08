@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Outsider"
 subtypes: ["Earth", "Kami", "Native"]
-hit-dice: "24d10+216 (348 hp)"
+hit-dice: "24d10+216 (456 hp)"
 initiative: "+11"
 speed: "50 ft. (10 squares), burrow 40 ft.; earth glide"
 armor-class: "34 (+7 Dex, +1 dodge, +20 natural, –4 size), touch 14, flat-footed 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Jinushigami
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Kami, Native)
-- **Hit Dice**: 24d10+216 (348 hp)
+- **Hit Dice**: 24d10+216 (456 hp)
 - **Initiative**: +11
 - **Speed**: 50 ft. (10 squares), burrow 40 ft.; earth glide
 - **Armor Class**: 34 (+7 Dex, +1 dodge, +20 natural, –4 size), touch 14, flat-footed 26

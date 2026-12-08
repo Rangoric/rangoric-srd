@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "10d8+13 (58 hp)"
+hit-dice: "10d8+13 (93 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+5 armor, +3 Dex), touch 13, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Merchant Prince
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 10d8+13 (58 hp)
+- **Hit Dice**: 10d8+13 (93 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+5 armor, +3 Dex), touch 13, flat-footed 15

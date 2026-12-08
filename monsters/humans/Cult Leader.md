@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "12d8+29 (83 hp)"
+hit-dice: "12d8+29 (125 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+6 armor, +2 deflection, +2 Dex, +4 shield), touch 14, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Cult Leader
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 12d8+29 (83 hp)
+- **Hit Dice**: 12d8+29 (125 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+6 armor, +2 deflection, +2 Dex, +4 shield), touch 14, flat-footed 22

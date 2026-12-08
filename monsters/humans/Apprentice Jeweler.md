@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+1 armor, +2 Dex), touch 12, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Apprentice Jeweler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+1 armor, +2 Dex), touch 12, flat-footed 11

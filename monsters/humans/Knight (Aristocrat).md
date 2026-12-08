@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d8+36 (76 hp)"
+hit-dice: "9d8+36 (108 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+9 armor, +1 Dex, +2 shield), touch 11, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Knight (Aristocrat)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d8+36 (76 hp)
+- **Hit Dice**: 9d8+36 (108 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+9 armor, +1 Dex, +2 shield), touch 11, flat-footed 21

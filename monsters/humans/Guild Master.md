@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "11d8+11 (60 hp)"
+hit-dice: "11d8+11 (99 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+5 armor, +5 Dex, +2 shield), touch 15, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Guild Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 11d8+11 (60 hp)
+- **Hit Dice**: 11d8+11 (99 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+5 armor, +5 Dex, +2 shield), touch 15, flat-footed 17

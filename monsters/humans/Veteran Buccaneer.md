@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 armor, +3 Dex, +1 dodge), touch 14, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Veteran Buccaneer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 armor, +3 Dex, +1 dodge), touch 14, flat-footed 13

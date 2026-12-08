@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d8+2d8+18 (61 hp)"
+hit-dice: "7d8+2d8+18 (90 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+3 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural), touch 14, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Aloof Scholar
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d8+2d8+18 (61 hp)
+- **Hit Dice**: 7d8+2d8+18 (90 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+3 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural), touch 14, flat-footed 15

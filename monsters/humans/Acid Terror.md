@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d6+4d12+48 (108 hp)"
+hit-dice: "9d6+4d12+48 (150 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +5 natural), touch 15, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Acid Terror
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d6+4d12+48 (108 hp)
+- **Hit Dice**: 9d6+4d12+48 (150 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +5 natural), touch 15, flat-footed 21

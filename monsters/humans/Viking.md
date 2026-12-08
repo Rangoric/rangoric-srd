@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d12+6d10+34 (85 hp)"
+hit-dice: "2d12+6d10+34 (118 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+7 armor, +2 Dex, +3 shield, –2 rage), touch 10, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Viking
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d12+6d10+34 (85 hp)
+- **Hit Dice**: 2d12+6d10+34 (118 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+7 armor, +2 Dex, +3 shield, –2 rage), touch 10, flat-footed 18

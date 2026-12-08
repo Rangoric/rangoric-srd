@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "4d8 (21 hp)"
+hit-dice: "4d8 (32 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 armor, +2 Dex), touch 12, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Charlatan
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 4d8 (21 hp)
+- **Hit Dice**: 4d8 (32 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 armor, +2 Dex), touch 12, flat-footed 14

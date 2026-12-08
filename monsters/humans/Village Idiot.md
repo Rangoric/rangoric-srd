@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "1d6+3 (6 hp)"
+hit-dice: "1d6+3 (9 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "10, touch 10, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Village Idiot
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 1d6+3 (6 hp)
+- **Hit Dice**: 1d6+3 (9 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 10, touch 10, flat-footed 10

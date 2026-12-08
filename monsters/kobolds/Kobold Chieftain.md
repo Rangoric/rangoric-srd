@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "5d10+4d8+23 (72 hp)"
+hit-dice: "5d10+4d8+23 (105 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+7 armor, +4 Dex, +1 natural, +3 shield, +1 size), touch 15, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Chieftain
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 5d10+4d8+23 (72 hp)
+- **Hit Dice**: 5d10+4d8+23 (105 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+7 armor, +4 Dex, +1 natural, +3 shield, +1 size), touch 15, flat-footed 22

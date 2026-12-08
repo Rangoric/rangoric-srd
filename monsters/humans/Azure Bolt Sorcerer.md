@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "13d6+93 (141 hp)"
+hit-dice: "13d6+93 (171 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "22 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +3 natural), touch 15, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Azure Bolt Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 13d6+93 (141 hp)
+- **Hit Dice**: 13d6+93 (171 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 22 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +3 natural), touch 15, flat-footed 19

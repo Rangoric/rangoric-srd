@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
 subtypes: ["Air", "Kaiju"]
-hit-dice: "32d10+480 (656 hp)"
+hit-dice: "32d10+480 (800 hp)"
 initiative: "+11"
 speed: "80 ft. (16 squares), fly 200 ft. (average), swift flight"
 armor-class: "45 (+7 Dex, +36 natural, –8 size), touch 9, flat-footed 38"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Forever Storm
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Air, Kaiju)
-- **Hit Dice**: 32d10+480 (656 hp)
+- **Hit Dice**: 32d10+480 (800 hp)
 - **Initiative**: +11
 - **Speed**: 80 ft. (16 squares), fly 200 ft. (average), swift flight
 - **Armor Class**: 45 (+7 Dex, +36 natural, –8 size), touch 9, flat-footed 38

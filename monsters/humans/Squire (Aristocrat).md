@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+6 armor, +1 Dex), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Squire (Aristocrat)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+6 armor, +1 Dex), touch 11, flat-footed 16

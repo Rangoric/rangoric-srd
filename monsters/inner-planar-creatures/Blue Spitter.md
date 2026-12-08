@@ -5,7 +5,7 @@ group: "[[rangoric-srd/monsters/inner-planar-creatures/Inner Planar Creatures|In
 size: "Small"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic", "Extraplanar", "Water"]
-hit-dice: "1d10+1 (6 hp)"
+hit-dice: "1d10+1 (11 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 40 ft."
 armor-class: "19 (+1 size, +3 Dex, +5 natural), touch 14, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Blue Spitter
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic, Extraplanar, Water)
-- **Hit Dice**: 1d10+1 (6 hp)
+- **Hit Dice**: 1d10+1 (11 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 40 ft.
 - **Armor Class**: 19 (+1 size, +3 Dex, +5 natural), touch 14, flat-footed 16

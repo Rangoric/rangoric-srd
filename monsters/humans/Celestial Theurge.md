@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "3d8+4d6+2d6+31 (69 hp)"
+hit-dice: "3d8+4d6+2d6+31 (91 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+7 armor, +1 natural), touch 10, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Celestial Theurge
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 3d8+4d6+2d6+31 (69 hp)
+- **Hit Dice**: 3d8+4d6+2d6+31 (91 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+7 armor, +1 natural), touch 10, flat-footed 18

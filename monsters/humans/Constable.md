@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d6+18 (49 hp)"
+hit-dice: "9d6+18 (72 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+4 armor), touch 10, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Constable
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d6+18 (49 hp)
+- **Hit Dice**: 9d6+18 (72 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+4 armor), touch 10, flat-footed 14

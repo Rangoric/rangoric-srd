@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Dragon"
-hit-dice: "24d12+264 (420 hp)"
+hit-dice: "24d12+264 (552 hp)"
 initiative: "+14"
 speed: "40 ft. (8 squares), climb 40 ft., fly 100 ft. (average), swim 60 ft."
 armor-class: "37 (+10 Dex, +25 natural, –8 size), touch 12, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Tor Lindwurm
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 24d12+264 (420 hp)
+- **Hit Dice**: 24d12+264 (552 hp)
 - **Initiative**: +14
 - **Speed**: 40 ft. (8 squares), climb 40 ft., fly 100 ft. (average), swim 60 ft.
 - **Armor Class**: 37 (+10 Dex, +25 natural, –8 size), touch 12, flat-footed 27

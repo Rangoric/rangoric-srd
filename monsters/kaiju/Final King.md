@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
 subtypes: ["Kaiju", "Water"]
-hit-dice: "34d10+510 (697 hp)"
+hit-dice: "34d10+510 (850 hp)"
 initiative: "+9"
 speed: "100 ft. (20 squares), swim 100 ft."
 armor-class: "47 (+5 Dex, +40 natural, –8 size), touch 7, flat-footed 42"
@@ -14,7 +14,7 @@ cmd: "79 (81 vs. bull rush, 81 vs. sunder)"
 attack: "Bite +46 melee (8d6+20/19–20 plus grab) or claw +46 melee (4d8+20/19–20) or tail slaps +49 melee (6d6+10/19–20) or firebolts +31 ranged touch (damage variable; see below)"
 full-attack: "Bite +46 melee (8d6+20/19–20 plus grab) and 2 claws +46 melee (4d8+20/19–20) and 2 tail slaps +44 melee (6d6+10/19–20); or firebolts +31 ranged touch (damage variable; see below)"
 space-reach: "60 ft./60 ft."
-special-attacks: "Breath weapon, ferocity, fast swallow, hurl foe, reflexive breath, swallow whole (10d6 bludgeoning and 10d6 fire damage, AC 30, 69 hp), trample (4d8+30, +37 vs Reflex)"
+special-attacks: "Breath weapon, ferocity, fast swallow, hurl foe, reflexive breath, swallow whole (10d6 bludgeoning and 10d6 fire damage, AC 30, 85 hp), trample (4d8+30, +37 vs Reflex)"
 special-qualities: "Darkvision 600 ft., low-light vision, see invisibility, sense kaiju, fast healing 30, absorb energy, ferocity, recovery, massive, damage reduction 20/epic, immunity to ability damage, ability drain, death effects, disease, energy drain, fire and fear, resistance to acid 30, cold 30, electricity 30, negative energy 30 and sonic 30, susceptible to song"
 defenses: "Fort 44, Ref 34, Will 33"
 abilities: "Str 50, Dex 21, Con 41, Int 3, Wis 30, Cha 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Final King
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Kaiju, Water)
-- **Hit Dice**: 34d10+510 (697 hp)
+- **Hit Dice**: 34d10+510 (850 hp)
 - **Initiative**: +9
 - **Speed**: 100 ft. (20 squares), swim 100 ft.
 - **Armor Class**: 47 (+5 Dex, +40 natural, –8 size), touch 7, flat-footed 42
@@ -44,7 +44,7 @@ pi-review: 2026-11-24
 - **Attack**: Bite +46 melee (8d6+20/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or claw +46 melee (4d8+20/19–20) or tail slaps +49 melee (6d6+10/19–20) or firebolts +31 ranged touch (damage variable; see below)
 - **Full Attack**: Bite +46 melee (8d6+20/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 claws +46 melee (4d8+20/19–20) and 2 tail slaps +44 melee (6d6+10/19–20); or firebolts +31 ranged touch (damage variable; see below)
 - **Space/Reach**: 60 ft./60 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]], [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Hurl Foe|hurl foe]], reflexive breath, [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (10d6 bludgeoning and 10d6 fire damage, AC 30, 69 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (4d8+30, +37 vs Reflex)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]], [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Hurl Foe|hurl foe]], reflexive breath, [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (10d6 bludgeoning and 10d6 fire damage, AC 30, 85 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (4d8+30, +37 vs Reflex)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 600 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], _[[rangoric-srd/spells/See Invisibility|see invisibility]]_, sense kaiju, [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 30, absorb energy, [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/monsters/abilities/Recovery|recovery]], [[rangoric-srd/monsters/abilities/Massive|massive]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 20/epic, immunity to ability damage, ability drain, death effects, disease, [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]], fire and fear, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 30, cold 30, electricity 30, negative energy 30 and sonic 30, susceptible to song
 - **Defenses**: Fort 44, Ref 34, Will 33
 - **Abilities**: Str 50, Dex 21, Con 41, Int 3, Wis 30, Cha 26

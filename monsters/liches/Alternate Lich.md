@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid"]
-hit-dice: "11d6+55 plus 15 false life (111 hp)"
+hit-dice: "11d6+55 plus 15 false life (136 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+4 armor, +2 deflection, +2 Dex, +5 natural), touch 14, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Alternate Lich
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid)
-- **Hit Dice**: 11d6+55 plus 15 false life (111 hp)
+- **Hit Dice**: 11d6+55 plus 15 false life (136 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+4 armor, +2 deflection, +2 Dex, +5 natural), touch 14, flat-footed 21

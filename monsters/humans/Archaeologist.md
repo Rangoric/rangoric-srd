@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "7d8+7 (38 hp)"
+hit-dice: "7d8+7 (63 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 armor, +3 Dex, +1 shield), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Archaeologist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 7d8+7 (38 hp)
+- **Hit Dice**: 7d8+7 (63 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 armor, +3 Dex, +1 shield), touch 13, flat-footed 14

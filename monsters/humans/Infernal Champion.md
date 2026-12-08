@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "20d10+119 (233 hp)"
+hit-dice: "20d10+119 (319 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "30 (+12 armor, +3 Dex, +5 natural), touch 13, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Infernal Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 20d10+119 (233 hp)
+- **Hit Dice**: 20d10+119 (319 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 30 (+12 armor, +3 Dex, +5 natural), touch 13, flat-footed 27

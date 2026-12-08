@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "13d6+33 (81 hp)"
+hit-dice: "13d6+33 (111 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Pyromaniac Mage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 13d6+33 (81 hp)
+- **Hit Dice**: 13d6+33 (111 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural), touch 14, flat-footed 16

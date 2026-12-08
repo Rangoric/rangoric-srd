@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d6+1d10+3 (15 hp)"
+hit-dice: "2d6+1d10+3 (25 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 armor, +1 Dex, +1 shield), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Vagabond
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d6+1d10+3 (15 hp)
+- **Hit Dice**: 2d6+1d10+3 (25 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 armor, +1 Dex, +1 shield), touch 11, flat-footed 15

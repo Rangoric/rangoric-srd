@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "15d6+30 (85 hp)"
+hit-dice: "15d6+30 (120 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +2 natural; +2 deflection vs. good), touch 15, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Diabolical Charmer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 15d6+30 (85 hp)
+- **Hit Dice**: 15d6+30 (120 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +2 natural; +2 deflection vs. good), touch 15, flat-footed 18

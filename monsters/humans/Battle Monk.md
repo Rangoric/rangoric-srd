@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+1 armor, +2 Dex, +1 dodge, +1 monk, +4 Wis), touch 18, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Battle Monk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+1 armor, +2 Dex, +1 dodge, +1 monk, +4 Wis), touch 18, flat-footed 16

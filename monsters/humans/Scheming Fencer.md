@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "11d10+33 (98 hp)"
+hit-dice: "11d10+33 (143 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "25 (+7 armor, +6 Dex, +2 natural), touch 16, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Scheming Fencer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 11d10+33 (98 hp)
+- **Hit Dice**: 11d10+33 (143 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 25 (+7 armor, +6 Dex, +2 natural), touch 16, flat-footed 19

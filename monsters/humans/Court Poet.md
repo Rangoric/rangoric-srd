@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "5d8+5 (31 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+1 armor, +1 deflection), touch 11, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Court Poet
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 5d8+5 (31 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+1 armor, +1 deflection), touch 11, flat-footed 12

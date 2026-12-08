@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "3d10+3 (23 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+4 armor, +1 Dex, +1 dodge, +4 Wis), touch 16, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Vigilant Bodyguard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 3d10+3 (23 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+4 armor, +1 Dex, +1 dodge, +4 Wis), touch 16, flat-footed 18

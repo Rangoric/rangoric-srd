@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Dragon"
 subtypes: ["Aquatic"]
-hit-dice: "22d12+242 (385 hp)"
+hit-dice: "22d12+242 (506 hp)"
 initiative: "+12"
 speed: "40 ft. (8 squares), fly 100 ft. (average), swim 80 ft."
 armor-class: "36 (+8 Dex, +26 natural, –8 size), touch 10, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Tarn Lindwurm
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Aquatic)
-- **Hit Dice**: 22d12+242 (385 hp)
+- **Hit Dice**: 22d12+242 (506 hp)
 - **Initiative**: +12
 - **Speed**: 40 ft. (8 squares), fly 100 ft. (average), swim 80 ft.
 - **Armor Class**: 36 (+8 Dex, +26 natural, –8 size), touch 10, flat-footed 28

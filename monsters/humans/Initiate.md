@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d10+4 (15 hp)"
+hit-dice: "2d10+4 (24 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 Dex, +1 dodge, +2 Wis), touch 15, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Initiate
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d10+4 (15 hp)
+- **Hit Dice**: 2d10+4 (24 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 Dex, +1 dodge, +2 Wis), touch 15, flat-footed 12

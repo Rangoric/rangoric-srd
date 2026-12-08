@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "12d8 (54 hp)"
+hit-dice: "12d8 (96 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+1 armor, +1 Dex), touch 11, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Queen
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 12d8 (54 hp)
+- **Hit Dice**: 12d8 (96 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+1 armor, +1 Dex), touch 11, flat-footed 11

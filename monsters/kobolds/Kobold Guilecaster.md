@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "6d6+12 (35 hp)"
+hit-dice: "6d6+12 (48 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +2 Dex, +1 natural, +1 size), touch 13, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Guilecaster
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 6d6+12 (35 hp)
+- **Hit Dice**: 6d6+12 (48 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +2 Dex, +1 natural, +1 size), touch 13, flat-footed 16

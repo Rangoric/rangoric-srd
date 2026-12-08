@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+1 armor, +1 Dex, +1 shield), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Squire
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+1 armor, +1 Dex, +1 shield), touch 11, flat-footed 12

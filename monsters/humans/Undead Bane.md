@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d10+1d6+7d10+43 (138 hp)"
+hit-dice: "9d10+1d6+7d10+43 (209 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+6 armor, +1 deflection, +4 Dex, +1 dodge, +1 insight, +3 natural), touch 17, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Undead Bane
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d10+1d6+7d10+43 (138 hp)
+- **Hit Dice**: 9d10+1d6+7d10+43 (209 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+6 armor, +1 deflection, +4 Dex, +1 dodge, +1 insight, +3 natural), touch 17, flat-footed 21

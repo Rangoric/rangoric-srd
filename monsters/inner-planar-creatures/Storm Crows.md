@@ -5,7 +5,7 @@ group: "[[rangoric-srd/monsters/inner-planar-creatures/Inner Planar Creatures|In
 size: "Fine"
 creature-type: "Magical Beast"
 subtypes: ["Air", "Extraplanar"]
-hit-dice: "1/2 d10+1 (3 hp)"
+hit-dice: "1/2 d10+1 (6 hp)"
 initiative: "+6"
 speed: "10 ft. (2 squares), fly 40 ft. (average)"
 armor-class: "24 (+8 size, +6 Dex), touch 24, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Storm Crows
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Air, Extraplanar)
-- **Hit Dice**: 1/2 d10+1 (3 hp)
+- **Hit Dice**: 1/2 d10+1 (6 hp)
 - **Initiative**: +6
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (average)
 - **Armor Class**: 24 (+8 size, +6 Dex), touch 24, flat-footed 18

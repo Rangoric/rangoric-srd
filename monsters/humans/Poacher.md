@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "3d10+9 (30 hp)"
+hit-dice: "3d10+9 (39 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+3 armor, +1 Dex), touch 11, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Poacher
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 3d10+9 (30 hp)
+- **Hit Dice**: 3d10+9 (39 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+3 armor, +1 Dex), touch 11, flat-footed 13

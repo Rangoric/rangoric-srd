@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "2d8–2 (7 hp)"
+hit-dice: "2d8–2 (14 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+1 Dex, +1 dodge), touch 12, flat-footed 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Princess (Aristocrat)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 2d8–2 (7 hp)
+- **Hit Dice**: 2d8–2 (14 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+1 Dex, +1 dodge), touch 12, flat-footed 10

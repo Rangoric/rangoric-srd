@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "19d8+95 (184 hp)"
+hit-dice: "19d8+95 (247 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "28 (+6 armor, +2 deflection, +5 Dex, +1 dodge, +2 natural, +2 shield), touch 18, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Death Whisperer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 19d8+95 (184 hp)
+- **Hit Dice**: 19d8+95 (247 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 28 (+6 armor, +2 deflection, +5 Dex, +1 dodge, +2 natural, +2 shield), touch 18, flat-footed 22

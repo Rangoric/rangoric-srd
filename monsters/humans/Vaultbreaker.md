@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "6d8+4d6+7d6+40 (109 hp)"
+hit-dice: "6d8+4d6+7d6+40 (154 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares)"
 armor-class: "24 (+4 armor, +2 deflection, +5 Dex, +1 dodge, +2 natural), touch 18, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Vaultbreaker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 6d8+4d6+7d6+40 (109 hp)
+- **Hit Dice**: 6d8+4d6+7d6+40 (154 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 24 (+4 armor, +2 deflection, +5 Dex, +1 dodge, +2 natural), touch 18, flat-footed 18

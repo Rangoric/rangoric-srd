@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "5d12+5d10+45 (105 hp)"
+hit-dice: "5d12+5d10+45 (155 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+7 armor, +2 Dex, –2 rage), touch 10, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Champion (Monster)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 5d12+5d10+45 (105 hp)
+- **Hit Dice**: 5d12+5d10+45 (155 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+7 armor, +2 Dex, –2 rage), touch 10, flat-footed 15

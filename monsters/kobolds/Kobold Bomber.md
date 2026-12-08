@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8 (12 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +3 Dex, +1 natural, +1 size), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Bomber
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8 (12 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +3 Dex, +1 natural, +1 size), touch 14, flat-footed 16

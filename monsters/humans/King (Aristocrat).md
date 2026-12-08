@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d8+5 (50 hp)"
+hit-dice: "10d8+5 (85 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+7 armor, +1 deflection), touch 11, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # King (Aristocrat)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d8+5 (50 hp)
+- **Hit Dice**: 10d8+5 (85 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+7 armor, +1 deflection), touch 11, flat-footed 18

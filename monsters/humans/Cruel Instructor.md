@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d8 (44 hp)"
+hit-dice: "9d8 (72 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+1 deflection, +1 Dex), touch 12, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cruel Instructor
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d8 (44 hp)
+- **Hit Dice**: 9d8 (72 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+1 deflection, +1 Dex), touch 12, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "20d8+60 (153 hp)"
+hit-dice: "20d8+60 (220 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "37 (+11 armor, +4 deflection, +4 natural, +8 shield), touch 14, flat-footed 37"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fire Diabolist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 20d8+60 (153 hp)
+- **Hit Dice**: 20d8+60 (220 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 37 (+11 armor, +4 deflection, +4 natural, +8 shield), touch 14, flat-footed 37

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "12d8+84 (138 hp)"
+hit-dice: "12d8+84 (180 hp)"
 initiative: "+4"
 speed: "swim 30 ft."
 armor-class: "24 (+4 Dex, +12 natural, –2 size), touch 12, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Sapphire Jellyfish
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 12d8+84 (138 hp)
+- **Hit Dice**: 12d8+84 (180 hp)
 - **Initiative**: +4
 - **Speed**: swim 30 ft.
 - **Armor Class**: 24 (+4 Dex, +12 natural, –2 size), touch 12, flat-footed 20

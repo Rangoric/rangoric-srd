@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Dragon"
-hit-dice: "15d12+105 (202 hp)"
+hit-dice: "15d12+105 (285 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares), fly 100 ft. (average), swim 60 ft."
 armor-class: "29 (+4 Dex, +19 natural, –4 size), touch 10, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Crag Lindwurm
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 15d12+105 (202 hp)
+- **Hit Dice**: 15d12+105 (285 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares), fly 100 ft. (average), swim 60 ft.
 - **Armor Class**: 29 (+4 Dex, +19 natural, –4 size), touch 10, flat-footed 25

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d8+25 (69 hp)"
+hit-dice: "9d8+25 (97 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+7 armor, +3 natural, +2 shield), touch 10, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mud Shaman
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d8+25 (69 hp)
+- **Hit Dice**: 9d8+25 (97 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+7 armor, +3 natural, +2 shield), touch 10, flat-footed 22

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "1d10 (5 hp)"
+hit-dice: "1d10 (10 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 armor, +1 Dex, +1 natural, +1 size), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Kobold
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 1d10 (5 hp)
+- **Hit Dice**: 1d10 (10 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 armor, +1 Dex, +1 natural, +1 size), touch 12, flat-footed 14

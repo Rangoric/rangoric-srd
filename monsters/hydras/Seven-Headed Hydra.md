@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "7d10+35 (73 hp)"
+hit-dice: "7d10+35 (105 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "17 (+1 Dex, +8 natural, –2 size), touch 9, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Seven-Headed Hydra
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 7d10+35 (73 hp)
+- **Hit Dice**: 7d10+35 (105 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 17 (+1 Dex, +8 natural, –2 size), touch 9, flat-footed 16

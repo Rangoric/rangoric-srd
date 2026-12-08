@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "13d12+104 (194 hp)"
+hit-dice: "13d12+104 (260 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+6 armor, +1 Dex, –2 rage, +2 shield; +1 deflection vs. ranged weapons), touch 9, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Savage Rider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 13d12+104 (194 hp)
+- **Hit Dice**: 13d12+104 (260 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+6 armor, +1 Dex, –2 rage, +2 shield; +1 deflection vs. ranged weapons), touch 9, flat-footed 16

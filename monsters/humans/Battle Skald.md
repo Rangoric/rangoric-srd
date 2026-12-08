@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "6d12+4d8+10d8+146 (261 hp)"
+hit-dice: "6d12+4d8+10d8+146 (330 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "23 (+7 armor, +3 deflection, +1 Dex, +1 dodge, +3 natural, –2 rage), touch 13, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Battle Skald
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 6d12+4d8+10d8+146 (261 hp)
+- **Hit Dice**: 6d12+4d8+10d8+146 (330 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 23 (+7 armor, +3 deflection, +1 Dex, +1 dodge, +3 natural, –2 rage), touch 13, flat-footed 21

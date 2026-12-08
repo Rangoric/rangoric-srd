@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Inevitable", "Lawful"]
-hit-dice: "16d10+126 (214 hp)"
+hit-dice: "16d10+126 (286 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (+3 Dex, +1 dodge, +17 natural, –1 size), touch 13, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Marut
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Inevitable, Lawful)
-- **Hit Dice**: 16d10+126 (214 hp)
+- **Hit Dice**: 16d10+126 (286 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (+3 Dex, +1 dodge, +17 natural, –1 size), touch 13, flat-footed 26

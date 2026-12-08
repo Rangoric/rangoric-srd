@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Human"]
-hit-dice: "20d10+60 (173 hp)"
+hit-dice: "20d10+60 (260 hp)"
 initiative: "+6"
 speed: "90 ft. (18 squares)"
 armor-class: "34 (+5 armor, +2 deflection, +2 Dex, +1 dodge, +5 monk, +2 natural, +7 Wis), touch 27, flat-footed 31"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Ageless Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Human)
-- **Hit Dice**: 20d10+60 (173 hp)
+- **Hit Dice**: 20d10+60 (260 hp)
 - **Initiative**: +6
 - **Speed**: 90 ft. (18 squares)
 - **Armor Class**: 34 (+5 armor, +2 deflection, +2 Dex, +1 dodge, +5 monk, +2 natural, +7 Wis), touch 27, flat-footed 31

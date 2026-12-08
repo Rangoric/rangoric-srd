@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Inevitable", "Lawful"]
-hit-dice: "10d10+60 (115 hp)"
+hit-dice: "10d10+60 (160 hp)"
 initiative: "+9"
 speed: "50 ft. (10 squares), fly 60 ft. (average)"
 armor-class: "24 (+5 Dex, +1 dodge, +9 natural, –1 size), touch 15, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Zelekhut
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Inevitable, Lawful)
-- **Hit Dice**: 10d10+60 (115 hp)
+- **Hit Dice**: 10d10+60 (160 hp)
 - **Initiative**: +9
 - **Speed**: 50 ft. (10 squares), fly 60 ft. (average)
 - **Armor Class**: 24 (+5 Dex, +1 dodge, +9 natural, –1 size), touch 15, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d10+2 (17 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+5 armor, +3 Dex, +1 natural, +2 shield, +1 size), touch 14, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Monster Wrangler
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d10+2 (17 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+5 armor, +3 Dex, +1 natural, +2 shield, +1 size), touch 14, flat-footed 19

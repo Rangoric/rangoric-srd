@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "12d8+24 (81 hp)"
+hit-dice: "12d8+24 (120 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 deflection, +2 Dex, +1 dodge), touch 15, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Courtesan
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 12d8+24 (81 hp)
+- **Hit Dice**: 12d8+24 (120 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 deflection, +2 Dex, +1 dodge), touch 15, flat-footed 12

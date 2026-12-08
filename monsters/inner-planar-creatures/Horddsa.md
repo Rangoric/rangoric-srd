@@ -5,7 +5,7 @@ group: "[[rangoric-srd/monsters/inner-planar-creatures/Inner Planar Creatures|In
 size: "Tiny"
 creature-type: "Magical Beast"
 subtypes: ["Earth", "Extraplanar"]
-hit-dice: "1/4 d10+1 (2 hp)"
+hit-dice: "1/4 d10+1 (3 hp)"
 initiative: "+2"
 speed: "15 ft. (3 squares), burrow 15 ft., climb 15 ft."
 armor-class: "14 (+2 size, +2 Dex), touch 14, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Horddsa
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Earth, Extraplanar)
-- **Hit Dice**: 1/4 d10+1 (2 hp)
+- **Hit Dice**: 1/4 d10+1 (3 hp)
 - **Initiative**: +2
 - **Speed**: 15 ft. (3 squares), burrow 15 ft., climb 15 ft.
 - **Armor Class**: 14 (+2 size, +2 Dex), touch 14, flat-footed 12

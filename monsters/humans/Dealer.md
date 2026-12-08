@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+2 armor, +2 Dex), touch 12, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Dealer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 4d8+4 (22 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+2 armor, +2 Dex), touch 12, flat-footed 12

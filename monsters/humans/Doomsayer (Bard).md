@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "20d8+40 (133 hp)"
+hit-dice: "20d8+40 (200 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+8 armor, +2 deflection, +2 Dex), touch 14, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Doomsayer (Bard)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 20d8+40 (133 hp)
+- **Hit Dice**: 20d8+40 (200 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+8 armor, +2 deflection, +2 Dex), touch 14, flat-footed 20

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "5d8+5 (31 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+5 armor, +4 Dex, +1 natural, +1 size), touch 15, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Master Trapper
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 5d8+5 (31 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+5 armor, +4 Dex, +1 natural, +1 size), touch 15, flat-footed 17

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "6d6+12 (33 hp)"
+hit-dice: "6d6+12 (48 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 mage armor, +2 Dex), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Battle Mage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 6d6+12 (33 hp)
+- **Hit Dice**: 6d6+12 (48 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 mage armor, +2 Dex), touch 12, flat-footed 14

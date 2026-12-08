@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "8d8+8 (47 hp)"
+hit-dice: "8d8+8 (72 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +3 Dex, +1 natural, +2 shield, +1 size), touch 14, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Devilspeaker
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 8d8+8 (47 hp)
+- **Hit Dice**: 8d8+8 (72 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +3 Dex, +1 natural, +2 shield, +1 size), touch 14, flat-footed 18

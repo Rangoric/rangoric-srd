@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "15d12++97 (200 hp)"
+hit-dice: "15d12+97 (277 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+7 armor, +3 Dex, –2 rage, +2 shield), touch 11, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Life Stealer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 15d12++97 (200 hp)
+- **Hit Dice**: 15d12+97 (277 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+7 armor, +3 Dex, –2 rage, +2 shield), touch 11, flat-footed 17

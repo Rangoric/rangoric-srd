@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "5d10+10 (42 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +3 Dex, +2 shield), touch 13, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mounted Archer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 5d10+10 (42 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +3 Dex, +2 shield), touch 13, flat-footed 16

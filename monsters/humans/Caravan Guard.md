@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d10+5 (16 hp)"
+hit-dice: "2d10+5 (25 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+7 armor, +1 Dex, +1 shield), touch 11, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Caravan Guard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d10+5 (16 hp)
+- **Hit Dice**: 2d10+5 (25 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+7 armor, +1 Dex, +1 shield), touch 11, flat-footed 18

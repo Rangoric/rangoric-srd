@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Dragon"
 subtypes: ["Aquatic"]
-hit-dice: "16d12+144 (248 hp)"
+hit-dice: "16d12+144 (336 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), fly 100 ft. (average), swim 60 ft."
 armor-class: "30 (+6 Dex, +18 natural, –4 size), touch 12, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Fjord Lindwurm
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Aquatic)
-- **Hit Dice**: 16d12+144 (248 hp)
+- **Hit Dice**: 16d12+144 (336 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), fly 100 ft. (average), swim 60 ft.
 - **Armor Class**: 30 (+6 Dex, +18 natural, –4 size), touch 12, flat-footed 24

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "4d8+1d10 (23 hp)"
+hit-dice: "4d8+1d10 (42 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+3 armor), touch 10, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Barkeep
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 4d8+1d10 (23 hp)
+- **Hit Dice**: 4d8+1d10 (42 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+3 armor), touch 10, flat-footed 13

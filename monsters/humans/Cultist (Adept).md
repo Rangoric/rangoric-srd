@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d6+10 (45 hp)"
+hit-dice: "10d6+10 (70 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "19 (+4 armor, +3 Dex, +2 natural), touch 13, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cultist (Adept)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d6+10 (45 hp)
+- **Hit Dice**: 10d6+10 (70 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 19 (+4 armor, +3 Dex, +2 natural), touch 13, flat-footed 16

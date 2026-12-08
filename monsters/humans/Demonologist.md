@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d6+10d6+40 (112 hp)"
+hit-dice: "10d6+10d6+40 (160 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "27 (+7 armor, +5 deflection, +5 natural), touch 15, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Demonologist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d6+10d6+40 (112 hp)
+- **Hit Dice**: 10d6+10d6+40 (160 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 27 (+7 armor, +5 deflection, +5 natural), touch 15, flat-footed 27
