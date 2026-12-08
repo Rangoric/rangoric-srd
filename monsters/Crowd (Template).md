@@ -78,7 +78,7 @@ This example uses a [[rangoric-srd/monsters/Picker|picker]] as the base creature
 **Picker Crowd Member**
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Augmented Humanoid, Reptilian), 1st-level [[rangoric-srd/classes/Warrior|warrior]]
-- **Hit Dice**: 1d10–1 (4 hp)
+- **Hit Dice**: 1d10–1 (9 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+1 size, +2 Dex, +2 leather armor), touch 13, flat-footed 13

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Animal"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares), fly 40 ft. (average)"
 armor-class: "19 (+4 size, +5 Dex), touch 19, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Carvet
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (average)
 - **Armor Class**: 19 (+4 size, +5 Dex), touch 19, flat-footed 14

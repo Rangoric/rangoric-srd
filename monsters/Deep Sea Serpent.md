@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "23d10+207 (333 hp)"
+hit-dice: "23d10+207 (437 hp)"
 initiative: "+9"
 speed: "10 ft. (2 squares), swim 50 ft.; surge 400 ft."
 armor-class: "34 (+5 Dex, +1 dodge, +22 natural, –4 size), touch 12, flat-footed 28"
@@ -14,7 +14,7 @@ cmd: "57 (can't be tripped)"
 attack: "Bite +33 melee (6d10+14/19–20 plus grab) or tail slap +38 melee (6d8+14/19–20 plus grab)"
 full-attack: "Bite +33 melee (6d10+14/19–20 plus grab) and tail slap +33 melee (6d8+14/19–20 plus grab)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Capsize, constrict (6d8+21), powerful tail, swallow whole (10d6+21 bludgeoning damage, AC 21, 33 hp)"
+special-attacks: "Capsize, constrict (6d8+21), powerful tail, swallow whole (10d6+21 bludgeoning damage, AC 21, 43 hp)"
 special-qualities: "Darkvision 120 ft., low-light vision, elusive, immunity to cold, resistance to fire 30"
 defenses: "Fort 32, Ref 30, Will 22"
 abilities: "Str 39, Dex 20, Con 28, Int 2, Wis 17, Cha 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Deep Sea Serpent
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 23d10+207 (333 hp)
+- **Hit Dice**: 23d10+207 (437 hp)
 - **Initiative**: +9
 - **Speed**: 10 ft. (2 squares), swim 50 ft.; surge 400 ft.
 - **Armor Class**: 34 (+5 Dex, +1 dodge, +22 natural, –4 size), touch 12, flat-footed 28
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +33 melee (6d10+14/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tail slap +38 melee (6d8+14/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +33 melee (6d10+14/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and tail slap +33 melee (6d8+14/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Capsize|Capsize]], [[rangoric-srd/monsters/abilities/Constrict|constrict]] (6d8+21), [[rangoric-srd/monsters/abilities/Powerful Tail|powerful tail]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (10d6+21 bludgeoning damage, AC 21, 33 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Capsize|Capsize]], [[rangoric-srd/monsters/abilities/Constrict|constrict]] (6d8+21), [[rangoric-srd/monsters/abilities/Powerful Tail|powerful tail]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (10d6+21 bludgeoning damage, AC 21, 43 hp)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Elusive|elusive]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 30
 - **Defenses**: Fort 32, Ref 30, Will 22
 - **Abilities**: Str 39, Dex 20, Con 28, Int 2, Wis 17, Cha 11

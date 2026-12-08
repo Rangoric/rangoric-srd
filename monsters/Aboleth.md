@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "8d8+48 (84 hp)"
+hit-dice: "8d8+48 (112 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares), swim 60 ft."
 armor-class: "20 (+1 Dex, +11 natural, –2 size), touch 9, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Aboleth
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 8d8+48 (84 hp)
+- **Hit Dice**: 8d8+48 (112 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares), swim 60 ft.
 - **Armor Class**: 20 (+1 Dex, +11 natural, –2 size), touch 9, flat-footed 19

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Magical Beast"
-hit-dice: "6d10+6 (39 hp)"
+hit-dice: "6d10+6 (66 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), fly 40 ft. (average)"
 armor-class: "22 (+2 size, +3 Dex, +2 natural, +5 bracers of armor), touch 15, flat-footed 19"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Amberjuron
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+6 (39 hp)
+- **Hit Dice**: 6d10+6 (66 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (average)
 - **Armor Class**: 22 (+2 size, +3 Dex, +2 natural, +5 [[rangoric-srd/magic-items/wondrous-items/Bracers of Armor +5|bracers of armor]]), touch 15, flat-footed 19

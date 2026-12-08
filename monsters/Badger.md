@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "1d8+5 (9 hp)"
+hit-dice: "1d8+5 (13 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "13 (+1 Dex, +1 natural, +1 size), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Badger
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+5 (9 hp)
+- **Hit Dice**: 1d8+5 (13 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 13 (+1 Dex, +1 natural, +1 size), touch 12, flat-footed 12

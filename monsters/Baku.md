@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "10d10+40 (95 hp)"
+hit-dice: "10d10+40 (140 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares), fly 60 ft. (perfect)"
 armor-class: "15 (+5 Dex), touch 15, flat-footed 10"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Baku
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 10d10+40 (95 hp)
+- **Hit Dice**: 10d10+40 (140 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (perfect)
 - **Armor Class**: 15 (+5 Dex), touch 15, flat-footed 10

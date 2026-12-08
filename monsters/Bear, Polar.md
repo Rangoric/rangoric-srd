@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "8d8+32 (68 hp)"
+hit-dice: "8d8+32 (96 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares), swim 30 ft."
 armor-class: "15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Bear, Polar
 
 - Large Animal
-- **Hit Dice**: 8d8+32 (68 hp)
+- **Hit Dice**: 8d8+32 (96 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares), swim 30 ft.
 - **Armor Class**: 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14

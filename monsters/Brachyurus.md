@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "38d10+684 (893 hp)"
+hit-dice: "38d10+684 (1,064 hp)"
 initiative: "+18 (+14 Dex, +4 Improved Initiative)"
 speed: "80 ft."
 armor-class: "40 (+14 Dex, -1 size, +17 natural)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]    
 
-Hit Dice: 38d10+684 (893 hp)      
+Hit Dice: 38d10+684 (1,064 hp)      
 Initiative: +18 (+14 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 80 ft.      
 AC: 40 (+14 Dex, -1 size, +17 natural)      

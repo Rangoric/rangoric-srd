@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Lawful"]
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 30 ft. (good)"
 armor-class: "21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Axiomite
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Lawful)
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (good)
 - **Armor Class**: 21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16

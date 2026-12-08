@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "3d6+3 (13 hp)"
+hit-dice: "3d6+3 (21 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+3 Dex, +3 natural), touch 13, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-17
 # Faun
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 3d6+3 (13 hp)
+- **Hit Dice**: 3d6+3 (21 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+3 Dex, +3 natural), touch 13, flat-footed 13

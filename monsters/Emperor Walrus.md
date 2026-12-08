@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "12d8+72 (126 hp)"
+hit-dice: "12d8+72 (168 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), swim 60 ft."
 armor-class: "20 (–1 Dex, +15 natural, –4 size), touch 5, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Emperor Walrus
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 12d8+72 (126 hp)
+- **Hit Dice**: 12d8+72 (168 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), swim 60 ft.
 - **Armor Class**: 20 (–1 Dex, +15 natural, –4 size), touch 5, flat-footed 20

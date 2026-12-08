@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "13 (+2 Dex, +1 natural), touch 12, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Akata
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 13 (+2 Dex, +1 natural), touch 12, flat-footed 11

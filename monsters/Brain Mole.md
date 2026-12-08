@@ -5,7 +5,7 @@ size: "Tiny"
 creature-type: "Magical Beast"
 subtypes:
   - "Psionic"
-hit-dice: "1d10-2 (3 hp)"
+hit-dice: "1d10-2 (8 hp)"
 initiative: "+2"
 speed: "15 ft. (3 squares), burrow 15 ft."
 armor-class: "14 (+2 size, +2 Dex), touch 14, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Brain Mole
 
 Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Psionic)  
-**Hit Dice:** 1d10-2 (3 hp)     
+**Hit Dice:** 1d10-2 (8 hp)     
 **Initiative:** +2     
 **Speed:** 15 ft. (3 squares), burrow 15 ft.     
 **Armor Class:** 14 (+2 size, +2 Dex), touch 14, flat-footed 12     

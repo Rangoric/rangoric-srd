@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "15d8+60 (127 hp)"
+hit-dice: "15d8+60 (180 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+16 natural, –1 size), touch 9, flat-footed 25"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Gholdako
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 15d8+60 (127 hp)
+- **Hit Dice**: 15d8+60 (180 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+16 natural, –1 size), touch 9, flat-footed 25

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "10d10+50 (105 hp)"
+hit-dice: "10d10+50 (150 hp)"
 initiative: "+2"
 speed: "swim 80 ft."
 armor-class: "20 (+2 Dex, +10 natural, –2 size), touch 10, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Feeder in the Depths
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 10d10+50 (105 hp)
+- **Hit Dice**: 10d10+50 (150 hp)
 - **Initiative**: +2
 - **Speed**: swim 80 ft.
 - **Armor Class**: 20 (+2 Dex, +10 natural, –2 size), touch 10, flat-footed 18

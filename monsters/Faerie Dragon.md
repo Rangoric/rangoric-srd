@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Dragon"
-hit-dice: "3d12+3 (22 hp)"
+hit-dice: "3d12+3 (39 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), fly 60 ft. (perfect), swim 30 ft."
 armor-class: "18 (+3 Dex, +1 dodge, +2 natural, +2 size), touch 16, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-17
 # Faerie Dragon
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 3d12+3 (22 hp)
+- **Hit Dice**: 3d12+3 (39 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), fly 60 ft. (perfect), swim 30 ft.
 - **Armor Class**: 18 (+3 Dex, +1 dodge, +2 natural, +2 size), touch 16, flat-footed 14

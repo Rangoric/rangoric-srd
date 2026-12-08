@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "13 (+1 Dex, +2 natural), touch 11, flat-footed 12"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Bear, Black
 
 - Medium Animal
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 13 (+1 Dex, +2 natural), touch 11, flat-footed 12

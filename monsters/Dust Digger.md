@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+4"
 speed: "10 ft. (2 squares), burrow 20 ft."
 armor-class: "16 (+7 natural, –1 size), touch 9, flat-footed 16"
@@ -13,7 +13,7 @@ cmd: "17"
 attack: "Bite +5 melee (1d8+3 plus grab) or tentacle +8 melee (1d4+1 plus grab)"
 full-attack: "Bite +5 melee (1d8+3 plus grab) and 5 tentacles +3 melee (1d4+1 plus grab)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Sinkhole, swallow whole (2d8+4 bludgeoning, AC 13, 4 hp)"
+special-attacks: "Sinkhole, swallow whole (2d8+4 bludgeoning, AC 13, 6 hp)"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft."
 defenses: "Fort 15, Ref 11, Will 14"
 abilities: "Str 17, Dex 11, Con 18, Int 2, Wis 11, Cha 10"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Dust Digger
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +4
 - **Speed**: 10 ft. (2 squares), burrow 20 ft.
 - **Armor Class**: 16 (+7 natural, –1 size), touch 9, flat-footed 16
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +5 melee (1d8+3 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tentacle +8 melee (1d4+1 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +5 melee (1d8+3 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 5 tentacles +3 melee (1d4+1 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Sinkhole|Sinkhole]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+4 bludgeoning, AC 13, 4 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Sinkhole|Sinkhole]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+4 bludgeoning, AC 13, 6 hp)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft.
 - **Defenses**: Fort 15, Ref 11, Will 14
 - **Abilities**: Str 17, Dex 11, Con 18, Int 2, Wis 11, Cha 10

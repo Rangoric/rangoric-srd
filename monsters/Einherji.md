@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "13d10+52 (123 hp)"
+hit-dice: "13d10+52 (182 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+7 armor, +3 Dex, +4 shield), touch 13, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Einherji
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 13d10+52 (123 hp)
+- **Hit Dice**: 13d10+52 (182 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+7 armor, +3 Dex, +4 shield), touch 13, flat-footed 21

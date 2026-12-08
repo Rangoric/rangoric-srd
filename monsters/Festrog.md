@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8 (9 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares); four-footed run"
 armor-class: "14 (+1 Dex, +3 natural), touch 11, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Festrog
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8 (9 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares); four-footed run
 - **Armor Class**: 14 (+1 Dex, +3 natural), touch 11, flat-footed 13

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Chortler
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14

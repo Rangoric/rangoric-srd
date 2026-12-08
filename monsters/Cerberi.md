@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Lawful"]
-hit-dice: "8d10+32 (76 hp)"
+hit-dice: "8d10+32 (112 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+2 Dex, +6 natural), touch 12, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Cerberi
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Lawful)
-- **Hit Dice**: 8d10+32 (76 hp)
+- **Hit Dice**: 8d10+32 (112 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+2 Dex, +6 natural), touch 12, flat-footed 16

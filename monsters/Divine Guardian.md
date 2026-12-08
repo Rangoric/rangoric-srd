@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Air", "Water"]
-hit-dice: "5d10+20 (47 hp)"
+hit-dice: "5d10+20 (70 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), fly 40 ft. (perfect), swim 40 ft."
 armor-class: "15 (+1 Dex, +6 natural, –2 size), touch 9, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Divine Guardian
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Air, Water)
-- **Hit Dice**: 5d10+20 (47 hp)
+- **Hit Dice**: 5d10+20 (70 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 40 ft. (perfect), swim 40 ft.
 - **Armor Class**: 15 (+1 Dex, +6 natural, –2 size), touch 9, flat-footed 14

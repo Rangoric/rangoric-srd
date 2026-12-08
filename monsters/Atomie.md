@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Fey"
-hit-dice: "2d6+2 (9 hp)"
+hit-dice: "2d6+2 (14 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 50 ft. (good)"
 armor-class: "17 (+3 Dex, +4 size), touch 17, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Atomie
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 2d6+2 (9 hp)
+- **Hit Dice**: 2d6+2 (14 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (good)
 - **Armor Class**: 17 (+3 Dex, +4 size), touch 17, flat-footed 14

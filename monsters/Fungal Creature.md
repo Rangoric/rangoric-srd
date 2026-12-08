@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
 subtypes: ["Augmented Fey"]
-hit-dice: "8d8+48 (84 hp)"
+hit-dice: "8d8+48 (112 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), swim 10 ft."
 armor-class: "23 (+7 deflection, +4 Dex, +2 natural), touch 21, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Fungal Creature
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Augmented Fey)
-- **Hit Dice**: 8d8+48 (84 hp)
+- **Hit Dice**: 8d8+48 (112 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), swim 10 ft.
 - **Armor Class**: 23 (+7 deflection, +4 Dex, +2 natural), touch 21, flat-footed 19

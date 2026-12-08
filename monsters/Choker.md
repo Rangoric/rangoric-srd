@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), climb 10 ft."
 armor-class: "17 (+2 Dex, +4 natural, +1 size), touch 13, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Choker
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), climb 10 ft.
 - **Armor Class**: 17 (+2 Dex, +4 natural, +1 size), touch 13, flat-footed 15

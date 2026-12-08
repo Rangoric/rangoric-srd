@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+3 Dex, +2 natural, +1 size), touch 14, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Chupacabra
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+3 Dex, +2 natural, +1 size), touch 14, flat-footed 13

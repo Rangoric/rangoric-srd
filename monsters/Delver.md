@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "15d8+78 (145 hp)"
+hit-dice: "15d8+78 (198 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "24 (–2 size, +1 Dex, +15 natural), touch 9, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Delver
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 15d8+78 (145 hp)
+- **Hit Dice**: 15d8+78 (198 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 24 (–2 size, +1 Dex, +15 natural), touch 9, flat-footed 23

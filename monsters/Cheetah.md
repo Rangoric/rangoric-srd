@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+8"
 speed: "50 ft. (10 squares); sprint"
 armor-class: "15 (+4 Dex, +1 natural), touch 14, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Cheetah
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +8
 - **Speed**: 50 ft. (10 squares); sprint
 - **Armor Class**: 15 (+4 Dex, +1 natural), touch 14, flat-footed 11

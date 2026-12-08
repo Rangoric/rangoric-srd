@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "4d12 (26 hp)"
+hit-dice: "4d12 (48 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Bone Sovereign
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 4d12 (26 hp)
+- **Hit Dice**: 4d12 (48 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13

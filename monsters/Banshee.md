@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "19d8+76 (161 hp)"
+hit-dice: "19d8+76 (228 hp)"
 initiative: "+15"
 speed: "fly 60 ft. (perfect)"
 armor-class: "26 (+4 deflection, +11 Dex, +1 dodge), touch 26, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Banshee
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 19d8+76 (161 hp)
+- **Hit Dice**: 19d8+76 (228 hp)
 - **Initiative**: +15
 - **Speed**: fly 60 ft. (perfect)
 - **Armor Class**: 26 (+4 deflection, +11 Dex, +1 dodge), touch 26, flat-footed 14

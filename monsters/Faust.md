@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "10d8+20 (65 hp)"
+hit-dice: "10d8+20 (100 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "22 (+6 Dex, +6 natural), touch 16, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Faust
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 10d8+20 (65 hp)
+- **Hit Dice**: 10d8+20 (100 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 22 (+6 Dex, +6 natural), touch 16, flat-footed 16

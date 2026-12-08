@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "1d8+2 (6 hp)"
+hit-dice: "1d8+2 (10 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "11 (+1 size), touch 11, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Dodo
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+2 (6 hp)
+- **Hit Dice**: 1d8+2 (10 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 11 (+1 size), touch 11, flat-footed 11

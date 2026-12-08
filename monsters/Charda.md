@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), swim 60 ft."
 armor-class: "20 (+2 Dex, +7 natural, +1 size), touch 13, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Charda
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), swim 60 ft.
 - **Armor Class**: 20 (+2 Dex, +7 natural, +1 size), touch 13, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), swim 20 ft."
 armor-class: "16 (+1 Dex, +5 natural), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Giant Crab
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), swim 20 ft.
 - **Armor Class**: 16 (+1 Dex, +5 natural), touch 11, flat-footed 15

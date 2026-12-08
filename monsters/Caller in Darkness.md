@@ -6,7 +6,7 @@ creature-type: "Undead"
 subtypes:
   - "Incorporeal"
   - "Psionic"
-hit-dice: "11d12 (71 hp)"
+hit-dice: "11d12 (132 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "14 (-1 size, +3 Dex, +2 deflection), touch 14, flat-footed 11"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Caller in Darkness
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]], Psionic)  
-**Hit Dice:** 11d12 (71 hp)     
+**Hit Dice:** 11d12 (132 hp)     
 **Initiative:** +7     
 **Speed:** 30 ft. (6 squares), fly 60 ft. (good)     
 **Armor Class:** 14 (-1 size, +3 Dex, +2 deflection), touch 14, flat-footed 11     

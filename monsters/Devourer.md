@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Undead"
 subtypes: ["Extraplanar"]
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 20 ft. (perfect)"
 armor-class: "25 (+3 Dex, +13 natural, –1 size), touch 12, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Devourer
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Extraplanar)
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 20 ft. (perfect)
 - **Armor Class**: 25 (+3 Dex, +13 natural, –1 size), touch 12, flat-footed 22

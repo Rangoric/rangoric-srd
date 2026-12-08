@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "14d8+84 (147 hp)"
+hit-dice: "14d8+84 (196 hp)"
 initiative: "+7"
 speed: "fly 30 ft. (perfect)"
 armor-class: "24 (+6 deflection, +7 Dex, +1 dodge), touch 24, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Bhuta
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 14d8+84 (147 hp)
+- **Hit Dice**: 14d8+84 (196 hp)
 - **Initiative**: +7
 - **Speed**: fly 30 ft. (perfect)
 - **Armor Class**: 24 (+6 deflection, +7 Dex, +1 dodge), touch 24, flat-footed 16

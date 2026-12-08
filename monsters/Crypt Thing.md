@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "8d8+16 (52 hp)"
+hit-dice: "8d8+16 (80 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+2 Dex, +1 dodge, +6 natural), touch 13, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Crypt Thing
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 8d8+16 (52 hp)
+- **Hit Dice**: 8d8+16 (80 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+2 Dex, +1 dodge, +6 natural), touch 13, flat-footed 16

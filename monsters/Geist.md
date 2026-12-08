@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "12d8+60 (114 hp)"
+hit-dice: "12d8+60 (156 hp)"
 initiative: "+9"
 speed: "fly 40 ft. (perfect)"
 armor-class: "20 (+5 deflection, +5 Dex), touch 20, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Geist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 12d8+60 (114 hp)
+- **Hit Dice**: 12d8+60 (156 hp)
 - **Initiative**: +9
 - **Speed**: fly 40 ft. (perfect)
 - **Armor Class**: 20 (+5 deflection, +5 Dex), touch 20, flat-footed 15

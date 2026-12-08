@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "10d8+20 (65 hp)"
+hit-dice: "10d8+20 (100 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+2 armor, –1 Dex, +8 natural, –1 size), touch 8, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Ettin
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 10d8+20 (65 hp)
+- **Hit Dice**: 10d8+20 (100 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+2 armor, –1 Dex, +8 natural, –1 size), touch 8, flat-footed 18

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Plant"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "–5 (Int)"
 speed: "0 ft."
 armor-class: "10 (+1 size, –5 Dex, +4 natural), touch 6, flat-footed 10"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Brainweed
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: –5 (Int)
 - **Speed**: 0 ft.
 - **Armor Class**: 10 (+1 size, –5 Dex, +4 natural), touch 6, flat-footed 10

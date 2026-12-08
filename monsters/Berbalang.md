@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "8d8+32 (68 hp)"
+hit-dice: "8d8+32 (96 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "20 (+4 Dex, +1 dodge, +5 natural), touch 15, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Berbalang
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 8d8+32 (68 hp)
+- **Hit Dice**: 8d8+32 (96 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 20 (+4 Dex, +1 dodge, +5 natural), touch 15, flat-footed 15

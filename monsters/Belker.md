@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Evil"]
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 50 ft. (perfect)"
 armor-class: "20 (+5 Dex, +6 natural, –1 size), touch 14, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Belker
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Evil)
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (perfect)
 - **Armor Class**: 20 (+5 Dex, +6 natural, –1 size), touch 14, flat-footed 15

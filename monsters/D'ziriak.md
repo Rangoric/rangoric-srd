@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+2 Dex, +4 natural), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # D'ziriak
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+2 Dex, +4 natural), touch 12, flat-footed 14

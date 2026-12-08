@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "7d10+21 (59 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), climb 30 ft., fly 60 ft. (poor)"
 armor-class: "18 (+3 Dex, +6 natural, –1 size), touch 12, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Derhii
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 7d10+21 (59 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), climb 30 ft., fly 60 ft. (poor)
 - **Armor Class**: 18 (+3 Dex, +6 natural, –1 size), touch 12, flat-footed 15

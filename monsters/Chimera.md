@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 50 ft. (poor)"
 armor-class: "19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Chimera
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (poor)
 - **Armor Class**: 19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18

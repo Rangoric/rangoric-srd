@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "13 (+2 Dex, +1 size), touch 13, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Almiraj
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 13 (+2 Dex, +1 size), touch 13, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
 subtypes: ["Chaotic", "Evil"]
-hit-dice: "18d10+40 (139 hp)"
+hit-dice: "18d10+40 (220 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "30 (+3 Dex, +19 natural, –2 size), touch 11, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Abrakarn Viper
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Chaotic, Evil)
-- **Hit Dice**: 18d10+40 (139 hp)
+- **Hit Dice**: 18d10+40 (220 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 30 (+3 Dex, +19 natural, –2 size), touch 11, flat-footed 27

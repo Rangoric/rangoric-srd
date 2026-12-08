@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "11d8+33 (82 hp)"
+hit-dice: "11d8+33 (121 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (+6 Dex, +14 natural), touch 16, flat-footed 24"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Ash Maiden
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 11d8+33 (82 hp)
+- **Hit Dice**: 11d8+33 (121 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (+6 Dex, +14 natural), touch 16, flat-footed 24

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+6 natural), touch 10, flat-footed 16"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Giant Bombardier Beetle
 
 - Medium Vermin
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+6 natural), touch 10, flat-footed 16

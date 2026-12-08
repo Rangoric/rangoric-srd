@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), fly 80 ft. (average)"
 armor-class: "15 (+3 Dex, +3 natural, –1 size), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Eagle, Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), fly 80 ft. (average)
 - **Armor Class**: 15 (+3 Dex, +3 natural, –1 size), touch 12, flat-footed 12

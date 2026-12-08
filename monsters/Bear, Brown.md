@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "6d8+24 (51 hp)"
+hit-dice: "6d8+24 (72 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Bear, Brown
 
 - Large Animal
-- **Hit Dice**: 6d8+24 (51 hp)
+- **Hit Dice**: 6d8+24 (72 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14

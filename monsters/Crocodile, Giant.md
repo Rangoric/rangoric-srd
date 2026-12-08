@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "16 (–2 size, +1 Dex, +7 natural), touch 9, flat-footed 15"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Crocodile, Giant
 
 - Huge Animal
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 16 (–2 size, +1 Dex, +7 natural), touch 9, flat-footed 15

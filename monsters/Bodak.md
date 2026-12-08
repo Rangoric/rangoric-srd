@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Extraplanar"]
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+2 Dex, +1 dodge, +8 natural), touch 13, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Bodak
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Extraplanar)
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+2 Dex, +1 dodge, +8 natural), touch 13, flat-footed 18

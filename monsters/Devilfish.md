@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), swim 40 ft.; jet (240 ft.)"
 armor-class: "17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Devilfish
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), swim 40 ft.; jet (240 ft.)
 - **Armor Class**: 17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "4d8+8 (26 hp)"
+hit-dice: "4d8+8 (40 hp)"
 initiative: "+9"
 speed: "20 ft. (4 squares), climb 40 ft."
 armor-class: "16 (+5 Dex, +1 size), touch 16, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Fungal Crawler
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 4d8+8 (26 hp)
+- **Hit Dice**: 4d8+8 (40 hp)
 - **Initiative**: +9
 - **Speed**: 20 ft. (4 squares), climb 40 ft.
 - **Armor Class**: 16 (+5 Dex, +1 size), touch 16, flat-footed 11

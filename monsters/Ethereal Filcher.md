@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "5d8 (22 hp)"
+hit-dice: "5d8 (40 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+4 Dex, +3 natural), touch 14, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Ethereal Filcher
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 5d8 (22 hp)
+- **Hit Dice**: 5d8 (40 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+4 Dex, +3 natural), touch 14, flat-footed 13

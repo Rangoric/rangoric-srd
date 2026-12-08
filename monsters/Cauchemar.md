@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "26 (+2 Dex, +16 natural, –2 size), touch 10, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Cauchemar
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 26 (+2 Dex, +16 natural, –2 size), touch 10, flat-footed 24

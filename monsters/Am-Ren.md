@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Native"]
-hit-dice: "6d8–6 (21 hp)"
+hit-dice: "6d8–6 (42 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+3 Dex, +4 natural), touch 13, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Am-Ren
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Native)
-- **Hit Dice**: 6d8–6 (21 hp)
+- **Hit Dice**: 6d8–6 (42 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+3 Dex, +4 natural), touch 13, flat-footed 17

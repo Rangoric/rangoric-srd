@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), burrow 30 ft."
 armor-class: "18 (–1 Dex, +10 natural, –1 size), touch 8, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Buggane
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), burrow 30 ft.
 - **Armor Class**: 18 (–1 Dex, +10 natural, –1 size), touch 8, flat-footed 18

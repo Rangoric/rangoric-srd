@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "6d10+12 (45 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Amphisbaena
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+12 (45 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17

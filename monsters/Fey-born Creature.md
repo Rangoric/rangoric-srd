@@ -69,7 +69,7 @@ This example uses a giant owl as the base creature.
 **Fey-born Giant Owl**
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +7
 - **Speed**: 10 ft. (2 squares), fly 70 ft. (average)
 - **Armor Class**: 20 (–1 size, +7 Dex, +4 natural), touch 16, flat-footed 13

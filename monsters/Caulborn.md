@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "9d10+27 (76 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 deflection, +4 Dex, +1 natural), touch 18, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Caulborn
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 9d10+27 (76 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 deflection, +4 Dex, +1 natural), touch 18, flat-footed 15

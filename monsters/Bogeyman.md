@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "17d6+34 (93 hp)"
+hit-dice: "17d6+34 (136 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+7 deflection, +5 Dex, +1 dodge), touch 23, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Bogeyman
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 17d6+34 (93 hp)
+- **Hit Dice**: 17d6+34 (136 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+7 deflection, +5 Dex, +1 dodge), touch 23, flat-footed 17

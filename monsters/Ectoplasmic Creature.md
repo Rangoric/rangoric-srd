@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "1d8+3 (7 hp)"
+hit-dice: "1d8+3 (11 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares); air walk"
 armor-class: "12 (+2 natural), touch 10, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Ectoplasmic Creature
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 1d8+3 (7 hp)
+- **Hit Dice**: 1d8+3 (11 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares); air walk
 - **Armor Class**: 12 (+2 natural), touch 10, flat-footed 12

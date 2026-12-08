@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "8d8+24 (60 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "19 (+10 natural, –1 size), touch 9, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Ant Lion
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 8d8+24 (60 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 19 (+10 natural, –1 size), touch 9, flat-footed 19

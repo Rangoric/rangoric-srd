@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "15d10+45 (127 hp)"
+hit-dice: "15d10+45 (195 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "23 (+4 Dex, +1 dodge, +8 natural), touch 15, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Galvo
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 15d10+45 (127 hp)
+- **Hit Dice**: 15d10+45 (195 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 23 (+4 Dex, +1 dodge, +8 natural), touch 15, flat-footed 18

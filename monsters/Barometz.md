@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Plant"
-hit-dice: "22d8+154 (253 hp)"
+hit-dice: "22d8+154 (330 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "31 (+5 Dex, +20 natural, –4 size), touch 11, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Barometz
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 22d8+154 (253 hp)
+- **Hit Dice**: 22d8+154 (330 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 31 (+5 Dex, +20 natural, –4 size), touch 11, flat-footed 26

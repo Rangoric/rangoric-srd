@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Undead"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+2"
 speed: "fly 40 ft. (perfect)"
 armor-class: "14 (+2 Dex, +2 size), touch 14, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Beheaded
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +2
 - **Speed**: fly 40 ft. (perfect)
 - **Armor Class**: 14 (+2 Dex, +2 size), touch 14, flat-footed 12

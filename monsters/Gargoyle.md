@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Earth"]
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 60 ft. (average)"
 armor-class: "16 (+2 Dex, +4 natural), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Gargoyle
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Earth)
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (average)
 - **Armor Class**: 16 (+2 Dex, +4 natural), touch 12, flat-footed 14

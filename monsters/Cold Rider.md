@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Cold"]
-hit-dice: "13d6+52 (97 hp)"
+hit-dice: "13d6+52 (130 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares); icewalking"
 armor-class: "22 (+9 armor, +3 Dex), touch 13, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Cold Rider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Cold)
-- **Hit Dice**: 13d6+52 (97 hp)
+- **Hit Dice**: 13d6+52 (130 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares); icewalking
 - **Armor Class**: 22 (+9 armor, +3 Dex), touch 13, flat-footed 19

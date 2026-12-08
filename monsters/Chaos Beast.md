@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Extraplanar"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+2 Dex, +1 dodge, +7 natural), touch 13, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Chaos Beast
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Extraplanar)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+2 Dex, +1 dodge, +7 natural), touch 13, flat-footed 17

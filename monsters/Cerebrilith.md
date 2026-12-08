@@ -8,7 +8,7 @@ subtypes:
   - "Evil"
   - "Extraplanar"
   - "Psionic"
-hit-dice: "9d8+63 (103 hp)"
+hit-dice: "9d8+63 (135 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (-1 size, +1 Dex, +15 natural), touch 10, flat-footed 24"
@@ -40,7 +40,7 @@ pi-review: scanned 2026-10-15
 # Cerebrilith
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^chaotic|Chaotic]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^evil|Evil]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], Psionic)     
-**Hit Dice:** 9d8+63 (103 hp)     
+**Hit Dice:** 9d8+63 (135 hp)     
 **Initiative:** +1     
 **Speed:** 30 ft. (6 squares)     
 **Armor Class:** 25 (-1 size, +1 Dex, +15 natural), touch 10, flat-footed 24     

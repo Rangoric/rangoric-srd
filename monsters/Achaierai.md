@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Lawful"]
-hit-dice: "7d10+14 (52 hp)"
+hit-dice: "7d10+14 (84 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+1 Dex, +1 dodge, +9 natural, –1 size), touch 11, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Achaierai
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Lawful)
-- **Hit Dice**: 7d10+14 (52 hp)
+- **Hit Dice**: 7d10+14 (84 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+1 Dex, +1 dodge, +9 natural, –1 size), touch 11, flat-footed 18

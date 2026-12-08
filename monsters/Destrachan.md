@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "12d8+36 (90 hp)"
+hit-dice: "12d8+36 (132 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+1 Dex, +1 dodge, +8 natural, –1 size), touch 11, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Destrachan
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 12d8+36 (90 hp)
+- **Hit Dice**: 12d8+36 (132 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+1 Dex, +1 dodge, +8 natural, –1 size), touch 11, flat-footed 17

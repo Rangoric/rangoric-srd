@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native"]
-hit-dice: "11d10+55 (115 hp)"
+hit-dice: "11d10+55 (165 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 80 ft. (good)"
 armor-class: "19 (+5 Dex, +4 natural), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Garuda
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native)
-- **Hit Dice**: 11d10+55 (115 hp)
+- **Hit Dice**: 11d10+55 (165 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 80 ft. (good)
 - **Armor Class**: 19 (+5 Dex, +4 natural), touch 15, flat-footed 14

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native", "Shapechanger"]
-hit-dice: "10d10+80 (139 hp)"
+hit-dice: "10d10+80 (180 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), climb 20 ft.; leap"
 armor-class: "25 (+3 armor, +1 deflection, +6 Dex, +1 dodge, +4 natural), touch 18, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Animal Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Shapechanger)
-- **Hit Dice**: 10d10+80 (139 hp)
+- **Hit Dice**: 10d10+80 (180 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), climb 20 ft.; leap
 - **Armor Class**: 25 (+3 armor, +1 deflection, +6 Dex, +1 dodge, +4 natural), touch 18, flat-footed 18

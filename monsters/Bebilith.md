@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "12d10+84 (150 hp)"
+hit-dice: "12d10+84 (204 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "22 (+1 Dex, +13 natural, –2 size), touch 9, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Bebilith
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 12d10+84 (150 hp)
+- **Hit Dice**: 12d10+84 (204 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 22 (+1 Dex, +13 natural, –2 size), touch 9, flat-footed 21

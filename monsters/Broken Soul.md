@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Azata", "Chaotic", "Extraplanar", "Evil"]
-hit-dice: "7d10+63 (101 hp)"
+hit-dice: "7d10+63 (133 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 60 ft. (average)"
 armor-class: "24 (+3 Dex, +12 natural, –1 size), touch 12, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Broken Soul
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Azata, Chaotic, Extraplanar, Evil)
-- **Hit Dice**: 7d10+63 (101 hp)
+- **Hit Dice**: 7d10+63 (133 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (average)
 - **Armor Class**: 24 (+3 Dex, +12 natural, –1 size), touch 12, flat-footed 21

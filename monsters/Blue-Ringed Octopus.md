@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), swim 30 ft., jet 60 ft."
 armor-class: "17 (+5 Dex, +2 size), touch 17, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Blue-Ringed Octopus
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), swim 30 ft., jet 60 ft.
 - **Armor Class**: 17 (+5 Dex, +2 size), touch 17, flat-footed 12

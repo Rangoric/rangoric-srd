@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Ooze"
-hit-dice: "70d10+1,400 (1,785 hp)"
+hit-dice: "70d10+1,400 (2,100 hp)"
 initiative: "-2 (Dex)"
 speed: "5 ft., burrow 5 ft."
 armor-class: "0 (-2 Dex, -8 size)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 
 Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]    
 
-Hit Dice: 70d10+1,400 (1,785 hp)      
+Hit Dice: 70d10+1,400 (2,100 hp)      
 Initiative: -2 (Dex)      
 Speed: 5 ft., burrow 5 ft.      
 AC: 0 (-2 Dex, -8 size)      

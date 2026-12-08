@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares) (20 ft. in armor)"
 armor-class: "21 (+10 armor, +1 Dex), touch 11, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Dullahan
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares) (20 ft. in armor)
 - **Armor Class**: 21 (+10 armor, +1 Dex), touch 11, flat-footed 20

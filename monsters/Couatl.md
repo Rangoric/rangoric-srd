@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Native"]
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 60 ft. (good)"
 armor-class: "22 (+3 Dex, +1 dodge, +9 natural, –1 size), touch 13, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Couatl
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native)
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (good)
 - **Armor Class**: 22 (+3 Dex, +1 dodge, +9 natural, –1 size), touch 13, flat-footed 18

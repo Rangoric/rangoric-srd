@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "24d8+120 (228 hp)"
+hit-dice: "24d8+120 (312 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "31 (+4 Dex, +1 dodge, +16 natural), touch 15, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Gallowdead
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 24d8+120 (228 hp)
+- **Hit Dice**: 24d8+120 (312 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 31 (+4 Dex, +1 dodge, +16 natural), touch 15, flat-footed 26

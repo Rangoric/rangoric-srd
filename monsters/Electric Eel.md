@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "2d8+8 (17 hp)"
+hit-dice: "2d8+8 (24 hp)"
 initiative: "+6"
 speed: "5 ft. (1 square), swim 30 ft."
 armor-class: "15 (+2 Dex, +2 natural, +1 size), touch 13, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Electric Eel
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+8 (17 hp)
+- **Hit Dice**: 2d8+8 (24 hp)
 - **Initiative**: +6
 - **Speed**: 5 ft. (1 square), swim 30 ft.
 - **Armor Class**: 15 (+2 Dex, +2 natural, +1 size), touch 13, flat-footed 13

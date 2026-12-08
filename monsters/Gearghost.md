@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Undead"
-hit-dice: "7d8+21 (52 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+7"
 speed: "fly 40 ft. (perfect)"
 armor-class: "18 (+3 Dex, +3 natural, +2 size), touch 15, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Gearghost
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 7d8+21 (52 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +7
 - **Speed**: fly 40 ft. (perfect)
 - **Armor Class**: 18 (+3 Dex, +3 natural, +2 size), touch 15, flat-footed 15

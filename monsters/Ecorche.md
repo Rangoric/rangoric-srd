@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "22d8+110 (209 hp)"
+hit-dice: "22d8+110 (286 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (+5 Dex, +16 natural, –1 size), touch 14, flat-footed 25"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Ecorche
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 22d8+110 (209 hp)
+- **Hit Dice**: 22d8+110 (286 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (+5 Dex, +16 natural, –1 size), touch 14, flat-footed 25

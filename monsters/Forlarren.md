@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "4d6+4 (18 hp)"
+hit-dice: "4d6+4 (28 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Forlarren
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+4 (18 hp)
+- **Hit Dice**: 4d6+4 (28 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

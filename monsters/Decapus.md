@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), climb 30 ft."
 armor-class: "16 (+1 Dex, +5 natural), touch 11, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Decapus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), climb 30 ft.
 - **Armor Class**: 16 (+1 Dex, +5 natural), touch 11, flat-footed 15

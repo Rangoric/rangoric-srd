@@ -4,7 +4,7 @@ section: "Monsters"
 aliases: ["Alchemunculi"]
 size: "Tiny"
 creature-type: "Construct"
-hit-dice: "1d10 (5 hp)"
+hit-dice: "1d10 (10 hp)"
 initiative: "+5"
 speed: "25 ft. (5 squares), climb 25 ft."
 armor-class: "17 (+3 Dex, +2 size, +2 natural), touch 15, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-11-12
 # Alchemunculus
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 1d10 (5 hp)
+- **Hit Dice**: 1d10 (10 hp)
 - **Initiative**: +5
 - **Speed**: 25 ft. (5 squares), climb 25 ft.
 - **Armor Class**: 17 (+3 Dex, +2 size, +2 natural), touch 15, flat-footed 14

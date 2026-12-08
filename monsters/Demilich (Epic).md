@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Undead"
-hit-dice: "21d12 (130 hp)"
+hit-dice: "21d12 (252 hp)"
 initiative: "+7 (+3 Dex, +4 Improved Initiative)"
 speed: "Fly 180 ft. (perfect)"
 armor-class: "51 (+4 size, +3 Dex, +5 natural armor, +8 bracers of armor, +2 ring of protection, +21 insight)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]    
 
-Hit Dice: 21d12 (130 hp)      
+Hit Dice: 21d12 (252 hp)      
 Initiative: +7 (+3 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: Fly 180 ft. (perfect)      
 AC: 51 (+4 size, +3 Dex, +5 natural armor, +8 bracers of armor, +2 ring of protection, +21 insight)      

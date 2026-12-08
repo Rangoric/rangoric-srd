@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "12d8+36 (90 hp)"
+hit-dice: "12d8+36 (132 hp)"
 initiative: "+10"
 speed: "10 ft. (2 squares), climb 10 ft., swim 40 ft."
 armor-class: "19 (–1 size, +6 Dex, +4 natural), touch 15, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Dank
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 12d8+36 (90 hp)
+- **Hit Dice**: 12d8+36 (132 hp)
 - **Initiative**: +10
 - **Speed**: 10 ft. (2 squares), climb 10 ft., swim 40 ft.
 - **Armor Class**: 19 (–1 size, +6 Dex, +4 natural), touch 15, flat-footed 13

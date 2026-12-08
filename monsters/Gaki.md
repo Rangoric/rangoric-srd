@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "9d8+32 (74 hp)"
+hit-dice: "9d8+32 (104 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 30 ft. (average)"
 armor-class: "20 (+2 Dex, +1 dodge, +7 natural), touch 13, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Gaki
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 9d8+32 (74 hp)
+- **Hit Dice**: 9d8+32 (104 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (average)
 - **Armor Class**: 20 (+2 Dex, +1 dodge, +7 natural), touch 13, flat-footed 17

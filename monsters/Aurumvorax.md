@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "12d10+48 (114 hp)"
+hit-dice: "12d10+48 (168 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "23 (+4 Dex, +8 natural, +1 size), touch 15, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Aurumvorax
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 12d10+48 (114 hp)
+- **Hit Dice**: 12d10+48 (168 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 23 (+4 Dex, +8 natural, +1 size), touch 15, flat-footed 19

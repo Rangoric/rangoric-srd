@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Adlet", "Cold"]
-hit-dice: "127 each (15d8+60)"
+hit-dice: "180 each (15d8+60)"
 initiative: "+12"
 speed: "40 ft. (8 squares)"
 armor-class: "24 (+8 Dex, +1 dodge, +5 natural), touch 19, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Adlet
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Adlet, Cold)
-- **Hit Dice**: 127 each (15d8+60)
+- **Hit Dice**: 180 each (15d8+60)
 - **Initiative**: +12
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 24 (+8 Dex, +1 dodge, +5 natural), touch 19, flat-footed 15

@@ -69,7 +69,7 @@ This example uses a [[rangoric-srd/monsters/Dragonne|dragonne]] as the base crea
 **Crystalline Dragonne**
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|Elemental]]
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 30 ft. (clumsy)
 - **Armor Class**: 21 (–1 size, +1 Dex, +11 natural), touch 10, flat-footed 20

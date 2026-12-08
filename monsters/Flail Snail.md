@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "–1"
 speed: "10 ft. (2 squares), climb 10 ft."
 armor-class: "18 (–1 Dex, +10 natural, –1 size), touch 8, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Flail Snail
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: –1
 - **Speed**: 10 ft. (2 squares), climb 10 ft.
 - **Armor Class**: 18 (–1 Dex, +10 natural, –1 size), touch 8, flat-footed 18

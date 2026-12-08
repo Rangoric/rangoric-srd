@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
 subtypes: ["Cold"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+1 size, +4 Dex, +4 natural), touch 15, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Frostbiter
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Cold)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+1 size, +4 Dex, +4 natural), touch 15, flat-footed 15

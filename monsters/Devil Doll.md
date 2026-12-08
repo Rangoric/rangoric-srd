@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Lawful"]
-hit-dice: "6d8+6 (33 hp)"
+hit-dice: "6d8+6 (54 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+2 size, +8 Dex, +6 natural), touch 20, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Devil Doll
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Lawful)
-- **Hit Dice**: 6d8+6 (33 hp)
+- **Hit Dice**: 6d8+6 (54 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+2 size, +8 Dex, +6 natural), touch 20, flat-footed 18
