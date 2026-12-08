@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "2d12+10 (28 hp)"
+hit-dice: "2d12+10 (34 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+6 armor, +2 Dex, –2 rage, +2 shield), touch 10, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dwarven Rager
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 2d12+10 (28 hp)
+- **Hit Dice**: 2d12+10 (34 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+6 armor, +2 Dex, –2 rage, +2 shield), touch 10, flat-footed 16

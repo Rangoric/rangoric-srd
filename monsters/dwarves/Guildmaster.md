@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "13d8+52 (114 hp)"
+hit-dice: "13d8+52 (156 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+5 armor, +1 deflection, +4 Dex, +1 dodge, +1 natural, +1 shield), touch 16, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Guildmaster
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 13d8+52 (114 hp)
+- **Hit Dice**: 13d8+52 (156 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+5 armor, +1 deflection, +4 Dex, +1 dodge, +1 natural, +1 shield), touch 16, flat-footed 18

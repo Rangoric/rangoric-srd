@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "4d8+6d10+7d8+57 (144 hp)"
+hit-dice: "4d8+6d10+7d8+57 (205 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+12 armor, +2 deflection, +2 natural), touch 12, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Murderous Scythe
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 4d8+6d10+7d8+57 (144 hp)
+- **Hit Dice**: 4d8+6d10+7d8+57 (205 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+12 armor, +2 deflection, +2 natural), touch 12, flat-footed 26

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "7d10+16 (59 hp)"
+hit-dice: "7d10+16 (86 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+7 armor, +2 Dex, +2 shield), touch 12, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mountaineer (Monster)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 7d10+16 (59 hp)
+- **Hit Dice**: 7d10+16 (86 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+7 armor, +2 Dex, +2 shield), touch 12, flat-footed 19

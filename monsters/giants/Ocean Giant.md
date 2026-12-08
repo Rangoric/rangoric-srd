@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Aquatic", "Giant"]
-hit-dice: "19d8+133 (218 hp)"
+hit-dice: "19d8+133 (285 hp)"
 initiative: "+4"
 speed: "50 ft. (10 squares), swim 40 ft."
 armor-class: "28 (+20 natural, –2 size), touch 8, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ocean Giant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Aquatic, Giant)
-- **Hit Dice**: 19d8+133 (218 hp)
+- **Hit Dice**: 19d8+133 (285 hp)
 - **Initiative**: +4
 - **Speed**: 50 ft. (10 squares), swim 40 ft.
 - **Armor Class**: 28 (+20 natural, –2 size), touch 8, flat-footed 28

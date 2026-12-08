@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "8d10+8 (52 hp)"
+hit-dice: "8d10+8 (88 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+9 armor, +1 Dex), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Aloof Archer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 8d10+8 (52 hp)
+- **Hit Dice**: 8d10+8 (88 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+9 armor, +1 Dex), touch 11, flat-footed 19

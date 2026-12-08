@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "10d10+7d10+61 (159 hp)"
+hit-dice: "10d10+7d10+61 (231 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+8 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural), touch 15, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Iron Duelist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 10d10+7d10+61 (159 hp)
+- **Hit Dice**: 10d10+7d10+61 (231 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+8 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural), touch 15, flat-footed 20

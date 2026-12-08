@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "19d6+70 (139 hp)"
+hit-dice: "19d6+70 (184 hp)"
 initiative: "+6"
 speed: "35 ft. (7 squares)"
 armor-class: "24 (+4 armor, +3 deflection, +2 Dex, +1 dodge, +4 natural), touch 16, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Puppet Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 19d6+70 (139 hp)
+- **Hit Dice**: 19d6+70 (184 hp)
 - **Initiative**: +6
 - **Speed**: 35 ft. (7 squares)
 - **Armor Class**: 24 (+4 armor, +3 deflection, +2 Dex, +1 dodge, +4 natural), touch 16, flat-footed 21

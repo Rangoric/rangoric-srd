@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+2 armor, +4 Dex, +2 natural), touch 14, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ghoul Creeper
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+2 armor, +4 Dex, +2 natural), touch 14, flat-footed 14

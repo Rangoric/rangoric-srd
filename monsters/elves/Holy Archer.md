@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "6d10+6 (43 hp)"
+hit-dice: "6d10+6 (66 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +4 Dex), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Holy Archer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 6d10+6 (43 hp)
+- **Hit Dice**: 6d10+6 (66 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +4 Dex), touch 14, flat-footed 14

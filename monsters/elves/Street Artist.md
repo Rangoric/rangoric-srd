@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "8d8+4 (43 hp)"
+hit-dice: "8d8+4 (68 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+3 armor, +1 deflection, +3 Dex, +1 dodge), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Street Artist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 8d8+4 (43 hp)
+- **Hit Dice**: 8d8+4 (68 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+3 armor, +1 deflection, +3 Dex, +1 dodge), touch 15, flat-footed 14

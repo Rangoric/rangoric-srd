@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "13d10+23 (98 hp)"
+hit-dice: "13d10+23 (153 hp)"
 initiative: "+3"
 speed: "70 ft. (14 squares)"
 armor-class: "24 (+2 armor, +1 deflection, +3 Dex, +1 dodge, +3 monk, +4 Wis), touch 22, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Monastic Sniper
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 13d10+23 (98 hp)
+- **Hit Dice**: 13d10+23 (153 hp)
 - **Initiative**: +3
 - **Speed**: 70 ft. (14 squares)
 - **Armor Class**: 24 (+2 armor, +1 deflection, +3 Dex, +1 dodge, +3 monk, +4 Wis), touch 22, flat-footed 20

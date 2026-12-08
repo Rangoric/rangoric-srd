@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Undead"
-hit-dice: "2d8–2 (7 hp)"
+hit-dice: "2d8–2 (14 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square) fly 40 ft. (good)"
 armor-class: "14 (+1 Dex, +1 natural, +2 size), touch 13, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Sootwing Bat
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8–2 (7 hp)
+- **Hit Dice**: 2d8–2 (14 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square) fly 40 ft. (good)
 - **Armor Class**: 14 (+1 Dex, +1 natural, +2 size), touch 13, flat-footed 13

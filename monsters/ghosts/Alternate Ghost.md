@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Incorporeal"]
-hit-dice: "7d8+42 (73 hp)"
+hit-dice: "7d8+42 (98 hp)"
 initiative: "+5"
 speed: "fly 30 ft. (perfect)"
 armor-class: "17 (+1 Dex, +1 dodge, +5 deflection), touch 17, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Alternate Ghost
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Incorporeal)
-- **Hit Dice**: 7d8+42 (73 hp)
+- **Hit Dice**: 7d8+42 (98 hp)
 - **Initiative**: +5
 - **Speed**: fly 30 ft. (perfect)
 - **Armor Class**: 17 (+1 Dex, +1 dodge, +5 deflection), touch 17, flat-footed 15

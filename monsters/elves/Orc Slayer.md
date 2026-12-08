@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "8d10+14 (62 hp)"
+hit-dice: "8d10+14 (94 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+5 armor, +1 deflection, +4 Dex, +2 natural), touch 15, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Orc Slayer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 8d10+14 (62 hp)
+- **Hit Dice**: 8d10+14 (94 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+5 armor, +1 deflection, +4 Dex, +2 natural), touch 15, flat-footed 18

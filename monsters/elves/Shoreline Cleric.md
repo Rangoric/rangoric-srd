@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "4d8+4 (25 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+5 armor, +2 Dex, +2 natural), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Shoreline Cleric
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 4d8+4 (25 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+5 armor, +2 Dex, +2 natural), touch 12, flat-footed 17

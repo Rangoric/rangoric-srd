@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8+6d10+38 (80 hp)"
+hit-dice: "2d8+6d10+38 (114 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+3 armor, +5 Dex, +2 natural), touch 15, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ghoul Huntsmaster
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+6d10+38 (80 hp)
+- **Hit Dice**: 2d8+6d10+38 (114 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+3 armor, +5 Dex, +2 natural), touch 15, flat-footed 15

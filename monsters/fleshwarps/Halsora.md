@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "10d8+30 (75 hp)"
+hit-dice: "10d8+30 (110 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+2 Dex, +6 natural, +1 size), touch 13, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Halsora
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 10d8+30 (75 hp)
+- **Hit Dice**: 10d8+30 (110 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+2 Dex, +6 natural, +1 size), touch 13, flat-footed 17

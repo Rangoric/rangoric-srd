@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "15d8+30 (101 hp)"
+hit-dice: "15d8+30 (150 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+5 armor, +1 deflection, +5 Dex, +1 dodge), touch 17, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Unseen Archer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 15d8+30 (101 hp)
+- **Hit Dice**: 15d8+30 (150 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+5 armor, +1 deflection, +5 Dex, +1 dodge), touch 17, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "7d8+2d6+4d10+22 (86 hp)"
+hit-dice: "7d8+2d6+4d10+22 (130 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+6 armor, +1 deflection, +4 Dex), touch 15, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Tournament Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 7d8+2d6+4d10+22 (86 hp)
+- **Hit Dice**: 7d8+2d6+4d10+22 (130 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+6 armor, +1 deflection, +4 Dex), touch 15, flat-footed 17

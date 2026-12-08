@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "9d6+58 (92 hp)"
+hit-dice: "9d6+58 (112 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+4 armor, +1 deflection, –1 Dex, +1 natural), touch 10, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cave Wizard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 9d6+58 (92 hp)
+- **Hit Dice**: 9d6+58 (112 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+4 armor, +1 deflection, –1 Dex, +1 natural), touch 10, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "10d10+35 (94 hp)"
+hit-dice: "10d10+35 (135 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+7 armor, +2 Dex, +3 shield), touch 12, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Griffon Rider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 10d10+35 (94 hp)
+- **Hit Dice**: 10d10+35 (135 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+7 armor, +2 Dex, +3 shield), touch 12, flat-footed 20

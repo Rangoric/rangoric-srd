@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Fire", "Giant"]
-hit-dice: "31d8+202 (341 hp)"
+hit-dice: "31d8+202 (450 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "32 (+9 armor, +1 deflection, +2 Dex, +8 natural, +3 shield, –1 size), touch 12, flat-footed 30"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Fire Giant Doombringer
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Fire, Giant)
-- **Hit Dice**: 31d8+202 (341 hp)
+- **Hit Dice**: 31d8+202 (450 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 32 (+9 armor, +1 deflection, +2 Dex, +8 natural, +3 shield, –1 size), touch 12, flat-footed 30

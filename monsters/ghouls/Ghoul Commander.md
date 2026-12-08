@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8+7d10+52 (99 hp)"
+hit-dice: "2d8+7d10+52 (138 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+6 armor, +3 Dex, +2 natural), touch 13, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ghoul Commander
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+7d10+52 (99 hp)
+- **Hit Dice**: 2d8+7d10+52 (138 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+6 armor, +3 Dex, +2 natural), touch 13, flat-footed 18

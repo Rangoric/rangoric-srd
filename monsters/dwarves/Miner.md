@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "3d6+6 (16 hp)"
+hit-dice: "3d6+6 (24 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "11 (+2 armor, –1 Dex), touch 9, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Miner
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 3d6+6 (16 hp)
+- **Hit Dice**: 3d6+6 (24 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 11 (+2 armor, –1 Dex), touch 9, flat-footed 11

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Plant"
-hit-dice: "7d8+21 (52 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+1 Dex, +7 natural, –1 size), touch 10, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Ascomoid
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 7d8+21 (52 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+1 Dex, +7 natural, –1 size), touch 10, flat-footed 16

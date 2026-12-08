@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+6 natural), touch 10, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Myceloid
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+6 natural), touch 10, flat-footed 16

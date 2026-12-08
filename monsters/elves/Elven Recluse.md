@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "17d10+51 (149 hp)"
+hit-dice: "17d10+51 (221 hp)"
 initiative: "+5"
 speed: "60 ft. (12 squares)"
 armor-class: "35 (+11 armor, +1 deflection, +5 Dex, +2 dodge, +5 natural, +1 shield), touch 18, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Elven Recluse
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 17d10+51 (149 hp)
+- **Hit Dice**: 17d10+51 (221 hp)
 - **Initiative**: +5
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 35 (+11 armor, +1 deflection, +5 Dex, +2 dodge, +5 natural, +1 shield), touch 18, flat-footed 28

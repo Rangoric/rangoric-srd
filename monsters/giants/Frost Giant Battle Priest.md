@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Cold", "Giant"]
-hit-dice: "22d8+96 (195 hp)"
+hit-dice: "22d8+96 (272 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "27 (+8 armor, +1 deflection, –1 Dex, +10 natural, –1 size), touch 9, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Frost Giant Battle Priest
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Cold, Giant)
-- **Hit Dice**: 22d8+96 (195 hp)
+- **Hit Dice**: 22d8+96 (272 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 27 (+8 armor, +1 deflection, –1 Dex, +10 natural, –1 size), touch 9, flat-footed 27

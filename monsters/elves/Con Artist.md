@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "6d8 (30 hp)"
+hit-dice: "6d8 (48 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+3 armor, +1 deflection, +1 Dex), touch 12, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Con Artist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 6d8 (30 hp)
+- **Hit Dice**: 6d8 (48 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+3 armor, +1 deflection, +1 Dex), touch 12, flat-footed 14

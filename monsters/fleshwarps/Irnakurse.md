@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "10d8+60 (105 hp)"
+hit-dice: "10d8+60 (140 hp)"
 initiative: "+7"
 speed: "10 ft. (2 squares)"
 armor-class: "23 (+3 Dex, +11 natural, –1 size), touch 12, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Irnakurse
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 10d8+60 (105 hp)
+- **Hit Dice**: 10d8+60 (140 hp)
 - **Initiative**: +7
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 23 (+3 Dex, +11 natural, –1 size), touch 12, flat-footed 20

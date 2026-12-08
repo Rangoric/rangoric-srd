@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 armor, +1 natural, +2 shield), touch 10, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Gnoll
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 armor, +1 natural, +2 shield), touch 10, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), burrow 30 ft."
 armor-class: "15 (+1 Dex, +4 natural), touch 11, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sandman
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), burrow 30 ft.
 - **Armor Class**: 15 (+1 Dex, +4 natural), touch 11, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8+12d6+125 (176 hp)"
+hit-dice: "2d8+12d6+125 (213 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "23 (+4 armor, +1 deflection, +6 Dex, +2 natural), touch 17, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ghoul Monarch
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+12d6+125 (176 hp)
+- **Hit Dice**: 2d8+12d6+125 (213 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 23 (+4 armor, +1 deflection, +6 Dex, +2 natural), touch 17, flat-footed 17

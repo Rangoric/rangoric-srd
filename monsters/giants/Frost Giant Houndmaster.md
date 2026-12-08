@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Cold", "Giant"]
-hit-dice: "24d8+154 (262 hp)"
+hit-dice: "24d8+154 (346 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "28 (+7 armor, +1 deflection, +11 natural, –1 size), touch 10, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Frost Giant Houndmaster
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Cold, Giant)
-- **Hit Dice**: 24d8+154 (262 hp)
+- **Hit Dice**: 24d8+154 (346 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 28 (+7 armor, +1 deflection, +11 natural, –1 size), touch 10, flat-footed 28

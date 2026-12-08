@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "6d10+24 (61 hp)"
+hit-dice: "6d10+24 (84 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+9 armor, –1 Dex, +2 shield), touch 9, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Adventuring Blacksmith
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 6d10+24 (61 hp)
+- **Hit Dice**: 6d10+24 (84 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+9 armor, –1 Dex, +2 shield), touch 9, flat-footed 20

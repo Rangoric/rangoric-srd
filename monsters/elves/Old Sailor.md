@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+2 armor, +1 Dex), touch 11, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Old Sailor
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+2 armor, +1 Dex), touch 11, flat-footed 12

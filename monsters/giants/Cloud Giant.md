@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "16d8+96 (168 hp)"
+hit-dice: "16d8+96 (224 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "25 (+4 armor, +1 Dex, +12 natural, –2 size), touch 9, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Cloud Giant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 16d8+96 (168 hp)
+- **Hit Dice**: 16d8+96 (224 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 25 (+4 armor, +1 Dex, +12 natural, –2 size), touch 9, flat-footed 24

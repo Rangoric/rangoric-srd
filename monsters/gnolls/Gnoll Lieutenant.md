@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "2d8+5d10+19 (55 hp)"
+hit-dice: "2d8+5d10+19 (85 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+7 armor, +1 Dex, +1 natural, +1 shield), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Lieutenant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 2d8+5d10+19 (55 hp)
+- **Hit Dice**: 2d8+5d10+19 (85 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+7 armor, +1 Dex, +1 natural, +1 shield), touch 11, flat-footed 19

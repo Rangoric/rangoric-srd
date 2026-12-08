@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "–1"
 speed: "10 ft. (2 squares)"
 armor-class: "15 (–1 Dex, +6 natural), touch 9, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Violet Fungus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: –1
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 15 (–1 Dex, +6 natural), touch 9, flat-footed 15

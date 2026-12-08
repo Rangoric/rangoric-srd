@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "12d12+108 (191 hp)"
+hit-dice: "12d12+108 (252 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+10 armor, +1 deflection, +1 Dex, +1 dodge, –2 rage, +2 shield), touch 11, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Giant Slayer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 12d12+108 (191 hp)
+- **Hit Dice**: 12d12+108 (252 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+10 armor, +1 deflection, +1 Dex, +1 dodge, –2 rage, +2 shield), touch 11, flat-footed 21

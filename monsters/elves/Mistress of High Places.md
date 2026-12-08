@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "11d8+31 (84 hp)"
+hit-dice: "11d8+31 (119 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+7 armor, +1 deflection, +1 Dex, +1 dodge, +3 shield), touch 13, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mistress of High Places
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 11d8+31 (84 hp)
+- **Hit Dice**: 11d8+31 (119 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+7 armor, +1 deflection, +1 Dex, +1 dodge, +3 shield), touch 13, flat-footed 21

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "9d8+4d6+48 (106 hp)"
+hit-dice: "9d8+4d6+48 (144 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "23 (+4 armor, +2 deflection, +3 Dex, +1 natural, +3 shield), touch 15, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Nature Scholar
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 9d8+4d6+48 (106 hp)
+- **Hit Dice**: 9d8+4d6+48 (144 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 23 (+4 armor, +2 deflection, +3 Dex, +1 natural, +3 shield), touch 15, flat-footed 20

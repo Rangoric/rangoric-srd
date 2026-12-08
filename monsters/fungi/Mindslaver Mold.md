@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Plant"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+7"
 speed: "5 ft. (1 square), climb 5 ft."
 armor-class: "15 (+3 Dex, +1 dodge, +1 size), touch 15, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Mindslaver Mold
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +7
 - **Speed**: 5 ft. (1 square), climb 5 ft.
 - **Armor Class**: 15 (+3 Dex, +1 dodge, +1 size), touch 15, flat-footed 11

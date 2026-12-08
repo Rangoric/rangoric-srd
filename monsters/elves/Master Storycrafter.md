@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "10d6+7d8+17 (86 hp)"
+hit-dice: "10d6+7d8+17 (133 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "22 (+5 armor, +3 deflection, +2 Dex, +2 natural), touch 15, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Master Storycrafter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 10d6+7d8+17 (86 hp)
+- **Hit Dice**: 10d6+7d8+17 (133 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 22 (+5 armor, +3 deflection, +2 Dex, +2 natural), touch 15, flat-footed 20

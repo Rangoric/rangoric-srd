@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "9d10+49 (102 hp)"
+hit-dice: "9d10+49 (139 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "22 (+4 armor, +1 deflection, +1 Dex, +2 monk, +4 Wis), touch 18, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Steadfast Defender
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 9d10+49 (102 hp)
+- **Hit Dice**: 9d10+49 (139 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 22 (+4 armor, +1 deflection, +1 Dex, +2 monk, +4 Wis), touch 18, flat-footed 21

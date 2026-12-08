@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Fire", "Giant"]
-hit-dice: "15d8+6d10+153 (253 hp)"
+hit-dice: "15d8+6d10+153 (333 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "32 (+10 armor, +1 deflection, +8 natural, +4 shield, –1 size), touch 10, flat-footed 32"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Fire Giant Lieutenant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Fire, Giant)
-- **Hit Dice**: 15d8+6d10+153 (253 hp)
+- **Hit Dice**: 15d8+6d10+153 (333 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 32 (+10 armor, +1 deflection, +8 natural, +4 shield, –1 size), touch 10, flat-footed 32

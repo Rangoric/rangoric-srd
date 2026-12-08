@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 armor, +2 Dex, +2 natural), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Flind
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 armor, +2 Dex, +2 natural), touch 12, flat-footed 15

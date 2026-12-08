@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "18d10+100 (203 hp)"
+hit-dice: "18d10+100 (280 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "31 (+10 armor, +3 deflection, +2 Dex, +1 dodge, +5 natural), touch 16, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Golem-Breaker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 18d10+100 (203 hp)
+- **Hit Dice**: 18d10+100 (280 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 31 (+10 armor, +3 deflection, +2 Dex, +1 dodge, +5 natural), touch 16, flat-footed 28

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "5d6+10 (30 hp)"
+hit-dice: "5d6+10 (40 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +2 Dex, +1 dodge, +1 natural), touch 13, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Bramble Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 5d6+10 (30 hp)
+- **Hit Dice**: 5d6+10 (40 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +2 Dex, +1 dodge, +1 natural), touch 13, flat-footed 15

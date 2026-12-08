@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar", "Water"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), burrow 10 ft., swim 30 ft.; earth glide"
 armor-class: "16 (+6 natural), touch 10, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mud Elemental, Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar, Water)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), burrow 10 ft., swim 30 ft.; earth glide
 - **Armor Class**: 16 (+6 natural), touch 10, flat-footed 16

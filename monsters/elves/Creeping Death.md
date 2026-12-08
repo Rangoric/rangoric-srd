@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "15d8+25 (96 hp)"
+hit-dice: "15d8+25 (145 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "31 (+7 armor, +2 deflection, +3 Dex, +1 dodge, +5 natural, +3 shield), touch 16, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Creeping Death
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 15d8+25 (96 hp)
+- **Hit Dice**: 15d8+25 (145 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 31 (+7 armor, +2 deflection, +3 Dex, +1 dodge, +5 natural, +3 shield), touch 16, flat-footed 27

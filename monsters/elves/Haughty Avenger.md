@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "3d10 (21 hp)"
+hit-dice: "3d10 (30 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+5 armor, +2 Dex, +1 shield), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Haughty Avenger
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 3d10 (21 hp)
+- **Hit Dice**: 3d10 (30 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+5 armor, +2 Dex, +1 shield), touch 12, flat-footed 16

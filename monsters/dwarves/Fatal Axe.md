@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "10d8+10d8+90 (183 hp)"
+hit-dice: "10d8+10d8+90 (250 hp)"
 initiative: "+0"
 speed: "25 ft. (5 squares)"
 armor-class: "24 (+9 armor, +2 deflection, +1 insight, +2 natural), touch 13, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fatal Axe
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 10d8+10d8+90 (183 hp)
+- **Hit Dice**: 10d8+10d8+90 (250 hp)
 - **Initiative**: +0
 - **Speed**: 25 ft. (5 squares)
 - **Armor Class**: 24 (+9 armor, +2 deflection, +1 insight, +2 natural), touch 13, flat-footed 24

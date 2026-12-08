@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "10d8+68 (113 hp)"
+hit-dice: "10d8+68 (148 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+5 armor, +3 Dex, +2 natural), touch 13, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Masked Murderer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 10d8+68 (113 hp)
+- **Hit Dice**: 10d8+68 (148 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+5 armor, +3 Dex, +2 natural), touch 13, flat-footed 17

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar"]
-hit-dice: "8d10+48 (92 hp)"
+hit-dice: "8d10+48 (128 hp)"
 initiative: "+10"
 speed: "20 ft. (4 squares), fly 20 ft. (good)"
 armor-class: "22 (+6 Dex, +1 dodge, +5 natural), touch 17, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mihstu
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar)
-- **Hit Dice**: 8d10+48 (92 hp)
+- **Hit Dice**: 8d10+48 (128 hp)
 - **Initiative**: +10
 - **Speed**: 20 ft. (4 squares), fly 20 ft. (good)
 - **Armor Class**: 22 (+6 Dex, +1 dodge, +5 natural), touch 17, flat-footed 15

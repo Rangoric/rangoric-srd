@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "15d8+90 (157 hp)"
+hit-dice: "15d8+90 (210 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares) (40 ft. without armor)"
 armor-class: "26 (+4 armor, +4 deflection, +2 Dex, +8 natural, –2 size), touch 14, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Taiga Giant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 15d8+90 (157 hp)
+- **Hit Dice**: 15d8+90 (210 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares) (40 ft. without armor)
 - **Armor Class**: 26 (+4 armor, +4 deflection, +2 Dex, +8 natural, –2 size), touch 14, flat-footed 24

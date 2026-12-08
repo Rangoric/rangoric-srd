@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "19d8+114 (199 hp)"
+hit-dice: "19d8+114 (266 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares), swim 40 ft. (35 ft., swim 30 ft. in armor)"
 armor-class: "28 (+6 armor, +2 Dex, +12 natural, –2 size), touch 10, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Storm Giant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 19d8+114 (199 hp)
+- **Hit Dice**: 19d8+114 (266 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares), swim 40 ft. (35 ft., swim 30 ft. in armor)
 - **Armor Class**: 28 (+6 armor, +2 Dex, +12 natural, –2 size), touch 10, flat-footed 26

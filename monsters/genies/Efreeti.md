@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Fire"]
-hit-dice: "10d10+40 (95 hp)"
+hit-dice: "10d10+40 (140 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 40 ft. (perfect)"
 armor-class: "21 (+3 Dex, +1 dodge, +8 natural, –1 size), touch 13, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Efreeti
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Fire)
-- **Hit Dice**: 10d10+40 (95 hp)
+- **Hit Dice**: 10d10+40 (140 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 40 ft. (perfect)
 - **Armor Class**: 21 (+3 Dex, +1 dodge, +8 natural, –1 size), touch 13, flat-footed 17

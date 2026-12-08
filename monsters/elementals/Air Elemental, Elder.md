@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar"]
-hit-dice: "16d10+64 (152 hp)"
+hit-dice: "16d10+64 (224 hp)"
 initiative: "+15"
 speed: "fly 100 ft. (perfect)"
 armor-class: "28 (+11 Dex, +1 dodge, +8 natural, –2 size), touch 20, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Air Elemental, Elder
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar)
-- **Hit Dice**: 16d10+64 (152 hp)
+- **Hit Dice**: 16d10+64 (224 hp)
 - **Initiative**: +15
 - **Speed**: fly 100 ft. (perfect)
 - **Armor Class**: 28 (+11 Dex, +1 dodge, +8 natural, –2 size), touch 20, flat-footed 16

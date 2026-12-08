@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "15d10+20 (106 hp)"
+hit-dice: "15d10+20 (170 hp)"
 initiative: "+7"
 speed: "70 ft. (14 squares)"
 armor-class: "28 (+4 armor, +1 deflection, +3 Dex, +1 dodge, +3 monk, +2 natural, +4 Wis), touch 22, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Improvised Hurler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 15d10+20 (106 hp)
+- **Hit Dice**: 15d10+20 (170 hp)
 - **Initiative**: +7
 - **Speed**: 70 ft. (14 squares)
 - **Armor Class**: 28 (+4 armor, +1 deflection, +3 Dex, +1 dodge, +3 monk, +2 natural, +4 Wis), touch 22, flat-footed 24

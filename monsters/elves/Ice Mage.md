@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "14d6+28 (79 hp)"
+hit-dice: "14d6+28 (112 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +2 natural), touch 15, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Ice Mage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 14d6+28 (79 hp)
+- **Hit Dice**: 14d6+28 (112 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +2 natural), touch 15, flat-footed 18

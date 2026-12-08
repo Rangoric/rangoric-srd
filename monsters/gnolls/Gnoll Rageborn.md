@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "2d8+2d12+22 (49 hp)"
+hit-dice: "2d8+2d12+22 (62 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+6 armor, +1 Dex, +1 natural, –2 rage), touch 9, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Rageborn
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 2d8+2d12+22 (49 hp)
+- **Hit Dice**: 2d8+2d12+22 (62 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+6 armor, +1 Dex, +1 natural, –2 rage), touch 9, flat-footed 15

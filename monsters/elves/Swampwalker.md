@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "9d10+27 (81 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +1 Dex, +3 natural), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Swampwalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 9d10+27 (81 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +1 Dex, +3 natural), touch 12, flat-footed 18

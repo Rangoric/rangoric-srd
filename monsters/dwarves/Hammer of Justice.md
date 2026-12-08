@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "5d10+30 (62 hp)"
+hit-dice: "5d10+30 (80 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+8 armor, –1 Dex, +2 shield), touch 9, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Hammer of Justice
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 5d10+30 (62 hp)
+- **Hit Dice**: 5d10+30 (80 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+8 armor, –1 Dex, +2 shield), touch 9, flat-footed 19

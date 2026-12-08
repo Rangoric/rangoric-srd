@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "20d12+280 (415 hp)"
+hit-dice: "20d12+280 (520 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "24 (+7 armor, +2 Dex, –2 rage, +7 shield), touch 10, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Scarred Wanderer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 20d12+280 (415 hp)
+- **Hit Dice**: 20d12+280 (520 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 24 (+7 armor, +2 Dex, –2 rage, +7 shield), touch 10, flat-footed 22

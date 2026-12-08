@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Augmented Animal", "Good", "Extraplanar"]
-hit-dice: "2d10+6 (17 hp)"
+hit-dice: "2d10+6 (26 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Foo Dog
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Augmented Animal, Good, Extraplanar)
-- **Hit Dice**: 2d10+6 (17 hp)
+- **Hit Dice**: 2d10+6 (26 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "8d6+10 (40 hp)"
+hit-dice: "8d6+10 (58 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +3 Dex, +1 natural), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Seductive Enchanter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 8d6+10 (40 hp)
+- **Hit Dice**: 8d6+10 (58 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +3 Dex, +1 natural), touch 14, flat-footed 16

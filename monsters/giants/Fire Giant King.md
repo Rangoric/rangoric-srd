@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Fire", "Giant"]
-hit-dice: "15d8+10d10+260 (382 hp)"
+hit-dice: "15d8+10d10+260 (480 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "34 (+11 armor, +3 deflection, –2 Dex, +13 natural, –1 size), touch 10, flat-footed 34"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Fire Giant King
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Fire, Giant)
-- **Hit Dice**: 15d8+10d10+260 (382 hp)
+- **Hit Dice**: 15d8+10d10+260 (480 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 34 (+11 armor, +3 deflection, –2 Dex, +13 natural, –1 size), touch 10, flat-footed 34

@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/giant-ants/Giant Ant|Giant Ant]]"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares), climb 20 ft., fly 30 ft. (average)"
 armor-class: "21 (+2 Dex, +9 natural), touch 12, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-12-04
 # Giant Ant, Drone
 
 - Medium Vermin
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares), climb 20 ft., fly 30 ft. (average)
 - **Armor Class**: 21 (+2 Dex, +9 natural), touch 12, flat-footed 19

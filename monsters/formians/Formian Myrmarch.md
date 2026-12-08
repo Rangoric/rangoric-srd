@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Lawful", "Extraplanar"]
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+8 (+12 with hive mind)"
 speed: "50 ft. (10 squares)"
 armor-class: "27 (+2 deflection, +4 Dex, +1 dodge, +11 natural, –1 size), touch 16, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Formian Myrmarch
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Lawful, Extraplanar)
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +8 (+12 with hive mind)
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 27 (+2 deflection, +4 Dex, +1 dodge, +11 natural, –1 size), touch 16, flat-footed 22

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "14d8+84 (147 hp)"
+hit-dice: "14d8+84 (196 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares) (30 ft. in armor)"
 armor-class: "25 (+4 armor, +2 Dex, +10 natural, –1 size), touch 11, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ash Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 14d8+84 (147 hp)
+- **Hit Dice**: 14d8+84 (196 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares) (30 ft. in armor)
 - **Armor Class**: 25 (+4 armor, +2 Dex, +10 natural, –1 size), touch 11, flat-footed 23

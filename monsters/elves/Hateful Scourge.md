@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "17d8+78 (158 hp)"
+hit-dice: "17d8+78 (214 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (+10 armor, +2 deflection, +1 Dex, +1 insight, +4 shield), touch 14, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Hateful Scourge
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 17d8+78 (158 hp)
+- **Hit Dice**: 17d8+78 (214 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 28 (+10 armor, +2 deflection, +1 Dex, +1 insight, +4 shield), touch 14, flat-footed 27

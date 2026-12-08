@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "10d6+10d12+120 (222 hp)"
+hit-dice: "10d6+10d12+120 (300 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 90 ft. (average)"
 armor-class: "32 (+4 armor, +3 deflection, +3 Dex, +1 dodge, +1 insight, +10 natural), touch 18, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Ice Maiden
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 10d6+10d12+120 (222 hp)
+- **Hit Dice**: 10d6+10d12+120 (300 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (average)
 - **Armor Class**: 32 (+4 armor, +3 deflection, +3 Dex, +1 dodge, +1 insight, +10 natural), touch 18, flat-footed 28

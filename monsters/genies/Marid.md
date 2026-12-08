@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Water"]
-hit-dice: "12d10+48 (114 hp)"
+hit-dice: "12d10+48 (168 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares), swim 60 ft."
 armor-class: "23 (+4 Dex, +1 dodge, +9 natural, –1 size), touch 14, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Marid
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Water)
-- **Hit Dice**: 12d10+48 (114 hp)
+- **Hit Dice**: 12d10+48 (168 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares), swim 60 ft.
 - **Armor Class**: 23 (+4 Dex, +1 dodge, +9 natural, –1 size), touch 14, flat-footed 18

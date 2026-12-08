@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar", "Water"]
-hit-dice: "16d10+64 (152 hp)"
+hit-dice: "16d10+64 (224 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), burrow 10 ft., swim 30 ft.; earth glide"
 armor-class: "23 (+5 Dex, +1 dodge, +9 natural, –2 size), touch 14, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mud Elemental, Elder
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar, Water)
-- **Hit Dice**: 16d10+64 (152 hp)
+- **Hit Dice**: 16d10+64 (224 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), burrow 10 ft., swim 30 ft.; earth glide
 - **Armor Class**: 23 (+5 Dex, +1 dodge, +9 natural, –2 size), touch 14, flat-footed 17

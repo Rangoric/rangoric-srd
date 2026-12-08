@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "12d8+58 (112 hp)"
+hit-dice: "12d8+58 (154 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+4 armor, +1 deflection, +4 Dex, +3 natural), touch 15, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Ancient Gravedigger
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 12d8+58 (112 hp)
+- **Hit Dice**: 12d8+58 (154 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+4 armor, +1 deflection, +4 Dex, +3 natural), touch 15, flat-footed 18

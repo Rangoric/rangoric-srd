@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Elemental", "Extraplanar", "Fire"]
-hit-dice: "16d10+64 (152 hp)"
+hit-dice: "16d10+64 (224 hp)"
 initiative: "+13"
 speed: "60 ft. (12 squares)"
 armor-class: "26 (+9 Dex, +1 dodge, +8 natural, –2 size), touch 18, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Fire Elemental, Elder
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Elemental, Extraplanar, Fire)
-- **Hit Dice**: 16d10+64 (152 hp)
+- **Hit Dice**: 16d10+64 (224 hp)
 - **Initiative**: +13
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 26 (+9 Dex, +1 dodge, +8 natural, –2 size), touch 18, flat-footed 16

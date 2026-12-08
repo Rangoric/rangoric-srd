@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar", "Fire"]
-hit-dice: "13d10+52 (123 hp)"
+hit-dice: "13d10+52 (182 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), burrow 20 ft.; earth glide"
 armor-class: "19 (–1 Dex, +12 natural, –2 size), touch 7, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Magma Elemental, Greater
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar, Fire)
-- **Hit Dice**: 13d10+52 (123 hp)
+- **Hit Dice**: 13d10+52 (182 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), burrow 20 ft.; earth glide
 - **Armor Class**: 19 (–1 Dex, +12 natural, –2 size), touch 7, flat-footed 19

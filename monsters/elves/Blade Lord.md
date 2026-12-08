@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "20d8+80 (173 hp)"
+hit-dice: "20d8+80 (240 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (+8 armor, +3 deflection, +6 Dex, +1 dodge, +1 natural, +1 shield), touch 20, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Blade Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 20d8+80 (173 hp)
+- **Hit Dice**: 20d8+80 (240 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (+8 armor, +3 deflection, +6 Dex, +1 dodge, +1 natural, +1 shield), touch 20, flat-footed 23

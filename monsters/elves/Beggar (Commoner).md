@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "1d6+1 (4 hp)"
+hit-dice: "1d6+1 (7 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+2 Dex), touch 12, flat-footed 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Beggar (Commoner)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 1d6+1 (4 hp)
+- **Hit Dice**: 1d6+1 (7 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+2 Dex), touch 12, flat-footed 10

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "20d8+180 (270 hp)"
+hit-dice: "20d8+180 (340 hp)"
 initiative: "+0"
 speed: "35 ft. (7 squares) (50 ft. without armor); air walk"
 armor-class: "30 (+9 armor, +15 natural, –4 size), touch 6, flat-footed 30"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Rune Giant
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 20d8+180 (270 hp)
+- **Hit Dice**: 20d8+180 (340 hp)
 - **Initiative**: +0
 - **Speed**: 35 ft. (7 squares) (50 ft. without armor); air walk
 - **Armor Class**: 30 (+9 armor, +15 natural, –4 size), touch 6, flat-footed 30

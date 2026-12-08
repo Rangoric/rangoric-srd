@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "2d8+9 (21 hp)"
+hit-dice: "2d8+9 (25 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+5 armor; +4 dodge vs. giants), touch 10, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # War Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 2d8+9 (21 hp)
+- **Hit Dice**: 2d8+9 (25 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+5 armor; +4 dodge vs. giants), touch 10, flat-footed 15

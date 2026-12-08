@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar", "Fire"]
-hit-dice: "16d10+64 (152 hp)"
+hit-dice: "16d10+64 (224 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), burrow 20 ft.; earth glide"
 armor-class: "25 (–1 Dex, +18 natural, –2 size), touch 7, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Magma Elemental, Elder
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar, Fire)
-- **Hit Dice**: 16d10+64 (152 hp)
+- **Hit Dice**: 16d10+64 (224 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), burrow 20 ft.; earth glide
 - **Armor Class**: 25 (–1 Dex, +18 natural, –2 size), touch 7, flat-footed 25

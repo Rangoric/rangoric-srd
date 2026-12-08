@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "6d6+12 (35 hp)"
+hit-dice: "6d6+12 (48 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +1 deflection, +2 Dex, +1 dodge), touch 14, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Storm Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 6d6+12 (35 hp)
+- **Hit Dice**: 6d6+12 (48 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +1 deflection, +2 Dex, +1 dodge), touch 14, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar", "Incorporeal"]
-hit-dice: "5d10 (27 hp)"
+hit-dice: "5d10 (50 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 30 ft. (good)"
 armor-class: "18 (+4 deflection, +3 Dex, +1 size), touch 18, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Comozant Wyrd
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar, Incorporeal)
-- **Hit Dice**: 5d10 (27 hp)
+- **Hit Dice**: 5d10 (50 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 30 ft. (good)
 - **Armor Class**: 18 (+4 deflection, +3 Dex, +1 size), touch 18, flat-footed 15

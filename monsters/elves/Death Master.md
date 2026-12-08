@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "5d8+5d6+7d6+100 (182 hp)"
+hit-dice: "5d8+5d6+7d6+100 (212 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (+12 armor, +3 deflection, +3 natural), touch 13, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Death Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 5d8+5d6+7d6+100 (182 hp)
+- **Hit Dice**: 5d8+5d6+7d6+100 (212 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 28 (+12 armor, +3 deflection, +3 natural), touch 13, flat-footed 28

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Plant"
-hit-dice: "6d8+12 (39 hp)"
+hit-dice: "6d8+12 (60 hp)"
 initiative: "+0"
 speed: "10 ft. (2 squares)"
 armor-class: "17 (+6 natural, +1 size), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Phycomid
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 6d8+12 (39 hp)
+- **Hit Dice**: 6d8+12 (60 hp)
 - **Initiative**: +0
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 17 (+6 natural, +1 size), touch 11, flat-footed 17

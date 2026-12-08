@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "3d8+7d6+10d6+87 (163 hp)"
+hit-dice: "3d8+7d6+10d6+87 (213 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+5 armor, +3 deflection, +4 Dex, +1 natural), touch 17, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # God Stealer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 3d8+7d6+10d6+87 (163 hp)
+- **Hit Dice**: 3d8+7d6+10d6+87 (213 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+5 armor, +3 deflection, +4 Dex, +1 natural), touch 17, flat-footed 19

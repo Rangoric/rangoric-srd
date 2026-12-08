@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "16d10+80 (172 hp)"
+hit-dice: "16d10+80 (240 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "29 (+9 armor, +1 deflection, +5 Dex, +4 natural), touch 16, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dwarven Arbalester
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 16d10+80 (172 hp)
+- **Hit Dice**: 16d10+80 (240 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 29 (+9 armor, +1 deflection, +5 Dex, +4 natural), touch 16, flat-footed 24

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "13 (–2 Dex, +5 natural), touch 8, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Grothlut
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 13 (–2 Dex, +5 natural), touch 8, flat-footed 13

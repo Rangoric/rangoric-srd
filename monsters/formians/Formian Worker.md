@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Lawful", "Extraplanar"]
-hit-dice: "1d10+1 (6 hp)"
+hit-dice: "1d10+1 (11 hp)"
 initiative: "+0 (+4 with hive mind)"
 speed: "40 ft. (8 squares), burrow 10 ft."
 armor-class: "12 (+1 natural, +1 size), touch 11, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Formian Worker
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Lawful, Extraplanar)
-- **Hit Dice**: 1d10+1 (6 hp)
+- **Hit Dice**: 1d10+1 (11 hp)
 - **Initiative**: +0 (+4 with hive mind)
 - **Speed**: 40 ft. (8 squares), burrow 10 ft.
 - **Armor Class**: 12 (+1 natural, +1 size), touch 11, flat-footed 12
