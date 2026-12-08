@@ -238,7 +238,7 @@ This section summarizes the statistics that determine success in combat, and the
 
 An attack roll represents your attempt to strike your opponent on your turn in a round. When you make an attack roll, you roll a d20 and add your attack bonus. (Other modifiers may also apply to this roll.) If your result equals or beats the target’s Armor Class, you hit and deal damage. An attack that names another defense, such as touch AC or a saving throw's defense, is compared with that instead.
 
-**Automatic Misses and Hits**: A natural 1 (the d20 comes up 1) on an attack roll is always a miss. A natural 20 (the d20 comes up 20) is always a hit. A natural 20 is also a threat—a possible critical hit.
+**Automatic Misses and Hits**: A natural 1 (the d20 comes up 1) on an attack roll is always a miss. A natural 20 (the d20 comes up 20) is always a hit. A natural 20 is also a threat—a possible critical hit. This doesn’t apply to a [[rangoric-srd/combat/Combat Actions#^critical-hits|critical roll]].
 
 ##### Attack Bonus
 

@@ -172,7 +172,7 @@ _Dealing Lethal Damage_: You can specify that your unarmed strike will deal leth
 
 Your attack roll is 1d20 + your attack bonus with the weapon you’re using. If the result is at least as high as the target’s AC, you hit and deal damage.
 
-**Automatic Misses and Hits**: A natural 1 (the d20 comes up 1) on the attack roll is always a miss. A natural 20 (the d20 comes up 20) is always a hit. A natural 20 is also a threat—a possible critical hit. ^automatic-misses-and-hits
+**Automatic Misses and Hits**: A natural 1 (the d20 comes up 1) on the attack roll is always a miss. A natural 20 (the d20 comes up 20) is always a hit. A natural 20 is also a threat—a possible critical hit. This doesn’t apply to a [[rangoric-srd/combat/Combat Actions#^critical-hits|critical roll]]. ^automatic-misses-and-hits
 
 **Damage Rolls**: If the attack roll result equals or exceeds the target’s AC, the attack hits and you deal damage. Roll the appropriate damage for your weapon. Damage is deducted from the target’s current hit points. ^damage-rolls
 
@@ -186,7 +186,7 @@ _Precise Shot_: If you have the Precise Shot feat you don’t take this penalty.
 
 **Fighting Defensively as a Standard Action**: You can choose to fight defensively when attacking. If you do so, you take a –4 penalty on all attacks in a round to gain a +2 dodge bonus to AC until the start of your next turn. ^fighting-defensively-as-a-standard-action
 
-**Critical Hits**: When you make an attack roll and get a natural 20 (the d20 shows 20), you hit regardless of your target’s Armor Class, and you have scored a threat. The hit might be a critical hit (or “crit”). To find out if it’s a critical hit, you immediately make a critical roll — another attack roll with all the same modifiers as the attack roll you just made. If the critical roll also results in a hit against the target’s AC, your original hit is a critical hit. (The critical roll just needs to hit to give you a crit. It doesn’t need to come up 20 again.) If the critical roll is a miss, then your hit is just a regular hit. ^critical-hits
+**Critical Hits**: When you make an attack roll and get a natural 20 (the d20 shows 20), you hit regardless of your target’s Armor Class, and you have scored a threat. The hit might be a critical hit (or “crit”). To find out if it’s a critical hit, you immediately make a critical roll — another attack roll with all the same modifiers as the attack roll you just made. If the critical roll’s total also equals or beats the same defense the attack roll was compared with (the target’s AC, unless the attack names another), your original hit is a critical hit. (The critical roll just needs to reach that defense. A natural 20 on it doesn’t confirm by itself, and a natural 1 doesn’t fail by itself.) If the critical roll is a miss, then your hit is just a regular hit. ^critical-hits
 
 A critical hit means that you roll your damage more than once, with all your usual bonuses, and add the rolls together. Unless otherwise specified, the threat range for a critical hit on an attack roll is 20, and the multiplier is x2.
 
