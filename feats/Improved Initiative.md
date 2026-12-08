@@ -7,7 +7,7 @@ tags: [fighter-bonus]
 cards:
   - id: improved-initiative
     name: "Improved Initiative"
-    tags: [feat, fighter-bonus]
+    tags: [feat, fighter-bonus, unique]
     on: Initiative
     type: untyped
     magnitude: 4

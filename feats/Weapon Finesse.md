@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: weapon-finesse
     name: "Weapon Finesse"
-    tags: [feat, fighter-bonus]
+    tags: [feat, fighter-bonus, unique]
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1

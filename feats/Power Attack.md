@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: power-attack
     name: "Power Attack"
-    tags: [feat, fighter-bonus]
+    tags: [feat, fighter-bonus, unique]
     prerequisites:
       - query: query-strength
         minimum: 13

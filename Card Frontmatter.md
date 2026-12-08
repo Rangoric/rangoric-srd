@@ -81,7 +81,7 @@ cards:
 
   ```yaml
   - id: cleave
-    tags: [feat, fighter-bonus]
+    tags: [feat, fighter-bonus, unique]
     prerequisites:
       - query: query-strength
         minimum: 13
@@ -92,6 +92,8 @@ cards:
     steps:
       - count-cards-by-template: power-attack
   ```
+
+- **`unique`** (a tag): a character has at most one card made from the template among the cards queries see; a carried copy (in an inventory or a backpack, see `applies-to-parent`) doesn't count. Adding or moving a card that would make a second one count is refused, as a starting card too. Level cards are unique; a feat that can be taken again leaves the tag off. A card whose own starting cards would give two that count is `repeated_unique`.
 
 - **`overrides`**: on a query card, the id of a shared query it stands in for. A card on a character switches it on with an effect `override: <its id>`, which counts like any effect (not while carried, and with `for` or `for-tags` only for the attacks it matches). The override's own `prerequisites` must also hold, checked each time the shared query is asked, not only when a card is added. Asking the shared query then gives the highest of its own answer and every override's that is switched on and met; a tie with the shared answer keeps the shared answer, so an override only ever raises a value; two tied overrides give the same answer, and the breakdown names the one whose card comes first on the character. `prerequisites` on a query card are read only on an override; on any other query card they are never checked. Build an override from the existing parts with `add-query` steps, never from the query it overrides: an override reading its own shared query, directly or through other queries or its prerequisites, is `query_cycle`. An empty `overrides`, or one that isn't text, is `bad_override`; one naming no usable query card is `unknown_query`, and one naming another override is `bad_override`; each skips the card. An `override` effect naming a card without `overrides`, or beside bonus or limit keys in the same effect, is `bad_override`; the card loads, and that effect does nothing:
 
@@ -291,7 +293,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 ## Checking edits
 
-`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
 It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step naming no card, and `bad_override`.
 

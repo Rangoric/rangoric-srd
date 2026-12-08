@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: dodge
     name: "Dodge"
-    tags: [feat, fighter-bonus]
+    tags: [feat, fighter-bonus, unique]
     prerequisites:
       - query: query-dexterity
         minimum: 13
