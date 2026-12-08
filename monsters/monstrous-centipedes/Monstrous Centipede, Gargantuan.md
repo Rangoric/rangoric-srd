@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-centipedes/Monstrous Centipede|Monstrous Centipede]]"
 size: "Gargantuan"
 creature-type: "Vermin"
-hit-dice: "12d8+12 (66 hp)"
+hit-dice: "12d8+12 (108 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "18 (–4 size, +2 Dex, +10 natural), touch 8, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Centipede, Gargantuan
 
 - Gargantuan Vermin
-- **Hit Dice**: 12d8+12 (66 hp)
+- **Hit Dice**: 12d8+12 (108 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 18 (–4 size, +2 Dex, +10 natural), touch 8, flat-footed 16

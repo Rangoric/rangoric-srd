@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "4d8+16 (34 hp)"
+hit-dice: "4d8+16 (48 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "16 (+2 Dex, +5 natural, –1 size), touch 11, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Megaloceros
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 4d8+16 (34 hp)
+- **Hit Dice**: 4d8+16 (48 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 16 (+2 Dex, +5 natural, –1 size), touch 11, flat-footed 14

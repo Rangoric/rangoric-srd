@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Earth"
   - "Extraplanar"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares), fly 40 ft. (average)"
 armor-class: "16 (+1 size, –1 Dex, +6 natural), touch 10, flat-footed 16"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Earth Mephit
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^earth|Earth]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (average)
 - **Armor Class**: 16 (+1 size, –1 Dex, +6 natural), touch 10, flat-footed 16

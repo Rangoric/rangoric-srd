@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "25d8+250 (362 hp)"
+hit-dice: "25d8+250 (450 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), fly 60 ft. (average), swim 40 ft."
 armor-class: "36 (+1 Dex, +27 natural, –2 size), touch 9, flat-footed 35"
@@ -35,7 +35,7 @@ pi-review: 2026-11-24
 # Star-Spawn of Cthulhu
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 25d8+250 (362 hp)
+- **Hit Dice**: 25d8+250 (450 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (average), swim 40 ft.
 - **Armor Class**: 36 (+1 Dex, +27 natural, –2 size), touch 9, flat-footed 35

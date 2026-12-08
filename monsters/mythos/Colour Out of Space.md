@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Ooze"
 subtypes: ["Incorporeal"]
-hit-dice: "12d8+72 (126 hp)"
+hit-dice: "12d8+72 (168 hp)"
 initiative: "+12"
 speed: "30 ft. (6 squares), fly 50 ft. (perfect)"
 armor-class: "23 (+6 deflection, +8 Dex, +1 dodge, –2 size), touch 23, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Colour Out of Space
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Incorporeal)
-- **Hit Dice**: 12d8+72 (126 hp)
+- **Hit Dice**: 12d8+72 (168 hp)
 - **Initiative**: +12
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (perfect)
 - **Armor Class**: 23 (+6 deflection, +8 Dex, +1 dodge, –2 size), touch 23, flat-footed 14

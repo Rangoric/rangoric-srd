@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "3d10+9 (30 hp)"
+hit-dice: "3d10+9 (39 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+4 armor, –1 Dex), touch 9, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Orc Sergeant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 3d10+9 (30 hp)
+- **Hit Dice**: 3d10+9 (39 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+4 armor, –1 Dex), touch 9, flat-footed 13

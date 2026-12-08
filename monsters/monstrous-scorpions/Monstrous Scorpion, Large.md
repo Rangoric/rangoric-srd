@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+0"
 speed: "50 ft. (10 squares)"
 armor-class: "16 (+7 armor, –1 size), touch 9, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Monstrous Scorpion, Large
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +0
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 16 (+7 armor, –1 size), touch 9, flat-footed 16

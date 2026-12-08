@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
 subtypes: ["Extraplanar"]
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "24 (+2 Dex, +13 natural, –1 size), touch 11, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Spawn of Yog-Sothoth
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Extraplanar)
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 24 (+2 Dex, +13 natural, –1 size), touch 11, flat-footed 22

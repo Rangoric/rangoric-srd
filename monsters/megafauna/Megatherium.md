@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), climb 10 ft."
 armor-class: "18 (+10 natural, –2 size), touch 8, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Megatherium
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), climb 10 ft.
 - **Armor Class**: 18 (+10 natural, –2 size), touch 8, flat-footed 18

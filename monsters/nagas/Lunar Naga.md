@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "8d8+32 (68 hp)"
+hit-dice: "8d8+32 (96 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+4 Dex, +1 dodge, +6 natural, –1 size), touch 14, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Lunar Naga
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 8d8+32 (68 hp)
+- **Hit Dice**: 8d8+32 (96 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+4 Dex, +1 dodge, +6 natural, –1 size), touch 14, flat-footed 15

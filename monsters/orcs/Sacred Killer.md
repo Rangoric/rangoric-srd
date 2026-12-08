@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "1d8+6d8+2d8+24 (68 hp)"
+hit-dice: "1d8+6d8+2d8+24 (96 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 armor, +5 Dex, +1 dodge), touch 16, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sacred Killer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 1d8+6d8+2d8+24 (68 hp)
+- **Hit Dice**: 1d8+6d8+2d8+24 (96 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 armor, +5 Dex, +1 dodge), touch 16, flat-footed 14

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "11d12+65 (142 hp)"
+hit-dice: "11d12+65 (197 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+5 armor, +4 Dex, –2 rage), touch 12, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Double Axe Fury
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 11d12+65 (142 hp)
+- **Hit Dice**: 11d12+65 (197 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+5 armor, +4 Dex, –2 rage), touch 12, flat-footed 13

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "10d10+25 (83 hp)"
+hit-dice: "10d10+25 (125 hp)"
 initiative: "+5"
 speed: "60 ft. (12 squares)"
 armor-class: "21 (+2 armor, +1 Dex, +1 dodge, +2 monk, +2 natural, +3 Wis), touch 17, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cautious Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 10d10+25 (83 hp)
+- **Hit Dice**: 10d10+25 (125 hp)
 - **Initiative**: +5
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 21 (+2 armor, +1 Dex, +1 dodge, +2 monk, +2 natural, +3 Wis), touch 17, flat-footed 19

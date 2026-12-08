@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "12d8+60 (114 hp)"
+hit-dice: "12d8+60 (156 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "24 (+6 Dex, +9 natural, –1 size), touch 15, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Guardian Naga
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 12d8+60 (114 hp)
+- **Hit Dice**: 12d8+60 (156 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 24 (+6 Dex, +9 natural, –1 size), touch 15, flat-footed 18

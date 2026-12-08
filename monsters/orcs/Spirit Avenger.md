@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "4d12+6d6+7d10+48 (139 hp)"
+hit-dice: "4d12+6d6+7d10+48 (202 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "25 (+5 armor, +3 deflection, +4 Dex, +1 dodge, +2 natural), touch 18, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Spirit Avenger
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 4d12+6d6+7d10+48 (139 hp)
+- **Hit Dice**: 4d12+6d6+7d10+48 (202 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 25 (+5 armor, +3 deflection, +4 Dex, +1 dodge, +2 natural), touch 18, flat-footed 20

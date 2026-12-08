@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "4d8+5d10+41 (86 hp)"
+hit-dice: "4d8+5d10+41 (123 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+5 armor, +1 deflection, +1 Dex, +5 natural, –1 size), touch 11, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre Mancatcher
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 4d8+5d10+41 (86 hp)
+- **Hit Dice**: 4d8+5d10+41 (123 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+5 armor, +1 deflection, +1 Dex, +5 natural, –1 size), touch 11, flat-footed 20

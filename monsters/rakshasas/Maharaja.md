@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native", "Rakshasa", "Shapechanger"]
-hit-dice: "20d10+200 (310 hp)"
+hit-dice: "20d10+200 (400 hp)"
 initiative: "+13"
 speed: "40 ft. (8 squares), fly 30 ft. (good)"
 armor-class: "37 (+4 deflection, +9 Dex, +1 dodge, +13 natural), touch 24, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Maharaja
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Rakshasa, Shapechanger)
-- **Hit Dice**: 20d10+200 (310 hp)
+- **Hit Dice**: 20d10+200 (400 hp)
 - **Initiative**: +13
 - **Speed**: 40 ft. (8 squares), fly 30 ft. (good)
 - **Armor Class**: 37 (+4 deflection, +9 Dex, +1 dodge, +13 natural), touch 24, flat-footed 27

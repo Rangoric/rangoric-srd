@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "12d6+58 (102 hp)"
+hit-dice: "12d6+58 (130 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+4 armor, +1 deflection), touch 11, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Toothy Transmuter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 12d6+58 (102 hp)
+- **Hit Dice**: 12d6+58 (130 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+4 armor, +1 deflection), touch 11, flat-footed 15

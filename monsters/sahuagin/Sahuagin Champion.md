@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+7d12+61 (123 hp)"
+hit-dice: "2d10+7d12+61 (165 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), swim 60 ft."
 armor-class: "23 (+3 armor, +3 Dex, +7 natural, –2 rage, +2 shield), touch 11, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 2d10+7d12+61 (123 hp)
+- **Hit Dice**: 2d10+7d12+61 (165 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), swim 60 ft.
 - **Armor Class**: 23 (+3 armor, +3 Dex, +7 natural, –2 rage, +2 shield), touch 11, flat-footed 20

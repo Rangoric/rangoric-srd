@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Aberration"
 subtypes: ["Chaotic", "Evil", "Great Old One"]
-hit-dice: "36d8+612 (774 hp)"
+hit-dice: "36d8+612 (900 hp)"
 initiative: "+15"
 speed: "60 ft. (12 squares), fly 200 ft. (average), swim 60 ft."
 armor-class: "49 (+12 deflection, +5 Dex, +10 insight, +20 natural, –8 size), touch 29, flat-footed 44"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Cthulhu
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Chaotic, Evil, Great Old One)
-- **Hit Dice**: 36d8+612 (774 hp)
+- **Hit Dice**: 36d8+612 (900 hp)
 - **Initiative**: +15
 - **Speed**: 60 ft. (12 squares), fly 200 ft. (average), swim 60 ft.
 - **Armor Class**: 49 (+12 deflection, +5 Dex, +10 insight, +20 natural, –8 size), touch 29, flat-footed 44

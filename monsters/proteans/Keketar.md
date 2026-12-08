@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Extraplanar", "Protean", "Shapechanger"]
-hit-dice: "23d10+161 (287 hp)"
+hit-dice: "23d10+161 (391 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), fly 40 ft. (perfect), swim 40 ft."
 armor-class: "32 (+5 Dex, +18 natural, –1 size), touch 14, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Keketar
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Extraplanar, Protean, Shapechanger)
-- **Hit Dice**: 23d10+161 (287 hp)
+- **Hit Dice**: 23d10+161 (391 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 40 ft. (perfect), swim 40 ft.
 - **Armor Class**: 32 (+5 Dex, +18 natural, –1 size), touch 14, flat-footed 27

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "3d10+3 (24 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+3 armor, +3 Dex, +1 dodge, +1 size), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Bravo
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 3d10+3 (24 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+3 armor, +3 Dex, +1 dodge, +1 size), touch 15, flat-footed 14

@@ -7,7 +7,7 @@ creature-type: "Elemental"
 subtypes:
   - "Fire"
   - "Extraplanar"
-hit-dice: "64d8+576 (944 hp)"
+hit-dice: "64d8+576 (1,088 hp)"
 initiative: "+22 (+14 Dex, +8 Superior Initiative)"
 speed: "50 ft."
 armor-class: "64 (-8 size, +14 Dex, +48 natural)"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Fire Elemental, Primal
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|Elemental]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 64d8+576 (944 hp)
+- **Hit Dice**: 64d8+576 (1,088 hp)
 - **Initiative**: +22 (+14 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 50 ft.
 - **Armor Class**: 64 (-8 size, +14 Dex, +48 natural)

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "4d8+4 (25 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+3 armor, +3 Dex), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Orc Thug
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 4d8+4 (25 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+3 armor, +3 Dex), touch 13, flat-footed 13

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Ooze"
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "–5"
 speed: "10 ft. (2 squares), climb 10 ft., swim 10 ft."
 armor-class: "7 (–5 Dex, +2 size), touch 7, flat-footed 7"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Boilborn
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: –5
 - **Speed**: 10 ft. (2 squares), climb 10 ft., swim 10 ft.
 - **Armor Class**: 7 (–5 Dex, +2 size), touch 7, flat-footed 7

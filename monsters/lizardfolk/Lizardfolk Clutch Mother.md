@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "14d8+32 (95 hp)"
+hit-dice: "14d8+32 (144 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), swim 25 ft."
 armor-class: "22 (+6 armor, +1 deflection, +5 natural), touch 11, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Lizardfolk Clutch Mother
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 14d8+32 (95 hp)
+- **Hit Dice**: 14d8+32 (144 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), swim 25 ft.
 - **Armor Class**: 22 (+6 armor, +1 deflection, +5 natural), touch 11, flat-footed 22

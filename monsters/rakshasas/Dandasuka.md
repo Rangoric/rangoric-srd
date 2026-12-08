@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Native", "Rakshasa", "Shapechanger"]
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "19 (+4 Dex, +1 dodge, +3 natural, +1 size), touch 16, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Dandasuka
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Rakshasa, Shapechanger)
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 19 (+4 Dex, +1 dodge, +3 natural, +1 size), touch 16, flat-footed 14

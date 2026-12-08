@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "9d8+4d8+9 (71 hp)"
+hit-dice: "9d8+4d8+9 (113 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+5 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural), touch 14, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Midnight Dancer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 9d8+4d8+9 (71 hp)
+- **Hit Dice**: 9d8+4d8+9 (113 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+5 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural), touch 14, flat-footed 17

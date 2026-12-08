@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-spiders/Monstrous Spider|Monstrous Spider]]"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "14 (–1 size, +3 Dex, +2 natural), touch 12, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Spider, Large
 
 - Large Vermin
-- **Hit Dice**: 4d8+4 (22 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 14 (–1 size, +3 Dex, +2 natural), touch 12, flat-footed 11

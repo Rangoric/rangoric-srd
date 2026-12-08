@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Fine"
 creature-type: "Ooze"
 subtypes: ["Swarm"]
-hit-dice: "2d8 (9 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "–5"
 speed: "10 ft. (2 squares), climb 10 ft., swim 20 ft."
 armor-class: "13 (–5 Dex, +8 size), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Amoeba Swarm
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Swarm)
-- **Hit Dice**: 2d8 (9 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: –5
 - **Speed**: 10 ft. (2 squares), climb 10 ft., swim 20 ft.
 - **Armor Class**: 13 (–5 Dex, +8 size), touch 13, flat-footed 13

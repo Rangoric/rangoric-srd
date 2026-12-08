@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "2d6+4 (11 hp)"
+hit-dice: "2d6+4 (16 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "11 (+2 armor, –1 Dex), touch 9, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Shaman (Adept)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 2d6+4 (11 hp)
+- **Hit Dice**: 2d6+4 (16 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 11 (+2 armor, –1 Dex), touch 9, flat-footed 11

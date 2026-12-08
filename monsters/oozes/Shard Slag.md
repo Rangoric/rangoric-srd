@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Ooze"
 subtypes: ["Fire"]
-hit-dice: "12d8+72 (126 hp)"
+hit-dice: "12d8+72 (168 hp)"
 initiative: "–2"
 speed: "30 ft. (6 squares), burrow 20 ft."
 armor-class: "20 (–2 Dex, +14 natural, –2 size), touch 6, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Shard Slag
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Fire)
-- **Hit Dice**: 12d8+72 (126 hp)
+- **Hit Dice**: 12d8+72 (168 hp)
 - **Initiative**: –2
 - **Speed**: 30 ft. (6 squares), burrow 20 ft.
 - **Armor Class**: 20 (–2 Dex, +14 natural, –2 size), touch 6, flat-footed 20

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Extraplanar", "Protean", "Shapechanger"]
-hit-dice: "13d10+52 (123 hp)"
+hit-dice: "13d10+52 (182 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 30 ft. (perfect), swim 30 ft."
 armor-class: "25 (+3 Dex, +13 natural, –1 size), touch 12, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Imentesh
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Extraplanar, Protean, Shapechanger)
-- **Hit Dice**: 13d10+52 (123 hp)
+- **Hit Dice**: 13d10+52 (182 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (perfect), swim 30 ft.
 - **Armor Class**: 25 (+3 Dex, +13 natural, –1 size), touch 12, flat-footed 22

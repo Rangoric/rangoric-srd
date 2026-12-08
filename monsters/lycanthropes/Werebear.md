@@ -2,7 +2,7 @@
 srd-type: "monster"
 section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
-hit-dice: "1d8+1 plus 6d8+30 (62 hp)"
+hit-dice: "1d8+1 plus 6d8+30 (87 hp)"
 initiative: "+0 / +1"
 speed: "30 ft. (6 squares) / 40 ft. (8 squares)"
 armor-class: "15 (+2 natural, +3 studded leather armor), touch 10, flat-footed 15 / 17 (–1 size, +1 Dex, +7 natural), touch 10, flat-footed 16 / 17 (–1 size, +1 Dex, +7 natural) touch 10, flat-footed 16"
@@ -40,7 +40,7 @@ pi-review: 2026-11-30
 
 | | Werebear, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werebear, Bear Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werebear, Hybrid Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 1d8+1 plus 6d8+30 (62 hp) | | 1d8+1 plus 6d8+30 (62 hp) | | 1d8+1 plus 6d8+30 (62 hp) |
+| **Hit Dice:** | 1d8+1 plus 6d8+30 (87 hp) | | 1d8+1 plus 6d8+30 (87 hp) | | 1d8+1 plus 6d8+30 (87 hp) |
 | **Initiative:** | +0 | | +1 | | +1 |
 | **Speed:** | 30 ft. (6 squares) | | 40 ft. (8 squares) | | 30 ft. (6 squares) |
 | **Armor Class:** | 15 (+2 natural, +3 studded leather armor), touch 10, flat-footed 15 | | 17 (–1 size, +1 Dex, +7 natural), touch 10, flat-footed 16 | | 17 (–1 size, +1 Dex, +7 natural) touch 10, flat-footed 16 |

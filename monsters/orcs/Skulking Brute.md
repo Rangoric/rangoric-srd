@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "2d8+7 (19 hp)"
+hit-dice: "2d8+7 (23 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 armor, +2 Dex), touch 12, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Skulking Brute
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 2d8+7 (19 hp)
+- **Hit Dice**: 2d8+7 (23 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 armor, +2 Dex), touch 12, flat-footed 14

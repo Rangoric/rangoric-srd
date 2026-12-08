@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Cold", "Oni", "Giant", "Native", "Shapechanger"]
-hit-dice: "16d10+112 (200 hp)"
+hit-dice: "16d10+112 (272 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares), fly 60 ft. (good)"
 armor-class: "27 (+4 armor, +2 Dex, +1 dodge, +11 natural, –1 size), touch 12, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Ice Yai
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Cold, Oni, Giant, Native, Shapechanger)
-- **Hit Dice**: 16d10+112 (200 hp)
+- **Hit Dice**: 16d10+112 (272 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares), fly 60 ft. (good)
 - **Armor Class**: 27 (+4 armor, +2 Dex, +1 dodge, +11 natural, –1 size), touch 12, flat-footed 24

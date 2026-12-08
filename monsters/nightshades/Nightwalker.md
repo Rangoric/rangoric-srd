@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Undead"
 subtypes: ["Extraplanar", "Nightshade"]
-hit-dice: "21d8+147 (241 hp)"
+hit-dice: "21d8+147 (315 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), fly 20 ft. (poor)"
 armor-class: "31 (+2 Dex, +21 natural, –2 size), touch 10, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Nightwalker
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Extraplanar, Nightshade)
-- **Hit Dice**: 21d8+147 (241 hp)
+- **Hit Dice**: 21d8+147 (315 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), fly 20 ft. (poor)
 - **Armor Class**: 31 (+2 Dex, +21 natural, –2 size), touch 10, flat-footed 29

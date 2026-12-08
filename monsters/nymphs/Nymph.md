@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "8d6+32 (60 hp)"
+hit-dice: "8d6+32 (80 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), swim 20 ft."
 armor-class: "23 (+7 deflection, +5 Dex, +1 dodge), touch 23, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Nymph
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 8d6+32 (60 hp)
+- **Hit Dice**: 8d6+32 (80 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), swim 20 ft.
 - **Armor Class**: 23 (+7 deflection, +5 Dex, +1 dodge), touch 23, flat-footed 17

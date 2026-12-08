@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "21 (+1 Dex, +12 natural, –2 size), touch 9, flat-footed 20"
@@ -13,7 +13,7 @@ cmd: "28 (32 vs. trip)"
 attack: "Bite +14 melee (2d8+12 plus grab and poison)"
 full-attack: "Bite +14 melee (2d8+12 plus grab and poison)"
 space-reach: "15 ft./10 ft."
-special-attacks: "Swallow whole (2d8+12 bludgeoning damage, AC 16, 8 hp), poison"
+special-attacks: "Swallow whole (2d8+12 bludgeoning damage, AC 16, 12 hp), poison"
 special-qualities: "Low-light vision, scent"
 defenses: "Fort 21, Ref 18, Will 17"
 abilities: "Str 27, Dex 13, Con 19, Int 2, Wis 14, Cha 6"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Megalania
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 21 (+1 Dex, +12 natural, –2 size), touch 9, flat-footed 20
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +14 melee (2d8+12 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Full Attack**: Bite +14 melee (2d8+12 plus [[rangoric-srd/monsters/abilities/Grab|grab]] and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 15 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+12 bludgeoning damage, AC 16, 8 hp), [[rangoric-srd/monsters/abilities/Poison|poison]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+12 bludgeoning damage, AC 16, 12 hp), [[rangoric-srd/monsters/abilities/Poison|poison]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]]
 - **Defenses**: Fort 21, Ref 18, Will 17
 - **Abilities**: Str 27, Dex 13, Con 19, Int 2, Wis 14, Cha 6

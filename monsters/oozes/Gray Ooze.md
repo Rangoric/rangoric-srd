@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Ooze"
-hit-dice: "4d8+32 (50 hp)"
+hit-dice: "4d8+32 (64 hp)"
 initiative: "–5"
 speed: "10 ft. (2 squares)"
 armor-class: "5 (–5 Dex), touch 5, flat-footed 5"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Gray Ooze
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 4d8+32 (50 hp)
+- **Hit Dice**: 4d8+32 (64 hp)
 - **Initiative**: –5
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 5 (–5 Dex), touch 5, flat-footed 5

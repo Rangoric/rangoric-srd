@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "17d8+85 (161 hp)"
+hit-dice: "17d8+85 (221 hp)"
 initiative: "+5"
 speed: "swim 40 ft."
 armor-class: "27 (+1 Dex, +20 natural, –4 size), touch 7, flat-footed 26"
@@ -13,7 +13,7 @@ cmd: "42"
 attack: "Bite +23 melee (4d6+15/19–20 plus grab) or tail slap +23 melee (2d8+7)"
 full-attack: "Bite +23 melee (4d6+15/19–20 plus grab) and tail slap +18 melee (2d8+7)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Swallow whole (4d6+15 bludgeoning damage, AC 20, 16 hp)"
+special-attacks: "Swallow whole (4d6+15 bludgeoning damage, AC 20, 22 hp)"
 special-qualities: "Blindsense 60 ft., low-light vision, hold breath"
 defenses: "Fort 27, Ref 21, Will 17"
 abilities: "Str 41, Dex 12, Con 21, Int 2, Wis 11, Cha 6"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Basilosaurus
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 17d8+85 (161 hp)
+- **Hit Dice**: 17d8+85 (221 hp)
 - **Initiative**: +5
 - **Speed**: swim 40 ft.
 - **Armor Class**: 27 (+1 Dex, +20 natural, –4 size), touch 7, flat-footed 26
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +23 melee (4d6+15/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tail slap +23 melee (2d8+7)
 - **Full Attack**: Bite +23 melee (4d6+15/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and tail slap +18 melee (2d8+7)
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (4d6+15 bludgeoning damage, AC 20, 16 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (4d6+15 bludgeoning damage, AC 20, 22 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]]
 - **Defenses**: Fort 27, Ref 21, Will 17
 - **Abilities**: Str 41, Dex 12, Con 21, Int 2, Wis 11, Cha 6

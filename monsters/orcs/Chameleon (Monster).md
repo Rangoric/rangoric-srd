@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "11d8+22 (75 hp)"
+hit-dice: "11d8+22 (110 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+6 armor, +1 deflection, +1 Dex, +1 dodge), touch 13, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Chameleon (Monster)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 11d8+22 (75 hp)
+- **Hit Dice**: 11d8+22 (110 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+6 armor, +1 deflection, +1 Dex, +1 dodge), touch 13, flat-footed 17

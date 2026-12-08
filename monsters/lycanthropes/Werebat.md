@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Shapechanger"]
-hit-dice: "3d8+6 (23 hp) / 3d8+9 (26 hp)"
+hit-dice: "3d8+6 (30 hp) / 3d8+9 (33 hp)"
 initiative: "+2 / +2"
 speed: "30 ft. (6 squares) / 30 ft. (6 squares), fly 40 ft. (average)"
 armor-class: "14 (+2 armor, +2 Dex), touch 12, flat-footed 12 / 16 (+2 armor, +2 Dex, +2 natural), touch 12, flat-footed 14"
@@ -38,7 +38,7 @@ pi-review: 2026-11-23
 
 | | Werebat, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werebat, Hybrid Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | --- | --- | | --- |
-| **Hit Dice:** | 3d8+6 (23 hp) | | 3d8+9 (26 hp) |
+| **Hit Dice:** | 3d8+6 (30 hp) | | 3d8+9 (33 hp) |
 | **Initiative:** | +2 | | +2 |
 | **Speed:** | 30 ft. (6 squares) | | 30 ft. (6 squares), fly 40 ft. (average) |
 | **Armor Class:** | 14 (+2 armor, +2 Dex), touch 12, flat-footed 12 | | 16 (+2 armor, +2 Dex, +2 natural), touch 12, flat-footed 14 |

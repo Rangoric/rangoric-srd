@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "4d8+7d10+51 (107 hp)"
+hit-dice: "4d8+7d10+51 (153 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+9 armor, +1 deflection, +5 natural, –1 size), touch 10, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre Destroyer
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 4d8+7d10+51 (107 hp)
+- **Hit Dice**: 4d8+7d10+51 (153 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+9 armor, +1 deflection, +5 natural, –1 size), touch 10, flat-footed 24

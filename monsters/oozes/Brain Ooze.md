@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Ooze"
-hit-dice: "10d8+30 (75 hp)"
+hit-dice: "10d8+30 (110 hp)"
 initiative: "+6"
 speed: "5 ft. (1 square), fly 60 ft. (good)"
 armor-class: "23 (+4 armor, +4 Dex, +1 dodge, +2 insight, +2 size), touch 19, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Brain Ooze
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 10d8+30 (75 hp)
+- **Hit Dice**: 10d8+30 (110 hp)
 - **Initiative**: +6
 - **Speed**: 5 ft. (1 square), fly 60 ft. (good)
 - **Armor Class**: 23 (+4 armor, +4 Dex, +1 dodge, +2 insight, +2 size), touch 19, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "3d10+9 (30 hp)"
+hit-dice: "3d10+9 (39 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+1 Dex, +6 armor), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Traitorous Brigand
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 3d10+9 (30 hp)
+- **Hit Dice**: 3d10+9 (39 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+1 Dex, +6 armor), touch 11, flat-footed 16

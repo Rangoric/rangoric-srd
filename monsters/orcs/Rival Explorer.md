@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "18d8+18 (102 hp)"
+hit-dice: "18d8+18 (162 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+7 armor, +2 deflection, +4 Dex, +1 dodge), touch 17, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Rival Explorer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 18d8+18 (102 hp)
+- **Hit Dice**: 18d8+18 (162 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+7 armor, +2 deflection, +4 Dex, +1 dodge), touch 17, flat-footed 19

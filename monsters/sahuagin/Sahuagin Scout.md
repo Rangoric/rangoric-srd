@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+2d8+14 (34 hp)"
+hit-dice: "2d10+2d8+14 (50 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "18 (+3 Dex, +5 natural), touch 13, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Scout
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 2d10+2d8+14 (34 hp)
+- **Hit Dice**: 2d10+2d8+14 (50 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 18 (+3 Dex, +5 natural), touch 13, flat-footed 15

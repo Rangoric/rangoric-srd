@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar", "Qlippoth"]
-hit-dice: "7d10+42 (80 hp)"
+hit-dice: "7d10+42 (112 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+3 Dex, +9 natural, –1 size), touch 12, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Shoggti
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar, Qlippoth)
-- **Hit Dice**: 7d10+42 (80 hp)
+- **Hit Dice**: 7d10+42 (112 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+3 Dex, +9 natural, –1 size), touch 12, flat-footed 18

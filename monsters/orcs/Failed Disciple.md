@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "18d10+72 (175 hp)"
+hit-dice: "18d10+72 (252 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "25 (+4 armor, +3 Dex, +1 dodge, +1 insight, +1 monk, +5 natural), touch 16, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Failed Disciple
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 18d10+72 (175 hp)
+- **Hit Dice**: 18d10+72 (252 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 25 (+4 armor, +3 Dex, +1 dodge, +1 insight, +1 monk, +5 natural), touch 16, flat-footed 21

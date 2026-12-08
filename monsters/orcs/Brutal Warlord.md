@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "13d10+65 (141 hp)"
+hit-dice: "13d10+65 (195 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "27 (+10 armor, +2 Dex, +5 shield), touch 12, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Brutal Warlord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 13d10+65 (141 hp)
+- **Hit Dice**: 13d10+65 (195 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 27 (+10 armor, +2 Dex, +5 shield), touch 12, flat-footed 25

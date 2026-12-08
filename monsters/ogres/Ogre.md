@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares) (40 ft. base)"
 armor-class: "17 (+4 armor, –1 Dex, +5 natural, –1 size), touch 8, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Ogre
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares) (40 ft. base)
 - **Armor Class**: 17 (+4 armor, –1 Dex, +5 natural, –1 size), touch 8, flat-footed 17

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "9d8+27 (67 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+12 natural, –1 size), touch 9, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Glyptodon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 9d8+27 (67 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+12 natural, –1 size), touch 9, flat-footed 21

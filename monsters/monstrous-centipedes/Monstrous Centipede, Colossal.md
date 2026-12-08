@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-centipedes/Monstrous Centipede|Monstrous Centipede]]"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "24d8+24 (132 hp)"
+hit-dice: "24d8+24 (216 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "20 (–8 size, +2 Dex, +16 natural), touch 4, flat-footed 18"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Centipede, Colossal
 
 - Colossal Vermin
-- **Hit Dice**: 24d8+24 (132 hp)
+- **Hit Dice**: 24d8+24 (216 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 20 (–8 size, +2 Dex, +16 natural), touch 4, flat-footed 18

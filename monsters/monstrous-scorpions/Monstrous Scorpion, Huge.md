@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-scorpions/Monstrous Scorpion|Monstrous Scorpion]]"
 size: "Huge"
 creature-type: "Vermin"
-hit-dice: "10d8+30 (75 hp)"
+hit-dice: "10d8+30 (110 hp)"
 initiative: "+0"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (–2 size, +12 natural), touch 8, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Scorpion, Huge
 
 - Huge Vermin
-- **Hit Dice**: 10d8+30 (75 hp)
+- **Hit Dice**: 10d8+30 (110 hp)
 - **Initiative**: +0
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (–2 size, +12 natural), touch 8, flat-footed 20

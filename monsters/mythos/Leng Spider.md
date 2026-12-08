@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Extraplanar"]
-hit-dice: "15d10+120 (202 hp)"
+hit-dice: "15d10+120 (270 hp)"
 initiative: "+13"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "29 (+9 Dex, +12 natural, –2 size), touch 17, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Leng Spider
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Extraplanar)
-- **Hit Dice**: 15d10+120 (202 hp)
+- **Hit Dice**: 15d10+120 (270 hp)
 - **Initiative**: +13
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 29 (+9 Dex, +12 natural, –2 size), touch 17, flat-footed 20

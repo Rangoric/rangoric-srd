@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Chaotic", "Evil", "Great Old One"]
-hit-dice: "34d8+578 (731 hp)"
+hit-dice: "34d8+578 (850 hp)"
 initiative: "+26"
 speed: "80 ft. (16 squares); air walk"
 armor-class: "48 (+16 Dex, +1 dodge, +10 insight, +11 natural), touch 37, flat-footed 31"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Hastur
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Chaotic, Evil, Great Old One)
-- **Hit Dice**: 34d8+578 (731 hp)
+- **Hit Dice**: 34d8+578 (850 hp)
 - **Initiative**: +26
 - **Speed**: 80 ft. (16 squares); air walk
 - **Armor Class**: 48 (+16 Dex, +1 dodge, +10 insight, +11 natural), touch 37, flat-footed 31

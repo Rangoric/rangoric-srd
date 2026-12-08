@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic", "Deep One"]
-hit-dice: "2d10+6 (17 hp)"
+hit-dice: "2d10+6 (26 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), swim 40 ft."
 armor-class: "12 (–1 Dex, +3 natural), touch 9, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Deep One
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic, Deep One)
-- **Hit Dice**: 2d10+6 (17 hp)
+- **Hit Dice**: 2d10+6 (26 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), swim 40 ft.
 - **Armor Class**: 12 (–1 Dex, +3 natural), touch 9, flat-footed 12

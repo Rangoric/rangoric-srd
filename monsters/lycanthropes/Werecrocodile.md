@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Shapechanger"]
-hit-dice: "3d10+6 (27 hp) / 3d10+9 (30 hp)"
+hit-dice: "3d10+6 (36 hp) / 3d10+9 (39 hp)"
 initiative: "+5 / +5"
 speed: "30 ft. (6 squares) / 30 ft. (6 squares), swim 20 ft.; sprint"
 armor-class: "11 (+1 Dex), touch 11, flat-footed 10 / 17 (+1 Dex, +6 natural), touch 11, flat-footed 16"
@@ -38,7 +38,7 @@ pi-review: 2026-11-23
 
 | | Werecrocodile, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werecrocodile, Hybrid Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | --- | --- | | --- |
-| **Hit Dice:** | 3d10+6 (27 hp) | | 3d10+9 (30 hp) |
+| **Hit Dice:** | 3d10+6 (36 hp) | | 3d10+9 (39 hp) |
 | **Initiative:** | +5 | | +5 |
 | **Speed:** | 30 ft. (6 squares) | | 30 ft. (6 squares), swim 20 ft.; sprint |
 | **Armor Class:** | 11 (+1 Dex), touch 11, flat-footed 10 | | 17 (+1 Dex, +6 natural), touch 11, flat-footed 16 |

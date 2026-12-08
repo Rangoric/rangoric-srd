@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Ooze"
 subtypes: ["Extraplanar"]
-hit-dice: "20d8+180 (270 hp)"
+hit-dice: "20d8+180 (340 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 20 ft. (average)"
 armor-class: "42 (+3 Dex, +1 dodge, +28 profane), touch 42, flat-footed 38"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Immortal Ichor
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Extraplanar)
-- **Hit Dice**: 20d8+180 (270 hp)
+- **Hit Dice**: 20d8+180 (340 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 20 ft. (average)
 - **Armor Class**: 42 (+3 Dex, +1 dodge, +28 profane), touch 42, flat-footed 38

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "6d6+6 (27 hp)"
+hit-dice: "6d6+6 (42 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+4 Dex, +3 natural), touch 14, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Dryad
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 6d6+6 (27 hp)
+- **Hit Dice**: 6d6+6 (42 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+4 Dex, +3 natural), touch 14, flat-footed 13

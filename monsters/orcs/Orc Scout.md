@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "6d10+12 (49 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +3 Dex, +1 dodge), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Orc Scout
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 6d10+12 (49 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +3 Dex, +1 dodge), touch 14, flat-footed 14

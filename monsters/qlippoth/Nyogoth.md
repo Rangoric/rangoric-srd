@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar", "Qlippoth"]
-hit-dice: "10d10+70 (125 hp)"
+hit-dice: "10d10+70 (170 hp)"
 initiative: "+5"
 speed: "5 ft. (1 square), fly 30 ft. (good)"
 armor-class: "24 (+5 Dex, +9 natural), touch 15, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Nyogoth
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar, Qlippoth)
-- **Hit Dice**: 10d10+70 (125 hp)
+- **Hit Dice**: 10d10+70 (170 hp)
 - **Initiative**: +5
 - **Speed**: 5 ft. (1 square), fly 30 ft. (good)
 - **Armor Class**: 24 (+5 Dex, +9 natural), touch 15, flat-footed 19

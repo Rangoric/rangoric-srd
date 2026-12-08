@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar", "Qlippoth"]
-hit-dice: "3d10 (16 hp)"
+hit-dice: "3d10 (30 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "14 (+1 Dex, +1 natural, +2 size), touch 13, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Cythnigot
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar, Qlippoth)
-- **Hit Dice**: 3d10 (16 hp)
+- **Hit Dice**: 3d10 (30 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 14 (+1 Dex, +1 natural, +2 size), touch 13, flat-footed 13

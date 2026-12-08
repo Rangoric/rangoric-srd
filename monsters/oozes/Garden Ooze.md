@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Ooze"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "14 (+3 Dex, +1 size), touch 14, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Garden Ooze
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 14 (+3 Dex, +1 size), touch 14, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "4d10+4 (30 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +4 Dex), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Border Guard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 4d10+4 (30 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +4 Dex), touch 14, flat-footed 14

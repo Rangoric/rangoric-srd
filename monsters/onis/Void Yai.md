@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Giant", "Native", "Oni", "Shapechanger"]
-hit-dice: "23d10+253 (379 hp)"
+hit-dice: "23d10+253 (483 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 40 ft. (good); 60 ft., fly 60 ft. without armor"
 armor-class: "36 (+9 armor, +1 Dex, +18 natural, –2 size), touch 9, flat-footed 35"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Void Yai
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Giant, Native, Oni, Shapechanger)
-- **Hit Dice**: 23d10+253 (379 hp)
+- **Hit Dice**: 23d10+253 (483 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 40 ft. (good); 60 ft., fly 60 ft. without armor
 - **Armor Class**: 36 (+9 armor, +1 Dex, +18 natural, –2 size), touch 9, flat-footed 35

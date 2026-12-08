@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native", "Rakshasa", "Shapechanger"]
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+5 Dex, +1 dodge, +5 natural), touch 16, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Marai
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Rakshasa, Shapechanger)
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+5 Dex, +1 dodge, +5 natural), touch 16, flat-footed 15

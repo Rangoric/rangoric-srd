@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Native", "Rakshasa", "Shapechanger"]
-hit-dice: "3d10+6 (22 hp)"
+hit-dice: "3d10+6 (36 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Raktavarna
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Rakshasa, Shapechanger)
-- **Hit Dice**: 3d10+6 (22 hp)
+- **Hit Dice**: 3d10+6 (36 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14

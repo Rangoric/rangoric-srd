@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Shapechanger"]
-hit-dice: "3d10+12 (33 hp) / 3d10+15 (36 hp)"
+hit-dice: "3d10+12 (42 hp) / 3d10+15 (45 hp)"
 initiative: "+1 / +1"
 speed: "30 ft. (6 squares) / 30 ft. (6 squares)"
 armor-class: "11 (+1 Dex), touch 11, flat-footed 10 / 17 (+1 Dex, +6 natural), touch 11, flat-footed 16"
@@ -38,7 +38,7 @@ pi-review: 2026-11-23
 
 | | Wereshark, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Wereshark, Hybrid Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | --- | --- | | --- |
-| **Hit Dice:** | 3d10+12 (33 hp) | | 3d10+15 (36 hp) |
+| **Hit Dice:** | 3d10+12 (42 hp) | | 3d10+15 (45 hp) |
 | **Initiative:** | +1 | | +1 |
 | **Speed:** | 30 ft. (6 squares) | | 30 ft. (6 squares) |
 | **Armor Class:** | 11 (+1 Dex), touch 11, flat-footed 10 | | 17 (+1 Dex, +6 natural), touch 11, flat-footed 16 |

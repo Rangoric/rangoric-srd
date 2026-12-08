@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar", "Qlippoth"]
-hit-dice: "14d10+126 (203 hp)"
+hit-dice: "14d10+126 (266 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares), climb 50 ft., fly 50 ft. (average)"
 armor-class: "29 (–1 Dex, +22 natural, –2 size), touch 7, flat-footed 29"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Augnagar
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar, Qlippoth)
-- **Hit Dice**: 14d10+126 (203 hp)
+- **Hit Dice**: 14d10+126 (266 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares), climb 50 ft., fly 50 ft. (average)
 - **Armor Class**: 29 (–1 Dex, +22 natural, –2 size), touch 7, flat-footed 29

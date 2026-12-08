@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Psychopomp"]
-hit-dice: "9d10+27 (76 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 50 ft. (average)"
 armor-class: "20 (+3 Dex, +7 natural), touch 13, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Vanth
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Psychopomp)
-- **Hit Dice**: 9d10+27 (76 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (average)
 - **Armor Class**: 20 (+3 Dex, +7 natural), touch 13, flat-footed 17

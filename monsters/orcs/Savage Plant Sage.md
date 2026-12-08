@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "4d8+11 (32 hp)"
+hit-dice: "4d8+11 (43 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+7 armor, +1 Dex, +2 natural), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Savage Plant Sage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 4d8+11 (32 hp)
+- **Hit Dice**: 4d8+11 (43 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+7 armor, +1 Dex, +2 natural), touch 11, flat-footed 19

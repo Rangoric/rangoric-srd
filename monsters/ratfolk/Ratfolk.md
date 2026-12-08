@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+2 armor, +2 Dex, +1 size), touch 13, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Ratfolk
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+2 armor, +2 Dex, +1 size), touch 13, flat-footed 13

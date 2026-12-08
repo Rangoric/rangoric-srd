@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Water"]
-hit-dice: "9d6+45 (76 hp)"
+hit-dice: "9d6+45 (99 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares), swim 80 ft."
 armor-class: "21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Oceanid
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Water)
-- **Hit Dice**: 9d6+45 (76 hp)
+- **Hit Dice**: 9d6+45 (99 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares), swim 80 ft.
 - **Armor Class**: 21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16

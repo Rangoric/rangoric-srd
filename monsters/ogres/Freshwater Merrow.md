@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Aquatic", "Giant"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), swim 40 ft."
 armor-class: "17 (+4 Dex, +4 natural, –1 size), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Freshwater Merrow
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Aquatic, Giant)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), swim 40 ft.
 - **Armor Class**: 17 (+4 Dex, +4 natural, –1 size), touch 13, flat-footed 13

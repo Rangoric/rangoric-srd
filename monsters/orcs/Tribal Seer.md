@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "6d6+18 (41 hp)"
+hit-dice: "6d6+18 (54 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 armor, +1 deflection, +1 Dex), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Tribal Seer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 6d6+18 (41 hp)
+- **Hit Dice**: 6d6+18 (54 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 armor, +1 deflection, +1 Dex), touch 12, flat-footed 15

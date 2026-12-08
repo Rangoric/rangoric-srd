@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar", "Qlippoth"]
-hit-dice: "24d10+240 (372 hp)"
+hit-dice: "24d10+240 (480 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), fly 50 ft. (perfect)"
 armor-class: "37 (+4 deflection, –1 Dex, +2 insight, +30 natural, –8 size), touch 7, flat-footed 37"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Iathavos
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar, Qlippoth)
-- **Hit Dice**: 24d10+240 (372 hp)
+- **Hit Dice**: 24d10+240 (480 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (perfect)
 - **Armor Class**: 37 (+4 deflection, –1 Dex, +2 insight, +30 natural, –8 size), touch 7, flat-footed 37

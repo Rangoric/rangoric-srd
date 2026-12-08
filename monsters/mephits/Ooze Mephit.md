@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Water"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), fly 40 ft. (average), swim 30 ft."
 armor-class: "16 (+1 size, +5 natural), touch 11, flat-footed 16"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Ooze Mephit
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^water|Water]])
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (average), swim 30 ft.
 - **Armor Class**: 16 (+1 size, +5 natural), touch 11, flat-footed 16

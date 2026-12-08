@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "4d8+3d12+45 (88 hp)"
+hit-dice: "4d8+3d12+45 (113 hp)"
 initiative: "+0"
 speed: "50 ft. (10 squares)"
 armor-class: "17 (+4 armor, +1 deflection, +5 natural, –2 rage, –1 size), touch 8, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre Brute
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 4d8+3d12+45 (88 hp)
+- **Hit Dice**: 4d8+3d12+45 (113 hp)
 - **Initiative**: +0
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 17 (+4 armor, +1 deflection, +5 natural, –2 rage, –1 size), touch 8, flat-footed 17
