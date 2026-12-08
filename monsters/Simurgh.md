@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
-hit-dice: "24d10+192 (324 hp)"
+hit-dice: "24d10+192 (432 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 120 ft. (good)"
 armor-class: "34 (+3 Dex, +1 dodge, +24 natural, –4 size), touch 10, flat-footed 30"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Simurgh
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 24d10+192 (324 hp)
+- **Hit Dice**: 24d10+192 (432 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 120 ft. (good)
 - **Armor Class**: 34 (+3 Dex, +1 dodge, +24 natural, –4 size), touch 10, flat-footed 30

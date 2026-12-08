@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Avian"]
-hit-dice: "1d10–1 (4 hp)"
+hit-dice: "1d10–1 (9 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), fly 60 ft. (average)"
 armor-class: "14 (+1 size, +2 Dex, +1 natural), touch 13, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Vogel
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Avian), 1st-level [[rangoric-srd/classes/Warrior|warrior]]
-- **Hit Dice**: 1d10–1 (4 hp)
+- **Hit Dice**: 1d10–1 (9 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (average)
 - **Armor Class**: 14 (+1 size, +2 Dex, +1 natural), touch 13, flat-footed 12

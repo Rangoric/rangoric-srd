@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "12d8+48 (102 hp)"
+hit-dice: "12d8+48 (144 hp)"
 initiative: "+7"
 speed: "swim 60 ft., jet 260 ft."
 armor-class: "20 (+3 Dex, +9 natural, –2 size), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Squid, Giant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 12d8+48 (102 hp)
+- **Hit Dice**: 12d8+48 (144 hp)
 - **Initiative**: +7
 - **Speed**: swim 60 ft., jet 260 ft.
 - **Armor Class**: 20 (+3 Dex, +9 natural, –2 size), touch 11, flat-footed 17

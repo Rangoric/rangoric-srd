@@ -69,7 +69,7 @@ This example uses a [[rangoric-srd/monsters/Gnarl|gnarl]] as the base creature.
 **Shadow-born Gnarl**
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 10d8+60 (105 hp)
+- **Hit Dice**: 10d8+60 (140 hp)
 - **Initiative**: +10 (+6 Dex, +4 Improved Initiative)
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 26 (–1 size, +6 Dex, +11 natural), touch 15, flat-footed 20

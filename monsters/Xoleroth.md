@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "11d8+55 (104 hp)"
+hit-dice: "11d8+55 (143 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "28 (–1 size, +2 Dex, +17 natural), touch 11, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Xoleroth
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 11d8+55 (104 hp)
+- **Hit Dice**: 11d8+55 (143 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 28 (–1 size, +2 Dex, +17 natural), touch 11, flat-footed 26

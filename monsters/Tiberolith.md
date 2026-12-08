@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "13d10+40 (111 hp)"
+hit-dice: "13d10+40 (170 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+16 natural, –2 size), touch 8, flat-footed 24"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Tiberolith
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 13d10+40 (111 hp)
+- **Hit Dice**: 13d10+40 (170 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+16 natural, –2 size), touch 8, flat-footed 24

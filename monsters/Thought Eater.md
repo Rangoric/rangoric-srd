@@ -5,7 +5,7 @@ size: "Small"
 creature-type: "Aberration"
 subtypes:
   - "Psionic"
-hit-dice: "3d8 (13 hp)"
+hit-dice: "3d8 (24 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+1 size, +4 Dex, +2 natural), touch 15, flatfooted 13"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Thought Eater
 
 Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Psionic)     
-**Hit Dice:** 3d8 (13 hp)     
+**Hit Dice:** 3d8 (24 hp)     
 **Initiative:** +8     
 **Speed:** 40 ft. (8 squares)     
 **Armor Class:** 17 (+1 size, +4 Dex, +2 natural), touch 15, flatfooted 13     

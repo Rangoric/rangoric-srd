@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "7d10+14 (52 hp)"
+hit-dice: "7d10+14 (84 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 40 ft. (good)"
 armor-class: "18 (+4 Dex, +4 natural), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Sabosan
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 7d10+14 (52 hp)
+- **Hit Dice**: 7d10+14 (84 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (good)
 - **Armor Class**: 18 (+4 Dex, +4 natural), touch 14, flat-footed 14

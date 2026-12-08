@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "16d8+48 (120 hp)"
+hit-dice: "16d8+48 (176 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), fly 80 ft. (average)"
 armor-class: "22 (+2 Dex, +14 natural, –4 size), touch 8, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Roc
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 16d8+48 (120 hp)
+- **Hit Dice**: 16d8+48 (176 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), fly 80 ft. (average)
 - **Armor Class**: 22 (+2 Dex, +14 natural, –4 size), touch 8, flat-footed 20

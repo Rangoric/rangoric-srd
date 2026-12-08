@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Dragon"
-hit-dice: "20d12+140 (270 hp)"
+hit-dice: "20d12+140 (380 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), fly 200 ft. (clumsy)"
 armor-class: "33 (+25 natural, –2 size), touch 8, flat-footed 33"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Taniniver
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 20d12+140 (270 hp)
+- **Hit Dice**: 20d12+140 (380 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), fly 200 ft. (clumsy)
 - **Armor Class**: 33 (+25 natural, –2 size), touch 8, flat-footed 33

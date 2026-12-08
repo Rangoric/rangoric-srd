@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "17d8+119 (195 hp)"
+hit-dice: "17d8+119 (255 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), burrow 20 ft., climb 40 ft."
 armor-class: "29 (+3 Dex, +18 natural, –2 size), touch 11, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Vemerak
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 17d8+119 (195 hp)
+- **Hit Dice**: 17d8+119 (255 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), burrow 20 ft., climb 40 ft.
 - **Armor Class**: 29 (+3 Dex, +18 natural, –2 size), touch 11, flat-footed 26

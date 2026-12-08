@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "18d8+72 (153 hp)"
+hit-dice: "18d8+72 (216 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "35 (+5 Dex, +20 natural), touch 15, flat-footed 30"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Puppetmaster
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 18d8+72 (153 hp)
+- **Hit Dice**: 18d8+72 (216 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 35 (+5 Dex, +20 natural), touch 15, flat-footed 30

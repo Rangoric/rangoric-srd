@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "13d10+65 (136 hp)"
+hit-dice: "13d10+65 (195 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), swim 50 ft."
 armor-class: "24 (+3 Dex, +13 natural, –2 size), touch 11, flat-footed 21"
@@ -14,7 +14,7 @@ cmd: "36 (40 vs. trip)"
 attack: "Bite +19 melee (4d6+8/19–20 plus grab) or tail slap +19 melee (2d8+4)"
 full-attack: "Bite +19 melee (4d6+8/19–20 plus grab) and tail slap +14 melee (2d8+4)"
 space-reach: "15 ft./15 ft. (20 ft. with bite)"
-special-attacks: "Swallow whole (3d6+12 bludgeoning damage, AC 16, 13 hp)"
+special-attacks: "Swallow whole (3d6+12 bludgeoning damage, AC 16, 19 hp)"
 special-qualities: "Darkvision 120 ft., low-light vision, elusive, water travel, immunity to cold, resistance to fire 20"
 defenses: "Fort 23, Ref 23, Will 17"
 abilities: "Str 26, Dex 16, Con 21, Int 4, Wis 13, Cha 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Water Orm
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 13d10+65 (136 hp)
+- **Hit Dice**: 13d10+65 (195 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), swim 50 ft.
 - **Armor Class**: 24 (+3 Dex, +13 natural, –2 size), touch 11, flat-footed 21
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +19 melee (4d6+8/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tail slap +19 melee (2d8+4)
 - **Full Attack**: Bite +19 melee (4d6+8/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and tail slap +14 melee (2d8+4)
 - **Space/Reach**: 15 ft./15 ft. (20 ft. with bite)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (3d6+12 bludgeoning damage, AC 16, 13 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (3d6+12 bludgeoning damage, AC 16, 19 hp)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Elusive|elusive]], [[rangoric-srd/monsters/abilities/Water Travel|water travel]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 20
 - **Defenses**: Fort 23, Ref 23, Will 17
 - **Abilities**: Str 26, Dex 16, Con 21, Int 4, Wis 13, Cha 11

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 Dex, +1 dodge, +2 natural), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Zuvembie
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 Dex, +1 dodge, +2 natural), touch 13, flat-footed 12

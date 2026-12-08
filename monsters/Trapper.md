@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "13d8+65 (123 hp)"
+hit-dice: "13d8+65 (169 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares), climb 5 ft."
 armor-class: "21 (+1 Dex, +12 natural, –2 size), touch 9, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Trapper
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 13d8+65 (123 hp)
+- **Hit Dice**: 13d8+65 (169 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares), climb 5 ft.
 - **Armor Class**: 21 (+1 Dex, +12 natural, –2 size), touch 9, flat-footed 20

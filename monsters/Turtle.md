@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
-hit-dice: "1d8–1 (3 hp)"
+hit-dice: "1d8–1 (7 hp)"
 initiative: "–2"
 speed: "5 ft. (1 square), swim 20 ft."
 armor-class: "16 (–2 Dex, +6 natural, +2 size), touch 10, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Turtle
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8–1 (3 hp)
+- **Hit Dice**: 1d8–1 (7 hp)
 - **Initiative**: –2
 - **Speed**: 5 ft. (1 square), swim 20 ft.
 - **Armor Class**: 16 (–2 Dex, +6 natural, +2 size), touch 10, flat-footed 16

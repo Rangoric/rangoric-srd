@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "22d10+132 (253 hp)"
+hit-dice: "22d10+132 (352 hp)"
 initiative: "–1"
 speed: "60 ft. (12 squares)"
 armor-class: "29 (–1 Dex, +22 natural, –2 size), touch 7, flat-footed 29"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Ypotryll
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 22d10+132 (253 hp)
+- **Hit Dice**: 22d10+132 (352 hp)
 - **Initiative**: –1
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 29 (–1 Dex, +22 natural, –2 size), touch 7, flat-footed 29

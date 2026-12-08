@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Dragon"
-hit-dice: "2d12+2 (15 hp)"
+hit-dice: "2d12+2 (26 hp)"
 initiative: "+2"
 speed: "15 ft. (3 squares), fly 60 ft. (good)"
 armor-class: "16 (+2 Dex, +2 natural, +2 size), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-17
 # Pseudodragon
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 2d12+2 (15 hp)
+- **Hit Dice**: 2d12+2 (26 hp)
 - **Initiative**: +2
 - **Speed**: 15 ft. (3 squares), fly 60 ft. (good)
 - **Armor Class**: 16 (+2 Dex, +2 natural, +2 size), touch 14, flat-footed 14

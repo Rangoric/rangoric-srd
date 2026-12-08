@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "10d8+50 (95 hp)"
+hit-dice: "10d8+50 (130 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares)"
 armor-class: "19 (–1 Dex, +12 natural, –2 size), touch 7, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Quickwood
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 10d8+50 (95 hp)
+- **Hit Dice**: 10d8+50 (130 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 19 (–1 Dex, +12 natural, –2 size), touch 7, flat-footed 19

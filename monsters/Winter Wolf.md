@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Cold"]
-hit-dice: "6d10+24 (57 hp)"
+hit-dice: "6d10+24 (84 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares)"
 armor-class: "17 (+1 Dex, +7 natural, –1 size), touch 10, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Winter Wolf
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Cold)
-- **Hit Dice**: 6d10+24 (57 hp)
+- **Hit Dice**: 6d10+24 (84 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 17 (+1 Dex, +7 natural, –1 size), touch 10, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (–1 size, +4 Dex, +7 natural), touch 13, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Vapor Bore
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (–1 size, +4 Dex, +7 natural), touch 13, flat-footed 16

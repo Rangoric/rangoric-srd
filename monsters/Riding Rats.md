@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+9 (18 hp)"
+hit-dice: "2d8+9 (25 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), climb 20 ft., swim 20 ft."
 armor-class: "13 (+2 Dex, +1 natural), touch 12, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Riding Rats
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+9 (18 hp)
+- **Hit Dice**: 2d8+9 (25 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 13 (+2 Dex, +1 natural), touch 12, flat-footed 11

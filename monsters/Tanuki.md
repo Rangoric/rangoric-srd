@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Shapechanger"]
-hit-dice: "5d10+20 (47 hp)"
+hit-dice: "5d10+20 (70 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 Dex, +3 natural, +1 shield), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Tanuki
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Shapechanger)
-- **Hit Dice**: 5d10+20 (47 hp)
+- **Hit Dice**: 5d10+20 (70 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 Dex, +3 natural, +1 shield), touch 13, flat-footed 14

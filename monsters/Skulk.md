@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Skulk"]
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+2 Dex), touch 12, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Skulk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Skulk)
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+2 Dex), touch 12, flat-footed 10

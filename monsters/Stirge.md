@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Magical Beast"
-hit-dice: "1d10 (5 hp)"
+hit-dice: "1d10 (10 hp)"
 initiative: "+4"
 speed: "10 ft. (2 squares), fly 40 ft. (average)"
 armor-class: "16 (+4 Dex, +2 size), touch 16, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Stirge
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 1d10 (5 hp)
+- **Hit Dice**: 1d10 (10 hp)
 - **Initiative**: +4
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (average)
 - **Armor Class**: 16 (+4 Dex, +2 size), touch 16, flat-footed 12

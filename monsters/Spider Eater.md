@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "5d10+25 (52 hp)"
+hit-dice: "5d10+25 (75 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "18 (+2 Dex, +1 dodge, +6 natural, –1 size), touch 12, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Spider Eater
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 5d10+25 (52 hp)
+- **Hit Dice**: 5d10+25 (75 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 18 (+2 Dex, +1 dodge, +6 natural, –1 size), touch 12, flat-footed 15

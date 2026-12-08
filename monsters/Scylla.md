@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "20d8+160 (250 hp)"
+hit-dice: "20d8+160 (320 hp)"
 initiative: "+11"
 speed: "30 ft. (6 squares), swim 50 ft."
 armor-class: "30 (+11 Dex, +1 dodge, +10 natural, –2 size), touch 20, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Scylla
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 20d8+160 (250 hp)
+- **Hit Dice**: 20d8+160 (320 hp)
 - **Initiative**: +11
 - **Speed**: 30 ft. (6 squares), swim 50 ft.
 - **Armor Class**: 30 (+11 Dex, +1 dodge, +10 natural, –2 size), touch 20, flat-footed 18

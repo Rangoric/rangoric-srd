@@ -6,7 +6,7 @@ creature-type: "Undead"
 subtypes:
   - "Fire"
   - "Incorporeal"
-hit-dice: "35d12 (227 hp)"
+hit-dice: "35d12 (420 hp)"
 initiative: "+17 (+9 Dex, +8 Superior Initiative)"
 speed: "Fly 60 ft. (perfect)"
 armor-class: "48 (-1 size, +9 Dex, +10 deflection, +20 insight)"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]])    
 
-Hit Dice: 35d12 (227 hp)      
+Hit Dice: 35d12 (420 hp)      
 Initiative: +17 (+9 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: Fly 60 ft. (perfect)      
 AC: 48 (-1 size, +9 Dex, +10 deflection, +20 insight)      

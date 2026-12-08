@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "5d8+5 (27 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), climb 10 ft."
 armor-class: "18 (+3 Dex, +5 natural), touch 13, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Rust Monster
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 5d8+5 (27 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), climb 10 ft.
 - **Armor Class**: 18 (+3 Dex, +5 natural), touch 13, flat-footed 15

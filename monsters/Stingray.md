@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+1"
 speed: "swim 40 ft."
 armor-class: "12 (+1 Dex, +1 natural), touch 11, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Stingray
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +1
 - **Speed**: swim 40 ft.
 - **Armor Class**: 12 (+1 Dex, +1 natural), touch 11, flat-footed 11

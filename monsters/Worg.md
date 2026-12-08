@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Worg
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (–1 size, +4 Dex, +5 natural), touch 13, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Tar Beast
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (–1 size, +4 Dex, +5 natural), touch 13, flat-footed 14

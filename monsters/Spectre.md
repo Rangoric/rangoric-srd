@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "8d8+16 (52 hp)"
+hit-dice: "8d8+16 (80 hp)"
 initiative: "+7"
 speed: "fly 80 ft. (perfect)"
 armor-class: "15 (+2 deflection, +3 Dex), touch 15, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Spectre
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 8d8+16 (52 hp)
+- **Hit Dice**: 8d8+16 (80 hp)
 - **Initiative**: +7
 - **Speed**: fly 80 ft. (perfect)
 - **Armor Class**: 15 (+2 deflection, +3 Dex), touch 15, flat-footed 12

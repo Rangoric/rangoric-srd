@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "9d10+9 (58 hp)"
+hit-dice: "9d10+9 (99 hp)"
 initiative: "+9"
 speed: "15 ft. (3 squares), fly 75 ft. (average)"
 armor-class: "19 (–1 size, +5 Dex, +5 natural), touch 14, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Yowl
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 9d10+9 (58 hp)
+- **Hit Dice**: 9d10+9 (99 hp)
 - **Initiative**: +9
 - **Speed**: 15 ft. (3 squares), fly 75 ft. (average)
 - **Armor Class**: 19 (–1 size, +5 Dex, +5 natural), touch 14, flat-footed 14

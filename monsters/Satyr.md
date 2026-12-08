@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "8d6+16 (44 hp)"
+hit-dice: "8d6+16 (64 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+2 Dex, +1 dodge, +5 natural), touch 13, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-17
 # Satyr
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 8d6+16 (44 hp)
+- **Hit Dice**: 8d6+16 (64 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+2 Dex, +1 dodge, +5 natural), touch 13, flat-footed 15

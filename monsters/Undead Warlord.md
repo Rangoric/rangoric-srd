@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "12d12 (78 hp)"
+hit-dice: "12d12 (144 hp)"
 initiative: "+8"
 speed: "20 ft. in mithral full plate (4 squares); base speed 30 ft."
 armor-class: "24 (+3 Dex, +11 +3 mithral full plate), touch 13, flat-footed 21"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Undead Warlord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 12d12 (78 hp)
+- **Hit Dice**: 12d12 (144 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. in mithral full plate (4 squares); base speed 30 ft.
 - **Armor Class**: 24 (+3 Dex, +11 +3 mithral full plate), touch 13, flat-footed 21

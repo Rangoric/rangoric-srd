@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Magical Beast"
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), burrow 10 ft., climb 20 ft., swim 30 ft."
 armor-class: "16 (+2 Dex, +1 dodge, +1 natural, +2 size), touch 15, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Ratling
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), burrow 10 ft., climb 20 ft., swim 30 ft.
 - **Armor Class**: 16 (+2 Dex, +1 dodge, +1 natural, +2 size), touch 15, flat-footed 13

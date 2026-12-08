@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Plant"
-hit-dice: "50d8+880 (1,105 hp)"
+hit-dice: "50d8+880 (1,280 hp)"
 initiative: "+3 (-1 Dex, +4 Improved Initiative)"
 speed: "60 ft."
 armor-class: "41 (-1 Dex, -8 size, +40 natural)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]   
 
-Hit Dice: 50d8+880 (1,105 hp)      
+Hit Dice: 50d8+880 (1,280 hp)      
 Initiative: +3 (-1 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 60 ft.      
 AC: 41 (-1 Dex, -8 size, +40 natural)      

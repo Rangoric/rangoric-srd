@@ -5,7 +5,7 @@ size: "Medium"
 creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), fly 60 ft. (perfect)"
 armor-class: "25 (+15 natural), touch 10, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Ravid
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (perfect)
 - **Armor Class**: 25 (+15 natural), touch 10, flat-footed 25

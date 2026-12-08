@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic", "Shapechanger"]
-hit-dice: "6d10+12 (45 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), swim 50 ft."
 armor-class: "18 (+3 Dex, +5 natural), touch 13, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Selkie
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic, Shapechanger)
-- **Hit Dice**: 6d10+12 (45 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), swim 50 ft.
 - **Armor Class**: 18 (+3 Dex, +5 natural), touch 13, flat-footed 15

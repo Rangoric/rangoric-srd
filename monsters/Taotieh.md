@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "14d10+30 (107 hp)"
+hit-dice: "14d10+30 (170 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "28 (+2 Dex, +17 natural, –1 size), touch 11, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Taotieh
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 14d10+30 (107 hp)
+- **Hit Dice**: 14d10+30 (170 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 28 (+2 Dex, +17 natural, –1 size), touch 11, flat-footed 26

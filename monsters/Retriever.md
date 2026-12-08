@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
 subtypes: ["Extraplanar"]
-hit-dice: "15d10+55 (137 hp)"
+hit-dice: "15d10+55 (205 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares)"
 armor-class: "25 (+3 Dex, +14 natural, –2 size), touch 11, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Retriever
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Extraplanar)
-- **Hit Dice**: 15d10+55 (137 hp)
+- **Hit Dice**: 15d10+55 (205 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 25 (+3 Dex, +14 natural, –2 size), touch 11, flat-footed 22

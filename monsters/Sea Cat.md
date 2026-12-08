@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "6d10+12 (45 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 40 ft."
 armor-class: "18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Sea Cat
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+12 (45 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 40 ft.
 - **Armor Class**: 18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17

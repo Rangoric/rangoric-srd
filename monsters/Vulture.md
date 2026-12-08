@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "1d8+2 (6 hp)"
+hit-dice: "1d8+2 (10 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), fly 50 ft. (average)"
 armor-class: "13 (+1 Dex, +1 natural, +1 size), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Vulture
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+2 (6 hp)
+- **Hit Dice**: 1d8+2 (10 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), fly 50 ft. (average)
 - **Armor Class**: 13 (+1 Dex, +1 natural, +1 size), touch 12, flat-footed 12

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "4d8+8 (26 hp)"
+hit-dice: "4d8+8 (40 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "19 (+5 Dex, +4 natural), touch 15, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Vore
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 4d8+8 (26 hp)
+- **Hit Dice**: 4d8+8 (40 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 19 (+5 Dex, +4 natural), touch 15, flat-footed 14

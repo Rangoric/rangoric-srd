@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Plant"
-hit-dice: "23d8+230 (333 hp)"
+hit-dice: "23d8+230 (414 hp)"
 initiative: "+8"
 speed: "50 ft. (10 squares), climb 30 ft."
 armor-class: "34 (+8 Dex, +24 natural, –8 size), touch 10, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Sard
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 23d8+230 (333 hp)
+- **Hit Dice**: 23d8+230 (414 hp)
 - **Initiative**: +8
 - **Speed**: 50 ft. (10 squares), climb 30 ft.
 - **Armor Class**: 34 (+8 Dex, +24 natural, –8 size), touch 10, flat-footed 26

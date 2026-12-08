@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "13d8+78 (136 hp)"
+hit-dice: "13d8+78 (182 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "26 (+5 Dex, +1 dodge, +10 natural), touch 16, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Siyokoy
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 13d8+78 (136 hp)
+- **Hit Dice**: 13d8+78 (182 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 26 (+5 Dex, +1 dodge, +10 natural), touch 16, flat-footed 20

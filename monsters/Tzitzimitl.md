@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Undead"
-hit-dice: "22d8+220 (319 hp)"
+hit-dice: "22d8+220 (396 hp)"
 initiative: "+9"
 speed: "50 ft. (10 squares), fly 60 ft. (good)"
 armor-class: "35 (+5 Dex, +24 natural, –4 size), touch 11, flat-footed 30"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Tzitzimitl
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 22d8+220 (319 hp)
+- **Hit Dice**: 22d8+220 (396 hp)
 - **Initiative**: +9
 - **Speed**: 50 ft. (10 squares), fly 60 ft. (good)
 - **Armor Class**: 35 (+5 Dex, +24 natural, –4 size), touch 11, flat-footed 30

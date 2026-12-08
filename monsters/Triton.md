@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native", "Water"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+0"
 speed: "5 ft. (1 square), swim 40 ft."
 armor-class: "14 (+4 natural), touch 10, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Triton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Water)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +0
 - **Speed**: 5 ft. (1 square), swim 40 ft.
 - **Armor Class**: 14 (+4 natural), touch 10, flat-footed 14

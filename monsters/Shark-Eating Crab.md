@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "8d8+48 (84 hp)"
+hit-dice: "8d8+48 (112 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "20 (+2 Dex, +10 natural, –2 size), touch 10, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Shark-Eating Crab
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 8d8+48 (84 hp)
+- **Hit Dice**: 8d8+48 (112 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 20 (+2 Dex, +10 natural, –2 size), touch 10, flat-footed 18

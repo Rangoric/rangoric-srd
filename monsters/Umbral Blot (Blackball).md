@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "57d10 +120 (433 hp)"
+hit-dice: "57d10 +120 (690 hp)"
 initiative: "+18 (+10 Dex, +8 Superior Initiative)"
 speed: "Fly 90 ft. (perfect)"
 armor-class: "40 (+10 Dex, +20 natural)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]    
 
-Hit Dice: 57d10 +120 (433 hp)      
+Hit Dice: 57d10 +120 (690 hp)      
 Initiative: +18 (+10 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: Fly 90 ft. (perfect)      
 AC: 40 (+10 Dex, +20 natural)      

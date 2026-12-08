@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "6d8+15 (42 hp)"
+hit-dice: "6d8+15 (63 hp)"
 initiative: "+0 (Int)"
 speed: "0 ft."
 armor-class: "15 (–2 size, –5 Dex, +8 natural, +4 cover), touch 7, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Quickgrass
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 6d8+15 (42 hp)
+- **Hit Dice**: 6d8+15 (63 hp)
 - **Initiative**: +0 (Int)
 - **Speed**: 0 ft.
 - **Armor Class**: 15 (–2 size, –5 Dex, +8 natural, +4 cover), touch 7, flat-footed 15

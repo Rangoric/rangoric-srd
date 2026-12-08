@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "11d8+47 (96 hp)"
+hit-dice: "11d8+47 (135 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), swim 50 ft."
 armor-class: "22 (–1 size, +4 Dex, +9 natural), touch 13, flat-footed 18"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Swamp Hellion
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 11d8+47 (96 hp)
+- **Hit Dice**: 11d8+47 (135 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), swim 50 ft.
 - **Armor Class**: 22 (–1 size, +4 Dex, +9 natural), touch 13, flat-footed 18

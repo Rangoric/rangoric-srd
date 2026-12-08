@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "20d10+100 (210 hp)"
+hit-dice: "20d10+100 (300 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "31 (+5 Dex, +1 dodge, +19 natural, –4 size), touch 12, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Xacarba
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 20d10+100 (210 hp)
+- **Hit Dice**: 20d10+100 (300 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 31 (+5 Dex, +1 dodge, +19 natural, –4 size), touch 12, flat-footed 25

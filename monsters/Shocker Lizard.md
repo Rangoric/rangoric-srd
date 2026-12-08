@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), climb 20 ft., swim 20 ft."
 armor-class: "16 (+2 Dex, +3 natural, +1 size), touch 13, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Shocker Lizard
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 16 (+2 Dex, +3 natural, +1 size), touch 13, flat-footed 14

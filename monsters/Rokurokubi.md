@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "17d10+102 (195 hp)"
+hit-dice: "17d10+102 (272 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "28 (+6 Dex, +12 natural), touch 16, flat-footed 22"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Rokurokubi
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 17d10+102 (195 hp)
+- **Hit Dice**: 17d10+102 (272 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 28 (+6 Dex, +12 natural), touch 16, flat-footed 22

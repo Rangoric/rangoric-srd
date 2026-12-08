@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Caprine"]
-hit-dice: "1d10+2 (7 hp)"
+hit-dice: "1d10+2 (12 hp)"
 initiative: "–1"
 speed: "20 ft. in scale mail (4 squares); base speed 30 ft."
 armor-class: "14 (–1 Dex, +1 natural, +4 scale mail), touch 9, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Valco
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Caprine), 1st-level [[rangoric-srd/classes/Warrior|warrior]]
-- **Hit Dice**: 1d10+2 (7 hp)
+- **Hit Dice**: 1d10+2 (12 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. in scale mail (4 squares); base speed 30 ft.
 - **Armor Class**: 14 (–1 Dex, +1 natural, +4 scale mail), touch 9, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Plant"
-hit-dice: "20d8+100 (190 hp)"
+hit-dice: "20d8+100 (260 hp)"
 initiative: "+8"
 speed: "10 ft. (2 squares)"
 armor-class: "27 (+4 Dex, +1 dodge, +13 natural, –1 size), touch 14, flat-footed 22"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Viper Vine
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 20d8+100 (190 hp)
+- **Hit Dice**: 20d8+100 (260 hp)
 - **Initiative**: +8
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 27 (+4 Dex, +1 dodge, +13 natural, –1 size), touch 14, flat-footed 22

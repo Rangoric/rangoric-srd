@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
-hit-dice: "16d10+112 (200 hp)"
+hit-dice: "16d10+112 (272 hp)"
 initiative: "–2"
 speed: "20 ft. (4 squares), burrow 20 ft., swim 10 ft."
 armor-class: "26 (–2 Dex, +22 natural, –4 size), touch 4, flat-footed 26"
@@ -13,7 +13,7 @@ cmd: "40 (can't be tripped)"
 attack: "Bite +25 melee (4d8+12/19–20 plus grab) or sting +25 melee (2d8+12 plus poison)"
 full-attack: "Bite +25 melee (4d8+12/19–20 plus grab) and sting +25 melee (2d8+12 plus poison)"
 space-reach: "20 ft./15 ft."
-special-attacks: "Swallow whole (4d8+18 bludgeoning damage, AC 21, 20 hp), poison"
+special-attacks: "Swallow whole (4d8+18 bludgeoning damage, AC 21, 27 hp), poison"
 special-qualities: "Darkvision 60 ft., tremorsense 60 ft"
 defenses: "Fort 27, Ref 18, Will 14"
 abilities: "Str 35, Dex 6, Con 25, Int 1, Wis 8, Cha 8"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Purple Worm
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 16d10+112 (200 hp)
+- **Hit Dice**: 16d10+112 (272 hp)
 - **Initiative**: –2
 - **Speed**: 20 ft. (4 squares), burrow 20 ft., swim 10 ft.
 - **Armor Class**: 26 (–2 Dex, +22 natural, –4 size), touch 4, flat-footed 26
@@ -43,7 +43,7 @@ pi-review: 2026-11-15
 - **Attack**: Bite +25 melee (4d8+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or sting +25 melee (2d8+12 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Full Attack**: Bite +25 melee (4d8+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and sting +25 melee (2d8+12 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 20 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (4d8+18 bludgeoning damage, AC 21, 20 hp), [[rangoric-srd/monsters/abilities/Poison|poison]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (4d8+18 bludgeoning damage, AC 21, 27 hp), [[rangoric-srd/monsters/abilities/Poison|poison]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft
 - **Defenses**: Fort 27, Ref 18, Will 14
 - **Abilities**: Str 35, Dex 6, Con 25, Int 1, Wis 8, Cha 8

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "8d10+40 (84 hp)"
+hit-dice: "8d10+40 (120 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "17 (–2 size, +1 Dex, +8 natural), touch 9, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Slather
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+40 (84 hp)
+- **Hit Dice**: 8d10+40 (120 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 17 (–2 size, +1 Dex, +8 natural), touch 9, flat-footed 16

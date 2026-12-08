@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "4d10 (22 hp)"
+hit-dice: "4d10 (40 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 60 ft. (perfect)"
 armor-class: "16 (+4 Dex, +2 natural), touch 14, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Shulsaga
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 4d10 (22 hp)
+- **Hit Dice**: 4d10 (40 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (perfect)
 - **Armor Class**: 16 (+4 Dex, +2 natural), touch 14, flat-footed 12

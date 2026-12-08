@@ -6,7 +6,7 @@ creature-type: "Outsider"
 subtypes:
   - "Chaotic"
   - "Extraplanar"
-hit-dice: "20d8+280 (370 hp)"
+hit-dice: "20d8+280 (440 hp)"
 initiative: "+1"
 speed: "40 ft. in half-plate armor (8 squares); base speed 60 ft."
 armor-class: "38 (–2 size, +19 natural, +11 +4 half-plate armor), touch 8, flat-footed 38"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Titan
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^chaotic|Chaotic]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 20d8+280 (370 hp)
+- **Hit Dice**: 20d8+280 (440 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. in half-plate armor (8 squares); base speed 60 ft.
 - **Armor Class**: 38 (–2 size, +19 natural, +11 +4 half-plate armor), touch 8, flat-footed 38

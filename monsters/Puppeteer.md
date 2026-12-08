@@ -5,7 +5,7 @@ size: "Fine"
 creature-type: "Magical Beast"
 subtypes:
   - "Psionic"
-hit-dice: "1/4 d10 (1 hp)"
+hit-dice: "1/4 d10 (2 hp)"
 initiative: "+2"
 speed: "5 ft. (1 square)"
 armor-class: "20 (+8 size, +2 Dex), touch 20, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Puppeteer
 
 Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Psionic)     
-**Hit Dice:** 1/4 d10 (1 hp)     
+**Hit Dice:** 1/4 d10 (2 hp)     
 **Initiative:** +2     
 **Speed:** 5 ft. (1 square)     
 **Armor Class:** 20 (+8 size, +2 Dex), touch 20, flat-footed 18     

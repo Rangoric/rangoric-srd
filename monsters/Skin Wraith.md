@@ -5,7 +5,7 @@ aliases:
   - "Wraith, Skin"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "3d12 (19 hp)"
+hit-dice: "3d12 (36 hp)"
 initiative: "+4"
 speed: "5 ft. (1 square), fly 30 ft. (average)"
 armor-class: "15 (+4 Dex, +1 natural), touch 14, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Skin Wraith
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 3d12 (19 hp)
+- **Hit Dice**: 3d12 (36 hp)
 - **Initiative**: +4
 - **Speed**: 5 ft. (1 square), fly 30 ft. (average)
 - **Armor Class**: 15 (+4 Dex, +1 natural), touch 14, flat-footed 11

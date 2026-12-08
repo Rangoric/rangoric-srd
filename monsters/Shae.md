@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "4d10+16 (38 hp)"
+hit-dice: "4d10+16 (56 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+6 Dex), touch 16, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Shae
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 4d10+16 (38 hp)
+- **Hit Dice**: 4d10+16 (56 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+6 Dex), touch 16, flat-footed 10

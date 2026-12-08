@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "8d10+8 (52 hp)"
+hit-dice: "8d10+8 (88 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "18 (+3 Dex, +1 dodge, +4 natural), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Siren
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+8 (52 hp)
+- **Hit Dice**: 8d10+8 (88 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 18 (+3 Dex, +1 dodge, +4 natural), touch 14, flat-footed 14

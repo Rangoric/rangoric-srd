@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Plant"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+2 size, +5 Dex, +2 natural), touch 17, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Slithervine
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+2 size, +5 Dex, +2 natural), touch 17, flat-footed 14

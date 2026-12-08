@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "16d10+64 (152 hp)"
+hit-dice: "16d10+64 (224 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 40 ft. (poor), swim 50 ft."
 armor-class: "27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Vouivre
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 16d10+64 (152 hp)
+- **Hit Dice**: 16d10+64 (224 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (poor), swim 50 ft.
 - **Armor Class**: 27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26

@@ -5,7 +5,7 @@ size: "Huge"
 creature-type: "Aberration"
 subtypes:
   - "Psionic"
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "23 (-2 size, +1 Dex, +14 natural), touch 9, flatfooted 22"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Thought Slayer
 
 Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Psionic)     
-**Hit Dice:** 14d8+70 (133 hp)     
+**Hit Dice:** 14d8+70 (182 hp)     
 **Initiative:** +1     
 **Speed:** 50 ft. (10 squares)     
 **Armor Class:** 23 (-2 size, +1 Dex, +14 natural), touch 9, flatfooted 22     

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "9d8+45 (85 hp)"
+hit-dice: "9d8+45 (117 hp)"
 initiative: "+2"
 speed: "swim 60 ft."
 armor-class: "26 (+4 armor, +2 Dex, +1 dodge, +10 natural, –1 size), touch 12, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Shark Mount
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 9d8+45 (85 hp)
+- **Hit Dice**: 9d8+45 (117 hp)
 - **Initiative**: +2
 - **Speed**: swim 60 ft.
 - **Armor Class**: 26 (+4 armor, +2 Dex, +1 dodge, +10 natural, –1 size), touch 12, flat-footed 23

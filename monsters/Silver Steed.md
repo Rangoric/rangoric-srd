@@ -6,7 +6,7 @@ aliases:
   - "Silver Steeds of Inarial"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+1"
 speed: "60 ft. (12 squares), fly 70 ft. (good)"
 armor-class: "30 (–1 size, +1 Dex, +20 natural), touch 10, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-12
 # Silver Steed
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +1
 - **Speed**: 60 ft. (12 squares), fly 70 ft. (good)
 - **Armor Class**: 30 (–1 size, +1 Dex, +20 natural), touch 10, flat-footed 29

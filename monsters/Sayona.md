@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "17d8+85 (161 hp)"
+hit-dice: "17d8+85 (221 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+5 Dex, +1 dodge, +10 natural), touch 16, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Sayona
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 17d8+85 (161 hp)
+- **Hit Dice**: 17d8+85 (221 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+5 Dex, +1 dodge, +10 natural), touch 16, flat-footed 20

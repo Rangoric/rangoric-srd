@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Cold"]
-hit-dice: "20d8+180 (270 hp)"
+hit-dice: "20d8+180 (340 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "32 (+6 Dex, +16 natural), touch 16, flat-footed 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Winterwight
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Cold)
-- **Hit Dice**: 20d8+180 (270 hp)
+- **Hit Dice**: 20d8+180 (340 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 32 (+6 Dex, +16 natural), touch 16, flat-footed 26

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+4"
 speed: "80 ft. (16 squares); air walk"
 armor-class: "25 (+4 Dex, +12 natural, –1 size), touch 13, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Sleipnir
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +4
 - **Speed**: 80 ft. (16 squares); air walk
 - **Armor Class**: 25 (+4 Dex, +12 natural, –1 size), touch 13, flat-footed 21

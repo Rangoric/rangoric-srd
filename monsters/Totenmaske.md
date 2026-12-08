@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Shapechanger"]
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+10"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+6 Dex, +4 natural), touch 16, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Totenmaske
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Shapechanger)
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +10
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+6 Dex, +4 natural), touch 16, flat-footed 14

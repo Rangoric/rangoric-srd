@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "3d8 (13 hp)"
+hit-dice: "3d8 (24 hp)"
 initiative: "+6"
 speed: "swim 60 ft., jet 240 ft."
 armor-class: "13 (+2 Dex, +1 natural), touch 12, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Squid
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 3d8 (13 hp)
+- **Hit Dice**: 3d8 (24 hp)
 - **Initiative**: +6
 - **Speed**: swim 60 ft., jet 240 ft.
 - **Armor Class**: 13 (+2 Dex, +1 natural), touch 12, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Fey"
 subtypes: ["Extraplanar"]
-hit-dice: "2d6–2 (5 hp)"
+hit-dice: "2d6–2 (10 hp)"
 initiative: "+2"
 speed: "15 ft. (3 squares), fly 60 ft. (perfect)"
 armor-class: "16 (+2 Dex, +4 size), touch 16, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Tooth Fairy
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Extraplanar)
-- **Hit Dice**: 2d6–2 (5 hp)
+- **Hit Dice**: 2d6–2 (10 hp)
 - **Initiative**: +2
 - **Speed**: 15 ft. (3 squares), fly 60 ft. (perfect)
 - **Armor Class**: 16 (+2 Dex, +4 size), touch 16, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "8d10+40 (84 hp)"
+hit-dice: "8d10+40 (120 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+10 natural, –2 size), touch 8, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Yaoguai
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+40 (84 hp)
+- **Hit Dice**: 8d10+40 (120 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+10 natural, –2 size), touch 8, flat-footed 18

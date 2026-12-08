@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+1 Dex, +4 natural), touch 11, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Trollhound
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+1 Dex, +4 natural), touch 11, flat-footed 14

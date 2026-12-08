@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+7"
 speed: "10 ft. (2 squares)"
 armor-class: "14 (+3 Dex, +1 natural), touch 13, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Weedwhip
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +7
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 14 (+3 Dex, +1 natural), touch 13, flat-footed 11

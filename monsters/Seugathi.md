@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "9d8+27 (67 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +5 Dex, +1 natural, –1 size), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Seugathi
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 9d8+27 (67 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +5 Dex, +1 natural, –1 size), touch 14, flat-footed 14

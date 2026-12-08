@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "16d10+96 (184 hp)"
+hit-dice: "16d10+96 (256 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "26 (+2 Dex, +15 natural, –1 size), touch 11, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Seaweed Siren
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 16d10+96 (184 hp)
+- **Hit Dice**: 16d10+96 (256 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 26 (+2 Dex, +15 natural, –1 size), touch 11, flat-footed 24

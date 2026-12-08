@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "12d8+84 (138 hp)"
+hit-dice: "12d8+84 (180 hp)"
 initiative: "+8"
 speed: "Fly 40 ft. (perfect) (8 squares)"
 armor-class: "22 (–2 size, +4 Dex, +10 natural), touch 12, flat-footed 18"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Void Monster
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 12d8+84 (138 hp)
+- **Hit Dice**: 12d8+84 (180 hp)
 - **Initiative**: +8
 - **Speed**: Fly 40 ft. (perfect) (8 squares)
 - **Armor Class**: 22 (–2 size, +4 Dex, +10 natural), touch 12, flat-footed 18

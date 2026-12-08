@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Undead"
 subtypes: ["Aquatic"]
-hit-dice: "22d8+132 (231 hp)"
+hit-dice: "22d8+132 (308 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), swim 80 ft."
 armor-class: "30 (+24 natural, –4 size), touch 6, flat-footed 30"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Sea Bonze
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Aquatic)
-- **Hit Dice**: 22d8+132 (231 hp)
+- **Hit Dice**: 22d8+132 (308 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), swim 80 ft.
 - **Armor Class**: 30 (+24 natural, –4 size), touch 6, flat-footed 30

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Construct"
-hit-dice: "9d10+10 (59 hp)"
+hit-dice: "9d10+10 (100 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "20 (+4 Dex, +5 natural, +1 size), touch 15, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Tupilaq
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 9d10+10 (59 hp)
+- **Hit Dice**: 9d10+10 (100 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 20 (+4 Dex, +5 natural, +1 size), touch 15, flat-footed 16

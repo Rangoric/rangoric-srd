@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Construct"
 subtypes: ["Fire"]
-hit-dice: "14d10+80 (157 hp)"
+hit-dice: "14d10+80 (220 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+3 Dex, +15 natural, –8 size), touch 5, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Wickerman
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Fire)
-- **Hit Dice**: 14d10+80 (157 hp)
+- **Hit Dice**: 14d10+80 (220 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+3 Dex, +15 natural, –8 size), touch 5, flat-footed 17
@@ -68,7 +68,7 @@ A wickerman is a towering wicker statue with a cage in its chest. Inanimate ones
 
 **[[rangoric-srd/monsters/abilities/Fire Healing|Fire Healing]] (Ex)**: A magical attack that deals fire damage heals the wickerman 1 point of damage for every 3 points of damage the attack would otherwise deal.
 
-**[[rangoric-srd/monsters/abilities/Wicker Cage|Wicker Cage]] (Su)**: If a wickerman successfully grapples a creature, as a move action it can shove the grabbed creature into the cage built into its chest. This works like swallow whole (4d6 fire damage plus the target automatically catches on fire, AC 17, 15 hp). The DC to put out this fire is 17. If a creature cuts its way free, the wickerman can't use this ability again until it is fully healed. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Wicker Cage|Wicker Cage]] (Su)**: If a wickerman successfully grapples a creature, as a move action it can shove the grabbed creature into the cage built into its chest. This works like swallow whole (4d6 fire damage plus the target automatically catches on fire, AC 17, 22 hp). The DC to put out this fire is 17. If a creature cuts its way free, the wickerman can't use this ability again until it is fully healed. The attack bonus is Constitution-based.
 
 ### Construction
 

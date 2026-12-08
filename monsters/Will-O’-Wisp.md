@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
 subtypes: ["Air"]
-hit-dice: "9d8 (40 hp)"
+hit-dice: "9d8 (72 hp)"
 initiative: "+13"
 speed: "fly 50 ft. (perfect)"
 armor-class: "26 (+5 deflection, +9 Dex, +1 dodge, +1 size), touch 26, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Will-O’-Wisp
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Air)
-- **Hit Dice**: 9d8 (40 hp)
+- **Hit Dice**: 9d8 (72 hp)
 - **Initiative**: +13
 - **Speed**: fly 50 ft. (perfect)
 - **Armor Class**: 26 (+5 deflection, +9 Dex, +1 dodge, +1 size), touch 26, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "4d6+4 (18 hp)"
+hit-dice: "4d6+4 (28 hp)"
 initiative: "+7"
 speed: "120 ft. (24 squares)"
 armor-class: "20 (+7 Dex, +1 dodge, +1 natural, +1 size), touch 19, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Quickling
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+4 (18 hp)
+- **Hit Dice**: 4d6+4 (28 hp)
 - **Initiative**: +7
 - **Speed**: 120 ft. (24 squares)
 - **Armor Class**: 20 (+7 Dex, +1 dodge, +1 natural, +1 size), touch 19, flat-footed 12

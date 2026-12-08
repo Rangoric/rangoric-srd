@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "9d10+18 (67 hp)"
+hit-dice: "9d10+18 (108 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+4 Dex, +5 natural, +2 shield), touch 14, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Xill
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 9d10+18 (67 hp)
+- **Hit Dice**: 9d10+18 (108 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+4 Dex, +5 natural, +2 shield), touch 14, flat-footed 17

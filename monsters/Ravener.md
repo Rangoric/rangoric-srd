@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Undead"
 subtypes: ["Fire"]
-hit-dice: "27d8+216 (337 hp)"
+hit-dice: "27d8+216 (432 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), fly 250 ft. (clumsy)"
 armor-class: "45 (+4 deflection, –1 Dex, +36 natural, –4 size), touch 9, flat-footed 45"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Ravener
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Fire)
-- **Hit Dice**: 27d8+216 (337 hp)
+- **Hit Dice**: 27d8+216 (432 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), fly 250 ft. (clumsy)
 - **Armor Class**: 45 (+4 deflection, –1 Dex, +36 natural, –4 size), touch 9, flat-footed 45

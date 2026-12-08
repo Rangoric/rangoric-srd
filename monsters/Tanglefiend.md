@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Plant"
-hit-dice: "7d8+21 (52 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (–1 size, +7 natural), touch 9, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Tanglefiend
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 7d8+21 (52 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (–1 size, +7 natural), touch 9, flat-footed 16

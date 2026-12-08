@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "4d10+30 (52 hp)"
+hit-dice: "4d10+30 (70 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+7 natural, –1 size), touch 9, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Skinstitch
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 4d10+30 (52 hp)
+- **Hit Dice**: 4d10+30 (70 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+7 natural, –1 size), touch 9, flat-footed 16

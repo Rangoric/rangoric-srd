@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "4d8+16 (34 hp)"
+hit-dice: "4d8+16 (48 hp)"
 initiative: "+5"
 speed: "Swim 50 ft. (10 squares)"
 armor-class: "18 (–1 size, +5 Dex, +4 natural), touch 14, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Serpentine
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 4d8+16 (34 hp)
+- **Hit Dice**: 4d8+16 (48 hp)
 - **Initiative**: +5
 - **Speed**: Swim 50 ft. (10 squares)
 - **Armor Class**: 18 (–1 size, +5 Dex, +4 natural), touch 14, flat-footed 13

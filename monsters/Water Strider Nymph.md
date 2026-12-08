@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 20 ft. (poor)"
 armor-class: "13 (+2 Dex, +1 size), touch 13, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Water Strider Nymph
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 20 ft. (poor)
 - **Armor Class**: 13 (+2 Dex, +1 size), touch 13, flat-footed 11
