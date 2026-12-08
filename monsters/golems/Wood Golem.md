@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "8d10+20 (64 hp)"
+hit-dice: "8d10+20 (100 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+3 Dex, +6 natural), touch 13, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Wood Golem
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 8d10+20 (64 hp)
+- **Hit Dice**: 8d10+20 (100 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+3 Dex, +6 natural), touch 13, flat-footed 16

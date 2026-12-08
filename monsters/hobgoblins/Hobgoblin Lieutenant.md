@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "5d10+15 (47 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+5 armor, +2 Dex), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Hobgoblin Lieutenant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 5d10+15 (47 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+5 armor, +2 Dex), touch 12, flat-footed 15

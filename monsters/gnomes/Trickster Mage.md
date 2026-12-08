@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "8d6+16 (46 hp)"
+hit-dice: "8d6+16 (64 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+2 armor, +2 Dex, +1 dodge, +1 size), touch 14, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Trickster Mage
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 8d6+16 (46 hp)
+- **Hit Dice**: 8d6+16 (64 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+2 armor, +2 Dex, +1 dodge, +1 size), touch 14, flat-footed 13

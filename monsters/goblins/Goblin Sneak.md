@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "2d8+4 (16 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+3 armor, +4 Dex, +1 size), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Goblin Sneak
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 2d8+4 (16 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+3 armor, +4 Dex, +1 size), touch 15, flat-footed 14

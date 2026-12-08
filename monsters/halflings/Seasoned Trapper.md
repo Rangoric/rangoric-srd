@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "3d8 (13 hp)"
+hit-dice: "3d8 (24 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+3 armor, +2 Dex, +1 size), touch 13, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Seasoned Trapper
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 3d8 (13 hp)
+- **Hit Dice**: 3d8 (24 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+3 armor, +2 Dex, +1 size), touch 13, flat-footed 14

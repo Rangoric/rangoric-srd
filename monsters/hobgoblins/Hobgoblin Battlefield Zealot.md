@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "2d8+1d10+6 (25 hp)"
+hit-dice: "2d8+1d10+6 (32 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+3 armor, +2 Dex, +1 shield), touch 12, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Hobgoblin Battlefield Zealot
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 2d8+1d10+6 (25 hp)
+- **Hit Dice**: 2d8+1d10+6 (32 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+3 armor, +2 Dex, +1 shield), touch 12, flat-footed 14

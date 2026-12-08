@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "8d12+48 (105 hp)"
+hit-dice: "8d12+48 (144 hp)"
 initiative: "+1"
 speed: "25 ft. (5 squares)"
 armor-class: "17 (+7 armor, +1 Dex, –2 rage, +1 size), touch 10, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Glaive Rager
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 8d12+48 (105 hp)
+- **Hit Dice**: 8d12+48 (144 hp)
 - **Initiative**: +1
 - **Speed**: 25 ft. (5 squares)
 - **Armor Class**: 17 (+7 armor, +1 Dex, –2 rage, +1 size), touch 10, flat-footed 16

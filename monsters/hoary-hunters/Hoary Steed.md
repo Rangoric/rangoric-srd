@@ -6,7 +6,7 @@ size: "Large"
 creature-type: "Magical Beast"
 subtypes:
   - "Cold"
-hit-dice: "12d10+36 (102 hp)"
+hit-dice: "12d10+36 (156 hp)"
 initiative: "+8 (+4 Dex, +4 Improved Initiative)"
 speed: "40 ft., fly 90 ft. (good)"
 armor-class: "23 (-1 size, +4 Dex, +10 natural)"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Hoary Steed
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^cold|Cold]])
-- **Hit Dice**: 12d10+36 (102 hp)
+- **Hit Dice**: 12d10+36 (156 hp)
 - **Initiative**: +8 (+4 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])
 - **Speed**: 40 ft., fly 90 ft. (good)
 - **Armor Class**: 23 (-1 size, +4 Dex, +10 natural)

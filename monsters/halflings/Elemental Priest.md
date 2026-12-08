@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "16d8+80 (155 hp)"
+hit-dice: "16d8+80 (208 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+7 armor, +1 deflection, +2 natural, +1 size), touch 12, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Elemental Priest
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 16d8+80 (155 hp)
+- **Hit Dice**: 16d8+80 (208 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+7 armor, +1 deflection, +2 natural, +1 size), touch 12, flat-footed 21

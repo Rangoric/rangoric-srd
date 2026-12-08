@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "9d8+27 (71 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+8 armor), touch 10, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Hobgoblin Battle Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 9d8+27 (71 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+8 armor), touch 10, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "9d6+3 (34 hp)"
+hit-dice: "9d6+3 (57 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+4 armor, +1 Dex, +1 size), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Healer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 9d6+3 (34 hp)
+- **Hit Dice**: 9d6+3 (57 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+4 armor, +1 Dex, +1 size), touch 12, flat-footed 15

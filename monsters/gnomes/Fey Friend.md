@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "13d8+34 (96 hp)"
+hit-dice: "13d8+34 (138 hp)"
 initiative: "+2"
 speed: "15 ft. (3 squares)"
 armor-class: "24 (+6 armor, +1 deflection, +2 Dex, +1 dodge, +3 shield, +1 size), touch 15, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fey Friend
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 13d8+34 (96 hp)
+- **Hit Dice**: 13d8+34 (138 hp)
 - **Initiative**: +2
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 24 (+6 armor, +1 deflection, +2 Dex, +1 dodge, +3 shield, +1 size), touch 15, flat-footed 21

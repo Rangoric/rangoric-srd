@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "8d10+20 (64 hp)"
+hit-dice: "8d10+20 (100 hp)"
 initiative: "+4"
 speed: "10 ft. (2 squares)"
 armor-class: "20 (+4 Dex, +6 natural), touch 14, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Blood Golem
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 8d10+20 (64 hp)
+- **Hit Dice**: 8d10+20 (100 hp)
 - **Initiative**: +4
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 20 (+4 Dex, +6 natural), touch 14, flat-footed 16

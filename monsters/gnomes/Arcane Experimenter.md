@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "14d12+95 (191 hp)"
+hit-dice: "14d12+95 (263 hp)"
 initiative: "+3"
 speed: "25 ft. (5 squares)"
 armor-class: "19 (+7 armor, +3 Dex, –2 rage, +1 size), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Arcane Experimenter
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 14d12+95 (191 hp)
+- **Hit Dice**: 14d12+95 (263 hp)
 - **Initiative**: +3
 - **Speed**: 25 ft. (5 squares)
 - **Armor Class**: 19 (+7 armor, +3 Dex, –2 rage, +1 size), touch 12, flat-footed 16

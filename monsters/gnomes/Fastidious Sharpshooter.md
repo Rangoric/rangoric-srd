@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "8d10+28 (76 hp)"
+hit-dice: "8d10+28 (108 hp)"
 initiative: "+3"
 speed: "25 ft. (5 squares)"
 armor-class: "23 (+6 armor, +3 deflection, +3 Dex, +1 size), touch 17, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fastidious Sharpshooter
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 8d10+28 (76 hp)
+- **Hit Dice**: 8d10+28 (108 hp)
 - **Initiative**: +3
 - **Speed**: 25 ft. (5 squares)
 - **Armor Class**: 23 (+6 armor, +3 deflection, +3 Dex, +1 size), touch 17, flat-footed 20

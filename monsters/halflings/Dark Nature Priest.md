@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "18d8+72 (156 hp)"
+hit-dice: "18d8+72 (216 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (+4 armor, +3 deflection, +3 Dex, +1 dodge, +1 insight, +5 shield, +1 size), touch 19, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dark Nature Priest
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 18d8+72 (156 hp)
+- **Hit Dice**: 18d8+72 (216 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 28 (+4 armor, +3 deflection, +3 Dex, +1 dodge, +1 insight, +5 shield, +1 size), touch 19, flat-footed 24

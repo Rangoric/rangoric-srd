@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/harpies/Harpy|Harpy]]"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "7d8 + 7d10 + 28 (103 hp)"
+hit-dice: "7d8 + 7d10 + 28 (154 hp)"
 initiative: "+9"
 speed: "20 ft. (4 squares), fly 80 ft. (average)"
 armor-class: "23 (+5 Dex, +1 natural, +6 +3 studded leather, +1 ring of protection +1), touch 16, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Harpy Archer, 7th-Level Fighter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 7d8 + 7d10 + 28 (103 hp)
+- **Hit Dice**: 7d8 + 7d10 + 28 (154 hp)
 - **Initiative**: +9
 - **Speed**: 20 ft. (4 squares), fly 80 ft. (average)
 - **Armor Class**: 23 (+5 Dex, +1 natural, +6 +3 studded leather, +1 ring of protection +1), touch 16, flat-footed 18

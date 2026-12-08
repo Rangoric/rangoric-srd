@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "10d12+50 (120 hp)"
+hit-dice: "10d12+50 (170 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+5 armor, +5 Dex, –2 rage, +2 shield, +1 size), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cannibalistic Hunter
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 10d12+50 (120 hp)
+- **Hit Dice**: 10d12+50 (170 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+5 armor, +5 Dex, –2 rage, +2 shield, +1 size), touch 14, flat-footed 16

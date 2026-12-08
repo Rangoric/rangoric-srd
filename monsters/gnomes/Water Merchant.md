@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "10d8+40 (88 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+7"
 speed: "15 ft. (3 squares)"
 armor-class: "28 (+7 armor, +1 deflection, +3 Dex, +3 natural, +3 shield, +1 size), touch 15, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Water Merchant
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 10d8+40 (88 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +7
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 28 (+7 armor, +1 deflection, +3 Dex, +3 natural, +3 shield, +1 size), touch 15, flat-footed 25

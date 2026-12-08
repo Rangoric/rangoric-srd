@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "2d10 (15 hp)"
+hit-dice: "2d10 (20 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+3 armor, +3 Dex, +1 size), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Town Watcher
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 2d10 (15 hp)
+- **Hit Dice**: 2d10 (20 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+3 armor, +3 Dex, +1 size), touch 14, flat-footed 14

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d10+12 (33 hp)"
+hit-dice: "3d10+12 (42 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+4 armor, +2 Dex, +1 shield), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Hobgoblin Sergeant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d10+12 (33 hp)
+- **Hit Dice**: 3d10+12 (42 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+4 armor, +2 Dex, +1 shield), touch 12, flat-footed 15

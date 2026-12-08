@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "13d10+30 (101 hp)"
+hit-dice: "13d10+30 (160 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (–1 Dex, +16 natural, –1 size), touch 8, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Clay Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 13d10+30 (101 hp)
+- **Hit Dice**: 13d10+30 (160 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (–1 Dex, +16 natural, –1 size), touch 8, flat-footed 24

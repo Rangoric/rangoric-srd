@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Native"]
-hit-dice: "4d10+20 (42 hp)"
+hit-dice: "4d10+20 (60 hp)"
 initiative: "+4"
 speed: "60 ft. (12 squares), fly 120 ft. (good)"
 armor-class: "17 (+4 Dex, +4 natural, –1 size; +2 deflection vs. evil), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Alternate Half-Celestial
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native)
-- **Hit Dice**: 4d10+20 (42 hp)
+- **Hit Dice**: 4d10+20 (60 hp)
 - **Initiative**: +4
 - **Speed**: 60 ft. (12 squares), fly 120 ft. (good)
 - **Armor Class**: 17 (+4 Dex, +4 natural, –1 size; +2 deflection vs. evil), touch 13, flat-footed 13

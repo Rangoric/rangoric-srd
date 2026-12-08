@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "3d8+7 (24 hp)"
+hit-dice: "3d8+7 (31 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+3 armor, +2 Dex, +2 shield, +1 size), touch 13, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sylvan Protector
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 3d8+7 (24 hp)
+- **Hit Dice**: 3d8+7 (31 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+3 armor, +2 Dex, +2 shield, +1 size), touch 13, flat-footed 16

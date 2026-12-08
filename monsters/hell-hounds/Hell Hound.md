@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Fire", "Lawful"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "16 (+1 Dex, +5 natural), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Hell Hound
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Fire, Lawful)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 16 (+1 Dex, +5 natural), touch 11, flat-footed 15

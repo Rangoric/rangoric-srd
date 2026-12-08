@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "6d8+10 (40 hp)"
+hit-dice: "6d8+10 (58 hp)"
 initiative: "+4"
 speed: "15 ft. (3 squares)"
 armor-class: "22 (+5 armor, +4 Dex, +2 shield, +1 size), touch 15, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Evasive Slip
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 6d8+10 (40 hp)
+- **Hit Dice**: 6d8+10 (58 hp)
 - **Initiative**: +4
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 22 (+5 armor, +4 Dex, +2 shield, +1 size), touch 15, flat-footed 18

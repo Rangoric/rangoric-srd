@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "4d8+5d6+4d6+44 (111 hp)"
+hit-dice: "4d8+5d6+4d6+44 (130 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+5 armor, +1 deflection, +4 Dex, +1 natural, +1 size), touch 16, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Arcanothief
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 4d8+5d6+4d6+44 (111 hp)
+- **Hit Dice**: 4d8+5d6+4d6+44 (130 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+5 armor, +1 deflection, +4 Dex, +1 natural, +1 size), touch 16, flat-footed 18

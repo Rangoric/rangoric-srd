@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "19d10+95 (204 hp)"
+hit-dice: "19d10+95 (285 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "34 (+11 armor, +2 deflection, +3 Dex, +2 dodge, +5 natural, +1 size), touch 18, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Crime Lord
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 19d10+95 (204 hp)
+- **Hit Dice**: 19d10+95 (285 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 34 (+11 armor, +2 deflection, +3 Dex, +2 dodge, +5 natural, +1 size), touch 18, flat-footed 29

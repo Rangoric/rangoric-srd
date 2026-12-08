@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "7d8+14 (49 hp)"
+hit-dice: "7d8+14 (70 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+5 armor, +6 Dex, +2 natural, +1 size), touch 17, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Goblin Stickylord
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 7d8+14 (49 hp)
+- **Hit Dice**: 7d8+14 (70 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+5 armor, +6 Dex, +2 natural, +1 size), touch 17, flat-footed 18

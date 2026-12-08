@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "12d10+30 (96 hp)"
+hit-dice: "12d10+30 (150 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+12 natural, –1 size), touch 9, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Coral Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 12d10+30 (96 hp)
+- **Hit Dice**: 12d10+30 (150 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+12 natural, –1 size), touch 9, flat-footed 21

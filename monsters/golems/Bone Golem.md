@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "11d10+30 (90 hp)"
+hit-dice: "11d10+30 (140 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+2 Dex, +10 natural, –1 size), touch 11, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Bone Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 11d10+30 (90 hp)
+- **Hit Dice**: 11d10+30 (140 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+2 Dex, +10 natural, –1 size), touch 11, flat-footed 19

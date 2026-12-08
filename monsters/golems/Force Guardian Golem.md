@@ -7,7 +7,7 @@ aliases:
   - "Force Guardian"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "12d10+20 (86 hp)"
+hit-dice: "12d10+20 (140 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 40 ft. (good)"
 armor-class: "27 (+2 Dex, +15 natural), touch 12, flat-footed 25"
@@ -39,7 +39,7 @@ pi-review: 2026-11-12
 # Force Guardian Golem
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 12d10+20 (86 hp)
+- **Hit Dice**: 12d10+20 (140 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (good)
 - **Armor Class**: 27 (+2 Dex, +15 natural), touch 12, flat-footed 25

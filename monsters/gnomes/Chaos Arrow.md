@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "6d8+4d6+10d10+40 (140 hp)"
+hit-dice: "6d8+4d6+10d10+40 (212 hp)"
 initiative: "+11"
 speed: "20 ft. (4 squares)"
 armor-class: "31 (+7 armor, +3 deflection, +6 Dex, +1 dodge, +3 natural, +1 size), touch 21, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Chaos Arrow
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 6d8+4d6+10d10+40 (140 hp)
+- **Hit Dice**: 6d8+4d6+10d10+40 (212 hp)
 - **Initiative**: +11
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 31 (+7 armor, +3 deflection, +6 Dex, +1 dodge, +3 natural, +1 size), touch 21, flat-footed 24

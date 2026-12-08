@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "8d10+32 (76 hp)"
+hit-dice: "8d10+32 (112 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), swim 40 ft."
 armor-class: "19 (+2 Dex, +7 natural), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Qallupilluk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 8d10+32 (76 hp)
+- **Hit Dice**: 8d10+32 (112 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), swim 40 ft.
 - **Armor Class**: 19 (+2 Dex, +7 natural), touch 12, flat-footed 17

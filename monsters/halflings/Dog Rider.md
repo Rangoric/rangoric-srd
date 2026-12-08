@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "4d12+12 (43 hp)"
+hit-dice: "4d12+12 (60 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+5 armor, +3 Dex, –2 rage, +1 shield, +1 size), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dog Rider
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 4d12+12 (43 hp)
+- **Hit Dice**: 4d12+12 (60 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+5 armor, +3 Dex, –2 rage, +1 shield, +1 size), touch 12, flat-footed 15

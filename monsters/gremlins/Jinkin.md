@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
-hit-dice: "1d6+3 (6 hp)"
+hit-dice: "1d6+3 (9 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+4 Dex, +1 dodge, +1 natural, +2 size), touch 17, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Jinkin
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 1d6+3 (6 hp)
+- **Hit Dice**: 1d6+3 (9 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+4 Dex, +1 dodge, +1 natural, +2 size), touch 17, flat-footed 13

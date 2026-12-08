@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "17d6+17 (79 hp)"
+hit-dice: "17d6+17 (119 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+4 armor, +2 deflection, +3 Dex, +1 dodge, +3 natural, +1 size), touch 17, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mage Spy
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 17d6+17 (79 hp)
+- **Hit Dice**: 17d6+17 (119 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+4 armor, +2 deflection, +3 Dex, +1 dodge, +3 natural, +1 size), touch 17, flat-footed 20

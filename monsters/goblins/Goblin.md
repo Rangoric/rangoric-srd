@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "1d10+1 (6 hp)"
+hit-dice: "1d10+1 (11 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+2 armor, +2 Dex, +1 shield, +1 size), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Goblin
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 1d10+1 (6 hp)
+- **Hit Dice**: 1d10+1 (11 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+2 armor, +2 Dex, +1 shield, +1 size), touch 13, flat-footed 14

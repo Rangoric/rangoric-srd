@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Shapechanger"]
-hit-dice: "12d10+24 (90 hp)"
+hit-dice: "12d10+24 (144 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), fly 60 ft. (perfect; in fiery form only)"
 armor-class: "23 (+6 Dex, +1 dodge, +6 natural), touch 17, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Blood Hag
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Shapechanger)
-- **Hit Dice**: 12d10+24 (90 hp)
+- **Hit Dice**: 12d10+24 (144 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (perfect; in fiery form only)
 - **Armor Class**: 23 (+6 Dex, +1 dodge, +6 natural), touch 17, flat-footed 16

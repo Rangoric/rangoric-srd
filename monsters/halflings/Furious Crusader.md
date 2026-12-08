@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "18d10+36 (139 hp)"
+hit-dice: "18d10+36 (216 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (+13 armor, +3 deflection, +1 Dex, +2 natural, +1 size), touch 15, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Furious Crusader
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 18d10+36 (139 hp)
+- **Hit Dice**: 18d10+36 (216 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (+13 armor, +3 deflection, +1 Dex, +2 natural, +1 size), touch 15, flat-footed 29

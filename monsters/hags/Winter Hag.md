@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Cold"]
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+1 Dex, +9 natural), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Winter Hag
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Cold)
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+1 Dex, +9 natural), touch 11, flat-footed 19

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "6d10+10 (46 hp)"
+hit-dice: "6d10+10 (70 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+3 Dex, +1 dodge, +1 monk, +1 size, +2 Wis), touch 18, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Nimble Shuriken Thrower
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 6d10+10 (46 hp)
+- **Hit Dice**: 6d10+10 (70 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+3 Dex, +1 dodge, +1 monk, +1 size, +2 Wis), touch 18, flat-footed 14

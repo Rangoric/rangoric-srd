@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "9d8+4d8+35 (97 hp)"
+hit-dice: "9d8+4d8+35 (139 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+5 armor, +1 Dex, +2 natural, +1 size), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mad Prophet
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 9d8+4d8+35 (97 hp)
+- **Hit Dice**: 9d8+4d8+35 (139 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+5 armor, +1 Dex, +2 natural, +1 size), touch 12, flat-footed 18

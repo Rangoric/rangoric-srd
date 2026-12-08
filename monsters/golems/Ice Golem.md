@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
 subtypes: ["Cold"]
-hit-dice: "6d10+20 (53 hp)"
+hit-dice: "6d10+20 (80 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (–1 Dex, +8 natural), touch 9, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Ice Golem
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Cold)
-- **Hit Dice**: 6d10+20 (53 hp)
+- **Hit Dice**: 6d10+20 (80 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (–1 Dex, +8 natural), touch 9, flat-footed 17

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "1d8–1 (3 hp)"
+hit-dice: "1d8–1 (7 hp)"
 initiative: "+2"
 speed: "25 ft. (5 squares)"
 armor-class: "13 (+2 Dex, +1 size), touch 13, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Page
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 1d8–1 (3 hp)
+- **Hit Dice**: 1d8–1 (7 hp)
 - **Initiative**: +2
 - **Speed**: 25 ft. (5 squares)
 - **Armor Class**: 13 (+2 Dex, +1 size), touch 13, flat-footed 11

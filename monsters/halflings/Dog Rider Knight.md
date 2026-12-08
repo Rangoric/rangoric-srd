@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "7d10+17 (60 hp)"
+hit-dice: "7d10+17 (87 hp)"
 initiative: "+2"
 speed: "15 ft. (3 squares)"
 armor-class: "23 (+7 armor, +2 Dex, +3 shield, +1 size), touch 13, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dog Rider Knight
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 7d10+17 (60 hp)
+- **Hit Dice**: 7d10+17 (87 hp)
 - **Initiative**: +2
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 23 (+7 armor, +2 Dex, +3 shield, +1 size), touch 13, flat-footed 21

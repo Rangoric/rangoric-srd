@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "9d8+4d10+35 (101 hp)"
+hit-dice: "9d8+4d10+35 (147 hp)"
 initiative: "+11"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+6 armor, +1 deflection, +6 Dex, +1 dodge, +1 natural, +1 size), touch 19, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Feisty Hotspur
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 9d8+4d10+35 (101 hp)
+- **Hit Dice**: 9d8+4d10+35 (147 hp)
 - **Initiative**: +11
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+6 armor, +1 deflection, +6 Dex, +1 dodge, +1 natural, +1 size), touch 19, flat-footed 19

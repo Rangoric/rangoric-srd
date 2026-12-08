@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "6d8+24 (54 hp)"
+hit-dice: "6d8+24 (72 hp)"
 initiative: "+1"
 speed: "15 ft. (3 squares)"
 armor-class: "19 (+7 armor, +1 Dex, +1 size), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Carousing Champion
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 6d8+24 (54 hp)
+- **Hit Dice**: 6d8+24 (72 hp)
 - **Initiative**: +1
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 19 (+7 armor, +1 Dex, +1 size), touch 12, flat-footed 18

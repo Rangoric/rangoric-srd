@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "3d6+9 (19 hp)"
+hit-dice: "3d6+9 (27 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "18 (+4 Dex, +3 natural, +1 size), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Nuglub
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 3d6+9 (19 hp)
+- **Hit Dice**: 3d6+9 (27 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 18 (+4 Dex, +3 natural, +1 size), touch 15, flat-footed 14

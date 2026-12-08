@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "5d8+10 (36 hp)"
+hit-dice: "5d8+10 (50 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+3 armor, +5 Dex, +1 dodge, +1 size), touch 17, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Goblin Firestarter
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 5d8+10 (36 hp)
+- **Hit Dice**: 5d8+10 (50 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+3 armor, +5 Dex, +1 dodge, +1 size), touch 17, flat-footed 14

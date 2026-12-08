@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "2d10+4 (19 hp)"
+hit-dice: "2d10+4 (24 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+3 armor, +4 Dex, +2 shield, +1 size), touch 15, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Goblin Outrider
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 2d10+4 (19 hp)
+- **Hit Dice**: 2d10+4 (24 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+3 armor, +4 Dex, +2 shield, +1 size), touch 15, flat-footed 16

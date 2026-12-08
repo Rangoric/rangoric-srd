@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "10d6+7d8+78 (147 hp)"
+hit-dice: "10d6+7d8+78 (194 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+4 armor, +3 deflection, +2 Dex, +1 dodge, +2 natural, +1 size), touch 17, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Black Ice
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 10d6+7d8+78 (147 hp)
+- **Hit Dice**: 10d6+7d8+78 (194 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+4 armor, +3 deflection, +2 Dex, +1 dodge, +2 natural, +1 size), touch 17, flat-footed 20
