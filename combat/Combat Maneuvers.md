@@ -99,6 +99,8 @@ If your attack is successful, your target drops one item it is carrying of your 
 
 Some gear makes a wielder harder to disarm, such as [[rangoric-srd/equipment/weapons/Spiked Gauntlet|spiked gauntlets]] or a weapon held in a [[rangoric-srd/equipment/armor/Locked Gauntlet|locked gauntlet]].
 
+With the [[rangoric-srd/feats/Ranged Disarm|Ranged Disarm]] feat, you can attempt a disarm with a ranged weapon.
+
 To take an item a foe is wearing or carrying but not holding, use [[#Steal|steal]].
 
 ## Drag
@@ -189,3 +191,5 @@ If your attack exceeds the target's CMD, the target is knocked [[rangoric-srd/ru
 **Tripping a Mounted Opponent**: If you trip a mounted opponent, you pull the rider from his mount.
 
 **Tripping with a Weapon**: Some weapons can be used to make trip attacks. If you fail by 10 or more while tripping with one, you can drop the weapon instead of being knocked prone.
+
+**Tripping at Range**: With the [[rangoric-srd/feats/Ranged Trip|Ranged Trip]] feat, you can attempt a trip with a ranged weapon. Some ranged weapons, such as [[rangoric-srd/equipment/weapons/Bolas|bolas]], can make trip attacks without it.
