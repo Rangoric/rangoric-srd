@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Human"]
-hit-dice: "11d10+55 (119 hp)"
+hit-dice: "11d10+55 (165 hp)"
 initiative: "+9"
 speed: "60 ft. (12 squares)"
 armor-class: "34 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +4 monk, +4 Wis, +7 natural), touch 25, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Enlightened Vampire
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Human)
-- **Hit Dice**: 11d10+55 (119 hp)
+- **Hit Dice**: 11d10+55 (165 hp)
 - **Initiative**: +9
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 34 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +4 monk, +4 Wis, +7 natural), touch 25, flat-footed 28

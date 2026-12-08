@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "6d8+2d10+64 (102 hp)"
+hit-dice: "6d8+2d10+64 (132 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+5 armor, +1 deflection, +4 Dex, +5 natural, –1 size), touch 14, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troll Warden
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 6d8+2d10+64 (102 hp)
+- **Hit Dice**: 6d8+2d10+64 (132 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+5 armor, +1 deflection, +4 Dex, +5 natural, –1 size), touch 14, flat-footed 20

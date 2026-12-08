@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Fire"
-hit-dice: "15d8+45 (112 hp)"
+hit-dice: "15d8+45 (165 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Noble Salamander
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]])
-- **Hit Dice**: 15d8+45 (112 hp)
+- **Hit Dice**: 15d8+45 (165 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Human"]
-hit-dice: "5d8+35 (61 hp)"
+hit-dice: "5d8+35 (75 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+4 armor, +4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Vampire Seducer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Human)
-- **Hit Dice**: 5d8+35 (61 hp)
+- **Hit Dice**: 5d8+35 (75 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+4 armor, +4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 20

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+1 natural, +1 size), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Ghost Scorpion
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+1 natural, +1 size), touch 11, flat-footed 12

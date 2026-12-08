@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "4d12+3 (29 hp)"
+hit-dice: "4d12+3 (51 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Vampire Spawn
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 4d12+3 (29 hp)
+- **Hit Dice**: 4d12+3 (51 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

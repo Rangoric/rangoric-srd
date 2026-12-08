@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "5d12 (32 hp)"
+hit-dice: "5d12 (60 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (–1 size, +2 Dex, +2 natural), touch 11, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Owlbear Skeleton
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 5d12 (32 hp)
+- **Hit Dice**: 5d12 (60 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (–1 size, +2 Dex, +2 natural), touch 11, flat-footed 11

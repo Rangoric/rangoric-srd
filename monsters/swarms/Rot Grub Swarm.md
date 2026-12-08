@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Fine"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+2"
 speed: "10 ft. (2 squares)"
 armor-class: "20 (+2 Dex, +8 size), touch 20, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Rot Grub Swarm
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +2
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 20 (+2 Dex, +8 size), touch 20, flat-footed 18

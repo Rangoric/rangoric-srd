@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "6d8+10d10+138 (220 hp)"
+hit-dice: "6d8+10d10+138 (286 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+10 armor, +1 deflection, +1 Dex, +5 natural, –1 size), touch 11, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troll Monarch
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 6d8+10d10+138 (220 hp)
+- **Hit Dice**: 6d8+10d10+138 (286 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+10 armor, +1 deflection, +1 Dex, +5 natural, –1 size), touch 11, flat-footed 25

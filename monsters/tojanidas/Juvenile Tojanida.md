@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Water"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 90 ft."
 armor-class: "22 (+1 size, +1 Dex, +10 natural), touch 12, flat-footed 21"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Juvenile Tojanida
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^water|Water]])
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 90 ft.
 - **Armor Class**: 22 (+1 size, +1 Dex, +10 natural), touch 12, flat-footed 21

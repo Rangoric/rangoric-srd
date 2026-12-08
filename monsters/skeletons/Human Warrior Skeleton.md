@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "1d12 (6 hp)"
+hit-dice: "1d12 (12 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+1 Dex, +2 natural, +2 heavy steel shield), touch 11, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Human Warrior Skeleton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 1d12 (6 hp)
+- **Hit Dice**: 1d12 (12 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+1 Dex, +2 natural, +2 heavy steel shield), touch 11, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "17 (3 HD; 2d8+1d10+3)"
+hit-dice: "29 (3 HD; 2d8+1d10+3)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+6 armor, +1 Dex, +2 natural, +2 shield), touch 11, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Skeletal Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 17 (3 HD; 2d8+1d10+3)
+- **Hit Dice**: 29 (3 HD; 2d8+1d10+3)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+6 armor, +1 Dex, +2 natural, +2 shield), touch 11, flat-footed 20

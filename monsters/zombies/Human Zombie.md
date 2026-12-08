@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8+3 (12 hp)"
+hit-dice: "2d8+3 (19 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+2 natural), touch 10, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Human Zombie
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+3 (12 hp)
+- **Hit Dice**: 2d8+3 (19 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+2 natural), touch 10, flat-footed 12

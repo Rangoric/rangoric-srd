@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "4d6+4 (18 hp)"
+hit-dice: "4d6+4 (28 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), fly 60 ft. (good)"
 armor-class: "18 (+5 Dex, +1 dodge, +1 natural, +1 size), touch 17, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Pixie
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+4 (18 hp)
+- **Hit Dice**: 4d6+4 (28 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (good)
 - **Armor Class**: 18 (+5 Dex, +1 dodge, +1 natural, +1 size), touch 17, flat-footed 12

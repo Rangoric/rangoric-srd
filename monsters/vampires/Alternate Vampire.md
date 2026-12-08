@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid"]
-hit-dice: "8d6+72 (102 hp)"
+hit-dice: "8d6+72 (120 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+2 deflection, +4 Dex, +1 dodge, +6 natural), touch 17, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Alternate Vampire
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid)
-- **Hit Dice**: 8d6+72 (102 hp)
+- **Hit Dice**: 8d6+72 (120 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+2 deflection, +4 Dex, +1 dodge, +6 natural), touch 17, flat-footed 18

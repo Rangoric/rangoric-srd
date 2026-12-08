@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), fly 60 ft. (poor)"
 armor-class: "20 (+11 natural, –1 size), touch 9, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Criosphinx
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (poor)
 - **Armor Class**: 20 (+11 natural, –1 size), touch 9, flat-footed 20

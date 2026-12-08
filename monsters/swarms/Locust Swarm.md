@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Fine"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "4d8 (18 hp)"
+hit-dice: "4d8 (32 hp)"
 initiative: "+2"
 speed: "10 ft. (2 squares), climb 10 ft., fly 30 ft. (average)"
 armor-class: "20 (+2 Dex, +8 size), touch 20, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-14
 # Locust Swarm
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 4d8 (18 hp)
+- **Hit Dice**: 4d8 (32 hp)
 - **Initiative**: +2
 - **Speed**: 10 ft. (2 squares), climb 10 ft., fly 30 ft. (average)
 - **Armor Class**: 20 (+2 Dex, +8 size), touch 20, flat-footed 18

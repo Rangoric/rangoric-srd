@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "6d8+10d6+138 (200 hp)"
+hit-dice: "6d8+10d6+138 (246 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+2 armor, +2 Dex, +5 natural, –1 size), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troll Elder Matron
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 6d8+10d6+138 (200 hp)
+- **Hit Dice**: 6d8+10d6+138 (246 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+2 armor, +2 Dex, +5 natural, –1 size), touch 11, flat-footed 16

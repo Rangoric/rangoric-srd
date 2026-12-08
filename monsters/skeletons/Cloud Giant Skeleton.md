@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 size: "Huge"
 creature-type: "Undead"
-hit-dice: "17d12 (110 hp)"
+hit-dice: "17d12 (204 hp)"
 initiative: "+6"
 speed: "50 ft. (10 squares)"
 armor-class: "13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Cloud Giant Skeleton
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 17d12 (110 hp)
+- **Hit Dice**: 17d12 (204 hp)
 - **Initiative**: +6
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11

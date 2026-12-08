@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "24d8+120 (228 hp)"
+hit-dice: "24d8+120 (312 hp)"
 initiative: "+0"
 speed: "60 ft. (12 squares)"
 armor-class: "30 (+28 natural, –8 size), touch 2, flat-footed 30"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Black Scorpion
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 24d8+120 (228 hp)
+- **Hit Dice**: 24d8+120 (312 hp)
 - **Initiative**: +0
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 30 (+28 natural, –8 size), touch 2, flat-footed 30

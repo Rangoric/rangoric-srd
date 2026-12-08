@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 size: "Huge"
 creature-type: "Undead"
-hit-dice: "12d12 (78 hp)"
+hit-dice: "12d12 (144 hp)"
 initiative: "+7"
 speed: "60 ft. (12 squares)"
 armor-class: "14 (–2 size, +3 Dex, +3 natural), touch 11, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Advanced Megaraptor Skeleton
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 12d12 (78 hp)
+- **Hit Dice**: 12d12 (144 hp)
 - **Initiative**: +7
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 14 (–2 size, +3 Dex, +3 natural), touch 11, flat-footed 11

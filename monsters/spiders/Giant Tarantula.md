@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Vermin"
-hit-dice: "10d8+70 (115 hp)"
+hit-dice: "10d8+70 (150 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "21 (+1 Dex, +14 natural, –4 size), touch 7, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Tarantula
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 10d8+70 (115 hp)
+- **Hit Dice**: 10d8+70 (150 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 21 (+1 Dex, +14 natural, –4 size), touch 7, flat-footed 20

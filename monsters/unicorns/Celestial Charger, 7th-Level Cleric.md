@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/unicorns/Unicorn|Unicorn]]"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "8d10 + 7d8 + 75 (155 hp)"
+hit-dice: "8d10 + 7d8 + 75 (211 hp)"
 initiative: "+4"
 speed: "60 ft. (12 squares)"
 armor-class: "24 (-1 size, +4 Dex, +6 natural, +5 bracers of armor +5), touch 13, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Celestial Charger, 7th-Level Cleric
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10 + 7d8 + 75 (155 hp)
+- **Hit Dice**: 8d10 + 7d8 + 75 (211 hp)
 - **Initiative**: +4
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 24 (-1 size, +4 Dex, +6 natural, +5 bracers of armor +5), touch 13, flat-footed 20

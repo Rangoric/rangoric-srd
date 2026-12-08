@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "8d8+56 (92 hp)"
+hit-dice: "8d8+56 (120 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+1 deflection, +1 Dex, +6 natural, –1 size), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troll Acolyte
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 8d8+56 (92 hp)
+- **Hit Dice**: 8d8+56 (120 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+1 deflection, +1 Dex, +6 natural, –1 size), touch 11, flat-footed 16

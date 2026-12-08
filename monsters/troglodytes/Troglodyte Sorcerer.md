@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+4d6+16 (39 hp)"
+hit-dice: "2d8+4d6+16 (56 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+1 Dex, +6 natural), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+4d6+16 (39 hp)
+- **Hit Dice**: 2d8+4d6+16 (56 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+1 Dex, +6 natural), touch 11, flat-footed 16

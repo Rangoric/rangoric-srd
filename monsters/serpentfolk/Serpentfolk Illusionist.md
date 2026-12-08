@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+4d6+58 (99 hp)"
+hit-dice: "5d10+4d6+58 (132 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+1 deflection, +6 Dex, +4 natural), touch 17, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Serpentfolk Illusionist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+4d6+58 (99 hp)
+- **Hit Dice**: 5d10+4d6+58 (132 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+1 deflection, +6 Dex, +4 natural), touch 17, flat-footed 15

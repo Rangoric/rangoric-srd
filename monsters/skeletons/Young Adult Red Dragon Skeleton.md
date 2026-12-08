@@ -6,7 +6,7 @@ size: "Huge"
 creature-type: "Undead"
 subtypes:
   - "Fire"
-hit-dice: "19d12 (123 hp)"
+hit-dice: "19d12 (228 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "12 (–2 size, +1 Dex, +3 natural), touch 9, flat-footed 11"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Young Adult Red Dragon Skeleton
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]])
-- **Hit Dice**: 19d12 (123 hp)
+- **Hit Dice**: 19d12 (228 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 12 (–2 size, +1 Dex, +3 natural), touch 9, flat-footed 11

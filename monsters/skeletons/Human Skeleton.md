@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+2 armor, +2 Dex, +2 natural), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Human Skeleton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+2 armor, +2 Dex, +2 natural), touch 12, flat-footed 14

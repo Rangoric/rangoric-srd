@@ -95,7 +95,7 @@ _Single Actions Only (Ex)_: Zombies have poor reflexes and can perform only a si
 
 | | [[rangoric-srd/monsters/kobolds/Kobold\|Kobold]] Zombie Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] | | Human Commoner Zombie Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] | | [[rangoric-srd/monsters/troglodytes/Troglodyte\|Troglodyte]] Zombie Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- | | ------------------------------------------------------------------------------------------------------------------------ | | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Hit Dice:** | 2d12+3 (16 hp) | | 2d12+3 (16 hp) | | 4d12+3 (29 hp) |
+| **Hit Dice:** | 2d12+3 (27 hp) | | 2d12+3 (27 hp) | | 4d12+3 (51 hp) |
 | **Initiative:** | +0 | | –1 | | –2 |
 | **Speed:** | 30 ft. (6 squares; can’t run) | | 30 ft. (6 squares; can’t run) | | 30 ft. (6 squares; can’t run) |
 | **Armor Class:** | 13 (+1 size, +2 natural), touch 11, flat-footed 13 | | 11 (–1 Dex, +2 natural), touch 9, flat-footed 11 | | 16 (–2 Dex, +8 natural), touch 8, flat-footed 16 |
@@ -121,7 +121,7 @@ _Single Actions Only (Ex)_: Zombies have poor reflexes and can perform only a si
 
 | | [[rangoric-srd/monsters/bugbears/Bugbear\|Bugbear]] Zombie Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] | | [[rangoric-srd/monsters/ogres/Ogre\|Ogre]] Zombie Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] | | [[rangoric-srd/monsters/Minotaur\|Minotaur]] Zombie Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ | | ----------------------------------------------------------------------------------------------------------------------------------------------- | | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 6d12+3 (42 hp) | | 8d12+3 (55 hp) | | 12d8+3 (81 hp) |
+| **Hit Dice:** | 6d12+3 (75 hp) | | 8d12+3 (99 hp) | | 12d8+3 (99 hp) |
 | **Initiative:** | +0 | | –2 | | –1 |
 | **Speed:** | 30 ft. (6 squares; can’t run) | | 40 ft. (8 squares; can’t run) | | 30 ft. (6 squares; can’t run) |
 | **Armor Class:** | 16 (+5 natural, +1 light wooden shield), touch 10, flat-footed 16 | | 15 (–1 size, –2 Dex, +8 natural) touch 7, flat-footed 15 | | 16 (–1 size, –1 Dex, +8 natural) touch 8, flat-footed 16 |
@@ -147,7 +147,7 @@ _Single Actions Only (Ex)_: Zombies have poor reflexes and can perform only a si
 
 | | [[rangoric-srd/monsters/Wyvern\|Wyvern]] Zombie Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] | | [[rangoric-srd/monsters/Gray Render\|Gray Render]] Zombie Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead\|Undead]] |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- | | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 14d12+3 (94 hp) | | 20d8+3 (133 hp) |
+| **Hit Dice:** | 14d12+3 (171 hp) | | 20d8+3 (163 hp) |
 | **Initiative:** | +0 | | –1 |
 | **Speed:** | 20 ft. (4 squares; can’t run), fly 60 ft. (poor) | | 30 ft. (6 squares; can’t run) |
 | **Armor Class:** | 20 (–2 size, +12 natural), touch 8, flat-footed 20 | | 16 (–1 size, –1 Dex, +8 natural) touch 8, flat-footed 16 |

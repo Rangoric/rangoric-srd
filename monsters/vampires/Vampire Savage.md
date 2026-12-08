@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Human", "Orc"]
-hit-dice: "9d12+72 (136 hp)"
+hit-dice: "9d12+72 (180 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+1 deflection, +4 Dex, +1 dodge, +7 natural, –2 rage), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Vampire Savage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Human, Orc)
-- **Hit Dice**: 9d12+72 (136 hp)
+- **Hit Dice**: 9d12+72 (180 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+1 deflection, +4 Dex, +1 dodge, +7 natural, –2 rage), touch 14, flat-footed 16

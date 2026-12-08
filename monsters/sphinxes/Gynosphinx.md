@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/sphinxes/Sphinx|Sphinx]]"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "8d10+8 (52 hp)"
+hit-dice: "8d10+8 (88 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), fly 60 ft. (poor)"
 armor-class: "21 (–1 size, +1 Dex, +11 natural), touch 10, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Gynosphinx
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+8 (52 hp)
+- **Hit Dice**: 8d10+8 (88 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (poor)
 - **Armor Class**: 21 (–1 size, +1 Dex, +11 natural), touch 10, flat-footed 20

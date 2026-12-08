@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Human"]
-hit-dice: "9d8+27 (71 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+11"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (+4 armor, +1 deflection, +6 Dex, +1 dodge, +8 natural), touch 18, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Nosferatu
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Human)
-- **Hit Dice**: 9d8+27 (71 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +11
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (+4 armor, +1 deflection, +6 Dex, +1 dodge, +8 natural), touch 18, flat-footed 23

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "14d8+84 (147 hp)"
+hit-dice: "14d8+84 (196 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "25 (+1 Dex, +22 natural, –8 size), touch 3, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Goliath Spider
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 14d8+84 (147 hp)
+- **Hit Dice**: 14d8+84 (196 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 25 (+1 Dex, +22 natural, –8 size), touch 3, flat-footed 24

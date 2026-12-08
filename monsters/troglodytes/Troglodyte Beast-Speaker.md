@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "5d8+13 (35 hp)"
+hit-dice: "5d8+13 (53 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "16 (+6 natural), touch 10, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Beast-Speaker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 5d8+13 (35 hp)
+- **Hit Dice**: 5d8+13 (53 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 16 (+6 natural), touch 10, flat-footed 16

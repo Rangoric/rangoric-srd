@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/trolls/Troll|Troll]]"
 size: "Large"
 creature-type: "Giant"
-hit-dice: "6d8+6d8+72 (130 hp)"
+hit-dice: "6d8+6d8+72 (168 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (-1 size, +1 Dex, +6 natural, +5 +1 chain shirt), touch 10, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Troll Hunter, 6th-Level Ranger
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant]]
-- **Hit Dice**: 6d8+6d8+72 (130 hp)
+- **Hit Dice**: 6d8+6d8+72 (168 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (-1 size, +1 Dex, +6 natural, +5 +1 chain shirt), touch 10, flat-footed 20

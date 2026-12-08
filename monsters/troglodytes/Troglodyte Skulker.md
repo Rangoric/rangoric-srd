@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+1 Dex, +6 natural), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Skulker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+1 Dex, +6 natural), touch 11, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Cold", "Giant"]
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+4 Dex, +4 natural, –1 size), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ice Troll
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Cold, Giant)
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+4 Dex, +4 natural, –1 size), touch 13, flat-footed 13

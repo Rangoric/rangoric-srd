@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "12d8+102 (156 hp)"
+hit-dice: "12d8+102 (198 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+5 armor, +2 Dex, +5 natural, –1 size), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troll Fury
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 12d8+102 (156 hp)
+- **Hit Dice**: 12d8+102 (198 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+5 armor, +2 Dex, +5 natural, –1 size), touch 11, flat-footed 19

@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Earth"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), burrow 20 ft."
 armor-class: "23 (+1 size, +12 natural), touch 11, flat-footed 23"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Minor Xorn
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^earth|Earth]])
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), burrow 20 ft.
 - **Armor Class**: 23 (+1 size, +12 natural), touch 11, flat-footed 23

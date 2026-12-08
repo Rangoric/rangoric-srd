@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
 subtypes: ["Swarm"]
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "15 (+3 Dex, +2 size), touch 15, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Monkey Swarm
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Swarm)
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 15 (+3 Dex, +2 size), touch 15, flat-footed 12

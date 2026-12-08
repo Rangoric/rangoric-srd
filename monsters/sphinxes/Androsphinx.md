@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "13d10+52 (123 hp)"
+hit-dice: "13d10+52 (182 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares), fly 60 ft. (poor)"
 armor-class: "23 (+14 natural, –1 size), touch 9, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Androsphinx
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 13d10+52 (123 hp)
+- **Hit Dice**: 13d10+52 (182 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (poor)
 - **Armor Class**: 23 (+14 natural, –1 size), touch 9, flat-footed 23

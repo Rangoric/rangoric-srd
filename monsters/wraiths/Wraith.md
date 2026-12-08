@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "5d8+25 (47 hp)"
+hit-dice: "5d8+25 (65 hp)"
 initiative: "+7"
 speed: "fly 60 ft. (good)"
 armor-class: "18 (+5 deflection, +3 Dex), touch 18, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Wraith
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 5d8+25 (47 hp)
+- **Hit Dice**: 5d8+25 (65 hp)
 - **Initiative**: +7
 - **Speed**: fly 60 ft. (good)
 - **Armor Class**: 18 (+5 deflection, +3 Dex), touch 18, flat-footed 15

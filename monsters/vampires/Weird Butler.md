@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "5d8+5 (31 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+5 armor, +3 Dex, +1 size), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Weird Butler
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 5d8+5 (31 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+5 armor, +3 Dex, +1 size), touch 14, flat-footed 16

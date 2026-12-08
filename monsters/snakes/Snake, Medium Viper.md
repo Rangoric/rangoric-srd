@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "14 (+1 Dex, +3 natural), touch 11, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Snake, Medium Viper
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 14 (+1 Dex, +3 natural), touch 11, flat-footed 13

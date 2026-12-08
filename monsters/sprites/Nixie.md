@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Fey"
 subtypes: ["Aquatic"]
-hit-dice: "2d6+2 (9 hp)"
+hit-dice: "2d6+2 (14 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "14 (+3 Dex, +1 size), touch 14, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Nixie
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic)
-- **Hit Dice**: 2d6+2 (9 hp)
+- **Hit Dice**: 2d6+2 (14 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 14 (+3 Dex, +1 size), touch 14, flat-footed 11

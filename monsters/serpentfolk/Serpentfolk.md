@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+5 Dex, +3 natural), touch 15, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Serpentfolk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+5 Dex, +3 natural), touch 15, flat-footed 13

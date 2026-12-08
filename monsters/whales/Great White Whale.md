@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Animal"
-hit-dice: "18d8+144 (225 hp)"
+hit-dice: "18d8+144 (288 hp)"
 initiative: "–2"
 speed: "swim 40 ft."
 armor-class: "28 (–2 Dex, +28 natural, –8 size), touch 0, flat-footed 28"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Great White Whale
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 18d8+144 (225 hp)
+- **Hit Dice**: 18d8+144 (288 hp)
 - **Initiative**: –2
 - **Speed**: swim 40 ft.
 - **Armor Class**: 28 (–2 Dex, +28 natural, –8 size), touch 0, flat-footed 28

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "24d10+384 (516 hp)"
+hit-dice: "24d10+384 (624 hp)"
 initiative: "+6"
 speed: "60 ft. (12 squares); air walk"
 armor-class: "42 (+8 armor, +2 Dex, +30 natural, –8 size), touch 4, flat-footed 40"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Hekatonkheires Titan
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 24d10+384 (516 hp)
+- **Hit Dice**: 24d10+384 (624 hp)
 - **Initiative**: +6
 - **Speed**: 60 ft. (12 squares); air walk
 - **Armor Class**: 42 (+8 armor, +2 Dex, +30 natural, –8 size), touch 4, flat-footed 40

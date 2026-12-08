@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Water"
-hit-dice: "7d8+14 (45 hp)"
+hit-dice: "7d8+14 (70 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 90 ft."
 armor-class: "23 (+1 Dex, +12 natural), touch 11, flat-footed 22"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Adult Tojanida
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^water|Water]])
-- **Hit Dice**: 7d8+14 (45 hp)
+- **Hit Dice**: 7d8+14 (70 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 90 ft.
 - **Armor Class**: 23 (+1 Dex, +12 natural), touch 11, flat-footed 22

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "4d8+8 (26 hp)"
+hit-dice: "4d8+8 (40 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), climb 20 ft., fly 30 ft. (poor)"
 armor-class: "16 (+2 Dex, +4 size), touch 16, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Cockroach Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 4d8+8 (26 hp)
+- **Hit Dice**: 4d8+8 (40 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), climb 20 ft., fly 30 ft. (poor)
 - **Armor Class**: 16 (+2 Dex, +4 size), touch 16, flat-footed 14

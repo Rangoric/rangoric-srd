@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "16d8+144 (216 hp)"
+hit-dice: "16d8+144 (272 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "30 (–1 Dex, +23 natural, –2 size), touch 7, flat-footed 30"
@@ -14,7 +14,7 @@ cmd: "33"
 attack: "Club +20 melee (2d6+10/19–20) or bite +20 melee (2d6+5 plus grab) or claw +20 melee (1d8+5 plus grab) or rock +10 ranged (2d8+15)"
 full-attack: "Club +20/+15/+10 melee (2d6+10/19–20) and bite +15 melee (2d6+5 plus grab) and claw +15 melee (1d8+5 plus grab); or rock +10 ranged (2d8+15)"
 space-reach: "15 ft./15 ft."
-special-attacks: "All-seeing attacks, cacophonous roar, fast swallow, rock throwing (120 ft.), swallow whole (4d6+15 bludgeoning, AC 21, 21 hp)"
+special-attacks: "All-seeing attacks, cacophonous roar, fast swallow, rock throwing (120 ft.), swallow whole (4d6+15 bludgeoning, AC 21, 27 hp)"
 special-qualities: "All-around vision, low-light vision, scent, regeneration 10 (acid or fire), multiple minds, immunity to confusion and insanity effects"
 defenses: "Fort 26, Ref 16, Will 23"
 abilities: "Str 31, Dex 8, Con 29, Int 10, Wis 17, Cha 6"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Jotund Troll
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 16d8+144 (216 hp)
+- **Hit Dice**: 16d8+144 (272 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 30 (–1 Dex, +23 natural, –2 size), touch 7, flat-footed 30
@@ -45,7 +45,7 @@ pi-review: 2026-11-23
 - **Attack**: [[rangoric-srd/equipment/weapons/Club|Club]] +20 melee (2d6+10/19–20) or bite +20 melee (2d6+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or claw +20 melee (1d8+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or rock +10 ranged (2d8+15)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Club|Club]] +20/+15/+10 melee (2d6+10/19–20) and bite +15 melee (2d6+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and claw +15 melee (1d8+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]]); or rock +10 ranged (2d8+15)
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/All-Seeing Attacks|All-seeing attacks]], [[rangoric-srd/monsters/abilities/Cacophonous Roar|cacophonous roar]], [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Rock Throwing|rock throwing]] (120 ft.), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+15 bludgeoning, AC 21, 21 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/All-Seeing Attacks|All-seeing attacks]], [[rangoric-srd/monsters/abilities/Cacophonous Roar|cacophonous roar]], [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Rock Throwing|rock throwing]] (120 ft.), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+15 bludgeoning, AC 21, 27 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/All-Around Vision|All-around vision]], [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 10 (acid or fire), [[rangoric-srd/monsters/abilities/Multiple Minds|multiple minds]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to confusion and insanity effects
 - **Defenses**: Fort 26, Ref 16, Will 23
 - **Abilities**: Str 31, Dex 8, Con 29, Int 10, Wis 17, Cha 6

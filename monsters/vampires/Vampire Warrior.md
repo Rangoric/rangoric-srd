@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Vishkanya"]
-hit-dice: "7d10+35 (78 hp)"
+hit-dice: "7d10+35 (105 hp)"
 initiative: "+9"
 speed: "20 ft. (4 squares)"
 armor-class: "25 (+8 armor, +4 Dex, +1 dodge, +2 natural), touch 15, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Vampire Warrior
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Vishkanya)
-- **Hit Dice**: 7d10+35 (78 hp)
+- **Hit Dice**: 7d10+35 (105 hp)
 - **Initiative**: +9
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 25 (+8 armor, +4 Dex, +1 dodge, +2 natural), touch 15, flat-footed 20

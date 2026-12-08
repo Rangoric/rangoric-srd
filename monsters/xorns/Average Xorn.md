@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Earth", "Extraplanar"]
-hit-dice: "7d10+28 (66 hp)"
+hit-dice: "7d10+28 (98 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), burrow 20 ft.; earth glide"
 armor-class: "21 (+11 natural), touch 10, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Average Xorn
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Extraplanar)
-- **Hit Dice**: 7d10+28 (66 hp)
+- **Hit Dice**: 7d10+28 (98 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), burrow 20 ft.; earth glide
 - **Armor Class**: 21 (+11 natural), touch 10, flat-footed 21

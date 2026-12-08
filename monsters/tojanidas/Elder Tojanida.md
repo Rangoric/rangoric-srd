@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Water"
-hit-dice: "15d8+60 (127 hp)"
+hit-dice: "15d8+60 (180 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 90 ft."
 armor-class: "24 (–1 size, +1 Dex, +14 natural), touch 10, flat-footed 23"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Elder Tojanida
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^water|Water]])
-- **Hit Dice**: 15d8+60 (127 hp)
+- **Hit Dice**: 15d8+60 (180 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 90 ft.
 - **Armor Class**: 24 (–1 size, +1 Dex, +14 natural), touch 10, flat-footed 23

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+2"
 speed: "fly 40 ft. (good)"
 armor-class: "15 (+2 deflection, +2 Dex, +1 dodge), touch 15, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Shadow
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +2
 - **Speed**: fly 40 ft. (good)
 - **Armor Class**: 15 (+2 deflection, +2 Dex, +1 dodge), touch 15, flat-footed 12

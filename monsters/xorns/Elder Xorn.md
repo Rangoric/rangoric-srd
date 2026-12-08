@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Earth"
-hit-dice: "15d8+63 (130 hp)"
+hit-dice: "15d8+63 (183 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), burrow 20 ft."
 armor-class: "25 (–1 size, +16 natural), touch 9, flat-footed 25"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Elder Xorn
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^earth|Earth]])
-- **Hit Dice**: 15d8+63 (130 hp)
+- **Hit Dice**: 15d8+63 (183 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), burrow 20 ft.
 - **Armor Class**: 25 (–1 size, +16 natural), touch 9, flat-footed 25

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Earth", "Giant"]
-hit-dice: "7d8+49 (80 hp)"
+hit-dice: "7d8+49 (105 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Rock Troll
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Earth, Giant)
-- **Hit Dice**: 7d8+49 (80 hp)
+- **Hit Dice**: 7d8+49 (105 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18

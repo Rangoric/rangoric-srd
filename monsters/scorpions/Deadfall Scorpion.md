@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Vermin"
-hit-dice: "10d8+50 (95 hp)"
+hit-dice: "10d8+50 (130 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "21 (+2 Dex, +11 natural, –2 size), touch 10, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Deadfall Scorpion
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 10d8+50 (95 hp)
+- **Hit Dice**: 10d8+50 (130 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 21 (+2 Dex, +11 natural, –2 size), touch 10, flat-footed 19

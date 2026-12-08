@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "6d8+3d10+75 (118 hp)"
+hit-dice: "6d8+3d10+75 (153 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+5 armor, +3 Dex, +1 dodge, +5 natural, –1 size), touch 13, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Troll Ripper
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 6d8+3d10+75 (118 hp)
+- **Hit Dice**: 6d8+3d10+75 (153 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+5 armor, +3 Dex, +1 dodge, +5 natural, –1 size), touch 13, flat-footed 19

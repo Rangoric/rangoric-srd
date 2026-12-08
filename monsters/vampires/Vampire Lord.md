@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid", "Elf", "Human"]
-hit-dice: "14d8+84 (150 hp)"
+hit-dice: "14d8+84 (196 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (+7 armor, +1 deflection, +2 Dex, +1 dodge, +7 natural), touch 14, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Vampire Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid, Elf, Human)
-- **Hit Dice**: 14d8+84 (150 hp)
+- **Hit Dice**: 14d8+84 (196 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 28 (+7 armor, +1 deflection, +2 Dex, +1 dodge, +7 natural), touch 14, flat-footed 25

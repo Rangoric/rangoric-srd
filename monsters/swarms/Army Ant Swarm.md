@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Fine"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "11d8 (49 hp)"
+hit-dice: "11d8 (88 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "20 (+8 size, +2 Dex), touch 20, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Army Ant Swarm
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 11d8 (49 hp)
+- **Hit Dice**: 11d8 (88 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 20 (+8 size, +2 Dex), touch 20, flat-footed 18

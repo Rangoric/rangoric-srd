@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Vermin"
-hit-dice: "15d8+75 (142 hp)"
+hit-dice: "15d8+75 (195 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares), burrow 10 ft."
 armor-class: "24 (+1 Dex, +17 natural, –4 size), touch 7, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Emperor Scorpion
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 15d8+75 (142 hp)
+- **Hit Dice**: 15d8+75 (195 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares), burrow 10 ft.
 - **Armor Class**: 24 (+1 Dex, +17 natural, –4 size), touch 7, flat-footed 23

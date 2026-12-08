@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Fire"]
-hit-dice: "8d10+32 (76 hp)"
+hit-dice: "8d10+32 (112 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+1 Dex, +7 natural), touch 11, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Average Salamander
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Fire)
-- **Hit Dice**: 8d10+32 (76 hp)
+- **Hit Dice**: 8d10+32 (112 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+1 Dex, +7 natural), touch 11, flat-footed 17

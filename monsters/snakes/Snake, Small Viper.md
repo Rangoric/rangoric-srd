@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/snakes/Viper Snake|Viper Snake]]"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Snake, Small Viper
 
 - Small Animal
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14

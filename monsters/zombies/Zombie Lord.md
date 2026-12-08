@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8+3d10+8 (33 hp)"
+hit-dice: "2d8+3d10+8 (54 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+3 Dex, +1 dodge, +2 Wis, +2 natural), touch 16, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Zombie Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+3d10+8 (33 hp)
+- **Hit Dice**: 2d8+3d10+8 (54 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+3 Dex, +1 dodge, +2 Wis, +2 natural), touch 16, flat-footed 14
