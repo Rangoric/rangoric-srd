@@ -1,41 +1,15 @@
 ---
-system: "path srd 3.5"
-srd-type: "spell"
-section: "Spell"
-summary: "Gives +10 bonus to identify magic items."
-school: "Divination"
-level:
-  - "Alchemist 1"
-  - "Arcanist 1"
-  - "Bard 1"
-  - "Skald 1"
-  - "Sorcerer 1"
-  - "Summoner 1"
-  - "Witch 1"
-  - "Wizard 1"
-components:
-  - "V"
-  - "S"
-  - "M"
-area: "cone-shaped emanation"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "60 ft."
-duration: "3 rounds/level (D)"
-tags: [srd, srd/spell]
+rangoric: "[[rangoric-srd/spells/Identify|Identify]]"
 ---
 
 # Identify
 
-- **School**: Divination
-- **Level**: Alchemist: 1; Arcanist: 1; Bard: 1; Skald: 1; Sorcerer: 1; Summoner: 1; Witch: 1; Wizard: 1
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (wine stirred with an owl's feather)
-- **Range**: 60 ft.
-- **Area**: cone-shaped emanation
-- **Duration**: 3 rounds/level (D)
-- **Saving throw**: none
-- **Spell resistance**: no
+- **Components**: V, S, M ~~V, S, M/DF~~
+- **Component text**: wine stirred with an owl's feather; ~~A pearl of at least 100 gp value, crushed and stirred into wine with an owl feather; the infusion must be drunk prior to spellcasting.~~
+- **Casting time**: 1 standard action ~~1 hour~~
+- **Range**: 60 ft. ~~Touch~~
+- **Targets**: — ~~One touched object~~
+- **Area**: cone-shaped emanation ~~(none)~~
+- **Duration**: 3 rounds/level (D) ~~Instantaneous~~
 
-This spell functions as _[[path srd 3.5/spells/Detect Magic|detect magic]]_, except that it gives you a +10 enhancement bonus on Spellcraft checks made to identify the properties and command words of magic items in your possession. This spell does not allow you to identify artifacts.
+~~The spell determines all magic properties of a single magic item, including how to activate those functions (if appropriate), and how many charges are left (if any).~~ ~~Identify does not function when used on an artifact.~~ This spell functions as _detect magic_, except that it gives you a +10 enhancement bonus on Spellcraft checks made to identify the properties and command words of magic items in your possession. This spell does not allow you to identify artifacts.

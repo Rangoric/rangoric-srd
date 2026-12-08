@@ -1,47 +1,14 @@
 ---
-system: "path srd 3.5"
-srd-type: "spell"
-section: "Spell"
-summary: "Step from one tree to another far away."
-school: "Conjuration"
-subschool: "teleportation"
-level:
-  - "Druid 5"
-  - "Hunter 4"
-  - "Hunter 4"
-  - "Ranger 4"
-components:
-  - "V"
-  - "S"
-  - "DF"
-target: "you"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 hour/level or until expended; see text"
-tags: [srd, srd/spell]
+rangoric: "[[rangoric-srd/spells/Tree Stride|Tree Stride]]"
 ---
 
 # Tree Stride
 
-- **School**: Conjuration (teleportation)
-- **Level**: Druid: 5; Hunter: 4; Ranger: 4; Hunter: 4
-- **Casting time**: 1 standard action
-- **Components**: V, S, DF
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 hour/level or until expended; see text
-
-When you cast this spell, you gain the ability to step into a tree, magically infusing yourself with the plant. Once within a tree, you can teleport from that particular tree to another tree. The trees you enter must be of the same kind, must be living, and must have girth at least equal to yours. By moving into an oak tree (for example), you instantly know the location of all other oak trees within transport range (see below) and may choose whether you want to pass into one or simply step back out of the tree you moved into. You may choose to pass to any tree of the appropriate kind within the transport range as shown on the following table.
+~~You gain the ability to enter trees and move from inside one tree to inside another tree.~~ ~~The first tree you enter and all others you enter must be of the same kind, must be living, and must have girth at least equal to yours.~~ When you cast this spell, you gain the ability to step into a tree, magically infusing yourself with the plant. Once within a tree, you can teleport from that particular tree to another tree. The trees you enter must be of the same kind, must be living, and must have girth at least equal to yours. …
 
 ## Type of Tree
 
-| Type of Tree    | Transport Range |
-| --------------- | --------------- |
-| Oak, ash, yew   | 3,000 feet      |
-| Elm, linden     | 2,000 feet      |
-| Other deciduous | 1,500 feet      |
-| Any coniferous  | 1,000 feet      |
+…
+| ~~All other trees~~ | ~~500 feet~~ |
 
-You may move into a tree up to one time per caster level (passing from one tree to another counts only as moving into one tree). The spell lasts until the duration expires or you exit a tree. Each transport is a full-round action.
-
-You can, at your option, remain within a tree without transporting yourself, but you are forced out when the spell ends. If the tree in which you are concealed is chopped down or burned, you are slain if you do not exit before the process is complete.
+… Each transport is a ~~full~~ ==full-round== action.
