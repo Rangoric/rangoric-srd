@@ -6,7 +6,7 @@ pi-review: scanned 2026-10-15
 cards:
   - id: toughness
     name: "Toughness"
-    tags: [feat]
+    tags: [feat, unique]
     on: Hit Points
     type: untyped
     magnitude: 3

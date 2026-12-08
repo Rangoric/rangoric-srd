@@ -6,7 +6,7 @@ pi-review: scanned 2026-10-15
 cards:
   - id: iron-will
     name: "Iron Will"
-    tags: [feat]
+    tags: [feat, unique]
     on: Will
     type: untyped
     magnitude: 2
