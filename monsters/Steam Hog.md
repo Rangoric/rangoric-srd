@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "19 (+5 armor, +6 natural, –2 size), touch 8, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Steam Hog
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 19 (+5 armor, +6 natural, –2 size), touch 8, flat-footed 19

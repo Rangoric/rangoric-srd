@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Fire"]
-hit-dice: "18d10+180 (279 hp)"
+hit-dice: "18d10+180 (360 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares), climb 50 ft."
 armor-class: "32 (+1 Dex, +23 natural, –2 size), touch 9, flat-footed 31"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Thrasfyr
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Fire)
-- **Hit Dice**: 18d10+180 (279 hp)
+- **Hit Dice**: 18d10+180 (360 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares), climb 50 ft.
 - **Armor Class**: 32 (+1 Dex, +23 natural, –2 size), touch 9, flat-footed 31

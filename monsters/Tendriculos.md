@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "9d8+36 (76 hp)"
+hit-dice: "9d8+36 (108 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (–1 Dex, +12 natural, –2 size), touch 7, flat-footed 19"
@@ -13,7 +13,7 @@ cmd: "24 (can't be tripped)"
 attack: "Bite +11 melee (2d6+7 plus grab) or tentacle +11 melee (1d6+3 plus grab)"
 full-attack: "Bite +11 melee (2d6+7 plus grab) and 2 tentacles +6 melee (1d6+3 plus grab)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Paralysis (3d6 rounds, +8 vs Fortitude), swallow whole (2d6 acid damage plus paralysis, AC 15, 7 hp)"
+special-attacks: "Paralysis (3d6 rounds, +8 vs Fortitude), swallow whole (2d6 acid damage plus paralysis, AC 15, 10 hp)"
 special-qualities: "Low-light vision, regeneration 10 (bludgeoning or fire), immunity to acid, plant traits"
 defenses: "Fort 20, Ref 14, Will 14"
 abilities: "Str 24, Dex 9, Con 18, Int 3, Wis 8, Cha 3"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Tendriculos
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 9d8+36 (76 hp)
+- **Hit Dice**: 9d8+36 (108 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (–1 Dex, +12 natural, –2 size), touch 7, flat-footed 19
@@ -43,7 +43,7 @@ pi-review: 2026-11-15
 - **Attack**: Bite +11 melee (2d6+7 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tentacle +11 melee (1d6+3 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +11 melee (2d6+7 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 tentacles +6 melee (1d6+3 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Paralysis|Paralysis]] (3d6 rounds, +8 vs Fortitude), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6 acid damage plus paralysis, AC 15, 7 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Paralysis|Paralysis]] (3d6 rounds, +8 vs Fortitude), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6 acid damage plus paralysis, AC 15, 10 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 10 (bludgeoning or fire), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]]
 - **Defenses**: Fort 20, Ref 14, Will 14
 - **Abilities**: Str 24, Dex 9, Con 18, Int 3, Wis 8, Cha 3

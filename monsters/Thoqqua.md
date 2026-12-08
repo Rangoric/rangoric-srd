@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar", "Fire"]
-hit-dice: "3d10+6 (22 hp)"
+hit-dice: "3d10+6 (36 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), burrow 20 ft."
 armor-class: "15 (+1 Dex, +4 natural), touch 11, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Thoqqua
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar, Fire)
-- **Hit Dice**: 3d10+6 (22 hp)
+- **Hit Dice**: 3d10+6 (36 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), burrow 20 ft.
 - **Armor Class**: 15 (+1 Dex, +4 natural), touch 11, flat-footed 14

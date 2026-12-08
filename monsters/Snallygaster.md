@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), fly 60 ft. (good)"
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Snallygaster
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (good)
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

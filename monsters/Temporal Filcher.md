@@ -5,7 +5,7 @@ size: "Large"
 creature-type: "Aberration"
 subtypes:
   - "Psionic"
-hit-dice: "8d8+16 (52 hp)"
+hit-dice: "8d8+16 (80 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (-1 size, +3 Dex, +3 natural), touch 12, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Temporal Filcher
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Psionic)     
-**Hit Dice:** 8d8+16 (52 hp)     
+**Hit Dice:** 8d8+16 (80 hp)     
 **Initiative:** +7     
 **Speed:** 40 ft. (8 squares)     
 **Armor Class:** 15 (-1 size, +3 Dex, +3 natural), touch 12, flat-footed 12     

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), swim 50 ft."
 armor-class: "17 (+3 Dex, +3 natural, +1 size), touch 14, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Voonith
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), swim 50 ft.
 - **Armor Class**: 17 (+3 Dex, +3 natural, +1 size), touch 14, flat-footed 14

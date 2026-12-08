@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 120 ft. (good)"
 armor-class: "25 (+3 Dex, +1 dodge, +15 natural, –4 size), touch 10, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Thunderbird
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 120 ft. (good)
 - **Armor Class**: 25 (+3 Dex, +1 dodge, +15 natural, –4 size), touch 10, flat-footed 21

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Fey"
-hit-dice: "25d6+175 (262 hp)"
+hit-dice: "25d6+175 (325 hp)"
 initiative: "+9"
 speed: "50 ft. (10 squares), climb 20 ft., swim 20 ft.; feather step"
 armor-class: "31 (+5 Dex, +18 natural, –2 size), touch 13, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Tunche
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 25d6+175 (262 hp)
+- **Hit Dice**: 25d6+175 (325 hp)
 - **Initiative**: +9
 - **Speed**: 50 ft. (10 squares), climb 20 ft., swim 20 ft.; feather step
 - **Armor Class**: 31 (+5 Dex, +18 natural, –2 size), touch 13, flat-footed 26

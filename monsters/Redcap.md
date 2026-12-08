@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "8d6+32 (60 hp)"
+hit-dice: "8d6+32 (80 hp)"
 initiative: "+8"
 speed: "60 ft. (12 squares)"
 armor-class: "20 (+2 armor, +4 Dex, +3 natural, +1 size), touch 15, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Redcap
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 8d6+32 (60 hp)
+- **Hit Dice**: 8d6+32 (80 hp)
 - **Initiative**: +8
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 20 (+2 armor, +4 Dex, +3 natural, +1 size), touch 15, flat-footed 16

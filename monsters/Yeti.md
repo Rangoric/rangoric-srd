@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Cold"]
-hit-dice: "6d10+12 (45 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares), climb 30 ft."
 armor-class: "17 (+1 Dex, +7 natural, –1 size), touch 10, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Yeti
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Cold)
-- **Hit Dice**: 6d10+12 (45 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares), climb 30 ft.
 - **Armor Class**: 17 (+1 Dex, +7 natural, –1 size), touch 10, flat-footed 16

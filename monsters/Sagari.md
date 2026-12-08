@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Aberration"
-hit-dice: "1d8+3 (7 hp)"
+hit-dice: "1d8+3 (11 hp)"
 initiative: "+2"
 speed: "10 ft. (2 squares), fly 30 ft. (perfect)"
 armor-class: "14 (+2 Dex, +2 size), touch 14, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Sagari
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 1d8+3 (7 hp)
+- **Hit Dice**: 1d8+3 (11 hp)
 - **Initiative**: +2
 - **Speed**: 10 ft. (2 squares), fly 30 ft. (perfect)
 - **Armor Class**: 14 (+2 Dex, +2 size), touch 14, flat-footed 12

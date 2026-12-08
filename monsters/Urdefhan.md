@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native"]
-hit-dice: "3d10+9 (25 hp)"
+hit-dice: "3d10+9 (39 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+3 armor, +1 Dex, +2 natural), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Urdefhan
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native)
-- **Hit Dice**: 3d10+9 (25 hp)
+- **Hit Dice**: 3d10+9 (39 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+3 armor, +1 Dex, +2 natural), touch 11, flat-footed 15

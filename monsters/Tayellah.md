@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
-hit-dice: "34d10+448 (635 hp)"
+hit-dice: "34d10+448 (788 hp)"
 initiative: "+27 (+19 Dex, +8 Superior Initiative)"
 speed: "100 ft."
 armor-class: "44 (+19 Dex, -4 size, +15 insight, +4 natural)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]    
 
-Hit Dice: 34d10+448 (635 hp)      
+Hit Dice: 34d10+448 (788 hp)      
 Initiative: +27 (+19 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 100 ft.      
 AC: 44 (+19 Dex, -4 size, +15 insight, +4 natural)      

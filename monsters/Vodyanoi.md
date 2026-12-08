@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), swim 50 ft."
 armor-class: "19 (+4 Dex, +1 dodge, +4 natural), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Vodyanoi
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), swim 50 ft.
 - **Armor Class**: 19 (+4 Dex, +1 dodge, +4 natural), touch 15, flat-footed 14

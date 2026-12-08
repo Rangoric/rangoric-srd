@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "10d8+70 (115 hp)"
+hit-dice: "10d8+70 (150 hp)"
 initiative: "+10"
 speed: "fly 50 ft. (perfect)"
 armor-class: "24 (+7 deflection, +6 Dex, +1 dodge), touch 24, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Witchfire
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 10d8+70 (115 hp)
+- **Hit Dice**: 10d8+70 (150 hp)
 - **Initiative**: +10
 - **Speed**: fly 50 ft. (perfect)
 - **Armor Class**: 24 (+7 deflection, +6 Dex, +1 dodge), touch 24, flat-footed 17

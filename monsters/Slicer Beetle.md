@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "6d8+12 (39 hp)"
+hit-dice: "6d8+12 (60 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares), fly 20 ft. (poor)"
 armor-class: "17 (+8 natural, –1 size), touch 9, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Slicer Beetle
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 6d8+12 (39 hp)
+- **Hit Dice**: 6d8+12 (60 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares), fly 20 ft. (poor)
 - **Armor Class**: 17 (+8 natural, –1 size), touch 9, flat-footed 17

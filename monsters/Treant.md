@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "12d8+60 (114 hp)"
+hit-dice: "12d8+60 (156 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (–1 Dex, +14 natural, –2 size), touch 7, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Treant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 12d8+60 (114 hp)
+- **Hit Dice**: 12d8+60 (156 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (–1 Dex, +14 natural, –2 size), touch 7, flat-footed 21

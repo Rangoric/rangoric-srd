@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Cold", "Native"]
-hit-dice: "18d10+180 (279 hp)"
+hit-dice: "18d10+180 (360 hp)"
 initiative: "+13"
 speed: "fly 120 ft. (perfect)"
 armor-class: "32 (+9 Dex, +14 natural, –1 size), touch 18, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Wendigo
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Cold, Native)
-- **Hit Dice**: 18d10+180 (279 hp)
+- **Hit Dice**: 18d10+180 (360 hp)
 - **Initiative**: +13
 - **Speed**: fly 120 ft. (perfect)
 - **Armor Class**: 32 (+9 Dex, +14 natural, –1 size), touch 18, flat-footed 23

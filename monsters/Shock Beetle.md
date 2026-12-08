@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+1 size, +2 Dex, +5 natural), touch 13, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Shock Beetle
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 4d8+4 (22 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+1 size, +2 Dex, +5 natural), touch 13, flat-footed 16

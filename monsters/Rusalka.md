@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Aquatic"]
-hit-dice: "20d6+80 (150 hp)"
+hit-dice: "20d6+80 (200 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "25 (+6 Dex, +1 dodge, +8 natural), touch 17, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Rusalka
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic)
-- **Hit Dice**: 20d6+80 (150 hp)
+- **Hit Dice**: 20d6+80 (200 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 25 (+6 Dex, +1 dodge, +8 natural), touch 17, flat-footed 18

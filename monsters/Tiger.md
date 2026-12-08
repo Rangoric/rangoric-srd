@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Tiger
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12

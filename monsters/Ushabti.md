@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Construct"
-hit-dice: "2d10+10 (21 hp)"
+hit-dice: "2d10+10 (30 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+1 size, +4 natural), touch 11, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Ushabti
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 2d10+10 (21 hp)
+- **Hit Dice**: 2d10+10 (30 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+1 size, +4 natural), touch 11, flat-footed 15

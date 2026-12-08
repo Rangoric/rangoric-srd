@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "9d8+18 (58 hp)"
+hit-dice: "9d8+18 (90 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 40 ft. (good)"
 armor-class: "18 (+3 Dex, +6 natural, –1 size), touch 12, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Skaveling
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 9d8+18 (58 hp)
+- **Hit Dice**: 9d8+18 (90 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 40 ft. (good)
 - **Armor Class**: 18 (+3 Dex, +6 natural, –1 size), touch 12, flat-footed 15

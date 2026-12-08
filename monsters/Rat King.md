@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "6d10+24 (57 hp)"
+hit-dice: "6d10+24 (84 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 15 ft., swim 15 ft."
 armor-class: "18 (+4 Dex, +1 dodge, +2 natural, +1 size), touch 16, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Rat King
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+24 (57 hp)
+- **Hit Dice**: 6d10+24 (84 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 15 ft., swim 15 ft.
 - **Armor Class**: 18 (+4 Dex, +1 dodge, +2 natural, +1 size), touch 16, flat-footed 13

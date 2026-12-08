@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), climb 20 ft., fly 40 ft. (good)"
 armor-class: "26 (+4 Dex, +12 natural), touch 14, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Unfettered Eidolon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), climb 20 ft., fly 40 ft. (good)
 - **Armor Class**: 26 (+4 Dex, +12 natural), touch 14, flat-footed 22

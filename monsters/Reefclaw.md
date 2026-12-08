@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+5"
 speed: "5 ft. (1 square), swim 40 ft."
 armor-class: "14 (+1 Dex, +2 natural, +1 size), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Reefclaw
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +5
 - **Speed**: 5 ft. (1 square), swim 40 ft.
 - **Armor Class**: 14 (+1 Dex, +2 natural, +1 size), touch 12, flat-footed 13

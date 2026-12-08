@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "16d10+80 (168 hp)"
+hit-dice: "16d10+80 (240 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 100 ft. (perfect)"
 armor-class: "27 (+8 armor, +6 deflection, +3 Dex), touch 19, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Valkyrie
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 16d10+80 (168 hp)
+- **Hit Dice**: 16d10+80 (240 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 100 ft. (perfect)
 - **Armor Class**: 27 (+8 armor, +6 deflection, +3 Dex), touch 19, flat-footed 24

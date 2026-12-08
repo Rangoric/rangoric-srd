@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Air", "Water"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+8"
 speed: "fly 50 ft. (perfect)"
 armor-class: "14 (+4 Dex), touch 14, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Vampiric Mist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Air, Water)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +8
 - **Speed**: fly 50 ft. (perfect)
 - **Armor Class**: 14 (+4 Dex), touch 14, flat-footed 10

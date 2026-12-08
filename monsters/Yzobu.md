@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "13 (+1 Dex, +3 natural, –1 size), touch 10, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Yzobu
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 13 (+1 Dex, +3 natural, –1 size), touch 10, flat-footed 12

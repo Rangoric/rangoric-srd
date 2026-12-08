@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "20 (+5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Sceaduinar
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 20 (+5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 14

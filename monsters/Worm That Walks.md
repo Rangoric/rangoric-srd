@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
 subtypes: ["Augmented Human"]
-hit-dice: "13d6+65 (113 hp)"
+hit-dice: "13d6+65 (143 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+6 armor, +4 Dex, +1 dodge, +2 insight), touch 17, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Worm That Walks
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Augmented Human)
-- **Hit Dice**: 13d6+65 (113 hp)
+- **Hit Dice**: 13d6+65 (143 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+6 armor, +4 Dex, +1 dodge, +2 insight), touch 17, flat-footed 18

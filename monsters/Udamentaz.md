@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Shapechanger"]
-hit-dice: "8d8+24 (60 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 Dex, +4 natural), touch 14, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Udamentaz
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Shapechanger)
-- **Hit Dice**: 8d8+24 (60 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 Dex, +4 natural), touch 14, flat-footed 14

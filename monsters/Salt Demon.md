@@ -6,7 +6,7 @@ aliases:
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "7d8+14 (45 hp)"
+hit-dice: "7d8+14 (70 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 90 ft. (good)"
 armor-class: "29 (+4 Dex, +15 natural), touch 14, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-12-05
 # Salt Demon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 7d8+14 (45 hp)
+- **Hit Dice**: 7d8+14 (70 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (good)
 - **Armor Class**: 29 (+4 Dex, +15 natural), touch 14, flat-footed 25

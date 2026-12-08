@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "16d8+80 (152 hp)"
+hit-dice: "16d8+80 (208 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares), climb 30 ft., swim 60 ft."
 armor-class: "30 (–1 size, +9 Dex, +12 natural), touch 18, flat-footed 21"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Ulatra
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 16d8+80 (152 hp)
+- **Hit Dice**: 16d8+80 (208 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares), climb 30 ft., swim 60 ft.
 - **Armor Class**: 30 (–1 size, +9 Dex, +12 natural), touch 18, flat-footed 21

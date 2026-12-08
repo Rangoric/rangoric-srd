@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "10d10+50 (105 hp)"
+hit-dice: "10d10+50 (150 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+3 Dex, +8 natural), touch 13, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Tenebrous Worm
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 10d10+50 (105 hp)
+- **Hit Dice**: 10d10+50 (150 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+3 Dex, +8 natural), touch 13, flat-footed 18

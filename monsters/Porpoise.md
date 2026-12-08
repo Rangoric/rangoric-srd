@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+3"
 speed: "Swim 80 ft. (16 squares)"
 armor-class: "15 (+3 Dex, +2 natural), touch 13, flat-footed 12"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Porpoise
 
 - Medium Animal
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +3
 - **Speed**: Swim 80 ft. (16 squares)
 - **Armor Class**: 15 (+3 Dex, +2 natural), touch 13, flat-footed 12

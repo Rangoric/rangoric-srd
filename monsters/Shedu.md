@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "11d10+55 (115 hp)"
+hit-dice: "11d10+55 (165 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "24 (+1 Dex, +6 insight, +8 natural, –1 size), touch 16, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Shedu
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 11d10+55 (115 hp)
+- **Hit Dice**: 11d10+55 (165 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 24 (+1 Dex, +6 insight, +8 natural, –1 size), touch 16, flat-footed 23

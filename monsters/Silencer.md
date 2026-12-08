@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Any", "Extraplanar"]
-hit-dice: "8d8+32 (68 hp)"
+hit-dice: "8d8+32 (96 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares)"
 armor-class: "29 (+7 Dex, +12 natural), touch 17, flat-footed 22"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Silencer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Any, Extraplanar)
-- **Hit Dice**: 8d8+32 (68 hp)
+- **Hit Dice**: 8d8+32 (96 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 29 (+7 Dex, +12 natural), touch 17, flat-footed 22

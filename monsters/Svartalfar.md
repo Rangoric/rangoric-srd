@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Extraplanar"]
-hit-dice: "13d6+39 (84 hp)"
+hit-dice: "13d6+39 (117 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+5 Dex, +5 natural), touch 15, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Svartalfar
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Extraplanar)
-- **Hit Dice**: 13d6+39 (84 hp)
+- **Hit Dice**: 13d6+39 (117 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+5 Dex, +5 natural), touch 15, flat-footed 15

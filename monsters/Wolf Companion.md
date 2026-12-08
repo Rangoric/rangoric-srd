@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+4"
 speed: "50 ft. (10 squares)"
 armor-class: "17 (+3 Dex, +4 natural), touch 13, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Wolf Companion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +4
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 17 (+3 Dex, +4 natural), touch 13, flat-footed 14

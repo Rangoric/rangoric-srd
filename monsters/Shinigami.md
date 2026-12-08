@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Lawful"]
-hit-dice: "22d10+154 (275 hp)"
+hit-dice: "22d10+154 (374 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares), fly 40 ft. (perfect)"
 armor-class: "31 (+5 Dex, +1 dodge, +16 natural, –1 size), touch 15, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Shinigami
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Lawful)
-- **Hit Dice**: 22d10+154 (275 hp)
+- **Hit Dice**: 22d10+154 (374 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (perfect)
 - **Armor Class**: 31 (+5 Dex, +1 dodge, +16 natural, –1 size), touch 15, flat-footed 25

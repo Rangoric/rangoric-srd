@@ -5,7 +5,7 @@ size: "Small"
 creature-type: "Magical Beast"
 subtypes:
   - "Psionic"
-hit-dice: "3d10+15 (31 hp)"
+hit-dice: "3d10+15 (45 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+3 Dex, +3 natural), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Puppeteer, Flesh Harrower
 
 Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Psionic)     
-**Hit Dice:** 3d10+15 (31 hp)     
+**Hit Dice:** 3d10+15 (45 hp)     
 **Initiative:** +3     
 **Speed:** 20 ft. (4 squares)     
 **Armor Class:** 16 (+3 Dex, +3 natural), touch 13, flat-footed 13     

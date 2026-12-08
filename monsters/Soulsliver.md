@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Shapechanger"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+3 Dex, +1 dodge, +1 natural), touch 14, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Soulsliver
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Shapechanger)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+3 Dex, +1 dodge, +1 natural), touch 14, flat-footed 11

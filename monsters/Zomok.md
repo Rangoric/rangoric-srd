@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Plant"
 subtypes: ["Extraplanar"]
-hit-dice: "17d8+170 (246 hp)"
+hit-dice: "17d8+170 (306 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), fly 100 ft. (poor); forest step"
 armor-class: "33 (+27 natural, –4 size), touch 6, flat-footed 33"
@@ -14,7 +14,7 @@ cmd: "40 (42 vs. sunder, 44 vs. trip)"
 attack: "Bite +20 melee (2d8+12) or claw +20 melee (2d6+12) or tail slap +20 melee (2d8+6) or wing +20 melee (2d6+6)"
 full-attack: "Bite +20 melee (2d8+12) and 2 claws +20 melee (2d6+12) and tail slap +15 melee (2d8+6) and 2 wings +15 melee (2d6+6)"
 space-reach: "20 ft./15 ft. (20 ft. with tail)"
-special-attacks: "Breath weapon (60-ft. cone, 18d6 bludgeoning plus entangle, +18 vs Reflex; a miss halves, usable every 1d4 rounds), swallow whole (6d6 bludgeoning damage, AC 23, 24 hp), trample (2d8+18, +20 vs Reflex), spell-like abilities"
+special-attacks: "Breath weapon (60-ft. cone, 18d6 bludgeoning plus entangle, +18 vs Reflex; a miss halves, usable every 1d4 rounds), swallow whole (6d6 bludgeoning damage, AC 23, 30 hp), trample (2d8+18, +20 vs Reflex), spell-like abilities"
 special-qualities: "Darkvision 120 ft., low-light vision, tremorsense 60 ft., immunity to sonic, plant traits, vulnerable to fire"
 defenses: "Fort 30, Ref 17, Will 23"
 abilities: "Str 35, Dex 11, Con 30, Int 16, Wis 22, Cha 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Zomok
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Extraplanar)
-- **Hit Dice**: 17d8+170 (246 hp)
+- **Hit Dice**: 17d8+170 (306 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), fly 100 ft. (poor); forest step
 - **Armor Class**: 33 (+27 natural, –4 size), touch 6, flat-footed 33
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +20 melee (2d8+12) or claw +20 melee (2d6+12) or tail slap +20 melee (2d8+6) or wing +20 melee (2d6+6)
 - **Full Attack**: Bite +20 melee (2d8+12) and 2 claws +20 melee (2d6+12) and tail slap +15 melee (2d8+6) and 2 wings +15 melee (2d6+6)
 - **Space/Reach**: 20 ft./15 ft. (20 ft. with tail)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (60-ft. cone, 18d6 bludgeoning plus entangle, +18 vs Reflex; a miss halves, usable every 1d4 rounds), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 bludgeoning damage, AC 23, 24 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (2d8+18, +20 vs Reflex), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (60-ft. cone, 18d6 bludgeoning plus entangle, +18 vs Reflex; a miss halves, usable every 1d4 rounds), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 bludgeoning damage, AC 23, 30 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (2d8+18, +20 vs Reflex), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sonic, [[rangoric-srd/monsters/abilities/Plant Traits|plant traits]], vulnerable to fire
 - **Defenses**: Fort 30, Ref 17, Will 23
 - **Abilities**: Str 35, Dex 11, Con 30, Int 16, Wis 22, Cha 26

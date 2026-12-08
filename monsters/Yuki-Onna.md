@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Cold", "Incorporeal"]
-hit-dice: "9d8+54 (94 hp)"
+hit-dice: "9d8+54 (126 hp)"
 initiative: "+8"
 speed: "fly 30 ft. (perfect)"
 armor-class: "21 (+6 deflection, +4 Dex, +1 dodge), touch 21, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Yuki-Onna
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Cold, Incorporeal)
-- **Hit Dice**: 9d8+54 (94 hp)
+- **Hit Dice**: 9d8+54 (126 hp)
 - **Initiative**: +8
 - **Speed**: fly 30 ft. (perfect)
 - **Armor Class**: 21 (+6 deflection, +4 Dex, +1 dodge), touch 21, flat-footed 16

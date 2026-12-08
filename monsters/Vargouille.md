@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+1"
 speed: "fly 30 ft. (good)"
 armor-class: "15 (+1 Dex, +3 natural, +1 size), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Vargouille
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +1
 - **Speed**: fly 30 ft. (good)
 - **Armor Class**: 15 (+1 Dex, +3 natural, +1 size), touch 12, flat-footed 14

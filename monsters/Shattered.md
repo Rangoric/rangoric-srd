@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "14d8+42 (105 hp)"
+hit-dice: "14d8+42 (154 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 80 ft. (good)"
 armor-class: "30 (–1 size, +6 Dex, +15 natural), touch 15, flat-footed 24"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Shattered
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 14d8+42 (105 hp)
+- **Hit Dice**: 14d8+42 (154 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 80 ft. (good)
 - **Armor Class**: 30 (–1 size, +6 Dex, +15 natural), touch 15, flat-footed 24

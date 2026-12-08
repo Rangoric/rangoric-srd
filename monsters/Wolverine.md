@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), burrow 10 ft., climb 10 ft."
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Wolverine
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), burrow 10 ft., climb 10 ft.
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

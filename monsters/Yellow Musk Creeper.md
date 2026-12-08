@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+2"
 speed: "5 ft. (1 square)"
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Yellow Musk Creeper
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +2
 - **Speed**: 5 ft. (1 square)
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

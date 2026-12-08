@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "11d10+22 (82 hp)"
+hit-dice: "11d10+22 (132 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), fly 100 ft. (perfect)"
 armor-class: "21 (+6 Dex, +1 dodge, +4 natural), touch 17, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Soul Eater
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 11d10+22 (82 hp)
+- **Hit Dice**: 11d10+22 (132 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), fly 100 ft. (perfect)
 - **Armor Class**: 21 (+6 Dex, +1 dodge, +4 natural), touch 17, flat-footed 14

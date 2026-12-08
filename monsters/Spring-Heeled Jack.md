@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "4d6+12 (26 hp)"
+hit-dice: "4d6+12 (36 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "16 (+5 Dex, +1 size), touch 16, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Spring-Heeled Jack
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+12 (26 hp)
+- **Hit Dice**: 4d6+12 (36 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 16 (+5 Dex, +1 size), touch 16, flat-footed 11

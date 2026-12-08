@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Shapechanger"]
-hit-dice: "10d6+20 (55 hp)"
+hit-dice: "10d6+20 (80 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 40 ft. (good)"
 armor-class: "20 (+4 armor, +4 Dex, +1 dodge, +1 natural), touch 15, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Swan Maiden
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Shapechanger)
-- **Hit Dice**: 10d6+20 (55 hp)
+- **Hit Dice**: 10d6+20 (80 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (good)
 - **Armor Class**: 20 (+4 armor, +4 Dex, +1 dodge, +1 natural), touch 15, flat-footed 15

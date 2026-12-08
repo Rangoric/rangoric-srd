@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "–2"
 speed: "5 ft. (1 square), climb 5 ft."
 armor-class: "11 (–2 Dex, +1 natural, +2 size), touch 10, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Sloth
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: –2
 - **Speed**: 5 ft. (1 square), climb 5 ft.
 - **Armor Class**: 11 (–2 Dex, +1 natural, +2 size), touch 10, flat-footed 11

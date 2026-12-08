@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Fire"]
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+5"
 speed: "5 ft. (1 square), fly 60 ft. (good)"
 armor-class: "18 (+1 Dex, +7 natural), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Rast
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Fire)
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +5
 - **Speed**: 5 ft. (1 square), fly 60 ft. (good)
 - **Armor Class**: 18 (+1 Dex, +7 natural), touch 11, flat-footed 17

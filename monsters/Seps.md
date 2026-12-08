@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+2 Dex, +16 natural, –2 size), touch 10, flat-footed 24"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Seps
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+2 Dex, +16 natural, –2 size), touch 10, flat-footed 24

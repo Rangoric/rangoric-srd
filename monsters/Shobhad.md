@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+20 (47 hp)"
+hit-dice: "5d10+20 (70 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares) (30 ft. in armor)"
 armor-class: "18 (+4 armor, +1 Dex, +4 natural, –1 size), touch 10, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Shobhad
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+20 (47 hp)
+- **Hit Dice**: 5d10+20 (70 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares) (30 ft. in armor)
 - **Armor Class**: 18 (+4 armor, +1 Dex, +4 natural, –1 size), touch 10, flat-footed 17

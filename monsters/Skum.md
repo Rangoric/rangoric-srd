@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+9 (20 hp)"
+hit-dice: "2d10+9 (29 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 40 ft."
 armor-class: "13 (+1 Dex, +2 natural), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Skum
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 2d10+9 (20 hp)
+- **Hit Dice**: 2d10+9 (29 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 40 ft.
 - **Armor Class**: 13 (+1 Dex, +2 natural), touch 11, flat-footed 12

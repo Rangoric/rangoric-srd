@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Undead"
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+2"
 speed: "fly 40 ft. (average)"
 armor-class: "14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Shredskin
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 4d8+4 (22 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +2
 - **Speed**: fly 40 ft. (average)
 - **Armor Class**: 14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12

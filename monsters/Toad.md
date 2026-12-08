@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Animal"
-hit-dice: "1d8–2 (2 hp)"
+hit-dice: "1d8–2 (6 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square)"
 armor-class: "15 (+1 Dex, +4 size), touch 15, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Toad
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8–2 (2 hp)
+- **Hit Dice**: 1d8–2 (6 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square)
 - **Armor Class**: 15 (+1 Dex, +4 size), touch 15, flat-footed 14

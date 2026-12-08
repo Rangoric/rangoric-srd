@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "11d8+44 (93 hp)"
+hit-dice: "11d8+44 (132 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), climb 20 ft., fly 20 ft. (clumsy)"
 armor-class: "21 (+3 Dex, +8 natural), touch 13, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Xenopterid
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 11d8+44 (93 hp)
+- **Hit Dice**: 11d8+44 (132 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), climb 20 ft., fly 20 ft. (clumsy)
 - **Armor Class**: 21 (+3 Dex, +8 natural), touch 13, flat-footed 18

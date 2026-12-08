@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar", "Native"]
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Slaugrak
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar, Native)
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Shapechanger"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 Dex, +1 dodge, +4 natural, +1 size), touch 16, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Pukwudgie
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Shapechanger)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 Dex, +1 dodge, +4 natural, +1 size), touch 16, flat-footed 15

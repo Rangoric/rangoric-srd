@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Unknown"]
-hit-dice: "10d8+20 (65 hp)"
+hit-dice: "10d8+20 (100 hp)"
 initiative: "+6"
 speed: "20 ft. in breastplate (4 squares); base speed 30 ft."
 armor-class: "18 (+2 Dex, +5 breastplate, +1 light steel shield), touch 12, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Secret Eater
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Unknown), 10th-level [[rangoric-srd/classes/Cleric|cleric]]
-- **Hit Dice**: 10d8+20 (65 hp)
+- **Hit Dice**: 10d8+20 (100 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. in [[rangoric-srd/equipment/armor/Breastplate|breastplate]] (4 squares); base speed 30 ft.
 - **Armor Class**: 18 (+2 Dex, +5 breastplate, +1 light steel shield), touch 12, flat-footed 16

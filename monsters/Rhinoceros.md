@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "16 (+7 natural, –1 size), touch 9, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Rhinoceros
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 16 (+7 natural, –1 size), touch 9, flat-footed 16

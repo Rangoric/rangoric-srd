@@ -6,7 +6,7 @@ creature-type: "Outsider"
 subtypes:
   - "Evil"
   - "Extraplanar"
-hit-dice: "38d8+646 (817 hp)"
+hit-dice: "38d8+646 (950 hp)"
 initiative: "+14 (Dex)"
 speed: "80 ft., climb 40 ft."
 armor-class: "52 (+14 Dex, -1 size, +29 natural)"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^evil|Evil]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])    
 
-Hit Dice: 38d8+646 (817 hp)      
+Hit Dice: 38d8+646 (950 hp)      
 Initiative: +14 (Dex)      
 Speed: 80 ft., climb 40 ft.      
 AC: 52 (+14 Dex, -1 size, +29 natural)      

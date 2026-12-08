@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "13d8+39 (97 hp)"
+hit-dice: "13d8+39 (143 hp)"
 initiative: "+4"
 speed: "5 ft. (1 square), burrow 5 ft., climb 5 ft."
 armor-class: "21 (+11 natural), touch 10, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Wolf-in-Sheep’s-Clothing
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 13d8+39 (97 hp)
+- **Hit Dice**: 13d8+39 (143 hp)
 - **Initiative**: +4
 - **Speed**: 5 ft. (1 square), burrow 5 ft., climb 5 ft.
 - **Armor Class**: 21 (+11 natural), touch 10, flat-footed 21

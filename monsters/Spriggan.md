@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "4d8+4 (22 hp) / 4d8+16 (34 hp)"
+hit-dice: "4d8+4 (36 hp) / 4d8+16 (48 hp)"
 initiative: "+4 / +3"
 speed: "20 ft. (4 squares) / 30 ft. (6 squares)"
 armor-class: "17 (+2 armor, +4 Dex, +1 size), touch 15, flat-footed 13 / 14 (+2 armor, +3 Dex, –1 size), touch 12, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 
 | | Spriggan, Small Size Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Gnome) | | Spriggan, Large Size Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Gnome) |
 | --- | --- | | --- |
-| **Hit Dice:** | 4d8+4 (22 hp) | | 4d8+16 (34 hp) |
+| **Hit Dice:** | 4d8+4 (36 hp) | | 4d8+16 (48 hp) |
 | **Initiative:** | +4 | | +3 |
 | **Speed:** | 20 ft. (4 squares) | | 30 ft. (6 squares) |
 | **Armor Class:** | 17 (+2 armor, +4 Dex, +1 size), touch 15, flat-footed 13 | | 14 (+2 armor, +3 Dex, –1 size), touch 12, flat-footed 11 |

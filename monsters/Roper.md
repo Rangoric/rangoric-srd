@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "12d8+108 (162 hp)"
+hit-dice: "12d8+108 (204 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares)"
 armor-class: "27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Roper
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 12d8+108 (162 hp)
+- **Hit Dice**: 12d8+108 (204 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26

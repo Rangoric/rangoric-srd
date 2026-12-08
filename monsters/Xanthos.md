@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "17d10+102 (195 hp)"
+hit-dice: "17d10+102 (272 hp)"
 initiative: "+6"
 speed: "60 ft. (12 squares)"
 armor-class: "31 (+2 Dex, +1 dodge, +20 natural, –2 size), touch 11, flat-footed 28"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Xanthos
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 17d10+102 (195 hp)
+- **Hit Dice**: 17d10+102 (272 hp)
 - **Initiative**: +6
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 31 (+2 Dex, +1 dodge, +20 natural, –2 size), touch 11, flat-footed 28

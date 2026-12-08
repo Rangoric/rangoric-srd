@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
-hit-dice: "7d12+28 (73 hp)"
+hit-dice: "7d12+28 (112 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), fly 60 ft. (poor)"
 armor-class: "19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-17
 # Wyvern
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 7d12+28 (73 hp)
+- **Hit Dice**: 7d12+28 (112 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (poor)
 - **Armor Class**: 19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18

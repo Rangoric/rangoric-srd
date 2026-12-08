@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (–1 size, +3 Dex, +5 natural), touch 12, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Urgoda
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (–1 size, +3 Dex, +5 natural), touch 12, flat-footed 17

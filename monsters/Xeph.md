@@ -6,7 +6,7 @@ creature-type: "Humanoid"
 subtypes:
   - "Psionic"
   - "Xeph"
-hit-dice: "1d10+1 (6 hp)"
+hit-dice: "1d10+1 (11 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+1 Dex, +3 studded leather, +1 light shield), touch 11, flat-footed 14"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 
 Xeph, 1st-Level Warrior     
 Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Psionic, Xeph)     
-**Hit Dice:** 1d10+1 (6 hp)     
+**Hit Dice:** 1d10+1 (11 hp)     
 **Initiative:** +1     
 **Speed:** 30 ft. (6 squares)     
 **Armor Class:** 15 (+1 Dex, +3 studded leather, +1 light shield), touch 11, flat-footed 14     

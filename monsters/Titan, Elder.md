@@ -5,7 +5,7 @@ size: "Colossal"
 creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
-hit-dice: "70d8+700 (1,015 hp)"
+hit-dice: "70d8+700 (1,260 hp)"
 initiative: "+0"
 speed: "150 ft."
 armor-class: "58 (-8 size, +32 natural, +24 insight)"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 
 Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])   
 
-Hit Dice: 70d8+700 (1,015 hp)      
+Hit Dice: 70d8+700 (1,260 hp)      
 Initiative: +0      
 Speed: 150 ft.      
 AC: 58 (-8 size, +32 natural, +24 insight)      

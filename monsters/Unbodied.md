@@ -6,7 +6,7 @@ creature-type: "Monstrous Humanoid"
 subtypes:
   - "Incorporeal"
   - "Psionic"
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+1"
 speed: "Fly 30 ft. (good) (6 squares)"
 armor-class: "13 (+1 Dex, +2 deflection), touch 13, flatfooted 12"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Unbodied
 
 Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]], Psionic)     
-**Hit Dice:** 4d8+4 (22 hp)     
+**Hit Dice:** 4d8+4 (36 hp)     
 **Initiative:** +1     
 **Speed:** Fly 30 ft. (good) (6 squares)     
 **Armor Class:** 13 (+1 Dex, +2 deflection), touch 13, flatfooted 12     

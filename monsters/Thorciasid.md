@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "29d8+348 (478 hp)"
+hit-dice: "29d8+348 (580 hp)"
 initiative: "+22 (+14 Dex, +8 Superior Initiative)"
 speed: "70 ft."
 armor-class: "42 (+14 Dex, +18 natural)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]    
 
-Hit Dice: 29d8+348 (478 hp)      
+Hit Dice: 29d8+348 (580 hp)      
 Initiative: +22 (+14 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])      
 Speed: 70 ft.      
 AC: 42 (+14 Dex, +18 natural)      

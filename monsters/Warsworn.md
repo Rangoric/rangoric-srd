@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Undead"
-hit-dice: "18d8+126 (207 hp)"
+hit-dice: "18d8+126 (270 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "29 (+3 Dex, +20 natural, –4 size), touch 9, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Warsworn
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 18d8+126 (207 hp)
+- **Hit Dice**: 18d8+126 (270 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 29 (+3 Dex, +20 natural, –4 size), touch 9, flat-footed 26

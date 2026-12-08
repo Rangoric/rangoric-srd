@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Cold"]
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares)"
 armor-class: "26 (+4 armor, +3 Dex, +10 natural, +1 shield, –2 size), touch 11, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Svathurim
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Cold)
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 26 (+4 armor, +3 Dex, +10 natural, +1 shield, –2 size), touch 11, flat-footed 23

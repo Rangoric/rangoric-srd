@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "16 (+4 Dex, +2 natural), touch 14, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Serpard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 16 (+4 Dex, +2 natural), touch 14, flat-footed 12

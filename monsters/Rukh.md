@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), fly 80 ft. (average)"
 armor-class: "23 (+2 Dex, +15 natural, –4 size), touch 8, flat-footed 21"
@@ -13,7 +13,7 @@ cmd: "38"
 attack: "Bite +23 melee (2d8+12 plus grab) or talon +23 melee (2d6+12)"
 full-attack: "2 bites +23 melee (2d8+12 plus grab) and 2 talons +23 melee (2d6+12)"
 space-reach: "20 ft./15 ft."
-special-attacks: "Swallow whole (2d8+12 bludgeoning and 1d6 acid damage, AC 17, 14 hp)"
+special-attacks: "Swallow whole (2d8+12 bludgeoning and 1d6 acid damage, AC 17, 21 hp)"
 special-qualities: "Low-light vision"
 defenses: "Fort 24, Ref 21, Will 17"
 abilities: "Str 34, Dex 15, Con 20, Int 2, Wis 13, Cha 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Rukh
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), fly 80 ft. (average)
 - **Armor Class**: 23 (+2 Dex, +15 natural, –4 size), touch 8, flat-footed 21
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +23 melee (2d8+12 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or talon +23 melee (2d6+12)
 - **Full Attack**: 2 bites +23 melee (2d8+12 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 talons +23 melee (2d6+12)
 - **Space/Reach**: 20 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+12 bludgeoning and 1d6 acid damage, AC 17, 14 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+12 bludgeoning and 1d6 acid damage, AC 17, 21 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]]
 - **Defenses**: Fort 24, Ref 21, Will 17
 - **Abilities**: Str 34, Dex 15, Con 20, Int 2, Wis 13, Cha 11

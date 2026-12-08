@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Aberration"
-hit-dice: "8d8+24 (60 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+9"
 speed: "Fly 60 ft. (perfect) (12 squares)"
 armor-class: "31 (+2 size, +9 Dex, +10 natural), touch 21, flat-footed 22"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Quickener
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 8d8+24 (60 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +9
 - **Speed**: Fly 60 ft. (perfect) (12 squares)
 - **Armor Class**: 31 (+2 size, +9 Dex, +10 natural), touch 21, flat-footed 22

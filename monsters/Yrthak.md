@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "12d10+48 (114 hp)"
+hit-dice: "12d10+48 (168 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), fly 60 ft. (average)"
 armor-class: "23 (+2 Dex, +1 dodge, +12 natural, –2 size), touch 11, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Yrthak
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 12d10+48 (114 hp)
+- **Hit Dice**: 12d10+48 (168 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (average)
 - **Armor Class**: 23 (+2 Dex, +1 dodge, +12 natural, –2 size), touch 11, flat-footed 20

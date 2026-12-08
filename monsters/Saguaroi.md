@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+4 Dex, +4 natural), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Saguaroi
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+4 Dex, +4 natural), touch 14, flat-footed 14

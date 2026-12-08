@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 Dex, +6 natural), touch 14, flat-footed 16"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Seeder
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 Dex, +6 natural), touch 14, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), burrow 20 ft."
 armor-class: "20 (+1 Dex, +11 natural, –2 size), touch 9, flat-footed 19"
@@ -13,7 +13,7 @@ cmd: "28 (can't be tripped)"
 attack: "Bite +13 melee (3d6+9 plus grab)"
 full-attack: "Bite +13 melee (3d6+9 plus grab)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Heat, swallow whole (2d6+9 plus 8d6 fire, AC 15, hp 9)"
+special-attacks: "Heat, swallow whole (2d6+9 plus 8d6 fire, AC 15, hp 13)"
 special-qualities: "Darkvision 60 ft., low-light vision, tremorsense 60 ft, immunity to fire and cold"
 defenses: "Fort 21, Ref 17, Will 14"
 abilities: "Str 22, Dex 13, Con 21, Int 5, Wis 12, Cha 10"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Remorhaz
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), burrow 20 ft.
 - **Armor Class**: 20 (+1 Dex, +11 natural, –2 size), touch 9, flat-footed 19
@@ -43,7 +43,7 @@ pi-review: 2026-11-15
 - **Attack**: Bite +13 melee (3d6+9 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +13 melee (3d6+9 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Heat|Heat]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+9 plus 8d6 fire, AC 15, hp 9)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Heat|Heat]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+9 plus 8d6 fire, AC 15, hp 13)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire and cold
 - **Defenses**: Fort 21, Ref 17, Will 14
 - **Abilities**: Str 22, Dex 13, Con 21, Int 5, Wis 12, Cha 10

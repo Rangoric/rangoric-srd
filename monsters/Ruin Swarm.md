@@ -5,7 +5,7 @@ size: "Tiny"
 creature-type: "Vermin"
 subtypes:
   - "Swarm"
-hit-dice: "50d8+500 (725 hp)"
+hit-dice: "50d8+500 (900 hp)"
 initiative: "+16"
 speed: "20 ft., climb 20 ft., fly 90 ft. (perfect)"
 armor-class: "30 (+2 size, +16 Dex, +2 natural), touch 28, flatfooted 14"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 
 Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|Swarm]])   
 
-Hit Dice: 50d8+500 (725 hp)     
+Hit Dice: 50d8+500 (900 hp)     
 Initiative: +16     
 Speed: 20 ft., climb 20 ft., fly 90 ft. (perfect)     
 Armor Class: 30 (+2 size, +16 Dex, +2 natural), touch 28, flatfooted 14     

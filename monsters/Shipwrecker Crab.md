@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "14d8+126 (189 hp)"
+hit-dice: "14d8+126 (238 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), swim 40 ft."
 armor-class: "27 (+3 Dex, +22 natural, –8 size), touch 5, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Shipwrecker Crab
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 14d8+126 (189 hp)
+- **Hit Dice**: 14d8+126 (238 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), swim 40 ft.
 - **Armor Class**: 27 (+3 Dex, +22 natural, –8 size), touch 5, flat-footed 24

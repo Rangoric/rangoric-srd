@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
-hit-dice: "5d6+10 (27 hp)"
+hit-dice: "5d6+10 (40 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Twigjack
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 5d6+10 (27 hp)
+- **Hit Dice**: 5d6+10 (40 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14

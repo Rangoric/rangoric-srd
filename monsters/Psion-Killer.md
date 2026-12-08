@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "15d10+30 (112 hp)"
+hit-dice: "15d10+30 (180 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (-1 size, +19 natural), touch 9, flat-footed 28"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Psion-Killer
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]     
-**Hit Dice:** 15d10+30 (112 hp)     
+**Hit Dice:** 15d10+30 (180 hp)     
 **Initiative:** +0     
 **Speed:** 20 ft. (4 squares)     
 **Armor Class:** 28 (-1 size, +19 natural), touch 9, flat-footed 28     

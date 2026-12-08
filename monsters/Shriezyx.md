@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "7d8+7 (38 hp)"
+hit-dice: "7d8+7 (63 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "17 (+3 Dex, +4 natural), touch 13, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Shriezyx
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 7d8+7 (38 hp)
+- **Hit Dice**: 7d8+7 (63 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 17 (+3 Dex, +4 natural), touch 13, flat-footed 14

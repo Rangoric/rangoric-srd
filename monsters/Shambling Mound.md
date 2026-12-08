@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Plant"
-hit-dice: "9d8+27 (67 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "19 (+10 natural, –1 size), touch 9, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Shambling Mound
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 9d8+27 (67 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 19 (+10 natural, –1 size), touch 9, flat-footed 19

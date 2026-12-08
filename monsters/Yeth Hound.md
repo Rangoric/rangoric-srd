@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Yeth Hound
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

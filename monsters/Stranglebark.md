@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "5d8+10 (32 hp)"
+hit-dice: "5d8+10 (50 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares) (40 ft. if springing)"
 armor-class: "21 (+3 Dex, +8 natural), touch 13, flat-footed 18"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Stranglebark
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 5d8+10 (32 hp)
+- **Hit Dice**: 5d8+10 (50 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares) (40 ft. if springing)
 - **Armor Class**: 21 (+3 Dex, +8 natural), touch 13, flat-footed 18

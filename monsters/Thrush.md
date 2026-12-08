@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Animal"
-hit-dice: "1d8–2 (2 hp)"
+hit-dice: "1d8–2 (6 hp)"
 initiative: "+2"
 speed: "10 ft. (2 squares), fly 40 ft. (average)"
 armor-class: "16 (+2 Dex, +4 size), touch 16, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Thrush
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8–2 (2 hp)
+- **Hit Dice**: 1d8–2 (6 hp)
 - **Initiative**: +2
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (average)
 - **Armor Class**: 16 (+2 Dex, +4 size), touch 16, flat-footed 14

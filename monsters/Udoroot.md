@@ -5,7 +5,7 @@ size: "Huge"
 creature-type: "Plant"
 subtypes:
   - "Psionic"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+0"
 speed: "0 ft."
 armor-class: "11 (-2 size, -5 Dex, +8 natural), touch 3, flatfooted 11"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Udoroot
 
 Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Psionic)     
-**Hit Dice:** 6d8+18 (45 hp)     
+**Hit Dice:** 6d8+18 (66 hp)     
 **Initiative:** +0     
 **Speed:** 0 ft.     
 **Armor Class:** 11 (-2 size, -5 Dex, +8 natural), touch 3, flatfooted 11     

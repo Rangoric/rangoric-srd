@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "8d8+40 (76 hp)"
+hit-dice: "8d8+40 (104 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+10 natural, –1 size), touch 9, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Woolly Rhinoceros
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 8d8+40 (76 hp)
+- **Hit Dice**: 8d8+40 (104 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+10 natural, –1 size), touch 9, flat-footed 19

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Plant"
 subtypes: ["Aquatic"]
-hit-dice: "13d8+65 (123 hp)"
+hit-dice: "13d8+65 (169 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), climb 20 ft., swim 40 ft."
 armor-class: "24 (+2 Dex, +1 dodge, +12 natural, –1 size), touch 12, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Sargassum Fiend
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Aquatic)
-- **Hit Dice**: 13d8+65 (123 hp)
+- **Hit Dice**: 13d8+65 (169 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 40 ft.
 - **Armor Class**: 24 (+2 Dex, +1 dodge, +12 natural, –1 size), touch 12, flat-footed 21

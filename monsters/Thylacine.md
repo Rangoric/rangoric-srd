@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "1d8+3 (7 hp)"
+hit-dice: "1d8+3 (11 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+2 Dex, +1 size), touch 13, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Thylacine
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+3 (7 hp)
+- **Hit Dice**: 1d8+3 (11 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+2 Dex, +1 size), touch 13, flat-footed 11

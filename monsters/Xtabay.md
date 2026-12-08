@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Plant"
-hit-dice: "1d8+4 (8 hp)"
+hit-dice: "1d8+4 (12 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square)"
 armor-class: "12 (+1 Dex, +1 size), touch 12, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Xtabay
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 1d8+4 (8 hp)
+- **Hit Dice**: 1d8+4 (12 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square)
 - **Armor Class**: 12 (+1 Dex, +1 size), touch 12, flat-footed 11

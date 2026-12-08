@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "16d8+96 (168 hp)"
+hit-dice: "16d8+96 (224 hp)"
 initiative: "+10"
 speed: "40 ft. (8 squares)"
 armor-class: "36 (+6 Dex, +20 natural), touch 16, flat-footed 30"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Thodol
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 16d8+96 (168 hp)
+- **Hit Dice**: 16d8+96 (224 hp)
 - **Initiative**: +10
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 36 (+6 Dex, +20 natural), touch 16, flat-footed 30
