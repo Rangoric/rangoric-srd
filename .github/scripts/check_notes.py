@@ -182,7 +182,8 @@ MD = re.compile(r'(?<!!)\[[^\]]*\]\(([^)\s]+)\)')
 
 files, names = set(), {}
 for d, dirs, fs in os.walk(ROOT):
-    dirs[:] = [x for x in dirs if not x.startswith('.')]
+    # spells-psrd/ holds unconverted PSRD spells while #773 compares them (workshop); not notes
+    dirs[:] = [x for x in dirs if not x.startswith('.') and not (d == ROOT and x == 'spells-psrd')]
     for f in fs:
         rel = os.path.relpath(os.path.join(d, f), ROOT).replace(os.sep, '/')
         files.add(rel)
