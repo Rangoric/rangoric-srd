@@ -17,7 +17,7 @@ components:
   - "S"
 casting-time: "1 standard action"
 range: "50 ft."
-area: "All enemies within 50 ft."
+area: "50-ft.-radius burst, centered on you"
 duration: "1 min./level"
 defense: "Will"
 spell-resistance: "Yes"
@@ -34,11 +34,9 @@ _Enchantment (Compulsion) \[Fear, Mind-Affecting\]_
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 50 ft.
-- **Area**: All enemies within 50 ft.
+- **Area**: 50-ft.-radius burst, centered on you
 - **Duration**: 1 min./level
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-Bane fills your enemies with fear and doubt. Each affected creature takes a –1 penalty on attack rolls and a –1 penalty on defenses against fear effects.
-
-Bane counters and dispels bless.
+Bane fills your enemies with fear and doubt. Each affected creature takes a –1 penalty on attack rolls and a –1 penalty on defenses against fear effects. Bane counters and dispels bless.

@@ -38,6 +38,6 @@ _Conjuration (Creation) \[Acid\]_
 - **Defense**: None
 - **Spell Resistance**: No
 
-Acid fog creates a billowing mass of misty vapors similar to that produced by a solid fog spell. In addition to slowing creatures down and obscuring sight, this spell’s vapors are highly acidic. Each round on your turn, starting when you cast the spell, the fog deals 2d6 points of acid damage to each creature and object within it.
+_Acid fog_ creates a billowing mass of misty vapors like the solid fog spell. In addition to slowing down creatures and obscuring sight, this spell’s vapors are highly acidic. Each round on your turn, starting when you cast the spell, the fog deals 2d6 points of acid damage to each creature and object within it.
 
 _Arcane Material Component_: A pinch of dried, powdered peas combined with powdered animal hoof.

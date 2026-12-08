@@ -39,7 +39,7 @@ _Divination_
 - **Defense**: None or Will; see text
 - **Spell Resistance**: No
 
-You discern all spells and magical properties present in a number of creatures or objects. Each round, you may examine a single creature or object that you can see as a free action. In the case of a magic item, you learn its functions, how to activate its functions (if appropriate), and how many charges are left (if it uses charges). In the case of an object or creature with active spells cast upon it, you learn each spell, its effect, and its caster level.
+You can observe magical auras. Each round, you may examine a single creature or object that you can see as a free action. In the case of a magic item, you learn its functions (including any curse effects), how to activate its functions (if appropriate), and how many charges are left (if it uses charges). In the case of an object or creature with active spells cast upon it, you learn each spell, its effect, and its caster level.
 
 If its holder so desires, the spell attacks an attended object’s Will, and on a miss you learn nothing about the object except what you can discern by looking at it. An object the spell misses cannot be affected by any other analyze dweomer spells for 24 hours.
 
