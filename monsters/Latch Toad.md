@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "7d10+14 (52 hp)"
+hit-dice: "7d10+14 (84 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares), swim 60 ft."
 armor-class: "15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Latch Toad
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 7d10+14 (52 hp)
+- **Hit Dice**: 7d10+14 (84 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares), swim 60 ft.
 - **Armor Class**: 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14

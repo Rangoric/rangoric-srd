@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
 subtypes: ["Fire"]
-hit-dice: "20d10+100 (210 hp)"
+hit-dice: "20d10+100 (300 hp)"
 initiative: "+11"
 speed: "30 ft. (6 squares), fly 90 ft. (good)"
 armor-class: "28 (+7 Dex, +1 dodge, +14 natural, –4 size), touch 14, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Phoenix
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Fire)
-- **Hit Dice**: 20d10+100 (210 hp)
+- **Hit Dice**: 20d10+100 (300 hp)
 - **Initiative**: +11
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (good)
 - **Armor Class**: 28 (+7 Dex, +1 dodge, +14 natural, –4 size), touch 14, flat-footed 20

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "15d8+60 (127 hp)"
+hit-dice: "15d8+60 (180 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares), climb 30 ft."
 armor-class: "24 (+2 Dex, +14 natural, –2 size), touch 10, flat-footed 22"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Kapre
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 15d8+60 (127 hp)
+- **Hit Dice**: 15d8+60 (180 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares), climb 30 ft.
 - **Armor Class**: 24 (+2 Dex, +14 natural, –2 size), touch 10, flat-footed 22

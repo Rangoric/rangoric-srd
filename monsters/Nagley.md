@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Fine"
 creature-type: "Fey"
-hit-dice: "1d6+1 (4 hp)"
+hit-dice: "1d6+1 (7 hp)"
 initiative: "+5"
 speed: "5 ft. (1 square), fly 40 ft. (good)"
 armor-class: "23 (+8 size, +5 Dex), touch 23, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-12-04
 # Nagley
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 1d6+1 (4 hp)
+- **Hit Dice**: 1d6+1 (7 hp)
 - **Initiative**: +5
 - **Speed**: 5 ft. (1 square), fly 40 ft. (good)
 - **Armor Class**: 23 (+8 size, +5 Dex), touch 23, flat-footed 18

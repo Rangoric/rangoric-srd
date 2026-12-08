@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Fine"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Lawful"]
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+4"
 speed: "10 ft. (2 squares), fly 30 ft. (perfect)"
 armor-class: "22 (+8 size, +4 Dex), touch 22, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Lockling
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Lawful)
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +4
 - **Speed**: 10 ft. (2 squares), fly 30 ft. (perfect)
 - **Armor Class**: 22 (+8 size, +4 Dex), touch 22, flat-footed 18

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+1"
 speed: "30 ft. in hide armor (6 squares); base speed 40 ft."
 armor-class: "17 (–1 size, +1 Dex, +4 natural, +3 hide armor), touch 10, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Ith'n Ya'roo
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. in hide armor (6 squares); base speed 40 ft.
 - **Armor Class**: 17 (–1 size, +1 Dex, +4 natural, +3 hide armor), touch 10, flat-footed 16

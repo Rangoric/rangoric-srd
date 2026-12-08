@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 20 ft."
 armor-class: "13 (+1 Dex, +2 size), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Poison Frog
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 20 ft.
 - **Armor Class**: 13 (+1 Dex, +2 size), touch 13, flat-footed 12

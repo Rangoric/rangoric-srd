@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "3d10+6 (22 hp)"
+hit-dice: "3d10+6 (36 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares), climb 30 ft."
 armor-class: "15 (+4 Dex, +1 natural), touch 14, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Morlock
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 3d10+6 (22 hp)
+- **Hit Dice**: 3d10+6 (36 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares), climb 30 ft.
 - **Armor Class**: 15 (+4 Dex, +1 natural), touch 14, flat-footed 11

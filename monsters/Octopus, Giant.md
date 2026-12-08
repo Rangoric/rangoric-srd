@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "12d8+36 (90 hp)"
+hit-dice: "12d8+36 (132 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), swim 30 ft., jet 200 ft."
 armor-class: "18 (+2 Dex, +7 natural, –1 size), touch 11, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Octopus, Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 12d8+36 (90 hp)
+- **Hit Dice**: 12d8+36 (132 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), swim 30 ft., jet 200 ft.
 - **Armor Class**: 18 (+2 Dex, +7 natural, –1 size), touch 11, flat-footed 16

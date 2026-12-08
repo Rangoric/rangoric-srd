@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), fly 60 ft. (poor)"
 armor-class: "20 (+4 armor, +3 Dex, +3 natural), touch 13, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Maftet
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (poor)
 - **Armor Class**: 20 (+4 armor, +3 Dex, +3 natural), touch 13, flat-footed 17

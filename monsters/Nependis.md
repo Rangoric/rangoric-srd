@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "12d10+48 (114 hp)"
+hit-dice: "12d10+48 (168 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), climb 30 ft."
 armor-class: "21 (+2 Dex, +10 natural, –1 size), touch 11, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Nependis
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 12d10+48 (114 hp)
+- **Hit Dice**: 12d10+48 (168 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), climb 30 ft.
 - **Armor Class**: 21 (+2 Dex, +10 natural, –1 size), touch 11, flat-footed 19

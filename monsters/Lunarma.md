@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "9d8+36 (76 hp)"
+hit-dice: "9d8+36 (108 hp)"
 initiative: "+5"
 speed: "0 ft. (0 squares), fly 60 ft. (good)"
 armor-class: "17 (+1 Dex, +6 natural), touch 11, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Lunarma
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 9d8+36 (76 hp)
+- **Hit Dice**: 9d8+36 (108 hp)
 - **Initiative**: +5
 - **Speed**: 0 ft. (0 squares), fly 60 ft. (good)
 - **Armor Class**: 17 (+1 Dex, +6 natural), touch 11, flat-footed 16

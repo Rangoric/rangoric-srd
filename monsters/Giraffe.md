@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "16 (+2 Dex, +6 natural, –2 size), touch 10, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giraffe
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 16 (+2 Dex, +6 natural, –2 size), touch 10, flat-footed 14

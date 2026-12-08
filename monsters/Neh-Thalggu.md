@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "10d8+60 (105 hp)"
+hit-dice: "10d8+60 (140 hp)"
 initiative: "+7"
 speed: "10 ft. (2 squares), fly 40 ft. (perfect)"
 armor-class: "21 (+3 Dex, +2 natural, +7 insight, –1 size), touch 19, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Neh-Thalggu
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 10d8+60 (105 hp)
+- **Hit Dice**: 10d8+60 (140 hp)
 - **Initiative**: +7
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (perfect)
 - **Armor Class**: 21 (+3 Dex, +2 natural, +7 insight, –1 size), touch 19, flat-footed 18

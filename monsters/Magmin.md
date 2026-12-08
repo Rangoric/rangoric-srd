@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Elemental", "Extraplanar", "Fire"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+6 natural, +1 size), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Magmin
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Elemental, Extraplanar, Fire)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+6 natural, +1 size), touch 11, flat-footed 17

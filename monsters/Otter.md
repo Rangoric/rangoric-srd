@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "15 (+3 Dex, +2 size), touch 15, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Otter
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 15 (+3 Dex, +2 size), touch 15, flat-footed 12

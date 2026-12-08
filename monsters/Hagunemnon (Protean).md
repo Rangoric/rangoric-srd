@@ -5,7 +5,7 @@ size: "Large"
 creature-type: "Aberration"
 subtypes:
   - "Shapechanger"
-hit-dice: "44d8+616 (814 hp)"
+hit-dice: "44d8+616 (968 hp)"
 initiative: "+17 (+13 Dex, +4 Improved Initiative)"
 speed: "50 ft."
 armor-class: "50 (-1 size, +13 Dex, +28 natural)"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger|Shapechanger]])    
 
-Hit Dice: 44d8+616 (814 hp)      
+Hit Dice: 44d8+616 (968 hp)      
 Initiative: +17 (+13 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 50 ft.      
 AC: 50 (-1 size, +13 Dex, +28 natural)      

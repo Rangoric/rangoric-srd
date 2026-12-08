@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "4d10+12 (34 hp)"
+hit-dice: "4d10+12 (52 hp)"
 initiative: "+2"
 speed: "60 ft. (12 squares), fly 120 ft. (average)"
 armor-class: "14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Pegasus
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+12 (34 hp)
+- **Hit Dice**: 4d10+12 (52 hp)
 - **Initiative**: +2
 - **Speed**: 60 ft. (12 squares), fly 120 ft. (average)
 - **Armor Class**: 14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12

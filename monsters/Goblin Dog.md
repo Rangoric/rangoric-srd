@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "1d8+5 (9 hp)"
+hit-dice: "1d8+5 (13 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "13 (+2 Dex, +1 natural), touch 12, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Goblin Dog
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+5 (9 hp)
+- **Hit Dice**: 1d8+5 (13 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 13 (+2 Dex, +1 natural), touch 12, flat-footed 11

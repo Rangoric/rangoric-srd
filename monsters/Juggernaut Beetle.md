@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "20d10+100 (210 hp)"
+hit-dice: "20d10+100 (300 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "29 (–1 Dex, +22 natural, –2 size), touch 7, flat-footed 29"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Juggernaut Beetle
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 20d10+100 (210 hp)
+- **Hit Dice**: 20d10+100 (300 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 29 (–1 Dex, +22 natural, –2 size), touch 7, flat-footed 29

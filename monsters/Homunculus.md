@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Construct"
-hit-dice: "2d10 (11 hp)"
+hit-dice: "2d10 (20 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), fly 50 ft. (good)"
 armor-class: "14 (+2 Dex, +2 size), touch 14, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-16
 # Homunculus
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 2d10 (11 hp)
+- **Hit Dice**: 2d10 (20 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (good)
 - **Armor Class**: 14 (+2 Dex, +2 size), touch 14, flat-footed 12

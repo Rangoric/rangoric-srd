@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Aberration"
-hit-dice: "20d8+220 (310 hp)"
+hit-dice: "20d8+220 (380 hp)"
 initiative: "+14 (Dex)"
 speed: "60 ft., fly 120 ft. (perfect)"
 armor-class: "40 (-8 size, +14 Dex, +24 natural armor)"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 
 Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]    
 
-Hit Dice: 20d8+220 (310 hp)      
+Hit Dice: 20d8+220 (380 hp)      
 Initiative: +14 (Dex)      
 Speed: 60 ft., fly 120 ft. (perfect)      
 AC: 40 (-8 size, +14 Dex, +24 natural armor)      

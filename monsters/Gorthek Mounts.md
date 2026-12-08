@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "51 each (6d8+24)"
+hit-dice: "72 each (6d8+24)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+11 natural, –1 size), touch 9, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Gorthek Mounts
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 51 each (6d8+24)
+- **Hit Dice**: 72 each (6d8+24)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+11 natural, –1 size), touch 9, flat-footed 20

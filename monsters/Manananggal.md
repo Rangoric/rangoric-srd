@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 100 ft. (good)"
 armor-class: "20 (+3 Dex, +1 dodge, +6 natural), touch 14, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Manananggal
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 100 ft. (good)
 - **Armor Class**: 20 (+3 Dex, +1 dodge, +6 natural), touch 14, flat-footed 16

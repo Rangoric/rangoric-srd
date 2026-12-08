@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "14d8+28 (91 hp)"
+hit-dice: "14d8+28 (140 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+4 Dex, +1 dodge, +8 natural), touch 15, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-16
 # Mohrg
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 14d8+28 (91 hp)
+- **Hit Dice**: 14d8+28 (140 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+4 Dex, +1 dodge, +8 natural), touch 15, flat-footed 18

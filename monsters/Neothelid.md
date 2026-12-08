@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Aberration"
-hit-dice: "20d8+140 (230 hp)"
+hit-dice: "20d8+140 (300 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "30 (–2 Dex, +26 natural, –4 size), touch 4, flat-footed 30"
@@ -13,7 +13,7 @@ cmd: "37 (can't be tripped)"
 attack: "Tongue +21 melee (3d6+10/19–20 plus grab)"
 full-attack: "4 tongues +21 melee (3d6+10/19–20 plus grab)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Breath weapon (50-ft. cone, 14d10 acid, +17 vs Reflex; a miss halves, once every 1d4 rounds), mind thrust, psychic crush, swallow whole (2d6+10 plus 2d6 acid, AC 23, hp 23), spell-like abilities"
+special-attacks: "Breath weapon (50-ft. cone, 14d10 acid, +17 vs Reflex; a miss halves, once every 1d4 rounds), mind thrust, psychic crush, swallow whole (2d6+10 plus 2d6 acid, AC 23, hp 30), spell-like abilities"
 special-qualities: "Blindsight 100 ft., trace teleport 60 ft., telepathy 100 ft., damage reduction 10/cold iron, spell resistance 26"
 defenses: "Fort 25, Ref 14, Will 26"
 abilities: "Str 30, Dex 7, Con 24, Int 16, Wis 15, Cha 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Neothelid
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 20d8+140 (230 hp)
+- **Hit Dice**: 20d8+140 (300 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 30 (–2 Dex, +26 natural, –4 size), touch 4, flat-footed 30
@@ -43,7 +43,7 @@ pi-review: 2026-11-15
 - **Attack**: Tongue +21 melee (3d6+10/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: 4 tongues +21 melee (3d6+10/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (50-ft. cone, 14d10 acid, +17 vs Reflex; a miss halves, once every 1d4 rounds), mind thrust, psychic crush, [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+10 plus 2d6 acid, AC 23, hp 23), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (50-ft. cone, 14d10 acid, +17 vs Reflex; a miss halves, once every 1d4 rounds), mind thrust, psychic crush, [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d6+10 plus 2d6 acid, AC 23, hp 30), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 100 ft., trace teleport 60 ft., [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/cold iron, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 26
 - **Defenses**: Fort 25, Ref 14, Will 26
 - **Abilities**: Str 30, Dex 7, Con 24, Int 16, Wis 15, Cha 21

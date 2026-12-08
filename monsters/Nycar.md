@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Dragon"
 subtypes: ["Aquatic"]
-hit-dice: "3d12+3 (22 hp)"
+hit-dice: "3d12+3 (39 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "16 (+3 Dex, +1 natural, +2 size), touch 15, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Nycar
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Aquatic)
-- **Hit Dice**: 3d12+3 (22 hp)
+- **Hit Dice**: 3d12+3 (39 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 16 (+3 Dex, +1 natural, +2 size), touch 15, flat-footed 13

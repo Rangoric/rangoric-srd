@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
 subtypes: ["Augmented Humanoid"]
-hit-dice: "9d10+36 (90 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+7 armor, +1 Dex, +2 shield), touch 11, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Pod-Spawned Creature
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Augmented Humanoid)
-- **Hit Dice**: 9d10+36 (90 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+7 armor, +1 Dex, +2 shield), touch 11, flat-footed 19

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
 subtypes: ["Shapechanger"]
-hit-dice: "3d10+6 (22 hp)"
+hit-dice: "3d10+6 (36 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+2 armor, +3 Dex, +1 dodge, +1 natural), touch 14, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Jackalwere
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Shapechanger)
-- **Hit Dice**: 3d10+6 (22 hp)
+- **Hit Dice**: 3d10+6 (36 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+2 armor, +3 Dex, +1 dodge, +1 natural), touch 14, flat-footed 13

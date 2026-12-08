@@ -93,7 +93,7 @@ This example uses a 5th-level human fighter as the base creature. Its CMD includ
 **Kin o’ the Green Human Fighter (1st Stage)**
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (1st-stage kin o’ the green)
-- **Hit Dice**: 5d12 (49 hp)
+- **Hit Dice**: 5d12 (60 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+2 Dex, +1 natural, +4 scale mail), touch 12, flat-footed 15

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "11d8+55 (104 hp)"
+hit-dice: "11d8+55 (143 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+13 natural, –2 size), touch 8, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Moonflower
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 11d8+55 (104 hp)
+- **Hit Dice**: 11d8+55 (143 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+13 natural, –2 size), touch 8, flat-footed 21

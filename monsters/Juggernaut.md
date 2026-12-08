@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Construct"
-hit-dice: "15d10+60 (142 hp)"
+hit-dice: "15d10+60 (210 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+20 natural, –4 size), touch 6, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Juggernaut
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 15d10+60 (142 hp)
+- **Hit Dice**: 15d10+60 (210 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+20 natural, –4 size), touch 6, flat-footed 26

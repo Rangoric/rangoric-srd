@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "20d8+140 (230 hp)"
+hit-dice: "20d8+140 (300 hp)"
 initiative: "+9"
 speed: "50 ft. (10 squares), climb 50 ft."
 armor-class: "31 (+9 Dex, +1 dodge, +12 natural, –1 size), touch 19, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Hollow Serpent
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 20d8+140 (230 hp)
+- **Hit Dice**: 20d8+140 (300 hp)
 - **Initiative**: +9
 - **Speed**: 50 ft. (10 squares), climb 50 ft.
 - **Armor Class**: 31 (+9 Dex, +1 dodge, +12 natural, –1 size), touch 19, flat-footed 21

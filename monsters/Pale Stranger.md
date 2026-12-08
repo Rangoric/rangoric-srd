@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "15d8+60 (127 hp)"
+hit-dice: "15d8+60 (180 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+2 armor, +5 Dex, +1 dodge, +3 luck, +4 natural), touch 19, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Pale Stranger
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 15d8+60 (127 hp)
+- **Hit Dice**: 15d8+60 (180 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+2 armor, +5 Dex, +1 dodge, +3 luck, +4 natural), touch 19, flat-footed 19

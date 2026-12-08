@@ -5,7 +5,7 @@ size: "Medium"
 creature-type: "Undead"
 subtypes:
   - "Fire"
-hit-dice: "32d12 (208 hp)"
+hit-dice: "32d12 (384 hp)"
 initiative: "+12 (+8 Dex, +4 Improved Initiative)"
 speed: "60 ft."
 armor-class: "46 (+8 Dex, +28 natural)"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]])    
 
-Hit Dice: 32d12 (208 hp)      
+Hit Dice: 32d12 (384 hp)      
 Initiative: +12 (+8 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 60 ft.      
 AC: 46 (+8 Dex, +28 natural)      

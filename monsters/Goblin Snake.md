@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), burrow 5 ft., swim 20 ft."
 armor-class: "14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Goblin Snake
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), burrow 5 ft., swim 20 ft.
 - **Armor Class**: 14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12

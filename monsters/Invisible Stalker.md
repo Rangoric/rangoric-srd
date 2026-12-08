@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar"]
-hit-dice: "7d10+42 (80 hp)"
+hit-dice: "7d10+42 (112 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 30 ft. (perfect)"
 armor-class: "20 (+4 Dex, +6 natural), touch 14, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Invisible Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar)
-- **Hit Dice**: 7d10+42 (80 hp)
+- **Hit Dice**: 7d10+42 (112 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (perfect)
 - **Armor Class**: 20 (+4 Dex, +6 natural), touch 14, flat-footed 16

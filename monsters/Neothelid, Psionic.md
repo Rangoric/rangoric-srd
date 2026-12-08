@@ -5,7 +5,7 @@ size: "Gargantuan"
 creature-type: "Aberration"
 subtypes:
   - "Psionic"
-hit-dice: "25d8+200 (312 hp)"
+hit-dice: "25d8+200 (400 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (-4 size, -2 Dex, +24 natural), touch 4, flatfooted 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Neothelid, Psionic
 
 Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Psionic)     
-**Hit Dice:** 25d8+200 (312 hp)     
+**Hit Dice:** 25d8+200 (400 hp)     
 **Initiative:** +2     
 **Speed:** 20 ft. (4 squares)     
 **Armor Class:** 28 (-4 size, -2 Dex, +24 natural), touch 4, flatfooted 28     

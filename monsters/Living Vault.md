@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Construct"
-hit-dice: "96d10+80 (608 hp)"
+hit-dice: "96d10+80 (1,040 hp)"
 initiative: "-2 (Dex)"
 speed: "10 ft. (can’t run)"
 armor-class: "60 (-8 size, -2 Dex, +60 natural)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 
 Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]    
 
-Hit Dice: 96d10+80 (608 hp)     
+Hit Dice: 96d10+80 (1,040 hp)     
 Initiative: -2 (Dex)      
 Speed: 10 ft. (can’t run)      
 AC: 60 (-8 size, -2 Dex, +60 natural)      

@@ -73,7 +73,7 @@ Here is an example of a half-troll using a [[rangoric-srd/monsters/bugbears/Bugb
 **Half-Troll/Half-Bugbear**
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant]] (Augmented Humanoid, Goblinoid)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (–1 size, +1 Dex, +5 natural, +2 leather armor), touch 10, flat-footed 16

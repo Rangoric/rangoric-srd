@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "7d8+42 (73 hp)"
+hit-dice: "7d8+42 (98 hp)"
 initiative: "+4"
 speed: "swim 60 ft."
 armor-class: "19 (+11 natural, –2 size), touch 8, flat-footed 19"
@@ -14,7 +14,7 @@ cmd: "27 (can't be tripped)"
 attack: "Bite +13 melee (2d6+15 plus grab)"
 full-attack: "Bite +13 melee (2d6+15 plus grab)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Swallow whole (2d6+10 bludgeoning damage, AC 15, hp 7)"
+special-attacks: "Swallow whole (2d6+10 bludgeoning damage, AC 15, hp 9)"
 special-qualities: "Low-light vision"
 defenses: "Fort 21, Ref 17, Will 15"
 abilities: "Str 30, Dex 10, Con 23, Int 1, Wis 13, Cha 2"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Gar
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 7d8+42 (73 hp)
+- **Hit Dice**: 7d8+42 (98 hp)
 - **Initiative**: +4
 - **Speed**: swim 60 ft.
 - **Armor Class**: 19 (+11 natural, –2 size), touch 8, flat-footed 19
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +13 melee (2d6+15 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +13 melee (2d6+15 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d6+10 bludgeoning damage, AC 15, hp 7)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d6+10 bludgeoning damage, AC 15, hp 9)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]]
 - **Defenses**: Fort 21, Ref 17, Will 15
 - **Abilities**: Str 30, Dex 10, Con 23, Int 1, Wis 13, Cha 2

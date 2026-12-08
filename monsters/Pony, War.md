@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "13 (+1 Dex, +2 natural), touch 11, flat-footed 12"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Pony, War
 
 - Medium Animal
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 13 (+1 Dex, +2 natural), touch 11, flat-footed 12

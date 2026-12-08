@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "8d8+24 (60 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 60 ft. (good)"
 armor-class: "19 (+7 Dex, +2 natural), touch 17, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Mosquito
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 8d8+24 (60 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (good)
 - **Armor Class**: 19 (+7 Dex, +2 natural), touch 17, flat-footed 12

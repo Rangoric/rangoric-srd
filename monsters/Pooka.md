@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
-hit-dice: "4d6+4 (18 hp)"
+hit-dice: "4d6+4 (28 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "16 (+3 Dex, +1 natural, +2 size), touch 15, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Pooka
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+4 (18 hp)
+- **Hit Dice**: 4d6+4 (28 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 16 (+3 Dex, +1 natural, +2 size), touch 15, flat-footed 13

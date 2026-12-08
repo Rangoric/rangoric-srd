@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Fey"
 subtypes: ["Extraplanar"]
-hit-dice: "8d6+16 (44 hp)"
+hit-dice: "8d6+16 (64 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 30 ft. (average)"
 armor-class: "18 (+4 Dex, +3 natural, +1 size), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Lurker in Light
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Extraplanar)
-- **Hit Dice**: 8d6+16 (44 hp)
+- **Hit Dice**: 8d6+16 (64 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (average)
 - **Armor Class**: 18 (+4 Dex, +3 natural, +1 size), touch 15, flat-footed 14

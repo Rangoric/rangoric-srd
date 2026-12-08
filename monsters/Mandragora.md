@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Plant"
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), burrow 10 ft., climb 40 ft."
 armor-class: "17 (+4 Dex, +2 natural, +1 size), touch 15, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Mandragora
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), burrow 10 ft., climb 40 ft.
 - **Armor Class**: 17 (+4 Dex, +2 natural, +1 size), touch 15, flat-footed 13

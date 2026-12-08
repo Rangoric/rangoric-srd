@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "8d8+24 (60 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+10 natural), touch 10, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-16
 # Mummy
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 8d8+24 (60 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+10 natural), touch 10, flat-footed 20

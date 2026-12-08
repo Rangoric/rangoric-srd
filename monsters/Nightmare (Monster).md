@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar"]
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Nightmare (Monster)
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar)
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17

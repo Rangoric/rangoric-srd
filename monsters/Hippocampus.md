@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+4 (15 hp)"
+hit-dice: "2d10+4 (24 hp)"
 initiative: "–1"
 speed: "5 ft. (1 square), swim 60 ft."
 armor-class: "12 (–1 Dex, +4 natural, –1 size), touch 8, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Hippocampus
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 2d10+4 (15 hp)
+- **Hit Dice**: 2d10+4 (24 hp)
 - **Initiative**: –1
 - **Speed**: 5 ft. (1 square), swim 60 ft.
 - **Armor Class**: 12 (–1 Dex, +4 natural, –1 size), touch 8, flat-footed 12

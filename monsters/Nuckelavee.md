@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Fey"
 subtypes: ["Aquatic"]
-hit-dice: "11d6+66 (104 hp)"
+hit-dice: "11d6+66 (132 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares), swim 50 ft."
 armor-class: "23 (+7 Dex, +1 dodge, +6 natural, –1 size), touch 17, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Nuckelavee
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic)
-- **Hit Dice**: 11d6+66 (104 hp)
+- **Hit Dice**: 11d6+66 (132 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares), swim 50 ft.
 - **Armor Class**: 23 (+7 Dex, +1 dodge, +6 natural, –1 size), touch 17, flat-footed 15

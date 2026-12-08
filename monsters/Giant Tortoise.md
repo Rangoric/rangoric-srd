@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "–2"
 speed: "10 ft. (2 squares)"
 armor-class: "16 (–2 Dex, +8 natural), touch 8, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Tortoise
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: –2
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 16 (–2 Dex, +8 natural), touch 8, flat-footed 16

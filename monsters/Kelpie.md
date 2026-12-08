@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Aquatic", "Shapechanger"]
-hit-dice: "7d6+14 (38 hp)"
+hit-dice: "7d6+14 (56 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), swim 40 ft."
 armor-class: "17 (+3 Dex, +4 natural), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Kelpie
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic, Shapechanger)
-- **Hit Dice**: 7d6+14 (38 hp)
+- **Hit Dice**: 7d6+14 (56 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), swim 40 ft.
 - **Armor Class**: 17 (+3 Dex, +4 natural), touch 13, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Phase Spider
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14

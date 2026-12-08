@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "7d8+14 (45 hp)"
+hit-dice: "7d8+14 (70 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), fly 80 ft. (perfect)"
 armor-class: "17 (+2 Dex, +5 natural), touch 12, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Dragonfly
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 7d8+14 (45 hp)
+- **Hit Dice**: 7d8+14 (70 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), fly 80 ft. (perfect)
 - **Armor Class**: 17 (+2 Dex, +5 natural), touch 12, flat-footed 15

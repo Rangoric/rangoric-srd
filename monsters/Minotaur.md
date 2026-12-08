@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "6d10+12 (45 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+5 natural, –1 size), touch 9, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Minotaur
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 6d10+12 (45 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+5 natural, –1 size), touch 9, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Monstrous Humanoid"
-hit-dice: "22d10+220 (341 hp)"
+hit-dice: "22d10+220 (440 hp)"
 initiative: "+7"
 speed: "60 ft. (12 squares) (40 ft. in armor)"
 armor-class: "34 (+8 armor, +24 natural, –8 size), touch 2, flat-footed 34"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Humbaba
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 22d10+220 (341 hp)
+- **Hit Dice**: 22d10+220 (440 hp)
 - **Initiative**: +7
 - **Speed**: 60 ft. (12 squares) (40 ft. in armor)
 - **Armor Class**: 34 (+8 armor, +24 natural, –8 size), touch 2, flat-footed 34

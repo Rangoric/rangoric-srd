@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "19d8+133 (218 hp)"
+hit-dice: "19d8+133 (285 hp)"
 initiative: "+12"
 speed: "30 ft. (6 squares)"
 armor-class: "32 (+8 Dex, +1 dodge, +14 natural, –1 size), touch 18, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Hyakume
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 19d8+133 (218 hp)
+- **Hit Dice**: 19d8+133 (285 hp)
 - **Initiative**: +12
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 32 (+8 Dex, +1 dodge, +14 natural, –1 size), touch 18, flat-footed 23

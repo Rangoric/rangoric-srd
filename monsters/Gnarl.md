@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "10d8+50 (95 hp)"
+hit-dice: "10d8+50 (130 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "23 (–1 size, +4 Dex, +10 natural), touch 13, flat-footed 19"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Gnarl
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 10d8+50 (95 hp)
+- **Hit Dice**: 10d8+50 (130 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 23 (–1 size, +4 Dex, +10 natural), touch 13, flat-footed 19

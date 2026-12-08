@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "swim 60 ft."
 armor-class: "13 (+1 Dex, +3 natural, –1 size), touch 10, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Manta Ray
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: swim 60 ft.
 - **Armor Class**: 13 (+1 Dex, +3 natural, –1 size), touch 10, flat-footed 12

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid"]
-hit-dice: "5d6+25 (45 hp)"
+hit-dice: "5d6+25 (55 hp)"
 initiative: "+4"
 speed: "fly 60 ft. (good)"
 armor-class: "21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Penanggalen
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid)
-- **Hit Dice**: 5d6+25 (45 hp)
+- **Hit Dice**: 5d6+25 (55 hp)
 - **Initiative**: +4
 - **Speed**: fly 60 ft. (good)
 - **Armor Class**: 21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Good", "Native"]
-hit-dice: "19d10+76 (180 hp)"
+hit-dice: "19d10+76 (266 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 90 ft. (good)"
 armor-class: "30 (+7 Dex, +1 dodge, +12 natural), touch 18, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Peri
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Good, Native)
-- **Hit Dice**: 19d10+76 (180 hp)
+- **Hit Dice**: 19d10+76 (266 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (good)
 - **Armor Class**: 30 (+7 Dex, +1 dodge, +12 natural), touch 18, flat-footed 22

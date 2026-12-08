@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+2 Dex, +1 dodge, +4 natural, –1 size), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Mercane
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+2 Dex, +1 dodge, +4 natural, –1 size), touch 12, flat-footed 13

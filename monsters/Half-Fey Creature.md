@@ -69,7 +69,7 @@ This example uses a [[rangoric-srd/monsters/goblins/Goblin|goblin]] as the base 
 **Half-Fey/Half-Goblin**
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (average)
 - **Armor Class**: 19 (+1 natural, +1 size, +4 Dex, +3 studded leather), touch 15, flat-footed 15

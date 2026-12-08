@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "4d10+12 (34 hp)"
+hit-dice: "4d10+12 (52 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), burrow 10 ft., climb 20 ft."
 armor-class: "14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Kirrix
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+12 (34 hp)
+- **Hit Dice**: 4d10+12 (52 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), burrow 10 ft., climb 20 ft.
 - **Armor Class**: 14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12

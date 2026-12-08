@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Undead"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+1"
 speed: "15 ft. (3 squares)"
 armor-class: "13 (+1 Dex, +2 size), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Pickled Punk
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +1
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 13 (+1 Dex, +2 size), touch 13, flat-footed 12

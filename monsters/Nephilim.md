@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Native"]
-hit-dice: "11d10+44 (104 hp)"
+hit-dice: "11d10+44 (154 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares) (30 ft. in armor) Melee +1 longsword +18/+13/+8 (2d6+11/17-20) or 2 slams +17 (1d6+7)"
 armor-class: "22 (+6 armor, +2 Dex, +5 natural, –1 size), touch 11, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Nephilim
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native)
-- **Hit Dice**: 11d10+44 (104 hp)
+- **Hit Dice**: 11d10+44 (154 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares) (30 ft. in armor) Melee +1 longsword +18/+13/+8 (2d6+11/17-20) or 2 slams +17 (1d6+7)
 - **Armor Class**: 22 (+6 armor, +2 Dex, +5 natural, –1 size), touch 11, flat-footed 20

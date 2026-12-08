@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), fly 60 ft. (average)"
 armor-class: "15 (+3 Dex, +2 size), touch 15, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Hawk
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), fly 60 ft. (average)
 - **Armor Class**: 15 (+3 Dex, +2 size), touch 15, flat-footed 12

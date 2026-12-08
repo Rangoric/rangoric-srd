@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Fey"
 subtypes: ["Earth"]
-hit-dice: "6d6+6 (27 hp)"
+hit-dice: "6d6+6 (42 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+1 Dex, +4 natural, +1 size), touch 12, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Pech
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Earth)
-- **Hit Dice**: 6d6+6 (27 hp)
+- **Hit Dice**: 6d6+6 (42 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+1 Dex, +4 natural, +1 size), touch 12, flat-footed 15

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Giant Frilled Lizard
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17

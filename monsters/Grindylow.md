@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+2"
 speed: "15 ft. (3 squares), swim 30 ft., jet 200 ft."
 armor-class: "15 (+2 Dex, +2 natural, +1 size), touch 13, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Grindylow
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +2
 - **Speed**: 15 ft. (3 squares), swim 30 ft., jet 200 ft.
 - **Armor Class**: 15 (+2 Dex, +2 natural, +1 size), touch 13, flat-footed 13

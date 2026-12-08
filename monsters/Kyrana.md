@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Dragon"
 subtypes: ["Fire"]
-hit-dice: "4d12+4 (30 hp)"
+hit-dice: "4d12+4 (52 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Kyrana
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Fire)
-- **Hit Dice**: 4d12+4 (30 hp)
+- **Hit Dice**: 4d12+4 (52 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

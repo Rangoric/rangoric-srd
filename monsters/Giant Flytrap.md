@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "13d8+91 (149 hp)"
+hit-dice: "13d8+91 (195 hp)"
 initiative: "+8"
 speed: "10 ft. (2 squares)"
 armor-class: "22 (+4 Dex, +10 natural, –2 size), touch 12, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Giant Flytrap
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 13d8+91 (149 hp)
+- **Hit Dice**: 13d8+91 (195 hp)
 - **Initiative**: +8
 - **Speed**: 10 ft. (2 squares)
 - **Armor Class**: 22 (+4 Dex, +10 natural, –2 size), touch 12, flat-footed 18

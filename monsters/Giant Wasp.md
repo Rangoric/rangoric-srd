@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "4d8+16 (34 hp)"
+hit-dice: "4d8+16 (48 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), fly 60 ft. (good)"
 armor-class: "14 (+1 Dex, +4 natural, –1 size), touch 10, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Giant Wasp
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 4d8+16 (34 hp)
+- **Hit Dice**: 4d8+16 (48 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (good)
 - **Armor Class**: 14 (+1 Dex, +4 natural, –1 size), touch 10, flat-footed 13

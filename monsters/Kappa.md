@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 40 ft."
 armor-class: "15 (+3 Dex, +1 natural, +1 size), touch 14, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Kappa
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 40 ft.
 - **Armor Class**: 15 (+3 Dex, +1 natural, +1 size), touch 14, flat-footed 12

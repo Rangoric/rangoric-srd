@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "9d8+45 (85 hp)"
+hit-dice: "9d8+45 (117 hp)"
 initiative: "–1"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (–1 Dex, +10 natural, –1 size), touch 8, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Gorthek
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 9d8+45 (85 hp)
+- **Hit Dice**: 9d8+45 (117 hp)
 - **Initiative**: –1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (–1 Dex, +10 natural, –1 size), touch 8, flat-footed 18

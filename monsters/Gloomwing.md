@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), fly 40 ft. (good)"
 armor-class: "19 (+3 Dex, +7 natural, –1 size), touch 12, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Gloomwing
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (good)
 - **Armor Class**: 19 (+3 Dex, +7 natural, –1 size), touch 12, flat-footed 16

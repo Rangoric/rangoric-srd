@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Plant"
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+3"
 speed: "5 ft. (1 square), fly 40 ft. (average)"
 armor-class: "14 (+3 Dex, +1 size), touch 14, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Leaf Ray
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +3
 - **Speed**: 5 ft. (1 square), fly 40 ft. (average)
 - **Armor Class**: 14 (+3 Dex, +1 size), touch 14, flat-footed 11

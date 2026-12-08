@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "8d10+32 (76 hp)"
+hit-dice: "8d10+32 (112 hp)"
 initiative: "+10"
 speed: "5 ft. (1 square), fly 60 ft. (perfect)"
 armor-class: "17 (+6 Dex, +1 dodge), touch 17, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Owb
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 8d10+32 (76 hp)
+- **Hit Dice**: 8d10+32 (112 hp)
 - **Initiative**: +10
 - **Speed**: 5 ft. (1 square), fly 60 ft. (perfect)
 - **Armor Class**: 17 (+6 Dex, +1 dodge), touch 17, flat-footed 10

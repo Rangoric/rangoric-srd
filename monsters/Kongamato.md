@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Dragon"
-hit-dice: "18d12+144 (261 hp)"
+hit-dice: "18d12+144 (360 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 160 ft. (average)"
 armor-class: "29 (+3 Dex, +18 natural, –2 size), touch 11, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Kongamato
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 18d12+144 (261 hp)
+- **Hit Dice**: 18d12+144 (360 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 160 ft. (average)
 - **Armor Class**: 29 (+3 Dex, +18 natural, –2 size), touch 11, flat-footed 26

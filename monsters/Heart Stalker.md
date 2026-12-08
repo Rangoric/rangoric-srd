@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "4d12 (26 hp)"
+hit-dice: "4d12 (48 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+2 Dex, +5 natural), touch 12, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Heart Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 4d12 (26 hp)
+- **Hit Dice**: 4d12 (48 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+2 Dex, +5 natural), touch 12, flat-footed 15

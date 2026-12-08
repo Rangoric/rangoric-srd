@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Vermin"
-hit-dice: "11d8+55 (104 hp)"
+hit-dice: "11d8+55 (143 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), fly 30 ft. (poor)"
 armor-class: "21 (+13 natural, –2 size), touch 8, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Goliath Stag Beetle
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 11d8+55 (104 hp)
+- **Hit Dice**: 11d8+55 (143 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (poor)
 - **Armor Class**: 21 (+13 natural, –2 size), touch 8, flat-footed 21

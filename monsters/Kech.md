@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "16 (+2 Dex, +1 dodge, +3 natural), touch 13, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Kech
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 16 (+2 Dex, +1 dodge, +3 natural), touch 13, flat-footed 13

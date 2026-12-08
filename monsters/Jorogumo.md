@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Shapechanger"]
-hit-dice: "14d10+84 (161 hp)"
+hit-dice: "14d10+84 (224 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 50 ft., swim 40 ft."
 armor-class: "27 (+4 Dex, +1 dodge, +12 natural), touch 15, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Jorogumo
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Shapechanger)
-- **Hit Dice**: 14d10+84 (161 hp)
+- **Hit Dice**: 14d10+84 (224 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 50 ft., swim 40 ft.
 - **Armor Class**: 27 (+4 Dex, +1 dodge, +12 natural), touch 15, flat-footed 22

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Undead"
 subtypes: ["Augmented Magical Beast"]
-hit-dice: "12d8+60 (114 hp)"
+hit-dice: "12d8+60 (156 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 50 ft. (clumsy)"
 armor-class: "25 (+1 Dex, +15 natural, –1 size), touch 10, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Mummified Creature
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Magical Beast)
-- **Hit Dice**: 12d8+60 (114 hp)
+- **Hit Dice**: 12d8+60 (156 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (clumsy)
 - **Armor Class**: 25 (+1 Dex, +15 natural, –1 size), touch 10, flat-footed 24

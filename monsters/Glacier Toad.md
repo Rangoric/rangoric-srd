@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Cold"]
-hit-dice: "7d10+35 (73 hp)"
+hit-dice: "7d10+35 (105 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), swim 15 ft."
 armor-class: "19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18"
@@ -14,7 +14,7 @@ cmd: "25 (29 vs. trip)"
 attack: "Bite +13 melee (2d6+9 plus 1d6 cold and grab)"
 full-attack: "Bite +13 melee (2d6+9 plus 1d6 cold and grab)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Swallow whole (1d4 bludgeoning and 1d6 cold, AC 14, 7 hp)"
+special-attacks: "Swallow whole (1d4 bludgeoning and 1d6 cold, AC 14, 10 hp)"
 special-qualities: "Low-light vision, scent, bitter cold (20 ft.), immunity to cold, vulnerable to fire"
 defenses: "Fort 20, Ref 18, Will 13"
 abilities: "Str 23, Dex 13, Con 20, Int 5, Wis 12, Cha 6"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Glacier Toad
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Cold)
-- **Hit Dice**: 7d10+35 (73 hp)
+- **Hit Dice**: 7d10+35 (105 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), swim 15 ft.
 - **Armor Class**: 19 (+1 Dex, +9 natural, –1 size), touch 10, flat-footed 18
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +13 melee (2d6+9 plus 1d6 cold and [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +13 melee (2d6+9 plus 1d6 cold and [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d4 bludgeoning and 1d6 cold, AC 14, 7 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d4 bludgeoning and 1d6 cold, AC 14, 10 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Bitter Cold|bitter cold]] (20 ft.), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, vulnerable to fire
 - **Defenses**: Fort 20, Ref 18, Will 13
 - **Abilities**: Str 23, Dex 13, Con 20, Int 5, Wis 12, Cha 6

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "7d6+14 (38 hp)"
+hit-dice: "7d6+14 (56 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Huldra
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 7d6+14 (38 hp)
+- **Hit Dice**: 7d6+14 (56 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 13

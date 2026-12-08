@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Feline"]
-hit-dice: "1d10+1 (6 hp)"
+hit-dice: "1d10+1 (11 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+3 Dex, +2 natural), touch 13, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Knük
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Feline), 1st-level [[rangoric-srd/classes/Warrior|warrior]]
-- **Hit Dice**: 1d10+1 (6 hp)
+- **Hit Dice**: 1d10+1 (11 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+3 Dex, +2 natural), touch 13, flat-footed 12

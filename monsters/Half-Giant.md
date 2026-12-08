@@ -5,7 +5,7 @@ size: "Medium"
 creature-type: "Giant"
 subtypes:
   - "Psionic"
-hit-dice: "1d10+2 (7 hp)"
+hit-dice: "1d10+2 (12 hp)"
 initiative: "-1"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (-1 Dex, +4 scale mail), touch 9, flat-footed 13"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 
 Half-Giant, 1st-Level Warrior     
 Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant]] (Psionic)     
-**Hit Dice:** 1d10+2 (7 hp)     
+**Hit Dice:** 1d10+2 (12 hp)     
 **Initiative:** -1     
 **Speed:** 30 ft. (6 squares)     
 **Armor Class:** 13 (-1 Dex, +4 scale mail), touch 9, flat-footed 13     

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "6d6+12 (33 hp)"
+hit-dice: "6d6+12 (48 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 Dex, +1 dodge, +2 natural, +1 size), touch 15, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-17
 # Korred
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 6d6+12 (33 hp)
+- **Hit Dice**: 6d6+12 (48 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 Dex, +1 dodge, +2 natural, +1 size), touch 15, flat-footed 13

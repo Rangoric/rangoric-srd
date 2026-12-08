@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "12d8+108 (162 hp)"
+hit-dice: "12d8+108 (204 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Lorelei
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 12d8+108 (162 hp)
+- **Hit Dice**: 12d8+108 (204 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26

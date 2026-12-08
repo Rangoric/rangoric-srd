@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 60 ft. (average)"
 armor-class: "21 (+1 Dex, +11 natural, –1 size), touch 10, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Lammasu
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (average)
 - **Armor Class**: 21 (+1 Dex, +11 natural, –1 size), touch 10, flat-footed 20
