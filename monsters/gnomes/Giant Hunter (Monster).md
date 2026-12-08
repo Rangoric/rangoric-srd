@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "15d10+50 (137 hp)"
+hit-dice: "15d10+50 (200 hp)"
 initiative: "+4"
 speed: "15 ft. (3 squares)"
 armor-class: "24 (+10 armor, +2 deflection, +1 natural, +1 size), touch 13, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Giant Hunter (Monster)
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 15d10+50 (137 hp)
+- **Hit Dice**: 15d10+50 (200 hp)
 - **Initiative**: +4
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 24 (+10 armor, +2 deflection, +1 natural, +1 size), touch 13, flat-footed 24

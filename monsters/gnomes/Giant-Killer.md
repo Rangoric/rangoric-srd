@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "11d10+51 (116 hp)"
+hit-dice: "11d10+51 (161 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+6 armor, +1 deflection, +2 Dex, +1 dodge, +3 natural, +1 size), touch 15, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Giant-Killer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 11d10+51 (116 hp)
+- **Hit Dice**: 11d10+51 (161 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+6 armor, +1 deflection, +2 Dex, +1 dodge, +3 natural, +1 size), touch 15, flat-footed 21

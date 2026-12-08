@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "2d10+6 (21 hp)"
+hit-dice: "2d10+6 (26 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+3 armor, +2 Dex, +1 dodge, +1 shield, +1 size), touch 14, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Daring Bravo
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 2d10+6 (21 hp)
+- **Hit Dice**: 2d10+6 (26 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+3 armor, +2 Dex, +1 dodge, +1 shield, +1 size), touch 14, flat-footed 15

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "4d10+20 (42 hp)"
+hit-dice: "4d10+20 (60 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (–1 Dex, +10 natural), touch 9, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Junk Golem
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 4d10+20 (42 hp)
+- **Hit Dice**: 4d10+20 (60 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (–1 Dex, +10 natural), touch 9, flat-footed 19

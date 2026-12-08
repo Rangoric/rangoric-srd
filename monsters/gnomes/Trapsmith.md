@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "8d8+24 (63 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+3 armor, +1 deflection, +3 Dex, +1 dodge, +1 size), touch 16, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Trapsmith
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 8d8+24 (63 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+3 armor, +1 deflection, +3 Dex, +1 dodge, +1 size), touch 16, flat-footed 15

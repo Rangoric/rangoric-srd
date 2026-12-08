@@ -5,7 +5,7 @@ size: "Medium"
 creature-type: "Fey"
 subtypes:
   - "Cold"
-hit-dice: "46d6+598 (759 hp)"
+hit-dice: "46d6+598 (874 hp)"
 initiative: "+19 (+11 Dex, +8 Superior Initiative)"
 speed: "30 ft."
 armor-class: "46 (+11 Dex, +15 insight, +10 natural)"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Hoary Hunter
 
 - Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^cold|Cold]])
-- **Hit Dice**: 46d6+598 (759 hp)
+- **Hit Dice**: 46d6+598 (874 hp)
 - **Initiative**: +19 (+11 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 30 ft.
 - **Armor Class**: 46 (+11 Dex, +15 insight, +10 natural)

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "16d6+79 (137 hp)"
+hit-dice: "16d6+79 (175 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+3 armor, +3 deflection, +3 Dex, +1 dodge, +2 natural, +1 size), touch 18, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Natural Arcanist
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 16d6+79 (137 hp)
+- **Hit Dice**: 16d6+79 (175 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+3 armor, +3 deflection, +3 Dex, +1 dodge, +2 natural, +1 size), touch 18, flat-footed 19

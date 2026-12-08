@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "16d10+30 (118 hp)"
+hit-dice: "16d10+30 (190 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+1 Dex, +16 natural, –1 size), touch 10, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Clockwork Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 16d10+30 (118 hp)
+- **Hit Dice**: 16d10+30 (190 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+1 Dex, +16 natural, –1 size), touch 10, flat-footed 25

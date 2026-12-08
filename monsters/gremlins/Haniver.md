@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
 subtypes: ["Aquatic"]
-hit-dice: "1d6+1 (4 hp)"
+hit-dice: "1d6+1 (7 hp)"
 initiative: "+5"
 speed: "10 ft. (2 squares), fly 20 ft. (average), swim 20 ft."
 armor-class: "13 (+1 Dex, +2 size), touch 13, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Haniver
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic)
-- **Hit Dice**: 1d6+1 (4 hp)
+- **Hit Dice**: 1d6+1 (7 hp)
 - **Initiative**: +5
 - **Speed**: 10 ft. (2 squares), fly 20 ft. (average), swim 20 ft.
 - **Armor Class**: 13 (+1 Dex, +2 size), touch 13, flat-footed 12

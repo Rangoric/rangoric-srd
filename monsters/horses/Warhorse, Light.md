@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/horses/Horse|Horse]]"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+1"
 speed: "60 ft. (12 squares)"
 armor-class: "14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Warhorse, Light
 
 - Large Animal
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +1
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13

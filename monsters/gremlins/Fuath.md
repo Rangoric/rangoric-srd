@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
 subtypes: ["Aquatic"]
-hit-dice: "1d6+4 (7 hp)"
+hit-dice: "1d6+4 (10 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), climb 10 ft., swim 30 ft."
 armor-class: "15 (+1 Dex, +2 natural, +2 size), touch 13, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Fuath
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic)
-- **Hit Dice**: 1d6+4 (7 hp)
+- **Hit Dice**: 1d6+4 (10 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), climb 10 ft., swim 30 ft.
 - **Armor Class**: 15 (+1 Dex, +2 natural, +2 size), touch 13, flat-footed 14

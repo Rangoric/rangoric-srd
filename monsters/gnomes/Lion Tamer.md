@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "15d8+15 (86 hp)"
+hit-dice: "15d8+15 (135 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+6 armor, +2 deflection, +3 Dex, +1 natural, +1 size), touch 16, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Lion Tamer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 15d8+15 (86 hp)
+- **Hit Dice**: 15d8+15 (135 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+6 armor, +2 deflection, +3 Dex, +1 natural, +1 size), touch 16, flat-footed 20

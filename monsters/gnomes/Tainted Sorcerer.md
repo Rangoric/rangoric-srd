@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "4d6+12 (28 hp)"
+hit-dice: "4d6+12 (36 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "13 (+1 armor, +1 Dex, +1 size), touch 12, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Tainted Sorcerer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 4d6+12 (28 hp)
+- **Hit Dice**: 4d6+12 (36 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 13 (+1 armor, +1 Dex, +1 size), touch 12, flat-footed 12

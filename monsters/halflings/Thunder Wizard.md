@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "7d6+10 (37 hp)"
+hit-dice: "7d6+10 (52 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +3 Dex, +1 size), touch 15, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Thunder Wizard
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 7d6+10 (37 hp)
+- **Hit Dice**: 7d6+10 (52 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +3 Dex, +1 size), touch 15, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "9d10+18 (72 hp)"
+hit-dice: "9d10+18 (108 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+6 armor, +5 Dex, +1 size), touch 16, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Halfling Slinger
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 9d10+18 (72 hp)
+- **Hit Dice**: 9d10+18 (108 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+6 armor, +5 Dex, +1 size), touch 16, flat-footed 17

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "11d6+22 (63 hp)"
+hit-dice: "11d6+22 (88 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+4 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural, +1 size), touch 16, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Lucky Mage
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 11d6+22 (63 hp)
+- **Hit Dice**: 11d6+22 (88 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+4 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural, +1 size), touch 16, flat-footed 17

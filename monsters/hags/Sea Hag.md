@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "4d10+16 (38 hp)"
+hit-dice: "4d10+16 (56 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), swim 40 ft."
 armor-class: "16 (+3 Dex, +3 natural), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sea Hag
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 4d10+16 (38 hp)
+- **Hit Dice**: 4d10+16 (56 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), swim 40 ft.
 - **Armor Class**: 16 (+3 Dex, +3 natural), touch 13, flat-footed 13

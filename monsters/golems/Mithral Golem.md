@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "24d10+40 (172 hp)"
+hit-dice: "24d10+40 (280 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares)"
 armor-class: "32 (+7 Dex, +1 dodge, +16 natural, –2 size), touch 16, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Mithral Golem
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 24d10+40 (172 hp)
+- **Hit Dice**: 24d10+40 (280 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 32 (+7 Dex, +1 dodge, +16 natural, –2 size), touch 16, flat-footed 24

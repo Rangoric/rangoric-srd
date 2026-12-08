@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "18d8+54 (138 hp)"
+hit-dice: "18d8+54 (198 hp)"
 initiative: "+9"
 speed: "20 ft. (4 squares)"
 armor-class: "27 (+6 armor, +2 deflection, +5 Dex, +2 natural, +1 shield, +1 size), touch 18, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dagger Master
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 18d8+54 (138 hp)
+- **Hit Dice**: 18d8+54 (198 hp)
 - **Initiative**: +9
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 27 (+6 armor, +2 deflection, +5 Dex, +2 natural, +1 shield, +1 size), touch 18, flat-footed 22

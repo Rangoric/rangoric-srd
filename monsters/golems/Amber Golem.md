@@ -6,7 +6,7 @@ aliases:
   - "Golem, Amber"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "20d10+30 (140 hp)"
+hit-dice: "20d10+30 (230 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (–1 size, –1 Dex, +18 natural), touch 8, flat-footed 26"
@@ -38,7 +38,7 @@ pi-review: 2026-11-12
 # Amber Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 20d10+30 (140 hp)
+- **Hit Dice**: 20d10+30 (230 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (–1 size, –1 Dex, +18 natural), touch 8, flat-footed 26

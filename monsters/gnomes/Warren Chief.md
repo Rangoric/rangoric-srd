@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "17d10+24 (121 hp)"
+hit-dice: "17d10+24 (194 hp)"
 initiative: "+2"
 speed: "70 ft. (14 squares)"
 armor-class: "30 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +4 monk, +2 natural, +1 size, +4 Wis), touch 24, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Warren Chief
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 17d10+24 (121 hp)
+- **Hit Dice**: 17d10+24 (194 hp)
 - **Initiative**: +2
 - **Speed**: 70 ft. (14 squares)
 - **Armor Class**: 30 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +4 monk, +2 natural, +1 size, +4 Wis), touch 24, flat-footed 27

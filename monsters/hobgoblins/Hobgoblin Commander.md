@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "13d10+65 (141 hp)"
+hit-dice: "13d10+65 (195 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+9 armor, +1 deflection, +1 natural, +3 shield), touch 11, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Hobgoblin Commander
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 13d10+65 (141 hp)
+- **Hit Dice**: 13d10+65 (195 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+9 armor, +1 deflection, +1 natural, +3 shield), touch 11, flat-footed 24

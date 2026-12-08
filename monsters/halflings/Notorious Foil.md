@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "17d8+34 (114 hp)"
+hit-dice: "17d8+34 (170 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "25 (+7 armor, +2 deflection, +4 Dex, +1 dodge, +1 size), touch 18, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Notorious Foil
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 17d8+34 (114 hp)
+- **Hit Dice**: 17d8+34 (170 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 25 (+7 armor, +2 deflection, +4 Dex, +1 dodge, +1 size), touch 18, flat-footed 20

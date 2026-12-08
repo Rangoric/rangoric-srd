@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "10d8+10d8+50 (143 hp)"
+hit-dice: "10d8+10d8+50 (210 hp)"
 initiative: "+12"
 speed: "20 ft. (4 squares)"
 armor-class: "31 (+7 armor, +3 deflection, +6 Dex, +1 dodge, +3 natural, +1 size), touch 21, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Darkstar
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 10d8+10d8+50 (143 hp)
+- **Hit Dice**: 10d8+10d8+50 (210 hp)
 - **Initiative**: +12
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 31 (+7 armor, +3 deflection, +6 Dex, +1 dodge, +3 natural, +1 size), touch 21, flat-footed 24

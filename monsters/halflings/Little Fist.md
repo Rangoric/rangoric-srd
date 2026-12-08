@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "14d10+14 (94 hp)"
+hit-dice: "14d10+14 (154 hp)"
 initiative: "+8"
 speed: "60 ft. (12 squares)"
 armor-class: "29 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +2 natural, +1 size, +5 Wis), touch 25, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Little Fist
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 14d10+14 (94 hp)
+- **Hit Dice**: 14d10+14 (154 hp)
 - **Initiative**: +8
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 29 (+2 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +2 natural, +1 size, +5 Wis), touch 25, flat-footed 24

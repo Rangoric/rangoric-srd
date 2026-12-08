@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d12+12 (37 hp)"
+hit-dice: "3d12+12 (48 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 30 ft. (clumsy)"
 armor-class: "16 (+3 Dex, +4 natural, –2 rage, +1 size), touch 12, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Mutant Goblin
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d12+12 (37 hp)
+- **Hit Dice**: 3d12+12 (48 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 30 ft. (clumsy)
 - **Armor Class**: 16 (+3 Dex, +4 natural, –2 rage, +1 size), touch 12, flat-footed 13

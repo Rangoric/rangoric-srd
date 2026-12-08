@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "9d10+30 (79 hp)"
+hit-dice: "9d10+30 (120 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (–1 Dex, +12 natural, –1 size), touch 8, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Flesh Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 9d10+30 (79 hp)
+- **Hit Dice**: 9d10+30 (120 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (–1 Dex, +12 natural, –1 size), touch 8, flat-footed 20

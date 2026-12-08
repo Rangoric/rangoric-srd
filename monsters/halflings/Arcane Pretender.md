@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "14d10+42 (123 hp)"
+hit-dice: "14d10+42 (182 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), fly 60 ft. (good)"
 armor-class: "22 (+7 armor, +2 Dex, +1 dodge, +1 natural, +1 size), touch 14, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Arcane Pretender
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 14d10+42 (123 hp)
+- **Hit Dice**: 14d10+42 (182 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (good)
 - **Armor Class**: 22 (+7 armor, +2 Dex, +1 dodge, +1 natural, +1 size), touch 14, flat-footed 19

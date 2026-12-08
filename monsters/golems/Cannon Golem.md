@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "20d10+30 (140 hp)"
+hit-dice: "20d10+30 (230 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "31 (+7 Dex, +15 natural, –1 size), touch 16, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Cannon Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 20d10+30 (140 hp)
+- **Hit Dice**: 20d10+30 (230 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 31 (+7 Dex, +15 natural, –1 size), touch 16, flat-footed 24

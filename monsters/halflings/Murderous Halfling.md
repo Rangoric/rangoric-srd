@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "4d10+4 (30 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+5 armor, +4 Dex, +1 size), touch 15, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Murderous Halfling
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 4d10+4 (30 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+5 armor, +4 Dex, +1 size), touch 15, flat-footed 16

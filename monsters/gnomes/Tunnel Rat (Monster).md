@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "6d10+12 (49 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+4 armor, +3 Dex, +1 dodge, +1 size), touch 15, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Tunnel Rat (Monster)
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 6d10+12 (49 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+4 armor, +3 Dex, +1 dodge, +1 size), touch 15, flat-footed 15

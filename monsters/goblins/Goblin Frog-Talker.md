@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "6d6+24 (47 hp)"
+hit-dice: "6d6+24 (60 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +3 Dex, +1 size), touch 15, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Goblin Frog-Talker
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 6d6+24 (47 hp)
+- **Hit Dice**: 6d6+24 (60 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +3 Dex, +1 size), touch 15, flat-footed 16

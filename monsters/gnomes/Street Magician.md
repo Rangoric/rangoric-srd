@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "2d6+5 (14 hp)"
+hit-dice: "2d6+5 (17 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "13 (+1 Dex, +1 dodge, +1 size), touch 13, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Street Magician
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 2d6+5 (14 hp)
+- **Hit Dice**: 2d6+5 (17 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 13 (+1 Dex, +1 dodge, +1 size), touch 13, flat-footed 11

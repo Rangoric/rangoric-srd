@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Fire", "Lawful"]
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "24 (+6 armor, +2 Dex, +7 natural, –1 size), touch 11, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Nessian Warhound
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Fire, Lawful)
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 24 (+6 armor, +2 Dex, +7 natural, –1 size), touch 11, flat-footed 22

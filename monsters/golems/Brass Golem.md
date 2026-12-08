@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "20d10+40 (150 hp)"
+hit-dice: "20d10+40 (240 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "30 (+22 natural, –2 size), touch 8, flat-footed 30"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Brass Golem
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 20d10+40 (150 hp)
+- **Hit Dice**: 20d10+40 (240 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 30 (+22 natural, –2 size), touch 8, flat-footed 30

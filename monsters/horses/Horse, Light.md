@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/horses/Horse|Horse]]"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+1"
 speed: "60 ft. (12 squares)"
 armor-class: "13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Horse, Light
 
 - Large Animal
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12

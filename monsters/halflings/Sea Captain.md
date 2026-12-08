@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "8d8+22 (61 hp)"
+hit-dice: "8d8+22 (86 hp)"
 initiative: "+7"
 speed: "15 ft. (3 squares)"
 armor-class: "26 (+7 armor, +3 Dex, +3 natural, +2 shield, +1 size), touch 14, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sea Captain
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 8d8+22 (61 hp)
+- **Hit Dice**: 8d8+22 (86 hp)
 - **Initiative**: +7
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 26 (+7 armor, +3 Dex, +3 natural, +2 shield, +1 size), touch 14, flat-footed 23

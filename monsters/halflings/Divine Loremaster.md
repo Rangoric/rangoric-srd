@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "7d8+2d6 (42 hp)"
+hit-dice: "7d8+2d6 (68 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+6 armor, +1 deflection, +2 Dex, +1 size), touch 14, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Divine Loremaster
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 7d8+2d6 (42 hp)
+- **Hit Dice**: 7d8+2d6 (68 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+6 armor, +1 deflection, +2 Dex, +1 size), touch 14, flat-footed 18

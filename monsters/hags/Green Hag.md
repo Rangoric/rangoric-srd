@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "9d10+9 (58 hp)"
+hit-dice: "9d10+9 (99 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "19 (+1 Dex, +8 natural), touch 11, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Green Hag
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 9d10+9 (58 hp)
+- **Hit Dice**: 9d10+9 (99 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 19 (+1 Dex, +8 natural), touch 11, flat-footed 18

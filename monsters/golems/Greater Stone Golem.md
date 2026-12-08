@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/golems/Stone Golem|Stone Golem]]"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "42d10+40 (271 hp)"
+hit-dice: "42d10+40 (460 hp)"
 initiative: "-2"
 speed: "20 ft. (4 squares)"
 armor-class: "27 (-2 size, -2 Dex, +21 natural), touch 6, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Greater Stone Golem
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 42d10+40 (271 hp)
+- **Hit Dice**: 42d10+40 (460 hp)
 - **Initiative**: -2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 27 (-2 size, -2 Dex, +21 natural), touch 6, flat-footed 27

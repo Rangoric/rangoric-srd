@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
-hit-dice: "1d6+3 (6 hp)"
+hit-dice: "1d6+3 (9 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+1 Dex, +2 size), touch 13, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Pugwampi
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 1d6+3 (6 hp)
+- **Hit Dice**: 1d6+3 (9 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+1 Dex, +2 size), touch 13, flat-footed 12

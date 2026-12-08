@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "5d8+15 (41 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+3 armor, +4 Dex, +1 size), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Guild Initiate
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 5d8+15 (41 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+3 armor, +4 Dex, +1 size), touch 15, flat-footed 14

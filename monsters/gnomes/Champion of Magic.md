@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "2d10+7d6+4d10+72 (134 hp)"
+hit-dice: "2d10+7d6+4d10+72 (174 hp)"
 initiative: "–1"
 speed: "15 ft. (3 squares)"
 armor-class: "21 (+8 armor, +2 deflection, –1 Dex, +1 natural, +1 size), touch 12, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Champion of Magic
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 2d10+7d6+4d10+72 (134 hp)
+- **Hit Dice**: 2d10+7d6+4d10+72 (174 hp)
 - **Initiative**: –1
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 21 (+8 armor, +2 deflection, –1 Dex, +1 natural, +1 size), touch 12, flat-footed 21

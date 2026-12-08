@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "4d6–4 (10 hp)"
+hit-dice: "4d6–4 (20 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "14 (+3 Dex, +1 size), touch 14, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Accomplished Angler
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 4d6–4 (10 hp)
+- **Hit Dice**: 4d6–4 (20 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 14 (+3 Dex, +1 size), touch 14, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "8d8+32 (71 hp)"
+hit-dice: "8d8+32 (96 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +4 Dex), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Hobgoblin Bombardier
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 8d8+32 (71 hp)
+- **Hit Dice**: 8d8+32 (96 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +4 Dex), touch 14, flat-footed 14

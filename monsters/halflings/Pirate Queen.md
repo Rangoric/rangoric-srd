@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "10d10+10 (69 hp)"
+hit-dice: "10d10+10 (110 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+4 armor, +1 deflection, +4 Dex, +1 dodge, +3 natural, +1 shield, +1 size), touch 17, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Pirate Queen
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 10d10+10 (69 hp)
+- **Hit Dice**: 10d10+10 (110 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+4 armor, +1 deflection, +4 Dex, +1 dodge, +3 natural, +1 shield, +1 size), touch 17, flat-footed 20

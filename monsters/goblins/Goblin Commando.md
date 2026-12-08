@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d10+3 (24 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+6 armor, +3 Dex, +1 size), touch 14, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Goblin Commando
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d10+3 (24 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+6 armor, +3 Dex, +1 size), touch 14, flat-footed 17

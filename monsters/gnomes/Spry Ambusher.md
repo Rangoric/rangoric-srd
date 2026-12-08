@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "4d10+4 (29 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +1 Dex, +1 dodge, +1 monk, +1 size, +3 Wis), touch 17, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Spry Ambusher
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 4d10+4 (29 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +1 Dex, +1 dodge, +1 monk, +1 size, +3 Wis), touch 17, flat-footed 19

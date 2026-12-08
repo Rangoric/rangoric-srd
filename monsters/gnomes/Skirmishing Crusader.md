@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "4d10+10 (36 hp)"
+hit-dice: "4d10+10 (50 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+4 armor, +1 Dex, +1 shield, +1 size), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Skirmishing Crusader
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 4d10+10 (36 hp)
+- **Hit Dice**: 4d10+10 (50 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+4 armor, +1 Dex, +1 shield, +1 size), touch 12, flat-footed 16

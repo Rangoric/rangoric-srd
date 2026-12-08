@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "14d8+63 (129 hp)"
+hit-dice: "14d8+63 (175 hp)"
 initiative: "+6"
 speed: "15 ft. (3 squares)"
 armor-class: "24 (+7 armor, +2 deflection, +2 Dex, +1 dodge, +1 natural, +1 size; +4 dodge vs. giants), touch 16, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sacred Guardian
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 14d8+63 (129 hp)
+- **Hit Dice**: 14d8+63 (175 hp)
 - **Initiative**: +6
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 24 (+7 armor, +2 deflection, +2 Dex, +1 dodge, +1 natural, +1 size; +4 dodge vs. giants), touch 16, flat-footed 21

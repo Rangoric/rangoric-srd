@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "10d8 (45 hp)"
+hit-dice: "10d8 (80 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "12 (+1 Dex, +1 size), touch 12, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Master Entertainer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 10d8 (45 hp)
+- **Hit Dice**: 10d8 (80 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 12 (+1 Dex, +1 size), touch 12, flat-footed 11

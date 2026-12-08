@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Fey"
-hit-dice: "1d6 (3 hp)"
+hit-dice: "1d6 (6 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "12 (+1 Dex, +1 size), touch 12, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Mite
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 1d6 (3 hp)
+- **Hit Dice**: 1d6 (6 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 12 (+1 Dex, +1 size), touch 12, flat-footed 11

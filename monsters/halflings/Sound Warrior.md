@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "5d8+4d8+4d6+18 (76 hp)"
+hit-dice: "5d8+4d8+4d6+18 (114 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+4 armor, +2 deflection, +3 Dex, +1 dodge, +3 natural, +1 size), touch 17, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sound Warrior
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 5d8+4d8+4d6+18 (76 hp)
+- **Hit Dice**: 5d8+4d8+4d6+18 (114 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+4 armor, +2 deflection, +3 Dex, +1 dodge, +3 natural, +1 size), touch 17, flat-footed 20

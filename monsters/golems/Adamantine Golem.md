@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "30d10+40 (205 hp)"
+hit-dice: "30d10+40 (340 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "33 (–1 Dex, +26 natural, –2 size), touch 7, flat-footed 33"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Adamantine Golem
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 30d10+40 (205 hp)
+- **Hit Dice**: 30d10+40 (340 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 33 (–1 Dex, +26 natural, –2 size), touch 7, flat-footed 33

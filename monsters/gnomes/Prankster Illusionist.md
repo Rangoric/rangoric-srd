@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Gnome"]
-hit-dice: "10d6+36 (73 hp)"
+hit-dice: "10d6+36 (96 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+4 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural, +1 size), touch 15, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Prankster Illusionist
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnome)
-- **Hit Dice**: 10d6+36 (73 hp)
+- **Hit Dice**: 10d6+36 (96 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+4 armor, +1 deflection, +2 Dex, +1 dodge, +1 natural, +1 size), touch 15, flat-footed 17

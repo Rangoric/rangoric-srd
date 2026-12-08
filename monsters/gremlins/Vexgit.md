@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
-hit-dice: "1d6+5 (8 hp)"
+hit-dice: "1d6+5 (11 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "15 (+1 Dex, +2 natural, +2 size), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Vexgit
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 1d6+5 (8 hp)
+- **Hit Dice**: 1d6+5 (11 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 15 (+1 Dex, +2 natural, +2 size), touch 13, flat-footed 14

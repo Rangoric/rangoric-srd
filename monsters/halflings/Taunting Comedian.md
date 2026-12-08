@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Halfling"]
-hit-dice: "4d8+4 (25 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+5 armor, +3 Dex), touch 13, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Taunting Comedian
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
-- **Hit Dice**: 4d8+4 (25 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+5 armor, +3 Dex), touch 13, flat-footed 15

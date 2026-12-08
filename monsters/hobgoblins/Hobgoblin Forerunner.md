@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "7d10+28 (71 hp)"
+hit-dice: "7d10+28 (98 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+7 armor, +2 Dex), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Hobgoblin Forerunner
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 7d10+28 (71 hp)
+- **Hit Dice**: 7d10+28 (98 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+7 armor, +2 Dex), touch 12, flat-footed 17

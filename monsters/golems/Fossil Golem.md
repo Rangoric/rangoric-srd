@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "15d10+40 (122 hp)"
+hit-dice: "15d10+40 (190 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+1 Dex, +17 natural, –2 size), touch 9, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Fossil Golem
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 15d10+40 (122 hp)
+- **Hit Dice**: 15d10+40 (190 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+1 Dex, +17 natural, –2 size), touch 9, flat-footed 25

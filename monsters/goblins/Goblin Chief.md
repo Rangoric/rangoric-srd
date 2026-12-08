@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "10d10+30 (89 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+9 armor, +3 Dex), touch 13, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Goblin Chief
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 10d10+30 (89 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+9 armor, +3 Dex), touch 13, flat-footed 19

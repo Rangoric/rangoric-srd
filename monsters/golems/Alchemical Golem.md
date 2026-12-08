@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "12d10+30 (96 hp)"
+hit-dice: "12d10+30 (150 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+4 Dex, +10 natural, –1 size), touch 13, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Alchemical Golem
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 12d10+30 (96 hp)
+- **Hit Dice**: 12d10+30 (150 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+4 Dex, +10 natural, –1 size), touch 13, flat-footed 19
