@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Water"]
-hit-dice: "12d6+84 (126 hp)"
+hit-dice: "12d6+84 (156 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "25 (+5 deflection, +9 Dex, +1 dodge), touch 25, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Nereid
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Water)
-- **Hit Dice**: 12d6+84 (126 hp)
+- **Hit Dice**: 12d6+84 (156 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 25 (+5 deflection, +9 Dex, +1 dodge), touch 25, flat-footed 15

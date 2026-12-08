@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "19d12+114 (243 hp)"
+hit-dice: "19d12+114 (342 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "13 (+3 armor, +2 Dex, –2 rage), touch 10, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Death Dealer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 19d12+114 (243 hp)
+- **Hit Dice**: 19d12+114 (342 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 13 (+3 armor, +2 Dex, –2 rage), touch 10, flat-footed 11

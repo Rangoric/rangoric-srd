@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-scorpions/Monstrous Scorpion|Monstrous Scorpion]]"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "1d8+2 (6 hp)"
+hit-dice: "1d8+2 (10 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+1 size, +3 natural), touch 11, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Scorpion, Small
 
 - Small Vermin
-- **Hit Dice**: 1d8+2 (6 hp)
+- **Hit Dice**: 1d8+2 (10 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+1 size, +3 natural), touch 11, flat-footed 14

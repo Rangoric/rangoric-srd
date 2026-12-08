@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "8d8+24 (63 hp)"
+hit-dice: "8d8+24 (88 hp)"
 initiative: "+9"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+4 armor, +1 deflection, +5 Dex, +5 natural, +1 size), touch 17, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Chemist
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 8d8+24 (63 hp)
+- **Hit Dice**: 8d8+24 (88 hp)
 - **Initiative**: +9
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+4 armor, +1 deflection, +5 Dex, +5 natural, +1 size), touch 17, flat-footed 21

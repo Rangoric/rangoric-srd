@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 20 ft. (clumsy), swim 40 ft."
 armor-class: "18 (+2 Dex, +6 natural), touch 12, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Elder Thing
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 20 ft. (clumsy), swim 40 ft.
 - **Armor Class**: 18 (+2 Dex, +6 natural), touch 12, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+4d8+28 (57 hp)"
+hit-dice: "2d10+4d8+28 (80 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "19 (+4 armor, +5 natural), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Underpriestess
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 2d10+4d8+28 (57 hp)
+- **Hit Dice**: 2d10+4d8+28 (80 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 19 (+4 armor, +5 natural), touch 10, flat-footed 19

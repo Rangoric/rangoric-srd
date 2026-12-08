@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "4d8+6d10+30 (81 hp)"
+hit-dice: "4d8+6d10+30 (122 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+6 armor, +1 deflection, +1 Dex, +5 natural, –1 size), touch 11, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre Hunter
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 4d8+6d10+30 (81 hp)
+- **Hit Dice**: 4d8+6d10+30 (122 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+6 armor, +1 deflection, +1 Dex, +5 natural, –1 size), touch 11, flat-footed 21

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "4d8+3d8+2d6+9 (51 hp)"
+hit-dice: "4d8+3d8+2d6+9 (77 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+3 armor, +1 deflection, +5 Dex, +1 dodge, +1 natural), touch 17, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Stage Magician
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 4d8+3d8+2d6+9 (51 hp)
+- **Hit Dice**: 4d8+3d8+2d6+9 (77 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+3 armor, +1 deflection, +5 Dex, +1 dodge, +1 natural), touch 17, flat-footed 15

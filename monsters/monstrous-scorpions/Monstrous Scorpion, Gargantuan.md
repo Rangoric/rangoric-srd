@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-scorpions/Monstrous Scorpion|Monstrous Scorpion]]"
 size: "Gargantuan"
 creature-type: "Vermin"
-hit-dice: "20d8+60 (150 hp)"
+hit-dice: "20d8+60 (220 hp)"
 initiative: "+0"
 speed: "50 ft. (10 squares)"
 armor-class: "24 (–4 size, +18 natural), touch 6, flat-footed 24"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Scorpion, Gargantuan
 
 - Gargantuan Vermin
-- **Hit Dice**: 20d8+60 (150 hp)
+- **Hit Dice**: 20d8+60 (220 hp)
 - **Initiative**: +0
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 24 (–4 size, +18 natural), touch 6, flat-footed 24

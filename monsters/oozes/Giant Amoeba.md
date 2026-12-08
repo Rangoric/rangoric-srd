@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Ooze"
 subtypes: ["Aquatic"]
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "–5"
 speed: "10 ft. (2 squares), climb 10 ft., swim 20 ft."
 armor-class: "6 (–5 Dex, +1 size), touch 6, flat-footed 6"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Giant Amoeba
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Aquatic)
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: –5
 - **Speed**: 10 ft. (2 squares), climb 10 ft., swim 20 ft.
 - **Armor Class**: 6 (–5 Dex, +1 size), touch 6, flat-footed 6

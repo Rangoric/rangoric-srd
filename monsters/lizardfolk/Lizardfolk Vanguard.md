@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+1d12+12 (33 hp)"
+hit-dice: "2d8+1d12+12 (40 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), swim 15 ft."
 armor-class: "17 (+2 armor, +2 Dex, +5 natural, –2 rage), touch 10, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Lizardfolk Vanguard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+1d12+12 (33 hp)
+- **Hit Dice**: 2d8+1d12+12 (40 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), swim 15 ft.
 - **Armor Class**: 17 (+2 armor, +2 Dex, +5 natural, –2 rage), touch 10, flat-footed 15

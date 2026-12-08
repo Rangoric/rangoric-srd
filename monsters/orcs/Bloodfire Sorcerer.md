@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "7d6+33 (60 hp)"
+hit-dice: "7d6+33 (75 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+4 armor, +1 deflection, +1 Dex, +1 natural), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Bloodfire Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 7d6+33 (60 hp)
+- **Hit Dice**: 7d6+33 (75 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+4 armor, +1 deflection, +1 Dex, +1 natural), touch 12, flat-footed 16

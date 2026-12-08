@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Psychopomp"]
-hit-dice: "6d10+18 (51 hp)"
+hit-dice: "6d10+18 (78 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+3 Dex, +6 natural), touch 13, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Catrina
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Psychopomp)
-- **Hit Dice**: 6d10+18 (51 hp)
+- **Hit Dice**: 6d10+18 (78 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+3 Dex, +6 natural), touch 13, flat-footed 16

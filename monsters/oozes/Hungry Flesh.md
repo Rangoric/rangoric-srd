@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Ooze"
-hit-dice: "5d8+25 (47 hp)"
+hit-dice: "5d8+25 (65 hp)"
 initiative: "–3"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "8 (–3 Dex, +2 natural, –1 size), touch 6, flat-footed 8"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Hungry Flesh
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 5d8+25 (47 hp)
+- **Hit Dice**: 5d8+25 (65 hp)
 - **Initiative**: –3
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 8 (–3 Dex, +2 natural, –1 size), touch 6, flat-footed 8

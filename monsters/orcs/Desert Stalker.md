@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "14d10+49 (130 hp)"
+hit-dice: "14d10+49 (189 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "27 (+6 armor, +2 deflection, +1 Dex, +1 dodge, +4 natural, +3 shield), touch 14, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Desert Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 14d10+49 (130 hp)
+- **Hit Dice**: 14d10+49 (189 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 27 (+6 armor, +2 deflection, +1 Dex, +1 dodge, +4 natural, +3 shield), touch 14, flat-footed 25

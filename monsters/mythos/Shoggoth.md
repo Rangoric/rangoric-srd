@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Ooze"
 subtypes: ["Aquatic"]
-hit-dice: "23d8+230 (333 hp)"
+hit-dice: "23d8+230 (414 hp)"
 initiative: "+11"
 speed: "50 ft. (10 squares), climb 30 ft., swim 50 ft."
 armor-class: "33 (+7 Dex, +18 natural, –2 size), touch 15, flat-footed 26"
@@ -14,7 +14,7 @@ cmd: "51 (cannot be tripped)"
 attack: "Slam +30 melee (3d6+15/19–20 plus grab)"
 full-attack: "4 slams +30 melee (3d6+15/19–20 plus grab)"
 space-reach: "15 ft./30 ft."
-special-attacks: "Constrict (3d6+15), maddening cacophony, engulf (4d6+22 bludgeoning damage plus 8d6 acid damage, AC 19, hp 33), trample (4d8+15, +26 vs Reflex)"
+special-attacks: "Constrict (3d6+15), maddening cacophony, engulf (4d6+22 bludgeoning damage plus 8d6 acid damage, AC 19, hp 41), trample (4d8+15, +26 vs Reflex)"
 special-qualities: "All-around vision, darkvision 120 ft., low-light vision, scent, tremorsense 60 ft., fast healing 10, amphibious, damage reduction 10/-, immunity to blindness, charm effects, cold, deafness and sonic, ooze traits, resistance to acid 20, electricity 20 and fire 20, spell resistance 30"
 defenses: "Fort 29, Ref 24, Will 25"
 abilities: "Str 40, Dex 24, Con 31, Int 5, Wis 22, Cha 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Shoggoth
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Aquatic)
-- **Hit Dice**: 23d8+230 (333 hp)
+- **Hit Dice**: 23d8+230 (414 hp)
 - **Initiative**: +11
 - **Speed**: 50 ft. (10 squares), climb 30 ft., swim 50 ft.
 - **Armor Class**: 33 (+7 Dex, +18 natural, –2 size), touch 15, flat-footed 26
@@ -44,7 +44,7 @@ pi-review: 2026-11-24
 - **Attack**: Slam +30 melee (3d6+15/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: 4 slams +30 melee (3d6+15/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./30 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Constrict|Constrict]] (3d6+15), maddening cacophony, engulf (4d6+22 bludgeoning damage plus 8d6 acid damage, AC 19, hp 33), [[rangoric-srd/monsters/abilities/Trample|trample]] (4d8+15, +26 vs Reflex)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Constrict|Constrict]] (3d6+15), maddening cacophony, engulf (4d6+22 bludgeoning damage plus 8d6 acid damage, AC 19, hp 41), [[rangoric-srd/monsters/abilities/Trample|trample]] (4d8+15, +26 vs Reflex)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/All-Around Vision|All-around vision]], [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/-, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to blindness, charm effects, cold, deafness and sonic, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 20, electricity 20 and fire 20, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 30
 - **Defenses**: Fort 29, Ref 24, Will 25
 - **Abilities**: Str 40, Dex 24, Con 31, Int 5, Wis 22, Cha 13

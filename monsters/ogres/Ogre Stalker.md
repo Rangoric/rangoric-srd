@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "7d8+21 (52 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+4 armor, +1 Dex, +5 natural, –1 size), touch 10, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre Stalker
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 7d8+21 (52 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+4 armor, +1 Dex, +5 natural, –1 size), touch 10, flat-footed 18

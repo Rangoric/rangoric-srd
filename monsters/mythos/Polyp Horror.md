@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
 subtypes: ["Air"]
-hit-dice: "18d8+126 (207 hp)"
+hit-dice: "18d8+126 (270 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 60 ft. (perfect)"
 armor-class: "29 (+5 deflection, +2 Dex, +1 dodge, +13 natural, –2 size), touch 16, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Polyp Horror
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Air)
-- **Hit Dice**: 18d8+126 (207 hp)
+- **Hit Dice**: 18d8+126 (270 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (perfect)
 - **Armor Class**: 29 (+5 deflection, +2 Dex, +1 dodge, +13 natural, –2 size), touch 16, flat-footed 26

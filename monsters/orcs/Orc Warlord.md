@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "7d12+35 (86 hp)"
+hit-dice: "7d12+35 (119 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+4 armor, +1 deflection, +2 Dex, –2 rage), touch 11, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Orc Warlord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 7d12+35 (86 hp)
+- **Hit Dice**: 7d12+35 (119 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+4 armor, +1 deflection, +2 Dex, –2 rage), touch 11, flat-footed 13

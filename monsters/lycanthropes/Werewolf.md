@@ -2,7 +2,7 @@
 srd-type: "monster"
 section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
-hit-dice: "1d8+1 plus 2d8+6 (20 hp)"
+hit-dice: "1d8+1 plus 2d8+6 (31 hp)"
 initiative: "+4 / +6"
 speed: "30 ft. (6 squares) / 50 ft. (10 squares)"
 armor-class: "17 (+2 natural, +4 chain shirt, +1 light shield) touch 10, flat-footed 17 / 16 (+2 Dex, +4 natural), touch 12, flat-footed 14"
@@ -40,7 +40,7 @@ pi-review: 2026-11-30
 
 | | Werewolf, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werewolf, Wolf Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werewolf, Hybrid Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 1d8+1 plus 2d8+6 (20 hp) | | 1d8+1 plus 2d8+6 (20 hp) | | 1d8+1 plus 2d8+6 (20 hp) |
+| **Hit Dice:** | 1d8+1 plus 2d8+6 (31 hp) | | 1d8+1 plus 2d8+6 (31 hp) | | 1d8+1 plus 2d8+6 (31 hp) |
 | **Initiative:** | +4 | | +6 | | +6 |
 | **Speed:** | 30 ft. (6 squares) | | 50 ft. (10 squares) | | 30 ft. (6 squares) |
 | **Armor Class:** | 17 (+2 natural, +4 chain shirt, +1 light shield) touch 10, flat-footed 17 | | 16 (+2 Dex, +4 natural), touch 12, flat-footed 14 | | 16 (+2 Dex, +4 natural), touch 12, flat-footed 14 |

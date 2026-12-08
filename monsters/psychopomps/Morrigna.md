@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Psychopomp"]
-hit-dice: "18d10+72 (171 hp)"
+hit-dice: "18d10+72 (252 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares) (30 ft. in armor), climb 15 ft."
 armor-class: "28 (+8 armor, +3 Dex, +5 natural, +2 shield), touch 13, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Morrigna
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Psychopomp)
-- **Hit Dice**: 18d10+72 (171 hp)
+- **Hit Dice**: 18d10+72 (252 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares) (30 ft. in armor), climb 15 ft.
 - **Armor Class**: 28 (+8 armor, +3 Dex, +5 natural, +2 shield), touch 13, flat-footed 25

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+11d6+50 (97 hp)"
+hit-dice: "2d8+11d6+50 (132 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), swim 15 ft."
 armor-class: "21 (+4 armor, +1 deflection, +6 natural), touch 11, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Lizardfolk Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+11d6+50 (97 hp)
+- **Hit Dice**: 2d8+11d6+50 (132 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), swim 15 ft.
 - **Armor Class**: 21 (+4 armor, +1 deflection, +6 natural), touch 11, flat-footed 21

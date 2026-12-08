@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Ooze"
 subtypes: ["Fire"]
-hit-dice: "9d8+45 (85 hp)"
+hit-dice: "9d8+45 (117 hp)"
 initiative: "–5"
 speed: "10 ft. (2 squares), climb 10 ft."
 armor-class: "4 (–5 Dex, –1 size), touch 4, flat-footed 4"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Magma Ooze
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Fire)
-- **Hit Dice**: 9d8+45 (85 hp)
+- **Hit Dice**: 9d8+45 (117 hp)
 - **Initiative**: –5
 - **Speed**: 10 ft. (2 squares), climb 10 ft.
 - **Armor Class**: 4 (–5 Dex, –1 size), touch 4, flat-footed 4

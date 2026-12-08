@@ -2,7 +2,7 @@
 srd-type: "monster"
 section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
-hit-dice: "1d8+1 plus 6d8+18 (50 hp)"
+hit-dice: "1d8+1 plus 6d8+18 (75 hp)"
 initiative: "+4 / +6"
 speed: "20 ft. in breastplate (4 squares); base speed 30 ft. / 40 ft. (8 squares) / 30 ft. (6 squares)"
 armor-class: "17 (+2 natural, +5 breastplate) touch 10, flat-footed 17 / 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14"
@@ -40,7 +40,7 @@ pi-review: 2026-11-30
 
 | | Weretiger, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Weretiger, Tiger Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Weretiger, Hybrid Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 1d8+1 plus 6d8+18 (50 hp) | | 1d8+1 plus 6d8+18 (50 hp) | | 1d8+1 plus 6d8+18 (50 hp) |
+| **Hit Dice:** | 1d8+1 plus 6d8+18 (75 hp) | | 1d8+1 plus 6d8+18 (75 hp) | | 1d8+1 plus 6d8+18 (75 hp) |
 | **Initiative:** | +4 | | +6 | | +6 |
 | **Speed:** | 20 ft. in breastplate (4 squares); base speed 30 ft. | | 40 ft. (8 squares) | | 30 ft. (6 squares) |
 | **Armor Class:** | 17 (+2 natural, +5 breastplate) touch 10, flat-footed 17 | | 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14 | | 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14 |

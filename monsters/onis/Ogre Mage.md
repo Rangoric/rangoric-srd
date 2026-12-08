@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Giant", "Native", "Oni", "Shapechanger"]
-hit-dice: "8d10+48 (92 hp)"
+hit-dice: "8d10+48 (128 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "21 (+4 armor, +3 Dex, +5 natural, –1 size), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Ogre Mage
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Giant, Native, Oni, Shapechanger)
-- **Hit Dice**: 8d10+48 (92 hp)
+- **Hit Dice**: 8d10+48 (128 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 21 (+4 armor, +3 Dex, +5 natural, –1 size), touch 12, flat-footed 18

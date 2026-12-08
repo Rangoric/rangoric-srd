@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "4d8+4 (25 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+4 armor, +1 Dex), touch 11, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Orc War Drummer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 4d8+4 (25 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+4 armor, +1 Dex), touch 11, flat-footed 14

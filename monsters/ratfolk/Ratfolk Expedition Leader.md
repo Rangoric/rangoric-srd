@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "8d10+24 (72 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 armor, +3 Dex, +1 dodge, +1 shield, +1 size), touch 15, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Expedition Leader
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 8d10+24 (72 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 armor, +3 Dex, +1 dodge, +1 shield, +1 size), touch 15, flat-footed 16

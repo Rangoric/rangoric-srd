@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "8d6 (28 hp)"
+hit-dice: "8d6 (48 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+4 armor, +1 Dex), touch 11, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Village Elder
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 8d6 (28 hp)
+- **Hit Dice**: 8d6 (48 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+4 armor, +1 Dex), touch 11, flat-footed 14

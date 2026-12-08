@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "18d6+87 (152 hp)"
+hit-dice: "18d6+87 (195 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 60 ft. (average)"
 armor-class: "22 (+5 armor, +2 Dex, +1 dodge, +4 natural), touch 13, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Demon-Blooded Sorcerer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 18d6+87 (152 hp)
+- **Hit Dice**: 18d6+87 (195 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (average)
 - **Armor Class**: 22 (+5 armor, +2 Dex, +1 dodge, +4 natural), touch 13, flat-footed 19

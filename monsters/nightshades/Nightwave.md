@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Undead"
 subtypes: ["Aquatic", "Extraplanar", "Nightshade"]
-hit-dice: "29d8+261 (391 hp)"
+hit-dice: "29d8+261 (493 hp)"
 initiative: "+7"
 speed: "fly 60 ft. (good), swim 60 ft."
 armor-class: "36 (+3 Dex, +31 natural, –8 size), touch 5, flat-footed 33"
@@ -14,7 +14,7 @@ cmd: "61 (can't be tripped)"
 attack: "Bite +35 melee (5d10+22/19–20 plus 4d6 cold, energy drain, and grab) or tail slap +35 melee (4d8+12/19–20 plus 4d6 cold)"
 full-attack: "Bite +35 melee (5d10+22/19–20 plus 4d6 cold, energy drain, and grab) and tail slap +30 melee (4d8+12/19–20 plus 4d6 cold)"
 space-reach: "30 ft./30 ft."
-special-attacks: "Channel energy (10d6, +23 vs Will, 10/day), energy drain (2 levels, +21 vs Fortitude), swallow whole (5d10+28 bludgeoning plus energy drain, AC 25, 39 hp), spell-like abilities"
+special-attacks: "Channel energy (10d6, +23 vs Will, 10/day), energy drain (2 levels, +21 vs Fortitude), swallow whole (5d10+28 bludgeoning plus energy drain, AC 25, 49 hp), spell-like abilities"
 special-qualities: "Darksense, darkvision 120 ft., detect magic, low-light vision, blackest depths (60 ft.), desecrating aura (30 ft.), telepathy 100 ft., damage reduction 15/good and silver, immunity to cold, undead traits, spell resistance 29, light aversion"
 defenses: "Fort 28, Ref 26, Will 35"
 abilities: "Str 49, Dex 16, Con —, Int 22, Wis 21, Cha 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Nightwave
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Aquatic, Extraplanar, Nightshade)
-- **Hit Dice**: 29d8+261 (391 hp)
+- **Hit Dice**: 29d8+261 (493 hp)
 - **Initiative**: +7
 - **Speed**: fly 60 ft. (good), swim 60 ft.
 - **Armor Class**: 36 (+3 Dex, +31 natural, –8 size), touch 5, flat-footed 33
@@ -45,7 +45,7 @@ pi-review: 2026-11-23
 - **Attack**: Bite +35 melee (5d10+22/19–20 plus 4d6 cold, energy drain, and grab) or tail slap +35 melee (4d8+12/19–20 plus 4d6 cold)
 - **Full Attack**: Bite +35 melee (5d10+22/19–20 plus 4d6 cold, energy drain, and grab) and tail slap +30 melee (4d8+12/19–20 plus 4d6 cold)
 - **Space/Reach**: 30 ft./30 ft.
-- **Special Attacks**: Channel energy (10d6, +23 vs Will, 10/day), [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]] (2 levels, +21 vs Fortitude), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (5d10+28 bludgeoning plus energy drain, AC 25, 39 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: Channel energy (10d6, +23 vs Will, 10/day), [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]] (2 levels, +21 vs Fortitude), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (5d10+28 bludgeoning plus energy drain, AC 25, 49 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: Darksense, [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 120 ft., detect magic, [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Blackest Depths|blackest depths]] (60 ft.), desecrating aura (30 ft.), [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/good and silver, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 29, light aversion
 - **Defenses**: Fort 28, Ref 26, Will 35
 - **Abilities**: Str 49, Dex 16, Con —, Int 22, Wis 21, Cha 25

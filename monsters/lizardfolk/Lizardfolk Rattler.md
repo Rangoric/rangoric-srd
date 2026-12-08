@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "6d8+16 (43 hp)"
+hit-dice: "6d8+16 (64 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), swim 15 ft."
 armor-class: "18 (+2 armor, +1 Dex, +5 natural), touch 11, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Lizardfolk Rattler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 6d8+16 (43 hp)
+- **Hit Dice**: 6d8+16 (64 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), swim 15 ft.
 - **Armor Class**: 18 (+2 armor, +1 Dex, +5 natural), touch 11, flat-footed 17

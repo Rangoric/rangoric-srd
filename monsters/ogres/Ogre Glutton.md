@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "4d8+8d12+80 (155 hp)"
+hit-dice: "4d8+8d12+80 (208 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+5 armor, +1 deflection, +2 Dex, +5 natural, –2 rage, –1 size), touch 10, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre Glutton
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 4d8+8d12+80 (155 hp)
+- **Hit Dice**: 4d8+8d12+80 (208 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+5 armor, +1 deflection, +2 Dex, +5 natural, –2 rage, –1 size), touch 10, flat-footed 18

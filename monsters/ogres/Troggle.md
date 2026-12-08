@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "5d8+10 (32 hp)"
+hit-dice: "5d8+10 (50 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+1 Dex, +5 natural, –1 size), touch 10, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Troggle
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 5d8+10 (32 hp)
+- **Hit Dice**: 5d8+10 (50 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+1 Dex, +5 natural, –1 size), touch 10, flat-footed 14

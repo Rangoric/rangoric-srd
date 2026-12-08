@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "11d10+44 (104 hp)"
+hit-dice: "11d10+44 (154 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 80 ft. (average)"
 armor-class: "21 (+3 Dex, +10 natural, –2 size), touch 11, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Shantak
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 11d10+44 (104 hp)
+- **Hit Dice**: 11d10+44 (154 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 80 ft. (average)
 - **Armor Class**: 21 (+3 Dex, +10 natural, –2 size), touch 11, flat-footed 18

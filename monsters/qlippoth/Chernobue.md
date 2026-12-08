@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar", "Qlippoth"]
-hit-dice: "12d10+84 (150 hp)"
+hit-dice: "12d10+84 (204 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "27 (+4 Dex, +14 natural, –1 size), touch 13, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Chernobue
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar, Qlippoth)
-- **Hit Dice**: 12d10+84 (150 hp)
+- **Hit Dice**: 12d10+84 (204 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 27 (+4 Dex, +14 natural, –1 size), touch 13, flat-footed 23

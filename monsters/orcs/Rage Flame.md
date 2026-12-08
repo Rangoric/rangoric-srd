@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "19d8+72 (161 hp)"
+hit-dice: "19d8+72 (224 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (+8 armor, +3 deflection, +2 Dex, +1 insight, +4 shield), touch 16, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Rage Flame
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 19d8+72 (161 hp)
+- **Hit Dice**: 19d8+72 (224 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 28 (+8 armor, +3 deflection, +2 Dex, +1 insight, +4 shield), touch 16, flat-footed 26

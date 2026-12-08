@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Ooze"
 subtypes: ["Earth", "Extraplanar"]
-hit-dice: "16d8+64 (136 hp)"
+hit-dice: "16d8+64 (192 hp)"
 initiative: "–5"
 speed: "10 ft. (2 squares), climb 10 ft."
 armor-class: "17 (–5 Dex, +12 natural), touch 5, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Carnivorous Crystal
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Earth, Extraplanar)
-- **Hit Dice**: 16d8+64 (136 hp)
+- **Hit Dice**: 16d8+64 (192 hp)
 - **Initiative**: –5
 - **Speed**: 10 ft. (2 squares), climb 10 ft.
 - **Armor Class**: 17 (–5 Dex, +12 natural), touch 5, flat-footed 17

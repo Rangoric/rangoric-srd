@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+7d8+79 (121 hp)"
+hit-dice: "2d10+7d8+79 (155 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "23 (+7 armor, –1 Dex, +8 natural, –1 size), touch 8, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin High Priestess
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 2d10+7d8+79 (121 hp)
+- **Hit Dice**: 2d10+7d8+79 (155 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 23 (+7 armor, –1 Dex, +8 natural, –1 size), touch 8, flat-footed 23

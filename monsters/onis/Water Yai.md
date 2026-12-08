@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Aquatic", "Giant", "Native", "Oni", "Shapechanger", "Water"]
-hit-dice: "22d10+176 (297 hp)"
+hit-dice: "22d10+176 (396 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares), fly 60 ft. (good), swim 60 ft."
 armor-class: "32 (+6 armor, +3 Dex, +15 natural, –2 size), touch 11, flat-footed 29"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Water Yai
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aquatic, Giant, Native, Oni, Shapechanger, Water)
-- **Hit Dice**: 22d10+176 (297 hp)
+- **Hit Dice**: 22d10+176 (396 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares), fly 60 ft. (good), swim 60 ft.
 - **Armor Class**: 32 (+6 armor, +3 Dex, +15 natural, –2 size), touch 11, flat-footed 29

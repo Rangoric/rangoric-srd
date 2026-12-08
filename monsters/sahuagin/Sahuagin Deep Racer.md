@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "4d10+18 (40 hp)"
+hit-dice: "4d10+18 (58 hp)"
 initiative: "+3"
 speed: "5 ft. (1 square), swim 80 ft."
 armor-class: "18 (+3 Dex, +5 natural), touch 13, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Deep Racer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 4d10+18 (40 hp)
+- **Hit Dice**: 4d10+18 (58 hp)
 - **Initiative**: +3
 - **Speed**: 5 ft. (1 square), swim 80 ft.
 - **Armor Class**: 18 (+3 Dex, +5 natural), touch 13, flat-footed 15

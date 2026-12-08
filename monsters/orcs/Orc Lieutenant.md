@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "5d10+10 (42 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+4 armor, +3 Dex), touch 13, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Orc Lieutenant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 5d10+10 (42 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+4 armor, +3 Dex), touch 13, flat-footed 14

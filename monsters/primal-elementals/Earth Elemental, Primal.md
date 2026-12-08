@@ -7,7 +7,7 @@ creature-type: "Elemental"
 subtypes:
   - "Earth"
   - "Extraplanar"
-hit-dice: "64d8+640 (1,048 hp)"
+hit-dice: "64d8+640 (1,152 hp)"
 initiative: "-1 (Dex)"
 speed: "20 ft., burrow 40 ft."
 armor-class: "49 (-8 size, -1 Dex, +48 natural)"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Earth Elemental, Primal
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|Elemental]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^earth|Earth]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 64d8+640 (1,048 hp)
+- **Hit Dice**: 64d8+640 (1,152 hp)
 - **Initiative**: -1 (Dex)
 - **Speed**: 20 ft., burrow 40 ft.
 - **Armor Class**: 49 (-8 size, -1 Dex, +48 natural)

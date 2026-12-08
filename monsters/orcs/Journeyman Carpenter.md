@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "10, touch 10, flat-footed 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Journeyman Carpenter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 4d8+4 (22 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 10, touch 10, flat-footed 10

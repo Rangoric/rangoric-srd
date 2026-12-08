@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "15d8+60 (127 hp)"
+hit-dice: "15d8+60 (180 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "24 (+1 Dex, +14 natural, –1 size), touch 10, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-24
 # Gug
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 15d8+60 (127 hp)
+- **Hit Dice**: 15d8+60 (180 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 24 (+1 Dex, +14 natural, –1 size), touch 10, flat-footed 23

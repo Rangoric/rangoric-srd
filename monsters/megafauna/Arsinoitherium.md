@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "9d8+45 (85 hp)"
+hit-dice: "9d8+45 (117 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+11 natural, –1 size), touch 9, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Arsinoitherium
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 9d8+45 (85 hp)
+- **Hit Dice**: 9d8+45 (117 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+11 natural, –1 size), touch 9, flat-footed 20

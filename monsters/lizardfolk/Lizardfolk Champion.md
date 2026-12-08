@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+9d10+42 (100 hp)"
+hit-dice: "2d8+9d10+42 (148 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), swim 15 ft."
 armor-class: "27 (+9 armor, +5 natural, +3 shield), touch 10, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Lizardfolk Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+9d10+42 (100 hp)
+- **Hit Dice**: 2d8+9d10+42 (148 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), swim 15 ft.
 - **Armor Class**: 27 (+9 armor, +5 natural, +3 shield), touch 10, flat-footed 27

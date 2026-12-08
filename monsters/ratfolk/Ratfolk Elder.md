@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "9d8+36 (80 hp)"
+hit-dice: "9d8+36 (108 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+7 armor, +1 shield, +1 size), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Elder
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 9d8+36 (80 hp)
+- **Hit Dice**: 9d8+36 (108 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+7 armor, +1 shield, +1 size), touch 11, flat-footed 19

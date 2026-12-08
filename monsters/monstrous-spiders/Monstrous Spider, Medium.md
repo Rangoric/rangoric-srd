@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "14 (+3 Dex, +1 natural), touch 13, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Monstrous Spider, Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 14 (+3 Dex, +1 natural), touch 13, flat-footed 11

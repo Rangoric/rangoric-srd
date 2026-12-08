@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "12d10+82 (148 hp)"
+hit-dice: "12d10+82 (202 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 60 ft."
 armor-class: "28 (+7 armor, +1 deflection, +3 Dex, +7 natural), touch 14, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Prince
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 12d10+82 (148 hp)
+- **Hit Dice**: 12d10+82 (202 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 60 ft.
 - **Armor Class**: 28 (+7 armor, +1 deflection, +3 Dex, +7 natural), touch 14, flat-footed 25

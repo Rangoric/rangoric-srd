@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-spiders/Monstrous Spider|Monstrous Spider]]"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "32d8+64 (208 hp)"
+hit-dice: "32d8+64 (320 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "22 (–8 size, +2 Dex, +18 natural), touch 4, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Spider, Colossal
 
 - Colossal Vermin
-- **Hit Dice**: 32d8+64 (208 hp)
+- **Hit Dice**: 32d8+64 (320 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 22 (–8 size, +2 Dex, +18 natural), touch 4, flat-footed 20

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Ooze"
-hit-dice: "16d8+112 (184 hp)"
+hit-dice: "16d8+112 (240 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "2 (–8 size), touch 2, flat-footed 2"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Carnivorous Blob
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 16d8+112 (184 hp)
+- **Hit Dice**: 16d8+112 (240 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 2 (–8 size), touch 2, flat-footed 2

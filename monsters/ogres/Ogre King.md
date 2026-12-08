@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "16d8+108 (180 hp)"
+hit-dice: "16d8+108 (236 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "28 (+12 armor, +1 deflection, +6 natural, –1 size), touch 10, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre King
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 16d8+108 (180 hp)
+- **Hit Dice**: 16d8+108 (236 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 28 (+12 armor, +1 deflection, +6 natural, –1 size), touch 10, flat-footed 28

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "14d8+42 (105 hp)"
+hit-dice: "14d8+42 (154 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), climb 10 ft."
 armor-class: "23 (+1 Dex, +13 natural, –1 size), touch 10, flat-footed 22"
@@ -35,7 +35,7 @@ pi-review: 2026-11-24
 # Yithian
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 14d8+42 (105 hp)
+- **Hit Dice**: 14d8+42 (154 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), climb 10 ft.
 - **Armor Class**: 23 (+1 Dex, +13 natural, –1 size), touch 10, flat-footed 22

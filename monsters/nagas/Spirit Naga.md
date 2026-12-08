@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "10d8+50 (95 hp)"
+hit-dice: "10d8+50 (130 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), swim 20 ft."
 armor-class: "23 (+5 Dex, +9 natural, –1 size), touch 14, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Spirit Naga
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 10d8+50 (95 hp)
+- **Hit Dice**: 10d8+50 (130 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), swim 20 ft.
 - **Armor Class**: 23 (+5 Dex, +9 natural, –1 size), touch 14, flat-footed 18

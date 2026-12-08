@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "7d10+21 (64 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+9 armor), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gorthek Rider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 7d10+21 (64 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+9 armor), touch 10, flat-footed 19

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Native", "Oni"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+8"
 speed: "10 ft. (2 squares), fly 30 ft. (good)"
 armor-class: "17 (+4 Dex, +1 natural, +2 size), touch 16, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Spirit Oni
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Oni)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +8
 - **Speed**: 10 ft. (2 squares), fly 30 ft. (good)
 - **Armor Class**: 17 (+4 Dex, +1 natural, +2 size), touch 16, flat-footed 13

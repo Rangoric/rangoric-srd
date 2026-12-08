@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Fire"
   - "Extraplanar"
-hit-dice: "3d8 (13 hp)"
+hit-dice: "3d8 (24 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 50 ft. (average)"
 armor-class: "16 (+1 size, +1 Dex, +4 natural), touch 12, flat-footed 15"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Magma Mephit
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 3d8 (13 hp)
+- **Hit Dice**: 3d8 (24 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (average)
 - **Armor Class**: 16 (+1 size, +1 Dex, +4 natural), touch 12, flat-footed 15

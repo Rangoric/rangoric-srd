@@ -2,7 +2,7 @@
 srd-type: "monster"
 section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
-hit-dice: "1d8+1 plus 1d8+2 (12 hp)"
+hit-dice: "1d8+1 plus 1d8+2 (19 hp)"
 initiative: "+0 / +3"
 speed: "30 ft. (6 squares) / 40 ft. (8 squares), climb 20 ft."
 armor-class: "15 (+2 natural, +2 leather, +1 buckler) touch 10, flat-footed 15 / 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14 / 16 (+3 Dex, +3 natural) touch 13, flat-footed 13"
@@ -40,7 +40,7 @@ pi-review: 2026-11-30
 
 | | Wererat, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Wererat, Dire Rat Form Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Wererat, Hybrid Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 1d8+1 plus 1d8+2 (12 hp) | | 1d8+1 plus 1d8+2 (12 hp) | | 1d8+1 plus 1d8+2 (12 hp) |
+| **Hit Dice:** | 1d8+1 plus 1d8+2 (19 hp) | | 1d8+1 plus 1d8+2 (19 hp) | | 1d8+1 plus 1d8+2 (19 hp) |
 | **Initiative:** | +0 | | +3 | | +3 |
 | **Speed:** | 30 ft. (6 squares) | | 40 ft. (8 squares), climb 20 ft. | | 30 ft. (6 squares) |
 | **Armor Class:** | 15 (+2 natural, +2 leather, +1 buckler) touch 10, flat-footed 15 | | 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14 | | 16 (+3 Dex, +3 natural) touch 13, flat-footed 13 |

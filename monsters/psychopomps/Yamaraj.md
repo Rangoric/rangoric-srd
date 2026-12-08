@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Psychopomp"]
-hit-dice: "25d10+200 (337 hp)"
+hit-dice: "25d10+200 (450 hp)"
 initiative: "+16"
 speed: "40 ft. (8 squares), fly 60 ft. (good), swim 40 ft."
 armor-class: "40 (+4 armor, +12 Dex, +1 dodge, +15 natural, –2 size), touch 21, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Yamaraj
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Psychopomp)
-- **Hit Dice**: 25d10+200 (337 hp)
+- **Hit Dice**: 25d10+200 (450 hp)
 - **Initiative**: +16
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good), swim 40 ft.
 - **Armor Class**: 40 (+4 armor, +12 Dex, +1 dodge, +15 natural, –2 size), touch 21, flat-footed 27

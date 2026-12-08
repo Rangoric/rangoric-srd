@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "10d10+40 (95 hp)"
+hit-dice: "10d10+40 (140 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Denizen of Leng
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 10d10+40 (95 hp)
+- **Hit Dice**: 10d10+40 (140 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+4 Dex, +1 dodge, +6 natural), touch 15, flat-footed 16

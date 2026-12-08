@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Ooze"
-hit-dice: "4d8+24 (42 hp)"
+hit-dice: "4d8+24 (56 hp)"
 initiative: "+4"
 speed: "10 ft. (2 squares), climb 10 ft."
 armor-class: "15 (+4 Dex, +1 size), touch 15, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Slithering Tracker
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 4d8+24 (42 hp)
+- **Hit Dice**: 4d8+24 (56 hp)
 - **Initiative**: +4
 - **Speed**: 10 ft. (2 squares), climb 10 ft.
 - **Armor Class**: 15 (+4 Dex, +1 size), touch 15, flat-footed 11

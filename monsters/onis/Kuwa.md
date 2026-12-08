@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Human", "Native", "Oni", "Shapechanger"]
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares) (40 ft. without armor)"
 armor-class: "19 (+8 armor, +1 natural), touch 10, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Kuwa
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Human, Native, Oni, Shapechanger)
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares) (40 ft. without armor)
 - **Armor Class**: 19 (+8 armor, +1 natural), touch 10, flat-footed 19

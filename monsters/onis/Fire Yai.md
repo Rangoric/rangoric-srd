@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Fire", "Giant", "Native", "Oni", "Shapechanger"]
-hit-dice: "17d10+136 (229 hp)"
+hit-dice: "17d10+136 (306 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 60 ft. (good); 30 ft., fly 40 ft. (good) in armor"
 armor-class: "29 (+8 armor, +1 Dex, +11 natural, –1 size), touch 10, flat-footed 28"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Fire Yai
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Fire, Giant, Native, Oni, Shapechanger)
-- **Hit Dice**: 17d10+136 (229 hp)
+- **Hit Dice**: 17d10+136 (306 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good); 30 ft., fly 40 ft. (good) in armor
 - **Armor Class**: 29 (+8 armor, +1 Dex, +11 natural, –1 size), touch 10, flat-footed 28

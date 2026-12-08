@@ -8,7 +8,7 @@ subtypes:
   - "Air"
   - "Cold"
   - "Extraplanar"
-hit-dice: "3d8 (13 hp)"
+hit-dice: "3d8 (24 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 50 ft. (perfect)"
 armor-class: "18 (+1 size, +3 Dex, +4 natural), touch 14, flat-footed 15"
@@ -40,7 +40,7 @@ pi-review: scanned 2026-10-15
 # Ice Mephit
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^air|Air]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^cold|Cold]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 3d8 (13 hp)
+- **Hit Dice**: 3d8 (24 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (perfect)
 - **Armor Class**: 18 (+1 size, +3 Dex, +4 natural), touch 14, flat-footed 15

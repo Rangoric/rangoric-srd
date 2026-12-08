@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Ooze"
 subtypes: ["Shapechanger"]
-hit-dice: "12d8+72 (126 hp)"
+hit-dice: "12d8+72 (168 hp)"
 initiative: "–4"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "10 (–4 Dex, +5 natural, –1 size), touch 5, flat-footed 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Deathtrap Ooze
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Shapechanger)
-- **Hit Dice**: 12d8+72 (126 hp)
+- **Hit Dice**: 12d8+72 (168 hp)
 - **Initiative**: –4
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 10 (–4 Dex, +5 natural, –1 size), touch 5, flat-footed 10

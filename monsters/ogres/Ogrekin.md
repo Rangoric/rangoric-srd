@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "2d10+10 (25 hp)"
+hit-dice: "2d10+10 (30 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+1 Dex, +3 natural), touch 11, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ogrekin
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 2d10+10 (25 hp)
+- **Hit Dice**: 2d10+10 (30 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+1 Dex, +3 natural), touch 11, flat-footed 13

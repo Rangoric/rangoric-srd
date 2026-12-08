@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Aquatic", "Giant"]
-hit-dice: "7d8+49 (80 hp)"
+hit-dice: "7d8+49 (105 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), swim 40 ft."
 armor-class: "19 (+3 Dex, +8 natural, –2 size), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Saltwater Merrow
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Aquatic, Giant)
-- **Hit Dice**: 7d8+49 (80 hp)
+- **Hit Dice**: 7d8+49 (105 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), swim 40 ft.
 - **Armor Class**: 19 (+3 Dex, +8 natural, –2 size), touch 11, flat-footed 16

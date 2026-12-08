@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "7d8+14 (45 hp)"
+hit-dice: "7d8+14 (70 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "17 (+8 natural, –1 size), touch 9, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Lizard Scion
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 7d8+14 (45 hp)
+- **Hit Dice**: 7d8+14 (70 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 17 (+8 natural, –1 size), touch 9, flat-footed 17

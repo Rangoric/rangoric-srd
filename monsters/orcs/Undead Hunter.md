@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "16d12+128 (237 hp)"
+hit-dice: "16d12+128 (320 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+7 armor, +1 Dex, –2 rage), touch 9, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Undead Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 16d12+128 (237 hp)
+- **Hit Dice**: 16d12+128 (320 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+7 armor, +1 Dex, –2 rage), touch 9, flat-footed 15

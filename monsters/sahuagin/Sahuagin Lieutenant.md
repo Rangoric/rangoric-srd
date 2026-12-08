@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "5d10+23 (50 hp)"
+hit-dice: "5d10+23 (73 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "20 (+2 armor, +3 Dex, +5 natural), touch 13, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Lieutenant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 5d10+23 (50 hp)
+- **Hit Dice**: 5d10+23 (73 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 20 (+2 armor, +3 Dex, +5 natural), touch 13, flat-footed 17

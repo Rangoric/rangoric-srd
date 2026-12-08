@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), swim 15 ft."
 armor-class: "17 (+5 natural, +2 shield), touch 10, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Lizardfolk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), swim 15 ft.
 - **Armor Class**: 17 (+5 natural, +2 shield), touch 10, flat-footed 17

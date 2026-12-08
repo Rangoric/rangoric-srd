@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
 subtypes: ["Shapechanger"]
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "26 (+3 Dex, +15 natural, –2 size), touch 11, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Royal Naga
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Shapechanger)
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 26 (+3 Dex, +15 natural, –2 size), touch 11, flat-footed 23

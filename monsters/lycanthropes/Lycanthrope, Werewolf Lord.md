@@ -2,7 +2,7 @@
 srd-type: "monster"
 section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
-hit-dice: "10d10+20 plus 6d8+30 (132 hp)"
+hit-dice: "10d10+20 plus 6d8+30 (198 hp)"
 initiative: "+2 / +4"
 speed: "30 ft. (6 squares) / 40 ft. (8 squares)"
 armor-class: "26 (+2 Dex, +3 natural, +6 +2 mithral chain shirt, +5 +3 heavy shield) touch 12, flat-footed 24 / 19 (-1 size, +4 Dex, +6 natural), touch 13, flat-footed 15"
@@ -40,7 +40,7 @@ pi-review: 2026-11-30
 
 | | Werewolf Lord, Human Form Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werewolf Lord, Dire Wolf Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Werewolf Lord, Hybrid Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid\|Humanoid]] (Human, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 10d10+20 plus 6d8+30 (132 hp) | | 10d10+20 plus 6d8+30 (132 hp) | | 10d10+20 plus 6d8+30 (132 hp) |
+| **Hit Dice:** | 10d10+20 plus 6d8+30 (198 hp) | | 10d10+20 plus 6d8+30 (198 hp) | | 10d10+20 plus 6d8+30 (198 hp) |
 | **Initiative:** | +2 | | +4 | | +4 |
 | **Speed:** | 30 ft. (6 squares) | | 40 ft. (8 squares) | | 30 ft. (6 squares) |
 | **Armor Class:** | 26 (+2 Dex, +3 natural, +6 +2 mithral chain shirt, +5 +3 heavy shield) touch 12, flat-footed 24 | | 19 (-1 size, +4 Dex, +6 natural), touch 13, flat-footed 15 | | 19 (-1 size, +4 Dex, +6 natural), touch 13, flat-footed 15 |

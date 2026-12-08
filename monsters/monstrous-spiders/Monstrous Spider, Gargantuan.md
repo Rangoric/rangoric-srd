@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-spiders/Monstrous Spider|Monstrous Spider]]"
 size: "Gargantuan"
 creature-type: "Vermin"
-hit-dice: "16d8+32 (104 hp)"
+hit-dice: "16d8+32 (160 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "19 (–4 size, +3 Dex, +10 natural), touch 9, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Spider, Gargantuan
 
 - Gargantuan Vermin
-- **Hit Dice**: 16d8+32 (104 hp)
+- **Hit Dice**: 16d8+32 (160 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 19 (–4 size, +3 Dex, +10 natural), touch 9, flat-footed 16

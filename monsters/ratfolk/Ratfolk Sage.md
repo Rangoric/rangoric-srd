@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "7d6+21 (48 hp)"
+hit-dice: "7d6+21 (63 hp)"
 initiative: "+9"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "17 (+4 armor, +2 Dex, +1 size), touch 13, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Sage
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 7d6+21 (48 hp)
+- **Hit Dice**: 7d6+21 (63 hp)
 - **Initiative**: +9
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 17 (+4 armor, +2 Dex, +1 size), touch 13, flat-footed 15

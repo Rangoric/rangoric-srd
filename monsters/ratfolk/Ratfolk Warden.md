@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "5d10+10 (42 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+7 armor, +2 Dex, +1 shield, +1 size), touch 13, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Warden
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 5d10+10 (42 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+7 armor, +2 Dex, +1 shield, +1 size), touch 13, flat-footed 19

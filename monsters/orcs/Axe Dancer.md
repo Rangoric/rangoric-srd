@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "8d10+21 (68 hp)"
+hit-dice: "8d10+21 (101 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares)"
 armor-class: "18 (+1 Dex, +1 dodge, +2 monk, +1 natural, +3 Wis), touch 17, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Axe Dancer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 8d10+21 (68 hp)
+- **Hit Dice**: 8d10+21 (101 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 18 (+1 Dex, +1 dodge, +2 monk, +1 natural, +3 Wis), touch 17, flat-footed 16

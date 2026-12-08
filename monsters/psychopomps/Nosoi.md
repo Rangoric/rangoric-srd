@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Psychopomp"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 50 ft. (good)"
 armor-class: "15 (+3 Dex, +2 size), touch 15, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Nosoi
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Psychopomp)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (good)
 - **Armor Class**: 15 (+3 Dex, +2 size), touch 15, flat-footed 12

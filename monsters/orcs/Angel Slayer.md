@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "15d10+25 (112 hp)"
+hit-dice: "15d10+25 (175 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "26 (+6 armor, +1 deflection, +3 Dex, +5 natural, +1 shield), touch 14, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Angel Slayer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 15d10+25 (112 hp)
+- **Hit Dice**: 15d10+25 (175 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 26 (+6 armor, +1 deflection, +3 Dex, +5 natural, +1 shield), touch 14, flat-footed 23

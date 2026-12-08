@@ -2,7 +2,7 @@
 srd-type: "monster"
 section: "Monsters"
 group: "[[rangoric-srd/monsters/lycanthropes/Lycanthrope|Lycanthrope]]"
-hit-dice: "12d8+51 plus 7d8+49 (185 hp)"
+hit-dice: "12d8+51 plus 7d8+49 (252 hp)"
 initiative: "–1"
 speed: "30 ft. in hide armor (6 squares); base speed 40 ft. / 40 ft. (8 squares)"
 armor-class: "22 (–1 size, –1 Dex, +11 natural, +3 hide armor), touch 8, flat-footed 22 / 16 (–1 size, –1 Dex, +8 natural), touch 8, flat-footed 16 / 19 (–1 size, –1 Dex, +11 natural), touch 8, flat-footed 19"
@@ -39,7 +39,7 @@ pi-review: 2026-11-30
 
 | | Hill Giant Dire Wereboar, Giant Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant\|Giant]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Hill Giant Dire Wereboar, Dire Boar Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant\|Giant]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) | | Hill Giant Dire Wearboar, Hybrid Boar Form Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant\|Giant]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger\|Shapechanger]]) |
 | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hit Dice:** | 12d8+51 plus 7d8+49 (185 hp) | | 12d8+51 plus 7d8+49 (185 hp) | | 12d8+51 plus 7d8+49 (185 hp) |
+| **Hit Dice:** | 12d8+51 plus 7d8+49 (252 hp) | | 12d8+51 plus 7d8+49 (252 hp) | | 12d8+51 plus 7d8+49 (252 hp) |
 | **Initiative:** | –1 | | –1 | | –1 |
 | **Speed:** | 30 ft. in hide armor (6 squares); base speed 40 ft. | | 40 ft. (8 squares) | | 40 ft. (8 squares) |
 | **Armor Class:** | 22 (–1 size, –1 Dex, +11 natural, +3 hide armor), touch 8, flat-footed 22 | | 16 (–1 size, –1 Dex, +8 natural), touch 8, flat-footed 16 | | 19 (–1 size, –1 Dex, +11 natural), touch 8, flat-footed 19 |

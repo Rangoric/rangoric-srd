@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "7d8+35 (66 hp)"
+hit-dice: "7d8+35 (91 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 50 ft. (good)"
 armor-class: "20 (+5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-24
 # Mi-Go
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 7d8+35 (66 hp)
+- **Hit Dice**: 7d8+35 (91 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (good)
 - **Armor Class**: 20 (+5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 14

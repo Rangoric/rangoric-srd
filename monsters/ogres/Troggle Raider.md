@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "54 (7 HD; 5d8+2d10+21); regeneration 5 (acid or fire)"
+hit-dice: "81 (7 HD; 5d8+2d10+21); regeneration 5 (acid or fire)"
 initiative: "+3"
 speed: "45 ft. (9 squares)"
 armor-class: "21 (+4 armor, +3 Dex, +5 natural, –1 size), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Troggle Raider
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 54 (7 HD; 5d8+2d10+21); regeneration 5 (acid or fire)
+- **Hit Dice**: 81 (7 HD; 5d8+2d10+21); regeneration 5 (acid or fire)
 - **Initiative**: +3
 - **Speed**: 45 ft. (9 squares)
 - **Armor Class**: 21 (+4 armor, +3 Dex, +5 natural, –1 size), touch 12, flat-footed 18

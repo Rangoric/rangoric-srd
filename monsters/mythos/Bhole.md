@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
-hit-dice: "20d10+180 (290 hp)"
+hit-dice: "20d10+180 (380 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares), burrow 50 ft."
 armor-class: "33 (–1 Dex, +32 natural, –8 size), touch 1, flat-footed 33"
@@ -13,7 +13,7 @@ cmd: "54 (56 vs. bull rush, can't be tripped)"
 attack: "Bite +29 melee (6d6+25/19–20 plus grab) or slam +29 melee (3d8+25/19–20)"
 full-attack: "Bite +29 melee (6d6+25/19–20 plus grab) and slam +29 melee (3d8+25/19–20)"
 space-reach: "30 ft./60 ft."
-special-attacks: "Breath weapon, overwhelming strength, swallow whole (20d6 acid damage, AC 26, 29 hp), trample (+27 vs Reflex)"
+special-attacks: "Breath weapon, overwhelming strength, swallow whole (20d6 acid damage, AC 26, 38 hp), trample (+27 vs Reflex)"
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 10/-, immunity to acid, fire, disease, magical control, paralysis, poison, sleep and stun, spell resistance 28"
 defenses: "Fort 31, Ref 23, Will 21"
 abilities: "Str 44, Dex 8, Con 28, Int 3, Wis 21, Cha 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Bhole
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 20d10+180 (290 hp)
+- **Hit Dice**: 20d10+180 (380 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares), burrow 50 ft.
 - **Armor Class**: 33 (–1 Dex, +32 natural, –8 size), touch 1, flat-footed 33
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +29 melee (6d6+25/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or slam +29 melee (3d8+25/19–20)
 - **Full Attack**: Bite +29 melee (6d6+25/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and slam +29 melee (3d8+25/19–20)
 - **Space/Reach**: 30 ft./60 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]], [[rangoric-srd/monsters/abilities/Overwhelming Strength|overwhelming strength]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (20d6 acid damage, AC 26, 29 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (+27 vs Reflex)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]], [[rangoric-srd/monsters/abilities/Overwhelming Strength|overwhelming strength]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (20d6 acid damage, AC 26, 38 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (+27 vs Reflex)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/-, immunity to acid, fire, disease, magical control, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], poison, sleep and stun, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 28
 - **Defenses**: Fort 31, Ref 23, Will 21
 - **Abilities**: Str 44, Dex 8, Con 28, Int 3, Wis 21, Cha 23

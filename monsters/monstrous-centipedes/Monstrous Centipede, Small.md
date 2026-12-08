@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-centipedes/Monstrous Centipede|Monstrous Centipede]]"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "1/2 d8 (2 hp)"
+hit-dice: "1/2 d8 (4 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "14 (+1 size, +2 Dex, +1 natural), touch 13, flat-footed 12"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Centipede, Small
 
 - Small Vermin
-- **Hit Dice**: 1/2 d8 (2 hp)
+- **Hit Dice**: 1/2 d8 (4 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 14 (+1 size, +2 Dex, +1 natural), touch 13, flat-footed 12

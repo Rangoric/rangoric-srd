@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Native", "Rakshasa", "Shapechanger"]
-hit-dice: "18d10+126 (225 hp)"
+hit-dice: "18d10+126 (306 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares); air walk"
 armor-class: "28 (+3 Dex, +1 dodge, +15 natural, –1 size), touch 13, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Tataka
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Rakshasa, Shapechanger)
-- **Hit Dice**: 18d10+126 (225 hp)
+- **Hit Dice**: 18d10+126 (306 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares); air walk
 - **Armor Class**: 28 (+3 Dex, +1 dodge, +15 natural, –1 size), touch 13, flat-footed 24

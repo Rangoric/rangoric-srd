@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Monstrous Centipede, Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

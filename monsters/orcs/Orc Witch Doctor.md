@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Orc"]
-hit-dice: "9d6+60 (94 hp)"
+hit-dice: "9d6+60 (114 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+4 armor, +1 deflection, +2 Dex), touch 13, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Orc Witch Doctor
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Orc)
-- **Hit Dice**: 9d6+60 (94 hp)
+- **Hit Dice**: 9d6+60 (114 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+4 armor, +1 deflection, +2 Dex), touch 13, flat-footed 15

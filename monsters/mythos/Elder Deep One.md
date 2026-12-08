@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic", "Deep One"]
-hit-dice: "15d8+135 (202 hp)"
+hit-dice: "15d8+135 (255 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "29 (+4 deflection, +1 Dex, +18 natural, –4 size), touch 11, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Elder Deep One
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic, Deep One)
-- **Hit Dice**: 15d8+135 (202 hp)
+- **Hit Dice**: 15d8+135 (255 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 29 (+4 deflection, +1 Dex, +18 natural, –4 size), touch 11, flat-footed 24

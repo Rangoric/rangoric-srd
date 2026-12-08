@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "2d10+1d12+13 (36 hp)"
+hit-dice: "2d10+1d12+13 (45 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), swim 60 ft."
 armor-class: "17 (+2 Dex, +5 natural), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Brute
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 2d10+1d12+13 (36 hp)
+- **Hit Dice**: 2d10+1d12+13 (45 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), swim 60 ft.
 - **Armor Class**: 17 (+2 Dex, +5 natural), touch 12, flat-footed 15

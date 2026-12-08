@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "12d8+60 (114 hp)"
+hit-dice: "12d8+60 (156 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "22 (+14 natural, –2 size), touch 8, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Baluchitherium
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 12d8+60 (114 hp)
+- **Hit Dice**: 12d8+60 (156 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 22 (+14 natural, –2 size), touch 8, flat-footed 22

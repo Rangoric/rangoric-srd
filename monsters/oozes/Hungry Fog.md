@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Ooze"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "–3"
 speed: "fly 15 ft. (perfect)"
 armor-class: "5 (–3 Dex, –2 size), touch 5, flat-footed 5"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Hungry Fog
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: –3
 - **Speed**: fly 15 ft. (perfect)
 - **Armor Class**: 5 (–3 Dex, –2 size), touch 5, flat-footed 5

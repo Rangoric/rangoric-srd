@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Ooze"
 subtypes: ["Aquatic"]
-hit-dice: "6d8+30 (57 hp)"
+hit-dice: "6d8+30 (78 hp)"
 initiative: "–5"
 speed: "20 ft. (4 squares), swim 40 ft."
 armor-class: "16 (–5 Dex, +12 natural, –1 size), touch 4, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Globster
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Aquatic)
-- **Hit Dice**: 6d8+30 (57 hp)
+- **Hit Dice**: 6d8+30 (78 hp)
 - **Initiative**: –5
 - **Speed**: 20 ft. (4 squares), swim 40 ft.
 - **Armor Class**: 16 (–5 Dex, +12 natural, –1 size), touch 4, flat-footed 16

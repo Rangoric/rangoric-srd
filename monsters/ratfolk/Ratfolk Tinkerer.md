@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "2d8+4 (16 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+2 armor, +3 Dex, +1 size), touch 14, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Tinkerer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 2d8+4 (16 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+2 armor, +3 Dex, +1 size), touch 14, flat-footed 13

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Ooze"
-hit-dice: "4d8+32 (50 hp)"
+hit-dice: "4d8+32 (64 hp)"
 initiative: "–5"
 speed: "15 ft. (3 squares)"
 armor-class: "4 (–5 Dex, –1 size), touch 4, flat-footed 4"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Gelatinous Cube
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 4d8+32 (50 hp)
+- **Hit Dice**: 4d8+32 (64 hp)
 - **Initiative**: –5
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 4 (–5 Dex, –1 size), touch 4, flat-footed 4

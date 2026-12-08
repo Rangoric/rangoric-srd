@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/monstrous-scorpions/Monstrous Scorpion|Monstrous Scorpion]]"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "40d8+120 (300 hp)"
+hit-dice: "40d8+120 (440 hp)"
 initiative: "–1"
 speed: "50 ft. (10 squares)"
 armor-class: "26 (–8 size, –1 Dex, +25 natural), touch 1, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Monstrous Scorpion, Colossal
 
 - Colossal Vermin
-- **Hit Dice**: 40d8+120 (300 hp)
+- **Hit Dice**: 40d8+120 (440 hp)
 - **Initiative**: –1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 26 (–8 size, –1 Dex, +25 natural), touch 1, flat-footed 26

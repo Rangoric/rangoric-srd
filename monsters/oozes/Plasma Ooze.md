@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Ooze"
-hit-dice: "21d8+147 (241 hp)"
+hit-dice: "21d8+147 (315 hp)"
 initiative: "+0"
 speed: "fly 30 ft. (perfect)"
 armor-class: "6 (–4 size), touch 6, flat-footed 6"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Plasma Ooze
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 21d8+147 (241 hp)
+- **Hit Dice**: 21d8+147 (315 hp)
 - **Initiative**: +0
 - **Speed**: fly 30 ft. (perfect)
 - **Armor Class**: 6 (–4 size), touch 6, flat-footed 6

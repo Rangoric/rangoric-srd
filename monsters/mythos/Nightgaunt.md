@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Extraplanar"]
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 40 ft. (average)"
 armor-class: "18 (+2 Dex, +1 dodge, +5 natural), touch 13, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Nightgaunt
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Extraplanar)
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (average)
 - **Armor Class**: 18 (+2 Dex, +1 dodge, +5 natural), touch 13, flat-footed 15

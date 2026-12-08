@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "7d6+28 (52 hp)"
+hit-dice: "7d6+28 (70 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+5 deflection, +5 Dex), touch 20, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Lampad
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 7d6+28 (52 hp)
+- **Hit Dice**: 7d6+28 (70 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+5 deflection, +5 Dex), touch 20, flat-footed 15

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "20d6+120 (190 hp)"
+hit-dice: "20d6+120 (240 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "29 (+6 Dex, +1 dodge, +12 natural), touch 17, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Hamadryad
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 20d6+120 (190 hp)
+- **Hit Dice**: 20d6+120 (240 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 29 (+6 Dex, +1 dodge, +12 natural), touch 17, flat-footed 22

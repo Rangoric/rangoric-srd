@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "9d10+18 (72 hp)"
+hit-dice: "9d10+18 (108 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+10 armor, –1 Dex, +2 shield), touch 9, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Saintly Knight
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 9d10+18 (72 hp)
+- **Hit Dice**: 9d10+18 (108 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+10 armor, –1 Dex, +2 shield), touch 9, flat-footed 21

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+5"
 speed: "15 ft. (3 squares), swim 50 ft."
 armor-class: "19 (+10 armor, +1 Dex, –2 size), touch 9, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Archelon
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +5
 - **Speed**: 15 ft. (3 squares), swim 50 ft.
 - **Armor Class**: 19 (+10 armor, +1 Dex, –2 size), touch 9, flat-footed 18

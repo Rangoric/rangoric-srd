@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic", "Chaotic", "Extraplanar", "Great Old One"]
-hit-dice: "30d10+480 (645 hp)"
+hit-dice: "30d10+480 (780 hp)"
 initiative: "+22"
 speed: "50 ft. (10 squares), swim 120 ft., air walk"
 armor-class: "45 (+8 Dex, +10 insight, +18 natural, –1 size), touch 27, flat-footed 37"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Bokrug
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic, Chaotic, Extraplanar, Great Old One)
-- **Hit Dice**: 30d10+480 (645 hp)
+- **Hit Dice**: 30d10+480 (780 hp)
 - **Initiative**: +22
 - **Speed**: 50 ft. (10 squares), swim 120 ft., air walk
 - **Armor Class**: 45 (+8 Dex, +10 insight, +18 natural, –1 size), touch 27, flat-footed 37

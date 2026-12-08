@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Ooze"
-hit-dice: "3d8+15 (28 hp)"
+hit-dice: "3d8+15 (39 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "8 (–1 Dex, –1 size), touch 8, flat-footed 8"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Slime Mold
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 3d8+15 (28 hp)
+- **Hit Dice**: 3d8+15 (39 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 8 (–1 Dex, –1 size), touch 8, flat-footed 8

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "9d10+52 (101 hp)"
+hit-dice: "9d10+52 (142 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "25 (+7 armor, +3 Dex, +5 natural), touch 13, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Sahuagin Baron
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 9d10+52 (101 hp)
+- **Hit Dice**: 9d10+52 (142 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 25 (+7 armor, +3 Dex, +5 natural), touch 13, flat-footed 22

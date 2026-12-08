@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "3d12+15 (40 hp)"
+hit-dice: "3d12+15 (51 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+6 armor, +1 Dex, –2 rage), touch 9, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Axe Warrior
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 3d12+15 (40 hp)
+- **Hit Dice**: 3d12+15 (51 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+6 armor, +1 Dex, –2 rage), touch 9, flat-footed 14

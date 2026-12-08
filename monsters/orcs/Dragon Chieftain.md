@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human", "Orc"]
-hit-dice: "10d8+7d12+95 (189 hp)"
+hit-dice: "10d8+7d12+95 (259 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "27 (+9 armor, +2 deflection, –1 Dex, +1 insight, +6 natural), touch 12, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dragon Chieftain
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human, Orc)
-- **Hit Dice**: 10d8+7d12+95 (189 hp)
+- **Hit Dice**: 10d8+7d12+95 (259 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 27 (+9 armor, +2 deflection, –1 Dex, +1 insight, +6 natural), touch 12, flat-footed 27

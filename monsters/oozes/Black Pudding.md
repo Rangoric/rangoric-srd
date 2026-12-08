@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Ooze"
-hit-dice: "10d8+60 (105 hp)"
+hit-dice: "10d8+60 (140 hp)"
 initiative: "–5"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "3 (–2 size, –5 Dex), touch 3, flat-footed 3"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Black Pudding
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]]
-- **Hit Dice**: 10d8+60 (105 hp)
+- **Hit Dice**: 10d8+60 (140 hp)
 - **Initiative**: –5
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 3 (–2 size, –5 Dex), touch 3, flat-footed 3

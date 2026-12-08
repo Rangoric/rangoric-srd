@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Ratfolk"]
-hit-dice: "6d8+12 (42 hp)"
+hit-dice: "6d8+12 (60 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+4 armor, +4 Dex, +1 size), touch 15, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ratfolk Troubleshooter
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Ratfolk)
-- **Hit Dice**: 6d8+12 (42 hp)
+- **Hit Dice**: 6d8+12 (60 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+4 armor, +4 Dex, +1 size), touch 15, flat-footed 15

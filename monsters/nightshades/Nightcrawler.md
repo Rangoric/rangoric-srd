@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Undead"
 subtypes: ["Extraplanar", "Nightshade"]
-hit-dice: "25d8+200 (312 hp)"
+hit-dice: "25d8+200 (400 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), burrow 60 ft."
 armor-class: "33 (+27 natural, –4 size), touch 6, flat-footed 33"
@@ -14,7 +14,7 @@ cmd: "47 (can't be tripped)"
 attack: "Bite +32 melee (4d10+18/19–20 plus 4d6 cold and grab) or sting +32 melee (4d6+18/19–20 plus 4d6 cold and poison)"
 full-attack: "Bite +32 melee (4d10+18/19–20 plus 4d6 cold and grab) and sting +32 melee (4d6+18/19–20 plus 4d6 cold and poison)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Desecrating aura (30 ft.), channel negative energy (9d6, +21 vs Will, 9/day), energy drain (1 level, +18 vs Fortitude), swallow whole (4d10+22 bludgeoning plus energy drain, AC 23, 31 hp), poison, spell-like abilities"
+special-attacks: "Desecrating aura (30 ft.), channel negative energy (9d6, +21 vs Will, 9/day), energy drain (1 level, +18 vs Fortitude), swallow whole (4d10+22 bludgeoning plus energy drain, AC 23, 40 hp), poison, spell-like abilities"
 special-qualities: "Darksense, darkvision 120 ft., detect magic, low-light vision, tremorsense 120 ft., telepathy 100 ft., damage reduction 15/good and silver, immunity to cold, undead traits, spell resistance 29, light aversion"
 defenses: "Fort 26, Ref 20, Will 33"
 abilities: "Str 41, Dex 10, Con —, Int 20, Wis 21, Cha 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Nightcrawler
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Extraplanar, Nightshade)
-- **Hit Dice**: 25d8+200 (312 hp)
+- **Hit Dice**: 25d8+200 (400 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), burrow 60 ft.
 - **Armor Class**: 33 (+27 natural, –4 size), touch 6, flat-footed 33
@@ -45,7 +45,7 @@ pi-review: 2026-11-16
 - **Attack**: Bite +32 melee (4d10+18/19–20 plus 4d6 cold and [[rangoric-srd/monsters/abilities/Grab|grab]]) or sting +32 melee (4d6+18/19–20 plus 4d6 cold and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Full Attack**: Bite +32 melee (4d10+18/19–20 plus 4d6 cold and [[rangoric-srd/monsters/abilities/Grab|grab]]) and sting +32 melee (4d6+18/19–20 plus 4d6 cold and [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^nightshade|Desecrating aura]] (30 ft.), [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^nightshade|channel negative energy]] (9d6, +21 vs Will, 9/day), [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]] (1 level, +18 vs Fortitude), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d10+22 bludgeoning plus energy drain, AC 23, 31 hp), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^nightshade|Desecrating aura]] (30 ft.), [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^nightshade|channel negative energy]] (9d6, +21 vs Will, 9/day), [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]] (1 level, +18 vs Fortitude), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d10+22 bludgeoning plus energy drain, AC 23, 40 hp), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^nightshade|Darksense]], [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 120 ft., detect magic, [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 120 ft., [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/good and silver, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 29, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^nightshade|light aversion]]
 - **Defenses**: Fort 26, Ref 20, Will 33
 - **Abilities**: Str 41, Dex 10, Con —, Int 20, Wis 21, Cha 23

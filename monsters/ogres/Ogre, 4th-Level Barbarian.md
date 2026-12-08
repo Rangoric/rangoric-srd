@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/ogres/Ogre|Ogre]]"
 size: "Large"
 creature-type: "Giant"
-hit-dice: "4d8+19 plus 4d12+16 (79 hp)"
+hit-dice: "4d8+19 plus 4d12+16 (115 hp)"
 initiative: "+0"
 speed: "40 ft. in hide armor (8 squares); base speed 50 ft."
 armor-class: "19 (-1 size, +5 natural, +4 +1 hide armor, ring of protection +1), touch 10, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Ogre, 4th-Level Barbarian
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant]]
-- **Hit Dice**: 4d8+19 plus 4d12+16 (79 hp)
+- **Hit Dice**: 4d8+19 plus 4d12+16 (115 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. in hide armor (8 squares); base speed 50 ft.
 - **Armor Class**: 19 (-1 size, +5 natural, +4 +1 hide armor, ring of protection +1), touch 10, flat-footed 19

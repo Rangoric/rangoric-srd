@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Undead"
 subtypes: ["Extraplanar", "Nightshade"]
-hit-dice: "17d8+119 (195 hp)"
+hit-dice: "17d8+119 (255 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "29 (+4 Dex, +17 natural, –2 size), touch 12, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Nightwing
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Extraplanar, Nightshade)
-- **Hit Dice**: 17d8+119 (195 hp)
+- **Hit Dice**: 17d8+119 (255 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 29 (+4 Dex, +17 natural, –2 size), touch 12, flat-footed 25

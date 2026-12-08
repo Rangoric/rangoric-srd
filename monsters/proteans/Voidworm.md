@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Extraplanar", "Protean", "Shapechanger"]
-hit-dice: "3d10 (16 hp)"
+hit-dice: "3d10 (30 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 50 ft. (perfect)"
 armor-class: "15 (+3 Dex, +2 size), touch 15, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Voidworm
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Extraplanar, Protean, Shapechanger)
-- **Hit Dice**: 3d10 (16 hp)
+- **Hit Dice**: 3d10 (30 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (perfect)
 - **Armor Class**: 15 (+3 Dex, +2 size), touch 15, flat-footed 12

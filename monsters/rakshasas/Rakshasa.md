@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native", "Rakshasa", "Shapechanger"]
-hit-dice: "10d10+60 (115 hp)"
+hit-dice: "10d10+60 (160 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares)"
 armor-class: "25 (+5 Dex, +1 dodge, +9 natural), touch 16, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Rakshasa
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native, Rakshasa, Shapechanger)
-- **Hit Dice**: 10d10+60 (115 hp)
+- **Hit Dice**: 10d10+60 (160 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 25 (+5 Dex, +1 dodge, +9 natural), touch 16, flat-footed 19

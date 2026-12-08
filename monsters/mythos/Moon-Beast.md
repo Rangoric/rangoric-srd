@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares), climb 20 ft.; air walk"
 armor-class: "25 (+3 Dex, +1 dodge, +12 natural, –1 size), touch 13, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-24
 # Moon-Beast
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares), climb 20 ft.; air walk
 - **Armor Class**: 25 (+3 Dex, +1 dodge, +12 natural, –1 size), touch 13, flat-footed 21

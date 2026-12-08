@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "4d8+4d10+36 (76 hp)"
+hit-dice: "4d8+4d10+36 (108 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+9 armor, –2 Dex, +5 natural, –1 size), touch 7, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Ogre Boss
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 4d8+4d10+36 (76 hp)
+- **Hit Dice**: 4d8+4d10+36 (108 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+9 armor, –2 Dex, +5 natural, –1 size), touch 7, flat-footed 21

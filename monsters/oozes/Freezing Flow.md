@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Ooze"
 subtypes: ["Cold", "Water"]
-hit-dice: "5d8+25 (47 hp)"
+hit-dice: "5d8+25 (65 hp)"
 initiative: "–5"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "16 (+3 Dex, +4 natural, –1 size), touch 12, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Freezing Flow
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|Ooze]] (Cold, Water)
-- **Hit Dice**: 5d8+25 (47 hp)
+- **Hit Dice**: 5d8+25 (65 hp)
 - **Initiative**: –5
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 16 (+3 Dex, +4 natural, –1 size), touch 12, flat-footed 13
