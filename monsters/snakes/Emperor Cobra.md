@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "6d8+24 (51 hp)"
+hit-dice: "6d8+24 (72 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), climb 30 ft., swim 30 ft."
 armor-class: "18 (+2 Dex, +7 natural, –1 size), touch 11, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Emperor Cobra
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 6d8+24 (51 hp)
+- **Hit Dice**: 6d8+24 (72 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), climb 30 ft., swim 30 ft.
 - **Armor Class**: 18 (+2 Dex, +7 natural, –1 size), touch 11, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "9d8+27 (67 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+6"
 speed: "swim 80 ft."
 armor-class: "16 (+2 Dex, +6 natural, –2 size), touch 10, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Orca
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 9d8+27 (67 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +6
 - **Speed**: swim 80 ft.
 - **Armor Class**: 16 (+2 Dex, +6 natural, –2 size), touch 10, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Construct"
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Soulbound Doll
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13

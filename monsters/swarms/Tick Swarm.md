@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Fine"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "16d8+48 (120 hp)"
+hit-dice: "16d8+48 (176 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "23 (+2 Dex, +3 natural, +8 size), touch 20, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Tick Swarm
 
 - Fine [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 16d8+48 (120 hp)
+- **Hit Dice**: 16d8+48 (176 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 23 (+2 Dex, +3 natural, +8 size), touch 20, flat-footed 21

@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/snakes/Snake|Snake]]"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "11d8+14 (63 hp)"
+hit-dice: "11d8+14 (102 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "15 (–2 size, +3 Dex, +4 natural), touch 11, flat-footed 12"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Constrictor Snake, Giant
 
 - Huge Animal
-- **Hit Dice**: 11d8+14 (63 hp)
+- **Hit Dice**: 11d8+14 (102 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 15 (–2 size, +3 Dex, +4 natural), touch 11, flat-footed 12

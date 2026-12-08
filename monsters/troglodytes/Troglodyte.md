@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (–1 Dex, +6 natural), touch 9, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Troglodyte
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (–1 Dex, +6 natural), touch 9, flat-footed 15

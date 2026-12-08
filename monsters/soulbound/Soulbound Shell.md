@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "15d10+50 (132 hp)"
+hit-dice: "15d10+50 (200 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+4 armor, +1 Dex, +11 natural), touch 11, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Soulbound Shell
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 15d10+50 (132 hp)
+- **Hit Dice**: 15d10+50 (200 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+4 armor, +1 Dex, +11 natural), touch 11, flat-footed 25

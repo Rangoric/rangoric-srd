@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Aquatic", "Swarm"]
-hit-dice: "7d8+7 (38 hp)"
+hit-dice: "7d8+7 (63 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), swim 20 ft."
 armor-class: "18 (+2 Dex, +2 natural, +4 size), touch 16, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Crab Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic, Swarm)
-- **Hit Dice**: 7d8+7 (38 hp)
+- **Hit Dice**: 7d8+7 (63 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), swim 20 ft.
 - **Armor Class**: 18 (+2 Dex, +2 natural, +4 size), touch 16, flat-footed 16

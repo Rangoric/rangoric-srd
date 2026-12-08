@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+7d8+79 (137 hp)"
+hit-dice: "5d10+7d8+79 (185 hp)"
 initiative: "+8"
 speed: "15 ft. (3 squares)"
 armor-class: "23 (+7 armor, +2 Dex, +1 dodge, +3 natural), touch 13, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Serpentfolk Bone Prophet
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+7d8+79 (137 hp)
+- **Hit Dice**: 5d10+7d8+79 (185 hp)
 - **Initiative**: +8
 - **Speed**: 15 ft. (3 squares)
 - **Armor Class**: 23 (+7 armor, +2 Dex, +1 dodge, +3 natural), touch 13, flat-footed 20

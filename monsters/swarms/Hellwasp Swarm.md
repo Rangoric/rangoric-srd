@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Extraplanar", "Swarm"]
-hit-dice: "12d8+36 (90 hp)"
+hit-dice: "12d8+36 (132 hp)"
 initiative: "+10"
 speed: "5 ft. (1 square), fly 40 ft. (good)"
 armor-class: "21 (+6 Dex, +1 dodge, +4 size), touch 21, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Hellwasp Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Extraplanar, Swarm)
-- **Hit Dice**: 12d8+36 (90 hp)
+- **Hit Dice**: 12d8+36 (132 hp)
 - **Initiative**: +10
 - **Speed**: 5 ft. (1 square), fly 40 ft. (good)
 - **Armor Class**: 21 (+6 Dex, +1 dodge, +4 size), touch 21, flat-footed 14

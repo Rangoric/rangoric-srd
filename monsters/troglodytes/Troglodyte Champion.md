@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+6d10+40 (82 hp)"
+hit-dice: "2d8+6d10+40 (116 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+6 armor, +1 Dex, +6 natural), touch 11, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+6d10+40 (82 hp)
+- **Hit Dice**: 2d8+6d10+40 (116 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+6 armor, +1 Dex, +6 natural), touch 11, flat-footed 22

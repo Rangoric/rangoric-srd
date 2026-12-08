@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
 subtypes: ["Swarm"]
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+6"
 speed: "15 ft. (3 squares), climb 15 ft., swim 15 ft."
 armor-class: "14 (+2 Dex, +2 size), touch 14, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-14
 # Rat Swarm
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Swarm)
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +6
 - **Speed**: 15 ft. (3 squares), climb 15 ft., swim 15 ft.
 - **Armor Class**: 14 (+2 Dex, +2 size), touch 14, flat-footed 12

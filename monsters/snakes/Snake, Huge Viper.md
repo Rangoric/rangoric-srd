@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/snakes/Viper Snake|Viper Snake]]"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "6d8+6 (33 hp)"
+hit-dice: "6d8+6 (54 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "15 (–2 size, +2 Dex, +5 natural), touch 10, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Snake, Huge Viper
 
 - Huge Animal
-- **Hit Dice**: 6d8+6 (33 hp)
+- **Hit Dice**: 6d8+6 (54 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 15 (–2 size, +2 Dex, +5 natural), touch 10, flat-footed 15

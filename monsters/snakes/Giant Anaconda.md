@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "12d8+72 (126 hp)"
+hit-dice: "12d8+72 (168 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "25 (+2 Dex, +1 dodge, +16 natural, –4 size), touch 9, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Anaconda
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 12d8+72 (126 hp)
+- **Hit Dice**: 12d8+72 (168 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 25 (+2 Dex, +1 dodge, +16 natural, –4 size), touch 9, flat-footed 22

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Monstrous Humanoid"
-hit-dice: "25d10+175 (312 hp)"
+hit-dice: "25d10+175 (425 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), fly 50 ft. (good)"
 armor-class: "33 (+25 natural, –2 size), touch 8, flat-footed 33"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Thriae Queen
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 25d10+175 (312 hp)
+- **Hit Dice**: 25d10+175 (425 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (good)
 - **Armor Class**: 33 (+25 natural, –2 size), touch 8, flat-footed 33

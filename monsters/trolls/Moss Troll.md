@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant", "Shapechanger"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 10 ft."
 armor-class: "15 (+4 Dex, +2 natural, –1 size), touch 13, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Moss Troll
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant, Shapechanger)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 10 ft.
 - **Armor Class**: 15 (+4 Dex, +2 natural, –1 size), touch 13, flat-footed 11

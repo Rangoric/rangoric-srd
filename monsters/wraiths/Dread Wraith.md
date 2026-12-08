@@ -6,7 +6,7 @@ size: "Large"
 creature-type: "Undead"
 subtypes:
   - "Incorporeal"
-hit-dice: "16d12 (104 hp)"
+hit-dice: "16d12 (192 hp)"
 initiative: "+13"
 speed: "Fly 60 ft. (good) (12 squares)"
 armor-class: "25 (–1 size, +9 Dex, +7 deflection), touch 25, flat-footed 16"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 # Dread Wraith
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]])
-- **Hit Dice**: 16d12 (104 hp)
+- **Hit Dice**: 16d12 (192 hp)
 - **Initiative**: +13
 - **Speed**: Fly 60 ft. (good) (12 squares)
 - **Armor Class**: 25 (–1 size, +9 Dex, +7 deflection), touch 25, flat-footed 16

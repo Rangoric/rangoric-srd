@@ -6,7 +6,7 @@ size: "Medium"
 creature-type: "Animal"
 subtypes:
   - "Aquatic"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+2"
 speed: "Swim 60 ft. (12 squares)"
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Shark, Medium
 
 - Medium Animal (Aquatic)
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +2
 - **Speed**: Swim 60 ft. (12 squares)
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

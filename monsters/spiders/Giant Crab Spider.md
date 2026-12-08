@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "13 (+2 Dex, +1 size), touch 13, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Crab Spider
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 13 (+2 Dex, +1 size), touch 13, flat-footed 11

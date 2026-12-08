@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Extraplanar"
   - "Fire"
-hit-dice: "4d8+8 (26 hp)"
+hit-dice: "4d8+8 (40 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+1 size, +1 Dex, +7 natural), touch 12, flat-footed 18"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Flamebrother Salamander
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fire|Fire]])
-- **Hit Dice**: 4d8+8 (26 hp)
+- **Hit Dice**: 4d8+8 (40 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+1 size, +1 Dex, +7 natural), touch 12, flat-footed 18

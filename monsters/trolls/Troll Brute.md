@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "6d8+2d12+80 (125 hp)"
+hit-dice: "6d8+2d12+80 (152 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+4 armor, +1 deflection, +3 Dex, +6 natural, –2 rage, –1 size), touch 11, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Troll Brute
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 6d8+2d12+80 (125 hp)
+- **Hit Dice**: 6d8+2d12+80 (152 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+4 armor, +1 deflection, +3 Dex, +6 natural, –2 rage, –1 size), touch 11, flat-footed 18

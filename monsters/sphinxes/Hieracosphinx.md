@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "8d10+16 (60 hp)"
+hit-dice: "8d10+16 (96 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), fly 60 ft. (poor)"
 armor-class: "17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Hieracosphinx
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+16 (60 hp)
+- **Hit Dice**: 8d10+16 (96 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (poor)
 - **Armor Class**: 17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15

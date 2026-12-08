@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "23d10+345 (471 hp)"
+hit-dice: "23d10+345 (575 hp)"
 initiative: "+4"
 speed: "60 ft. (12 squares) (40 ft. in armor)"
 armor-class: "38 (+12 armor, +24 natural, –8 size), touch 2, flat-footed 38"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Thanatotic Titan
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 23d10+345 (471 hp)
+- **Hit Dice**: 23d10+345 (575 hp)
 - **Initiative**: +4
 - **Speed**: 60 ft. (12 squares) (40 ft. in armor)
 - **Armor Class**: 38 (+12 armor, +24 natural, –8 size), touch 2, flat-footed 38

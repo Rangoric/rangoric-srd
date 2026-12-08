@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+8d12+58 (124 hp)"
+hit-dice: "2d8+8d12+58 (170 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+2 armor, +1 Dex, +8 natural, –2 rage), touch 9, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Warren Guard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+8d12+58 (124 hp)
+- **Hit Dice**: 2d8+8d12+58 (170 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+2 armor, +1 Dex, +8 natural, –2 rage), touch 9, flat-footed 18

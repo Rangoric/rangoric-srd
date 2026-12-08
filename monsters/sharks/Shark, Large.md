@@ -6,7 +6,7 @@ size: "Large"
 creature-type: "Animal"
 subtypes:
   - "Aquatic"
-hit-dice: "7d8+7 (38 hp)"
+hit-dice: "7d8+7 (63 hp)"
 initiative: "+6"
 speed: "Swim 60 ft. (12 squares)"
 armor-class: "15 (–1 size, +2 Dex, +4 natural), touch 11, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Shark, Large
 
 - Large Animal (Aquatic)
-- **Hit Dice**: 7d8+7 (38 hp)
+- **Hit Dice**: 7d8+7 (63 hp)
 - **Initiative**: +6
 - **Speed**: Swim 60 ft. (12 squares)
 - **Armor Class**: 15 (–1 size, +2 Dex, +4 natural), touch 11, flat-footed 13

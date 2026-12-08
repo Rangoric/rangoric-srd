@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+1d8+25 (56 hp)"
+hit-dice: "5d10+1d8+25 (83 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+6 Dex, +3 natural), touch 16, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Serpentfolk Spy
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+1d8+25 (56 hp)
+- **Hit Dice**: 5d10+1d8+25 (83 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+6 Dex, +3 natural), touch 16, flat-footed 13

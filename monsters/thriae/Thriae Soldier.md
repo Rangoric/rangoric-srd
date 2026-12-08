@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "17 (+4 armor, +3 Dex), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Thriae Soldier
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 17 (+4 armor, +3 Dex), touch 13, flat-footed 14

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
 subtypes: ["Swarm"]
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Snake Swarm
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Swarm)
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13

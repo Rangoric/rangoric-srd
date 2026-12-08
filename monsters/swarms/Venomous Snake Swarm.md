@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
 subtypes: ["Swarm"]
-hit-dice: "5d8+15 (37 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), climb 20 ft., swim 10 ft."
 armor-class: "17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Venomous Snake Swarm
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Swarm)
-- **Hit Dice**: 5d8+15 (37 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 10 ft.
 - **Armor Class**: 17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14

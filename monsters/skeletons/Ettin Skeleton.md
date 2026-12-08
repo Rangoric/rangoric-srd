@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "10d12 (65 hp)"
+hit-dice: "10d12 (120 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "11 (–1 size, +2 natural), touch 9, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Ettin Skeleton
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 10d12 (65 hp)
+- **Hit Dice**: 10d12 (120 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 11 (–1 size, +2 natural), touch 9, flat-footed 11

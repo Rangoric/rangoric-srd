@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "14d10+56 (133 hp)"
+hit-dice: "14d10+56 (196 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "25 (+5 Dex, +10 natural), touch 15, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Thriae Seer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 14d10+56 (133 hp)
+- **Hit Dice**: 14d10+56 (196 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 25 (+5 Dex, +10 natural), touch 15, flat-footed 20

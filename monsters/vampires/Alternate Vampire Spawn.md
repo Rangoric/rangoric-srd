@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Human"]
-hit-dice: "2d8+6 (18 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 armor, +2 Dex, +4 natural), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Alternate Vampire Spawn
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Human)
-- **Hit Dice**: 2d8+6 (18 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 armor, +2 Dex, +4 natural), touch 12, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "2d8 (9 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "17 (+3 Dex, +4 size), touch 17, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-14
 # Spider Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 2d8 (9 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 17 (+3 Dex, +4 size), touch 17, flat-footed 14

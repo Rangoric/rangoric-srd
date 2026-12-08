@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Humanoid"]
-hit-dice: "5d10+25 (56 hp)"
+hit-dice: "5d10+25 (75 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+6 Dex, +1 dodge, +3 natural, +1 monk, +4 Wis), touch 22, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Jiang-Shi
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Humanoid)
-- **Hit Dice**: 5d10+25 (56 hp)
+- **Hit Dice**: 5d10+25 (75 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+6 Dex, +1 dodge, +3 natural, +1 monk, +4 Wis), touch 22, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Sewer Troll
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

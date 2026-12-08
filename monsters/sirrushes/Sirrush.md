@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "40d10+680 (900 hp)"
+hit-dice: "40d10+680 (1,080 hp)"
 initiative: "+23 (+15 Dex, +8 Superior Initiative)"
 speed: "90 ft."
 armor-class: "44 (+15 Dex, -1 size, +20 natural)"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Sirrush
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 40d10+680 (900 hp)
+- **Hit Dice**: 40d10+680 (1,080 hp)
 - **Initiative**: +23 (+15 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 90 ft.
 - **Armor Class**: 44 (+15 Dex, -1 size, +20 natural)

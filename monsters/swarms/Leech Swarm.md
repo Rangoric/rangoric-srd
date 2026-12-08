@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Aquatic", "Swarm"]
-hit-dice: "6d8+12 (39 hp)"
+hit-dice: "6d8+12 (60 hp)"
 initiative: "+4"
 speed: "5 ft. (1 square), swim 30 ft."
 armor-class: "18 (+4 Dex, +4 size), touch 18, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Leech Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic, Swarm)
-- **Hit Dice**: 6d8+12 (39 hp)
+- **Hit Dice**: 6d8+12 (60 hp)
 - **Initiative**: +4
 - **Speed**: 5 ft. (1 square), swim 30 ft.
 - **Armor Class**: 18 (+4 Dex, +4 size), touch 18, flat-footed 14

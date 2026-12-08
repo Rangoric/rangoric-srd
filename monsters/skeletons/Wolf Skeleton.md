@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d12 (13 hp)"
+hit-dice: "2d12 (24 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares)"
 armor-class: "15 (+3 Dex, +2 natural), touch 13, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Wolf Skeleton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d12 (13 hp)
+- **Hit Dice**: 2d12 (24 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 15 (+3 Dex, +2 natural), touch 13, flat-footed 12

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "5d8+8 (30 hp)"
+hit-dice: "5d8+8 (48 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+4 armor, –1 Dex, +6 natural), touch 9, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 5d8+8 (30 hp)
+- **Hit Dice**: 5d8+8 (48 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+4 armor, –1 Dex, +6 natural), touch 9, flat-footed 19

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "7d8 (31 hp)"
+hit-dice: "7d8 (56 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square), fly 40 ft. (good)"
 armor-class: "15 (+1 Dex, +4 size), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Mosquito Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 7d8 (31 hp)
+- **Hit Dice**: 7d8 (56 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square), fly 40 ft. (good)
 - **Armor Class**: 15 (+1 Dex, +4 size), touch 15, flat-footed 14

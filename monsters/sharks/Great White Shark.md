@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+6"
 speed: "swim 60 ft."
 armor-class: "19 (+2 Dex, +9 natural, –2 size), touch 10, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Great White Shark
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +6
 - **Speed**: swim 60 ft.
 - **Armor Class**: 19 (+2 Dex, +9 natural, –2 size), touch 10, flat-footed 17

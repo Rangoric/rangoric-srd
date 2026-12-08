@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/skeletons/Skeleton|Skeleton]]"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "9d12 (58 hp)"
+hit-dice: "9d12 (108 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+2 Dex., –1 size, +2 natural), touch 11, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Chimera Skeleton
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 9d12 (58 hp)
+- **Hit Dice**: 9d12 (108 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+2 Dex., –1 size, +2 natural), touch 11, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "6d8+5d10+93 (147 hp)"
+hit-dice: "6d8+5d10+93 (191 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+5 armor, +1 deflection, +3 Dex, +1 dodge, +5 natural, –1 size), touch 14, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Troll Render
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 6d8+5d10+93 (147 hp)
+- **Hit Dice**: 6d8+5d10+93 (191 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+5 armor, +1 deflection, +3 Dex, +1 dodge, +5 natural, –1 size), touch 14, flat-footed 20

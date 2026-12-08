@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+3 Dex, +6 natural), touch 13, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Soulbound Mannequin
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+3 Dex, +6 natural), touch 13, flat-footed 16

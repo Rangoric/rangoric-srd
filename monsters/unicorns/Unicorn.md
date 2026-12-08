@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "4d10+12 (34 hp)"
+hit-dice: "4d10+12 (52 hp)"
 initiative: "+3"
 speed: "60 ft. (12 squares)"
 armor-class: "15 (+3 Dex, +3 natural, –1 size; +2 deflection vs. evil), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Unicorn
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 4d10+12 (34 hp)
+- **Hit Dice**: 4d10+12 (52 hp)
 - **Initiative**: +3
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 15 (+3 Dex, +3 natural, –1 size; +2 deflection vs. evil), touch 12, flat-footed 12

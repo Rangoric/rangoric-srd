@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "2d8+5d10+33 (69 hp)"
+hit-dice: "2d8+5d10+33 (99 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+1 armor, +2 Dex, +6 natural), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Scale-Rider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 2d8+5d10+33 (69 hp)
+- **Hit Dice**: 2d8+5d10+33 (99 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+1 armor, +2 Dex, +6 natural), touch 12, flat-footed 17

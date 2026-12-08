@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Vermin"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "18 (+5 Dex, +1 natural, +2 size), touch 17, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Scarlet Spider
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 18 (+5 Dex, +1 natural, +2 size), touch 17, flat-footed 13

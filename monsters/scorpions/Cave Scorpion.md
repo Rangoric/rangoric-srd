@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+0"
 speed: "60 ft. (12 squares), climb 40 ft."
 armor-class: "12 (+2 natural), touch 10, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Cave Scorpion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +0
 - **Speed**: 60 ft. (12 squares), climb 40 ft.
 - **Armor Class**: 12 (+2 natural), touch 10, flat-footed 12

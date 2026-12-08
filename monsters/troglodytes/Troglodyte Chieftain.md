@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "8d8+2d12+46 (100 hp)"
+hit-dice: "8d8+2d12+46 (134 hp)"
 initiative: "+4"
 speed: "50 ft. (10 squares)"
 armor-class: "21 (+4 armor, +9 natural, –2 rage), touch 8, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Chieftain
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 8d8+2d12+46 (100 hp)
+- **Hit Dice**: 8d8+2d12+46 (134 hp)
 - **Initiative**: +4
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 21 (+4 armor, +9 natural, –2 rage), touch 8, flat-footed 21

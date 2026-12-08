@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Animal"
 subtypes: ["Swarm"]
-hit-dice: "3d8 (13 hp)"
+hit-dice: "3d8 (24 hp)"
 initiative: "+2"
 speed: "5 ft. (1 square), fly 40 ft. (good)"
 armor-class: "16 (+2 Dex, +4 size), touch 16, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-14
 # Bat Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Swarm)
-- **Hit Dice**: 3d8 (13 hp)
+- **Hit Dice**: 3d8 (24 hp)
 - **Initiative**: +2
 - **Speed**: 5 ft. (1 square), fly 40 ft. (good)
 - **Armor Class**: 16 (+2 Dex, +4 size), touch 16, flat-footed 14

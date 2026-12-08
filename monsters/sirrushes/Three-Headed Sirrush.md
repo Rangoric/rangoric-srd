@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/sirrushes/Sirrush|Sirrush]]"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "45d10+855 (1,102 hp)"
+hit-dice: "45d10+855 (1,305 hp)"
 initiative: "+25 (+17 Dex, +8 Superior Initiative)"
 speed: "120 ft."
 armor-class: "50 (+17 Dex, -1 size, +24 natural)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Three-Headed Sirrush
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 45d10+855 (1,102 hp)
+- **Hit Dice**: 45d10+855 (1,305 hp)
 - **Initiative**: +25 (+17 Dex, +8 [[rangoric-srd/epic/feats/Superior Initiative|Superior Initiative]])
 - **Speed**: 120 ft.
 - **Armor Class**: 50 (+17 Dex, -1 size, +24 natural)

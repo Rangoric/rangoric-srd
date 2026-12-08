@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/snakes/Viper Snake|Viper Snake]]"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "3d8 (13 hp)"
+hit-dice: "3d8 (24 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), climb 20 ft., swim 20 ft."
 armor-class: "15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Snake, Large Viper
 
 - Large Animal
-- **Hit Dice**: 3d8 (13 hp)
+- **Hit Dice**: 3d8 (24 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12

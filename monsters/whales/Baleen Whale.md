@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/whales/Whale|Whale]]"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "12d8+78 (132 hp)"
+hit-dice: "12d8+78 (174 hp)"
 initiative: "+1"
 speed: "Swim 40 ft. (8 squares)"
 armor-class: "16 (–4 size, +1 Dex, +9 natural), touch 7, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Baleen Whale
 
 - Gargantuan Animal
-- **Hit Dice**: 12d8+78 (132 hp)
+- **Hit Dice**: 12d8+78 (174 hp)
 - **Initiative**: +1
 - **Speed**: Swim 40 ft. (8 squares)
 - **Armor Class**: 16 (–4 size, +1 Dex, +9 natural), touch 7, flat-footed 15

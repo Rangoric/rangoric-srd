@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "9d8+2d10+84 (135 hp)"
+hit-dice: "9d8+2d10+84 (176 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+8 armor, +6 natural), touch 10, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Troglodyte Tyrant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 9d8+2d10+84 (135 hp)
+- **Hit Dice**: 9d8+2d10+84 (176 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+8 armor, +6 natural), touch 10, flat-footed 24

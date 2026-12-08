@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "9d8+18 (58 hp)"
+hit-dice: "9d8+18 (90 hp)"
 initiative: "+5"
 speed: "fly 40 ft. (good)"
 armor-class: "18 (+2 deflection, +5 Dex, +1 dodge), touch 18, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Greater Shadow
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 9d8+18 (58 hp)
+- **Hit Dice**: 9d8+18 (90 hp)
 - **Initiative**: +5
 - **Speed**: fly 40 ft. (good)
 - **Armor Class**: 18 (+2 deflection, +5 Dex, +1 dodge), touch 18, flat-footed 12

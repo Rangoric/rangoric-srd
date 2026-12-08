@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "6d8+4d12+110 (168 hp)"
+hit-dice: "6d8+4d12+110 (206 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+5 armor, +3 Dex, +5 natural, –2 rage, –1 size), touch 10, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Troll Berserker
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 6d8+4d12+110 (168 hp)
+- **Hit Dice**: 6d8+4d12+110 (206 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+5 armor, +3 Dex, +5 natural, –2 rage, –1 size), touch 10, flat-footed 17

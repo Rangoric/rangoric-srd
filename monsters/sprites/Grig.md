@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Fey"
-hit-dice: "1d6+1 (4 hp)"
+hit-dice: "1d6+1 (7 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), fly 40 ft. (average)"
 armor-class: "17 (+4 Dex, +1 dodge, +2 size), touch 17, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Grig
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 1d6+1 (4 hp)
+- **Hit Dice**: 1d6+1 (7 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (average)
 - **Armor Class**: 17 (+4 Dex, +1 dodge, +2 size), touch 17, flat-footed 12

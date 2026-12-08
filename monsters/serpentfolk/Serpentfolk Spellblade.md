@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+9d8+93 (160 hp)"
+hit-dice: "5d10+9d8+93 (215 hp)"
 initiative: "+10"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+7 armor, +1 deflection, +3 Dex, +1 dodge, +4 natural), touch 15, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Serpentfolk Spellblade
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+9d8+93 (160 hp)
+- **Hit Dice**: 5d10+9d8+93 (215 hp)
 - **Initiative**: +10
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+7 armor, +1 deflection, +3 Dex, +1 dodge, +4 natural), touch 15, flat-footed 22

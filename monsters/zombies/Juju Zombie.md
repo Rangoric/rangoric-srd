@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Augmented Human"]
-hit-dice: "2d8+3 (15 hp)"
+hit-dice: "2d8+3 (19 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 Dex, +1 dodge, +3 natural), touch 15, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Juju Zombie
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Augmented Human)
-- **Hit Dice**: 2d8+3 (15 hp)
+- **Hit Dice**: 2d8+3 (19 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 Dex, +1 dodge, +3 natural), touch 15, flat-footed 13

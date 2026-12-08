@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Vermin"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+3 Dex, +3 natural, +2 size), touch 15, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Greensting Scorpion
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+3 Dex, +3 natural, +2 size), touch 15, flat-footed 15

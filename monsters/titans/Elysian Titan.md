@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Extraplanar", "Good"]
-hit-dice: "21d10+294 (409 hp)"
+hit-dice: "21d10+294 (504 hp)"
 initiative: "+7"
 speed: "60 ft. (12 squares) (40 ft. in armor)"
 armor-class: "37 (+9 armor, +3 Dex, +23 natural, –8 size), touch 5, flat-footed 34"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Elysian Titan
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Extraplanar, Good)
-- **Hit Dice**: 21d10+294 (409 hp)
+- **Hit Dice**: 21d10+294 (504 hp)
 - **Initiative**: +7
 - **Speed**: 60 ft. (12 squares) (40 ft. in armor)
 - **Armor Class**: 37 (+9 armor, +3 Dex, +23 natural, –8 size), touch 5, flat-footed 34

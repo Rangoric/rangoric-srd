@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "5d10+10d8+110 (182 hp)"
+hit-dice: "5d10+10d8+110 (240 hp)"
 initiative: "+10"
 speed: "20 ft. (4 squares)"
 armor-class: "28 (+8 armor, +3 Dex, +4 natural, +3 shield), touch 13, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Serpentfolk High Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 5d10+10d8+110 (182 hp)
+- **Hit Dice**: 5d10+10d8+110 (240 hp)
 - **Initiative**: +10
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 28 (+8 armor, +3 Dex, +4 natural, +3 shield), touch 13, flat-footed 25
