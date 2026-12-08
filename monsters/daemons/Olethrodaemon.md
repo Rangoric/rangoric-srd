@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "20d10+260 (370 hp)"
+hit-dice: "20d10+260 (460 hp)"
 initiative: "+12"
 speed: "40 ft. (8 squares), burrow 50 ft."
 armor-class: "38 (+4 deflection, +8 Dex, +20 natural, –4 size), touch 18, flat-footed 30"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Olethrodaemon
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 20d10+260 (370 hp)
+- **Hit Dice**: 20d10+260 (460 hp)
 - **Initiative**: +12
 - **Speed**: 40 ft. (8 squares), burrow 50 ft.
 - **Armor Class**: 38 (+4 deflection, +8 Dex, +20 natural, –4 size), touch 18, flat-footed 30

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "5d8+10 (32 hp)"
+hit-dice: "5d8+10 (50 hp)"
 initiative: "+8"
 speed: "10 ft. (2 squares), fly 50 ft. (clumsy)"
 armor-class: "16 (+4 Dex, +1 dodge, +2 natural, –1 size), touch 14, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Pteranodon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 5d8+10 (32 hp)
+- **Hit Dice**: 5d8+10 (50 hp)
 - **Initiative**: +8
 - **Speed**: 10 ft. (2 squares), fly 50 ft. (clumsy)
 - **Armor Class**: 16 (+4 Dex, +1 dodge, +2 natural, –1 size), touch 14, flat-footed 11

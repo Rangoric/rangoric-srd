@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar", "Water"]
-hit-dice: "33d10+495 (676 hp)"
+hit-dice: "33d10+495 (825 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), swim 120 ft."
 armor-class: "46 (+4 deflection, +7 Dex, +15 natural, +12 profane, –2 size), touch 31, flat-footed 39"
@@ -14,7 +14,7 @@ cmd: "87 (89 vs. bull rush, 89 vs. disarm, can't be tripped)"
 attack: "Bite +48 melee (6d6+17/19–20 plus grab) or tentacle +48 melee (2d6+8/19–20 plus grab)"
 full-attack: "Bite +48 melee (6d6+17/19–20 plus grab) and 4 tentacles +43 melee (2d6+8/19–20 plus grab)"
 space-reach: "15 ft./15 ft. (30 ft. with tentacle)"
-special-attacks: "Breath weapon, command aquatic creature, constrict (2d6+25), fast swallow, poison, swallow whole (transformation, AC 17, 67 hp), spell-like abilities"
+special-attacks: "Breath weapon, command aquatic creature, constrict (2d6+25), fast swallow, poison, swallow whole (transformation, AC 17, 82 hp), spell-like abilities"
 special-qualities: "Regeneration 30 (deific or mythic), frightful presence (120 ft., +26 vs Will), unholy aura (+18), telepathy 300 ft., Abyssal resurrection, freedom of movement, compression, demon lord traits, damage reduction 20/cold iron, epic, and good, immunity to ability damage, ability drain, charm effects, compulsion effects, cold, death effects, electricity, energy drain, petrification and poison, resistance to acid 30 and fire 30, spell resistance 39"
 defenses: "Fort 47, Ref 34, Will 43"
 abilities: "Str 44, Dex 25, Con 40, Int 29, Wis 32, Cha 31"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Dagon
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar, Water)
-- **Hit Dice**: 33d10+495 (676 hp)
+- **Hit Dice**: 33d10+495 (825 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), swim 120 ft.
 - **Armor Class**: 46 (+4 deflection, +7 Dex, +15 natural, +12 profane, –2 size), touch 31, flat-footed 39
@@ -45,7 +45,7 @@ pi-review: 2026-11-23
 - **Attack**: Bite +48 melee (6d6+17/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tentacle +48 melee (2d6+8/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +48 melee (6d6+17/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 4 tentacles +43 melee (2d6+8/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./15 ft. (30 ft. with tentacle)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]], [[rangoric-srd/monsters/abilities/Command Aquatic Creature|command aquatic creature]], [[rangoric-srd/monsters/abilities/Constrict|constrict]] (2d6+25), [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (transformation, AC 17, 67 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]], [[rangoric-srd/monsters/abilities/Command Aquatic Creature|command aquatic creature]], [[rangoric-srd/monsters/abilities/Constrict|constrict]] (2d6+25), [[rangoric-srd/monsters/abilities/Fast Swallow|fast swallow]], [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (transformation, AC 17, 82 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Regeneration|Regeneration]] 30 (deific or mythic), [[rangoric-srd/monsters/abilities/Frightful Presence|frightful presence]] (120 ft., +26 vs Will), [[rangoric-srd/spells/Unholy Aura|unholy aura]] (+18), [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 300 ft., [[rangoric-srd/monsters/abilities/Abyssal Resurrection|Abyssal resurrection]], freedom of movement, [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Demon Lord Traits|demon lord traits]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 20/cold iron, epic, and good, immunity to ability damage, ability drain, charm effects, compulsion effects, cold, death effects, electricity, [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]], petrification and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 30 and fire 30, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 39
 - **Defenses**: Fort 47, Ref 34, Will 43
 - **Abilities**: Str 44, Dex 25, Con 40, Int 29, Wis 32, Cha 31

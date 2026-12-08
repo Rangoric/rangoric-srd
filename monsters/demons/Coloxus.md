@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "16d10+80 (168 hp)"
+hit-dice: "16d10+80 (240 hp)"
 initiative: "+13"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "26 (+9 Dex, +7 natural), touch 19, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Coloxus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 16d10+80 (168 hp)
+- **Hit Dice**: 16d10+80 (240 hp)
 - **Initiative**: +13
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 26 (+9 Dex, +7 natural), touch 19, flat-footed 17

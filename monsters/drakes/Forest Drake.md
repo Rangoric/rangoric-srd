@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
 subtypes: ["Earth"]
-hit-dice: "5d12+10 (42 hp)"
+hit-dice: "5d12+10 (70 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 60 ft. (average), swim 30 ft."
 armor-class: "17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Forest Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Earth)
-- **Hit Dice**: 5d12+10 (42 hp)
+- **Hit Dice**: 5d12+10 (70 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (average), swim 30 ft.
 - **Armor Class**: 17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15

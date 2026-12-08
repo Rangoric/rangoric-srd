@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/animated-objects/Animated Object|Animated Object]]"
 size: "Gargantuan"
 creature-type: "Construct"
-hit-dice: "10d10+60 (115 hp)"
+hit-dice: "10d10+60 (160 hp)"
 initiative: "–2"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (–2 Dex, +13 natural, –4 size), touch 4, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-12-01
 # Animated Object, Gargantuan
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 10d10+60 (115 hp)
+- **Hit Dice**: 10d10+60 (160 hp)
 - **Initiative**: –2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (–2 Dex, +13 natural, –4 size), touch 4, flat-footed 17

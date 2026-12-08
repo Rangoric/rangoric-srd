@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d8+3d10+12 (41 hp)"
+hit-dice: "3d8+3d10+12 (66 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 armor, +3 Dex, +3 natural), touch 13, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Bugbear Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d8+3d10+12 (41 hp)
+- **Hit Dice**: 3d8+3d10+12 (66 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 armor, +3 Dex, +3 natural), touch 13, flat-footed 17

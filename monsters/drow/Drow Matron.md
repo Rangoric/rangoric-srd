@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "15d8+30 (101 hp)"
+hit-dice: "15d8+30 (150 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "25 (+8 armor, +4 deflection, +2 Dex, +1 dodge), touch 17, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Drow Matron
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 15d8+30 (101 hp)
+- **Hit Dice**: 15d8+30 (150 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 25 (+8 armor, +4 deflection, +2 Dex, +1 dodge), touch 17, flat-footed 22

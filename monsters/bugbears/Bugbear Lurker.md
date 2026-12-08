@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "10d8+37 (81 hp)"
+hit-dice: "10d8+37 (117 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +4 Dex, +1 deflection, +2 natural), touch 15, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Bugbear Lurker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 10d8+37 (81 hp)
+- **Hit Dice**: 10d8+37 (117 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +4 Dex, +1 deflection, +2 natural), touch 15, flat-footed 17

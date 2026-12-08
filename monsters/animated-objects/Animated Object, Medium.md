@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/animated-objects/Animated Object|Animated Object]]"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "3d10+20 (36 hp)"
+hit-dice: "3d10+20 (50 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+4 natural), touch 10, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-12-01
 # Animated Object, Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 3d10+20 (36 hp)
+- **Hit Dice**: 3d10+20 (50 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+4 natural), touch 10, flat-footed 14

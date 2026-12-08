@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "17d10+119 (212 hp)"
+hit-dice: "17d10+119 (289 hp)"
 initiative: "+10"
 speed: "20 ft. (4 squares), fly 60 ft. (perfect)"
 armor-class: "33 (+6 Dex, +18 natural, –1 size), touch 15, flat-footed 27"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Belier Devil
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 17d10+119 (212 hp)
+- **Hit Dice**: 17d10+119 (289 hp)
 - **Initiative**: +10
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (perfect)
 - **Armor Class**: 33 (+6 Dex, +18 natural, –1 size), touch 15, flat-footed 27

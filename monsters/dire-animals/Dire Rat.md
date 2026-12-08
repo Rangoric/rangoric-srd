@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), climb 20 ft., swim 20 ft."
 armor-class: "14 (+3 Dex, +1 size), touch 14, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Rat
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), climb 20 ft., swim 20 ft.
 - **Armor Class**: 14 (+3 Dex, +1 size), touch 14, flat-footed 11

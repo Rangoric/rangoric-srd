@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "6d8+12 (39 hp)"
+hit-dice: "6d8+12 (60 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+3 armor, +3 Dex, +3 natural), touch 13, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Wikkawak
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 6d8+12 (39 hp)
+- **Hit Dice**: 6d8+12 (60 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+3 armor, +3 Dex, +3 natural), touch 13, flat-footed 16

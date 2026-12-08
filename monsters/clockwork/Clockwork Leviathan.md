@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "16d10+40 (128 hp)"
+hit-dice: "16d10+40 (200 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), swim 60 ft."
 armor-class: "28 (+4 Dex, +2 dodge, +14 natural, –2 size), touch 14, flat-footed 22"
@@ -14,7 +14,7 @@ cmd: "45 (can't be tripped)"
 attack: "Bite +25 melee (2d6+11 plus grab) or slam +25 melee (1d8+11 plus grab)"
 full-attack: "Bite +25 melee (2d6+11 plus grab) and 2 slam +25 melee (1d8+11 plus grab)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Breath weapon (60-ft. line, 12d8 fire damage, +8 vs Reflex, a miss halves, usable every 1d4 rounds, 3/day), grind, swallow whole (2d8+16 slashing damage plus 2d6 fire damage, AC 17, 12 hp)"
+special-attacks: "Breath weapon (60-ft. line, 12d8 fire damage, +8 vs Reflex, a miss halves, usable every 1d4 rounds, 3/day), grind, swallow whole (2d8+16 slashing damage plus 2d6 fire damage, AC 17, 20 hp)"
 special-qualities: "Darkvision 60 ft., low-light vision, swift reactions, winding, damage reduction 10/adamantine, immunity to fire, construct traits, vulnerable to electricity"
 defenses: "Fort 15, Ref 21, Will 15"
 abilities: "Str 33, Dex 18, Con —, Int —, Wis 11, Cha 1"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Leviathan
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 16d10+40 (128 hp)
+- **Hit Dice**: 16d10+40 (200 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), swim 60 ft.
 - **Armor Class**: 28 (+4 Dex, +2 dodge, +14 natural, –2 size), touch 14, flat-footed 22
@@ -45,7 +45,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +25 melee (2d6+11 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or slam +25 melee (1d8+11 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +25 melee (2d6+11 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 slam +25 melee (1d8+11 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (60-ft. line, 12d8 fire damage, +8 vs Reflex, a miss halves, usable every 1d4 rounds, 3/day), [[rangoric-srd/monsters/abilities/Grind (Clockwork Leviathan)|grind]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+16 slashing damage plus 2d6 fire damage, AC 17, 12 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (60-ft. line, 12d8 fire damage, +8 vs Reflex, a miss halves, usable every 1d4 rounds, 3/day), [[rangoric-srd/monsters/abilities/Grind (Clockwork Leviathan)|grind]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+16 slashing damage plus 2d6 fire damage, AC 17, 20 hp)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], swift reactions, winding, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]], vulnerable to electricity
 - **Defenses**: Fort 15, Ref 21, Will 15
 - **Abilities**: Str 33, Dex 18, Con —, Int —, Wis 11, Cha 1

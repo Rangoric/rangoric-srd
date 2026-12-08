@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "12d10+36 (105 hp)"
+hit-dice: "12d10+36 (156 hp)"
 initiative: "+9"
 speed: "60 ft. (12 squares)"
 armor-class: "25 (+3 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +1 natural, +2 Wis), touch 21, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Duergar Hammer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 12d10+36 (105 hp)
+- **Hit Dice**: 12d10+36 (156 hp)
 - **Initiative**: +9
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 25 (+3 armor, +1 deflection, +4 Dex, +1 dodge, +3 monk, +1 natural, +2 Wis), touch 21, flat-footed 20

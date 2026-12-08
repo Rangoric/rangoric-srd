@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Angel", "Aquatic", "Extraplanar", "Good"]
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "27 (+4 Dex, +13 natural; +4 deflection vs. evil), touch 14, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Angel, Monadic Deva
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Angel, Aquatic, Extraplanar, Good)
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 27 (+4 Dex, +13 natural; +4 deflection vs. evil), touch 14, flat-footed 23

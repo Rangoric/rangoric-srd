@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+6 natural, –1 size), touch 9, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Boar
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+6 natural, –1 size), touch 9, flat-footed 15

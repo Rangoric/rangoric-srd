@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Agathion", "Extraplanar", "Good"]
-hit-dice: "7d10+21 (59 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+4 armor, +3 Dex, +4 natural, +1 size), touch 14, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Vulpinal
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Agathion, Extraplanar, Good)
-- **Hit Dice**: 7d10+21 (59 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+4 armor, +3 Dex, +4 natural, +1 size), touch 14, flat-footed 19

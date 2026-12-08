@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Vermin"
-hit-dice: "1d8 (4 hp)"
+hit-dice: "1d8 (8 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # House Centipede
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 1d8 (4 hp)
+- **Hit Dice**: 1d8 (8 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14

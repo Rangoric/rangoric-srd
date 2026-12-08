@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Swarm"]
-hit-dice: "9d8–9 (31 hp)"
+hit-dice: "9d8–9 (63 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "18 (+4 Dex, +4 size), touch 18, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-14
 # Centipede Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Swarm)
-- **Hit Dice**: 9d8–9 (31 hp)
+- **Hit Dice**: 9d8–9 (63 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 18 (+4 Dex, +4 size), touch 18, flat-footed 14

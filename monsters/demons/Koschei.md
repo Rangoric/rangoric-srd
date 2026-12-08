@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Cold", "Demon", "Evil", "Extraplanar"]
-hit-dice: "31d10+434 (604 hp)"
+hit-dice: "31d10+434 (744 hp)"
 initiative: "+6"
 speed: "60 ft. (12 squares), climb 60 ft."
 armor-class: "44 (+4 deflection, +6 Dex, +14 natural, +12 profane, –2 size), touch 30, flat-footed 38"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Koschei
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Cold, Demon, Evil, Extraplanar)
-- **Hit Dice**: 31d10+434 (604 hp)
+- **Hit Dice**: 31d10+434 (744 hp)
 - **Initiative**: +6
 - **Speed**: 60 ft. (12 squares), climb 60 ft.
 - **Armor Class**: 44 (+4 deflection, +6 Dex, +14 natural, +12 profane, –2 size), touch 30, flat-footed 38

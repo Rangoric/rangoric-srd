@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), swim 40 ft."
 armor-class: "12 (+1 Dex, +1 size), touch 12, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Bogwiggle
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), swim 40 ft.
 - **Armor Class**: 12 (+1 Dex, +1 size), touch 12, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Aquatic", "Daemon", "Evil", "Extraplanar"]
-hit-dice: "11d10+77 (137 hp)"
+hit-dice: "11d10+77 (187 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), swim 50 ft."
 armor-class: "24 (+4 Dex, +10 natural), touch 14, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Piscodaemon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aquatic, Daemon, Evil, Extraplanar)
-- **Hit Dice**: 11d10+77 (137 hp)
+- **Hit Dice**: 11d10+77 (187 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), swim 50 ft.
 - **Armor Class**: 24 (+4 Dex, +10 natural), touch 14, flat-footed 20

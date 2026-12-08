@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "18d10+198 (297 hp)"
+hit-dice: "18d10+198 (378 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), fly 80 ft. (average)"
 armor-class: "36 (+7 armor, +7 Dex, +14 natural, –2 size), touch 15, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Nemesis Devil
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 18d10+198 (297 hp)
+- **Hit Dice**: 18d10+198 (378 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), fly 80 ft. (average)
 - **Armor Class**: 36 (+7 armor, +7 Dex, +14 natural, –2 size), touch 15, flat-footed 29

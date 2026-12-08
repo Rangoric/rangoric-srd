@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "6d8+15 (41 hp)"
+hit-dice: "6d8+15 (63 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "17 (+3 armor, +1 Dex, +3 natural), touch 11, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Swampseer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 6d8+15 (41 hp)
+- **Hit Dice**: 6d8+15 (63 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 17 (+3 armor, +1 Dex, +3 natural), touch 11, flat-footed 16

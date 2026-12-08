@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "8d10+20 (64 hp)"
+hit-dice: "8d10+20 (100 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+2 Dex, +2 dodge, +6 natural), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Soldier
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 8d10+20 (64 hp)
+- **Hit Dice**: 8d10+20 (100 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+2 Dex, +2 dodge, +6 natural), touch 14, flat-footed 16

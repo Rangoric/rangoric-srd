@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Div", "Evil", "Extraplanar"]
-hit-dice: "15d10+120 (202 hp)"
+hit-dice: "15d10+120 (270 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares)"
 armor-class: "32 (+5 Dex, +18 natural, –1 size), touch 14, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Sepid
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Div, Evil, Extraplanar)
-- **Hit Dice**: 15d10+120 (202 hp)
+- **Hit Dice**: 15d10+120 (270 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 32 (+5 Dex, +18 natural, –1 size), touch 14, flat-footed 27

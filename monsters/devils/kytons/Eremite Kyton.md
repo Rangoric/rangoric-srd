@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Kyton", "Lawful"]
-hit-dice: "20d10+200 (310 hp)"
+hit-dice: "20d10+200 (400 hp)"
 initiative: "+12"
 speed: "40 ft. (8 squares), fly 60 ft. (good)"
 armor-class: "38 (+8 Dex, +1 dodge, +19 natural), touch 19, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Eremite Kyton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Kyton, Lawful)
-- **Hit Dice**: 20d10+200 (310 hp)
+- **Hit Dice**: 20d10+200 (400 hp)
 - **Initiative**: +12
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (good)
 - **Armor Class**: 38 (+8 Dex, +1 dodge, +19 natural), touch 19, flat-footed 29

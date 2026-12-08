@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "12d10+120 (186 hp)"
+hit-dice: "12d10+120 (240 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "28 (+20 natural, –2 size), touch 8, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Glabrezu
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 12d10+120 (186 hp)
+- **Hit Dice**: 12d10+120 (240 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 28 (+20 natural, –2 size), touch 8, flat-footed 28

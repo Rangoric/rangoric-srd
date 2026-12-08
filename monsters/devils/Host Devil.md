@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "7d10+21 (59 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), fly 50 ft. (average)"
 armor-class: "23 (+4 Dex, +1 dodge, +8 natural), touch 15, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Host Devil
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 7d10+21 (59 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (average)
 - **Armor Class**: 23 (+4 Dex, +1 dodge, +8 natural), touch 15, flat-footed 18

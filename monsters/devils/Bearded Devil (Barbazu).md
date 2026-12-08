@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "6d10+24 (57 hp)"
+hit-dice: "6d10+24 (84 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+2 Dex, +7 natural), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Bearded Devil (Barbazu)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 6d10+24 (57 hp)
+- **Hit Dice**: 6d10+24 (84 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+2 Dex, +7 natural), touch 12, flat-footed 17

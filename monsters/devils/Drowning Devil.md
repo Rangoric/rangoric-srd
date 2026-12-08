@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "9d10+54 (103 hp)"
+hit-dice: "9d10+54 (144 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 30 ft. (average), swim 40 ft."
 armor-class: "21 (+7 Dex, +1 dodge, +4 natural, –1 size), touch 17, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Drowning Devil
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 9d10+54 (103 hp)
+- **Hit Dice**: 9d10+54 (144 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 30 ft. (average), swim 40 ft.
 - **Armor Class**: 21 (+7 Dex, +1 dodge, +4 natural, –1 size), touch 17, flat-footed 13

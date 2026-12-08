@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "2d10+8 (23 hp)"
+hit-dice: "2d10+8 (28 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+7 armor, –1 size), touch 9, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Duergar Sergeant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 2d10+8 (23 hp)
+- **Hit Dice**: 2d10+8 (28 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+7 armor, –1 size), touch 9, flat-footed 16

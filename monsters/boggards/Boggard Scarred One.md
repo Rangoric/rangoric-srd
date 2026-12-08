@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "3d8+4d12+42 (86 hp)"
+hit-dice: "3d8+4d12+42 (114 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "14 (+4 armor, –1 Dex, +3 natural, –2 rage), touch 7, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Scarred One
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 3d8+4d12+42 (86 hp)
+- **Hit Dice**: 3d8+4d12+42 (114 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 14 (+4 armor, –1 Dex, +3 natural, –2 rage), touch 7, flat-footed 14

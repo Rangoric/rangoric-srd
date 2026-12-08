@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "3d10 (16 hp)"
+hit-dice: "3d10 (30 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 50 ft. (perfect)"
 armor-class: "17 (+3 Dex, +1 dodge, +1 natural, +2 size), touch 16, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Imp
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 3d10 (16 hp)
+- **Hit Dice**: 3d10 (30 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (perfect)
 - **Armor Class**: 17 (+3 Dex, +1 dodge, +1 natural, +2 size), touch 16, flat-footed 13

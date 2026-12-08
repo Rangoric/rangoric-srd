@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "4d8+16 (34 hp)"
+hit-dice: "4d8+16 (48 hp)"
 initiative: "+6"
 speed: "60 ft. (12 squares)"
 armor-class: "15 (+2 Dex, +3 natural), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Deinonychus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 4d8+16 (34 hp)
+- **Hit Dice**: 4d8+16 (48 hp)
 - **Initiative**: +6
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 15 (+2 Dex, +3 natural), touch 12, flat-footed 13

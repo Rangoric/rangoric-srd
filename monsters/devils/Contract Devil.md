@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "13d10+65 (136 hp)"
+hit-dice: "13d10+65 (195 hp)"
 initiative: "+11"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+7 Dex, +1 dodge, +7 natural), touch 18, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Contract Devil
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 13d10+65 (136 hp)
+- **Hit Dice**: 13d10+65 (195 hp)
 - **Initiative**: +11
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+7 Dex, +1 dodge, +7 natural), touch 18, flat-footed 17

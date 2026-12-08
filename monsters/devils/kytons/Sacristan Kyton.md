@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Kyton", "Lawful"]
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+3 Dex, +9 natural), touch 13, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Sacristan Kyton
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Kyton, Lawful)
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+3 Dex, +9 natural), touch 13, flat-footed 19

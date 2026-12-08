@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Dragon"
 subtypes: ["Aquatic", "Water"]
-hit-dice: "4d12+8 (34 hp)"
+hit-dice: "4d12+8 (56 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 60 ft. (average), swim 30 ft."
 armor-class: "16 (+3 Dex, +3 natural), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # River Drake
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Aquatic, Water)
-- **Hit Dice**: 4d12+8 (34 hp)
+- **Hit Dice**: 4d12+8 (56 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (average), swim 30 ft.
 - **Armor Class**: 16 (+3 Dex, +3 natural), touch 13, flat-footed 13

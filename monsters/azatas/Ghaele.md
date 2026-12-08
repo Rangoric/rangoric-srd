@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Azata", "Chaotic", "Extraplanar", "Good", "Shapechanger"]
-hit-dice: "13d10+65 (136 hp)"
+hit-dice: "13d10+65 (195 hp)"
 initiative: "+5"
 speed: "50 ft. (10 squares), fly 150 ft. (perfect)"
 armor-class: "28 (+4 deflection, +1 Dex, +1 dodge, +12 natural), touch 16, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Ghaele
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Azata, Chaotic, Extraplanar, Good, Shapechanger)
-- **Hit Dice**: 13d10+65 (136 hp)
+- **Hit Dice**: 13d10+65 (195 hp)
 - **Initiative**: +5
 - **Speed**: 50 ft. (10 squares), fly 150 ft. (perfect)
 - **Armor Class**: 28 (+4 deflection, +1 Dex, +1 dodge, +12 natural), touch 16, flat-footed 26

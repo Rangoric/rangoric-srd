@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "10d8+16 (64 hp)"
+hit-dice: "10d8+16 (96 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+5 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural), touch 15, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Duergar Taskmaster
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 10d8+16 (64 hp)
+- **Hit Dice**: 10d8+16 (96 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+5 armor, +1 deflection, +3 Dex, +1 dodge, +1 natural), touch 15, flat-footed 17

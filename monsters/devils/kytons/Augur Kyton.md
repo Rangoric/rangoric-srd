@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Kyton", "Lawful"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), fly 50 ft. (perfect)"
 armor-class: "17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Augur Kyton
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Kyton, Lawful)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (perfect)
 - **Armor Class**: 17 (+3 Dex, +2 natural, +2 size), touch 15, flat-footed 14

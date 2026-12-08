@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "2d8+6 (18 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+2 armor, +4 Dex, +6 natural), touch 14, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Duergar Bombardier
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 2d8+6 (18 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+2 armor, +4 Dex, +6 natural), touch 14, flat-footed 18

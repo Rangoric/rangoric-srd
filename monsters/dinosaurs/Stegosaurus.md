@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "12d8+36 (90 hp)"
+hit-dice: "12d8+36 (132 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+2 Dex, +12 natural, –2 size), touch 10, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Stegosaurus
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 12d8+36 (90 hp)
+- **Hit Dice**: 12d8+36 (132 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+2 Dex, +12 natural, –2 size), touch 10, flat-footed 20

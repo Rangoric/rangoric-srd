@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/colossi/Colossus|Colossus]]"
 size: "Colossal"
 creature-type: "Construct"
-hit-dice: "96d10 (603 hp)"
+hit-dice: "96d10 (960 hp)"
 initiative: "-2 (Dex)"
 speed: "50 ft. (can’t run)"
 armor-class: "60 (-8 size, -2 Dex, +60 natural)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Iron Colossus
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 96d10 (603 hp)
+- **Hit Dice**: 96d10 (960 hp)
 - **Initiative**: -2 (Dex)
 - **Speed**: 50 ft. (can’t run)
 - **Armor Class**: 60 (-8 size, -2 Dex, +60 natural)

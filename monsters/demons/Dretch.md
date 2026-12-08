@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "2d10+7 (18 hp)"
+hit-dice: "2d10+7 (27 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "14 (+3 natural, +1 size), touch 11, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Dretch
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 2d10+7 (18 hp)
+- **Hit Dice**: 2d10+7 (27 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 14 (+3 natural, +1 size), touch 11, flat-footed 14

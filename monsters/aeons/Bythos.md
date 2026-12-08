@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Aeon", "Extraplanar"]
-hit-dice: "18d10+108 (207 hp)"
+hit-dice: "18d10+108 (288 hp)"
 initiative: "+8"
 speed: "fly 40 ft. (good)"
 armor-class: "31 (+4 deflection, +4 Dex, +1 dodge, +13 natural, –1 size), touch 18, flat-footed 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Bythos
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aeon, Extraplanar)
-- **Hit Dice**: 18d10+108 (207 hp)
+- **Hit Dice**: 18d10+108 (288 hp)
 - **Initiative**: +8
 - **Speed**: fly 40 ft. (good)
 - **Armor Class**: 31 (+4 deflection, +4 Dex, +1 dodge, +13 natural, –1 size), touch 18, flat-footed 26

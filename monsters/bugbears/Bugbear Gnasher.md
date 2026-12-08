@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d8+2d12+22 (53 hp)"
+hit-dice: "3d8+2d12+22 (70 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+6 armor, +4 Dex, +3 natural, –2 rage), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Bugbear Gnasher
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d8+2d12+22 (53 hp)
+- **Hit Dice**: 3d8+2d12+22 (70 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+6 armor, +4 Dex, +3 natural, –2 rage), touch 12, flat-footed 17

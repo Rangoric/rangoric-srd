@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Agathion", "Extraplanar", "Good"]
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+7"
 speed: "60 ft. (12 squares)"
 armor-class: "27 (+3 Dex, +1 dodge, +13 natural; +4 deflection vs. evil), touch 14, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Leonal
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Agathion, Extraplanar, Good)
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +7
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 27 (+3 Dex, +1 dodge, +13 natural; +4 deflection vs. evil), touch 14, flat-footed 23

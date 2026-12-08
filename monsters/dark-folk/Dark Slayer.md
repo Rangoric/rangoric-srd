@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Dark Folk"]
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+4 Dex, +1 size), touch 15, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Dark Slayer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dark Folk)
-- **Hit Dice**: 4d8+4 (22 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+4 Dex, +1 size), touch 15, flat-footed 11

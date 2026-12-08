@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Azata", "Chaotic", "Extraplanar", "Good", "Shapechanger"]
-hit-dice: "7d10+28 (66 hp)"
+hit-dice: "7d10+28 (98 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares), fly 100 ft. (perfect)"
 armor-class: "20 (+4 Dex, +6 natural), touch 14, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Bralani
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Azata, Chaotic, Extraplanar, Good, Shapechanger)
-- **Hit Dice**: 7d10+28 (66 hp)
+- **Hit Dice**: 7d10+28 (98 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares), fly 100 ft. (perfect)
 - **Armor Class**: 20 (+4 Dex, +6 natural), touch 14, flat-footed 16

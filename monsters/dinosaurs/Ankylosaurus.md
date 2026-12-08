@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "10d8+30 (75 hp)"
+hit-dice: "10d8+30 (110 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+14 natural, –2 size), touch 8, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ankylosaurus
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 10d8+30 (75 hp)
+- **Hit Dice**: 10d8+30 (110 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+14 natural, –2 size), touch 8, flat-footed 22

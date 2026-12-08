@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "12d8+24 (81 hp)"
+hit-dice: "12d8+24 (120 hp)"
 initiative: "+14"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+6 armor, +1 deflection, +5 Dex, +1 natural), touch 16, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Drow Poisoner
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 12d8+24 (81 hp)
+- **Hit Dice**: 12d8+24 (120 hp)
 - **Initiative**: +14
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+6 armor, +1 deflection, +5 Dex, +1 natural), touch 16, flat-footed 18

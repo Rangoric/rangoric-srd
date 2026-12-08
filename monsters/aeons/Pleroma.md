@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Aeon", "Extraplanar"]
-hit-dice: "24d10+192 (324 hp)"
+hit-dice: "24d10+192 (432 hp)"
 initiative: "+12"
 speed: "0 ft. (0 squares), fly 60 ft. (perfect)"
 armor-class: "36 (+6 deflection, +8 Dex, +1 dodge, +12 natural, –1 size), touch 24, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Pleroma
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aeon, Extraplanar)
-- **Hit Dice**: 24d10+192 (324 hp)
+- **Hit Dice**: 24d10+192 (432 hp)
 - **Initiative**: +12
 - **Speed**: 0 ft. (0 squares), fly 60 ft. (perfect)
 - **Armor Class**: 36 (+6 deflection, +8 Dex, +1 dodge, +12 natural, –1 size), touch 24, flat-footed 27

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Archon", "Extraplanar", "Good", "Lawful"]
-hit-dice: "3d10 (16 hp)"
+hit-dice: "3d10 (30 hp)"
 initiative: "+6"
 speed: "fly 50 ft. (perfect)"
 armor-class: "16 (+2 Dex, +1 dodge, +1 natural, +2 size), touch 15, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Harbinger Archon
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Archon, Extraplanar, Good, Lawful)
-- **Hit Dice**: 3d10 (16 hp)
+- **Hit Dice**: 3d10 (30 hp)
 - **Initiative**: +6
 - **Speed**: fly 50 ft. (perfect)
 - **Armor Class**: 16 (+2 Dex, +1 dodge, +1 natural, +2 size), touch 15, flat-footed 13

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), climb 10 ft."
 armor-class: "16 (+3 Dex, +4 natural, –1 size), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Wolverine
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), climb 10 ft.
 - **Armor Class**: 16 (+3 Dex, +4 natural, –1 size), touch 12, flat-footed 13

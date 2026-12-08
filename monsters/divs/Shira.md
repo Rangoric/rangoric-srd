@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Div", "Evil", "Extraplanar"]
-hit-dice: "12d10+84 (150 hp)"
+hit-dice: "12d10+84 (204 hp)"
 initiative: "+11"
 speed: "50 ft. (10 squares)"
 armor-class: "27 (+7 Dex, +11 natural, –1 size), touch 16, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Shira
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Div, Evil, Extraplanar)
-- **Hit Dice**: 12d10+84 (150 hp)
+- **Hit Dice**: 12d10+84 (204 hp)
 - **Initiative**: +11
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 27 (+7 Dex, +11 natural, –1 size), touch 16, flat-footed 20

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "17d10+153 (246 hp)"
+hit-dice: "17d10+153 (323 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares), climb 20 ft., fly 60 ft. (good)"
 armor-class: "31 (+4 Dex, +1 dodge, +20 natural, –4 size), touch 11, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Shemhazian
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 17d10+153 (246 hp)
+- **Hit Dice**: 17d10+153 (323 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares), climb 20 ft., fly 60 ft. (good)
 - **Armor Class**: 31 (+4 Dex, +1 dodge, +20 natural, –4 size), touch 11, flat-footed 26

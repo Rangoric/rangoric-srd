@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Native"]
-hit-dice: "9d10+54 (103 hp)"
+hit-dice: "9d10+54 (144 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), fly 60 ft. (average)"
 armor-class: "22 (+3 Dex, +1 dodge, +8 natural), touch 14, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Nabasu
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Native)
-- **Hit Dice**: 9d10+54 (103 hp)
+- **Hit Dice**: 9d10+54 (144 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (average)
 - **Armor Class**: 22 (+3 Dex, +1 dodge, +8 natural), touch 14, flat-footed 18

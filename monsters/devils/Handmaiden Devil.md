@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "15d10+105 (187 hp)"
+hit-dice: "15d10+105 (255 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), fly 60 ft. (average)"
 armor-class: "31 (+7 Dex, +14 natural), touch 17, flat-footed 24"
@@ -14,7 +14,7 @@ cmd: "39 (can't be tripped)"
 attack: "Claw +22 melee (2d8+7/19–20/×3) or tentacle +25 melee (1d6+3 plus grab)"
 full-attack: "2 claws +22 melee (2d8+7/19–20/×3) and 2 tentacles +20 melee (1d6+3 plus grab)"
 space-reach: "5 ft./5 ft. (10 ft. with tentacle)"
-special-attacks: "Tentacle cage (4d8+10 bludgeoning, AC 17, 18 hp), spell-like abilities"
+special-attacks: "Tentacle cage (4d8+10 bludgeoning, AC 17, 25 hp), spell-like abilities"
 special-qualities: "Darkvision 60 ft., true seeing, telepathy 100 ft., agile grappler, damage reduction 10/good, immunity to fire and poison, resistance to acid 10 and cold 10, spell resistance 25"
 defenses: "Fort 26, Ref 26, Will 20"
 abilities: "Str 24, Dex 25, Con 25, Int 22, Wis 21, Cha 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Handmaiden Devil
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 15d10+105 (187 hp)
+- **Hit Dice**: 15d10+105 (255 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), fly 60 ft. (average)
 - **Armor Class**: 31 (+7 Dex, +14 natural), touch 17, flat-footed 24
@@ -45,7 +45,7 @@ pi-review: 2026-11-23
 - **Attack**: Claw +22 melee (2d8+7/19–20/×3) or tentacle +25 melee (1d6+3 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: 2 claws +22 melee (2d8+7/19–20/×3) and 2 tentacles +20 melee (1d6+3 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 5 ft./5 ft. (10 ft. with tentacle)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Tentacle Cage|Tentacle cage]] (4d8+10 bludgeoning, AC 17, 18 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Tentacle Cage|Tentacle cage]] (4d8+10 bludgeoning, AC 17, 25 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., true seeing, [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Agile Grappler|agile grappler]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/good, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10 and cold 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 25
 - **Defenses**: Fort 26, Ref 26, Will 20
 - **Abilities**: Str 24, Dex 25, Con 25, Int 22, Wis 21, Cha 20
@@ -72,4 +72,4 @@ Handmaiden devils speak Celestial, Common, Draconic and Infernal.
 
 **[[rangoric-srd/monsters/abilities/Agile Grappler|Agile Grappler]] (Ex)**: A gylou does not gain the grappled condition if she grapples a foe.
 
-**[[rangoric-srd/monsters/abilities/Tentacle Cage|Tentacle Cage]] (Su)**: If a gylou successfully grapples a creature, she transfers that creature into her lower body's nest of cage-like tentacles. This works like swallow whole. The gylou's tentacles are AC 17 and have 18 hp for the purpose of an entrapped creature cutting itself out. A gylou's tendrils heal quickly, allowing her to use this ability 1 round after a creature cuts itself free.
+**[[rangoric-srd/monsters/abilities/Tentacle Cage|Tentacle Cage]] (Su)**: If a gylou successfully grapples a creature, she transfers that creature into her lower body's nest of cage-like tentacles. This works like swallow whole. The gylou's tentacles are AC 17 and have 25 hp for the purpose of an entrapped creature cutting itself out. A gylou's tendrils heal quickly, allowing her to use this ability 1 round after a creature cuts itself free.

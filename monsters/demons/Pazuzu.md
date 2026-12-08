@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Air", "Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "35d10+560 (752 hp)"
+hit-dice: "35d10+560 (910 hp)"
 initiative: "+13"
 speed: "60 ft. (12 squares), fly 150 ft. (perfect)"
 armor-class: "48 (+4 deflection, +9 Dex, +10 natural, +16 profane, –1 size), touch 38, flat-footed 39"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Pazuzu
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 35d10+560 (752 hp)
+- **Hit Dice**: 35d10+560 (910 hp)
 - **Initiative**: +13
 - **Speed**: 60 ft. (12 squares), fly 150 ft. (perfect)
 - **Armor Class**: 48 (+4 deflection, +9 Dex, +10 natural, +16 profane, –1 size), touch 38, flat-footed 39

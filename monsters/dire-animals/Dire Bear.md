@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "10d8+50 (95 hp)"
+hit-dice: "10d8+50 (130 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Bear
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 10d8+50 (95 hp)
+- **Hit Dice**: 10d8+50 (130 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 18 (+1 Dex, +8 natural, –1 size), touch 10, flat-footed 17

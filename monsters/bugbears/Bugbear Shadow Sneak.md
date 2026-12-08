@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "12d8+29 (82 hp)"
+hit-dice: "12d8+29 (125 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+4 armor, +1 deflection, +4 Dex, +1 dodge, +5 natural), touch 16, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Bugbear Shadow Sneak
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 12d8+29 (82 hp)
+- **Hit Dice**: 12d8+29 (125 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+4 armor, +1 deflection, +4 Dex, +1 dodge, +5 natural), touch 16, flat-footed 20

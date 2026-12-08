@@ -7,7 +7,7 @@ creature-type: "Outsider"
 subtypes:
   - "Air"
   - "Extraplanar"
-hit-dice: "7d8+7 (38 hp)"
+hit-dice: "7d8+7 (63 hp)"
 initiative: "+5"
 speed: "Fly 60 ft. (perfect) (12 squares)"
 armor-class: "21 (+5 Dex, +6 natural), touch 15, flat-footed 16"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Adult Arrowhawk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^air|Air]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 7d8+7 (38 hp)
+- **Hit Dice**: 7d8+7 (63 hp)
 - **Initiative**: +5
 - **Speed**: Fly 60 ft. (perfect) (12 squares)
 - **Armor Class**: 21 (+5 Dex, +6 natural), touch 15, flat-footed 16

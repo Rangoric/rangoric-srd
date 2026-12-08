@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Archon", "Extraplanar", "Good", "Lawful"]
-hit-dice: "9d10+63 (112 hp)"
+hit-dice: "9d10+63 (153 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), fly 90 ft. (good); 30 ft., fly 60 ft. in armor"
 armor-class: "29 (+9 armor, +1 Dex, +4 natural, +6 shield, –1 size; +2 deflection vs. evil), touch 10, flat-footed 28"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Shield Archon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Archon, Extraplanar, Good, Lawful)
-- **Hit Dice**: 9d10+63 (112 hp)
+- **Hit Dice**: 9d10+63 (153 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good); 30 ft., fly 60 ft. in armor
 - **Armor Class**: 29 (+9 armor, +1 Dex, +4 natural, +6 shield, –1 size; +2 deflection vs. evil), touch 10, flat-footed 28

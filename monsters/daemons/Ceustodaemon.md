@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Ceustodaemon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19

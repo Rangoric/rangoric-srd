@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
 subtypes: ["Fire"]
-hit-dice: "11d12+44 (115 hp)"
+hit-dice: "11d12+44 (176 hp)"
 initiative: "+7"
 speed: "20 ft. (4 squares), burrow (lava only) 30 ft., fly 60 ft. (average)"
 armor-class: "22 (+3 Dex, +10 natural, –1 size), touch 12, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Lava Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Fire)
-- **Hit Dice**: 11d12+44 (115 hp)
+- **Hit Dice**: 11d12+44 (176 hp)
 - **Initiative**: +7
 - **Speed**: 20 ft. (4 squares), burrow (lava only) 30 ft., fly 60 ft. (average)
 - **Armor Class**: 22 (+3 Dex, +10 natural, –1 size), touch 12, flat-footed 19

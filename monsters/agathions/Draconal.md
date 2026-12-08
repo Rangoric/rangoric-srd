@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Agathion", "Extraplanar", "Good"]
-hit-dice: "24d10+192 (324 hp)"
+hit-dice: "24d10+192 (432 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), fly 120 ft. (average)"
 armor-class: "36 (+2 Dex, +1 dodge, +6 insight, +18 natural, –1 size; +4 deflection vs. evil), touch 18, flat-footed 33"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Draconal
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Agathion, Extraplanar, Good)
-- **Hit Dice**: 24d10+192 (324 hp)
+- **Hit Dice**: 24d10+192 (432 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), fly 120 ft. (average)
 - **Armor Class**: 36 (+2 Dex, +1 dodge, +6 insight, +18 natural, –1 size; +4 deflection vs. evil), touch 18, flat-footed 33

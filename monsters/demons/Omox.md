@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Aquatic", "Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "13d10+91 (162 hp)"
+hit-dice: "13d10+91 (221 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), climb 20 ft., swim 80 ft."
 armor-class: "28 (+7 Dex, +1 dodge, +10 natural), touch 18, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Omox
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aquatic, Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 13d10+91 (162 hp)
+- **Hit Dice**: 13d10+91 (221 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), climb 20 ft., swim 80 ft.
 - **Armor Class**: 28 (+7 Dex, +1 dodge, +10 natural), touch 18, flat-footed 20

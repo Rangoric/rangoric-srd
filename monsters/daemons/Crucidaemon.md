@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "17d10+119 (212 hp)"
+hit-dice: "17d10+119 (289 hp)"
 initiative: "+9"
 speed: "50 ft. (10 squares)"
 armor-class: "29 (+5 Dex, +1 dodge, +13 natural), touch 16, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Crucidaemon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 17d10+119 (212 hp)
+- **Hit Dice**: 17d10+119 (289 hp)
 - **Initiative**: +9
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 29 (+5 Dex, +1 dodge, +13 natural), touch 16, flat-footed 23

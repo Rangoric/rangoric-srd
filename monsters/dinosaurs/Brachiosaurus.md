@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Animal"
-hit-dice: "18d8+90 (171 hp)"
+hit-dice: "18d8+90 (234 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+12 natural, –4 size), touch 6, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Brachiosaurus
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 18d8+90 (171 hp)
+- **Hit Dice**: 18d8+90 (234 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+12 natural, –4 size), touch 6, flat-footed 18

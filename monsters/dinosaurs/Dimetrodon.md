@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "4d8+16 (34 hp)"
+hit-dice: "4d8+16 (48 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Dimetrodon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 4d8+16 (34 hp)
+- **Hit Dice**: 4d8+16 (48 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+2 Dex, +3 natural, –1 size), touch 11, flat-footed 12

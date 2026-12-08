@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/devastation-vermin/Devastation Vermin|Devastation Vermin]]"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "128d8+2,304 (2,880 hp)"
+hit-dice: "128d8+2,304 (3,328 hp)"
 initiative: "+10 (Dex)"
 speed: "70 ft."
 armor-class: "72 (-8 size, +10 Dex, +60 natural)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Devastation Beetle
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities|Vermin]]
-- **Hit Dice**: 128d8+2,304 (2,880 hp)
+- **Hit Dice**: 128d8+2,304 (3,328 hp)
 - **Initiative**: +10 (Dex)
 - **Speed**: 70 ft.
 - **Armor Class**: 72 (-8 size, +10 Dex, +60 natural)

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "9d8+24 (64 hp)"
+hit-dice: "9d8+24 (96 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+5 armor, +3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Bugbear Cultist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 9d8+24 (64 hp)
+- **Hit Dice**: 9d8+24 (96 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+5 armor, +3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 18

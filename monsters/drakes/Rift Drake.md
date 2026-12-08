@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
 subtypes: ["Earth"]
-hit-dice: "11d12+55 (126 hp)"
+hit-dice: "11d12+55 (187 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), climb 20 ft., fly 60 ft. (average)"
 armor-class: "23 (+3 Dex, +11 natural, –1 size), touch 12, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Rift Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Earth)
-- **Hit Dice**: 11d12+55 (126 hp)
+- **Hit Dice**: 11d12+55 (187 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), climb 20 ft., fly 60 ft. (average)
 - **Armor Class**: 23 (+3 Dex, +11 natural, –1 size), touch 12, flat-footed 20

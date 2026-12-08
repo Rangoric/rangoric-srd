@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/animated-objects/Animated Object|Animated Object]]"
 size: "Tiny"
 creature-type: "Construct"
-hit-dice: "1d10 (5 hp)"
+hit-dice: "1d10 (10 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+2 Dex, +4 natural, +2 size), touch 14, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-12-01
 # Animated Object, Tiny
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 1d10 (5 hp)
+- **Hit Dice**: 1d10 (10 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+2 Dex, +4 natural, +2 size), touch 14, flat-footed 16

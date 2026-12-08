@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/animated-objects/Animated Object|Animated Object]]"
 size: "Huge"
 creature-type: "Construct"
-hit-dice: "7d10+40 (78 hp)"
+hit-dice: "7d10+40 (110 hp)"
 initiative: "–2"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (–2 Dex, +9 natural, –2 size), touch 6, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-12-01
 # Animated Object, Huge
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 7d10+40 (78 hp)
+- **Hit Dice**: 7d10+40 (110 hp)
 - **Initiative**: –2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (–2 Dex, +9 natural, –2 size), touch 6, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Angel", "Extraplanar", "Good"]
-hit-dice: "22d10+242 (363 hp)"
+hit-dice: "22d10+242 (462 hp)"
 initiative: "+9"
 speed: "50 ft. (10 squares), fly 150 ft. (good); 35 ft., fly 100 ft. (good) in armor"
 armor-class: "44 (+14 armor, +1 Dex, +1 dodge, +19 natural, –1 size; +4 deflection vs. evil), touch 11, flat-footed 42"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Angel, Solar
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Angel, Extraplanar, Good)
-- **Hit Dice**: 22d10+242 (363 hp)
+- **Hit Dice**: 22d10+242 (462 hp)
 - **Initiative**: +9
 - **Speed**: 50 ft. (10 squares), fly 150 ft. (good); 35 ft., fly 100 ft. (good) in armor
 - **Armor Class**: 44 (+14 armor, +1 Dex, +1 dodge, +19 natural, –1 size; +4 deflection vs. evil), touch 11, flat-footed 42

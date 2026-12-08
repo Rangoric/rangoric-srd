@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
 subtypes: ["Cold"]
-hit-dice: "8d12+32 (84 hp)"
+hit-dice: "8d12+32 (128 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), burrow 20 ft. (snow only), fly 60 ft. (average)"
 armor-class: "20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Frost Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Cold)
-- **Hit Dice**: 8d12+32 (84 hp)
+- **Hit Dice**: 8d12+32 (128 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), burrow 20 ft. (snow only), fly 60 ft. (average)
 - **Armor Class**: 20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19

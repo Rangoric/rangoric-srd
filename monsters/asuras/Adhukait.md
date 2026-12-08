@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Asura", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "9d10+27 (76 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+3 Dex, +1 dodge, +6 natural), touch 14, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Adhukait
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Asura, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 9d10+27 (76 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+3 Dex, +1 dodge, +6 natural), touch 14, flat-footed 16

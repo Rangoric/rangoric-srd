@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "10d10+70 (125 hp)"
+hit-dice: "10d10+70 (170 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+1 Dex, +14 natural), touch 11, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Kalavakus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 10d10+70 (125 hp)
+- **Hit Dice**: 10d10+70 (170 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+1 Dex, +14 natural), touch 11, flat-footed 24

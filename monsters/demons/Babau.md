@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "7d10+35 (73 hp)"
+hit-dice: "7d10+35 (105 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+1 Dex, +8 natural), touch 11, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Babau
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 7d10+35 (73 hp)
+- **Hit Dice**: 7d10+35 (105 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+1 Dex, +8 natural), touch 11, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/animated-objects/Animated Object|Animated Object]]"
 size: "Colossal"
 creature-type: "Construct"
-hit-dice: "13d10+80 (151 hp)"
+hit-dice: "13d10+80 (210 hp)"
 initiative: "–2"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (–2 Dex, +18 natural, –8 size), touch 0, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-12-01
 # Animated Object, Colossal
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 13d10+80 (151 hp)
+- **Hit Dice**: 13d10+80 (210 hp)
 - **Initiative**: –2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (–2 Dex, +18 natural, –8 size), touch 0, flat-footed 18

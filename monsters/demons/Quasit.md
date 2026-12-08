@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "3d10 (16 hp)"
+hit-dice: "3d10 (30 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), fly 50 ft. (perfect)"
 armor-class: "16 (+2 Dex, +2 natural, +2 size), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Quasit
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 3d10 (16 hp)
+- **Hit Dice**: 3d10 (30 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (perfect)
 - **Armor Class**: 16 (+2 Dex, +2 natural, +2 size), touch 14, flat-footed 14

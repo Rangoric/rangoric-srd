@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "5d8+10 (32 hp)"
+hit-dice: "5d8+10 (50 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Weasel
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 5d8+10 (32 hp)
+- **Hit Dice**: 5d8+10 (50 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14

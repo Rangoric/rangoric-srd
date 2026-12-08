@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
 subtypes: ["Behemoth", "Earth"]
-hit-dice: "25d10+200 (337 hp)"
+hit-dice: "25d10+200 (450 hp)"
 initiative: "–2"
 speed: "30 ft. (6 squares), burrow 30 ft."
 armor-class: "35 (–2 Dex, +35 natural, –8 size), touch 0, flat-footed 35"
@@ -14,7 +14,7 @@ cmd: "57 (59 vs. bull rush, overrun, or sunder, 51 vs. trip)"
 attack: "Bite +38 melee (4d6+16 plus grab) or gore +38 melee (4d6+16) or stomps +28 melee (2d8+8 plus trip) or rocks +15 ranged (3d6+24 plus stun)"
 full-attack: "Bite +33 melee (4d6+16 plus grab) and gore +33 melee (4d6+16) and 2 stomps +28 melee (2d8+8 plus trip); or 4 rocks +15 ranged (3d6+24 plus stun)"
 space-reach: "30 ft./20 ft."
-special-attacks: "Fast swallow, mighty roar, rock spitting, ruinous, swallow whole (4d6+24 bludgeoning and 4d6 fire damage, AC 27, 33 hp), trample (2d8+24, +28 vs Reflex), spell-like abilities"
+special-attacks: "Fast swallow, mighty roar, rock spitting, ruinous, swallow whole (4d6+24 bludgeoning and 4d6 fire damage, AC 27, 45 hp), trample (2d8+24, +28 vs Reflex), spell-like abilities"
 special-qualities: "Blindsense 60 ft., darkvision 60 ft., tremorsense 60 ft., regeneration 20 (miracle or wish), unstoppable, damage reduction 15/epic, immunity to ability damage, acid, aging, bleed, disease, energy drain, fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison and polymorph, spell resistance 29, vulnerable to miracles and wishes"
 defenses: "Fort 32, Ref 22, Will 22"
 abilities: "Str 43, Dex 6, Con 26, Int 3, Wis 14, Cha 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Thunder Behemoth
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Behemoth, Earth)
-- **Hit Dice**: 25d10+200 (337 hp)
+- **Hit Dice**: 25d10+200 (450 hp)
 - **Initiative**: –2
 - **Speed**: 30 ft. (6 squares), burrow 30 ft.
 - **Armor Class**: 35 (–2 Dex, +35 natural, –8 size), touch 0, flat-footed 35
@@ -45,7 +45,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +38 melee (4d6+16 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or gore +38 melee (4d6+16) or stomps +28 melee (2d8+8 plus [[rangoric-srd/monsters/abilities/Trip|trip]]) or rocks +15 ranged (3d6+24 plus stun)
 - **Full Attack**: Bite +33 melee (4d6+16 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and gore +33 melee (4d6+16) and 2 stomps +28 melee (2d8+8 plus [[rangoric-srd/monsters/abilities/Trip|trip]]); or 4 rocks +15 ranged (3d6+24 plus stun)
 - **Space/Reach**: 30 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Fast Swallow|Fast swallow]], [[rangoric-srd/monsters/abilities/Mighty Roar|mighty roar]], [[rangoric-srd/monsters/abilities/Rock Spitting|rock spitting]], [[rangoric-srd/monsters/abilities/Ruinous|ruinous]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+24 bludgeoning and 4d6 fire damage, AC 27, 33 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (2d8+24, +28 vs Reflex), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Fast Swallow|Fast swallow]], [[rangoric-srd/monsters/abilities/Mighty Roar|mighty roar]], [[rangoric-srd/monsters/abilities/Rock Spitting|rock spitting]], [[rangoric-srd/monsters/abilities/Ruinous|ruinous]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+24 bludgeoning and 4d6 fire damage, AC 27, 45 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (2d8+24, +28 vs Reflex), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]] 60 ft., [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 20 (miracle or wish), [[rangoric-srd/monsters/abilities/Unstoppable|unstoppable]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/epic, immunity to ability damage, acid, aging, bleed, disease, [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]], fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison and polymorph, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 29, [[rangoric-srd/monsters/abilities/Vulnerable to Miracles and Wishes|vulnerable to miracles and wishes]]
 - **Defenses**: Fort 32, Ref 22, Will 22
 - **Abilities**: Str 43, Dex 6, Con 26, Int 3, Wis 14, Cha 15

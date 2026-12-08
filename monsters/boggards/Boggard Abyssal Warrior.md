@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "3d8+7d10+47 (98 hp)"
+hit-dice: "3d8+7d10+47 (141 hp)"
 initiative: "+4"
 speed: "15 ft. (3 squares), swim 30 ft."
 armor-class: "20 (+7 armor, +3 natural), touch 10, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Abyssal Warrior
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 3d8+7d10+47 (98 hp)
+- **Hit Dice**: 3d8+7d10+47 (141 hp)
 - **Initiative**: +4
 - **Speed**: 15 ft. (3 squares), swim 30 ft.
 - **Armor Class**: 20 (+7 armor, +3 natural), touch 10, flat-footed 20

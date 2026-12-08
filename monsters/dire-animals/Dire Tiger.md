@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "14d8+42 (105 hp)"
+hit-dice: "14d8+42 (154 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-14
 # Dire Tiger
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 14d8+42 (105 hp)
+- **Hit Dice**: 14d8+42 (154 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+2 Dex, +6 natural, –1 size), touch 11, flat-footed 15

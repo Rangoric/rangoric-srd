@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "15d10+90 (172 hp)"
+hit-dice: "15d10+90 (240 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "27 (+3 Dex, +1 dodge, +13 natural), touch 14, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Thanadaemon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 15d10+90 (172 hp)
+- **Hit Dice**: 15d10+90 (240 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 27 (+3 Dex, +1 dodge, +13 natural), touch 14, flat-footed 23

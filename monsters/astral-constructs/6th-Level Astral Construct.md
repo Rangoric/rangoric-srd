@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/astral-constructs/Astral Construct (Monster)|Astral Construct (Monster)]]"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "25 (+1 Dex, +15 natural, -1 size), touch 10, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # 6th-Level Astral Construct
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 25 (+1 Dex, +15 natural, -1 size), touch 10, flat-footed 24

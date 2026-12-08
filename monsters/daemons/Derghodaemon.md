@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "14d10+84 (161 hp)"
+hit-dice: "14d10+84 (224 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "27 (+5 Dex, +13 natural, –1 size), touch 14, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Derghodaemon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 14d10+84 (161 hp)
+- **Hit Dice**: 14d10+84 (224 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 27 (+5 Dex, +13 natural, –1 size), touch 14, flat-footed 22

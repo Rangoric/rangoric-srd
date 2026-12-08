@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Devil", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 50 ft. (good)"
 armor-class: "23 (+6 Dex, +1 dodge, +6 natural), touch 17, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Erinyes
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Devil, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (good)
 - **Armor Class**: 23 (+6 Dex, +1 dodge, +6 natural), touch 17, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "3d8+5d10+32 (72 hp)"
+hit-dice: "3d8+5d10+32 (106 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "22 (+6 armor, +1 Dex, +3 natural, +2 shield), touch 11, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 3d8+5d10+32 (72 hp)
+- **Hit Dice**: 3d8+5d10+32 (106 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 22 (+6 armor, +1 Dex, +3 natural, +2 shield), touch 11, flat-footed 21

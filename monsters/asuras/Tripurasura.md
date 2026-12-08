@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Asura", "Evil", "Extraplanar", "Lawful"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+2 Dex, +1 dodge, +1 insight, +2 size), touch 16, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Tripurasura
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Asura, Evil, Extraplanar, Lawful)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+2 Dex, +1 dodge, +1 insight, +2 size), touch 16, flat-footed 13

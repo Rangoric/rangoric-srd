@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Outsider"
 subtypes: ["Div", "Evil", "Extraplanar"]
-hit-dice: "24d10+240 (372 hp)"
+hit-dice: "24d10+240 (480 hp)"
 initiative: "+12"
 speed: "50 ft. (10 squares), fly 120 ft. (good)"
 armor-class: "38 (+13 armor, +4 Dex, +15 natural, –4 size), touch 10, flat-footed 34"
@@ -14,7 +14,7 @@ cmd: "58"
 attack: "Bite +32 melee (2d8+12 plus grab/19–20) or claw +32 melee (2d6+12) or tail slap +35 melee (2d10+6)"
 full-attack: "Bite +32 melee (2d8+12 plus grab/19–20) and 2 claws +32 melee (2d6+12) and tail slap +30 melee (2d10+6)"
 space-reach: "20 ft./20 ft. (25 ft. with tail)"
-special-attacks: "Create ghul, rend (2 claws, 2d6+18), shake faith, swallow whole (6d6+18 plus 4d6 energy damage, AC 25, 37 hp), torturous gullet, trample (2d8+18, +24 vs Reflex), spell-like abilities"
+special-attacks: "Create ghul, rend (2 claws, 2d6+18), shake faith, swallow whole (6d6+18 plus 4d6 energy damage, AC 25, 48 hp), torturous gullet, trample (2d8+18, +24 vs Reflex), spell-like abilities"
 special-qualities: "Darkvision 60 ft., see in darkness, true seeing, hopelessness (30 ft., +20 vs Will), telepathy 100 ft., armor training 4, damage reduction 15/cold iron and good, immunity to fire and poison, resistance to acid 10 and electricity 10, spell resistance 31"
 defenses: "Fort 28, Ref 32, Will 31"
 abilities: "Str 35, Dex 26, Con 30, Int 19, Wis 24, Cha 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Akvan
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Div, Evil, Extraplanar)
-- **Hit Dice**: 24d10+240 (372 hp)
+- **Hit Dice**: 24d10+240 (480 hp)
 - **Initiative**: +12
 - **Speed**: 50 ft. (10 squares), fly 120 ft. (good)
 - **Armor Class**: 38 (+13 armor, +4 Dex, +15 natural, –4 size), touch 10, flat-footed 34
@@ -44,7 +44,7 @@ pi-review: 2026-11-23
 - **Attack**: Bite +32 melee (2d8+12 plus grab/19–20) or claw +32 melee (2d6+12) or tail slap +35 melee (2d10+6)
 - **Full Attack**: Bite +32 melee (2d8+12 plus grab/19–20) and 2 claws +32 melee (2d6+12) and tail slap +30 melee (2d10+6)
 - **Space/Reach**: 20 ft./20 ft. (25 ft. with tail)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Create Ghul|Create ghul]], [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 2d6+18), [[rangoric-srd/monsters/abilities/Shake Faith|shake faith]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6+18 plus 4d6 energy damage, AC 25, 37 hp), [[rangoric-srd/monsters/abilities/Torturous Gullet|torturous gullet]], [[rangoric-srd/monsters/abilities/Trample|trample]] (2d8+18, +24 vs Reflex), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Create Ghul|Create ghul]], [[rangoric-srd/monsters/abilities/Rend|rend]] (2 claws, 2d6+18), [[rangoric-srd/monsters/abilities/Shake Faith|shake faith]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6+18 plus 4d6 energy damage, AC 25, 48 hp), [[rangoric-srd/monsters/abilities/Torturous Gullet|torturous gullet]], [[rangoric-srd/monsters/abilities/Trample|trample]] (2d8+18, +24 vs Reflex), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/See in Darkness|see in darkness]], true seeing, hopelessness (30 ft., +20 vs Will), [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Armor Training|armor training]] 4, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/cold iron and good, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10 and electricity 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 31
 - **Defenses**: Fort 28, Ref 32, Will 31
 - **Abilities**: Str 35, Dex 26, Con 30, Int 19, Wis 24, Cha 27

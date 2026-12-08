@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "3d10+3 (19 hp)"
+hit-dice: "3d10+3 (33 hp)"
 initiative: "+4"
 speed: "5 ft. (1 square), fly 50 ft. (perfect)"
 armor-class: "16 (+4 natural, +2 size), touch 12, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Cacodaemon
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 3d10+3 (19 hp)
+- **Hit Dice**: 3d10+3 (33 hp)
 - **Initiative**: +4
 - **Speed**: 5 ft. (1 square), fly 50 ft. (perfect)
 - **Armor Class**: 16 (+4 natural, +2 size), touch 12, flat-footed 16

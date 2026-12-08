@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Aquatic", "Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "10d10+90 (145 hp)"
+hit-dice: "10d10+90 (190 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "25 (+16 natural, –1 size), touch 9, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Hezrou
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Aquatic, Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 10d10+90 (145 hp)
+- **Hit Dice**: 10d10+90 (190 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 25 (+16 natural, –1 size), touch 9, flat-footed 25

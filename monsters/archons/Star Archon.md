@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Archon", "Extraplanar", "Good", "Lawful"]
-hit-dice: "19d10+190 (294 hp)"
+hit-dice: "19d10+190 (380 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares), fly 120 ft. (good); 30 ft. (fly 90 ft.) in armor"
 armor-class: "34 (+9 armor, +1 Dex, +1 dodge, +12 natural, +2 shield, –1 size; +2 deflection vs. evil), touch 11, flat-footed 32"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Star Archon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Archon, Extraplanar, Good, Lawful)
-- **Hit Dice**: 19d10+190 (294 hp)
+- **Hit Dice**: 19d10+190 (380 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares), fly 120 ft. (good); 30 ft. (fly 90 ft.) in armor
 - **Armor Class**: 34 (+9 armor, +1 Dex, +1 dodge, +12 natural, +2 shield, –1 size; +2 deflection vs. evil), touch 11, flat-footed 32

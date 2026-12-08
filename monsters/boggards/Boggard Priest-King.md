@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Boggard"]
-hit-dice: "13d8+62 (120 hp)"
+hit-dice: "13d8+62 (166 hp)"
 initiative: "+3"
 speed: "15 ft. (3 squares), swim 30 ft."
 armor-class: "20 (+6 armor, –1 Dex, +4 natural, +1 shield), touch 9, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Boggard Priest-King
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Boggard)
-- **Hit Dice**: 13d8+62 (120 hp)
+- **Hit Dice**: 13d8+62 (166 hp)
 - **Initiative**: +3
 - **Speed**: 15 ft. (3 squares), swim 30 ft.
 - **Armor Class**: 20 (+6 armor, –1 Dex, +4 natural, +1 shield), touch 9, flat-footed 20

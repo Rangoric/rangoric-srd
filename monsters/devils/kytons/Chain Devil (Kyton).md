@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Kyton", "Lawful"]
-hit-dice: "8d10+16 (60 hp)"
+hit-dice: "8d10+16 (96 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +3 Dex, +4 natural), touch 13, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Chain Devil (Kyton)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Kyton, Lawful)
-- **Hit Dice**: 8d10+16 (60 hp)
+- **Hit Dice**: 8d10+16 (96 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +3 Dex, +4 natural), touch 13, flat-footed 18

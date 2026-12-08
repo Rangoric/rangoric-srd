@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/devastation-vermin/Devastation Vermin|Devastation Vermin]]"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "128d8+1,280 (1,856 hp)"
+hit-dice: "128d8+1,280 (2,304 hp)"
 initiative: "+14 (Dex)"
 speed: "60 ft., climb 40 ft. (80 ft., climb 40 ft.)"
 armor-class: "58 (-8 size, +14 Dex, +42 natural)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Devastation Spider
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 128d8+1,280 (1,856 hp)
+- **Hit Dice**: 128d8+1,280 (2,304 hp)
 - **Initiative**: +14 (Dex)
 - **Speed**: 60 ft., climb 40 ft. (80 ft., climb 40 ft.)
 - **Armor Class**: 58 (-8 size, +14 Dex, +42 natural)

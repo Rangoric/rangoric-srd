@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "28d10+60 (214 hp)"
+hit-dice: "28d10+60 (340 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares)"
 armor-class: "35 (+5 Dex, +2 dodge, +22 natural, –4 size), touch 13, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Goliath
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 28d10+60 (214 hp)
+- **Hit Dice**: 28d10+60 (340 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 35 (+5 Dex, +2 dodge, +22 natural, –4 size), touch 13, flat-footed 28
@@ -67,7 +67,7 @@ The clockwork goliath towers over most creatures and buildings; standing at a he
 
 **[[rangoric-srd/monsters/abilities/Cannon|Cannon]] (Ex)**: One of a goliath's arms ends in a cannon. The goliath may use this as one of its four slam attacks, or it can use it to fire cannonballs. A cannon has a range increment of 100 feet, and deals 6d6 points of bludgeoning and piercing damage on a hit with a ×4 critical modifier. A clockwork goliath's cannon can hold up to 12 cannonballs—reloading a single cannonball is a standard action.
 
-**[[rangoric-srd/monsters/abilities/Self-Destruction (Clockwork Goliath)|Self-Destruction]] (Su)**: When a goliath's hit points are reduced to 10% its total (21 hp for most clockwork goliaths) or less but still above 0, it self-destructs on its next turn, bursting in an explosion of metal scraps and steam that deals 12d6 points of slashing damage plus 12d6 points of fire damage to all creatures within a 20-foot-radius burst. The explosion attacks at +14 vs Reflex, and a miss halves the damage. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Self-Destruction (Clockwork Goliath)|Self-Destruction]] (Su)**: When a goliath's hit points are reduced to 10% its total (34 hp for most clockwork goliaths) or less but still above 0, it self-destructs on its next turn, bursting in an explosion of metal scraps and steam that deals 12d6 points of slashing damage plus 12d6 points of fire damage to all creatures within a 20-foot-radius burst. The explosion attacks at +14 vs Reflex, and a miss halves the damage. The attack bonus is Constitution-based.
 
 ### Construction
 

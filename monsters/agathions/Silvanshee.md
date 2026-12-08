@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Agathion", "Extraplanar", "Good"]
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 90 ft. (good)"
 armor-class: "15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Silvanshee
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Agathion, Extraplanar, Good)
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 90 ft. (good)
 - **Armor Class**: 15 (+2 Dex, +1 natural, +2 size), touch 14, flat-footed 13

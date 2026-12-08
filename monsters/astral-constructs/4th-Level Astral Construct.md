@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/astral-constructs/Astral Construct (Monster)|Astral Construct (Monster)]]"
 size: "Medium"
 creature-type: "Construct"
-hit-dice: "5d10+20 (47 hp)"
+hit-dice: "5d10+20 (70 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "22 (+2 Dex, +10 natural), touch 12, flatfooted 20"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # 4th-Level Astral Construct
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 5d10+20 (47 hp)
+- **Hit Dice**: 5d10+20 (70 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 22 (+2 Dex, +10 natural), touch 12, flatfooted 20

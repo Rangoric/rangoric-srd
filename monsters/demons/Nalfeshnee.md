@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demon", "Evil", "Extraplanar"]
-hit-dice: "14d10+126 (203 hp)"
+hit-dice: "14d10+126 (266 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 40 ft. (poor)"
 armor-class: "29 (+4 deflection, +1 Dex, +16 natural, –2 size), touch 13, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Nalfeshnee
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demon, Evil, Extraplanar)
-- **Hit Dice**: 14d10+126 (203 hp)
+- **Hit Dice**: 14d10+126 (266 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 40 ft. (poor)
 - **Armor Class**: 29 (+4 deflection, +1 Dex, +16 natural, –2 size), touch 13, flat-footed 28

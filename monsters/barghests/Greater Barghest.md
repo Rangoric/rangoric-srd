@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Lawful", "Shapechanger"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+2 Dex, +9 natural, –1 size), touch 11, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Greater Barghest
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Lawful, Shapechanger)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+2 Dex, +9 natural, –1 size), touch 11, flat-footed 18

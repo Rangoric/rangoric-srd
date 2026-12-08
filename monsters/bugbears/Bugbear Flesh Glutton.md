@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Goblinoid"]
-hit-dice: "3d8+5d12+48 (99 hp)"
+hit-dice: "3d8+5d12+48 (132 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+7 armor, +3 Dex, +6 natural, –2 rage, –1 size), touch 10, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Bugbear Flesh Glutton
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Goblinoid)
-- **Hit Dice**: 3d8+5d12+48 (99 hp)
+- **Hit Dice**: 3d8+5d12+48 (132 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+7 armor, +3 Dex, +6 natural, –2 rage, –1 size), touch 10, flat-footed 20

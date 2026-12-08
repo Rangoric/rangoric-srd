@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Dragon"
-hit-dice: "8d12+32 (84 hp)"
+hit-dice: "8d12+32 (128 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), climb 30 ft., fly 60 ft. (average)"
 armor-class: "20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Spire Drake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 8d12+32 (84 hp)
+- **Hit Dice**: 8d12+32 (128 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), climb 30 ft., fly 60 ft. (average)
 - **Armor Class**: 20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19

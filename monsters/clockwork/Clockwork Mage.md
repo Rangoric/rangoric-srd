@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Construct"
 subtypes: ["Clockwork"]
-hit-dice: "15d10+20 (102 hp)"
+hit-dice: "15d10+20 (170 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+5 Dex, +2 dodge, +8 natural), touch 17, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Clockwork Mage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]] (Clockwork)
-- **Hit Dice**: 15d10+20 (102 hp)
+- **Hit Dice**: 15d10+20 (170 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+5 Dex, +2 dodge, +8 natural), touch 17, flat-footed 18

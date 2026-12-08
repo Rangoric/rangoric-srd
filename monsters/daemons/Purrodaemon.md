@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Daemon", "Evil", "Extraplanar"]
-hit-dice: "19d10+190 (294 hp)"
+hit-dice: "19d10+190 (380 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "35 (+4 deflection, +6 Dex, +16 natural, –1 size), touch 19, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Purrodaemon
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Daemon, Evil, Extraplanar)
-- **Hit Dice**: 19d10+190 (294 hp)
+- **Hit Dice**: 19d10+190 (380 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 35 (+4 deflection, +6 Dex, +16 natural, –1 size), touch 19, flat-footed 29

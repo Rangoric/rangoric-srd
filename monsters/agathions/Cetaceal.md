@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Agathion", "Aquatic", "Extraplanar", "Good"]
-hit-dice: "17d10+119 (212 hp)"
+hit-dice: "17d10+119 (289 hp)"
 initiative: "+8"
 speed: "10 ft. (2 squares), swim 80 ft."
 armor-class: "30 (+4 Dex, +1 dodge, +15 natural; +4 deflection vs. evil), touch 15, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Cetaceal
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Agathion, Aquatic, Extraplanar, Good)
-- **Hit Dice**: 17d10+119 (212 hp)
+- **Hit Dice**: 17d10+119 (289 hp)
 - **Initiative**: +8
 - **Speed**: 10 ft. (2 squares), swim 80 ft.
 - **Armor Class**: 30 (+4 Dex, +1 dodge, +15 natural; +4 deflection vs. evil), touch 15, flat-footed 25

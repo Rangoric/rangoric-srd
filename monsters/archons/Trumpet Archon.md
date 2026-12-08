@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Archon", "Extraplanar", "Good", "Lawful"]
-hit-dice: "14d10+98 (175 hp)"
+hit-dice: "14d10+98 (238 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "27 (+3 Dex, +14 natural; +2 deflection vs. evil), touch 13, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Trumpet Archon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Archon, Extraplanar, Good, Lawful)
-- **Hit Dice**: 14d10+98 (175 hp)
+- **Hit Dice**: 14d10+98 (238 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 27 (+3 Dex, +14 natural; +2 deflection vs. evil), touch 13, flat-footed 24

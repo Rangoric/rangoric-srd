@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Vermin"
-hit-dice: "10d8+90 (135 hp)"
+hit-dice: "10d8+90 (170 hp)"
 initiative: "+0"
 speed: "60 ft. (12 squares), climb 60 ft."
 armor-class: "21 (+19 natural, –8 size), touch 2, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Titan Centipede
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 10d8+90 (135 hp)
+- **Hit Dice**: 10d8+90 (170 hp)
 - **Initiative**: +0
 - **Speed**: 60 ft. (12 squares), climb 60 ft.
 - **Armor Class**: 21 (+19 natural, –8 size), touch 2, flat-footed 21

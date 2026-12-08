@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Demodand", "Evil", "Extraplanar"]
-hit-dice: "18d10+72 (171 hp)"
+hit-dice: "18d10+72 (252 hp)"
 initiative: "+9"
 speed: "60 ft. (12 squares), fly 60 ft. (average); 20 ft., fly 40 ft. (average) in armor"
 armor-class: "26 (+6 armor, +3 Dex, +7 natural), touch 13, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Tarry Demodand
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Demodand, Evil, Extraplanar)
-- **Hit Dice**: 18d10+72 (171 hp)
+- **Hit Dice**: 18d10+72 (252 hp)
 - **Initiative**: +9
 - **Speed**: 60 ft. (12 squares), fly 60 ft. (average); 20 ft., fly 40 ft. (average) in armor
 - **Armor Class**: 26 (+6 armor, +3 Dex, +7 natural), touch 13, flat-footed 23
