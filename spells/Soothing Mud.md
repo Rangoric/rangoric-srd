@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "Dust, earth, sand, or water in one 5-ft. square/level"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Conjuration (Healing) \[Earth, Water\]_
 
 - **Level**: Drd 3, Hun 3, Rgr 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: Dust, earth, sand, or water in one 5-ft. square/level

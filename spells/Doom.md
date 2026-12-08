@@ -15,7 +15,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "One living creature"
@@ -32,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Necromancy \[Fear, Mind-Affecting\]_
 
 - **Level**: Apl 1, Clr 1, Inq 1, Mes 1, Sha 1, Spi 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One living creature

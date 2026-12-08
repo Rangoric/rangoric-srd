@@ -15,7 +15,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 hour"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One location (up to a 10-ft. cube/level) or one object"
@@ -32,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Drd 9, Occ 6, Psy 8, Sor/Wiz 8, Sum 6, Wit 8
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 hour
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One location (up to a 10-ft. cube/level) or one object

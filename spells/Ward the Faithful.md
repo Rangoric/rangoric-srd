@@ -7,7 +7,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 area: "10-ft.-radius emanation from touched creature"
@@ -24,7 +23,7 @@ pi-review: 2026-11-10
 _Abjuration_
 
 - **Level**: Inq 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Area**: 10-ft.-radius emanation from touched creature

@@ -18,7 +18,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "10 minutes"
 range: "Long (400 ft. + 40 ft./level)"
 effect: "Magical sensor"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 _Divination (Scrying)_
 
 - **Level**: Brd 3, Knowledge 3, Med 2, Mes 3, Occ 3, Psy 3, Sha 3, Skd 3, Sor/Wiz 3, Spi 3, Wit 3
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 10 minutes
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Effect**: Magical sensor

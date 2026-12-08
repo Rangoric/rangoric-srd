@@ -14,7 +14,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 targets: "One creature/level, no two of which can be more than 30 ft. apart"
@@ -31,7 +30,7 @@ pi-review: 2026-11-10
 _Enchantment (Compulsion) \[Emotion, Fear, Language-Dependent, Mind-Affecting\]_
 
 - **Level**: Inq 5, Mes 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Targets**: One creature/level, no two of which can be more than 30 ft. apart

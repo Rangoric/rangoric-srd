@@ -15,7 +15,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "Cylinder (10-ft. radius, 40 ft. high)"
@@ -32,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Fire\]_
 
 - **Level**: Clr 5, Drd 4, Hun 4, Inq 5, Sha 5, Sun 5, War 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: Cylinder (10-ft. radius, 40 ft. high)

@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Alc 1, Drd 1, Hun 1, Occ 1, Rgr 1
-- **Components**: V, M/DF (a hawk's feather)
+- **Components**: V, M (a hawk's feather)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

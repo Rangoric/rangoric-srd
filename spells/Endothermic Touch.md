@@ -11,7 +11,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One living creature that has the dragon type or the reptilian subtype"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Drd 1, Hun 1, Sor/Wiz 1, Wit 1
-- **Components**: V, S, M/DF (a small bit of snakeskin)
+- **Components**: V, S, M (a small bit of snakeskin)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One living creature that has the dragon type or the reptilian subtype

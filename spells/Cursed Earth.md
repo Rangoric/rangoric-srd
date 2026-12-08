@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "10 minutes"
 range: "Touch"
 area: "1-mile radius emanating from the touched point"
@@ -30,7 +29,7 @@ tags: [evil, school/necromancy, curse]
 _Necromancy \[Curse, Evil\]_
 
 - **Level**: Clr 9, Sor/Wiz 9, Wit 9
-- **Components**: V, S, M (powdered onyx 10,000 gp), DF
+- **Components**: V, S, M (powdered onyx 10,000 gp)
 - **Casting Time**: 10 minutes
 - **Range**: Touch
 - **Area**: 1-mile radius emanating from the touched point

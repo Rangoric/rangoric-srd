@@ -18,7 +18,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "Creatures in a 20-ft.-radius spread"
@@ -35,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Brd 2, Clr 2, Inq 2, Law 2, Mes 2, Occ 2, Psy 2, Sha 2, Skd 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: Creatures in a 20-ft.-radius spread

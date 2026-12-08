@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One touched nonmagical oak club or quarterstaff"
@@ -25,7 +24,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 1, Hun 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One touched nonmagical oak club or quarterstaff

@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Plants in a 40-ft.-radius spread"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 1, Hun 1, Plant 1, Rgr 1, Sha 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Plants in a 40-ft.-radius spread

@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 swift action"
 range: "Personal"
 target: "You"
@@ -26,7 +25,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Apl 3, Inq 4, Pal 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 swift action
 - **Range**: Personal
 - **Target**: You

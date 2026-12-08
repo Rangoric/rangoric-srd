@@ -16,7 +16,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -33,7 +32,7 @@ pi-review: 2026-11-06
 _Conjuration (Healing)_
 
 - **Level**: Alc 2, Clr 2, Drd 2, Hun 2, Inq 2, Mes 2, Pal 2, Rgr 2, Wit 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 defense: "Reflex partial (see text)"
 spell-resistance: "No"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Drd 3, Hun 3, Rgr 3, Sha 3, Wit 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Defense**: Reflex partial (see text)
 - **Spell Resistance**: No

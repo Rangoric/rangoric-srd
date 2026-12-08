@@ -15,7 +15,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "10 ft."
 target: "One dead creature"
@@ -32,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Necromancy \[Language-Dependent\]_
 
 - **Level**: Clr 3, Inq 3, Med 2, Psy 3, Sha 3, Spi 3, Wit 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: 10 ft.
 - **Target**: One [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] creature

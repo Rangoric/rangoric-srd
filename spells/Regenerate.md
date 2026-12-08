@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "3 full rounds"
 range: "Touch"
 target: "Living creature touched"
@@ -29,7 +28,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Healing)_
 
 - **Level**: Clr 7, Drd 9, Healing 7, Sha 7, Wit 7
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 3 full rounds
 - **Range**: Touch
 - **Target**: Living creature touched

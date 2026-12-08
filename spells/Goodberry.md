@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 targets: "2d4 fresh berries touched"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Apo 1, Drd 1, Hun 1, Sha 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Targets**: 2d4 fresh berries touched

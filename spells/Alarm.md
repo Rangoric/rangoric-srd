@@ -18,7 +18,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 area: "20-ft.-radius emanation centered on a point in space"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Brd 1, Fhn 1, Hun 1, Inq 1, Msl 1, Occ 1, Psy 1, Rgr 1, Skd 1, Sor/Wiz 1, Spi 1, Sum 1
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 20-ft.-radius emanation centered on a point in space

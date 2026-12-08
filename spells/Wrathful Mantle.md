@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch or 5 ft.; see text"
 target: "Creature touched or all creatures within 5 ft.; see text"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Evocation \[Force, Light\]_
 
 - **Level**: Clr 3, Pal 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch or 5 ft.; see text
 - **Target**: Creature touched or all creatures within 5 ft.; see text

@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "Swarm of monkeys"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Conjuration (Summoning)_
 
 - **Level**: Brd 3, Drd 3, Hun 3, Skd 3, Sor/Wiz 3, Sum 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: Swarm of monkeys

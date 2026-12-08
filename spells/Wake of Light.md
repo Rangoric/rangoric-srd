@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "120 ft."
 effect: "A 10-ft.-wide path in a straight line, up to 120 ft. long"
@@ -26,7 +25,7 @@ tags: [good, school/evocation]
 _Evocation \[Good\]_
 
 - **Level**: Pal 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 120 ft.
 - **Effect**: A 10-ft.-wide path in a straight line, up to 120 ft. long

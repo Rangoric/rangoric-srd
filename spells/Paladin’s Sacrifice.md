@@ -6,7 +6,6 @@ level:
   - "Pal 2"
 components:
   - "V"
-  - "DF"
 casting-time: "1 immediate action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature"
@@ -23,7 +22,7 @@ pi-review: 2026-11-06
 _Abjuration_
 
 - **Level**: Pal 2
-- **Components**: V, DF
+- **Components**: V
 - **Casting Time**: 1 immediate action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature

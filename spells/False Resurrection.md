@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 minute"
 range: "Touch"
 target: "Dead creature touched"
@@ -30,7 +29,7 @@ tags: [chaotic, evil, school/conjuration, subschool/calling, ruse]
 _Conjuration (Calling) \[Chaotic, Evil, Ruse\]_
 
 - **Level**: Clr 7, Wit 8
-- **Components**: V, S, M, DF (diamond worth 10,000 gp)
+- **Components**: V, S, M (diamond worth 10,000 gp)
 - **Casting Time**: 1 minute
 - **Range**: Touch
 - **Target**: Dead creature touched

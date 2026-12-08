@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Cylinder (20-ft. radius, 40 ft. high)"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Evocation \[Fire\]_
 
 - **Level**: Blr 4, Drd 4, Hun 4, Sor/Wiz 4, Wit 4
-- **Components**: V, S, M/DF (obsidian and ash)
+- **Components**: V, S, M (obsidian and ash)
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Cylinder (20-ft. radius, 40 ft. high)

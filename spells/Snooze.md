@@ -12,7 +12,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "One creature"
@@ -29,7 +29,7 @@ pi-review: 2026-11-12
 _Enchantment (Compulsion)_
 
 - **Level**: Brd 0, Hun 1, Rgr 1, Skd 0, Sor/Wiz 0
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One creature

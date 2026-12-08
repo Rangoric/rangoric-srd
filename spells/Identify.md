@@ -17,7 +17,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 hour"
 range: "Touch"
 targets: "One touched object"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Alc 1, Brd 1, Magic 2, Med 1, Occ 1, Psy 1, Skd 1, Sor/Wiz 1, Spi 1, Sum 1, Wit 1
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 hour
 - **Range**: Touch
 - **Targets**: One touched object

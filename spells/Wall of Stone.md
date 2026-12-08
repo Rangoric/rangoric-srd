@@ -18,7 +18,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "Stone wall whose area is up to one 5-ft. square/level (S)"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Creation) \[Earth\]_
 
 - **Level**: Clr 5, Drd 6, Earth 5, Hun 6, Mag 5, Occ 5, Sha 6, Sor/Wiz 5, Sum 5
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Stone wall whose area is up to one 5-ft. square/level (S)

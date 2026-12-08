@@ -9,7 +9,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature, or one nonmagical object of up to 100 cu. ft./level"
@@ -26,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Transmutation (Polymorph)_
 
 - **Level**: Sor/Wiz 8, Trickery 8
-- **Components**: V, S, M/DF (mercury, gum arabic, and smoke)
+- **Components**: V, S, M (mercury, gum arabic, and smoke)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature, or one nonmagical object of up to 100 cu. ft./level

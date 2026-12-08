@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Saddle touched"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Apl 1, Drd 1, Hun 1, Pal 1, Rgr 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Saddle touched

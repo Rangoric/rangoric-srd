@@ -9,7 +9,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -24,7 +24,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Earth 8, Psy 8, Sor/Wiz 8
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

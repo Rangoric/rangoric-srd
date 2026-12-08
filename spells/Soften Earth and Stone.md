@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 area: "10-ft. square/level; see text"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Transmutation \[Earth\]_
 
 - **Level**: Drd 2, Earth 2, Hun 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 10-ft. square/level; see text

@@ -15,7 +15,7 @@ level:
   - "Spi 3"
 components:
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Willing corporeal creature touched"
@@ -32,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Air 3, Alc 3, Brd 3, Mag 3, Med 3, Occ 3, Psy 3, Skd 3, Sor/Wiz 3, Spi 3
-- **Components**: S, M/DF
+- **Components**: S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Willing corporeal creature touched

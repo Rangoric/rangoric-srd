@@ -16,7 +16,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Drd 2, Hun 1, Occ 2, Psy 2, Rgr 1, Sha 2, Sor/Wiz 2, Sum 2, Wit 2
-- **Components**: V, S, M/DF (a leaf)
+- **Components**: V, S, M (a leaf)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

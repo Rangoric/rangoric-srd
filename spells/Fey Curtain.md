@@ -11,7 +11,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 target: "Up to 2 creatures/level"
@@ -28,7 +28,7 @@ pi-review: 2026-11-12
 _Illusion (Glamer)_
 
 - **Level**: Clr 8, Drd 8, Fey 8, Sor/Wiz 8
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Target**: Up to 2 creatures/level

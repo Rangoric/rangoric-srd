@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "0 ft."
 effect: "2d4 berries + 2 berries/level"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation)_
 
 - **Level**: Drd 2, Hun 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 0 ft.
 - **Effect**: 2d4 berries + 2 berries/level

@@ -6,7 +6,6 @@ level:
   - "Inq 5"
 components:
   - "V"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One ally"
@@ -23,7 +22,7 @@ pi-review: 2026-11-10
 _Divination_
 
 - **Level**: Inq 5
-- **Components**: V, DF
+- **Components**: V
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One ally

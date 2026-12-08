@@ -15,7 +15,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 hour"
 range: "Touch"
 target: "Willing half-orc touched"
@@ -32,7 +31,7 @@ pi-review: 2026-11-06
 _Transmutation (Polymorph)_
 
 - **Level**: Alc 5, Clr 5, Drd 5, Hun 5, Psy 5, Sor/Wiz 5, Wit 5
-- **Components**: V, S, M/DF (oils and poisons worth 3,000 gp)
+- **Components**: V, S, M (oils and poisons worth 3,000 gp)
 - **Casting Time**: 1 hour
 - **Range**: Touch
 - **Target**: Willing half-orc touched

@@ -11,7 +11,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "10 minutes"
 range: "Touch"
 target: "Dead creature touched"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Conjuration (Healing)_
 
 - **Level**: Drd 6, Hun 6, Wit 7
-- **Components**: V, S, M, DF (oils worth 2,500 gp and a possession or piece of the body of the creature to resemble)
+- **Components**: V, S, M (oils worth 2,500 gp and a possession or piece of the body of the creature to resemble)
 - **Casting Time**: 10 minutes
 - **Range**: Touch
 - **Target**: Dead creature touched

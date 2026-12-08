@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "Touch"
 target: "Creature touched"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Necromancy_
 
 - **Level**: Clr 5, Inq 5, Pal 4, Wit 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Touch
 - **Target**: Creature touched

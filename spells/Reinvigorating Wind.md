@@ -16,7 +16,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "M/DF"
 casting-time: "1 standard action"
 range: "30 ft."
 area: "Cone-shaped burst"
@@ -33,7 +32,7 @@ pi-review: 2026-11-06
 _Enchantment (Compulsion) \[Air, Mind-Affecting\]_
 
 - **Level**: Brd 2, Drd 3, Hun 3, Skd 2, Wit 3
-- **Components**: V, S, M, M/DF (a flower petal)
+- **Components**: V, S, M (a flower petal)
 - **Casting Time**: 1 standard action
 - **Range**: 30 ft.
 - **Area**: Cone-shaped burst

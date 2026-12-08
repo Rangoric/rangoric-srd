@@ -12,7 +12,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "Ray"
@@ -29,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Destruction 7, Mag 6, Occ 6, Psy 6, Sor/Wiz 6, Spi 6
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Ray

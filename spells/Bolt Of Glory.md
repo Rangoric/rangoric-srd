@@ -25,7 +25,7 @@ tags: [good, school/evocation]
 
 Evocation \[Good\]  
 Level: Glory 6  
-Components: V, S, DF  
+Components: V, S  
 Casting Time: 1 action  
 Range: Close (25 ft. + 5 ft./level)  
 Effect: Ray  

@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 full action"
 range: "Personal"
 target: "You"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Clr 2, Drd 1, Hun 1, Med 1, Psy 1, Rgr 1, Wit 1
-- **Components**: V, S, M/DF (an owl's beak)
+- **Components**: V, S, M (an owl's beak)
 - **Casting Time**: 1 full action
 - **Range**: Personal
 - **Target**: You

@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "10 ft."
 area: "10-ft.-radius emanation, centered on you"
@@ -29,7 +28,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Animal 6, Clr 6, Drd 6, Hun 6, Psy 6, Sha 6
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: 10 ft.
 - **Area**: 10-ft.-radius emanation, centered on you

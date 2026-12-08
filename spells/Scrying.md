@@ -20,7 +20,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
   - "F"
 casting-time: "1 hour"
 range: "See text"
@@ -38,7 +38,7 @@ pi-review: scanned 2026-10-15
 _Divination (Scrying)_
 
 - **Level**: Brd 3, Clr 5, Drd 4, Hun 4, Med 3, Mes 3, Occ 4, Psy 4, Sha 4, Skd 3, Sor/Wiz 4, Spi 5, Wit 4
-- **Components**: V, S, M/DF, F
+- **Components**: V, S, M, F
 - **Casting Time**: 1 hour
 - **Range**: See text
 

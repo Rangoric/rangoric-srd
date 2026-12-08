@@ -10,7 +10,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 targets: "Living creatures, no two of which can be more than 60 ft. apart"
@@ -27,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Necromancy_
 
 - **Level**: Sha 8, Sor/Wiz 8, Water 8, Wit 8
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Targets**: Living creatures, no two of which can be more than 60 ft. apart

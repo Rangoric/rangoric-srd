@@ -234,7 +234,7 @@ The following spell descriptions are presented in alphabetical order.
 
 Divination \[Mind-Affecting\]  
 Level: Cleric 8, Mind 7  
-Components: V, S, M, DF  
+Components: V, S, M  
 Casting Time: 1 round  
 Range: Long (400 ft. + 40 ft./level)  
 Targets: Up to eight living creatures  

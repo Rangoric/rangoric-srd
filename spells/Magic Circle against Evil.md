@@ -18,7 +18,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 area: "10-ft.-radius emanation from touched creature"
@@ -35,7 +35,7 @@ tags: [good, school/abjuration]
 _Abjuration \[Good\]_
 
 - **Level**: Clr 3, Good 3, Inq 3, Med 3, Occ 3, Pal 3, Sha 3, Sor/Wiz 3, Spi 3, Sum 3
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Area**: 10-ft.-radius emanation from touched creature

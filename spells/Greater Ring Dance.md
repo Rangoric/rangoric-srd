@@ -9,7 +9,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "2 creatures/level"
@@ -26,7 +26,7 @@ pi-review: 2026-11-11
 _Evocation_
 
 - **Level**: Clr 7, Drd 7, Sor/Wiz 7
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: 2 creatures/level

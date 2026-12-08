@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 minute"
 range: "Touch"
 target: "Dead creature touched"
@@ -29,7 +28,7 @@ tags: [evil, lawful, school/conjuration, subschool/calling, ruse]
 _Conjuration (Calling) \[Evil, Lawful, Ruse\]_
 
 - **Level**: Clr 9
-- **Components**: V, S, M, DF (diamond worth 25,000 gp)
+- **Components**: V, S, M (diamond worth 25,000 gp)
 - **Casting Time**: 1 minute
 - **Range**: Touch
 - **Target**: Dead creature touched

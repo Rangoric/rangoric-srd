@@ -12,7 +12,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One of your animal companions or your familiar"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Necromancy_
 
 - **Level**: Drd 2, Hun 2, Rgr 2, Sor/Wiz 2, Wit 2
-- **Components**: V, S, M/DF (a drop of eidolon ichor)
+- **Components**: V, S, M (a drop of eidolon ichor)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One of your animal companions or your familiar

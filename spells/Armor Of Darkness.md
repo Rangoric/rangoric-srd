@@ -25,7 +25,7 @@ pi-review: scanned 2026-10-15
 
 Abjuration \[Darkness\]  
 Level: Darkness 4  
-Components: V, S, DF  
+Components: V, S  
 Casting Time: 1 action  
 Range: Touch  
 Target: Creature touched  

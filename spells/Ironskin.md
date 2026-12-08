@@ -18,7 +18,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
   - "M"
 casting-time: "1 standard action"
 range: "Personal"
@@ -34,7 +33,7 @@ pi-review: 2026-11-06
 _Transmutation \[Earth\]_
 
 - **Level**: Alc 2, Apl 2, Blr 2, Clr 2, Drd 2, Hun 2, Pal 2, Psy 2, Rgr 2, Wit 2
-- **Components**: V, S, DF/M (a pinch of forge soot)
+- **Components**: V, S, M (a pinch of forge soot)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

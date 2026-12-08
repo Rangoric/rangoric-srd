@@ -20,7 +20,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 target: "One living creature"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
@@ -32,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Brd 4, Inq 4, Law 6, Med 4, Mes 4, Occ 4, Psy 5, Skd 4, Sor/Wiz 5, Sum 5, Wit 5
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Target**: One living creature
 
 This spell functions like [[rangoric-srd/spells/Hold Person|hold person]], except that it affects any living creature whose Will it hits.

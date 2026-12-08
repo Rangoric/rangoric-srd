@@ -10,7 +10,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 area: "Several undead creatures within a 40-ft.-radius burst"
 defense: "Will"
 tags: [school/necromancy]
@@ -23,7 +23,7 @@ pi-review: scanned 2026-10-15
 _Necromancy_
 
 - **Level**: Clr 6, Inq 6, Sor/Wiz 6, Spi 6
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Area**: Several undead creatures within a 40-ft.-radius burst
 - **Defense**: Will
 

@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One siege engine touched"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Apl 4, Clr 5, Inq 4, Occ 4, Pal 4, Sor/Wiz 4
-- **Components**: V, S, M/DF (black powder)
+- **Components**: V, S, M (black powder)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One [[rangoric-srd/rules/Siege Engines|siege engine]] touched

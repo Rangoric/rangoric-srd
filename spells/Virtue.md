@@ -17,7 +17,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -34,7 +33,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Apo 0, Clr 0, Drd 0, Hun 0, Inq 0, Med 0, Pal 1, Psy 0, Sha 0, Spi 0, Tot 0
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

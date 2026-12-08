@@ -11,7 +11,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
@@ -22,7 +22,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Force\]_
 
 - **Level**: Psy 8, Sor/Wiz 8, Strength 8
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 
 This spell functions like [[rangoric-srd/spells/Interposing Hand|interposing hand]], except that the hand can interpose itself, push, or strike one opponent that you select. The floating hand can move as far as 60 feet and can attack in the same round. Since this hand is directed by you, its ability to notice or attack [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] or concealed creatures is no better than yours.
 

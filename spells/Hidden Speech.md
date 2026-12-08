@@ -16,7 +16,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "You plus one creature/level, no two of which can be more than 30 ft. apart"
@@ -33,7 +32,7 @@ pi-review: 2026-11-06
 _Transmutation \[Language-Dependent\]_
 
 - **Level**: Brd 2, Inq 3, Med 2, Mes 2, Psy 2, Skd 2, Wit 2
-- **Components**: V, S, M/DF (a cipher written on a piece of parchment)
+- **Components**: V, S, M (a cipher written on a piece of parchment)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: You plus one creature/level, no two of which can be more than 30 ft. apart

@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "Lava wall whose area is up to one 5-ft. square/level (S)"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation) \[Earth, Fire\]_
 
 - **Level**: Drd 8, Sor/Wiz 8
-- **Components**: V, S, M/DF (a chunk of dried lava)
+- **Components**: V, S, M (a chunk of dried lava)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: Lava wall whose area is up to one 5-ft. square/level (S)

@@ -12,7 +12,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal or touch"
 target: "See text"
@@ -29,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Drd 9, Knowledge 9, Psy 9, Sha 9, Sor/Wiz 9, Wit 9
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal or touch
 - **Target**: See text

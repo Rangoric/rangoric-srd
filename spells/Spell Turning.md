@@ -11,7 +11,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -26,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Luck 7, Magic 7, Psy 7, Sor/Wiz 7, Sum 6
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

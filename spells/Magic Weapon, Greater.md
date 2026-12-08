@@ -16,7 +16,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One weapon or fifty projectiles (all of which must be in contact with each other at the time of casting)"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Apl 3, Blr 3, Clr 4, Inq 3, Mag 3, Msl 3, Occ 3, Pal 3, Sha 4, Sor/Wiz 3
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One weapon or fifty projectiles (all of which must be in contact with each other at the time of casting)

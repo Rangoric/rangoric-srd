@@ -15,7 +15,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 round"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One swarm of bats, rats, or spiders"
@@ -32,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Summoning)_
 
 - **Level**: Brd 2, Drd 2, Hun 2, Sha 2, Skd 2, Sor/Wiz 2, Sum 2, Wit 2
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: One swarm of bats, rats, or spiders

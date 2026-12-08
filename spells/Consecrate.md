@@ -11,7 +11,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 area: "20-ft.-radius emanation"
@@ -28,7 +27,7 @@ tags: [good, school/evocation]
 _Evocation \[Good\]_
 
 - **Level**: Clr 2, Inq 2
-- **Components**: V, S, M, DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 20-ft.-radius emanation

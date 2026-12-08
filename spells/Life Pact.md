@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
   - "M"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Necromancy_
 
 - **Level**: Clr 2, Psy 2, Sha 2, Sor/Wiz 2, Spi 2, Wit 2
-- **Components**: V, S, DF/M (a drop of blood from each target)
+- **Components**: V, S, M (a drop of blood from each target)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Targets**: One willing living creature/level, no two of which can be more than 30 ft. apart

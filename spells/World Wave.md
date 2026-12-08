@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "See text"
 effect: "See text"
@@ -28,7 +27,7 @@ pi-review: 2026-11-02
 _Transmutation \[Earth, Water\]_
 
 - **Level**: Drd 9, Sor/Wiz 9
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: See text
 - **Effect**: See text

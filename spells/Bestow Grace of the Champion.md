@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Lawful good creature touched"
@@ -28,7 +27,7 @@ tags: [good, lawful, school/transmutation]
 _Transmutation \[Good, Lawful\]_
 
 - **Level**: Clr 7, Pal 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Lawful good creature touched

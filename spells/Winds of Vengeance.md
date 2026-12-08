@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -27,7 +26,7 @@ pi-review: 2026-11-06
 _Evocation \[Air\]_
 
 - **Level**: Clr 9, Drd 9, Sha 9, Sor/Wiz 9
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

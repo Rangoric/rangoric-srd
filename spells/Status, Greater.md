@@ -7,7 +7,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 targets: "One creature touched/three levels"
@@ -24,7 +23,7 @@ pi-review: scanned 2026-10-15
 
 STATUS, GREATER _Divination_  
 **Level:** Community 4  
-**Components:** V, S, DF  
+**Components:** V, S  
 **Casting Time:** 1 standard action  
 **Range:** Touch  
 **Targets:** One creature touched/three levels  

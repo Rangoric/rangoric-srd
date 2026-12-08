@@ -14,7 +14,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -31,7 +30,7 @@ tags: [chaotic, evil, good, lawful, school/abjuration]
 _Abjuration \[Chaotic, Evil, Good, Lawful\]_
 
 - **Level**: Apl 2, Inq 2, Pal 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

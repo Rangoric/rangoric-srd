@@ -12,7 +12,7 @@ components:
   - "V"
   - "S"
   - "M"
-  - "F/DF"
+  - "F"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
@@ -23,7 +23,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Force\]_
 
 - **Level**: Psy 9, Sor/Wiz 9, Strength 9
-- **Components**: V, S, M, F/DF
+- **Components**: V, S, M, F
 
 This spell functions like [[rangoric-srd/spells/Interposing Hand|interposing hand]], except that the hand can interpose itself, push, or crush one opponent that you select.
 

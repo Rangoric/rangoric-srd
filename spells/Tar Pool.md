@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 area: "20-ft.-radius burst"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Transmutation \[Earth, Fire\]_
 
 - **Level**: Drd 6, Hun 6, Sor/Wiz 6, Sum 6
-- **Components**: V, S, M/DF (a ball of hardened tar)
+- **Components**: V, S, M (a ball of hardened tar)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 20-ft.-radius burst

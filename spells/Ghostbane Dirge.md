@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One incorporeal creature"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Brd 2, Clr 2, Inq 2, Occ 2, Pal 1, Sha 2, Skd 2
-- **Components**: V, S, M/DF (an old reed from a wind instrument)
+- **Components**: V, S, M (an old reed from a wind instrument)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One incorporeal creature

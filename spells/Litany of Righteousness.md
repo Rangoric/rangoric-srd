@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 swift action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature"
@@ -28,7 +27,7 @@ tags: [good, school/evocation, language-dependent]
 _Evocation \[Good, Language-Dependent\]_
 
 - **Level**: Inq 3, Pal 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 swift action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature

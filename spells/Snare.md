@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "3 rounds"
 range: "Touch"
 target: "Touched nonmagical circle of vine, rope, or thong with a 2 ft. diameter + 2 ft./level"
@@ -26,7 +25,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Hun 2, Rgr 2, Drd 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 3 rounds
 - **Range**: Touch
 - **Target**: Touched nonmagical circle of vine, rope, or thong with a 2 ft. diameter + 2 ft./level

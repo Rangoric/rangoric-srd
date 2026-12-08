@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "Touch"
 target: "Creature touched"
@@ -26,7 +25,7 @@ pi-review: 2026-11-10
 _Transmutation \[Curse\]_
 
 - **Level**: Inq 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: Touch
 - **Target**: Creature touched

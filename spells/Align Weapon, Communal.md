@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Weapons or projectiles touched"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Clr 3, Inq 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Weapons or projectiles touched

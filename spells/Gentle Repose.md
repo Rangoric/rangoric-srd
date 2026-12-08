@@ -13,7 +13,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Corpse touched"
@@ -30,7 +30,7 @@ pi-review: scanned 2026-10-15
 _Necromancy_
 
 - **Level**: Clr 2, Med 2, Occ 3, Sha 2, Sor/Wiz 3, Spi 2, Wit 2
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Corpse touched

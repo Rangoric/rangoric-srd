@@ -13,7 +13,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "50 ft."
 area: "All allies within 50 ft."
@@ -30,7 +30,7 @@ pi-review: 2026-11-11
 _Transmutation_
 
 - **Level**: Brd 1, Clr 1, Drd 1, Hun 1, Rgr 2, Skd 1, Sor/Wiz 1
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: 50 ft.
 - **Area**: All allies within 50 ft.

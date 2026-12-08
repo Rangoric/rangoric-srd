@@ -9,7 +9,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "Up to one 10-ft. cube per two levels (S)"
@@ -26,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 8, Psy 7, Sor/Wiz 7
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: Up to one 10-ft. cube per two levels (S)

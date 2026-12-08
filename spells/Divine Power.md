@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -25,7 +24,7 @@ pi-review: scanned 2026-10-15
 _Evocation_
 
 - **Level**: Clr 4, Inq 4, Sha 4, War 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

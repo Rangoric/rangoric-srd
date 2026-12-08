@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Living creature touched"
@@ -29,7 +28,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 1, Hun 1, Rgr 1, Spi 1, Sum 1, Tot 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Living creature touched

@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Creatures and objects within a 5-ft.-radius burst"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Light\]_
 
 - **Level**: Drd 1, Hun 1, Mes 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Creatures and objects within a 5-ft.-radius burst

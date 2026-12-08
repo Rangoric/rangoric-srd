@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "Personal"
 target: "You"
@@ -25,7 +24,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Drd 6, Hun 6, Psy 6, Sha 7
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Personal
 - **Target**: You

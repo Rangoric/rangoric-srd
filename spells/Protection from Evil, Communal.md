@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creatures touched"
@@ -31,7 +30,7 @@ tags: [good, school/abjuration]
 _Abjuration \[Good\]_
 
 - **Level**: Clr 2, Inq 2, Pal 2, Sor/Wiz 2, Sum 2
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creatures touched

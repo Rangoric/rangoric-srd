@@ -13,7 +13,6 @@ level:
   - "Spi 5"
 components:
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "Any number of living creatures, no two of which can be more than 30 ft. apart"
@@ -30,7 +29,7 @@ pi-review: 2026-11-08
 _Enchantment (Compulsion) \[Emotion\]_
 
 - **Level**: Apl 4, Inq 5, Mes 5, Psy 6, Spi 5
-- **Components**: S, DF
+- **Components**: S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: Any number of living creatures, no two of which can be more than 30 ft. apart

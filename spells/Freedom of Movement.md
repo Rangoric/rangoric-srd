@@ -21,7 +21,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal or touch"
 target: "You or creature touched"
@@ -38,7 +37,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Alc 4, Brd 4, Clr 4, Drd 4, Hun 4, Inq 4, Luck 4, Med 4, Mes 4, Occ 4, Psy 4, Rgr 4, Skd 4, Spi 4
-- **Components**: V, S, M, DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal or touch
 - **Target**: You or creature touched

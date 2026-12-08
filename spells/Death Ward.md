@@ -17,7 +17,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Living creature touched"
@@ -34,7 +33,7 @@ pi-review: scanned 2026-10-15
 _Necromancy_
 
 - **Level**: Alc 4, Clr 4, Death 4, Drd 5, Hun 5, Inq 4, Med 4, Occ 4, Pal 4, Spi 4, Wit 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Living creature touched

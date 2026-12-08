@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 swift action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Enchantment (Charm) \[Language-Dependent, Mind-Affecting\]_
 
 - **Level**: Apl 2, Inq 3, Pal 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 swift action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature

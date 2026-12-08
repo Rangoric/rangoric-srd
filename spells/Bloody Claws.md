@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Living creature touched"
@@ -26,7 +25,7 @@ pi-review: 2026-11-06
 _Necromancy_
 
 - **Level**: Drd 4, Hun 3, Rgr 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Living creature touched

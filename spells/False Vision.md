@@ -43,4 +43,4 @@ _Illusion (Glamer)_
 
 Any divination (scrying) spell used to view anything within the area of this spell instead receives a false image (as the major image spell), as defined by you at the time of casting. As long as the duration lasts, you can concentrate to change the image as desired. While you aren’t concentrating, the image remains static.
 
-_Arcane Material Component_: The ground dust of a piece of jade worth at least 250 gp, which is sprinkled into the air when the spell is cast.
+_Material Component_: The ground dust of a piece of jade worth at least 250 gp, which is sprinkled into the air when the spell is cast.

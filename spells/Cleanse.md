@@ -7,7 +7,6 @@ level:
   - "Inq 6"
 components:
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -22,7 +21,7 @@ pi-review: 2026-11-06
 _Evocation_
 
 - **Level**: Clr 5, Inq 6
-- **Components**: S, DF
+- **Components**: S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

@@ -18,7 +18,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -35,7 +34,7 @@ pi-review: 2026-11-06
 _Enchantment (Compulsion) \[Emotion, Mind-Affecting\]_
 
 - **Level**: Brd 6, Clr 8, Drd 8, Mes 6, Psy 8, Skd 6, Sor/Wiz 8
-- **Components**: V, S, M/DF (a poppy flower)
+- **Components**: V, S, M (a poppy flower)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

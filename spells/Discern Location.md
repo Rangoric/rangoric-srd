@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "Unlimited"
 target: "One creature or object"
@@ -30,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Clr 8, Knowledge 8, Psy 8, Sha 8, Sor/Wiz 8, Sum 6, Wit 8
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Unlimited
 - **Target**: One creature or object

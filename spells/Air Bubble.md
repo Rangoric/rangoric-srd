@@ -14,7 +14,6 @@ level:
 components:
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One creature or one object no larger than a Large two-handed weapon"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation)_
 
 - **Level**: Clr 1, Drd 1, Hun 1, Psy 1, Rgr 1, Sor/Wiz 1, Wit 1
-- **Components**: S, M/DF (a small bladder filled with air)
+- **Components**: S, M (a small bladder filled with air)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One creature or one object no larger than a Large two-handed weapon

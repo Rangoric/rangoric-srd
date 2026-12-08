@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "M/DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Brd 1, Clr 1, Med 1, Occ 1, Psy 1, Skd 1, Sor/Wiz 1
-- **Components**: V, S, M, M/DF (a document written in the language of the culture to be emulated)
+- **Components**: V, S, M (a document written in the language of the culture to be emulated)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "24 hours"
 range: "Touch"
 area: "40-ft. radius emanating from the touched point"
@@ -31,7 +30,7 @@ tags: [good, school/evocation]
 _Evocation \[Good\]_
 
 - **Level**: Clr 5, Drd 5, Hun 5, Inq 5, Tot 5
-- **Components**: V, S, M, DF
+- **Components**: V, S, M
 - **Casting Time**: 24 hours
 - **Range**: Touch
 - **Area**: 40-ft. radius emanating from the touched point

@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "One Huge or larger tree"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Drd 4, Hun 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One Huge or larger tree

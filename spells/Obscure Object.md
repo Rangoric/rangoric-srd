@@ -15,7 +15,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One object touched of up to 100 lb./level"
@@ -32,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Brd 1, Clr 3, Inq 3, Mes 1, Occ 2, Psy 2, Skd 1, Sor/Wiz 2, Spi 3
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One object touched of up to 100 lb./level

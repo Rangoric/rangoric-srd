@@ -15,7 +15,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 effect: "Spout of boiling water filling a 5 ft. square and spraying upward 10 ft./2 levels"
@@ -32,7 +31,7 @@ pi-review: 2026-11-02
 _Conjuration (Creation) \[Fire, Water\]_
 
 - **Level**: Drd 4, Hun 4, Mag 5, Sor/Wiz 5
-- **Components**: V, S, M/DF (a piece of lava rock)
+- **Components**: V, S, M (a piece of lava rock)
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Effect**: Spout of boiling water filling a 5 ft. square and spraying upward 10 ft./2 levels

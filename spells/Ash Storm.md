@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Cylinder (40-ft. radius, 20 ft. high)"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation) \[Fire\]_
 
 - **Level**: Drd 3, Hun 3, Sor/Wiz 3, Wit 3
-- **Components**: V, S, M/DF (a pinch of ash)
+- **Components**: V, S, M (a pinch of ash)
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Cylinder (40-ft. radius, 20 ft. high)

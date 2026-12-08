@@ -24,7 +24,7 @@ pi-review: scanned 2026-10-15
 
 Evocation  
 Level: Glory 8  
-Components: V, S, M, DF  
+Components: V, S, M  
 Casting Time: 1 full round  
 Range: Personal  
 Area: 120-ft.-radius emanation centered on you  

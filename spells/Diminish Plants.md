@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "See text"
 target-or-area: "See text"
@@ -26,7 +25,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 3, Hun 3, Rgr 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: See text
 

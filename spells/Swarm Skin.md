@@ -10,7 +10,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Drd 6, Hun 6, Wit 6
-- **Components**: V, S, M/DF (a crushed insect hive)
+- **Components**: V, S, M (a crushed insect hive)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

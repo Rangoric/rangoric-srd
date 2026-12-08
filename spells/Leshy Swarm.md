@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "M/DF"
 casting-time: "1 round"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "10-ft.-square swarm of leshys"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Conjuration (Summoning)_
 
 - **Level**: Brd 3, Drd 3, Hun 3, Skd 3, Sor/Wiz 3, Sum 3
-- **Components**: V, S, M, M/DF (a bundle of seeds)
+- **Components**: V, S, M (a bundle of seeds)
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: 10-ft.-square swarm of leshys

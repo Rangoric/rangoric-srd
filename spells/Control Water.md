@@ -14,7 +14,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Water in a volume of 10 ft./level by 10 ft./level by 2 ft./level (S)"
@@ -31,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Transmutation \[Water\]_
 
 - **Level**: Clr 4, Drd 4, Hun 4, Sha 4, Sor/Wiz 6, Water 4
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Water in a volume of 10 ft./level by 10 ft./level by 2 ft./level (S)

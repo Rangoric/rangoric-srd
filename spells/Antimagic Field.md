@@ -12,7 +12,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "10 ft."
 area: "10-ft.-radius emanation, centered on you"
@@ -29,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Clr 8, Magic 6, Occ 6, Protection 6, Psy 7, Sor/Wiz 6
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: 10 ft.
 - **Area**: 10-ft.-radius emanation, centered on you

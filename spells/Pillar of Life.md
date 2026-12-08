@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "5-ft.-square pillar of positive energy, 20 ft. high"
@@ -27,7 +26,7 @@ pi-review: 2026-11-06
 _Conjuration (Healing) \[Light\]_
 
 - **Level**: Clr 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: 5-ft.-square pillar of positive energy, 20 ft. high

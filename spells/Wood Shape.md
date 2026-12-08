@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 2, Hun 2, Occ 2, Sha 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level

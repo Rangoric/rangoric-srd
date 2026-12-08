@@ -9,7 +9,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 round"
 range: "Touch"
 target: "Living creature touched"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Abjuration_
 
 - **Level**: Clr 4, Pal 4
-- **Components**: V, S, M, DF (a vial of holy water)
+- **Components**: V, S, M (a vial of holy water)
 - **Casting Time**: 1 round
 - **Range**: Touch
 - **Target**: Living creature touched

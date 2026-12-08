@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "Personal"
 target: "You"
@@ -27,7 +26,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Alc 5, Drd 6, Hun 4, Occ 4, Rgr 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Personal
 - **Target**: You

@@ -11,7 +11,7 @@ components:
   - "V"
   - "S"
   - "M"
-  - "F/DF"
+  - "F"
   - "XP"
 casting-time: "One day"
 range: "Touch"
@@ -28,7 +28,7 @@ pi-review: 2026-11-12
 _Conjuration (Creation)_
 
 - **Level**: Drd 8, Fey Roads 8, Sor/Wiz 9
-- **Components**: V, S, M, F/DF, XP
+- **Components**: V, S, M, F, XP
 - **Casting Time**: One day
 - **Range**: Touch
 - **Duration**: Instantaneous

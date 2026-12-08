@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creatures touched"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Transmutation \[Water\]_
 
 - **Level**: Clr 4, Hun 4, Psy 4, Rgr 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creatures touched

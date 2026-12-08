@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "20 ft."
 targets: "Allies within a 40-ft.-radius burst centered on you"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Enchantment (Compulsion)_
 
 - **Level**: Clr 5, Inq 4, Occ 4, Pal 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 20 ft.
 - **Targets**: Allies within a 40-ft.-radius burst centered on you

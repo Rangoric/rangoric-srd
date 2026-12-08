@@ -15,7 +15,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "50 ft."
 area: "All enemies within 50 ft."
@@ -32,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Enchantment (Compulsion) \[Fear, Mind-Affecting\]_
 
 - **Level**: Apl 1, Clr 1, Inq 1, Mes 1, Sha 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 50 ft.
 - **Area**: All enemies within 50 ft.

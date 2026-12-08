@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 round"
 range: "Touch"
 target: "One dead creature touched"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Necromancy \[Curse\]_
 
 - **Level**: Clr 4, Drd 5, Hun 5, Sha 5, Wit 5
-- **Components**: V, S, M/DF (ashes and a vial of holy or unholy water)
+- **Components**: V, S, M (ashes and a vial of holy or unholy water)
 - **Casting Time**: 1 round
 - **Range**: Touch
 - **Target**: One dead creature touched

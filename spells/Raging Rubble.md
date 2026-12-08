@@ -16,7 +16,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One swarm of stones"
@@ -33,7 +32,7 @@ pi-review: 2026-11-06
 _Transmutation \[Earth\]_
 
 - **Level**: Blr 3, Brd 3, Clr 3, Drd 3, Hun 3, Skd 3, Sor/Wiz 3, Wit 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: One swarm of stones

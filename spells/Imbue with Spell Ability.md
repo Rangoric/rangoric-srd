@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "Touch"
 target: "Creature touched; see text"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Evocation_
 
 - **Level**: Clr 4, Magic 4, Sha 4, Spi 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Touch
 - **Target**: Creature touched; see text

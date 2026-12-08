@@ -16,7 +16,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -33,7 +32,7 @@ pi-review: 2026-11-06
 _Transmutation (Polymorph)_
 
 - **Level**: Alc 3, Blr 3, Drd 3, Hun 3, Mag 3, Psy 4, Rgr 3, Sor/Wiz 4
-- **Components**: V, S, M/DF (a part of the animal)
+- **Components**: V, S, M (a part of the animal)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "M/DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "Cylinder (10-ft. radius, 40 ft. high)"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Evocation \[Water\]_
 
 - **Level**: Brd 2, Drd 2, Hun 2, Skd 2, Wit 2
-- **Components**: V, S, M, M/DF (a drop of water)
+- **Components**: V, S, M (a drop of water)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: Cylinder (10-ft. radius, 40 ft. high)
