@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "10-ft. chain"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Evocation \[Force\]_
 
 - **Level**: Blr 3, Clr 3, Psy 3, Sor/Wiz 3
-- **Components**: V, S, M/DF (chain link)
+- **Components**: V, S, M (chain link)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: 10-ft. chain

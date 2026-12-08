@@ -20,7 +20,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature or object of up to 1 cu. ft./level touched"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Healing)_
 
 - **Level**: Alc 4, Brd 4, Clr 4, Drd 3, Hun 3, Inq 4, Pal 4, Rgr 3, Sha 4, Skd 4, Spi 4, Tot 3, Wit 4
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature or object of up to 1 cu. ft./level touched

@@ -16,7 +16,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Living creature touched"
@@ -33,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Necromancy \[Poison\]_
 
 - **Level**: Apl 4, Clr 4, Drd 3, Hun 3, Mes 4, Occ 4, Sha 4, Wit 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Living creature touched

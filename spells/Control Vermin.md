@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
   - "M"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Clr 3, Drd 2, Hun 2, Rgr 4, Sor/Wiz 3, Wit 2
-- **Components**: V, S, DF/M (a beetle)
+- **Components**: V, S, M (a beetle)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: Up to 1 HD/level of vermin, no two of which can be more than 30 ft. apart

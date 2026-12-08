@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "50 ft."
 area: "The caster and all allies within a 50-ft. burst, centered on the caster"
@@ -30,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Clr 1, Inq 1, Pal 1, Sha 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 50 ft.
 - **Area**: The caster and all allies within a 50-ft. burst, centered on the caster

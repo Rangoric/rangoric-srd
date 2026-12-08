@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
   - "XP"
 casting-time: "24 hours"
 range: "Touch"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 5, Hun 5, Sha 6, Tot 5
-- **Components**: V, S, DF, XP
+- **Components**: V, S, XP
 - **Casting Time**: 24 hours
 - **Range**: Touch
 - **Target**: Animal or tree touched

@@ -12,7 +12,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature or object/level touched"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Alc 1, Drd 1, Hun 1, Occ 1, Rgr 1
-- **Components**: V, S, M/DF (a pinch of alum)
+- **Components**: V, S, M (a pinch of alum)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature or object/level touched

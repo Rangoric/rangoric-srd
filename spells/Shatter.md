@@ -18,7 +18,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 duration: "Instantaneous"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Sonic\]_
 
 - **Level**: Blr 2, Brd 2, Chaos 2, Clr 2, Destruction 2, Mag 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 

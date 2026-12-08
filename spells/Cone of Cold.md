@@ -14,7 +14,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "60 ft."
 area: "Cone-shaped burst"
@@ -31,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Cold\]_
 
 - **Level**: Mag 5, Occ 5, Sha 6, Sor/Wiz 5, Water 6, Wit 6
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: 60 ft.
 - **Area**: Cone-shaped burst

@@ -18,7 +18,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Weapon touched"
@@ -35,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Apl 1, Blr 1, Clr 1, Fhn 1, Inq 1, Mag 1, Msl 1, Occ 1, Pal 1, Sha 1, Sor/Wiz 1, War 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Weapon touched

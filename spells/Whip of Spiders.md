@@ -15,7 +15,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "0 ft."
 effect: "Whiplike swarm"
@@ -32,7 +31,7 @@ pi-review: 2026-11-06
 _Conjuration (Summoning)_
 
 - **Level**: Brd 2, Drd 2, Hun 2, Skd 2, Sor/Wiz 2, Sum 2, Wit 2
-- **Components**: V, S, M/DF (a square of red cloth)
+- **Components**: V, S, M (a square of red cloth)
 - **Casting Time**: 1 standard action
 - **Range**: 0 ft.
 - **Effect**: Whiplike swarm

@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal or Touch"
 target: "1 creature"
@@ -27,7 +26,7 @@ pi-review: 2026-11-10
 _Illusion (Glamour)_
 
 - **Level**: Drd 2, Hun 2, Rgr 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal or Touch
 - **Target**: 1 creature

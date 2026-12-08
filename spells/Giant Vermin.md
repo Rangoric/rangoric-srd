@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 targets: "Up to three vermin, no two of which can be more than 30 ft. apart"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Clr 4, Drd 4, Hun 4, Sha 4, Tot 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Targets**: Up to three vermin, no two of which can be more than 30 ft. apart

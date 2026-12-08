@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "1 hippocampus plus 1 hippocampus/3 caster levels"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Conjuration (Summoning)_
 
 - **Level**: Apl 2, Drd 2, Hun 2, Pal 2, Rgr 2, Sum 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: 1 hippocampus plus 1 hippocampus/3 caster levels

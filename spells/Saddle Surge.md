@@ -7,7 +7,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 targets: "You and your mount"
@@ -22,7 +21,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Pal 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Targets**: You and your mount

@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Short (25 ft. + 5 ft./2 levels)"
 target: "One creature"
@@ -26,7 +25,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Clr 3, Sor/Wiz 3, Wit 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Short (25 ft. + 5 ft./2 levels)
 - **Target**: One creature

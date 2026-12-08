@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -24,7 +23,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation)_
 
 - **Level**: Hun 2, Rgr 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

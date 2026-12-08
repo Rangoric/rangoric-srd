@@ -19,7 +19,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "30 ft."
 area: "The caster and all allies within a 30-ft.-radius burst, centered on the caster"
@@ -36,7 +35,7 @@ pi-review: 2026-11-06
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Brd 2, Inq 2, Mag 2, Med 2, Occ 2, Pal 1, Psy 2, Skd 2, Sor/Wiz 2
-- **Components**: V, S, M/DF (a small piece of a map)
+- **Components**: V, S, M (a small piece of a map)
 - **Casting Time**: 1 standard action
 - **Range**: 30 ft.
 - **Area**: The caster and all allies within a 30-ft.-radius burst, centered on the caster

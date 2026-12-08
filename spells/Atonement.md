@@ -12,7 +12,6 @@ components:
   - "S"
   - "M"
   - "F"
-  - "DF"
   - "XP"
 casting-time: "1 hour"
 range: "Touch"
@@ -30,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Clr 5, Drd 5, Hun 5, Inq 5
-- **Components**: V, S, M, F, DF, XP
+- **Components**: V, S, M, F, XP
 - **Casting Time**: 1 hour
 - **Range**: Touch
 - **Target**: Living creature touched

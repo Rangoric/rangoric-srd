@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "30 ft."
 area: "A 30-ft.-radius spread, centered on you"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Evocation \[Electricity\]_
 
 - **Level**: Clr 8, Drd 8, Sha 8, Sor/Wiz 8, Wit 8
-- **Components**: V, S, M/DF (a copper rod)
+- **Components**: V, S, M (a copper rod)
 - **Casting Time**: 1 standard action
 - **Range**: 30 ft.
 - **Area**: A 30-ft.-radius spread, centered on you

@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 duration: "1 round/level or until discharged, whichever comes first"
@@ -29,7 +28,7 @@ tags: [good, school/abjuration]
 _Abjuration \[Good\]_
 
 - **Level**: Clr 5, Good 5, Inq 5, Pal 4, Sha 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 

@@ -19,7 +19,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One fey crossroad or *doorway*"
@@ -34,7 +33,7 @@ pi-review: 2026-11-12
 _Divination_
 
 - **Level**: Brd 4, Clr 4, Drd 4, Fey 4, Fey Roads 4, Fhn 4, Fpk 4, Hun 4, Msl 4, Rgr 4, Skd 4, Sor/Wiz 5
-- **Components**: V, S, M, DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One fey crossroad or _doorway_

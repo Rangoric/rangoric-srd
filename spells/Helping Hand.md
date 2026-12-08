@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "5 miles"
 effect: "Ghostly hand"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Evocation_
 
 - **Level**: Clr 3, Med 2, Psy 3, Spi 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 5 miles
 - **Effect**: Ghostly hand

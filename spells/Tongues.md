@@ -18,7 +18,7 @@ level:
   - "Wit 3"
 components:
   - "V"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Alc 3, Brd 2, Clr 4, Inq 2, Med 2, Mes 2, Psy 3, Sha 4, Skd 2, Sor/Wiz 3, Spi 3, Sum 3, Wit 3
-- **Components**: V, M/DF
+- **Components**: V, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

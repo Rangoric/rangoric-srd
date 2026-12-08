@@ -18,7 +18,6 @@ components:
   - "V"
   - "S"
   - "F"
-  - "F/DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 target: "One creature/level"
@@ -34,7 +33,7 @@ pi-review: 2026-11-06
 _Illusion (Shadow) \[Language-Dependent, Shadow\]_
 
 - **Level**: Apl 1, Brd 2, Clr 2, Skd 2, Sor/Wiz 2, Sum 2, Wit 2
-- **Components**: V, S, F, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Target**: One creature/level

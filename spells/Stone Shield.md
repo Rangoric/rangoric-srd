@@ -17,7 +17,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 immediate action"
 range: "0 ft."
 effect: "Stone wall whose area is one 5-ft. square"
@@ -34,7 +33,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation) \[Earth\]_
 
 - **Level**: Blr 1, Clr 1, Drd 1, Hun 1, Mag 2, Sha 1, Sor/Wiz 1, Sum 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 immediate action
 - **Range**: 0 ft.
 - **Effect**: Stone wall whose area is one 5-ft. square

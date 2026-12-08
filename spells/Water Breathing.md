@@ -17,7 +17,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Living creatures touched"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Alc 3, Blr 3, Clr 3, Drd 3, Hun 3, Mag 3, Psy 3, Sha 3, Sor/Wiz 3, Sum 3, Water 3
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Living creatures touched

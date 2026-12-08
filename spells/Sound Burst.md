@@ -12,7 +12,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 area: "10-ft.-radius spread"
@@ -29,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Sonic\]_
 
 - **Level**: Brd 2, Clr 2, Occ 2, Skd 2
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 10-ft.-radius spread

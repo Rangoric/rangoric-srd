@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Transmutation \[Curse\]_
 
 - **Level**: Drd 3, Hun 3, Wit 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "40-ft.-radius spread"
@@ -27,7 +26,7 @@ pi-review: 2026-11-06
 _Evocation_
 
 - **Level**: Drd 3, Hun 3, Rgr 3, Wit 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: 40-ft.-radius spread

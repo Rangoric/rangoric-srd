@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "You and a touched, neutral creature from another plane, or you and an enchantment on a touched creature or object"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Abjuration_
 
 - **Level**: Clr 5, Inq 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: You and a touched, neutral creature from another plane, or you and an enchantment on a touched creature or object

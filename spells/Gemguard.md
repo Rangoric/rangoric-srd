@@ -8,7 +8,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
   - "F"
 casting-time: "1 hour"
 range: "See text"
@@ -26,7 +26,7 @@ pi-review: 2026-11-10
 _Transmutation_
 
 - **Level**: Clr 7, Sor/Wiz 6
-- **Components**: V, S, M/DF, F
+- **Components**: V, S, M, F
 - **Casting Time**: 1 hour
 - **Range**: See text
 - **Effect**: Transforms gem into magical sensor

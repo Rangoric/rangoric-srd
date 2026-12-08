@@ -16,7 +16,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Cylinder (40-ft. radius, 20 ft. high)"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Creation) \[Cold\]_
 
 - **Level**: Blr 3, Drd 3, Hun 3, Mag 3, Sha 3, Sor/Wiz 3, Wit 3
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Cylinder (40-ft. radius, 20 ft. high)

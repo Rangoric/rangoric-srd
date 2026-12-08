@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "Long (400 ft. + 40 ft./level)"
 effect: "Summoned eagles"
@@ -29,7 +28,7 @@ tags: [good, school/conjuration, subschool/summoning]
 _Conjuration (Summoning) \[Good\]_
 
 - **Level**: Drd 6, Hun 6, Sum 6
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Effect**: Summoned eagles

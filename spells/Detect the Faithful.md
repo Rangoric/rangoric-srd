@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "60 ft."
 area: "Cone-shaped emanation"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Apl 1, Clr 1, Drd 1, Hun 1, Inq 1, Pal 1, Rgr 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 60 ft.
 - **Area**: Cone-shaped emanation

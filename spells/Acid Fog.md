@@ -13,7 +13,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "Fog spreads in 20-ft. radius, 20 ft. high"
@@ -30,7 +30,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Creation) \[Acid\]_
 
 - **Level**: Mag 6, Sor/Wiz 6, Sum 6, Water 7
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Fog spreads in 20-ft. radius, 20 ft. high

@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creatures touched"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Abjuration_
 
 - **Level**: Clr 9, Psy 9
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creatures touched

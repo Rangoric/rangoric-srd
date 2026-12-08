@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "20 ft."
 area: "20-ft.-radius burst centered on you"
@@ -26,7 +25,7 @@ pi-review: 2026-11-10
 _Evocation \[Sonic\]_
 
 - **Level**: Inq 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 20 ft.
 - **Area**: 20-ft.-radius burst centered on you

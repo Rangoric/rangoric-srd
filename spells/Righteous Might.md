@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -24,7 +23,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Clr 5, Inq 5, Strength 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

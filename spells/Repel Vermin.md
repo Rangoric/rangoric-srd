@@ -14,7 +14,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "10 ft."
 area: "10-ft.-radius emanation centered on you"
@@ -31,7 +30,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Brd 4, Clr 4, Drd 4, Hun 3, Rgr 3, Sha 4, Skd 4, Tot 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 10 ft.
 - **Area**: 10-ft.-radius emanation centered on you

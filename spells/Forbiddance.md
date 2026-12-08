@@ -10,7 +10,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "6 rounds"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "60-ft. cube/level (S)"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Clr 6, Inq 6, Occ 6
-- **Components**: V, S, M, DF
+- **Components**: V, S, M
 - **Casting Time**: 6 rounds
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: 60-ft. cube/level (S)

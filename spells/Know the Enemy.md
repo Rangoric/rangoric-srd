@@ -11,7 +11,6 @@ level:
 components:
   - "S"
   - "V"
-  - "DF"
 casting-time: "1 minute"
 range: "Personal"
 target: "You"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Clr 1, Hun 1, Inq 1, Pal 1, Rgr 1
-- **Components**: S, V, DF
+- **Components**: S, V
 - **Casting Time**: 1 minute
 - **Range**: Personal
 - **Target**: You

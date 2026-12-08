@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 effect: "Cyclone 10 ft. wide at base, 30 ft. wide at top, and 30 ft. tall"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Air\]_
 
 - **Level**: Air 8, Drd 8, Sha 8
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Effect**: Cyclone 10 ft. wide at base, 30 ft. wide at top, and 30 ft. tall

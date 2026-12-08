@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 duration: "Instantaneous"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Necromancy_
 
 - **Level**: Drd 4, Hun 4, Sha 5, Sor/Wiz 5, Wit 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Duration**: Instantaneous

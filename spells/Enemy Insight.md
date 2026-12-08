@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 targets: "You plus one willing creature/3 levels, no two of which can be more than 30 ft. apart"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Hun 2, Rgr 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Targets**: You plus one willing creature/3 levels, no two of which can be more than 30 ft. apart

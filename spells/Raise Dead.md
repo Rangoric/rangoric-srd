@@ -12,7 +12,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 minute"
 range: "Touch"
 target: "Dead creature touched"
@@ -29,7 +28,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Healing)_
 
 - **Level**: Clr 5, Sha 6, Spi 5, Wit 6
-- **Components**: V, S, M, DF
+- **Components**: V, S, M
 - **Casting Time**: 1 minute
 - **Range**: Touch
 - **Target**: Dead creature touched

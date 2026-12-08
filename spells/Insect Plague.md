@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "Long (400 ft. + 40 ft./level)"
 effect: "One swarm of locusts per three levels, each of which must be adjacent to at least one other swarm"
@@ -29,7 +28,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Summoning)_
 
 - **Level**: Clr 5, Drd 5, Hun 5, Sha 5, Sum 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Effect**: One swarm of locusts per three levels, each of which must be adjacent to at least one other swarm

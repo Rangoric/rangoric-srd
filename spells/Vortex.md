@@ -12,7 +12,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 effect: "Whirlpool 50 ft. deep, 30 ft. wide at top, and 5 ft. wide at base"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Evocation \[Water\]_
 
 - **Level**: Drd 7, Sha 7, Sor/Wiz 7
-- **Components**: V, S, M/DF (a stirring spoon)
+- **Components**: V, S, M (a stirring spoon)
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Effect**: Whirlpool 50 ft. deep, 30 ft. wide at top, and 5 ft. wide at base

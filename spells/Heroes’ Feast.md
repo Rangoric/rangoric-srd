@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "Feast for one creature/level"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Creation)_
 
 - **Level**: Brd 6, Clr 6, Inq 6, Skd 6
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: Feast for one creature/level

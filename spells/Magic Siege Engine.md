@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One siege engine touched"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Apl 2, Clr 2, Inq 2, Occ 2, Pal 2, Sor/Wiz 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One [[rangoric-srd/rules/Siege Engines|siege engine]] touched

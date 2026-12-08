@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "5-ft.-diameter sphere"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Evocation \[Electricity\]_
 
 - **Level**: Drd 2, Hun 2, Mag 2, Sor/Wiz 2, Wit 2
-- **Components**: V, S, M/DF (a piece of a tree struck by lightning)
+- **Components**: V, S, M (a piece of a tree struck by lightning)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: 5-ft.-diameter sphere

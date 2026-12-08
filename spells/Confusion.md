@@ -19,7 +19,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 targets: "All creatures in a 15-ft. radius burst"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Blr 4, Brd 3, Mes 3, Occ 4, Psy 4, Skd 3, Sor/Wiz 4, Spi 4, Trickery 4, Wit 4
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Targets**: All creatures in a 15-ft. radius burst

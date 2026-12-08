@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
   - "M"
 casting-time: "1 standard action"
 range: "Touch"
@@ -31,7 +30,7 @@ tags: [good, school/evocation]
 _Evocation \[Good\]_
 
 - **Level**: Clr 1, Inq 1, Pal 1, Spi 1, Wit 1
-- **Components**: V, S, DF, M (a pinch of silver dust)
+- **Components**: V, S, M (a pinch of silver dust)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Area**: Corpse touched

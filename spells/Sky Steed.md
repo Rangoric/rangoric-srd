@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "A creature you are mounted upon"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Transmutation (Polymorph)_
 
 - **Level**: Pal 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: A creature you are mounted upon

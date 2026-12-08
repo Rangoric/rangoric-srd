@@ -10,7 +10,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One fey creature"
@@ -27,7 +27,7 @@ pi-review: 2026-11-10
 _Abjuration_
 
 - **Level**: Fhn 4, Fpk 4, Msl 4, Sor/Wiz 4
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One fey creature

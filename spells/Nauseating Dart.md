@@ -11,7 +11,6 @@ level:
   - "Wit 1"
 components:
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One poisonous stinger"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation) \[Poison\]_
 
 - **Level**: Drd 1, Hun 1, Wit 1
-- **Components**: S, DF
+- **Components**: S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: One poisonous stinger

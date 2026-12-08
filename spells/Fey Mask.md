@@ -15,7 +15,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal or touch"
 target: "One touched creature/level"
@@ -32,7 +32,7 @@ pi-review: 2026-11-10
 _Illusion (Glamer)_
 
 - **Level**: Brd 3, Clr 3, Drd 3, Fpk 3, Hun 3, Skd 3, Sor/Wiz 3, Trickery 3
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal or touch
 - **Target**: One touched creature/level

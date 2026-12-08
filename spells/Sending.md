@@ -17,7 +17,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "10 minutes"
 range: "See text"
 target: "One creature"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Evocation_
 
 - **Level**: Alc 5, Clr 4, Inq 4, Med 3, Mes 3, Occ 4, Psy 4, Sha 4, Sor/Wiz 5, Spi 5, Sum 5
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 10 minutes
 - **Range**: See text
 - **Target**: One creature

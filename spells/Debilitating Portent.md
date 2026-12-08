@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "One creature"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Clr 4, Psy 4, Spi 4, Wit 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One creature

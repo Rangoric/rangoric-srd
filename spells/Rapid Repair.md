@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Construct touched"
@@ -26,7 +25,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Clr 5, Occ 4, Sor/Wiz 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Construct touched

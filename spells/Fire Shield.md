@@ -17,7 +17,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -32,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Fire or Cold\]_
 
 - **Level**: Alc 4, Blr 4, Fire 5, Mag 4, Occ 4, Sor/Wiz 4, Sum 4, Sun 4
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
   - "XP"
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
@@ -31,7 +30,7 @@ pi-review: scanned 2026-10-15
 _Conjuration (Calling) \[see text\]_
 
 - **Level**: Clr 4, Med 3, Psy 4, Sha 4
-- **Components**: V, S, DF, XP
+- **Components**: V, S, XP
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: One called elemental or outsider of 6 HD or less

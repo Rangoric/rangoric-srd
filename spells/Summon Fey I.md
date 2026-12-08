@@ -16,7 +16,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 round"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One summoned creature"
@@ -33,7 +33,7 @@ pi-review: 2026-11-11
 _Conjuration (Summoning) \[see text\]_
 
 - **Level**: Brd 1, Clr 1, Drd 1, Hun 1, Rgr 2, Skd 1, Sor/Wiz 1
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: One summoned creature

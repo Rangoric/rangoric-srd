@@ -14,7 +14,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "10 ft. (see text)"
 target: "One haunt"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Necromancy \[Language-Dependent\]_
 
 - **Level**: Clr 4, Med 2, Psy 4, Sha 3, Spi 4, Wit 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: 10 ft. (see text)
 - **Target**: One haunt

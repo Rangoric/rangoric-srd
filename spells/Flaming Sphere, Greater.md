@@ -15,7 +15,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "5-ft.-diameter sphere"
@@ -32,7 +31,7 @@ pi-review: 2026-11-06
 _Evocation \[Fire\]_
 
 - **Level**: Blr 4, Drd 4, Hun 4, Mag 4, Occ 4, Sor/Wiz 4
-- **Components**: V, S, M/DF (tallow, brimstone, and powdered iron)
+- **Components**: V, S, M (tallow, brimstone, and powdered iron)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: 5-ft.-diameter sphere

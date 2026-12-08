@@ -19,7 +19,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Circle, centered on you, with a radius of 400 ft. + 40 ft./level"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Brd 2, Clr 3, Fey Roads 2, Inq 3, Med 2, Mes 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2, Spi 2, Travel 2, Wit 3
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Circle, centered on you, with a radius of 400 ft. + 40 ft./level

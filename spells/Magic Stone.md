@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 targets: "Up to three pebbles touched"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Clr 1, Drd 1, Earth 1, Hun 1, Sha 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Targets**: Up to three pebbles touched

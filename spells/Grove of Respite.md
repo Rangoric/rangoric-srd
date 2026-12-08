@@ -12,7 +12,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "20-ft.-radius grove"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation)_
 
 - **Level**: Drd 4, Hun 4, Rgr 4, Sha 5
-- **Components**: V, S, M/DF (a leaf or blade of grass and a drop of water)
+- **Components**: V, S, M (a leaf or blade of grass and a drop of water)
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: 20-ft.-radius grove

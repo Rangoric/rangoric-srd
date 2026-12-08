@@ -11,7 +11,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "M/DF"
 casting-time: "10 minutes"
 range: "Touch"
 effect: "A horselike wicker construct"
@@ -27,7 +26,7 @@ pi-review: 2026-11-07
 _Conjuration (Creation)_
 
 - **Level**: Occ 2, Sum 2, Wit 2
-- **Components**: V, S, M, M/DF (a reed or twig)
+- **Components**: V, S, M (a reed or twig)
 - **Casting Time**: 10 minutes
 - **Range**: Touch
 - **Effect**: A horselike wicker construct

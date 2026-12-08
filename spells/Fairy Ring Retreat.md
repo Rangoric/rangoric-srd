@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "Extradimensional meadow, up to three 10-ft. cubes/level (S)"
@@ -27,7 +26,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation)_
 
 - **Level**: Drd 7, Sha 7, Wit 7
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: Extradimensional meadow, up to three 10-ft. cubes/level (S)

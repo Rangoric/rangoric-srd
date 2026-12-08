@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "60 ft."
 area: "Cone-shaped emanation"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Clr 1, Inq 1, Msl 1, Sha 1, Spi 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 60 ft.
 - **Area**: Cone-shaped emanation

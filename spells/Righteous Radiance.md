@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -25,7 +24,7 @@ pi-review: 2026-11-10
 _Evocation_
 
 - **Level**: Clr 2, Pal 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

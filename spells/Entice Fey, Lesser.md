@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One called fey with 6 Hit Dice or fewer"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Conjuration (Calling)_
 
 - **Level**: Brd 4, Drd 5, Hun 4, Med 3, Rgr 4, Skd 4
-- **Components**: V, S, M, DF (offerings worth 500 gp plus payment, see text)
+- **Components**: V, S, M (offerings worth 500 gp plus payment, see text)
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: One called fey with 6 Hit Dice or fewer

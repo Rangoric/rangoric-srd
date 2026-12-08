@@ -19,7 +19,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Alc 2, Apl 2, Blr 2, Brd 2, Clr 2, Med 2, Mes 2, Pal 2, Psy 2, Sha 2, Skd 2, Sor/Wiz 2, Sum 2
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

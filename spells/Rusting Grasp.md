@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One nonmagical ferrous object (or the volume of the object within 3 ft. of the touched point) or one ferrous creature"
@@ -26,7 +25,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 4, Hun 4, Occ 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One nonmagical ferrous object (or the volume of the object within 3 ft. of the touched point) or one ferrous creature

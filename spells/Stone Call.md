@@ -15,7 +15,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "Cylinder (40-ft. radius, 20 ft. high)"
@@ -32,7 +31,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation) \[Earth\]_
 
 - **Level**: Blr 2, Drd 2, Hun 2, Mag 2, Rgr 2, Sor/Wiz 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: Cylinder (40-ft. radius, 20 ft. high)

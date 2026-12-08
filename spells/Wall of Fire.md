@@ -17,7 +17,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "Opaque sheet of flame up to 20 ft. long/level or a ring of fire with a radius of up to 5 ft. per two levels; either form 20 ft. high"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Fire\]_
 
 - **Level**: Blr 4, Drd 5, Fire 4, Hun 5, Mag 4, Occ 4, Sha 5, Sor/Wiz 4, Sum 4
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Opaque sheet of flame up to 20 ft. long/level or a ring of fire with a radius of up to 5 ft. per two levels; either form 20 ft. high

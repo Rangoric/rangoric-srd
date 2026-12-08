@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creatures touched, up to one/level"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Abjuration_
 
 - **Level**: Clr 5, Drd 4, Hun 3, Occ 4, Psy 5, Rgr 3, Sor/Wiz 5
-- **Components**: V, S, M/DF (a bit of eggshell)
+- **Components**: V, S, M (a bit of eggshell)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creatures touched, up to one/level

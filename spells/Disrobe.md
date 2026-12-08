@@ -13,7 +13,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "One creature and its clothes"
@@ -30,7 +30,7 @@ pi-review: 2026-11-10
 _Abjuration_
 
 - **Level**: Brd 2, Fey 2, Fpk 2, Hun 2, Rgr 2, Skd 2, Sor/Wiz 2
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One creature and its clothes

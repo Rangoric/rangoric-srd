@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One piece of ammunition or one thrown weapon"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Hun 3, Inq 4, Psy 4, Rgr 3, Sor/Wiz 4, Wit 4
-- **Components**: V, S, M/DF (an item from the selected creature or creature type)
+- **Components**: V, S, M (an item from the selected creature or creature type)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One piece of ammunition or one thrown weapon

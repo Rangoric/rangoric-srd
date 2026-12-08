@@ -12,7 +12,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "80-ft.-radius burst"
@@ -29,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Light\]_
 
 - **Level**: Drd 8, Sha 8, Sor/Wiz 8, Sun 8
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: 80-ft.-radius burst

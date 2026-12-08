@@ -15,7 +15,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level"
@@ -32,7 +32,7 @@ pi-review: scanned 2026-10-15
 _Transmutation \[Earth\]_
 
 - **Level**: Clr 3, Drd 3, Earth 3, Hun 3, Occ 3, Sha 3, Sor/Wiz 4
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level

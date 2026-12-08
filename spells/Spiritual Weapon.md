@@ -14,7 +14,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "Magic weapon of force"
@@ -31,7 +30,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Force\]_
 
 - **Level**: Clr 2, Inq 2, Med 2, Sha 2, Spi 2, War 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Magic weapon of force

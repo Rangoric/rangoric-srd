@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 minute"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One creature of your faith"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Transmutation \[Curse\]_
 
 - **Level**: Clr 5, Drd 5, Hun 5, Inq 4, Pal 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 minute
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature of your faith

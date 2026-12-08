@@ -16,7 +16,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 minute"
 range: "Touch"
 target: "One creature's blood or one bloodstain"
@@ -33,7 +32,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Blr 3, Brd 2, Clr 3, Inq 3, Med 2, Occ 2, Psy 3, Skd 2, Sor/Wiz 3
-- **Components**: V, S, M/DF (a scrap of parchment)
+- **Components**: V, S, M (a scrap of parchment)
 - **Casting Time**: 1 minute
 - **Range**: Touch
 - **Target**: One creature's blood or one bloodstain

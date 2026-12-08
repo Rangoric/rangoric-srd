@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "5 ft."
 area: "One 5-ft. square"
@@ -29,7 +28,7 @@ tags: [good, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 _Enchantment (Compulsion) \[Emotion, Good, Mind-Affecting\]_
 
 - **Level**: Pal 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 5 ft.
 - **Area**: One 5-ft. square

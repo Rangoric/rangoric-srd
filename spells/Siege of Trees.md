@@ -7,7 +7,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "10 minutes"
 range: "Close (25 ft. + 5 ft./2 levels)"
 targets: "One Large plant per three caster levels"
@@ -24,7 +23,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Drd 7
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Targets**: One Large plant per three caster levels

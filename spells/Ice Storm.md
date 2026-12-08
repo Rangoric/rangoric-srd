@@ -17,7 +17,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Cylinder (20-ft. radius, 40 ft. high)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Cold\]_
 
 - **Level**: Blr 4, Drd 4, Hun 4, Mag 4, Occ 4, Sha 4, Sor/Wiz 4, Water 5, Wit 4
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Cylinder (20-ft. radius, 40 ft. high)

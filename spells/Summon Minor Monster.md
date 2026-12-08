@@ -17,7 +17,6 @@ components:
   - "V"
   - "S"
   - "F"
-  - "DF"
 casting-time: "1 round"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "1d3 summoned creatures"
@@ -34,7 +33,7 @@ pi-review: 2026-11-06
 _Conjuration (Summoning)_
 
 - **Level**: Apl 1, Brd 1, Clr 1, Med 1, Psy 1, Skd 1, Sor/Wiz 1, Sum 1, Wit 1
-- **Components**: V, S, F/DF (a tiny bag and a small candle)
+- **Components**: V, S, F (a tiny bag and a small candle)
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: 1d3 summoned creatures

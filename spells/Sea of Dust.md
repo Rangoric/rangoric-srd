@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 hour"
 range: "0 ft."
 area: "2-mile-radius emanation"
@@ -25,7 +24,7 @@ pi-review: 2026-11-06
 _Transmutation \[Water\]_
 
 - **Level**: Drd 9
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 hour
 - **Range**: 0 ft.
 - **Area**: 2-mile-radius emanation

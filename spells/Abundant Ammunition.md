@@ -15,7 +15,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 target: "One container touched"
 duration: "1 minute/level"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Conjuration (Summoning)_
 
 - **Level**: Brd 1, Clr 1, Hun 1, Psy 1, Rgr 1, Skd 1, Sor/Wiz 1
-- **Components**: V, S, M/DF (a single piece of ammunition)
+- **Components**: V, S, M (a single piece of ammunition)
 - **Casting Time**: 1 standard action
 - **Target**: One container touched
 - **Duration**: 1 minute/level

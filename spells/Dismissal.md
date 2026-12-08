@@ -15,7 +15,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 target: "One extraplanar creature"
@@ -32,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Clr 4, Inq 4, Med 4, Occ 4, Psy 5, Sha 4, Sor/Wiz 5, Spi 5, Sum 5
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One extraplanar creature

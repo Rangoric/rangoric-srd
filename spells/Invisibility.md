@@ -22,7 +22,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal or touch"
 target: "You or a creature or object weighing no more than 100 lb./level"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 _Illusion (Glamer)_
 
 - **Level**: Alc 2, Apl 2, Brd 2, Fpk 2, Inq 2, Mag 2, Med 2, Mes 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2, Spi 2, Sum 2, Trickery 2
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal or touch
 - **Target**: You or a creature or object weighing no more than 100 lb./level

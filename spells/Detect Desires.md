@@ -21,7 +21,6 @@ components:
   - "V"
   - "S"
   - "F"
-  - "F/DF"
 casting-time: "1 standard action"
 range: "60 ft."
 area: "Cone-shaped emanation"
@@ -38,7 +37,7 @@ pi-review: 2026-11-06
 _Divination \[Mind-Affecting\]_
 
 - **Level**: Apl 2, Brd 2, Clr 3, Inq 3, Med 2, Mes 3, Pal 3, Psy 2, Skd 2, Sor/Wiz 3, Spi 3, Wit 3
-- **Components**: V, S, F, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: 60 ft.
 - **Area**: Cone-shaped emanation

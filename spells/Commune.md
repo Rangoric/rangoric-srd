@@ -11,7 +11,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
   - "XP"
 casting-time: "10 minutes"
 range: "Personal"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Clr 5, Inq 5, Occ 5, Sha 5
-- **Components**: V, S, M, DF, XP
+- **Components**: V, S, M, XP
 - **Casting Time**: 10 minutes
 - **Range**: Personal
 - **Target**: You

@@ -12,7 +12,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 targets: "You and one touched creature per three levels"
@@ -29,7 +28,7 @@ pi-review: scanned 2026-10-15
 _Transmutation \[Air\]_
 
 - **Level**: Alc 6, Clr 6, Drd 7, Sha 7
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Targets**: You and one touched creature per three levels

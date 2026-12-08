@@ -12,7 +12,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Armor suits or weapons touched"
@@ -29,7 +28,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Clr 2, Mag 2, Occ 2, Sor/Wiz 2, Wit 2
-- **Components**: V, S, M/DF (a metal pin)
+- **Components**: V, S, M (a metal pin)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Armor suits or weapons touched

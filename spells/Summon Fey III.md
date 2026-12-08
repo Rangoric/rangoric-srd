@@ -16,7 +16,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 round"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "One or more summoned creatures, no two of which can be more than 30 ft. apart"
@@ -33,7 +33,7 @@ pi-review: 2026-11-11
 _Conjuration (Summoning) \[see text\]_
 
 - **Level**: Brd 3, Clr 3, Drd 3, Hun 3, Rgr 4, Skd 3, Sor/Wiz 3
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 round
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: One or more summoned creatures, no two of which can be more than 30 ft. apart

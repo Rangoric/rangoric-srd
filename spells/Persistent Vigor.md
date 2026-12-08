@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Alc 4, Clr 4, Inq 4, Psy 4, Sha 4, Wit 4
-- **Components**: V, S, M/DF (ginseng root shavings)
+- **Components**: V, S, M (ginseng root shavings)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

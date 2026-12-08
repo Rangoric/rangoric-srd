@@ -11,7 +11,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "24 hours"
 range: "Touch"
 target: "Mindless construct touched"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Clr 7, Occ 5, Psy 6, Sor/Wiz 7
-- **Components**: V, S, M, DF (herbs and oils worth 2,000 gp per HD of target)
+- **Components**: V, S, M (herbs and oils worth 2,000 gp per HD of target)
 - **Casting Time**: 24 hours
 - **Range**: Touch
 - **Target**: Mindless construct touched

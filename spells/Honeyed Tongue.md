@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -26,7 +25,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Brd 2, Inq 2, Mes 2, Pal 1, Skd 2
-- **Components**: V, M/DF (a drop of honey)
+- **Components**: V, M (a drop of honey)
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

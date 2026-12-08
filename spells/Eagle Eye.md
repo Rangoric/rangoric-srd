@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 minute"
 range: "Long (400 ft. + 40 ft./level)"
 effect: "Magical sensor"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Drd 2, Hun 2, Psy 2, Rgr 2, Sha 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 minute
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Effect**: Magical sensor

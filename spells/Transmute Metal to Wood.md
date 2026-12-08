@@ -7,7 +7,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "All metal objects within a 40-ft.-radius burst"
@@ -24,7 +23,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 7
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: All metal objects within a 40-ft.-radius burst

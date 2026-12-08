@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 area: "10-ft.-radius emanation from touched creature"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Abjuration_
 
 - **Level**: Clr 4, Inq 4, Med 3, Occ 3, Sor/Wiz 4, Sum 4
-- **Components**: V, S, M, DF (a 3-ft.-diameter circle of powdered silver)
+- **Components**: V, S, M (a 3-ft.-diameter circle of powdered silver)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Area**: 10-ft.-radius emanation from touched creature

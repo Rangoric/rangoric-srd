@@ -15,7 +15,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -32,7 +31,7 @@ pi-review: 2026-11-02
 _Conjuration (Creation) \[Water\]_
 
 - **Level**: Blr 2, Drd 2, Hun 2, Rgr 2, Sor/Wiz 2
-- **Components**: V, S, M/DF (a few drops of oil and water)
+- **Components**: V, S, M (a few drops of oil and water)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

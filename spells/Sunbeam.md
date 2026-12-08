@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "60 ft."
 area: "Line from your hand"
@@ -28,7 +27,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Light\]_
 
 - **Level**: Drd 7, Sha 7, Sun 7
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 60 ft.
 - **Area**: Line from your hand

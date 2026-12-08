@@ -24,7 +24,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 target: "One humanoid creature"
@@ -41,7 +41,7 @@ pi-review: scanned 2026-10-15
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Apl 2, Blr 3, Brd 2, Clr 2, Enchantment 3, Inq 2, Med 2, Mes 2, Msl 2, Occ 3, Psy 2, Sha 2, Skd 2, Sor/Wiz 3, Wit 2
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One humanoid creature

@@ -17,7 +17,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "20-ft.-radius sphere centered on fire source"
@@ -34,7 +33,7 @@ pi-review: 2026-11-06
 _Evocation \[Fire, Light\]_
 
 - **Level**: Brd 3, Drd 2, Hun 2, Occ 2, Rgr 2, Skd 3, Sor/Wiz 3
-- **Components**: V, S, M/DF (ash made from burnt thorns)
+- **Components**: V, S, M (ash made from burnt thorns)
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: 20-ft.-radius sphere centered on fire source

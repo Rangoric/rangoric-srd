@@ -15,7 +15,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 minute"
 range: "Close (25 ft. + 5 ft./two levels)"
 effect: "5 ft.–10 ft. diameter web sphere or 5 ft.–20 ft. hemisphere"
@@ -32,7 +31,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation)_
 
 - **Level**: Clr 2, Drd 2, Hun 2, Rgr 2, Sha 2, Sor/Wiz 2, Sum 2, Wit 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 minute
 - **Range**: Close (25 ft. + 5 ft./two levels)
 - **Effect**: 5 ft.–10 ft. diameter web sphere or 5 ft.–20 ft. hemisphere

@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "M/DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 area: "20-ft.-radius spread"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Conjuration (Creation) \[Cold, Water\]_
 
 - **Level**: Drd 2, Hun 2, Wit 2
-- **Components**: V, S, M, M/DF (ground glass)
+- **Components**: V, S, M (ground glass)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: 20-ft.-radius spread

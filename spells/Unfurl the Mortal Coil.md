@@ -9,7 +9,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Living creature touched"
@@ -26,7 +26,7 @@ pi-review: 2026-11-10
 _Transmutation_
 
 - **Level**: Clr 7, Drd 7, Sor/Wiz 7
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Living creature touched

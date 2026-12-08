@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "5 ft."
 area: "Allies in a 10-ft.-radius emanation centered on you"
@@ -24,7 +23,7 @@ pi-review: 2026-11-06
 _Illusion (Glamer)_
 
 - **Level**: Hun 3, Rgr 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 5 ft.
 - **Area**: Allies in a 10-ft.-radius emanation centered on you

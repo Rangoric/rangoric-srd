@@ -20,7 +20,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 _Divination_
 
 - **Level**: Alc 1, Brd 1, Clr 1, Fpk 1, Inq 1, Med 1, Mes 1, Occ 1, Psy 1, Sha 1, Skd 1, Sor/Wiz 1, Spi 1, Wit 1
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

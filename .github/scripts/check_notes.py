@@ -1100,6 +1100,19 @@ def spell_notes():
     return SPELL_NOTES
 
 
+DF_LINE = re.compile(r'^(?:- \*\*Components\*\*: |\*\*Components:\*\* |Components: ).*\bDF\b', re.M)
+
+
+def divine_focus(rel, data, body):
+    """No spell lists a divine focus: it is part of the caster (Magic Overview, Divine Focus; #773, PSW 6)."""
+    if rel.startswith('epic/') or '(Epic)' in rel or 'to-develop' in data or 'spellcraft-dc' in data:
+        return []   # epic notes are left alone (#773, question 12)
+    comps = data.get('components') or []
+    if any('DF' in str(c) for c in comps) or (rel.startswith('spells/') and DF_LINE.search(body)):
+        return ['a spell lists DF; the divine focus is part of the caster (Magic Overview, Divine Focus)']
+    return []
+
+
 def spell_list(rel, body):
     """A class spell list's slips (Spell List Cleanup, LC 1): a blank Brief Description, a link to an index note, a
     spell missing from the list (or level) its note's `level` names or on a list its `level` doesn't name, and an X
@@ -1156,6 +1169,7 @@ def rule_problems(rel, data, body):
     out += monster_tags(data)
     out += family_tags(data)
     out += spell_list(rel, body)
+    out += divine_focus(rel, data, body)
     out += race_perks(rel, data, body)
     out += rage_power_line(data, body)
     out += option_type_kebab(data)

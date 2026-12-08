@@ -9,7 +9,6 @@ level:
   - "Wit 2"
 components:
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "You"
@@ -24,7 +23,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Drd 2, Hun 2, Sha 2, Wit 2
-- **Components**: S, DF
+- **Components**: S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: You

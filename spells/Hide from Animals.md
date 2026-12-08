@@ -10,7 +10,6 @@ level:
   - "Tot 1"
 components:
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 targets: "One creature touched/level"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Drd 1, Hun 1, Rgr 1, Sha 1, Tot 1
-- **Components**: S, DF
+- **Components**: S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Targets**: One creature touched/level

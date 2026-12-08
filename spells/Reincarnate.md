@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "10 minutes"
 range: "Touch"
 target: "Dead creature touched"
@@ -30,7 +29,7 @@ pi-review: scanned 2026-10-15
 _Transmutation_
 
 - **Level**: Drd 4, Hun 4, Med 4, Sha 4, Tot 4, Wit 5
-- **Components**: V, S, M, DF
+- **Components**: V, S, M
 - **Casting Time**: 10 minutes
 - **Range**: Touch
 - **Target**: Dead creature touched

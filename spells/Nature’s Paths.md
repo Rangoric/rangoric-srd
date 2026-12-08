@@ -14,7 +14,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "M/DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "One creature"
@@ -31,7 +30,7 @@ pi-review: 2026-11-06
 _Divination_
 
 - **Level**: Brd 1, Drd 1, Hun 1, Inq 1, Rgr 1, Skd 1, Wit 1
-- **Components**: V, S, M, M/DF (a smooth stone)
+- **Components**: V, S, M (a smooth stone)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: One creature

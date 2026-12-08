@@ -13,7 +13,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "See description"
 effect: "One animal whose CR is equal or less than your caster level"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
 - **Level**: Drd 1, Hun 1, Mes 1, Rgr 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: See description
 - **Effect**: One animal whose CR is equal or less than your caster level

@@ -10,7 +10,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting)"
@@ -27,7 +26,7 @@ pi-review: scanned 2026-10-15
 _Transmutation \[see text\]_
 
 - **Level**: Clr 2, Inq 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting)

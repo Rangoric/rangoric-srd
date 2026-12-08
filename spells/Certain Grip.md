@@ -13,7 +13,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
@@ -30,7 +29,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Alc 2, Blr 2, Drd 2, Hun 2, Occ 2, Sor/Wiz 2
-- **Components**: V, S, M/DF (a tiny ball of tar)
+- **Components**: V, S, M (a tiny ball of tar)
 - **Casting Time**: 1 standard action
 - **Range**: Touch
 - **Target**: Creature touched

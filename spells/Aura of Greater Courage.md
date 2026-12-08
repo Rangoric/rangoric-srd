@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 area: "10-ft.-radius emanation centered on you"
@@ -26,7 +25,7 @@ pi-review: 2026-11-06
 _Abjuration \[Emotion\]_
 
 - **Level**: Pal 2
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Area**: 10-ft.-radius emanation centered on you

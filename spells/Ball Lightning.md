@@ -17,7 +17,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "Two or more 5-ft.-diameter spheres"
@@ -34,7 +33,7 @@ pi-review: 2026-11-06
 _Evocation \[Air, Electricity\]_
 
 - **Level**: Blr 4, Drd 4, Hun 4, Mag 4, Occ 4, Sha 4, Sor/Wiz 4
-- **Components**: V, S, M/DF (a small iron ring)
+- **Components**: V, S, M (a small iron ring)
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Two or more 5-ft.-diameter spheres

@@ -20,7 +20,7 @@ level:
 components:
   - "V"
   - "S"
-  - "M/DF"
+  - "M"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
 effect: "Wall up to 10 ft./level long and 5 ft./level high (S)"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Air\]_
 
 - **Level**: Air 2, Blr 3, Clr 3, Drd 3, Hun 2, Mag 3, Occ 3, Rgr 2, Sha 3, Sor/Wiz 3, Spi 3, Sum 3
-- **Components**: V, S, M/DF
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Wall up to 10 ft./level long and 5 ft./level high (S)

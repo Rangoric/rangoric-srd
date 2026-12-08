@@ -14,7 +14,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "80-ft.-radius spread (S)"
@@ -31,7 +30,7 @@ pi-review: scanned 2026-10-15
 _Evocation \[Earth\]_
 
 - **Level**: Clr 8, Destruction 8, Drd 8, Earth 7, Psy 8, Sha 8
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: 80-ft.-radius spread (S)

@@ -15,7 +15,6 @@ components:
   - "V"
   - "S"
   - "M"
-  - "DF"
 casting-time: "1 standard action"
 range: "50 ft./level"
 effect: "Transfer consciousness to any object bearing your likeness"
@@ -32,7 +31,7 @@ pi-review: 2026-11-06
 _Transmutation_
 
 - **Level**: Brd 2, Clr 3, Med 3, Mes 2, Occ 2, Psy 3, Skd 2, Sor/Wiz 3
-- **Components**: V, S, M/DF (a drop of paint and a ball of clay)
+- **Components**: V, S, M (a drop of paint and a ball of clay)
 - **Casting Time**: 1 standard action
 - **Range**: 50 ft./level
 - **Effect**: Transfer consciousness to any object bearing your likeness

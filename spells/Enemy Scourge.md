@@ -8,7 +8,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal"
 target: "Caster"
@@ -25,7 +24,7 @@ pi-review: 2026-11-10
 _Abjuration_
 
 - **Level**: Hun 3, Rgr 3
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal
 - **Target**: Caster

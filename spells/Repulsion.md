@@ -14,7 +14,7 @@ level:
 components:
   - "V"
   - "S"
-  - "F/DF"
+  - "F"
 casting-time: "1 standard action"
 range: "Up to 10 ft./level"
 area: "Up to 10-ft.-radius/level emanation centered on you"
@@ -31,7 +31,7 @@ pi-review: scanned 2026-10-15
 _Abjuration_
 
 - **Level**: Clr 7, Inq 6, Occ 6, Protection 7, Psy 7, Sor/Wiz 6, Spi 6, Sum 6
-- **Components**: V, S, F/DF
+- **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Up to 10 ft./level
 - **Area**: Up to 10-ft.-radius/level emanation centered on you

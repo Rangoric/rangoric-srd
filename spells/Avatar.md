@@ -42,4 +42,4 @@ There is a price to such power. _Avatar_ can only be cast if you are facing powe
 
 There is also another, more serious price. The mortal frame is not meant to carry the energy of a deity, even the small fraction of energy that _avatar_ summons. Every round that you are under the effects of _avatar_, the divine energy attacks your Fortitude at +10, and on a hit you suffer 1d10 hit points of damage. Though this damage is not visible (nor in fact felt) while _avatar_ is in effect, when the spell ends, the damage surfaces as various burn marks. It can be healed normally. If you die while the spell is in effect, your body is fully consumed by divine energy, turned to ash fine in a blinding flash of light.
 
-_Arcane focus:_ A tiny reliquary, which contains some sacred relic, such as the fingerbone of the deity’s saint or a piece of parchment from one of his holy texts. The reliquary costs at least 1000 gp.
+_Focus:_ A tiny reliquary, which contains some sacred relic, such as the fingerbone of the deity’s saint or a piece of parchment from one of his holy texts. The reliquary costs at least 1000 gp.

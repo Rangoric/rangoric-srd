@@ -11,7 +11,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 round"
 range: "10 ft."
 area: "10-ft.-radius emanation centered on you"
@@ -28,7 +27,7 @@ pi-review: 2026-11-06
 _Abjuration_
 
 - **Level**: Clr 4, Psy 4, Sha 4, Spi 4, Wit 4
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 round
 - **Range**: 10 ft.
 - **Area**: 10-ft.-radius emanation centered on you

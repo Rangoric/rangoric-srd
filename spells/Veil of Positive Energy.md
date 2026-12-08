@@ -9,7 +9,6 @@ level:
 components:
   - "V"
   - "S"
-  - "DF"
 casting-time: "1 standard action"
 range: "Personal or 5 ft.; see text"
 target: "You or all creatures within 5 ft.; see text"
@@ -24,7 +23,7 @@ tags: [good, school/abjuration]
 _Abjuration \[Good\]_
 
 - **Level**: Pal 1
-- **Components**: V, S, DF
+- **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal or 5 ft.; see text
 - **Target**: You or all creatures within 5 ft.; see text
