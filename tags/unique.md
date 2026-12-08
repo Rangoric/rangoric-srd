@@ -10,4 +10,4 @@ home: ["[[Card Frontmatter]]"]
 
 # unique
 
-A character has at most one card made from the template among the cards queries see, such as a feat or a level card. A feat that can be taken again leaves it off.
+A card that a character can have only once among the cards queries see, such as a feat or a level card. A feat that can be taken again leaves the tag off.
