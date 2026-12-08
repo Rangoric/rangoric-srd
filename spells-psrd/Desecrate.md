@@ -4,7 +4,7 @@ rangoric: "[[rangoric-srd/spells/Desecrate|Desecrate]]"
 
 # Desecrate
 
-- **Components**: V, S, M of silver dust, all of which must be sprinkled around the area), DF ~~V, S, M, DF~~
+- **Components**: V, S, M of silver dust, all of which must be sprinkled around the area) ~~V, S, M~~
 - **Component text**: a vial of unholy water and 25 gp worth (5 pounds; ~~A vial of unholy water and 25 gp worth (5 pounds) of silver dust, all of which must be sprinkled around the area.~~
 
 … ~~Channel energy used to [[rangoric-srd/feats/Turn Undead|turn undead]] within this area takes a –3 profane penalty on its attack, and every undead creature entering a desecrated area gains a +1 profane bonus on attack rolls, damage rolls, and defenses.~~ The DC to resist negative channeled energy within this area gains a +3 profane bonus. Every undead creature entering a _desecrated_ area gains a +1 profane bonus on all attack rolls, damage rolls, and defenses. …
