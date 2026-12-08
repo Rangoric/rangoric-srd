@@ -12,4 +12,4 @@ You can create golems and other psionic automatons that obey your orders.
 
 Prerequisites: [[rangoric-srd/feats/Craft Psionic Arms and Armor|Craft Psionic Arms and Armor]], [[rangoric-srd/feats/Craft Universal Item|Craft Universal Item]].
 
-Benefit: You can create any psionic construct whose prerequisites you meet. To create a construct, you must spend 1/25 of the construct’s base price in XP and use up raw materials costing one-half of this price. A newly created construct has average hit points for its Hit Dice.
+Benefit: You can create any psionic construct whose prerequisites you meet. To create a construct, you must spend 1/25 of the construct’s base price in XP and use up raw materials costing one-half of this price. A newly created construct has maximum hit points for its Hit Dice.

@@ -47,10 +47,6 @@ You can retrain one level in a class into one level in another class (an NPC cla
 
 You can change one feat to another. If the old feat is a bonus feat granted by a class feature, the new one must be a feat you could choose with that class feature.
 
-## Hit Points
-
-If your maximum hit points are below the most your character could have (every Hit Die at its maximum, plus Constitution and other bonuses), you can retrain to increase your maximum hit points by 1.
-
 ## New Language
 
 You can learn an additional language. This takes 20 days, which need not be consecutive. The new language doesn't count toward your maximum number of languages, and you can learn languages this way only a number of times equal to 1 + your Intelligence bonus.
