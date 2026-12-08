@@ -4,7 +4,7 @@ rangoric: "[[rangoric-srd/spells/Atonement|Atonement]]"
 
 # Atonement
 
-- **Components**: V, S, M, F, DF ~~V, S, M, F, DF, XP~~
+- **Components**: V, S, M, F ~~V, S, M, F, XP~~
 - **Component text**: a set of prayer beads or other prayer device worth at least 500 gp; ~~In addition to your holy symbol or normal divine focus, you need a set of prayer beads (or other prayer device, such as a prayer wheel or prayer book) worth at least 500 gp.~~; ~~When cast for the benefit of a creature whose guilt was the result of deliberate acts, the cost to you is 500 XP per casting (see above).~~
 
 This spell removes the burden of ~~evil acts or~~ misdeeds from the subject. … ~~However, in the case of a creature atoning for deliberate misdeeds and acts of a knowing and willful nature, you must intercede with your deity (requiring you to expend 500 XP) in order to expunge the subject’s burden.~~ ~~Many casters first assign a subject of this sort a quest (see geas/quest) or similar penance to determine whether the creature is truly contrite before casting the atonement spell on its behalf.~~ However, in the case of a creature atoning for deliberate misdeeds, you must intercede with your deity (requiring you to expend 2,500 gp in rare incense and offerings). …

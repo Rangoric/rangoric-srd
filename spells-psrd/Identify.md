@@ -4,7 +4,6 @@ rangoric: "[[rangoric-srd/spells/Identify|Identify]]"
 
 # Identify
 
-- **Components**: V, S, M ~~V, S, M/DF~~
 - **Component text**: wine stirred with an owl's feather; ~~A pearl of at least 100 gp value, crushed and stirred into wine with an owl feather; the infusion must be drunk prior to spellcasting.~~
 - **Casting time**: 1 standard action ~~1 hour~~
 - **Range**: 60 ft. ~~Touch~~

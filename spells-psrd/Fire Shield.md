@@ -4,7 +4,6 @@ rangoric: "[[rangoric-srd/spells/Fire Shield|Fire Shield]]"
 
 # Fire Shield
 
-- **Components**: V, S, M ~~V, S, M/DF~~
 - **Component text**: phosphorus for the warm shield; a firefly or glowworm for the chill shield; ~~A bit of phosphorus for the warm shield; a live firefly or glowworm or the tail portions of four dead ones for the chill shield.~~
 
 … ~~The flames also protect you from either cold-based or fire-based attacks (your choice).~~ The flames also protect you from either cold-based or fire-based attacks, depending on if you choose cool or warm flames for your _fire shield_.
