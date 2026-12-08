@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "7d6+21 (45 hp)"
+hit-dice: "7d6+21 (63 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+4 armor, +1 Dex), touch 11, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Conjurist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 7d6+21 (45 hp)
+- **Hit Dice**: 7d6+21 (63 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+4 armor, +1 Dex), touch 11, flat-footed 14

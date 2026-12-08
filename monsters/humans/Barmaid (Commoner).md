@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "5d6 (17 hp)"
+hit-dice: "5d6 (30 hp)"
 initiative: "+1"
 speed: "35 ft. (7 squares)"
 armor-class: "12 (+1 Dex, +1 dodge), touch 12, flat-footed 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Barmaid (Commoner)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 5d6 (17 hp)
+- **Hit Dice**: 5d6 (30 hp)
 - **Initiative**: +1
 - **Speed**: 35 ft. (7 squares)
 - **Armor Class**: 12 (+1 Dex, +1 dodge), touch 12, flat-footed 10

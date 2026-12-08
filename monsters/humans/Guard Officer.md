@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "4d10+12 (34 hp)"
+hit-dice: "4d10+12 (52 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+9 armor, +1 Dex), touch 11, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Guard Officer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 4d10+12 (34 hp)
+- **Hit Dice**: 4d10+12 (52 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+9 armor, +1 Dex), touch 11, flat-footed 19

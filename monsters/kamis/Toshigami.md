@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Kami", "Native"]
-hit-dice: "20d10+100 (210 hp)"
+hit-dice: "20d10+100 (300 hp)"
 initiative: "+10"
 speed: "60 ft. (12 squares) (30 ft. without haste), fly 90 ft. (good, 60 ft. without haste)"
 armor-class: "30 (+6 Dex, +2 dodge, +2 insight, +10 natural), touch 20, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Toshigami
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Kami, Native)
-- **Hit Dice**: 20d10+100 (210 hp)
+- **Hit Dice**: 20d10+100 (300 hp)
 - **Initiative**: +10
 - **Speed**: 60 ft. (12 squares) (30 ft. without haste), fly 90 ft. (good, 60 ft. without haste)
 - **Armor Class**: 30 (+6 Dex, +2 dodge, +2 insight, +10 natural), touch 20, flat-footed 22

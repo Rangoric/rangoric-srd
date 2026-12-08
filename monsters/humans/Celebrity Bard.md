@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "11d8+30 (79 hp)"
+hit-dice: "11d8+30 (118 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+5 armor, +2 Dex, +2 shield), touch 12, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Celebrity Bard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 11d8+30 (79 hp)
+- **Hit Dice**: 11d8+30 (118 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+5 armor, +2 Dex, +2 shield), touch 12, flat-footed 17

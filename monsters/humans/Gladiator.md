@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "3d12+3d10+21 (57 hp)"
+hit-dice: "3d12+3d10+21 (87 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+7 armor, +3 Dex, +1 dodge, –2 rage, +2 shield), touch 12, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Gladiator
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 3d12+3d10+21 (57 hp)
+- **Hit Dice**: 3d12+3d10+21 (87 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+7 armor, +3 Dex, +1 dodge, –2 rage, +2 shield), touch 12, flat-footed 17

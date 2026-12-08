@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "16d8+44 (119 hp)"
+hit-dice: "16d8+44 (172 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+10 armor, +2 deflection, +1 Dex, +3 shield), touch 13, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Taiga Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 16d8+44 (119 hp)
+- **Hit Dice**: 16d8+44 (172 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+10 armor, +2 deflection, +1 Dex, +3 shield), touch 13, flat-footed 25

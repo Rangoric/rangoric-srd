@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "19d6+53 (122 hp)"
+hit-dice: "19d6+53 (167 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+4 armor, +3 deflection, +1 Dex, +1 dodge, +2 insight, +3 natural), touch 17, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fate-Bound Mage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 19d6+53 (122 hp)
+- **Hit Dice**: 19d6+53 (167 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+4 armor, +3 deflection, +1 Dex, +1 dodge, +2 insight, +3 natural), touch 17, flat-footed 22

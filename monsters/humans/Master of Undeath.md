@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "15d8+75 (146 hp)"
+hit-dice: "15d8+75 (195 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+9 armor, +1 deflection, +1 Dex, +1 natural), touch 12, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Master of Undeath
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 15d8+75 (146 hp)
+- **Hit Dice**: 15d8+75 (195 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+9 armor, +1 deflection, +1 Dex, +1 natural), touch 12, flat-footed 21

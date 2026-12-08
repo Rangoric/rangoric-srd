@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/legendary-animals/Legendary Animal|Legendary Animal]]"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "26d8+188 (305 hp)"
+hit-dice: "26d8+188 (396 hp)"
 initiative: "+8 (+4 Dex, +4 Improved Initiative)"
 speed: "50 ft."
 armor-class: "23 (-1 size, +4 Dex, +10 natural)"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Legendary Tiger
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 26d8+188 (305 hp)
+- **Hit Dice**: 26d8+188 (396 hp)
 - **Initiative**: +8 (+4 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])
 - **Speed**: 50 ft.
 - **Armor Class**: 23 (-1 size, +4 Dex, +10 natural)

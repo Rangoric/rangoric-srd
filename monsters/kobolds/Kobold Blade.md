@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "4d10+4 (30 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+6 armor, +4 Dex, +1 natural, +1 size), touch 15, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Blade
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 4d10+4 (30 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+6 armor, +4 Dex, +1 natural, +1 size), touch 15, flat-footed 18

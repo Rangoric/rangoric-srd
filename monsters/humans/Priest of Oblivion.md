@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "19d8+95 (184 hp)"
+hit-dice: "19d8+95 (247 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares)"
 armor-class: "31 (+13 armor, +4 deflection, +2 natural, +2 shield), touch 14, flat-footed 31"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Priest of Oblivion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 19d8+95 (184 hp)
+- **Hit Dice**: 19d8+95 (247 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 31 (+13 armor, +4 deflection, +2 natural, +2 shield), touch 14, flat-footed 31

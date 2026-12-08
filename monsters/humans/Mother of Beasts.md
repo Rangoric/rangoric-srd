@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d8+30 (78 hp)"
+hit-dice: "10d8+30 (110 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+11 armor, +1 deflection, –1 Dex), touch 10, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mother of Beasts
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d8+30 (78 hp)
+- **Hit Dice**: 10d8+30 (110 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+11 armor, +1 deflection, –1 Dex), touch 10, flat-footed 21

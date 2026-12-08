@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "4d6+6 (22 hp)"
+hit-dice: "4d6+6 (30 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 armor, +1 deflection, +2 Dex, +1 dodge), touch 14, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Investigator Wizard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 4d6+6 (22 hp)
+- **Hit Dice**: 4d6+6 (30 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 armor, +1 deflection, +2 Dex, +1 dodge), touch 14, flat-footed 15

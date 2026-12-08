@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "9d10+45 (94 hp)"
+hit-dice: "9d10+45 (135 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "19 (+1 Dex, +10 natural, –2 size), touch 9, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Nine-Headed Hydra
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 9d10+45 (94 hp)
+- **Hit Dice**: 9d10+45 (135 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 19 (+1 Dex, +10 natural, –2 size), touch 9, flat-footed 18

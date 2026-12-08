@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "19d8+48 (137 hp)"
+hit-dice: "19d8+48 (200 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+7 armor, +3 deflection, +3 Dex, +1 dodge), touch 17, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Master Spy (Monster)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 19d8+48 (137 hp)
+- **Hit Dice**: 19d8+48 (200 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+7 armor, +3 deflection, +3 Dex, +1 dodge), touch 17, flat-footed 20

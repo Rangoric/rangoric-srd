@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Dragon"
-hit-dice: "21d12+210 (346 hp)"
+hit-dice: "21d12+210 (462 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), fly 100 ft. (average), swim 60 ft."
 armor-class: "34 (+7 Dex, +25 natural, –8 size), touch 9, flat-footed 27"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Taiga Lindwurm
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 21d12+210 (346 hp)
+- **Hit Dice**: 21d12+210 (462 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), fly 100 ft. (average), swim 60 ft.
 - **Armor Class**: 34 (+7 Dex, +25 natural, –8 size), touch 9, flat-footed 27

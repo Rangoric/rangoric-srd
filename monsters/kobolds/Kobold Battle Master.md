@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "7d10+14 (57 hp)"
+hit-dice: "7d10+14 (84 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+8 armor, +1 Dex, +1 natural, +2 shield, +1 size), touch 12, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Battle Master
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 7d10+14 (57 hp)
+- **Hit Dice**: 7d10+14 (84 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+8 armor, +1 Dex, +1 natural, +2 shield, +1 size), touch 12, flat-footed 22

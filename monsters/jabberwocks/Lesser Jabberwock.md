@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Dragon (Fire)"
-hit-dice: "7d12+21 (70 hp)"
+hit-dice: "7d12+21 (105 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), fly 60 ft. (good)"
 armor-class: "19 (–2 size, +1 Dex, +10 natural), touch 8, flat-footed 18"
@@ -34,7 +34,7 @@ pi-review: 2026-11-11
 # Lesser Jabberwock
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Fire)
-- **Hit Dice**: 7d12+21 (70 hp)
+- **Hit Dice**: 7d12+21 (105 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (good)
 - **Armor Class**: 19 (–2 size, +1 Dex, +10 natural), touch 8, flat-footed 18

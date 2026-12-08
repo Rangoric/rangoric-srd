@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "15d6+70 (125 hp)"
+hit-dice: "15d6+70 (160 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +3 natural), touch 15, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cruel Conjurer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 15d6+70 (125 hp)
+- **Hit Dice**: 15d6+70 (160 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +3 natural), touch 15, flat-footed 19

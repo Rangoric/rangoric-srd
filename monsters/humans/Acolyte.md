@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+5 armor, +2 shield), touch 10, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Acolyte
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+5 armor, +2 shield), touch 10, flat-footed 17

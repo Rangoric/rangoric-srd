@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Inevitable", "Lawful"]
-hit-dice: "12d10+92 (158 hp)"
+hit-dice: "12d10+92 (212 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+4 Dex, +12 natural), touch 14, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kolyarut
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Inevitable, Lawful)
-- **Hit Dice**: 12d10+92 (158 hp)
+- **Hit Dice**: 12d10+92 (212 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+4 Dex, +12 natural), touch 14, flat-footed 22

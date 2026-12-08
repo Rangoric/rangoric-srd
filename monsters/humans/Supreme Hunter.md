@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "20d10+70 (184 hp)"
+hit-dice: "20d10+70 (270 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares)"
 armor-class: "31 (+8 armor, +3 deflection, +4 Dex, +1 dodge, +5 natural), touch 18, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Supreme Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 20d10+70 (184 hp)
+- **Hit Dice**: 20d10+70 (270 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 31 (+8 armor, +3 deflection, +4 Dex, +1 dodge, +5 natural), touch 18, flat-footed 26

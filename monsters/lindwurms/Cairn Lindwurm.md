@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Dragon"
-hit-dice: "20d12+160 (290 hp)"
+hit-dice: "20d12+160 (400 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares), climb 40 ft., fly 100 ft. (average)"
 armor-class: "35 (+7 Dex, +22 natural, –4 size), touch 13, flat-footed 28"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Cairn Lindwurm
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 20d12+160 (290 hp)
+- **Hit Dice**: 20d12+160 (400 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares), climb 40 ft., fly 100 ft. (average)
 - **Armor Class**: 35 (+7 Dex, +22 natural, –4 size), touch 13, flat-footed 28

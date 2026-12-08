@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d6+14 (38 hp)"
+hit-dice: "7d6+14 (56 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+1 deflection, +2 natural), touch 11, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Hermit (Adept)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d6+14 (38 hp)
+- **Hit Dice**: 7d6+14 (56 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+1 deflection, +2 natural), touch 11, flat-footed 13

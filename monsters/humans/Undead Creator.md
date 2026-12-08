@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "11d6+59 (100 hp)"
+hit-dice: "11d6+59 (125 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 armor, +1 Dex, +1 natural), touch 11, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Undead Creator
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 11d6+59 (100 hp)
+- **Hit Dice**: 11d6+59 (125 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 armor, +1 Dex, +1 natural), touch 11, flat-footed 15

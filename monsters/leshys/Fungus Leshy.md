@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Plant"
 subtypes: ["Leshy", "Shapechanger"]
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "13 (+2 Dex, +1 size), touch 13, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Fungus Leshy
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Leshy, Shapechanger)
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 13 (+2 Dex, +1 size), touch 13, flat-footed 11

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "18d6+105 (170 hp)"
+hit-dice: "18d6+105 (213 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+4 armor, +4 deflection, +1 Dex, +1 insight, +3 natural), touch 16, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Grand Necromancer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 18d6+105 (170 hp)
+- **Hit Dice**: 18d6+105 (213 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+4 armor, +4 deflection, +1 Dex, +1 insight, +3 natural), touch 16, flat-footed 22

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Dragon (Fire)"
-hit-dice: "19d12+76 (209 hp)"
+hit-dice: "19d12+76 (304 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares), fly 60 ft. (average)"
 armor-class: "24 (–4 size, +18 natural), touch 6, flat-footed 24"
@@ -34,7 +34,7 @@ pi-review: 2026-11-11
 # Greater Jabberwock
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Fire)
-- **Hit Dice**: 19d12+76 (209 hp)
+- **Hit Dice**: 19d12+76 (304 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (average)
 - **Armor Class**: 24 (–4 size, +18 natural), touch 6, flat-footed 24

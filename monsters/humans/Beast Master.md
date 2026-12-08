@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "7d10+21 (59 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+5 armor, +1 Dex, +1 shield), touch 11, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Beast Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 7d10+21 (59 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+5 armor, +1 Dex, +1 shield), touch 11, flat-footed 16

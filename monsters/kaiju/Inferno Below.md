@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Magical Beast"
 subtypes: ["Earth", "Kaiju"]
-hit-dice: "30d10+450 (615 hp)"
+hit-dice: "30d10+450 (750 hp)"
 initiative: "+9"
 speed: "100 ft. (20 squares), burrow 100 ft."
 armor-class: "44 (+5 Dex, +37 natural, –8 size), touch 7, flat-footed 39"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Inferno Below
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Earth, Kaiju)
-- **Hit Dice**: 30d10+450 (615 hp)
+- **Hit Dice**: 30d10+450 (750 hp)
 - **Initiative**: +9
 - **Speed**: 100 ft. (20 squares), burrow 100 ft.
 - **Armor Class**: 44 (+5 Dex, +37 natural, –8 size), touch 7, flat-footed 39

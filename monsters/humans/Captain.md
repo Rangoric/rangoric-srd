@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "3d8+9d10+26 (89 hp)"
+hit-dice: "3d8+9d10+26 (140 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+10 armor, +1 Dex, +1 natural, +3 shield), touch 11, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Captain
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 3d8+9d10+26 (89 hp)
+- **Hit Dice**: 3d8+9d10+26 (140 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+10 armor, +1 Dex, +1 natural, +3 shield), touch 11, flat-footed 24

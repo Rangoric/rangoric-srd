@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "2d10+8d6+10d10+100 (198 hp)"
+hit-dice: "2d10+8d6+10d10+100 (268 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "34 (+14 armor, +4 deflection, +1 Dex, +5 natural), touch 15, flat-footed 33"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mithral Wizard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 2d10+8d6+10d10+100 (198 hp)
+- **Hit Dice**: 2d10+8d6+10d10+100 (268 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 34 (+14 armor, +4 deflection, +1 Dex, +5 natural), touch 15, flat-footed 33

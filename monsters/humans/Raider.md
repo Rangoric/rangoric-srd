@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "6d12+28 (67 hp)"
+hit-dice: "6d12+28 (100 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+4 armor, +2 Dex, +1 dodge, –2 rage), touch 11, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Raider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 6d12+28 (67 hp)
+- **Hit Dice**: 6d12+28 (100 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+4 armor, +2 Dex, +1 dodge, –2 rage), touch 11, flat-footed 12

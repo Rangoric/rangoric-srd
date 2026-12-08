@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Inevitable", "Lawful"]
-hit-dice: "22d10+216 (337 hp)"
+hit-dice: "22d10+216 (436 hp)"
 initiative: "+5"
 speed: "fly 60 ft. (perfect)"
 armor-class: "36 (+4 deflection, +1 Dex, +5 insight, +18 natural, –2 size), touch 18, flat-footed 35"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Lhaksharut
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Inevitable, Lawful)
-- **Hit Dice**: 22d10+216 (337 hp)
+- **Hit Dice**: 22d10+216 (436 hp)
 - **Initiative**: +5
 - **Speed**: fly 60 ft. (perfect)
 - **Armor Class**: 36 (+4 deflection, +1 Dex, +5 insight, +18 natural, –2 size), touch 18, flat-footed 35

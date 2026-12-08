@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "6d8+3 (30 hp)"
+hit-dice: "6d8+3 (51 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+4 armor, +2 Dex, +1 shield), touch 12, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Minstrel
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 6d8+3 (30 hp)
+- **Hit Dice**: 6d8+3 (51 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+4 armor, +2 Dex, +1 shield), touch 12, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d8+7 (42 hp)"
+hit-dice: "7d8+7 (63 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +4 Dex, +1 dodge), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Freelance Thief
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d8+7 (42 hp)
+- **Hit Dice**: 7d8+7 (63 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +4 Dex, +1 dodge), touch 15, flat-footed 14

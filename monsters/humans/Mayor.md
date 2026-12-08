@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "10d8 (44 hp)"
+hit-dice: "10d8 (80 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 armor, +2 shield), touch 10, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Mayor
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 10d8 (44 hp)
+- **Hit Dice**: 10d8 (80 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 armor, +2 shield), touch 10, flat-footed 16

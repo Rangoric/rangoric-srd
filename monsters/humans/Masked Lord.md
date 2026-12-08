@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "17d8+68 (148 hp)"
+hit-dice: "17d8+68 (204 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "27 (+7 armor, +3 deflection, +5 Dex, +1 dodge, +1 natural), touch 19, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Masked Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 17d8+68 (148 hp)
+- **Hit Dice**: 17d8+68 (204 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 27 (+7 armor, +3 deflection, +5 Dex, +1 dodge, +1 natural), touch 19, flat-footed 21

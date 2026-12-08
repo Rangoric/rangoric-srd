@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d10+5d8+19 (52 hp)"
+hit-dice: "2d10+5d8+19 (79 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+8 armor, +1 Dex), touch 11, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Torturer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d10+5d8+19 (52 hp)
+- **Hit Dice**: 2d10+5d8+19 (79 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+8 armor, +1 Dex), touch 11, flat-footed 18

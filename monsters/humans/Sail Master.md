@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "2d8+6 (18 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+2 armor, +1 Dex, +1 dodge, +3 shield), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sail Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 2d8+6 (18 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+2 armor, +1 Dex, +1 dodge, +3 shield), touch 12, flat-footed 15

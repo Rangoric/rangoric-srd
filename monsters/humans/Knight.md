@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d8+6d10+19 (61 hp)"
+hit-dice: "2d8+6d10+19 (95 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+10 armor, +1 Dex, +2 shield), touch 11, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Knight
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d8+6d10+19 (61 hp)
+- **Hit Dice**: 2d8+6d10+19 (95 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+10 armor, +1 Dex, +2 shield), touch 11, flat-footed 22

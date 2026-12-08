@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "16d10+40 (132 hp)"
+hit-dice: "16d10+40 (200 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "25 (+6 armor, +2 deflection, +2 Dex, +5 natural), touch 14, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Undead Slayer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 16d10+40 (132 hp)
+- **Hit Dice**: 16d10+40 (200 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 25 (+6 armor, +2 deflection, +2 Dex, +5 natural), touch 14, flat-footed 23

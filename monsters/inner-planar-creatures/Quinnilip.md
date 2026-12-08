@@ -5,7 +5,7 @@ group: "[[rangoric-srd/monsters/inner-planar-creatures/Inner Planar Creatures|In
 size: "Small"
 creature-type: "Magical Beast"
 subtypes: ["Extraplanar"]
-hit-dice: "1d10+1 (6 hp)"
+hit-dice: "1d10+1 (11 hp)"
 initiative: "+5"
 speed: "Fly 40 ft. (perfect) (8 squares)"
 armor-class: "20 (+1 size, +5 Dex, +4 deflection), touch 20, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Quinnilip
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Extraplanar)
-- **Hit Dice**: 1d10+1 (6 hp)
+- **Hit Dice**: 1d10+1 (11 hp)
 - **Initiative**: +5
 - **Speed**: Fly 40 ft. (perfect) (8 squares)
 - **Armor Class**: 20 (+1 size, +5 Dex, +4 deflection), touch 20, flat-footed 15

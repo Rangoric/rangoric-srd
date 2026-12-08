@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "5d6+5 (22 hp)"
+hit-dice: "5d6+5 (35 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "11 (+1 Dex), touch 11, flat-footed 10"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Hedge Wizard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 5d6+5 (22 hp)
+- **Hit Dice**: 5d6+5 (35 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 11 (+1 Dex), touch 11, flat-footed 10

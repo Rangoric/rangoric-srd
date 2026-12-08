@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "6d10+9 (42 hp)"
+hit-dice: "6d10+9 (69 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+8 armor, +2 Dex, +3 shield), touch 12, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Cavalry
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 6d10+9 (42 hp)
+- **Hit Dice**: 6d10+9 (69 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+8 armor, +2 Dex, +3 shield), touch 12, flat-footed 21

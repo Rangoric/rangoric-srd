@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Kami", "Native"]
-hit-dice: "13d10+52 (123 hp)"
+hit-dice: "13d10+52 (182 hp)"
 initiative: "+9"
 speed: "fly 30 ft. (perfect, 40 ft. without armor)"
 armor-class: "23 (+6 armor, +3 Dex, +4 natural), touch 13, flat-footed 20"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Zuishin
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Kami, Native)
-- **Hit Dice**: 13d10+52 (123 hp)
+- **Hit Dice**: 13d10+52 (182 hp)
 - **Initiative**: +9
 - **Speed**: fly 30 ft. (perfect, 40 ft. without armor)
 - **Armor Class**: 23 (+6 armor, +3 Dex, +4 natural), touch 13, flat-footed 20

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "12d10+18 (87 hp)"
+hit-dice: "12d10+18 (138 hp)"
 initiative: "+2"
 speed: "70 ft. (14 squares)"
 armor-class: "23 (+2 armor, +1 deflection, +2 Dex, +3 monk, +5 Wis), touch 21, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Swift Brawler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 12d10+18 (87 hp)
+- **Hit Dice**: 12d10+18 (138 hp)
 - **Initiative**: +2
 - **Speed**: 70 ft. (14 squares)
 - **Armor Class**: 23 (+2 armor, +1 deflection, +2 Dex, +3 monk, +5 Wis), touch 21, flat-footed 21

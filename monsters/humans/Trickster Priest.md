@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "12d8+24 (105 hp)"
+hit-dice: "12d8+24 (120 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+9 armor, +1 deflection, +2 Dex, +1 natural, +3 shield), touch 13, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Trickster Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 12d8+24 (105 hp)
+- **Hit Dice**: 12d8+24 (120 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+9 armor, +1 deflection, +2 Dex, +1 natural, +3 shield), touch 13, flat-footed 24

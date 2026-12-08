@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Reptilian"]
-hit-dice: "8d8–8 (31 hp)"
+hit-dice: "8d8–8 (56 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "22 (+5 armor, +4 Dex, +1 dodge, +1 natural, +1 size), touch 16, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Kobold Yapper
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Reptilian)
-- **Hit Dice**: 8d8–8 (31 hp)
+- **Hit Dice**: 8d8–8 (56 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 22 (+5 armor, +4 Dex, +1 dodge, +1 natural, +1 size), touch 16, flat-footed 17

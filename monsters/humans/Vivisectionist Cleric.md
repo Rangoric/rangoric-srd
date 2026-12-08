@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d8+21 (56 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+9 armor), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Vivisectionist Cleric
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d8+21 (56 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+9 armor), touch 10, flat-footed 19

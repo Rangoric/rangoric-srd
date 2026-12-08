@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d10+25 (84 hp)"
+hit-dice: "10d10+25 (125 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+11 armor, +1 deflection, –1 Dex, +1 natural), touch 10, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Pious Guard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d10+25 (84 hp)
+- **Hit Dice**: 10d10+25 (125 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+11 armor, +1 deflection, –1 Dex, +1 natural), touch 10, flat-footed 22

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "5d10+5 (36 hp)"
+hit-dice: "5d10+5 (55 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+1 deflection, +1 Dex, +1 dodge, +1 monk, +3 Wis), touch 17, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cruel Devotee
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 5d10+5 (36 hp)
+- **Hit Dice**: 5d10+5 (55 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+1 deflection, +1 Dex, +1 dodge, +1 monk, +3 Wis), touch 17, flat-footed 15

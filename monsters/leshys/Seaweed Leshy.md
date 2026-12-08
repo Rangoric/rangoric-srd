@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Plant"
 subtypes: ["Aquatic", "Leshy", "Shapechanger"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "15 (+1 armor, +1 Dex, +2 natural, +1 size), touch 12, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Seaweed Leshy
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]] (Aquatic, Leshy, Shapechanger)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 15 (+1 armor, +1 Dex, +2 natural, +1 size), touch 12, flat-footed 14

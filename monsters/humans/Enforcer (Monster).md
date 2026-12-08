@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "5d6+10 (27 hp)"
+hit-dice: "5d6+10 (40 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+4 armor, +1 Dex), touch 11, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Enforcer (Monster)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 5d6+10 (27 hp)
+- **Hit Dice**: 5d6+10 (40 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+4 armor, +1 Dex), touch 11, flat-footed 14

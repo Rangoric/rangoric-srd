@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "13d8+32 (90 hp)"
+hit-dice: "13d8+32 (136 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+3 armor, +2 shield), touch 10, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # High Priest
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 13d8+32 (90 hp)
+- **Hit Dice**: 13d8+32 (136 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+3 armor, +2 shield), touch 10, flat-footed 15

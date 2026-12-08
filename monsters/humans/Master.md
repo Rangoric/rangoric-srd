@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "15d10+45 (127 hp)"
+hit-dice: "15d10+45 (195 hp)"
 initiative: "+3"
 speed: "80 ft. (16 squares)"
 armor-class: "25 (+1 armor, +1 deflection, +3 Dex, +5 monk, +5 Wis), touch 24, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 15d10+45 (127 hp)
+- **Hit Dice**: 15d10+45 (195 hp)
 - **Initiative**: +3
 - **Speed**: 80 ft. (16 squares)
 - **Armor Class**: 25 (+1 armor, +1 deflection, +3 Dex, +5 monk, +5 Wis), touch 24, flat-footed 22

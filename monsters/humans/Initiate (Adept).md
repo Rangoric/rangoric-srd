@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "3d6+6 (16 hp)"
+hit-dice: "3d6+6 (24 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+2 armor), touch 10, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Initiate (Adept)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 3d6+6 (16 hp)
+- **Hit Dice**: 3d6+6 (24 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+2 armor), touch 10, flat-footed 12

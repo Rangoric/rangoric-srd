@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d8 (31 hp)"
+hit-dice: "7d8 (56 hp)"
 initiative: "+0"
 speed: "35 ft. (7 squares)"
 armor-class: "15 (+5 armor), touch 10, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mayor (Aristocrat)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d8 (31 hp)
+- **Hit Dice**: 7d8 (56 hp)
 - **Initiative**: +0
 - **Speed**: 35 ft. (7 squares)
 - **Armor Class**: 15 (+5 armor), touch 10, flat-footed 15

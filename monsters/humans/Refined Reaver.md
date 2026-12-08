@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "18d12+108 (230 hp)"
+hit-dice: "18d12+108 (324 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+7 armor, +3 Dex, +1 dodge, –2 rage), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Refined Reaver
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 18d12+108 (230 hp)
+- **Hit Dice**: 18d12+108 (324 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+7 armor, +3 Dex, +1 dodge, –2 rage), touch 12, flat-footed 15

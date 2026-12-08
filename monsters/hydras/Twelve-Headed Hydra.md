@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "12d10+60 (126 hp)"
+hit-dice: "12d10+60 (180 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 20 ft."
 armor-class: "22 (+1 Dex, +13 natural, –2 size), touch 9, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Twelve-Headed Hydra
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 12d10+60 (126 hp)
+- **Hit Dice**: 12d10+60 (180 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 20 ft.
 - **Armor Class**: 22 (+1 Dex, +13 natural, –2 size), touch 9, flat-footed 21

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Vermin"
 subtypes: ["Aquatic", "Swarm"]
-hit-dice: "12d8 (54 hp)"
+hit-dice: "12d8 (96 hp)"
 initiative: "+1"
 speed: "swim 20 ft."
 armor-class: "15 (+1 Dex, +4 size), touch 15, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Jellyfish Swarm
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic, Swarm)
-- **Hit Dice**: 12d8 (54 hp)
+- **Hit Dice**: 12d8 (96 hp)
 - **Initiative**: +1
 - **Speed**: swim 20 ft.
 - **Armor Class**: 15 (+1 Dex, +4 size), touch 15, flat-footed 14

@@ -5,7 +5,7 @@ group: "[[rangoric-srd/monsters/inner-planar-creatures/Inner Planar Creatures|In
 size: "Tiny"
 creature-type: "Magical Beast"
 subtypes: ["Extraplanar"]
-hit-dice: "1/2 d10+1 (3 hp)"
+hit-dice: "1/2 d10+1 (6 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), burrow 20 ft., climb 20 ft."
 armor-class: "20 (+2 size, +4 Dex, +4 natural), touch 16, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Rhazling
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Extraplanar)
-- **Hit Dice**: 1/2 d10+1 (3 hp)
+- **Hit Dice**: 1/2 d10+1 (6 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), burrow 20 ft., climb 20 ft.
 - **Armor Class**: 20 (+2 size, +4 Dex, +4 natural), touch 16, flat-footed 16

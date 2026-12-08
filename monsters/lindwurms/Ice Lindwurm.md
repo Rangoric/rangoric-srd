@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Colossal"
 creature-type: "Dragon"
-hit-dice: "18d12+162 (279 hp)"
+hit-dice: "18d12+162 (378 hp)"
 initiative: "+10"
 speed: "40 ft. (8 squares), climb 40 ft., fly 100 ft. (average), swim 40 ft."
 armor-class: "32 (+6 Dex, +24 natural, –8 size), touch 8, flat-footed 26"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ice Lindwurm
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 18d12+162 (279 hp)
+- **Hit Dice**: 18d12+162 (378 hp)
 - **Initiative**: +10
 - **Speed**: 40 ft. (8 squares), climb 40 ft., fly 100 ft. (average), swim 40 ft.
 - **Armor Class**: 32 (+6 Dex, +24 natural, –8 size), touch 8, flat-footed 26

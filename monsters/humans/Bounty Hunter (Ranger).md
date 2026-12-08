@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "12d10+24 (94 hp)"
+hit-dice: "12d10+24 (144 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "25 (+5 armor, +1 deflection, +4 Dex, +1 dodge, +4 natural), touch 16, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Bounty Hunter (Ranger)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 12d10+24 (94 hp)
+- **Hit Dice**: 12d10+24 (144 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 25 (+5 armor, +1 deflection, +4 Dex, +1 dodge, +4 natural), touch 16, flat-footed 20

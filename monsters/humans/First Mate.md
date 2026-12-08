@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "4d8+5d10+18 (63 hp)"
+hit-dice: "4d8+5d10+18 (100 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+7 armor, +4 Dex), touch 14, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # First Mate
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 4d8+5d10+18 (63 hp)
+- **Hit Dice**: 4d8+5d10+18 (100 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+7 armor, +4 Dex), touch 14, flat-footed 17

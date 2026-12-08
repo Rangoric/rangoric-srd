@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+1 armor, +3 Dex), touch 13, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Pickpocket
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+1 armor, +3 Dex), touch 13, flat-footed 11

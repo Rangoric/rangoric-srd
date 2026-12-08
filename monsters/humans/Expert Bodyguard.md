@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "7d10+21 (59 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+7 armor, –1 Dex, +1 shield), touch 9, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Expert Bodyguard
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 7d10+21 (59 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+7 armor, –1 Dex, +1 shield), touch 9, flat-footed 17

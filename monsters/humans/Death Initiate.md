@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "9d10+4d8+22 (97 hp)"
+hit-dice: "9d10+4d8+22 (144 hp)"
 initiative: "+5"
 speed: "60 ft. (12 squares)"
 armor-class: "25 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +2 monk, +2 natural, +2 Wis), touch 21, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Death Initiate
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 9d10+4d8+22 (97 hp)
+- **Hit Dice**: 9d10+4d8+22 (144 hp)
 - **Initiative**: +5
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 25 (+2 armor, +1 deflection, +5 Dex, +1 dodge, +2 monk, +2 natural, +2 Wis), touch 21, flat-footed 19

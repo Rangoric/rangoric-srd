@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "9d8+54 (94 hp)"
+hit-dice: "9d8+54 (126 hp)"
 initiative: "+2"
 speed: "swim 20 ft."
 armor-class: "11 (+2 Dex, –1 size), touch 11, flat-footed 9"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Giant Jellyfish
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 9d8+54 (94 hp)
+- **Hit Dice**: 9d8+54 (126 hp)
 - **Initiative**: +2
 - **Speed**: swim 20 ft.
 - **Armor Class**: 11 (+2 Dex, –1 size), touch 11, flat-footed 9

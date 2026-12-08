@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d8+20 (68 hp)"
+hit-dice: "10d8+20 (100 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "20 (+4 armor, +1 deflection, +4 Dex, +1 dodge), touch 16, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dancing Dervish
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d8+20 (68 hp)
+- **Hit Dice**: 10d8+20 (100 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 20 (+4 armor, +1 deflection, +4 Dex, +1 dodge), touch 16, flat-footed 15

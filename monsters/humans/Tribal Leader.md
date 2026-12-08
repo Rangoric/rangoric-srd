@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "13d8+16 (78 hp)"
+hit-dice: "13d8+16 (120 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+6 armor, +2 Dex, +1 dodge, +2 shield), touch 13, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Tribal Leader
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 13d8+16 (78 hp)
+- **Hit Dice**: 13d8+16 (120 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+6 armor, +2 Dex, +1 dodge, +2 shield), touch 13, flat-footed 18

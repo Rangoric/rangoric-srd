@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Tiny"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Inevitable", "Lawful"]
-hit-dice: "2d10+4 (15 hp)"
+hit-dice: "2d10+4 (24 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 50 ft. (average)"
 armor-class: "16 (+3 Dex, +1 natural, +2 size), touch 15, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Arbiter
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Inevitable, Lawful)
-- **Hit Dice**: 2d10+4 (15 hp)
+- **Hit Dice**: 2d10+4 (24 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 50 ft. (average)
 - **Armor Class**: 16 (+3 Dex, +1 natural, +2 size), touch 15, flat-footed 13

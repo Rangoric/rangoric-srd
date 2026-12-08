@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 armor, +3 Dex, +1 shield), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Tomb Raider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 armor, +3 Dex, +1 shield), touch 13, flat-footed 14

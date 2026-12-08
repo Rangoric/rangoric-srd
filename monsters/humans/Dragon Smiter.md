@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "13d10+39 (115 hp)"
+hit-dice: "13d10+39 (169 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+11 armor, +1 Dex, +1 natural), touch 11, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Dragon Smiter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 13d10+39 (115 hp)
+- **Hit Dice**: 13d10+39 (169 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+11 armor, +1 Dex, +1 natural), touch 11, flat-footed 22

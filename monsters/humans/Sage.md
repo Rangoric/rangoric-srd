@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "7d8+5d6+12 (61 hp)"
+hit-dice: "7d8+5d6+12 (98 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+4 mage armor), touch 10, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Sage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 7d8+5d6+12 (61 hp)
+- **Hit Dice**: 7d8+5d6+12 (98 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+4 mage armor), touch 10, flat-footed 14

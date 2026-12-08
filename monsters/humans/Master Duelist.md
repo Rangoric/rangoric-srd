@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "10d10+10d10+110 (224 hp)"
+hit-dice: "10d10+10d10+110 (310 hp)"
 initiative: "+14"
 speed: "30 ft. (6 squares)"
 armor-class: "28 (+3 armor, +3 deflection, +7 Dex, +1 dodge, +1 insight, +3 natural), touch 22, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Master Duelist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 10d10+10d10+110 (224 hp)
+- **Hit Dice**: 10d10+10d10+110 (310 hp)
 - **Initiative**: +14
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 28 (+3 armor, +3 deflection, +7 Dex, +1 dodge, +1 insight, +3 natural), touch 22, flat-footed 20

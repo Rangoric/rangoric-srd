@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "5d6 (17 hp)"
+hit-dice: "5d6 (30 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "11 (+1 armor), touch 10, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Pilgrim
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 5d6 (17 hp)
+- **Hit Dice**: 5d6 (30 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 11 (+1 armor), touch 10, flat-footed 11

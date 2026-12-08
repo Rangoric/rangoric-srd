@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "1d8+1d10+2 (11 hp)"
+hit-dice: "1d8+1d10+2 (20 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "15 (+3 armor, +1 Dex, +1 dodge), touch 12, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Shipmate
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 1d8+1d10+2 (11 hp)
+- **Hit Dice**: 1d8+1d10+2 (20 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 15 (+3 armor, +1 Dex, +1 dodge), touch 12, flat-footed 13

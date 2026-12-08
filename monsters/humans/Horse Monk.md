@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "16d10+16 (107 hp)"
+hit-dice: "16d10+16 (176 hp)"
 initiative: "+2"
 speed: "80 ft. (16 squares)"
 armor-class: "26 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +4 monk, +3 Wis), touch 22, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Horse Monk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 16d10+16 (107 hp)
+- **Hit Dice**: 16d10+16 (176 hp)
 - **Initiative**: +2
 - **Speed**: 80 ft. (16 squares)
 - **Armor Class**: 26 (+4 armor, +2 deflection, +2 Dex, +1 dodge, +4 monk, +3 Wis), touch 22, flat-footed 23

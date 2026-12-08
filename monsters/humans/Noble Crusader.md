@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "5d8+15 (41 hp)"
+hit-dice: "5d8+15 (55 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+7 armor, –1 Dex, +2 shield), touch 9, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Noble Crusader
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 5d8+15 (41 hp)
+- **Hit Dice**: 5d8+15 (55 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+7 armor, –1 Dex, +2 shield), touch 9, flat-footed 18

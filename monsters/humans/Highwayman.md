@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "4d10+3d8+18 (53 hp)"
+hit-dice: "4d10+3d8+18 (82 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+5 armor, +4 Dex), touch 14, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Highwayman
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 4d10+3d8+18 (53 hp)
+- **Hit Dice**: 4d10+3d8+18 (82 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+5 armor, +4 Dex), touch 14, flat-footed 15

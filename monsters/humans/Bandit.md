@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "2d10 (11 hp)"
+hit-dice: "2d10 (20 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 armor, +2 Dex, +1 dodge, +1 shield), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Bandit
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 2d10 (11 hp)
+- **Hit Dice**: 2d10 (20 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 armor, +2 Dex, +1 dodge, +1 shield), touch 13, flat-footed 14

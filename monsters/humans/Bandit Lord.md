@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "8d10+4d8+12 (74 hp)"
+hit-dice: "8d10+4d8+12 (124 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+5 armor, +1 deflection, +6 Dex, +1 dodge, +2 shield), touch 18, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Bandit Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 8d10+4d8+12 (74 hp)
+- **Hit Dice**: 8d10+4d8+12 (124 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+5 armor, +1 deflection, +6 Dex, +1 dodge, +2 shield), touch 18, flat-footed 18

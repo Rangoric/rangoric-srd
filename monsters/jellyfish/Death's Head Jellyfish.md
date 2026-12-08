@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+3"
 speed: "swim 20 ft."
 armor-class: "14 (+3 Dex, +1 size), touch 14, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-22
 # Death's Head Jellyfish
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +3
 - **Speed**: swim 20 ft.
 - **Armor Class**: 14 (+3 Dex, +1 size), touch 14, flat-footed 11

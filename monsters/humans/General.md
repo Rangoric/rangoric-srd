@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "11d10+25 (85 hp)"
+hit-dice: "11d10+25 (135 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+10 armor, +1 deflection, +1 Dex, +1 dodge), touch 13, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # General
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 11d10+25 (85 hp)
+- **Hit Dice**: 11d10+25 (135 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+10 armor, +1 deflection, +1 Dex, +1 dodge), touch 13, flat-footed 21

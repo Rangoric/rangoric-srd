@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "2d10+5 (19 hp)"
+hit-dice: "2d10+5 (25 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+1 Dex, +1 dodge, +2 Wis), touch 14, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Bullying Brawler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 2d10+5 (19 hp)
+- **Hit Dice**: 2d10+5 (25 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+1 Dex, +1 dodge, +2 Wis), touch 14, flat-footed 12

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Human"]
-hit-dice: "8d8–8 (28 hp)"
+hit-dice: "8d8–8 (56 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "11 (+1 deflection), touch 11, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Wise Sage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Human)
-- **Hit Dice**: 8d8–8 (28 hp)
+- **Hit Dice**: 8d8–8 (56 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 11 (+1 deflection), touch 11, flat-footed 11

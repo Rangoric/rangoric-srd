@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
-hit-dice: "7d6+7 (31 hp)"
+hit-dice: "7d6+7 (49 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "12 (+3 armor, –1 Dex), touch 9, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Shaman (Monster)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]]
-- **Hit Dice**: 7d6+7 (31 hp)
+- **Hit Dice**: 7d6+7 (49 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 12 (+3 armor, –1 Dex), touch 9, flat-footed 12
