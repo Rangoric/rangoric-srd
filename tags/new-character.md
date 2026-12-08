@@ -10,4 +10,4 @@ home: ["[[Card Frontmatter]]"]
 
 # new-character
 
-The card a new character starts from: its decks are the character's starting decks, and their `accepts` say what each deck is for.
+The shell any character or monster is built on: a character is built from one card, whose decks (with their starting cards) and scalars become the character's own, and their `accepts` say what each deck is for. An editor offers it for a new character.
