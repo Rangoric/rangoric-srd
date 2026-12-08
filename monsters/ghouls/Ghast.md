@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]]"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8+8 (17 hp)"
+hit-dice: "2d8+8 (24 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+4 Dex, +4 natural), touch 14, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 # Ghast
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+8 (17 hp)
+- **Hit Dice**: 2d8+8 (24 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+4 Dex, +4 natural), touch 14, flat-footed 14

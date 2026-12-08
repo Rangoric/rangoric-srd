@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Fire", "Giant"]
-hit-dice: "29d8+123 (253 hp)"
+hit-dice: "29d8+123 (355 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "35 (+11 armor, +1 deflection, +10 natural, +4 shield, –1 size), touch 10, flat-footed 35"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Fire Giant Magmablade
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Fire, Giant)
-- **Hit Dice**: 29d8+123 (253 hp)
+- **Hit Dice**: 29d8+123 (355 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 35 (+11 armor, +1 deflection, +10 natural, +4 shield, –1 size), touch 10, flat-footed 35

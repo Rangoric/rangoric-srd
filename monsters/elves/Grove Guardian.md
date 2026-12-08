@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "18d10+64 (166 hp)"
+hit-dice: "18d10+64 (244 hp)"
 initiative: "+6"
 speed: "90 ft. (18 squares)"
 armor-class: "31 (+4 armor, +1 deflection, +6 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 24"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Grove Guardian
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 18d10+64 (166 hp)
+- **Hit Dice**: 18d10+64 (244 hp)
 - **Initiative**: +6
 - **Speed**: 90 ft. (18 squares)
 - **Armor Class**: 31 (+4 armor, +1 deflection, +6 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 24

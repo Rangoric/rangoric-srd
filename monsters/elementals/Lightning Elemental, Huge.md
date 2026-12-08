@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar"]
-hit-dice: "10d10+30 (85 hp)"
+hit-dice: "10d10+30 (130 hp)"
 initiative: "+12"
 speed: "fly 100 ft. (perfect)"
 armor-class: "19 (+8 Dex, +1 dodge, +2 natural, –2 size), touch 17, flat-footed 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Lightning Elemental, Huge
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar)
-- **Hit Dice**: 10d10+30 (85 hp)
+- **Hit Dice**: 10d10+30 (130 hp)
 - **Initiative**: +12
 - **Speed**: fly 100 ft. (perfect)
 - **Armor Class**: 19 (+8 Dex, +1 dodge, +2 natural, –2 size), touch 17, flat-footed 10

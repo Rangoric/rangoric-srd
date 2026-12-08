@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "2d8+9d10+31 (89 hp)"
+hit-dice: "2d8+9d10+31 (137 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+6 armor, +3 Dex, +1 dodge, +2 natural), touch 14, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Warden
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 2d8+9d10+31 (89 hp)
+- **Hit Dice**: 2d8+9d10+31 (137 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+6 armor, +3 Dex, +1 dodge, +2 natural), touch 14, flat-footed 18

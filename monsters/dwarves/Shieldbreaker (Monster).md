@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "12d10+64 (134 hp)"
+hit-dice: "12d10+64 (184 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "24 (+10 armor, +3 Dex, +1 dodge), touch 14, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Shieldbreaker (Monster)
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 12d10+64 (134 hp)
+- **Hit Dice**: 12d10+64 (184 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 24 (+10 armor, +3 Dex, +1 dodge), touch 14, flat-footed 20

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Elemental", "Extraplanar", "Water"]
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares), swim 90 ft."
 armor-class: "18 (+2 Dex, +1 dodge, +6 natural, –1 size), touch 12, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Water Elemental, Large
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Elemental, Extraplanar, Water)
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares), swim 90 ft.
 - **Armor Class**: 18 (+2 Dex, +1 dodge, +6 natural, –1 size), touch 12, flat-footed 15

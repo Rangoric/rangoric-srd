@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "3d8+6 (23 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+3 armor, +3 Dex), touch 13, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Skilled Sniper
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 3d8+6 (23 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+3 armor, +3 Dex), touch 13, flat-footed 13

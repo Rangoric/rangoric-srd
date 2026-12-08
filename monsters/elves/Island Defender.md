@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "7d8+12 (47 hp)"
+hit-dice: "7d8+12 (68 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "24 (+7 armor, +2 deflection, +2 Dex, +3 shield), touch 14, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Island Defender
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 7d8+12 (47 hp)
+- **Hit Dice**: 7d8+12 (68 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 24 (+7 armor, +2 deflection, +2 Dex, +3 shield), touch 14, flat-footed 22

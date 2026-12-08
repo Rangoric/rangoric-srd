@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "5d12+25 (63 hp)"
+hit-dice: "5d12+25 (85 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+7 armor, +1 Dex, –2 rage, +2 shield), touch 9, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Wild Lancer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 5d12+25 (63 hp)
+- **Hit Dice**: 5d12+25 (85 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+7 armor, +1 Dex, –2 rage, +2 shield), touch 9, flat-footed 17

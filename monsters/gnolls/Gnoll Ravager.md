@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "2d8+10d10+46 (122 hp)"
+hit-dice: "2d8+10d10+46 (162 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "21 (+10 armor, +1 natural), touch 10, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Ravager
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 2d8+10d10+46 (122 hp)
+- **Hit Dice**: 2d8+10d10+46 (162 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 21 (+10 armor, +1 natural), touch 10, flat-footed 21

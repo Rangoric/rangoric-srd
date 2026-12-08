@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "6d6+6 (27 hp)"
+hit-dice: "6d6+6 (42 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "10, touch 10, flat-footed 10"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Guru
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 6d6+6 (27 hp)
+- **Hit Dice**: 6d6+6 (42 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 10, touch 10, flat-footed 10

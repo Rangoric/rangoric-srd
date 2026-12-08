@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "9d8+27 (67 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares) (30 ft. in armor)"
 armor-class: "19 (+4 armor, +6 natural, –1 size), touch 9, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Cave Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 9d8+27 (67 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares) (30 ft. in armor)
 - **Armor Class**: 19 (+4 armor, +6 natural, –1 size), touch 9, flat-footed 19

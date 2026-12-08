@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "16d8+16 (91 hp)"
+hit-dice: "16d8+16 (144 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+8 armor, +3 Dex), touch 13, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Spellsword
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 16d8+16 (91 hp)
+- **Hit Dice**: 16d8+16 (144 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+8 armor, +3 Dex), touch 13, flat-footed 18

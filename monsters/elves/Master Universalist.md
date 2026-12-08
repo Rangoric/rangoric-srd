@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "20d6+100 (172 hp)"
+hit-dice: "20d6+100 (220 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+4 armor, +5 deflection, +1 Dex, +2 insight, +4 natural), touch 18, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Master Universalist
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 20d6+100 (172 hp)
+- **Hit Dice**: 20d6+100 (220 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+4 armor, +5 deflection, +1 Dex, +2 insight, +4 natural), touch 18, flat-footed 25

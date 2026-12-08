@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "9d8+27 (67 hp)"
+hit-dice: "9d8+27 (99 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+2 armor, +5 Dex, +4 natural, –1 size), touch 14, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Wood Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 9d8+27 (67 hp)
+- **Hit Dice**: 9d8+27 (99 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+2 armor, +5 Dex, +4 natural, –1 size), touch 14, flat-footed 15

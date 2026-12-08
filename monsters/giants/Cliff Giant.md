@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "23 (+4 armor, +1 Dex, +9 natural, –1 size), touch 10, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Cliff Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 23 (+4 armor, +1 Dex, +9 natural, –1 size), touch 10, flat-footed 22

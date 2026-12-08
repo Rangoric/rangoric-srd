@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "18d8+45 (129 hp)"
+hit-dice: "18d8+45 (189 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "26 (+7 armor, +3 deflection, +3 Dex, +1 dodge, +2 natural), touch 17, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Shadow Cleric
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 18d8+45 (129 hp)
+- **Hit Dice**: 18d8+45 (189 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 26 (+7 armor, +3 deflection, +3 Dex, +1 dodge, +2 natural), touch 17, flat-footed 22

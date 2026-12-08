@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Augmented Animal", "Good", "Extraplanar"]
-hit-dice: "5d10+15 (42 hp)"
+hit-dice: "5d10+15 (65 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Foo Lion
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Augmented Animal, Good, Extraplanar)
-- **Hit Dice**: 5d10+15 (42 hp)
+- **Hit Dice**: 5d10+15 (65 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+3 Dex, +5 natural, –1 size), touch 12, flat-footed 14

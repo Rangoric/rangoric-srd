@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "17d6+85 (147 hp)"
+hit-dice: "17d6+85 (187 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), fly 60 ft. (average)"
 armor-class: "26 (+8 armor, +3 deflection, +1 insight, +4 natural), touch 14, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fiery Dragonkin
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 17d6+85 (147 hp)
+- **Hit Dice**: 17d6+85 (187 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (average)
 - **Armor Class**: 26 (+8 armor, +3 deflection, +1 insight, +4 natural), touch 14, flat-footed 26

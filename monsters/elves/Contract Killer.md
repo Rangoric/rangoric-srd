@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "11d8+33 (86 hp)"
+hit-dice: "11d8+33 (121 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+5 armor, +1 deflection, +5 Dex), touch 16, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Contract Killer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 11d8+33 (86 hp)
+- **Hit Dice**: 11d8+33 (121 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+5 armor, +1 deflection, +5 Dex), touch 16, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "7d8+14 (49 hp)"
+hit-dice: "7d8+14 (70 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "16 (+5 armor, +1 Dex), touch 11, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Gambler
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 7d8+14 (49 hp)
+- **Hit Dice**: 7d8+14 (70 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 16 (+5 armor, +1 Dex), touch 11, flat-footed 15

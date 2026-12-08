@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Water"]
-hit-dice: "9d10+18 (67 hp)"
+hit-dice: "9d10+18 (108 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), swim 40 ft."
 armor-class: "19 (+3 Dex, +6 natural), touch 13, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mudlord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Water)
-- **Hit Dice**: 9d10+18 (67 hp)
+- **Hit Dice**: 9d10+18 (108 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), swim 40 ft.
 - **Armor Class**: 19 (+3 Dex, +6 natural), touch 13, flat-footed 16

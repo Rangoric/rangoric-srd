@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Fire", "Giant"]
-hit-dice: "15d8+3d10+75 (158 hp)"
+hit-dice: "15d8+3d10+75 (225 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "31 (+9 armor, +1 deflection, +1 Dex, +8 natural, +3 shield, –1 size), touch 11, flat-footed 30"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Fire Giant Strongarm
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Fire, Giant)
-- **Hit Dice**: 15d8+3d10+75 (158 hp)
+- **Hit Dice**: 15d8+3d10+75 (225 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 31 (+9 armor, +1 deflection, +1 Dex, +8 natural, +3 shield, –1 size), touch 11, flat-footed 30

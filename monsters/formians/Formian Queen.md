@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Lawful", "Extraplanar"]
-hit-dice: "24d10+144 (276 hp)"
+hit-dice: "24d10+144 (384 hp)"
 initiative: "+6 (+10 with hive mind)"
 speed: "5 ft. (1 square)"
 armor-class: "32 (–3 Dex, +26 natural, –1 size), touch 6, flat-footed 32"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Formian Queen
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Lawful, Extraplanar)
-- **Hit Dice**: 24d10+144 (276 hp)
+- **Hit Dice**: 24d10+144 (384 hp)
 - **Initiative**: +6 (+10 with hive mind)
 - **Speed**: 5 ft. (1 square)
 - **Armor Class**: 32 (–3 Dex, +26 natural, –1 size), touch 6, flat-footed 32

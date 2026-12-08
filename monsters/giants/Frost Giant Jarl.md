@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Cold", "Giant"]
-hit-dice: "14d8+9d10+216 (328 hp)"
+hit-dice: "14d8+9d10+216 (418 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "35 (+9 armor, +2 deflection, +4 Dex, +11 natural, –1 size), touch 15, flat-footed 31"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Frost Giant Jarl
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Cold, Giant)
-- **Hit Dice**: 14d8+9d10+216 (328 hp)
+- **Hit Dice**: 14d8+9d10+216 (418 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 35 (+9 armor, +2 deflection, +4 Dex, +11 natural, –1 size), touch 15, flat-footed 31

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "17d8+119 (195 hp)"
+hit-dice: "17d8+119 (255 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares) (35ft. in armor)"
 armor-class: "26 (+4 armor, +1 Dex, +13 natural, –2 size), touch 9, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Great Cyclops
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 17d8+119 (195 hp)
+- **Hit Dice**: 17d8+119 (255 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares) (35ft. in armor)
 - **Armor Class**: 26 (+4 armor, +1 Dex, +13 natural, –2 size), touch 9, flat-footed 25

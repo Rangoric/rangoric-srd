@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+1"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+3 armor, +1 Dex, +7 natural, –1 size), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Slag Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+3 armor, +1 Dex, +7 natural, –1 size), touch 10, flat-footed 19

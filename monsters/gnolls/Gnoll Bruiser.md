@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "3d8+1d10+9 (27 hp)"
+hit-dice: "3d8+1d10+9 (43 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares)"
 armor-class: "14 (+2 Dex, +1 dodge, +1 natural), touch 13, flat-footed 11"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Bruiser
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 3d8+1d10+9 (27 hp)
+- **Hit Dice**: 3d8+1d10+9 (43 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 14 (+2 Dex, +1 dodge, +1 natural), touch 13, flat-footed 11

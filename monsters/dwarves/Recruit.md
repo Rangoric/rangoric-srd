@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "1d10+3 (8 hp)"
+hit-dice: "1d10+3 (13 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+6 armor, +2 shield), touch 10, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Recruit
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 1d10+3 (8 hp)
+- **Hit Dice**: 1d10+3 (13 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+6 armor, +2 shield), touch 10, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "7d12+42 (93 hp)"
+hit-dice: "7d12+42 (126 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+9 armor, +1 Dex, –2 rage), touch 9, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sundering Axe
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 7d12+42 (93 hp)
+- **Hit Dice**: 7d12+42 (126 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+9 armor, +1 Dex, –2 rage), touch 9, flat-footed 17

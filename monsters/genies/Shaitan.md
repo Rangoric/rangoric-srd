@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Earth", "Extraplanar"]
-hit-dice: "9d10+36 (85 hp)"
+hit-dice: "9d10+36 (126 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), burrow 60 ft., climb 20 ft."
 armor-class: "20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-21
 # Shaitan
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Extraplanar)
-- **Hit Dice**: 9d10+36 (85 hp)
+- **Hit Dice**: 9d10+36 (126 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), burrow 60 ft., climb 20 ft.
 - **Armor Class**: 20 (+1 Dex, +10 natural, –1 size), touch 10, flat-footed 19

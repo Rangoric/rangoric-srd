@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "13d10+49 (125 hp)"
+hit-dice: "13d10+49 (179 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "28 (+8 armor, +5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fiendslayer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 13d10+49 (125 hp)
+- **Hit Dice**: 13d10+49 (179 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 28 (+8 armor, +5 Dex, +1 dodge, +4 natural), touch 16, flat-footed 22

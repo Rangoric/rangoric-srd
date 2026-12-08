@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "5d8+5d6+10d6+159 (237 hp)"
+hit-dice: "5d8+5d6+10d6+159 (289 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "30 (+11 armor, +5 deflection, –1 Dex, +5 natural), touch 14, flat-footed 30"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Holy Battle Mage
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 5d8+5d6+10d6+159 (237 hp)
+- **Hit Dice**: 5d8+5d6+10d6+159 (289 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 30 (+11 armor, +5 deflection, –1 Dex, +5 natural), touch 14, flat-footed 30

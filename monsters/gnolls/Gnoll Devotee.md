@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "6d8+4 (31 hp)"
+hit-dice: "6d8+4 (52 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+5 armor, +1 Dex, +2 natural), touch 11, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Devotee
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 6d8+4 (31 hp)
+- **Hit Dice**: 6d8+4 (52 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+5 armor, +1 Dex, +2 natural), touch 11, flat-footed 17

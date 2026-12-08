@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "10d8+7d6+51 (120 hp)"
+hit-dice: "10d8+7d6+51 (173 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+6 armor, +2 deflection, –1 Dex, +2 natural), touch 11, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Master Historian
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 10d8+7d6+51 (120 hp)
+- **Hit Dice**: 10d8+7d6+51 (173 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+6 armor, +2 deflection, –1 Dex, +2 natural), touch 11, flat-footed 19

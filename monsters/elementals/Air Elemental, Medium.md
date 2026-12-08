@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+9"
 speed: "fly 100 ft. (perfect)"
 armor-class: "19 (+5 Dex, +1 dodge, +3 natural), touch 16, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Air Elemental, Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +9
 - **Speed**: fly 100 ft. (perfect)
 - **Armor Class**: 19 (+5 Dex, +1 dodge, +3 natural), touch 16, flat-footed 13

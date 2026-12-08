@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "9d12+45 (109 hp)"
+hit-dice: "9d12+45 (153 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (+4 armor, +2 Dex, –2 rage), touch 10, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Raging Swimmer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 9d12+45 (109 hp)
+- **Hit Dice**: 9d12+45 (153 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (+4 armor, +2 Dex, –2 rage), touch 10, flat-footed 12

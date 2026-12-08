@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "12d10+72 (142 hp)"
+hit-dice: "12d10+72 (192 hp)"
 initiative: "+0"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+11 armor, +1 deflection), touch 11, flat-footed 22"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Forge Rider
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 12d10+72 (142 hp)
+- **Hit Dice**: 12d10+72 (192 hp)
 - **Initiative**: +0
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+11 armor, +1 deflection), touch 11, flat-footed 22

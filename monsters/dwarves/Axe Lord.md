@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "17d10+85 (183 hp)"
+hit-dice: "17d10+85 (255 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+10 armor, +2 deflection, –1 Dex, +1 natural, +4 shield), touch 11, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Axe Lord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 17d10+85 (183 hp)
+- **Hit Dice**: 17d10+85 (255 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+10 armor, +2 deflection, –1 Dex, +1 natural, +4 shield), touch 11, flat-footed 26

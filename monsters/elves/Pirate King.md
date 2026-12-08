@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "15d10+63 (150 hp)"
+hit-dice: "15d10+63 (213 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "25 (+7 armor, +5 Dex, +3 natural), touch 15, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Pirate King
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 15d10+63 (150 hp)
+- **Hit Dice**: 15d10+63 (213 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 25 (+7 armor, +5 Dex, +3 natural), touch 15, flat-footed 20

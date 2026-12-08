@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "2d8+12d6+54 (105 hp)"
+hit-dice: "2d8+12d6+54 (142 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +1 Dex, +3 natural), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Bouda
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 2d8+12d6+54 (105 hp)
+- **Hit Dice**: 2d8+12d6+54 (142 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +1 Dex, +3 natural), touch 12, flat-footed 18

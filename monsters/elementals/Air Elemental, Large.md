@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar"]
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+11"
 speed: "fly 100 ft. (perfect)"
 armor-class: "21 (+7 Dex, +1 dodge, +4 natural, –1 size), touch 17, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Air Elemental, Large
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar)
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +11
 - **Speed**: fly 100 ft. (perfect)
 - **Armor Class**: 21 (+7 Dex, +1 dodge, +4 natural, –1 size), touch 17, flat-footed 13

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "9d8 (40 hp)"
+hit-dice: "9d8 (72 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "9 (–1 Dex), touch 9, flat-footed 9"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cutthroat Lawyer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 9d8 (40 hp)
+- **Hit Dice**: 9d8 (72 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 9 (–1 Dex), touch 9, flat-footed 9

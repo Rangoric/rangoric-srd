@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "8d8+32 (68 hp)"
+hit-dice: "8d8+32 (96 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+3 armor, +7 natural, –1 size), touch 9, flat-footed 19"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # River Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 8d8+32 (68 hp)
+- **Hit Dice**: 8d8+32 (96 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+3 armor, +7 natural, –1 size), touch 9, flat-footed 19

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "7d10+2d10+16 (70 hp)"
+hit-dice: "7d10+2d10+16 (106 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+3 armor, +1 deflection, +5 Dex, +1 dodge, +1 natural), touch 17, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Tribal Champion
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 7d10+2d10+16 (70 hp)
+- **Hit Dice**: 7d10+2d10+16 (106 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+3 armor, +1 deflection, +5 Dex, +1 dodge, +1 natural), touch 17, flat-footed 15

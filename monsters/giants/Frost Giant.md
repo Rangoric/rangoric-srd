@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Cold", "Giant"]
-hit-dice: "14d8+70 (133 hp)"
+hit-dice: "14d8+70 (182 hp)"
 initiative: "–1"
 speed: "40 ft. (8 squares)"
 armor-class: "21 (+4 armor, –1 Dex, +9 natural, –1 size), touch 8, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Frost Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Cold, Giant)
-- **Hit Dice**: 14d8+70 (133 hp)
+- **Hit Dice**: 14d8+70 (182 hp)
 - **Initiative**: –1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 21 (+4 armor, –1 Dex, +9 natural, –1 size), touch 8, flat-footed 21

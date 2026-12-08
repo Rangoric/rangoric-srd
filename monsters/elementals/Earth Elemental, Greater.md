@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar"]
-hit-dice: "13d10+65 (136 hp)"
+hit-dice: "13d10+65 (195 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), burrow 20 ft., earth glide"
 armor-class: "21 (–1 Dex, +14 natural, –2 size), touch 7, flat-footed 21"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Earth Elemental, Greater
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar)
-- **Hit Dice**: 13d10+65 (136 hp)
+- **Hit Dice**: 13d10+65 (195 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), burrow 20 ft., [[rangoric-srd/monsters/abilities/Earth Glide|earth glide]]
 - **Armor Class**: 21 (–1 Dex, +14 natural, –2 size), touch 7, flat-footed 21

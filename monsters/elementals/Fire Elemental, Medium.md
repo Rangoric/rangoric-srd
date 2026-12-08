@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Elemental", "Extraplanar", "Fire"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares)"
 armor-class: "17 (+3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Fire Elemental, Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Elemental, Extraplanar, Fire)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 17 (+3 Dex, +1 dodge, +3 natural), touch 14, flat-footed 13

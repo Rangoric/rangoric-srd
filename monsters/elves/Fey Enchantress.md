@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "12d6+12 (56 hp)"
+hit-dice: "12d6+12 (84 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +2 deflection, +3 Dex, +1 dodge, +1 natural), touch 16, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Fey Enchantress
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 12d6+12 (56 hp)
+- **Hit Dice**: 12d6+12 (84 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +2 deflection, +3 Dex, +1 dodge, +1 natural), touch 16, flat-footed 17

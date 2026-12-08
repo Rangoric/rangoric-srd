@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Air", "Elemental", "Extraplanar"]
-hit-dice: "2d10 (11 hp)"
+hit-dice: "2d10 (20 hp)"
 initiative: "+6"
 speed: "fly 100 ft. (perfect)"
 armor-class: "14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Lightning Elemental, Small
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Elemental, Extraplanar)
-- **Hit Dice**: 2d10 (11 hp)
+- **Hit Dice**: 2d10 (20 hp)
 - **Initiative**: +6
 - **Speed**: fly 100 ft. (perfect)
 - **Armor Class**: 14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12

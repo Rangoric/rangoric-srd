@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "6d6–6 (15 hp)"
+hit-dice: "6d6–6 (30 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares)"
 armor-class: "13 (+3 armor), touch 10, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Shopkeeper
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 6d6–6 (15 hp)
+- **Hit Dice**: 6d6–6 (30 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 13 (+3 armor), touch 10, flat-footed 13

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "5d8+5 (31 hp)"
+hit-dice: "5d8+5 (45 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "20 (+5 armor, +2 Dex, +1 dodge, +2 shield), touch 13, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Cavern Defender
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 5d8+5 (31 hp)
+- **Hit Dice**: 5d8+5 (45 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 20 (+5 armor, +2 Dex, +1 dodge, +2 shield), touch 13, flat-footed 17

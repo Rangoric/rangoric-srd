@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Native"]
-hit-dice: "6d10+6 (39 hp)"
+hit-dice: "6d10+6 (66 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), fly 20 ft. (perfect); 20 ft., fly 15 ft. (perfect) in chainmail"
 armor-class: "20 (+6 armor, +2 Dex, +1 dodge, +1 natural), touch 13, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Janni
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Native)
-- **Hit Dice**: 6d10+6 (39 hp)
+- **Hit Dice**: 6d10+6 (66 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), fly 20 ft. (perfect); 20 ft., fly 15 ft. (perfect) in chainmail
 - **Armor Class**: 20 (+6 armor, +2 Dex, +1 dodge, +1 natural), touch 13, flat-footed 17

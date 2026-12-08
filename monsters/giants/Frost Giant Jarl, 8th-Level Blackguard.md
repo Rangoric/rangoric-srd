@@ -6,7 +6,7 @@ size: "Large"
 creature-type: "Giant"
 subtypes:
   - "Cold"
-hit-dice: "14d8+84 plus 8d10+48 (231 hp)"
+hit-dice: "14d8+84 plus 8d10+48 (324 hp)"
 initiative: "+5"
 speed: "30 ft. in +2 full plate armor (6 squares); base speed 40 ft."
 armor-class: "29 (-1 size, +1 Dex, +9 natural, +10 +2 full plate armor) touch 10, flat-footed 28"
@@ -38,7 +38,7 @@ pi-review: 2026-11-15
 # Frost Giant Jarl, 8th-Level Blackguard
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^cold|Cold]])
-- **Hit Dice**: 14d8+84 plus 8d10+48 (231 hp)
+- **Hit Dice**: 14d8+84 plus 8d10+48 (324 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. in +2 full plate armor (6 squares); base speed 40 ft.
 - **Armor Class**: 29 (-1 size, +1 Dex, +9 natural, +10 +2 full plate armor) touch 10, flat-footed 28

@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/giant-ants/Giant Ant|Giant Ant]]"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+0"
 speed: "50 ft. (10 squares), climb 20 ft."
 armor-class: "17 (+7 natural), touch 10, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Giant Ant, Soldier
 
 - Medium Vermin
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +0
 - **Speed**: 50 ft. (10 squares), climb 20 ft.
 - **Armor Class**: 17 (+7 natural), touch 10, flat-footed 17

@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/giant-ants/Giant Ant|Giant Ant]]"
 size: "Large"
 creature-type: "Vermin"
-hit-dice: "4d8+4 (22 hp)"
+hit-dice: "4d8+4 (36 hp)"
 initiative: "–1"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (–1 size, –1 Dex, +9 natural), touch 8, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Giant Ant, Queen
 
 - Large Vermin
-- **Hit Dice**: 4d8+4 (22 hp)
+- **Hit Dice**: 4d8+4 (36 hp)
 - **Initiative**: –1
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (–1 size, –1 Dex, +9 natural), touch 8, flat-footed 17

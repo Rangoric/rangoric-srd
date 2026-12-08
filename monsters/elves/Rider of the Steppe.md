@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "14d10+14 (95 hp)"
+hit-dice: "14d10+14 (154 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "23 (+8 armor, +1 deflection, +3 Dex, +1 natural), touch 14, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Rider of the Steppe
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 14d10+14 (95 hp)
+- **Hit Dice**: 14d10+14 (154 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 23 (+8 armor, +1 deflection, +3 Dex, +1 natural), touch 14, flat-footed 20

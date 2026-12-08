@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "14d8+34 (100 hp)"
+hit-dice: "14d8+34 (146 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+6 armor, +1 Dex, +1 dodge, +1 natural), touch 12, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Tunnel Drummer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 14d8+34 (100 hp)
+- **Hit Dice**: 14d8+34 (146 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+6 armor, +1 Dex, +1 dodge, +1 natural), touch 12, flat-footed 17

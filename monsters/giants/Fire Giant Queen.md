@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Fire", "Giant"]
-hit-dice: "15d8+5d10+8d6+204 (326 hp)"
+hit-dice: "15d8+5d10+8d6+204 (422 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "31 (+7 armor, +2 deflection, +2 Dex, +1 dodge, +10 natural, –1 size), touch 14, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Fire Giant Queen
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Fire, Giant)
-- **Hit Dice**: 15d8+5d10+8d6+204 (326 hp)
+- **Hit Dice**: 15d8+5d10+8d6+204 (422 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 31 (+7 armor, +2 deflection, +2 Dex, +1 dodge, +10 natural, –1 size), touch 14, flat-footed 28

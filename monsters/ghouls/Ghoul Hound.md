@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+6"
 speed: "50 ft. (10 squares)"
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ghoul Hound
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +6
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

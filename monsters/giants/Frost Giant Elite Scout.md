@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Cold", "Giant"]
-hit-dice: "14d8+4d10+112 (197 hp)"
+hit-dice: "14d8+4d10+112 (264 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "30 (+6 armor, +1 deflection, +3 Dex, +1 dodge, +10 natural, –1 size), touch 14, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-15
 # Frost Giant Elite Scout
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Cold, Giant)
-- **Hit Dice**: 14d8+4d10+112 (197 hp)
+- **Hit Dice**: 14d8+4d10+112 (264 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 30 (+6 armor, +1 deflection, +3 Dex, +1 dodge, +10 natural, –1 size), touch 14, flat-footed 26

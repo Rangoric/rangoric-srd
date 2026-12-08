@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "14d6+18 (69 hp)"
+hit-dice: "14d6+18 (102 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "21 (+4 armor, +2 deflection, +4 Dex, +1 natural), touch 16, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mage Sniper
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 14d6+18 (69 hp)
+- **Hit Dice**: 14d6+18 (102 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 21 (+4 armor, +2 deflection, +4 Dex, +1 natural), touch 16, flat-footed 17

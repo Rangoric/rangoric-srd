@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "8d8+38 (74 hp)"
+hit-dice: "8d8+38 (102 hp)"
 initiative: "+9"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+1 armor, +5 Dex, +2 natural), touch 15, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-21
 # Ghoul Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 8d8+38 (74 hp)
+- **Hit Dice**: 8d8+38 (102 hp)
 - **Initiative**: +9
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+1 armor, +5 Dex, +2 natural), touch 15, flat-footed 13

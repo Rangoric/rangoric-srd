@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "12d8+48 (102 hp)"
+hit-dice: "12d8+48 (144 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), swim 20 ft."
 armor-class: "21 (+3 Dex, +9 natural, –1 size), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Marsh Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 12d8+48 (102 hp)
+- **Hit Dice**: 12d8+48 (144 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), swim 20 ft.
 - **Armor Class**: 21 (+3 Dex, +9 natural, –1 size), touch 12, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "15d8+60 (127 hp)"
+hit-dice: "15d8+60 (180 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "24 (+4 deflection, +4 Dex, +8 natural, –2 size), touch 16, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Jungle Giant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 15d8+60 (127 hp)
+- **Hit Dice**: 15d8+60 (180 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 24 (+4 deflection, +4 Dex, +8 natural, –2 size), touch 16, flat-footed 20

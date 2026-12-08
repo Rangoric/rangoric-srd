@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "19d10+19 (127 hp)"
+hit-dice: "19d10+19 (209 hp)"
 initiative: "+5"
 speed: "90 ft. (18 squares)"
 armor-class: "31 (+4 armor, +2 deflection, +5 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Sword Savant
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 19d10+19 (127 hp)
+- **Hit Dice**: 19d10+19 (209 hp)
 - **Initiative**: +5
 - **Speed**: 90 ft. (18 squares)
 - **Armor Class**: 31 (+4 armor, +2 deflection, +5 Dex, +1 dodge, +4 monk, +5 Wis), touch 27, flat-footed 25

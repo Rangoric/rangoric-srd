@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "7d6+2d12+40 (80 hp)"
+hit-dice: "7d6+2d12+40 (106 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+4 armor, +1 deflection, +1 Dex, +3 natural), touch 12, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Storm Prophet
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 7d6+2d12+40 (80 hp)
+- **Hit Dice**: 7d6+2d12+40 (106 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+4 armor, +1 deflection, +1 Dex, +3 natural), touch 12, flat-footed 18

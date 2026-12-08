@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "6d12+24 (68 hp)"
+hit-dice: "6d12+24 (96 hp)"
 initiative: "+4"
 speed: "50 ft. (10 squares)"
 armor-class: "17 (+5 armor, +4 Dex, –2 rage), touch 12, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Forest Guardian
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 6d12+24 (68 hp)
+- **Hit Dice**: 6d12+24 (96 hp)
 - **Initiative**: +4
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 17 (+5 armor, +4 Dex, –2 rage), touch 12, flat-footed 13

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Air", "Extraplanar"]
-hit-dice: "7d10+14 (52 hp)"
+hit-dice: "7d10+14 (84 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares), fly 60 ft. (perfect)"
 armor-class: "19 (+4 Dex, +1 dodge, +5 natural, –1 size), touch 14, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Djinni
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Extraplanar)
-- **Hit Dice**: 7d10+14 (52 hp)
+- **Hit Dice**: 7d10+14 (84 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (perfect)
 - **Armor Class**: 19 (+4 Dex, +1 dodge, +5 natural, –1 size), touch 14, flat-footed 14

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "17d12+102 (218 hp)"
+hit-dice: "17d12+102 (306 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "20 (+7 armor, +5 Dex, –2 rage), touch 13, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Graceful Slayer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 17d12+102 (218 hp)
+- **Hit Dice**: 17d12+102 (306 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 20 (+7 armor, +5 Dex, –2 rage), touch 13, flat-footed 15

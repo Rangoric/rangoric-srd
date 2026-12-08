@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar", "Fire"]
-hit-dice: "2d10 (11 hp)"
+hit-dice: "2d10 (20 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), burrow 20 ft.; earth glide"
 armor-class: "15 (–1 Dex, +5 natural, +1 size), touch 10, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Magma Elemental, Small
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar, Fire)
-- **Hit Dice**: 2d10 (11 hp)
+- **Hit Dice**: 2d10 (20 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), burrow 20 ft.; earth glide
 - **Armor Class**: 15 (–1 Dex, +5 natural, +1 size), touch 10, flat-footed 15

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Outsider"
 subtypes: ["Air", "Cold", "Elemental", "Extraplanar", "Water"]
-hit-dice: "13d10+52 (123 hp)"
+hit-dice: "13d10+52 (182 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares), burrow (ice and snow only) 20 ft., swim 60 ft."
 armor-class: "23 (+4 Dex, +1 dodge, +10 natural, –2 size), touch 13, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Ice Elemental, Greater
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Cold, Elemental, Extraplanar, Water)
-- **Hit Dice**: 13d10+52 (123 hp)
+- **Hit Dice**: 13d10+52 (182 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares), burrow (ice and snow only) 20 ft., swim 60 ft.
 - **Armor Class**: 23 (+4 Dex, +1 dodge, +10 natural, –2 size), touch 13, flat-footed 18

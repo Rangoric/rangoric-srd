@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "17d10+44 (142 hp)"
+hit-dice: "17d10+44 (214 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares)"
 armor-class: "33 (+9 armor, +2 deflection, +6 Dex, +1 dodge, +5 natural), touch 19, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Daredevil Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 17d10+44 (142 hp)
+- **Hit Dice**: 17d10+44 (214 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 33 (+9 armor, +2 deflection, +6 Dex, +1 dodge, +5 natural), touch 19, flat-footed 26

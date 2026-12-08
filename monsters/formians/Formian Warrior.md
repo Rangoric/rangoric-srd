@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Lawful", "Extraplanar"]
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+3 (+7 with hive mind)"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+3 Dex, +4 natural), touch 13, flat-footed 14"
@@ -37,7 +37,7 @@ pi-review: 2026-11-17
 # Formian Warrior
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Lawful, Extraplanar)
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +3 (+7 with hive mind)
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+3 Dex, +4 natural), touch 13, flat-footed 14

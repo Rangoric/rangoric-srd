@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Cold", "Giant"]
-hit-dice: "14d8+6d6+120 (204 hp)"
+hit-dice: "14d8+6d6+120 (268 hp)"
 initiative: "+4"
 speed: "40 ft. (8 squares)"
 armor-class: "26 (+2 armor, +1 deflection, +10 natural, +4 shield, –1 size), touch 10, flat-footed 26"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Frost Giant Ice Mage
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Cold, Giant)
-- **Hit Dice**: 14d8+6d6+120 (204 hp)
+- **Hit Dice**: 14d8+6d6+120 (268 hp)
 - **Initiative**: +4
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 26 (+2 armor, +1 deflection, +10 natural, +4 shield, –1 size), touch 10, flat-footed 26

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "20d8+57 (150 hp)"
+hit-dice: "20d8+57 (217 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "33 (+12 armor, +3 deflection, +1 Dex, +1 dodge, +1 insight, +5 shield), touch 16, flat-footed 31"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Earthfather
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 20d8+57 (150 hp)
+- **Hit Dice**: 20d8+57 (217 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 33 (+12 armor, +3 deflection, +1 Dex, +1 dodge, +1 insight, +5 shield), touch 16, flat-footed 31

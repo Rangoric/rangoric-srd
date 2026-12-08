@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf"]
-hit-dice: "2d10+5d6+2d10+23 (67 hp)"
+hit-dice: "2d10+5d6+2d10+23 (93 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares)"
 armor-class: "19 (+4 armor, +3 Dex, +1 dodge, +1 natural), touch 14, flat-footed 15"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Queen of Staves
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf)
-- **Hit Dice**: 2d10+5d6+2d10+23 (67 hp)
+- **Hit Dice**: 2d10+5d6+2d10+23 (93 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 19 (+4 armor, +3 Dex, +1 dodge, +1 natural), touch 14, flat-footed 15

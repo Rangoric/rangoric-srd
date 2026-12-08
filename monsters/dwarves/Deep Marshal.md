@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "16d6+72 (130 hp)"
+hit-dice: "16d6+72 (168 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "26 (+4 armor, +4 deflection, +2 Dex, +1 dodge, +3 natural, +2 shield), touch 17, flat-footed 23"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Deep Marshal
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 16d6+72 (130 hp)
+- **Hit Dice**: 16d6+72 (168 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 26 (+4 armor, +4 deflection, +2 Dex, +1 dodge, +3 natural, +2 shield), touch 17, flat-footed 23

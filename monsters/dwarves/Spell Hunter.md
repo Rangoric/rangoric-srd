@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Dwarf"]
-hit-dice: "7d10+21 (64 hp)"
+hit-dice: "7d10+21 (91 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "22 (+10 armor, +2 Dex), touch 12, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Spell Hunter
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Dwarf)
-- **Hit Dice**: 7d10+21 (64 hp)
+- **Hit Dice**: 7d10+21 (91 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 22 (+10 armor, +2 Dex), touch 12, flat-footed 20

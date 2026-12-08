@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Gnoll"]
-hit-dice: "2d8+8d12+58 (124 hp)"
+hit-dice: "2d8+8d12+58 (170 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+7 armor, +1 Dex, +2 natural, –2 rage), touch 9, flat-footed 17"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Gnoll Packlord
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Gnoll)
-- **Hit Dice**: 2d8+8d12+58 (124 hp)
+- **Hit Dice**: 2d8+8d12+58 (170 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+7 armor, +1 Dex, +2 natural, –2 rage), touch 9, flat-footed 17

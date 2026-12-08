@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Humanoid"
 subtypes: ["Elf", "Human"]
-hit-dice: "19d10+76 (185 hp)"
+hit-dice: "19d10+76 (266 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares)"
 armor-class: "31 (+10 armor, +4 deflection, +2 Dex, +2 natural, +3 shield), touch 16, flat-footed 29"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Mithral Master
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Elf, Human)
-- **Hit Dice**: 19d10+76 (185 hp)
+- **Hit Dice**: 19d10+76 (266 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 31 (+10 armor, +4 deflection, +2 Dex, +2 natural, +3 shield), touch 16, flat-footed 29

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental", "Extraplanar"]
-hit-dice: "4d10+12 (34 hp)"
+hit-dice: "4d10+12 (52 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), burrow 20 ft., earth glide"
 armor-class: "18 (–1 Dex, +9 natural), touch 9, flat-footed 18"
@@ -37,7 +37,7 @@ pi-review: 2026-11-16
 # Earth Elemental, Medium
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental, Extraplanar)
-- **Hit Dice**: 4d10+12 (34 hp)
+- **Hit Dice**: 4d10+12 (52 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), burrow 20 ft., [[rangoric-srd/monsters/abilities/Earth Glide|earth glide]]
 - **Armor Class**: 18 (–1 Dex, +9 natural), touch 9, flat-footed 18

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Air", "Cold", "Elemental", "Extraplanar", "Water"]
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), burrow (ice and snow only) 20 ft., swim 60 ft."
 armor-class: "16 (–1 Dex, +6 natural, +1 size), touch 10, flat-footed 16"
@@ -37,7 +37,7 @@ pi-review: 2026-11-24
 # Ice Elemental, Small
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Air, Cold, Elemental, Extraplanar, Water)
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), burrow (ice and snow only) 20 ft., swim 60 ft.
 - **Armor Class**: 16 (–1 Dex, +6 natural, +1 size), touch 10, flat-footed 16

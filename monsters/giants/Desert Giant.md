@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "13d8+65 (123 hp)"
+hit-dice: "13d8+65 (169 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares)"
 armor-class: "24 (+2 armor, +3 Dex, +1 dodge, +9 natural, –1 size), touch 13, flat-footed 20"
@@ -37,7 +37,7 @@ pi-review: 2026-11-23
 # Desert Giant
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 13d8+65 (123 hp)
+- **Hit Dice**: 13d8+65 (169 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 24 (+2 armor, +3 Dex, +1 dodge, +9 natural, –1 size), touch 13, flat-footed 20

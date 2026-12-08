@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "12d8+108 (162 hp)"
+hit-dice: "12d8+108 (204 hp)"
 initiative: "–2"
 speed: "40 ft. (8 squares)"
 armor-class: "24 (–2 Dex, +17 natural, –1 size), touch 7, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Ghonhatine
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 12d8+108 (162 hp)
+- **Hit Dice**: 12d8+108 (204 hp)
 - **Initiative**: –2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 24 (–2 Dex, +17 natural, –1 size), touch 7, flat-footed 24

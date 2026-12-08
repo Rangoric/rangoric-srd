@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/fungi/Fungus|Fungus]]"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "–5"
 speed: "0 ft."
 armor-class: "8 (–5 Dex, +3 natural), touch 5, flat-footed 8"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Shrieker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: –5
 - **Speed**: 0 ft.
 - **Armor Class**: 8 (–5 Dex, +3 natural), touch 5, flat-footed 8
