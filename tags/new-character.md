@@ -10,4 +10,4 @@ home: ["[[Card Frontmatter]]"]
 
 # new-character
 
-The shell any character or monster is built on: a character is built from one card, whose decks (with their starting cards) and scalars become the character's own, and their `accepts` say what each deck is for. An editor offers it for a new character.
+Marks the shell any character or monster is built on, which an editor offers for a new character. See [[Card Frontmatter]] for how a character is built from its card.
