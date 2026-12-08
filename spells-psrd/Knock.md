@@ -1,34 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Opens locked or magically sealed door."
-school: "Transmutation"
-level:
-  - "Arcanist 2"
-  - "Inquisitor 2"
-  - "Sorcerer 2"
-  - "Wizard 2"
-components:
-  - "V"
-target: "one door, box, or chest with an area of up to 10 sq. ft./level"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "medium (100 ft. + 10 ft./level)"
-duration: "instantaneous; see text"
-tags: [srd, srd/spell]
----
-
 # Knock
 
-- **School**: Transmutation
-- **Level**: Arcanist: 2; Inquisitor: 2; Sorcerer: 2; Wizard: 2
-- **Casting time**: 1 standard action
-- **Components**: V
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Target**: one door, box, or chest with an area of up to 10 sq. ft./level
-- **Duration**: instantaneous; see text
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Knock|Knock]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-*Knock* opens stuck, barred, or locked doors, as well as those subject to *[[path srd 3.5/spells/Hold Portal|hold portal]]* or *[[path srd 3.5/spells/Arcane Lock|arcane lock]]*. When you complete the casting of this spell, make a caster level check against the DC of the lock with a +10 bonus. If successful, *knock* opens up to two means of closure. This spell opens secret doors, as well as locked or trick-opening boxes or chests. It also loosens welds, shackles, or chains (provided they serve to hold something shut). If used to open an *arcane locked* door, the spell does not remove the *[[path srd 3.5/spells/Arcane Lock|arcane lock]]* but simply suspends its functioning for 10 minutes. In all other cases, the door does not relock itself or become stuck again on its own. *Knock* does not raise barred gates or similar impediments (such as a portcullis), nor does it affect ropes, vines, and the like. The effect is limited by the area. Each casting can undo as many as two means of preventing access.
+~~The~~ _Knock_ ~~spell~~ opens stuck, barred, ~~locked, held,~~ or ~~arcane~~ locked doors, ==as well as those subject to _hold portal_ or _arcane lock_.== ==When you complete the casting of this spell, make a caster level check against the DC of the lock with a +10 bonus.== ==If successful, _knock_ opens up to two means of closure.== ==This spell== ~~It~~ opens secret doors, as well as locked or trick-opening boxes or chests. It also loosens welds, shackles, or chains (provided they serve to hold ==something== ~~closures~~ shut). If used to open ==an== ~~a~~ _arcane locked_ door, the spell does not remove the _arcane lock_ but simply suspends its functioning for 10 minutes. … Each ==casting== ~~spell~~ can undo as many as two means of preventing ==access.== ~~egress.~~

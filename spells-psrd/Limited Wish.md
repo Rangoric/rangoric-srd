@@ -1,44 +1,20 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Alters reality (within limits)."
-school: "Universal"
-level:
-  - "Arcanist 7"
-  - "Sorcerer 7"
-  - "Wizard 7"
-components:
-  - "V"
-  - "S"
-  - "M"
-target-effect-or-area: "see text"
-saving-throw: "none, see text"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "see text"
-duration: "see text"
-tags: [srd, srd/spell]
----
-
 # Limited Wish
 
-- **School**: Universal
-- **Level**: Sorcerer: 7; Wizard: 7; Arcanist: 7
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (diamond worth 1,500 gp)
-- **Range**: see text
-- **Target, effect, or area**: see text
-- **Duration**: see text
-- **Saving throw**: none, see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Limited Wish|Limited Wish]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-A *limited wish* lets you create nearly any type of effect. For example, a *limited wish* can do any of the following things.
+- **Components**: V, S, ==M== ~~XP~~
+- **Target, effect, or area**: ==see text==
+- **Duration**: ==see text==
+- **Defense**: ==none, see text==
+- **Spell Resistance**: ==yes==
+- **Material**: ==diamond worth 1,500 gp== ~~300 XP or more (see above).~~
 
-- Duplicate any sorcerer/wizard spell of 6th level or lower, provided the spell does not belong to one of your opposition schools.
-- Duplicate any non-sorcerer/wizard spell of 5th level or lower, provided the spell does not belong to one of your opposition schools.
-- Duplicate any sorcerer/wizard spell of 5th level or lower, even if it belongs to one of your opposition schools.
-- Duplicate any non-sorcerer/wizard spell of 4th level or lower, even if it belongs to one of your opposition schools.
-- Undo the harmful effects of many spells, such as *[[path srd 3.5/spells/Geas-Quest|geas/quest]]* or *[[path srd 3.5/spells/Insanity|insanity]]*.
-- Produce any other effect whose power level is in line with the above effects, such as a single creature automatically hitting on its next attack or taking a –7 penalty on its next saving throw.
+~~Target, Effect, or Area: See text~~ ~~Duration: See text~~ ~~Defense: None; see text~~ ~~Spell Resistance: Yes~~ …
 
-A duplicated spell allows saving throws and spell resistance as normal, but the save DC is for a 7th-level spell. When a *limited wish* spell duplicates a spell with a material component that costs more than 1,000 gp, you must provide that component (in addition to the 1,500 gp diamond component for this spell).
+- Duplicate any sorcerer/wizard spell of 6th level or lower, provided the spell ==does== ~~is~~ not ==belong to== ~~of~~ one of your opposition schools.
+- Duplicate any ==non-sorcerer/wizard== ~~other~~ spell of 5th level or lower, provided the spell ==does== ~~is~~ not ==belong to== ~~of~~ one of your opposition schools.
+- Duplicate any sorcerer/wizard spell of 5th level or lower, even if ==it belongs to== ~~it’s of~~ one of your opposition schools.
+- Duplicate any ==non-sorcerer/wizard== ~~other~~ spell of 4th level or lower, even if ==it belongs to== ~~it’s of~~ one of your opposition schools.
+- Produce any other effect whose power level is in line with the above effects, such as a single creature automatically hitting on its next attack or taking a –7 penalty ==on== ~~to~~ its ~~defense against the~~ next ==saving throw.== ~~attack against one.~~
+
+A duplicated spell ~~attacks defenses and~~ allows ==saving throws and== spell resistance as normal, but ==the save DC== ~~its attack bonus~~ is for a 7th-level spell. ~~When a limited wish duplicates a spell that has an XP cost, you must pay that cost or 300 XP, whichever is more.~~ When a _limited wish_ spell duplicates a spell with a material component that costs more than 1,000 gp, you must provide that component ==(in addition to the 1,500 gp diamond component for this spell).==

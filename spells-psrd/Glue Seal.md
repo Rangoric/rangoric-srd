@@ -1,41 +1,7 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Makes one 5-ft.-square or one object sticky."
-school: "Conjuration"
-subschool: "creation"
-level:
-  - "Bard 1"
-  - "Skald 1"
-  - "Magus 1"
-  - "Sorcerer 1"
-  - "Wizard 1"
-  - "Arcanist 1"
-  - "Summoner 1"
-components:
-  - "V"
-  - "S"
-target: "one object or one 5-ft. square"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 minute/level (D)"
-saving-throw: "see text"
-spell-resistance: "no"
-tags: [srd, srd/spell]
----
-
 # Glue Seal
 
-- **School**: Conjuration (creation)
-- **Level**: Bard: 1; Skald: 1; Magus: 1; Sorcerer: 1; Wizard: 1; Arcanist: 1; Summoner: 1
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one object or one 5-ft. square
-- **Duration**: 1 minute/level (D)
-- **Saving throw**: see text
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Glue Seal|Glue Seal]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You cover a solid surface with a layer of sticky glue. Anyone in the area when the spell is cast must attempt a Reflex save. Those who fail become entangled, but can break free by succeeding at a combat maneuver check or an Escape Artist check as a standard action against the DC of this spell. The area of the spell is considered difficult terrain. A creature moving through the glue must succeed at a combat maneuver check or an Escape Artist check as part of its move action (DC = the spell's DC). Creatures that fail lose their movement and become entangled in the first square they enter.
+… ==Anyone in the area when the spell is cast must attempt a Reflex save.== ~~The spell attacks the Reflex of anyone in the area when it is cast.~~ Those ==who fail== ~~it hits~~ become entangled, but can break free by succeeding at a combat maneuver check or an Escape Artist check as a standard action against ==the== ~~a~~ DC of ~~10 +~~ this ==spell.== ~~spell’s attack bonus.~~ … A creature moving through the glue must succeed at a combat maneuver check or an Escape Artist check as part of its move action (DC = ~~10 +~~ the spell's ==DC).== ~~attack bonus).~~ …
 
-The spell can also be used to create a sticky coating on an item. A creature holding a targeted item can attempt a Reflex saving throw against the spell's DC. If the initial saving throw succeeds, the item is unaffected. If it fails, the item is stuck in place. If an affected item is connected to another item (such as a sword in a sheath or a cork in a potion bottle), it cannot be separated from the other item unless the creature succeeds at a combat maneuver check or a Strength check as a move action to free it (DC = the spell's DC). A creature must succeed at saving throw each time it attempts to use the sticky item; otherwise, the item becomes stuck to the creature. Sticky armor or clothing imposes a –10 circumstance penalty on Escape Artist checks and combat maneuver checks to escape a grapple attempted by the wearer, as well as to the wearer's CMD to avoid being grappled.
+… ==A creature holding a targeted item can attempt a Reflex saving throw against the spell's DC.== ~~The spell attacks the Reflex of a creature holding a targeted item.~~ If ==the initial saving throw succeeds,== ~~this first attack misses,~~ the item is unaffected. If it ==fails,== ~~hits,~~ the item is stuck in place. If an affected item is connected to another item (such as a sword in a sheath or a cork in a potion bottle), it cannot be separated from the other item unless the creature succeeds at a combat maneuver check or a Strength check as a move action to free it (DC = ~~10 +~~ the spell's ==DC).== ~~attack bonus).~~ ~~The spell attacks~~ A ==creature must succeed at saving throw== ~~creature’s Reflex~~ each time it attempts to use the sticky item; ==otherwise,== ~~on a hit,~~ the item becomes stuck to the creature. …

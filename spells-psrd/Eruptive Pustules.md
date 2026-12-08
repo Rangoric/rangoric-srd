@@ -1,40 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Acid boils burst when you are attacked."
-school: "Transmutation"
-descriptor:
-  - "acid"
-level:
-  - "Alchemist 3"
-  - "Arcanist 3"
-  - "Bloodrager 3"
-  - "Investigator 3"
-  - "Sorcerer 3"
-  - "Witch 3"
-  - "Wizard 3"
-components:
-  - "V"
-  - "S"
-target: "you"
-saving-throw: "Fortitude partial (see text)"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 minute/level (D)"
-tags: [srd, srd/spell]
----
-
 # Eruptive Pustules
 
-- **School**: Transmutation \[acid\]
-- **Level**: Alchemist: 3; Arcanist: 3; Bloodrager: 3; Investigator: 3; Sorcerer: 3; Witch: 3; Wizard: 3
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 minute/level (D)
-- **Saving throw**: Fortitude partial (see text)
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Eruptive Pustules|Eruptive Pustules]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-Your skin erupts in swollen, pus-filled bumps that burst open if you are struck. Any creature that strikes you with its body or a handheld weapon deals normal damage, but at the same time the attacker takes 1d6 points of acid damage and must save or be sickened for 1 round. If the attack against you is a critical hit, the attacker must save or be nauseated instead of sickened. This damage can harm a swarm.
+… Any creature that strikes you with its body or a handheld weapon deals normal damage, but at the same time the attacker takes 1d6 points of acid damage and ==must save or be== ~~the pustules attack its Fortitude; on a hit it is~~ sickened for 1 round. If the attack against you is a critical hit, ~~a hit nauseates~~ the attacker ==must save or be nauseated== instead of ==sickened.== ~~sickening it.~~ …

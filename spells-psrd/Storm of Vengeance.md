@@ -1,48 +1,13 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Storm rains acid, lightning, and hail."
-school: "Conjuration"
-subschool: "summoning"
-level:
-  - "Cleric 9"
-  - "Druid 9"
-  - "Oracle 9"
-  - "Shaman 9"
-  - "Warpriest 9"
-  - "Witch 9"
-components:
-  - "V"
-  - "S"
-effect: "360-ft.-radius storm cloud"
-saving-throw: "see text"
-spell-resistance: "yes"
-casting-time: "1 round"
-range: "long (400 ft. + 40 ft./level)"
-duration: "concentration (maximum 10 rounds) (D)"
-tags: [srd, srd/spell]
----
-
 # Storm Of Vengeance
 
-- **School**: Conjuration (summoning)
-- **Level**: Cleric: 9; Druid: 9; Oracle: 9; Shaman: 9; Warpriest: 9; Witch: 9
-- **Casting time**: 1 round
-- **Components**: V, S
-- **Range**: long (400 ft. + 40 ft./level)
-- **Effect**: 360-ft.-radius storm cloud
-- **Duration**: concentration (maximum 10 rounds) (D)
-- **Saving throw**: see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Storm of Vengeance|Storm of Vengeance]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You create a huge black storm cloud in the air. Each creature under the cloud must succeed on a Fortitude save or be deafened for 1d4 × 10 minutes. Each round you continue to concentrate, the spell generates additional effects as noted below. Each effect occurs on your turn.
+==You create a huge== ~~This spell creates an enormous~~ black storm cloud ==in the air.== ~~Lightning and crashing claps of thunder appear within the storm.~~ ~~The storm attacks the Fortitude of~~ Each creature ==under== ~~beneath~~ the cloud ==must succeed== ~~and~~ on a ==Fortitude save or be== ~~hit it is~~ deafened for ==1d4 × 10== ~~1d4x10~~ minutes. ~~If you do not maintain concentration on the spell after casting it, the spell ends.~~ ==Each round== ~~If~~ you continue to concentrate, the spell generates additional effects ~~in each following round,~~ as noted below. Each effect occurs ==on== ~~during~~ your turn.
 
-*2nd Round*: Acid rains down in the area, dealing 1d6 points of acid damage (no save).
+_2nd Round_: Acid rains down in the area, dealing 1d6 points of acid damage (no ==save).== ~~attack against a defense).~~
 
-*3rd Round*: You call six bolts of lightning down from the cloud. You decide where the bolts strike. No two bolts may be directed at the same target. Each bolt deals 10d6 points of electricity damage. A creature struck can attempt a Reflex save for half damage.
+… ~~It attacks the Reflex of~~ A creature struck ==can attempt== ~~and~~ a ==Reflex save for half== ~~miss halves the~~ damage.
 
-*4th Round*: Hailstones rain down in the area, dealing 5d6 points of bludgeoning damage (no save).
+_4th Round_: Hailstones rain down in the area, dealing 5d6 points of bludgeoning damage (no ==save).== ~~attack against a defense).~~
 
-*5th through 10th Rounds*: Violent rain and wind gusts reduce visibility. The rain obscures all sight, including darkvision, beyond 5 feet. A creature 5 feet away has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker cannot use sight to locate the target). Speed is reduced by three-quarters.
-
-Ranged attacks within the area of the storm are impossible. Spells cast within the area are disrupted unless the caster succeeds on a Concentration check against a DC equal to the *storm of vengeance*'s save DC + the level of the spell the caster is trying to cast.
+… Spells cast within the area are disrupted unless the caster succeeds on a Concentration check against a DC equal to ~~10 +~~ the _storm of vengeance_'s ==save DC== ~~attack bonus~~ + the level of the spell the caster is trying to cast.

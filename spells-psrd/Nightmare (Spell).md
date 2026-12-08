@@ -1,69 +1,20 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Sends vision dealing 1d10 damage, fatigue."
-school: "Illusion"
-subschool: "phantasm"
-descriptor:
-  - "mind-affecting"
-  - "evil"
-level:
-  - "Alchemist 5"
-  - "Arcanist 5"
-  - "Bard 5"
-  - "Skald 5"
-  - "Sorcerer 5"
-  - "Wizard 5"
-components:
-  - "V"
-  - "S"
-target: "one living creature"
-duration: "instantaneous"
-spell-resistance: "yes"
-casting-time: "10 minutes"
-saving-throw: "Will negates; see text"
-range: "unlimited"
-tags: [srd, srd/spell]
----
-
 # Nightmare
 
-- **School**: Illusion (phantasm) \[mind-affecting, evil\]
-- **Level**: Alchemist: 5; Arcanist: 5; Bard: 5; Skald: 5; Sorcerer: 5; Wizard: 5
-- **Casting time**: 10 minutes
-- **Components**: V, S
-- **Range**: unlimited
-- **Target**: one living creature
-- **Duration**: instantaneous
-- **Saving throw**: Will negates; see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Nightmare (Spell)|Nightmare (Spell)]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You send a hideous and unsettling phantasmal vision to a specific creature that you name or otherwise specifically designate.
+The ==difficulty of the save== ~~subject’s Will Defense modifier~~ depends on ==your knowledge== ~~how well you know~~ the subject and ==the== ~~what sort of~~ physical connection (if any) you have to that creature.
 
-The *nightmare* prevents restful sleep and causes 1d10 points of damage. The *nightmare* leaves the subject fatigued and unable to regain arcane spells for the next 24 hours.
+==## Knowledge==
 
-The difficulty of the save depends on your knowledge the subject and the physical connection (if any) you have to that creature.
+| Knowledge      | Will ==Save== ~~Defense~~ Modifier |
+| -------------- | ---------------------------------- |
+| None\* ~~(1)~~ | +10                                |
 
-## Knowledge
+… ~~1 _You must have some sort of connection to a creature you have no knowledge of._~~
+| **Connection** | **Will ==Save== ~~Defense~~ Modifier** |
+| ------------------------------------------ | --------------------- |
+| ==\*You must have some sort of connection to a creature of which you have no knowledge.== | |
 
-| Knowledge                                                                             | Will Save Modifier     |
-|---------------------------------------------------------------------------------------|------------------------|
-| None\*                                                                                | +10                    |
-| Secondhand (you have heard of the subject)                                            | +5                     |
-| Firsthand (you have met the subject)                                                  | +0                     |
-| Familiar (you know the subject well)                                                  | –5                     |
-| **Connection**                                                                        | **Will Save Modifier** |
-| Likeness or picture                                                                   | –2                     |
-| Possession or garment                                                                 | –4                     |
-| Body part, lock of hair, bit of nail, etc.                                            | –10                    |
-| \*You must have some sort of connection to a creature of which you have no knowledge. |                        |
+… ==(You always fail Reflex and Will saving throws, for example.)== ~~(Attacks against your defenses always hit, for example.)~~
 
-*[[path srd 3.5/spells/Dispel Evil|Dispel evil]]* cast on the subject while you are casting the spell dispels the *nightmare* and causes you to be stunned for 10 minutes per caster level of the *[[path srd 3.5/spells/Dispel Evil|dispel evil]]*.
-
-If the recipient is awake when the spell begins, you can choose to cease casting (ending the spell) or to enter a trance until the recipient goes to sleep, whereupon you become alert again and complete the casting. If you are disturbed during the trance, you must succeed on a Concentration check as if you were in the midst of casting a spell or the spell ends.
-
-If you choose to enter a trance, you are not aware of your surroundings or the activities around you while in the trance.
-
-You are defenseless, both physically and mentally, while in the trance. (You always fail Reflex and Will saving throws, for example.)
-
-Creatures who don't sleep (such as outsiders) or dream are immune to this spell.
+Creatures who don't sleep (such as ==outsiders)== ~~elves, but not half-elves)~~ or dream are immune to this spell.

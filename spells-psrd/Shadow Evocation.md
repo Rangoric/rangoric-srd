@@ -1,43 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Mimics evocation below 5th level, but only 20% real."
-school: "Illusion"
-subschool: "shadow"
-descriptor:
-  - "shadow"
-level:
-  - "Arcanist 5"
-  - "Bard 5"
-  - "Skald 5"
-  - "Sorcerer 5"
-  - "Wizard 5"
-components:
-  - "V"
-  - "S"
-effect: "see text"
-saving-throw: "Will disbelief (if interacted with)"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "see text"
-duration: "see text"
-tags: [srd, srd/spell]
----
-
 # Shadow Evocation
 
-- **School**: Illusion (shadow) \[shadow\]
-- **Level**: Bard: 5; Skald: 5; Sorcerer: 5; Wizard: 5; Arcanist: 5
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: see text
-- **Effect**: see text
-- **Duration**: see text
-- **Saving throw**: Will disbelief (if interacted with)
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Shadow Evocation|Shadow Evocation]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You tap energy from the Plane of Shadow to cast a quasi-real, illusory version of a sorcerer or wizard evocation spell of 4th level or lower. Spells that deal damage have normal effects unless an affected creature succeeds on a Will save. Each disbelieving creature takes only one-fifth damage from the attack. If the disbelieved attack has a special effect other than damage, that effect is one-fifth as strong (if applicable) or only 20% likely to occur. If recognized as a *shadow evocation*, a damaging spell deals only one-fifth (20%) damage. Regardless of the result of the save to disbelieve, an affected creature is also allowed any save (or spell resistance) that the spell being simulated allows, but the save DC is set according to *shadow evocation*'s level (5th) rather than the spell's normal level.
+- **School**: Illusion (shadow) ==\[shadow\]==
 
-Nondamaging effects have normal effects except against those who disbelieve them. Against disbelievers, they have no effect.
+You tap energy from the Plane of ==Shadow== ~~Shadows~~ to cast a quasi-real, illusory version of a sorcerer or wizard evocation spell of 4th level or lower. ~~(For a spell with more than one level, use the best one applicable to you.)~~ Spells that deal damage have normal effects ==unless== ~~if they hit~~ an affected ==creature succeeds== ~~creature’s Will;~~ on a ==Will save.== ~~miss, the creature disbelieves.~~ … ==Regardless of== ~~Whether or not~~ the ==result of the save== ~~attack~~ to ==disbelieve, an affected creature is also allowed any save (or spell resistance) that== ~~be disbelieved hits,~~ the spell being simulated ~~also attacks any defense it normally attacks (and allows any spell resistance it~~ allows, but ==the save DC== ~~its attack bonus~~ is set according to _shadow evocation_'s level (5th) rather than the spell's normal level.
 
-Objects automatically succeed on their Will saves against this spell.
+==Objects automatically succeed on their Will saves against this spell.== ~~This spell automatically misses objects’ Will.~~

@@ -1,36 +1,10 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Magic wood is as strong as steel."
-school: "Transmutation"
-level:
-  - "Druid 6"
-  - "Hunter 6"
-components:
-  - "V"
-  - "S"
-  - "F"
-effect: "an ironwood object weighing up to 5 lbs./level"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 minute/lb. created"
-range: "0 ft."
-duration: "1 day/level (D)"
-tags: [srd, srd/spell]
----
-
 # Ironwood
 
-- **School**: Transmutation
-- **Level**: Druid: 6; Hunter: 6
-- **Casting time**: 1 minute/lb. created
-- **Components**: V, S, F (wood to be transformed)
-- **Range**: 0 ft.
-- **Effect**: an ironwood object weighing up to 5 lbs./level
-- **Duration**: 1 day/level (D)
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Ironwood|Ironwood]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-*Ironwood* is a magical substance created by druids from normal wood. While remaining natural wood in almost every way, *ironwood* is as strong, heavy, and resistant to fire as steel. Spells that affect metal or iron do not function on *ironwood*. Spells that affect wood do affect *ironwood*, although *ironwood* does not burn. Using this spell with *[[path srd 3.5/spells/Wood Shape|wood shape]]* or a wood-related Craft check, you can fashion wooden items that function as steel items. Thus, wooden plate armor and wooden swords can be created that are as durable as their normal steel counterparts. These items are freely usable by druids.
+- **Components**: V, S, ==F== ~~M~~
+- **Effect**: an ironwood object weighing up to 5 ==lbs./level== ~~lb./level~~
+- **Duration**: ==1== ~~One~~ day/level (D)
+- **Material**: wood ==to be transformed== ~~shaped into the form of the intended ironwood object.~~
 
-Further, if you make only half as much *ironwood* as the spell would normally allow, any weapon, shield, or suit of armor so created is treated as a magic item with a +1 enhancement bonus.
+… Using this spell with _wood shape_ or a wood-related ==Craft== ~~Background~~ check, ~~to make things,~~ you can fashion wooden items that function as steel items. …

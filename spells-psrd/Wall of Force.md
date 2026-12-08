@@ -1,44 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Wall is immune to damage."
-school: "Evocation"
-descriptor:
-  - "force"
-level:
-  - "Arcanist 5"
-  - "Magus 5"
-  - "Sorcerer 5"
-  - "Wizard 5"
-components:
-  - "V"
-  - "S"
-  - "M"
-effect: "wall whose area is up to one 10-ft. square/level"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 round /level (D)"
-tags: [srd, srd/spell]
----
-
 # Wall Of Force
 
-- **School**: Evocation \[force\]
-- **Level**: Arcanist: 5; Magus: 5; Sorcerer: 5; Wizard: 5
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (powdered quartz)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Effect**: wall whose area is up to one 10-ft. square/level
-- **Duration**: 1 round /level (D)
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Wall of Force|Wall of Force]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-A *wall of force* creates an invisible wall of pure force. The wall cannot move and is not easily destroyed. A *wall of force* is immune to *[[path srd 3.5/spells/Dispel Magic|dispel magic]]*, although a *[[path srd 3.5/spells/Mage's Disjunction|mage's disjunction]]* can still dispel it. A *wall of force* can be damaged by spells as normal, except for *[[path srd 3.5/spells/Disintegrate|disintegrate]]*, which automatically destroys it. It can be damaged by weapons and supernatural abilities, but a *wall of force* has hardness 30 and a number of hit points equal to 20 per caster level. Contact with a *[[path srd 3.5/items/artifacts/Sphere of Annihilation|sphere of annihilation]]* or *[[path srd 3.5/items/rods/Rod of Cancellation|rod of cancellation]]* instantly destroys a *wall of force*.
+- **Material**: ==powdered quartz== ~~A pinch of powder made from a clear gem.~~
 
-Breath weapons and spells cannot pass through a *wall of force* in either direction, although *[[path srd 3.5/spells/Dimension Door|dimension door]]*, *[[path srd 3.5/spells/Teleport|teleport]]*, and similar effects can bypass the barrier. It blocks ethereal creatures as well as material ones (though ethereal creatures can usually circumvent the wall by going around it, through material floors and ceilings). Gaze attacks can operate through a *wall of force*.
+A _wall of force_ ~~spell~~ creates an invisible wall of ==pure== force. ==The wall cannot move and is not easily destroyed.== ==A _wall of force_ is immune to _dispel magic_, although a _mage's disjunction_ can still dispel it.== ==A _wall of force_ can be damaged by spells as normal, except for _disintegrate_, which automatically destroys it.== ==It can be damaged by weapons and supernatural abilities, but a _wall of force_ has hardness 30 and a number of hit points equal to 20 per caster level.== ==Contact with a _sphere of annihilation_ or _rod of cancellation_ instantly destroys a _wall of force_.== ~~The wall cannot move, it is immune to damage of all kinds, and it is unaffected by most spells, including dispel magic.~~ ~~However, disintegrate immediately destroys it, as does a rod of cancellation, a sphere of annihilation, or a mage’s disjunction spell.~~
 
-The caster can form the wall into a flat, vertical plane whose area is up to one 10-foot square per level. The wall must be continuous and unbroken when formed. If its surface is broken by any object or creature, the spell fails.
-
-*Wall of force* can be made permanent with a *[[path srd 3.5/spells/Permanency|permanency]]* spell.
+Breath weapons and spells cannot pass through ==a== ~~the~~ _wall ==of force_== in either direction, although _dimension door_, _teleport_, and similar effects can bypass the barrier. It blocks ethereal creatures as well as material ones (though ethereal creatures can usually ==circumvent== ~~get around~~ the wall by ==going around== ~~floating under or over~~ it, through material floors and ceilings). …

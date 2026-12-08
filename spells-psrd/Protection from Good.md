@@ -1,29 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "+2 to AC and saves, plus additional protection against selected alignments."
-school: "Abjuration"
-descriptor:
-  - "evil"
-level:
-  - "Adept 1"
-  - "Antipaladin 1"
-  - "Arcanist 1"
-  - "Bloodrager 1"
-  - "Cleric 1"
-  - "Inquisitor 1"
-  - "Oracle 1"
-  - "Shaman 1"
-  - "Sorcerer 1"
-  - "Summoner 1"
-  - "Warpriest 1"
-  - "Wizard 1"
-tags: [srd, srd/spell]
----
-
 # Protection From Good
 
-- **School**: Abjuration \[evil\]
-- **Level**: Adept: 1; Antipaladin: 1; Arcanist: 1; Bloodrager: 1; Cleric: 1; Inquisitor: 1; Oracle: 1; Shaman: 1; Sorcerer: 1; Summoner: 1; Warpriest: 1; Wizard: 1
+Ours: [[rangoric-srd/spells/Protection from Good|Protection from Good]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Protection From Evil|protection from evil]]*, except that the deflection and resistance bonuses apply to attacks made by good creatures. The target receives a new saving throw against control by good creatures and good summoned creatures cannot touch the target.
+This spell functions like _protection from evil_, except that the deflection and resistance bonuses apply to attacks ==made by== ~~from~~ good creatures. ~~and good summoned creatures cannot touch the subject.~~ ==The target receives a new saving throw against control by good creatures and good summoned creatures cannot touch the target.==

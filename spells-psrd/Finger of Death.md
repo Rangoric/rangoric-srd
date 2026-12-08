@@ -1,37 +1,7 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Deals 10 damage/level to one subject."
-school: "Necromancy"
-descriptor:
-  - "death"
-level:
-  - "Arcanist 7"
-  - "Druid 8"
-  - "Sorcerer 7"
-  - "Wizard 7"
-components:
-  - "V"
-  - "S"
-target: "one creature"
-saving-throw: "Fortitude partial"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Finger Of Death
 
-- **School**: Necromancy \[death\]
-- **Level**: Druid: 8; Sorcerer: 7; Wizard: 7; Arcanist: 7
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one creature
-- **Duration**: instantaneous
-- **Saving throw**: Fortitude partial
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Finger of Death|Finger of Death]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell instantly delivers 10 points of damage per caster level. If the target's Fortitude saving throw succeeds, it instead takes 3d6 points of damage + 1 point per caster level. The subject might die from damage even if it succeeds on its saving throw.
+- **Target**: one ~~living~~ creature
+
+==This spell instantly delivers 10 points of damage per caster level.== ~~You can slay any one living creature within range.~~ ==If== ~~The spell attacks~~ the target's Fortitude ==saving throw succeeds, it== ~~and on a miss the creature survives and~~ instead takes 3d6 points of damage ==+ 1== ~~+1~~ point per caster level. ~~(maximum +25).~~ The subject might die from damage even if ==it succeeds on its saving throw.== ~~the spell misses.~~

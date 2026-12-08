@@ -1,26 +1,7 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Subject gains 2d4 negative levels."
-school: "Necromancy"
-level:
-  - "Arcanist 9"
-  - "Cleric 9"
-  - "Oracle 9"
-  - "Shaman 9"
-  - "Sorcerer 9"
-  - "Warpriest 9"
-  - "Wizard 9"
-saving-throw: "Fortitude partial; see text for enervation"
-tags: [srd, srd/spell]
----
-
 # Energy Drain
 
-- **School**: Necromancy
-- **Level**: Arcanist: 9; Cleric: 9; Oracle: 9; Shaman: 9; Sorcerer: 9; Warpriest: 9; Wizard: 9
-- **Saving throw**: Fortitude partial; see text for enervation
+Ours: [[rangoric-srd/spells/Energy Drain|Energy Drain]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Enervation|enervation]]*, except that the creature struck gains 2d4 temporary negative levels. Twenty-four hours after gaining them, the subject must make a Fortitude saving throw (DC = *energy drain* spell's save DC) for each negative level. If the save succeeds, that negative level is removed. If it fails, that negative level becomes permanent.
+This spell functions like _enervation_, except that the creature struck gains 2d4 ==temporary== negative levels. ~~and the negative levels last longer.~~ ==Twenty-four hours after gaining them, the subject must make a Fortitude saving throw (DC = _energy drain_ spell's save DC) for each negative level.== ~~The negative levels hit automatically, with no attack against a defense, but 24 hours after the subject gains them, the spell attacks its Fortitude once for each negative level, with the spell’s attack bonus.~~ If ==the save succeeds,== ~~an attack misses,~~ that negative level is removed. …
 
-An undead creature struck by the ray gains 2d4 × 5 temporary hit points for 1 hour.
+An undead creature struck by the ray gains ==2d4 × 5== ~~2d4x5~~ temporary hit points for 1 hour.

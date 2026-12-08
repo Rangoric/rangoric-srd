@@ -1,44 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Corpse answers one question/two levels."
-school: "Necromancy"
-descriptor:
-  - "language-dependent"
-level:
-  - "Cleric 3"
-  - "Inquisitor 3"
-  - "Oracle 3"
-  - "Shaman 3"
-  - "Warpriest 3"
-  - "Witch 3"
-components:
-  - "V"
-  - "S"
-  - "DF"
-target: "one dead creature"
-saving-throw: "Will negates; see text"
-spell-resistance: "no"
-casting-time: "10 minutes"
-range: "10 ft."
-duration: "1 min./level"
-tags: [srd, srd/spell]
----
-
 # Speak With Dead
 
-- **School**: Necromancy \[language-dependent\]
-- **Level**: Cleric: 3; Inquisitor: 3; Oracle: 3; Shaman: 3; Warpriest: 3; Witch: 3
-- **Casting time**: 10 minutes
-- **Components**: V, S, DF
-- **Range**: 10 ft.
-- **Target**: one dead creature
-- **Duration**: 1 min./level
-- **Saving throw**: Will negates; see text
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Speak with Dead|Speak with Dead]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You grant the semblance of life to a corpse, allowing it to answer questions. You may ask one question per two caster levels. The corpse's knowledge is limited to what it knew during life, including the languages it spoke. Answers are brief, cryptic, or repetitive, especially if the creature would have opposed you in life.
+You grant the semblance of life ~~and intellect~~ to a corpse, allowing it to answer ~~several~~ questions. ~~that you put to it.~~ … ~~Unasked questions are wasted if the duration expires.~~ The corpse's knowledge is limited to what ==it== ~~the creature~~ knew during life, including the languages it spoke. ~~(if any).~~ Answers are ~~usually~~ brief, cryptic, or repetitive, ==especially if the creature would have opposed you in life.==
 
-If the dead creature's alignment was different from yours, the corpse gets a Will save to resist the spell as if it were alive. If successful, the corpse can refuse to answer your questions or attempt to deceive you, using Bluff. The soul can only speak about what it knew in life. It cannot answer any questions that pertain to events that occurred after its death.
+If the ==dead== creature's alignment was different from yours, the ==corpse gets a== ~~spell attacks the corpse’s~~ Will ==save to resist the spell== as if it were alive. ~~and a miss lets it resist the spell.~~ ==If successful, the corpse can refuse to answer your questions or attempt to deceive you, using Bluff.== ==The soul can only speak about what it knew in life.== ==It cannot answer any questions that pertain to events that occurred after its death.==
 
-If the corpse has been subject to *speak with dead* within the past week, the new spell fails. You can cast this spell on a corpse that has been deceased for any amount of time, but the body must be mostly intact to be able to respond. A damaged corpse may be able to give partial answers or partially correct answers, but it must at least have a mouth in order to speak at all. This spell does not affect a corpse that has been turned into an undead creature.
+… ~~This spell does not let you actually speak to the person (whose soul has departed).~~ ~~It instead draws on the imprinted knowledge stored in the corpse.~~ ~~The partially animated body retains the imprint of the soul that once inhabited it, and thus it can speak with all the knowledge that the creature had while alive.~~ ~~The corpse, however, cannot learn new information.~~ ~~Indeed, it can’t even remember being questioned.~~ …

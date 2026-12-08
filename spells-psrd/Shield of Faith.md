@@ -1,36 +1,7 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Aura grants +2 or higher deflection bonus."
-school: "Abjuration"
-level:
-  - "Cleric 1"
-  - "Inquisitor 1"
-  - "Oracle 1"
-  - "Warpriest 1"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "creature touched"
-saving-throw: "Will negates (harmless)"
-spell-resistance: "yes (harmless)"
-casting-time: "1 standard action"
-range: "touch"
-duration: "1 min./level"
-tags: [srd, srd/spell]
----
-
 # Shield Of Faith
 
-- **School**: Abjuration
-- **Level**: Cleric: 1; Inquisitor: 1; Oracle: 1; Warpriest: 1
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (parchment with a holy text written on it)
-- **Range**: touch
-- **Target**: creature touched
-- **Duration**: 1 min./level
-- **Saving throw**: Will negates (harmless)
-- **Spell resistance**: yes (harmless)
+Ours: [[rangoric-srd/spells/Shield of Faith|Shield of Faith]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell creates a shimmering, magical field around the target that averts and deflects attacks. The spell grants the subject a +2 deflection bonus to AC, with an additional +1 to the bonus for every six levels you have (maximum +5 deflection bonus at 18th level).
+- **Material**: ~~A small~~ parchment with a ~~bit of~~ holy text written ==on== ~~upon~~ it
+
+This spell creates a shimmering, magical field around the ==target== ~~touched creature~~ that averts ==and deflects== attacks. …

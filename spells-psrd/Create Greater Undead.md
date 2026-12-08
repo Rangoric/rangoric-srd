@@ -1,33 +1,10 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Creates shadows, wraiths, spectres, or devourers."
-school: "Necromancy"
-descriptor:
-  - "evil"
-level:
-  - "Arcanist 8"
-  - "Cleric 8"
-  - "Oracle 8"
-  - "Shaman 8"
-  - "Sorcerer 8"
-  - "Warpriest 8"
-  - "Wizard 8"
-tags: [srd, srd/spell]
----
-
 # Create Greater Undead
 
-- **School**: Necromancy \[evil\]
-- **Level**: Arcanist: 8; Cleric: 8; Oracle: 8; Shaman: 8; Sorcerer: 8; Warpriest: 8; Wizard: 8
+Ours: [[rangoric-srd/spells/Create Greater Undead|Create Greater Undead]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Create Undead|create undead]]*, except that you can create more powerful and intelligent sorts of undead: shadows, wraiths, spectres, and devourers. The type or types of undead created is based on caster level, as shown below.
+… The type or types of undead ==created== ~~you can create~~ is based on ~~your~~ caster level, as shown ~~on the table~~ below.
 
-## Caster Level
+==## Caster Level==
 
-| Caster Level   | Undead Created |
-|----------------|----------------|
-| 15th or lower  | Shadow         |
-| 16th–17th      | Wraith         |
-| 18th–19th      | Spectre        |
-| 20th or higher | Devourer       |
+| Caster Level | Undead Created |
+| ------------ | -------------- |

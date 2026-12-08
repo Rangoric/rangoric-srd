@@ -1,44 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Shows most direct way to a location."
-school: "Divination"
-level:
-  - "Bard 6"
-  - "Cleric 6"
-  - "Druid 6"
-  - "Hunter 6"
-  - "Inquisitor 6"
-  - "Oracle 6"
-  - "Shaman 6"
-  - "Skald 6"
-  - "Warpriest 6"
-  - "Witch 6"
-components:
-  - "V"
-  - "S"
-  - "F"
-target: "you or creature touched"
-saving-throw: "none or Will negates (harmless)"
-spell-resistance: "no or yes (harmless)"
-casting-time: "3 rounds"
-range: "personal or touch"
-duration: "10 min./level"
-tags: [srd, srd/spell]
----
-
 # Find The Path
 
-- **School**: Divination
-- **Level**: Bard: 6; Cleric: 6; Druid: 6; Hunter: 6; Inquisitor: 6; Oracle: 6; Shaman: 6; Skald: 6; Warpriest: 6; Witch: 6
-- **Casting time**: 3 rounds
-- **Components**: V, S, F (a set of divination counters)
-- **Range**: personal or touch
-- **Target**: you or creature touched
-- **Duration**: 10 min./level
-- **Saving throw**: none or Will negates (harmless)
-- **Spell resistance**: no or yes (harmless)
+Ours: [[rangoric-srd/spells/Find the Path|Find the Path]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-The recipient of this spell can find the shortest, most direct physical route to a prominent specified destination, such as a city, keep, lake, or dungeon. The locale can be outdoors or underground, as long as it is prominent. For example, a hunter's cabin is not prominent enough, but a logging camp is. *Find the path* works with respect to locations, not objects or creatures at a locale. The location must be on the same plane as the subject at the time of casting.
+- **Material**: a set of divination counters ~~of the sort you favor.~~
 
-The spell enables the subject to sense the correct direction that will eventually lead it to its destination, indicating at appropriate times the exact path to follow or physical actions to take. For example, the spell enables the subject to sense what cavern corridor to take when a choice presents itself. The spell ends when the destination is reached or the duration expires, whichever comes first. *Find the path* can be used to remove the subject and its companions from the effect of a *[[path srd 3.5/spells/Maze|maze]]* spell in a single round, specifying the destination as “outside the maze.” This divination is keyed to the recipient, not its companions, and its effect does not predict or allow for the actions of creatures (including guardians) who might take action to oppose the caster as he follows the path revealed by this spell.
+The recipient of this spell can find the shortest, most direct physical route to a ==prominent== specified destination, ==such as== ~~be it the way into or out of~~ a ==city, keep, lake, or dungeon.== ~~locale.~~ The locale can be outdoors ~~underground,~~ or ==underground, as long as it is prominent.== ~~even inside a maze spell.~~ ==For example, a hunter's cabin is not prominent enough, but a logging camp is.== … The location must be on the same plane as ==the subject== ~~you are~~ at the time of casting.
+
+… For example, the spell enables the subject to sense ==what cavern corridor== ~~trip wires or the proper word~~ to ==take when== ~~bypass~~ a ==choice presents itself.== ~~glyph of warding.~~ … _Find the path_ can be used to remove the subject and its companions from the effect of a _maze_ spell in a single round, ==specifying the destination as “outside the maze.”== This divination is keyed to the recipient, not its companions, and its effect does not predict or allow for the actions of creatures (including guardians) ==who might take action to oppose the caster as he follows the path revealed by this spell.==

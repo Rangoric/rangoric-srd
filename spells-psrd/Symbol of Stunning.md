@@ -1,34 +1,8 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Triggered rune stuns creatures."
-school: "Enchantment"
-subschool: "compulsion"
-descriptor:
-  - "mind-affecting"
-level:
-  - "Arcanist 7"
-  - "Cleric 7"
-  - "Oracle 7"
-  - "Sorcerer 7"
-  - "Warpriest 7"
-  - "Witch 7"
-  - "Wizard 7"
-components:
-  - "V"
-  - "S"
-  - "M"
-saving-throw: "Will negates"
-tags: [srd, srd/spell]
----
-
 # Symbol Of Stunning
 
-- **School**: Enchantment (compulsion) \[mind-affecting\]
-- **Level**: Arcanist: 7; Cleric: 7; Oracle: 7; Sorcerer: 7; Warpriest: 7; Witch: 7; Wizard: 7
-- **Components**: V, S, M (mercury and phosphorus, plus powdered diamond and opal worth a total of 5,000 gp)
-- **Saving throw**: Will negates
+Ours: [[rangoric-srd/spells/Symbol of Stunning|Symbol of Stunning]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Symbol Of Death|symbol of death]]*, except that all creatures within 60 feet of a *symbol of stunning* instead become stunned for 1d6 rounds.
+- **Components**: ==V, S, M==
+- **Material**: mercury and phosphorus, plus powdered diamond and opal ==worth== ~~with~~ a total ~~value~~ of ~~at least~~ 5,000 gp
 
-*Note*Magic traps such as *symbol of stunning* are hard to detect and disable. While any character can use Perception to find a symbol, only a character with the trapfinding class feature can use Disable Device to disarm it. The DC in each case is 25 + spell level, or 32 for *symbol of stunning*.
+… ==While any character can use Perception to find a symbol, only a character with the trapfinding class feature can use Disable Device to disarm it.== ~~A rogue (only) can use the Investigation skill to find a symbol of stunning and Engineering to thwart it.~~ …

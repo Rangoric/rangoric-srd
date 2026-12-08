@@ -1,47 +1,11 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Fills 20-ft.-radius spread with sticky spiderwebs that can grapple foes and impair movement."
-school: "Conjuration"
-subschool: "creation"
-level:
-  - "Adept 2"
-  - "Arcanist 2"
-  - "Magus 2"
-  - "Sorcerer 2"
-  - "Witch 2"
-  - "Wizard 2"
-components:
-  - "V"
-  - "S"
-  - "M"
-effect: "webs in a 20-ft.-radius spread"
-saving-throw: "Reflex negates; see text"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "medium (100 ft. + 10 ft./level)"
-duration: "10 min./level (D)"
-tags: [srd, srd/spell]
----
-
 # Web
 
-- **School**: Conjuration (creation)
-- **Level**: Adept: 2; Arcanist: 2; Magus: 2; Sorcerer: 2; Witch: 2; Wizard: 2
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (spider web)
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Effect**: webs in a 20-ft.-radius spread
-- **Duration**: 10 min./level (D)
-- **Saving throw**: Reflex negates; see text
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Web|Web]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-*Web* creates a many-layered mass of strong, sticky strands. These strands trap those caught in them. The strands are similar to spiderwebs but far larger and tougher. These masses must be anchored to two or more solid and diametrically opposed points or else the web collapses upon itself and disappears. Creatures caught within a web become grappled by the sticky fibers. Attacking a creature in a web doesn't cause you to become grappled.
+- **Material**: ~~A bit of~~ spider web
 
-Anyone in the effect's area when the spell is cast must make a Reflex save. If this save succeeds, the creature is inside the web but is otherwise unaffected. If the save fails, the creature gains the grappled condition, but can break free by making a combat maneuver check or Escape Artist check as a standard action against the DC of this spell. The entire area of the web is considered difficult terrain. Anyone moving through the webs must make a combat maneuver check or Escape Artist check as part of their move action, with a DC equal to the spell's DC. Creatures that fail lose their movement and become grappled in the first square of webbing that they enter.
+… Creatures caught within a web become ==grappled by== ~~entangled among~~ the ==sticky== ~~gluey~~ fibers. Attacking a creature in a web ==doesn't== ~~won’t~~ cause you to become ==grappled.== ~~entangled.~~
 
-If you have at least 5 feet of web between you and an opponent, it provides cover. If you have at least 20 feet of web between you, it provides total cover.
+~~The spell attacks the Reflex of~~ Anyone in the effect's area when ==the spell== ~~it~~ is cast ==must make a Reflex save.== ==If this save succeeds, the creature is inside the web but is otherwise unaffected.== ~~If it misses, the creature is entangled, but not prevented from moving, though moving is more difficult than normal for being entangled (see below).~~ If ==the save fails,== ~~it hits,~~ the creature ==gains the grappled condition,== ~~is entangled and can’t move from its space,~~ but can break ==free== ~~loose~~ by ~~spending 1 round and~~ making a ==combat maneuver== ~~DC 20 Strength~~ check or ~~a DC 25~~ Escape Artist check ==as a standard action against the DC of this spell.== ==The entire area of the web is considered difficult terrain.== ==Anyone moving through the webs must make a combat maneuver check or Escape Artist check as part of their move action, with a DC equal to the spell's DC.== ==Creatures that fail lose their movement and become grappled in the first square of webbing that they enter.== ~~Once loose (either because the first attack missed or by a later Strength check or Escape Artist check), a creature remains entangled, but may move through the web very slowly.~~ ~~Each round devoted to moving allows the creature to make a new Strength check or Escape Artist check.~~ ~~The creature moves 5 feet for each full 5 points by which the check result exceeds 10.~~
 
-The strands of a *web* spell are flammable. A *flaming weapon* can slash them away as easily as a hand brushes away cobwebs. Any fire can set the webs alight and burn away one 5-foot square in 1 round. All creatures within flaming webs take 2d4 points of fire damage from the flames.
-
-*Web* can be made permanent with a *[[path srd 3.5/spells/Permanency|permanency]]* spell. A permanent web that is damaged (but not destroyed) regrows in 10 minutes.
+… A ~~magic~~ _flaming ==weapon_== ~~sword~~ can slash them away as easily as a hand brushes away cobwebs. Any fire can set the webs alight and burn away ==one 5-foot== ~~5~~ square ~~feet~~ in 1 round. …

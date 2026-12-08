@@ -1,39 +1,13 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Your body becomes living iron."
-school: "Transmutation"
-level:
-  - "Arcanist 8"
-  - "Elementalist Wizard 8"
-  - "Sorcerer 8"
-  - "Wizard 8"
-components:
-  - "V"
-  - "S"
-  - "M"
-  - "DF"
-target: "you"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 min./level (D)"
-tags: [srd, srd/spell]
----
-
 # Iron Body
 
-- **School**: Transmutation
-- **Level**: Arcanist: 8; Elementalist Wizard: 8; Sorcerer: 8; Wizard: 8
-- **Casting time**: 1 standard action
-- **Components**: V, S, M/DF (a piece of iron from an iron golem, a hero's armor, or a war machine)
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 min./level (D)
+Ours: [[rangoric-srd/spells/Iron Body|Iron Body]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell transforms your body into living iron, which grants you several powerful resistances and abilities. You gain damage reduction 15/adamantine. You are immune to blindness, critical hits, ability score damage, deafness, disease, drowning, electricity, poison, stunning, and all spells or attacks that affect your physiology or respiration, because you have no physiology or respiration while this spell is in effect. You take only half damage from acid and fire. However, you also become vulnerable to all special attacks that affect iron golems.
+- **Material**: a ~~small~~ piece of iron ==from== ~~that was once part of either~~ an iron golem, a hero's armor, or a war machine
 
-You gain a +6 enhancement bonus to your Strength score, but you take a –6 penalty to Dexterity as well (to a minimum Dexterity score of 1), and your speed is reduced to half normal. You have an arcane spell failure chance of 35% and a –6 armor check penalty, just as if you were clad in full plate armor. You cannot drink (and thus can't use potions) or play wind instruments.
+… You take only half damage from acid and fire. ~~of all kinds.~~ …
 
-Your unarmed attack deals damage equal to a club sized for you (1d4 for Small characters or 1d6 for Medium characters), and you are considered armed when making unarmed attacks.
+… You have an arcane spell failure chance of ==35%== ~~50%~~ and a ==–6== ~~–8~~ armor check penalty, just as if you were clad in full plate armor. …
 
-Your weight increases by a factor of 10, causing you to sink in water like a stone. However, you could survive the lack of air at the bottom of the ocean—at least until the spell duration expires.
+Your unarmed ==attack deals== ~~attacks deal~~ damage equal to a club sized for you (1d4 for Small characters or 1d6 for Medium characters), and you are considered armed when making unarmed attacks.
+
+Your weight increases by a factor of ==10,== ~~ten,~~ causing you to sink in water like a stone. However, you could survive the ~~crushing pressure and~~ lack of air at the bottom of the ocean—at least until the spell duration expires.

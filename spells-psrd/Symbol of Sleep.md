@@ -1,36 +1,10 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Triggered rune puts nearby creatures into catatonic slumber."
-school: "Enchantment"
-subschool: "compulsion"
-descriptor:
-  - "mind-affecting"
-level:
-  - "Arcanist 5"
-  - "Cleric 5"
-  - "Oracle 5"
-  - "Sorcerer 5"
-  - "Warpriest 5"
-  - "Witch 5"
-  - "Wizard 5"
-components:
-  - "V"
-  - "S"
-  - "M"
-saving-throw: "Will negates"
-tags: [srd, srd/spell]
----
-
 # Symbol Of Sleep
 
-- **School**: Enchantment (compulsion) \[mind-affecting\]
-- **Level**: Arcanist: 5; Cleric: 5; Oracle: 5; Sorcerer: 5; Warpriest: 5; Witch: 5; Wizard: 5
-- **Components**: V, S, M (mercury and phosphorus, plus powdered diamond and opal worth a total of 1,000 gp)
-- **Saving throw**: Will negates
+Ours: [[rangoric-srd/spells/Symbol of Sleep|Symbol of Sleep]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Symbol Of Death|symbol of death]]*, except that all creatures of 10 HD or less within 60 feet of the *symbol of sleep* instead fall into a catatonic slumber for 3d6 × 10 minutes. Unlike with the *[[path srd 3.5/spells/Sleep|sleep]]*spell, sleeping creatures cannot be awakened by nonmagical means before this time expires.
+- **Components**: ==V, S, M==
+- **Material**: mercury and phosphorus, plus powdered diamond and opal ==worth== ~~with~~ a total ~~value~~ of ~~at least~~ 1,000 gp
 
-Unlike *[[path srd 3.5/spells/Symbol Of Death|symbol of death]]*, *symbol of sleep* has no hit point limit; once triggered, a *symbol of sleep* simply remains active for 10 minutes per caster level.
+This spell functions like _symbol of death_, except that all creatures of 10 HD or less within 60 feet of the _symbol of sleep_ instead fall into a catatonic slumber for ==3d6 × 10== ~~3d6x10~~ minutes. …
 
-*Note*Magic traps such as *symbol of sleep* are hard to detect and disable. While any character can use Perception to find a symbol, only a character with the trapfinding class feature can use Disable Device to disarm it. The DC in each case is 25 + spell level, or 30 for *symbol of sleep*.
+… ==While any character can use Perception to find a symbol, only a character with the trapfinding class feature can use Disable Device to disarm it.== ~~A rogue (only) can use the Investigation skill to find a symbol of sleep and Engineering to thwart it.~~ …

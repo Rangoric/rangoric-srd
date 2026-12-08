@@ -1,42 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-school: "Illusion"
-subschool: "glamer"
-level:
-  - "Antipaladin 3"
-  - "Arcanist 3"
-  - "Bard 3"
-  - "Inquisitor 3"
-  - "Skald 3"
-  - "Sorcerer 3"
-  - "Witch 3"
-  - "Wizard 3"
-components:
-  - "V"
-  - "S"
-target: "creature touched"
-saving-throw: "Will partial"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "touch"
-duration: "1 round/level (D)"
-part-of: "[[path srd 3.5/rules/monster-codex/bugbears/New Rules (Bugbears)|New Rules (Bugbears)]]"
-tags: [srd, srd/spell]
----
-
 # Isolate
 
-- **School**: Illusion (glamer)
-- **Level**: antipaladin: 3; bard: 3; skald: 3; inquisitor: 3; sorcerer: 3; wizard: 3; arcanist: 3; witch: 3
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: touch
-- **Target**: creature touched
-- **Duration**: 1 round/level (D)
-- **Saving throw**: Will partial
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Isolate|Isolate]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You cause the target to become invisible and silent, but only to his allies. Any creature with an attitude of indifferent or worse toward the target, and any creature that wishes the target harm, can see the target normally. The target can see and hear himself, can cast spells with verbal components, and can use command words normally, but any effect that requires allies to see or hear the target does not function. An ally that can see invisible creatures can both see and hear the target of *isolate* .
-
-If the target succeeds at its save, the duration of the spell is reduced to 1 round.
+If the ~~spell misses the~~ target ==succeeds at its save,== the duration of the spell is reduced to 1 round.

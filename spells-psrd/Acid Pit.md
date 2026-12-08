@@ -1,41 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Creates a pit with a layer of acid on the bottom."
-school: "Conjuration"
-subschool: "creation"
-descriptor:
-  - "acid"
-level:
-  - "Arcanist 4"
-  - "Elementalist Wizard 4"
-  - "Sorcerer 4"
-  - "Summoner 4"
-  - "Wizard 4"
-components:
-  - "V"
-  - "S"
-  - "M"
-  - "F"
-effect: "10-ft.-by-10-ft. hole, 10 ft. deep/2 levels"
-duration: "1 round + 1 round/level"
-spell-resistance: "no"
-casting-time: "1 standard action"
-saving-throw: "Reflex negates; see text"
-range: "medium (100 ft. + 10 ft./level)"
-tags: [srd, srd/spell]
----
-
 # Acid Pit
 
-- **School**: Conjuration (creation) \[acid\]
-- **Level**: Arcanist: 4; Elementalist Wizard: 4; Sorcerer: 4; Summoner: 4; Wizard: 4
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (drop of acid), F (Fine shovel worth 10 gp)
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Effect**: 10-ft.-by-10-ft. hole, 10 ft. deep/2 levels
-- **Duration**: 1 round + 1 round/level
-- **Saving throw**: Reflex negates; see text
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Acid Pit|Acid Pit]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions as *[[path srd 3.5/spells/Create Pit|create pit]]*, except that it places a 5-foot-deep pool of acid at the bottom of the pit. The pit has a maximum depth of 100 feet. Creatures who fall into the pit take falling damage as normal (the acid counts as a yielding surface), plus 2d6 points of acid damage per round spent in contact with the acid. In addition, exposed items carried by a creature in the pit may be harmed. Refer to Table 9–2: Items Affected by Magical Attacks (*[source]* 216). Items are affected one at a time in the order listed on the table, and must make Fortitude saves after 3 consecutive rounds in the acid or gain the broken condition. Objects with the broken condition (regardless of how they became broken) must make a Fortitude saving throw each round spent within the acid or be destroyed. The walls of the pit are quite slippery and have a Climb DC of 30.
+… Refer to Table 9–2: Items Affected by Magical Attacks ==(_[source]_ 216).== Items are affected one at a time in the order listed on the table, and ==must make Fortitude saves== after 3 consecutive rounds in the acid ==or gain== ~~the acid attacks an item’s Fortitude, giving it~~ the broken condition. ~~on a hit.~~ Objects with the broken condition (regardless of how they became broken) ==must make a== ~~are attacked against~~ Fortitude ==saving throw== ~~by the acid~~ each round ==spent== ~~they spend~~ within ==the acid or be== ~~it, and~~ destroyed. ~~on a hit.~~ The walls of the pit are quite slippery and have a ==Climb== ~~Athletics~~ DC of 30.

@@ -1,23 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "As major image, but with no concentration required."
-school: "Illusion"
-subschool: "figment"
-level:
-  - "Arcanist 5"
-  - "Bard 5"
-  - "Skald 5"
-  - "Sorcerer 5"
-  - "Wizard 5"
-duration: "1 min./level (D)"
-tags: [srd, srd/spell]
----
-
 # Persistent Image
 
-- **School**: Illusion (figment)
-- **Level**: Bard: 5; Skald: 5; Sorcerer: 5; Wizard: 5; Arcanist: 5
-- **Duration**: 1 min./level (D)
+Ours: [[rangoric-srd/spells/Persistent Image|Persistent Image]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Silent Image|silent image]]*, except that the figment includes visual, auditory, olfactory, and thermal components, and the figment follows a script determined by you. The figment follows that script without your having to concentrate on it. The illusion can include intelligible speech if you wish.
+- **Material**: ~~A bit of fleece and several grains of sand.~~

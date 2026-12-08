@@ -1,45 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Objects or creatures fall slowly."
-school: "Transmutation"
-level:
-  - "Arcanist 1"
-  - "Bard 1"
-  - "Bloodrager 1"
-  - "Elementalist Wizard 1"
-  - "Magus 1"
-  - "Skald 1"
-  - "Sorcerer 1"
-  - "Summoner 1"
-  - "Wizard 1"
-components:
-  - "V"
-targets: "one Medium or smaller freefalling object or creature/level, no two of which may be more than 20 ft. apart"
-saving-throw: "Will negates (harmless) or Will negates (object)"
-spell-resistance: "yes (object)"
-casting-time: "1 immediate action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "until landing or 1 round/level"
-tags: [srd, srd/spell]
----
-
 # Feather Fall
 
-- **School**: Transmutation
-- **Level**: Arcanist: 1; Bard: 1; Bloodrager: 1; Elementalist Wizard: 1; Magus: 1; Skald: 1; Sorcerer: 1; Summoner: 1; Wizard: 1
-- **Casting time**: 1 immediate action
-- **Components**: V
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Targets**: one Medium or smaller freefalling object or creature/level, no two of which may be more than 20 ft. apart
-- **Duration**: until landing or 1 round/level
-- **Saving throw**: Will negates (harmless) or Will negates (object)
-- **Spell resistance**: yes (object)
+Ours: [[rangoric-srd/spells/Feather Fall|Feather Fall]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-The affected creatures or objects fall slowly. *Feather fall* instantly changes the rate at which the targets fall to a mere 60 feet per round (equivalent to the end of a fall from a few feet), and the subjects take no damage upon landing while the spell is in effect. When the spell duration expires, a normal rate of falling resumes.
+… ~~However,~~ When the spell duration expires, a normal rate of falling resumes.
 
-The spell affects one or more Medium or smaller creatures (including gear and carried objects up to each creature's maximum load) or objects, or the equivalent in larger creatures: a Large creature or object counts as two Medium creatures or objects, a Huge creature or object counts as four Medium creatures or objects, and so forth.
+The spell affects one or more Medium or smaller creatures (including gear and carried objects up to each creature's maximum load) or objects, or the equivalent in larger creatures: a Large creature or object counts as two Medium creatures or objects, a Huge creature or object counts as ==four Medium== ~~two Large~~ creatures or objects, and so forth. ~~You can cast this spell with an instant utterance, quickly enough to save yourself if you unexpectedly fall.~~ ~~Casting the spell is an immediate action.~~
 
-This spell has no special effect on ranged weapons unless they are falling quite a distance. If the spell is cast on a falling item, the object does half normal damage based on its weight, with no bonus for the height of the drop.
-
-*Feather fall* works only upon free-falling objects. It does not affect a sword blow or a charging or flying creature.
+… If the spell is cast on a falling item, the object does half normal damage based on its ==weight,== ~~size,~~ with no bonus for the height of the drop.

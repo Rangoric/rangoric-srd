@@ -1,59 +1,19 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Target becomes panicked, sickened, and comatose."
-school: "Necromancy"
-descriptor:
-  - "emotion"
-  - "pain"
-level:
-  - "Alchemist 6"
-  - "Arcanist 6"
-  - "Bard 6"
-  - "Skald 6"
-  - "Sorcerer 6"
-  - "Witch 6"
-  - "Wizard 6"
-components:
-  - "V"
-  - "S"
-target: "one living creature"
-saving-throw: "Fortitude negates"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 round/level"
-tags: [srd, srd/spell]
----
-
 # Eyebite
 
-- **School**: Necromancy \[emotion, pain\]
-- **Level**: Alchemist: 6; Arcanist: 6; Bard: 6; Skald: 6; Sorcerer: 6; Witch: 6; Wizard: 6
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one living creature
-- **Duration**: 1 round/level
-- **Saving throw**: Fortitude negates
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Eyebite|Eyebite]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-Each round, you can target a single living creature, striking it with waves of power. Depending on the target's HD, this attack has as many as three effects.
+- **School**: Necromancy ==\[emotion, pain\]== ~~\[Evil\]~~
+- **Duration**: 1 ==round/level== ~~round per three levels; see text~~
 
-## HD
+Each round, you ==can== ~~may~~ target a single living creature, striking it with waves of ~~evil~~ power. …
 
-| HD         | Effect                       |
-|------------|------------------------------|
-| 10 or more | Sickened                     |
-| 5–9        | Panicked, sickened           |
-| 4 or less  | Comatose, panicked, sickened |
+==## HD==
 
-The effects are cumulative and concurrent.
+| HD  | Effect |
+| --- | ------ |
 
-*Sickened*: Sudden pain and fever sweeps over the subject's body. A creature affected by this spell remains sickened for 10 minutes per caster level. The effects cannot be negated by a *[[path srd 3.5/spells/Remove Disease|remove disease]]* or *[[path srd 3.5/spells/Heal (Spell)|heal]]* spell, but a *[[path srd 3.5/spells/Remove Curse|remove curse]]* is effective.
+… ~~A sickened creature takes a –2 penalty on attack rolls, weapon damage rolls, defenses, skill checks, and ability checks.~~ …
 
-*Panicked*: The subject becomes panicked for 1d4 rounds. Even after the panic ends, the creature remains shaken for 10 minutes per caster level, and it automatically becomes panicked again if it comes within sight of you during that time. This is a fear effect.
+… ~~The spell lasts for 1 round per three caster levels.~~
 
-*Comatose*: The subject falls into a catatonic coma for 10 minutes per caster level. During this time, it cannot be awakened by any means short of dispelling the effect. This is not a *[[path srd 3.5/spells/Sleep|sleep]]* effect, and thus elves are not immune to it.
-
-You must spend a swift action each round after the first to target a foe.
+You must spend a ==swift== ~~move~~ action each round after the first to target a foe.

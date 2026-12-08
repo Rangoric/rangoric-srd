@@ -1,44 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Makes a rope move at your command."
-school: "Transmutation"
-level:
-  - "Arcanist 1"
-  - "Bard 1"
-  - "Skald 1"
-  - "Sorcerer 1"
-  - "Wizard 1"
-components:
-  - "V"
-  - "S"
-target: "one rope-like object, length up to 50 ft. + 5 ft./level; see text"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "medium (100 ft. + 10 ft./level)"
-duration: "1 round/level"
-tags: [srd, srd/spell]
----
-
 # Animate Rope
 
-- **School**: Transmutation
-- **Level**: Bard: 1; Skald: 1; Sorcerer: 1; Wizard: 1; Arcanist: 1
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Target**: one rope-like object, length up to 50 ft. + 5 ft./level; see text
-- **Duration**: 1 round/level
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Animate Rope|Animate Rope]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You can animate a nonliving rope-like object. The maximum length assumes a rope with a 1-inch diameter. Reduce the maximum length by 50% for every additional inch of thickness, and increase it by 50% for each reduction of the rope's diameter by half.
+… A typical ==1-inch-diameter hemp== ~~1- inch-diameter hempen~~ rope has 2 hit points, AC 10, and requires a DC 23 Strength check to burst it. The rope does not deal damage, but it can be used as a trip line or to cause a single opponent ==that fails a== ~~whose~~ Reflex ==saving throw== ~~it hits~~ to become entangled. A creature capable of spellcasting that is bound by this spell must make a ~~DC 15~~ concentration check ==with a DC of 15 + the spell's level== to cast a spell. …
 
-The possible commands are “coil” (form a neat, coiled stack), “coil and knot,” “loop,” “loop and knot,” “tie and knot,” and the opposites of all of the above (“uncoil,” and so forth). You can give one command each round as a move action, as if directing an active spell.
+… ~~This spell grants a +2 bonus on any Fieldcraft checks you make when using the transmuted rope.~~
 
-The rope can enwrap only a creature or an object within 1 foot of it—it does not snake outward—so it must be thrown near the intended target. Doing so requires a successful ranged touch attack roll (range increment 10 feet). A typical 1-inch-diameter hemp rope has 2 hit points, AC 10, and requires a DC 23 Strength check to burst it. The rope does not deal damage, but it can be used as a trip line or to cause a single opponent that fails a Reflex saving throw to become entangled. A creature capable of spellcasting that is bound by this spell must make a concentration check with a DC of 15 + the spell's level to cast a spell. An entangled creature can slip free with a DC 20 Escape Artist check.
-
-The rope itself and any knots tied in it are not magical.
-
-The spell cannot affect objects carried or worn by a creature.
+The spell cannot ==affect== ~~animate~~ objects carried or worn by a creature.

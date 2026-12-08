@@ -1,30 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Living creature of 6 HD or less loses its next action."
-school: "Enchantment"
-subschool: "compulsion"
-descriptor:
-  - "mind-affecting"
-level:
-  - "Arcanist 2"
-  - "Bard 2"
-  - "Bloodrager 2"
-  - "Skald 2"
-  - "Sorcerer 2"
-  - "Summoner 1"
-  - "Witch 2"
-  - "Wizard 2"
-target: "one living creature of 6 HD or less"
-range: "medium (100 ft. + 10 ft./level)"
-tags: [srd, srd/spell]
----
-
 # Daze Monster
 
-- **School**: Enchantment (compulsion) \[mind-affecting\]
-- **Level**: Arcanist: 2; Bard: 2; Bloodrager: 2; Skald: 2; Sorcerer: 2; Summoner: 1; Witch: 2; Wizard: 2
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Target**: one living creature of 6 HD or less
+Ours: [[rangoric-srd/spells/Daze Monster|Daze Monster]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Daze|daze]]*, but it can affect any one living creature of any type. Creatures of 7 or more HD are not affected.
+This spell functions like _daze_, but ==it== ~~daze monster~~ can affect any one living creature of any type. …

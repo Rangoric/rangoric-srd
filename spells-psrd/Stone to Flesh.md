@@ -1,39 +1,7 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Restores petrified creature."
-school: "Transmutation"
-level:
-  - "Arcanist 6"
-  - "Elementalist Wizard 6"
-  - "Magus 6"
-  - "Shaman 6"
-  - "Sorcerer 6"
-  - "Witch 6"
-  - "Wizard 6"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "one petrified creature or a cylinder of stone from 1 ft. to 3 ft. in diameter and up to 10 ft. long"
-saving-throw: "Fortitude negates (object); see text"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "medium (100 ft. + 10 ft./level)"
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Stone To Flesh
 
-- **School**: Transmutation
-- **Level**: Arcanist: 6; Elementalist Wizard: 6; Magus: 6; Shaman: 6; Sorcerer: 6; Witch: 6; Wizard: 6
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a drop of blood mixed with earth)
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Target**: one petrified creature or a cylinder of stone from 1 ft. to 3 ft. in diameter and up to 10 ft. long
-- **Duration**: instantaneous
-- **Saving throw**: Fortitude negates (object); see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Stone to Flesh|Stone to Flesh]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell restores a petrified creature to its normal state, restoring life and goods. The creature must make a DC 15 Fortitude save to survive the process. Any petrified creature, regardless of size, can be restored. The spell also can convert a mass of stone into a fleshy substance. Such flesh is inert and lacking a vital life force unless a life force or magical energy is available. For example, this spell would turn an animated stone statue into an animated flesh statue, but an ordinary statue would become a mass of inert flesh in the shape of the statue. You can affect an object that fits within a cylinder from 1 foot to 3 feet in diameter and up to 10 feet long or a cylinder of up to those dimensions in a larger mass of stone.
+- **Material**: ~~A pinch of earth and~~ a drop of blood ==mixed with earth==
+
+… ~~The process attacks the creature’s Fortitude at +5, and~~ The creature ==must make== ~~survives only on~~ a ==DC 15 Fortitude save to survive the process.== ~~miss.~~ … For example, this spell would turn ==an animated== ~~a~~ stone ==statue== ~~golem~~ into ==an animated== ~~a~~ flesh ==statue,== ~~golem,~~ but an ordinary statue would become a ==mass of inert flesh in the shape of the statue.== ~~corpse.)~~ …

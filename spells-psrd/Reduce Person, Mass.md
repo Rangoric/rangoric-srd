@@ -1,38 +1,12 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "As reduce person, but affects 1 humanoid creature/level."
-school: "Transmutation"
-level:
-  - "Arcanist 4"
-  - "Bloodrager 4"
-  - "Magus 4"
-  - "Sorcerer 4"
-  - "Summoner 3"
-  - "Wizard 4"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "one humanoid creature/level, no two of which can be more than 30 ft. apart"
-saving-throw: "Fortitude negates"
-spell-resistance: "yes"
-casting-time: "1 round"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 min./level (D)"
-tags: [srd, srd/spell]
----
-
 # Reduce Person, Mass
 
-- **School**: Transmutation
-- **Level**: Arcanist: 4; Bloodrager: 4; Magus: 4; Sorcerer: 4; Summoner: 3; Wizard: 4
-- **Casting time**: 1 round
-- **Components**: V, S, M (a pinch of powdered iron)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one humanoid creature/level, no two of which can be more than 30 ft. apart
-- **Duration**: 1 min./level (D)
-- **Saving throw**: Fortitude negates
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Reduce Person, Mass|Reduce Person, Mass]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Reduce Person|reduce person]]*, except that it affects multiple creatures.
+- **Level**: Summoner ==3== ~~Sum 4~~
+- **Casting Time**: ==1 round==
+- **Components**: ==V, S, M==
+- **Range**: ==close (25 ft. + 5 ft./2 levels)==
+- **Duration**: ==1 min./level (D)==
+- **Defense**: ==Fortitude negates==
+- **Spell Resistance**: ==yes==
+- **Material**: ==a pinch of powdered iron==

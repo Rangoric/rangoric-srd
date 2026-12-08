@@ -1,38 +1,11 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Subject is invisible to sight and scrying; renders creature comatose."
-school: "Abjuration"
-level:
-  - "Arcanist 7"
-  - "Sorcerer 7"
-  - "Summoner 5"
-  - "Wizard 7"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "one willing creature or object (up to a 2-ft. cube/level) touched"
-saving-throw: "none or Will negates (object)"
-spell-resistance: "no or yes (object)"
-casting-time: "1 standard action"
-range: "touch"
-duration: "1 day/level (D)"
-tags: [srd, srd/spell]
----
-
 # Sequester
 
-- **School**: Abjuration
-- **Level**: Arcanist: 7; Sorcerer: 7; Summoner: 5; Wizard: 7
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a basilisk eyelash and gum arabic)
-- **Range**: touch
-- **Target**: one willing creature or object (up to a 2-ft. cube/level) touched
-- **Duration**: 1 day/level (D)
-- **Saving throw**: none or Will negates (object)
-- **Spell resistance**: no or yes (object)
+Ours: [[rangoric-srd/spells/Sequester|Sequester]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-When cast, this spell prevents divination spells from detecting or locating the target and also renders the affected target invisible (as the *[[path srd 3.5/spells/Invisibility|invisibility]]* spell). The spell does not prevent the subject from being discovered through tactile means or through the use of devices. Creatures affected by *sequester* become comatose and are effectively in a state of suspended animation until the spell ends.
+- **Level**: Summoner ==5== ~~Sum 6~~
+- **Duration**: ==1== ~~One~~ day/level (D)
+- **Material**: a basilisk eyelash ==and== gum arabic ~~and a dram of whitewash.~~
 
-*Note*: The Will save prevents an attended or magical object from being *sequestered*. There is no save to see the *sequestered* creature or object or to detect it with a divination spell.
+When cast, this spell ~~not only~~ prevents divination spells from ==detecting== ~~working to detect~~ or ==locating== ~~locate~~ the ==target and== ~~creature or object affected by sequester, it~~ also renders the affected ==target== ~~creature or object~~ invisible ~~to any form of sight or seeing~~ (as the _invisibility_ spell). … Creatures affected by _sequester_ become comatose and are effectively in a state of suspended animation until the spell ==ends.== ~~wears off or is dispelled.~~
+
+_Note_: ==The== ~~A miss against~~ Will ==save== prevents an attended or magical object from being _sequestered_. ==There is no save== ~~Nothing attacks the defenses of those trying~~ to see the _sequestered_ creature or object or to detect it with a divination spell. ~~they simply can’t.~~

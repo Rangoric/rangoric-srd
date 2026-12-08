@@ -1,43 +1,14 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Freezes water or deals cold damage."
-school: "Evocation"
-descriptor:
-  - "cold"
-level:
-  - "Arcanist 6"
-  - "Elementalist Wizard 6"
-  - "Magus 6"
-  - "Sorcerer 6"
-  - "Wizard 6"
-components:
-  - "V"
-  - "S"
-  - "F"
-target-effect-or-area: "see text"
-saving-throw: "Reflex half; see text"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "long (400 ft. + 40 ft./level)"
-duration: "instantaneous or 1 round/level; see text"
-tags: [srd, srd/spell]
----
-
 # Freezing Sphere
 
-- **School**: Evocation \[cold\]
-- **Level**: Arcanist: 6; Elementalist Wizard: 6; Magus: 6; Sorcerer: 6; Wizard: 6
-- **Casting time**: 1 standard action
-- **Components**: V, S, F (a small crystal sphere)
-- **Range**: long (400 ft. + 40 ft./level)
-- **Target, effect, or area**: see text
-- **Duration**: instantaneous or 1 round/level; see text
-- **Saving throw**: Reflex half; see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Freezing Sphere|Freezing Sphere]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-*Freezing sphere* creates a frigid globe of cold energy that streaks from your fingertips to the location you select, where it explodes in a 40-foot-radius burst, dealing 1d6 points of cold damage per caster level (maximum 15d6) to each creature in the area. A creature of the water subtype instead takes 1d8 points of cold damage per caster level (maximum 15d8) and is staggered for 1d4 rounds.
+- **Target, effect, or area**: ==see text==
+- **Duration**: ==instantaneous or 1 round/level; see text==
+- **Defense**: ==Reflex half; see text==
+- **Spell Resistance**: ==yes==
 
-If the *freezing sphere* strikes a body of water or a liquid that is principally water (not including water-based creatures), it freezes the liquid to a depth of 6 inches in a 40-foot radius. This ice lasts for 1 round per caster level. Creatures that were swimming on the surface of a targeted body of water become trapped in the ice. Attempting to break free is a full-round action. A trapped creature must make a DC 25 Strength check or a DC 25 Escape Artist check to do so.
+~~Target, Effect, or Area: See text~~ ~~Duration: Instantaneous or 1 round/level; see text~~ ~~Defense: Reflex half; see text~~ ~~Spell Resistance: Yes~~ _Freezing sphere_ creates a frigid globe of cold energy that streaks from your fingertips to the location you select, where it explodes in a ==40-foot-radius== ~~10-foot-radius~~ burst, dealing 1d6 points of cold damage per caster level (maximum 15d6) to each creature in the area. ==A== ~~An elemental (water)~~ creature ==of the water subtype== instead takes 1d8 points of cold damage per caster level (maximum 15d8) ==and is staggered for 1d4 rounds.==
 
-You can refrain from firing the globe after completing the spell, if you wish. Treat this as a touch spell for which you are holding the charge. You can hold the charge for as long as 1 round per level, at the end of which time the *freezing sphere* bursts centered on you (and you receive no saving throw to resist its effect). Firing the globe in a later round is a standard action.
+If the _freezing sphere_ strikes a body of water or a liquid that is principally water (not including water-based creatures), it freezes the liquid to a depth of 6 inches ==in== ~~over an area equal to 100 square feet~~ a ==40-foot radius.== ~~10- foot square) per caster level (maximum 1,500 square feet).~~ … Creatures that were swimming on the surface of ==a targeted body of== ~~frozen~~ water become trapped in the ice. Attempting to break free is a ==full-round== ~~full~~ action. …
+
+… You can hold the charge for as long as 1 round per level, at the end of which time the _freezing sphere_ bursts centered on you (and ~~it hits~~ you ==receive== ~~automatically, with~~ no ==saving throw to resist its effect).== ~~attack against your defense).~~ …

@@ -1,39 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Deals 10 points/level damage to target."
-school: "Necromancy"
-level:
-  - "Cleric 6"
-  - "Inquisitor 6"
-  - "Oracle 6"
-  - "Shaman 7"
-  - "Warpriest 6"
-  - "Witch 7"
-components:
-  - "V"
-  - "S"
-target: "creature touched"
-saving-throw: "Will half; see text"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "touch"
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Harm
 
-- **School**: Necromancy
-- **Level**: Cleric: 6; Inquisitor: 6; Oracle: 6; Shaman: 7; Warpriest: 6; Witch: 7
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: touch
-- **Target**: creature touched
-- **Duration**: instantaneous
-- **Saving throw**: Will half; see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Harm|Harm]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-*Harm* charges a subject with negative energy that deals 10 points of damage per caster level (to a maximum of 150 points at 15th level). If the creature successfully saves, *harm* deals half this amount. *Harm* cannot reduce the target's hit points to less than 1.
-
-If used on an undead creature, *harm* acts like *[[path srd 3.5/spells/Heal (Spell)|heal]]*.
+… If the ==creature successfully saves,== ~~spell misses the creature’s Will,~~ _harm_ deals half this amount. ~~but it cannot reduce the target’s hit points to less than 1.~~ ==_Harm_ cannot reduce the target's hit points to less than 1.==

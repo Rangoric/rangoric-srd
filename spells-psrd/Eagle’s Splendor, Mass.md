@@ -1,43 +1,11 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "As eagle's splendor, 1 subject/level."
-school: "Transmutation"
-level:
-  - "Arcanist 6"
-  - "Bard 6"
-  - "Cleric 6"
-  - "Oracle 6"
-  - "Shaman 6"
-  - "Skald 6"
-  - "Sorcerer 6"
-  - "Summoner 4"
-  - "Warpriest 6"
-  - "Wizard 6"
-components:
-  - "V"
-  - "S"
-  - "M"
-  - "DF"
-target: "One creature/level, no two of which can be more than 30 ft. apart"
-saving-throw: "Will negates (harmless)"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 min./level"
-tags: [srd, srd/spell]
----
-
 # Eagle's Splendor, Mass
 
-- **School**: Transmutation
-- **Level**: Arcanist: 6; Bard: 6; Cleric: 6; Oracle: 6; Shaman: 6; Skald: 6; Sorcerer: 6; Summoner: 4; Warpriest: 6; Wizard: 6
-- **Casting time**: 1 standard action
-- **Components**: V, S, M/DF (feathers or droppings from an eagle)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: One creature/level, no two of which can be more than 30 ft. apart
-- **Duration**: 1 min./level
-- **Saving throw**: Will negates (harmless)
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Eagle’s Splendor, Mass|Eagle’s Splendor, Mass]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Eagle's Splendor|eagle's splendor]]*, except that it affects multiple creatures.
+- **Level**: Summoner ==4== ~~Sum 6~~
+- **Casting Time**: ==1 standard action==
+- **Components**: ==V, S, M/DF==
+- **Duration**: ==1 min./level==
+- **Defense**: ==Will negates (harmless)==
+- **Spell Resistance**: ==yes==
+- **Material**: ==feathers or droppings from an eagle==

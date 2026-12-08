@@ -1,39 +1,8 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Creates partially real double of a creature."
-school: "Illusion"
-subschool: "shadow"
-level:
-  - "Arcanist 7"
-  - "Sorcerer 7"
-  - "Summoner 5"
-  - "Wizard 7"
-components:
-  - "V"
-  - "S"
-  - "M"
-effect: "one duplicate creature"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "12 hours"
-range: "0 ft."
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Simulacrum
 
-- **School**: Illusion (shadow)
-- **Level**: Arcanist: 7; Sorcerer: 7; Summoner: 5; Wizard: 7
-- **Casting time**: 12 hours
-- **Components**: V, S, M (ice sculpture of the target plus powdered rubies worth 500 gp per HD of the simulacrum)
-- **Range**: 0 ft.
-- **Effect**: one duplicate creature
-- **Duration**: instantaneous
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Simulacrum|Simulacrum]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-*Simulacrum* creates an illusory duplicate of any creature. The duplicate creature is partially real and formed from ice or snow. It appears to be the same as the original, but it has only half of the real creature's levels or HD (and the appropriate hit points, feats, skill ranks, and special abilities for a creature of that level or HD). You can't create a simulacrum of a creature whose HD or levels exceed twice your caster level. You must make a Disguise check when you cast the spell to determine how good the likeness is. A creature familiar with the original might detect the ruse with a successful Perception check (opposed by the caster's Disguise check) or a DC 20 Sense Motive check.
+- **Components**: V, S, M ~~XP~~
+- **Material**: ~~The spell is cast over the rough snow or~~ ice ==sculpture== ~~form, and some piece~~ of the ==target plus== ~~creature to be duplicated (hair, nail, or the like) must be placed inside the snow or ice. Additionally, the spell requires~~ powdered ==rubies== ~~ruby~~ worth ==500== ~~100~~ gp per HD of the simulacrum ~~to be created. 100 XP per HD of the simulacrum to be created (minimum 1,000 XP).~~
 
-At all times, the simulacrum remains under your absolute command. No special telepathic link exists, so command must be exercised in some other manner. A simulacrum has no ability to become more powerful. It cannot increase its level or abilities. If reduced to 0 hit points or otherwise destroyed, it reverts to snow and melts instantly into nothingness. A complex process requiring at least 24 hours, 100 gp per hit point, and a fully equipped magical laboratory can repair damage to a simulacrum.
+… It appears to be the same as the original, but it has only ==half== ~~one-half~~ of the real creature's levels or ==HD== ~~Hit Dice~~ (and the appropriate hit points, feats, skill ranks, and special abilities for a creature of that level or HD). You can't create a simulacrum of a creature whose ==HD== ~~Hit Dice~~ or levels exceed twice your caster level. You must make ==a Disguise== ~~an Imitation~~ check when you cast the spell to determine how good the likeness is. A creature familiar with the original might detect the ruse with a successful Perception check (opposed by the caster's ==Disguise== ~~Imitation~~ check) or a DC 20 Sense Motive check.

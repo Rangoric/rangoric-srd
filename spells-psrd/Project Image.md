@@ -1,46 +1,10 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Illusory double can talk and cast spells."
-school: "Illusion"
-subschool: "shadow"
-descriptor:
-  - "shadow"
-level:
-  - "Arcanist 7"
-  - "Bard 6"
-  - "Skald 6"
-  - "Sorcerer 7"
-  - "Wizard 7"
-components:
-  - "V"
-  - "S"
-  - "M"
-effect: "one shadow duplicate"
-saving-throw: "Will disbelief (if interacted with)"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "medium (100 ft. + 10 ft./level)"
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
----
-
 # Project Image
 
-- **School**: Illusion (shadow) \[shadow\]
-- **Level**: Bard: 6; Skald: 6; Sorcerer: 7; Wizard: 7; Arcanist: 7
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a small replica of you worth 5 gp)
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Effect**: one shadow duplicate
-- **Duration**: 1 round/level (D)
-- **Saving throw**: Will disbelief (if interacted with)
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Project Image|Project Image]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You tap energy from the Plane of Shadow to create a quasi-real, illusory version of yourself. The projected image looks, sounds, and smells like you but is intangible. The projected image mimics your actions (including speech) unless you direct it to act differently (which is a move action).
+- **School**: Illusion (shadow) ==\[shadow\]==
+- **Material**: a small replica of you ==worth== ~~(a doll), which costs~~ 5 gp ~~to create.~~
 
-You can see through its eyes and hear through its ears as if you were standing where it is, and during your turn you can switch from using its senses to using your own, or back again, as a free action. While you are using its senses, your body is considered blinded and deafened.
+You tap energy from the Plane of ==Shadow== ~~Shadows~~ to create a quasi-real, illusory version of yourself. …
 
-If you desire, any spell you cast whose range is touch or greater can originate from the projected image instead of from you. The projected image can't cast any spells on itself except for illusion spells. The spells affect other targets normally, despite originating from the projected image.
-
-Objects are affected by the projected image as if they had succeeded on their Will save. You must maintain line of effect to the projected image at all times. If your line of effect is obstructed, the spell ends. If you use *dimension door, teleport, plane shift*, or a similar spell that breaks your line of effect, even momentarily, the spell ends.
+Objects are affected by the projected image as if ==they== ~~it~~ had ==succeeded on== ~~missed~~ their Will ==save.== …

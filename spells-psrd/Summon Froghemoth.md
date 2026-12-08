@@ -1,33 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Summon a froghemoth."
-school: "Conjuration"
-subschool: "summoning"
-level:
-  - "Druid 9"
-components:
-  - "V"
-  - "S"
-effect: "one summoned creature"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 round"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
----
-
 # Summon Froghemoth
 
-- **School**: Conjuration (summoning) \[see text\]
-- **Level**: Druid: 9
-- **Casting time**: 1 round
-- **Components**: V, S
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Effect**: one summoned creature
-- **Duration**: 1 round/level (D)
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Summon Froghemoth|Summon Froghemoth]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions as *[[path srd 3.5/spells/Summon Nature's Ally IX|summon nature's ally IX]]*, except you summon a froghemoth.
+- **School**: Conjuration (summoning) ==\[see text\]==

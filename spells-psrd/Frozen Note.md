@@ -1,36 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Paralyzes creatures listening to your song."
-school: "Enchantment"
-subschool: "compulsion"
-descriptor:
-  - "mind-affecting"
-  - "sonic"
-level:
-  - "Bard 5"
-  - "Skald 5"
-components:
-  - "V"
-area: "30-ft.-radius emanation centered on you"
-target: "any number of creatures within area"
-saving-throw: "Will partial; see text"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-duration: "concentration (up to 1 round/level); see text"
-tags: [srd, srd/spell]
----
-
 # Frozen Note
 
-- **School**: Enchantment (compulsion) \[mind-affecting, sonic\]
-- **Level**: Bard: 5; Skald: 5
-- **Casting time**: 1 standard action
-- **Components**: V
-- **Area**: 30-ft.-radius emanation centered on you
-- **Target**: any number of creatures within area
-- **Duration**: concentration (up to 1 round/level); see text
-- **Saving throw**: Will partial; see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Frozen Note|Frozen Note]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You produce and sustain a single perfect musical note that holds nearby creatures, friend as well as foe, utterly spellbound until you stop singing. Affected creatures are both paralyzed and oblivious to their surroundings so long as you maintain the note. Maintaining this note requires your absolute attention; if you take damage or take any other action, including moving from your current square, the spell instantly ends. Creatures that succeed in their initial saving throw must make a new one for each round they spend within the area of the spell until they fail and become captivated. Creatures with 4 or more Hit Dice greater than your caster level are not affected by this spell. However, those with 4 or more Hit Dice less than your caster level do not receive a saving throw to resist it. The note is so clear and flawless that less than extraordinary attempts to avoid hearing it merely grant targets a bonus on their saving throws. Targets get a +2 circumstance bonus on their saving throw for each barrier between your voice and their ears. This includes such things as a creature stopping up its ears with wax, closing all windows and doors in a nearby building, or even crawling into a barrel and pulling down the top. If a target that had previously made its saving throw loses the benefit of one or more of its barriers it must immediately make a new saving throw. Similarly, any target that had previously failed its saving throw gets a new save each time it gains the protection of a barrier.
+… ==Creatures that succeed in their initial saving throw must make== ~~The spell attacks~~ a ==new one for== ~~creature it missed again~~ each round ==they spend== ~~the creature spends~~ within the area of the spell until ==they fail== ~~it hits~~ and ==become== ~~the creature becomes~~ captivated. … However, those with 4 or more Hit Dice less than your caster level ==do not receive a saving throw to resist it.== ~~are hit automatically.~~ The note is so clear and flawless that less than extraordinary attempts to avoid hearing it merely grant targets a bonus ==on== ~~to~~ their ==saving throws.== ~~Will Defense against it.~~ Targets get a +2 circumstance bonus ==on== ~~to~~ their ==saving throw== ~~Will Defense~~ for each barrier between your voice and their ears. … If a target ==that== ~~the spell~~ had previously ==made its saving throw== ~~missed~~ loses the benefit of one or more of its barriers ~~the spell immediately attacks~~ it ==must immediately make a new saving throw.== ~~again.~~ Similarly, ~~the spell attacks~~ any target ==that== ~~it~~ had previously ==failed its saving throw gets a new save== ~~hit again~~ each time ==it== ~~that target~~ gains the protection of a barrier. ~~and a miss frees it.~~

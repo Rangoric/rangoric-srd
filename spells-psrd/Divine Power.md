@@ -1,33 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "You gain attack bonuses and 1 hp/level."
-school: "Evocation"
-level:
-  - "Cleric 4"
-  - "Inquisitor 4"
-  - "Oracle 4"
-  - "Shaman 4"
-  - "Warpriest 4"
-components:
-  - "V"
-  - "S"
-  - "DF"
-target: "you"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 round/level"
-tags: [srd, srd/spell]
----
-
 # Divine Power
 
-- **School**: Evocation
-- **Level**: Cleric: 4; Inquisitor: 4; Oracle: 4; Shaman: 4; Warpriest: 4
-- **Casting time**: 1 standard action
-- **Components**: V, S, DF
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 round/level
+Ours: [[rangoric-srd/spells/Divine Power|Divine Power]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-Calling upon the divine power of your patron, you imbue yourself with strength and skill in combat. You gain a +1 luck bonus on attack rolls, weapon damage rolls, Strength checks, and Strength-based skill checks for every three caster levels you have (maximum +6). You also gain 1 temporary hit point per caster level. Whenever you make a full-attack action, you can make an additional attack at your full base attack bonus, plus any appropriate modifiers. This additional attack is not cumulative with similar effects, such as *[[path srd 3.5/spells/Haste|haste]]* or weapons with the *[[path srd 3.5/items/weapon-special-abilities/Speed|speed]]* special ability.
+… ==You gain a +1 luck bonus on attack rolls, weapon damage rolls, Strength checks, and Strength-based skill checks for every three caster levels you have (maximum +6).== ==You also gain 1 temporary hit point per caster level.== ==Whenever you make a full-attack action, you can make an additional attack at your full base attack bonus, plus any appropriate modifiers.== ==This additional attack is not cumulative with similar effects, such as _haste_ or weapons with the _speed_ special ability.== ~~Your base attack bonus becomes equal to your character level (which may give you additional attacks), you gain a +6 enhancement bonus to Strength, and you gain 1 temporary hit point per caster level.~~

@@ -1,56 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Creates an aura of energy around you."
-school: "Evocation"
-descriptor:
-  - "acid"
-  - "cold"
-  - "electricity"
-  - "fire"
-level:
-  - "Alchemist 3"
-  - "Arcanist 3"
-  - "Bloodrager 3"
-  - "Elementalist Wizard 3"
-  - "Investigator 3"
-  - "Magus 3"
-  - "Sorcerer 3"
-  - "Wizard 3"
-components:
-  - "V"
-  - "S"
-target: "you"
-saving-throw: "Reflex half; see text"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
----
-
 # Elemental Aura
 
-- **School**: Evocation \[acid, cold, electricity, or fire\]
-- **Level**: Alchemist: 3; Arcanist: 3; Bloodrager: 3; Elementalist Wizard: 3; Investigator: 3; Magus: 3; Sorcerer: 3; Wizard: 3
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 round/level (D)
-- **Saving throw**: Reflex half; see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Elemental Aura|Elemental Aura]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell forms an aura of energy around you, damaging all those that come near you. Choose an energy type: acid, cold, electricity, or fire. Creatures adjacent to you when this spell is cast and at the start of your turn take 2d6 points of energy damage of the selected type. This aura has an additional effect, depending upon the type of energy chosen.
+- **School**: Evocation \[acid, cold, electricity, ==or== fire\]
 
-**Acid**: Creatures affected by your aura take 1 point of ongoing acid damage per round for 1 round per three caster levels, and are sickened for the duration of the ongoing acid damage.
+Creatures affected by your aura catch on fire ==(_[source]_ 444).== ~~(see catching on fire).~~
 
-**Cold**: Creatures affected by your aura are fatigued. A creature that is already fatigued suffers no additional effect.
-
-**Electricity**: Creatures affected by your aura are staggered for 1 round.
-
-## Fire
-
-Creatures affected by your aura catch on fire (*[source]* 444).
-
-Creatures adjacent to you are allowed a Reflex save to halve the damage and negate the additional effect. The aura's additional effects do not stack if a creature takes damage from your aura multiple times. You may only have one *elemental aura* in effect at one time. When you cast this spell to deal acid, cold, electricity, or fire damage, it is a spell of that type.
+~~The aura attacks the Reflex of~~ Creatures adjacent to you ==are allowed== ~~and~~ a ==Reflex save to halve== ~~miss halves~~ the damage and ==negate== ~~negates~~ the additional effect. …

@@ -1,44 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Creates a screen of wind around you."
-school: "Abjuration"
-descriptor:
-  - "air"
-level:
-  - "Arcanist 3"
-  - "Bloodrager 3"
-  - "Druid 3"
-  - "Elementalist Wizard 3"
-  - "Hunter 3"
-  - "Hunter 3"
-  - "Hunter 3"
-  - "Magus 3"
-  - "Ranger 3"
-  - "Sorcerer 3"
-  - "Wizard 3"
-components:
-  - "V"
-  - "S"
-target: "one living creature"
-saving-throw: "Fortitude negates (harmless)"
-spell-resistance: "yes (harmless)"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 minute/level"
-tags: [srd, srd/spell]
----
-
 # Cloak Of Winds
 
-- **School**: Abjuration \[air\]
-- **Level**: Arcanist: 3; Bloodrager: 3; Druid: 3; Elementalist Wizard: 3; Hunter: 3; Hunter: 3; Hunter: 3; Magus: 3; Ranger: 3; Sorcerer: 3; Wizard: 3
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one living creature
-- **Duration**: 1 minute/level
-- **Saving throw**: Fortitude negates (harmless)
-- **Spell resistance**: yes (harmless)
+Ours: [[rangoric-srd/spells/Cloak of Winds|Cloak of Winds]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You shroud a creature in a whirling screen of strong, howling wind. The subject is never checked or blown away by strong winds of windstorm or lesser strength (whether natural or magically created), and ranged attack rolls against the subject take a –4 penalty. Tiny or smaller creatures must succeed at a Fortitude save to successfully touch or attack the subject in melee. Failure knocks the attacker prone and pushes it 5 feet away from the subject per level of the caster. This movement can pass through the squares of other creatures without affecting them and does not provoke attacks of opportunity, but the creature takes 3d6 points of nonlethal damage, plus 1d6 if the creature strikes a solid object that blocks its movement.
+… ~~The wind attacks the Fortitude of a~~ Tiny or smaller ==creatures must succeed at a Fortitude save== ~~creature that tries~~ to ==successfully== touch or attack the subject in melee. ~~and the creature can do so only on a miss.~~ ==Failure== ~~A hit~~ knocks the attacker prone and pushes it 5 feet away from the subject per level of the caster. …

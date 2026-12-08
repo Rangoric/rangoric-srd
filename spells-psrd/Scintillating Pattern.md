@@ -1,46 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Twisting colors confuse, stun, or render unconscious."
-school: "Illusion"
-subschool: "pattern"
-descriptor:
-  - "mind-affecting"
-level:
-  - "Arcanist 8"
-  - "Sorcerer 8"
-  - "Wizard 8"
-components:
-  - "V"
-  - "S"
-  - "M"
-effect: "colorful lights in a 20-ft.-radius spread"
-saving-throw: "none"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "concentration + 2 rounds"
-tags: [srd, srd/spell]
----
-
 # Scintillating Pattern
 
-- **School**: Illusion (pattern) \[mind-affecting\]
-- **Level**: Sorcerer: 8; Wizard: 8; Arcanist: 8
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a crystal prism)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Effect**: colorful lights in a 20-ft.-radius spread
-- **Duration**: concentration + 2 rounds
-- **Saving throw**: none
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Scintillating Pattern|Scintillating Pattern]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-A twisting pattern of coruscating colors weaves through the air, affecting creatures within. The spell affects a total number of HD of creatures equal to your caster level (maximum 20). Creatures with the fewest HD are affected first, and among creatures with equal HD, those who are closest to the spell's point of origin are affected first. HD that are not sufficient to affect a creature are wasted. The spell affects each subject according to its HD.
+- **Material**: a ~~small~~ crystal prism
 
-*6 or less*: Unconscious for 1d4 rounds, then stunned for 1d4 rounds, and then *confused*: for 1d4 rounds. (Treat an unconscious result as stunned for nonliving creatures.)
+A twisting pattern of ~~discordant,~~ coruscating colors weaves through the air, affecting creatures within. ~~it.~~ The spell affects a total number of ==HD== ~~Hit Dice~~ of creatures equal to your caster level (maximum 20). … ==HD== ~~Hit Dice~~ that are not sufficient to affect a creature are wasted. The spell affects each subject according to its ==HD.== ~~Hit Dice.~~
 
-*7 to 12*: Stunned for 1d4 rounds, then *confused* for an additional 1d4 rounds.
-
-*13 or more*: *Confused* for 1d4 rounds.
-
-Sightless creatures are not affected by *scintillating pattern*.
+_7 to 12_: Stunned for 1d4 rounds, then _confused_ for ==an additional== 1d4 rounds.

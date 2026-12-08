@@ -1,44 +1,9 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "1d6/level damage, 1 more bolt/level."
-school: "Evocation"
-descriptor:
-  - "electricity"
-level:
-  - "Arcanist 6"
-  - "Elementalist Wizard 6"
-  - "Magus 6"
-  - "Sorcerer 6"
-  - "Witch 7"
-  - "Wizard 6"
-components:
-  - "V"
-  - "S"
-  - "F"
-targets: "one primary target, plus one secondary target/level (each of which must be within 30 ft. of the primary target)"
-saving-throw: "Reflex half"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "long (400 ft. + 40 ft./level)"
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Chain Lightning
 
-- **School**: Evocation \[electricity\]
-- **Level**: Arcanist: 6; Elementalist Wizard: 6; Magus: 6; Sorcerer: 6; Witch: 7; Wizard: 6
-- **Casting time**: 1 standard action
-- **Components**: V, S, F (a bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin per caster level)
-- **Range**: long (400 ft. + 40 ft./level)
-- **Targets**: one primary target, plus one secondary target/level (each of which must be within 30 ft. of the primary target)
-- **Duration**: instantaneous
-- **Saving throw**: Reflex half
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Chain Lightning|Chain Lightning]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell creates an electrical discharge that begins as a single stroke commencing from your fingertips. Unlike *[[path srd 3.5/spells/Lightning Bolt|lightning bolt]]*, *chain lightning* strikes one object or creature initially, then arcs to other targets.
+- **Material**: a bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin ==per== ~~for each of your~~ caster ==level== ~~levels.~~
 
-The bolt deals 1d6 points of electricity damage per caster level (maximum 20d6) to the primary target. After it strikes, lightning can arc to a number of secondary targets equal to your caster level (maximum 20). The secondary bolts each strike one target and deal as much damage as the primary bolt.
+… The secondary bolts each strike one target and deal ~~half~~ as much damage as the primary ==bolt.== ~~one did (rounded down).~~
 
-Each target can attempt a Reflex saving throw for half damage. The Reflex DC to halve the damage of the secondary bolts is 2 lower than the DC to halve the damage of the primary bolt. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum.
+==Each target can attempt a Reflex saving throw for half damage.== ==The Reflex DC to halve the damage of the secondary bolts is 2 lower than the DC to halve the damage of the primary bolt.== ~~The lightning attacks each target’s Reflex, and a miss halves the damage.~~ …

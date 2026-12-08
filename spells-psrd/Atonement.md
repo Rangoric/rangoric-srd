@@ -1,52 +1,18 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Removes burden of misdeeds from subject."
-school: "Abjuration"
-level:
-  - "Cleric 5"
-  - "Druid 5"
-  - "Hunter 5"
-  - "Inquisitor 5"
-  - "Oracle 5"
-  - "Warpriest 5"
-components:
-  - "V"
-  - "S"
-  - "M"
-  - "F"
-  - "DF"
-target: "living creature touched"
-saving-throw: "none"
-spell-resistance: "yes"
-casting-time: "1 hour"
-range: "touch"
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Atonement
 
-- **School**: Abjuration
-- **Level**: Cleric: 5; Druid: 5; Hunter: 5; Inquisitor: 5; Oracle: 5; Warpriest: 5
-- **Casting time**: 1 hour
-- **Components**: V, S, M (burning incense), F (a set of prayer beads or other prayer device worth at least 500 gp), DF
-- **Range**: touch
-- **Target**: living creature touched
-- **Duration**: instantaneous
-- **Saving throw**: none
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Atonement|Atonement]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell removes the burden of misdeeds from the subject. The creature seeking atonement must be truly repentant and desirous of setting right its misdeeds. If the atoning creature committed the evil act unwittingly or under some form of compulsion, *atonement* operates normally at no cost to you. However, in the case of a creature atoning for deliberate misdeeds, you must intercede with your deity (requiring you to expend 2,500 gp in rare incense and offerings). *Atonement* may be cast for one of several purposes, depending on the version selected.
+- **Components**: V, S, M, F, DF ~~XP~~
+- **Material**: burning incense ~~In addition to your holy symbol or normal divine focus, you need~~ a set of prayer beads or other prayer device ~~such as a prayer wheel or prayer book)~~ worth at least 500 gp ~~When cast for the benefit of a creature whose guilt was the result of deliberate acts, the cost to you is 500 XP per casting (see above).~~
 
-*Reverse Magical Alignment Change*: If a creature has had its alignment magically changed, *atonement* returns its alignment to its original status at no additional cost.
+This spell removes the burden of ~~evil acts or~~ misdeeds from the subject. … However, in the case of a creature atoning for deliberate misdeeds, ~~and acts of a knowing and willful nature,~~ you must intercede with your deity (requiring you to expend ==2,500 gp== ~~500 XP)~~ in ==rare incense and offerings).== ~~order to expunge the subject’s burden.~~ ~~Many casters first assign a subject of this sort a quest (see geas/quest) or similar penance to determine whether the creature is truly contrite before casting the atonement spell on its behalf.~~ …
 
-*Restore Class*: A paladin, or other class, who has lost her class features due to violating the alignment restrictions of her class may have her class features restored by this spell.
+_Reverse Magical Alignment Change_: If a creature has had its alignment magically changed, _atonement_ returns its alignment to its original status at no ==additional== cost. ~~in experience points.~~
 
-*Restore Cleric or Druid Spell Powers*: A cleric or druid who has lost the ability to cast spells by incurring the anger of her deity may regain that ability by seeking *atonement* from another cleric of the same deity or another druid. If the transgression was intentional, the casting cleric must expend 2,500 gp in rare incense and offerings for her god's intercession.
+_Restore Class_: A paladin, ==or other class,== who has lost her class features due to ==violating the alignment restrictions of her class== ~~committing an evil act~~ may have her ==class features== ~~paladinhood~~ restored ~~to her~~ by this spell.
 
-*Redemption or Temptation*: You may cast this spell upon a creature of an opposing alignment in order to offer it a chance to change its alignment to match yours. The prospective subject must be present for the entire casting process. Upon completion of the spell, the subject freely chooses whether it retains its original alignment or acquiesces to your offer and changes to your alignment. No duress, compulsion, or magical influence can force the subject to take advantage of the opportunity offered if it is unwilling to abandon its old alignment. This use of the spell does not work on outsiders or any creature incapable of changing its alignment naturally.
+_Restore Cleric or Druid Spell Powers_: A cleric or druid who has lost the ability to cast spells by incurring the anger of ~~his or~~ her deity may regain that ability by seeking _atonement_ from another cleric of the same deity or another druid. If the transgression was intentional, the casting cleric ==must expend 2,500 gp in rare incense and offerings== ~~loses 500 XP~~ for ==her god's== ~~his~~ intercession. ~~If the transgression was unintentional, he does not lose XP.~~
 
-Though the spell description refers to evil acts, *atonement* can be used on any creature that has performed acts against its alignment, regardless of the actual alignment in question.
+Though the spell description refers to evil acts, _atonement_ can ~~also~~ be used on any creature that has performed acts against its alignment, ==regardless of the actual alignment in question.== ~~whether those acts are evil, good, chaotic, or lawful.~~
 
-*Note*: Normally, changing alignment is up to the player. This use of *atonement* offers a method for a character to change his or her alignment drastically, suddenly, and definitively.
+… This use of _atonement_ ~~simply~~ offers a ==method== ~~believable way~~ for a character to change his or her alignment drastically, suddenly, and definitively.

@@ -1,40 +1,8 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Paralyzes one subject, which exudes stench that makes those nearby sickened."
-school: "Necromancy"
-descriptor:
-  - "poison"
-level:
-  - "Arcanist 2"
-  - "Bloodrager 2"
-  - "Sorcerer 2"
-  - "Wizard 2"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "living humanoid touched"
-saving-throw: "Fortitude negates"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "touch"
-duration: "1d6+2 rounds"
-tags: [srd, srd/spell]
----
-
 # Ghoul Touch
 
-- **School**: Necromancy \[poison (stench aspect only)\]
-- **Level**: Arcanist: 2; Bloodrager: 2; Sorcerer: 2; Wizard: 2
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (cloth from a ghoul or earth from a ghoul's lair)
-- **Range**: touch
-- **Target**: living humanoid touched
-- **Duration**: 1d6+2 rounds
-- **Saving throw**: Fortitude negates
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Ghoul Touch|Ghoul Touch]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-Imbuing you with negative energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack.
+- **School**: Necromancy ==\[poison (stench aspect only)\]==
+- **Material**: ~~A small scrap of~~ cloth ~~taken~~ from ~~clothing worn by~~ a ghoul or ~~a pinch of~~ earth from a ghoul's lair
 
-A paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A *[[path srd 3.5/spells/Neutralize Poison|neutralize poison]]* spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench. This is a poison effect.
+==A== ~~Additionally, the~~ paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened ~~(vs~~ (Fortitude ==negates).== … ==This is a poison effect.==

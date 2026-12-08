@@ -1,45 +1,11 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "+4 to AC, +4 resistance, and SR 25 against lawful spells."
-school: "Abjuration"
-descriptor:
-  - "chaotic"
-level:
-  - "Cleric 8"
-  - "Oracle 8"
-  - "Warpriest 8"
-components:
-  - "V"
-  - "S"
-  - "F"
-targets: "one creature/level in a 20-ft.-radius burst centered on you"
-saving-throw: "see text"
-spell-resistance: "yes (harmless)"
-casting-time: "1 standard action"
-range: "20 ft."
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
----
-
 # Cloak Of Chaos
 
-- **School**: Abjuration \[chaotic\]
-- **Level**: Cleric: 8; Oracle: 8; Warpriest: 8
-- **Casting time**: 1 standard action
-- **Components**: V, S, F (a tiny reliquary worth 500 gp)
-- **Range**: 20 ft.
-- **Targets**: one creature/level in a 20-ft.-radius burst centered on you
-- **Duration**: 1 round/level (D)
-- **Saving throw**: see text
-- **Spell resistance**: yes (harmless)
+Ours: [[rangoric-srd/spells/Cloak of Chaos|Cloak of Chaos]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-A random pattern of color surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by lawful creatures, and causing lawful creatures that strike the subjects to become *confused*. This abjuration has four effects.
+- **Material**: a tiny reliquary ==worth== ~~containing some sacred relic, such as a scrap of parchment from a chaotic text. The reliquary costs at least~~ 500 gp
 
-First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike *[[path srd 3.5/spells/Protection From Law|protection from law]]*, the benefit of this spell applies against all attacks, not just against attacks by lawful creatures.
+First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on ==saves.== ~~defenses.~~ …
 
-Second, each warded creature gains spell resistance 25 against lawful spells and spells cast by lawful creatures.
+Third, the abjuration ==protects from== ~~blocks~~ possession and mental influence, just as _protection from law_ does.
 
-Third, the abjuration protects from possession and mental influence, just as *[[path srd 3.5/spells/Protection From Law|protection from law]]* does.
-
-Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is *confused* for 1 round (Will save negates, as with the *[[path srd 3.5/spells/Confusion|confusion]]* spell, but against the save DC of *cloak of chaos*).
+Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is _confused_ for 1 round ~~(vs~~ (Will ==save negates,== as with the _confusion_ spell, but ==against== ~~with~~ the ==save DC== ~~attack bonus~~ of _cloak of chaos_).

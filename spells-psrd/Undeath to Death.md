@@ -1,32 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Destroys 1d4/level HD of undead (max. 20d4)."
-school: "Necromancy"
-level:
-  - "Arcanist 6"
-  - "Cleric 6"
-  - "Inquisitor 6"
-  - "Oracle 6"
-  - "Sorcerer 6"
-  - "Warpriest 6"
-  - "Wizard 6"
-components:
-  - "V"
-  - "S"
-  - "M"
-  - "DF"
-area: "several undead creatures within a 40-ft.-radius burst"
-saving-throw: "Will negates"
-tags: [srd, srd/spell]
----
-
 # Undeath To Death
 
-- **School**: Necromancy
-- **Level**: Arcanist: 6; Cleric: 6; Inquisitor: 6; Oracle: 6; Sorcerer: 6; Warpriest: 6; Wizard: 6
-- **Components**: : V, S, M/DF (diamond powder worth 500 gp)
-- **Area**: several undead creatures within a 40-ft.-radius burst
-- **Saving throw**: Will negates
+Ours: [[rangoric-srd/spells/Undeath to Death|Undeath to Death]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Circle Of Death|circle of death]]*, except that it destroys undead creatures as noted above.
+- **Material**: ~~The powder of a crushed~~ diamond ==powder== worth ~~at least~~ 500 gp

@@ -1,43 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Outlines subject and produces light as a sunrod."
-school: "Illusion"
-subschool: "pattern"
-descriptor:
-  - "light"
-  - "mind-affecting"
-level:
-  - "Arcanist 4"
-  - "Bard 4"
-  - "Shaman 4"
-  - "Skald 4"
-  - "Sorcerer 4"
-  - "Witch 4"
-  - "Wizard 4"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "one living creature and special; see text"
-saving-throw: "Will negates; see text"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "1 round/level"
-tags: [srd, srd/spell]
----
-
 # Wandering Star Motes
 
-- **School**: Illusion (pattern) \[light, mind-affecting\]
-- **Level**: Arcanist: 4; Bard: 4; Shaman: 4; Skald: 4; Sorcerer: 4; Witch: 4; Wizard: 4
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a sprinkle of flash powder)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one living creature and special; see text
-- **Duration**: 1 round/level
-- **Saving throw**: Will negates; see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Wandering Star Motes|Wandering Star Motes]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-You create sparkling motes of bright light that shoot toward the target and swirl around it in a complex pattern. The pattern clearly outlines the target and radiates light as if it were a sunrod, negating any concealment for the target. The target must make a successful Will save. If the target fails its save, it is dazed for 1 round and must make another save on its next turn or be dazed again for 1 round. The target must continue making Will saves each round. If a target makes its Will save, the *wandering star motes* jump to the nearest enemy within 30 feet, who must now make Will saves every round or be dazed. Any time a target makes its Will save, the *wandering star motes* jump to the next nearest enemy within 30 feet. A given creature can only be affected by the *wandering star motes* once; once a target has successfully saved against the spell, it cannot be affected again. If there are no new targets within 30 feet of a target that has successfully made its save, the spell immediately ends. The spell only affects enemy creatures; your allies are not affected.
+… ==The target must make a successful Will save.== ~~The spell attacks the target’s Will.~~ If ~~it hits,~~ the target ==fails its save, it== is dazed for 1 round and ==must make another save== ~~the spell attacks again~~ on its next turn ==or be dazed== ~~dazing it~~ again for 1 round. ~~on a hit.~~ ==The target must continue making Will saves each round.== ~~The spell continues attacking the target’s Will each round.~~ If ~~the spell misses~~ a target ==makes its Will save,== the _wandering star motes_ jump to the nearest enemy within 30 feet, ==who must== ~~whose Will they~~ now ==make Will saves== ~~attack~~ every round ==or be dazed.== ~~dazing it on a hit.~~ Any time ~~the spell misses~~ a target ==makes its Will save,== the _wandering star motes_ jump to the next nearest enemy within 30 feet. A given creature can only be affected by the _wandering star motes_ once; once ~~the spell has missed~~ a target ==has successfully saved against the spell,== it cannot be affected again. If there are no new targets within 30 feet of a target ==that== ~~the spell~~ has ==successfully made its save,== ~~missed,~~ the spell immediately ends. …

@@ -1,47 +1,17 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Creatures attacking you take fire damage; you're protected from heat or cold."
-school: "Evocation"
-descriptor:
-  - "fire"
-  - "cold"
-level:
-  - "Alchemist 4"
-  - "Arcanist 4"
-  - "Bloodrager 4"
-  - "Elementalist Wizard 4"
-  - "Magus 4"
-  - "Sorcerer 4"
-  - "Summoner 3"
-  - "Wizard 4"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "you"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
----
-
 # Fire Shield
 
-- **School**: Evocation \[fire or cold\]
-- **Level**: Alchemist: 4; Arcanist: 4; Bloodrager: 4; Elementalist Wizard: 4; Magus: 4; Sorcerer: 4; Summoner: 3; Wizard: 4
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (phosphorus for the warm shield; a firefly or glowworm for the chill shield)
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 round/level (D)
+Ours: [[rangoric-srd/spells/Fire Shield|Fire Shield]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell wreathes you in flame and causes damage to each creature that attacks you in melee. The flames also protect you from either cold-based or fire-based attacks, depending on if you choose cool or warm flames for your *fire shield*.
+- **Level**: Summoner ==3== ~~Sum 4~~
+- **Components**: V, S, ==M== ~~M/DF~~
+- **Material**: ~~A bit of~~ phosphorus for the warm shield; a ~~live~~ firefly or glowworm ~~or the tail portions of four dead ones~~ for the chill shield
 
-Any creature striking you with its body or a handheld weapon deals normal damage, but at the same time the attacker takes 1d6 points of damage + 1 point per caster level (maximum +15). This damage is either cold damage (if you choose a *chill shield*) or fire damage (if you choose a *warm shield*). If the attacker has spell resistance, it applies to this effect. Creatures wielding melee weapons with reach are not subject to this damage if they attack you.
+… The flames also protect you from either cold-based or fire-based attacks, ==depending on if you choose cool or warm flames for== your ==_fire shield_.== ~~choice).~~
 
-When casting this spell, you appear to immolate yourself, but the flames are thin and wispy, increasing the light level within 10 feet by one step, up to normal light. The color of the flames is blue or green if the *chill shield* is cast, violet or red if the *warm shield* is employed. The special powers of each version are as follows.
+… This damage is either cold damage (if ==you choose a _chill== ~~the~~ shield_) ~~protects against fire-based attacks)~~ or fire damage (if ==you choose a _warm== ~~the~~ shield_). ~~protects against cold-based attacks).~~ … Creatures wielding ==melee== weapons with ~~exceptional~~ reach are not subject to this damage if they attack you.
 
-*Chill Shield*: The flames are cool to the touch. You take only half damage from fire-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful saving throw.
+When casting this spell, you appear to immolate yourself, but the flames are thin and wispy, ==increasing== ~~giving off light equal to only half~~ the ==light level within== ~~illumination of a normal torch~~ 10 feet ==by one step, up to normal light.== The color of the flames is ==blue== ~~determined randomly (50% chance of either color)—blue~~ or green if the _chill shield_ is cast, violet or ==red== ~~blue~~ if the _warm shield_ is employed. … ~~_Warm Shield_: The flames are warm to the touch.~~ ~~You take only half damage from cold-based attacks.~~ ~~If such an attack attacks Reflex for half damage, you take no damage when it misses.~~
 
-*Warm Shield*: The flames are warm to the touch. You take only half damage from cold-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful saving throw.
+… If such an attack ==allows a== ~~attacks~~ Reflex ==save== for half damage, you take no damage ==on a successful saving throw.== ~~when it misses.~~
+
+==_Warm Shield_: The flames are warm to the touch.== ==You take only half damage from cold-based attacks.== ==If such an attack allows a Reflex save for half damage, you take no damage on a successful saving throw.==

@@ -1,21 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Reveals creatures, spells, or objects of selected alignment."
-school: "Divination"
-level:
-  - "Adept 1"
-  - "Cleric 1"
-  - "Inquisitor 1"
-  - "Oracle 1"
-  - "Shaman 1"
-  - "Warpriest 1"
-tags: [srd, srd/spell]
----
-
 # Detect Good
 
-- **School**: Divination
-- **Level**: Adept: 1; Cleric: 1; Inquisitor: 1; Oracle: 1; Shaman: 1; Warpriest: 1
+Ours: [[rangoric-srd/spells/Detect Good|Detect Good]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Detect Evil|detect evil]]*, except that it detects the auras of good creatures, clerics or paladins of good deities, good spells, and good magic items, and you are vulnerable to an overwhelming good aura if you are evil.
+… ~~Healing potions, antidotes, and similar beneficial items are not good.~~

@@ -1,37 +1,10 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Touch attack, 3d8 damage +1/level (max +15)."
-school: "Necromancy"
-level:
-  - "Antipaladin 4"
-  - "Cleric 3"
-  - "Inquisitor 3"
-  - "Oracle 3"
-  - "Shaman 3"
-  - "Warpriest 3"
-  - "Witch 4"
-components:
-  - "V"
-  - "S"
-target: "creature touched"
-saving-throw: "Will half"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "touch"
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Inflict Serious Wounds
 
-- **School**: Necromancy
-- **Level**: Antipaladin: 4; Cleric: 3; Inquisitor: 3; Oracle: 3; Shaman: 3; Warpriest: 3; Witch: 4
-- **Casting time**: 1 standard action
-- **Range**: touch
-- **Target**: creature touched
-- **Duration**: instantaneous
-- **Saving throw**: Will half
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Inflict Serious Wounds|Inflict Serious Wounds]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Inflict Light Wounds|inflict light wounds]]*, except that you deal 3d8 points of damage + 1 point per caster level (maximum +15).
+- **Casting Time**: ==1 standard action==
+- **Range**: ==touch==
+- **Target**: ==creature touched==
+- **Duration**: ==instantaneous==
+- **Defense**: ==Will half==
+- **Spell Resistance**: ==yes==

@@ -1,40 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Allies gain benefits against outsiders of an alignment you choose."
-school: "Enchantment"
-subschool: "compulsion"
-level:
-  - "Cleric 5"
-  - "Oracle 5"
-  - "Warpriest 5"
-  - "Inquisitor 4"
-  - "Paladin 4"
-components:
-  - "V"
-  - "S"
-  - "DF"
-targets: "allies within a 40-ft.-radius burst centered on you"
-casting-time: "1 standard action"
-range: "20 ft."
-duration: "1 round/level"
-saving-throw: "none"
-spell-resistance: "yes"
-tags: [srd, srd/spell]
----
-
 # Planeslayer's Call
 
-- **School**: Enchantment (compulsion) \[see text\]
-- **Level**: Cleric: 5; Oracle: 5; Warpriest: 5; Inquisitor: 4; Paladin: 4
-- **Casting time**: 1 standard action
-- **Components**: V, S, DF
-- **Range**: 20 ft.
-- **Targets**: allies within a 40-ft.-radius burst centered on you
-- **Duration**: 1 round/level
-- **Saving throw**: none
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Planeslayer’s Call|Planeslayer’s Call]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-The magic of your allies in the area becomes more potent against certain outsiders. Chose one alignment subtype (chaotic, evil, good, or lawful). Against outsiders with that alignment component or subtype, your allies in the area gain a +2 bonus on caster level checks to overcome spell resistance, and their spells ignore the first 10 points of energy resistance (but not energy immunity).
-
-This spell gains the alignment descriptor that is opposite the outsider alignment chosen. For example, if you choose for the spell to affect evil outsiders, then this spell has the good descriptor.
+- **School**: Enchantment (compulsion) ==\[see text\]==

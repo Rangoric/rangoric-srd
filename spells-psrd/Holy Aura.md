@@ -1,45 +1,11 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "+4 to AC, +4 resistance, and SR 25 against evil spells."
-school: "Abjuration"
-descriptor:
-  - "good"
-level:
-  - "Cleric 8"
-  - "Oracle 8"
-  - "Warpriest 8"
-components:
-  - "V"
-  - "S"
-  - "F"
-targets: "one creature/level in a 20-ft.-radius burst centered on you"
-saving-throw: "see text"
-spell-resistance: "yes (harmless)"
-casting-time: "1 standard action"
-range: "20 ft."
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
----
-
 # Holy Aura
 
-- **School**: Abjuration \[good\]
-- **Level**: Cleric: 8; Oracle: 8; Warpriest: 8
-- **Casting time**: 1 standard action
-- **Components**: V, S, F (a tiny reliquary worth 500 gp)
-- **Range**: 20 ft.
-- **Targets**: one creature/level in a 20-ft.-radius burst centered on you
-- **Duration**: 1 round/level (D)
-- **Saving throw**: see text
-- **Spell resistance**: yes (harmless)
+Ours: [[rangoric-srd/spells/Holy Aura|Holy Aura]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-A brilliant divine radiance surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by evil creatures, and causing evil creatures to become blinded when they strike the subjects. This abjuration has four effects.
+- **Material**: a tiny reliquary ==worth== ~~containing some sacred relic. The reliquary costs at least~~ 500 gp
 
-First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike *[[path srd 3.5/spells/Protection From Evil|protection from evil]]*, this benefit applies against all attacks, not just against attacks by evil creatures.
+First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on ==saves.== ~~defenses.~~ …
 
-Second, each warded creature gains spell resistance 25 against evil spells and spells cast by evil creatures.
+Third, the abjuration ==protects the recipient from== ~~blocks~~ possession and mental influence, just as _protection from evil_ does.
 
-Third, the abjuration protects the recipient from possession and mental influence, just as *[[path srd 3.5/spells/Protection From Evil|protection from evil]]* does.
-
-Finally, if an evil creature succeeds on a melee attack against a creature warded by a *holy aura*, the offending attacker is blinded (Fortitude save negates, as *[[path srd 3.5/spells/Blindness-Deafness|blindness/deafness]]*, but against *holy aura's* save DC).
+Finally, if an evil creature succeeds on a melee attack against a ~~warded~~ creature ==warded by a _holy aura_,== the offending attacker is blinded ~~(vs~~ (Fortitude ==save negates,== as _blindness/deafness_, but ==against== ~~with~~ _holy aura's_ ==save DC).== ~~attack bonus).~~

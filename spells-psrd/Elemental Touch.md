@@ -1,57 +1,13 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Gain energy damage touch attack."
-school: "Evocation"
-descriptor:
-  - "acid"
-  - "cold"
-  - "electricity"
-  - "fire"
-level:
-  - "Alchemist 2"
-  - "Arcanist 2"
-  - "Bloodrager 2"
-  - "Elementalist Wizard 2"
-  - "Investigator 2"
-  - "Magus 2"
-  - "Sorcerer 2"
-  - "Wizard 2"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "you"
-saving-throw: "see text"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 round/level (D)"
-tags: [srd, srd/spell]
----
-
 # Elemental Touch
 
-- **School**: Evocation \[acid, cold, electricity, or fire\]
-- **Level**: Alchemist: 2; Arcanist: 2; Bloodrager: 2; Elementalist Wizard: 2; Investigator: 2; Magus: 2; Sorcerer: 2; Wizard: 2
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a bit of the chosen element: earth, water, air, or fire)
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 round/level (D)
-- **Saving throw**: see text
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Elemental Touch|Elemental Touch]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-Upon completing the casting of this spell, elemental energy infuses your hands. Choose an energy type: acid, cold, electricity, or fire. You gain a melee touch attack causing 1d6 points of damage of that energy type, along with a special effect described below. You also deal energy damage and the related special effect when you attack with your hands using an unarmed strike, a single claw, or a single slam attack. This bonus damage can never apply to multiple weapons.
+- **School**: Evocation \[acid, cold, electricity, ==or== fire\]
 
-**Acid**: Your touch attack causes 1 point of ongoing acid damage per round for 1 round per three caster levels. The target must make a Fortitude save or be sickened for the duration of the ongoing acid damage.
+… The ==target must make== ~~spell attacks the target’s Fortitude, and on~~ a ==Fortitude save or be== ~~hit it is~~ sickened for the duration of the ongoing acid damage.
 
-**Cold**: The target must make a Fortitude save or be fatigued. A creature that is already fatigued suffers no additional effect.
+**Cold**: The ==target must make== ~~spell attacks the target’s Fortitude, and on~~ a ==Fortitude save or be== ~~hit it is~~ fatigued. …
 
-**Electricity**: The target must make a Fortitude save or be staggered for 1 round.
+**Electricity**: The ==target must make== ~~spell attacks the target’s Fortitude, and on~~ a ==Fortitude save or be== ~~hit it is~~ staggered for 1 round.
 
-## Fire
-
-Your hands ignite and shed light as a torch. Your touch may cause targets to catch on fire (*[source]* 444).
-
-Subsequent attacks inflict the normal damage, but the additional effects do not stack. This spell grants no special protection to anything held in or worn on your hands. When you cast this spell to deal acid, cold, electricity, or fire damage, it is a spell of that type.
+… Your touch may cause targets to catch on fire ==(_[source]_ 444).==

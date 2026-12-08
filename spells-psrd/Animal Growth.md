@@ -1,48 +1,11 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "One animal doubles in size."
-school: "Transmutation"
-level:
-  - "Arcanist 5"
-  - "Druid 5"
-  - "Hunter 4"
-  - "Hunter 4"
-  - "Hunter 4"
-  - "Ranger 4"
-  - "Shaman 5"
-  - "Sorcerer 5"
-  - "Wizard 5"
-components:
-  - "V"
-  - "S"
-target: "one animal (Gargantuan or smaller)"
-saving-throw: "Fortitude negates"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "medium (100 ft. + 10 ft./level)"
-duration: "1 min./level"
-tags: [srd, srd/spell]
----
-
 # Animal Growth
 
-- **School**: Transmutation
-- **Level**: Arcanist: 5; Druid: 5; Hunter: 4; Hunter: 4; Hunter: 4; Ranger: 4; Shaman: 5; Sorcerer: 5; Wizard: 5
-- **Casting time**: 1 standard action
-- **Components**: V, S
-- **Range**: medium (100 ft. + 10 ft./level)
-- **Target**: one animal (Gargantuan or smaller)
-- **Duration**: 1 min./level
-- **Saving throw**: Fortitude negates
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Animal Growth|Animal Growth]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-The target animal grows to twice its normal size and eight times its normal weight. This alteration changes the animal's size category to the next largest, grants it a +8 size bonus to Strength and a +4 size bonus to Constitution (and thus an extra 2 hit points per HD), and imposes a –2 size penalty to Dexterity. The creature's existing natural armor bonus increases by 2. The size change also affects the animal's modifier to AC, attack rolls, and its base damage. The animal's space and reach change as appropriate to the new size, but its speed does not change. If insufficient room is available for the desired growth, the creature attains the maximum possible size and may make a Strength check (using its increased Strength) to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it—the spell cannot be used to crush a creature by increasing its size.
+- **Target**: ~~Up to~~ one animal (Gargantuan or smaller) ~~per two levels, no two of which can be more than 30 ft. apart~~
 
-All equipment worn or carried by the animal is similarly enlarged by the spell, though this change has no effect on the magical properties of any such equipment.
+==The target animal grows== ~~A number of animals grow~~ to twice ==its== ~~their~~ normal size and eight times ==its== ~~their~~ normal weight. This alteration changes ==the== ~~each~~ animal's size category to the next largest, grants it a +8 size bonus to Strength and a +4 size bonus to Constitution (and thus an extra 2 hit points per HD), and imposes a –2 size penalty to Dexterity. … The size change also affects the animal's modifier to AC, ~~and~~ attack rolls, and its base damage. … ~~The spell also grants each subject damage reduction 10/magic and a +4 resistance bonus on defenses.~~ …
 
-Any enlarged item that leaves the enlarged creature's possession instantly returns to its normal size.
+All equipment worn or carried by ==the== ~~an~~ animal is similarly enlarged by the spell, though this change has no effect on the magical properties of any such equipment.
 
-The spell gives no means of command over an enlarged animal.
-
-Multiple magical effects that increase size do not stack.
+The spell gives no means of command ~~or influence~~ over ==an== ~~the~~ enlarged ==animal.== ~~animals.~~

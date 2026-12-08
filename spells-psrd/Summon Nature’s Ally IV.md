@@ -1,99 +1,75 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Summons creature to fight for you."
-school: "Conjuration"
-subschool: "summoning"
-level:
-  - "Druid 4"
-  - "Hunter 4"
-  - "Hunter 4"
-  - "Ranger 4"
-components:
-  - "V"
-  - "S"
-  - "DF"
-effect: "one summoned creature"
-duration: "1 round/level (D)"
-spell-resistance: "no"
-casting-time: "1 round"
-saving-throw: "none"
-range: "close (25 ft. + 5 ft./2 levels)"
-tags: [srd, srd/spell]
----
-
 # Summon Nature's Ally IV
 
-- **School**: Conjuration (summoning) \[see text\]
-- **Level**: Druid: 4; Hunter: 4; Ranger: 4; Hunter: 4
-- **Casting time**: 1 round
-- **Components**: V, S, DF
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Effect**: one summoned creature
-- **Duration**: 1 round/level (D)
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Summon Nature’s Ally IV|Summon Nature’s Ally IV]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions like *[[path srd 3.5/spells/Summon Nature's Ally I|summon nature's ally I]]*, except that you can summon one 4th-level creature, 1d3 3rd-level creatures of the same kind, or 1d4+1 lower-level creatures of the same kind.
+- **Level**: ==Druid 4== (ours: not listed); ==Hunter 4== (ours: not listed); ==Ranger 4== (ours: not listed)
+- **Casting Time**: ==1 round==
+- **Components**: ==V, S, DF==
+- **Range**: ==close (25 ft. + 5 ft./2 levels)==
+- **Effect**: ==one summoned creature==
+- **Duration**: ==1 round/level (D)==
+- **Spell Resistance**: ==no==
 
-| 1st Level                                                                 |   Subtype   |
-|---------------------------------------------------------------------------|:-----------:|
-| [[path srd 3.5/monsters/Rat, Dire (Monster)#Dire Rat\|Dire rat]]          |      —      |
-| Dog                                                                       |      —      |
-| Dolphin                                                                   |      —      |
-| Eagle                                                                     |      —      |
-| [[path srd 3.5/monsters/Centipede, Giant (Monster)\|Giant centipede]]     |      —      |
-| [[path srd 3.5/monsters/Beetle, Fire\|Fire beetle]]                       |      —      |
-| [[path srd 3.5/monsters/Mite\|Mite (gremlin)]]                            |      —      |
-| [[path srd 3.5/monsters/Frog, Poison\|Poisonous frog]]                    |      —      |
-| [[path srd 3.5/monsters/Horse, Pony\|Pony (horse)]]                       |      —      |
-| [[path srd 3.5/monsters/Stirge (Monster)\|Stirge]]                        |      —      |
-| [[path srd 3.5/monsters/Familiar, Viper\|Viper (snake)]]                  |      —      |
-| **2nd Level**                                                             | **Subtype** |
-| [[path srd 3.5/monsters/Ant, Giant (Monster)\|Ant, giant (worker)]]       |      —      |
-| Elemental (Small)                                                         |  Elemental  |
-| [[path srd 3.5/monsters/Frog, Giant\|Giant frog]]                         |      —      |
-| [[path srd 3.5/monsters/Spider, Giant (Monster)\|Giant spider]]           |      —      |
-| [[path srd 3.5/monsters/Goblin Dog\|Goblin Dog]]                          |      —      |
-| Horse                                                                     |      —      |
-| Hyena                                                                     |      —      |
-| [[path srd 3.5/monsters/Octopus (Monster)\|Octopus]]                      |      —      |
-| [[path srd 3.5/monsters/Squid\|Squid]]                                    |      —      |
-| [[path srd 3.5/monsters/Wolf (Monster)\|Wolf]]                            |      —      |
-| **3rd Level**                                                             | **Subtype** |
-| [[path srd 3.5/monsters/Ant, Giant (Monster)\|Ant, giant (soldier)]]      |      —      |
-| Ape                                                                       |      —      |
-| [[path srd 3.5/monsters/Herd Animal, Aurochs\|Aurochs (herd animal)]]     |      —      |
-| [[path srd 3.5/monsters/Boar (Monster)\|Boar]]                            |      —      |
-| [[path srd 3.5/monsters/Cat, Cheetah\|Cheetah]]                           |      —      |
-| [[path srd 3.5/monsters/Snake, Constrictor (Monster)\|Constrictor snake]] |      —      |
-| [[path srd 3.5/monsters/Crocodile\|Crocodile]]                            |      —      |
-| [[path srd 3.5/monsters/Bat, Dire\|Dire bat]]                             |      —      |
-| [[path srd 3.5/monsters/Eel, Electric\|Electric Eel]]                     |      —      |
-| [[path srd 3.5/monsters/Crab, Giant (Monster)\|Giant crab]]               |      —      |
-| [[path srd 3.5/monsters/Cat, Leopard\|Leopard (cat)]]                     |      —      |
-| [[path srd 3.5/monsters/Lizard, Monitor\|Monitor lizard]]                 |      —      |
-| [[path srd 3.5/monsters/Shark (Monster)\|Shark]]                          |      —      |
-| [[path srd 3.5/monsters/Wolverine\|Wolverine]]                            |      —      |
-| **4th Level**                                                             | **Subtype** |
-| [[path srd 3.5/monsters/Ant, Giant (Monster)\|Ant, giant (drone)]]        |      —      |
-| [[path srd 3.5/monsters/Herd Animal, Bison\|Bison (herd animal)]]         |      —      |
-| [[path srd 3.5/monsters/Dinosaur, Deinonychus\|Deinonychus (dinosaur)]]   |      —      |
-| [[path srd 3.5/monsters/Ape, Dire\|Dire ape]]                             |      —      |
-| [[path srd 3.5/monsters/Boar, Dire\|Dire boar]]                           |      —      |
-| [[path srd 3.5/monsters/Wolf, Dire\|Dire wolf]]                           |      —      |
-| Elemental (Medium)                                                        |  Elemental  |
-| [[path srd 3.5/monsters/Scorpion, Giant (Monster)\|Giant scorpion]]       |      —      |
-| [[path srd 3.5/monsters/Beetle, Giant Stag\|Giant stag beetle]]           |      —      |
-| [[path srd 3.5/monsters/Wasp, Giant (Monster)\|Giant wasp]]               |      —      |
-| [[path srd 3.5/monsters/Griffon (Monster)\|Griffon]]                      |      —      |
-| [[path srd 3.5/monsters/Bear, Grizzly\|Grizzly bear]]                     |      —      |
-| [[path srd 3.5/monsters/Lion\|Lion]]                                      |      —      |
-| [[path srd 3.5/monsters/Mephit\|Mephit (any)]]                            |  Elemental  |
-| [[path srd 3.5/monsters/Owlbear\|Owlbear]]                                |      —      |
-| [[path srd 3.5/monsters/Dinosaur, Pteranodon\|Pteranodon (dinosaur)]]     |      —      |
-| [[path srd 3.5/monsters/Rhinoceros\|Rhinoceros]]                          |      —      |
-| [[path srd 3.5/monsters/Satyr\|Satyr]]                                    |      —      |
-| [[path srd 3.5/monsters/Tiger\|Tiger]]                                    |      —      |
+~~_Level_: Animal 4, Drd 4, Hun 4, Rgr 4, Tot 4~~ ~~_Effect_: One or more creatures, no two of which can be more than 30 ft. apart~~ …
 
-Table: Summon Nature's Ally
+| ==1st Level==              |   ==Subtype==   |
+| -------------------------- | :-------------: |
+| ==Dire rat==               |        —        |
+| ==Dog==                    |        —        |
+| ==Dolphin==                |        —        |
+| ==Eagle==                  |        —        |
+| ==Giant centipede==        |        —        |
+| ==Fire beetle==            |        —        |
+| ==Mite (gremlin)==         |        —        |
+| ==Poisonous frog==         |        —        |
+| ==Pony (horse)==           |        —        |
+| ==Stirge==                 |        —        |
+| ==Viper (snake)==          |        —        |
+| ==**2nd Level**==          | ==**Subtype**== |
+| ==Ant, giant (worker)==    |        —        |
+| ==Elemental (Small)==      |  ==Elemental==  |
+| ==Giant frog==             |        —        |
+| ==Giant spider==           |        —        |
+| ==Goblin Dog==             |        —        |
+| ==Horse==                  |        —        |
+| ==Hyena==                  |        —        |
+| ==Octopus==                |        —        |
+| ==Squid==                  |        —        |
+| ==Wolf==                   |        —        |
+| ==**3rd Level**==          | ==**Subtype**== |
+| ==Ant, giant (soldier)==   |        —        |
+| ==Ape==                    |        —        |
+| ==Aurochs (herd animal)==  |        —        |
+| ==Boar==                   |        —        |
+| ==Cheetah==                |        —        |
+| ==Constrictor snake==      |        —        |
+| ==Crocodile==              |        —        |
+| ==Dire bat==               |        —        |
+| ==Electric Eel==           |        —        |
+| ==Giant crab==             |        —        |
+| ==Leopard (cat)==          |        —        |
+| ==Monitor lizard==         |        —        |
+| ==Shark==                  |        —        |
+| ==Wolverine==              |        —        |
+| ==**4th Level**==          | ==**Subtype**== |
+| ==Ant, giant (drone)==     |        —        |
+| ==Bison (herd animal)==    |        —        |
+| ==Deinonychus (dinosaur)== |        —        |
+| ==Dire ape==               |        —        |
+| ==Dire boar==              |        —        |
+| ==Dire wolf==              |        —        |
+| ==Elemental (Medium)==     |  ==Elemental==  |
+| ==Giant scorpion==         |        —        |
+| ==Giant stag beetle==      |        —        |
+| ==Giant wasp==             |        —        |
+| ==Griffon==                |        —        |
+| ==Grizzly bear==           |        —        |
+| ==Lion==                   |        —        |
+| ==Mephit (any)==           |  ==Elemental==  |
+| ==Owlbear==                |        —        |
+| ==Pteranodon (dinosaur)==  |        —        |
+| ==Rhinoceros==             |        —        |
+| ==Satyr==                  |        —        |
+| ==Tiger==                  |        —        |
+
+==Table: Summon Nature's Ally==

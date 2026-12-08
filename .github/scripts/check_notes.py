@@ -126,6 +126,9 @@
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
 
+spells-psrd/ isn't checked (SKIP_FOLDERS): it is a temporary working list of where each spell's other published
+version differs from ours, kept as that version prints it, and is removed when that comparison is done.
+
 With --changed, a link problem fails the check only in a changed note; the rest are printed as warnings, so a PR
 is held to its own notes, and so is an edition name or a slip. Frontmatter and note-rule problems fail anywhere. Exit 1
 on a failure.
@@ -1222,12 +1225,15 @@ def yaml_item(s):
 # ---- the check ----
 
 problems, warnings = [], []
+SKIP_FOLDERS = ('spells-psrd/',)   # a temporary working list, not SRD notes (see the docstring)
 marks = {}   # rel -> its problems, for --baseline
 LANGUAGES = table_languages()
 BACKGROUND_LISTS = background_lists()
 
 for rel in sorted(f for f in files if f.endswith('.md')):
     if FOLDER and not rel.startswith(FOLDER.rstrip('/') + '/'):
+        continue
+    if rel.startswith(SKIP_FOLDERS):
         continue
     text = read(rel)
     links = problems if CHANGED is None or rel in CHANGED else warnings

@@ -1,61 +1,28 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Utilizes an array of techniques to imprison a creature."
-school: "Enchantment"
-subschool: "compulsion"
-descriptor:
-  - "mind-affecting"
-level:
-  - "Arcanist 8"
-  - "Sorcerer 8"
-  - "Summoner 6"
-  - "Wizard 8"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "one living creature"
-saving-throw: "Will negates; see text"
-spell-resistance: "yes"
-casting-time: "1 minute"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "see text (D)"
-tags: [srd, srd/spell]
----
-
 # Binding
 
-- **School**: Enchantment (compulsion) \[mind-affecting\]
-- **Level**: Arcanist: 8; Sorcerer: 8; Summoner: 6; Wizard: 8
-- **Casting time**: 1 minute
-- **Components**: V, S, M (opals worth 500 gp per HD of the target creature, plus other components as specified below)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one living creature
-- **Duration**: see text (D)
-- **Saving throw**: Will negates; see text
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Binding|Binding]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-A *binding* spell creates a magical restraint to hold a creature. The target gets an initial saving throw only if its Hit Dice equal at least half your caster level.
+- **Casting Time**: ==1== ~~One~~ minute
+- **Material**: ==opals worth 500 gp per HD of the target creature, plus other components as specified below==
 
-You may have as many as six assistants help you with the spell. For each assistant who casts *[[path srd 3.5/spells/Suggestion|suggestion]]*, your caster level for this casting of *binding* increases by 1. For each assistant who casts *dominate animal, dominate person*, or *[[path srd 3.5/spells/Dominate Monster|dominate monster]]*, your caster level for this casting of *binding* increases by a number equal to a third of that assistant's level, provided that the spell's target is appropriate for a *binding* spell. Since the assistants' spells are cast simply to improve your caster level for the purpose of the *binding* spell, saving throws and spell resistance against the assistants' spells are irrelevant. Your caster level determines whether the target gets an initial Will saving throw and how long the *binding* lasts. All *binding* spells are dismissible.
+… The ==target gets an initial saving throw== ~~spell attacks the target’s Will~~ only if its Hit Dice equal at least ==half== ~~one-half~~ your caster level. ~~otherwise it hits automatically.~~
 
-Regardless of the version of *binding* you cast, you can specify triggering conditions that end the spell and release the creature whenever they occur. These triggers can be as simple or elaborate as you desire, but the condition must be reasonable and have a likelihood of coming to pass. The conditions can be based on a creature's name, identity, or alignment, but otherwise must be based on observable actions or qualities. Intangibles such as level, class, Hit Dice, or hit points don't qualify. Once the spell is cast, its triggering conditions cannot be changed. Setting a release condition increases the save DC (assuming a saving throw is allowed) by 2.
+… For each assistant who casts _dominate animal, dominate person_, or _dominate monster_, your caster level for this casting of _binding_ increases by a number equal to ==a third== ~~one-third~~ of that assistant's level, provided that the spell's target is appropriate for a _binding_ spell. Since the assistants' spells are cast simply to improve your caster level for the purpose of the _binding_ spell, ==saving throws== ~~defenses~~ and spell resistance against the assistants' spells are irrelevant. Your caster level determines whether the ==target gets an initial== ~~spell first attacks the target’s~~ Will ==saving throw== and how long the _binding_ lasts. …
 
-If you cast any of the first three versions of *binding* (those with limited durations), you may cast additional *binding* spells to prolong the effect, overlapping the durations. If you do so, the target gets a saving throw at the end of the first spell's duration, even if your caster level was high enough to disallow an initial saving throw. If the creature's save succeeds, all *binding* spells it has received are broken.
+… Setting a release condition increases the ==save DC (assuming a saving throw is allowed)== ~~attack bonus (when the spell attacks Will)~~ by 2.
 
-The *binding* spell has six versions. Choose one of the following versions when you cast the spell.
+If you ==cast== ~~are casting~~ any of the first three versions of _binding_ (those with limited durations), you may cast additional _binding_ spells to prolong the effect, ==overlapping== ~~since~~ the durations. ~~overlap.~~ If you do so, the ==target gets a saving throw== ~~spell attacks the target’s Will~~ at the end of the first spell's duration, even if your caster level was high enough ~~for it~~ to ==disallow an initial saving throw.== ~~hit automatically at first.~~ If ~~this attack misses, all~~ the ==creature's save succeeds, all== _binding_ spells it has received are broken.
 
-*Chaining*: The subject is confined by restraints that generate an *[[path srd 3.5/spells/Antipathy|antipathy]]* spell affecting all creatures who approach the subject, except you. The duration is 1 year per caster level. The subject of this form of *binding* is confined to the spot it occupied when it received the spell. Casting this version requires a chain that is long enough to wrap around the creature three times.
+… The duration is ==1== ~~one~~ year per caster level. … ==Casting this version requires a chain that is long enough to wrap around the creature three times.==
 
-*Slumber*: This version causes the subject to become comatose for as long as 1 year per caster level. The subject does not need to eat or drink while slumbering, nor does it age. This form of *binding* is slightly easier to resist. Reduce the spell's save DC by 1. Casting this version requires a jar of sand or rose petals. This is a sleep effect.
+_Slumber_: This version causes the subject to become comatose for as long as ==1== ~~one~~ year per caster level. … This form of _binding_ is ~~more difficult to cast than chaining, making it~~ slightly easier to resist. Reduce the spell's ==save DC== ~~attack bonus~~ by 1. ==Casting this version requires a jar of sand or rose petals.== ==This is a sleep effect.==
 
-*Bound Slumber*: This combination of chaining and slumber lasts for as long as 1 month per caster level. Reduce the save DC by 2. Casting this version requires both a long chain and a jar of sand or rose petals. This is a sleep effect.
+_Bound Slumber_: This combination of chaining and slumber lasts for as long as ==1== ~~one~~ month per caster level. Reduce the ==save DC== ~~attack bonus~~ by 2. ==Casting this version requires both a long chain and a jar of sand or rose petals.== ==This is a sleep effect.==
 
-*Hedged Prison*: The subject is transported to or otherwise brought within a confined area from which it cannot wander by any means. This effect is permanent. Reduce the save DC by 3. Casting this version requires a tiny golden cage worth 100 gp that is consumed when the spell is cast.
+… ==This== ~~The~~ effect is permanent. Reduce the ==save DC== ~~attack bonus~~ by 3. ==Casting this version requires a tiny golden cage worth 100 gp that is consumed when the spell is cast.==
 
-*Metamorphosis*: The subject assumes gaseous form, except for its head or face. It is held harmless in a jar or other container, which may be transparent if you so choose. The creature remains aware of its surroundings and can speak, but it cannot leave the container, attack, or use any of its powers or abilities. The *binding* is permanent. The subject does not need to breathe, eat, or drink while metamorphosed, nor does it age. Reduce the save DC by 4.
+… Reduce the ==save DC== ~~attack bonus~~ by 4.
 
-*Minimus Containment*: The subject is shrunk to a height of 1 inch or less and held within some gem, jar, or similar object. The *binding* is permanent. The subject does not need to breathe, eat, or drink while contained, nor does it age. Reduce the save DC by 4.
+_Minimus Containment_: The subject is shrunk to a height of 1 inch or ~~even~~ less and held within some gem, jar, or similar object. … Reduce the ==save DC== ~~attack bonus~~ by 4.
 
-You can't dispel a *binding* spell with *[[path srd 3.5/spells/Dispel Magic|dispel magic]]* or a similar effect, though an *[[path srd 3.5/spells/Antimagic Field|antimagic field]]* or *[[path srd 3.5/spells/Mage's Disjunction|mage's disjunction]]* affects it normally. A bound extraplanar creature cannot be sent back to its home plane by *dismissal, banishment*, or a similar effect.
+… A bound extraplanar creature cannot be sent back to its home plane ==by== ~~due to~~ _dismissal, banishment_, or a similar effect. ~~_Components_: The components for a binding spell vary according to the version of the spell, but they always include a continuous chanting utterance read from the scroll or spellbook page containing the spell, somatic gestures, and materials appropriate to the form of binding used.~~ ~~These components can include such items as miniature chains of special metals, soporific herbs of the rarest sort (for slumber bindings), a bell jar of the finest crystal, and the like.~~ ~~In addition to the specially made props suited to the specific type of binding (cost 500 gp), the spell requires opals worth at least 500 gp for each HD of the target and a vellum depiction or carved statuette of the subject to be captured.~~

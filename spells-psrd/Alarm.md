@@ -1,53 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Wards an area for 2 hours/level."
-school: "Abjuration"
-level:
-  - "Arcanist 1"
-  - "Bard 1"
-  - "Hunter 1"
-  - "Hunter 1"
-  - "Inquisitor 1"
-  - "Ranger 1"
-  - "Skald 1"
-  - "Sorcerer 1"
-  - "Summoner 1"
-  - "Wizard 1"
-components:
-  - "V"
-  - "S"
-  - "F"
-  - "DF"
-area: "20-ft.-radius emanation centered on a point in space"
-saving-throw: "none"
-spell-resistance: "no"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "2 hours/level (D)"
-tags: [srd, srd/spell]
----
-
 # Alarm
 
-- **School**: Abjuration
-- **Level**: Arcanist: 1; Bard: 1; Hunter: 1; Hunter: 1; Inquisitor: 1; Ranger: 1; Skald: 1; Sorcerer: 1; Summoner: 1; Wizard: 1
-- **Casting time**: 1 standard action
-- **Components**: V, S, F/DF (a tiny bell and a piece of very fine silver wire)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Area**: 20-ft.-radius emanation centered on a point in space
-- **Duration**: 2 hours/level (D)
-- **Saving throw**: none
-- **Spell resistance**: no
+Ours: [[rangoric-srd/spells/Alarm|Alarm]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-A*larm* creates a subtle ward on an area you select. Once the spell effect is in place, it thereafter sounds a mental or audible alarm each time a creature of Tiny or larger size enters the warded area or touches it. A creature that speaks the password (determined by you at the time of casting) does not set off the *alarm*. You decide at the time of casting whether the *alarm* will be mental or audible in nature.
-
-*Mental Alarm*: A mental *alarm* alerts you (and only you) so long as you remain within 1 mile of the warded area. You note a single mental “ping” that awakens you from normal sleep but does not otherwise disturb concentration. A *[[path srd 3.5/spells/Silence|silence]]* spell has no effect on a mental *alarm*.
-
-*Audible Alarm*: An audible *alarm* produces the sound of a hand bell, and anyone within 60 feet of the warded area can hear it clearly. Reduce the distance by 10 feet for each interposing closed door and by 20 feet for each substantial interposing wall.
-
-In quiet conditions, the ringing can be heard faintly as far as 180 feet away. The sound lasts for 1 round. Creatures within a *[[path srd 3.5/spells/Silence|silence]]* spell cannot hear the ringing.
-
-Ethereal or astral creatures do not trigger the *alarm*.
-
-*Alarm* can be made permanent with a *[[path srd 3.5/spells/Permanency|permanency]]* spell.
+==A*larm* creates a subtle ward on an area you select.== ==Once the spell effect is in place, it thereafter== ~~Alarm~~ sounds a mental or audible alarm each time a creature of Tiny or larger size enters the warded area or touches it. … You decide at the time of casting whether the _alarm_ will be mental or audible ==in nature.==

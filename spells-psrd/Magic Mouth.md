@@ -1,45 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Object speaks once when triggered."
-school: "Illusion"
-subschool: "glamer"
-level:
-  - "Arcanist 2"
-  - "Bard 1"
-  - "Skald 1"
-  - "Sorcerer 2"
-  - "Summoner 1"
-  - "Wizard 2"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "one creature or object"
-saving-throw: "Will negates (object)"
-spell-resistance: "yes (object)"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "permanent until discharged"
-tags: [srd, srd/spell]
----
-
 # Magic Mouth
 
-- **School**: Illusion (glamer)
-- **Level**: Arcanist: 2; Bard: 1; Skald: 1; Sorcerer: 2; Summoner: 1; Wizard: 2
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a small bit of honeycomb and jade dust worth 10 gp)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one creature or object
-- **Duration**: permanent until discharged
-- **Saving throw**: Will negates (object)
-- **Spell resistance**: yes (object)
+Ours: [[rangoric-srd/spells/Magic Mouth|Magic Mouth]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell imbues the chosen object or creature with an enchanted mouth that suddenly appears and speaks its message the next time a specified event occurs. The message, which must be 25 or fewer words long, can be in any language known by you and can be delivered over a period of 10 minutes. The mouth cannot utter verbal components, use command words, or activate magical effects. It does, however, move according to the words articulated; if it were placed upon a statue, the mouth of the statue would move and appear to speak. *Magic mouth* can also be placed upon a tree, rock, or any other object or creature.
-
-The spell functions when specific conditions are fulfilled according to your command as set in the spell. Commands can be as general or as detailed as desired, although only visual and audible triggers can be used. Triggers react to what appears to be the case. Disguises and illusions can fool them. Normal darkness does not defeat a visual trigger, but magical *[[path srd 3.5/spells/Darkness|darkness]]* or *[[path srd 3.5/spells/Invisibility|invisibility]]* does. Silent movement or magical *[[path srd 3.5/spells/Silence|silence]]* defeats audible triggers. Audible triggers can be keyed to general types of noises or to a specific noise or spoken word. Actions can serve as triggers if they are visible or audible. A *magic mouth* cannot distinguish alignment, level, Hit Dice, or class except by external garb.
-
-The range limit of a trigger is 15 feet per caster level, so a 6th-level caster can command a *magic mouth* to respond to triggers as far as 90 feet away. Regardless of range, the mouth can respond only to visible or audible triggers and actions in line of sight or within hearing distance.
-
-*Magic mouth* can be made permanent with a *[[path srd 3.5/spells/Permanency|permanency]]* spell.
+… The message, which must be ==25== ~~twenty-five~~ or fewer words long, can be in any language known by you and can be delivered over a period of 10 minutes. … ~~Of course,~~ _Magic mouth_ can ==also== be placed upon a tree, rock, or any other object or creature.

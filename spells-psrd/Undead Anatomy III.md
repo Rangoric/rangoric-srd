@@ -1,41 +1,5 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Take the form and some of the powers of a Diminutive or Huge undead."
-school: "Transmutation"
-subschool: "polymorph"
-level:
-  - "Alchemist 6"
-  - "Arcanist 6"
-  - "Investigator 6"
-  - "Magus 6"
-  - "Sorcerer 6"
-  - "Wizard 6"
-components:
-  - "V"
-  - "S"
-  - "M"
-target: "you"
-casting-time: "1 standard action"
-range: "personal"
-duration: "1 minute/level (D)"
-tags: [srd, srd/spell]
----
-
 # Undead Anatomy III
 
-- **School**: Transmutation (polymorph)
-- **Level**: Alchemist: 6; Investigator: 6; Magus: 6; Sorcerer: 6; Wizard: 6; Arcanist: 6
-- **Casting time**: 1 standard action
-- **Components**: V, S, M (a piece of the creature whose form you plan to assume)
-- **Range**: personal
-- **Target**: you
-- **Duration**: 1 minute/level (D)
+Ours: [[rangoric-srd/spells/Undead Anatomy III|Undead Anatomy III]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell functions as *[[path srd 3.5/spells/Undead Anatomy II|undead anatomy II]]*, except it also allows you to assume the form of a Diminutive or Huge corporeal creature of the undead type. If the form you assume has any of the following abilities, you gain the listed ability: burrow 30 feet, climb 90 feet, fly 90 feet (good maneuverability), swim 90 feet, all-around vision, blindsense 30 feet, darkvision 60 feet, low-light vision, scent, constrict, disease, DR 5/—, fear aura, grab, jet, natural cunning, overwhelming, poison, pounce, rake, trample, trip, unnatural aura, and web.
-
-If the creature has immunity or resistance to any energy types, you gain resistance 20 to those energy types. If the creature has vulnerability to an energy type, you gain that vulnerability. In this form, you gain a +8 bonus on saves against mind-affecting effects, disease, poison, sleep, and stunning. If the form has a vulnerability to an attack (such as sunlight), you gain that vulnerability.
-
-*Diminutive undead*: If the form you take is that of a Diminutive undead, you gain a +6 size bonus to your Dexterity, a –4 penalty to your Strength, and a +1 natural armor bonus.
-
-*Huge undead*: If the form you take is that of a Huge undead, you gain a +6 size bonus to your Strength, a –4 penalty to your Dexterity, and a +6 natural armor bonus.
+… In this form, you gain a +8 bonus on ==saves== ~~defenses~~ against mind-affecting effects, disease, poison, sleep, and stunning. …

@@ -1,39 +1,7 @@
----
-srd-type: "spell"
-section: "Spell"
-summary: "Kills subject and destroys remains."
-school: "Necromancy"
-descriptor:
-  - "death"
-level:
-  - "Cleric 7"
-  - "Oracle 7"
-  - "Shaman 8"
-  - "Warpriest 7"
-  - "Witch 8"
-components:
-  - "V"
-  - "S"
-  - "F"
-target: "one creature"
-saving-throw: "Fortitude partial"
-spell-resistance: "yes"
-casting-time: "1 standard action"
-range: "close (25 ft. + 5 ft./2 levels)"
-duration: "instantaneous"
-tags: [srd, srd/spell]
----
-
 # Destruction
 
-- **School**: Necromancy \[death\]
-- **Level**: Cleric: 7; Oracle: 7; Shaman: 8; Warpriest: 7; Witch: 8
-- **Casting time**: 1 standard action
-- **Components**: V, S, F (holy or unholy symbol costing 500 gp)
-- **Range**: close (25 ft. + 5 ft./2 levels)
-- **Target**: one creature
-- **Duration**: instantaneous
-- **Saving throw**: Fortitude partial
-- **Spell resistance**: yes
+Ours: [[rangoric-srd/spells/Destruction|Destruction]]. Plain words are in both, ==highlighted== only in the PSRD, ~~struck~~ only in ours.
 
-This spell instantly delivers 10 points of damage per caster level. If the spell slays the target, it consumes the remains utterly in holy (or unholy) fire (but not its equipment or possessions). If the target's Fortitude saving throw succeeds, it instead takes 10d6 points of damage. The only way to restore life to a character who has failed to save against this spell (and was slain) is to use *[[path srd 3.5/spells/True Resurrection|true resurrection]]*, a carefully worded *[[path srd 3.5/spells/Wish|wish]]* spell followed by *[[path srd 3.5/spells/Resurrection|resurrection]]*, or *[[path srd 3.5/spells/Miracle|miracle]]*.
+- **Material**: ~~A special~~ holy or unholy symbol ==costing== ~~of silver marked with verses of anathema (cost~~ 500 gp
+
+~~This spell instantly slays the subject and consumes its remains (but not its equipment and possessions) utterly.~~ ==This== ~~If the~~ spell ==instantly delivers 10== ~~misses the target’s Fortitude, it instead takes 10d6~~ points of damage ==per caster level.== ==If the spell slays the target, it consumes the remains utterly in holy (or unholy) fire (but not its equipment or possessions).== ==If the target's Fortitude saving throw succeeds, it instead takes 10d6 points of damage.== The only way to restore life to a character ==who has failed to save against== this spell ==(and was== ~~has~~ slain) is to use _true resurrection_, a carefully worded _wish_ spell followed by _resurrection_, or _miracle_.
