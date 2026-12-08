@@ -13,4 +13,4 @@ rangoric: "[[rangoric-srd/spells/Shatter|Shatter]]"
 
 … All such ==unattended== objects within a 5-foot radius of the point of origin are smashed into dozens of pieces by the spell. …
 
-Alternatively, you can target shatter against a single solid ==nonmagical== object, regardless of composition, weighing up to 10 pounds per caster level. Targeted against a crystalline creature (of any weight), shatter deals 1d6 points of sonic damage per caster level (maximum 10d6), ~~(vs Fortitude;~~ ==with== a ~~miss halves).~~ ==Fortitude save for half damage.==
+Alternatively, you can target shatter against a single solid ==nonmagical== object, regardless of composition, weighing up to 10 pounds per caster level. Targeted against a crystalline creature (of any weight), shatter deals 1d6 points of sonic damage per caster level (maximum 10d6), ~~(vs Fortitude;~~ ==with== a ~~miss halves).~~ ==Fortitude Defense for half damage.==

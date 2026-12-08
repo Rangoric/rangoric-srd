@@ -12,4 +12,4 @@ rangoric: "[[rangoric-srd/spells/Identify|Identify]]"
 - **Area**: cone-shaped emanation ~~(none)~~
 - **Duration**: 3 rounds/level (D) ~~Instantaneous~~
 
-~~The spell determines all magic properties of a single magic item, including how to activate those functions (if appropriate), and how many charges are left (if any).~~ ~~Identify does not function when used on an artifact.~~ This spell functions as _detect magic_, except that it gives you a +10 enhancement bonus on Spellcraft checks made to identify the properties and command words of magic items in your possession. This spell does not allow you to identify artifacts.
+~~The spell determines all magic properties of a single magic item, including how to activate those functions (if appropriate), and how many charges are left (if any).~~ ~~Identify does not function when used on an artifact.~~ This spell functions as _detect magic_, except that it gives you a +10 enhancement bonus on Mysticism checks made to identify the properties and command words of magic items in your possession. This spell does not allow you to identify artifacts.

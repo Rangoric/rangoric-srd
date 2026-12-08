@@ -17,13 +17,13 @@ The wall can be destroyed, color by color, in consecutive order, by ~~various ma
 | ~~Blue~~ | ~~5th~~ | ~~Stops divination and mental attacks. Turned to stone (vs Fortitude).~~ | ~~Magic missile~~ |
 | ~~Indigo~~ | ~~6th~~ | ~~Stops all spells. Become insane, as insanity spell (vs Will).~~ | ~~Daylight~~ |
 | ~~Violet~~ | ~~7th~~ | ~~Energy field destroys all objects and effects. (1) Creatures sent to another plane (vs Will).~~ | ~~Dispel magic~~ |
-| 1st | Red | Stops nonmagical ranged weapons. Deals 20 points of fire damage (Reflex half). | _Cone of cold_ |
-| 2nd | Orange | Stops magical ranged weapons.Deals 40 points of acid damage (Reflex half). | _Gust of wind_ |
-| 3rd | Yellow | Stops poisons, gases, and petrification.Deals 80 points of electricity damage (Reflex half). | _Disintegrate_ |
-| 4th | Green | Stops breath weapons.Poison (frequency: 1/rd. for 6 rd.; init. effect: death, sec. effect: 1 Con/rd.; cure 2 consecutive Fort saves). | _Passwall_ |
-| 5th | Blue | Stops divination and mental attacks.Turned to stone (Fortitude negates). | _Magic missile_ |
-| 6th | Indigo | Stops all spells.Will save or become insane (as _insanity_ spell). | _Daylight_ |
-| 7th | Violet | Energy field destroys all objects and effects.\*Creatures sent to another plane (Will negates). | _Dispel magic_ or _greater dispel magic_ |
+| 1st | Red | Stops nonmagical ranged weapons. Deals 20 points of fire damage (vs Reflex; a miss halves). | _Cone of cold_ |
+| 2nd | Orange | Stops magical ranged weapons.Deals 40 points of acid damage (vs Reflex; a miss halves). | _Gust of wind_ |
+| 3rd | Yellow | Stops poisons, gases, and petrification.Deals 80 points of electricity damage (vs Reflex; a miss halves). | _Disintegrate_ |
+| 4th | Green | Stops breath weapons.Poison (frequency: 1/rd. for 6 rd.; init. effect: death, sec. effect: 1 Con/rd.; cure 2 consecutive Fort defenses). | _Passwall_ |
+| 5th | Blue | Stops divination and mental attacks.Turned to stone (vs Fortitude). | _Magic missile_ |
+| 6th | Indigo | Stops all spells.Will Defense or become insane (as _insanity_ spell). | _Daylight_ |
+| 7th | Violet | Energy field destroys all objects and effects.\*Creatures sent to another plane (vs Will). | _Dispel magic_ or _greater dispel magic_ |
 | \* The violet effect makes the special effects of the other six colors redundant, but these six effects are included here because certain magic items can create prismatic effects one color at a time, and spell resistance might render some colors ineffective (see above). | | | |
 
 ~~1 _The violet effect makes the special effects of the other six colors redundant, but these six effects are included here because certain magic items can create prismatic effects one color at a time, and spell resistance might render some colors ineffective (see above)._~~ Prismatic Wall

@@ -7,7 +7,7 @@ rangoric: "[[rangoric-srd/spells/Gate|Gate]]"
 - **Components**: V, S, M ~~V, S, XP; see text~~
 - **Component text**: see text; ~~1,000 XP (only for the calling creatures function).~~
 
-The gate itself is a circular hoop or disk from 5 to 20 feet in diameter (caster's ~~choice),~~ ==choice)== oriented in the direction you desire when it comes into existence (typically vertical and facing you). …
+The gate itself is a circular hoop or disk from 5 to 20 feet in diameter (caster's choice) oriented in the direction you desire when it comes into existence (typically vertical and facing you). …
 
 … ~~This use of the spell has an XP cost (see below).~~ This use of the spell has a material cost of 10,000 gp in rare incense and offerings. This cost is in addition to any cost that must be paid to the called creatures.
 

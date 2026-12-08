@@ -12,4 +12,4 @@ rangoric: "[[rangoric-srd/spells/Iron Body|Iron Body]]"
 
 Your unarmed ~~attacks deal~~ ==attack deals== damage equal to a club sized for you (1d4 for Small characters or 1d6 for Medium characters), and you are considered armed when making unarmed attacks.
 
-Your weight increases by a factor of ~~ten,~~ ==10,== causing you to sink in water like a stone. However, you could survive the ~~crushing pressure and~~ lack of air at the bottom of the ocean-at least until the spell duration expires.
+… However, you could survive the ~~crushing pressure and~~ lack of air at the bottom of the ocean-at least until the spell duration expires.

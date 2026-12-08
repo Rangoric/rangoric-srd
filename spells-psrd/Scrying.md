@@ -6,7 +6,7 @@ rangoric: "[[rangoric-srd/spells/Scrying|Scrying]]"
 
 - **Component text**: a pool of water; a silver mirror worth 1,000 gp; ~~The eye of a hawk, an eagle, or a roc, plus nitric acid, copper, and zinc.~~
 
-~~You can see and hear some creature, which may be at any distance.~~ ~~The spell attacks the subject’s Will, and on a miss the scrying attempt simply fails.~~ ~~The subject’s Will Defense modifier depends on how well you know the subject and what sort of physical connection (if any) you have to that creature.~~ ~~Furthermore, if the subject is on another plane, it gets a +5 bonus to its Will Defense.~~ You can observe a creature at any distance. If the subject succeeds on a Will save, the spell fails. The difficulty of the save depends on how well your knowledge of the subject and what sort of physical connection (if any) you have to that creature. Furthermore, if the subject is on another plane, it gets a +5 bonus on its Will save.
+~~You can see and hear some creature, which may be at any distance.~~ ~~The spell attacks the subject’s Will, and on a miss the scrying attempt simply fails.~~ ~~The subject’s Will Defense modifier depends on how well you know the subject and what sort of physical connection (if any) you have to that creature.~~ ~~Furthermore, if the subject is on another plane, it gets a +5 bonus to its Will Defense.~~ You can observe a creature at any distance. If the subject succeeds on a Will Defense, the spell fails. The difficulty of the save depends on how well your knowledge of the subject and what sort of physical connection (if any) you have to that creature. Furthermore, if the subject is on another plane, it gets a +5 bonus on its Will Defense.
 
 | ~~Knowledge~~ | ~~Will Defense Modifier~~ |
 

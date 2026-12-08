@@ -9,7 +9,7 @@ rangoric: "[[rangoric-srd/spells/Contagion|Contagion]]"
 ~~Use the disease’s listed frequency and attack bonus to determine further effects; the attack bonus in the table is for those later attacks.~~
 The subject contracts one of the following diseases: blinding sickness, bubonic plague, cackle fever, filth fever, leprosy, mindfire, red ache, shakes, or slimy doom.
 The disease is contracted immediately (the onset period does not apply).
-Use the disease's listed frequency and save DC to determine further effects.
+Use the disease's listed frequency and attack bonus to determine further effects.
 …
 | ~~Disease~~ | ~~Attack~~ | ~~Frequency~~ | ~~Effect~~ |
 | ----------------------------------------------------------------------- | ------------------------- | --------- | -------------------------------------------- |

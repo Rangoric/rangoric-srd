@@ -8,8 +8,6 @@ rangoric: "[[rangoric-srd/spells/Summon Monster IV|Summon Monster IV]]"
 - **Component text**: a tiny bag and a small candle
 - **Effect**: one summoned creature ~~One or more summoned creatures, no two of which can be more than 30 ft. apart~~
 
-~~This spell functions like [[rangoric-srd/spells/Summon Monster I|summon monster I]], except that you can summon one creature from the 4th-level list, 1d3 creatures of the same kind from the 3rd-level list, or 1d4+1 creatures of the same kind from a lower-level list.~~ This spell functions like _summon monster I_ except that you can summon one creature from the 4th-level list, 1d3 creatures of the same kind from the 3rd-level list, or 1d4+1 creatures of the same kind from a lower-level list.
-
 | 1st Level                                                                                                                                                     |    Subtype    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----------: |
 | Dire rat\*                                                                                                                                                    |       —       |

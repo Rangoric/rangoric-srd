@@ -47,8 +47,8 @@ Depending on the spell, you must be of a minimum caster level and must expend a 
 | _Magic fang, greater_ | 11th | 7,500 gp |
 | _Reduce person_ | 9th | 2,500 gp |
 | _Resistance_ | 9th | 2,500 gp |
-| \*Telepathic bond\*\* | 13th | 12,500 gp |
-| \*Only bonds two creatures per casting of _permanency_. | | |
+| \*Telepathic bond\** | 13th | 12,500 gp |
+| \*Only bonds two creatures per casting of *permanency\*. | | |
 
 | ~~Spell~~ | ~~Minimum Caster Level~~ | ~~XP Cost~~ |
 | _Alarm_ | 9th | 2,500 gp |

@@ -16,4 +16,4 @@ Shadow walk can also be used to travel to other planes that border on the Plane 
 
 Any creatures touched by you when shadow walk is cast also make the transition to the borders of the Plane of ~~Shadows.~~ ==Shadow.==
 
-… ~~The spell attacks the Will of creatures unwilling to accompany you into the Plane of Shadows, and a miss negates the effect.~~ Creatures unwilling to accompany you into the Plane of Shadow receive a Will saving throw, negating the effect if successful.
+… ~~The spell attacks the Will of creatures unwilling to accompany you into the Plane of Shadows, and a miss negates the effect.~~ Creatures unwilling to accompany you into the Plane of Shadow receive a Will Defense, negating the effect if successful.

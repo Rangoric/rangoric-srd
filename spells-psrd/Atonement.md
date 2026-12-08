@@ -11,7 +11,7 @@ This spell removes the burden of ~~evil acts or~~ misdeeds from the subject. …
 
 … If a creature has had its alignment magically changed, atonement returns its alignment to its original status at no ~~cost in experience points.~~ ==additional cost.==
 
-… A ~~paladin~~ ==paladin, or other class,== who has lost her class features due to ~~committing an evil act~~ ==violating the alignment restrictions of her class== may have her ~~paladinhood~~ ==class features== restored ~~to her~~ by this spell.
+… A paladin, ==or other class,== who has lost her class features due to ~~committing an evil act~~ ==violating the alignment restrictions of her class== may have her ~~paladinhood~~ ==class features== restored ~~to her~~ by this spell.
 
 … ~~A cleric or druid who has lost the ability to cast spells by incurring the anger of his or her deity may regain that ability by seeking atonement from another cleric of the same deity or another druid.~~ ~~If the transgression was intentional, the casting cleric loses 500 XP for his intercession.~~ ~~If the transgression was unintentional, he does not lose XP.~~ A cleric or druid who has lost the ability to cast spells by incurring the anger of her deity may regain that ability by seeking _atonement_ from another cleric of the same deity or another druid. If the transgression was intentional, the casting cleric must expend 2,500 gp in rare incense and offerings for her god's intercession.
 
