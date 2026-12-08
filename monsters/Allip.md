@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+5"
 speed: "fly 30 ft. (perfect)"
 armor-class: "14 (+3 deflection, +1 Dex), touch 14, flat-footed 13"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Allip
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +5
 - **Speed**: fly 30 ft. (perfect)
 - **Armor Class**: 14 (+3 deflection, +1 Dex), touch 14, flat-footed 13

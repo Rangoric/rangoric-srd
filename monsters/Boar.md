@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+9 (18 hp)"
+hit-dice: "2d8+9 (25 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (+4 natural), touch 10, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Boar
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+9 (18 hp)
+- **Hit Dice**: 2d8+9 (25 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (+4 natural), touch 10, flat-footed 14

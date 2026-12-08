@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Air"]
-hit-dice: "10d10+50 (105 hp)"
+hit-dice: "10d10+50 (150 hp)"
 initiative: "+7"
 speed: "60 ft. (12 squares), fly 120 ft. (good)"
 armor-class: "23 (+3 Dex, +1 dodge, +10 natural, –1 size), touch 13, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Dragon Horse
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Air)
-- **Hit Dice**: 10d10+50 (105 hp)
+- **Hit Dice**: 10d10+50 (150 hp)
 - **Initiative**: +7
 - **Speed**: 60 ft. (12 squares), fly 120 ft. (good)
 - **Armor Class**: 23 (+3 Dex, +1 dodge, +10 natural, –1 size), touch 13, flat-footed 19

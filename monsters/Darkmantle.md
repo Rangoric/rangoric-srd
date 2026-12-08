@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "2d10+4 (15 hp)"
+hit-dice: "2d10+4 (24 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares), fly 30 ft. (poor)"
 armor-class: "15 (+2 Dex, +2 natural, +1 size), touch 13, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Darkmantle
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 2d10+4 (15 hp)
+- **Hit Dice**: 2d10+4 (24 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares), fly 30 ft. (poor)
 - **Armor Class**: 15 (+2 Dex, +2 natural, +1 size), touch 13, flat-footed 13

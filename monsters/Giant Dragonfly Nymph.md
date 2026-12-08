@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
 subtypes: ["Aquatic"]
-hit-dice: "5d8+10 (32 hp)"
+hit-dice: "5d8+10 (50 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 30 ft."
 armor-class: "15 (+1 Dex, +3 natural, +1 size), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Giant Dragonfly Nymph
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]] (Aquatic)
-- **Hit Dice**: 5d8+10 (32 hp)
+- **Hit Dice**: 5d8+10 (50 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 30 ft.
 - **Armor Class**: 15 (+1 Dex, +3 natural, +1 size), touch 12, flat-footed 14

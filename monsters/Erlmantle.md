@@ -4,7 +4,7 @@ section: "Monsters"
 aliases: ["Erlmantles"]
 size: "Small"
 creature-type: "Plant"
-hit-dice: "1d8+2 (6 hp)"
+hit-dice: "1d8+2 (10 hp)"
 initiative: "+0"
 speed: "15 ft. (3 squares), climb 8 ft."
 armor-class: "13 (+1 size, +2 natural), touch 11, flat-footed 13"
@@ -34,7 +34,7 @@ pi-review: 2026-11-12
 # Erlmantle
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 1d8+2 (6 hp)
+- **Hit Dice**: 1d8+2 (10 hp)
 - **Initiative**: +0
 - **Speed**: 15 ft. (3 squares), climb 8 ft.
 - **Armor Class**: 13 (+1 size, +2 natural), touch 11, flat-footed 13

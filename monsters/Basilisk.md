@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "7d10+14 (52 hp)"
+hit-dice: "7d10+14 (84 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (–1 Dex, +8 natural), touch 9, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Basilisk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 7d10+14 (52 hp)
+- **Hit Dice**: 7d10+14 (84 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (–1 Dex, +8 natural), touch 9, flat-footed 17

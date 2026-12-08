@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "6d8+24 (51 hp)"
+hit-dice: "6d8+24 (72 hp)"
 initiative: "+7"
 speed: "10 ft. (2 squares), fly 40 ft. (average)"
 armor-class: "19 (+3 Dex, +7 natural, –1 size), touch 12, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Cloaker
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 6d8+24 (51 hp)
+- **Hit Dice**: 6d8+24 (72 hp)
 - **Initiative**: +7
 - **Speed**: 10 ft. (2 squares), fly 40 ft. (average)
 - **Armor Class**: 19 (+3 Dex, +7 natural, –1 size), touch 12, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "6d8+24 (51 hp)"
+hit-dice: "6d8+24 (72 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "18 (+3 Dex, +5 natural), touch 13, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Albine
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 6d8+24 (51 hp)
+- **Hit Dice**: 6d8+24 (72 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 18 (+3 Dex, +5 natural), touch 13, flat-footed 15

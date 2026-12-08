@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Shapechanger"]
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+1 Dex, +1 dodge, +4 natural), touch 12, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Doppelganger
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Shapechanger)
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+1 Dex, +1 dodge, +4 natural), touch 12, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Undead"
-hit-dice: "15d8+75 (142 hp)"
+hit-dice: "15d8+75 (195 hp)"
 initiative: "+7"
 speed: "fly 30 ft. (perfect)"
 armor-class: "25 (+3 Dex, +1 dodge, +4 natural, +5 profane, +2 size), touch 21, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-16
 # Demilich
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 15d8+75 (142 hp)
+- **Hit Dice**: 15d8+75 (195 hp)
 - **Initiative**: +7
 - **Speed**: fly 30 ft. (perfect)
 - **Armor Class**: 25 (+3 Dex, +1 dodge, +4 natural, +5 profane, +2 size), touch 21, flat-footed 21

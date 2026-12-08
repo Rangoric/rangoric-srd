@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Magical Beast"
-hit-dice: "2d10+2 (13 hp)"
+hit-dice: "2d10+2 (22 hp)"
 initiative: "–2"
 speed: "20 ft. (4 squares)"
 armor-class: "12 (–2 Dex, +2 natural, +2 size), touch 10, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Carbuncle
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 2d10+2 (13 hp)
+- **Hit Dice**: 2d10+2 (22 hp)
 - **Initiative**: –2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 12 (–2 Dex, +2 natural, +2 size), touch 10, flat-footed 12

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "6d8+30 (57 hp)"
+hit-dice: "6d8+30 (78 hp)"
 initiative: "–3 (Int)"
 speed: "0 ft."
 armor-class: "11 (–5 Dex, +6 natural), touch 5, flat-footed 11"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Dream Cactus
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 6d8+30 (57 hp)
+- **Hit Dice**: 6d8+30 (78 hp)
 - **Initiative**: –3 (Int)
 - **Speed**: 0 ft.
 - **Armor Class**: 11 (–5 Dex, +6 natural), touch 5, flat-footed 11

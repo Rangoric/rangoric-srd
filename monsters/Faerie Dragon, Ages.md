@@ -77,17 +77,17 @@ The Challenge Rating given is for a wyrmling. For an older faerie dragon, add it
 | Age          | Hit Dice (hp) | Color         | AC          | Attack Bonus | Fort Defense | Ref Defense | Will Defense | Breath Weapon Attack | SR  |
 | ------------ | ------------- | ------------- | ----------- | ------------ | ------------ | ----------- | ------------ | -------------------- | --- |
 | Wyrmling     | 1d6/2 (2)     | Red           | 20 (+2 Dex) | -            | 14           | 13          | 14           | +3                   | 13  |
-| Very Young   | 1d6 (4)       | Red-orange    | 20 (+2 Dex) | +1           | 14           | 13          | 14           | +4                   | 14  |
-| Young        | 2d6 (6)       | Orange        | 20 (+2 Dex) | +2           | 15           | 14          | 15           | +5                   | 15  |
-| Juvenile     | 2d6+2 (8)     | Orange-yellow | 20 (+2 Dex) | +3           | 15           | 14          | 15           | +6                   | 16  |
-| Young Adult  | 3d6+1 (10)    | Yellow        | 21 (+3 Dex) | +4           | 16           | 15          | 16           | +7                   | 17  |
-| Adult        | 3d6+2 (12)    | Yellow-green  | 21 (+3 Dex) | +5           | 16           | 15          | 16           | +8                   | 18  |
-| Mature Adult | 4d6+2 (14)    | Green         | 21 (+3 Dex) | +6           | 17           | 16          | 17           | +9                   | 19  |
-| Old          | 5d6+1 (16)    | Blue-green    | 21 (+3 Dex) | +7           | 17           | 16          | 17           | +10                  | 20  |
-| Very Old     | 6d6 (18)      | Blue          | 21 (+3 Dex) | +8           | 17           | 17          | 18           | +11                  | 22  |
-| Ancient      | 6d6+2 (20)    | Blue-violet   | 22 (+4 Dex) | +9           | 18           | 17          | 18           | +12                  | 24  |
-| Wyrm         | 7d6+1 (22)    | Violet        | 22 (+4 Dex) | +10          | 18           | 18          | 19           | +13                  | 26  |
-| Great Wyrm   | 8d6 (24)      | Black         | 22 (+4 Dex) | +11          | 18           | 18          | 19           | +14                  | 28  |
+| Very Young   | 1d6 (6)       | Red-orange    | 20 (+2 Dex) | +1           | 14           | 13          | 14           | +4                   | 14  |
+| Young        | 2d6 (12)      | Orange        | 20 (+2 Dex) | +2           | 15           | 14          | 15           | +5                   | 15  |
+| Juvenile     | 2d6+2 (14)    | Orange-yellow | 20 (+2 Dex) | +3           | 15           | 14          | 15           | +6                   | 16  |
+| Young Adult  | 3d6+1 (19)    | Yellow        | 21 (+3 Dex) | +4           | 16           | 15          | 16           | +7                   | 17  |
+| Adult        | 3d6+2 (20)    | Yellow-green  | 21 (+3 Dex) | +5           | 16           | 15          | 16           | +8                   | 18  |
+| Mature Adult | 4d6+2 (26)    | Green         | 21 (+3 Dex) | +6           | 17           | 16          | 17           | +9                   | 19  |
+| Old          | 5d6+1 (31)    | Blue-green    | 21 (+3 Dex) | +7           | 17           | 16          | 17           | +10                  | 20  |
+| Very Old     | 6d6 (36)      | Blue          | 21 (+3 Dex) | +8           | 17           | 17          | 18           | +11                  | 22  |
+| Ancient      | 6d6+2 (38)    | Blue-violet   | 22 (+4 Dex) | +9           | 18           | 17          | 18           | +12                  | 24  |
+| Wyrm         | 7d6+1 (43)    | Violet        | 22 (+4 Dex) | +10          | 18           | 18          | 19           | +13                  | 26  |
+| Great Wyrm   | 8d6 (48)      | Black         | 22 (+4 Dex) | +11          | 18           | 18          | 19           | +14                  | 28  |
 
 ### Faerie Dragon Abilities by Age
 

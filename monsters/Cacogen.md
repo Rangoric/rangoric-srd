@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "4d12 (26 hp)"
+hit-dice: "4d12 (48 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "19 (+4 Dex, +2 natural, +2 leather armor, +1 buckler), touch 14, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Cacogen
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 4d12 (26 hp)
+- **Hit Dice**: 4d12 (48 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 19 (+4 Dex, +2 natural, +2 leather armor, +1 buckler), touch 14, flat-footed 15

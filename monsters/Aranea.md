@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
 subtypes: ["Shapechanger"]
-hit-dice: "5d10+10 (37 hp)"
+hit-dice: "5d10+10 (60 hp)"
 initiative: "+7"
 speed: "50 ft. (10 squares), climb 30 ft."
 armor-class: "20 (+4 armor, +3 Dex, +3 natural), touch 13, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Aranea
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Shapechanger)
-- **Hit Dice**: 5d10+10 (37 hp)
+- **Hit Dice**: 5d10+10 (60 hp)
 - **Initiative**: +7
 - **Speed**: 50 ft. (10 squares), climb 30 ft.
 - **Armor Class**: 20 (+4 armor, +3 Dex, +3 natural), touch 13, flat-footed 17

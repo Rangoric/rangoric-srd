@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Plant"
-hit-dice: "16d8+160 (232 hp)"
+hit-dice: "16d8+160 (288 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares)"
 armor-class: "37 (–2 size, –1 Dex, +20 natural, +4 deflection, +6 profane), touch 17, flat-footed 37"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Ebant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 16d8+160 (232 hp)
+- **Hit Dice**: 16d8+160 (288 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 37 (–2 size, –1 Dex, +20 natural, +4 deflection, +6 profane), touch 17, flat-footed 37

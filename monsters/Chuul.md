@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), swim 20 ft."
 armor-class: "22 (+3 Dex, +10 natural, –1 size), touch 12, flat-footed 19"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Chuul
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), swim 20 ft.
 - **Armor Class**: 22 (+3 Dex, +10 natural, –1 size), touch 12, flat-footed 19

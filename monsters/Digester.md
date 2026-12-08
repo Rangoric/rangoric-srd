@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+6"
 speed: "60 ft. (12 squares)"
 armor-class: "17 (+2 Dex, +5 natural), touch 12, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Digester
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +6
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 17 (+2 Dex, +5 natural), touch 12, flat-footed 15

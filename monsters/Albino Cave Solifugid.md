@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares), climb 30 ft."
 armor-class: "17 (+1 Dex, +6 natural), touch 11, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Albino Cave Solifugid
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares), climb 30 ft.
 - **Armor Class**: 17 (+1 Dex, +6 natural), touch 11, flat-footed 16

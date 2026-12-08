@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "9d8+36 (76 hp)"
+hit-dice: "9d8+36 (108 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "20 (+2 Dex, +1 dodge, +8 natural, –1 size), touch 12, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Drider
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 9d8+36 (76 hp)
+- **Hit Dice**: 9d8+36 (108 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 20 (+2 Dex, +1 dodge, +8 natural, –1 size), touch 12, flat-footed 17

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Plant"
-hit-dice: "7d8+21 (52 hp)"
+hit-dice: "7d8+21 (77 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares)"
 armor-class: "18 (+1 Dex, +7 natural), touch 11, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Basidirond
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 7d8+21 (52 hp)
+- **Hit Dice**: 7d8+21 (77 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 18 (+1 Dex, +7 natural), touch 11, flat-footed 17

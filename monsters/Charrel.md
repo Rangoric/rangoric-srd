@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "9d8+36 (76 hp)"
+hit-dice: "9d8+36 (108 hp)"
 initiative: "+9"
 speed: "40 ft. (8 squares)"
 armor-class: "22 (+5 Dex, +7 natural), touch 15, flat-footed 17"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Charrel
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 9d8+36 (76 hp)
+- **Hit Dice**: 9d8+36 (108 hp)
 - **Initiative**: +9
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 22 (+5 Dex, +7 natural), touch 15, flat-footed 17

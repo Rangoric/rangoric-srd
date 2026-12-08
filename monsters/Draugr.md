@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Water"]
-hit-dice: "3d8+6 (19 hp)"
+hit-dice: "3d8+6 (30 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), swim 30 ft."
 armor-class: "14 (+2 armor, +2 natural), touch 10, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Draugr
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Water)
-- **Hit Dice**: 3d8+6 (19 hp)
+- **Hit Dice**: 3d8+6 (30 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), swim 30 ft.
 - **Armor Class**: 14 (+2 armor, +2 natural), touch 10, flat-footed 14

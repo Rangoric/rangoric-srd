@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
-hit-dice: "5d10 (27 hp)"
+hit-dice: "5d10 (50 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), fly 60 ft. (poor)"
 armor-class: "15 (+3 Dex, +1 dodge, +1 size), touch 15, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Cockatrice
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 5d10 (27 hp)
+- **Hit Dice**: 5d10 (50 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), fly 60 ft. (poor)
 - **Armor Class**: 15 (+3 Dex, +1 dodge, +1 size), touch 15, flat-footed 11

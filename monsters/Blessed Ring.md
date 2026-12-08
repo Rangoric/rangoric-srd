@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Plant"
-hit-dice: "8d8+40 (76 hp)"
+hit-dice: "8d8+40 (104 hp)"
 initiative: "–5 (Int)"
 speed: "0 ft."
 armor-class: "14 (–1 size, –5 Dex, +10 natural), touch 4, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Blessed Ring
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 8d8+40 (76 hp)
+- **Hit Dice**: 8d8+40 (104 hp)
 - **Initiative**: –5 (Int)
 - **Speed**: 0 ft.
 - **Armor Class**: 14 (–1 size, –5 Dex, +10 natural), touch 4, flat-footed 14
@@ -66,7 +66,7 @@ The blessed ring is, however, something of a mixed blessing: 5 minutes after the
 
 The blessed ring does not enter combat directly, but if attacked in dome form, it sprays acid to defend itself. If attacked from the inside, it begins to digest the attacker.
 
-Anyone attempting to break through the dome must deal damage equal to one third of the dome's total hit points (25) in order to make room for a Medium creatures to pass through. As the dome heals 5 hit points per round, this is more difficult than it sounds.
+Anyone attempting to break through the dome must deal damage equal to one third of the dome's total hit points (34) in order to make room for a Medium creatures to pass through. As the dome heals 5 hit points per round, this is more difficult than it sounds.
 
 **Acid Spray (Ex)**: The blessed ring defends itself by spraying attackers with a 15-foot cone of acid as a standard action. The acid inflicts 3d10 points of damage; the blessed ring attacks each creature's Reflex at +9, dealing half damage on a miss. The attack bonus is Constitution-based.
 

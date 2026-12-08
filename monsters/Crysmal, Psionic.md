@@ -6,7 +6,7 @@ creature-type: "Elemental"
 subtypes:
   - "Earth"
   - "Psionic"
-hit-dice: "6d8+6 (33 hp)"
+hit-dice: "6d8+6 (54 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), burrow 20 ft."
 armor-class: "21 (+1 size, +2 Dex, +8 natural), touch 13, flat-footed 19"
@@ -38,7 +38,7 @@ pi-review: 2026-11-16
 # Crysmal, Psionic
 
 Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|Elemental]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^earth|Earth]], Psionic)     
-**Hit Dice:** 6d8+6 (33 hp)     
+**Hit Dice:** 6d8+6 (54 hp)     
 **Initiative:** +2     
 **Speed:** 30 ft. (6 squares), burrow 20 ft.     
 **Armor Class:** 21 (+1 size, +2 Dex, +8 natural), touch 13, flat-footed 19     

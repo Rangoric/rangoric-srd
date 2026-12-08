@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Incorporeal", "Native"]
-hit-dice: "16d10+64 (152 hp)"
+hit-dice: "16d10+64 (224 hp)"
 initiative: "+7"
 speed: "fly 60 ft. (perfect)"
 armor-class: "24 (+6 deflection, +7 Dex, +1 dodge), touch 24, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Aoandon
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Incorporeal, Native)
-- **Hit Dice**: 16d10+64 (152 hp)
+- **Hit Dice**: 16d10+64 (224 hp)
 - **Initiative**: +7
 - **Speed**: fly 60 ft. (perfect)
 - **Armor Class**: 24 (+6 deflection, +7 Dex, +1 dodge), touch 24, flat-footed 16

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Incorporeal"]
-hit-dice: "12d10+24 (90 hp)"
+hit-dice: "12d10+24 (144 hp)"
 initiative: "+4"
 speed: "fly 40 ft. (perfect)"
 armor-class: "20 (+5 deflection, +4 Dex, +1 dodge), touch 20, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Animate Dream
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Incorporeal)
-- **Hit Dice**: 12d10+24 (90 hp)
+- **Hit Dice**: 12d10+24 (144 hp)
 - **Initiative**: +4
 - **Speed**: fly 40 ft. (perfect)
 - **Armor Class**: 20 (+5 deflection, +4 Dex, +1 dodge), touch 20, flat-footed 15

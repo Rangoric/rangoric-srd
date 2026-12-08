@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "16d8+96 (168 hp)"
+hit-dice: "16d8+96 (224 hp)"
 initiative: "+2"
 speed: "50 ft. (10 squares), climb 30 ft."
 armor-class: "25 (+2 Dex, +15 natural, –2 size), touch 10, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Azruverda
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 16d8+96 (168 hp)
+- **Hit Dice**: 16d8+96 (224 hp)
 - **Initiative**: +2
 - **Speed**: 50 ft. (10 squares), climb 30 ft.
 - **Armor Class**: 25 (+2 Dex, +15 natural, –2 size), touch 10, flat-footed 23

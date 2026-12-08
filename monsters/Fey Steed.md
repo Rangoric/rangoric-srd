@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Fey"
-hit-dice: "4d6+20 (36 hp)"
+hit-dice: "4d6+20 (44 hp)"
 initiative: "+3"
 speed: "60 ft. (12 squares)"
 armor-class: "17 (–1 size, +3 Dex, +5 natural), touch 12, flat-footed 14"
@@ -34,7 +34,7 @@ pi-review: 2026-11-11
 # Fey Steed
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 4d6+20 (36 hp)
+- **Hit Dice**: 4d6+20 (44 hp)
 - **Initiative**: +3
 - **Speed**: 60 ft. (12 squares)
 - **Armor Class**: 17 (–1 size, +3 Dex, +5 natural), touch 12, flat-footed 14

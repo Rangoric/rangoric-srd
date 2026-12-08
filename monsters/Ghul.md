@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Shapechanger"]
-hit-dice: "6d8+24 (51 hp)"
+hit-dice: "6d8+24 (72 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "18 (+2 Dex, +6 natural), touch 12, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Ghul
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Shapechanger)
-- **Hit Dice**: 6d8+24 (51 hp)
+- **Hit Dice**: 6d8+24 (72 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 18 (+2 Dex, +6 natural), touch 12, flat-footed 16

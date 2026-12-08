@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Magical Beast"
 subtypes: ["Shapechanger"]
-hit-dice: "6d10 (33 hp)"
+hit-dice: "6d10 (60 hp)"
 initiative: "+8"
 speed: "40 ft. (8 squares)"
 armor-class: "15 (+1 size, +4 Dex), touch 15, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Fox Maiden
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Shapechanger)
-- **Hit Dice**: 6d10 (33 hp)
+- **Hit Dice**: 6d10 (60 hp)
 - **Initiative**: +8
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 15 (+1 size, +4 Dex), touch 15, flat-footed 11

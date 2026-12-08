@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "8d10+24 (68 hp)"
+hit-dice: "8d10+24 (104 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), swim 50 ft."
 armor-class: "19 (+3 Dex, +7 natural, –1 size), touch 12, flat-footed 16"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Ahuizotl
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 8d10+24 (68 hp)
+- **Hit Dice**: 8d10+24 (104 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), swim 50 ft.
 - **Armor Class**: 19 (+3 Dex, +7 natural, –1 size), touch 12, flat-footed 16

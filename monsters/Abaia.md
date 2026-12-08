@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "14d10+70 (147 hp)"
+hit-dice: "14d10+70 (210 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 80 ft."
 armor-class: "25 (+3 Dex, +14 natural, –2 size), touch 11, flat-footed 22"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Abaia
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 14d10+70 (147 hp)
+- **Hit Dice**: 14d10+70 (210 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 80 ft.
 - **Armor Class**: 25 (+3 Dex, +14 natural, –2 size), touch 11, flat-footed 22

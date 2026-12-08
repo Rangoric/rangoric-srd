@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
 subtypes: ["Shapechanger"]
-hit-dice: "5d8+20 (42 hp)"
+hit-dice: "5d8+20 (60 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares)"
 armor-class: "17 (+3 Dex, +4 natural), touch 13, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Faceless Stalker
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Shapechanger)
-- **Hit Dice**: 5d8+20 (42 hp)
+- **Hit Dice**: 5d8+20 (60 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 17 (+3 Dex, +4 natural), touch 13, flat-footed 14

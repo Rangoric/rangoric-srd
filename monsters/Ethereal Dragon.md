@@ -6,7 +6,7 @@ aliases:
 size: "Huge"
 creature-type: "Dragon"
 subtypes: ["Extraplanar"]
-hit-dice: "20d12+100 (230 hp)"
+hit-dice: "20d12+100 (340 hp)"
 initiative: "+2"
 speed: "60 ft. (12 squares), fly 150 ft. (average), swim 60 ft."
 armor-class: "30 (–2 size, +2 Dex, +20 natural), touch 10, flat-footed 28"
@@ -37,7 +37,7 @@ pi-review: 2026-12-05
 # Ethereal Dragon
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (adult) (Extraplanar)
-- **Hit Dice**: 20d12+100 (230 hp)
+- **Hit Dice**: 20d12+100 (340 hp)
 - **Initiative**: +2
 - **Speed**: 60 ft. (12 squares), fly 150 ft. (average), swim 60 ft.
 - **Armor Class**: 30 (–2 size, +2 Dex, +20 natural), touch 10, flat-footed 28

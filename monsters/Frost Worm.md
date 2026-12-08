@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Cold"]
-hit-dice: "16d10+80 (168 hp)"
+hit-dice: "16d10+80 (240 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), burrow 10 ft."
 armor-class: "27 (+3 Dex, +16 natural, –2 size), touch 11, flat-footed 24"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Frost Worm
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Cold)
-- **Hit Dice**: 16d10+80 (168 hp)
+- **Hit Dice**: 16d10+80 (240 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), burrow 10 ft.
 - **Armor Class**: 27 (+3 Dex, +16 natural, –2 size), touch 11, flat-footed 24

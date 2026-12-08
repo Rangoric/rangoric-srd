@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Giant"
-hit-dice: "6d8+15 (42 hp)"
+hit-dice: "6d8+15 (63 hp)"
 initiative: "–1"
 speed: "30 ft. in hide armor (6 squares); base speed 40 ft."
 armor-class: "17 (–1 size, –1 Dex, +6 natural, +3 hide armor), touch 8, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Boarclops
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant]]
-- **Hit Dice**: 6d8+15 (42 hp)
+- **Hit Dice**: 6d8+15 (63 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. in hide armor (6 squares); base speed 40 ft.
 - **Armor Class**: 17 (–1 size, –1 Dex, +6 natural, +3 hide armor), touch 8, flat-footed 17

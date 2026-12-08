@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Diminutive"
 creature-type: "Fey"
 subtypes: ["Aquatic"]
-hit-dice: "1d6+2 (5 hp)"
+hit-dice: "1d6+2 (8 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), swim 10 ft."
 armor-class: "15 (+1 Dex, +4 size), touch 15, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Alpluachra
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic)
-- **Hit Dice**: 1d6+2 (5 hp)
+- **Hit Dice**: 1d6+2 (8 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), swim 10 ft.
 - **Armor Class**: 15 (+1 Dex, +4 size), touch 15, flat-footed 14

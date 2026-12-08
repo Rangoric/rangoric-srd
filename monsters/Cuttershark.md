@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "10d8+50 (95 hp)"
+hit-dice: "10d8+50 (130 hp)"
 initiative: "+7"
 speed: "Swim 60 ft. (12 squares)"
 armor-class: "17 (–2 size, +3 Dex, +6 natural), touch 11, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Cuttershark
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 10d8+50 (95 hp)
+- **Hit Dice**: 10d8+50 (130 hp)
 - **Initiative**: +7
 - **Speed**: Swim 60 ft. (12 squares)
 - **Armor Class**: 17 (–2 size, +3 Dex, +6 natural), touch 11, flat-footed 14

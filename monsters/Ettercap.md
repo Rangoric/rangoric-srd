@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "15 (+3 Dex, +2 natural), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Ettercap
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 15 (+3 Dex, +2 natural), touch 13, flat-footed 12

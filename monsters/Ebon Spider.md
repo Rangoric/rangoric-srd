@@ -5,7 +5,7 @@ aliases:
   - "Spider, Ebon"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "14d10+42 (119 hp)"
+hit-dice: "14d10+42 (182 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), climb 20 ft."
 armor-class: "29 (–1 size, +6 Dex, +10 natural, +4 profane), touch 19, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-12-05
 # Ebon Spider
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 14d10+42 (119 hp)
+- **Hit Dice**: 14d10+42 (182 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), climb 20 ft.
 - **Armor Class**: 29 (–1 size, +6 Dex, +10 natural, +4 profane), touch 19, flat-footed 23

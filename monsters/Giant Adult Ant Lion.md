@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Vermin"
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "19 (+8 natural, +3 Dex, –2 size), touch 11, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Adult Ant Lion
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 19 (+8 natural, +3 Dex, –2 size), touch 11, flat-footed 16

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "7d8+28 (59 hp)"
+hit-dice: "7d8+28 (84 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), burrow 20 ft."
 armor-class: "17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Bandersnatch (Lurker)
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 7d8+28 (59 hp)
+- **Hit Dice**: 7d8+28 (84 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), burrow 20 ft.
 - **Armor Class**: 17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15

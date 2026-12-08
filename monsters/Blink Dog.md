@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
-hit-dice: "3d10+6 (22 hp)"
+hit-dice: "3d10+6 (36 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (+2 Dex, +2 natural), touch 12, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Blink Dog
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 3d10+6 (22 hp)
+- **Hit Dice**: 3d10+6 (36 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (+2 Dex, +2 natural), touch 12, flat-footed 12

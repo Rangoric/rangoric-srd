@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Vermin"
-hit-dice: "1d8+4 (8 hp)"
+hit-dice: "1d8+4 (12 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares), climb 30 ft., fly 40 ft. (poor)"
 armor-class: "14 (+1 Dex, +2 natural, +1 size), touch 12, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Giant Cockroach
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 1d8+4 (8 hp)
+- **Hit Dice**: 1d8+4 (12 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares), climb 30 ft., fly 40 ft. (poor)
 - **Armor Class**: 14 (+1 Dex, +2 natural, +1 size), touch 12, flat-footed 13

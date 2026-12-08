@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "4d8+11 (29 hp)"
+hit-dice: "4d8+11 (43 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), climb 30 ft."
 armor-class: "14 (–1 size, +2 Dex, +3 natural), touch 11, flat-footed 12"
@@ -33,7 +33,7 @@ pi-review: scanned 2026-10-15
 # Ape
 
 - Large Animal
-- **Hit Dice**: 4d8+11 (29 hp)
+- **Hit Dice**: 4d8+11 (43 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), climb 30 ft.
 - **Armor Class**: 14 (–1 size, +2 Dex, +3 natural), touch 11, flat-footed 12

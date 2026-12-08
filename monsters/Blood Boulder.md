@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "–1"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+1 size, –1 Dex, +10 natural), touch 10, flat-footed 20"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Blood Boulder
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: –1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+1 size, –1 Dex, +10 natural), touch 10, flat-footed 20

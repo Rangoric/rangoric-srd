@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+6 (15 hp)"
+hit-dice: "2d8+6 (22 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares)"
 armor-class: "13 (+3 Dex), touch 13, flat-footed 10"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Elk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+6 (15 hp)
+- **Hit Dice**: 2d8+6 (22 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 13 (+3 Dex), touch 13, flat-footed 10

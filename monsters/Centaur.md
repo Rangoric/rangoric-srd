@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "4d10+8 (30 hp)"
+hit-dice: "4d10+8 (48 hp)"
 initiative: "+6"
 speed: "50 ft. (10 squares) (35 ft. in armor)"
 armor-class: "20 (+6 armor, +2 Dex, +1 natural, +2 shield, –1 size), touch 11, flat-footed 18"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Centaur
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 4d10+8 (30 hp)
+- **Hit Dice**: 4d10+8 (48 hp)
 - **Initiative**: +6
 - **Speed**: 50 ft. (10 squares) (35 ft. in armor)
 - **Armor Class**: 20 (+6 armor, +2 Dex, +1 natural, +2 shield, –1 size), touch 11, flat-footed 18

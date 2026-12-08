@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Plant"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+0"
 speed: "5 ft. (1 square)"
 armor-class: "15 (+6 natural, –1 size), touch 9, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Assassin Vine
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 4d8+12 (30 hp)
+- **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: +0
 - **Speed**: 5 ft. (1 square)
 - **Armor Class**: 15 (+6 natural, –1 size), touch 9, flat-footed 15

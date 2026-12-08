@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Aberration"
-hit-dice: "2d8+2 (11 hp)"
+hit-dice: "2d8+2 (18 hp)"
 initiative: "+1"
 speed: "10 ft. (2 squares), climb 5 ft."
 armor-class: "16 (+1 Dex, +3 natural, +2 size), touch 13, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Executioner’s Hood
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 2d8+2 (11 hp)
+- **Hit Dice**: 2d8+2 (18 hp)
 - **Initiative**: +1
 - **Speed**: 10 ft. (2 squares), climb 5 ft.
 - **Armor Class**: 16 (+1 Dex, +3 natural, +2 size), touch 13, flat-footed 15

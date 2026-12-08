@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
 subtypes: ["Cold", "Shapechanger"]
-hit-dice: "18d10+90 (189 hp)"
+hit-dice: "18d10+90 (270 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), swim 60 ft."
 armor-class: "30 (+2 Dex, +1 dodge, +19 natural, –2 size), touch 11, flat-footed 27"
@@ -14,7 +14,7 @@ cmd: "43 (47 vs. trip)"
 attack: "Bite +27 melee (4d8+15/15–20 plus 4d6 cold and grab)"
 full-attack: "Bite +27 melee (4d8+15/15–20 plus 4d6 cold and grab)"
 space-reach: "15 ft./10 ft."
-special-attacks: "Savage bite, shore storming, swallow whole (2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 18 hp), spell-like abilities"
+special-attacks: "Savage bite, shore storming, swallow whole (2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 27 hp), spell-like abilities"
 special-qualities: "Darkvision 60 ft., low-light vision, scent, snow vision, change shape (orca; beast shape III), hold breath, snow walking, damage reduction 15/magic, immunity to cold, vulnerability to fire"
 defenses: "Fort 26, Ref 23, Will 20"
 abilities: "Str 31, Dex 15, Con 20, Int 4, Wis 15, Cha 6"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Akhlut
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Cold, Shapechanger)
-- **Hit Dice**: 18d10+90 (189 hp)
+- **Hit Dice**: 18d10+90 (270 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), swim 60 ft.
 - **Armor Class**: 30 (+2 Dex, +1 dodge, +19 natural, –2 size), touch 11, flat-footed 27
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +27 melee (4d8+15/15–20 plus 4d6 cold and [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +27 melee (4d8+15/15–20 plus 4d6 cold and [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Savage Bite (Akhlut)|Savage bite]], [[rangoric-srd/monsters/abilities/Shore Storming|shore storming]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 18 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Savage Bite (Akhlut)|Savage bite]], [[rangoric-srd/monsters/abilities/Shore Storming|shore storming]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 27 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Snow Vision|snow vision]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (orca; beast shape III), [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/abilities/Snow Walking|snow walking]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/magic, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, vulnerability to fire
 - **Defenses**: Fort 26, Ref 23, Will 20
 - **Abilities**: Str 31, Dex 15, Con 20, Int 4, Wis 15, Cha 6

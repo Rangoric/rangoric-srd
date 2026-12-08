@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+6"
 speed: "swim 60 ft."
 armor-class: "13 (+2 Dex, +1 natural), touch 12, flat-footed 11"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Gar
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +6
 - **Speed**: swim 60 ft.
 - **Armor Class**: 13 (+2 Dex, +1 natural), touch 12, flat-footed 11

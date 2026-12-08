@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "10d8+40 (85 hp)"
+hit-dice: "10d8+40 (120 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 90 ft. (good)"
 armor-class: "27 (+3 Dex, +14 natural), touch 13, flat-footed 24"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Forlorn
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 10d8+40 (85 hp)
+- **Hit Dice**: 10d8+40 (120 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 90 ft. (good)
 - **Armor Class**: 27 (+3 Dex, +14 natural), touch 13, flat-footed 24

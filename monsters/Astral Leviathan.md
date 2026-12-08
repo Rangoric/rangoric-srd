@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Outsider"
 subtypes: ["Extraplanar"]
-hit-dice: "20d10+200 (310 hp)"
+hit-dice: "20d10+200 (400 hp)"
 initiative: "+6"
 speed: "fly 90 ft. (average)"
 armor-class: "34 (+2 Dex, +30 natural, –8 size), touch 4, flat-footed 32"
@@ -14,7 +14,7 @@ cmd: "52 (54 vs. bull rush, can't be tripped)"
 attack: "Bite +24 melee (4d6+12/19–20 plus grab) or slam +24 melee (2d8+12) or tail slap +24 melee (4d6+6)"
 full-attack: "Bite +24 melee (4d6+12/19–20 plus grab) and 2 slams +24 melee (2d8+12) and tail slap +19 melee (4d6+6)"
 space-reach: "30 ft./30 ft."
-special-attacks: "Fast swallow, gulping tide, swallow whole (4d6+18 damage, AC 25, 31 hp), spell-like abilities"
+special-attacks: "Fast swallow, gulping tide, swallow whole (4d6+18 damage, AC 25, 40 hp), spell-like abilities"
 special-qualities: "Astral locating, blindsight 180 ft., darkvision 60 ft., low-light vision, regeneration 5 (acid and fire), telepathy 30 ft., damage reduction 10/adamantine, immunity to cold, resistance to electricity 30 and fire 30"
 defenses: "Fort 34, Ref 18, Will 26"
 abilities: "Str 35, Dex 14, Con 31, Int 6, Wis 15, Cha 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Astral Leviathan
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar)
-- **Hit Dice**: 20d10+200 (310 hp)
+- **Hit Dice**: 20d10+200 (400 hp)
 - **Initiative**: +6
 - **Speed**: fly 90 ft. (average)
 - **Armor Class**: 34 (+2 Dex, +30 natural, –8 size), touch 4, flat-footed 32
@@ -44,7 +44,7 @@ pi-review: 2026-11-24
 - **Attack**: Bite +24 melee (4d6+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or slam +24 melee (2d8+12) or tail slap +24 melee (4d6+6)
 - **Full Attack**: Bite +24 melee (4d6+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 slams +24 melee (2d8+12) and tail slap +19 melee (4d6+6)
 - **Space/Reach**: 30 ft./30 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Fast Swallow|Fast swallow]], [[rangoric-srd/monsters/abilities/Gulping Tide|gulping tide]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+18 damage, AC 25, 31 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Fast Swallow|Fast swallow]], [[rangoric-srd/monsters/abilities/Gulping Tide|gulping tide]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (4d6+18 damage, AC 25, 40 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Astral Locating|Astral locating]], [[rangoric-srd/monsters/abilities/Blindsight|blindsight]] 180 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid and fire), [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 30 ft., [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 30 and fire 30
 - **Defenses**: Fort 34, Ref 18, Will 26
 - **Abilities**: Str 35, Dex 14, Con 31, Int 6, Wis 15, Cha 14

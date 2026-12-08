@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "20d6+200 (270 hp)"
+hit-dice: "20d6+200 (320 hp)"
 initiative: "+7"
 speed: "70 ft. (14 squares), fly 90 ft. (good)"
 armor-class: "34 (+7 armor, +4 Dex, +1 dodge, +12 natural; +2 deflection vs. evil or law), touch 15, flat-footed 29"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Erlking
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 20d6+200 (270 hp)
+- **Hit Dice**: 20d6+200 (320 hp)
 - **Initiative**: +7
 - **Speed**: 70 ft. (14 squares), fly 90 ft. (good)
 - **Armor Class**: 34 (+7 armor, +4 Dex, +1 dodge, +12 natural; +2 deflection vs. evil or law), touch 15, flat-footed 29

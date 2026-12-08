@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Diminutive"
 creature-type: "Undead"
-hit-dice: "1d8+5 (9 hp)"
+hit-dice: "1d8+5 (13 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares), climb 40 ft."
 armor-class: "14 (+4 size), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Crawling Hand
 
 - Diminutive [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 1d8+5 (9 hp)
+- **Hit Dice**: 1d8+5 (13 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares), climb 40 ft.
 - **Armor Class**: 14 (+4 size), touch 14, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "7d8+14 (45 hp)"
+hit-dice: "7d8+14 (70 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares)"
 armor-class: "18 (+1 Dex, +3 dodge, +4 natural), touch 14, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Fachen
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 7d8+14 (45 hp)
+- **Hit Dice**: 7d8+14 (70 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 18 (+1 Dex, +3 dodge, +4 natural), touch 14, flat-footed 14

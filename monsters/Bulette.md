@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "8d10+40 (84 hp)"
+hit-dice: "8d10+40 (120 hp)"
 initiative: "+6"
 speed: "40 ft. (8 squares), burrow 20 ft."
 armor-class: "22 (+2 Dex, +12 natural, –2 size), touch 10, flat-footed 20"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Bulette
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 8d10+40 (84 hp)
+- **Hit Dice**: 8d10+40 (120 hp)
 - **Initiative**: +6
 - **Speed**: 40 ft. (8 squares), burrow 20 ft.
 - **Armor Class**: 22 (+2 Dex, +12 natural, –2 size), touch 10, flat-footed 20

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Humanoid"
 subtypes: ["Giant"]
-hit-dice: "14d8+98 (161 hp)"
+hit-dice: "14d8+98 (210 hp)"
 initiative: "+1"
 speed: "50 ft. (10 squares)"
 armor-class: "26 (+2 armor, +1 Dex, +15 natural, –2 size), touch 9, flat-footed 25"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Athach
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Giant)
-- **Hit Dice**: 14d8+98 (161 hp)
+- **Hit Dice**: 14d8+98 (210 hp)
 - **Initiative**: +1
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 26 (+2 armor, +1 Dex, +15 natural, –2 size), touch 9, flat-footed 25

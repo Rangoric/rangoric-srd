@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Undead"
-hit-dice: "6d8+18 (45 hp)"
+hit-dice: "6d8+18 (66 hp)"
 initiative: "+8"
 speed: "20 ft. (4 squares)"
 armor-class: "19 (+4 Dex, +1 dodge, +3 natural, +1 size), touch 16, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Attic Whisperer
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 6d8+18 (45 hp)
+- **Hit Dice**: 6d8+18 (66 hp)
 - **Initiative**: +8
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 19 (+4 Dex, +1 dodge, +3 natural, +1 size), touch 16, flat-footed 14

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Magical Beast"
-hit-dice: "23d10+184 (310 hp)"
+hit-dice: "23d10+184 (414 hp)"
 initiative: "+11"
 speed: "60 ft. (12 squares), climb 20 ft."
 armor-class: "33 (+7 Dex, +20 natural, –4 size), touch 13, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Bandersnatch
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 23d10+184 (310 hp)
+- **Hit Dice**: 23d10+184 (414 hp)
 - **Initiative**: +11
 - **Speed**: 60 ft. (12 squares), climb 20 ft.
 - **Armor Class**: 33 (+7 Dex, +20 natural, –4 size), touch 13, flat-footed 26

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "11d8+44 (93 hp)"
+hit-dice: "11d8+44 (132 hp)"
 initiative: "+3"
 speed: "50 ft. (10 squares)"
 armor-class: "28 (+4 armor, +3 Dex, +12 natural, –1 size), touch 12, flat-footed 25"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Commander's Warhorse
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 11d8+44 (93 hp)
+- **Hit Dice**: 11d8+44 (132 hp)
 - **Initiative**: +3
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 28 (+4 armor, +3 Dex, +12 natural, –1 size), touch 12, flat-footed 25

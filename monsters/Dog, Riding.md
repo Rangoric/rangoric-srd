@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Animal"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "13 (+2 Dex, +1 natural), touch 12, flat-footed 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Dog, Riding
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 13 (+2 Dex, +1 natural), touch 12, flat-footed 11

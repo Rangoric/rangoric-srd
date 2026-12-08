@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Humanoid"
 subtypes: ["Derro"]
-hit-dice: "3d8+12 (25 hp)"
+hit-dice: "3d8+12 (36 hp)"
 initiative: "+6"
 speed: "20 ft. (4 squares)"
 armor-class: "17 (+2 armor, +2 Dex, +2 natural, +1 size), touch 13, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-15
 # Derro
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Derro)
-- **Hit Dice**: 3d8+12 (25 hp)
+- **Hit Dice**: 3d8+12 (36 hp)
 - **Initiative**: +6
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 17 (+2 armor, +2 Dex, +2 natural, +1 size), touch 13, flat-footed 15

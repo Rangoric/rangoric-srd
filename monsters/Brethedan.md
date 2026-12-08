@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "7d8+35 (66 hp)"
+hit-dice: "7d8+35 (91 hp)"
 initiative: "+0"
 speed: "0 ft. (0 squares), fly 30 ft. (good)"
 armor-class: "17 (+8 natural, –1 size), touch 9, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Brethedan
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 7d8+35 (66 hp)
+- **Hit Dice**: 7d8+35 (91 hp)
 - **Initiative**: +0
 - **Speed**: 0 ft. (0 squares), fly 30 ft. (good)
 - **Armor Class**: 17 (+8 natural, –1 size), touch 9, flat-footed 17

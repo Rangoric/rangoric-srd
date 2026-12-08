@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Tiny"
 creature-type: "Animal"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+2"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (+2 Dex, +2 size), touch 14, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Fox
 
 - Tiny [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +2
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (+2 Dex, +2 size), touch 14, flat-footed 12

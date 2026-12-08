@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Animal"
-hit-dice: "11d8+44 (93 hp)"
+hit-dice: "11d8+44 (132 hp)"
 initiative: "+0"
 speed: "40 ft. (8 squares)"
 armor-class: "17 (+9 natural, –2 size), touch 8, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Elephant
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 11d8+44 (93 hp)
+- **Hit Dice**: 11d8+44 (132 hp)
 - **Initiative**: +0
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 17 (+9 natural, –2 size), touch 8, flat-footed 17

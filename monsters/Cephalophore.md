@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Construct"
-hit-dice: "12d10+30 (96 hp)"
+hit-dice: "12d10+30 (150 hp)"
 initiative: "+2"
 speed: "20 ft. (4 squares)"
 armor-class: "23 (+2 Dex, +12 natural, –1 size), touch 11, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Cephalophore
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 12d10+30 (96 hp)
+- **Hit Dice**: 12d10+30 (150 hp)
 - **Initiative**: +2
 - **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 23 (+2 Dex, +12 natural, –1 size), touch 11, flat-footed 21

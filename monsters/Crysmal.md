@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Small"
 creature-type: "Outsider"
 subtypes: ["Earth", "Elemental"]
-hit-dice: "4d10+4 (26 hp)"
+hit-dice: "4d10+4 (44 hp)"
 initiative: "+2"
 speed: "30 ft. (6 squares), burrow 20 ft."
 armor-class: "17 (+2 Dex, +4 natural, +1 size), touch 13, flat-footed 15"
@@ -36,7 +36,7 @@ pi-review: 2026-11-16
 # Crysmal
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Earth, Elemental)
-- **Hit Dice**: 4d10+4 (26 hp)
+- **Hit Dice**: 4d10+4 (44 hp)
 - **Initiative**: +2
 - **Speed**: 30 ft. (6 squares), burrow 20 ft.
 - **Armor Class**: 17 (+2 Dex, +4 natural, +1 size), touch 13, flat-footed 15

@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "9d10+27 (76 hp)"
+hit-dice: "9d10+27 (117 hp)"
 initiative: "+7"
 speed: "40 ft. (8 squares), fly 30 ft. (poor)"
 armor-class: "20 (+3 Dex, +8 natural, –1 size), touch 12, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Dragonne
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 9d10+27 (76 hp)
+- **Hit Dice**: 9d10+27 (117 hp)
 - **Initiative**: +7
 - **Speed**: 40 ft. (8 squares), fly 30 ft. (poor)
 - **Armor Class**: 20 (+3 Dex, +8 natural, –1 size), touch 12, flat-footed 17

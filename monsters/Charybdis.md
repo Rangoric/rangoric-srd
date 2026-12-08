@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Gargantuan"
 creature-type: "Aberration"
 subtypes: ["Aquatic"]
-hit-dice: "16d8+112 (184 hp)"
+hit-dice: "16d8+112 (240 hp)"
 initiative: "+3"
 speed: "20 ft. (4 squares), swim 50 ft."
 armor-class: "28 (–1 Dex, +23 natural, –4 size), touch 5, flat-footed 28"
@@ -14,7 +14,7 @@ cmd: "37 (can't be tripped)"
 attack: "Bite +20 melee (2d8+12/19–20 plus grab) or claw +20 melee (2d6+12)"
 full-attack: "Bite +20 melee (2d8+12/19–20 plus grab) and 2 claws +20 melee (2d6+12)"
 space-reach: "20 ft./20 ft."
-special-attacks: "Fast swallow, rending claws, swallow whole (6d6 bludgeoning damage plus 6d6 acid damage, AC 21, hp 18), vortex"
+special-attacks: "Fast swallow, rending claws, swallow whole (6d6 bludgeoning damage plus 6d6 acid damage, AC 21, hp 24), vortex"
 special-qualities: "Blindsight 60 ft., darkvision 120 ft., fast healing 10, immunity to acid, resistance to cold 20"
 defenses: "Fort 22, Ref 16, Will 24"
 abilities: "Str 34, Dex 9, Con 25, Int 4, Wis 19, Cha 6"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Charybdis
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]] (Aquatic)
-- **Hit Dice**: 16d8+112 (184 hp)
+- **Hit Dice**: 16d8+112 (240 hp)
 - **Initiative**: +3
 - **Speed**: 20 ft. (4 squares), swim 50 ft.
 - **Armor Class**: 28 (–1 Dex, +23 natural, –4 size), touch 5, flat-footed 28
@@ -44,7 +44,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +20 melee (2d8+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or claw +20 melee (2d6+12)
 - **Full Attack**: Bite +20 melee (2d8+12/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 claws +20 melee (2d6+12)
 - **Space/Reach**: 20 ft./20 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Fast Swallow|Fast swallow]], [[rangoric-srd/monsters/abilities/Rending Claws|rending claws]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 bludgeoning damage plus 6d6 acid damage, AC 21, hp 18), [[rangoric-srd/monsters/abilities/Vortex|vortex]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Fast Swallow|Fast swallow]], [[rangoric-srd/monsters/abilities/Rending Claws|rending claws]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 bludgeoning damage plus 6d6 acid damage, AC 21, hp 24), [[rangoric-srd/monsters/abilities/Vortex|vortex]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 20
 - **Defenses**: Fort 22, Ref 16, Will 24
 - **Abilities**: Str 34, Dex 9, Con 25, Int 4, Wis 19, Cha 6

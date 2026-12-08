@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Vermin"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), climb 20 ft."
 armor-class: "15 (+1 Dex, +4 natural), touch 11, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Cave Fisher
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vermin|Vermin]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), climb 20 ft.
 - **Armor Class**: 15 (+1 Dex, +4 natural), touch 11, flat-footed 14

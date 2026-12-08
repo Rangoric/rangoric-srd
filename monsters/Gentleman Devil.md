@@ -6,7 +6,7 @@ aliases:
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil", "Extraplanar", "Lawful"]
-hit-dice: "11d8+22 (71 hp)"
+hit-dice: "11d8+22 (110 hp)"
 initiative: "+11"
 speed: "40 ft. (8 squares)"
 armor-class: "32 (+7 Dex, +15 natural), touch 17, flat-footed 25"
@@ -37,7 +37,7 @@ pi-review: 2026-12-05
 # Gentleman Devil
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil, Extraplanar, Lawful)
-- **Hit Dice**: 11d8+22 (71 hp)
+- **Hit Dice**: 11d8+22 (110 hp)
 - **Initiative**: +11
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 32 (+7 Dex, +15 natural), touch 17, flat-footed 25

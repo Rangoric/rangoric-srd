@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
-hit-dice: "15d8+30 (97 hp)"
+hit-dice: "15d8+30 (150 hp)"
 initiative: "+10"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "24 (+6 Dex, +1 dodge, +7 natural), touch 17, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Baykok
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 15d8+30 (97 hp)
+- **Hit Dice**: 15d8+30 (150 hp)
 - **Initiative**: +10
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 24 (+6 Dex, +1 dodge, +7 natural), touch 17, flat-footed 17

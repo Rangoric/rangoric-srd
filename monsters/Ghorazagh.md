@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Aberration"
-hit-dice: "15d8+120 (187 hp)"
+hit-dice: "15d8+120 (240 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares), climb 40 ft., fly 40 ft. (perfect)"
 armor-class: "26 (+3 Dex, +14 natural, –1 size), touch 12, flat-footed 23"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Ghorazagh
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 15d8+120 (187 hp)
+- **Hit Dice**: 15d8+120 (240 hp)
 - **Initiative**: +3
 - **Speed**: 40 ft. (8 squares), climb 40 ft., fly 40 ft. (perfect)
 - **Armor Class**: 26 (+3 Dex, +14 natural, –1 size), touch 12, flat-footed 23

@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
 subtypes: ["Aquatic"]
-hit-dice: "9d6+19 (41 hp)"
+hit-dice: "9d6+19 (73 hp)"
 initiative: "+7"
 speed: "30 ft. (6 squares), swim 40 ft.; water walk"
 armor-class: "18 (+3 Dex, +1 dodge, +4 natural), touch 14, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Fossegrim
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Aquatic)
-- **Hit Dice**: 9d6+19 (41 hp)
+- **Hit Dice**: 9d6+19 (73 hp)
 - **Initiative**: +7
 - **Speed**: 30 ft. (6 squares), swim 40 ft.; water walk
 - **Armor Class**: 18 (+3 Dex, +1 dodge, +4 natural), touch 14, flat-footed 14

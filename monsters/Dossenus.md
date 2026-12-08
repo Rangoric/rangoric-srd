@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "2d8+4 (13 hp)"
+hit-dice: "2d8+4 (20 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), burrow 30 ft., climb 30 ft."
 armor-class: "12 (+1 natural, +1 size), touch 11, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Dossenus
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 2d8+4 (13 hp)
+- **Hit Dice**: 2d8+4 (20 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), burrow 30 ft., climb 30 ft.
 - **Armor Class**: 12 (+1 natural, +1 size), touch 11, flat-footed 12

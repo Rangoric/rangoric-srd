@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Fey"
-hit-dice: "2d6+2 (9 hp)"
+hit-dice: "2d6+2 (14 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "16 (+4 Dex, +2 leather armor), touch 14, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Deep Fey
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 2d6+2 (9 hp)
+- **Hit Dice**: 2d6+2 (14 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 16 (+4 Dex, +2 leather armor), touch 14, flat-footed 12

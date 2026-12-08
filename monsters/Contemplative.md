@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
-hit-dice: "4d10–4 (18 hp)"
+hit-dice: "4d10–4 (36 hp)"
 initiative: "+1"
 speed: "5 ft. (1 square), fly 30 ft. (perfect)"
 armor-class: "12 (+1 Dex, +1 dodge), touch 12, flat-footed 10"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Contemplative
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 4d10–4 (18 hp)
+- **Hit Dice**: 4d10–4 (36 hp)
 - **Initiative**: +1
 - **Speed**: 5 ft. (1 square), fly 30 ft. (perfect)
 - **Armor Class**: 12 (+1 Dex, +1 dodge), touch 12, flat-footed 10

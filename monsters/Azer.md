@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Extraplanar", "Fire"]
-hit-dice: "2d10+4 (15 hp)"
+hit-dice: "2d10+4 (24 hp)"
 initiative: "+1"
 speed: "30 ft. (6 squares) (20 ft. in armor)"
 armor-class: "18 (+5 armor, +1 Dex, +2 natural), touch 11, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Azer
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Extraplanar, Fire)
-- **Hit Dice**: 2d10+4 (15 hp)
+- **Hit Dice**: 2d10+4 (24 hp)
 - **Initiative**: +1
 - **Speed**: 30 ft. (6 squares) (20 ft. in armor)
 - **Armor Class**: 18 (+5 armor, +1 Dex, +2 natural), touch 11, flat-footed 17

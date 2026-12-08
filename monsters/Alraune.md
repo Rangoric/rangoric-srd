@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Plant"
-hit-dice: "19d8+114 (199 hp)"
+hit-dice: "19d8+114 (266 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Alraune
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^plant|Plant]]
-- **Hit Dice**: 19d8+114 (199 hp)
+- **Hit Dice**: 19d8+114 (266 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 27 (+1 Dex, +17 natural, –1 size), touch 10, flat-footed 26

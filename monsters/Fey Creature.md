@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Fey"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+3"
 speed: "30 ft. (6 squares), fly 45 ft. (good), swim 15 ft."
 armor-class: "15 (+3 Dex, +3 natural, –1 size), touch 12, flat-footed 12"
@@ -13,7 +13,7 @@ cmd: "19 (23 vs. trip)"
 attack: "Bite +4 melee (1d6+4 plus grab)"
 full-attack: "Bite +4 melee (1d6+4 plus grab)"
 space-reach: "10 ft./10 ft."
-special-attacks: "Swallow whole (1d4 bludgeoning damage, AC 11, 2 hp), spell-like abilities"
+special-attacks: "Swallow whole (1d4 bludgeoning damage, AC 11, 3 hp), spell-like abilities"
 special-qualities: "Low-light vision, scent, poison skin, vanish (3 rounds/day), damage reduction 5/cold iron, resistance to cold 10 and electricity 10"
 defenses: "Fort 16, Ref 18, Will 10"
 abilities: "Str 17, Dex 17, Con 16, Int 3, Wis 8, Cha 8"
@@ -35,7 +35,7 @@ pi-review: 2026-11-24
 # Fey Creature
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +3
 - **Speed**: 30 ft. (6 squares), fly 45 ft. (good), swim 15 ft.
 - **Armor Class**: 15 (+3 Dex, +3 natural, –1 size), touch 12, flat-footed 12
@@ -43,7 +43,7 @@ pi-review: 2026-11-24
 - **Attack**: Bite +4 melee (1d6+4 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +4 melee (1d6+4 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 10 ft./10 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d4 bludgeoning damage, AC 11, 2 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (1d4 bludgeoning damage, AC 11, 3 hp), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Poison Skin|poison skin]], [[rangoric-srd/monsters/Fey Creature#^vanish|vanish]] (3 rounds/day), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/cold iron, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10 and electricity 10
 - **Defenses**: Fort 16, Ref 18, Will 10
 - **Abilities**: Str 17, Dex 17, Con 16, Int 3, Wis 8, Cha 8

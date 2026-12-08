@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
 subtypes: ["Chaotic", "Evil", "Extraplanar"]
-hit-dice: "16d10+80 (168 hp)"
+hit-dice: "16d10+80 (240 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), climb 40 ft."
 armor-class: "25 (+4 Dex, +12 natural, –1 size), touch 13, flat-footed 21"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Baregara
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Chaotic, Evil, Extraplanar)
-- **Hit Dice**: 16d10+80 (168 hp)
+- **Hit Dice**: 16d10+80 (240 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), climb 40 ft.
 - **Armor Class**: 25 (+4 Dex, +12 natural, –1 size), touch 13, flat-footed 21

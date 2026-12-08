@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Animal"
-hit-dice: "3d8+9 (22 hp)"
+hit-dice: "3d8+9 (33 hp)"
 initiative: "+1"
 speed: "20 ft. (4 squares), swim 30 ft.; sprint"
 armor-class: "14 (+1 Dex, +4 natural, –1 size), touch 10, flat-footed 13"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Crocodile
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 3d8+9 (22 hp)
+- **Hit Dice**: 3d8+9 (33 hp)
 - **Initiative**: +1
 - **Speed**: 20 ft. (4 squares), swim 30 ft.; sprint
 - **Armor Class**: 14 (+1 Dex, +4 natural, –1 size), touch 10, flat-footed 13

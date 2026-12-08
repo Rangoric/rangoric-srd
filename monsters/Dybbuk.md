@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Undead"
 subtypes: ["Incorporeal"]
-hit-dice: "18d8+126 (207 hp)"
+hit-dice: "18d8+126 (270 hp)"
 initiative: "+15"
 speed: "fly 60 ft. (perfect)"
 armor-class: "28 (+7 deflection, +11 Dex), touch 28, flat-footed 17"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Dybbuk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Incorporeal)
-- **Hit Dice**: 18d8+126 (207 hp)
+- **Hit Dice**: 18d8+126 (270 hp)
 - **Initiative**: +15
 - **Speed**: fly 60 ft. (perfect)
 - **Armor Class**: 28 (+7 deflection, +11 Dex), touch 28, flat-footed 17

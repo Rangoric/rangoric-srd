@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Huge"
 creature-type: "Dragon"
 subtypes: ["Aquatic"]
-hit-dice: "12d12+48 (126 hp)"
+hit-dice: "12d12+48 (192 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "23 (+15 natural, –2 size), touch 8, flat-footed 23"
@@ -36,7 +36,7 @@ pi-review: 2026-11-17
 # Dragon Turtle
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]] (Aquatic)
-- **Hit Dice**: 12d12+48 (126 hp)
+- **Hit Dice**: 12d12+48 (192 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 23 (+15 natural, –2 size), touch 8, flat-footed 23

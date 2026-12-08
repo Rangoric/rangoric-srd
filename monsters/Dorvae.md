@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Outsider"
 subtypes: ["Evil"]
-hit-dice: "13d10+52 (123 hp)"
+hit-dice: "13d10+52 (182 hp)"
 initiative: "+5"
 speed: "30 ft. (6 squares), fly 60 ft. (good)"
 armor-class: "24 (+5 Dex, +1 dodge, +8 natural), touch 16, flat-footed 18"
@@ -36,7 +36,7 @@ pi-review: 2026-11-24
 # Dorvae
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] (Evil)
-- **Hit Dice**: 13d10+52 (123 hp)
+- **Hit Dice**: 13d10+52 (182 hp)
 - **Initiative**: +5
 - **Speed**: 30 ft. (6 squares), fly 60 ft. (good)
 - **Armor Class**: 24 (+5 Dex, +1 dodge, +8 natural), touch 16, flat-footed 18

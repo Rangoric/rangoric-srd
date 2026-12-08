@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Monstrous Humanoid"
 subtypes: ["Aquatic"]
-hit-dice: "6d10+12 (45 hp)"
+hit-dice: "6d10+12 (72 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), swim 40 ft., jet 200 ft."
 armor-class: "18 (+4 Dex, +4 natural), touch 14, flat-footed 14"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Cecaelia
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]] (Aquatic)
-- **Hit Dice**: 6d10+12 (45 hp)
+- **Hit Dice**: 6d10+12 (72 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), swim 40 ft., jet 200 ft.
 - **Armor Class**: 18 (+4 Dex, +4 natural), touch 14, flat-footed 14

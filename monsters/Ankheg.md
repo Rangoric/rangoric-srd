@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "3d10+12 (28 hp)"
+hit-dice: "3d10+12 (42 hp)"
 initiative: "+0"
 speed: "30 ft. (6 squares), burrow 20 ft."
 armor-class: "16 (+7 natural, –1 size), touch 9, flat-footed 16"
@@ -35,7 +35,7 @@ pi-review: 2026-11-15
 # Ankheg
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 3d10+12 (28 hp)
+- **Hit Dice**: 3d10+12 (42 hp)
 - **Initiative**: +0
 - **Speed**: 30 ft. (6 squares), burrow 20 ft.
 - **Armor Class**: 16 (+7 natural, –1 size), touch 9, flat-footed 16

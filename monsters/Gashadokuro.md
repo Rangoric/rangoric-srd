@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Undead"
-hit-dice: "19d8+95 (180 hp)"
+hit-dice: "19d8+95 (247 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares)"
 armor-class: "28 (+20 natural, –2 size), touch 8, flat-footed 28"
@@ -13,7 +13,7 @@ cmd: "36 (38 vs. bull rush)"
 attack: "Bite +22 melee (2d8+10 plus grab) or claw +23 melee (2d6+10/19–20)"
 full-attack: "Bite +22 melee (2d8+10 plus grab) and 2 claws +23 melee (2d6+10/19–20)"
 space-reach: "15 ft./15 ft."
-special-attacks: "Breath weapon (30-ft. cone, 12d6 bludgeoning damage, +14 vs Reflex; a miss halves, usable every 1d4 rounds), corpse consumption, swallow whole (6d6 bludgeoning damage, AC 20, 18 hp)"
+special-attacks: "Breath weapon (30-ft. cone, 12d6 bludgeoning damage, +14 vs Reflex; a miss halves, usable every 1d4 rounds), corpse consumption, swallow whole (6d6 bludgeoning damage, AC 20, 24 hp)"
 special-qualities: "Darkvision 60 ft., starvation (60 ft., +15 vs Fortitude), channel resistance +4, damage reduction 10/bludgeoning, undead traits"
 defenses: "Fort 21, Ref 16, Will 24"
 abilities: "Str 30, Dex 11, Con —, Int 6, Wis 17, Cha 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Gashadokuro
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 19d8+95 (180 hp)
+- **Hit Dice**: 19d8+95 (247 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares)
 - **Armor Class**: 28 (+20 natural, –2 size), touch 8, flat-footed 28
@@ -43,7 +43,7 @@ pi-review: 2026-11-23
 - **Attack**: Bite +22 melee (2d8+10 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or claw +23 melee (2d6+10/19–20)
 - **Full Attack**: Bite +22 melee (2d8+10 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 claws +23 melee (2d6+10/19–20)
 - **Space/Reach**: 15 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (30-ft. cone, 12d6 bludgeoning damage, +14 vs Reflex; a miss halves, usable every 1d4 rounds), [[rangoric-srd/monsters/abilities/Corpse Consumption|corpse consumption]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 bludgeoning damage, AC 20, 18 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Breath Weapon|Breath weapon]] (30-ft. cone, 12d6 bludgeoning damage, +14 vs Reflex; a miss halves, usable every 1d4 rounds), [[rangoric-srd/monsters/abilities/Corpse Consumption|corpse consumption]], [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (6d6 bludgeoning damage, AC 20, 24 hp)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., starvation (60 ft., +15 vs Fortitude), [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/bludgeoning, [[rangoric-srd/monsters/abilities/Undead Traits|undead traits]]
 - **Defenses**: Fort 21, Ref 16, Will 24
 - **Abilities**: Str 30, Dex 11, Con —, Int 6, Wis 17, Cha 21

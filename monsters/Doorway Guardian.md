@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Gargantuan"
 creature-type: "Fey (Incorporeal)"
-hit-dice: "24d6+48 (144 hp)"
+hit-dice: "24d6+48 (192 hp)"
 initiative: "+4"
 speed: "30 ft. (6 squares), fly 50 ft. (perfect), swim 30 ft."
 armor-class: "15 (–4 size, +4 Dex, +5 deflection), touch 15, flat-footed 11"
@@ -34,7 +34,7 @@ pi-review: 2026-11-11
 # Doorway Guardian
 
 - Gargantuan [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] (Incorporeal)
-- **Hit Dice**: 24d6+48 (144 hp)
+- **Hit Dice**: 24d6+48 (192 hp)
 - **Initiative**: +4
 - **Speed**: 30 ft. (6 squares), fly 50 ft. (perfect), swim 30 ft.
 - **Armor Class**: 15 (–4 size, +4 Dex, +5 deflection), touch 15, flat-footed 11

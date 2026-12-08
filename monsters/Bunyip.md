@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Medium"
 creature-type: "Magical Beast"
 subtypes: ["Aquatic"]
-hit-dice: "5d10+5 (32 hp)"
+hit-dice: "5d10+5 (55 hp)"
 initiative: "+3"
 speed: "10 ft. (2 squares), swim 50 ft."
 armor-class: "15 (+3 Dex, +2 natural), touch 13, flat-footed 12"
@@ -36,7 +36,7 @@ pi-review: 2026-11-22
 # Bunyip
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] (Aquatic)
-- **Hit Dice**: 5d10+5 (32 hp)
+- **Hit Dice**: 5d10+5 (55 hp)
 - **Initiative**: +3
 - **Speed**: 10 ft. (2 squares), swim 50 ft.
 - **Armor Class**: 15 (+3 Dex, +2 natural), touch 13, flat-footed 12

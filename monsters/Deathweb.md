@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Undead"
-hit-dice: "11d8+22 (71 hp)"
+hit-dice: "11d8+22 (110 hp)"
 initiative: "+6"
 speed: "30 ft. (6 squares), climb 20 ft."
 armor-class: "19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17"
@@ -35,7 +35,7 @@ pi-review: 2026-11-23
 # Deathweb
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 11d8+22 (71 hp)
+- **Hit Dice**: 11d8+22 (110 hp)
 - **Initiative**: +6
 - **Speed**: 30 ft. (6 squares), climb 20 ft.
 - **Armor Class**: 19 (+2 Dex, +8 natural, –1 size), touch 11, flat-footed 17

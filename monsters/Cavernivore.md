@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Magical Beast"
-hit-dice: "12d10+96 (162 hp)"
+hit-dice: "12d10+96 (216 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares), climb 10 ft."
 armor-class: "19 (–2 size, +1 Dex, +10 natural), touch 9, flat-footed 18"
@@ -34,7 +34,7 @@ pi-review: 2026-12-05
 # Cavernivore
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 12d10+96 (162 hp)
+- **Hit Dice**: 12d10+96 (216 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares), climb 10 ft.
 - **Armor Class**: 19 (–2 size, +1 Dex, +10 natural), touch 9, flat-footed 18

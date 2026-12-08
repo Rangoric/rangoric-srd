@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Monstrous Humanoid"
-hit-dice: "6d8+12 (39 hp)"
+hit-dice: "6d8+12 (60 hp)"
 initiative: "+8"
 speed: "30 ft. (6 squares), fly 70 ft. (average)"
 armor-class: "18 (–1 size, +4 Dex, +3 natural, +2 leather armor), touch 13, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Asherake
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 6d8+12 (39 hp)
+- **Hit Dice**: 6d8+12 (60 hp)
 - **Initiative**: +8
 - **Speed**: 30 ft. (6 squares), fly 70 ft. (average)
 - **Armor Class**: 18 (–1 size, +4 Dex, +3 natural, +2 leather armor), touch 13, flat-footed 14

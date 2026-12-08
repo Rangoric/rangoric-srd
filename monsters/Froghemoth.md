@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Huge"
 creature-type: "Aberration"
-hit-dice: "16d8+112 (184 hp)"
+hit-dice: "16d8+112 (240 hp)"
 initiative: "+5"
 speed: "20 ft. (4 squares), swim 30 ft."
 armor-class: "28 (+1 Dex, +19 natural, –2 size), touch 9, flat-footed 27"
@@ -13,7 +13,7 @@ cmd: "35"
 attack: "Bite +20 melee (2d6+10/19–20 plus grab) or tentacle +23 melee (1d8+5 plus grab) or tongue +18 melee (1d4+5 plus grab)"
 full-attack: "Bite +20 melee (2d6+10/19–20 plus grab) and 4 tentacles +18 melee (1d8+5 plus grab) and tongue +18 melee (1d4+5 plus grab)"
 space-reach: "15 ft./15 ft. (30 ft. with tongue)"
-special-attacks: "Constrict (tentacle, 1d6+10), swallow whole (3d6+10 damage, AC 19, hp 18)"
+special-attacks: "Constrict (tentacle, 1d6+10), swallow whole (3d6+10 damage, AC 19, hp 24)"
 special-qualities: "All-around vision, blindsight 30 ft., darkvision 60 ft., immunity to electricity (partial), resistance to fire 10, slowed by electricity"
 defenses: "Fort 22, Ref 18, Will 21"
 abilities: "Str 30, Dex 13, Con 24, Int 2, Wis 13, Cha 11"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Froghemoth
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 16d8+112 (184 hp)
+- **Hit Dice**: 16d8+112 (240 hp)
 - **Initiative**: +5
 - **Speed**: 20 ft. (4 squares), swim 30 ft.
 - **Armor Class**: 28 (+1 Dex, +19 natural, –2 size), touch 9, flat-footed 27
@@ -43,7 +43,7 @@ pi-review: 2026-11-21
 - **Attack**: Bite +20 melee (2d6+10/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tentacle +23 melee (1d8+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or tongue +18 melee (1d4+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +20 melee (2d6+10/19–20 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 4 tentacles +18 melee (1d8+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and tongue +18 melee (1d4+5 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 15 ft./15 ft. (30 ft. with tongue)
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Constrict|Constrict]] (tentacle, 1d6+10), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (3d6+10 damage, AC 19, hp 18)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Constrict|Constrict]] (tentacle, 1d6+10), [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]] (3d6+10 damage, AC 19, hp 24)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/All-Around Vision|All-around vision]], [[rangoric-srd/monsters/abilities/Blindsight|blindsight]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to electricity (partial), [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 10, slowed by electricity
 - **Defenses**: Fort 22, Ref 18, Will 21
 - **Abilities**: Str 30, Dex 13, Con 24, Int 2, Wis 13, Cha 11

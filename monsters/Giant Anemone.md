@@ -6,7 +6,7 @@ aliases:
 size: "Huge"
 creature-type: "Animal"
 subtypes: ["Aquatic"]
-hit-dice: "12d8+63 (117 hp)"
+hit-dice: "12d8+63 (159 hp)"
 initiative: "+0"
 speed: "5 ft. (1 square), swim 5 ft."
 armor-class: "12 (–2 size, +4 natural), touch 8, flat-footed 12"
@@ -37,7 +37,7 @@ pi-review: 2026-12-05
 # Giant Anemone
 
 - Huge [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]] (Aquatic)
-- **Hit Dice**: 12d8+63 (117 hp)
+- **Hit Dice**: 12d8+63 (159 hp)
 - **Initiative**: +0
 - **Speed**: 5 ft. (1 square), swim 5 ft.
 - **Armor Class**: 12 (–2 size, +4 natural), touch 8, flat-footed 12

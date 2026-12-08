@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Undead"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+6"
 speed: "50 ft. (10 squares)"
 armor-class: "20 (+6 Dex, +3 natural, +1 size), touch 17, flat-footed 14"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Corpse Cat
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]]
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +6
 - **Speed**: 50 ft. (10 squares)
 - **Armor Class**: 20 (+6 Dex, +3 natural, +1 size), touch 17, flat-footed 14

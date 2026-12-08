@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Animal"
-hit-dice: "1d8+1 (5 hp)"
+hit-dice: "1d8+1 (9 hp)"
 initiative: "+2"
 speed: "10 ft. (2 squares), fly 80 ft. (average)"
 armor-class: "14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12"
@@ -35,7 +35,7 @@ pi-review: 2026-11-14
 # Eagle
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|Animal]]
-- **Hit Dice**: 1d8+1 (5 hp)
+- **Hit Dice**: 1d8+1 (9 hp)
 - **Initiative**: +2
 - **Speed**: 10 ft. (2 squares), fly 80 ft. (average)
 - **Armor Class**: 14 (+2 Dex, +1 natural, +1 size), touch 13, flat-footed 12

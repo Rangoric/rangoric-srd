@@ -4,7 +4,7 @@ section: "Monsters"
 size: "Colossal"
 creature-type: "Undead"
 subtypes: ["Aquatic"]
-hit-dice: "25d8+150 (262 hp)"
+hit-dice: "25d8+150 (350 hp)"
 initiative: "+4"
 speed: "15 ft. (3 squares), swim 60 ft."
 armor-class: "32 (+30 natural, –8 size), touch 2, flat-footed 32"
@@ -36,7 +36,7 @@ pi-review: 2026-11-23
 # Bakekujira
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|Undead]] (Aquatic)
-- **Hit Dice**: 25d8+150 (262 hp)
+- **Hit Dice**: 25d8+150 (350 hp)
 - **Initiative**: +4
 - **Speed**: 15 ft. (3 squares), swim 60 ft.
 - **Armor Class**: 32 (+30 natural, –8 size), touch 2, flat-footed 32

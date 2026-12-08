@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Dragon"
-hit-dice: "7d10+35 (73 hp)"
+hit-dice: "7d10+35 (105 hp)"
 initiative: "–1"
 speed: "20 ft. (4 squares), fly 40 ft. (average)"
 armor-class: "21 (–1 Dex, +12 natural), touch 9, flat-footed 21"
@@ -35,7 +35,7 @@ pi-review: 2026-11-21
 # Dracolisk
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|Dragon]]
-- **Hit Dice**: 7d10+35 (73 hp)
+- **Hit Dice**: 7d10+35 (105 hp)
 - **Initiative**: –1
 - **Speed**: 20 ft. (4 squares), fly 40 ft. (average)
 - **Armor Class**: 21 (–1 Dex, +12 natural), touch 9, flat-footed 21

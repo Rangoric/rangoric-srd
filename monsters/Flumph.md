@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Aberration"
-hit-dice: "2d8 (9 hp)"
+hit-dice: "2d8 (16 hp)"
 initiative: "+3"
 speed: "5 ft. (1 square), fly 20 ft. (perfect)"
 armor-class: "18 (+3 Dex, +4 natural, +1 size), touch 14, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Flumph
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]
-- **Hit Dice**: 2d8 (9 hp)
+- **Hit Dice**: 2d8 (16 hp)
 - **Initiative**: +3
 - **Speed**: 5 ft. (1 square), fly 20 ft. (perfect)
 - **Armor Class**: 18 (+3 Dex, +4 natural, +1 size), touch 14, flat-footed 15

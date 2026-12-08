@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Magical Beast"
-hit-dice: "14d10+84 (161 hp)"
+hit-dice: "14d10+84 (224 hp)"
 initiative: "–1"
 speed: "40 ft. (8 squares), swim 20 ft."
 armor-class: "27 (–1 Dex, +19 natural, –1 size), touch 8, flat-footed 27"
@@ -35,7 +35,7 @@ pi-review: 2026-11-22
 # Catoblepas
 
 - Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]]
-- **Hit Dice**: 14d10+84 (161 hp)
+- **Hit Dice**: 14d10+84 (224 hp)
 - **Initiative**: –1
 - **Speed**: 40 ft. (8 squares), swim 20 ft.
 - **Armor Class**: 27 (–1 Dex, +19 natural, –1 size), touch 8, flat-footed 27

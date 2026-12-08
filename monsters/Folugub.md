@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Medium"
 creature-type: "Aberration"
-hit-dice: "4d8+12 (30 hp)"
+hit-dice: "4d8+12 (44 hp)"
 initiative: "+3"
 speed: "40 ft. (8 squares)"
 armor-class: "18 (+3 Dex, +5 natural), touch 13, flatfooted 15"
@@ -35,7 +35,7 @@ pi-review: scanned 2026-10-15
 # Folugub
 
 Medium-Size [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aberration|Aberration]]     
-**Hit Dice:** 4d8+12 (30 hp)     
+**Hit Dice:** 4d8+12 (44 hp)     
 **Initiative:** +3     
 **Speed:** 40 ft. (8 squares)     
 **Armor Class:** 18 (+3 Dex, +5 natural), touch 13, flatfooted 15     

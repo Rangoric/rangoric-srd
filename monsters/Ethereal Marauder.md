@@ -5,7 +5,7 @@ size: "Medium"
 creature-type: "Magical Beast"
 subtypes:
   - "Extraplanar"
-hit-dice: "2d10 (11 hp)"
+hit-dice: "2d10 (20 hp)"
 initiative: "+5"
 speed: "40 ft. (8 squares)"
 armor-class: "14 (+1 Dex, +3 natural), touch 11, flat-footed 13"
@@ -37,7 +37,7 @@ pi-review: scanned 2026-10-15
 # Ethereal Marauder
 
 - Medium [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|Magical Beast]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 2d10 (11 hp)
+- **Hit Dice**: 2d10 (20 hp)
 - **Initiative**: +5
 - **Speed**: 40 ft. (8 squares)
 - **Armor Class**: 14 (+1 Dex, +3 natural), touch 11, flat-footed 13

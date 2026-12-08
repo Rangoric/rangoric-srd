@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Small"
 creature-type: "Monstrous Humanoid"
-hit-dice: "3d8+3 (16 hp)"
+hit-dice: "3d8+3 (27 hp)"
 initiative: "+4"
 speed: "20 ft. (4 squares), fly 40 ft. (average; gliding only)"
 armor-class: "19 (+1 size, +4 Dex, +4 natural), touch 15, flat-footed 15"
@@ -35,7 +35,7 @@ pi-review: 2026-12-05
 # Chromithian
 
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|Monstrous Humanoid]]
-- **Hit Dice**: 3d8+3 (16 hp)
+- **Hit Dice**: 3d8+3 (27 hp)
 - **Initiative**: +4
 - **Speed**: 20 ft. (4 squares), fly 40 ft. (average; gliding only)
 - **Armor Class**: 19 (+1 size, +4 Dex, +4 natural), touch 15, flat-footed 15
