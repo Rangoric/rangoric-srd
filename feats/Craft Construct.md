@@ -15,4 +15,4 @@ tags: [item-creation]
 
 A creature with this feat can repair constructs that have taken damage. In one day of work, the creature can repair up to 20 points of damage by expending 50 gp per point of damage repaired.
 
-A newly created construct has average hit points for its Hit Dice.
+A newly created construct has maximum hit points for its Hit Dice.

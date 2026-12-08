@@ -31,7 +31,7 @@ The size and type line continues with the creature’s type. Type determines how
 
 ###### Hit Dice
 
-This line gives the creature’s number and type of Hit Dice, and lists any bonus hit points. A parenthetical note gives the average hit points for a creature of the indicated number of Hit Dice. A creature’s Hit Dice total is also treated as its level for determining how spells affect the creature, its rate of natural healing, and its maximum ranks in a skill.
+This line gives the creature’s number and type of Hit Dice, and lists any bonus hit points. A parenthetical note gives the maximum hit points for a creature of the indicated number of Hit Dice. A creature’s Hit Dice total is also treated as its level for determining how spells affect the creature, its rate of natural healing, and its maximum ranks in a skill.
 
 ###### Initiative
 

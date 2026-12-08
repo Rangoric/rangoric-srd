@@ -236,7 +236,7 @@ Constitution represents your character’s health and stamina. A Constitution bo
 
 You apply your character’s Constitution modifier to:
 
-- Each roll of a Hit Die (though a penalty can never drop a result below 1—that is, a character always gains at least 1 hit point each time he or she advances in level).
+- Each Hit Die (though a penalty can never drop a result below 1—that is, a character always gains at least 1 hit point each time he or she advances in level).
 - Fortitude Defense, for resisting poison and similar threats.
 - [[rangoric-srd/rules/Concentration (Check)|Concentration checks]], which spellcasters make with their caster level plus their Constitution modifier.
 
