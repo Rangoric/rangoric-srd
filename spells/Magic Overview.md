@@ -181,9 +181,7 @@ A spell’s components are what you must do or possess to cast it. The Component
 
 **Focus (F)**: A focus component is a prop of some sort. Unlike a material component, a focus is not consumed when the spell is cast and can be reused. As with material components, the cost for a focus is negligible unless a price is given. Assume that focus components of negligible cost are in your spell component pouch.
 
-**Divine Focus (DF)**: A divine focus component is an item of spiritual significance. The divine focus for a cleric or a paladin is a holy symbol appropriate to the character’s faith.
-
-If the Components line includes F/DF or M/DF, the arcane version of the spell has a focus component or a material component (the abbreviation before the slash) and the divine version has a divine focus component (the abbreviation after the slash).
+**Divine Focus**: A divine spellcaster presents a divine focus whenever they cast a divine spell, so a spell’s Components line doesn’t list it. A divine spellcaster is one who casts divine spells, as a class’s Spells feature (or a creature’s Spells entry) says. A divine focus is an item of spiritual significance. The divine focus for a cleric or a paladin is a holy symbol appropriate to the character’s faith. A divine spellcaster’s divine focus stands in for any material component or focus that has no listed cost, and for any the spell marks as arcane. ^divine-focus
 
 **XP Cost (XP)**: Some powerful spells entail an experience point cost to you. No spell can restore the XP lost in this manner. You cannot spend so much XP that you lose a level, so you cannot cast the spell unless you have enough XP to spare. However, you may, on gaining enough XP to attain a new level, use those XP for casting a spell rather than keeping them and advancing a level. The XP are treated just like a material component—expended when you cast the spell, whether or not the casting succeeds. ^xp-cost
 

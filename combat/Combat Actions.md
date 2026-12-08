@@ -210,7 +210,7 @@ To cast a spell with a somatic (S) component, you must gesture freely with at le
 
 A psychic spellcaster provides thought and emotion components instead of verbal and somatic ones, and can cast while pinned or paralyzed; see [[rangoric-srd/spells/Magic Overview#^psychic-components|Psychic Components]].
 
-To cast a spell with a material (M), focus (F), or divine focus (DF) component, you have to have the proper materials, as described by the spell. Unless these materials are elaborate preparing these materials is a free action. For material components and focuses whose costs are not listed, you can assume that you have them if you have your spell component pouch.
+To cast a spell with a material (M) or focus (F) component, you have to have the proper materials, as described by the spell. A divine spell also takes a [[rangoric-srd/spells/Magic Overview#^divine-focus|divine focus]]. Unless these materials are elaborate preparing these materials is a free action. For material components and focuses whose costs are not listed, you can assume that you have them if you have your spell component pouch.
 
 Some spells have an experience point (XP) component and entail an experience point cost to you; see [[rangoric-srd/spells/Magic Overview#^xp-cost|XP Cost]].
 
