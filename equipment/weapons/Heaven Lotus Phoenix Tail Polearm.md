@@ -26,7 +26,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end, melee"
+          - id: heaven-lotus-phoenix-tail-polearm-first-end-melee
+            name: "First end, melee"
             tags: [melee]
             die-count: 1
             die-sides: 8
@@ -35,7 +36,8 @@ cards:
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown"
+          - id: heaven-lotus-phoenix-tail-polearm-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 8
@@ -44,7 +46,8 @@ cards:
             damage-types: [piercing, slashing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end, melee"
+          - id: heaven-lotus-phoenix-tail-polearm-second-end-melee
+            name: "Second end, melee"
             tags: [melee]
             die-count: 1
             die-sides: 8

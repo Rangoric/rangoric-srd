@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: dwarven-urgrosh-first-end
+            name: "First end"
             die-count: 1
             die-sides: 8
             multiplier: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: dwarven-urgrosh-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 6
             multiplier: 3

@@ -23,13 +23,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: mere-club-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 4
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Piercing"
+          - id: mere-club-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 4
             damage-types: [piercing]

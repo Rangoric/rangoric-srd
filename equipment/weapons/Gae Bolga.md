@@ -25,7 +25,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: gae-bolga-melee
+            name: "Melee"
             tags: [melee]
             die-count: 1
             die-sides: 8
@@ -33,7 +34,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown"
+          - id: gae-bolga-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 8

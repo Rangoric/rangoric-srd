@@ -23,7 +23,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "One-handed"
+          - id: heavy-pick-one-handed
+            name: "One-handed"
             tags: [martial, one-handed]
             die-count: 1
             die-sides: 6
@@ -31,7 +32,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Two-handed"
+          - id: heavy-pick-two-handed
+            name: "Two-handed"
             tags: [martial, two-handed]
             die-count: 1
             die-sides: 6

@@ -23,14 +23,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Slashing"
+          - id: straightsword-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 6
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Piercing"
+          - id: straightsword-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 6
             threat: 2

@@ -27,14 +27,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: double-walking-stick-katana-first-end
+            name: "First end"
             die-count: 1
             die-sides: 6
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: double-walking-stick-katana-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 6
             threat: 2

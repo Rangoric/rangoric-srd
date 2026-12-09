@@ -29,7 +29,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Near"
+          - id: double-hackbut-near
+            name: "Near"
             die-count: 2
             die-sides: 12
             multiplier: 4
@@ -39,7 +40,8 @@ cards:
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-no-strength-damage
             defense: query-ac-touch
-          - name: "Far"
+          - id: double-hackbut-far
+            name: "Far"
             die-count: 2
             die-sides: 12
             multiplier: 4

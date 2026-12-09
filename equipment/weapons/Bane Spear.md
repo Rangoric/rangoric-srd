@@ -26,7 +26,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end, melee"
+          - id: bane-spear-first-end-melee
+            name: "First end, melee"
             tags: [melee]
             die-count: 1
             die-sides: 8
@@ -34,7 +35,8 @@ cards:
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown"
+          - id: bane-spear-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 8
@@ -43,7 +45,8 @@ cards:
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end, melee"
+          - id: bane-spear-second-end-melee
+            name: "Second end, melee"
             tags: [melee]
             die-count: 1
             die-sides: 8

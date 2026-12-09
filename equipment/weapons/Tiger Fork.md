@@ -26,14 +26,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: tiger-fork-melee
+            name: "Melee"
             tags: [melee]
             die-count: 1
             die-sides: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown"
+          - id: tiger-fork-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 10

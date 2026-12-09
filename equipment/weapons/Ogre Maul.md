@@ -24,7 +24,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: ogre-maul-bludgeoning
+            name: "Bludgeoning"
             die-count: 2
             die-sides: 8
             threat: 2
@@ -32,7 +33,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Piercing"
+          - id: ogre-maul-piercing
+            name: "Piercing"
             die-count: 2
             die-sides: 8
             threat: 2

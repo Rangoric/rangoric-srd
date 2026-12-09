@@ -24,14 +24,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: cestus-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 4
             threat: 2
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Piercing"
+          - id: cestus-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 4
             threat: 2

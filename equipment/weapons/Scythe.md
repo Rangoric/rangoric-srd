@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: scythe-piercing
+            name: "Piercing"
             die-count: 2
             die-sides: 4
             multiplier: 4
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: scythe-slashing
+            name: "Slashing"
             die-count: 2
             die-sides: 4
             multiplier: 4

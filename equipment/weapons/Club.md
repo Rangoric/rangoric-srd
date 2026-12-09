@@ -22,14 +22,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: club-melee
+            name: "Melee"
             tags: [melee]
             die-count: 1
             die-sides: 6
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Thrown"
+          - id: club-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 6

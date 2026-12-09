@@ -25,13 +25,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: chain-spear-first-end
+            name: "First end"
             die-count: 1
             die-sides: 6
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: chain-spear-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 6
             damage-types: [piercing, slashing]

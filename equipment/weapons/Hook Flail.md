@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: hook-flail-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 8
             threat: 2
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: hook-flail-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 8
             threat: 2

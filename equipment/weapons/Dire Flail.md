@@ -25,13 +25,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: dire-flail-first-end
+            name: "First end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: dire-flail-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]

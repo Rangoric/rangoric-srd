@@ -25,7 +25,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: tepoztopilli-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 10
             threat: 2
@@ -33,7 +34,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: tepoztopilli-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 10
             threat: 2

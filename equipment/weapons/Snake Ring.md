@@ -23,14 +23,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: snake-ring-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 4
             threat: 2
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Slashing"
+          - id: snake-ring-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 4
             threat: 2

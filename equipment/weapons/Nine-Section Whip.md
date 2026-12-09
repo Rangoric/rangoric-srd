@@ -24,7 +24,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "One-handed"
+          - id: nine-section-whip-one-handed
+            name: "One-handed"
             tags: [exotic, one-handed]
             die-count: 1
             die-sides: 8
@@ -32,7 +33,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Two-handed"
+          - id: nine-section-whip-two-handed
+            name: "Two-handed"
             tags: [exotic, two-handed]
             die-count: 1
             die-sides: 8

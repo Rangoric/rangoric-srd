@@ -25,7 +25,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: mother-and-son-hammer-first-end
+            name: "First end"
             die-count: 1
             die-sides: 8
             threat: 2
@@ -33,7 +34,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: mother-and-son-hammer-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 8
             threat: 2

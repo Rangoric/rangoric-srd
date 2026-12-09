@@ -53,10 +53,12 @@ cards:
     decks:
       - id: bonuses
         cards: # starting cards written inline
-          - on: Strength
+          - id: belt-of-physical-might-str-con-2-strength
+            on: Strength
             type: enhancement
             magnitude: 2
-          - on: Constitution
+          - id: belt-of-physical-might-str-con-2-constitution
+            on: Constitution
             type: enhancement
             magnitude: 2
 ```
@@ -64,7 +66,7 @@ cards:
 ## Rules
 
 - **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`); every other key holds one value. Only `tags`, `decks`, `effects`, `steps`, `prerequisites`, `scalars`, a deck's `cards`, a deck's `accepts`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, `count-cards-by-tags` and `count-subject-tags`, and `damage-types` and `for-tags` (on a card or an effect) may be lists. Items of `damage-types` and `for-tags` are words (text without spaces, not a number), and one word may be written without a list (`damage-types: fire`); anything else, such as `damage-types: bludgeoning or piercing`, is `unsupported_value` on a card and `bad_effects` on an effect.
-- **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. An inline starting card may leave it out and is then named after where it sits: `belt-of-physical-might-str-con-2/bonuses/1` (counting from 1).
+- **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. Every card needs one, inline starting cards too, so a saved character's ids don't move when a deck's cards are added to or reordered; an inline card without one is `missing_id`, and the card holding it is skipped. By convention, an inline card's id starts with its top card's: `belt-of-physical-might-str-con-2-strength`.
 - **`name`**: optional; defaults to the note's file name.
 - **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags: a name means the same thing on a card as on a note (a `feat` card is a feat).
 - **Tags match exactly**, case and spelling: `held` and `Held` are different tags.

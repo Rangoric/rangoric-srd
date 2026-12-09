@@ -25,7 +25,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: bec-de-corbin-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 10
             multiplier: 3
@@ -33,7 +34,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Piercing"
+          - id: bec-de-corbin-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 10
             multiplier: 3

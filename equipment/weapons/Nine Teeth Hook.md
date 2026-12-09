@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: nine-teeth-hook-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 6
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: nine-teeth-hook-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 6
             multiplier: 3

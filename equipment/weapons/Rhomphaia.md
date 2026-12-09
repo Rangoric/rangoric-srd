@@ -25,7 +25,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: rhomphaia-piercing
+            name: "Piercing"
             die-count: 2
             die-sides: 4
             multiplier: 3
@@ -33,7 +34,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: rhomphaia-slashing
+            name: "Slashing"
             die-count: 2
             die-sides: 4
             multiplier: 3

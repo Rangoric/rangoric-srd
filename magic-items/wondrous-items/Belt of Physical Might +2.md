@@ -21,10 +21,12 @@ cards:
       - id: bonuses
         name: "Bonuses"
         cards:
-          - on: Strength
+          - id: belt-of-physical-might-str-con-2-strength
+            on: Strength
             type: enhancement
             magnitude: 2
-          - on: Constitution
+          - id: belt-of-physical-might-str-con-2-constitution
+            on: Constitution
             type: enhancement
             magnitude: 2
 ---
