@@ -12,10 +12,10 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Dexterity, +2 Constitution
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Hobgoblins can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Sneaky: +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- Sneaky: +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 Languages:
 
@@ -57,15 +57,15 @@ Fierce and militaristic, hobgoblins survive by conquest. The raw materials to fu
 
 **Society**: Hobgoblins live in militaristic tyrannies, each community under the absolute rule of a hobgoblin general. Every hobgoblin in a settlement receives military training, with those who excel serving in the army and the rest left to serve more menial roles. Those deemed unfit for military service have little social status, barely rating above favored slaves. Despite this, hobgoblin society is egalitarian after a fashion. Gender and birth offer no barrier to advancement, which is determined almost solely by each individual's personal merit. Hobgoblins eschew strong attachments, even to their young. Matings are matters of convenience, and are almost always limited to hobgoblins of equal rank. Any resulting baby is taken from its mother and forcibly weaned after 3 weeks of age. Young mature quickly—most take no more than 6 months to learn to talk and care for themselves. Hobgoblins' childhoods last a scant 14 years, a mirthless span filled with brutal training in the art of war.
 
-**Relations**: Hobgoblins view other races as nothing more than tools—implements to be enslaved, cowed, and put to work. Without slaves, hobgoblin society would collapse, so reliant is it on stolen labor. An injured, sickly, or defiant slave is like a broken tool, useless waste to be tossed out with the day's garbage. Not surprisingly, hobgoblin communities count no other races as their friends, and few as allies. Elves and dwarves earn special enmity, and are devilishly hard to break into proper slavery as both races hold blood feuds against goblinkind. Halflings and half-orcs make especially prized slaves—the former for their agile skills and the ease of breaking them to the collar, and the latter for their talent at thriving under the harshest of conditions. Hobgoblins have little love for the rest of goblinkind, though they typically treat goblinoid slaves better than they do other races.
+**Relations**: Hobgoblins view other ancestries as nothing more than tools—implements to be enslaved, cowed, and put to work. Without slaves, hobgoblin society would collapse, so reliant is it on stolen labor. An injured, sickly, or defiant slave is like a broken tool, useless waste to be tossed out with the day's garbage. Not surprisingly, hobgoblin communities count no other ancestries as their friends, and few as allies. Elves and dwarves earn special enmity, and are devilishly hard to break into proper slavery as both ancestries hold blood feuds against goblinkind. Halflings and half-orcs make especially prized slaves—the former for their agile skills and the ease of breaking them to the collar, and the latter for their talent at thriving under the harshest of conditions. Hobgoblins have little love for the rest of goblinkind, though they typically treat goblinoid slaves better than they do other ancestries.
 
 **Alignment and Religion**: Hobgoblin life is nothing if not ordered and hierarchical, and hobgoblins lean strongly toward the lawful alignments. While not innately evil, the callous and brutal training that fills the too-short childhood of hobgoblins leaves most embittered and full of hate. Hobgoblins of good alignment number the fewest, and almost exclusively consist of individuals raised in other cultures. More numerous but still rare are hobgoblins of chaotic bent, most often exiles cast out by the despots of their homelands. Religion, like most non-militaristic pursuits, matters little to the majority of hobgoblins. Most pay lip-service to one or more gods and occasionally make offerings to curry favor or turn aside ill fortune. Those hobgoblins who feel a stronger religious calling venerate fearsome, tyrannical gods and devils.
 
 **Adventurers**: Hobgoblin adventurers tend to be iconoclasts, loners who chafe under the strict hierarchy of military life. Others have fled or been exiled in disgrace for showing weakness or cowardice. Some harbor dreams of one day returning to the hobgoblin flock flush with wealth and tales of great deeds. A few serve farsighted hobgoblin generals, who send the most promising youths out into the world that they might someday return as mighty heroes for the hobgoblin cause. Hobgoblins lean toward martial classes, particularly [[rangoric-srd/classes/Cavalier|cavaliers]], [[rangoric-srd/classes/Fighter|fighters]], [[rangoric-srd/classes/Monk|monks]], and [[rangoric-srd/classes/Rogue|rogues]]. The arcane arts are distrusted in hobgoblin society and consequently their practitioners are rare, save for [[rangoric-srd/classes/Alchemist|alchemists]], who gain grudging praise and admiration for their pyrotechnic talents.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A hobgoblin can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A hobgoblin can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                        | Replaces     |
 | ---------------------------------------------------------------------------- | ------------ |
@@ -81,9 +81,9 @@ A hobgoblin can take any of these in place of the traits they replace (see [[ran
 
 ### Subtypes
 
-**Racial variants.** A variant's ability scores take the place of the hobgoblin's.
+**Ancestry variants.** A variant's ability scores take the place of the hobgoblin's.
 
-- **Fire Hobgoblin**: Fire hobgoblins revel in pain and the sensations of battle; their favorite arts are strategy and tactics. [[rangoric-srd/ancestries/ancestry-traits/Fire Ancestry Traits|Fire Race Traits]]. +2 Dexterity, +2 Constitution, +2 Intelligence, −2 Charisma. [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|Low-light vision]] in place of darkvision (torchlight is their preferred lighting). No sneaky (no racial bonus on Stealth checks).
+- **Fire Hobgoblin**: Fire hobgoblins revel in pain and the sensations of battle; their favorite arts are strategy and tactics. [[rangoric-srd/ancestries/ancestry-traits/Fire Ancestry Traits|Fire Ancestry Traits]]. +2 Dexterity, +2 Constitution, +2 Intelligence, −2 Charisma. [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|Low-light vision]] in place of darkvision (torchlight is their preferred lighting). No sneaky (no ancestry bonus on Stealth checks).
 
 ### Class Bonuses
 
@@ -91,9 +91,9 @@ A hobgoblin gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|c
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Hobgoblin]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                               | Class                                       |
 | --------------------------------------------------------------------------------------- | ------------------------------------------- |

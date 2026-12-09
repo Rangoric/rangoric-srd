@@ -11,6 +11,6 @@ tags: [racial-trait/other, racial-trait/standard]
 
 # Amphibious
 
-**Race**: [[rangoric-srd/ancestries/Undine|Undine]]. **Replaces**: spell-like ability.
+**Ancestry**: [[rangoric-srd/ancestries/Undine|Undine]]. **Replaces**: spell-like ability.
 
-Some undines are born with a permanent bond to water. Undines with this racial trait gain the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic subtype]] and [[rangoric-srd/monsters/abilities/Amphibious|amphibious]] special quality.
+Some undines are born with a permanent bond to water. Undines with this ancestry trait gain the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic subtype]] and [[rangoric-srd/monsters/abilities/Amphibious|amphibious]] special quality.

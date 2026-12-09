@@ -11,6 +11,6 @@ tags: [racial-trait/magical, racial-trait/standard]
 
 # Envoy
 
-**Race**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: elven magic.
+**Ancestry**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: elven magic.
 
-Elves often have trouble relating to neighbors of other races, especially those with much shorter lifespans. As a result, some are trained in minor magics that are particularly useful when dealing with non-elves. Elves with this racial trait and an Intelligence score of 11 or higher gain the following spell-like abilities once per day: _[[rangoric-srd/spells/Comprehend Languages|comprehend languages]]_, _[[rangoric-srd/spells/Detect Magic|detect magic]]_, _[[rangoric-srd/spells/Detect Poison|detect poison]]_, and _[[rangoric-srd/spells/Read Magic|read magic]]_. The caster level for these effects is equal to the elf's level.
+Elves often have trouble relating to neighbors of other ancestries, especially those with much shorter lifespans. As a result, some are trained in minor magics that are particularly useful when dealing with non-elves. Elves with this ancestry trait and an Intelligence score of 11 or higher gain the following spell-like abilities once per day: _[[rangoric-srd/spells/Comprehend Languages|comprehend languages]]_, _[[rangoric-srd/spells/Detect Magic|detect magic]]_, _[[rangoric-srd/spells/Detect Poison|detect poison]]_, and _[[rangoric-srd/spells/Read Magic|read magic]]_. The caster level for these effects is equal to the elf's level.

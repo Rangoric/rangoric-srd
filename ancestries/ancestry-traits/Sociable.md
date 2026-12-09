@@ -11,6 +11,6 @@ tags: [racial-trait/feat-skill, racial-trait/standard]
 
 # Sociable
 
-**Race**: [[rangoric-srd/ancestries/Half-Elf|Half-Elf]]. **Replaces**: adaptability.
+**Ancestry**: [[rangoric-srd/ancestries/Half-Elf|Half-Elf]]. **Replaces**: adaptability.
 
-Half-elves are skilled at charming others and recovering from faux pas. If half-elves with this racial trait attempt to change a creature's attitude with a [[rangoric-srd/skills/Persuasion|Persuasion]] check and fail by 5 or more, they can try to influence the creature a second time even if 24 hours have not passed.
+Half-elves are skilled at charming others and recovering from faux pas. If half-elves with this ancestry trait attempt to change a creature's attitude with a [[rangoric-srd/skills/Persuasion|Persuasion]] check and fail by 5 or more, they can try to influence the creature a second time even if 24 hours have not passed.

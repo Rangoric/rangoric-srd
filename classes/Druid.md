@@ -83,7 +83,7 @@ A druid prepares and casts spells the way a cleric does, though she cannot lose 
 
 **Orisons**: Druids can prepare a number of orisons, or 0-level spells, each day, as noted on Table: The Druid under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again. ^druid-orisons
 
-**Bonus Languages**: A druid’s bonus language options include Sylvan, the language of woodland creatures. This choice is in addition to the bonus languages available to the character because of her race. ^druid-bonus-languages
+**Bonus Languages**: A druid’s bonus language options include Sylvan, the language of woodland creatures. This choice is in addition to the bonus languages available to the character because of her ancestry. ^druid-bonus-languages
 
 A druid also knows Druidic, a secret language known only to druids, which she learns upon becoming a 1st-level druid. Druidic is a free language for a druid; that is, she knows it in addition to her regular allotment of languages and it doesn’t take up a language slot. Druids are forbidden to teach this language to nondruids. Druidic has its own alphabet.
 
@@ -137,7 +137,7 @@ At 12th level, a druid can also use wild shape to change into a Huge elemental o
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Druid]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The druid’s class bonuses, by race: ^druid-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The druid’s class bonuses, by ancestry: ^druid-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Druid]]
 

@@ -145,7 +145,7 @@ The social talents are below; each has its own note in [[rangoric-srd/class-opti
 
 **Vigilante Specialization (Ex)**: At 1st level, a vigilante must choose to be either an avenger or a stalker. ^vigilante-specialization
 
-An **avenger** gains a base attack bonus equal to his vigilante level instead of the medium base attack bonus in his Base Attack Bonus line. He adds this value to any other base attack bonus gained from other classes or racial Hit Dice as normal.
+An **avenger** gains a base attack bonus equal to his vigilante level instead of the medium base attack bonus in his Base Attack Bonus line. He adds this value to any other base attack bonus gained from other classes or ancestry Hit Dice as normal.
 
 A **stalker** gains an ability called **hidden strike**, which allows him to deal an extra 1d8 points of precision damage on melee attacks (or ranged attacks from within 30 feet) against foes who are unaware of his presence, who consider him an ally, or who are made [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] by [[rangoric-srd/classes/Vigilante#^vigilante-startling-appearance|startling appearance]]. This extra damage increases by 1d8 at 3rd level and every 2 vigilante levels thereafter. A stalker vigilante can also deal hidden strike damage to a target that he is flanking or that is denied its Dexterity bonus to AC, but in these cases, the damage dice are reduced to d4s. A stalker can deal hidden strike damage against targets with concealment (but not total concealment).
 

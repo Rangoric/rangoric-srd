@@ -169,7 +169,7 @@ Sometimes, breaking a kingdom into multiple pieces or joining with another kingd
 
 ### Declaring Independence
 
-Though many kingdoms break apart due to military, racial, or religious conflicts, you can divide up your kingdom amiably if all leaders agree. During the Event phase, follow these steps.
+Though many kingdoms break apart due to military, ancestry, or religious conflicts, you can divide up your kingdom amiably if all leaders agree. During the Event phase, follow these steps.
 
 **Step 1**: Decide how many kingdoms you'll make out of the old one.
 

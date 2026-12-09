@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 
 # Focus of the Fey
 
-One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige races]]; how enchantments of the flesh work, and what they cost, is there.
+One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige ancestries]]; how enchantments of the flesh work, and what they cost, is there.
 
 Those who undertake the Focus of the Fey yearn to use their minds and fey gifts to the utmost of their ability. They desire to truly understand the depth and breadth of what it means to be fey. As a result, they sharpen their awareness of both the limitations and the benefits of appearances and the assumptions that come from them. Focus of the Fey shares evolutionary steps with three other Foci—Focus of the Mind, Focus of the Fae-Sight, and Focus of the Fair and Foul (not in this SRD). These steps do not count against the normal development of a person’s path unless the character advances to the second step in a different Focus, at which point standard XP penalties apply.
 
@@ -24,7 +24,7 @@ Those who undertake the Focus of the Fey yearn to use their minds and fey gifts 
 **Cost:** 5,500 XP  
 **Minimum Level:** 6th  
 **Prerequisite:** None.  
-**Unavailable to:** GM specified races.
+**Unavailable to:** GM specified ancestries.
 
 **Details:** A centered creature has evolved a broader mind that allows him to understand life’s mysteries. He is able to guard his own thought processes from outside influences and opposing forces.
 
@@ -36,11 +36,11 @@ Those who undertake the Focus of the Fey yearn to use their minds and fey gifts 
 **Cost:** 6,000 XP  
 **Minimum Level:** 7th  
 **Prerequisite:** Centered.  
-**Unavailable to:** Non-centered races.
+**Unavailable to:** Non-centered ancestries.
 
 **Details:** A fair creature is one that has evolved in form and face to appear more beautiful, elegant, attractive, and desirable.
 
-**Game Effects:** Gain a +2 racial adjustment to Charisma. Gain a +4 competence bonus on all [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Persuasion|Persuasion]], and [[rangoric-srd/skills/Performance|Performance]] checks.
+**Game Effects:** Gain a +2 ancestry adjustment to Charisma. Gain a +4 competence bonus on all [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Persuasion|Persuasion]], and [[rangoric-srd/skills/Performance|Performance]] checks.
 
 ### Discerning Creature
 
@@ -48,11 +48,11 @@ Those who undertake the Focus of the Fey yearn to use their minds and fey gifts 
 **Cost:** 7,000 XP  
 **Minimum Level:** 7th  
 **Prerequisite:** Centered and Fair  
-**Unavailable to:** Non-centered and Non-fair races.
+**Unavailable to:** Non-centered and Non-fair ancestries.
 
 **Details:** A discerning creature has evolved a sharpened intellect allowing him to more easily see through illusions and resist enchantments.
 
-**Game Effects:** Gain +2 racial adjustment to Wisdom. Gain the feat [[rangoric-srd/feats/Iron Will|Iron Will]] and a +4 insight bonus to Will Defense versus illusions and enchantment effects. Gain a +4 insight bonus on all [[rangoric-srd/skills/Deception|Deception]] checks to pass secret messages and on all [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks.
+**Game Effects:** Gain +2 ancestry adjustment to Wisdom. Gain the feat [[rangoric-srd/feats/Iron Will|Iron Will]] and a +4 insight bonus to Will Defense versus illusions and enchantment effects. Gain a +4 insight bonus on all [[rangoric-srd/skills/Deception|Deception]] checks to pass secret messages and on all [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks.
 
 ### Fey Creature
 
@@ -60,7 +60,7 @@ Those who undertake the Focus of the Fey yearn to use their minds and fey gifts 
 **Cost:** 10,000 XP  
 **Minimum Level:** 10th  
 **Prerequisite:** Discerning.  
-**Unavailable to:** Non-discerning races.
+**Unavailable to:** Non-discerning ancestries.
 
 **Details:** A fey creature has evolved a more charismatic and commanding presence, and it has truly stepped over into a true fey nature.
 

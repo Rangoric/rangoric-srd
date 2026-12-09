@@ -11,7 +11,7 @@ pi-review: 2026-11-24
 
 **Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
 
-You are very slender for your race.
+You are very slender for your ancestry.
 
 **Benefit:** You gain a +1 bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks.
 

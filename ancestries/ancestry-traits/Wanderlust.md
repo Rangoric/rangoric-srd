@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Wanderlust
 
-**Race**: [[rangoric-srd/ancestries/Halfling|Halfling]]. **Replaces**: fearless and halfling luck.
+**Ancestry**: [[rangoric-srd/ancestries/Halfling|Halfling]]. **Replaces**: fearless and halfling luck.
 
-Halflings love travel and maps. Halflings with this racial trait receive a +2 bonus on [[rangoric-srd/skills/Nature|Nature]] and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. When casting spells or using abilities that provide or enhance movement, halflings treat their caster level as +1 higher than normal.
+Halflings love travel and maps. Halflings with this ancestry trait receive a +2 bonus on [[rangoric-srd/skills/Nature|Nature]] and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. When casting spells or using abilities that provide or enhance movement, halflings treat their caster level as +1 higher than normal.

@@ -11,7 +11,7 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ou
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Ifrits can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Energy Resistance: Ifrits have fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
@@ -52,21 +52,21 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 ### Description
 
-Humans whose ancestry includes beings of elemental fire such as efreet, ifrits are a passionate and fickle race. No ifrit is satisfied with a sedentary life; like a wildfire, ifrits must keep moving or burn away into nothingness. Ifrits not only adore flames, but personify multiple aspects of them as well, embodying both fire's dynamic, ever-changing energy and its destructive, pitiless nature.
+Humans whose ancestry includes beings of elemental fire such as efreet, ifrits are a passionate and fickle ancestry. No ifrit is satisfied with a sedentary life; like a wildfire, ifrits must keep moving or burn away into nothingness. Ifrits not only adore flames, but personify multiple aspects of them as well, embodying both fire's dynamic, ever-changing energy and its destructive, pitiless nature.
 
 **Physical Description**: Ifrits vary in appearance as widely as their elemental ancestors do. Most have pointy ears, red or mottled horns on the brow, and hair that flickers and waves as if it were aflame. Some possess skin the color of polished brass or have charcoal-hued scales covering their arms and legs. Ifrits favor revealing and ostentatious clothing in bright oranges and reds, preferably paired with gaudy jewelry.
 
 **Society**: Ifrits are most often born into human communities, and rarely form societies of their own. Those who grow up in a city are almost always imprisoned or driven off before they reach adulthood; most are simply too hot-headed and independent to fit into civilized society, and their predilection toward pyromania doesn't endear them to the local authorities. Those born into nomadic or tribal societies fare much better, since ifrits' instinctive urge to explore and conquer their surroundings can easily earn them a place among their tribe's leadership.
 
-**Relations**: Even the best-natured ifrits tend to view other individuals as tools to use as they see fit, and as such they get along best with races they can charm or browbeat into submission. Half-elves and gnomes often find themselves caught up in an ifrit's schemes, while halflings, half-orcs, and dwarves usually bridle at ifrits' controlling nature. Strangely, ifrits sometimes form incredibly close bonds with elves, whose calm, aloof nature seems to counterbalance an ifrit's impulsiveness. Most ifrits refuse to associate with sylphs, but are otherwise on peaceable terms with the other elemental-touched races.
+**Relations**: Even the best-natured ifrits tend to view other individuals as tools to use as they see fit, and as such they get along best with ancestries they can charm or browbeat into submission. Half-elves and gnomes often find themselves caught up in an ifrit's schemes, while halflings, half-orcs, and dwarves usually bridle at ifrits' controlling nature. Strangely, ifrits sometimes form incredibly close bonds with elves, whose calm, aloof nature seems to counterbalance an ifrit's impulsiveness. Most ifrits refuse to associate with sylphs, but are otherwise on peaceable terms with the other elemental-touched ancestries.
 
 **Alignment and Religion**: Ifrits are a dichotomous people—on one hand, fiercely independent, and on the other, imperious and demanding. They are often accused of being morally impoverished, but their troublemaking behavior is rarely motivated by true malice. Ifrits are usually lawful neutral or chaotic neutral, with a few falling into true neutrality. Most ifrits lack the mindset to follow a god's teachings, and resent the strictures placed on them by organized faith. When ifrits do take to worship (usually venerating a fire-related deity), they prove to be zealous and devoted followers.
 
 **Adventurers**: Ifrits adventure for the sheer thrill of it and for the chance to test their skill against worthy foes, but most of all they adventure in search of power. Once ifrits dedicate themselves to a task, they pursue it unflinchingly, never stopping to consider the dangers ahead of them. When this brashness finally catches up with them, ifrits often rely on sorcery or bardic magic to combat their resulting troubles.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-An ifrit can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+An ifrit can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                             | Replaces           |
 | --------------------------------------------------------------------------------- | ------------------ |
@@ -85,9 +85,9 @@ An ifrit gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|clas
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Ifrit]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                               | Class                                                   |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------- |

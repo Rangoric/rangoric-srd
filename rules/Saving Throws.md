@@ -77,7 +77,7 @@ Whoever makes the effect (a caster, a monster, a trap, a poison) rolls the attac
 **Attack Bonus**: An effect’s attack bonus is written “+n”.
 
 - A spell or power: its level + the caster’s casting ability modifier, plus anything that adds to it, such as Spell Focus ([[rangoric-srd/spells/Magic Overview#Defense|Magic Overview]]).
-- A monster’s special ability: 1/2 the creature’s racial Hit Dice + the ability modifier it is based on ([[rangoric-srd/monsters/Monsters#Special Attacks and Special Qualities|Monsters]]).
+- A monster’s special ability: 1/2 the creature’s ancestry Hit Dice + the ability modifier it is based on ([[rangoric-srd/monsters/Monsters#Special Attacks and Special Qualities|Monsters]]).
 - Anything else, such as a trap, a poison or an item: the bonus it gives.
 
 An effect still written with a save DC has an attack bonus of the DC − 10: DC 17 is +7.

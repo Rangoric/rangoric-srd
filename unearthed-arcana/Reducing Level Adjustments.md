@@ -7,16 +7,16 @@ pi-review: scanned 2026-10-15
 
 # Reducing Level Adjustments
 
-When a character with a level adjustment advances in experience, the level adjustment he started with becomes more and more of a burden. Eventually, the benefits of the creature type may come to be eclipsed by those of his class features, and the player may regret his choice of race. Under this variant system, the character can pay an XP cost at certain intervals to decrease the burden of his level adjustment. **Table:Reducing Level Adjustments**
+When a character with a level adjustment advances in experience, the level adjustment he started with becomes more and more of a burden. Eventually, the benefits of the creature type may come to be eclipsed by those of his class features, and the player may regret his choice of ancestry. Under this variant system, the character can pay an XP cost at certain intervals to decrease the burden of his level adjustment. **Table:Reducing Level Adjustments**
 
-| Starting LA | Number of Class Levels Necessary for LA Reduction (Not Including Racial HD) |
-| ----------- | --------------------------------------------------------------------------- |
-| 1           | 3                                                                           |
-| 2           | 6,9                                                                         |
-| 3           | 9, 15, 18                                                                   |
-| 4           | 12                                                                          |
-| 5           | 15                                                                          |
-| 6           | 18                                                                          |
+| Starting LA | Number of Class Levels Necessary for LA Reduction (Not Including Ancestry HD) |
+| ----------- | ----------------------------------------------------------------------------- |
+| 1           | 3                                                                             |
+| 2           | 6,9                                                                           |
+| 3           | 9, 15, 18                                                                     |
+| 4           | 12                                                                            |
+| 5           | 15                                                                            |
+| 6           | 18                                                                            |
 
 Once the total of a character's class levels (not including any Hit Dice from his creature type or his level adjustment) reaches three times his level adjustment, his level adjustment is eligible to be decreased by 1.
 

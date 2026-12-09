@@ -11,7 +11,7 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Strength, +4 Dexterity, +4 Wisdom
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Knük have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
 - Natural Armor: Knük have a +2 natural armor bonus.

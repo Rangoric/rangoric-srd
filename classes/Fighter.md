@@ -141,6 +141,6 @@ Beginning at 9th level, a fighter can choose an [[rangoric-srd/class-options/adv
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Fighter]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The fighter’s class bonuses, by race: ^fighter-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The fighter’s class bonuses, by ancestry: ^fighter-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Fighter]]

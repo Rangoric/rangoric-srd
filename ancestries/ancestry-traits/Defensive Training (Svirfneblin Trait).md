@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 
 # Defensive Training
 
-**Race**: [[rangoric-srd/ancestries/Svirfneblin|Svirfneblin]], as one of its standard traits.
+**Ancestry**: [[rangoric-srd/ancestries/Svirfneblin|Svirfneblin]], as one of its standard traits.
 
 Svirfneblin gain a +2 dodge bonus to Armor Class.
 

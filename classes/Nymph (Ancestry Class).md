@@ -15,15 +15,15 @@ pi-review: 2026-11-10
 
 ## Character Classes
 
-### Nymph (Racial Class)
+### Nymph (Ancestry Class)
 
-**Race**: only [[rangoric-srd/ancestries/Nymph|nymphs]] can take levels in this class. A nymph who takes it has level adjustment +1 (see the race).
+**Ancestry**: only [[rangoric-srd/ancestries/Nymph|nymphs]] can take levels in this class. A nymph who takes it has level adjustment +1 (see the ancestry).
 
-**Racial classes**: as a rule of thumb, any monster can be played as a PC if the appropriate level adjustment can be determined (see [[rangoric-srd/monsters/Monsters as Ancestries|Monsters as Races]]). That isn’t the only approach: a monster can also be broken down as if it were a class or prestige class, without the special abilities it gained through Hit Dice advancement, so that a character grows into the full monster level by level. The nymph racial class is built that way from the monster [[rangoric-srd/monsters/nymphs/Nymph|nymph]]. ^racial-class
+**Ancestry classes**: as a rule of thumb, any monster can be played as a PC if the appropriate level adjustment can be determined (see [[rangoric-srd/monsters/Monsters as Ancestries|Monsters as Ancestries]]). That isn’t the only approach: a monster can also be broken down as if it were a class or prestige class, without the special abilities it gained through Hit Dice advancement, so that a character grows into the full monster level by level. The nymph ancestry class is built that way from the monster [[rangoric-srd/monsters/nymphs/Nymph|nymph]]. ^racial-class
 
 ##### Game Rule Information
 
-**Table: The Nymph Racial Class**
+**Table: The Nymph Ancestry Class**
 
 | Level | Hit Dice | Special                                            | 0   | 1st | 2nd | 3rd | 4th | 5th | 6th |
 | ----- | -------- | -------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,11 +59,11 @@ pi-review: 2026-11-10
 
 **[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex and Will, poor Fortitude, only at levels that give a Hit Die (see the Hit Dice column).
 
-**Class Skills:** None are given for the racial class, so it has the skills of the monster [[rangoric-srd/monsters/nymphs/Nymph|nymph]]: [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Mysticism|Mysticism]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], [[rangoric-srd/skills/Stealth|Stealth]].
+**Class Skills:** None are given for the ancestry class, so it has the skills of the monster [[rangoric-srd/monsters/nymphs/Nymph|nymph]]: [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Mysticism|Mysticism]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], [[rangoric-srd/skills/Stealth|Stealth]].
 
 **Skill Points at Each Level:** 6 + Int modifier, as the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey type]].
 
-**Proficiencies:** None are given for the racial class.
+**Proficiencies:** None are given for the ancestry class.
 
 ###### Class Features
 
@@ -97,4 +97,4 @@ Based on the theory that what the monster entry describes is a “full-level” 
 
 With the exception of Unearthly Beauty, we have a complete nymph at 12<sup>th</sup> level. Compared to the known ECL for this monster (+12), we’re just about right.
 
-Advancing the Nymph Racial Class table further, we can increase the levels in Nymph just as we would in any other class, increasing access to spells, adding to the saving throw progression, and adding the rest of the Hit Dice specified in the “Advancement” of the creature.
+Advancing the Nymph Ancestry Class table further, we can increase the levels in Nymph just as we would in any other class, increasing access to spells, adding to the saving throw progression, and adding the rest of the Hit Dice specified in the “Advancement” of the creature.

@@ -11,12 +11,12 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Dexterity, +2 Charisma, -2 Strength
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Kitsune have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
 - Natural Weapon: In her natural form, a kitsune has a bite attack that deals 1d4 points of damage (see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural weapons]]).
-- Agile: +2 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks.
-- Change Shape (Su): A kitsune can assume the appearance of a specific single human form of the same sex. The kitsune always takes this specific form when she uses this ability. A kitsune in human form cannot use her bite attack, but gains a +10 racial bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks made to appear human. Changing shape is a standard action. This ability otherwise functions as _[[rangoric-srd/spells/Alter Self|alter self]]_, except that the kitsune does not adjust her ability scores and the form lasts 1 hour per character level.
+- Agile: +2 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks.
+- Change Shape (Su): A kitsune can assume the appearance of a specific single human form of the same sex. The kitsune always takes this specific form when she uses this ability. A kitsune in human form cannot use her bite attack, but gains a +10 ancestry bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks made to appear human. Changing shape is a standard action. This ability otherwise functions as _[[rangoric-srd/spells/Alter Self|alter self]]_, except that the kitsune does not adjust her ability scores and the form lasts 1 hour per character level.
 - Kitsune Magic: Kitsune add +1 to the attack bonus of enchantment spells that they cast. Kitsune with a Charisma score of 11 or higher gain the following spell-like ability: 3/day—_[[rangoric-srd/spells/Dancing Lights|dancing lights]]_ (caster level equal to the kitsune's character level).
 
 Languages:
@@ -55,9 +55,9 @@ Kitsune, or fox folk, are vulpine shapeshifters known for their love of both tri
 
 Quick-witted and nimble, kitsune make excellent [[rangoric-srd/classes/Bard|bards]] and [[rangoric-srd/classes/Rogue|rogues]]. It is not uncommon for one to pursue sorcery, while those few born with white fur and pale eyes usually become [[rangoric-srd/classes/Oracle|oracles]].
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A kitsune can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A kitsune can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                  | Replaces      |
 | ---------------------------------------------------------------------- | ------------- |
@@ -70,9 +70,9 @@ A kitsune gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|cla
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Kitsune]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                        | Class                                 |
 | ------------------------------------------------------------------------------------------------ | ------------------------------------- |

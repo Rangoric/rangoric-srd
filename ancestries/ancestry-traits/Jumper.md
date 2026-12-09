@@ -11,6 +11,6 @@ tags: [racial-trait/movement, racial-trait/standard]
 
 # Jumper
 
-**Race**: [[rangoric-srd/ancestries/Grippli|Grippli]]. **Replaces**: camouflage.
+**Ancestry**: [[rangoric-srd/ancestries/Grippli|Grippli]]. **Replaces**: camouflage.
 
 Gripplis with this trait are always considered to have a running start when making [[rangoric-srd/skills/Athletics|Athletics]] checks to [[rangoric-srd/skills/Athletics#Jumping|jump]].

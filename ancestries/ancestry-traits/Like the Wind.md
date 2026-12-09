@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Like the Wind
 
-**Race**: [[rangoric-srd/ancestries/Sylph|Sylph]]. **Replaces**: energy resistance.
+**Ancestry**: [[rangoric-srd/ancestries/Sylph|Sylph]]. **Replaces**: energy resistance.
 
-A sylph with this racial trait gains a +5 foot bonus to her base speed.
+A sylph with this ancestry trait gains a +5 foot bonus to her base speed.

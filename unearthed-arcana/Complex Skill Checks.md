@@ -113,7 +113,7 @@ Complex skill checks work well with the extended training times that some uses o
 | Performance     | 4 weeks | 15  | 4         |
 | Riding          | 3 weeks | 15  | 3         |
 
-Normal use of the [[rangoric-srd/skills/Animal Handling|Animal Handling]] skill does not lend itself to complex skill checks. A character performing a lengthy demonstration of difficult or trick riding, or competing in a race, might have to make a complex Animal Handling check to pull off the entire show or finish the race; one roll per round is probably appropriate.
+Normal use of the [[rangoric-srd/skills/Animal Handling|Animal Handling]] skill does not lend itself to complex skill checks. A character performing a lengthy demonstration of difficult or trick riding, or competing in a race, might have to make a complex Animal Handling check to pull off the entire show or finish the ancestry; one roll per round is probably appropriate.
 
 #### Appraise
 

@@ -12,14 +12,14 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 20ft
 Ability Scores: +2 Constitution, +2 Wisdom, -4 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Superior Darkvision: Duergar can see in the dark up to 120 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Light Sensitivity: Duergar have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
-- Duergar Immunities: Duergar are immune to paralysis, phantasms, and poison. They gain a +2 racial bonus on defenses against spells and spell-like abilities.
+- Duergar Immunities: Duergar are immune to paralysis, phantasms, and poison. They gain a +2 ancestry bonus on defenses against spells and spell-like abilities.
 - Stability: Duergar have the [[rangoric-srd/ancestries/Dwarf|dwarf]]'s [[rangoric-srd/ancestries/Dwarf#^stability|stability]].
 - Slow and Steady: A duergar's speed is never modified by armor or encumbrance.
-- Stealthy: +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- Stealthy: +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 - Spell-Like Abilities: Duergar can use _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_ and _[[rangoric-srd/spells/Invisibility|invisibility]]_ once each per day as spell-like abilities, affecting only themselves (caster level equal to the duergar's character level).
 
 Languages:
@@ -58,11 +58,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 ### Description
 
-Duergar dwell in subterranean caverns far from the touch of light. They detest all races living beneath the sun, but that hatred pales beside their loathing of their surface-dwarf cousins. Dwarves and duergar once were one race, but the dwarves left the deeps for their mountain strongholds. Duergar still consider themselves the only true dwarves, and the rightful heirs of all beneath the world's surface. In appearance, duergar resemble gray-skinned dwarves, bearded but bald, with cold, lightless eyes. They favor taking captives in battle over wanton slaughter, save for surface dwarves, who are slain without hesitation. Duergar view life as ceaseless toil ended only by death. Though few can be described as anything other than vile and cruel, duergar still value honor and rarely break their word.
+Duergar dwell in subterranean caverns far from the touch of light. They detest all ancestries living beneath the sun, but that hatred pales beside their loathing of their surface-dwarf cousins. Dwarves and duergar once were one ancestry, but the dwarves left the deeps for their mountain strongholds. Duergar still consider themselves the only true dwarves, and the rightful heirs of all beneath the world's surface. In appearance, duergar resemble gray-skinned dwarves, bearded but bald, with cold, lightless eyes. They favor taking captives in battle over wanton slaughter, save for surface dwarves, who are slain without hesitation. Duergar view life as ceaseless toil ended only by death. Though few can be described as anything other than vile and cruel, duergar still value honor and rarely break their word.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A duergar can take any of these in place of the traits they replace. The four marked "through Dwarf Traits" are the dwarf traits a duergar can take through its **Dwarf Traits** alternate trait: any that replaces stability, and any that replaces hardy, which a duergar takes by giving up duergar immunities instead (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A duergar can take any of these in place of the traits they replace. The four marked "through Dwarf Traits" are the dwarf traits a duergar can take through its **Dwarf Traits** alternate trait: any that replaces stability, and any that replaces hardy, which a duergar takes by giving up duergar immunities instead (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                                 | Replaces                                                 |
 | ------------------------------------------------------------------------------------- | -------------------------------------------------------- |
@@ -82,9 +82,9 @@ A duergar gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|cla
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Duergar]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                               | Class                               |
 | --------------------------------------------------------------------------------------- | ----------------------------------- |

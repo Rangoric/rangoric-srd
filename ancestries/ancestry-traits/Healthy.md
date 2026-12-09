@@ -11,6 +11,6 @@ tags: [racial-trait/defense, racial-trait/standard]
 
 # Healthy
 
-**Race**: [[rangoric-srd/ancestries/Svirfneblin|Svirfneblin]]. **Replaces**: fortunate.
+**Ancestry**: [[rangoric-srd/ancestries/Svirfneblin|Svirfneblin]]. **Replaces**: fortunate.
 
 Svirfneblin gain a +4 bonus on Fortitude Defense against disease and poison, including magical diseases.

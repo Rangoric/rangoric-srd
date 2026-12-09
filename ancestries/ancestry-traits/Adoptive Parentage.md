@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Adoptive Parentage
 
-**Race**: [[rangoric-srd/ancestries/Human|Human]]. **Replaces**: bonus feat.
+**Ancestry**: [[rangoric-srd/ancestries/Human|Human]]. **Replaces**: bonus feat.
 
-Humans are sometimes orphaned and adopted by other races. Choose one humanoid race without the human subtype. You start play with that race's languages and gain that race's weapon familiarity racial trait (if any). If the race does not have weapon familiarity, you gain either [[rangoric-srd/feats/Skill Focus|Skill Focus]] or [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] as a bonus feat that is appropriate for that race instead.
+Humans are sometimes orphaned and adopted by other ancestries. Choose one humanoid ancestry without the human subtype. You start play with that ancestry's languages and gain that ancestry's weapon familiarity ancestry trait (if any). If the ancestry does not have weapon familiarity, you gain either [[rangoric-srd/feats/Skill Focus|Skill Focus]] or [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] as a bonus feat that is appropriate for that ancestry instead.

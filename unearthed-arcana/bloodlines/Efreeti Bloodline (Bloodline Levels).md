@@ -9,7 +9,7 @@ pi-review: scanned 2026-10-15
 
 _A bloodline for [[rangoric-srd/unearthed-arcana/bloodlines/Bloodline Levels|bloodline levels]]._
 
-Characters with the bloodline of the [[rangoric-srd/monsters/genies/Efreeti|efreet]] are most likely descended from slaves of that terrible and powerful race. They typically have reddish skin and a cruel disposition, and may display tiny horns or bronze-colored eyes.
+Characters with the bloodline of the [[rangoric-srd/monsters/genies/Efreeti|efreet]] are most likely descended from slaves of that terrible and powerful ancestry. They typically have reddish skin and a cruel disposition, and may display tiny horns or bronze-colored eyes.
 
 **Efreeti Bloodline Traits**
 

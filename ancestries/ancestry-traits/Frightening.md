@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Frightening
 
-**Race**: [[rangoric-srd/ancestries/Strix|Strix]]. **Replaces**: nocturnal.
+**Ancestry**: [[rangoric-srd/ancestries/Strix|Strix]]. **Replaces**: nocturnal.
 
-The strix looks particularly menacing and use this to its advantage, gaining a +2 racial bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
+The strix looks particularly menacing and use this to its advantage, gaining a +2 ancestry bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.

@@ -7,7 +7,7 @@ pi-review: 2026-11-23
 
 # Young Characters
 
-Not all fantasy characters have the luxury of waiting until adulthood to begin their adventuring careers. The dangers of fantasy worlds don't discriminate between the ages of those they threaten. But though they're often underestimated, such youths are rarely the ready victims they're often treated as. By default, newly made characters are adults, their ages randomly assigned or at least influenced by the [[rangoric-srd/rules/Alignment and Description#Age|random starting ages]] of their race. However, should you wish to play a young prodigy getting an early start on her legend, the rules here detail how to bring such a character to life.
+Not all fantasy characters have the luxury of waiting until adulthood to begin their adventuring careers. The dangers of fantasy worlds don't discriminate between the ages of those they threaten. But though they're often underestimated, such youths are rarely the ready victims they're often treated as. By default, newly made characters are adults, their ages randomly assigned or at least influenced by the [[rangoric-srd/rules/Alignment and Description#Age|random starting ages]] of their ancestry. However, should you wish to play a young prodigy getting an early start on her legend, the rules here detail how to bring such a character to life.
 
 ## Creating Young Characters
 
@@ -27,7 +27,7 @@ Because character [[rangoric-srd/unearthed-arcana/Traits|traits]] represent your
 
 **Table: Random Young Starting Ages**
 
-| Race     | Youth<sup>1</sup> | Aristocrat, Commoner, Expert | Adept, Warrior | Adulthood<sup>2</sup> |
+| Ancestry | Youth<sup>1</sup> | Aristocrat, Commoner, Expert | Adept, Warrior | Adulthood<sup>2</sup> |
 | -------- | ----------------- | ---------------------------- | -------------- | --------------------- |
 | Human    | 8 years           | +1d6                         | +2d3           | 15 years              |
 | Dwarf    | 20 years          | +2d6                         | +4d4           | 40 years              |
@@ -44,7 +44,7 @@ Because character [[rangoric-srd/unearthed-arcana/Traits|traits]] represent your
 
 Unlike higher age categories, there are two common ways a young character might advance into adulthood.
 
-**Age**: The simplest way for a young character to reach adulthood is by aging into new age thresholds. This table includes the age when members of the core races reach adulthood. Once a character reaches that age, she loses the ability score adjustments related to youth and may retrain NPC classes. If you aren't playing one of the races from the core rules, find a race with the lifespan that most closely approximates that of your character's race and work with your GM to create reasonable age benchmarks for youth, adulthood, middle age, and beyond.
+**Age**: The simplest way for a young character to reach adulthood is by aging into new age thresholds. This table includes the age when members of the core ancestries reach adulthood. Once a character reaches that age, she loses the ability score adjustments related to youth and may retrain NPC classes. If you aren't playing one of the ancestries from the core rules, find an ancestry with the lifespan that most closely approximates that of your character's ancestry and work with your GM to create reasonable age benchmarks for youth, adulthood, middle age, and beyond.
 
 ### Reward
 

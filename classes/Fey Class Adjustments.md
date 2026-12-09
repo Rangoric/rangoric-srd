@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 
 # Fey Class Adjustments
 
-All classes are available to the fey races, and many choose to follow as many as three or four different dedications over the course of their extended lives.
+All classes are available to the fey ancestries, and many choose to follow as many as three or four different dedications over the course of their extended lives.
 
 Some fey discover that the magic of the fey realm unlocks passageways between arcane and divine magic and reveals a few arcane schools and divine domains unknown by mortal casters. As an optional rule, players with [[rangoric-srd/ancestries/PC Ancestries#^fey-characters|fey characters]] who want something slightly different from the core classes can take their characters down these alternate paths of class abilities. Since some of the techniques used by these spells are quite foreign to the caster, they sometimes must be learned at a higher level (as noted below).
 

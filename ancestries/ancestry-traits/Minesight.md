@@ -11,6 +11,6 @@ tags: [racial-trait/senses, racial-trait/standard]
 
 # Minesight
 
-**Race**: [[rangoric-srd/ancestries/Dwarf|Dwarf]]. **Replaces**: darkvision.
+**Ancestry**: [[rangoric-srd/ancestries/Dwarf|Dwarf]]. **Replaces**: darkvision.
 
-Dwarves with this racial trait increase the range of their [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to 90 feet; however, they are automatically [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] in bright light and take a –2 penalty on defenses against effects with the light descriptor.
+Dwarves with this ancestry trait increase the range of their [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to 90 feet; however, they are automatically [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] in bright light and take a –2 penalty on defenses against effects with the light descriptor.

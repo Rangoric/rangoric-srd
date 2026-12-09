@@ -9,7 +9,7 @@ pi-review: scanned 2026-10-15
 
 _A bloodline for [[rangoric-srd/unearthed-arcana/bloodlines/Bloodline Levels|bloodline levels]]._
 
-Though few sages put much stock in myths that humanoids and genies share a common ancestor, there is no denying that the races are very similar in form. Characters with a [[rangoric-srd/monsters/genies/Djinni|djinni]] bloodline are often haughty but display great guile.
+Though few sages put much stock in myths that humanoids and genies share a common ancestor, there is no denying that the ancestries are very similar in form. Characters with a [[rangoric-srd/monsters/genies/Djinni|djinni]] bloodline are often haughty but display great guile.
 
 **Djinni Bloodline Traits**
 

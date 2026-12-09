@@ -7,9 +7,9 @@ pi-review: 2026-11-24
 
 # Character Traits
 
-Character traits are abilities that are not tied to your character's race or class. They can enhance your character's skills, racial abilities, class abilities, or other statistics, enabling you to further customize him. At its core, a character trait is approximately equal in power to half a feat, so two character traits are roughly equivalent to a bonus feat. Yet a character trait isn't just another kind of power you can add on to your character—it's a way to quantify (and encourage) building a character background that fits into your campaign world. Think of character traits as “story seeds” for your background; after you pick your two traits, you'll have a point of inspiration from which to build your character's personality and history. Alternatively, if you've already got a background in your head or written down for your character, you can view picking his traits as a way to quantify that background, just as picking race and class and ability scores quantifies his other strengths and weaknesses.
+Character traits are abilities that are not tied to your character's ancestry or class. They can enhance your character's skills, ancestry abilities, class abilities, or other statistics, enabling you to further customize him. At its core, a character trait is approximately equal in power to half a feat, so two character traits are roughly equivalent to a bonus feat. Yet a character trait isn't just another kind of power you can add on to your character—it's a way to quantify (and encourage) building a character background that fits into your campaign world. Think of character traits as “story seeds” for your background; after you pick your two traits, you'll have a point of inspiration from which to build your character's personality and history. Alternatively, if you've already got a background in your head or written down for your character, you can view picking his traits as a way to quantify that background, just as picking ancestry and class and ability scores quantifies his other strengths and weaknesses.
 
-Many traits grant a new type of bonus: a “trait” bonus. Trait bonuses do not stack—they're intended to give player characters a slight edge, not a secret backdoor way to focus all of a character's traits on one type of bonus and thus gain an unseemly advantage. It's certainly possible, for example, that somewhere down the line, a “Courageous” trait might be on the list of dwarf race traits, but just because this trait is on both the dwarf race traits list and the basic combat traits list doesn't mean you're any more brave if you choose both versions than if you choose only one. ^trait-bonus
+Many traits grant a new type of bonus: a “trait” bonus. Trait bonuses do not stack—they're intended to give player characters a slight edge, not a secret backdoor way to focus all of a character's traits on one type of bonus and thus gain an unseemly advantage. It's certainly possible, for example, that somewhere down the line, a “Courageous” trait might be on the list of dwarf ancestral traits, but just because this trait is on both the dwarf ancestral traits list and the basic combat traits list doesn't mean you're any more brave if you choose both versions than if you choose only one. ^trait-bonus
 
 Character traits are only for player characters. If you want an NPC to have traits, that NPC must “buy” them with the [[rangoric-srd/feats/Additional Traits|Additional Traits]] feat. Player characters are special; they're the stars of the game, after all, and it makes sense that they have an advantage over the NPCs of the world in this way.
 
@@ -17,13 +17,13 @@ Character traits are only for player characters. If you want an NPC to have trai
 
 ## Types of Traits
 
-There are five types of character traits to choose from: basic (split among four categories: Combat, Faith, Magic, and Social), campaign, race, regional, and religion. Drawbacks, below, are traits in reverse.
+There are five types of character traits to choose from: basic (split among four categories: Combat, Faith, Magic, and Social), campaign, ancestry, regional, and religion. Drawbacks, below, are traits in reverse.
 
 **Basic Traits**: Basic traits are split among the categories of Combat, Faith, Magic, and Social. Note that each of these four categories roughly equates to the four modes of adventuring, but aren't tied to specific classes. It's perfectly possible to have a religious rogue, for example, or a magic-obsessed fighter. Basic traits are “generic,” and should be able to fit into any campaign setting with a minimum of customization.
 
 **Campaign Traits**: These traits are specifically tailored to give new characters an instant hook into a new campaign.
 
-**Race Traits**: Race traits are keyed to specific races or ethnicities, which your character must belong to in order to select the trait. If your race or ethnicity changes at some later point (perhaps as a result of polymorph magic or a _[[rangoric-srd/spells/Reincarnate|reincarnation]]_ spell), the benefits gained by your race trait persist—only if your mind and memories change as well do you lose the benefits of a race trait.
+**Ancestral Traits**: Ancestral traits are keyed to specific ancestries or ethnicities, which your character must belong to in order to select the trait. If your ancestry or ethnicity changes at some later point (perhaps as a result of polymorph magic or a _[[rangoric-srd/spells/Reincarnate|reincarnation]]_ spell), the benefits gained by your ancestral trait persist—only if your mind and memories change as well do you lose the benefits of an ancestral trait.
 
 **Regional Traits**: Regional traits are keyed to specific regions, be they large (such as a nation or geographic region) or small (such as a city or a specific mountain). In order to select a regional trait, your PC must have spent at least a year living in that region. At 1st level, you can only select one regional trait (typically the one tied to your character's place of birth or homeland), despite the number of regions you might wish to write into your character's background.
 
@@ -69,17 +69,17 @@ Campaign traits are specifically designed to tie your character into a campaign'
 
 ![[rangoric-srd/traits/Traits Index.base#Campaign traits]]
 
-## Race Traits
+## Ancestral Traits
 
-Race traits are tied to specific races or ethnicities. In order to select a race trait, your character must be of the specified race or ethnicity. However, the [[rangoric-srd/unearthed-arcana/Character Background/Background Generator|background generator]] draws from all lists, letting you ignore these restrictions. If using the background generator, you can take any trait you gain access to through it.
+Ancestral traits are tied to specific ancestries or ethnicities. In order to select an ancestral trait, your character must be of the specified ancestry or ethnicity. However, the [[rangoric-srd/unearthed-arcana/Character Background/Background Generator|background generator]] draws from all lists, letting you ignore these restrictions. If using the background generator, you can take any trait you gain access to through it.
 
-![[rangoric-srd/traits/Traits Index.base#Race traits]]
+![[rangoric-srd/traits/Traits Index.base#Ancestral traits]]
 
-### Bloodline Race Traits
+### Bloodline Ancestral Traits
 
-Members of any race can select one of these traits, as they represent distant bloodlines intermixed with or corrupting those of your race.
+Members of any ancestry can select one of these traits, as they represent distant bloodlines intermixed with or corrupting those of your ancestry.
 
-![[rangoric-srd/traits/Traits Index.base#Bloodline race traits]]
+![[rangoric-srd/traits/Traits Index.base#Bloodline ancestral traits]]
 
 ## Regional Traits
 

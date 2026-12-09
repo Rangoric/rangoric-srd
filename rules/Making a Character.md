@@ -13,7 +13,7 @@ Once you have a general concept worked out, use the following steps to bring you
 
 **Step 1—Determine Ability Scores**: Start by generating your character’s [[rangoric-srd/rules/Ability Scores|ability scores]] (see [[#Generating Ability Scores]], below). These six scores determine your character’s most basic attributes and are used to decide a wide variety of details and statistics. Some class selections require you to have better than average scores for some of your abilities.
 
-**Step 2—Pick Your Race**: Next, pick your character’s [[rangoric-srd/ancestries/PC Ancestries|race]], noting any modifiers to your ability scores and any other racial traits. Each race lists the languages your character automatically knows, as well as a number of bonus languages. A character knows a number of additional bonus languages equal to his or her [[rangoric-srd/rules/Ability Scores#Intelligence (Int)|Intelligence modifier]].
+**Step 2—Pick Your Ancestry**: Next, pick your character’s [[rangoric-srd/ancestries/PC Ancestries|ancestry]], noting any modifiers to your ability scores and any other ancestry traits. Each ancestry lists the languages your character automatically knows, as well as a number of bonus languages. A character knows a number of additional bonus languages equal to his or her [[rangoric-srd/rules/Ability Scores#Intelligence (Int)|Intelligence modifier]].
 
 **Step 3—Pick Your Class**: A character’s [[rangoric-srd/classes/PC Classes|class]] represents a profession, such as fighter or wizard. If this is a new character, he starts at 1st level in his chosen class. As he gains experience points (XP) for defeating monsters, he goes up in level, granting him new powers and abilities ([[rangoric-srd/rules/Experience|Experience]], [[rangoric-srd/classes/PC Classes#Character Advancement|Character Advancement]]).
 
@@ -27,13 +27,13 @@ Once you have a general concept worked out, use the following steps to bring you
 
 There are a number of different methods used to generate ability scores. Each of these methods gives a different level of flexibility and randomness to character generation.
 
-Racial modifiers (adjustments made to your ability scores due to your character’s race) are applied after the scores are generated.
+Ancestry modifiers (adjustments made to your ability scores due to your character’s ancestry) are applied after the scores are generated.
 
 **Standard**: Roll 4d6, discard the lowest die result, and add the three remaining results together. Record this total and repeat the process until six numbers are generated. Assign these totals to your ability scores as you see fit. This method tends to create characters with above-average ability scores.
 
 ### Purchase
 
-Each character receives a number of points to spend on increasing his basic attributes. In this method, all attributes start at a base of 10. A character can increase an individual score by spending some of his points. Likewise, he can gain more points to spend on other scores by decreasing one or more of his ability scores. No score can be reduced below 7 or raised above 18 using this method. See Table: Ability Score Costs for the costs of each score. After all the points are spent, apply any racial modifiers the character might have.
+Each character receives a number of points to spend on increasing his basic attributes. In this method, all attributes start at a base of 10. A character can increase an individual score by spending some of his points. Likewise, he can gain more points to spend on other scores by decreasing one or more of his ability scores. No score can be reduced below 7 or raised above 18 using this method. See Table: Ability Score Costs for the costs of each score. After all the points are spent, apply any ancestry modifiers the character might have.
 
 **Table: Ability Score Costs** ^table-ability-score-costs
 

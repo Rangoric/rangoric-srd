@@ -121,6 +121,6 @@ If a character already has uncanny dodge (see above) from a second class, the ch
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Rogue]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The rogue’s class bonuses, by race: ^rogue-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The rogue’s class bonuses, by ancestry: ^rogue-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Rogue]]

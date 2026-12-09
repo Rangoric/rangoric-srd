@@ -25,4 +25,4 @@ _One of the effect words ([[rangoric-srd/unearthed-arcana/Words of Power/Effect 
 
 **Target Restrictions** selected
 
-The target of a wordspell with this effect word can read, write, speak, and understand one particular language, chosen by the caster. The language can be any that the caster is aware of, even racial languages.
+The target of a wordspell with this effect word can read, write, speak, and understand one particular language, chosen by the caster. The language can be any that the caster is aware of, even ancestry languages.

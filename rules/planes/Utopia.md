@@ -7,7 +7,7 @@ pi-review: 2026-11-24
 
 # Utopia
 
-Utopia is a bastion of order against the chaos of Limbo and the countless demonic hordes of the Abyss. A great city of eternal perfection, Utopia's streets and buildings are paragons of architecture and aesthetics; everything is ordered and nothing happens by chance. While no one race rules Utopia, axiomites and inevitables make their homes here, forever striving to expand their perfect city.
+Utopia is a bastion of order against the chaos of Limbo and the countless demonic hordes of the Abyss. A great city of eternal perfection, Utopia's streets and buildings are paragons of architecture and aesthetics; everything is ordered and nothing happens by chance. While no one ancestry rules Utopia, axiomites and inevitables make their homes here, forever striving to expand their perfect city.
 
 Utopia has the following traits (what each means is in [[rangoric-srd/rules/Planes#Planar Traits|planar traits]]):
 

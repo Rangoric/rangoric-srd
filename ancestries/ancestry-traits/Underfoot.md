@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Underfoot
 
-**Race**: [[rangoric-srd/ancestries/Halfling|Halfling]]. **Replaces**: halfling luck.
+**Ancestry**: [[rangoric-srd/ancestries/Halfling|Halfling]]. **Replaces**: halfling luck.
 
-Halflings must train hard to effectively fight bigger opponents. Halflings with this racial trait gain a +1 dodge bonus to AC against foes larger than themselves and a +1 bonus on Reflex Defense against trample attacks.
+Halflings must train hard to effectively fight bigger opponents. Halflings with this ancestry trait gain a +1 dodge bonus to AC against foes larger than themselves and a +1 bonus on Reflex Defense against trample attacks.

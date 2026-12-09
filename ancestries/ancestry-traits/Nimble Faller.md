@@ -11,6 +11,6 @@ tags: [racial-trait/feat-skill, racial-trait/standard]
 
 # Nimble Faller
 
-**Race**: [[rangoric-srd/ancestries/Catfolk|Catfolk]]. **Replaces**: sprinter.
+**Ancestry**: [[rangoric-srd/ancestries/Catfolk|Catfolk]]. **Replaces**: sprinter.
 
 Some catfolk have an amazing sense of balance and keen knowledge of their own center of gravity. Catfolk with this trait land on their feet even when they take lethal damage from a fall. Furthermore, catfolk with this trait gain a +1 bonus to their [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] against [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] maneuvers.

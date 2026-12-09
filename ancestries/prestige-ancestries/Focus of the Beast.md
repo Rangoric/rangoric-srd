@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 
 # Focus of the Beast
 
-One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige races]]; how enchantments of the flesh work, and what they cost, is there.
+One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige ancestries]]; how enchantments of the flesh work, and what they cost, is there.
 
 Those that choose this focus are seeking to become more feral and wild, gaining natural armor, powerful natural weaponry, and various abilities related to natural animals.
 
@@ -36,7 +36,7 @@ Those that choose this focus are seeking to become more feral and wild, gaining 
 **Cost:** 4,500 XP  
 **Minimum Level:** 5th  
 **Prerequisite:** Feral  
-**Unavailable to:** Non-feral races.
+**Unavailable to:** Non-feral ancestries.
 
 **Details:** A wild creature has grown sharp fangs and wicked claws. These features can be used to make martial unarmed attacks. The character’s features change noticeably, with the jaw extending and the hands growing.
 
@@ -48,7 +48,7 @@ Those that choose this focus are seeking to become more feral and wild, gaining 
 **Cost:** 5,500 XP  
 **Minimum Level:** 6th  
 **Prerequisite:** Wild  
-**Unavailable to:** Non-wild races.
+**Unavailable to:** Non-wild ancestries.
 
 **Details:** A snouted creature has grown an enlarged, hypersensitive nose. The character’s features change noticeably, usually with the face elongating into an animal-like snout.
 
@@ -60,7 +60,7 @@ Those that choose this focus are seeking to become more feral and wild, gaining 
 **Cost:** 6,500 XP  
 **Minimum Level:** 7th  
 **Prerequisite:** Snouted  
-**Unavailable to:** Non-wild races.
+**Unavailable to:** Non-wild ancestries.
 
 **Details:** A tailed creature has grown a long, prehensile tail that can be used to hold objects or to suspend himself from an overhead tree branch or pole. The tail may be used as a third limb to wield a weapon in combat, although the [[rangoric-srd/feats/Multiattack|Multiattack]] feat is required to do so without great penalties. The tail may be as long as the character is tall, and the player may, with the GM’s approval, choose the look and feel of the new appendage.
 

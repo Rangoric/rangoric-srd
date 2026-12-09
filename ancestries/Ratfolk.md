@@ -11,12 +11,12 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
 Base Speed: 20ft
 Ability Scores: +2 Dexterity, +2 Intelligence, -2 Strength
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Ratfolk can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Swarming: Ratfolk are used to living and fighting communally, and are adept at swarming foes for their own gain and their foes' detriment. Up to two ratfolk can share the same square at the same time. If two ratfolk in the same square attack the same foe, they are considered to be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanking]] that foe as if they were in two opposite squares.
-- Tinker: +2 racial bonus on [[rangoric-srd/skills/Alchemy|Alchemy]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Emulation|Emulation]] checks.
-- Rodent Empathy: +4 racial bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks made to influence rodents.
+- Tinker: +2 ancestry bonus on [[rangoric-srd/skills/Alchemy|Alchemy]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Emulation|Emulation]] checks.
+- Rodent Empathy: +4 ancestry bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks made to influence rodents.
 
 Languages:
 
@@ -61,15 +61,15 @@ Ratfolk are small, rodentlike humanoids; originally native to subterranean areas
 
 When a specific ratfolk warren grows overcrowded and the surrounding environment won't support a larger community, young ratfolk instinctively seek out new places in which to dwell. If a large enough group of ratfolk immigrants all settle down in a new, fertile area, they may create a new warren, often with strong political ties to their original homeland. Otherwise, individual ratfolk are inclined to simply leave home and take up residence elsewhere, or wander on caravan trips that last most of the year, reducing the pressure of overcrowding at home.
 
-**Relations**: Ratfolk tend to get along quite well with humans, and often develop ratfolk societies dwelling in the sewers, alleys, and shadows of human cities. Ratfolk find dwarves too hidebound and territorial, and often mistake even mild criticisms from dwarves as personal attacks. Ratfolk have no particular feelings about gnomes and halflings, although in areas where those races and ratfolk must compete for resources, clan warfare can become dogma for generations. Ratfolk enjoy the company of elves and half-elves, often seeing them as the calmest and most sane of the civilized humanoid races. Ratfolk are particularly fond of elven music and art, and many ratfolk warrens are decorated with elven art pieces acquired through generations of friendly trade.
+**Relations**: Ratfolk tend to get along quite well with humans, and often develop ratfolk societies dwelling in the sewers, alleys, and shadows of human cities. Ratfolk find dwarves too hidebound and territorial, and often mistake even mild criticisms from dwarves as personal attacks. Ratfolk have no particular feelings about gnomes and halflings, although in areas where those ancestries and ratfolk must compete for resources, clan warfare can become dogma for generations. Ratfolk enjoy the company of elves and half-elves, often seeing them as the calmest and most sane of the civilized humanoid ancestries. Ratfolk are particularly fond of elven music and art, and many ratfolk warrens are decorated with elven art pieces acquired through generations of friendly trade.
 
 **Alignment and Religion**: Ratfolk individuals are driven by a desire to acquire interesting items and a compulsion to tinker with complex objects. The strong ties of ratfolk communities give them an appreciation for the benefits of an orderly society, even if they are willing to bend those rules when excited about accomplishing their individual goals.
 
 **Adventurers**: Ratfolk are often driven by a desire to seek out new opportunities for trade, both for themselves and for their warrens. Ratfolk adventurers may seek potential markets for their clan's goods, keep an eye out for sources of new commodities, or just wander about in hopes of unearthing enough treasure to fund less dangerous business ventures. Ratfolk battles are often decided by cunning traps, ambushes, or sabotage of enemy positions, and accordingly young ratfolk heroes often take up classes such as [[rangoric-srd/classes/Alchemist|alchemist]], [[rangoric-srd/classes/Gunslinger|gunslinger]], and [[rangoric-srd/classes/Rogue|rogue]].
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A ratfolk can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A ratfolk can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                          | Replaces                                 |
 | ------------------------------------------------------------------------------ | ---------------------------------------- |
@@ -88,9 +88,9 @@ A ratfolk gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|cla
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Ratfolk]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                      | Class                                           |
 | ---------------------------------------------------------------------------------------------- | ----------------------------------------------- |

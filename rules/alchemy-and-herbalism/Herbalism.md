@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 
 Part of [[rangoric-srd/rules/alchemy-and-herbalism/Alchemy and Herbalism|alchemy and herbalism]].
 
-What is herbalism? It’s the study and knowledge of herbs and plantlife, their effects and uses both within and outside the human (or animal) body. It’s also the understanding of the world and the sentient races’ place among the other forms of life. Herbalism expands one’s understanding of how plants and animals have grown and changed to aid each other in maintaining the crucial balances of life on any planet. But that’s not what you readers want to know, is it? You’re after the skinny on how to use herbs in your games, right? Read on, impatient ones, and prepare to learn.…
+What is herbalism? It’s the study and knowledge of herbs and plantlife, their effects and uses both within and outside the human (or animal) body. It’s also the understanding of the world and the sentient ancestries’ place among the other forms of life. Herbalism expands one’s understanding of how plants and animals have grown and changed to aid each other in maintaining the crucial balances of life on any planet. But that’s not what you readers want to know, is it? You’re after the skinny on how to use herbs in your games, right? Read on, impatient ones, and prepare to learn.…
 
 ## Herbalism at Its d20 Basic
 

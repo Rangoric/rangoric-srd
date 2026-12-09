@@ -11,6 +11,6 @@ tags: [racial-trait/offense, racial-trait/standard]
 
 # Poison Use
 
-**Race**: [[rangoric-srd/ancestries/Drow|Drow]] (a base racial trait), [[rangoric-srd/ancestries/Halfling|Halfling]] (in the jungle halfling subtype), [[rangoric-srd/ancestries/Vishkanya|Vishkanya]] (a base racial trait). **Replaces**: nothing.
+**Ancestry**: [[rangoric-srd/ancestries/Drow|Drow]] (a base ancestry trait), [[rangoric-srd/ancestries/Halfling|Halfling]] (in the jungle halfling subtype), [[rangoric-srd/ancestries/Vishkanya|Vishkanya]] (a base ancestry trait). **Replaces**: nothing.
 
 Drow, jungle halflings and vishkanyas have [[rangoric-srd/rules/Afflictions#^poison-use|poison use]]. Jungle halflings use poison extensively when hunting, particularly poisons harvested from vermin that damage Dexterity scores.

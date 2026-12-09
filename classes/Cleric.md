@@ -98,13 +98,13 @@ A cleric who is neither good nor evil and whose deity is neither good nor evil c
 
 **Channel Energy (Su)**: Regardless of alignment, any cleric can release a wave of energy by channeling the power of his faith through his holy (or unholy) symbol (see [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]). A good cleric (or one who worships a good deity) channels positive energy; an evil cleric (or one who worships an evil deity) channels negative energy. A neutral cleric who worships a neutral deity (or one who is not devoted to a particular deity) must choose whether he channels positive or negative energy; once this choice is made, it cannot be reversed, and it also determines whether he casts spontaneous cure or inflict spells. A cleric may channel energy a number of times per day equal to 3 + his Charisma modifier, and his effective cleric level is his cleric level. ^cleric-channel-energy
 
-**Bonus Languages**: A cleric’s bonus language options include Celestial, Abyssal, and Infernal (the languages of good, chaotic evil, and lawful evil outsiders, respectively). These choices are in addition to the bonus languages available to the character because of his race. ^cleric-bonus-languages
+**Bonus Languages**: A cleric’s bonus language options include Celestial, Abyssal, and Infernal (the languages of good, chaotic evil, and lawful evil outsiders, respectively). These choices are in addition to the bonus languages available to the character because of his ancestry. ^cleric-bonus-languages
 
 **Archetypes**: A cleric can take one or more [[rangoric-srd/class-options/archetypes/Archetypes|archetypes]], which replace some of the class features above with others. The cleric’s archetypes, with what each replaces: ^cleric-archetypes
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Cleric]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The cleric’s class bonuses, by race: ^cleric-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The cleric’s class bonuses, by ancestry: ^cleric-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Cleric]]
 

@@ -145,6 +145,6 @@ Every four levels thereafter (9th, 13th, and 17th), the gunslinger picks up anot
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Gunslinger]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The gunslinger’s class bonuses, by race: ^gunslinger-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The gunslinger’s class bonuses, by ancestry: ^gunslinger-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Gunslinger]]

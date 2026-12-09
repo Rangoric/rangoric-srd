@@ -11,7 +11,7 @@ pi-review: 2026-11-24
 
 **Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
 
-You are fast, but less sturdy than average members of your race.
+You are fast, but less sturdy than average members of your ancestry.
 
 **Benefit:** Your base land speed increases by 10 feet (if you don't have a land speed, apply the benefit to whichever of your speeds is highest).
 

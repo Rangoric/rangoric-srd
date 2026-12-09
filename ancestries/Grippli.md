@@ -11,13 +11,13 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
 Base Speed: 30ft, climb 20ft
 Ability Scores: +2 Dexterity, +2 Wisdom, -2 Strength
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Gripplis can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Weapon Familiarity: Gripplis are proficient with [[rangoric-srd/equipment/weapons/Net|nets]].
-- Climb Speed: Gripplis have a climb speed of 20 feet (along with the +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
+- Climb Speed: Gripplis have a climb speed of 20 feet (along with the +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
 - Swamp Stride: A grippli can move through difficult terrain at its normal speed while within a swamp. Magically altered terrain affects a grippli normally.
-- Camouflage: Gripplis receive a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in marshes and forested areas.
+- Camouflage: Gripplis receive a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in marshes and forested areas.
 
 Languages:
 
@@ -54,9 +54,9 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 Gripplis stand just over 2 feet tall and have mottled green-and-brown skin. Most gripplis are primitive hunter gatherers, living on large insects and fish found near their treetop homes, and are unconcerned about events outside their swamps. The rare grippli who leaves the safety of the swamp tends to be a [[rangoric-srd/classes/Ranger|ranger]] or [[rangoric-srd/classes/Alchemist|alchemist]] seeking to trade for metals and gems.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A grippli can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A grippli can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                              | Replaces                            |
 | ------------------------------------------------------------------ | ----------------------------------- |
@@ -71,9 +71,9 @@ A grippli gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|cla
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Grippli]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                            | Class                                         |
 | ---------------------------------------------------------------------------------------------------- | --------------------------------------------- |

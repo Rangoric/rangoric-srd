@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Toothy
 
-**Race**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: orc ferocity.
+**Ancestry**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: orc ferocity.
 
 Some half-orcs' tusks are large and sharp, granting a bite attack. This is a primary natural attack that deals 1d4 points of piercing damage.

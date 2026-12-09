@@ -12,11 +12,11 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ou
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Wisdom, +2 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Aasimars can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Celestial Resistance: Aasimars have acid resistance 5, cold resistance 5, and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Skilled: +2 racial bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Perception|Perception]] checks.
+- Skilled: +2 ancestry bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Perception|Perception]] checks.
 - Spell-Like Ability: Aasimars can use _[[rangoric-srd/spells/Daylight|daylight]]_ once per day as a spell-like ability (caster level equal to the aasimar's character level).
 
 Languages:
@@ -60,17 +60,17 @@ Aasimars are humans with a significant amount of celestial or other good outside
 
 **Society**: Aasimars cannot truly be said to have an independent society of their own. As an offshoot of humanity, they adopt the societal norms around them, though most find themselves drawn to those elements of society that work for the redress of injustice and the assuagement of suffering. This sometimes puts them on the wrong side of the law in more tyrannical societies, but aasimars can be careful and cunning when necessary, able to put on a dissembling guise to divert the attention of oppressors elsewhere. While corrupt aasimars may be loners or may establish secret societies to conceal their involvement in crime, righteous aasimars are often found congregating in numbers as part of good-aligned organizations, especially (though not always) churches and religious orders.
 
-**Relations**: Aasimars are most common and most comfortable in human communities. This is especially true of those whose lineage is more distant and who bear only faint marks of their heavenly ancestry. It is unclear why the touch of the celestial is felt so much more strongly in humanity than other races, though it may be that humanity's inherent adaptability and affinity for change is responsible for the evolution of aasimars as a distinct race. Perhaps the endemic racial traits of other races are too deeply bred, too strongly present, and too resistant to change. Whatever dalliances other races may have had with the denizens of the upper planes, the progeny of such couplings are vanishingly rare and have never bred true.
+**Relations**: Aasimars are most common and most comfortable in human communities. This is especially true of those whose lineage is more distant and who bear only faint marks of their heavenly ancestry. It is unclear why the touch of the celestial is felt so much more strongly in humanity than other ancestries, though it may be that humanity's inherent adaptability and affinity for change is responsible for the evolution of aasimars as a distinct ancestry. Perhaps the endemic ancestry traits of other ancestries are too deeply bred, too strongly present, and too resistant to change. Whatever dalliances other ancestries may have had with the denizens of the upper planes, the progeny of such couplings are vanishingly rare and have never bred true.
 
-However, even if they generally tend toward human societies, aasimars can become comfortable in virtually any environment. They have an easy social grace and are disarmingly personable. They get on well with half-elves, who share a similar not-quite-human marginal status, though their relations are often less cordial with half-orcs, who have no patience for aasimars' overly pretty words and faces. Elven courtiers sometimes dismiss aasimars as unsophisticated, and criticize them for relying on natural charm to overcome faux pas. Perhaps of all the known races, gnomes find aasimars most fascinating, and have an intense appreciation for their varied appearances as well as the mystique surrounding their celestial heritage.
+However, even if they generally tend toward human societies, aasimars can become comfortable in virtually any environment. They have an easy social grace and are disarmingly personable. They get on well with half-elves, who share a similar not-quite-human marginal status, though their relations are often less cordial with half-orcs, who have no patience for aasimars' overly pretty words and faces. Elven courtiers sometimes dismiss aasimars as unsophisticated, and criticize them for relying on natural charm to overcome faux pas. Perhaps of all the known ancestries, gnomes find aasimars most fascinating, and have an intense appreciation for their varied appearances as well as the mystique surrounding their celestial heritage.
 
 **Alignment and Religion**: Aasimars are most often of good alignment, though this isn't necessarily universal, and aasimars that have turned their back on righteousness may fall into an unfathomable abyss of depravity. For the most part, however, aasimars favor deities of honor, valor, protection, healing, and refuge, or simple and prosaic faiths of home, community, and family. Some also follow the paths of art, music, and lore, finding truth and wisdom in beauty and learning.
 
 **Adventurers**: Aasimars frequently become adventurers, as they often do not quite feel at home in human society and feel the pull of some greater destiny. [[rangoric-srd/classes/Cleric|Clerics]], [[rangoric-srd/classes/Oracle|oracles]], and [[rangoric-srd/classes/Paladin|paladins]] are most plentiful in their ranks, though [[rangoric-srd/classes/Bard|bards]], [[rangoric-srd/classes/Sorcerer|sorcerers]], and [[rangoric-srd/classes/Summoner|summoners]] are not uncommon among those with a fondness for arcane magic. Aasimar [[rangoric-srd/classes/Barbarian|barbarians]] are rare, but when born into such tribes they often rise to leadership and encourage their clans to embrace celestial totems.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-An aasimar can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+An aasimar can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                              | Replaces                                              |
 | ---------------------------------------------------------------------------------- | ----------------------------------------------------- |
@@ -90,9 +90,9 @@ An aasimar gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|cl
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Aasimar]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                          | Class                                     |
 | -------------------------------------------------------------------------------------------------- | ----------------------------------------- |

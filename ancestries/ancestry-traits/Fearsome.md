@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Fearsome
 
-**Race**: [[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]. **Replaces**: sneaky.
+**Ancestry**: [[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]. **Replaces**: sneaky.
 
-Some hobgoblins scorn caution and subtlety for swagger and bluster. Hobgoblins with this racial trait gain a +4 racial bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
+Some hobgoblins scorn caution and subtlety for swagger and bluster. Hobgoblins with this ancestry trait gain a +4 ancestry bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.

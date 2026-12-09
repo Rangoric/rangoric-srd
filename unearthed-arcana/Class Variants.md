@@ -7,7 +7,7 @@ pi-review: 2026-11-15
 
 # Class Variants
 
-As important as your character's race is, it's (usually) a one-time choice made at the beginning of your character's career. Your selection of class levels, on the other hand, is a recurring decision that is shaped both by personal preference and the realities of the campaign world.
+As important as your character's ancestry is, it's (usually) a one-time choice made at the beginning of your character's career. Your selection of class levels, on the other hand, is a recurring decision that is shaped both by personal preference and the realities of the campaign world.
 
 The eleven character classes cover many of the basic fantasy archetypes, from the raging warrior to the crafty wizard. But the number of character roles imaginable is essentially infinite, and even when factoring in all the prestige class choices available, you may not be able to find the combination of class features that perfectly captures your mental image of your character.
 

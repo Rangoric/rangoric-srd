@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Whispering Wind
 
-**Race**: [[rangoric-srd/ancestries/Sylph|Sylph]]. **Replaces**: spell-like ability.
+**Ancestry**: [[rangoric-srd/ancestries/Sylph|Sylph]]. **Replaces**: spell-like ability.
 
-Some sylphs are especially thin and wispy, as though they were made more of air than flesh. Sylphs with this racial trait gain a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
+Some sylphs are especially thin and wispy, as though they were made more of air than flesh. Sylphs with this ancestry trait gain a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.

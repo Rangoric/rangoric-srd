@@ -197,7 +197,7 @@ A warpriest that is neither good nor evil and whose deity is neither good nor ev
 
 **Chaotic, Evil, Good, and Lawful Spells**: A warpriest cannot cast spells of an alignment opposed to his own or his deity’s (if he has a deity). Spells associated with particular alignments are indicated by the chaotic, evil, good, and lawful descriptors in their spell descriptions. ^warpriest-chaotic-evil-good-and-lawful-spells
 
-**Bonus Languages**: A warpriest’s bonus language options include Abyssal, Celestial, and Infernal. These choices are in addition to the bonus languages available to the character because of his race. ^warpriest-bonus-languages
+**Bonus Languages**: A warpriest’s bonus language options include Abyssal, Celestial, and Infernal. These choices are in addition to the bonus languages available to the character because of his ancestry. ^warpriest-bonus-languages
 
 **Fervor (Su)**: At 2nd level, a warpriest can draw upon the power of his faith to heal wounds or harm foes. He can also use this ability to quickly cast spells that aid in his struggles. This ability can be used a number of times per day equal to 1/2 his warpriest level + his Wisdom modifier. ^warpriest-fervor
 
@@ -209,7 +209,7 @@ A neutral warpriest who worships a neutral deity (or one who is not devoted to a
 
 As a swift action, a warpriest can expend one use of this ability to cast any one warpriest spell he has prepared. When cast in this way, the spell can target only the warpriest, even if it could normally affect other or multiple targets. Spells cast in this way ignore somatic components and do not provoke attacks of opportunity. The warpriest does not need to have a free hand to cast a spell in this way.
 
-**Bonus Feats**: At 3rd level and every 3 levels thereafter, a warpriest gains a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as [[rangoric-srd/feats/Feats Fighter Bonus|combat feats]]. The warpriest must meet the prerequisites for these feats, but he treats his warpriest level as his base attack bonus for these feats (in addition to base attack bonuses gained from other classes and racial Hit Dice). Finally, for the purposes of these feats, the warpriest can select feats that have a minimum number of fighter levels as a prerequisite, treating his warpriest level as his fighter level. ^warpriest-bonus-feats
+**Bonus Feats**: At 3rd level and every 3 levels thereafter, a warpriest gains a bonus feat in addition to those gained from normal advancement. These bonus feats must be selected from those listed as [[rangoric-srd/feats/Feats Fighter Bonus|combat feats]]. The warpriest must meet the prerequisites for these feats, but he treats his warpriest level as his base attack bonus for these feats (in addition to base attack bonuses gained from other classes and ancestry Hit Dice). Finally, for the purposes of these feats, the warpriest can select feats that have a minimum number of fighter levels as a prerequisite, treating his warpriest level as his fighter level. ^warpriest-bonus-feats
 
 **Channel Energy (Su)**: Starting at 4th level, a warpriest can release a wave of energy ([[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]]) by channeling the power of his faith through his holy (or unholy) symbol. This energy can be used to deal or heal damage, depending on the type of energy channeled and the creatures targeted. Using this ability is a standard action that expends two uses of his fervor ability and doesn’t provoke an attack of opportunity. The warpriest must present a holy (or unholy) symbol to use this ability. ^warpriest-channel-energy
 
@@ -233,7 +233,7 @@ When the warpriest uses this ability, he can also use his sacred weapon ability 
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Warpriest]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The warpriest’s class bonuses, by race: ^warpriest-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The warpriest’s class bonuses, by ancestry: ^warpriest-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Warpriest]]
 

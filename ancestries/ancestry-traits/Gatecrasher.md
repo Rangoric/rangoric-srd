@@ -11,6 +11,6 @@ tags: [racial-trait/offense, racial-trait/standard]
 
 # Gatecrasher
 
-**Race**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: orc ferocity.
+**Ancestry**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: orc ferocity.
 
-Many half-orcs revel in acts of wanton destruction. Half-orcs with this racial trait gain a +2 racial bonus on Strength checks to break objects and on [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] combat maneuver checks.
+Many half-orcs revel in acts of wanton destruction. Half-orcs with this ancestry trait gain a +2 ancestry bonus on Strength checks to break objects and on [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] combat maneuver checks.

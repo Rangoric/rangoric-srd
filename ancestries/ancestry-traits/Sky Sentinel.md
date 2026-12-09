@@ -11,6 +11,6 @@ tags: [racial-trait/offense, racial-trait/standard]
 
 # Sky Sentinel
 
-**Race**: [[rangoric-srd/ancestries/Dwarf|Dwarf]]. **Replaces**: defensive training, hatred, and stonecunning.
+**Ancestry**: [[rangoric-srd/ancestries/Dwarf|Dwarf]]. **Replaces**: defensive training, hatred, and stonecunning.
 
-As creatures with a deep affinity for the ground, dwarves are wary of attacks from above. Enemies on higher ground gain no attack roll bonus against dwarves with this racial trait, and they gain a +1 racial bonus on attack rolls, a +2 dodge bonus to AC, and a +2 bonus on [[rangoric-srd/skills/Perception|Perception]] checks against flying creatures.
+As creatures with a deep affinity for the ground, dwarves are wary of attacks from above. Enemies on higher ground gain no attack roll bonus against dwarves with this ancestry trait, and they gain a +1 ancestry bonus on attack rolls, a +2 dodge bonus to AC, and a +2 bonus on [[rangoric-srd/skills/Perception|Perception]] checks against flying creatures.

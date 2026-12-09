@@ -129,6 +129,6 @@ In addition, whenever he expends inspiration on an ability check, attack roll, d
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Investigator]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The investigator’s class bonuses, by race: ^investigator-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The investigator’s class bonuses, by ancestry: ^investigator-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Investigator]]

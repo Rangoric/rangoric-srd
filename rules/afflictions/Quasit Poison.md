@@ -15,7 +15,7 @@ pi-review: 2026-11-17
 
 # Quasit Poison
 
-A poison; how afflictions work, and what each line means, is in [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictions]]. It is the venom of the [[rangoric-srd/monsters/demons/Quasit|quasit]]'s claws; its attack bonus includes the quasit's +2 racial bonus.
+A poison; how afflictions work, and what each line means, is in [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictions]]. It is the venom of the [[rangoric-srd/monsters/demons/Quasit|quasit]]'s claws; its attack bonus includes the quasit's +2 ancestry bonus.
 
 - **Type**: poison, injury
 - **Attack**: +3 vs Fortitude

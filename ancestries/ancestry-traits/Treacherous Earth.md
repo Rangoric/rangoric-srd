@@ -11,6 +11,6 @@ tags: [racial-trait/magical, racial-trait/standard]
 
 # Treacherous Earth
 
-**Race**: [[rangoric-srd/ancestries/Oread|Oread]]. **Replaces**: spell-like ability.
+**Ancestry**: [[rangoric-srd/ancestries/Oread|Oread]]. **Replaces**: spell-like ability.
 
-Once per day, an oread with this racial trait can will the earth to rumble and shift, transforming a 10-foot-radius patch of earth, unworked stone, or sand into an area of difficult terrain, centered on an area the oread touches. This lasts for a number of minutes equal to the oread's level, after which the ground returns to normal.
+Once per day, an oread with this ancestry trait can will the earth to rumble and shift, transforming a 10-foot-radius patch of earth, unworked stone, or sand into an area of difficult terrain, centered on an area the oread touches. This lasts for a number of minutes equal to the oread's level, after which the ground returns to normal.

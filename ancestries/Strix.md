@@ -11,13 +11,13 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft, fly 60ft (average)
 Ability Scores: +2 Dexterity, -2 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Senses: Strix have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]] and can see in the dark up to 60 feet (see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]]).
-- Suspicious: Strix receive a +2 racial bonus on defenses against illusion spells and effects.
-- Hatred: Strix receive a +1 racial bonus on attack rolls against humanoid creatures with the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human subtype]] because of their special training against these hated foes.
+- Suspicious: Strix receive a +2 ancestry bonus on defenses against illusion spells and effects.
+- Hatred: Strix receive a +1 ancestry bonus on attack rolls against humanoid creatures with the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human subtype]] because of their special training against these hated foes.
 - Fly Speed: Strix have a fly speed of 60 feet (average maneuverability), which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], with flying as a use of [[rangoric-srd/skills/Acrobatics#Flying|Acrobatics]].
-- Nocturnal: Strix gain a +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks in dim light or darkness.
+- Nocturnal: Strix gain a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks in dim light or darkness.
 
 Languages:
 
@@ -54,9 +54,9 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 Human neighbors tell horrific tales of slaughter woven with frightened suspicion when speaking of strix. Strix, however, tell a tale of encroachment and a struggle for land and resources. For ages, humans invaded strix lands fighting bloody battles against the fierce, black-skinned creatures they thought to be winged devils. Over time, strix have developed a hatred for humankind and now fiercely protect their dwindling numbers.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A strix can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A strix can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                  | Replaces                |
 | ---------------------------------------------------------------------- | ----------------------- |
@@ -72,9 +72,9 @@ A strix gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Strix]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                          | Class                                     |
 | -------------------------------------------------------------------------------------------------- | ----------------------------------------- |

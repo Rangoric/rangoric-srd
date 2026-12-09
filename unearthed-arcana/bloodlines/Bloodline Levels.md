@@ -20,7 +20,7 @@ Every bloodline has both a source (the kind of creature from which its character
 
 Every source has a minor bloodline associated with it. A minor bloodline doesn't alter a character much, and thus don't represent a very significant power increase over an ordinary character. In some cases, the only bloodline associated with a source is minor. This is most often true of sources derived from relatively weak creatures such as minotaurs or hags.
 
-Many sources also have intermediate bloodlines. These affect the character's power level more drastically, and come from more potent races, such as elementals, and many dragons and giants.
+Many sources also have intermediate bloodlines. These affect the character's power level more drastically, and come from more potent ancestries, such as elementals, and many dragons and giants.
 
 Major bloodlines only come from the most powerful and primal of sources, including celestials, demons, devils, and the mightiest of dragons. A character with a major bloodline is a potent scion of his ancestor, displaying significant powers and abilities.
 

@@ -726,10 +726,10 @@ RACE_PERKS = re.compile(r'^Perks:\s*$', re.M)
 
 def race_perks(rel, data, body):
     """A race note still listing "Perks:" (Racial Traits Grouped by Effect, Wilson 2026-11-28): its ability scores
-    are one "Ability Scores:" line and its traits a "Racial Traits:" list (Ancestries Note Rules)."""
+    are one "Ability Scores:" line and its traits an "Ancestry Traits:" list (Ancestries Note Rules)."""
     if not rel.startswith('ancestries/') or data.get('srd-type') != 'race':
         return []
-    return ['"Perks:" list (use Ability Scores and Racial Traits: Ancestries Note Rules)'] if RACE_PERKS.search(body) else []
+    return ['"Perks:" list (use Ability Scores and Ancestry Traits: Ancestries Note Rules)'] if RACE_PERKS.search(body) else []
 
 
 RAGE_POWER_CLASSES = {'Barbarian': '[[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]]',

@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Tough
 
-**Race**: [[rangoric-srd/ancestries/Strix|Strix]]. **Replaces**: suspicious.
+**Ancestry**: [[rangoric-srd/ancestries/Strix|Strix]]. **Replaces**: suspicious.
 
-The strix receives a +1 racial bonus on Fortitude Defense.
+The strix receives a +1 ancestry bonus on Fortitude Defense.

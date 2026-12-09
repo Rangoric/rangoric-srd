@@ -11,6 +11,6 @@ tags: [racial-trait/senses, racial-trait/standard]
 
 # Water Sense
 
-**Race**: [[rangoric-srd/ancestries/Undine|Undine]]. **Replaces**: energy resistance.
+**Ancestry**: [[rangoric-srd/ancestries/Undine|Undine]]. **Replaces**: energy resistance.
 
-Undines with this racial trait can sense vibrations in water, granting them [[rangoric-srd/rules/Special Abilities and Conditions#Blindsight and Blindsense|blindsense]] 30 feet against creatures in contact with the same body of water.
+Undines with this ancestry trait can sense vibrations in water, granting them [[rangoric-srd/rules/Special Abilities and Conditions#Blindsight and Blindsense|blindsense]] 30 feet against creatures in contact with the same body of water.

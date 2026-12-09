@@ -144,7 +144,7 @@ By spending 1 point from his ki pool as a swift action, a monk can make one addi
 
 Where an archetype replaces maneuver training or a feature the monk gains as a ki power (abundant step, diamond body, diamond soul, empty body, high jump, quivering palm, slow fall or wholeness of body), it replaces one ki power instead: for each such feature, the monk gives up the first ki power he would gain at or after that feature’s level that another replaced feature hasn’t already taken. Where it replaces still mind, ki pool or tongue of the sun and moon, it replaces that feature at the level given above. ^monk-archetypes-ki-powers
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The monk’s class bonuses, by race: ^monk-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The monk’s class bonuses, by ancestry: ^monk-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Monk]]
 

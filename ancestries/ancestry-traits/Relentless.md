@@ -11,6 +11,6 @@ tags: [racial-trait/offense, racial-trait/standard]
 
 # Relentless
 
-**Race**: [[rangoric-srd/ancestries/Dwarf|Dwarf]], [[rangoric-srd/ancestries/Duergar|Duergar]] (through Dwarf Traits). **Replaces**: stability.
+**Ancestry**: [[rangoric-srd/ancestries/Dwarf|Dwarf]], [[rangoric-srd/ancestries/Duergar|Duergar]] (through Dwarf Traits). **Replaces**: stability.
 
-Dwarves are skilled at pushing their way through a battlefield, tossing aside lesser foes with ease. Dwarves with this racial trait receive a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Bonus|combat maneuver checks]] made to [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] or [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] an opponent. This bonus only applies while both the dwarf and his opponent are standing on the ground.
+Dwarves are skilled at pushing their way through a battlefield, tossing aside lesser foes with ease. Dwarves with this ancestry trait receive a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Bonus|combat maneuver checks]] made to [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] or [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] an opponent. This bonus only applies while both the dwarf and his opponent are standing on the ground.

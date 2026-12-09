@@ -141,7 +141,7 @@ The base versions of armor have the same qualities as those on [[rangoric-srd/eq
 
 **Arcane Spell Failure**: The maximum reduction allowed is 20% (granted by using both the [[rangoric-srd/magic-items/armor-abilities/Spellcasting|spellcasting]] and [[rangoric-srd/magic-items/armor-abilities/Weightless (Armor Special Ability)|weightless]] armor qualities).
 
-**Speed**: A creature’s speed is normally limited by its race and armor selection, but the armor factor can be negated by adding the _[[rangoric-srd/magic-items/armor-abilities/Weightless (Armor Special Ability)|weightless]]_ quality to armor.
+**Speed**: A creature’s speed is normally limited by its ancestry and armor selection, but the armor factor can be negated by adding the _[[rangoric-srd/magic-items/armor-abilities/Weightless (Armor Special Ability)|weightless]]_ quality to armor.
 
 **Table: Second Version Armor and Damage Reduction**
 

@@ -109,6 +109,6 @@ The teamwork feats are the feats with the _teamwork_ [[rangoric-srd/Tag Register
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Cavalier]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The cavalier’s class bonuses, by race: ^cavalier-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The cavalier’s class bonuses, by ancestry: ^cavalier-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Cavalier]]

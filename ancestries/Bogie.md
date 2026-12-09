@@ -11,10 +11,10 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fe
 Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
 Base Speed: 20ft
 Ability Scores: +2 Strength, +1 Intelligence, -2 Dexterity, -1 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Bogies are creatures of late night darkness and can see in the dark up to 90 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Fey Blood: Bogies have a +1 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every three levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- Fey Blood: Bogies have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every three levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
 - Spell-Like Abilities: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time), _[[rangoric-srd/spells/Invisibility|invisibility]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the bogie’s character level).
 - Ageless: Bogies do not age like mortals, and cannot die from old age. They look grizzled and wrinkled at birth, and while growing slowly larger, they never really seem to grow older.
 - Faerie Traits: At 3rd level, a bogie may pick one ECL point’s worth of [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every four levels after that, a bogie can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
@@ -38,7 +38,7 @@ Bogies are the tricksters of the fey, seeing everyone as a fair target of a misc
 
 **Physical Description:** Bogies appear as 2 to 3 foot tall humanoids with dull gray, mottled skin. They have thick bodies, long noses, and stunted bulbous limbs and features. Bogies weigh from 25 to 75 pounds.
 
-**Relations:** Bogies are mischievous creatures prone to group together for support, avoiding other races out of distrust and sometimes fear. Bogies not in the employ of the Unseelie queen are more open to strangers and are most often those found adventuring.
+**Relations:** Bogies are mischievous creatures prone to group together for support, avoiding other ancestries out of distrust and sometimes fear. Bogies not in the employ of the Unseelie queen are more open to strangers and are most often those found adventuring.
 
 **Alignment:** Like most fey, bogies are chaotic in nature, and in morals, they are normally neutral and sometimes evil. A few good aligned “bad eggs” have been driven out of their tribes to roam the wilds of the fey realm alone.
 
@@ -46,7 +46,7 @@ Bogies are the tricksters of the fey, seeing everyone as a fair target of a misc
 
 **Religion:** The closest bogies come to worship is the groveling dedication they have to the queen of the Unseelie Court. The fear they have of her drives the bogies to perform nearly any task she assigns to them.
 
-**Language:** Bogies speak their native tongue of Fae and its Sylvan parent language fluently. Bogies find all races worthy of spying on for their Queen, and they have deemed it useful to learn the languages of those creatures when gathering more information to perform their tasks; Common, Goblin, and Orc are often learned, as well as the languages of other servitor races.
+**Language:** Bogies speak their native tongue of Fae and its Sylvan parent language fluently. Bogies find all ancestries worthy of spying on for their Queen, and they have deemed it useful to learn the languages of those creatures when gathering more information to perform their tasks; Common, Goblin, and Orc are often learned, as well as the languages of other servitor ancestries.
 
 **Names:** A bogie name reflects his or her current status within the bogie society. Bogies are more focused than their faerie counterparts, and those that are fortunate enough to earn good names tend to work hard to keep them unchanged for long periods of time. The names given to a bogie must be used, and if one is ever caught using a higher status name, the consequences can be dire indeed. Leaders bestow more wanted names as a reward for performing some task perfectly. The less desirable names are normally chosen for the bogie as part of the punishment.
 

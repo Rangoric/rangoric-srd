@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 
 # Toxic Skin
 
-**Race**: [[rangoric-srd/ancestries/Grippli|Grippli]]. **Replaces**: swamp stride and camouflage.
+**Ancestry**: [[rangoric-srd/ancestries/Grippli|Grippli]]. **Replaces**: swamp stride and camouflage.
 
 Once per day as a swift action, a grippli can create a poison that can be applied to a weapon or delivered as a touch attack. Alternatively, the grippli can smear the poison on its own body as a standard action, affecting the first creature to hit it with an unarmed strike or natural weapon. The poison loses its potency after 1 hour. The grippli is immune to its own poison.
 
