@@ -146,7 +146,7 @@ cards:
 - **`decks`**: optional list; each entry is a deck written out or the id of a top-level deck ([[#Top-level decks]]). A deck written out has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, `unlimited`, or a list of `tag` and `value` rows; see [[#Equipped and carried]]) and `cards`. Nothing else. A card can't have two decks with the same id, written or named (`bad_decks`).
 - **What a deck takes** is said by its `capacity` rows ([[#Equipped and carried]]): a deck with rows takes only cards with one of its tags, and a tag at `value: unlimited` takes any number. A deck with no rows takes any card. The decks of the card a character is built from say, the same way, what each character deck takes.
 - **A character's card**: a character is built from one card, named when it is created: that card's decks, with their starting cards, and its scalars become the character's own. A card tagged `new-character` is the shell any character or monster is built on, and what an editor offers for a new character.
-- **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value); both are `over_capacity`.
+- **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value; a row naming a query checks the tag only, see [[#Equipped and carried]]); both are `over_capacity`.
 - **Nesting limits**: inline cards can go 3 levels below the top card (a chain 4 cards tall), because each level adds four levels of YAML and the parser stops at 16; a deeper chain makes the whole note fail to load; `rangoric-cli cards` and `rangoric-cli srd` name it. Cards named by id can nest up to 16 deep, so use ids for anything deeper.
 - **Size limit**: a card and all its starting cards, at every depth, counted once for each place they appear, can be at most 1,024 cards (a card listed 4 times in a deck, 5 levels down, is already 1,365). A card over it is skipped with `too_many_cards`, since adding it makes the whole tree.
 - **Values are whole numbers or text.** Write numbers without quotes; a quoted number stays text. **No decimals**: use a whole number in the key's unit ([[#Keys and units]]).
@@ -211,7 +211,7 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
   uses: 2
 ```
 
-A row's `value` may name a query card instead of a number, so the room grows with the character (a skills deck takes as many ranks as the character has):
+A row's `value` may name a query card instead of a number, so the room grows with the character (a level's skills deck holds as many ranks as its skill points query answers):
 
 ```yaml
 - id: level-1
@@ -219,7 +219,7 @@ A row's `value` may name a query card instead of a number, so the room grows wit
     - id: skills
       capacity:
         - tag: skill-rank
-          value: query-skill-ranks
+          value: query-skill-points
 ```
 
 - **Asked live**: the query is asked for the character each time a card is added, moved in or changed, so more room comes as soon as the answer rises. An answer of 0 or below holds none of that tag. A query card that takes `params` can't be used, since a row has nowhere to pass them (`missing_param`), and a `value` naming no usable query card is `unknown_query`; either way the deck takes none of that tag.
