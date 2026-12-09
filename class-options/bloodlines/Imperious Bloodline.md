@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "bloodline"
 class: ["Sorcerer"]
-race: "[[rangoric-srd/races/Human|humans]]"
+ancestry: "[[rangoric-srd/ancestries/Human|humans]]"
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-15
@@ -13,7 +13,7 @@ pi-review: 2026-11-15
 
 A scion of forgotten kings, with a lineage rich with the dust of ancient empires spanning every golden age of humanity's history, an imperious embodies the apex of human potential, as well as human temerity and uninhibited hubris.
 
-**Race**: a bloodline of [[rangoric-srd/races/Human|human]] sorcerers, from the human's racial options.
+**Race**: a bloodline of [[rangoric-srd/ancestries/Human|human]] sorcerers, from the human's racial options.
 
 **Class Skill**: none; you gain a +2 bonus on [[rangoric-srd/skills/Performance|Performance]] (oratory) checks instead.
 

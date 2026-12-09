@@ -72,7 +72,7 @@ A picker likes to avoid combat if possible. When in battle, a picker fights appr
 
 **Enhanced Memory (Ex)**: A picker can recall with great precision every detail that it knows about any object of interest that it has seen, heard of, or read about. This only applies to items; a picker's memory is normal in regards to everything else.
 
-**Skills**: Pickers have the racial skill bonuses of the [[rangoric-srd/races/Picker|picker race]].
+**Skills**: Pickers have the racial skill bonuses of the [[rangoric-srd/ancestries/Picker|picker race]].
 
 ### Picker Society
 
@@ -82,7 +82,7 @@ Male and female roles are not much different in picker society. Picker camps are
 
 ### Pickers as Characters
 
-Picker characters use the [[rangoric-srd/races/Picker|picker]] race, which has their racial traits.
+Picker characters use the [[rangoric-srd/ancestries/Picker|picker]] race, which has their racial traits.
 
 ### Campaign
 

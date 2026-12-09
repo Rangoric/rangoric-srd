@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Aasimar"
+class: ["Bard"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Aasimar Bard
+
+_An [[rangoric-srd/ancestries/Aasimar|aasimar]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Bard#^bard-class-bonuses|bard]] level._
+
+Choose one [[rangoric-srd/classes/Bard#^bardic-music|bardic performance]]; treat the bard as +1/6 level higher when determining the effects of that performance.

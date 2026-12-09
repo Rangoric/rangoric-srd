@@ -17,7 +17,7 @@ Each of the monster entries describes a typical creature of its kind. However, t
 
 Each of these three methods for improving monsters is discussed in more detail below.
 
-A second version of the first two methods is in [[rangoric-srd/monsters/Adding Class Levels (Alternate)|Adding Class Levels (Alternate)]] (with [[rangoric-srd/monsters/Monster Roles|Monster Roles]]) and [[rangoric-srd/monsters/Adding Racial Hit Dice|Adding Racial Hit Dice]]. Simple templates, quick to add during play, are in [[rangoric-srd/monsters/simple-templates/Simple Templates|Simple Templates]], and simple class templates, which give a creature a class’s key features without class levels, in [[rangoric-srd/monsters/Modifying Monsters|Modifying Monsters]].
+A second version of the first two methods is in [[rangoric-srd/monsters/Adding Class Levels (Alternate)|Adding Class Levels (Alternate)]] (with [[rangoric-srd/monsters/Monster Roles|Monster Roles]]) and [[rangoric-srd/monsters/Adding Ancestry Hit Dice|Adding Racial Hit Dice]]. Simple templates, quick to add during play, are in [[rangoric-srd/monsters/simple-templates/Simple Templates|Simple Templates]], and simple class templates, which give a creature a class’s key features without class levels, in [[rangoric-srd/monsters/Modifying Monsters|Modifying Monsters]].
 
 ### Ability Score Arrays
 

@@ -29,7 +29,7 @@ See the [[rangoric-srd/actions/Augment Alchemy|Augment Alchemy]] action.
 
 **Try Again**: Yes; see [[rangoric-srd/rules/Crafting#Failing|Crafting]] for what a failed check costs.
 
-**Special**: Gnomes are better at Alchemy checks; see the [[rangoric-srd/races/Gnome|gnome]].
+**Special**: Gnomes are better at Alchemy checks; see the [[rangoric-srd/ancestries/Gnome|gnome]].
 
 Alchemy is also how [[rangoric-srd/actions/Disguise or Detect a Gem's Value|a gem’s value is disguised or detected]].
 

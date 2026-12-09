@@ -121,6 +121,6 @@ The bloodlines are in [[rangoric-srd/class-options/bloodlines/Bloodlines|Bloodli
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Sorcerer]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The sorcerer’s class bonuses, by race: ^sorcerer-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The sorcerer’s class bonuses, by race: ^sorcerer-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Sorcerer]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Sorcerer]]

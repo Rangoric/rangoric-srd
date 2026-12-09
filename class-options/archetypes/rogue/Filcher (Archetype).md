@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Rogue"]
-race: "Halfling"
+ancestry: "Halfling"
 replaces:
   - "evasion (2nd)"
   - "danger sense (3rd–18th)"
@@ -16,7 +16,7 @@ pi-review: 2026-11-24
 
 # Filcher
 
-_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Halfling|halflings]]._
+_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Halfling|halflings]]._
 
 A filcher steals valuables without their owners even realizing it. Whether cutting purses in the midst of combat or replacing prized items with fakes under the noses of their owners, the filcher is the master of the quick and quiet steal. A filcher has the following class features.
 

@@ -69,7 +69,7 @@ Every feat with the tag _hero-feat_, from the [[rangoric-srd/feats/Feats Index.b
 
 **Racial traits**
 
-- [[rangoric-srd/races/racial-traits/Heroic|Heroic]] (human, and the [[rangoric-srd/races/race builder/Race Builder Traits#Other Traits|race builder]]): 2 hero points per level instead of 1.
+- [[rangoric-srd/ancestries/ancestry-traits/Heroic|Heroic]] (human, and the [[rangoric-srd/ancestries/ancestry builder/Ancestry Builder Traits#Other Traits|race builder]]): 2 hero points per level instead of 1.
 
 **Spells that grant hero points**
 

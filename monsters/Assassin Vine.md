@@ -71,6 +71,6 @@ A subterranean version of the assassin vine grows near hot springs, volcanic ven
 
 An assassin vine uses its entangle ability both to catch prey and to deter counterattacks.
 
-**Camouflage (Ex)**: Since an assassin vine looks like a normal plant when at rest, a DC 20 Perception check is required to notice it before it attacks for the first time. Anyone with ranks in Fieldcraft or Nature can use either of those skills instead of Perception to notice the plant. Dwarves can use [[rangoric-srd/races/Dwarf#^dwarf-stonecunning|stonecunning]] to notice the subterranean version.
+**Camouflage (Ex)**: Since an assassin vine looks like a normal plant when at rest, a DC 20 Perception check is required to notice it before it attacks for the first time. Anyone with ranks in Fieldcraft or Nature can use either of those skills instead of Perception to notice the plant. Dwarves can use [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|stonecunning]] to notice the subterranean version.
 
 **Entangle (Su)**: An assassin vine can, as a free action, cause plants within 30 feet of it to animate and grasp at foes. This ability is otherwise similar to [[rangoric-srd/spells/Entangle|entangle]] (CL 4th, +3 vs Reflex). The attack bonus is Wisdom-based.

@@ -8,7 +8,7 @@ fort: good
 ref: poor
 will: poor
 skill-points: "2 + Int modifier"
-race: "[[rangoric-srd/races/Dwarf|dwarves]]"
+ancestry: "[[rangoric-srd/ancestries/Dwarf|dwarves]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Dwarf Paragon
 
-**Race**: only [[rangoric-srd/races/Dwarf|dwarves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Dwarf|dwarves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Known for their skill in warfare, their ability to withstand physical and magical punishment, and their great love of stone and stonework, dwarves grow as strong as their mountain homes. Dwarf paragons exemplify this strength, gaining a deeper intuitive understanding of stone and stonework, building upon their already proven toughness, and promoting the crafts and strengths of their people whenever possible.
 
@@ -73,9 +73,9 @@ All of the following are class features of the dwarf paragon class.
 
 **Weapon and Armor Proficiency:** Dwarf paragons are proficient with all simple and martial weapons, with light, medium, and heavy armor, and with shields (but not with tower shields).
 
-**Craft Expertise (Ex):** A dwarf paragon's [[rangoric-srd/races/Dwarf|craftsman]] bonus on [[rangoric-srd/skills/Background#Making Things|Background]] checks to make things related to stone or metal items increases by his dwarf paragon level. ^dwarf-paragon-craft-expertise
+**Craft Expertise (Ex):** A dwarf paragon's [[rangoric-srd/ancestries/Dwarf|craftsman]] bonus on [[rangoric-srd/skills/Background#Making Things|Background]] checks to make things related to stone or metal items increases by his dwarf paragon level. ^dwarf-paragon-craft-expertise
 
-**Improved Stonecunning (Ex):** At 1st level, a dwarf paragon's [[rangoric-srd/races/Dwarf#^dwarf-stonecunning|stonecunning]] bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework increases to +4. The range at which he receives an automatic Investigation check for coming near an example of unusual stonework increases to 20 feet. Also, he always knows which way is north while underground. ^dwarf-paragon-improved-stonecunning
+**Improved Stonecunning (Ex):** At 1st level, a dwarf paragon's [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|stonecunning]] bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework increases to +4. The range at which he receives an automatic Investigation check for coming near an example of unusual stonework increases to 20 feet. Also, he always knows which way is north while underground. ^dwarf-paragon-improved-stonecunning
 
 **Improved Darkvision (Ex):** At 2nd level, a dwarf paragon's darkvision range increases by 30 feet. ^dwarf-paragon-improved-darkvision
 

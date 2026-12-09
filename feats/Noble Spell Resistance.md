@@ -11,7 +11,7 @@ tags: [racial]
 
 Your ascension is complete; you have the spell resistance approaching that of a demon.
 
-**Prerequisites**: Cha 13, Wis 13, [[rangoric-srd/feats/Greater Drow Nobility|Greater Drow Nobility]], character level 13th, [[rangoric-srd/races/Drow|drow]].
+**Prerequisites**: Cha 13, Wis 13, [[rangoric-srd/feats/Greater Drow Nobility|Greater Drow Nobility]], character level 13th, [[rangoric-srd/ancestries/Drow|drow]].
 
 **Benefit**: Your [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] is equal to 11 + your character level.
 

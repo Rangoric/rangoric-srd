@@ -9,7 +9,7 @@ tags: [fluff]
 
 # The Holly King’s Workshop
 
-The Holly King’s Workshop is actually a collection of buildings and warehouses that serve as the home and factory of the Holly King and his army of assistants. The faeries and [[rangoric-srd/races/Bogie|bogies]] who live here help Kris Kringle assemble the gifts that he distributes during the Yule gifting.
+The Holly King’s Workshop is actually a collection of buildings and warehouses that serve as the home and factory of the Holly King and his army of assistants. The faeries and [[rangoric-srd/ancestries/Bogie|bogies]] who live here help Kris Kringle assemble the gifts that he distributes during the Yule gifting.
 
 The Holly King is vastly more approachable than Old Man Winter and far more reliable than the regent’s son, Jack Frost. Kris—or Claus, as he’s also been named over time—was a foundling human baby adopted and raised for a time by the faeries of the Faerie Woods; his “mother” was a faerie, and she taught him the fey ritual that allows him to stretch time within the mortal worlds for his tasks.
 

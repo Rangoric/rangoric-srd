@@ -139,9 +139,9 @@ Should the antipaladin’s fiendish servant die or be banished, the antipaladin 
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Antipaladin]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The antipaladin’s class bonuses, by race: ^antipaladin-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The antipaladin’s class bonuses, by race: ^antipaladin-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Antipaladin]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Antipaladin]]
 
 ###### Ex-Antipaladins
 

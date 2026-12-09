@@ -1,0 +1,15 @@
+---
+srd-type: "trait"
+section: "Traits"
+trait-type: "race"
+ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
+tags: [trait-type/race]
+status: draft
+pi-review: 2026-11-24
+---
+
+# Warrior of Old
+
+**Category**: [[rangoric-srd/traits/Character Traits#Race Traits|race trait]]. **Race**: [[rangoric-srd/ancestries/Elf|Elf]].
+
+As a child, you put in long hours in combat drills, and though time has made this training a dim memory, you still have a knack for quickly responding to trouble. You gain a +2 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on Initiative checks.

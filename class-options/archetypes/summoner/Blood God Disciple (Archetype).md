@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Summoner"]
-race: "Half-Orc"
+ancestry: "Half-Orc"
 replaces:
   - "summon monster I (1st–17th)"
 tags: [option-type/archetype]
@@ -13,7 +13,7 @@ pi-review: 2026-11-16
 
 # Blood God Disciple
 
-_A [[rangoric-srd/classes/Summoner#^summoner-archetypes|summoner]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Half-Orc|half-orcs]]._
+_A [[rangoric-srd/classes/Summoner#^summoner-archetypes|summoner]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Half-Orc|half-orcs]]._
 
 A half-orc summoner who devotes himself to one of the bloody orc gods may believe his eidolon is an avatar of that god rather than a mere supernatural creature. A blood god disciple generally fights by the avatar's side and offers it blood sacrifices in exchange for martial prowess. A blood god disciple has the following class features.
 

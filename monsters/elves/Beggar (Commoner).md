@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] –1 melee (1d4–1/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 11, Ref 12, Will 9 (+2 vs. enchantments)
 - **Abilities**: Str 8, Dex 14, Con 13, Int 11, Wis 9, Cha 10
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Imitation|Imitation]] +2, [[rangoric-srd/skills/Perception|Perception]] +5

@@ -46,7 +46,7 @@ pi-review: 2026-11-21
 - **Full Attack**: 2 [[rangoric-srd/equipment/weapons/Short Sword|short swords]] +6/+6 melee (1d6+2/19–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: Death throes, [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] (+3d6), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/See in Darkness|See in darkness]], [[rangoric-srd/races/racial-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/See in Darkness|See in darkness]], [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
 - **Defenses**: Fort 14, Ref 19, Will 12
 - **Abilities**: Str 14, Dex 18, Con 14, Int 9, Wis 11, Cha 13
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +10, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +8
@@ -76,6 +76,6 @@ Dark stalkers speak Dark Folk and Undercommon.
 
 **Death Throes (Su)**: When a dark stalker is slain, its body combusts in a flash of white-hot flame. This acts like a _[[rangoric-srd/spells/Fireball|fireball]]_ that deals 3d6 points of fire damage to all creatures within a 20-foot-radius burst. It attacks at +5 vs Reflex, and a miss halves this damage. A dark stalker's gear and treasure are unaffected by this explosion. This attack bonus is Constitution-based.
 
-**[[rangoric-srd/races/racial-traits/Poison Use|Poison Use]] (Ex)**: Dark stalkers are skilled in the use of poison and never risk accidentally poisoning themselves. Like their diminutive kin, the [[rangoric-srd/monsters/dark-folk/Dark Creeper|dark creepers]], dark stalkers use black poison on their weapons and generally carry six doses on them. The poison DC is Constitution-based. [[rangoric-srd/rules/afflictions/Black Smear|Black Smear]]: Weapon—injury; _attack_ +5 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Str; _cure_ 1 miss.
+**[[rangoric-srd/ancestries/ancestry-traits/Poison Use|Poison Use]] (Ex)**: Dark stalkers are skilled in the use of poison and never risk accidentally poisoning themselves. Like their diminutive kin, the [[rangoric-srd/monsters/dark-folk/Dark Creeper|dark creepers]], dark stalkers use black poison on their weapons and generally carry six doses on them. The poison DC is Constitution-based. [[rangoric-srd/rules/afflictions/Black Smear|Black Smear]]: Weapon—injury; _attack_ +5 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Str; _cure_ 1 miss.
 
 **See in Darkness (Su)**: A dark stalker can see perfectly in darkness of any kind, including that created by deeper darkness.

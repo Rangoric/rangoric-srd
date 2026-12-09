@@ -63,7 +63,7 @@ Tengus are a race of avian humanoids that resemble crows or ravens, and often be
 
 Like the crows they share physical traits with, tengus are naturally covetous, especially of shiny or colorful items, and prone to bouts of good-natured kleptomania if they don't carefully keep themselves in check. Vain and prideful creatures, they are easily persuaded with flattery.
 
-A tengu, 1st-level rogue is a tengu with one level of [[rangoric-srd/classes/Rogue|rogue]]. Tengu characters use the [[rangoric-srd/races/Tengu|tengu]] race, which has their racial traits.
+A tengu, 1st-level rogue is a tengu with one level of [[rangoric-srd/classes/Rogue|rogue]]. Tengu characters use the [[rangoric-srd/ancestries/Tengu|tengu]] race, which has their racial traits.
 
 Tengus speak Common and Tengu.
 

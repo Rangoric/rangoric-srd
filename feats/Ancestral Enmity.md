@@ -13,6 +13,6 @@ You can counter the special defensive training the stouter races have against yo
 
 **Prerequisites**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant subtype]].
 
-**Benefit**: You gain a +2 bonus on melee attack rolls against [[rangoric-srd/races/Dwarf|dwarves]] and [[rangoric-srd/races/Gnome|gnomes]].
+**Benefit**: You gain a +2 bonus on melee attack rolls against [[rangoric-srd/ancestries/Dwarf|dwarves]] and [[rangoric-srd/ancestries/Gnome|gnomes]].
 
 **Special**: You may select this feat twice. Its effects stack.

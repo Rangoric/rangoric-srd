@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: 2 claws +1 melee (1d4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Longsword|longsword]] +2 melee (1d8/19–20); or [[rangoric-srd/equipment/weapons/Longbow|longbow]] +3 ranged (1d8/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|Claws]] (2, 1d4, 5 rounds/day)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|bloodline arcana]] (cold spells deal +1 damage per die), [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 5
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|bloodline arcana]] (cold spells deal +1 damage per die), [[rangoric-srd/ancestries/Elf|elven magic]], [[rangoric-srd/ancestries/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 5
 - **Defenses**: Fort 12, Ref 15, Will 12 (+2 vs. enchantments)
 - **Abilities**: Str 10, Dex 14, Con 12, Int 15, Wis 8, Cha 15
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +8, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Mysticism|Mysticism]] +8, [[rangoric-srd/skills/Perception|Perception]] +7

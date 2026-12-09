@@ -8,7 +8,7 @@ fort: poor
 ref: good
 will: poor
 skill-points: "4 + Int modifier"
-race: "[[rangoric-srd/races/Drow|drow]]"
+ancestry: "[[rangoric-srd/ancestries/Drow|drow]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Drow Paragon
 
-**Race**: only [[rangoric-srd/races/Drow|drow]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Drow|drow]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Separated from the rest of the elven people by a legacy of deceit, betrayal, and evil, the drow are easily one of the most dangerous of the humanoid races. Most drow paragons embody all their race's evil nature and delight in calculated cruelty, but some manage to pull away from this dark path, instead embodying the potential that all elves share for beauty, grace, and martial skill.
 

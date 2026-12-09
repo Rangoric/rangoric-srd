@@ -11,6 +11,6 @@ tags: [fighter-bonus, racial]
 
 You are ferocious at hewing smaller opponents.
 
-**Prerequisites**: Str 13, [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/races/Dwarf|dwarf]].
+**Prerequisites**: Str 13, [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/ancestries/Dwarf|dwarf]].
 
 **Benefit**: When using [[rangoric-srd/feats/Cleave|Cleave]] or [[rangoric-srd/feats/Great Cleave|Great Cleave]], if your initial attack hits, you may take your additional attacks against any creature smaller than you that you threaten; your targets need not be adjacent to one another. Additional attacks you make against humanoids (goblinoid) gain a +2 circumstance bonus on attack rolls.

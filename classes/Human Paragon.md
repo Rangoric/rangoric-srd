@@ -8,7 +8,7 @@ fort: poor
 ref: poor
 will: good
 skill-points: "4 + Int modifier. (Does not include the human's bonus skill point at each level.)"
-race: "[[rangoric-srd/races/Human|humans]]"
+ancestry: "[[rangoric-srd/ancestries/Human|humans]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Human Paragon
 
-**Race**: only [[rangoric-srd/races/Human|humans]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Human|humans]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Human inventors, explorers, and others who push the boundaries of knowledge and experience may become human paragons. They turn adversity into opportunity by finding new ways to apply their skills, discovering new techniques to solve problems, and challenging entropy by constantly seeking out ventures they have not yet mastered. Humans, and the paragons who rise from among them, balance strength with agility and temper intellect with intuition.
 

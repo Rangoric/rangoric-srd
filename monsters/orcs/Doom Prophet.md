@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +7 melee (1d8+4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Sling|sling]] +3 ranged (1d4+4)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Adept|summon familiar]] (bat), [[rangoric-srd/races/Half-Orc|weapon familiarity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Adept|summon familiar]] (bat), [[rangoric-srd/ancestries/Half-Orc|weapon familiarity]]
 - **Defenses**: Fort 13, Ref 11, Will 16
 - **Abilities**: Str 18, Dex 10, Con 15, Int 9, Wis 14, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Theology|Theology]] +3

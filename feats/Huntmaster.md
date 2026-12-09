@@ -11,7 +11,7 @@ tags: [racial]
 
 You are an expert trainer of horses, hounds, falcons, or hunting cats.
 
-**Prerequisites**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] 1 rank; either the [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]], [[rangoric-srd/classes/Paladin#The Paladin’s Mount|special mount]], or mount class feature; [[rangoric-srd/races/Human|human]].
+**Prerequisites**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] 1 rank; either the [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]], [[rangoric-srd/classes/Paladin#The Paladin’s Mount|special mount]], or mount class feature; [[rangoric-srd/ancestries/Human|human]].
 
 **Benefit**: If you have the [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]] class feature, pick one of the following types of animal companions that this feat affects: bird, dog, small cat, or horse. If you have the [[rangoric-srd/classes/Paladin#The Paladin’s Mount|special mount]] or mount class feature, this feat always affects horses.
 

@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: +1 [[rangoric-srd/equipment/weapons/Warhammer|warhammer]] +6 melee (1d8+2/×3) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron warhammer +6 melee (1d8+1/×3)
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Warhammer|warhammer]] +6 melee (1d8+2/×3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] cold iron warhammer +6 melee (1d8+1/×3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
+- **Special Attacks**: [[rangoric-srd/ancestries/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
 - **Defenses**: Fort 14, Ref 12, Will 15 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 13, Dex 10, Con 14, Int 12, Wis 11, Cha 6
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +10 (+12 to assess nonmagical metals or gemstones), [[rangoric-srd/skills/Background|Background]] (armorsmithing, blacksmithing) +10, [[rangoric-srd/skills/Background|Background]] (weaponsmithing) +15, [[rangoric-srd/skills/Linguistics|Linguistics]] +10, [[rangoric-srd/skills/Performance|Performance]] (sing) +10, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Society|Society]] +9

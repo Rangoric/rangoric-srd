@@ -11,9 +11,9 @@ tags: [racial]
 
 Just as your undead existence mocks nature, so too does your twisted companion reflect the vile nature of vampirism.
 
-**Prerequisites**: [[rangoric-srd/races/Dhampir|Dhampir]] or [[rangoric-srd/monsters/vampires/Vampire|vampire]], nongood alignment, 10th level in a class that grants a [[rangoric-srd/class-options/familiars/Familiars|familiar]] or [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]].
+**Prerequisites**: [[rangoric-srd/ancestries/Dhampir|Dhampir]] or [[rangoric-srd/monsters/vampires/Vampire|vampire]], nongood alignment, 10th level in a class that grants a [[rangoric-srd/class-options/familiars/Familiars|familiar]] or [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]].
 
-**Benefit**: Your [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]] or [[rangoric-srd/class-options/familiars/Familiars|familiar’s]] type changes to [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]]. The creature gains [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5 as well as your [[rangoric-srd/monsters/vampires/Vampire#Vampire Weaknesses|vampire]] or [[rangoric-srd/races/Dhampir|dhampir]] weaknesses. If you are a vampire, the creature also gains the following abilities, depending on what type of vampire you are.
+**Benefit**: Your [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]] or [[rangoric-srd/class-options/familiars/Familiars|familiar’s]] type changes to [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]]. The creature gains [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5 as well as your [[rangoric-srd/monsters/vampires/Vampire#Vampire Weaknesses|vampire]] or [[rangoric-srd/ancestries/Dhampir|dhampir]] weaknesses. If you are a vampire, the creature also gains the following abilities, depending on what type of vampire you are.
 
 **[[rangoric-srd/monsters/vampires/Jiang-Shi|Jiang-Shi]]**: While the creature is adjacent to or in your square, it gains the benefit of your [[rangoric-srd/monsters/vampires/Jiang-Shi#^prayer-scroll|prayer scroll]] ability. The creature crumbles into dust if destroyed (just like a jiang-shi), but is not permanently destroyed unless measures are taken that would destroy a jiang-shi.
 

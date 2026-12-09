@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Gunslinger"]
-race: "Gnome"
+ancestry: "Gnome"
 replaces:
   - "gunsmith (1st)"
   - "gun training (5th–17th)"
@@ -14,7 +14,7 @@ pi-review: 2026-11-16
 
 # Experimental Gunsmith
 
-_A [[rangoric-srd/classes/Gunslinger#^gunslinger-archetypes|gunslinger]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Gnome|gnomes]]._
+_A [[rangoric-srd/classes/Gunslinger#^gunslinger-archetypes|gunslinger]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Gnome|gnomes]]._
 
 The experimental gunsmith is obsessed with creating the ultimate firearm, and is willing to take risks to work the kinks out of her design. An experimental gunsmith has the following class features.
 

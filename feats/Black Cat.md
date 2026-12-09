@@ -11,7 +11,7 @@ tags: [racial]
 
 Bad luck befalls those who dare to cross you.
 
-**Prerequisites**: [[rangoric-srd/races/Catfolk|Catfolk]].
+**Prerequisites**: [[rangoric-srd/ancestries/Catfolk|Catfolk]].
 
 **Benefit**: Once per day as an immediate action, when you are hit by a melee attack, you can force the opponent who made the attack to reroll it with a –4 penalty. The opponent must take the result of the second attack roll. This is a supernatural ability.
 

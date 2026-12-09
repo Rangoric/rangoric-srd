@@ -109,4 +109,4 @@ Lizardfolk fight as unorganized individuals. They prefer frontal assaults and ma
 
 ### Lizardfolk as Characters
 
-Lizardfolk characters use the [[rangoric-srd/races/Lizardfolk|lizardfolk]] race, which has their racial traits and level adjustment.
+Lizardfolk characters use the [[rangoric-srd/ancestries/Lizardfolk|lizardfolk]] race, which has their racial traits and level adjustment.

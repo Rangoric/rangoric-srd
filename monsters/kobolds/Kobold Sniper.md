@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Short Sword|Short sword]] +1 melee (1d4–1/19–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +6 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 13, Ref 13, Will 11
 - **Abilities**: Str 9, Dex 17, Con 12, Int 10, Wis 12, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Background|Background]] (trapmaking) +5, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Background|Background]] (miner) +5

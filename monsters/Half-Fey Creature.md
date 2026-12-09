@@ -60,7 +60,7 @@ When fey venture into the mortal worlds in search of adventure, they sometimes b
 
 Half-fey humanoids often have a character class, favoring bards, clerics, druids, and rangers. Nonhumanoids are also sometimes clerics or druids. Half-fey clerics serve nature deities.
 
-The half-fey also appear as a player race: see [[rangoric-srd/races/Half-Fey|Half-Fey]].
+The half-fey also appear as a player race: see [[rangoric-srd/ancestries/Half-Fey|Half-Fey]].
 
 ### Sample Half-Fey
 

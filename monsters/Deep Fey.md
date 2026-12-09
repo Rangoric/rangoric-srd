@@ -78,7 +78,7 @@ Deep fey prefer to attack in darkness, and use their spells to counter opponents
 
 Deep fey are adaptable as a PC race, but are only recommended for heavy underground campaigns, as they do not do well in light. Deep fey characters normally progress as [[rangoric-srd/classes/Cleric|clerics]], [[rangoric-srd/classes/Fighter|fighters]], [[rangoric-srd/classes/Sorcerer|sorcerers]], or [[rangoric-srd/classes/Rogue|rogues]]. In an underground campaign, consider increasing the deep fey's level adjustment (above) to +3. Above ground, deep fey must contend with their vulnerability and the possibility of being mistaken as dark elves.
 
-Deep fey characters use the [[rangoric-srd/races/Deep Fey|deep fey race]].
+Deep fey characters use the [[rangoric-srd/ancestries/Deep Fey|deep fey race]].
 
 ### Campaign
 

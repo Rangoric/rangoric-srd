@@ -1,0 +1,14 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
+replaces: "sure-footed (its Acrobatics and Athletics bonus; the Stealth bonus stays)"
+status: draft
+pi-review: 2026-11-08
+---
+
+# Outrider
+
+**Race**: [[rangoric-srd/ancestries/Halfling|Halfling]]. **Replaces**: sure-footed (its Acrobatics and Athletics bonus; the Stealth bonus stays).
+
+Some halflings specialize in mounted combat. Halflings with this racial trait gain a +2 bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks.

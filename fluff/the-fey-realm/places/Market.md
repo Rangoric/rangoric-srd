@@ -23,7 +23,7 @@ While the location and ownership of a given establishment can change from time t
 
 _Common:_ Everything from the mortal worlds can be found here at one time or another.
 
-_Uncommon:_ Professional [[rangoric-srd/races/Bogie|bogie]] procurers obtain nearly everything in Market, whether they must beg, barter or steal to obtain their wares.
+_Uncommon:_ Professional [[rangoric-srd/ancestries/Bogie|bogie]] procurers obtain nearly everything in Market, whether they must beg, barter or steal to obtain their wares.
 
 _Rare:_ -
 

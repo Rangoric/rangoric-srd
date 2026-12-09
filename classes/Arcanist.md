@@ -206,6 +206,6 @@ Points from the arcanist reservoir are used to fuel many of the arcanist's power
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Arcanist]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The arcanist’s class bonuses, by race: ^arcanist-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The arcanist’s class bonuses, by race: ^arcanist-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Arcanist]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Arcanist]]

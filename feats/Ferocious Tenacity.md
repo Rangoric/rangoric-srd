@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You spit in the face of death.
 
-**Prerequisites**: [[rangoric-srd/races/Orc#^orc-ferocity|Ferocity]] or [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]] racial trait, [[rangoric-srd/races/Half-Orc|half-orc]] or [[rangoric-srd/races/Orc|orc]], [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]] class feature.
+**Prerequisites**: [[rangoric-srd/ancestries/Orc#^orc-ferocity|Ferocity]] or [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]] racial trait, [[rangoric-srd/ancestries/Half-Orc|half-orc]] or [[rangoric-srd/ancestries/Orc|orc]], [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]] class feature.
 
 **Benefit**: Once per day when raging, if you are hit by an attack that would deal enough hit points of damage to [[rangoric-srd/combat/Injury and Death#^death|kill you]], as an immediate action you may expend 1 or more rounds of rage to negate some of this damage and keep yourself alive. Each round of rage you spend reduces the attack’s damage by 1 point, but cannot reduce the damage taken below 1 hit point.
 

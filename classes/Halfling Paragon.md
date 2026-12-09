@@ -8,7 +8,7 @@ fort: poor
 ref: good
 will: poor
 skill-points: "4 + Int modifier"
-race: "[[rangoric-srd/races/Halfling|halflings]]"
+ancestry: "[[rangoric-srd/ancestries/Halfling|halflings]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Halfling Paragon
 
-**Race**: only [[rangoric-srd/races/Halfling|halflings]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Halfling|halflings]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Clever and capable, halfling paragons love travel, and they embody the curiosity and easygoing ways of the halfling people. Despite their curiosity and good-natured outlook, halfling paragons are the most capable members of their race. They are survivors, cunning and resourceful enough to survive in a world filled with large, dangerous creatures. When halfling paragons travel through communities and countries populated by other races, they are quick to make friends and often end up at the center of traveling or adventuring groups.
 

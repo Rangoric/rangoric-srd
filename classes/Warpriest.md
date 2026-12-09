@@ -233,8 +233,8 @@ When the warpriest uses this ability, he can also use his sacred weapon ability 
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Warpriest]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The warpriest’s class bonuses, by race: ^warpriest-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The warpriest’s class bonuses, by race: ^warpriest-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Warpriest]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Warpriest]]
 
 **Ex-Warpriests**: A warpriest who grossly violates the code of conduct required by his god loses all spells and class features, except for his armor, shield, weapon proficiencies, and bonus feats. He cannot thereafter gain levels as a warpriest of that god until he atones for his deeds (see the _[[rangoric-srd/spells/Atonement|atonement]]_ spell). ^warpriest-ex-warpriests

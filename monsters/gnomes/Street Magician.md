@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +3 melee (1d3+1/19–20) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d6/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +3 melee (1d3+1/19–20); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]]
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (amulet), [[rangoric-srd/class-options/arcane-schools/Enchantment School|enchanting smile]]
+- **Special Attacks**: [[rangoric-srd/ancestries/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]]
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (amulet), [[rangoric-srd/class-options/arcane-schools/Enchantment School|enchanting smile]]
 - **Defenses**: Fort 12, Ref 11, Will 12 (+2 vs. illusions)
 - **Abilities**: Str 12, Dex 13, Con 14, Int 15, Wis 8, Cha 12
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +6, [[rangoric-srd/skills/Deception|Deception]] +3, [[rangoric-srd/skills/Mysticism|Mysticism]] +6, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Society|Society]] +7

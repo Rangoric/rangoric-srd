@@ -91,7 +91,7 @@ Asherake player characters are rare, but possible. Not all asherake are evil, an
 Asherake characters possess the following racial traits.
 
 - +6 Strength, +8 Dexterity, +4 Constitution, +2 Intelligence, +2 Charisma.
-- [[rangoric-srd/races/PC Races#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
+- [[rangoric-srd/ancestries/PC Ancestries#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
 - Space/Reach: 10 feet/5 feet.
 - An asherake's base land speed is 30 feet. An asherake also has a fly speed of 70 feet (average).
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
@@ -104,7 +104,7 @@ Asherake characters possess the following racial traits.
 - Special Attacks (see above): Flying grapple.
 - Special Qualities: [[rangoric-srd/monsters/abilities/Scent|Scent]].
 - Automatic Languages: [[rangoric-srd/languages/Common|Common]] and Asherake. Bonus Languages: Abyssal, Dover, Infernal, and [[rangoric-srd/languages/Undercommon|Undercommon]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]).
+- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

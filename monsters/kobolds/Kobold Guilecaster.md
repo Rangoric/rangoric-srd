@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Quarterstaff|Quarterstaff]] +2 melee (1d4–2)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/class-options/bloodlines/Kobold Bloodline|bloodline arcana]] (+2 to spell DC if target is denied Dex bonus to AC), [[rangoric-srd/races/Kobold|crafty]], [[rangoric-srd/class-options/bloodlines/Kobold Bloodline|trap sense]] +2, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/class-options/bloodlines/Kobold Bloodline|bloodline arcana]] (+2 to spell DC if target is denied Dex bonus to AC), [[rangoric-srd/ancestries/Kobold|crafty]], [[rangoric-srd/class-options/bloodlines/Kobold Bloodline|trap sense]] +2, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 13, Ref 14, Will 14
 - **Abilities**: Str 6, Dex 14, Con 12, Int 13, Wis 8, Cha 16
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (trapmaking) +15, [[rangoric-srd/skills/Deception|Deception]] +15, [[rangoric-srd/skills/Emulation|Emulation]] +15, [[rangoric-srd/skills/Perception|Perception]] +1, [[rangoric-srd/skills/Background|Background]] (miner) +12
@@ -59,7 +59,7 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A kobold guilecaster is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 6 levels of [[rangoric-srd/classes/Sorcerer|sorcerer]], one of the kobold sorcerers. It has the [[rangoric-srd/races/class-bonuses/Kobold Sorcerer (Class Bonus)|kobold sorcerer class bonus]], taken for electricity at each sorcerer level: its spells that deal electricity damage (_lightning bolt_) deal 3 more. Kobolds see sorcery as proof of their draconic heritage.
+A kobold guilecaster is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 6 levels of [[rangoric-srd/classes/Sorcerer|sorcerer]], one of the kobold sorcerers. It has the [[rangoric-srd/ancestries/class-bonuses/Kobold Sorcerer (Class Bonus)|kobold sorcerer class bonus]], taken for electricity at each sorcerer level: its spells that deal electricity damage (_lightning bolt_) deal 3 more. Kobolds see sorcery as proof of their draconic heritage.
 
 A kobold guilecaster speaks Draconic and Dwarven.
 

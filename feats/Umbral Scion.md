@@ -11,6 +11,6 @@ tags: [racial]
 
 New spell-like abilities are unlocked for you as you rise to ascendency among the drow people.
 
-**Prerequisites**: Cha 13, Wis 13, [[rangoric-srd/feats/Drow Nobility|Drow Nobility]], [[rangoric-srd/feats/Greater Drow Nobility|Greater Drow Nobility]], [[rangoric-srd/feats/Improved Drow Nobility|Improved Drow Nobility]], able to use [[rangoric-srd/races/Drow|drow]] spell-like abilities, [[rangoric-srd/races/Drow|drow]].
+**Prerequisites**: Cha 13, Wis 13, [[rangoric-srd/feats/Drow Nobility|Drow Nobility]], [[rangoric-srd/feats/Greater Drow Nobility|Greater Drow Nobility]], [[rangoric-srd/feats/Improved Drow Nobility|Improved Drow Nobility]], able to use [[rangoric-srd/ancestries/Drow|drow]] spell-like abilities, [[rangoric-srd/ancestries/Drow|drow]].
 
 **Benefit**: Select one of the following: _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_, _[[rangoric-srd/spells/Divine Favor|divine favor]]_, or _[[rangoric-srd/spells/Suggestion|suggestion]]_. You may use this spell once per day as a spell-like ability. Your caster level is equal to your character level.

@@ -60,7 +60,7 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A hobgoblin forerunner is a [[rangoric-srd/monsters/hobgoblins/Hobgoblin|hobgoblin]] with 7 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the hobgoblin leaders. It has the [[rangoric-srd/races/class-bonuses/Hobgoblin Fighter (Class Bonus)|hobgoblin fighter class bonus]]: a +3 circumstance bonus on critical hit confirmation rolls with its bastard sword. Veteran soldiers become leaders of hobgoblin warbands. Some inspire their troops, but most lead by the lash.
+A hobgoblin forerunner is a [[rangoric-srd/monsters/hobgoblins/Hobgoblin|hobgoblin]] with 7 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the hobgoblin leaders. It has the [[rangoric-srd/ancestries/class-bonuses/Hobgoblin Fighter (Class Bonus)|hobgoblin fighter class bonus]]: a +3 circumstance bonus on critical hit confirmation rolls with its bastard sword. Veteran soldiers become leaders of hobgoblin warbands. Some inspire their troops, but most lead by the lash.
 
 Hobgoblin forerunners are masters of mounted combat, and lead the charge at the front of hobgoblin armies. They sometimes use [[rangoric-srd/monsters/Yzobu|yzobus]] as mounts.
 

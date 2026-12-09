@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Monk"]
-race: "Duergar"
+ancestry: "Duergar"
 replaces:
   - "still mind (3rd)"
   - "slow fall (4th–20th)"
@@ -21,7 +21,7 @@ pi-review: 2026-11-17
 
 # Gray Disciple
 
-_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Duergar|duergar]]._
+_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Duergar|duergar]]._
 
 The gray disciple contemplates the inner voice of duergar magic and the silent eternity of stone, mastering these dual mysteries and combining them to deadly effect.
 

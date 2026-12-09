@@ -4,7 +4,7 @@ section: "Class Options"
 option-type: "discovery"
 class: ["Alchemist"]
 bomb: false
-race: "Goblin"
+ancestry: "Goblin"
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10

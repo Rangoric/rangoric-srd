@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Barbarian"]
-race: "Half-Orc"
+ancestry: "Half-Orc"
 replaces:
   - "rage (1st)"
   - "rage powers (2nd, 8th, 14th, 20th)"
@@ -16,7 +16,7 @@ pi-review: 2026-11-17
 
 # Hateful Rager
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-archetypes|barbarian]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Half-Orc|half-orcs]]._
+_A [[rangoric-srd/classes/Barbarian#^barbarian-archetypes|barbarian]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Half-Orc|half-orcs]]._
 
 From a young age, many half-orcs are treated cruelly, bullied, ridiculed, and made outcasts. While some hide their shame, others foster a deep, burning hatred that they channel into a raw fury and unleash against their enemies. These half-orcs are called hateful ragers. A hateful rager has the following class features.
 

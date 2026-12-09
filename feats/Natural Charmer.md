@@ -11,7 +11,7 @@ tags: [racial]
 
 You possess some of the dominating powers of your vampire progenitor.
 
-**Prerequisites**: Cha 17, [[rangoric-srd/races/Dhampir|dhampir]].
+**Prerequisites**: Cha 17, [[rangoric-srd/ancestries/Dhampir|dhampir]].
 
 **Benefit**: You can take 20 on any Charisma-based skills to charm, convince, persuade, or seduce humanoids whose attitude is at least friendly to you. Taking 20 still requires 20 times the normal time to perform the skill.
 

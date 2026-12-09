@@ -11,6 +11,6 @@ tags: [racial]
 
 Your sense for stonework is uncanny.
 
-**Prerequisites**: Wis 13, [[rangoric-srd/races/Dwarf|dwarf]], [[rangoric-srd/races/Dwarf#^dwarf-stonecunning|stonecunning]] racial trait.
+**Prerequisites**: Wis 13, [[rangoric-srd/ancestries/Dwarf|dwarf]], [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|stonecunning]] racial trait.
 
-**Benefit**: You gain the earth dwarf’s [[rangoric-srd/races/racial-traits/Improved Stonecunning|Improved Stonecunning]] racial trait: a bigger [[rangoric-srd/races/Dwarf#^dwarf-stonecunning|stonecunning]] bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework, in place of the normal one.
+**Benefit**: You gain the earth dwarf’s [[rangoric-srd/ancestries/ancestry-traits/Improved Stonecunning|Improved Stonecunning]] racial trait: a bigger [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|stonecunning]] bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework, in place of the normal one.

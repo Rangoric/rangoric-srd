@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Aasimar"
+class: ["Summoner"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Aasimar Summoner
+
+_An [[rangoric-srd/ancestries/Aasimar|aasimar]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Summoner#^summoner-class-bonuses|summoner]] level._
+
+Add [[rangoric-srd/rules/Special Abilities and Conditions#Damage Reduction|DR]] 1/evil to the summoner's [[rangoric-srd/classes/Summoner#^summoner-eidolon|eidolon]]. For each summoner level after the first, the DR/evil increases by +1/2 (maximum DR 10/evil).

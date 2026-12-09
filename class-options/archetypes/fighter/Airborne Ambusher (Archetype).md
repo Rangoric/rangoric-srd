@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Fighter"]
-race: "Strix"
+ancestry: "Strix"
 replaces:
   - "weapon and armor proficiency (heavy armor, tower shields)"
   - "class skills"
@@ -16,7 +16,7 @@ pi-review: 2026-11-18
 
 # Airborne Ambusher
 
-_A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Strix|strix]]._
+_A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Strix|strix]]._
 
 Driven by suspicion and hatred, strix doggedly guard their territories, making deadly use of their flight. Using swift strikes from above, strix plummet onto their foes with lethal force.
 

@@ -71,4 +71,4 @@ Changelings speak Common, Draconic, Elven and Orc.
 
 ### Changeling as Characters
 
-Changeling characters use the [[rangoric-srd/races/Changeling|changeling]] race, which has their racial traits and level adjustment.
+Changeling characters use the [[rangoric-srd/ancestries/Changeling|changeling]] race, which has their racial traits and level adjustment.

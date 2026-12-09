@@ -22,7 +22,7 @@ What the notes in `classes` look like. The whole-SRD rules are in the [README](.
 | `will`         | yes      | `good`, `poor`           |
 | `skill-points` | no       | `text`                   |
 | `alignment`    | no       | `text`                   |
-| `race`         | no       | `text`                   |
+| `ancestry`     | no       | `text`                   |
 
 ## overview
 

@@ -88,7 +88,7 @@ Just as a vampire can no longer walk in sunlight, kin o’ the green cannot oper
 
 ### Sample Kin o’ the Green
 
-This example uses a 5th-level human fighter as the base creature. Its CMD includes the [[rangoric-srd/races/class-bonuses/Human Fighter (Class Bonus)|human fighter class bonus]], taken against disarm and trip at each fighter level.
+This example uses a 5th-level human fighter as the base creature. Its CMD includes the [[rangoric-srd/ancestries/class-bonuses/Human Fighter (Class Bonus)|human fighter class bonus]], taken against disarm and trip at each fighter level.
 
 **Kin o’ the Green Human Fighter (1st Stage)**
 

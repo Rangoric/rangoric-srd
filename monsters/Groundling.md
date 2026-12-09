@@ -79,7 +79,7 @@ A groundling can make an interesting player character choice. The groundling was
 Groundling characters possess the following racial traits.
 
 - +6 Strength, +2 Dexterity, +4 Constitution.
-- [[rangoric-srd/races/PC Races#Small Characters|Small]] size: +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, –1 penalty on combat maneuver checks and to CMD, lifting and carrying limits 3/4 those of Medium characters.
+- [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]] size: +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, –1 penalty on combat maneuver checks and to CMD, lifting and carrying limits 3/4 those of Medium characters.
 - A groundling's base land speed is 30 feet. It also has a burrow speed of 15 feet.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet and low-light vision.
 - Racial Hit Dice: A groundling begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|magical beast]], which provide 3d10 Hit Dice, a base attack bonus of +3, and base saving throw bonuses of Fort +3, Ref +3, and Will +1.
@@ -89,7 +89,7 @@ Groundling characters possess the following racial traits.
 - Natural Weapons: 2 claws (1d4) and bite (1d6).
 - Special Qualities (see above): Undead cloak.
 - Automatic Languages: Gnoll. Bonus Languages: [[rangoric-srd/languages/Common|Common]], Dover, [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Goblin|Goblin]], and [[rangoric-srd/languages/Undercommon|Undercommon]].
-- Level adjustment +2 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]).
+- Level adjustment +2 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

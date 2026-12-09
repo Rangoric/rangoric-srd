@@ -45,7 +45,7 @@ pi-review: 2026-11-21
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Rapier|Rapier]] +2 melee (1d6/18–20); or [[rangoric-srd/equipment/weapons/Hand Crossbow|hand crossbow]] +3 ranged (1d4/19–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/monsters/abilities/Poison|Poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/races/racial-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 7, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 7, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
 - **Defenses**: Fort 12, Ref 12, Will 9
 - **Abilities**: Str 11, Dex 15, Con 10, Int 10, Wis 9, Cha 10
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +2
@@ -96,7 +96,7 @@ The upper echelon of any drow settlement, underground village, or grand metropol
 
 Slaves constitute the lowest level of drow society. Drow covet these captives of other subterranean races, and collect them as spoils of battle. The drow put slaves to work mining ore, constructing elaborate subterranean structures, and toiling in the great fungus beds that feed the dark elves. Most lead short, terrible lives as the drow work them to death. Slaves with specialized training like spellcasters, linguists, or sages sometimes serve in non-noble drow households, where they perform roles that drow servants fill in the greater houses. While this existence is better than that of menial laborers, the drow's relentless pursuit of social status ensures that any house that uses “common” races as servants will one day rid themselves of these markers of lower-class living.
 
-A drow, 1st-level warrior is a drow with one level of the [[rangoric-srd/classes/Warrior|warrior]] NPC class. Drow characters use the [[rangoric-srd/races/Drow|drow]] race, which has their racial traits.
+A drow, 1st-level warrior is a drow with one level of the [[rangoric-srd/classes/Warrior|warrior]] NPC class. Drow characters use the [[rangoric-srd/ancestries/Drow|drow]] race, which has their racial traits.
 
 Drow speak Elven and Undercommon.
 
@@ -104,4 +104,4 @@ Drow speak Elven and Undercommon.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 1st): 1/day—_[[rangoric-srd/spells/Dancing Lights|dancing lights]], [[rangoric-srd/spells/Darkness|darkness]], [[rangoric-srd/spells/Faerie Fire|faerie fire]]_.
 
-**[[rangoric-srd/races/racial-traits/Poison Use|Poison Use]] (Ex)**: Drow are skilled in the use of poison and never risk accidentally poisoning themselves. Drow favor an insidious toxin that causes its victims to lapse into unconsciousness—this poison allows drow to capture slaves with great ease. [[rangoric-srd/rules/afflictions/Drow Poison|Drow Poison]]: Weapon—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ unconsciousness for 1 minute; _secondary effect_ unconsciousness for 2d4 hours; _cure_ 1 miss.
+**[[rangoric-srd/ancestries/ancestry-traits/Poison Use|Poison Use]] (Ex)**: Drow are skilled in the use of poison and never risk accidentally poisoning themselves. Drow favor an insidious toxin that causes its victims to lapse into unconsciousness—this poison allows drow to capture slaves with great ease. [[rangoric-srd/rules/afflictions/Drow Poison|Drow Poison]]: Weapon—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ unconsciousness for 1 minute; _secondary effect_ unconsciousness for 2d4 hours; _cure_ 1 miss.

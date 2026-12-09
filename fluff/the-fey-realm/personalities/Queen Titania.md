@@ -9,7 +9,7 @@ tags: [fluff]
 
 **_AKA “High Queen of FaerieLand,” “The Faerie Queen,” “High Queen of the Fey,” “Lady of Twilight”_**
 
-Queen Titania appears as a beautiful [[rangoric-srd/races/Feeorin|feeorin]] woman with dark gold hair, skin like dawn sunshine, piercing goldflecked hazel eyes, and an imposing presence. She favors light blue gowns often adorned with small precious gems and fine embroidery.
+Queen Titania appears as a beautiful [[rangoric-srd/ancestries/Feeorin|feeorin]] woman with dark gold hair, skin like dawn sunshine, piercing goldflecked hazel eyes, and an imposing presence. She favors light blue gowns often adorned with small precious gems and fine embroidery.
 
 Queen Titania is the current elected ruler of the unified clans of the Twilight Lands. She rules from her regional throne in the Land of Eternal Spring, where she also presides as queen. She is the hereditary ruler of the Land of Eternal Spring and the Seelie Court, and as such lives in the Fey Hill Palace. She rules with a gentle hand, and her brilliant intellect and unmatched wisdom make her people love her and willingly obey her every command and whim.
 

@@ -136,6 +136,6 @@ These bonuses to AC apply against touch attacks. She loses these bonuses while i
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Brawler]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The brawler’s class bonuses, by race: ^brawler-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The brawler’s class bonuses, by race: ^brawler-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Brawler]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Brawler]]

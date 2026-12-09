@@ -1,0 +1,16 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Tiefling|Tiefling]]"
+replaces: "skilled"
+race-points: 2
+status: draft
+pi-review: 2026-11-10
+tags: [racial-trait/feat-skill, racial-trait/standard]
+---
+
+# Beguiling Liar
+
+**Race**: [[rangoric-srd/ancestries/Tiefling|Tiefling]]. **Replaces**: skilled.
+
+Many tieflings find that the best way to get along in the world is to tell others what they want to hear. These tieflings' practice of telling habitual falsehoods grants them a +4 racial bonus on [[rangoric-srd/skills/Deception|Deception]] checks to convince an opponent that what they are saying is true when they tell a lie.

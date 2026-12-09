@@ -137,9 +137,9 @@ At 12th level, a druid can also use wild shape to change into a Huge elemental o
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Druid]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The druid’s class bonuses, by race: ^druid-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The druid’s class bonuses, by race: ^druid-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Druid]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Druid]]
 
 ###### Ex-Druids
 

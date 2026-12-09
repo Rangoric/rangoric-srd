@@ -11,6 +11,6 @@ tags: [racial]
 
 Consuming blood gives you superhuman strength.
 
-**Prerequisites**: [[rangoric-srd/feats/Blood Drinker|Blood Drinker]], base attack bonus +6, [[rangoric-srd/races/Dhampir|dhampir]].
+**Prerequisites**: [[rangoric-srd/feats/Blood Drinker|Blood Drinker]], base attack bonus +6, [[rangoric-srd/ancestries/Dhampir|dhampir]].
 
 **Benefit**: If you use your [[rangoric-srd/feats/Blood Drinker|Blood Drinker]] feat to drain 4 or more points of Constitution from a living creature, you gain a +2 bonus on damage rolls and a +1 bonus on Strength-based skill checks. This bonus lasts for a number of rounds equal to 1/2 your Hit Dice.

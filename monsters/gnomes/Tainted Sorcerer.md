@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Spear|spear]] +5 melee (1d6+1/×3) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d6/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Spear|spear]] +5 melee (1d6+1/×3); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/class-options/bloodlines/Aberrant Bloodline|long limbs]] (+5 ft.)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/class-options/bloodlines/Aberrant Bloodline|bloodline arcana]] (+50% duration on polymorph spells), [[rangoric-srd/races/Gnome|gnome magic]]
+- **Special Attacks**: [[rangoric-srd/ancestries/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]], [[rangoric-srd/class-options/bloodlines/Aberrant Bloodline|long limbs]] (+5 ft.)
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/class-options/bloodlines/Aberrant Bloodline|bloodline arcana]] (+50% duration on polymorph spells), [[rangoric-srd/ancestries/Gnome|gnome magic]]
 - **Defenses**: Fort 13, Ref 12, Will 16 (+2 vs. illusions)
 - **Abilities**: Str 12, Dex 13, Con 14, Int 8, Wis 10, Cha 18
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +5, [[rangoric-srd/skills/Deception|Deception]] +8, [[rangoric-srd/skills/Emulation|Emulation]] +8, [[rangoric-srd/skills/Imitation|Imitation]] +5, [[rangoric-srd/skills/Perception|Perception]] +2

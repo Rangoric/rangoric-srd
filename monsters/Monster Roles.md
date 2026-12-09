@@ -35,7 +35,7 @@ Creatures that do not fall into any of the other categories usually rely on spec
 
 ## Roles of Many Monsters
 
-Creatures listed as having “Any Role” do not use special rules when advancing via class level—they lack racial Hit Dice, and thus advance in level normally, as characters do. All of the core [[rangoric-srd/races/PC Races|PC races]] fit into this category as well.
+Creatures listed as having “Any Role” do not use special rules when advancing via class level—they lack racial Hit Dice, and thus advance in level normally, as characters do. All of the core [[rangoric-srd/ancestries/PC Ancestries|PC races]] fit into this category as well.
 
 Creatures listed in the “No Role” category have no key classes—these are generally any creatures that are mindless or have an Intelligence score of 2 or lower. Unlike Special creatures (which also have no key classes), creatures in this category cannot gain class levels at all, and must advance using other methods. If a creature in this category gains an Intelligence of 3 or higher, the creature becomes a Combat Role monster.
 

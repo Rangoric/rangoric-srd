@@ -77,4 +77,4 @@ _Vishkanya Venom_: A number of times per day equal to its Constitution modifier 
 
 ### Vishkanya as Characters
 
-Vishkanya characters use the [[rangoric-srd/races/Vishkanya|vishkanya]] race, which has their racial traits and level adjustment.
+Vishkanya characters use the [[rangoric-srd/ancestries/Vishkanya|vishkanya]] race, which has their racial traits and level adjustment.

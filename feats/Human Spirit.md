@@ -11,7 +11,7 @@ tags: [racial]
 
 Your blood burns with the passion and unyielding quest for self-improvement displayed so prominently by your human relatives.
 
-**Prerequisites**: [[rangoric-srd/races/Half-Elf|Half-elf]].
+**Prerequisites**: [[rangoric-srd/ancestries/Half-Elf|Half-elf]].
 
 **Benefit**: You receive 1 bonus [[rangoric-srd/skills/Skills Overview#^skill-points|skill rank]]. Whenever you gain another Hit Die, you gain an additional skill rank. You cannot gain more than four skill ranks in this way.
 

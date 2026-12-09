@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Barbarian"]
-race: "Goblin"
+ancestry: "Goblin"
 replaces:
   - "weapon and armor proficiency"
   - "fast movement (1st)"
@@ -17,13 +17,13 @@ pi-review: 2026-11-17
 
 # Feral Gnasher
 
-_A [[rangoric-srd/classes/Barbarian#^barbarian-archetypes|barbarian]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Goblin|goblins]]._
+_A [[rangoric-srd/classes/Barbarian#^barbarian-archetypes|barbarian]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Goblin|goblins]]._
 
 Feral gnashers grow up in the wild, either raised by animals or scraping by on their own, and soon learn to fend for themselves. These barbarians often utilize pieced-together armor and fight with their sharp teeth and whatever improvised weapons are within reach. A feral gnasher has the following class features.
 
 **Weapon and Armor Proficiency**: A feral gnasher loses all martial weapon proficiencies except for [[rangoric-srd/equipment/weapons/Greatclub|greatclub]] and loses proficiency with medium armor ([[rangoric-srd/classes/Barbarian#^barbarian-weapon-and-armor-proficiency|weapon and armor proficiency]]).
 
-**Savage Bite (Ex)**: At 1st level, a feral gnasher gains a savage bite attack. This is a primary natural attack that deals 1d4 points of damage. If the goblin already has the [[rangoric-srd/races/racial-traits/Hard Head, Big Teeth|hard head, big teeth]] racial trait, the damage increases to 1d6. At 10th level, the damage from a feral gnasher's bite increases to 1d6 (or 1d8 if the goblin has the hard head, big teeth racial trait) and deals ×3 damage on a critical hit. This ability replaces [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]].
+**Savage Bite (Ex)**: At 1st level, a feral gnasher gains a savage bite attack. This is a primary natural attack that deals 1d4 points of damage. If the goblin already has the [[rangoric-srd/ancestries/ancestry-traits/Hard Head, Big Teeth|hard head, big teeth]] racial trait, the damage increases to 1d6. At 10th level, the damage from a feral gnasher's bite increases to 1d6 (or 1d8 if the goblin has the hard head, big teeth racial trait) and deals ×3 damage on a critical hit. This ability replaces [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]].
 
 **Impromptu Armament (Ex)**: At 2nd level, a feral gnasher gains [[rangoric-srd/feats/Throw Anything|Throw Anything]] as a bonus feat and can pick up an unattended object that can be wielded in one hand as a free action. Additionally, the feral gnasher can take [[rangoric-srd/feats/Catch Off-Guard|Catch Off-Guard]] in place of a rage power. This replaces the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage power]] gained at second level.
 

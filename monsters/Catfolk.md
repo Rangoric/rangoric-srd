@@ -71,4 +71,4 @@ Personal growth is part of catfolk culture, as is expression as a means of perso
 
 ### Catfolk as Characters
 
-Catfolk characters use the [[rangoric-srd/races/Catfolk|catfolk]] race, which has their racial traits and level adjustment.
+Catfolk characters use the [[rangoric-srd/ancestries/Catfolk|catfolk]] race, which has their racial traits and level adjustment.

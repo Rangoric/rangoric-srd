@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Elven Curve Blade|Elven curve blade]] +10/+5 melee (1d10+3/18–20); or +1 [[rangoric-srd/equipment/weapons/Composite Longbow|composite longbow]] +12/+7 ranged (1d8+3/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Elf|elven magic]], [[rangoric-srd/ancestries/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 16, Ref 14, Will 12 (+2 vs. enchantments)
 - **Abilities**: Str 14, Dex 14, Con 10, Int 10, Wis 10, Cha 9
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +5

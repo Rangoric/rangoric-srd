@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Warhammer|warhammer]] +12/+7 melee (1d8+7/×3); or [[rangoric-srd/equipment/weapons/Warhammer|warhammer]] +8 ranged (1d8+6/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Fighter#^fighter-weapon-training|Weapon training]] (hammers +1)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +2, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +2, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/ancestries/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 18, Ref 11, Will 13 (+2 vs. enchantments, +2 vs. fear)
 - **Abilities**: Str 16, Dex 8, Con 16, Int 13, Wis 12, Cha 10
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +10, [[rangoric-srd/skills/Background|Background]] (armorsmithing) +10, [[rangoric-srd/skills/Background|Background]] (weaponsmithing) +17, [[rangoric-srd/skills/Perception|Perception]] +3

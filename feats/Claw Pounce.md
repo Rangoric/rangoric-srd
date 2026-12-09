@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You can charge and make an attack with your paws.
 
-**Prerequisites**: Str 13, Dex 15, [[rangoric-srd/feats/Nimble Striker|Nimble Striker]], base attack bonus +10, [[rangoric-srd/races/Catfolk|catfolk]], [[rangoric-srd/races/racial-traits/Cat's Claws|cat’s claws]] racial trait or [[rangoric-srd/feats/Aspect of the Beast|Aspect of the Beast]] (claws of the beast manifestation).
+**Prerequisites**: Str 13, Dex 15, [[rangoric-srd/feats/Nimble Striker|Nimble Striker]], base attack bonus +10, [[rangoric-srd/ancestries/Catfolk|catfolk]], [[rangoric-srd/ancestries/ancestry-traits/Cat's Claws|cat’s claws]] racial trait or [[rangoric-srd/feats/Aspect of the Beast|Aspect of the Beast]] (claws of the beast manifestation).
 
 **Benefit**: When you make a charge, you can make a full attack with your claws.
 

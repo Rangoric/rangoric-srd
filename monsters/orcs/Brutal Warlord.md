@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +1 vicious flail +20/+15/+10 melee (1d8+10/19–20 plus 2d6) and lion's shield +23 melee (1d4+6 plus bull rush attempt); or +1 vicious flail +24/+19/+14 melee (1d8+10/19–20 plus 2d6); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Throwing Axe|throwing axe]] +19 ranged (1d6+5)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: Lion's shield bite (free action, 3/day, +13/+8/+3, 2d6 damage), [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] (heavy flails +3, close +2, thrown +1)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +3, [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 3, [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/races/Half-Orc|weapon familiarity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +3, [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 3, [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/ancestries/Half-Orc|weapon familiarity]]
 - **Defenses**: Fort 25, Ref 19, Will 18 (+3 vs. fear)
 - **Abilities**: Str 18, Dex 15, Con 18, Int 10, Wis 8, Cha 12
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +21, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14

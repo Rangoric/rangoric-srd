@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Half-Orc"
+class: ["Investigator"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Half-Orc Investigator
+
+_A [[rangoric-srd/ancestries/Half-Orc|half-orc]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Investigator#^investigator-class-bonuses|investigator]] level._
+
+Gain a +1/3 bonus on critical hit confirmation rolls made while using [[rangoric-srd/classes/Investigator#^investigator-studied-combat|studied combat]] (maximum bonus of +5). This bonus does not stack with those gained through [[rangoric-srd/feats/Critical Focus|Critical Focus]] and similar effects.

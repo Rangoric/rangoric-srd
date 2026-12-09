@@ -1,0 +1,14 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
+replaces: "skilled"
+status: draft
+pi-review: 2026-11-08
+---
+
+# Heart of the Wilderness
+
+**Race**: [[rangoric-srd/ancestries/Human|Human]]. **Replaces**: skilled.
+
+Humans raised in the wild learn the hard way that only the strong survive. They gain a racial bonus equal to half their character level on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. They also gain a +5 racial bonus on [[rangoric-srd/combat/Injury and Death#^stabilizing|Constitution checks to stabilize]] when dying and add half their character level to their Constitution score when determining [[rangoric-srd/combat/Injury and Death#^death|the negative hit point total necessary to kill them]].

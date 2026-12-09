@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-04
 used-as: [srd-type]
 goes-on: [aspect-of-nature notes]
-home: ["[[rangoric-srd/races/Races Note Rules|Races Note Rules]]"]
+home: ["[[rangoric-srd/ancestries/Ancestries Note Rules|Races Note Rules]]"]
 ---
 
 # aspect-of-nature

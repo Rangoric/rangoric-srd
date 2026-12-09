@@ -81,7 +81,7 @@ Urgoda charge into combat while using their reach to keep a distance from their 
 Urgoda favor the [[rangoric-srd/classes/Barbarian|barbarian]] class. However, those blessed with high Wisdom may choose to be [[rangoric-srd/classes/Ranger|rangers]] or [[rangoric-srd/classes/Cleric|clerics]]. Urgoda characters possess the following racial traits.
 
 - +6 Strength, +6 Dexterity, +6 Constitution, –2 Charisma.
-- [[rangoric-srd/races/PC Races#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
+- [[rangoric-srd/ancestries/PC Ancestries#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
 - Space/Reach: 10 feet/10 feet.
 - An urgoda's base land speed is 30 feet.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
@@ -94,7 +94,7 @@ Urgoda favor the [[rangoric-srd/classes/Barbarian|barbarian]] class. However, th
 - Special Attacks (see above): [[rangoric-srd/monsters/abilities/Pounce|Pounce]] and [[rangoric-srd/monsters/abilities/Rake|rake]].
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Scent|Scent]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 11, and uncanny dodge.
 - Automatic Languages: [[rangoric-srd/languages/Undercommon|Undercommon]]. Bonus Languages: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Giant|Giant]], and [[rangoric-srd/languages/Gnome|Gnome]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]).
+- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

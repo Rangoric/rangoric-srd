@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Falchion|Falchion]] +8 melee (2d4+4/18–20); or [[rangoric-srd/equipment/weapons/Composite Longbow|composite longbow]] +9/+9 ranged (1d8+4/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Fighter#^fighter-weapon-training|Weapon training]] (bows +1)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/races/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/ancestries/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 18, Ref 15, Will 10 (+1 vs. fear)
 - **Abilities**: Str 17, Dex 16, Con 12, Int 8, Wis 6, Cha 12
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +9
@@ -60,6 +60,6 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-An orc lieutenant is an [[rangoric-srd/monsters/orcs/Orc|orc]] with 5 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the orc commanders. It has the [[rangoric-srd/races/class-bonuses/Orc Fighter (Class Bonus)|orc fighter class bonus]]: its Constitution counts as 22 for when it dies, so it is dead at –22 hit points. The leaders of small orc warbands aren't much smarter or more cunning than the rank-and-file orc warriors they lead—but just a small advantage in strength is enough to let them take the best shares of treasure and slaves and lord their dominance over their fellow orcs. Orc commanders enforce discipline through intimidation and are not afraid to lead underlings to their deaths.
+An orc lieutenant is an [[rangoric-srd/monsters/orcs/Orc|orc]] with 5 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the orc commanders. It has the [[rangoric-srd/ancestries/class-bonuses/Orc Fighter (Class Bonus)|orc fighter class bonus]]: its Constitution counts as 22 for when it dies, so it is dead at –22 hit points. The leaders of small orc warbands aren't much smarter or more cunning than the rank-and-file orc warriors they lead—but just a small advantage in strength is enough to let them take the best shares of treasure and slaves and lord their dominance over their fellow orcs. Orc commanders enforce discipline through intimidation and are not afraid to lead underlings to their deaths.
 
 An orc lieutenant speaks Common and Orc.

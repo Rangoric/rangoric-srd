@@ -6,7 +6,7 @@ class: ["Rogue"]
 advanced: false
 sneak-attack: false
 level: 2
-race: "Catfolk"
+ancestry: "Catfolk"
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
@@ -14,6 +14,6 @@ pi-review: 2026-11-24
 
 # Nimble Climber
 
-_A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/races/Catfolk|catfolk]] can take._
+_A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/ancestries/Catfolk|catfolk]] can take._
 
-A catfolk rogue with this talent gains a +4 bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb. If she has the [[rangoric-srd/races/racial-traits/Climber|climber]] racial trait, she can take 10 on her Athletics checks to climb even when in immediate danger or distracted.
+A catfolk rogue with this talent gains a +4 bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb. If she has the [[rangoric-srd/ancestries/ancestry-traits/Climber|climber]] racial trait, she can take 10 on her Athletics checks to climb even when in immediate danger or distracted.

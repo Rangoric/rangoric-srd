@@ -11,7 +11,7 @@ tags: [racial]
 
 You gain the ability to summon powerful spiders.
 
-**Prerequisites**: Ability to cast _summon monster_ or _summon nature’s ally_ spells, [[rangoric-srd/races/Drow|drow]].
+**Prerequisites**: Ability to cast _summon monster_ or _summon nature’s ally_ spells, [[rangoric-srd/ancestries/Drow|drow]].
 
 **Benefit**: When casting either a _summon monster_ spell or a _summon nature’s ally_ spell, your options increase. Depending on the level of the spell, you can summon the spiders listed below.
 

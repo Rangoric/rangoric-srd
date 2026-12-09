@@ -6,7 +6,7 @@ class: ["Rogue"]
 advanced: false
 sneak-attack: false
 level: 2
-race: "Catfolk"
+ancestry: "Catfolk"
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
@@ -14,6 +14,6 @@ pi-review: 2026-11-24
 
 # Vicious Claws
 
-_A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/races/Catfolk|catfolk]] can take._
+_A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/ancestries/Catfolk|catfolk]] can take._
 
-A catfolk with this talent uses d8s to roll [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] damage instead of d6s, but only when she uses her claws to make the sneak attack. A catfolk rogue must have the [[rangoric-srd/races/racial-traits/Cat's Claws|cat's claws]] racial trait before taking this talent.
+A catfolk with this talent uses d8s to roll [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] damage instead of d6s, but only when she uses her claws to make the sneak attack. A catfolk rogue must have the [[rangoric-srd/ancestries/ancestry-traits/Cat's Claws|cat's claws]] racial trait before taking this talent.

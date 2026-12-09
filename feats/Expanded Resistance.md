@@ -11,7 +11,7 @@ tags: [racial]
 
 You have expanded your natural resistance to magic to encompass different kinds of magic.
 
-**Prerequisites**: [[rangoric-srd/races/Gnome|Gnome]], [[rangoric-srd/races/Gnome|illusion resistance]] racial trait.
+**Prerequisites**: [[rangoric-srd/ancestries/Gnome|Gnome]], [[rangoric-srd/ancestries/Gnome|illusion resistance]] racial trait.
 
 **Benefit**: Select one school of magic other than illusion. You gain a +2 racial bonus on defenses against spells or effects from the selected school.
 

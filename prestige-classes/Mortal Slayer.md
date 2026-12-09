@@ -29,7 +29,7 @@ Many mortal slayers are rangers and bards, but fighters, rogues, sorcerers and w
 
 To qualify to become a mortal slayer (abbreviated Msl), a character must fulfill all the following criteria.
 
-**Race**: Any fey race (see [[rangoric-srd/races/PC Races#^fey-characters|fey characters]]).
+**Race**: Any fey race (see [[rangoric-srd/ancestries/PC Ancestries#^fey-characters|fey characters]]).
 
 **Base Attack Bonus**: +6.
 

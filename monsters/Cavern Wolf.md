@@ -82,7 +82,7 @@ However, they suffer a –4 penalty to their Defenses against sonic attacks due 
 
 ### Campaign
 
-The cavern wolf makes for an exciting encounter underground, especially if the cavern is pitch black. Imagine the terror of fighting snarling beasts in the dark with horrible shrieks echoing off the walls around the party. If the adventurers are well equipped with light sources, pairing these wolves with other underground races, such as [[rangoric-srd/races/Drow|drow]] or [[rangoric-srd/monsters/Deep Fey|deep fey]], can make them even more formidable. A master with a _[[rangoric-srd/spells/Darkness|darkness]]_ spell is a huge advantage for a cavern wolf that can see without light.
+The cavern wolf makes for an exciting encounter underground, especially if the cavern is pitch black. Imagine the terror of fighting snarling beasts in the dark with horrible shrieks echoing off the walls around the party. If the adventurers are well equipped with light sources, pairing these wolves with other underground races, such as [[rangoric-srd/ancestries/Drow|drow]] or [[rangoric-srd/monsters/Deep Fey|deep fey]], can make them even more formidable. A master with a _[[rangoric-srd/spells/Darkness|darkness]]_ spell is a huge advantage for a cavern wolf that can see without light.
 
 Another use for these creatures is as guardians. Player characters with animal handling skills or magic may be able to make friends with or capture one.
 

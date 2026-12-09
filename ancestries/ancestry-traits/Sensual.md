@@ -1,0 +1,14 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Vishkanya|Vishkanya]]"
+replaces: "keen senses"
+status: draft
+pi-review: 2026-11-10
+---
+
+# Sensual
+
+**Race**: [[rangoric-srd/ancestries/Vishkanya|Vishkanya]]. **Replaces**: keen senses.
+
+You are trained in drawing attention to yourself. You gain a +2 bonus on [[rangoric-srd/skills/Performance|Performance]] checks.

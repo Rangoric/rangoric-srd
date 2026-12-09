@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Rogue"]
-race: "Kitsune"
+ancestry: "Kitsune"
 replaces:
   - "trapfinding (1st)"
   - "danger sense (3rd–18th)"
@@ -14,7 +14,7 @@ pi-review: 2026-11-24
 
 # Kitsune Trickster
 
-_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Kitsune|kitsune]]._
+_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Kitsune|kitsune]]._
 
 The kitsune trickster combines her sharpened wit with minor arcane powers of charm and persuasion. She uses her talents to spin convincing lies, riddles, and stories. A trickster has the following class features.
 

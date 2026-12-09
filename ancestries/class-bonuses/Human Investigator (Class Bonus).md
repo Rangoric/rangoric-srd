@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Human"
+class: ["Investigator"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Human Investigator
+
+_A [[rangoric-srd/ancestries/Human|human]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Investigator#^investigator-class-bonuses|investigator]] level._
+
+Add one extract formula from the investigator's [[rangoric-srd/spells/Alchemist Formula List|formula list]] to his [[rangoric-srd/classes/Investigator#^investigator-alchemy-2|formula book]]. This formula must be at least 1 formula level below the highest level the investigator can create.

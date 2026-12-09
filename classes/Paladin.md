@@ -135,9 +135,9 @@ Should the paladin’s mount die, it immediately disappears, leaving behind any 
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Paladin]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The paladin’s class bonuses, by race: ^paladin-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The paladin’s class bonuses, by race: ^paladin-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Paladin]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Paladin]]
 
 ###### Ex-Paladins
 

@@ -11,6 +11,6 @@ tags: [fighter-bonus, racial]
 
 Your nails are large and strong.
 
-**Prerequisites**: [[rangoric-srd/races/Ratfolk|Ratfolk]].
+**Prerequisites**: [[rangoric-srd/ancestries/Ratfolk|Ratfolk]].
 
 **Benefit**: You gain two claw attacks. These are primary [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural attacks]] that deal 1d4 points of damage.

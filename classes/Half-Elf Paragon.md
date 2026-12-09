@@ -8,7 +8,7 @@ fort: poor
 ref: good
 will: poor
 skill-points: "4 + Int modifier"
-race: "[[rangoric-srd/races/Half-Elf|half-elves]]"
+ancestry: "[[rangoric-srd/ancestries/Half-Elf|half-elves]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Half-Elf Paragon
 
-**Race**: only [[rangoric-srd/races/Half-Elf|half-elves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Half-Elf|half-elves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Although their mixed heritage rarely leaves half-elves embittered, many can find it difficult to call any community home. Humans and elves move through the world at very different paces and have extremely divergent tastes and habits, and neither quite fits a half-elf's innate preferences and attitudes. Halfelf paragons are those half-elves who reconcile these two sides of their nature and create an outlook that is wholly their own.
 

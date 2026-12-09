@@ -11,7 +11,7 @@ tags: [racial]
 
 You do not need to drink blood from a living creature to gain healing benefits.
 
-**Prerequisites**: [[rangoric-srd/feats/Blood Drinker|Blood Drinker]], [[rangoric-srd/races/Dhampir|dhampir]].
+**Prerequisites**: [[rangoric-srd/feats/Blood Drinker|Blood Drinker]], [[rangoric-srd/ancestries/Dhampir|dhampir]].
 
 **Benefit**: You can use your [[rangoric-srd/feats/Blood Drinker|Blood Drinker]] feat on a dead creature of the appropriate humanoid subtype. The creature must have died less than 6 hours beforehand.
 

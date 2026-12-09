@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Alchemist"]
-race: "Goblin"
+ancestry: "Goblin"
 replaces:
   - "class skills"
   - "mutagen (1st)"
@@ -15,7 +15,7 @@ pi-review: 2026-11-16
 
 # Winged Marauder
 
-_An [[rangoric-srd/classes/Alchemist#^alchemist-archetypes|alchemist]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Goblin|goblins]]._
+_An [[rangoric-srd/classes/Alchemist#^alchemist-archetypes|alchemist]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Goblin|goblins]]._
 
 Goblin alchemists have created a mixture of pheromones that they use to manipulate and entice [[rangoric-srd/monsters/Giant Vulture|giant vultures]] or [[rangoric-srd/monsters/dire-animals/Dire Bat|dire bats]] to do their bidding. These goblins strap harnesses to the chests of these flying animals and hang beneath them, dropping flaming alchemical solutions on the helpless folks below.
 

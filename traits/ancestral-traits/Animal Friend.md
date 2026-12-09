@@ -1,0 +1,15 @@
+---
+srd-type: "trait"
+section: "Traits"
+trait-type: "race"
+ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
+tags: [trait-type/race]
+status: draft
+pi-review: 2026-11-24
+---
+
+# Animal Friend
+
+**Category**: [[rangoric-srd/traits/Character Traits#Race Traits|race trait]]. **Race**: [[rangoric-srd/ancestries/Gnome|Gnome]].
+
+You've long been a friend to animals, and feel safer when there are animals nearby. You gain a +1 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on Will Defense as long as an animal (Tiny or larger, must be at least indifferent toward you) is within 30 feet, and you gain a +2 bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks.

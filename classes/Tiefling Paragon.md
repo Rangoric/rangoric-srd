@@ -8,7 +8,7 @@ fort: good
 ref: good
 will: good
 skill-points: "4 + Int modifier"
-race: "[[rangoric-srd/races/Tiefling|tieflings]]"
+ancestry: "[[rangoric-srd/ancestries/Tiefling|tieflings]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Tiefling Paragon
 
-**Race**: only [[rangoric-srd/races/Tiefling|tieflings]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Tiefling|tieflings]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Tieflings are humans with traces of fiendish ancestry. Although tieflings are not as powerful or as potent as full-fledged half-fiends, their touch of fiendish blood does grant them significant bonuses to their physical and mental abilities as well as some minor resistances and spell-like abilities. Although a few tieflings manage to overcome their ancestry and remain good and trustworthy individuals, most tieflings follow the dark urges tugging at them, becoming selfish, cruel, and evil as they mature. Tiefling paragons, both good and evil, are those who most successfully come to terms with their family's history. The good ones see themselves as rising above their ancestry, while the evil ones embrace its power.
 

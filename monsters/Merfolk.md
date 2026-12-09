@@ -65,7 +65,7 @@ It is quite rare for a merfolk to make contact with a creature not of its kind. 
 
 While merfolk outwardly appear to be a beautiful and powerful race, some sages and seafarers whisper that degenerate and mutated merfolk roam the deepest, most isolated regions of the seas and oceans. Some evidence states that this offshoot fell to the worship of twisted and sinister powers lurking in the darkness below, while other theories include all merfolk in this sinister agenda, holding that even those merfolk who believe they control their own destinies are, in fact, merely unknowing puppets of a sinister and unknown master race deep under the sea.
 
-Merfolk are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/races/Merfolk|merfolk]] race’s.
+Merfolk are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/ancestries/Merfolk|merfolk]] race’s.
 
 Merfolk speak Common and Aquan.
 
@@ -75,4 +75,4 @@ Merfolk favor heavy crossbows of shell and coral that fire bolts fashioned from 
 
 ### Merfolk as Characters
 
-Merfolk characters use the [[rangoric-srd/races/Merfolk|merfolk]] race, which has their racial traits, alternate racial traits and level adjustment.
+Merfolk characters use the [[rangoric-srd/ancestries/Merfolk|merfolk]] race, which has their racial traits, alternate racial traits and level adjustment.

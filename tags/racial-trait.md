@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-04
 used-as: [srd-type, note tag]
 goes-on: [racial-trait notes, racial traits]
-home: ["[[rangoric-srd/races/Races Note Rules|Races Note Rules]]", "[[rangoric-srd/races/race builder/Race Builder|Race Builder]]"]
+home: ["[[rangoric-srd/ancestries/Ancestries Note Rules|Races Note Rules]]", "[[rangoric-srd/ancestries/ancestry builder/Ancestry Builder|Race Builder]]"]
 ---
 
 # racial-trait

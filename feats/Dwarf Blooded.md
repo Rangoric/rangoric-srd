@@ -11,6 +11,6 @@ tags: [racial]
 
 You have dwarven blood coursing through your veins.
 
-**Prerequisites**: [[rangoric-srd/races/Oread|Oread]].
+**Prerequisites**: [[rangoric-srd/ancestries/Oread|Oread]].
 
-**Benefit**: Your dwarven heritage manifests in two ways: you gain the [[rangoric-srd/races/Dwarf|dwarf]]’s slow and steady racial trait (your speed is never modified by armor or encumbrance) and its [[rangoric-srd/races/Dwarf#^dwarf-stonecunning|stonecunning]] racial trait.
+**Benefit**: Your dwarven heritage manifests in two ways: you gain the [[rangoric-srd/ancestries/Dwarf|dwarf]]’s slow and steady racial trait (your speed is never modified by armor or encumbrance) and its [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|stonecunning]] racial trait.

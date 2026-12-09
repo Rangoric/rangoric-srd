@@ -9,7 +9,7 @@ tags: [fluff]
 
 # Endless Caverns
 
-The Endless Caverns riddle the mountains of FaerieLand and all the ground beneath it. They are the passageways to the underground world inhabited by the [[rangoric-srd/races/Deep Fey|deep fey]]. Its tunnels and grottoes house _doorways_ from FaerieLand to the subterranean _doorways_ of the mortal realms. As the surface world of FaerieLand above, this underground world has _doorways_ to all terrains known in the mortal world.
+The Endless Caverns riddle the mountains of FaerieLand and all the ground beneath it. They are the passageways to the underground world inhabited by the [[rangoric-srd/ancestries/Deep Fey|deep fey]]. Its tunnels and grottoes house _doorways_ from FaerieLand to the subterranean _doorways_ of the mortal realms. As the surface world of FaerieLand above, this underground world has _doorways_ to all terrains known in the mortal world.
 
 **Distance:** Distant (DC 20) / Nearby (DC 15)
 

@@ -16,7 +16,7 @@ pi-review: 2026-11-15
 
 _A [[rangoric-srd/classes/Witch#^witch-archetypes|witch]] [[rangoric-srd/class-options/archetypes/Archetypes|archetype]]._
 
-These strange and often solitary witches have a strong connection to curses, the evil eye, and hyenas. The bouda is common among [[rangoric-srd/races/Gnoll|gnolls]].
+These strange and often solitary witches have a strong connection to curses, the evil eye, and hyenas. The bouda is common among [[rangoric-srd/ancestries/Gnoll|gnolls]].
 
 **Alignment**: Because of the dark nature of her magic, a bouda must be of an evil alignment. If a character with the bouda archetype ceases to be evil, she loses the ability to use all alternate class features granted by this archetype (but still retains all other witch class features), though she's still considered to be a bouda when taking further levels in the witch class. A bouda regains use of all archetype alternate class features if she atones for her violations (see the _[[rangoric-srd/spells/Atonement|atonement]]_ spell).
 

@@ -90,8 +90,8 @@ Old skill names become Rangoric's skills:
 
 ## Races
 
-- **Favored class is gone**: a race's favored class options become its [[rangoric-srd/races/PC Races#^class-bonuses|class bonuses]], gained for every level in that class.
-- **Level adjustment is kept** for powerful races ([[rangoric-srd/races/PC Races#Level Adjustment|PC Races]]).
+- **Favored class is gone**: a race's favored class options become its [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]], gained for every level in that class.
+- **Level adjustment is kept** for powerful races ([[rangoric-srd/ancestries/PC Ancestries#Level Adjustment|PC Races]]).
 - **A racial trait's morale bonus** becomes another bonus type where one fits, such as circumstance or competence.
 
 ## Monsters and Effects

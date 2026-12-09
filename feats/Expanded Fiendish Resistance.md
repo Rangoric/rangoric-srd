@@ -11,7 +11,7 @@ tags: [racial]
 
 You gain extra fiendish resistances.
 
-**Prerequisites**: [[rangoric-srd/races/Tiefling|Tiefling]].
+**Prerequisites**: [[rangoric-srd/ancestries/Tiefling|Tiefling]].
 
 **Benefit**: Pick one of the following energy types that you do not already have resistance to: acid, cold, electricity, or fire. You gain [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance]] 5 to that energy type.
 

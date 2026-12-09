@@ -66,7 +66,7 @@ Tags go in a `tags` list (`srd-type` says what kind of note it is, not a tag), l
 - [ ] Resolve the 11 notes with `pi-review: flagged` (their `pi-flags` property says why)
 - [ ] Do feats, class features, talents and theme features become one `talents` pool?
 - [ ] Do spells, psionic powers and monster special attacks become one `abilities` format?
-- [x] Races and creature types: one `ancestries` folder, or separate? Separate: races in `races`, creature types in `monsters` (2026-11-09)
+- [x] Races and creature types: one `ancestries` folder, or separate? Separate: races in `ancestries`, creature types in `monsters` (2026-11-09)
 
 ## Related
 

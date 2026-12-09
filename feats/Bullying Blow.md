@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 With a simple hit, you more easily intimidate an opponent.
 
-**Prerequisites**: [[rangoric-srd/skills/Intimidation|Intimidation]] 1 rank, [[rangoric-srd/races/Orc|orc]].
+**Prerequisites**: [[rangoric-srd/skills/Intimidation|Intimidation]] 1 rank, [[rangoric-srd/ancestries/Orc|orc]].
 
 **Benefit**: As a standard action, you may make a melee attack with a –2 penalty on the attack roll. If the attack damages your opponent, you may make an [[rangoric-srd/skills/Intimidation|Intimidation]] check to demoralize that opponent as a free action.
 

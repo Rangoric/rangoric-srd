@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Bard"]
-race: "Kobold"
+ancestry: "Kobold"
 replaces:
   - "fascinate (1st)"
   - "dirge of doom (8th)"
@@ -15,7 +15,7 @@ pi-review: 2026-11-16
 
 # Dragon Yapper
 
-_A [[rangoric-srd/classes/Bard#^bard-archetypes|bard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Kobold|kobolds]]._
+_A [[rangoric-srd/classes/Bard#^bard-archetypes|bard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Kobold|kobolds]]._
 
 Kobolds' yammering songs distract opponents in combat, hindering their ability to attack.
 

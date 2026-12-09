@@ -96,7 +96,7 @@ As a race, hobgoblins have the ability to build lasting settlements and a stable
 
 A hobgoblin stands 5 feet tall and weighs 160 pounds.
 
-Hobgoblins are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/races/Hobgoblin|hobgoblin]] race’s.
+Hobgoblins are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/ancestries/Hobgoblin|hobgoblin]] race’s.
 
 Hobgoblins’ hair color ranges from dark reddish-brown to dark gray. They have dark orange or red-orange skin. Large males have blue or red noses. Hobgoblins’ eyes are yellowish or dark brown, while their teeth are yellow. Their garments tend to be brightly colored, often blood red with black-tinted leather. Their weaponry is kept polished and in good repair.
 
@@ -108,4 +108,4 @@ These creatures have a strong grasp of strategy and tactics and are capable of c
 
 ### Hobgoblin Characters
 
-Hobgoblin characters use the [[rangoric-srd/races/Hobgoblin|hobgoblin]] race, which has their racial traits, alternate racial traits, subtypes and level adjustment.
+Hobgoblin characters use the [[rangoric-srd/ancestries/Hobgoblin|hobgoblin]] race, which has their racial traits, alternate racial traits, subtypes and level adjustment.

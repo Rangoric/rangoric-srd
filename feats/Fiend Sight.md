@@ -11,7 +11,7 @@ tags: [racial]
 
 Your eyes develop keener sight in dim light and darkness.
 
-**Prerequisites**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Tiefling|tiefling]].
+**Prerequisites**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Tiefling|tiefling]].
 
 **Benefit**: You gain [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]] and your [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] improves to 120 ft.
 

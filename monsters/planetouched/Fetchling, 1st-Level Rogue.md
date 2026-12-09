@@ -64,7 +64,7 @@ Fetchlings are descended from generations of humans trapped on the Plane of Shad
 
 A fetchling stands 6 feet tall, but is generally lithe and wiry of frame, weighing only 150 pounds. Fetchlings live as long as half-elves.
 
-A fetchling, 1st-level rogue is a fetchling with one level of the [[rangoric-srd/classes/Rogue|rogue]] class. Fetchling characters use the [[rangoric-srd/races/Fetchling|fetchling]] race, which has their racial traits.
+A fetchling, 1st-level rogue is a fetchling with one level of the [[rangoric-srd/classes/Rogue|rogue]] class. Fetchling characters use the [[rangoric-srd/ancestries/Fetchling|fetchling]] race, which has their racial traits.
 
 Fetchlings speak Common.
 

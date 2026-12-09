@@ -1,0 +1,14 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Sylph|Sylph]]"
+replaces: "energy resistance"
+status: draft
+pi-review: 2026-11-10
+---
+
+# Thunderous Resilience
+
+**Race**: [[rangoric-srd/ancestries/Sylph|Sylph]]. **Replaces**: energy resistance.
+
+Sylphs with this racial trait gain sonic [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance]] 5.

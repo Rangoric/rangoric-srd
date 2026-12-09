@@ -8,7 +8,7 @@ tags: [fluff]
 
 # Fungal Forest
 
-Located deep beneath the Faerie Forest, the Fungal Forest is a subterranean counterpart to the surface world. The Daoine Sidhe—[[rangoric-srd/races/Deep Fey|deep fey]] warriors who love war-games, chess, and other pastimes that simulate the military and social struggles of their history—rule the region. The deep fey are rumored to be descendants of the Tuatha de Danann and one-time rulers of the region above ground before being defeated by a force of invading mortals that drove them underground. The regional seat travels with the ruling clan as they move from one safe haven to another.
+Located deep beneath the Faerie Forest, the Fungal Forest is a subterranean counterpart to the surface world. The Daoine Sidhe—[[rangoric-srd/ancestries/Deep Fey|deep fey]] warriors who love war-games, chess, and other pastimes that simulate the military and social struggles of their history—rule the region. The deep fey are rumored to be descendants of the Tuatha de Danann and one-time rulers of the region above ground before being defeated by a force of invading mortals that drove them underground. The regional seat travels with the ruling clan as they move from one safe haven to another.
 
 **Distance:** Remote (DC 30)
 

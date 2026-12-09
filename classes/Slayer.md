@@ -107,6 +107,6 @@ The slayer must be able to see the target well enough to pick out a vital spot a
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Slayer]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The slayer’s class bonuses, by race: ^slayer-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The slayer’s class bonuses, by race: ^slayer-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Slayer]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Slayer]]

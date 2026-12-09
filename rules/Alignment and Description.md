@@ -117,7 +117,7 @@ Players who frequently have their characters change alignment should in all like
 
 ## Vital Statistics
 
-Each race's numbers for this section (adulthood, starting age dice, age categories, maximum age, height and weight) are in its [[rangoric-srd/races/PC Races|race]] note, under Age, Height and Weight.
+Each race's numbers for this section (adulthood, starting age dice, age categories, maximum age, height and weight) are in its [[rangoric-srd/ancestries/PC Ancestries|race]] note, under Age, Height and Weight.
 
 #### Age
 

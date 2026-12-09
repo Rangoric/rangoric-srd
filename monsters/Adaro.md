@@ -45,7 +45,7 @@ pi-review: 2026-11-22
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Spear|Spear]] +8 melee (1d8+4/×3 plus [[rangoric-srd/monsters/abilities/Poison|poison]]) and bite +2 melee (1d6+1); or [[rangoric-srd/equipment/weapons/Spear|spear]] +8 ranged (1d8+3/×3 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/monsters/abilities/Rain Frenzy|Rain frenzy]], [[rangoric-srd/monsters/abilities/Poison|poison]]
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Keen Scent|keen scent]], [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/races/racial-traits/Poison Use|poison use]]
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Keen Scent|keen scent]], [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]]
 - **Defenses**: Fort 13, Ref 17, Will 15
 - **Abilities**: Str 16, Dex 17, Con 14, Int 10, Wis 13, Cha 13
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +18, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +10
@@ -73,7 +73,7 @@ Adaros speak Aquan and Common.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Adaros favor a paralytic toxin secreted by the flying nettlefin pufferfish—a sticky venom that doesn't wash away in water. [[rangoric-srd/rules/afflictions/Nettlefin Toxin|Nettlefin Toxin]]: Spear—injury; _attack_ +5 vs Fortitude; _frequency_ 1/minute for 4 minutes; _effect_ paralyzed for 1 minute; _cure_ 2 consecutive misses.
 
-**[[rangoric-srd/races/racial-traits/Poison Use|Poison Use]] (Ex)**: Adaros are skilled in the use of poison and never risk accidentally poisoning themselves.
+**[[rangoric-srd/ancestries/ancestry-traits/Poison Use|Poison Use]] (Ex)**: Adaros are skilled in the use of poison and never risk accidentally poisoning themselves.
 
 **[[rangoric-srd/monsters/abilities/Rain Frenzy|Rain Frenzy]] (Su)**: Adaros revere storms, and their lust for blood is amplified exponentially while it is raining. While fighting in the rain or during other stormy weather, adaros act as though affected by the rage spell. An adaro gains this benefit even if it is underwater, but only as long as it remains within a move action away from the water's surface (50 feet for most adaros).
 

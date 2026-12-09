@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: [[rangoric-srd/equipment/weapons/Dwarven Waraxe|Dwarven waraxe]] +3 melee (1d10+1/×3) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +2 melee (1d4+1/19–20) or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +1 ranged (1d8/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dwarven Waraxe|Dwarven waraxe]] +3 melee (1d10+1/×3); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +2 melee (1d4+1/19–20); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +1 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
+- **Special Attacks**: [[rangoric-srd/ancestries/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
 - **Defenses**: Fort 14, Ref 10, Will 10 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 13, Dex 11, Con 14, Int 10, Wis 10, Cha 7
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Investigation|Investigation]] +0 (+2 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +1

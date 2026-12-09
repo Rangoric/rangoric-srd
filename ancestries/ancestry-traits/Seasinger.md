@@ -1,0 +1,14 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Merfolk|Merfolk]]"
+replaces: "low-light vision"
+status: draft
+pi-review: 2026-11-10
+---
+
+# Seasinger
+
+**Race**: [[rangoric-srd/ancestries/Merfolk|Merfolk]]. **Replaces**: low-light vision.
+
+The beautiful voices of the merfolk are legendary. A seasinger gains a +2 racial bonus on [[rangoric-srd/skills/Performance|Performance]] checks when singing and a +1 racial bonus to the attack bonus of language-dependent spells.

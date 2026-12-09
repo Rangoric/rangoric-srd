@@ -8,7 +8,7 @@ fort: poor
 ref: good
 will: poor
 skill-points: "2 + Int modifier"
-race: "[[rangoric-srd/races/Elf|elves]]"
+ancestry: "[[rangoric-srd/ancestries/Elf|elves]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Elf Paragon
 
-**Race**: only [[rangoric-srd/races/Elf|elves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Elf|elves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Accomplished with both spell and blade, elves move through the world at a pace removed from that of shorter-lived races. Long-standing champions of good, the elf race is storied beyond telling and peopled by heroes beyond counting. As mighty as the elf race can be, it is not often that elves turn to warfare or combat, preferring instead the paths of poetry, dance, song, and lore. With their long life spans and many talents, elves excel in numerous areas and classes, but a few exemplify to an even greater degree the complex and powerful nature of their race.
 

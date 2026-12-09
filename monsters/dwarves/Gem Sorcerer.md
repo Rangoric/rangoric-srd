@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Spiked Gauntlet|Spiked gauntlet]] +3 melee (1d4+2); or [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +3 melee (1d8+2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] +2 ranged (1d10/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: +1 on attack rolls vs. goblinoid and orc humanoids
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|bloodline arcana]] (change energy damage spells to fire)
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|bloodline arcana]] (change energy damage spells to fire)
 - **Defenses**: Fort 12, Ref 10, Will 13 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 14, Dex 10, Con 15, Int 12, Wis 10, Cha 13
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +6 (+8 to assess metals or gemstones), [[rangoric-srd/skills/Background|Background]] (jewelcrafting) +6, [[rangoric-srd/skills/Emulation|Emulation]] +5, [[rangoric-srd/skills/Investigation|Investigation]] +1 (+3 to notice unusual stonework), [[rangoric-srd/skills/Mysticism|Mysticism]] +5, [[rangoric-srd/skills/Perception|Perception]] +2

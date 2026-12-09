@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Fighter"]
-race: "Dwarf"
+ancestry: "Dwarf"
 replaces:
   - "armor training (3rd, 7th, 11th, 15th)"
   - "weapon training (5th, 9th, 13th, 17th)"
@@ -15,7 +15,7 @@ pi-review: 2026-11-18
 
 # Foehammer
 
-_A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Dwarf|dwarves]]._
+_A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Dwarf|dwarves]]._
 
 While the axe is the most famous dwarven weapon, the hammer is at the heart of dwarves' heritage as forgemasters and warriors alike.
 

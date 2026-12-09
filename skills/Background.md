@@ -139,7 +139,7 @@ When you use a craft Background to make a particular sort of item, the DC for ch
 
 **Try Again**: Yes; see [[rangoric-srd/rules/Crafting#Failing|Crafting]] for what a failed check costs.
 
-**Special**: Dwarves are better at Background checks related to stone or metal; see the [[rangoric-srd/races/Dwarf|dwarf]].
+**Special**: Dwarves are better at Background checks related to stone or metal; see the [[rangoric-srd/ancestries/Dwarf|dwarf]].
 
 Antitoxin and other remedies are made with [[rangoric-srd/skills/Medicine|Medicine]] instead.
 

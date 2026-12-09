@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Lance|lance]] +12/+7 melee (1d8+7/×3); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +7/+2 ranged (1d6+4)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Cavalier#^cavalier-banner|Banner]] +2/+1, [[rangoric-srd/classes/Cavalier#^cavalier-cavaliers-charge|cavalier's charge]], [[rangoric-srd/classes/Cavalier#^cavalier-challenge|challenge]] (+7, +2, 3/day)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Cavalier#^cavalier-expert-trainer|expert trainer]] +3, [[rangoric-srd/classes/Cavalier#^cavalier-mount|mount]] ([[rangoric-srd/monsters/Gorthek|gorthek]]), [[rangoric-srd/class-options/orders/Order of the Cockatrice|order of the cockatrice]] ([[rangoric-srd/class-options/orders/Order of the Cockatrice|braggart]]), [[rangoric-srd/classes/Cavalier#^cavalier-tactician|tactician]] (2/day, 6 rounds, standard action), [[rangoric-srd/races/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Cavalier#^cavalier-expert-trainer|expert trainer]] +3, [[rangoric-srd/classes/Cavalier#^cavalier-mount|mount]] ([[rangoric-srd/monsters/Gorthek|gorthek]]), [[rangoric-srd/class-options/orders/Order of the Cockatrice|order of the cockatrice]] ([[rangoric-srd/class-options/orders/Order of the Cockatrice|braggart]]), [[rangoric-srd/classes/Cavalier#^cavalier-tactician|tactician]] (2/day, 6 rounds, standard action), [[rangoric-srd/ancestries/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 18, Ref 13, Will 13
 - **Abilities**: Str 19, Dex 10, Con 14, Int 6, Wis 10, Cha 12
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +12, [[rangoric-srd/skills/Intimidation|Intimidation]] +13, [[rangoric-srd/skills/Perception|Perception]] +6
@@ -60,6 +60,6 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A gorthek rider is an [[rangoric-srd/monsters/orcs/Orc|orc]] with 7 levels of [[rangoric-srd/classes/Cavalier|cavalier]], one of the orc seekers. Its CMB includes the [[rangoric-srd/races/class-bonuses/Orc Cavalier (Class Bonus)|orc cavalier class bonus]]. Any orc warband needs skilled members such as scouts or gorthek riders to make first contact with the enemy.
+A gorthek rider is an [[rangoric-srd/monsters/orcs/Orc|orc]] with 7 levels of [[rangoric-srd/classes/Cavalier|cavalier]], one of the orc seekers. Its CMB includes the [[rangoric-srd/ancestries/class-bonuses/Orc Cavalier (Class Bonus)|orc cavalier class bonus]]. Any orc warband needs skilled members such as scouts or gorthek riders to make first contact with the enemy.
 
 A gorthek rider speaks Common and Orc.

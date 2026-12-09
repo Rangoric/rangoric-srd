@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You are ferocious at hewing smaller opponents.
 
-**Prerequisites**: Str 13, [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +11, [[rangoric-srd/races/Dwarf|dwarf]].
+**Prerequisites**: Str 13, [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +11, [[rangoric-srd/ancestries/Dwarf|dwarf]].
 
 **Benefit**: When using [[rangoric-srd/feats/Cleave|Cleave]] or [[rangoric-srd/feats/Great Cleave|Great Cleave]], if your initial attack hits, you may take a single 5-foot step as a free action before making your additional attacks. If doing so places a creature within your threatened area, that creature becomes a legal target for your additional Cleave attack(s) as long as it meets all the other prerequisites.
 

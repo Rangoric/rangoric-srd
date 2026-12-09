@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 Your bleed attack is bloody and dangerous.
 
-**Prerequisites**: Base attack bonus +5, natural weapon racial trait, [[rangoric-srd/races/Tengu|tengu]].
+**Prerequisites**: Base attack bonus +5, natural weapon racial trait, [[rangoric-srd/ancestries/Tengu|tengu]].
 
 **Benefit**: Increase the damage of your beak (the tengu’s bite) attack to 1d6. Furthermore, when you confirm a critical hit with your beak attack, you also deal 1 point of bleed damage.
 

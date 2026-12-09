@@ -60,7 +60,7 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A grizzled rider is a [[rangoric-srd/monsters/goblins/Goblin|goblin]] with 6 levels of [[rangoric-srd/classes/Ranger|ranger]], one of the goblin riders. It has the [[rangoric-srd/races/class-bonuses/Goblin Ranger (Class Bonus)|goblin ranger class bonus]]: +3 on damage dealt to dogs and horses (and doglike and horselike creatures). Goblins love riding ferocious mounts into battle.
+A grizzled rider is a [[rangoric-srd/monsters/goblins/Goblin|goblin]] with 6 levels of [[rangoric-srd/classes/Ranger|ranger]], one of the goblin riders. It has the [[rangoric-srd/ancestries/class-bonuses/Goblin Ranger (Class Bonus)|goblin ranger class bonus]]: +3 on damage dealt to dogs and horses (and doglike and horselike creatures). Goblins love riding ferocious mounts into battle.
 
 Goblin riders usually ride goblin dogs, wolves, or worgs, but might also ride exotic creatures like [[rangoric-srd/monsters/Giant Gecko|giant geckos]].
 
