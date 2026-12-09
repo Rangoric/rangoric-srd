@@ -41,8 +41,8 @@ First, each warded creature gains a +4 deflection bonus to AC and a +4 resistanc
 
 Second, each warded creature gains spell resistance 25 against lawful spells and spells cast by lawful creatures.
 
-Third, the abjuration blocks possession and mental influence, just as protection from law does.
+Third, the abjuration protects from possession and mental influence, just as protection from law does.
 
-Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is confused for 1 round (vs Will, as with the confusion spell, but with the attack bonus of cloak of chaos).
+Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round (vs Will, as with the confusion spell, but with the attack bonus of cloak of chaos).
 
 _Focus_: A tiny reliquary containing some sacred relic, such as a scrap of parchment from a chaotic text. The reliquary costs at least 500 gp.
