@@ -43,7 +43,7 @@ cards:
     decks:
       - id: inventory
         name: Inventory
-        capacity: 10 # cards; 0 or missing means no limit
+        capacity: 10 # cards; missing or unlimited means no limit, 0 holds nothing
         cards: [rope-hemp] # starts with a card defined elsewhere, by id
 
   - id: belt-of-physical-might-str-con-2
@@ -143,8 +143,8 @@ cards:
       - id: pp
   ```
 
-- **`decks`**: optional list; each entry is a deck written out or the id of a top-level deck ([[#Top-level decks]]). A deck written out has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, or a list of `tag` and `value` rows; see [[#Equipped and carried]]) and `cards`. Nothing else. A card can't have two decks with the same id, written or named (`bad_decks`).
-- **What a deck takes** is said by its `capacity` rows ([[#Equipped and carried]]): a deck with rows takes only cards with one of its tags, and a tag at `value: 0` takes any number. A deck with no rows takes any card. The decks of the card a character is built from say, the same way, what each character deck takes.
+- **`decks`**: optional list; each entry is a deck written out or the id of a top-level deck ([[#Top-level decks]]). A deck written out has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, `unlimited`, or a list of `tag` and `value` rows; see [[#Equipped and carried]]) and `cards`. Nothing else. A card can't have two decks with the same id, written or named (`bad_decks`).
+- **What a deck takes** is said by its `capacity` rows ([[#Equipped and carried]]): a deck with rows takes only cards with one of its tags, and a tag at `value: unlimited` takes any number. A deck with no rows takes any card. The decks of the card a character is built from say, the same way, what each character deck takes.
 - **A character's card**: a character is built from one card, named when it is created: that card's decks, with their starting cards, and its scalars become the character's own. A card tagged `new-character` is the shell any character or monster is built on, and what an editor offers for a new character.
 - **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value); both are `over_capacity`.
 - **Nesting limits**: inline cards can go 3 levels below the top card (a chain 4 cards tall), because each level adds four levels of YAML and the parser stops at 16; a deeper chain makes the whole note fail to load; `rangoric-cli cards` and `rangoric-cli srd` name it. Cards named by id can nest up to 16 deep, so use ids for anything deeper.
@@ -183,7 +183,7 @@ cards:
 
 A card whose purpose is to hold other cards is tagged `container` (Basic Equipment, Inventory; a backpack, which is also an `item`). One that only holds things (an inventory, a backpack) says `applies-to-parent: false` (`true` or `false`, default `true`; anything else is `bad_applies`). Queries see neither it nor anything inside it: carried gear adds no bonuses, limits nothing and isn't counted until it is moved into a deck that applies.
 
-Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `tag` and a whole-number `value` (0 means no limit, but the tag still lets a card in). Such a deck takes only cards with at least one of its tags, and each card takes its `uses` (1 unless it says otherwise) of every listed tag it has, so a card with two slot tags uses both. An item has one way to be worn. A slot that takes either of two kinds gives both kinds a shared tag and holds that tag (a deck that holds one weapon or one shield, of either, has a row for a tag both carry). A bad row is `bad_capacity`.
+Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `tag` and a `value`: a whole number from 0, `unlimited` (no limit, but the tag still lets a card in) or a query card's id (below). A `value` of 0 holds none of that tag. Such a deck takes only cards with at least one of its tags, and each card takes its `uses` (1 unless it says otherwise) of every listed tag it has, so a card with two slot tags uses both. An item has one way to be worn. A slot that takes either of two kinds gives both kinds a shared tag and holds that tag (a deck that holds one weapon or one shield, of either, has a row for a tag both carry). A bad row is `bad_capacity`.
 
 ```yaml
 - id: basic-equipment
@@ -198,7 +198,7 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
         - tag: ring
           value: 2
         - tag: slotless
-          value: 0
+          value: unlimited
 - id: inventory
   name: Inventory
   tags: [container]
@@ -210,6 +210,21 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
   tags: [item, weapon, held]
   uses: 2
 ```
+
+A row's `value` may name a query card instead of a number, so the room grows with the character (a skills deck takes as many ranks as the character has):
+
+```yaml
+- id: level-1
+  decks:
+    - id: skills
+      capacity:
+        - tag: skill-rank
+          value: query-skill-ranks
+```
+
+- **Asked live**: the query is asked for the character each time a card is added, moved in or changed, so more room comes as soon as the answer rises. An answer of 0 or below holds none of that tag. A query card that takes `params` can't be used, since a row has nowhere to pass them (`missing_param`), and a `value` naming no usable query card is `unknown_query`; either way the deck takes none of that tag.
+- **Over is reported, not refused**: a deck left over its room when the answer falls (a buff ends) keeps its cards, and the sheet shows the row as over. A change that raises a card's `uses` there is refused; one that lowers it is allowed.
+- **Starting cards**: a deck's starting `cards` on a queried row are checked for the tag only, since there is no character to ask yet.
 
 ### Weapons
 

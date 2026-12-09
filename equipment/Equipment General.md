@@ -22,7 +22,7 @@ cards:
           - tag: ring
             value: 2
           - tag: slotless
-            value: 0
+            value: unlimited
   - id: inventory
     name: "Inventory"
     tags: [container]

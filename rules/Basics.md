@@ -15,7 +15,7 @@ cards:
         name: "Classes"
         capacity:
           - tag: class
-            value: 0
+            value: unlimited
       - id: race
         name: "Race"
         capacity:
@@ -32,17 +32,17 @@ cards:
         name: "Feats"
         capacity:
           - tag: feat
-            value: 0
+            value: unlimited
       - id: gear
         name: "Gear"
         capacity:
           - tag: container
-            value: 0
+            value: unlimited
       - id: skills
         name: "Skill Ranks"
         capacity:
           - tag: skill-rank
-            value: 0
+            value: unlimited
   - id: query-experience
     name: "Experience"
     tags: [query]
