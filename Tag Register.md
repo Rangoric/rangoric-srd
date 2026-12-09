@@ -16,7 +16,7 @@ Every name the SRD uses to sort its notes and cards, and what it is for. Each na
 - **No spaces.** A name with two words takes a hyphen, such as `item-creation`.
 - **Nested tags make a family**: `weapon-group/axes`. A family has one note, listing its values.
 - **A slot names the part of the body**, not the form of the item: an item worn at the waist has the slot `waist` and, as a belt, `belt`. A slot and a form share a name only when they are the same thing (`ring`, `armor`).
-- **Card tags come from the same list** ([[Card Frontmatter]]): a card's tags, a deck's `accepts`, and the tags in capacity rows and `for-tags` all use these names.
+- **Card tags come from the same list** ([[Card Frontmatter]]): a card's tags, the tags in capacity rows and `for-tags` all use these names.
 - **A name that carries a rule** gets a home note that sets the rule out, linked from its tag note.
 - **No counts**: they went stale (2026-12-04). Obsidian's Tags pane counts live.
 
