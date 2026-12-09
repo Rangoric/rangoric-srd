@@ -21,7 +21,7 @@ driving-device: "two levers used to move the legs"
 driving-space: "a single 5-ft.-by-5-ft. square that contains the two levers that serve as the steam giant's driving device; these levers are located on the third (top) deck of the vehicle"
 crew: "4"
 passengers: "6"
-decks: "3; The two lower decks give access to the alchemical engine that powers the steam giant. These lower decks have no windows or other way to see outside of the vehicle. The upper deck is an observation deck that contains the alchemical giant's driving device and driving square."
+vehicle-decks: "3; The two lower decks give access to the alchemical engine that powers the steam giant. These lower decks have no windows or other way to see outside of the vehicle. The upper deck is an observation deck that contains the alchemical giant's driving device and driving square."
 weapons: "2 Large direct-fire ranged siege engines on the arms"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Land Vehicles|Land Vehicles]]"
 status: draft

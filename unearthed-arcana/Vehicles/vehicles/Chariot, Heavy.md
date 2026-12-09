@@ -19,7 +19,7 @@ driving-check: "Animal Handling or Piloting (in the case of creatures with anima
 forward-facing: "toward the creatures pulling the vehicle"
 driving-device: "reins"
 driving-space: "the two most forward squares of the chariot"
-decks: "1"
+vehicle-decks: "1"
 weapons: "light ballista"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Land Vehicles|Land Vehicles]]"
 status: draft

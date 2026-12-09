@@ -20,7 +20,7 @@ forward-facing: "ship's forward"
 driving-device: "rudder"
 driving-space: "the two middle rear squares of the keelboat"
 crew: "8"
-decks: "1"
+vehicle-decks: "1"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Water Vehicles|Water Vehicles]]"
 status: draft
 pi-review: 2026-11-24

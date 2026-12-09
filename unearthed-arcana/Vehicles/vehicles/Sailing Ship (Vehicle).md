@@ -20,7 +20,7 @@ forward-facing: "the ship's forward"
 driving-device: "steering wheel"
 driving-space: "the nine squares around the steering wheel, typically located in the aft of the ship"
 crew: "20"
-decks: "2"
+vehicle-decks: "2"
 weapons: "Up to 20 Large direct-fire siege engines in banks of 10 positioned on the port and starboard sides of the ship, or up to 6 Huge direct-fire siege engines in banks of 3 on the port and starboard sides of the ship. The siege engines may only fire out the sides of the ship they are positioned on. They cannot be swiveled to fire toward the forward or aft sides of the ship."
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Water Vehicles|Water Vehicles]]"
 status: draft

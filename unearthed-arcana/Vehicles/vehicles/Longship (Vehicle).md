@@ -20,7 +20,7 @@ forward-facing: "the ship's forward"
 driving-device: "rudder"
 driving-space: "the two middle rear squares of the longship"
 crew: "40"
-decks: "1 (with small cargo area under the deck)"
+vehicle-decks: "1 (with small cargo area under the deck)"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Water Vehicles|Water Vehicles]]"
 status: draft
 pi-review: 2026-11-24

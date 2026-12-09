@@ -19,7 +19,7 @@ driving-check: "Fieldcraft"
 forward-facing: "boat's forward"
 driving-device: "oars"
 driving-space: "the center square of the rowboat"
-decks: "1"
+vehicle-decks: "1"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Water Vehicles|Water Vehicles]]"
 status: draft
 pi-review: 2026-11-24

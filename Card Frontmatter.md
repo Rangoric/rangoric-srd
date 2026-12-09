@@ -4,7 +4,7 @@ tags: [overview]
 
 # Card Frontmatter
 
-How a note says what game cards it defines. The games read only a note's `cards` key; everything else in its frontmatter (`srd-type`, `tags`, `status`, ...) is for Obsidian and the website. So tidying a note for Obsidian or the website can't break a character, and the other way round.
+How a note says what game cards it defines. The games read only a note's `cards` key and its top-level `decks` ([[#Top-level decks]]); everything else in its frontmatter (`srd-type`, `tags`, `status`, ...) is for Obsidian and the website. So tidying a note for Obsidian or the website can't break a character, and the other way round.
 
 Any note can carry `cards`, and a note can define several cards (Bull's Armor has a +2 and a +4 version). A note without `cards` has no way into the Shared Core or the other games.
 
@@ -141,7 +141,7 @@ cards:
       - id: pp
   ```
 
-- **`decks`**: optional list; each deck has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, or a list of `tag` and `value` rows; see [[#Equipped and carried]]), `accepts` and `cards`. Nothing else.
+- **`decks`**: optional list; each entry is a deck written out or the id of a top-level deck ([[#Top-level decks]]). A deck written out has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, or a list of `tag` and `value` rows; see [[#Equipped and carried]]), `accepts` and `cards`. Nothing else. A card can't have two decks with the same id, written or named (`bad_decks`).
 - **A deck's `accepts`**: optional list of tags, the cards the deck is meant for (a feats deck accepts `feat`). It is a hint for pickers such as a character editor, which lists matching cards first, not a rule: another card can still be added. The decks of the card a character is built from say what each character deck accepts.
 - **A character's card**: a character is built from one card, named when it is created: that card's decks, with their starting cards, and its scalars become the character's own. A card tagged `new-character` is the shell any character or monster is built on, and what an editor offers for a new character.
 - **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value); both are `over_capacity`.
@@ -149,6 +149,33 @@ cards:
 - **Size limit**: a card and all its starting cards, at every depth, counted once for each place they appear, can be at most 1,024 cards (a card listed 4 times in a deck, 5 levels down, is already 1,365). A card over it is skipped with `too_many_cards`, since adding it makes the whole tree.
 - **Values are whole numbers or text.** Write numbers without quotes; a quoted number stays text. **No decimals**: use a whole number in the key's unit ([[#Keys and units]]).
 - **Hard to break**: a card with a problem is skipped and reported, together with the card that holds it as a starting card (so a belt never loads half built). The rest still load.
+
+### Top-level decks
+
+A deck several cards share, such as the bonus feat slot each Fighter level has, is written once in a note's top-level `decks` list, beside `cards`, and each card names it by id in its own `decks`:
+
+```yaml
+decks:
+  - id: fighter-bonus-feat
+    name: Fighter Bonus Feat
+    capacity:
+      - tag: fighter-bonus
+        value: 1
+cards:
+  - id: fighter-level-1
+    decks: [fighter-bonus-feat] # a top-level deck, by id
+  - id: fighter-level-2
+    decks:
+      - fighter-bonus-feat
+      - id: notes # a deck written out, as usual
+        capacity: 3
+```
+
+- **Same keys**: a top-level deck takes exactly the keys a deck written in a card takes, and its inline cards need ids like any card.
+- **SRD-wide ids**: a top-level deck's id is unique across the SRD, like a card id, and a card in any note can name it. A second top-level deck with the same id is `duplicate_deck` (the first by note path wins). A deck written inside a card can't use a top-level deck's id either (`duplicate_deck`); other written decks keep their own ids, so two cards can both have a `contents` deck.
+- **Naming one**: a card that names a top-level deck gets that deck exactly as if it were written inside it, and each card made from it gets its own empty copy. A name no top-level deck has is `unknown_deck`, and the card is skipped.
+- **Checked once**: a top-level deck is checked on its own, even when no card names it yet. One with a problem (over capacity, an unknown card, a bad key) is reported once, with "deck `<id>`:" in front, and every card naming it is skipped with `unknown_deck`.
+- A note's top-level `decks` that isn't a list is `decks_not_list`. Because the games read it, no note uses `decks` for anything else (vehicles say `vehicle-decks`).
 
 ### Equipped and carried
 
@@ -296,7 +323,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 ## Checking edits
 
-`rangoric-cli cards <SRD folder>` reads every note's `cards`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+`rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
 It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step naming no card, and `bad_override`.
 

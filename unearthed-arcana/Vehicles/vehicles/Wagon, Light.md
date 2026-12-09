@@ -19,7 +19,7 @@ driving-check: "Animal Handling or Piloting (in the case of creatures with anima
 forward-facing: "toward the creatures pulling the vehicle"
 driving-device: "reins"
 driving-space: "the two most forward squares of the wagon"
-decks: "1"
+vehicle-decks: "1"
 part-of: "[[rangoric-srd/unearthed-arcana/Vehicles/Land Vehicles|Land Vehicles]]"
 status: draft
 pi-review: 2026-11-24
