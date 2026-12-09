@@ -48,6 +48,4 @@ _Necromancy \[Fear, Mind-Affecting\]_
 - **Defense**: Will partial
 - **Spell Resistance**: Yes
 
-The affected creature becomes [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]]. If the spell misses the subject’s Will, it is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round. Creatures with 6 or more Hit Dice are immune to this effect.
-
-Cause fear counters and dispels remove fear.
+The affected creature becomes [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]]. If the spell misses the subject’s Will, it is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round. Creatures with 6 or more Hit Dice are immune to this effect. Cause fear counters and dispels remove fear.

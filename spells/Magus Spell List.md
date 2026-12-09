@@ -322,7 +322,7 @@ The spells a [[rangoric-srd/classes/Magus#^magus-spells|magus]] can learn.
 | [[rangoric-srd/spells/Beast Shape IV\|Beast Shape IV]] (M):                                 | You take the form of a Diminutive to Huge animal or a Tiny to Large magical beast.                                |
 | [[rangoric-srd/spells/Bull’s Strength, Mass\|Bull’s Strength, Mass]]:                       | As bull’s strength, affects one subject/level.                                                                    |
 | [[rangoric-srd/spells/Cat’s Grace, Mass\|Cat’s Grace, Mass]]:                               | As cat’s grace, affects one subject/level.                                                                        |
-| [[rangoric-srd/spells/Chain Lightning\|Chain Lightning]]:                                   | 1d6/level damage; 1 secondary bolt/level each deals half damage.                                                  |
+| [[rangoric-srd/spells/Chain Lightning\|Chain Lightning]]:                                   | 1d6/level damage; 1 secondary bolt/level, each at –2 to hit.                                                      |
 | [[rangoric-srd/spells/Chains of Fire\|Chains of Fire]] (F):                                 | This spell functions like chain lightning, except the spell deals fire damage instead of electricity damage.      |
 | [[rangoric-srd/spells/Contagious Flame\|Contagious Flame]]:                                 | Scorching rays cause 4d6 fire damage, then move on to new targets.                                                |
 | [[rangoric-srd/spells/Disintegrate\|Disintegrate]]:                                         | Makes one creature or object vanish.                                                                              |

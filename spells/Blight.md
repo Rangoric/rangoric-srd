@@ -13,6 +13,7 @@ components:
   - "S"
 casting-time: "1 standard action"
 range: "Touch"
+target: "Plant touched"
 duration: "Instantaneous"
 defense: "Fortitude half; see text"
 spell-resistance: "Yes"
@@ -29,6 +30,7 @@ _Necromancy_
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
+- **Target**: Plant touched
 - **Duration**: Instantaneous
 - **Defense**: Fortitude half; see text
 - **Spell Resistance**: Yes
