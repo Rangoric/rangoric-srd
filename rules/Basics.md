@@ -13,26 +13,36 @@ cards:
     decks:
       - id: classes
         name: "Classes"
-        accepts: [class]
+        capacity:
+          - tag: class
+            value: 0
       - id: race
         name: "Race"
-        capacity: 1
-        accepts: [race]
+        capacity:
+          - tag: race
+            value: 1
       - id: attributes
         name: "Attributes"
-        capacity: 6
-        accepts: [ability]
+        capacity:
+          - tag: ability
+            value: 6
       - id: defenses
         name: "Defenses"
       - id: feats
         name: "Feats"
-        accepts: [feat]
+        capacity:
+          - tag: feat
+            value: 0
       - id: gear
         name: "Gear"
-        accepts: [container]
+        capacity:
+          - tag: container
+            value: 0
       - id: skills
         name: "Skill Ranks"
-        accepts: [skill-rank]
+        capacity:
+          - tag: skill-rank
+            value: 0
   - id: query-experience
     name: "Experience"
     tags: [query]
