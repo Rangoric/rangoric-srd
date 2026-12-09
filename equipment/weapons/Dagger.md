@@ -24,7 +24,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee, piercing"
+          - id: dagger-melee-piercing
+            name: "Melee, piercing"
             tags: [melee]
             die-count: 1
             die-sides: 4
@@ -32,7 +33,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Melee, slashing"
+          - id: dagger-melee-slashing
+            name: "Melee, slashing"
             tags: [melee]
             die-count: 1
             die-sides: 4
@@ -40,7 +42,8 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Thrown, piercing"
+          - id: dagger-thrown-piercing
+            name: "Thrown, piercing"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 4
@@ -49,7 +52,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
-          - name: "Thrown, slashing"
+          - id: dagger-thrown-slashing
+            name: "Thrown, slashing"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 4

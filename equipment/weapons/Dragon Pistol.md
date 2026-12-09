@@ -29,7 +29,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Near"
+          - id: dragon-pistol-near
+            name: "Near"
             die-count: 1
             die-sides: 6
             multiplier: 4
@@ -39,7 +40,8 @@ cards:
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-no-strength-damage
             defense: query-ac-touch
-          - name: "Far"
+          - id: dragon-pistol-far
+            name: "Far"
             die-count: 1
             die-sides: 6
             multiplier: 4

@@ -26,7 +26,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee, bludgeoning"
+          - id: kyoketsu-shoge-melee-bludgeoning
+            name: "Melee, bludgeoning"
             tags: [melee]
             die-count: 1
             die-sides: 4
@@ -34,7 +35,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Melee, slashing"
+          - id: kyoketsu-shoge-melee-slashing
+            name: "Melee, slashing"
             tags: [melee]
             die-count: 1
             die-sides: 4
@@ -42,7 +44,8 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Melee, piercing"
+          - id: kyoketsu-shoge-melee-piercing
+            name: "Melee, piercing"
             tags: [melee]
             die-count: 1
             die-sides: 4
@@ -50,7 +53,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown, bludgeoning"
+          - id: kyoketsu-shoge-thrown-bludgeoning
+            name: "Thrown, bludgeoning"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 4
@@ -58,7 +62,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown, slashing"
+          - id: kyoketsu-shoge-thrown-slashing
+            name: "Thrown, slashing"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 4
@@ -66,7 +71,8 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown, piercing"
+          - id: kyoketsu-shoge-thrown-piercing
+            name: "Thrown, piercing"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 4

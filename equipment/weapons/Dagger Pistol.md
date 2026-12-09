@@ -28,7 +28,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Near"
+          - id: dagger-pistol-near
+            name: "Near"
             die-count: 1
             die-sides: 4
             multiplier: 3
@@ -38,7 +39,8 @@ cards:
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-no-strength-damage
             defense: query-ac-touch
-          - name: "Far"
+          - id: dagger-pistol-far
+            name: "Far"
             die-count: 1
             die-sides: 4
             multiplier: 3

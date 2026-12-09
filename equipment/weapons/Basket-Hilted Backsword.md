@@ -23,14 +23,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Slashing"
+          - id: basket-hilted-backsword-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 6
             threat: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Bludgeoning"
+          - id: basket-hilted-backsword-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 4
             threat: 3

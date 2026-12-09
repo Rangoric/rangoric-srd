@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: kusarigama-first-end
+            name: "First end"
             die-count: 1
             die-sides: 3
             reach: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: kusarigama-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 6
             reach: 10

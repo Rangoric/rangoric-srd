@@ -30,7 +30,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Near"
+          - id: culverin-near
+            name: "Near"
             die-count: 2
             die-sides: 8
             multiplier: 4
@@ -40,7 +41,8 @@ cards:
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-no-strength-damage
             defense: query-ac-touch
-          - name: "Far"
+          - id: culverin-far
+            name: "Far"
             die-count: 2
             die-sides: 8
             multiplier: 4

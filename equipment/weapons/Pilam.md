@@ -24,7 +24,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: pilam-melee
+            name: "Melee"
             tags: [melee]
             die-count: 1
             die-sides: 6
@@ -32,7 +33,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Thrown"
+          - id: pilam-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 6

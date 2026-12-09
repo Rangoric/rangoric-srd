@@ -23,14 +23,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: schiavona-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 8
             threat: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Slashing"
+          - id: schiavona-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 8
             threat: 3

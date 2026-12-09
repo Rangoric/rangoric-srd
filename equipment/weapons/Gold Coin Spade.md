@@ -24,13 +24,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: gold-coin-spade-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: gold-coin-spade-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 8
             damage-types: [slashing]

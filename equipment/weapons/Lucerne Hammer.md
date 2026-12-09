@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: lucerne-hammer-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 12
             reach: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Piercing"
+          - id: lucerne-hammer-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 12
             reach: 10

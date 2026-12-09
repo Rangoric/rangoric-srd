@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: bladeharp-first-end
+            name: "First end"
             die-count: 1
             die-sides: 8
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: bladeharp-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 8
             threat: 2

@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: gnome-hooked-hammer-first-end
+            name: "First end"
             die-count: 1
             die-sides: 8
             multiplier: 3
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: gnome-hooked-hammer-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 6
             multiplier: 4

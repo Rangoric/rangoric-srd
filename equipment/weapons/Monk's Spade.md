@@ -25,37 +25,43 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end, bludgeoning"
+          - id: monks-spade-first-end-bludgeoning
+            name: "First end, bludgeoning"
             die-count: 1
             die-sides: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "First end, piercing"
+          - id: monks-spade-first-end-piercing
+            name: "First end, piercing"
             die-count: 1
             die-sides: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "First end, slashing"
+          - id: monks-spade-first-end-slashing
+            name: "First end, slashing"
             die-count: 1
             die-sides: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end, bludgeoning"
+          - id: monks-spade-second-end-bludgeoning
+            name: "Second end, bludgeoning"
             die-count: 2
             die-sides: 4
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end, piercing"
+          - id: monks-spade-second-end-piercing
+            name: "Second end, piercing"
             die-count: 2
             die-sides: 4
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end, slashing"
+          - id: monks-spade-second-end-slashing
+            name: "Second end, slashing"
             die-count: 2
             die-sides: 4
             damage-types: [slashing]

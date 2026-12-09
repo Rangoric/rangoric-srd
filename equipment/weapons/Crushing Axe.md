@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: crushing-axe-first-end
+            name: "First end"
             die-count: 1
             die-sides: 8
             multiplier: 3
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: crushing-axe-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning, slashing]

@@ -24,14 +24,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: triple-bladed-dagger-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 6
             threat: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Slashing"
+          - id: triple-bladed-dagger-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 6
             threat: 3

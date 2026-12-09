@@ -25,13 +25,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: balled-chain-first-end
+            name: "First end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: balled-chain-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning, piercing]

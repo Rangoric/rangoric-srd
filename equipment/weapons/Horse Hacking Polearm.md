@@ -25,13 +25,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: horse-hacking-polearm-first-end
+            name: "First end"
             die-count: 1
             die-sides: 6
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: horse-hacking-polearm-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 4
             damage-types: [bludgeoning, slashing]

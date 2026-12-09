@@ -26,14 +26,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: dragon-whisker-fork-melee
+            name: "Melee"
             tags: [melee]
             die-count: 2
             die-sides: 4
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown"
+          - id: dragon-whisker-fork-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 2
             die-sides: 4

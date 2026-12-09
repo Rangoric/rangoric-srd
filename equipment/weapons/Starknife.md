@@ -24,7 +24,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: starknife-melee
+            name: "Melee"
             tags: [melee]
             die-count: 1
             die-sides: 4
@@ -32,7 +33,8 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Thrown"
+          - id: starknife-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 4

@@ -24,13 +24,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: bladed-maul-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: bladed-maul-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 10
             damage-types: [slashing]

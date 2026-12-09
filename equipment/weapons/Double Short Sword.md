@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: double-short-sword-first-end
+            name: "First end"
             die-count: 1
             die-sides: 6
             threat: 2
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end"
+          - id: double-short-sword-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 6
             threat: 2

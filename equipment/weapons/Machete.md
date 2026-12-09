@@ -24,14 +24,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: machete-melee
+            name: "Melee"
             tags: [melee]
             die-count: 1
             die-sides: 6
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Thrown"
+          - id: machete-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 6

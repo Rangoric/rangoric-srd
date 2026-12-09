@@ -23,7 +23,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "One-handed"
+          - id: terbutje-great-one-handed
+            name: "One-handed"
             tags: [exotic, one-handed]
             die-count: 1
             die-sides: 10
@@ -31,7 +32,8 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Two-handed"
+          - id: terbutje-great-two-handed
+            name: "Two-handed"
             tags: [martial, two-handed]
             die-count: 1
             die-sides: 10

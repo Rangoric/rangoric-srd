@@ -22,14 +22,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Slashing"
+          - id: fighting-fan-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 4
             multiplier: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Piercing"
+          - id: fighting-fan-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 4
             multiplier: 3

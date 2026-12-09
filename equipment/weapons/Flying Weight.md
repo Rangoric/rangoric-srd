@@ -26,7 +26,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Melee"
+          - id: flying-weight-melee
+            name: "Melee"
             tags: [melee]
             die-count: 1
             die-sides: 6
@@ -35,7 +36,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown"
+          - id: flying-weight-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 6

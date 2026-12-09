@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: four-section-sickle-bludgeoning
+            name: "Bludgeoning"
             die-count: 2
             die-sides: 4
             multiplier: 3
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: four-section-sickle-slashing
+            name: "Slashing"
             die-count: 2
             die-sides: 4
             multiplier: 3

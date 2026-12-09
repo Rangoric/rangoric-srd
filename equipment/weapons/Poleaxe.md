@@ -24,19 +24,22 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Bludgeoning"
+          - id: poleaxe-bludgeoning
+            name: "Bludgeoning"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Piercing"
+          - id: poleaxe-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 8
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: poleaxe-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 8
             damage-types: [slashing]

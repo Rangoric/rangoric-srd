@@ -24,13 +24,15 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end"
+          - id: taiaha-first-end
+            name: "First end"
             die-count: 1
             die-sides: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
-          - name: "Second end"
+          - id: taiaha-second-end
+            name: "Second end"
             die-count: 1
             die-sides: 6
             multiplier: 3

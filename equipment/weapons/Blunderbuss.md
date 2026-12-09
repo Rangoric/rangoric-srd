@@ -30,7 +30,8 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Near"
+          - id: blunderbuss-near
+            name: "Near"
             die-count: 1
             die-sides: 8
             range: 10
@@ -39,7 +40,8 @@ cards:
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-no-strength-damage
             defense: query-ac-touch
-          - name: "Far"
+          - id: blunderbuss-far
+            name: "Far"
             die-count: 1
             die-sides: 8
             range: 10

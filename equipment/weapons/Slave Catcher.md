@@ -26,14 +26,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "First end, melee"
+          - id: slave-catcher-first-end-melee
+            name: "First end, melee"
             tags: [melee]
             die-count: 1
             die-sides: 4
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Thrown"
+          - id: slave-catcher-thrown
+            name: "Thrown"
             tags: [ranged, thrown]
             die-count: 1
             die-sides: 4
@@ -41,7 +43,8 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Second end, melee"
+          - id: slave-catcher-second-end-melee
+            name: "Second end, melee"
             tags: [melee]
             die-count: 1
             die-sides: 4

@@ -25,14 +25,16 @@ cards:
       - id: attacks
         name: Attacks
         cards:
-          - name: "Piercing"
+          - id: halberd-piercing
+            name: "Piercing"
             die-count: 1
             die-sides: 10
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-          - name: "Slashing"
+          - id: halberd-slashing
+            name: "Slashing"
             die-count: 1
             die-sides: 10
             multiplier: 3
