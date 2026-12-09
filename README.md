@@ -34,7 +34,7 @@ Note Rules note lists it.
 | `book`         | never                       |                                                    |
 | `page`         | never                       |                                                    |
 
-Any note can also carry a `cards` list, the game cards it defines ([Card Frontmatter](Card%20Frontmatter.md)). A note
+Any note can also carry a `cards` list, the game cards it defines, and a top-level `decks` list, decks those cards share ([Card Frontmatter](Card%20Frontmatter.md)). A note
 without one has no way into the Shared Core or the other games.
 
 Defenses replace saving throws ([Saving Throws](rules/Saving%20Throws.md)), so no note has the keys marked never, and no

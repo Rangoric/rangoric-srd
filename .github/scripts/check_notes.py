@@ -123,9 +123,9 @@
   (Ex), (Su) or none, and " and the [[...Skald#^skald-rage-powers|skald]]" when `class` includes Skald
   (RAGE_POWER_LINE). Fails anywhere.
 - Tag names: every name a note uses has its note in tags/ (Tags Rework, TG 6, 2026-12-04; Tag Register): its
-  `srd-type`, each of its `tags`, and in its `cards` every `tags`, `accepts`, capacity `tag`, `for-tags`,
-  `count-cards-by-tags` and `count-subject-tags` value (TAG_KEYS). A nested name is one its family's note lists as a
-  value (`weapon-group`'s note lists `weapon-group/axes`). Fails anywhere.
+  `srd-type`, each of its `tags`, and in its `cards` and top-level `decks` every `tags`, `accepts`, capacity `tag`,
+  `for-tags`, `count-cards-by-tags` and `count-subject-tags` value (TAG_KEYS). A nested name is one its family's note
+  lists as a value (`weapon-group`'s note lists `weapon-group/axes`). Fails anywhere.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -1215,7 +1215,7 @@ FAMILY_VALUES = {v for n in TAG_NOTES for v in re.findall(r'(?m)^- `(' + re.esca
 
 
 def card_tags(o):
-    """Every (key, name) under TAG_KEYS anywhere in a note's cards."""
+    """Every (key, name) under TAG_KEYS anywhere in a note's cards or top-level decks."""
     if isinstance(o, dict):
         for k, v in o.items():
             if k in TAG_KEYS:
@@ -1233,6 +1233,7 @@ def tag_names(data):
     tags = data.get('tags') or []
     used += [('tag', x) for x in (tags if isinstance(tags, list) else [tags])]
     used += [(f'card {k}', x) for k, x in card_tags(data.get('cards') or [])]
+    used += [(f'deck {k}', x) for k, x in card_tags(data.get('decks') if isinstance(data.get('decks'), list) else [])]
     out = []
     for k, x in used:
         x = str(x)
