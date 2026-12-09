@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Wildfire Heart
 
-**Race**: [[rangoric-srd/ancestries/Ifrit|Ifrit]]. **Replaces**: energy resistance.
+**Ancestry**: [[rangoric-srd/ancestries/Ifrit|Ifrit]]. **Replaces**: energy resistance.
 
-Ifrits with this trait are as swift and dangerous as a blazing wildfire. They gain a +4 racial bonus on initiative checks.
+Ifrits with this trait are as swift and dangerous as a blazing wildfire. They gain a +4 ancestry bonus on initiative checks.

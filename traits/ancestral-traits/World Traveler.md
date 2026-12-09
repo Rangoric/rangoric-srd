@@ -10,6 +10,6 @@ pi-review: 2026-11-24
 
 # World Traveler
 
-**Category**: [[rangoric-srd/traits/Character Traits#Race Traits|race trait]]. **Race**: [[rangoric-srd/ancestries/Human|Human]].
+**Category**: [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral trait]]. **Ancestry**: [[rangoric-srd/ancestries/Human|Human]].
 
 Your family has taken the love of travel to an extreme, roaming the world extensively. You've seen dozens of cultures and have learned to appreciate the diversity of what the world has to offer. Select one of the following skills: [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Society|Society]], or [[rangoric-srd/skills/Sense Motive|Sense Motive]]. You gain a +1 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on that skill, and it is always a class skill for you.

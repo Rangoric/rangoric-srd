@@ -11,15 +11,15 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Vishkanyas have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Poison Resistance: A vishkanya has a racial bonus on defenses against poison equal to its character level.
+- Poison Resistance: A vishkanya has an ancestry bonus on defenses against poison equal to its character level.
 - Poison Use: Vishkanyas have [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]].
 - Toxic: A number of times per day equal to his Constitution modifier (minimum 1/day), a vishkanya can envenom a weapon that he wields with his toxic saliva or blood (using blood requires the vishkanya to be injured when he uses this ability). Applying venom in this way is a swift action. _Vishkanya Venom_: Injury; _attack_ +1/2 the vishkanya's Hit Dice + the vishkanya's Constitution modifier vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex; _cure_ 1 miss. How poisons work is under [[rangoric-srd/rules/Afflictions#Poison|poison]].
 - Weapon Familiarity: Vishkanyas are always proficient with [[rangoric-srd/equipment/weapons/Blowgun|blowguns]], [[rangoric-srd/equipment/weapons/Kukri|kukri]], and [[rangoric-srd/equipment/weapons/Shuriken|shuriken]].
-- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
-- Limber: +2 racial bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- Limber: +2 ancestry bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 Languages:
 
@@ -56,9 +56,9 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 Vishkanyas are a race of exotic humanoids with poisonous blood. Possessed of an alien beauty, these graceful humanoids see the world through serpentine eyes of burnished gold. Their supple skin is covered with tiny scales, often of a light green, which are sometimes arrayed in patterns not unlike those of a serpent. They cannot be generalized as good or evil, but since they truly speak with forked tongues, they are content to accept the gold they're offered and leave questions of morality to others.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A vishkanya can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A vishkanya can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                            | Replaces         |
 | -------------------------------------------------------------------------------- | ---------------- |
@@ -71,9 +71,9 @@ A vishkanya gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|c
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Vishkanya]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                      | Class                                 |
 | ---------------------------------------------------------------------------------------------- | ------------------------------------- |

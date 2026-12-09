@@ -11,10 +11,10 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fe
 Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
 Base Speed: 20ft, fly 40ft
 Ability Scores: +2 Dexterity, +1 Charisma, -2 Strength, -1 Intelligence
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Sprites have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Fey Blood: Sprites have a +1 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- Fey Blood: Sprites have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
 - Magic Item Affinity: Sprites are magical creatures by nature, and have an uncanny supernatural ability to operate magic items: [[rangoric-srd/skills/Emulation|Emulation]] is always a class skill for them.
 - Spell-Like Abilities: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time), _[[rangoric-srd/spells/Invisibility|invisibility]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the sprite’s character level).
 - Ageless: Sprites do not age like mortals, and cannot die from old age. Sprites cease to age upon reaching physical maturity as young adults. Like half-fey, they have no control over this part of their physiology.
@@ -36,13 +36,13 @@ Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-
 
 ### Description
 
-Sprites, or “true sprites” as some may call them, claim their race originated when the first feeorin felt the “wilding call” and visited a mortal realm. Upon returning, the feeorin lord brought a fair mortal with him as his bride, and their children became the founders of this legendary race. Though often considered a ‘common’ fey by the feeorin, many sprites are still taken as mates in loving memory of their history together.
+Sprites, or “true sprites” as some may call them, claim their ancestry originated when the first feeorin felt the “wilding call” and visited a mortal realm. Upon returning, the feeorin lord brought a fair mortal with him as his bride, and their children became the founders of this legendary ancestry. Though often considered a ‘common’ fey by the feeorin, many sprites are still taken as mates in loving memory of their history together.
 
-**Personality:** Upon first meeting a sprite, mortals find that they are more quiet and subtle than their fey siblings. This cautious personality trait is more a survival instinct, and is eventually overtaken by their curious nature. Like faeries, when sprites are happy, excited, or amused, they joyously frolic about and dance with each other or the nearest person, animal, or thing. If angered, they often rely on practical jokes or humorous transformations to bring about their vengeance, rather than seeking physical harm. Being viewed as the littlest sibling by the other fey races, they are often distanced from the causes and passions that drive other fey.
+**Personality:** Upon first meeting a sprite, mortals find that they are more quiet and subtle than their fey siblings. This cautious personality trait is more a survival instinct, and is eventually overtaken by their curious nature. Like faeries, when sprites are happy, excited, or amused, they joyously frolic about and dance with each other or the nearest person, animal, or thing. If angered, they often rely on practical jokes or humorous transformations to bring about their vengeance, rather than seeking physical harm. Being viewed as the littlest sibling by the other fey ancestries, they are often distanced from the causes and passions that drive other fey.
 
 **Physical Description:** Sprites appear as 2 to 2.5 foot tall humanoids with insect-like gossamer wings. They have slender bodies with gracefully sculpted features and weigh around 15 to 25 pounds.
 
-**Relations:** Sprites, while shy, enjoy the company of all races and creatures. They are somewhat difficult to befriend, but when one does make friends with a sprite, it is for life.
+**Relations:** Sprites, while shy, enjoy the company of all ancestries and creatures. They are somewhat difficult to befriend, but when one does make friends with a sprite, it is for life.
 
 **Alignment:** Sprites are normally good or neutral, with their fey nature adding the spice of chaos to their daily life.
 
@@ -50,7 +50,7 @@ Sprites, or “true sprites” as some may call them, claim their race originate
 
 **Religion:** The closest sprites come to worship is the dedication they have to the Seelie Court. The causes of the Seelie, and their methods of bringing them about, are so close to their own belief that sprites make every accommodation for the Seelie queen and her court.
 
-**Language:** Sprites speak their native tongue of Fae and its parent language Sylvan. Like faeries, sprites find all races they encounter interesting and worthy of conversation, if they can get past their bashfulness. Sprites sometimes take it upon themselves to learn the universal languages of those creatures they might meet: Common for the mortal races, Aquan for the water creatures, the language of airborne creatures, Auran, and the coarse and raspy Terran to speak with creatures of the earth.
+**Language:** Sprites speak their native tongue of Fae and its parent language Sylvan. Like faeries, sprites find all ancestries they encounter interesting and worthy of conversation, if they can get past their bashfulness. Sprites sometimes take it upon themselves to learn the universal languages of those creatures they might meet: Common for the mortal ancestries, Aquan for the water creatures, the language of airborne creatures, Auran, and the coarse and raspy Terran to speak with creatures of the earth.
 
 **Names:** Sprites are more stable than their faerie counterparts, and their names tend to remain unchanged for long periods of time. Favorite names are derived from the objects around them that they might find pleasing at the moment or from conditions and objects surrounding their birth.
 

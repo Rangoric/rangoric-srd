@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Rock Climber
 
-**Race**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: intimidating.
+**Ancestry**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: intimidating.
 
-Half-orcs from mountainous regions are excellent climbers, and sometimes ambush prey by leaping down from above. Half-orcs with this racial trait gain a +1 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Athletics|Athletics]] checks to climb.
+Half-orcs from mountainous regions are excellent climbers, and sometimes ambush prey by leaping down from above. Half-orcs with this ancestry trait gain a +1 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Athletics|Athletics]] checks to climb.

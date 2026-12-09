@@ -9,7 +9,7 @@ pi-review: scanned 2026-10-15
 
 _A bloodline for [[rangoric-srd/unearthed-arcana/bloodlines/Bloodline Levels|bloodline levels]]._
 
-A character with [[rangoric-srd/monsters/ogres/Ogre|ogre]] blood is most likely the result of raids on humanoid settlements, but may also derive from the more intelligent and magically gifted race of ogre mages (in fact, all intermediate ogre bloodlines are actually ogre mage bloodlines). These characters may appear clumsy and brutish, but they can possess a high degree of cunning.
+A character with [[rangoric-srd/monsters/ogres/Ogre|ogre]] blood is most likely the result of raids on humanoid settlements, but may also derive from the more intelligent and magically gifted ancestry of ogre mages (in fact, all intermediate ogre bloodlines are actually ogre mage bloodlines). These characters may appear clumsy and brutish, but they can possess a high degree of cunning.
 
 **Ogre Bloodline Traits**
 

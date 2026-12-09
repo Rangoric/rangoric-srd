@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Fast Shifter
 
-**Race**: [[rangoric-srd/ancestries/Kitsune|Kitsune]]. **Replaces**: kitsune magic.
+**Ancestry**: [[rangoric-srd/ancestries/Kitsune|Kitsune]]. **Replaces**: kitsune magic.
 
-You were born with an innate talent for switching between your natural forms. Using your racial change shape ability is a move action instead of a standard action.
+You were born with an innate talent for switching between your natural forms. Using your ancestry change shape ability is a move action instead of a standard action.

@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Exotic Weapon Training
 
-**Race**: [[rangoric-srd/ancestries/Tengu|Tengu]]. **Replaces**: swordtrained.
+**Ancestry**: [[rangoric-srd/ancestries/Tengu|Tengu]]. **Replaces**: swordtrained.
 
 Instead of swords, some tengus are trained in exotic weaponry. Such tengus choose a number of [[rangoric-srd/equipment/Equipment Weapons#^eastern-weapons|eastern weapons]] equal to 3 + their Intelligence bonus, and gain proficiency with these weapons.

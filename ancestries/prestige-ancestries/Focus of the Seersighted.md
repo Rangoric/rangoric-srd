@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 
 # Focus of the Seersighted
 
-One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige races]]; how enchantments of the flesh work, and what they cost, is there.
+One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige ancestries]]; how enchantments of the flesh work, and what they cost, is there.
 
 The Focus of the Seersighted develops a creature’s innate yet repressed divination abilities. This focus shares initial evolutionary steps with the Focus of the Mind and the [[rangoric-srd/ancestries/prestige-ancestries/Focus of the Fey|Focus of the Fey]]. Standard XP penalties apply if a character advances to the second step in either of these Foci instead of completing this path of the faerie seers.
 
@@ -28,7 +28,7 @@ This step is shared with the [[rangoric-srd/ancestries/prestige-ancestries/Focus
 **Cost:** 7,000 XP  
 **Minimum Level:** 7th  
 **Prerequisite:** Centered.  
-**Unavailable to:** Non-centered races
+**Unavailable to:** Non-centered ancestries
 
 **Details:** A sighted creature has the ability to see creatures that are invisible or fey masked.
 
@@ -40,7 +40,7 @@ This step is shared with the [[rangoric-srd/ancestries/prestige-ancestries/Focus
 **Cost:** 9,000 XP  
 **Minimum Level:** 9th  
 **Prerequisite:** Sighted.  
-**Unavailable to:** Non-sighted races
+**Unavailable to:** Non-sighted ancestries
 
 **Details:** A clairvoyant creature has the ability to see and hear faraway places.
 
@@ -52,7 +52,7 @@ This step is shared with the [[rangoric-srd/ancestries/prestige-ancestries/Focus
 **Cost:** 10,000 XP  
 **Minimum Level:** 10th  
 **Prerequisite:** Clairvoyant Creature  
-**Unavailable to:** Non-clairvoyant races
+**Unavailable to:** Non-clairvoyant ancestries
 
 **Details:** The Seersighted creature can peer across planar boundaries and receive information from other powers and sources inside and beyond the fey realm.
 

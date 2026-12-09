@@ -9,7 +9,7 @@ pi-review: scanned 2026-10-15
 
 _A bloodline for [[rangoric-srd/unearthed-arcana/bloodlines/Bloodline Levels|bloodline levels]]._
 
-The bloodline of [[rangoric-srd/monsters/elementals/Water Elemental|elemental water]] is most common among the water-breathing races, but it also manifests among sailors and fishermen, and even the occasional character with no link whatsoever to oceans, seas, or large lakes. Such characters are often independent minded, and generally don't live in any one place for very long.
+The bloodline of [[rangoric-srd/monsters/elementals/Water Elemental|elemental water]] is most common among the water-breathing ancestries, but it also manifests among sailors and fishermen, and even the occasional character with no link whatsoever to oceans, seas, or large lakes. Such characters are often independent minded, and generally don't live in any one place for very long.
 
 **Water Elemental Bloodline Traits**
 

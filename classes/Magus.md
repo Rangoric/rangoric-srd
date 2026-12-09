@@ -213,6 +213,6 @@ A magus can only enhance one weapon in this way at one time. If he uses this abi
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Magus]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The magus’s class bonuses, by race: ^magus-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The magus’s class bonuses, by ancestry: ^magus-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Magus]]

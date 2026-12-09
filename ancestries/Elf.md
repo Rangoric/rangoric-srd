@@ -12,13 +12,13 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Dexterity, +2 Intelligence, -2 Constitution
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Elves have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^elf-low-light-vision
-- Elven Immunities: Immunity to magic sleep effects, and a +2 racial bonus on defenses against enchantment spells or effects. ^elf-elven-immunities
+- Elven Immunities: Immunity to magic sleep effects, and a +2 ancestry bonus on defenses against enchantment spells or effects. ^elf-elven-immunities
 - Weapon Familiarity: Elves are proficient with longbows (including composite longbows), longswords, rapiers, and shortbows (including composite shortbows), and treat any weapon with the word “elven” in its name as a martial weapon.
-- Keen Senses: +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to an Investigation check to notice it as if she were actively looking for it.
-- Elven Magic: +2 racial bonus on caster level checks made to overcome spell resistance, and a +2 racial bonus on skill checks made to identify the properties of magic items.
+- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to an Investigation check to notice it as if she were actively looking for it.
+- Elven Magic: +2 ancestry bonus on caster level checks made to overcome spell resistance, and a +2 ancestry bonus on skill checks made to identify the properties of magic items.
 
 Languages:
 
@@ -60,7 +60,7 @@ The long-lived elves are children of the natural world, similar in many superfic
 
 However, their links to nature are not entirely driven by pragmatism. Elves' bodies slowly change over time, taking on a physical representation of their mental and spiritual states, and those who dwell in a region for a long period of time find themselves physically adapting to match their surroundings, most noticeably taking on coloration that reflects the local environment.
 
-Elves value their privacy and traditions, and while they are often slow to make friends at both the personal and national levels, once an outsider is accepted as a comrade, the resulting alliances can last for generations. Elves take great joy in forging alliances with races that share or exceed their long lifetimes, and often work to befriend dragons, outsiders, and fey. Those elves who spend their lives among the short-lived races, on the other hand, often develop a skewed perception of mortality and become morose, the result of watching wave after wave of companions age and die before their eyes.
+Elves value their privacy and traditions, and while they are often slow to make friends at both the personal and national levels, once an outsider is accepted as a comrade, the resulting alliances can last for generations. Elves take great joy in forging alliances with ancestries that share or exceed their long lifetimes, and often work to befriend dragons, outsiders, and fey. Those elves who spend their lives among the short-lived ancestries, on the other hand, often develop a skewed perception of mortality and become morose, the result of watching wave after wave of companions age and die before their eyes.
 
 **Physical Description**: Generally taller than humans, elves possess a graceful, slender physique that is accentuated by their long, pointed ears. It is a mistake, however, to consider them weak or feeble, as the thin limbs of an elf can contain surprising power. Their eyes are wide and almond-shaped, and filled with large, vibrantly colored pupils. The coloration of elves as a whole varies wildly, and is much more diverse than that of human populations. However, as their coloration often matches their surroundings, the elves of a single community may appear quite similar. Forest-dwelling elves often have variations of green, brown, and tan in their hair, eye, and even skin tones.
 
@@ -72,9 +72,9 @@ Elves have an innate gift for craftsmanship and artistry, especially when workin
 
 Elves also have an appreciation for the written word, magic, and painstaking research. Their naturally keen minds and senses, combined with their inborn patience, make them particularly suited to wizardry. Arcane research and accomplishment are seen as both practical goals, in line with being a soldier or architect, and artistic endeavors as great as poetry or sculpture. Within elven society, [[rangoric-srd/classes/Wizard|wizards]] are held in extremely high regard as masters of an art both powerful and aesthetically valued. Other spellcasters are not disdained, but do not gain the praise lavished upon elven wizards.
 
-**Relations**: Elves are prone to dismissing other races, writing them off as rash and impulsive, yet on an individual level, they are excellent judges of character. In many cases an elf will come to value a specific member of another race, seeing that individual as deserving and respectable, while still dismissing the race as a whole. If called on this behavior, the elf often doesn't understand why his "special friend" is upset the elf has noticed the friend is "so much better than the rest of his kind." Even elves who see such prejudice for what it is must constantly watch themselves to prevent such views from coloring their thinking.
+**Relations**: Elves are prone to dismissing other ancestries, writing them off as rash and impulsive, yet on an individual level, they are excellent judges of character. In many cases an elf will come to value a specific member of another ancestry, seeing that individual as deserving and respectable, while still dismissing the ancestry as a whole. If called on this behavior, the elf often doesn't understand why his "special friend" is upset the elf has noticed the friend is "so much better than the rest of his kind." Even elves who see such prejudice for what it is must constantly watch themselves to prevent such views from coloring their thinking.
 
-Elves are not foolish enough, however, to dismiss all aspects of other races and cultures. An elf might not want a dwarf neighbor, but would be the first to acknowledge dwarves' skill at smithing and their tenacity in facing orc threats. Elves regard gnomes as strange (and sometimes dangerous) curiosities, but regard their magical talent as being worthy of praise and respect. Halflings are often viewed with a measure of pity, for these small folk seem to the elves to be adrift, without a traditional home. Elves are fascinated with humans, who seem to live in a few short years as full a life as an elf manages in centuries. In fact, many elves become infatuated with humans, as evidenced by the number of half-elves in the world. Elves have difficulty accepting crossbreeds of any sort, however, and usually disown such offspring. They similarly regard half-orcs with distrust and suspicion, assuming they possess the worst aspects of orc and human personalities.
+Elves are not foolish enough, however, to dismiss all aspects of other ancestries and cultures. An elf might not want a dwarf neighbor, but would be the first to acknowledge dwarves' skill at smithing and their tenacity in facing orc threats. Elves regard gnomes as strange (and sometimes dangerous) curiosities, but regard their magical talent as being worthy of praise and respect. Halflings are often viewed with a measure of pity, for these small folk seem to the elves to be adrift, without a traditional home. Elves are fascinated with humans, who seem to live in a few short years as full a life as an elf manages in centuries. In fact, many elves become infatuated with humans, as evidenced by the number of half-elves in the world. Elves have difficulty accepting crossbreeds of any sort, however, and usually disown such offspring. They similarly regard half-orcs with distrust and suspicion, assuming they possess the worst aspects of orc and human personalities.
 
 **Alignment and Religion**: Elves are emotional and capricious, yet value kindness and beauty. Most elves are chaotic good, wishing all creatures to be safe and happy, but unwilling to sacrifice personal freedom or choice to accomplish such goals.
 
@@ -82,7 +82,7 @@ Elves are not foolish enough, however, to dismiss all aspects of other races and
 
 Elves generally eschew melee because of their relative frailty, preferring instead to engage enemies at range. Most see combat as unpleasant even when needful, and prefer it be done as quickly as possible, preferably without getting close enough to smell their foes. This preference for making war at a distance, coupled with their natural accuracy and grasp of the arcane, encourages elves to pursue classes such as [[rangoric-srd/classes/Wizard|wizards]] and [[rangoric-srd/classes/Ranger|rangers]].
 
-**Elf adventurers by class**: Elves who become adventurers usually follow a martial path, pursue mastery of arcane magic, or seek a career that blends the two. They prefer subtlety to outright conflict, but are eager to show their superiority to other races, using force if finesse and flair aren't enough.
+**Elf adventurers by class**: Elves who become adventurers usually follow a martial path, pursue mastery of arcane magic, or seek a career that blends the two. They prefer subtlety to outright conflict, but are eager to show their superiority to other ancestries, using force if finesse and flair aren't enough.
 
 - [[rangoric-srd/classes/Alchemist|Alchemist]]: Elves favor classical arcane disciplines over the experimentation and pseudoscience of alchemy, often deriding it as a crude imitation of traditional magic. Elf alchemists often seek the adventuring life to escape the scorn of their fellows.
 - [[rangoric-srd/classes/Barbarian|Barbarian]]: Elf barbarians typically live deep in deserts or jungles, led by wise and mystical elders. They often leave their homelands in service of their people or to see the world beyond their homes.
@@ -93,7 +93,7 @@ Elves generally eschew melee because of their relative frailty, preferring inste
 - [[rangoric-srd/classes/Fighter|Fighter]]: Elf fighters are respected for their lightness on their feet, delicate yet deadly precision, and mastery of centuries-old martial traditions.
 - [[rangoric-srd/classes/Inquisitor (Class)|Inquisitor]]: Though elves prize freedom and individuality, they are also great traditionalists and quite suspicious of outsiders. Elf inquisitors are not loved, but their judgments and authority are respected.
 - [[rangoric-srd/classes/Monk|Monk]]: Elves are contemplative by nature and appreciate those who focus on inward calm and stillness of mind. Elf monks often adopt ageless mantras and examples of balance and finesse in nature as guides.
-- [[rangoric-srd/classes/Oracle|Oracle]]: Elf oracles are quite common and highly respected as keepers of the mysteries of their people's ancestors and of secrets older than the world's many younger races.
+- [[rangoric-srd/classes/Oracle|Oracle]]: Elf oracles are quite common and highly respected as keepers of the mysteries of their people's ancestors and of secrets older than the world's many younger ancestries.
 - [[rangoric-srd/classes/Paladin|Paladin]]: Elf paladins adopt and defend the ancient strictures of their deities, defending their people and lands from all who would despoil their sacred homelands.
 - [[rangoric-srd/classes/Ranger|Ranger]]: Elves make masterful hunters and scouts, attuned to the environment, keenly aware of their surroundings, and always ready to protect their homelands or punish those who intrude on them.
 - [[rangoric-srd/classes/Rogue|Rogue]]: While thieves, brigands and their ilk are rare in elven society, elf rogues are common as scouts, infiltrators, and even assassins.
@@ -102,9 +102,9 @@ Elves generally eschew melee because of their relative frailty, preferring inste
 - [[rangoric-srd/classes/Witch|Witch]]: Treating with ageless, inscrutable powers of the land, elf witches blend their understanding of nature and mastery of magic into potent hexes and strange arcana. Many develop ties with creatures of their homelands, taking them as familiars to strengthen their ties to the earth.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Elves cultivate an ancient tradition of magical lore and research in every field of specialization. For those with the talent to excel, wizardry is one of the surest paths to prestige in elven society.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-An elf can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]). The picture of elves as wardens of the forest is accurate but incomplete: elves adapt readily to many environments, from the harshest desert to the deepest sea, and some tap into magic outside what their kindred usually embrace. Such elves may have other racial traits.
+An elf can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]). The picture of elves as wardens of the forest is accurate but incomplete: elves adapt readily to many environments, from the harshest desert to the deepest sea, and some tap into magic outside what their kindred usually embrace. Such elves may have other ancestry traits.
 
 | Trait                                                                                  | Replaces                           |
 | -------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -122,9 +122,9 @@ An elf can take any of these in place of the traits they replace (see [[rangoric
 | [[rangoric-srd/ancestries/ancestry-traits/Urbanite\|Urbanite]]                         | Keen senses                        |
 | [[rangoric-srd/ancestries/ancestry-traits/Woodcraft\|Woodcraft]]                       | Elven magic                        |
 
-### Race Traits
+### Ancestral Traits
 
-Only elves can select these [[rangoric-srd/traits/Character Traits#Race Traits|race traits]]: [[rangoric-srd/traits/ancestral-traits/Forlorn|Forlorn]] and [[rangoric-srd/traits/ancestral-traits/Warrior of Old|Warrior of Old]]. Any race can select a [[rangoric-srd/traits/Character Traits#Bloodline Race Traits|bloodline race trait]].
+Only elves can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Forlorn|Forlorn]] and [[rangoric-srd/traits/ancestral-traits/Warrior of Old|Warrior of Old]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
 ### Subtypes
 
@@ -135,15 +135,15 @@ Bundles of alternate traits for elves of a particular background.
 - **Savage Elf**: Adapted to lands where every day is a struggle to survive: [[rangoric-srd/ancestries/ancestry-traits/Eternal Grudge|Eternal Grudge]] and [[rangoric-srd/ancestries/ancestry-traits/Fleet-Footed|Fleet-Footed]].
 - **Tower Elf**: Clans who have lived for generations in schools of wizardry: [[rangoric-srd/ancestries/ancestry-traits/Arcane Focus|Arcane Focus]] and [[rangoric-srd/ancestries/ancestry-traits/Urbanite|Urbanite]].
 
-**Racial variants.** A variant's ability scores take the place of the elf's, but keep the elf's +2 Intelligence.
+**Ancestry variants.** A variant's ability scores take the place of the elf's, but keep the elf's +2 Intelligence.
 
-- **Fire Elf**: Quick of action and thought, but sharing the elf's frailty. +2 Dexterity, +2 Intelligence, −2 Constitution, −2 Charisma. [[rangoric-srd/ancestries/ancestry-traits/Fire Ancestry Traits|Fire Race Traits]].
-- **Aquatic Elf**: Elves of the kelp forests and sargasso groves beneath the waves, also called sea elves (the monster Elf's aquatic elf). +2 Dexterity. [[rangoric-srd/ancestries/ancestry-traits/Aquatic Ancestry Traits|Aquatic Race Traits]], with a swim speed of 40 feet. Gills: aquatic elves can survive out of the water for 1 hour per point of Constitution (after that, they begin to [[rangoric-srd/rules/Wilderness, Weather, and Environment#Suffocation|suffocate]]), in place of the aquatic subtype's 2 rounds per point of Constitution. [[rangoric-srd/ancestries/ancestry-traits/Superior Low-Light Vision|Superior Low-Light Vision]] in place of low-light vision.
-- **Arctic Elf**: Living in oases of warmth hidden among the ice, where hot springs steam in the freezing air. +2 Dexterity, +2 Intelligence, −2 Strength. [[rangoric-srd/ancestries/ancestry-traits/Cold Endurance|Cold Endurance]]. +2 racial bonus on any one craft [[rangoric-srd/skills/Background#Making Things|Background]] (chosen at creation), and +2 on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks in arctic environments. Keen senses covers Perception only: no Investigation bonus and no secret-door sense.
-- **Desert Elf**: Nomads who herd horses, cattle and goats across the sands, welcome everywhere for their news and trade goods. +2 Dexterity, +2 Intelligence, −2 Strength. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. Weapon familiarity: proficient with the scimitar, rapier and shortbow (including composite shortbow) in place of the elf's four weapons. +2 racial bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks. Keen senses has no Perception bonus.
-- **Jungle Elf**: More primal elves, the remnant of civilizations the jungle swallowed. Weapon familiarity: proficient with the handaxe, rapier, shortsword and shortbow (including composite shortbow) in place of the elf's four weapons. +2 racial bonus on [[rangoric-srd/skills/Society|Society]] checks. No secret-door sense.
+- **Fire Elf**: Quick of action and thought, but sharing the elf's frailty. +2 Dexterity, +2 Intelligence, −2 Constitution, −2 Charisma. [[rangoric-srd/ancestries/ancestry-traits/Fire Ancestry Traits|Fire Ancestry Traits]].
+- **Aquatic Elf**: Elves of the kelp forests and sargasso groves beneath the waves, also called sea elves (the monster Elf's aquatic elf). +2 Dexterity. [[rangoric-srd/ancestries/ancestry-traits/Aquatic Ancestry Traits|Aquatic Ancestry Traits]], with a swim speed of 40 feet. Gills: aquatic elves can survive out of the water for 1 hour per point of Constitution (after that, they begin to [[rangoric-srd/rules/Wilderness, Weather, and Environment#Suffocation|suffocate]]), in place of the aquatic subtype's 2 rounds per point of Constitution. [[rangoric-srd/ancestries/ancestry-traits/Superior Low-Light Vision|Superior Low-Light Vision]] in place of low-light vision.
+- **Arctic Elf**: Living in oases of warmth hidden among the ice, where hot springs steam in the freezing air. +2 Dexterity, +2 Intelligence, −2 Strength. [[rangoric-srd/ancestries/ancestry-traits/Cold Endurance|Cold Endurance]]. +2 ancestry bonus on any one craft [[rangoric-srd/skills/Background#Making Things|Background]] (chosen at creation), and +2 on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks in arctic environments. Keen senses covers Perception only: no Investigation bonus and no secret-door sense.
+- **Desert Elf**: Nomads who herd horses, cattle and goats across the sands, welcome everywhere for their news and trade goods. +2 Dexterity, +2 Intelligence, −2 Strength. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. Weapon familiarity: proficient with the scimitar, rapier and shortbow (including composite shortbow) in place of the elf's four weapons. +2 ancestry bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks. Keen senses has no Perception bonus.
+- **Jungle Elf**: More primal elves, the remnant of civilizations the jungle swallowed. Weapon familiarity: proficient with the handaxe, rapier, shortsword and shortbow (including composite shortbow) in place of the elf's four weapons. +2 ancestry bonus on [[rangoric-srd/skills/Society|Society]] checks. No secret-door sense.
 
-**Subraces from the monster entry.** The [[rangoric-srd/monsters/elves/Elf#Subraces|monster Elf]]'s subraces; each has the elf's traits except as noted. As with the variants, a subrace's ability scores take the place of the elf's, but keep the elf's +2 Intelligence. The monster's aquatic elf is the aquatic elf above.
+**Variant Ancestries from the monster entry.** The [[rangoric-srd/monsters/elves/Elf#Subraces|monster Elf]]'s variant ancestries; each has the elf's traits except as noted. As with the variants, a variant ancestry's ability scores take the place of the elf's, but keep the elf's +2 Intelligence. The monster's aquatic elf is the aquatic elf above.
 
 - **Gray Elf**: Taller and grander than other elves, with a reputation for being aloof and arrogant; silver hair and amber eyes, or pale golden hair and violet eyes. +2 Dexterity, +2 Intelligence, −2 Strength, −2 Constitution.
 - **Wild Elf**: Barbaric and tribal, dressed in animal skins and simple plant weaves, with hair from black to light brown that turns silvery white with age. +2 Dexterity.
@@ -155,9 +155,9 @@ An elf gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class 
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Elf]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                           | Class                                   |
 | --------------------------------------------------------------------------------------------------- | --------------------------------------- |

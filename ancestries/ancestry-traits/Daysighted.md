@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Daysighted
 
-**Race**: [[rangoric-srd/ancestries/Duergar|Duergar]]. **Replaces**: light sensitivity. **Modifies**: superior darkvision.
+**Ancestry**: [[rangoric-srd/ancestries/Duergar|Duergar]]. **Replaces**: light sensitivity. **Modifies**: superior darkvision.
 
-The cruel light of the sun harms some duergar less than others. Such duergar lack the light sensitivity racial trait, but have darkvision of only 60 feet.
+The cruel light of the sun harms some duergar less than others. Such duergar lack the light sensitivity ancestry trait, but have darkvision of only 60 feet.

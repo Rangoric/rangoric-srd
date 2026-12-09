@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # City Scavenger
 
-**Race**: [[rangoric-srd/ancestries/Goblin|Goblin]]. **Replaces**: skilled.
+**Ancestry**: [[rangoric-srd/ancestries/Goblin|Goblin]]. **Replaces**: skilled.
 
-Goblins who live within the boundaries of human cities survive by scavenging for refuse and hunting stray animals. Goblins with this trait gain a +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks, and can use Fieldcraft to forage for food while in a city.
+Goblins who live within the boundaries of human cities survive by scavenging for refuse and hunting stray animals. Goblins with this trait gain a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks, and can use Fieldcraft to forage for food while in a city.

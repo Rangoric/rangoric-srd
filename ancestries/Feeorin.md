@@ -11,10 +11,10 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fe
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Intelligence, +2 Charisma, -2 Strength
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Feeorin have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Fey Blood: Feeorin have a +2 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- Fey Blood: Feeorin have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
 - Weapon Familiarity: Feeorin are proficient with either the longsword or the rapier. They are also proficient with the shortbow, longbow, composite shortbow, or composite longbow.
 - Spell-Like Abilities: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the feeorin’s character level).
 - Ageless: Feeorin do not age like mortals, and cannot die from old age. Upon reaching physical maturity (roughly 20 human years), feeorin can halt their physical aging at any point.
@@ -38,7 +38,7 @@ Level Adjustment: +2 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-
 
 Feeorin, sometimes called “noble fey,” are the native pureblooded residents and rulers of the fey realm. Individual feeorin sometimes feel the “wild calling” normally responsible for drawing faeries away from the fey realm, and spend much of their lives adventuring, exploring, and interacting with the mortal world. Those seen are often adventurers, but occasionally a large group will venture outside the borders of the fey realm. These feeorin are participating in what they refer to as a “Rade,” marching as though they were on parade for onlookers, reviewing the mortal lands they send fey to, or viewing a new or interesting world as if they were on a safari.
 
-As a race, feeorin tend to be poor judges of characters or others’ intentions, due to their unwillingness to conform to the subtle realities of mortal life. Simple things, such as the value of an imported gem over that of a similarly valuable regional stone, are lost on them. Distance, time, and death are not often considered by feeorin. They instead focus on beauty, happiness, and entertainment; feeorin enjoy music and singing, art and architecture, hunting and war.
+As an ancestry, feeorin tend to be poor judges of characters or others’ intentions, due to their unwillingness to conform to the subtle realities of mortal life. Simple things, such as the value of an imported gem over that of a similarly valuable regional stone, are lost on them. Distance, time, and death are not often considered by feeorin. They instead focus on beauty, happiness, and entertainment; feeorin enjoy music and singing, art and architecture, hunting and war.
 
 Mortals often mistake the feeorin for tall elves when they first see them, since they are seldom seen outside of their homelands. Feeorin find the concept of being mistaken for a more common mortal creature upsetting. Noble fey usually ignore the presence of such ‘lesser beings’ in favor of their own kind.
 
@@ -50,13 +50,13 @@ Feeorin are born of parents who are both feeorin. If, however, a feeorin takes a
 
 **Relations:** Feeorin view mortals as curiously amusing and interesting personalities. At worst, they may ignore, pester, or even kill someone who has wronged them. At best, they see mortals as intriguing companions who serve as distractions during their visits to the mortal world. Elves are seen as the closest thing to equals, although even they are often referred to as “children” or “younglings”, and are looked after as younger siblings.
 
-**Alignment:** Like all fey, feeorin are chaotic by nature, but given their status within the fey realm, they have lawful tendencies (for a fey). While normally good, and oftentimes neutral, evil feeorin have occurred among their race on rare occasions.
+**Alignment:** Like all fey, feeorin are chaotic by nature, but given their status within the fey realm, they have lawful tendencies (for a fey). While normally good, and oftentimes neutral, evil feeorin have occurred among their ancestry on rare occasions.
 
 **Feeorin Lands:** Aside from their home in the fey realm, feeorin have been seen in forested hills and meadows, and occasionally in field crops and urban parks.
 
 **Religion:** Like all fey, the feeorin do not have a specific religion other than that of Nature. They revere all of Mother Nature’s works and wonders, and try to help her where they can. Sometimes, especially among those journeying the mortal realms, feeorin have taken on the worship of a nature divinity or a benevolent power associated with one of the artful facets of feeorin life (i.e. hunting, nobility, music, war, etc.)
 
-**Language:** Feeorin speak the Fae language, a Sylvan dialect, as their native language. Since they frequently interact with mortals, they also converse in Common fluently. As rulers of the fey world, they often interact with good beings from the planes, as well as highly magical and ancient mortal races.
+**Language:** Feeorin speak the Fae language, a Sylvan dialect, as their native language. Since they frequently interact with mortals, they also converse in Common fluently. As rulers of the fey world, they often interact with good beings from the planes, as well as highly magical and ancient mortal ancestries.
 
 **Names:** Feeorin names are more constant than those of the faeries. Instead of using a formal name, feeorin sometimes go by nicknames or a title. Some mortal scholars believe that there are no feeorin names, and those that appear as such are, in reality, nobles title themselves. This theory has yet to be proven, given the feys’ evasive nature and habit of changing appearances.
 

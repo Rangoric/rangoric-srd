@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Over-Sized Ears
 
-**Race**: [[rangoric-srd/ancestries/Goblin|Goblin]]. **Replaces**: skilled.
+**Ancestry**: [[rangoric-srd/ancestries/Goblin|Goblin]]. **Replaces**: skilled.
 
-While goblins' ears are never dainty, these goblins have freakishly large ears capable of picking up even the smallest sounds. Goblins with this racial trait gain a +4 bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+While goblins' ears are never dainty, these goblins have freakishly large ears capable of picking up even the smallest sounds. Goblins with this ancestry trait gain a +4 bonus on [[rangoric-srd/skills/Perception|Perception]] checks.

@@ -110,11 +110,11 @@ Creatures of good with little regard for the cosmic struggles of law against cha
 
 As agathions are intensely proud of their beastlike shapes, summoners who insult their forms or imply that they are somehow lycanthropic take a –4 penalty on all Charisma checks when dealing with a bound agathion.
 
-Agathions are immune to electricity and petrification. They have resistance to cold 10 and sonic 10, and a +4 racial bonus on saving throws against poison. They are vulnerable to unholy weapons.
+Agathions are immune to electricity and petrification. They have resistance to cold 10 and sonic 10, and a +4 ancestry bonus on saving throws against poison. They are vulnerable to unholy weapons.
 
 **[[rangoric-srd/monsters/agathions/Avoral|Avoral]]**: Often bound to serve as spies and scouts, avorals delight in the challenge of such activities when bound, as long as the cause is just and worthy of their attention. They hate being confined, so evil-aligned or neutral-aligned binders typically use imprisonment as punishment or coercion.
 
-**[[rangoric-srd/monsters/agathions/Cetaceal|Cetaceal]]**: Protectors of good aquatic races, cetaceals are often called and bound by good spellcasters for protection of aquatic territories and to serve as ambassadors or emissaries. Unscrupulous binders often make deals with cetaceals on dry land, only letting them roam the water when a bargain for service is reached.
+**[[rangoric-srd/monsters/agathions/Cetaceal|Cetaceal]]**: Protectors of good aquatic ancestries, cetaceals are often called and bound by good spellcasters for protection of aquatic territories and to serve as ambassadors or emissaries. Unscrupulous binders often make deals with cetaceals on dry land, only letting them roam the water when a bargain for service is reached.
 
 **[[rangoric-srd/monsters/agathions/Draconal|Draconal]]**: Powerful, haughty, and removed from mortal affairs, these direct agents of the gods are often aggravating to deal with once bound. Patient pursuers of long-term plans, many draconals seek to wait out mortal spellcasters rather than bargain for their services. Those who wish to bind and use the power of a draconal must be epically powerful and have perfect timing, know the draconal's true name, or be lucky enough to have plans running in concert with the agathion's goals.
 

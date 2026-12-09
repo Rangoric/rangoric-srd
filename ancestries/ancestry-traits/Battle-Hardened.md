@@ -11,6 +11,6 @@ tags: [racial-trait/defense, racial-trait/standard]
 
 # Battle-Hardened
 
-**Race**: [[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]. **Replaces**: sneaky.
+**Ancestry**: [[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]. **Replaces**: sneaky.
 
-Incessant drills make defense second nature to some hobgoblins. Hobgoblins with this racial trait gain a +1 bonus to [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]].
+Incessant drills make defense second nature to some hobgoblins. Hobgoblins with this ancestry trait gain a +1 bonus to [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]].

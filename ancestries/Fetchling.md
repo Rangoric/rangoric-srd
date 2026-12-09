@@ -11,13 +11,13 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ou
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Fetchlings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Low-Light Vision: Fetchlings have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
 - Shadow Blending: Attacks against a fetchling in dim light have a 50% [[rangoric-srd/combat/Combat Modifiers#Concealment|miss chance]] instead of the normal 20% miss chance. This ability does not grant total concealment; it just increases the miss chance. This is a supernatural ability.
 - Shadowy Resistance: Fetchlings have cold resistance 5 and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Skilled: +2 racial bonus on [[rangoric-srd/skills/Theology|Theology]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- Skilled: +2 ancestry bonus on [[rangoric-srd/skills/Theology|Theology]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 - Spell-Like Abilities: Fetchlings can use _[[rangoric-srd/spells/Disguise Self|disguise self]]_ once per day as a spell-like ability, assuming the form of any humanoid creature. At 9th level (in any combination of classes), a fetchling gains _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ (self only) as a spell-like ability usable once per day, and at 13th level _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]] or the Material Plane only) usable once per day (caster level equal to the fetchling's character level).
 
 Languages:
@@ -52,23 +52,23 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 ### Description
 
-Descended from humans trapped on the Plane of Shadows, fetchlings are creatures of darkness and light intertwined. Generations of contact with that strange plane and its denizens have made fetchlings a race apart from humanity. While fetchlings acknowledge their origins, they exhibit little physical or cultural resemblance to their ancestors on the Material Plane, and are often insulted when compared to humans. Some members of the race also take offense at the name fetchling, as it was given to them by humans who saw them as little more than fetchers of rare materials from the Plane of Shadows.
+Descended from humans trapped on the Plane of Shadows, fetchlings are creatures of darkness and light intertwined. Generations of contact with that strange plane and its denizens have made fetchlings a race apart from humanity. While fetchlings acknowledge their origins, they exhibit little physical or cultural resemblance to their ancestors on the Material Plane, and are often insulted when compared to humans. Some members of the ancestry also take offense at the name fetchling, as it was given to them by humans who saw them as little more than fetchers of rare materials from the Plane of Shadows.
 
-Infused with the essence of the Plane of Shadows and possessing human blood commingled with that of the Plane of Shadows' natives, fetchlings have developed traits and abilities that complement their native plane's bleak and colorless terrain. Though most fetchlings treat the Plane of Shadows as home, they often trade and deal with creatures of the Material Plane. Some fetchlings go so far as to create enclaves on the Material Plane in order to establish alliances and trade routes in areas where the boundary between the two planes is less distinct. These fetchlings often serve as merchants, middlemen, and guides for races on both sides of the planar boundary.
+Infused with the essence of the Plane of Shadows and possessing human blood commingled with that of the Plane of Shadows' natives, fetchlings have developed traits and abilities that complement their native plane's bleak and colorless terrain. Though most fetchlings treat the Plane of Shadows as home, they often trade and deal with creatures of the Material Plane. Some fetchlings go so far as to create enclaves on the Material Plane in order to establish alliances and trade routes in areas where the boundary between the two planes is less distinct. These fetchlings often serve as merchants, middlemen, and guides for ancestries on both sides of the planar boundary.
 
 **Physical Description**: Superficially, fetchlings resemble unnaturally lithe—bordering on fragile—humans. Their adopted home has drained their skin and hair of bright colors. Their complexion ranges from stark white to deep black, and includes all the various shades of gray between those two extremes. Their eyes are pupilless and pronounced, and they typically glow a luminescent shade of yellow or greenish yellow, though rare individuals possess blue-green eyes. While their hair tends to be stark white or pale gray, many fetchlings dye their hair black. Some members of higher station or those who dwell on the Material Plane dye their hair with more striking colors, often favoring deep shades of violet, blue, and crimson.
 
-**Society**: Fetchling are adaptable creatures, and as such display no singular preference for moral philosophy or the rule of law. Most mimic the cultural norms and governmental structures of those they live near or the creatures they serve. While fetchlings are arguably the most populous race on the Plane of Shadows, they rarely rule over their own kind; most serve as vassals or subjects to the great [[rangoric-srd/monsters/Umbral Dragon|umbral dragons]] of their homeland, or the bizarre nihiloi who dwell in the deeper darkness. Above all, fetchlings are survivors. Their tenacity, versatility, and devious pragmatism have helped them survive the harsh environs of the Plane of Shadows and plots of the powerful creatures dwelling within it. On the Material Plane, especially if unable to return to their home plane at will, fetchlings tend to cluster in small, insular communities of their own kind, mimicking the cultural norms and political structures of those they trade with.
+**Society**: Fetchling are adaptable creatures, and as such display no singular preference for moral philosophy or the rule of law. Most mimic the cultural norms and governmental structures of those they live near or the creatures they serve. While fetchlings are arguably the most populous ancestry on the Plane of Shadows, they rarely rule over their own kind; most serve as vassals or subjects to the great [[rangoric-srd/monsters/Umbral Dragon|umbral dragons]] of their homeland, or the bizarre nihiloi who dwell in the deeper darkness. Above all, fetchlings are survivors. Their tenacity, versatility, and devious pragmatism have helped them survive the harsh environs of the Plane of Shadows and plots of the powerful creatures dwelling within it. On the Material Plane, especially if unable to return to their home plane at will, fetchlings tend to cluster in small, insular communities of their own kind, mimicking the cultural norms and political structures of those they trade with.
 
-**Relations**: Because of their shared ancestry, fetchlings interact most easily with humans, though they also find kinship with gnomes and other races that were cut off from their home planes or are not native to the Material Plane. Their pragmatism and adaptable nature put them at odds with warlike or destructive races, and when they do have to deal with orcs, goblinoids, or other savage cultures, fetchlings will often play the part of the fawning sycophant, a tactic learned from serving umbral dragons and one they see as key to their race's survival. Strangely, their relationship with dwarves and elves are rather strained. Dwarves find fetchlings duplicitous and creepy, while the tension with elves is so subtle and inexplicable that both races find it difficult to explain.
+**Relations**: Because of their shared ancestry, fetchlings interact most easily with humans, though they also find kinship with gnomes and other ancestries that were cut off from their home planes or are not native to the Material Plane. Their pragmatism and adaptable nature put them at odds with warlike or destructive ancestries, and when they do have to deal with orcs, goblinoids, or other savage cultures, fetchlings will often play the part of the fawning sycophant, a tactic learned from serving umbral dragons and one they see as key to their ancestry's survival. Strangely, their relationship with dwarves and elves are rather strained. Dwarves find fetchlings duplicitous and creepy, while the tension with elves is so subtle and inexplicable that both ancestries find it difficult to explain.
 
 **Alignment and Religion**: Fetchlings—especially those living outside the Plane of Shadows—worship a wide variety of gods. A smaller number of evil fetchlings worship demon lords of darkness and lust.
 
 **Adventurers**: The Plane of Shadows' ever-present hazards pose great danger to fetchling adventurers, but also great opportunity. Because of their servile status on their home plane, however, most fetchlings prefer to adventure on the Material Plane, which often offers more freedom and trading opportunities between the two planes. Fetchlings make excellent [[rangoric-srd/classes/Ninja|ninjas]], [[rangoric-srd/classes/Oracle|oracles]], [[rangoric-srd/classes/Ranger|rangers]], [[rangoric-srd/classes/Rogue|rogues]], and [[rangoric-srd/classes/Summoner|summoners]].
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A fetchling can take any of these in place of the traits they replace or modify (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A fetchling can take any of these in place of the traits they replace or modify (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                              | Replaces                       |
 | ---------------------------------------------------------------------------------- | ------------------------------ |
@@ -84,9 +84,9 @@ A fetchling gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|c
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Fetchling]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                   | Class                                       |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------- |

@@ -11,11 +11,11 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft, climb 30ft
 Ability Scores: +2 Dexterity, +2 Wisdom, -2 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Vanaras have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Climb Speed: Vanaras have a climb speed of 30 feet (along with the +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
-- Nimble: +2 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- Climb Speed: Vanaras have a climb speed of 30 feet (along with the +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
+- Nimble: +2 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 - Prehensile Tail: Vanaras have a [[rangoric-srd/ancestries/ancestry-traits/Prehensile Tail|prehensile tail]].
 
 Languages:
@@ -53,9 +53,9 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 Vanaras are intelligent, monkeylike humanoids that live in deep, warm forests and lush jungles. A vanara's body is covered in a thin coat of soft fur, and individuals with chestnut, ivory, and even golden coats are common. Despite their fur, vanaras can grow lengthy hair on their head just as humans can, and both male and female vanaras take pains to wear elaborate hairstyles for important social functions. The hair on a vanara's head matches the color of its fur. All vanaras have long, prehensile tails and handlike feet capable of well-articulated movements. A vanara stands slightly shorter and weighs slightly less than a typical human.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A vanara can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A vanara can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                    | Replaces        |
 | ------------------------------------------------------------------------ | --------------- |
@@ -68,9 +68,9 @@ A vanara gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|clas
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Vanara]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                             | Class                               |
 | ------------------------------------------------------------------------------------- | ----------------------------------- |

@@ -25,7 +25,7 @@ A ship can also attempt to ram a target if it has its minimum crew. To ram a tar
 
 ## Ship Statistics
 
-A vast variety of boats and ships exist in the real world, from small rafts and longboats to intimidating galleons and swift galleys. To represent the numerous distinctions of shape and size that exist between water-going vessels, the Ship Statistics table categorizes seven standard ship sizes and their respective statistics. Just as the cultures of the real world have created and adapted hundreds of different types of seafaring vessels, races in fantasy worlds might create their own strange ships. GMs might use or alter these statistics to suit the needs of their creations, and describe such conveyances however they please. All ships have the following traits.
+A vast variety of boats and ships exist in the real world, from small rafts and longboats to intimidating galleons and swift galleys. To represent the numerous distinctions of shape and size that exist between water-going vessels, the Ship Statistics table categorizes seven standard ship sizes and their respective statistics. Just as the cultures of the real world have created and adapted hundreds of different types of seafaring vessels, ancestries in fantasy worlds might create their own strange ships. GMs might use or alter these statistics to suit the needs of their creations, and describe such conveyances however they please. All ships have the following traits.
 
 **Ship Type**: This is a general category that lists the ship's basic type.
 

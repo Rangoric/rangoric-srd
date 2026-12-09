@@ -11,6 +11,6 @@ tags: [racial-trait/defense, racial-trait/standard]
 
 # Exalted Resistance
 
-**Race**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: celestial resistance.
+**Ancestry**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: celestial resistance.
 
-An aasimar with this racial trait gains [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] equal to 5 + her level against spells and spell-like abilities with the evil descriptor, as well as any spells and spell-like abilities cast by evil outsiders.
+An aasimar with this ancestry trait gains [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] equal to 5 + her level against spells and spell-like abilities with the evil descriptor, as well as any spells and spell-like abilities cast by evil outsiders.

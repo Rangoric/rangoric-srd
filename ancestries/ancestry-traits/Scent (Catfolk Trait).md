@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Scent
 
-**Race**: [[rangoric-srd/ancestries/Catfolk|Catfolk]]. **Replaces**: low-light vision.
+**Ancestry**: [[rangoric-srd/ancestries/Catfolk|Catfolk]]. **Replaces**: low-light vision.
 
-Some catfolk favor a keen sense of smell over sensitive sight. Catfolk with this racial trait gain the [[rangoric-srd/monsters/abilities/Scent|scent]] ability.
+Some catfolk favor a keen sense of smell over sensitive sight. Catfolk with this ancestry trait gain the [[rangoric-srd/monsters/abilities/Scent|scent]] ability.

@@ -11,7 +11,7 @@ pi-review: 2026-11-24
 
 **Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
 
-You are slow, but sturdier than average members of your race.
+You are slow, but sturdier than average members of your ancestry.
 
 **Benefit:** Add +1 to your hit points gained at each level.
 

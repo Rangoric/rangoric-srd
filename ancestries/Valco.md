@@ -11,11 +11,11 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Strength, +2 Constitution, -2 Dexterity, -2 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Valcos have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
 - Natural Armor: Valcos have a +1 natural armor bonus.
-- Hardy: Valcos are able to eat and derive sustenance from nearly any organic substance. Valcos also have a +2 racial bonus to all their Defenses against poison or disease.
+- Hardy: Valcos are able to eat and derive sustenance from nearly any organic substance. Valcos also have a +2 ancestry bonus to all their Defenses against poison or disease.
 
 Languages:
 

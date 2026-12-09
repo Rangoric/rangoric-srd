@@ -11,7 +11,7 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Strength, +2 Constitution
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Gnolls can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Natural Armor: Gnolls have a +1 natural armor bonus.
@@ -32,4 +32,4 @@ Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-
 
 ### Description
 
-The gnoll is built as an example race and described no further; what gnolls are like, and their size, is in the monster [[rangoric-srd/monsters/gnolls/Gnoll|Gnoll]] entry.
+The gnoll is built as an example ancestry and described no further; what gnolls are like, and their size, is in the monster [[rangoric-srd/monsters/gnolls/Gnoll|Gnoll]] entry.

@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Ancestral Arms
 
-**Race**: [[rangoric-srd/ancestries/Half-Elf|Half-Elf]]. **Replaces**: adaptability.
+**Ancestry**: [[rangoric-srd/ancestries/Half-Elf|Half-Elf]]. **Replaces**: adaptability.
 
-Some half-elves receive training in an unusual weapon. Half-elves with this racial trait receive [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] or [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] with one weapon as a bonus feat at 1st level.
+Some half-elves receive training in an unusual weapon. Half-elves with this ancestry trait receive [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] or [[rangoric-srd/feats/Martial Weapon Proficiency|Martial Weapon Proficiency]] with one weapon as a bonus feat at 1st level.

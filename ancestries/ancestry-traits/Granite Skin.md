@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Granite Skin
 
-**Race**: [[rangoric-srd/ancestries/Oread|Oread]]. **Replaces**: energy resistance.
+**Ancestry**: [[rangoric-srd/ancestries/Oread|Oread]]. **Replaces**: energy resistance.
 
-Rocky growths cover the skin of oreads with this racial trait. They gain a +1 racial bonus to natural armor.
+Rocky growths cover the skin of oreads with this ancestry trait. They gain a +1 ancestry bonus to natural armor.

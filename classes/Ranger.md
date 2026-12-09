@@ -150,7 +150,7 @@ Through 3rd level, a ranger has no caster level. At 4th level and higher, his ca
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Ranger]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The ranger’s class bonuses, by race: ^ranger-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The ranger’s class bonuses, by ancestry: ^ranger-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Ranger]]
 

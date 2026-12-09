@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 
 # Focus of the Hordes
 
-One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige races]]; how enchantments of the flesh work, and what they cost, is there.
+One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige ancestries]]; how enchantments of the flesh work, and what they cost, is there.
 
 Creatures choosing the Focus of the Hordes covet the aggressive power and stealthy nature goblins and their kin possess. Adherents to this path seek a means to enhance their own bodies in a similar vein. Following this focus slowly changes the creature into a more primal and aggressive form.
 
@@ -40,7 +40,7 @@ Creatures choosing the Focus of the Hordes covet the aggressive power and stealt
 
 **Details:** The creature’s physiology changes, mimicking that of an orc, providing greater fortitude and improved vision.
 
-**Game Effects:** The creature’s subtype becomes [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]], and for all special abilities and effects, an orc-blooded character is considered an orc. Orc-blooded creatures can use special orc weapons or magic items with race-specific orc powers. Gain +2 inherent bonus to Constitution and [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] (range of 120 ft.).
+**Game Effects:** The creature’s subtype becomes [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]], and for all special abilities and effects, an orc-blooded character is considered an orc. Orc-blooded creatures can use special orc weapons or magic items with ancestry-specific orc powers. Gain +2 inherent bonus to Constitution and [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] (range of 120 ft.).
 
 ### Hobgoblinoid Creature
 
@@ -48,7 +48,7 @@ Creatures choosing the Focus of the Hordes covet the aggressive power and stealt
 **Cost:** 4,800 XP  
 **Minimum Level:** 5th  
 **Prerequisite:** Orc-blooded  
-**Unavailable to:** Non-orc-blooded races.
+**Unavailable to:** Non-orc-blooded ancestries.
 
 **Details:** A hobgoblinoid creature is more aggressive and stronger than the less evolved goblinoid creature. They are also stealthier and have a heightened alertness surpassing that of the goblinoid.
 

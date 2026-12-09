@@ -166,7 +166,7 @@ cards:
 
 #### Ability Modifiers
 
-Each ability, after changes made because of [[rangoric-srd/ancestries/PC Ancestries|race]], has a modifier ranging from –5 to +5. Table: Ability Modifiers and Bonus Spells shows the modifier for each score. It also shows bonus spells, which you’ll need to know about if your character is a spellcaster.
+Each ability, after changes made because of [[rangoric-srd/ancestries/PC Ancestries|ancestry]], has a modifier ranging from –5 to +5. Table: Ability Modifiers and Bonus Spells shows the modifier for each score. It also shows bonus spells, which you’ll need to know about if your character is a spellcaster.
 
 The modifier is the number you apply to the die roll when your character tries to do something related to that ability. You also use the modifier with some numbers that aren’t die rolls. A positive modifier is called a bonus, and a negative modifier is called a penalty.
 
@@ -248,7 +248,7 @@ Intelligence determines how well your character learns and reasons. This ability
 
 You apply your character’s Intelligence modifier to:
 
-- The number of bonus languages your character knows at the start of the game. These are in addition to any starting racial languages. If you have a penalty, you can still read and speak your racial languages unless your Intelligence is lower than 3.
+- The number of bonus languages your character knows at the start of the game. These are in addition to any starting ancestry languages. If you have a penalty, you can still read and speak your ancestry languages unless your Intelligence is lower than 3.
 - The number of skill points gained each level. (But your character always gets at least 1 skill point per level.)
 - [[rangoric-srd/skills/Appraise|Appraise]], [[rangoric-srd/skills/Background|Background]], [[rangoric-srd/skills/Linguistics|Linguistics]], [[rangoric-srd/skills/Engineering|Engineering]], [[rangoric-srd/skills/Imitation|Imitation]], [[rangoric-srd/skills/Knowledge|Knowledge]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Mysticism|Mysticism]] checks. These are the skills that have Intelligence as their key ability.
 

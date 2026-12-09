@@ -172,6 +172,6 @@ If a character already has [[rangoric-srd/classes/Skald#^skald-uncanny-dodge|unc
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Skald]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The skald’s class bonuses, by race: ^skald-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The skald’s class bonuses, by ancestry: ^skald-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Skald]]

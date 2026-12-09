@@ -11,6 +11,6 @@ tags: [racial-trait/magical, racial-trait/standard]
 
 # Arcane Focus
 
-**Race**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: weapon familiarity.
+**Ancestry**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: weapon familiarity.
 
-Some elven families have such long traditions of producing wizards (and other arcane spellcasters) that they raise their children with the assumption each is destined to be a powerful magic-user, with little need for mundane concerns such as skill with weapons. Elves with this racial trait gain a +2 racial bonus on [[rangoric-srd/rules/Concentration (Check)|concentration checks]] made to cast arcane spells defensively.
+Some elven families have such long traditions of producing wizards (and other arcane spellcasters) that they raise their children with the assumption each is destined to be a powerful magic-user, with little need for mundane concerns such as skill with weapons. Elves with this ancestry trait gain a +2 ancestry bonus on [[rangoric-srd/rules/Concentration (Check)|concentration checks]] made to cast arcane spells defensively.

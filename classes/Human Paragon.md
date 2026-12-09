@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Human Paragon
 
-**Race**: only [[rangoric-srd/ancestries/Human|humans]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Ancestry**: only [[rangoric-srd/ancestries/Human|humans]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
 Human inventors, explorers, and others who push the boundaries of knowledge and experience may become human paragons. They turn adversity into opportunity by finding new ways to apply their skills, discovering new techniques to solve problems, and challenging entropy by constantly seeking out ventures they have not yet mastered. Humans, and the paragons who rise from among them, balance strength with agility and temper intellect with intuition.
 
@@ -33,7 +33,7 @@ If human paragons have a downfall, it is that they see themselves capable of ove
 
 **Background:** Although there is no single common background for human paragons, many share some common characteristics. They often arise from situations in which they have many opportunities to learn, either from parents, an accepting community, or even a monastery filled with learned [[rangoric-srd/classes/Monk|monks]] and [[rangoric-srd/classes/Cleric|clerics]]. ^human-paragon-background
 
-**Races:** Human paragons are open and accepting, embodying the best aspects of humanity's flexibility and tolerance. Human paragons usually delight in poking gentle fun at the foibles of other races, finding their extremes of behavior amusing. They also find much to admire in other races, including the stoic fortitude of the dwarves, the beauty and grace of the elves, and the curiosity and inventiveness of the halflings. In truth, human paragons are closer in attitude to halflings than any other race — both suffer (or benefit) from more than a touch of wanderlust. ^human-paragon-races
+**Ancestries:** Human paragons are open and accepting, embodying the best aspects of humanity's flexibility and tolerance. Human paragons usually delight in poking gentle fun at the foibles of other ancestries, finding their extremes of behavior amusing. They also find much to admire in other ancestries, including the stoic fortitude of the dwarves, the beauty and grace of the elves, and the curiosity and inventiveness of the halflings. In truth, human paragons are closer in attitude to halflings than any other ancestry — both suffer (or benefit) from more than a touch of wanderlust. ^human-paragon-races
 
 **Other Classes:** Human paragons are widely accepting of other classes. They value the presence of [[rangoric-srd/classes/Fighter|fighters]], [[rangoric-srd/classes/Ranger|rangers]], and other skilled combatants, knowing that they are more likely to survive a battle when teamed with such characters. They also understand the value of knowledge, and they regard spellcasters with a bit of awe. [[rangoric-srd/classes/Rogue|Rogues]] and [[rangoric-srd/classes/Bard|bards]], closest in ability (if not in spirit) to human paragons, usually have skills that overlap the paragon's in several areas, allowing the paragon to diversify his learning rather than become overly specialized. ^human-paragon-other-classes
 

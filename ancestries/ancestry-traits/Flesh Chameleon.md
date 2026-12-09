@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Flesh Chameleon
 
-**Race**: [[rangoric-srd/ancestries/Undine|Undine]]. **Replaces**: energy resistance.
+**Ancestry**: [[rangoric-srd/ancestries/Undine|Undine]]. **Replaces**: energy resistance.
 
-Some undines can change their coloration to match human skin tones. As a standard action, an undine with this racial trait can change her natural blue hue to match any normal human skin tone, and can revert to normal as a free action. This grants a +4 racial bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks to appear human.
+Some undines can change their coloration to match human skin tones. As a standard action, an undine with this ancestry trait can change her natural blue hue to match any normal human skin tone, and can revert to normal as a free action. This grants a +4 ancestry bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks to appear human.

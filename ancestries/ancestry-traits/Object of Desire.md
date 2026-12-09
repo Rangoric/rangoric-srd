@@ -11,6 +11,6 @@ tags: [racial-trait/magical, racial-trait/standard]
 
 # Object of Desire
 
-**Race**: [[rangoric-srd/ancestries/Changeling|Changeling]]. **Replaces**: green widow.
+**Ancestry**: [[rangoric-srd/ancestries/Changeling|Changeling]]. **Replaces**: green widow.
 
 The changeling adds +1 to her caster level when casting _[[rangoric-srd/spells/Charm Person|charm person]]_ and _[[rangoric-srd/spells/Charm Monster|charm monster]]_.

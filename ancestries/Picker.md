@@ -11,10 +11,10 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
 Base Speed: 20ft
 Ability Scores: +2 Dexterity, +2 Intelligence, -2 Constitution, -2 Wisdom
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Pickers have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Skilled: Pickers have a +2 racial bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks.
+- Skilled: Pickers have a +2 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks.
 - Detect Magic: Pickers can use _[[rangoric-srd/spells/Detect Magic|detect magic]]_ at will as a spell-like ability (caster level equal to the picker's character level).
 - Enhanced Memory: A picker can recall with great precision every detail that it knows about any object of interest that it has seen, heard of, or read about. This only applies to items; a picker's memory is normal in regards to everything else.
 

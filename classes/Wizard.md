@@ -73,7 +73,7 @@ Like other spellcasters, a wizard can cast only a certain number of spells of ea
 
 Unlike a bard or sorcerer, a wizard may know any number of spells. She must choose and prepare her spells ahead of time by getting a good night’s sleep and spending 1 hour studying her spellbook. While studying, the wizard decides which spells to prepare.
 
-**Bonus Languages**: A wizard may substitute Draconic for one of the bonus languages available to the character because of her race. ^wizard-bonus-languages
+**Bonus Languages**: A wizard may substitute Draconic for one of the bonus languages available to the character because of her ancestry. ^wizard-bonus-languages
 
 **Arcane Bond (Sp)**: At 1st level, wizards form a powerful bond with an object or a creature. This bond can take one of two forms: a familiar or a bonded object. A familiar is a magical pet that enhances the wizard's skills and senses and can aid her in magic, while a bonded object is an item a wizard can use to cast additional spells or to serve as a magical item. Once a wizard makes this choice, it is permanent and cannot be changed. Rules for bonded objects are given below; a familiar is gained with the rules in [[rangoric-srd/class-options/familiars/Familiars|Familiars]]. ^wizard-arcane-bond
 
@@ -105,7 +105,7 @@ A wizard begins play with a spellbook containing all 0-level wizard spells plus 
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Wizard]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The wizard’s class bonuses, by race: ^wizard-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The wizard’s class bonuses, by ancestry: ^wizard-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Wizard]]
 

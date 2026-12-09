@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Emissaries
 
-**Race**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: nothing; added in the aquatic half-orc subtype.
+**Ancestry**: [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]. **Replaces**: nothing; added in the aquatic half-orc subtype.
 
-As emissaries for their tribes, aquatic half-orcs receive a +2 racial bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] checks. They aren't the best diplomats under the waves, but they're a far sight better than their orc cousins.
+As emissaries for their tribes, aquatic half-orcs receive a +2 ancestry bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] checks. They aren't the best diplomats under the waves, but they're a far sight better than their orc cousins.

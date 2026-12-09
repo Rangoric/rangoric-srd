@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Heart of the Streets
 
-**Race**: [[rangoric-srd/ancestries/Human|Human]]. **Replaces**: skilled.
+**Ancestry**: [[rangoric-srd/ancestries/Human|Human]]. **Replaces**: skilled.
 
-Humans from bustling cities are skilled with crowds. They gain a +1 racial bonus on Reflex Defense and a +1 dodge bonus to Armor Class when adjacent to at least two other allies. Crowds do not count as difficult terrain for them.
+Humans from bustling cities are skilled with crowds. They gain a +1 ancestry bonus on Reflex Defense and a +1 dodge bonus to Armor Class when adjacent to at least two other allies. Crowds do not count as difficult terrain for them.

@@ -145,7 +145,7 @@ While a shifter uses [[rangoric-srd/classes/Shifter#^shifter-wild-shape|wild sha
 
 **Wild Empathy (Ex)**: A shifter can improve the attitude of an animal, as the druid’s [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] ability, adding her shifter level and her Charisma modifier to the check. ^shifter-wild-empathy
 
-**Bonus Languages**: A shifter’s bonus language options include Sylvan, the language of woodland creatures, and Aklo, the tongue spoken by certain sinister fey or otherworldly denizens of reaches of the wild rarely explored by humanity. These choices are in addition to the bonus languages available to the character because of her race. ^shifter-bonus-languages
+**Bonus Languages**: A shifter’s bonus language options include Sylvan, the language of woodland creatures, and Aklo, the tongue spoken by certain sinister fey or otherworldly denizens of reaches of the wild rarely explored by humanity. These choices are in addition to the bonus languages available to the character because of her ancestry. ^shifter-bonus-languages
 
 A shifter speaks Druidic, a secret language known only to druids and shifters, which she learns upon becoming a 1st-level shifter. Druidic is a free language for a shifter; that is, she knows it in addition to her regular allotment of languages, and it doesn’t take up a language slot. Shifters are forbidden to teach this language to non-druids or non-shifters.
 

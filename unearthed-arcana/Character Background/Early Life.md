@@ -37,7 +37,7 @@ Think about the family dynamics. If you have siblings, are you close to them? We
 
 Growing up adopted, separated from your parents, as an illegitimate child, or on your own as an orphan may have a large effect on your mind-set, prompting questions of identity, driving you to establish yourself in the world, or plaguing you with questions about the circumstances of your birth.
 
-Were you born of two committed parents, the result of a chance tryst, or something else? Were you reared by your birth parents or by someone else, and was that better or worse than the alternative? Did parents of a different race (including wild beasts or monsters) bring you up?
+Were you born of two committed parents, the result of a chance tryst, or something else? Were you reared by your birth parents or by someone else, and was that better or worse than the alternative? Did parents of a different ancestry (including wild beasts or monsters) bring you up?
 
 ### Parents' Professions
 
@@ -69,7 +69,7 @@ When you dealt with people of other social classes, how did you treat them? Do y
 
 ## Magic
 
-Most of the standard humanoid races aren't inherently magical, though their members may come to study magic and learn its secrets over time. If you come from a nonmagical culture, the arcane arts might seem strange—like cheating at life or breaking religious taboos. Or perhaps you were taught to embrace magic as a wondrous and fantastic means of accomplishing the impossible.
+Most of the standard humanoid ancestries aren't inherently magical, though their members may come to study magic and learn its secrets over time. If you come from a nonmagical culture, the arcane arts might seem strange—like cheating at life or breaking religious taboos. Or perhaps you were taught to embrace magic as a wondrous and fantastic means of accomplishing the impossible.
 
 How much did you know about magic growing up? Was it a part of your everyday life or something that was only spoken about in superstition, tales, and legends? Were you ever placed under a spell or curse? Did you develop any strange, supernatural powers as a child? Did you ever experiment with magic unsupervised? Are you affected by any long-lasting magical effects, including enchantments or curses cast upon you in your early life?
 

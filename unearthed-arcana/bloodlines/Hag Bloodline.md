@@ -9,7 +9,7 @@ pi-review: scanned 2026-10-15
 
 _A bloodline for [[rangoric-srd/unearthed-arcana/bloodlines/Bloodline Levels|bloodline levels]]._
 
-Many [[rangoric-srd/monsters/hags/Hag|hags]] have the ability to change their appearance, making it possible for them to interact with creatures of other races. Though horrible to contemplate, some use this ability to lure in mates, in the hopes that the offspring can help them further their evil plots. The descendants of a hag tend to be strong but ugly, and often share their ancestor's love of schemes.
+Many [[rangoric-srd/monsters/hags/Hag|hags]] have the ability to change their appearance, making it possible for them to interact with creatures of other ancestries. Though horrible to contemplate, some use this ability to lure in mates, in the hopes that the offspring can help them further their evil plots. The descendants of a hag tend to be strong but ugly, and often share their ancestor's love of schemes.
 
 **Hag Bloodline Traits**
 

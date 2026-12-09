@@ -9,7 +9,7 @@ pi-review: scanned 2026-10-15
 
 _A bloodline for [[rangoric-srd/unearthed-arcana/bloodlines/Bloodline Levels|bloodline levels]]._
 
-As natural wanderers of the Material Plane, the only thing surprising about [[rangoric-srd/monsters/genies/Janni|janni]] bloodlines may be that there aren't more of them. A creature who bears the janni bloodline tends to be a couple inches taller than normal for his race, standing with a proud and regal posture. He may also share the janni's nomadic behavior.
+As natural wanderers of the Material Plane, the only thing surprising about [[rangoric-srd/monsters/genies/Janni|janni]] bloodlines may be that there aren't more of them. A creature who bears the janni bloodline tends to be a couple inches taller than normal for his ancestry, standing with a proud and regal posture. He may also share the janni's nomadic behavior.
 
 **Janni Bloodline Traits**
 

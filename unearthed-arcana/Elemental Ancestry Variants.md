@@ -7,45 +7,45 @@ pi-review: scanned 2026-10-15
 
 # Elemental Ancestry Variants
 
-**[[#Races Of Air|Races of Air]]**  
+**[[#Ancestries of Air|Ancestries of Air]]**  
 [[#Air Gnomes|Air Gnomes]]  
 [[#Air Goblins|Air Goblins]]
 
-**[[#Races Of Earth|Races of Earth]]**  
+**[[#Ancestries of Earth|Ancestries of Earth]]**  
 [[#Earth Dwarves|Earth Dwarves]]  
 [[#Earth Kobolds|Earth Kobolds]]
 
-**[[#Races Of Fire|Races of Fire]]**  
+**[[#Ancestries of Fire|Ancestries of Fire]]**  
 [[#Fire Elves|Fire Elves]]  
 [[#Fire Half-Elves|Fire Half-Elves]]  
 [[#Fire Hobgoblins|Fire Hobgoblins]]
 
-**[[#Races Of Water|Races of Water]]**  
+**[[#Ancestries of Water|Ancestries of Water]]**  
 [[#Water Half-Orcs|Water Half-Orcs]]  
 [[#Water Halflings|Water Halflings]]  
 [[#Water Orcs|Water Orcs]]
 
-The d20 cosmology has six Inner Planes, four of which correspond to the classic elements: [[rangoric-srd/rules/Planes|air]], [[rangoric-srd/rules/Planes|earth]], [[rangoric-srd/rules/Planes|fire]], and [[rangoric-srd/rules/Planes|water]]. You can link races to various elements without making them extraplanar creatures. In fact, you can create an entire philosophical system based on various combinations of element types and their relative strengths.
+The d20 cosmology has six Inner Planes, four of which correspond to the classic elements: [[rangoric-srd/rules/Planes|air]], [[rangoric-srd/rules/Planes|earth]], [[rangoric-srd/rules/Planes|fire]], and [[rangoric-srd/rules/Planes|water]]. You can link ancestries to various elements without making them extraplanar creatures. In fact, you can create an entire philosophical system based on various combinations of element types and their relative strengths.
 
-The races described below are the elemental races tied to each element. While members of these races are not actually [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|elementals]], and are, like most creatures, composed of all four elements, each has a special affinity for one of the four. This element has the most powerful influence on members of that race and strongly shapes not only the race's physiology, but also its members' outlook and personality.
+The ancestries described below are the elemental ancestries tied to each element. While members of these ancestries are not actually [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|elementals]], and are, like most creatures, composed of all four elements, each has a special affinity for one of the four. This element has the most powerful influence on members of that ancestry and strongly shapes not only the ancestry's physiology, but also its members' outlook and personality.
 
 Despite their affinity for a particular element, these creatures types and subtypes do not change.
 
-Each racial variant modifies the race to which it is applied (the standard race) in minor ways. All racial traits of the standard race (including racial skill bonuses, bonus feats, special sensory capabilities, ability modifiers, combat bonuses against specific foes, and racial weapon proficiencies) are retained unless the variant specifies otherwise.
+Each ancestry variant modifies the ancestry to which it is applied (the standard ancestry) in minor ways. All ancestry traits of the standard ancestry (including ancestry skill bonuses, bonus feats, special sensory capabilities, ability modifiers, combat bonuses against specific foes, and ancestry weapon proficiencies) are retained unless the variant specifies otherwise.
 
-Most of these variant races provide alternate ability adjustments. The ability score adjustments given here supersede the standard race's adjustments.
+Most of these variant ancestries provide alternate ability adjustments. The ability score adjustments given here supersede the standard ancestry's adjustments.
 
-As with the environmental racial variants, the balanced and adaptable nature of humans precludes them from having a strong elemental proclivity. The personality of an individual human reflects, perhaps, the strength of various elements within that individual, but humans gain no particular virtues or vulnerabilities related to their elemental components.
+As with the environmental ancestry variants, the balanced and adaptable nature of humans precludes them from having a strong elemental proclivity. The personality of an individual human reflects, perhaps, the strength of various elements within that individual, but humans gain no particular virtues or vulnerabilities related to their elemental components.
 
-## Races Of Air
+## Ancestries of Air
 
 Traits associated with air include an intuitive and emotional nature. Creatures with strong ties to the air element tend to be curious and investigative, capable of influencing others with their words. Politically they believe in sacrifice for a cause or belief.
 
-Members of air races often differ in appearance from their typical cousins. Common features include light blue or pale white skin, light blue or white hair, and flesh that is cool to the touch.
+Members of air ancestries often differ in appearance from their typical cousins. Common features include light blue or pale white skin, light blue or white hair, and flesh that is cool to the touch.
 
-#### General Traits Of Air Races
+#### General Traits of Air Ancestries
 
-These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Air Ancestry Traits|Air Race Traits]].
+These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Air Ancestry Traits|Air Ancestry Traits]].
 
 ### Air Gnomes
 
@@ -55,13 +55,13 @@ Air gnomes are now a subtype of the [[rangoric-srd/ancestries/Gnome#Subtypes|gno
 
 Air goblins are now a subtype of the [[rangoric-srd/ancestries/Goblin#Subtypes|goblin]].
 
-## Races Of Earth
+## Ancestries of Earth
 
-Traits associated with earth include insight and thoughtfulness. Creatures with strong ties to the earth element tend to be serious folk. Many are careful researchers or masterful strategists. Politically they believe in self-reliance and in benefiting from their own efforts. Members of earth races often vary in appearance from their typical cousins. Common earth race features include earthlike skin, eyes like gems or like black pits, gravelly voices, large hands and feet, iron gray hair, and a metallic sheen to the skin.
+Traits associated with earth include insight and thoughtfulness. Creatures with strong ties to the earth element tend to be serious folk. Many are careful researchers or masterful strategists. Politically they believe in self-reliance and in benefiting from their own efforts. Members of earth ancestries often vary in appearance from their typical cousins. Common earth ancestry features include earthlike skin, eyes like gems or like black pits, gravelly voices, large hands and feet, iron gray hair, and a metallic sheen to the skin.
 
-#### General Traits Of Earth Races
+#### General Traits of Earth Ancestries
 
-These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Earth Ancestry Traits|Earth Race Traits]].
+These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Earth Ancestry Traits|Earth Ancestry Traits]].
 
 ### Earth Dwarves
 
@@ -71,15 +71,15 @@ Earth dwarves are now a subtype of the [[rangoric-srd/ancestries/Dwarf#Subtypes|
 
 Earth kobolds are now a subtype of the [[rangoric-srd/ancestries/Kobold#Subtypes|kobold]].
 
-## Races Of Fire
+## Ancestries of Fire
 
-Members of fire races are sensualists, existing to experience sensation of all sorts. They tend to be highly perceptive, and are often artists and artisans. Politically they disdain constraints on behavior, especially moral or religious inhibitions, or constraints imposed by conventional authority.
+Members of fire ancestries are sensualists, existing to experience sensation of all sorts. They tend to be highly perceptive, and are often artists and artisans. Politically they disdain constraints on behavior, especially moral or religious inhibitions, or constraints imposed by conventional authority.
 
-Members of fire races often vary in appearance from their normal cousins. Common fire racial features include charcoal gray or deep red skin, red or orange hair that waves like flames, unusually warm skin, and large red teeth.
+Members of fire ancestries often vary in appearance from their normal cousins. Common fire ancestry features include charcoal gray or deep red skin, red or orange hair that waves like flames, unusually warm skin, and large red teeth.
 
-#### General Traits Of Fire Races
+#### General Traits of Fire Ancestries
 
-These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Fire Ancestry Traits|Fire Race Traits]].
+These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Fire Ancestry Traits|Fire Ancestry Traits]].
 
 ### Fire Elves
 
@@ -93,15 +93,15 @@ Fire half-elves are now a subtype of the [[rangoric-srd/ancestries/Half-Elf#Subt
 
 Fire hobgoblins are now a subtype of the [[rangoric-srd/ancestries/Hobgoblin#Subtypes|hobgoblin]].
 
-## Races Of Water
+## Ancestries of Water
 
-Water races are creatures of sensation, but their response to it is more careful and critical than that of the fire races. They take action only after prudent consideration, but remain flexible and adaptable. Politically they are traditionalists, more comfortable with proven systems than radical new ideas.
+Water ancestries are creatures of sensation, but their response to it is more careful and critical than that of the fire ancestries. They take action only after prudent consideration, but remain flexible and adaptable. Politically they are traditionalists, more comfortable with proven systems than radical new ideas.
 
-Members of water races often vary in appearance from their typical cousins. Common water racial features include lightly scaled skin, clammy flesh, blue-green skin or hair, and large black eyes.
+Members of water ancestries often vary in appearance from their typical cousins. Common water ancestry features include lightly scaled skin, clammy flesh, blue-green skin or hair, and large black eyes.
 
-#### General Traits Of Water Races
+#### General Traits of Water Ancestries
 
-These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Water Ancestry Traits|Water Race Traits]].
+These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Water Ancestry Traits|Water Ancestry Traits]].
 
 ### Water Half-Orcs
 

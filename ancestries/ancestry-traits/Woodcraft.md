@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Woodcraft
 
-**Race**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: elven magic.
+**Ancestry**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: elven magic.
 
-Elves know the deep secrets of the wild like no others, especially secrets of the forests. Elves with this racial trait gain a +1 racial bonus on [[rangoric-srd/skills/Nature|Nature]] and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. In forest terrain, these bonuses improve to +2.
+Elves know the deep secrets of the wild like no others, especially secrets of the forests. Elves with this ancestry trait gain a +1 ancestry bonus on [[rangoric-srd/skills/Nature|Nature]] and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. In forest terrain, these bonuses improve to +2.

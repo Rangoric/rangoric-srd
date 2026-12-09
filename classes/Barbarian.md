@@ -65,7 +65,7 @@ All of the following are class features of the barbarian.
 
 **Weapon and Armor Proficiency**: A barbarian is proficient with all simple and martial weapons, light armor, medium armor, and shields (except tower shields). ^barbarian-weapon-and-armor-proficiency
 
-**Fast Movement (Ex)**: A barbarian’s land speed is faster than the norm for his race by +10 feet. This benefit applies only when he is wearing no armor, light armor, or medium armor and not carrying a heavy load. Apply this bonus before modifying the barbarian’s speed because of any load carried or armor worn. This bonus stacks with any other bonuses to the barbarian’s land speed. ^barbarian-fast-movement
+**Fast Movement (Ex)**: A barbarian’s land speed is faster than the norm for his ancestry by +10 feet. This benefit applies only when he is wearing no armor, light armor, or medium armor and not carrying a heavy load. Apply this bonus before modifying the barbarian’s speed because of any load carried or armor worn. This bonus stacks with any other bonuses to the barbarian’s land speed. ^barbarian-fast-movement
 
 **Rage (Ex)**: A barbarian can call upon inner reserves of strength and ferocity, granting him additional combat prowess. Starting at 1st level, a barbarian can rage for a number of rounds per day equal to 4 + his Constitution modifier. At each level after 1st, he can rage for 2 additional rounds. Temporary increases to Constitution, such as those gained from rage and spells like _[[rangoric-srd/spells/Bear’s Endurance|bear’s endurance]]_, do not increase the total number of rounds that a barbarian can rage per day. A barbarian can enter rage as a free action. The total number of rounds of rage per day is renewed after resting for 8 hours, although these hours do not need to be consecutive. ^barbarian-rage
 
@@ -99,7 +99,7 @@ The rage powers are listed in [[rangoric-srd/class-options/rage-powers/Rage Powe
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Barbarian]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The barbarian’s class bonuses, by race: ^barbarian-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The barbarian’s class bonuses, by ancestry: ^barbarian-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Barbarian]]
 

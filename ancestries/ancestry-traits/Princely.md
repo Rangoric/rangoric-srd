@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Princely
 
-**Race**: [[rangoric-srd/ancestries/Grippli|Grippli]]. **Replaces**: swamp stride and weapon familiarity.
+**Ancestry**: [[rangoric-srd/ancestries/Grippli|Grippli]]. **Replaces**: swamp stride and weapon familiarity.
 
-The grippli gains proficiency with [[rangoric-srd/equipment/weapons/Rapier|rapiers]] and a +2 racial bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
+The grippli gains proficiency with [[rangoric-srd/equipment/weapons/Rapier|rapiers]] and a +2 ancestry bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Intimidation|Intimidation]] checks.

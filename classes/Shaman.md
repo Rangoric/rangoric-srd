@@ -103,7 +103,7 @@ Using a hex is a standard action that doesn’t provoke an attack of opportunity
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Shaman]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The shaman’s class bonuses, by race: ^shaman-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The shaman’s class bonuses, by ancestry: ^shaman-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Shaman]]
 

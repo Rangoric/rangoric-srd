@@ -11,6 +11,6 @@ tags: [racial-trait/feat-skill, racial-trait/standard]
 
 # Silent Hunter
 
-**Race**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: elven magic.
+**Ancestry**: [[rangoric-srd/ancestries/Elf|Elf]]. **Replaces**: elven magic.
 
-Elves are renowned for their subtlety and skill. Elves with this racial trait reduce the penalty for using [[rangoric-srd/skills/Stealth|Stealth]] while moving by 5 and can make Stealth checks while running at a –20 penalty (this number includes the penalty reduction from this racial trait).
+Elves are renowned for their subtlety and skill. Elves with this ancestry trait reduce the penalty for using [[rangoric-srd/skills/Stealth|Stealth]] while moving by 5 and can make Stealth checks while running at a –20 penalty (this number includes the penalty reduction from this ancestry trait).

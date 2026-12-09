@@ -85,7 +85,7 @@ Neutral means you act naturally in any situation, without prejudice or compulsio
 
 Chaotic neutral represents freedom from both society’s restrictions and a do-gooder’s zeal.
 
-**Lawful Evil, “Dominator”**: A lawful evil villain methodically takes what he wants within the limits of his code of conduct without regard for whom it hurts. He cares about tradition, loyalty, and order but not about freedom, dignity, or life. He plays by the rules but without mercy or compassion. He is comfortable in a hierarchy and would like to rule, but is willing to serve. He condemns others not according to their actions but according to race, religion, homeland, or social rank. He is loath to break laws or promises. This reluctance comes partly from his nature and partly because he depends on order to protect himself from those who oppose him on moral grounds. Some lawful evil villains have particular taboos, such as not killing in cold blood (but having underlings do it) or not letting children come to harm (if it can be helped). They imagine that these compunctions put them above unprincipled villains. ^lawful-evil
+**Lawful Evil, “Dominator”**: A lawful evil villain methodically takes what he wants within the limits of his code of conduct without regard for whom it hurts. He cares about tradition, loyalty, and order but not about freedom, dignity, or life. He plays by the rules but without mercy or compassion. He is comfortable in a hierarchy and would like to rule, but is willing to serve. He condemns others not according to their actions but according to ancestry, religion, homeland, or social rank. He is loath to break laws or promises. This reluctance comes partly from his nature and partly because he depends on order to protect himself from those who oppose him on moral grounds. Some lawful evil villains have particular taboos, such as not killing in cold blood (but having underlings do it) or not letting children come to harm (if it can be helped). They imagine that these compunctions put them above unprincipled villains. ^lawful-evil
 
 Some lawful evil people and creatures commit themselves to evil with a zeal like that of a crusader committed to good. Beyond being willing to hurt others for their own ends, they take pleasure in spreading evil as an end unto itself. They may also see doing evil as part of a duty to an evil deity or master.
 
@@ -117,13 +117,13 @@ Players who frequently have their characters change alignment should in all like
 
 ## Vital Statistics
 
-Each race's numbers for this section (adulthood, starting age dice, age categories, maximum age, height and weight) are in its [[rangoric-srd/ancestries/PC Ancestries|race]] note, under Age, Height and Weight.
+Each ancestry's numbers for this section (adulthood, starting age dice, age categories, maximum age, height and weight) are in its [[rangoric-srd/ancestries/PC Ancestries|ancestry]] note, under Age, Height and Weight.
 
 #### Age
 
-You can choose or randomly generate your character’s age. If you choose it, it must be at least the minimum age for the character’s race and class. Your character’s minimum starting age is the adulthood age of his or her race plus the number of dice indicated for the character’s class group in the race’s starting ages.
+You can choose or randomly generate your character’s age. If you choose it, it must be at least the minimum age for the character’s ancestry and class. Your character’s minimum starting age is the adulthood age of his or her ancestry plus the number of dice indicated for the character’s class group in the ancestry’s starting ages.
 
-Alternatively, roll the dice given for your class group in your race’s starting ages and add the result to the race’s adulthood age to determine how old your character is.
+Alternatively, roll the dice given for your class group in your ancestry’s starting ages and add the result to the ancestry’s adulthood age to determine how old your character is.
 
 **Starting Age Groups** ^starting-age-groups
 
@@ -133,7 +133,7 @@ Alternatively, roll the dice given for your class group in your race’s startin
 | Self-Taught | Antipaladin, bard, brawler, cavalier, fighter, hunter, paladin, ranger, samurai, slayer, swashbuckler, witch |
 | Trained     | Arcanist, cleric, druid, monk, shaman, wizard                                                                |
 
-With age, a character’s physical ability scores decrease and his or her mental ability scores increase. The effects of each aging step are cumulative. However, none of a character’s ability scores can be reduced below 1 in this way. Each race gives the age at which its members reach each step.
+With age, a character’s physical ability scores decrease and his or her mental ability scores increase. The effects of each aging step are cumulative. However, none of a character’s ability scores can be reduced below 1 in this way. Each ancestry gives the age at which its members reach each step.
 
 **Aging Effects** ^aging-effects
 
@@ -141,10 +141,10 @@ With age, a character’s physical ability scores decrease and his or her mental
 - _Old_: –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
 - _Venerable_: –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
 
-When a character reaches venerable age, secretly roll his or her maximum age, which is the race’s venerable age plus the result of the dice roll given as the race’s maximum age, and record the result, which the player does not know. A character who reaches his or her maximum age dies of old age at some time during the following year.
+When a character reaches venerable age, secretly roll his or her maximum age, which is the ancestry’s venerable age plus the result of the dice roll given as the ancestry’s maximum age, and record the result, which the player does not know. A character who reaches his or her maximum age dies of old age at some time during the following year.
 
 The maximum ages are for player characters. Most people in the world at large die from pestilence, accidents, infections, or violence before getting to venerable age.
 
 #### Height and Weight
 
-Each race gives a base height, height modifier, base weight and weight modifier for each gender. The dice roll given as the height modifier determines the character’s extra height (in inches) beyond the base height. That same number multiplied by the dice roll or quantity given as the weight modifier determines the character’s extra weight beyond the base weight.
+Each ancestry gives a base height, height modifier, base weight and weight modifier for each gender. The dice roll given as the height modifier determines the character’s extra height (in inches) beyond the base height. That same number multiplied by the dice roll or quantity given as the weight modifier determines the character’s extra weight beyond the base weight.

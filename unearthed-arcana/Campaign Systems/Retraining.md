@@ -51,9 +51,9 @@ You can change one feat to another. If the old feat is a bonus feat granted by a
 
 You can learn an additional language. This takes 20 days, which need not be consecutive. The new language doesn't count toward your maximum number of languages, and you can learn languages this way only a number of times equal to 1 + your Intelligence bonus.
 
-## Racial Trait
+## Ancestry Trait
 
-If your campaign uses alternate racial traits, you can retrain a racial trait for an appropriate one from your racial list. The old and new traits must replace the same standard racial trait. For example, the magic resistant and stubborn alternate dwarven traits both replace hardy, so you can retrain one for the other.
+If your campaign uses alternate ancestry traits, you can retrain an ancestry trait for an appropriate one from your ancestry list. The old and new traits must replace the same standard ancestry trait. For example, the magic resistant and stubborn alternate dwarven traits both replace hardy, so you can retrain one for the other.
 
 ## Skill Ranks
 

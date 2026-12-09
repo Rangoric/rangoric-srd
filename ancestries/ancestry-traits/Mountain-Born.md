@@ -11,6 +11,6 @@ tags: [racial-trait/defense, racial-trait/standard]
 
 # Mountain-Born
 
-**Race**: [[rangoric-srd/ancestries/Oread|Oread]]. **Replaces**: spell-like ability.
+**Ancestry**: [[rangoric-srd/ancestries/Oread|Oread]]. **Replaces**: spell-like ability.
 
-Oreads are drawn to mountains and other high places, and after many generations they've grown well suited to their environment. Oreads with this racial trait gain a +2 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks made to cross narrow ledges and on defenses against [[rangoric-srd/rules/Wilderness, Weather, and Environment#Mountain Travel|altitude fatigue and sickness]].
+Oreads are drawn to mountains and other high places, and after many generations they've grown well suited to their environment. Oreads with this ancestry trait gain a +2 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks made to cross narrow ledges and on defenses against [[rangoric-srd/rules/Wilderness, Weather, and Environment#Mountain Travel|altitude fatigue and sickness]].

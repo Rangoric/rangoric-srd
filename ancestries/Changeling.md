@@ -11,12 +11,12 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +2 Wisdom, +2 Charisma, -2 Constitution
-Racial Traits:
+Ancestry Traits:
 
 - Darkvision: Changelings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
 - Natural Armor: Changelings have a +1 natural armor bonus.
 - Claws: Changelings' fingernails are hard and sharp, granting them two claw attacks (1d4 points of damage each; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural weapons]]).
-- Hag Racial Trait: A changeling inherits one of the following racial traits, depending on her mother's hag type: [[rangoric-srd/ancestries/ancestry-traits/Hulking Changeling|Hulking Changeling]] ([[rangoric-srd/monsters/hags/Annis|annis]]), [[rangoric-srd/ancestries/ancestry-traits/Green Widow|Green Widow]] ([[rangoric-srd/monsters/hags/Green Hag|green hag]]), or [[rangoric-srd/ancestries/ancestry-traits/Sea Lungs|Sea Lungs]] ([[rangoric-srd/monsters/hags/Sea Hag|sea hag]]).
+- Hag Ancestry Trait: A changeling inherits one of the following ancestry traits, depending on her mother's hag type: [[rangoric-srd/ancestries/ancestry-traits/Hulking Changeling|Hulking Changeling]] ([[rangoric-srd/monsters/hags/Annis|annis]]), [[rangoric-srd/ancestries/ancestry-traits/Green Widow|Green Widow]] ([[rangoric-srd/monsters/hags/Green Hag|green hag]]), or [[rangoric-srd/ancestries/ancestry-traits/Sea Lungs|Sea Lungs]] ([[rangoric-srd/monsters/hags/Sea Hag|sea hag]]).
 
 Languages:
 
@@ -52,11 +52,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 ### Description
 
-Changelings are the offspring of hags and their lovers taken through magic or madness. Dropped off on doorsteps of prospective foster parents, changelings are raised by strangers. Typically tall, slender, dark haired, and attractive, changelings otherwise resemble their fathers' race. They are always female, and their mismatched colored eyes and abnormally pale skin hint at their true heritage. At puberty, changelings receive "the call," a hypnotic spiritual voice that beckons them to travel and discover their true origins. Changelings who ignore this call choose their own destiny; those who heed it discover their "mother" and may come into great power by transforming into hags themselves.
+Changelings are the offspring of hags and their lovers taken through magic or madness. Dropped off on doorsteps of prospective foster parents, changelings are raised by strangers. Typically tall, slender, dark haired, and attractive, changelings otherwise resemble their fathers' ancestry. They are always female, and their mismatched colored eyes and abnormally pale skin hint at their true heritage. At puberty, changelings receive "the call," a hypnotic spiritual voice that beckons them to travel and discover their true origins. Changelings who ignore this call choose their own destiny; those who heed it discover their "mother" and may come into great power by transforming into hags themselves.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A changeling can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A changeling can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                          | Replaces           |
 | ------------------------------------------------------------------------------ | ------------------ |
@@ -70,9 +70,9 @@ A changeling gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Changeling]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                            | Class                                 |
 | ------------------------------------------------------------------------------------ | ------------------------------------- |

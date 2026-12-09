@@ -35,4 +35,4 @@ While GMs might want to make concessions for players who didn't have these alter
 
 ### Racial Archetypes by Race
 
-![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Racial archetypes]]
+![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Ancestry archetypes]]

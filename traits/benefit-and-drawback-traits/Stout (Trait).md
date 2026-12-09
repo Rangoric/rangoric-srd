@@ -11,7 +11,7 @@ pi-review: 2026-11-24
 
 **Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
 
-You are heavy for your race.
+You are heavy for your ancestry.
 
 **Benefit:** You gain a +2 bonus to your [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] against [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] and [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]].
 

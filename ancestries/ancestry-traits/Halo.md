@@ -11,6 +11,6 @@ tags: [racial-trait/defense, racial-trait/standard]
 
 # Halo
 
-**Race**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: darkvision.
+**Ancestry**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: darkvision.
 
-Some aasimars possess the ability to manifest halos. An aasimar with this racial trait can create _[[rangoric-srd/spells/Light|light]]_ centered on her head at will as a spell-like ability. When using her halo, she gains a +2 circumstance bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks against evil creatures and on defenses against becoming [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]].
+Some aasimars possess the ability to manifest halos. An aasimar with this ancestry trait can create _[[rangoric-srd/spells/Light|light]]_ centered on her head at will as a spell-like ability. When using her halo, she gains a +2 circumstance bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks against evil creatures and on defenses against becoming [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]].

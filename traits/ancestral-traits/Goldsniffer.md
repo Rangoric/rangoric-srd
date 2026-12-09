@@ -10,6 +10,6 @@ pi-review: 2026-11-24
 
 # Goldsniffer
 
-**Category**: [[rangoric-srd/traits/Character Traits#Race Traits|race trait]]. **Race**: [[rangoric-srd/ancestries/Dwarf|Dwarf]].
+**Category**: [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral trait]]. **Ancestry**: [[rangoric-srd/ancestries/Dwarf|Dwarf]].
 
 Your keen senses lead you to hidden treasures. You gain a +2 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on [[rangoric-srd/skills/Perception|Perception]] checks related to metals, jewels, and gemstones.

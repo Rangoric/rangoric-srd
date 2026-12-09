@@ -99,7 +99,7 @@ Known for their valuable treasures, dragons often brood over vast piles of coins
 
 ### Fey
 
-Above all other things, fey value items of magic and beauty. They have little use for tools of trade and commerce used by the more civilized races, such as coins and valuables.
+Above all other things, fey value items of magic and beauty. They have little use for tools of trade and commerce used by the more civilized ancestries, such as coins and valuables.
 
 **Treasure Types**: B, C, D, G.
 

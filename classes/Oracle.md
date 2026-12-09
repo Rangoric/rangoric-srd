@@ -120,7 +120,7 @@ At 2nd level, and every two levels thereafter, an oracle learns an additional sp
 
 ![[rangoric-srd/class-options/curses/Wasting Curse]]
 
-Other curses, some open only to oracles of certain races, are in [[rangoric-srd/class-options/curses/Oracle Curses|Oracle Curses]].
+Other curses, some open only to oracles of certain ancestries, are in [[rangoric-srd/class-options/curses/Oracle Curses|Oracle Curses]].
 
 **Orisons**: Oracles learn a number of orisons, or 0-level spells, as noted on [[rangoric-srd/classes/Oracle#^table-oracle-spells-known|Table: Oracle Spells Known]]. These spells are cast like any other spell, but they do not consume any slots and may be used again. ^oracle-orisons
 
@@ -132,6 +132,6 @@ Other curses, some open only to oracles of certain races, are in [[rangoric-srd/
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Oracle]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The oracle’s class bonuses, by race: ^oracle-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The oracle’s class bonuses, by ancestry: ^oracle-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Oracle]]

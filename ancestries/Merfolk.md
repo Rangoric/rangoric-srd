@@ -11,7 +11,7 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: Medium
 Base Speed: 5ft, swim 50ft
 Ability Scores: +2 Dexterity, +2 Constitution, +2 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Merfolk have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
 - Armor: Merfolk have a +2 natural armor bonus.
@@ -53,11 +53,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 ### Description
 
-Merfolk have the upper torsos of well-built and attractive humans and lower halves consisting of the tail and fins of a great fish. Their hair and scales span a wide range of hues, with merfolk in a given region closely resembling each other. Merfolk can breathe air freely but move on dry land only with difficulty, and rarely spend long periods out of water. As a race, merfolk are insular and distrustful of strangers, but individuals, especially adventuring merfolk, break the mold and can be quite garrulous. Merfolk concern themselves more with nature and the arts than with morality and ethical debates, and have a strong inclination toward neutral alignments.
+Merfolk have the upper torsos of well-built and attractive humans and lower halves consisting of the tail and fins of a great fish. Their hair and scales span a wide range of hues, with merfolk in a given region closely resembling each other. Merfolk can breathe air freely but move on dry land only with difficulty, and rarely spend long periods out of water. As an ancestry, merfolk are insular and distrustful of strangers, but individuals, especially adventuring merfolk, break the mold and can be quite garrulous. Merfolk concern themselves more with nature and the arts than with morality and ethical debates, and have a strong inclination toward neutral alignments.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A merfolk can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A merfolk can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                                               | Replaces         |
 | ----------------------------------------------------------------------------------- | ---------------- |
@@ -71,9 +71,9 @@ A merfolk gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|cla
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Merfolk]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                             | Class                                   |
 | ------------------------------------------------------------------------------------- | --------------------------------------- |

@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Nimble
 
-**Race**: [[rangoric-srd/ancestries/Strix|Strix]]. **Replaces**: suspicious.
+**Ancestry**: [[rangoric-srd/ancestries/Strix|Strix]]. **Replaces**: suspicious.
 
-The strix receives a +1 racial bonus on Reflex Defense.
+The strix receives a +1 ancestry bonus on Reflex Defense.

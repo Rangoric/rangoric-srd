@@ -327,7 +327,7 @@ Listed below are each of the professions featured in the game, along with a quic
 
 **Soldier**: Soldiers go where there is fighting. Individual mercenaries, guards, or marines serving aboard ships accept coin in exchange for their combat prowess. Mercenary captains in charge of whole units or armies effectively run sizable businesses. Urban organizations offering escort and guard services to wealthy nobles and merchants can also grow quite large.
 
-**Stable Master**: Anyone who has a way with horses could travel with caravans or armies, serving as a horse handler, while operations in small villages might exist side by side with inns and taprooms. Larger businesses could offer a full-service stable that buys, heals, races, sells, and trains horses.
+**Stable Master**: Anyone who has a way with horses could travel with caravans or armies, serving as a horse handler, while operations in small villages might exist side by side with inns and taprooms. Larger businesses could offer a full-service stable that buys, heals, ancestries, sells, and trains horses.
 
 **Tanner**: A lone tanner might provide his leatherworking services to a number of communities in proximity to one another, and small businesses that offer both tanning services and finished goods for sale are common enough. Bigger operations usually set up near cities where large numbers of livestock are gathered for processing.
 

@@ -15,7 +15,7 @@ pi-review: 2026-11-17
 
 # Pseudodragon Venom
 
-A poison; how afflictions work, and what each line means, is in [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictions]]. It is the venom of the [[rangoric-srd/monsters/Pseudodragon|pseudodragon]]'s sting; its attack bonus includes the pseudodragon's +2 racial bonus.
+A poison; how afflictions work, and what each line means, is in [[rangoric-srd/rules/Afflictions#The Affliction Block|afflictions]]. It is the venom of the [[rangoric-srd/monsters/Pseudodragon|pseudodragon]]'s sting; its attack bonus includes the pseudodragon's +2 ancestry bonus.
 
 - **Type**: poison, injury
 - **Attack**: +4 vs Fortitude

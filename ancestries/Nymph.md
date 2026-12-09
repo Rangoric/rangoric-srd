@@ -11,11 +11,11 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fe
 Size: Medium
 Base Speed: 30ft
 Ability Scores: +3 Charisma, +1 Wisdom, -2 Strength, -1 Constitution
-Racial Traits:
+Ancestry Traits:
 
 - Low-Light Vision: Nymphs have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Fey Blood: Nymphs have a +2 racial bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
-- Spell-Like Abilities: A nymph gains her spellcasting and spell-like abilities from the [[rangoric-srd/classes/Nymph (Ancestry Class)|Nymph (Racial Class)]].
+- Fey Blood: Nymphs have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- Spell-Like Abilities: A nymph gains her spellcasting and spell-like abilities from the [[rangoric-srd/classes/Nymph (Ancestry Class)|Nymph (Ancestry Class)]].
 - Ageless: Nymphs do not age like mortals, and cannot die from old age. Upon reaching young adulthood (roughly 20 human years), nymphs cease to age. Unlike other fey species, they have no control over this part of their physiology.
 
 Languages:
@@ -30,9 +30,9 @@ Bonus Languages:
 - [[rangoric-srd/languages/Common|Common]]
 - Elven
 
-Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]) with the racial class. A nymph that starts play with a regular class and all the abilities of her race instead has level adjustment +12.
+Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]) with the ancestry class. A nymph that starts play with a regular class and all the abilities of her ancestry instead has level adjustment +12.
 
-Racial Class: [[rangoric-srd/classes/Nymph (Ancestry Class)|Nymph (Racial Class)]]
+Ancestry Class: [[rangoric-srd/classes/Nymph (Ancestry Class)|Nymph (Ancestry Class)]]
 
 ### Description
 
@@ -40,7 +40,7 @@ The parable “beauty is only skin deep” is often applied to nymphs, but those
 
 **Personality:** Nymphs prefer to lead a solitary life, sequestered away from those things they hate: ugliness and evil. Occasionally, they join with others to further the cause of all that is good and beautiful against their rivals.
 
-**Physical Description:** Nymphs always appear as young attractive women with pointed ears and exceptional figures, though they tend to appear most like the dominant race of the area around them (human in a human village, elf in a forest safehold, etc.). Their hair is luxuriant and their clothing always accentuates all these qualities.
+**Physical Description:** Nymphs always appear as young attractive women with pointed ears and exceptional figures, though they tend to appear most like the dominant ancestry of the area around them (human in a human village, elf in a forest safehold, etc.). Their hair is luxuriant and their clothing always accentuates all these qualities.
 
 **Relations:** Nymphs are solitary creatures by nature, though they will sometimes assist others in fighting evil. The native fauna, instead, are the closest thing to companions that nymphs have. Those who have been lucky enough to call them companions say that they are charming, alluring, and poised people gifted with a quick wit.
 

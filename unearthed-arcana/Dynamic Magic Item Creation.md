@@ -959,7 +959,7 @@ Quirks are oddities that make an item unusual in a way that's generally neither 
 
 **Perk**: Roll on the table of [[#Perks|perks]] instead.
 
-**Racially Attuned**: The item's bearer counts as the race of one of the item's creators (determined randomly upon creation) as well as her own.
+**Racially Attuned**: The item's bearer counts as the ancestry of one of the item's creators (determined randomly upon creation) as well as her own.
 
 **Slimy**: The item is covered in putrid slime, which seeps out to cover the bearer as well. The bearer gains a +5 circumstance bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks, on combat maneuver checks to break grapples, and to CMD against grapples (these bonuses do not stack with _[[rangoric-srd/spells/Grease|grease]]_ or other similar effects), but takes a –2 penalty on [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Engineering|Engineering]], and [[rangoric-srd/skills/Imitation|Imitation]] checks, as well as on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks except against creatures that aren't bothered by putrid slime.
 

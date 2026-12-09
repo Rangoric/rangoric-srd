@@ -7,23 +7,23 @@ pi-review: 2026-11-10
 
 # Focus of the Green
 
-One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige races]]; how enchantments of the flesh work, and what they cost, is there.
+One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige ancestries]]; how enchantments of the flesh work, and what they cost, is there.
 
 [[rangoric-srd/classes/Druid|Druids]], [[rangoric-srd/classes/Ranger|rangers]], and others who consider the wilderness their home find themselves drawn to this focus.
 
-| Step                                                        | Cost      | Minimum Level | Prerequisite       |
-| ----------------------------------------------------------- | --------- | ------------- | ------------------ |
-| [[#Barked Creature\|Barked Creature]]                       | 3,500 XP  | 4th           | All races          |
-| [[#Photosynthesizing Creature\|Photosynthesizing Creature]] | 6,000 XP  | 7th           | Barked             |
-| [[#Regenerating Creature\|Regenerating Creature]]           | 9,000 XP  | 10th          | Photosynthesizing  |
-| [[#Green Creature\|Green Creature]]                         | 13,500 XP | 14th          | Regenerating races |
+| Step                                                        | Cost      | Minimum Level | Prerequisite            |
+| ----------------------------------------------------------- | --------- | ------------- | ----------------------- |
+| [[#Barked Creature\|Barked Creature]]                       | 3,500 XP  | 4th           | All ancestries          |
+| [[#Photosynthesizing Creature\|Photosynthesizing Creature]] | 6,000 XP  | 7th           | Barked                  |
+| [[#Regenerating Creature\|Regenerating Creature]]           | 9,000 XP  | 10th          | Photosynthesizing       |
+| [[#Green Creature\|Green Creature]]                         | 13,500 XP | 14th          | Regenerating ancestries |
 
 ### Barked Creature
 
 **Example:** Barked Human  
 **Cost:** 3,500 XP  
 **Minimum Level:** 4th  
-**Prerequisite:** All races  
+**Prerequisite:** All ancestries  
 **Unavailable to:** Those with the [[rangoric-srd/ancestries/prestige-ancestries/Focus of the Beast|Focus of the Beast]], Serpent, or Wyrm
 
 **Details:** The skin of a barked creature becomes tough, resilient, and wood-like. It typically takes on a slightly greenish or brownish hue, like the skin of a plant stem or tree branch.
@@ -59,7 +59,7 @@ One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|pre
 **Example:** Green Human  
 **Cost:** 13,500 XP  
 **Minimum Level:** 14th  
-**Prerequisite:** Regenerating races  
+**Prerequisite:** Regenerating ancestries  
 **Unavailable to:** Non-regenerating creatures.
 
 **Details:** A green creature is one that has fully evolved into a plant, and gains most of the associated benefits of being one.

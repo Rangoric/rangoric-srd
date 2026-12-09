@@ -114,7 +114,7 @@ The bloodlines are in [[rangoric-srd/class-options/bloodrager-bloodlines/Bloodra
 
 Bloodrage counts as the barbarian’s rage class feature for the purpose of feat prerequisites, feat abilities, magic item abilities, and spell effects.
 
-**Fast Movement (Ex)**: A bloodrager’s land speed is faster than is normal for his race by 10 feet. This benefit applies only when he is wearing no armor, light armor, or medium armor, and not carrying a heavy load. Apply this bonus before modifying the bloodrager’s speed due to any armor worn or load carried. This bonus stacks with any other bonuses to the bloodrager’s land speed. ^bloodrager-fast-movement
+**Fast Movement (Ex)**: A bloodrager’s land speed is faster than is normal for his ancestry by 10 feet. This benefit applies only when he is wearing no armor, light armor, or medium armor, and not carrying a heavy load. Apply this bonus before modifying the bloodrager’s speed due to any armor worn or load carried. This bonus stacks with any other bonuses to the bloodrager’s land speed. ^bloodrager-fast-movement
 
 **Uncanny Dodge (Ex)**: At 2nd level, a bloodrager can react to danger before his senses would normally allow him to do so. He cannot be caught [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]], nor does he lose his Dexterity bonus to AC if the attacker is [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]]. He still loses his Dexterity bonus to AC if immobilized. A bloodrager with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the feint action against him. ^bloodrager-uncanny-dodge
 
@@ -152,6 +152,6 @@ Greater bloodrage counts as the barbarian’s greater rage ability for the purpo
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Bloodrager]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The bloodrager’s class bonuses, by race: ^bloodrager-class-bonuses
+**Class Bonuses**: Members of some ancestries gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The bloodrager’s class bonuses, by ancestry: ^bloodrager-class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Bloodrager]]

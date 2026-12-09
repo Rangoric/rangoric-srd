@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 
 # Focus of the Shapeshifter
 
-One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige races]]; how enchantments of the flesh work, and what they cost, is there.
+One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige ancestries]]; how enchantments of the flesh work, and what they cost, is there.
 
 Beings adopting the Focus of the Shapeshifter truly embody the spirit and power of FaerieLand by making their bodies as fluid and adaptable as the landscapes surrounding them. Followers to this path remake themselves moment by moment and enhance their bodies slowly by each step to ultimately make their forms as flexible as their minds.
 
@@ -25,7 +25,7 @@ Beings adopting the Focus of the Shapeshifter truly embody the spirit and power 
 **Cost:** 3,600 XP  
 **Minimum Level:** 4th  
 **Prerequisite:** None  
-**Unavailable to:** GM specified races
+**Unavailable to:** GM specified ancestries
 
 **Details:** The Skinflow creature has further evolved their ability to alter their physical form.
 

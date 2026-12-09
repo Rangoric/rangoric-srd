@@ -11,6 +11,6 @@ tags: [racial-trait/magical, racial-trait/standard]
 
 # Soul Seer
 
-**Race**: [[rangoric-srd/ancestries/Tiefling|Tiefling]]. **Replaces**: spell-like ability and fiendish sorcery.
+**Ancestry**: [[rangoric-srd/ancestries/Tiefling|Tiefling]]. **Replaces**: spell-like ability and fiendish sorcery.
 
 Rare tieflings have a peculiar sight that allows them to see the state of a creature's soul. They can use _[[rangoric-srd/spells/Deathwatch|deathwatch]]_ at will as a spell-like ability.

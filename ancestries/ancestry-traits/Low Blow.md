@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Low Blow
 
-**Race**: [[rangoric-srd/ancestries/Halfling|Halfling]]. **Replaces**: keen senses.
+**Ancestry**: [[rangoric-srd/ancestries/Halfling|Halfling]]. **Replaces**: keen senses.
 
-Some halflings train extensively in the art of attacking larger creatures. Halflings with this racial trait gain a +1 bonus on critical confirmation rolls against opponents larger than themselves.
+Some halflings train extensively in the art of attacking larger creatures. Halflings with this ancestry trait gain a +1 bonus on critical confirmation rolls against opponents larger than themselves.

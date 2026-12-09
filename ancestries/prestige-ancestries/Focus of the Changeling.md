@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 
 # Focus of the Changeling
 
-One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige races]]; how enchantments of the flesh work, and what they cost, is there.
+One of the [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|prestige ancestries]]; how enchantments of the flesh work, and what they cost, is there.
 
 Changelings are subtle, preferring to blend in and disappear rather than stand out in a crowd. They also use their skills and abilities to cleverly manipulate situations to their favor or bluff their way out of trouble. Those who chose the Focus of the Changeling tend to be quiet individuals who like to operate alone or in small groups using clandestine techniques.
 
@@ -26,7 +26,7 @@ This focus crosses evolutionary steps with the [[rangoric-srd/ancestries/prestig
 **Cost:** 1,400 XP  
 **Minimum Level:** 2nd  
 **Prerequisite:** None  
-**Unavailable to:** GM specified races
+**Unavailable to:** GM specified ancestries
 
 **Details:** A bland creature has developed the ability to more adeptly hide in crowds, appearing as nearly anyone else in their size and general shape. The key to this talent is in making oneself hardly noticeable at all.
 

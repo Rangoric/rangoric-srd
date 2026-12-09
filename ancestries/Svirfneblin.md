@@ -12,15 +12,15 @@ Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^hu
 Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
 Base Speed: 20ft
 Ability Scores: +2 Dexterity, +2 Wisdom, -2 Strength, -4 Charisma
-Racial Traits:
+Ancestry Traits:
 
 - Senses: Svirfneblin can see in the dark up to 120 feet (see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]]) and have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
 - Defensive Training: Svirfneblin have [[rangoric-srd/ancestries/ancestry-traits/Defensive Training (Svirfneblin Trait)|their own defensive training]].
-- Fortunate: +2 racial bonus on all defenses.
+- Fortunate: +2 ancestry bonus on all defenses.
 - Spell Resistance: Svirfneblin have [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to 11 plus their class levels.
 - Hatred: +1 bonus on attack rolls against humanoid creatures of the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^reptilian|reptilian]] and [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dwarf|dwarf]] subtypes.
 - Weapon Familiarity: Svirfneblin treat any weapon with the word “gnome” in its name as a martial weapon.
-- Skilled: +2 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, which improves to +4 underground, and +2 racial bonus on [[rangoric-srd/skills/Alchemy|Alchemy]] and [[rangoric-srd/skills/Perception|Perception]] checks.
+- Skilled: +2 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, which improves to +4 underground, and +2 ancestry bonus on [[rangoric-srd/skills/Alchemy|Alchemy]] and [[rangoric-srd/skills/Perception|Perception]] checks.
 - Stonecunning: Svirfneblin have the [[rangoric-srd/ancestries/Dwarf|dwarf]]'s [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|stonecunning]].
 - Svirfneblin Magic: Add +1 to the attack bonus of all illusion spells cast by svirfneblin. Svirfneblin also have the following spell-like abilities: Constant—_[[rangoric-srd/spells/Nondetection|nondetection]]_; 1/day—_[[rangoric-srd/spells/Blindness-Deafness|blindness/deafness]]_, _[[rangoric-srd/spells/Blur|blur]]_, _[[rangoric-srd/spells/Disguise Self|disguise self]]_ (caster level equal to the svirfneblin's character level).
 
@@ -64,9 +64,9 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 
 In the dark below earth, svirfneblin protect their enclaves, keeping their small communities safe from the terrors of the lightless depths. Serious creatures with slate-gray skin, these gnomes vary greatly from their surface cousins by choosing to live in the shadowy depths and protect the world above from the foul creatures sharing their chambers, vaults, and tunnels.
 
-### Alternate Racial Traits
+### Alternate Ancestry Traits
 
-A svirfneblin can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Racial Traits|alternate racial traits]]).
+A svirfneblin can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
 | Trait                                                            | Replaces          |
 | ---------------------------------------------------------------- | ----------------- |
@@ -79,9 +79,9 @@ A svirfneblin gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Svirfneblin]]
 
-### Racial Archetypes
+### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetypes]] available to members of this race.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                | Class                                         |
 | ---------------------------------------------------------------------------------------- | --------------------------------------------- |

@@ -14,7 +14,7 @@ _Step 1 of the [[rangoric-srd/unearthed-arcana/Character Background/Background G
 
 The tables below determine the basics of your family and homeland. These establish the circumstances of your upbringing, the composition of your family, and your family's social standing, as well as a major event you experienced in childhood. To determine these aspects of your background, do the following:
 
-1\. Find the sections for your race and roll on the Homeland, Parents, and Siblings tables within the section. If you have siblings, also consult Relative Age of Sibling table and the Race of Adopted Sibling table to determine the relative age of your siblings and the race of adopted siblings.
+1\. Find the sections for your ancestry and roll on the Homeland, Parents, and Siblings tables within the section. If you have siblings, also consult Relative Age of Sibling table and the Ancestry of Adopted Sibling table to determine the relative age of your siblings and the ancestry of adopted siblings.
 
 2\. Roll on the Circumstance of Birth table, to determine the circumstance of your birth. Based on those circumstances, you may have to roll on the subsequent tables to determine details of those circumstances.
 
@@ -28,13 +28,13 @@ Many dwarves come from industrious and tight-knit communities of like-minded ind
 
 **Table: Dwarf Homeland**
 
-| d%     | Result                                                                                                                  |
-| ------ | ----------------------------------------------------------------------------------------------------------------------- |
-| 01–40  | **Hills or Mountains**: You gain access to the Goldsniffer race trait and the Highlander regional trait.                |
-| 41–80  | **Underground**: You gain access to the Surface Stranger regional trait and the Tunnel Fighter race trait.              |
-| 81–87  | **Non-Dwarven Town or Village**: You gain access to the Brewmaster race trait and the Militia Veteran regional trait.   |
-| 88–95  | **Non-Dwarven City or Metropolis**: You gain access to the Brewmaster race trait and the Vagabond Child regional trait. |
-| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                               |
+| d%     | Result                                                                                                                       |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| 01–40  | **Hills or Mountains**: You gain access to the Goldsniffer ancestral trait and the Highlander regional trait.                |
+| 41–80  | **Underground**: You gain access to the Surface Stranger regional trait and the Tunnel Fighter ancestral trait.              |
+| 81–87  | **Non-Dwarven Town or Village**: You gain access to the Brewmaster ancestral trait and the Militia Veteran regional trait.   |
+| 88–95  | **Non-Dwarven City or Metropolis**: You gain access to the Brewmaster ancestral trait and the Vagabond Child regional trait. |
+| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                                    |
 
 **Table: Dwarf Parents**
 
@@ -47,12 +47,12 @@ Many dwarves come from industrious and tight-knit communities of like-minded ind
 
 **Table: Dwarf Siblings**
 
-| d%     | Result                                                                                                                                                                                                                      |
-| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01–80  | 1d4 biological siblings. With two or more siblings, you gain access to the Kin Guardian combat trait.                                                                                                                       |
-| 81–90  | 1d4+1 biological siblings. You gain access to the Kin Guardian combat trait.                                                                                                                                                |
-| 91–95  | 1d3–1 biological siblings and 1d3–1 adopted siblings. With two or more siblings, you gain access to the Kin Guardian combat trait. Roll on the Race of Adopted Sibling table to determine the race of any adopted siblings. |
-| 96–100 | No siblings.                                                                                                                                                                                                                |
+| d%     | Result                                                                                                                                                                                                                              |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–80  | 1d4 biological siblings. With two or more siblings, you gain access to the Kin Guardian combat trait.                                                                                                                               |
+| 81–90  | 1d4+1 biological siblings. You gain access to the Kin Guardian combat trait.                                                                                                                                                        |
+| 91–95  | 1d3–1 biological siblings and 1d3–1 adopted siblings. With two or more siblings, you gain access to the Kin Guardian combat trait. Roll on the Ancestry of Adopted Sibling table to determine the ancestry of any adopted siblings. |
+| 96–100 | No siblings.                                                                                                                                                                                                                        |
 
 ## Elf
 
@@ -60,12 +60,12 @@ Elves are often raised in insular elven communities, and the longevity of these 
 
 **Table: Elf Homeland**
 
-| d%     | Result                                                                                                                                                                                                                                  |
-| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01–60  | **Forest**: You gain access to the Log Roller regional trait.                                                                                                                                                                           |
-| 61–80  | **Non-Elven City or Metropolis**: If you're an elf, you gain access to the Civilized social trait and the Forlorn race trait. If you're a half-elf, you gain access to the Civilized social trait and the Failed Apprentice race trait. |
-| 81–95  | **Non-Elven Town or Village**: If you're an elf, you gain access to the Forlorn race trait. If you're a half-elf, you gain access to the Failed Apprentice race trait.                                                                  |
-| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table. If you're an elf, you gain access to the Forlorn trait. If you're a half-elf, you gain access to the Elven Reflexes race trait.                                               |
+| d%     | Result                                                                                                                                                                                                                                            |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–60  | **Forest**: You gain access to the Log Roller regional trait.                                                                                                                                                                                     |
+| 61–80  | **Non-Elven City or Metropolis**: If you're an elf, you gain access to the Civilized social trait and the Forlorn ancestral trait. If you're a half-elf, you gain access to the Civilized social trait and the Failed Apprentice ancestral trait. |
+| 81–95  | **Non-Elven Town or Village**: If you're an elf, you gain access to the Forlorn ancestral trait. If you're a half-elf, you gain access to the Failed Apprentice ancestral trait.                                                                  |
+| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table. If you're an elf, you gain access to the Forlorn trait. If you're a half-elf, you gain access to the Elven Reflexes ancestral trait.                                                    |
 
 **Table: Elf Parents**
 
@@ -78,12 +78,12 @@ Elves are often raised in insular elven communities, and the longevity of these 
 
 **Table: Elf Siblings**
 
-| d%     | Result                                                                                                                                                                                                                                                    |
-| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01–80  | 1d2 biological siblings. If you roll 2 siblings, you gain access to the Kin Guardian combat trait.                                                                                                                                                        |
-| 81–85  | 1d4+1 biological siblings. You gain access to the Kin Guardian combat trait.                                                                                                                                                                              |
-| 86–90  | 1d4+1 biological siblings. 1d3–1 of these siblings are half-elves, adopted, or a mix of the two (your choice). You gain access to the Kin Guardian combat trait. Roll on the Race of Adopted Sibling table to determine the race of any adopted siblings. |
-| 91–100 | No siblings.                                                                                                                                                                                                                                              |
+| d%     | Result                                                                                                                                                                                                                                                            |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–80  | 1d2 biological siblings. If you roll 2 siblings, you gain access to the Kin Guardian combat trait.                                                                                                                                                                |
+| 81–85  | 1d4+1 biological siblings. You gain access to the Kin Guardian combat trait.                                                                                                                                                                                      |
+| 86–90  | 1d4+1 biological siblings. 1d3–1 of these siblings are half-elves, adopted, or a mix of the two (your choice). You gain access to the Kin Guardian combat trait. Roll on the Ancestry of Adopted Sibling table to determine the ancestry of any adopted siblings. |
+| 91–100 | No siblings.                                                                                                                                                                                                                                                      |
 
 ## Gnome
 
@@ -91,12 +91,12 @@ The capricious and carefree gnomes of the world are widespread and varied. They 
 
 **Table: Gnome Homeland**
 
-| d%     | Result                                                                                         |
-| ------ | ---------------------------------------------------------------------------------------------- |
-| 01–30  | **Forest**: You gain access to the Log Roller regional trait and the Animal Friend race trait. |
-| 31–65  | **Non-Gnome Town or Village**: You gain access to the Animal Friend race trait.                |
-| 66–95  | **Non-Gnome City or Metropolis**: You gain access to the Rapscallion race trait.               |
-| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                      |
+| d%     | Result                                                                                              |
+| ------ | --------------------------------------------------------------------------------------------------- |
+| 01–30  | **Forest**: You gain access to the Log Roller regional trait and the Animal Friend ancestral trait. |
+| 31–65  | **Non-Gnome Town or Village**: You gain access to the Animal Friend ancestral trait.                |
+| 66–95  | **Non-Gnome City or Metropolis**: You gain access to the Rapscallion ancestral trait.               |
+| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                           |
 
 **Table: Gnome Parents**
 
@@ -109,11 +109,11 @@ The capricious and carefree gnomes of the world are widespread and varied. They 
 
 **Table: Gnome Siblings**
 
-| d%     | Result                                                                                                                                                                                                                   |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01–50  | 1d4 biological siblings. With two or more siblings, you gain access to the Kin Guardian combat trait.                                                                                                                    |
-| 51–60  | 1d4–1 biological siblings and one adopted sibling. With two or more siblings, you gain access to the Kin Guardian combat trait. Roll on the Race of Adopted Sibling table to determine the race of any adopted siblings. |
-| 61–100 | No siblings.                                                                                                                                                                                                             |
+| d%     | Result                                                                                                                                                                                                                           |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–50  | 1d4 biological siblings. With two or more siblings, you gain access to the Kin Guardian combat trait.                                                                                                                            |
+| 51–60  | 1d4–1 biological siblings and one adopted sibling. With two or more siblings, you gain access to the Kin Guardian combat trait. Roll on the Ancestry of Adopted Sibling table to determine the ancestry of any adopted siblings. |
+| 61–100 | No siblings.                                                                                                                                                                                                                     |
 
 ## Half-Elf
 
@@ -147,17 +147,17 @@ Born of two very different worlds, half-elves rarely have easy childhoods. Torn 
 
 ## Half-Orc
 
-Only rarely the result of a happy union between the humans and orcs that bring them into the world, half-orcs are often regarded as monsters. This bleak reality makes those rare half-orcs, cherished as much as the young of any other race, even more extraordinary.
+Only rarely the result of a happy union between the humans and orcs that bring them into the world, half-orcs are often regarded as monsters. This bleak reality makes those rare half-orcs, cherished as much as the young of any other ancestry, even more extraordinary.
 
 **Table: Half-Orc Homeland**
 
-| d%     | Result                                                                                                      |
-| ------ | ----------------------------------------------------------------------------------------------------------- |
-| 01–25  | **Subterranean**: You gain access to either the Scrapper race trait or the Surface Stranger regional trait. |
-| 26–60  | **Orc Settlement**: You gain access to the Scrapper race trait.                                             |
-| 61–75  | **Raised in a Human Homeland**: Roll on the Human Homeland table.                                           |
-| 76–90  | **No True Homeland**: You have lived a life on the run and gain access to the Outcast race trait.           |
-| 91–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                   |
+| d%     | Result                                                                                                           |
+| ------ | ---------------------------------------------------------------------------------------------------------------- |
+| 01–25  | **Subterranean**: You gain access to either the Scrapper ancestral trait or the Surface Stranger regional trait. |
+| 26–60  | **Orc Settlement**: You gain access to the Scrapper ancestral trait.                                             |
+| 61–75  | **Raised in a Human Homeland**: Roll on the Human Homeland table.                                                |
+| 76–90  | **No True Homeland**: You have lived a life on the run and gain access to the Outcast ancestral trait.           |
+| 91–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                        |
 
 **Table: Half-Orc Parents**
 
@@ -183,12 +183,12 @@ Social and amicable by nature, halflings fit equally well in both communities of
 
 **Table: Halfling Homeland**
 
-| d%     | Result                                                                                                           |
-| ------ | ---------------------------------------------------------------------------------------------------------------- |
-| 01–50  | **Halfling Settlement**: You gain access to the Civilized social trait and the Well-Informed race trait.         |
-| 51–80  | **Human Settlement**: You gain access to the Child of the Streets social trait and the Well-Informed race trait. |
-| 81–95  | **Traveling Band or Caravan**: You gain access to the Friend in Every Town social trait.                         |
-| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                        |
+| d%     | Result                                                                                                                |
+| ------ | --------------------------------------------------------------------------------------------------------------------- |
+| 01–50  | **Halfling Settlement**: You gain access to the Civilized social trait and the Well-Informed ancestral trait.         |
+| 51–80  | **Human Settlement**: You gain access to the Child of the Streets social trait and the Well-Informed ancestral trait. |
+| 81–95  | **Traveling Band or Caravan**: You gain access to the Friend in Every Town social trait.                              |
+| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                             |
 
 **Table: Halfling Parents**
 
@@ -213,12 +213,12 @@ As diverse as they are widespread, humans tend to grow up in small or large soci
 
 **Table: Human Homeland**
 
-| d%     | Result                                                                                                                                                                                                                                                                                                                                         |
-| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01–50  | **Town or Village**: You gain access to the Militia Veteran regional trait.                                                                                                                                                                                                                                                                    |
-| 51–85  | **City or Metropolis**: If you're a human, you gain access to the Civilized social trait and the Vagabond Child regional trait. If you're a half-elf, you gain access to the Civilized social trait and the Failed Apprentice race trait. If you're a half-orc, you gain access to the Brute race trait and the Vagabond Child regional trait. |
-| 86–95  | **Frontier**: You gain access to the Frontier-Forged regional trait.                                                                                                                                                                                                                                                                           |
-| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                                                                                                                                                                                                                                                      |
+| d%     | Result                                                                                                                                                                                                                                                                                                                                                   |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–50  | **Town or Village**: You gain access to the Militia Veteran regional trait.                                                                                                                                                                                                                                                                              |
+| 51–85  | **City or Metropolis**: If you're a human, you gain access to the Civilized social trait and the Vagabond Child regional trait. If you're a half-elf, you gain access to the Civilized social trait and the Failed Apprentice ancestral trait. If you're a half-orc, you gain access to the Brute ancestral trait and the Vagabond Child regional trait. |
+| 86–95  | **Frontier**: You gain access to the Frontier-Forged regional trait.                                                                                                                                                                                                                                                                                     |
+| 96–100 | **Unusual Homeland**: Roll on the Unusual Homeland table.                                                                                                                                                                                                                                                                                                |
 
 **Table: Human Parents**
 
@@ -231,16 +231,16 @@ As diverse as they are widespread, humans tend to grow up in small or large soci
 
 **Table: Human Siblings**
 
-| d%     | Result                                                                                                                                                          |
-| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 01–40  | 1d2 siblings. With two siblings, you gain access to the Kin Guardian combat trait.                                                                              |
-| 41–70  | 1d2 siblings and 1d2 half-siblings (roll d% to determine each one's race; 01–50: half-elf, 51–100: half-orc). You gain access to the Kin Guardian combat trait. |
-| 71–90  | 2d4 siblings. You gain access to the Kin Guardian combat trait.                                                                                                 |
-| 91–100 | No siblings.                                                                                                                                                    |
+| d%     | Result                                                                                                                                                              |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–40  | 1d2 siblings. With two siblings, you gain access to the Kin Guardian combat trait.                                                                                  |
+| 41–70  | 1d2 siblings and 1d2 half-siblings (roll d% to determine each one's ancestry; 01–50: half-elf, 51–100: half-orc). You gain access to the Kin Guardian combat trait. |
+| 71–90  | 2d4 siblings. You gain access to the Kin Guardian combat trait.                                                                                                     |
+| 91–100 | No siblings.                                                                                                                                                        |
 
 ## Siblings
 
-If you have at least one sibling, roll on the table below to determine the relative age of each sibling. For each adopted sibling, roll on the Race of Adopted Sibling table to determine that sibling's race.
+If you have at least one sibling, roll on the table below to determine the relative age of each sibling. For each adopted sibling, roll on the Ancestry of Adopted Sibling table to determine that sibling's ancestry.
 
 **Table: Relative Age of Sibling** ^relative-age-of-sibling
 
@@ -250,7 +250,7 @@ If you have at least one sibling, roll on the table below to determine the relat
 | 49–96  | Your sibling is younger than you.                                                                                                                                                                                                  |
 | 97–100 | You and a sibling are twins (identical or fraternal, your choice). Roll on this table again. If you roll this result again, you are one of triplets; otherwise, your sibling's relative age determines which of you emerged first. |
 
-**Table: Race of Adopted Sibling**
+**Table: Ancestry of Adopted Sibling**
 
 | %      | Result      |
 | ------ | ----------- |
@@ -289,7 +289,7 @@ If you have at least one sibling, roll on the table below to determine the relat
 
 ## Unusual Homeland
 
-You grew up in a region not typically associated with the lands that your people call home. Roll on the Unusual Homeland table to determine the homeland of your family. If the result is one that is typical for your race, this region is one where there are few other members of your race, outside of your family.
+You grew up in a region not typically associated with the lands that your people call home. Roll on the Unusual Homeland table to determine the homeland of your family. If the result is one that is typical for your ancestry, this region is one where there are few other members of your ancestry, outside of your family.
 
 **Table: Unusual Homeland**
 
@@ -318,14 +318,14 @@ Roll once to determine the circumstances of your birth.
 | 01–40 | Lower-Class Birth: You were born among peasants or slum denizens. You grew up working the land around a village or manor, practicing a rudimentary trade, or begging in a settlement. You gain access to the Poverty-Stricken social trait. Roll 2d20 on the Parents' Profession table to determine your parents' occupation, instead of rolling d%.                                                                                                       |
 | 41–65 | Middle-Class Birth: You were born to the middle class, which includes merchants, artisans, and tradespeople. You likely grew up in a good-sized settlement, and one of your parents is likely associated with a guild or other trade organization. As a free person, you don't experience the bondage of serfdom or peasantry, but you also lack the privilege of the nobility. You gain access to the Artisan social trait and the Merchant social trait. |
 | 66–70 | Noble Birth: You were born to privilege among the nobility. Unless one of your parents is the regent, your family serves a higher-ranked noble but lesser nobles serve your family in turn. You gain access to the Influence social trait and the Rich Parents social trait. Roll on the Nobility table to determine your family's noble rank.                                                                                                             |
-| 71–72 | Adopted Outside Your Race: You were not raised by your birth family and grew up in a family of a different race than your own. Roll on the Adopted Outside Your Race table.                                                                                                                                                                                                                                                                                |
-| 73–77 | Adopted: You were not raised by your birth family, but taken in by another family within your race or culture. Roll twice instead of once on the Parents' Profession table—once for your birth family and a second time for your adoptive family. You gain access to traits granted by both sets of parents.                                                                                                                                               |
+| 71–72 | Adopted Outside Your Ancestry: You were not raised by your birth family and grew up in a family of a different ancestry than your own. Roll on the Adopted Outside Your Ancestry table.                                                                                                                                                                                                                                                                    |
+| 73–77 | Adopted: You were not raised by your birth family, but taken in by another family within your ancestry or culture. Roll twice instead of once on the Parents' Profession table—once for your birth family and a second time for your adoptive family. You gain access to traits granted by both sets of parents.                                                                                                                                           |
 | 78–81 | Bastard Born: Your parents had a tryst that resulted in your birth out of wedlock. You know one of your parents, but the other remains unknown or a distant presence at best. You gain access to the Bastard social trait and the Shamed story feat.                                                                                                                                                                                                       |
 | 82    | Blessed Birth: When you were born, you were blessed by a being of great power such as an angel, azata, or genie. This blessing has protected you from certain peril or marked you as special to some deity. You gain access to the Blessed faith trait and the Birthmark faith trait.                                                                                                                                                                      |
 | 83–84 | Born of Violence: Your birth was caused by violent, unwilling means. You have one parent, and the other likely remains unknown. You gain access to the Axe to Grind combat trait and the Bastard social trait.                                                                                                                                                                                                                                             |
 | 85    | Born out of Time: You were born in a different era, either the distant past or the far future. Some event has displaced you from your time, and the ways and customs of the present seem strange and alien to you. You gain access to the Scholar of the Planes faith trait.                                                                                                                                                                               |
 | 86–87 | Born into Bondage: You were born into slavery or servitude. Your parents are likely slaves or servants, or you were sold into slavery as an infant. You gain access to the Life of Toil social trait.                                                                                                                                                                                                                                                      |
-| 88    | Cursed Birth: When you were born, a powerful fiendish entity tainted your blood in some way and cursed you as an agent of dark prophecy. You gain access to the Fiend Blood bloodline race trait and the Accursed story feat.                                                                                                                                                                                                                              |
+| 88    | Cursed Birth: When you were born, a powerful fiendish entity tainted your blood in some way and cursed you as an agent of dark prophecy. You gain access to the Fiend Blood bloodline ancestral trait and the Accursed story feat.                                                                                                                                                                                                                         |
 | 89–90 | Dishonored Family: You were born into a family that once was honored among your society but has since fallen into disgrace. Now your family name is loathed and maligned by those who know it, putting you on your guard. You gain access to the Reactionary combat trait, the Lost Legacy story feat, and the Redemption story feat.                                                                                                                      |
 | 91–92 | Heir to a Legacy: You are the heir to a family with an old name and a distinguished past. Your family might be wealthy or middle class, but your name itself is worth twice your fortunes. You gain access to the Influence social trait and the Rich Parents social trait.                                                                                                                                                                                |
 | 93–94 | **Left to Die**: When you were born you were left to die, but by some twist of circumstance you survived. You gain access to the Courageous combat trait, the Savage social trait, and the Arisen story feat.                                                                                                                                                                                                                                              |
@@ -356,22 +356,22 @@ Most of the time, your parents both come from the same social stratum. It's unco
 | 86–95  | **Merchants**: You gain access to the Merchant social trait.                                     |
 | 96–100 | **Clergy or Cultists**: You gain access to the Child of the Temple faith trait.                  |
 
-## Adopted Outside Your Race
+## Adopted Outside Your Ancestry
 
-If you made a roll that determined your character was adopted outside your race, roll on the table below to determine the type of creature that raised you.
+If you made a roll that determined your character was adopted outside your ancestry, roll on the table below to determine the type of creature that raised you.
 
-**Table: Adopted Outside Your Race**
+**Table: Adopted Outside Your Ancestry**
 
-| d%     | Result                                                                                                                                                                                                                                                                                                                                                                                                       |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01–05  | **Adopted by Dragons**: For its own purposes, a dragon raised you as its own. You have learned the language and history, wisdom, power, and might of dragonkind. You gain access to the Blood of Dragons bloodline race trait and the Magical Knack magic trait.                                                                                                                                             |
-| 06–10  | **Adopted by the Fey**: Your adoptive parents were fey creatures such as korreds, pixies, or a dryad. You gain access to the Charming social trait and the Magical Knack magic trait.                                                                                                                                                                                                                        |
-| 11–13  | **Raised Among the Dead**: Your adoptive parent is a nonliving creature, such as a spectre, ghost, lich, or vampire. You were likely raised in empty ruined halls, among tombs and crypts, by a creature that feeds on life. What its purpose was for raising you, none can say. You gain access to the Deathtouched bloodline race trait, the Magical Knack magic trait, and the Glimpse Beyond story feat. |
-| 14–19  | **Raised by Angels**: Angels attended your birth and took you to live with them in the heavens. These cosmic beings expanded your view to encompass not just the world but the larger universe. You know that wherever you go, your angelic parents watch over you. You gain access to the Blessed faith trait.                                                                                              |
-| 20–25  | **Raised by Beasts**: When you were separated from your biological parents, you were found and raised by wild beasts. Your ways are the ways of the wild, and along with your advanced survival instincts you've adopted the natural habits of a specific beast. You gain access to the Resilient combat trait and the Feral Heart story feat.                                                               |
-| 26–70  | **Raised by Civilized Humanoids**: You were raised by a community of civilized humanoids of a race different from your own (chosen by your GM). Your attitudes, beliefs, and values reflect that race, although characteristics of your true nature frequently emerge. You gain access to a race trait from the race that raised you.                                                                        |
-| 71–95  | **Raised by Savage Humanoids**: You were raised by savage humanoids such as orcs, kobolds, gnolls, troglodytes, or lizardfolk. As a result, your values, customs, and traditions are those of your adoptive parents, though characteristics of your true nature frequently emerge. You gain access to the Savage social trait.                                                                               |
-| 96–100 | **Fiend Raised**: You were separated from your natural parents and raised by a fiend who taught you the cruelty and malice of the gods and worked to fashion you into its own mortal instrument to corrupt innocent souls. You gain access to the Fiend Blood bloodline race trait and the Damned story feat.                                                                                                |
+| d%     | Result                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01–05  | **Adopted by Dragons**: For its own purposes, a dragon raised you as its own. You have learned the language and history, wisdom, power, and might of dragonkind. You gain access to the Blood of Dragons bloodline ancestral trait and the Magical Knack magic trait.                                                                                                                                             |
+| 06–10  | **Adopted by the Fey**: Your adoptive parents were fey creatures such as korreds, pixies, or a dryad. You gain access to the Charming social trait and the Magical Knack magic trait.                                                                                                                                                                                                                             |
+| 11–13  | **Raised Among the Dead**: Your adoptive parent is a nonliving creature, such as a spectre, ghost, lich, or vampire. You were likely raised in empty ruined halls, among tombs and crypts, by a creature that feeds on life. What its purpose was for raising you, none can say. You gain access to the Deathtouched bloodline ancestral trait, the Magical Knack magic trait, and the Glimpse Beyond story feat. |
+| 14–19  | **Raised by Angels**: Angels attended your birth and took you to live with them in the heavens. These cosmic beings expanded your view to encompass not just the world but the larger universe. You know that wherever you go, your angelic parents watch over you. You gain access to the Blessed faith trait.                                                                                                   |
+| 20–25  | **Raised by Beasts**: When you were separated from your biological parents, you were found and raised by wild beasts. Your ways are the ways of the wild, and along with your advanced survival instincts you've adopted the natural habits of a specific beast. You gain access to the Resilient combat trait and the Feral Heart story feat.                                                                    |
+| 26–70  | **Raised by Civilized Humanoids**: You were raised by a community of civilized humanoids of an ancestry different from your own (chosen by your GM). Your attitudes, beliefs, and values reflect that ancestry, although characteristics of your true nature frequently emerge. You gain access to an ancestral trait from the ancestry that raised you.                                                          |
+| 71–95  | **Raised by Savage Humanoids**: You were raised by savage humanoids such as orcs, kobolds, gnolls, troglodytes, or lizardfolk. As a result, your values, customs, and traditions are those of your adoptive parents, though characteristics of your true nature frequently emerge. You gain access to the Savage social trait.                                                                                    |
+| 96–100 | **Fiend Raised**: You were separated from your natural parents and raised by a fiend who taught you the cruelty and malice of the gods and worked to fashion you into its own mortal instrument to corrupt innocent souls. You gain access to the Fiend Blood bloodline ancestral trait and the Damned story feat.                                                                                                |
 
 ## Nobility
 
@@ -415,5 +415,5 @@ During your childhood, you were influenced by a significant event that helped to
 | 76–80  | **Mentorship/Patronage**: A mentor or patron took an interest in your development and volunteered to train or sponsor you. This creature's motives might not be entirely clear, but without its influence you would not be who you are. You gain access to the Mentored social trait.                                                                                                                                                                                          |
 | 81–85  | **Met a Fantastic Creature**: When you were only a child, you made contact with a magical creature, such as a dragon, unicorn, genie, pixie, or similar creature. You learned a powerful lesson or a magic trick from that creature. This meeting changed your life and made you different from the other children. You gain access to the Gifted Adept magic trait.                                                                                                           |
 | 86–90  | **Ordinary Childhood**: Your childhood was fairly ordinary, with no major blessing or catastrophe—a stark contrast to an adventuring life. You lived your life in anticipation of growing up so you could affect the dull backdrop upon which your mundane life was painted. Now that you've grown, it's easy to miss those tranquil days where nothing ever seemed to happen. You gain access to the Ordinary social trait.                                                   |
-| 91–95  | **Raiders**: A horde of raiders attacked your settlement and killed several of your people. This could have been a tribe of brutal humanoids or the conquering army of a civilized nation. As a result, you harbor deep resentment toward a particular faction, race, or country. You gain access to the Axe to Grind combat trait, the Foeslayer story feat, and the Vengeance story feat.                                                                                    |
+| 91–95  | **Raiders**: A horde of raiders attacked your settlement and killed several of your people. This could have been a tribe of brutal humanoids or the conquering army of a civilized nation. As a result, you harbor deep resentment toward a particular faction, ancestry, or country. You gain access to the Axe to Grind combat trait, the Foeslayer story feat, and the Vengeance story feat.                                                                                |
 | 96–100 | **The War**: You grew up against the backdrop of a major military conflict that affected much of your childhood world. You became accustomed to a short food supply, living in occupied territory, and moving from place to place. Several of the people you knew in your childhood were lost in the war, including members of your family. You gain access to the Vagabond Child regional trait and the Deny the Reaper story feat.                                           |

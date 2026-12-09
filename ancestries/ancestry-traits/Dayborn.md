@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Dayborn
 
-**Race**: [[rangoric-srd/ancestries/Dhampir|Dhampir]]. **Replaces**: spell-like ability.
+**Ancestry**: [[rangoric-srd/ancestries/Dhampir|Dhampir]]. **Replaces**: spell-like ability.
 
-A few fortunate dhampirs were born during the day under the blessings of priests, and their blood has weaker ties to their undead bloodline than others of their kind. Such dhampirs are unhindered by daylight and lose the light sensitivity racial trait.
+A few fortunate dhampirs were born during the day under the blessings of priests, and their blood has weaker ties to their undead bloodline than others of their kind. Such dhampirs are unhindered by daylight and lose the light sensitivity ancestry trait.

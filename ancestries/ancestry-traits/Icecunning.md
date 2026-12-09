@@ -9,6 +9,6 @@ pi-review: 2026-11-08
 
 # Icecunning
 
-**Race**: [[rangoric-srd/ancestries/Dwarf|Dwarf]]. **Replaces**: nothing; adds to stonecunning.
+**Ancestry**: [[rangoric-srd/ancestries/Dwarf|Dwarf]]. **Replaces**: nothing; adds to stonecunning.
 
 Arctic dwarves can apply their [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|stonecunning]] benefits to structures and natural features made of ice, as well as those made of stone.

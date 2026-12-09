@@ -11,6 +11,6 @@ tags: [racial-trait/defense, racial-trait/standard]
 
 # Cornered Fury
 
-**Race**: [[rangoric-srd/ancestries/Ratfolk|Ratfolk]]. **Replaces**: swarming.
+**Ancestry**: [[rangoric-srd/ancestries/Ratfolk|Ratfolk]]. **Replaces**: swarming.
 
-Ratfolk can fight viciously when cut off from friends and allies. Whenever a ratfolk with this racial trait is reduced to half or fewer of his hit points, and has no conscious ally within 30 feet, he gains a +2 racial bonus on melee attack rolls and to Armor Class.
+Ratfolk can fight viciously when cut off from friends and allies. Whenever a ratfolk with this ancestry trait is reduced to half or fewer of his hit points, and has no conscious ally within 30 feet, he gains a +2 ancestry bonus on melee attack rolls and to Armor Class.

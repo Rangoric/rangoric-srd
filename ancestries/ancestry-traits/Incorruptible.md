@@ -9,6 +9,6 @@ pi-review: 2026-11-10
 
 # Incorruptible
 
-**Race**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: spell-like ability.
+**Ancestry**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: spell-like ability.
 
-Occasionally, aasimars arise with the ability to further ward away evil. Aasimars with this racial trait can cast _[[rangoric-srd/spells/Corruption Resistance|corruption resistance]]_ against evil once per day as a spell-like ability. If an aasimar uses this ability on herself, the duration increases to 1 hour per level.
+Occasionally, aasimars arise with the ability to further ward away evil. Aasimars with this ancestry trait can cast _[[rangoric-srd/spells/Corruption Resistance|corruption resistance]]_ against evil once per day as a spell-like ability. If an aasimar uses this ability on herself, the duration increases to 1 hour per level.

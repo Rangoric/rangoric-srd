@@ -17,7 +17,7 @@ _Necromancy \[Evil\]; [[rangoric-srd/rules/occult-rituals/Occult Rituals|occult 
 
 - **Level**: 7
 - **Casting Time**: 7 hours
-- **Components**: V, S, M (a fist-sized onyx worth at least 5,000 gp; one creature younger than adult age, of the same race as the primary caster, per level of the primary caster), SC (see text)
+- **Components**: V, S, M (a fist-sized onyx worth at least 5,000 gp; one creature younger than adult age, of the same ancestry as the primary caster, per level of the primary caster), SC (see text)
 - **Skill Checks**: [[rangoric-srd/skills/Arcana|Arcana]] DC 33, 4 successes; [[rangoric-srd/skills/Imitation|Imitation]] DC 33, 2 successes; [[rangoric-srd/skills/Medicine|Medicine]] DC 33, 1 success
 - **Range**: primary caster
 - **Duration**: 1 month/character level of the primary caster; see text
