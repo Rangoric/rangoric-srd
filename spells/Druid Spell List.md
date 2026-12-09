@@ -407,6 +407,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Control Winds\|Control Winds]]:                           | Change wind direction and speed.                                                                                       |
 | [[rangoric-srd/spells/Cure Critical Wounds\|Cure Critical Wounds]]:             | Cures 4d8 damage +1/level (max +20).                                                                                   |
 | [[rangoric-srd/spells/Death Ward\|Death Ward]]:                                 | Grants immunity to all death spells and negative energy effects.                                                       |
+| [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]]:         | +4 on defenses against death effects; immunity to negative energy effects.                                             |
 | [[rangoric-srd/spells/Entice Fey, Lesser\|Entice Fey, Lesser]] (M):             | Entice service from a fey with 6 Hit Dice or fewer.                                                                    |
 | [[rangoric-srd/spells/Fey Form II\|Fey Form II]] (M):                           | assume the form of a Tiny or Large fey creature                                                                        |
 | [[rangoric-srd/spells/Fickle Winds\|Fickle Winds]]:                             | Wind walls selectively block attacks.                                                                                  |
@@ -501,7 +502,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Changestaff\|Changestaff]]:                                       | Your staff becomes a treant on command.                                                                                  |
 | [[rangoric-srd/spells/Control Weather\|Control Weather]]:                               | Changes weather in local area.                                                                                           |
 | [[rangoric-srd/spells/Create Doorway and Backroad\|Create Doorway and Backroad]] (M X): | Creates two doorways and the backroad between them.                                                                      |
-| [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]:                                   | Swarms of centipedes attack at your command.                                                                             |
+| [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]:                                   | Four insect swarms attack at your command.                                                                               |
 | [[rangoric-srd/spells/Cure Moderate Wounds, Mass\|Cure Moderate Wounds, Mass]]:         | Cures 2d8 damage +1/level for many creatures.                                                                            |
 | [[rangoric-srd/spells/Delectable Flesh\|Delectable Flesh]]:                             | Make a creature so delicious that all others nearby are consumed by the desire to eat it.                                |
 | [[rangoric-srd/spells/Entice Fey\|Entice Fey]] (M):                                     | Entice service from a fey with 12 Hit Dice or fewer.                                                                     |

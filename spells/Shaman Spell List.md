@@ -287,7 +287,7 @@ The spells a [[rangoric-srd/classes/Shaman#^shaman-spells|shaman]] can prepare. 
 | [[rangoric-srd/spells/Animate Plants\|Animate Plants]]:                             | One or more plants animate and fight for you.                                                       |
 | [[rangoric-srd/spells/Cloak of Dreams\|Cloak of Dreams]] (M):                       | Causes living creatures within 5 ft. to fall asleep.                                                |
 | [[rangoric-srd/spells/Control Weather\|Control Weather]]:                           | Changes weather in local area.                                                                      |
-| [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]:                               | Swarms of centipedes attack at your command.                                                        |
+| [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]:                               | Four insect swarms attack at your command.                                                          |
 | [[rangoric-srd/spells/Cure Serious Wounds, Mass\|Cure Serious Wounds, Mass]]:       | Cures 3d8 damage +1/level for many creatures.                                                       |
 | [[rangoric-srd/spells/Fairy Ring Retreat\|Fairy Ring Retreat]]:                     | Toadstool circle leads to an extradimensional meadow.                                               |
 | [[rangoric-srd/spells/Harm\|Harm]]:                                                 | Deals 10 points/level damage to target.                                                             |

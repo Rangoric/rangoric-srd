@@ -219,6 +219,7 @@ The spells a [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-spells|sp
 | [[rangoric-srd/spells/Crushing Despair\|Crushing Despair]]:                           | Subjects take –2 on attack rolls, damage rolls, defenses, and checks.                                                   |
 | [[rangoric-srd/spells/Cure Critical Wounds\|Cure Critical Wounds]]:                   | Cures 4d8 damage +1/level (max +20).                                                                                    |
 | [[rangoric-srd/spells/Death Ward\|Death Ward]]:                                       | Grants immunity to death spells and negative energy effects.                                                            |
+| [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]]:               | +4 on defenses against death effects; immunity to negative energy effects.                                              |
 | [[rangoric-srd/spells/Debilitating Portent\|Debilitating Portent]]:                   | Inflicts an ill fate on a creature, halving its damage when it attacks or casts a spell                                 |
 | [[rangoric-srd/spells/Detect Scrying\|Detect Scrying]]:                               | Alerts you of magical eavesdropping.                                                                                    |
 | [[rangoric-srd/spells/Dimension Door\|Dimension Door]]:                               | Teleports you short distance.                                                                                           |

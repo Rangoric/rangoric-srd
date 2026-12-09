@@ -30,6 +30,6 @@ You see the perfection of nature in the spindly limbs and strange forms of all v
 | 4th   | [[rangoric-srd/spells/Vermin Shape II\|Vermin Shape II]] (M)                                     | As vermin shape, but Tiny or Large.                               |
 | 5th   | [[rangoric-srd/spells/Insect Plague\|Insect Plague]]                                             | Locust swarms attack creatures.                                   |
 | 6th   | [[rangoric-srd/spells/Swarm Skin\|Swarm Skin]] (M)                                               | Turns your body into a swarm of vermin.                           |
-| 7th   | [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]                                             | Swarms of centipedes attack at your command.                      |
+| 7th   | [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]                                             | Four insect swarms attack at your command.                        |
 | 8th   | Verminous Transformation                                                                         | Partially transform into a swarm.                                 |
 | 9th   | [[rangoric-srd/spells/Summon Nature’s Ally IX\|Summon Nature’s Ally IX]] (1d3 purple worms only) | Calls creature to fight.                                          |

@@ -183,17 +183,17 @@ Granted Power: The character may use a death touch once per day. The death touch
 
 ###### Repose Domain Spells
 
-| Spell Name                                                         | Brief Description                                             |
-| ------------------------------------------------------------------ | ------------------------------------------------------------- |
-| 1 [[rangoric-srd/spells/Deathwatch\|Deathwatch]]                   | Reveals how near death subjects within 30 ft. are.            |
-| 2 [[rangoric-srd/spells/Gentle Repose\|Gentle Repose]]             | Preserves one corpse.                                         |
-| 3 [[rangoric-srd/spells/Speak with Dead\|Speak with Dead]]         | Corpse answers one question/two levels.                       |
-| 4 [[rangoric-srd/spells/Death Ward\|Death Ward]]                   | Grants immunity to death spells and negative energy effects.  |
-| 5 [[rangoric-srd/spells/Slay Living\|Slay Living]]                 | Touch attack kills subject.                                   |
-| 6 [[rangoric-srd/divine/Divine Spells (new)\|Undeath to Death]]    | Slays 1d4 HD of undead creatures per caster level (max 20d4). |
-| 7 [[rangoric-srd/spells/Destruction\|Destruction]]                 | Kills subject and destroys remains.                           |
-| 8 [[rangoric-srd/spells/Surelife\|Surelife]]                       | Protects caster from specified natural death.                 |
-| 9 [[rangoric-srd/spells/Wail of the Banshee\|Wail of the Banshee]] | Kills one creature/level.                                     |
+| Spell Name                                                                                                                 | Brief Description                                             |
+| -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| 1 [[rangoric-srd/spells/Deathwatch\|Deathwatch]]                                                                           | Reveals how near death subjects within 30 ft. are.            |
+| 2 [[rangoric-srd/spells/Gentle Repose\|Gentle Repose]]                                                                     | Preserves one corpse.                                         |
+| 3 [[rangoric-srd/spells/Speak with Dead\|Speak with Dead]]                                                                 | Corpse answers one question/two levels.                       |
+| 4 [[rangoric-srd/spells/Death Ward\|Death Ward]] or [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]] | Grants immunity to death spells and negative energy effects.  |
+| 5 [[rangoric-srd/spells/Slay Living\|Slay Living]]                                                                         | Touch attack kills subject.                                   |
+| 6 [[rangoric-srd/divine/Divine Spells (new)\|Undeath to Death]]                                                            | Slays 1d4 HD of undead creatures per caster level (max 20d4). |
+| 7 [[rangoric-srd/spells/Destruction\|Destruction]]                                                                         | Kills subject and destroys remains.                           |
+| 8 [[rangoric-srd/spells/Surelife\|Surelife]]                                                                               | Protects caster from specified natural death.                 |
+| 9 [[rangoric-srd/spells/Wail of the Banshee\|Wail of the Banshee]]                                                         | Kills one creature/level.                                     |
 
 ##### Rune Domain
 
@@ -228,7 +228,7 @@ Use this ability a total number of times per day equal to 3 + Charisma modifier.
 | 4 [[rangoric-srd/spells/Poison\|Poison]]                          | Touch deals 1d10 Con damage, repeats in 1 min.                                                                                                                                         |
 | 5 [[rangoric-srd/spells/Animal Growth\|Animal Growth†]]           | One animal/two levels doubles in size.                                                                                                                                                 |
 | 6 [[rangoric-srd/spells/Eyebite\|Eyebite]]                        | Target becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked\|panicked]], [[rangoric-srd/rules/Special Abilities and Conditions#^sickened\|sickened]], and comatose. |
-| 7 [[rangoric-srd/spells/Creeping Doom\|Creeping Doom*]]           | Swarms of centipedes attack at your command.                                                                                                                                           |
+| 7 [[rangoric-srd/spells/Creeping Doom\|Creeping Doom*]]           | Four insect swarms attack at your command.                                                                                                                                             |
 | 8 [[rangoric-srd/spells/Animal Shapes\|Animal Shapes†]]           | One ally/level polymorphs into chosen animal.                                                                                                                                          |
 | 9 [[rangoric-srd/spells/Shapechange\|Shapechange]]                | Transforms you into certain creatures, and lets you change forms once per round.                                                                                                       |
 

@@ -610,6 +610,7 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | [[rangoric-srd/spells/Conditional Curse\|Conditional Curse]]:                 | Bestow a curse that is difficult to remove without fulfilling the condition. |
 | [[rangoric-srd/spells/Death Ward\|Death Ward]]:                               | Grants immunity to death spells and negative energy effects.                 |
+| [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]]:       | +4 on defenses against death effects; immunity to negative energy effects.   |
 | [[rangoric-srd/spells/False Life, Greater\|False Life, Greater]] (M):         | Gain 2d10 temporary hp + 1/level.                                            |
 | [[rangoric-srd/spells/Fear\|Fear]]:                                           | Subjects within cone flee for 1 round/level.                                 |
 | [[rangoric-srd/spells/Inflict Critical Wounds\|Inflict Critical Wounds]]:     | Touch attack, 4d8 damage +1/level (max +20).                                 |

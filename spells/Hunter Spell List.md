@@ -500,6 +500,7 @@ The spells a [[rangoric-srd/classes/Hunter#^hunter-spells|hunter]] can learn: th
 | [[rangoric-srd/spells/Control Winds\|Control Winds]]:                     | Change wind direction and speed.                                                                                       |
 | [[rangoric-srd/spells/Cure Critical Wounds\|Cure Critical Wounds]]:       | Cures 4d8 damage +1/level (max +20).                                                                                   |
 | [[rangoric-srd/spells/Death Ward\|Death Ward]]:                           | Grants immunity to all death spells and negative energy effects.                                                       |
+| [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]]:   | +4 on defenses against death effects; immunity to negative energy effects.                                             |
 | [[rangoric-srd/spells/Fey Form II\|Fey Form II]] (M):                     | assume the form of a Tiny or Large fey creature                                                                        |
 | [[rangoric-srd/spells/Fire Snake\|Fire Snake]] (M):                       | Creates a serpentine path of fire 5 ft. long/level that deals 1d6 fire damage/level.                                   |
 | [[rangoric-srd/spells/Gaze Trigger\|Gaze Trigger]]:                       | Casts a spell readied within a magic mirror.                                                                           |

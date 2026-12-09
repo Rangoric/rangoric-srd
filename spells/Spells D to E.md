@@ -35,6 +35,7 @@ pi-review: scanned 2026-10-15
 - [[rangoric-srd/spells/Death from Below|Death from Below]]
 - [[rangoric-srd/spells/Death Knell|Death Knell]]
 - [[rangoric-srd/spells/Death Ward|Death Ward]]
+- [[rangoric-srd/spells/Death Ward (Alternate)|Death Ward (Alternate)]]
 - [[rangoric-srd/spells/Deathless|Deathless]]
 - [[rangoric-srd/spells/Deathwatch|Deathwatch]]
 - [[rangoric-srd/spells/Debilitating Portent|Debilitating Portent]]
