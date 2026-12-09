@@ -20,7 +20,7 @@ _Necromancy \[Evil\]_
 
 - **Level**: Clr 8, Death 8, Sha 8, Sor/Wiz 8
 
-This spell functions like [[rangoric-srd/spells/Create Undead|create undead]], except that you can create more powerful and intelligent sorts of undead: shadows, wraiths, spectres, and devourers. The type or types of undead you can create is based on your caster level, as shown on the table below.
+This spell functions like [[rangoric-srd/spells/Create Undead|create undead]], except that you can create more powerful and intelligent sorts of undead: shadows, wraiths, spectres, and devourers. The type or types of undead created is based on caster level, as shown below.
 
 | Caster Level   | Undead Created                                   |
 | -------------- | ------------------------------------------------ |
