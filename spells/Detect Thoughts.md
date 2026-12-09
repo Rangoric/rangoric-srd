@@ -52,7 +52,7 @@ _1st Round_: Presence or absence of thoughts (from conscious creatures with Inte
 
 _2nd Round_: Number of thinking minds and the Intelligence score of each. If the highest Intelligence is 26 or higher (and at least 10 points higher than your own Intelligence score), you are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round and the spell ends. This spell does not let you determine the location of the thinking minds if you can’t see the creatures whose thoughts you are detecting.
 
-_3rd Round_: Surface thoughts of any mind in the area. If the spell misses a target’s Will, you can’t read its thoughts, and you must cast detect thoughts again to have another chance. Creatures of animal intelligence (Int 1 or 2) have simple, instinctual thoughts that you can pick up.
+_3rd Round_: Surface thoughts of any mind in the area. If the spell misses a target’s Will, you can’t read its thoughts, and you must cast detect thoughts again to have another chance. Creatures of animal intelligence (Int 1 or 2) have simple, instinctual thoughts.
 
 Each round, you can turn to detect thoughts in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 

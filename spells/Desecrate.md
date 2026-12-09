@@ -37,9 +37,9 @@ _Evocation \[Evil\]_
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-This spell imbues an area with negative energy. Channel energy used to [[rangoric-srd/feats/Turn Undead|turn undead]] within this area takes a –3 profane penalty on its attack, and every undead creature entering a desecrated area gains a +1 profane bonus on attack rolls, damage rolls, and defenses. An undead creature created within or summoned into such an area gains +1 hit points per HD.
+This spell imbues an area with negative energy. Negative [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channeled energy]] within this area gains a +3 profane bonus on its attack. Every undead creature entering a desecrated area gains a +1 profane bonus on all attack rolls, damage rolls, and defenses. An undead creature created within or summoned into such an area gains +1 hit points per HD.
 
-If the desecrated area contains an altar, shrine, or other permanent fixture dedicated to your deity or aligned higher power, the modifiers given above are doubled (–6 profane penalty on attacks to turn undead, +2 profane bonus and +2 hit points per HD for undead in the area).
+If the desecrated area contains an altar, shrine, or other permanent fixture dedicated to your deity or aligned higher power, the modifiers given above are doubled (+6 profane bonus on attacks of negative channeled energy, +2 profane bonus and +2 hit points per HD for undead created in the area).
 
 Furthermore, anyone who casts animate dead within this area may create as many as double the normal amount of undead (that is, 4 HD per caster level rather than 2 HD per caster level).
 

@@ -40,11 +40,10 @@ _Divination_
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-
-Target or Area: One creature, one object, or a 5-ft. cube  
-Duration: Instantaneous  
-Defense: None  
-Spell Resistance: No
+- **Target or Area**: One creature, one object, or a 5-ft. cube
+- **Duration**: Instantaneous
+- **Defense**: None
+- **Spell Resistance**: No
 
 You determine whether a creature, object, or area has been poisoned or is poisonous. You can determine the exact type of poison with a DC 20 Wisdom check. A character with the [[rangoric-srd/skills/Alchemy|Alchemy]] skill may try a DC 20 Alchemy check if the Wisdom check fails, or may try the Alchemy check prior to the Wisdom check.
 
