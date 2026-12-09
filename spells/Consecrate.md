@@ -35,7 +35,7 @@ _Evocation \[Good\]_
 - **Defense**: None
 - **Spell Resistance**: No
 
-This spell blesses an area with positive energy. Channel energy used to [[rangoric-srd/feats/Turn Undead|turn undead]] within this area gains a +3 sacred bonus on its attack. Every undead creature entering a consecrated area suffers minor disruption, suffering a –1 penalty on attack rolls, damage rolls, and defenses. Undead cannot be created within or summoned into a consecrated area. If the consecrated area contains an altar, shrine, or other permanent fixture dedicated to your deity, pantheon, or aligned higher power, the modifiers given above are doubled (+6 sacred bonus on attacks to turn undead, –2 penalties for undead in the area).
+This spell blesses an area with positive energy. Positive [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channeled energy]] within this area gains a +3 sacred bonus on its attack. Every undead creature entering a consecrated area suffers minor disruption, suffering a –1 penalty on attack rolls, damage rolls, and defenses. Undead cannot be created within or summoned into a consecrated area. If the consecrated area contains an altar, shrine, or other permanent fixture dedicated to your deity, pantheon, or aligned higher power, the modifiers given above are doubled (+6 sacred bonus on attacks of positive channeled energy, –2 penalties for undead in the area).
 
 You cannot consecrate an area with a similar fixture of a deity other than your own patron. Instead, the consecrate spell curses the area, cutting off its connection with the associated deity or power. This secondary function, if used, does not also grant the bonuses and penalties relating to undead, as given above.
 
