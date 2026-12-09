@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Paladin"]
-race: "Half-Orc"
+ancestry: "Half-Orc"
 replaces:
   - "smite evil (1st)"
   - "detect evil (1st)"
@@ -17,7 +17,7 @@ pi-review: 2026-11-17
 
 # Redeemer
 
-_A [[rangoric-srd/classes/Paladin#^paladin-archetypes|paladin]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Half-Orc|half-orcs]]._
+_A [[rangoric-srd/classes/Paladin#^paladin-archetypes|paladin]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Half-Orc|half-orcs]]._
 
 As most half-orcs are outcasts, a half-orc paladin recognizes that often those who are monstrous are not necessarily evil and that sometimes even those who are evil became that way because of circumstances and misfortune. Some half-orc paladins take up these misunderstood creatures as their cause, standing up for the monstrous creatures and, when possible, leading them to the light. These paladins are called redeemers. A redeemer has the following class features.
 

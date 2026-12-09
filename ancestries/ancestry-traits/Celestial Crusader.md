@@ -1,0 +1,16 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Aasimar|Aasimar]]"
+replaces: "celestial resistance and skilled"
+race-points: 7
+status: draft
+pi-review: 2026-11-10
+tags: [racial-trait/offense, racial-trait/standard]
+---
+
+# Celestial Crusader
+
+**Race**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: celestial resistance and skilled.
+
+Some aasimars follow their destiny to war against the powers of ultimate evil. These individuals gain a +1 insight bonus on attack rolls and to AC against evil outsiders and a +2 racial bonus on checks to identify evil outsiders or items or effects created by evil outsiders; they can make these checks untrained.

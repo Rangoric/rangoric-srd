@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Rogue"]
-race: "Gillman"
+ancestry: "Gillman"
 replaces:
   - "class skills"
   - "skill points"
@@ -16,7 +16,7 @@ pi-review: 2026-11-24
 
 # Eldritch Raider
 
-_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Gillman|gillmen]]._
+_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Gillman|gillmen]]._
 
 An eldritch raider is a rogue who seeks to unravel the mysteries of the destruction of the gillmen's homeland. They explore old ruins that date back to the days of the old human empire and track down relics and lore from its glory days. An eldritch raider has the following class features.
 

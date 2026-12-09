@@ -73,7 +73,7 @@ Most halflings encountered outside their home are warriors; the information in t
 
 Halflings prefer to fight defensively, usually hiding and launching ranged attacks as the foe approaches. Their tactics are very much like those of elves but place more emphasis on cover and concealment and less on mobility.
 
-**Halfling Traits (Ex)**: Halflings have the racial traits of the [[rangoric-srd/races/Halfling|halfling]] race.
+**Halfling Traits (Ex)**: Halflings have the racial traits of the [[rangoric-srd/ancestries/Halfling|halfling]] race.
 
 The halfling warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
@@ -85,7 +85,7 @@ The information above is for the lightfoot halfling, the most common halfling va
 
 Tallfellows are somewhat rare among halfling folk. Tallfellows are 4 feet tall or more and weigh between 30 and 35 pounds. They generally speak Elven in addition to Common and Halfling.
 
-Tallfellows are a [[rangoric-srd/races/Halfling#Subtypes|subtype of the halfling race]], which has their traits.
+Tallfellows are a [[rangoric-srd/ancestries/Halfling#Subtypes|subtype of the halfling race]], which has their traits.
 
 #### Deep Halfling
 
@@ -93,7 +93,7 @@ These halflings are shorter and stockier than the more common lightfeet.
 
 Deep halflings are about 2-1/2 tall and weigh between 30 and 35 pounds. Deep halflings speak Dwarven fluently.
 
-Deep halflings are a [[rangoric-srd/races/Halfling#Subtypes|subtype of the halfling race]], which has their traits.
+Deep halflings are a [[rangoric-srd/ancestries/Halfling#Subtypes|subtype of the halfling race]], which has their traits.
 
 ### NPCs
 

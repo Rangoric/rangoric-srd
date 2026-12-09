@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: [[rangoric-srd/equipment/weapons/Battleaxe|Battleaxe]] +5 melee (1d8+1/×3)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Battleaxe|Battleaxe]] +5 melee (1d8+1/×3)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/class-options/arcane-schools/Evocation School|intense spells]] (+4 damage)
-- **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (bat), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire (108 points)
+- **Special Attacks**: [[rangoric-srd/ancestries/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/class-options/arcane-schools/Evocation School|intense spells]] (+4 damage)
+- **Special Qualities**: [[rangoric-srd/ancestries/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (bat), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire (108 points)
 - **Defenses**: Fort 18, Ref 12, Will 19 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 12, Dex 8, Con 20, Int 18, Wis 16, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Alchemy|Alchemy]] +12, [[rangoric-srd/skills/Appraise|Appraise]] +16 (+18 to assess nonmagical metals or gemstones), [[rangoric-srd/skills/Arcana|Arcana]] +16, [[rangoric-srd/skills/Athletics|Athletics]] +4, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +16, [[rangoric-srd/skills/Engineering|Engineering]] +12, [[rangoric-srd/skills/Investigation|Investigation]] +4 (+6 to notice unusual stonework), [[rangoric-srd/skills/Mysticism|Mysticism]] +16, [[rangoric-srd/skills/Perception|Perception]] +12, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +4

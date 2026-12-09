@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Witch"]
-race: "Changeling"
+ancestry: "Changeling"
 replaces:
   - "class skills"
   - "patron spells (2nd–18th)"
@@ -17,7 +17,7 @@ pi-review: 2026-11-15
 
 # Dreamweaver
 
-_A [[rangoric-srd/classes/Witch#^witch-archetypes|witch]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Changeling|changelings]]._
+_A [[rangoric-srd/classes/Witch#^witch-archetypes|witch]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Changeling|changelings]]._
 
 A changeling dreamweaver draws upon her hag heritage to ply the dream realms in order to touch mortal minds and souls, for good or ill. A dreamweaver witch has the following class features.
 

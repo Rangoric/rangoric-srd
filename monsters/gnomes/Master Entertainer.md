@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +7 melee (1d3–2/19–20) or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10 ranged (1d3–2/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +7/+2 melee (1d3–2/19–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10/+5 ranged (1d3–2/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]]
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
+- **Special Attacks**: [[rangoric-srd/ancestries/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]]
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
 - **Defenses**: Fort 13, Ref 16, Will 17 (+2 vs. illusions)
 - **Abilities**: Str 7, Dex 12, Con 10, Int 12, Wis 10, Cha 16
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Athletics|Athletics]] –2 (–6 jumping), [[rangoric-srd/skills/Background|Background]] (painting) +14, [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Emulation|Emulation]] +16, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +9, [[rangoric-srd/skills/Imitation|Imitation]] +9, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Performance|Performance]] (comedy) +19, [[rangoric-srd/skills/Performance|Performance]] (dance) +17, [[rangoric-srd/skills/Performance|Performance]] (wind instruments) +14, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +14, [[rangoric-srd/skills/Society|Society]] +9

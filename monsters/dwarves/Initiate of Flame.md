@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: [[rangoric-srd/equipment/weapons/Spear|Spear]] +2 melee (1d8+3/×3) or [[rangoric-srd/equipment/weapons/Sling|sling]] +0 ranged (1d4+2)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Spear|Spear]] +2 melee (1d8+3/×3); or [[rangoric-srd/equipment/weapons/Sling|sling]] +0 ranged (1d4+2)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (1/day)
-- **Special Qualities**: [[rangoric-srd/races/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Fire Domain|Fire domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] –1
+- **Special Attacks**: [[rangoric-srd/ancestries/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/class-options/domains/Fire Domain|command fire creatures, turn water creatures]] (1/day)
+- **Special Qualities**: [[rangoric-srd/ancestries/Dwarf#^defensive-training|Defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] ([[rangoric-srd/class-options/domains/Fire Domain|Fire domain]]), [[rangoric-srd/classes/Druid#^druid-nature-sense|nature sense]], [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] –1
 - **Defenses**: Fort 15, Ref 10, Will 14 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 15, Dex 10, Con 16, Int 12, Wis 15, Cha 6
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +4, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8, [[rangoric-srd/skills/Investigation|Investigation]] +1 (+3 to notice unusual stonework), [[rangoric-srd/skills/Nature|Nature]] +3, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Society|Society]] +5

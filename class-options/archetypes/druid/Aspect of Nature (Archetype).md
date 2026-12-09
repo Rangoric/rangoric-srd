@@ -24,7 +24,7 @@ Some aspects, as noted in their descriptions, have a minimum druid level as a pr
 
 A druid may take on one aspect per day for every daily use of wild shape she is entitled to. For instance, a 4th-level druid could normally use wild shape once per day, so she could assume an aspect once per day. A 10th-level druid could take on four aspects per day and can choose to take on two aspects simultaneously (which would use up two of the druid's daily uses).
 
-Unless otherwise noted in an aspect's description, a druid who assumes an aspect of nature retains her own type and subtype(s), keeps her extraordinary, supernatural, or spell-like abilities, and retains her ability to communicate and cast spells. She is considered proficient with any natural attacks granted by the aspect. These aspects aren't the fey [[rangoric-srd/races/aspects-of-nature/Aspects of Nature|Aspects of Nature]]; a feat or spell that grants an Aspect of Nature doesn't grant them. This ability replaces wild shape.
+Unless otherwise noted in an aspect's description, a druid who assumes an aspect of nature retains her own type and subtype(s), keeps her extraordinary, supernatural, or spell-like abilities, and retains her ability to communicate and cast spells. She is considered proficient with any natural attacks granted by the aspect. These aspects aren't the fey [[rangoric-srd/ancestries/aspects-of-nature/Aspects of Nature|Aspects of Nature]]; a feat or spell that grants an Aspect of Nature doesn't grant them. This ability replaces wild shape.
 
 ## Aspects
 

@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Tiefling"
+class: ["Witch"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Tiefling Witch
+
+_A [[rangoric-srd/ancestries/Tiefling|tiefling]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Witch#^witch-class-bonuses|witch]] level._
+
+The witch's [[rangoric-srd/classes/Witch#^witch-familiar|familiar]] gains [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance]] 1 against cold, electricity, or fire. For each witch level after the first, increase the familiar's resistance to one of these energy types by 1 (maximum 5 for any one type). If the witch ever replaces her familiar, the new familiar has these resistances.

@@ -60,7 +60,7 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A goblin stickylord is a [[rangoric-srd/monsters/goblins/Goblin|goblin]] with 7 levels of [[rangoric-srd/classes/Alchemist|alchemist]]. Its fire resistance is the [[rangoric-srd/races/class-bonuses/Goblin Alchemist (Class Bonus)|goblin alchemist class bonus]]’s, which doesn’t stack with Flame Heart’s and is the higher. Even crazier than normal goblins, goblin stickylords love to glue victims in place before igniting them.
+A goblin stickylord is a [[rangoric-srd/monsters/goblins/Goblin|goblin]] with 7 levels of [[rangoric-srd/classes/Alchemist|alchemist]]. Its fire resistance is the [[rangoric-srd/ancestries/class-bonuses/Goblin Alchemist (Class Bonus)|goblin alchemist class bonus]]’s, which doesn’t stack with Flame Heart’s and is the higher. Even crazier than normal goblins, goblin stickylords love to glue victims in place before igniting them.
 
 Goblin stickylords are a decidedly bizarre breed of goblin [[rangoric-srd/classes/Alchemist|alchemists]]. Unlike normal goblin alchemists, who focus on spreading around as much fire and flame as possible, stickylords have learned the value of locking enemies in place and _then_ burning them.
 

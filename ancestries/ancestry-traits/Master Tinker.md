@@ -1,0 +1,16 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
+replaces: "defensive training and hatred"
+race-points: 2
+status: draft
+pi-review: 2026-11-08
+tags: [racial-trait/feat-skill, racial-trait/standard]
+---
+
+# Master Tinker
+
+**Race**: [[rangoric-srd/ancestries/Gnome|Gnome]]. **Replaces**: defensive training and hatred.
+
+Gnomes experiment with all manner of mechanical devices. Gnomes with this racial trait gain a +1 bonus on [[rangoric-srd/skills/Engineering|Engineering]] checks, and on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks to open locks. They are treated as proficient with any weapon they have personally crafted.

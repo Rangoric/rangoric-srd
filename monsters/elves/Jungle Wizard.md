@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Longsword|longsword]] +3 melee (1d8/19–20); or [[rangoric-srd/equipment/weapons/Shortbow|shortbow]] +5 ranged (1d6/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (monkey), [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/class-options/arcane-schools/Transmutation School|physical enhancement]] +2, [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (monkey), [[rangoric-srd/ancestries/Elf|elven magic]], [[rangoric-srd/class-options/arcane-schools/Transmutation School|physical enhancement]] +2, [[rangoric-srd/ancestries/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 12, Ref 16, Will 15 (+2 vs. enchantments)
 - **Abilities**: Str 10, Dex 16, Con 13, Int 18, Wis 12, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Arcana|Arcana]] +12, [[rangoric-srd/skills/Athletics|Athletics]] +3, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Mysticism|Mysticism]] +12, [[rangoric-srd/skills/Nature|Nature]] +11, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Society|Society]] +10

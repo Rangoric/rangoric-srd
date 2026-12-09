@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: Miner's pick –2 melee (1d6+1) or [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +2 melee (1d8+1)
 - **Full Attack**: Miner's pick –2 melee (1d6+1); or [[rangoric-srd/equipment/weapons/Heavy Mace|heavy mace]] +2 melee (1d8+1)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
+- **Special Attacks**: [[rangoric-srd/ancestries/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
 - **Defenses**: Fort 13, Ref 10, Will 12 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 13, Dex 8, Con 14, Int 9, Wis 13, Cha 8
 - **Skills**: [[rangoric-srd/skills/Appraise|Appraise]] +5 (+7 to assess nonmagical metals or gemstones), [[rangoric-srd/skills/Athletics|Athletics]] +5, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +0, [[rangoric-srd/skills/Investigation|Investigation]] –1 (+1 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Background|Background]] (miner) +10

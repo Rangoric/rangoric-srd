@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Lance|lance]] +4 melee (1d6/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Cavalier#^cavalier-challenge|Challenge]] (+2, +1, 1/day)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Kobold|crafty]], [[rangoric-srd/classes/Cavalier#^cavalier-mount|mount]] (cave salamander or [[rangoric-srd/monsters/Slurk|slurk]]), [[rangoric-srd/class-options/orders/Order of the Lion|order of the lion]] ([[rangoric-srd/class-options/orders/Order of the Lion|lion’s call]]), [[rangoric-srd/classes/Cavalier#^cavalier-tactician|tactician]] (1/day, 4 rounds, standard action), [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Kobold|crafty]], [[rangoric-srd/classes/Cavalier#^cavalier-mount|mount]] (cave salamander or [[rangoric-srd/monsters/Slurk|slurk]]), [[rangoric-srd/class-options/orders/Order of the Lion|order of the lion]] ([[rangoric-srd/class-options/orders/Order of the Lion|lion’s call]]), [[rangoric-srd/classes/Cavalier#^cavalier-tactician|tactician]] (1/day, 4 rounds, standard action), [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 13, Ref 13, Will 10
 - **Abilities**: Str 11, Dex 16, Con 10, Int 8, Wis 10, Cha 13
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +9, [[rangoric-srd/skills/Background|Background]] (trapmaking) +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Background|Background]] (miner) +4
@@ -60,6 +60,6 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A kobold monster wrangler is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 2 levels of [[rangoric-srd/classes/Cavalier|cavalier]], one of the kobold riders. It has the [[rangoric-srd/races/class-bonuses/Kobold Cavalier (Class Bonus)|kobold cavalier class bonus]]: its mount’s speed is 10 feet higher when it charges or withdraws. The boldest kobolds enjoy riding bizarre beasts into battle.
+A kobold monster wrangler is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 2 levels of [[rangoric-srd/classes/Cavalier|cavalier]], one of the kobold riders. It has the [[rangoric-srd/ancestries/class-bonuses/Kobold Cavalier (Class Bonus)|kobold cavalier class bonus]]: its mount’s speed is 10 feet higher when it charges or withdraws. The boldest kobolds enjoy riding bizarre beasts into battle.
 
 A kobold monster wrangler speaks Common and Draconic.

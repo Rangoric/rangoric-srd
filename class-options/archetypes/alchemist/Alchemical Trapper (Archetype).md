@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Alchemist"]
-race: "Kobold"
+ancestry: "Kobold"
 replaces:
   - "discovery (2nd)"
   - "discovery (4th)"
@@ -14,7 +14,7 @@ pi-review: 2026-11-16
 
 # Alchemical Trapper
 
-_An [[rangoric-srd/classes/Alchemist#^alchemist-archetypes|alchemist]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Kobold|kobolds]]._
+_An [[rangoric-srd/classes/Alchemist#^alchemist-archetypes|alchemist]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Kobold|kobolds]]._
 
 Because kobolds rely on traps to soften up enemies, kobold alchemists learn to turn bombs into traps. When such alchemists are preparing defenses against larger creatures that might enter their tunnels and attempt to exterminate them, their skills mean the difference between life and death.
 

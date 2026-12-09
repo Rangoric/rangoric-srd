@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Monk"]
-race: "Hobgoblin"
+ancestry: "Hobgoblin"
 replaces:
   - "AC bonus (1st–20th)"
   - "bonus feat (Dodge, Mobility, Spring Attack)"
@@ -21,7 +21,7 @@ pi-review: 2026-11-17
 
 # Ironskin Monk
 
-_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Hobgoblin|hobgoblins]]._
+_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Hobgoblin|hobgoblins]]._
 
 Through discipline and training, an ironskin monk hardens his body to withstand punishing blows. Though slow on his feet, his calloused hands and feet can shatter stone and stagger foes.
 

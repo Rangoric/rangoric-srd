@@ -1,0 +1,16 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Undine|Undine]]"
+replaces: "darkvision"
+race-points: 2
+status: draft
+pi-review: 2026-11-10
+tags: [racial-trait/senses, racial-trait/standard]
+---
+
+# Deepsight
+
+**Race**: [[rangoric-srd/ancestries/Undine|Undine]]. **Replaces**: darkvision.
+
+The eyes of some undines are especially adapted to the lightless depths of the oceans, but not to air-filled environments. An undine with this racial trait has [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 120 feet when underwater, but otherwise has no darkvision at all.

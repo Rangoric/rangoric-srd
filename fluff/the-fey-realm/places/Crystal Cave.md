@@ -11,7 +11,7 @@ tags: [fluff]
 
 All that has been forgotten, all that is known, and all that is yet to be learned rests within the incredible crystals of the Crystal Cave. Infinite wisdom waits to be unlocked from within the crystalline growths cared for by Liorah, the Crystal-keeper. The crystals of the cave are another of the curious manifestations of the magic of FaerieLand, capturing the fleeting essence of thought that drops from the Sands of Time. Learning only comes by entering the cave, quieting the mind, and meditating or sleeping inside and allowing the unconscious to find that which it needs to learn. Once the crystals have taught a student how to read their structures, they can be read as if they were books in some arcane language. Any divination spells cast within the cave work at twice their normal strength or effectiveness (or half the difficulty to discern information).
 
-Within the harder to find chambers of the cavern complex is a grotto of fragile crystalline stalagmites that imparts a visitor with the ability to perform an [[rangoric-srd/races/prestige-races/Prestige Races|enchantment of the flesh]]. Most visitors to this cave choose to take on a [[rangoric-srd/races/prestige-races/Focus of the Seersighted|Focus of the Seersighted]].
+Within the harder to find chambers of the cavern complex is a grotto of fragile crystalline stalagmites that imparts a visitor with the ability to perform an [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|enchantment of the flesh]]. Most visitors to this cave choose to take on a [[rangoric-srd/ancestries/prestige-ancestries/Focus of the Seersighted|Focus of the Seersighted]].
 
 **Distance:** Distant (DC 30) / Nearby (DC 25)
 

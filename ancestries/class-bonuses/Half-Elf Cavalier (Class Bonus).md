@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Half-Elf"
+class: ["Cavalier"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Half-Elf Cavalier
+
+_A [[rangoric-srd/ancestries/Half-Elf|half-elf]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Cavalier#^cavalier-class-bonuses|cavalier]] level._
+
+Add +1 foot to the cavalier's [[rangoric-srd/classes/Cavalier#^cavalier-mount|mount]]'s base speed. This option has no effect unless the cavalier has five cavalier levels (or another increment of 5); a speed of 54 feet is effectively a speed of 50 feet, for example. If the cavalier ever replaces his mount, the new companion gains this base speed bonus.

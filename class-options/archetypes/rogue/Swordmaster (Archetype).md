@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Rogue"]
-race: "Tengu"
+ancestry: "Tengu"
 replaces:
   - "class skills"
   - "danger sense (3rd–18th)"
@@ -14,7 +14,7 @@ pi-review: 2026-11-24
 
 # Swordmaster
 
-_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Tengu|tengus]]._
+_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Tengu|tengus]]._
 
 A swordmaster meditates to strengthen her spiritual connection to her blade. She strives to perfect her skills by mastering six deadly trances. A swordmaster has the following class features.
 

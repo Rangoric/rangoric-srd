@@ -11,9 +11,9 @@ tags: [racial]
 
 You possess draconic defenses and a draconic breath weapon.
 
-**Prerequisites**: [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]], [[rangoric-srd/races/Kobold|kobold]].
+**Prerequisites**: [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]], [[rangoric-srd/ancestries/Kobold|kobold]].
 
-**Benefit**: You gain a +2 bonus against sleep and paralysis effects. You gain a [[rangoric-srd/rules/Special Abilities and Conditions#Breath Weapon|breath weapon]] that is determined by your scale coloration by either the [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]] feat or the [[rangoric-srd/races/racial-traits/Dragon-Scaled|dragon-scaled]] racial trait. Using a breath weapon is a standard action that does not provoke attacks of opportunity. You can use your breath weapon once per day. Your breath weapon attacks the Reflex of creatures within its area, its attack bonus your character level + your Constitution modifier; on a miss, they take only half damage.
+**Benefit**: You gain a +2 bonus against sleep and paralysis effects. You gain a [[rangoric-srd/rules/Special Abilities and Conditions#Breath Weapon|breath weapon]] that is determined by your scale coloration by either the [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]] feat or the [[rangoric-srd/ancestries/ancestry-traits/Dragon-Scaled|dragon-scaled]] racial trait. Using a breath weapon is a standard action that does not provoke attacks of opportunity. You can use your breath weapon once per day. Your breath weapon attacks the Reflex of creatures within its area, its attack bonus your character level + your Constitution modifier; on a miss, they take only half damage.
 
 - **Black (Su)**: You breathe a 30-foot line of acid that deals 2d6 points of acid damage.
 - **Blue (Su)**: You breathe a 30-foot line of electricity that deals 2d6 points of electricity damage.

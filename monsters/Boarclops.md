@@ -87,7 +87,7 @@ Most boarclops leaders are [[rangoric-srd/classes/Barbarian|barbarians]]. Boarcl
 Boarclops characters possess the following racial traits.
 
 - +12 Strength, +4 Constitution, –2 Dexterity, –2 Intelligence, –4 Charisma.
-- [[rangoric-srd/races/PC Races#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
+- [[rangoric-srd/ancestries/PC Ancestries#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
 - Space/Reach: 10 feet/10 feet.
 - A boarclops's base land speed is 40 feet.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
@@ -100,7 +100,7 @@ Boarclops characters possess the following racial traits.
 - Special Attacks (see above): Powerful charge.
 - Special Qualities (see above): Bloodlust, poor depth perception, and [[rangoric-srd/monsters/abilities/Scent|scent]].
 - Automatic Languages: [[rangoric-srd/languages/Giant|Giant]]. Bonus Languages: Dover, [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Orc|Orc]], Gnoll, [[rangoric-srd/languages/Goblin|Goblin]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]).
+- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

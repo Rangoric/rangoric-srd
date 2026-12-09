@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Rapier|Rapier]] +2 melee (1d6/18–20); or [[rangoric-srd/equipment/weapons/Shortbow|shortbow]] +2 ranged (1d6/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Bard#^bardic-music|Bardic performance]] 7 rounds/day (countersong, distraction, fascinate, inspire courage +1)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Bard|bardic knowledge]] +1, [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Bard|bardic knowledge]] +1, [[rangoric-srd/ancestries/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 11, Ref 14, Will 11 (+2 vs. enchantments)
 - **Abilities**: Str 10, Dex 14, Con 12, Int 13, Wis 8, Cha 17
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Emulation|Emulation]] +7, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Performance|Performance]] (wind instruments) +15, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +3, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +5

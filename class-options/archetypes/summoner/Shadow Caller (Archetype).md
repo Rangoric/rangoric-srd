@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Summoner"]
-race: "Fetchling"
+ancestry: "Fetchling"
 replaces:
   - "class skills"
   - "summon monster I (1st–19th)"
@@ -15,7 +15,7 @@ pi-review: 2026-11-16
 
 # Shadow Caller
 
-_A [[rangoric-srd/classes/Summoner#^summoner-archetypes|summoner]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Fetchling|fetchlings]]._
+_A [[rangoric-srd/classes/Summoner#^summoner-archetypes|summoner]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Fetchling|fetchlings]]._
 
 While most summoners can call any manner of creature from across the planes to serve them in combat, supplementing the skills of their eidolon with a diverse range of creatures, others eschew this broad utility and instead concentrate upon calling forth entities from the Plane of Shadows. A shadow caller has the following class features.
 

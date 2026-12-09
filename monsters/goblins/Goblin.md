@@ -99,7 +99,7 @@ Goblin lairs are usually simple caves with nesting areas made of skins and dead 
 
 Like cockroaches, once goblins gain a foothold on the fringes of society, they're extremely difficult to wipe out completely. Some communities deliberately look the other way when goblins infiltrate their refuse heaps, but a community that grows too complacent soon finds pets and even children in goblin cook pots.
 
-Goblins are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/races/Goblin|goblin]] race’s.
+Goblins are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/ancestries/Goblin|goblin]] race’s.
 
 A goblin stands 3 to 3-1/2 feet tall and weighs 40 to 45 pounds. Its eyes are usually dull and glazed, varying in color from red to yellow. A goblin’s skin color ranges from yellow through any shade of orange to a deep red; usually all members of a single tribe are about the same color. Goblins wear clothing of dark leather, tending toward drab, soiled-looking colors. Goblins speak Goblin; those with Intelligence scores of 12 or higher also speak Common.
 
@@ -111,4 +111,4 @@ Goblins have a poor grasp of strategy and are cowardly by nature, tending to fle
 
 ### Goblins as Characters
 
-Goblin characters use the [[rangoric-srd/races/Goblin|goblin]] race, which has their racial traits, alternate racial traits and subtypes.
+Goblin characters use the [[rangoric-srd/ancestries/Goblin|goblin]] race, which has their racial traits, alternate racial traits and subtypes.

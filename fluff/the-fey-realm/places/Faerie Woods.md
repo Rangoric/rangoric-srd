@@ -8,7 +8,7 @@ tags: [fluff]
 
 # Faerie Woods
 
-The Faerie Woods is one of the most commonly visited regions by mortal outsiders, and as such tends to accentuate the wonder they hold for this fantastic realm. The inhabitants of this region are mostly faeries, [[rangoric-srd/races/Sprite|sprites]], and common fey, though an occasional [[rangoric-srd/races/Feeorin|feeorin]] calls the Faerie Woods home. King Eberelgolan of the [[rangoric-srd/monsters/Treant|treants]] rules over this region, with his wife the Dryad Queen Verenestra. Within their forest, every creature has its place and all plants and animals are sacred. Wandering the region are the Tylwyth Teg, spirits of dead druids not pure enough for eternal rest with Nature, but too honorable or loyal to be cast aside to the dark gods.
+The Faerie Woods is one of the most commonly visited regions by mortal outsiders, and as such tends to accentuate the wonder they hold for this fantastic realm. The inhabitants of this region are mostly faeries, [[rangoric-srd/ancestries/Sprite|sprites]], and common fey, though an occasional [[rangoric-srd/ancestries/Feeorin|feeorin]] calls the Faerie Woods home. King Eberelgolan of the [[rangoric-srd/monsters/Treant|treants]] rules over this region, with his wife the Dryad Queen Verenestra. Within their forest, every creature has its place and all plants and animals are sacred. Wandering the region are the Tylwyth Teg, spirits of dead druids not pure enough for eternal rest with Nature, but too honorable or loyal to be cast aside to the dark gods.
 
 **Distance:** Distant (DC 15)
 
@@ -26,6 +26,6 @@ _Common:_ The Faerie Woods is home to an enormous population of [[rangoric-srd/m
 
 _Uncommon:_ Dryad oaks have a dual presence with their mortal world and the forest here in FaerieLand. Here in the Faerie Woods, dryads are able to leave their host tree for a number of days equal to their HD.
 
-_Rare:_ The largest concentration of [[rangoric-srd/monsters/High Fey Creature|high fey]], [[rangoric-srd/monsters/Fey-born Creature|fey-born]], and [[rangoric-srd/races/Half-Fey|half-fey]] creatures can be found in the Faerie Forest.
+_Rare:_ The largest concentration of [[rangoric-srd/monsters/High Fey Creature|high fey]], [[rangoric-srd/monsters/Fey-born Creature|fey-born]], and [[rangoric-srd/ancestries/Half-Fey|half-fey]] creatures can be found in the Faerie Forest.
 
 _Obscure:_ The Tylwyth Teg protect the Settling Grove, a secret collective grave of many sentient plants deep in the Faerie Woods; the Settling is really a kind of compost pile filled as much with decaying plants as with memories, emotions, and powers undreamt of by mere animal lifeforms.

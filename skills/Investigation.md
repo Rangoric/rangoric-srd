@@ -30,7 +30,7 @@ but it won’t let you find or follow a trail. See the [[rangoric-srd/feats/Trac
 
 **Action**: It takes a full action to search a 5-foot-by-5-foot area or a volume of goods 5 feet on a side.
 
-**Special**: Elves and half-elves are better at Investigation checks, and an elf can notice a secret door just by passing near it; see the [[rangoric-srd/races/Elf|elf]] and [[rangoric-srd/races/Half-Elf|half-elf]].
+**Special**: Elves and half-elves are better at Investigation checks, and an elf can notice a secret door just by passing near it; see the [[rangoric-srd/ancestries/Elf|elf]] and [[rangoric-srd/ancestries/Half-Elf|half-elf]].
 
 The spells explosive runes, fire trap, glyph of warding, symbol, and teleportation circle create magic traps that a character with trapfinding can find by making a successful Investigation check and then can attempt to disarm by using [[rangoric-srd/skills/Engineering|Engineering]]. Identifying the location of a snare spell has a DC of 23. Spike growth and spike stones create magic traps that can be found using Investigation, but against which Engineering checks do not succeed. See the individual spell descriptions for details.
 

@@ -9,7 +9,7 @@ tags: [fluff]
 
 **_“Master of the Winter”, “Biting Wind of the North”_**
 
-Old Man Winter’s strange coloration makes him look like a [[rangoric-srd/races/Feeorin|feeorin]] who has frozen to death; his skin is bluish tinged, his silver-white hair and mustacheless beard are laced with ice crystals, and his ice blue clothing shimmers with patches of frost.
+Old Man Winter’s strange coloration makes him look like a [[rangoric-srd/ancestries/Feeorin|feeorin]] who has frozen to death; his skin is bluish tinged, his silver-white hair and mustacheless beard are laced with ice crystals, and his ice blue clothing shimmers with patches of frost.
 
 Old Man Winter is old even by fey standards. He seldom comes down from his mountaintop Palace of Ice in the Land of Eternal Winter. When he does venture forth, it is usually to reinforce the presence of winter in FaerieLand and mortal lands.
 

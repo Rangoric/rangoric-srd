@@ -25,6 +25,6 @@ _Common:_ Gaining access to the city of Shadow is difficult.
 
 _Uncommon:_ The locations of working _doorways_ to Shadow change monthly.
 
-_Rare:_ [[rangoric-srd/races/Bogie|Bogie]] wizards constantly build and destroy _[[rangoric-srd/rules/Fey Roads and Doorways#Fey Roads|fey roads]]_ that connect to Shadow.
+_Rare:_ [[rangoric-srd/ancestries/Bogie|Bogie]] wizards constantly build and destroy _[[rangoric-srd/rules/Fey Roads and Doorways#Fey Roads|fey roads]]_ that connect to Shadow.
 
 _Obscure:_ There are a few existing maps detailing the locations of all _fey roads_ into, through, and out of Here, There and Between stored in vaults here.

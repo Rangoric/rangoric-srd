@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You are adept at moving fast and staying hidden.
 
-**Prerequisites**: [[rangoric-srd/skills/Stealth|Stealth]] 4 ranks, [[rangoric-srd/races/Kobold|kobold]].
+**Prerequisites**: [[rangoric-srd/skills/Stealth|Stealth]] 4 ranks, [[rangoric-srd/ancestries/Kobold|kobold]].
 
 **Benefit**: You take no penalty on Stealth checks when you move up to your full speed. You can use the run or charge action and remain hidden, taking a –10 penalty on the check to do so.
 

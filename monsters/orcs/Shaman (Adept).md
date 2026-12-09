@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Dagger|Dagger]] +0 melee (1d4–1/19–20); or [[rangoric-srd/equipment/weapons/Dart|dart]] +0 ranged (1d4–1)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Adept|summon familiar]] (weasel), [[rangoric-srd/races/Half-Orc|weapon familiarity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Adept|summon familiar]] (weasel), [[rangoric-srd/ancestries/Half-Orc|weapon familiarity]]
 - **Defenses**: Fort 11, Ref 11, Will 15
 - **Abilities**: Str 9, Dex 8, Con 12, Int 10, Wis 15, Cha 11
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Medicine|Medicine]] +9, [[rangoric-srd/skills/Theology|Theology]] +5

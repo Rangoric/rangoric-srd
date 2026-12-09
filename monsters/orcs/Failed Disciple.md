@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: Vicious unarmed strike +36/+31/+26/+21 melee (1d8+18 plus 2d6); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Ranseur|ranseur]] +29/+24/+19/+14 melee (2d4+11/×3); or +1 returning javelin +27 ranged (1d6+10)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: Stunning fist (5/day, +11 vs Fortitude), [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] (natural +4, thrown +3, heavy blades +2, close +1)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +5, [[rangoric-srd/races/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4, [[rangoric-srd/races/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/races/Half-Orc|weapon familiarity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +5, [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4, [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/ancestries/Half-Orc|weapon familiarity]]
 - **Defenses**: Fort 29, Ref 27, Will 26 (+5 vs. fear)
 - **Abilities**: Str 22, Dex 16, Con 14, Int 10, Wis 14, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] +6 (+15 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +24

@@ -11,7 +11,7 @@ tags: [racial]
 
 You share a strong mystic connection with one type of wilderness terrain.
 
-**Prerequisites**: [[rangoric-srd/races/Elf|Elf]].
+**Prerequisites**: [[rangoric-srd/ancestries/Elf|Elf]].
 
 **Benefit**: Select one type of terrain from the ranger’s [[rangoric-srd/classes/Ranger#^table-ranger-favored-terrains|favored terrain]] class feature (except urban). While you are in your selected terrain type, your [[rangoric-srd/combat/Injury and Death#Healing|natural healing]] rate (the amount of hit points and ability damage you heal from a full night’s rest) doubles.
 

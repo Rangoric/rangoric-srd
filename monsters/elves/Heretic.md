@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Spear|spear]] +7 melee (1d8+3/×3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Spear|spear]] +5 ranged (1d8+2/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Adept|summon familiar]] (monkey)
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Adept|summon familiar]] (monkey)
 - **Defenses**: Fort 14, Ref 13, Will 22 (+2 vs. enchantments)
 - **Abilities**: Str 15, Dex 10, Con 12, Int 10, Wis 16, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Performance|Performance]] (oratory) +11, [[rangoric-srd/skills/Persuasion|Persuasion]] +7, [[rangoric-srd/skills/Theology|Theology]] +14

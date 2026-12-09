@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Rapier|rapier]] +11 melee (1d4+2/18–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +10 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/races/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1, [[rangoric-srd/ancestries/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 14, Ref 15, Will 11 (+1 vs. fear)
 - **Abilities**: Str 10, Dex 18, Con 10, Int 13, Wis 10, Cha 8
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (trapmaking) +8, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +8, [[rangoric-srd/skills/Intimidation|Intimidation]] +6, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Background|Background]] (miner) +8, [[rangoric-srd/skills/Stealth|Stealth]] +13
@@ -59,6 +59,6 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A kobold blade is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 4 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the kobold fighters. It has the [[rangoric-srd/races/class-bonuses/Kobold Fighter (Class Bonus)|kobold fighter class bonus]]: +2 on damage rolls with weapon attacks against an opponent it is flanking or that is denied its Dexterity bonus to AC. Kobold warriors are more prudent than brave. They usually opt to attack from hiding with ranged weapons, and move into melee only when absolutely necessary—such as when the chief doesn't give them any other option.
+A kobold blade is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 4 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the kobold fighters. It has the [[rangoric-srd/ancestries/class-bonuses/Kobold Fighter (Class Bonus)|kobold fighter class bonus]]: +2 on damage rolls with weapon attacks against an opponent it is flanking or that is denied its Dexterity bonus to AC. Kobold warriors are more prudent than brave. They usually opt to attack from hiding with ranged weapons, and move into melee only when absolutely necessary—such as when the chief doesn't give them any other option.
 
 A kobold blade speaks Common and Draconic.

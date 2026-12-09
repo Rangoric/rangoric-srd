@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Gnome"
+class: ["Hunter"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Gnome Hunter
+
+_A [[rangoric-srd/ancestries/Gnome|gnome]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Hunter#^hunter-class-bonuses|hunter]] level._
+
+Add DR 1/magic to the hunter's [[rangoric-srd/classes/Hunter#^hunter-animal-companion|animal companion]]. For each hunter level after the first, the DR increases by 1/2 (maximum DR 10/magic). If the hunter replaces her animal companion, the new companion gains this damage reduction.

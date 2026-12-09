@@ -68,7 +68,7 @@ _Creating a Diversion to Hide_: You can use [[rangoric-srd/skills/Deception|Dece
 
 Higher-level [[rangoric-srd/classes/Ranger#^ranger-camouflage|rangers]] can use Stealth in natural terrain without cover or concealment, and later even while observed.
 
-Some races are better at staying hidden; see the [[rangoric-srd/races/PC Races|race]] for its racial bonuses.
+Some races are better at staying hidden; see the [[rangoric-srd/ancestries/PC Ancestries|race]] for its racial bonuses.
 
 The masters of some [[rangoric-srd/class-options/familiars/Familiars|familiars]] gain a bonus on Stealth checks.
 

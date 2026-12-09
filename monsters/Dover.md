@@ -69,7 +69,7 @@ Dover do not favor one hand over another, so in combat they prefer to use two we
 
 Dover prefer to fight in organized open battle, and are experts at infantry tactics. Dover battalions are always led by a priestess, who is reputedly inspired directly by Kerala, the dover goddess of war. Dover are intelligent and use terrain to their advantage in battle, taking the higher ground and using cover to force their opponents to fight only their most experienced warriors. Dover typically have their swordsmen man the front lines, while their archers stand at the rear, launching volleys of arrows over the ranks into the depths of the enemy troops. The priestess typically uses her spells to bolster her own troops, rather than to hamper the enemy.
 
-**Skills**: Dover have the racial skill bonuses of the [[rangoric-srd/races/Dover|dover race]] (included in the stat block, marked \*).
+**Skills**: Dover have the racial skill bonuses of the [[rangoric-srd/ancestries/Dover|dover race]] (included in the stat block, marked \*).
 
 ### Dover Society
 
@@ -85,7 +85,7 @@ Though respectful of nature, dover are carnivores. Dover do not cultivate land f
 
 ### Dover as Characters
 
-Dover characters use the [[rangoric-srd/races/Dover|dover]] race, which has their racial traits.
+Dover characters use the [[rangoric-srd/ancestries/Dover|dover]] race, which has their racial traits.
 
 ### Campaign
 

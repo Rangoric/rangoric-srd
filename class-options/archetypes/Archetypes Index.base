@@ -11,22 +11,22 @@ views:
     order:
       - file.name
       - note.class
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
         direction: ASC
   - type: table
-    name: "Racial archetypes"
+    name: "Ancestry archetypes"
     filters:
       and:
-        - '!note.race.isEmpty()'
+        - '!note.ancestry.isEmpty()'
     groupBy:
-      property: note.race
+      property: note.ancestry
       direction: ASC
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.class
       - note.replaces
     sort:
@@ -39,7 +39,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/witch")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -51,7 +51,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/skald")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -63,7 +63,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/cavalier")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -75,7 +75,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/antipaladin")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -87,7 +87,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/sorcerer")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -99,7 +99,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/fighter")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -111,7 +111,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/ranger")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -123,7 +123,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/druid")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -135,7 +135,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/alchemist")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -147,7 +147,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/bard")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -159,7 +159,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/hunter")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -171,7 +171,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/investigator")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -183,7 +183,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/barbarian")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -195,7 +195,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/warpriest")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -207,7 +207,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/gunslinger")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -219,7 +219,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/brawler")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -231,7 +231,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/swashbuckler")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -243,7 +243,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/shaman")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -255,7 +255,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/slayer")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -268,7 +268,7 @@ views:
         - note.class.contains("Wizard")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -280,7 +280,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/summoner")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -292,7 +292,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/arcanist")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -304,7 +304,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/bloodrager")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -316,7 +316,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/cleric")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -328,7 +328,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/magus")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -340,7 +340,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/oracle")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -352,7 +352,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/inquisitor")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -364,7 +364,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/paladin")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -376,7 +376,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/kineticist")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -388,7 +388,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/medium")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -400,7 +400,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/mesmerist")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -412,7 +412,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/occultist")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -424,7 +424,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/psychic")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -436,7 +436,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/spiritualist")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -448,7 +448,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/monk")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name
@@ -460,7 +460,7 @@ views:
         - file.inFolder("rangoric-srd/class-options/archetypes/rogue")
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.replaces
     sort:
       - property: file.name

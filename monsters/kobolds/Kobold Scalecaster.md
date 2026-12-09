@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: 2 claws –2 melee (1d3–3); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +4 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|Claws]] (1d3-3, 5 rounds/day)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|bloodline arcana]] (fire spells deal +1 damage per die), [[rangoric-srd/races/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/class-options/bloodlines/Draconic Bloodline|bloodline arcana]] (fire spells deal +1 damage per die), [[rangoric-srd/ancestries/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 10, Ref 13, Will 13
 - **Abilities**: Str 4, Dex 16, Con 10, Int 10, Wis 13, Cha 15
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (trapmaking) +5, [[rangoric-srd/skills/Emulation|Emulation]] +6, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Background|Background]] (miner) +5, [[rangoric-srd/skills/Stealth|Stealth]] +11

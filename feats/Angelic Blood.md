@@ -11,6 +11,6 @@ tags: [racial]
 
 Your blood is infused with holy power.
 
-**Prerequisites**: Con 13, [[rangoric-srd/races/Aasimar|aasimar]].
+**Prerequisites**: Con 13, [[rangoric-srd/ancestries/Aasimar|aasimar]].
 
 **Benefit**: You gain a +2 bonus on defenses against effects with the evil descriptor and on [[rangoric-srd/combat/Injury and Death#^stabilizing|Constitution checks to stabilize]] when you are reduced to negative hit points (but not dead). Furthermore, each time you take bleed or blood drain damage, each undead creature or creature with the evil subtype that is currently adjacent to you also takes 1 point of damage.

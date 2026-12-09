@@ -11,7 +11,7 @@ tags: [racial]
 
 Your innate magic is flexible.
 
-**Prerequisites**: [[rangoric-srd/races/Duergar|Duergar]], two racial spell-like abilities usable once per day.
+**Prerequisites**: [[rangoric-srd/ancestries/Duergar|Duergar]], two racial spell-like abilities usable once per day.
 
 **Benefit**: You gain a number of additional uses of your once per day racial spell-like abilities equal to the number of such abilities you have. You can expend these additional uses in any combination. Normal duergar spell-like abilities and those granted by duergar racial traits both count for the purpose of this feat.
 

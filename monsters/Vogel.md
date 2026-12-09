@@ -79,7 +79,7 @@ Vogels speak their own language, which involves many complex chirps and trills. 
 
 ### Vogels as Characters
 
-Vogel characters use the [[rangoric-srd/races/Vogel|vogel]] race, which has their racial traits.
+Vogel characters use the [[rangoric-srd/ancestries/Vogel|vogel]] race, which has their racial traits.
 
 ### Campaign
 

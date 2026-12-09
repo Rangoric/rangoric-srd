@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You further broaden your study of weapons to encompass multiple similar weapons.
 
-**Prerequisites**: [[rangoric-srd/classes/Fighter|Fighter]] level 4th, [[rangoric-srd/races/Human|human]].
+**Prerequisites**: [[rangoric-srd/classes/Fighter|Fighter]] level 4th, [[rangoric-srd/ancestries/Human|human]].
 
 **Benefit**: Choose one combat feat you know that applies to a specific weapon (e.g., [[rangoric-srd/feats/Weapon Focus|Weapon Focus]]). You can use that feat with any weapon within the same [[rangoric-srd/equipment/Equipment Weapons#Weapon Groups|weapon group]].
 

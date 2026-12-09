@@ -11,6 +11,6 @@ tags: [racial]
 
 With further modification, your eyes can pierce the gloom of even magical darkness.
 
-**Prerequisites**: [[rangoric-srd/feats/Gloom Sight|Gloom Sight]], [[rangoric-srd/races/Fetchling|fetchling]].
+**Prerequisites**: [[rangoric-srd/feats/Gloom Sight|Gloom Sight]], [[rangoric-srd/ancestries/Fetchling|fetchling]].
 
 **Benefit**: You gain the ability to see up to 15 feet clearly in magical darkness, such as that created by the _[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_ spell.

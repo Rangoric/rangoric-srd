@@ -79,7 +79,7 @@ Scholars believe that the valcos are a fairly young race, and have yet to really
 
 ### Valcos as Characters
 
-Valco characters use the [[rangoric-srd/races/Valco|valco]] race, which has their racial traits.
+Valco characters use the [[rangoric-srd/ancestries/Valco|valco]] race, which has their racial traits.
 
 ### Campaign
 

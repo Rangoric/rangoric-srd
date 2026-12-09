@@ -8,7 +8,7 @@ fort: good
 ref: poor
 will: poor
 skill-points: "2 + Int modifier"
-race: "[[rangoric-srd/races/Orc|orcs]]"
+ancestry: "[[rangoric-srd/ancestries/Orc|orcs]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Orc Paragon
 
-**Race**: only [[rangoric-srd/races/Orc|orcs]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Orc|orcs]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Aggressive, brutal, and often at odds with the other humanoid races, orcs view war and hatred as their right. They have a deep and nearly endless enmity for elves and dwarves, having battled both races for countless generations. Like members of other paragon classes, orc paragons embody the best of their race, combining the strength and confidence of their people with intelligent observation and a willingness to temper risk with calculation.
 
@@ -73,6 +73,6 @@ All of the following are class features of the orc paragon class.
 
 **No Light Sensitivity:** An orc paragon loses his race's [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]] at 1st level. ^orc-paragon-no-light-sensitivity
 
-**Elf Slayer (Ex):** A 2nd-level orc paragon learns to channel his hatred of the elven race. He gains a +2 bonus on weapon damage rolls against [[rangoric-srd/races/Elf|elves]]. ^orc-paragon-elf-slayer
+**Elf Slayer (Ex):** A 2nd-level orc paragon learns to channel his hatred of the elven race. He gains a +2 bonus on weapon damage rolls against [[rangoric-srd/ancestries/Elf|elves]]. ^orc-paragon-elf-slayer
 
 **Ability Boost (Ex):** At 3rd level, an orc paragon's Strength score increases by 2 points. ^orc-paragon-ability-boost

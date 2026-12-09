@@ -20,7 +20,7 @@ Most gnomes encountered outside their home are warriors; the information in the 
 
 Gnomes prefer misdirection and deception over direct confrontation. They would rather befuddle or embarrass foes (other than [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoids]] or [[rangoric-srd/monsters/kobolds/Kobold|kobolds]]) than kill them. Gnomes make heavy use of illusion magic and carefully prepared ambushes and traps whenever they can.
 
-**Gnome Traits (Ex)**: Gnomes have the racial traits of the [[rangoric-srd/races/Gnome|gnome]] race.
+**Gnome Traits (Ex)**: Gnomes have the racial traits of the [[rangoric-srd/ancestries/Gnome|gnome]] race.
 
 The gnome warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
@@ -38,7 +38,7 @@ A svirfneblin has wiry, rock-colored skin usually medium brown to brownish gray.
 
 Svirfneblin speak Gnome, Common, and Undercommon.
 
-Svirfneblin characters use the [[rangoric-srd/races/Svirfneblin|svirfneblin]] race, which has their racial traits, alternate racial traits and level adjustment.
+Svirfneblin characters use the [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]] race, which has their racial traits, alternate racial traits and level adjustment.
 
 The svirfneblin warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
@@ -48,7 +48,7 @@ The svirfneblin warrior presented here had the following ability scores before r
 
 They are the smallest of all the gnomes, averaging 2 to 2-1/2 feet in height, but look just like regular gnomes except with bark-colored or gray-green skin, and eyes that can be brown or green as well as blue. A very long-lived people, forest gnomes have an average life expectancy of 500 years.
 
-Forest gnomes are a [[rangoric-srd/races/Gnome#Subtypes|subtype of the gnome race]], which has their traits.
+Forest gnomes are a [[rangoric-srd/ancestries/Gnome#Subtypes|subtype of the gnome race]], which has their traits.
 
 ### NPCs
 

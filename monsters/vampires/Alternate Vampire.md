@@ -156,7 +156,7 @@ The frightening power of vampires is offset by their vulnerabilities. Vampires b
 
 From the typical vampire's perspective, her only equal is another vampire. They see themselves as inherently superior to living creatures, and this hubris extends to most other undead as well. Vampires view most other undead creatures as their inferiors at best, or as servants or slaves at worst. Reality sometimes intrudes on these perceptions, and especially powerful undead such as liches more readily earn the vampires' grudging respect.
 
-On rare occasions, vampires can conceive children with the living. These cursed creatures, the [[rangoric-srd/races/Dhampir|dhampirs]], retain some traits of their vampire parent, and live as misunderstood outcasts. Often, they grow to become vampire hunters, using their natural gifts to resist the undead they despise. They seek vengeance upon their undead parent, and many vampires try to kill these offspring before they are hunted down.
+On rare occasions, vampires can conceive children with the living. These cursed creatures, the [[rangoric-srd/ancestries/Dhampir|dhampirs]], retain some traits of their vampire parent, and live as misunderstood outcasts. Often, they grow to become vampire hunters, using their natural gifts to resist the undead they despise. They seek vengeance upon their undead parent, and many vampires try to kill these offspring before they are hunted down.
 
 ### Vampire Templates
 

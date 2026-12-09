@@ -11,6 +11,6 @@ tags: [item]
 
 # Cave Whistle
 
-Fashioned from the spongy stem of a rare mushroom, this whistle produces a sound that only [[rangoric-srd/races/Kobold|kobolds]] and dragons can hear. Kobolds often create complicated codes made up of notes that they use to coordinate ambushes and raids.
+Fashioned from the spongy stem of a rare mushroom, this whistle produces a sound that only [[rangoric-srd/ancestries/Kobold|kobolds]] and dragons can hear. Kobolds often create complicated codes made up of notes that they use to coordinate ambushes and raids.
 
 Price 20 gp; Weight —.

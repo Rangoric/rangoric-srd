@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +2 melee (1d4+1/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/monsters/abilities/Channel Negative Energy|Channel negative energy]] 2/day (−1 vs Will, 1d6), [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Deep One Hybrid|final change]], [[rangoric-srd/races/Deep One Hybrid|sea longing]], [[rangoric-srd/races/Deep One Hybrid|take to the water]]
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Deep One Hybrid|final change]], [[rangoric-srd/ancestries/Deep One Hybrid|sea longing]], [[rangoric-srd/ancestries/Deep One Hybrid|take to the water]]
 - **Defenses**: Fort 15, Ref 10, Will 15
 - **Abilities**: Str 13, Dex 10, Con 17, Int 10, Wis 16, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +9, [[rangoric-srd/skills/Perception|Perception]] +4, [[rangoric-srd/skills/Theology|Theology]] +4
@@ -62,7 +62,7 @@ pi-review: 2026-11-24
 
 Deep one hybrids are the spawn of humans and deep ones. They are most comfortable with others of their kind, and typically cluster in small, insular settlements where they can assume positions of authority. They keep any humans within their towns subservient and cowed, making sure those other residents know better than to act against local laws. Though deep ones are devoutly religious, they usually cloak their true beliefs under a facade of more conventional worship, believing that by doing so they can avoid suspicion from visitors and nearby societies.
 
-A deep one hybrid, 1st-level cleric is a deep one hybrid with one level of the [[rangoric-srd/classes/Cleric|cleric]] class. Deep one hybrid characters use the [[rangoric-srd/races/Deep One Hybrid|deep one hybrid]] race, which has their racial traits.
+A deep one hybrid, 1st-level cleric is a deep one hybrid with one level of the [[rangoric-srd/classes/Cleric|cleric]] class. Deep one hybrid characters use the [[rangoric-srd/ancestries/Deep One Hybrid|deep one hybrid]] race, which has their racial traits.
 
 Deep one hybrids speak Aklo and Common.
 

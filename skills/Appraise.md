@@ -19,7 +19,7 @@ A [[rangoric-srd/equipment/gear/Magnifying Glass|magnifying glass]] helps with A
 
 **Try Again**: No. You cannot try again on the same object, regardless of success.
 
-**Special**: Dwarves are better at appraising items made of stone or metal; see the [[rangoric-srd/races/Dwarf|dwarf]].
+**Special**: Dwarves are better at appraising items made of stone or metal; see the [[rangoric-srd/ancestries/Dwarf|dwarf]].
 
 The master of a [[rangoric-srd/class-options/familiars/Familiars|raven familiar]] gains a bonus on Appraise checks.
 

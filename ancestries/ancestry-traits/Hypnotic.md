@@ -1,0 +1,16 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]]"
+replaces: "fire affinity"
+race-points: 2
+status: draft
+pi-review: 2026-11-10
+tags: [racial-trait/magical, racial-trait/standard]
+---
+
+# Hypnotic
+
+**Race**: [[rangoric-srd/ancestries/Ifrit|Ifrit]]. **Replaces**: fire affinity.
+
+Ifrits with this racial trait evoke the entrancing nature of flame, adding +1 to the attack bonus of spells or effects they cast that inflict the [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinated]] condition. Once per day, when such an effect from the ifrit misses a creature, the ifrit can spend an immediate action to reroll the attack and use the second result, even if it is worse.

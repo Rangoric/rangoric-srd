@@ -1,0 +1,709 @@
+filters:
+  and:
+    - file.inFolder("rangoric-srd/ancestries/class-bonuses")
+views:
+  - type: table
+    name: "All class bonuses"
+    groupBy:
+      property: note.ancestry
+      direction: ASC
+    order:
+      - file.name
+      - note.ancestry
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Dwarf"
+    filters:
+      and:
+        - note.ancestry == "Dwarf"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Elf"
+    filters:
+      and:
+        - note.ancestry == "Elf"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Alchemist"
+    filters:
+      and:
+        - note.class.contains("Alchemist")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Arcanist"
+    filters:
+      and:
+        - note.class.contains("Arcanist")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Barbarian"
+    filters:
+      and:
+        - note.class.contains("Barbarian")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Bard"
+    filters:
+      and:
+        - note.class.contains("Bard")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Bloodrager"
+    filters:
+      and:
+        - note.class.contains("Bloodrager")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Brawler"
+    filters:
+      and:
+        - note.class.contains("Brawler")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Cavalier"
+    filters:
+      and:
+        - note.class.contains("Cavalier")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Cleric"
+    filters:
+      and:
+        - note.class.contains("Cleric")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Druid"
+    filters:
+      and:
+        - note.class.contains("Druid")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Fighter"
+    filters:
+      and:
+        - note.class.contains("Fighter")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Gunslinger"
+    filters:
+      and:
+        - note.class.contains("Gunslinger")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Hunter"
+    filters:
+      and:
+        - note.class.contains("Hunter")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Inquisitor"
+    filters:
+      and:
+        - note.class.contains("Inquisitor")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Investigator"
+    filters:
+      and:
+        - note.class.contains("Investigator")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Magus"
+    filters:
+      and:
+        - note.class.contains("Magus")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Monk"
+    filters:
+      and:
+        - note.class.contains("Monk")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Oracle"
+    filters:
+      and:
+        - note.class.contains("Oracle")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Paladin"
+    filters:
+      and:
+        - note.class.contains("Paladin")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Ranger"
+    filters:
+      and:
+        - note.class.contains("Ranger")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Rogue"
+    filters:
+      and:
+        - note.class.contains("Rogue")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Shaman"
+    filters:
+      and:
+        - note.class.contains("Shaman")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Skald"
+    filters:
+      and:
+        - note.class.contains("Skald")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Slayer"
+    filters:
+      and:
+        - note.class.contains("Slayer")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Sorcerer"
+    filters:
+      and:
+        - note.class.contains("Sorcerer")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Summoner"
+    filters:
+      and:
+        - note.class.contains("Summoner")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Swashbuckler"
+    filters:
+      and:
+        - note.class.contains("Swashbuckler")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Warpriest"
+    filters:
+      and:
+        - note.class.contains("Warpriest")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Witch"
+    filters:
+      and:
+        - note.class.contains("Witch")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Wizard"
+    filters:
+      and:
+        - note.class.contains("Wizard")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Gnome"
+    filters:
+      and:
+        - note.ancestry == "Gnome"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Halfling"
+    filters:
+      and:
+        - note.ancestry == "Halfling"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Half-Elf"
+    filters:
+      and:
+        - note.ancestry == "Half-Elf"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Half-Orc"
+    filters:
+      and:
+        - note.ancestry == "Half-Orc"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Human"
+    filters:
+      and:
+        - note.ancestry == "Human"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Goblin"
+    filters:
+      and:
+        - note.ancestry == "Goblin"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Hobgoblin"
+    filters:
+      and:
+        - note.ancestry == "Hobgoblin"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Kobold"
+    filters:
+      and:
+        - note.ancestry == "Kobold"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Orc"
+    filters:
+      and:
+        - note.ancestry == "Orc"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Aasimar"
+    filters:
+      and:
+        - note.ancestry == "Aasimar"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Tiefling"
+    filters:
+      and:
+        - note.ancestry == "Tiefling"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Ifrit"
+    filters:
+      and:
+        - note.ancestry == "Ifrit"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Oread"
+    filters:
+      and:
+        - note.ancestry == "Oread"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Sylph"
+    filters:
+      and:
+        - note.ancestry == "Sylph"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Undine"
+    filters:
+      and:
+        - note.ancestry == "Undine"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Catfolk"
+    filters:
+      and:
+        - note.ancestry == "Catfolk"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Dhampir"
+    filters:
+      and:
+        - note.ancestry == "Dhampir"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Drow"
+    filters:
+      and:
+        - note.ancestry == "Drow"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Fetchling"
+    filters:
+      and:
+        - note.ancestry == "Fetchling"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Ratfolk"
+    filters:
+      and:
+        - note.ancestry == "Ratfolk"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Tengu"
+    filters:
+      and:
+        - note.ancestry == "Tengu"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Antipaladin"
+    filters:
+      and:
+        - note.class.contains("Antipaladin")
+    order:
+      - file.name
+      - note.ancestry
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Changeling"
+    filters:
+      and:
+        - note.ancestry == "Changeling"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Duergar"
+    filters:
+      and:
+        - note.ancestry == "Duergar"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Gillman"
+    filters:
+      and:
+        - note.ancestry == "Gillman"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Grippli"
+    filters:
+      and:
+        - note.ancestry == "Grippli"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Kitsune"
+    filters:
+      and:
+        - note.ancestry == "Kitsune"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Merfolk"
+    filters:
+      and:
+        - note.ancestry == "Merfolk"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Strix"
+    filters:
+      and:
+        - note.ancestry == "Strix"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Svirfneblin"
+    filters:
+      and:
+        - note.ancestry == "Svirfneblin"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Vanara"
+    filters:
+      and:
+        - note.ancestry == "Vanara"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "Vishkanya"
+    filters:
+      and:
+        - note.ancestry == "Vishkanya"
+    order:
+      - file.name
+      - note.class
+    sort:
+      - property: file.name
+        direction: ASC

@@ -20,7 +20,7 @@ Most dwarves encountered outside their home are warriors.
 
 Dwarves are experts in combat, effectively using their environment and executing well-planned group attacks. They rarely use magic in fights, since they have few wizards or sorcerers (but dwarven clerics throw themselves into battle as heartily as their fellow warriors). If they have time to prepare, they may build deadfalls or other traps involving stone. In addition to the dwarven waraxe and thrown hammer, dwarves also use warhammers, picks, shortbows, heavy crossbows, and maces.
 
-**Dwarf Traits (Ex)**: Dwarves have the racial traits of the [[rangoric-srd/races/Dwarf|dwarf]] race.
+**Dwarf Traits (Ex)**: Dwarves have the racial traits of the [[rangoric-srd/ancestries/Dwarf|dwarf]] race.
 
 The dwarf warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
@@ -36,7 +36,7 @@ Deep dwarves are the same height as other dwarves, but leaner. Their skin someti
 
 Deep dwarves speak Dwarven and Goblin, and occasionally Draconic or Undercommon.
 
-Deep dwarves are a [[rangoric-srd/races/Dwarf#Subtypes|subtype of the dwarf race]], which has their traits.
+Deep dwarves are a [[rangoric-srd/ancestries/Dwarf#Subtypes|subtype of the dwarf race]], which has their traits.
 
 #### Duergar
 
@@ -46,7 +46,7 @@ Most duergar are bald (even the females), and they dress in drab clothing that i
 
 Duergar speak Dwarven and Undercommon.
 
-Duergar characters use the [[rangoric-srd/races/Duergar|duergar]] race, which has their racial traits, alternate racial traits and level adjustment.
+Duergar characters use the [[rangoric-srd/ancestries/Duergar|duergar]] race, which has their racial traits, alternate racial traits and level adjustment.
 
 The duergar warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
@@ -56,7 +56,7 @@ The duergar warrior presented here had the following ability scores before racia
 
 Mountain dwarves live deeper under the mountains than hill dwarves but generally not as far underground as deep dwarves. They average about 4-1/2 feet tall and have lighter skin and hair than hill dwarves, but the same general appearance.
 
-Mountain dwarves are the [[rangoric-srd/races/Dwarf#Subtypes|dwarf race]]'s mountain dwarf subtype.
+Mountain dwarves are the [[rangoric-srd/ancestries/Dwarf#Subtypes|dwarf race]]'s mountain dwarf subtype.
 
 ### NPCs
 

@@ -9,7 +9,7 @@ tags: [fluff]
 
 **_AKA “The King from the Faerie Hills”, “Warden of the Dark Forest”_**
 
-King Finvarra is the ruler of the Land of Eternal Autumn and Warden of the Dark Forest. Although he and his consort [[rangoric-srd/fluff/the-fey-realm/personalities/Queen Oonagh|Queen Oonagh]] hail from Knockma in the Faerie Hills, they now reign together over the Sidhe of the Land of Eternal Autumn. Finvarra is a ruggedly attractive [[rangoric-srd/races/Feeorin|feeorin]] appearing to be in his late fifties (by human standards). His dark brown beard and hair are lightly peppered with gray, and his weathered ruddy skin is deeply wrinkled from a life spent out among the harsh elements of the wilderness.
+King Finvarra is the ruler of the Land of Eternal Autumn and Warden of the Dark Forest. Although he and his consort [[rangoric-srd/fluff/the-fey-realm/personalities/Queen Oonagh|Queen Oonagh]] hail from Knockma in the Faerie Hills, they now reign together over the Sidhe of the Land of Eternal Autumn. Finvarra is a ruggedly attractive [[rangoric-srd/ancestries/Feeorin|feeorin]] appearing to be in his late fifties (by human standards). His dark brown beard and hair are lightly peppered with gray, and his weathered ruddy skin is deeply wrinkled from a life spent out among the harsh elements of the wilderness.
 
 His brave and confident demeanor often verges on intimidating, yet it helped him to solidify his place among his people. Finvarra is famed for his benevolence toward mortals, especially humans. His friendship with [[rangoric-srd/fluff/the-fey-realm/personalities/King Oberon|King Oberon]], not to mention his skill at commanding his troops, has earned him the wardenship of the Dark Forest.
 

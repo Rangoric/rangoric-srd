@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You have learned how to fire the big guns.
 
-**Prerequisites**: [[rangoric-srd/races/Goblin|Goblin]].
+**Prerequisites**: [[rangoric-srd/ancestries/Goblin|Goblin]].
 
 **Benefit**: You can wield Medium [[rangoric-srd/equipment/Firearms|firearms]] without taking the penalty for an inappropriately sized weapon.
 

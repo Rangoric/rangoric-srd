@@ -11,7 +11,7 @@ tags: [racial]
 
 You inherit a special boon from your hag parent.
 
-**Prerequisites**: [[rangoric-srd/races/Changeling|Changeling]].
+**Prerequisites**: [[rangoric-srd/ancestries/Changeling|Changeling]].
 
 **Benefit**: Your dark legacy manifests in one of the following ways. You choose the manifestation when you choose the feat, and once selected it cannot be changed.
 

@@ -1,0 +1,14 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Goblin|Goblin]]"
+replaces: "skilled"
+status: draft
+pi-review: 2026-11-10
+---
+
+# Hard Head, Big Teeth
+
+**Race**: [[rangoric-srd/ancestries/Goblin|Goblin]]. **Replaces**: skilled.
+
+Goblins are known for their balloonlike heads and enormous maws, but some have even more exaggeratedly large heads filled with razor-sharp teeth. Goblins with this trait gain a bite attack as a primary [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural attack]] that deals 1d4 points of damage.

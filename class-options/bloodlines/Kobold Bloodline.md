@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "bloodline"
 class: ["Sorcerer"]
-race: "[[rangoric-srd/races/Kobold|kobolds]]"
+ancestry: "[[rangoric-srd/ancestries/Kobold|kobolds]]"
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-10
@@ -13,7 +13,7 @@ pi-review: 2026-11-10
 
 While many kobold sorcerers tout their purely draconic bloodline, over generations of eldritch training, some such spellcasters have created a bloodline that, while tinged with some draconic magic, is the embodiment of the race's virtue distilled into arcane form. Many practitioners of this bloodline go on to lead powerful kobold tribes.
 
-**Race**: a bloodline of [[rangoric-srd/races/Kobold|kobold]] sorcerers, from the kobold's racial options.
+**Race**: a bloodline of [[rangoric-srd/ancestries/Kobold|kobold]] sorcerers, from the kobold's racial options.
 
 **Class Skill**: [[rangoric-srd/skills/Engineering|Engineering]].
 

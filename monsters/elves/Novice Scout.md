@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Longsword|Longsword]] +3 melee (1d8+3/19–20); or [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] +3 melee (1d6+2); or [[rangoric-srd/equipment/weapons/Longbow|longbow]] +4 ranged (1d8/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|Favored enemy]] (orcs +2)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +1, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +0, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Half-Elf#^half-elf-elven-blood|elf blood]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +1, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +0, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 13, Ref 15, Will 11 (+2 vs. enchantments)
 - **Abilities**: Str 14, Dex 17, Con 12, Int 10, Wis 13, Cha 8
 - **Skills**: [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Nature|Nature]] +4, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Society|Society]] +1, [[rangoric-srd/skills/Stealth|Stealth]] +7

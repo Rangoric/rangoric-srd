@@ -45,7 +45,7 @@ pi-review: 2026-11-21
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Rapier|rapier]] +4 melee (1d6+1/18–20); or [[rangoric-srd/equipment/weapons/Hand Crossbow|hand crossbow]] +5 ranged (1d4/19–20 plus [[rangoric-srd/monsters/abilities/Poison|poison]])
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/class-options/domains/Death Domain|Bleeding touch]] (6/day), [[rangoric-srd/classes/Cleric#^cleric-channel-energy|channel negative energy]] (4/day, 2d6, +2 vs Will), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (3d6, 1/day), [[rangoric-srd/monsters/abilities/Poison|poison]], [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]], [[rangoric-srd/class-options/domains/Chaos Domain|touch of chaos]] (6/day)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/races/racial-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 14, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 14, [[rangoric-srd/monsters/abilities/Light Blindness|light blindness]]
 - **Defenses**: Fort 14, Ref 14, Will 16
 - **Abilities**: Str 12, Dex 17, Con 12, Int 10, Wis 17, Cha 12
 - **Skills**: [[rangoric-srd/skills/Mysticism|Mysticism]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +9, [[rangoric-srd/skills/Theology|Theology]] +6
@@ -59,11 +59,11 @@ pi-review: 2026-11-21
 - **Advancement**: —
 - **Level Adjustment**: —
 
-A drow noble is a [[rangoric-srd/races/Drow|drow]] with 3 levels of [[rangoric-srd/classes/Cleric|cleric]].
+A drow noble is a [[rangoric-srd/ancestries/Drow|drow]] with 3 levels of [[rangoric-srd/classes/Cleric|cleric]].
 
 About one out of every 20 drow is gifted with special powers from birth—the overwhelming majority of these exceptional drow are female, and as a result, drow society tends to be matriarchal in nature. These special births are engineered and encouraged among the ruling caste, and are far more likely to occur when the mother is of noble heritage. Strangely, the status of the father seems not to increase or decrease the chances of a child being born a drow noble. Common drow children born to nobles are usually put to death—sacrificed to one of the many demon gods to whom the drow offer worship. It is rare for a drow noble to be born to common parents, but those who are usually murder their parents or family before they come of age in order to hide the truth of their base upbringing and to ease the processes of joining one of their society's noble houses. Drow nobles are more powerful than the majority of their kin, and as such they quickly rise to power within their houses. Advancement through the hierarchy of a drow noble house is usually accomplished through a combination of assassination, seduction, and treachery, leading most drow in power to be overly paranoid.
 
-Drow nobles are defined by their class levels—they do not possess racial Hit Dice. A drow noble's challenge rating is equal to her class level. Drow nobles have all the racial traits of the [[rangoric-srd/races/Drow|drow]] race, plus the following.
+Drow nobles are defined by their class levels—they do not possess racial Hit Dice. A drow noble's challenge rating is equal to her class level. Drow nobles have all the racial traits of the [[rangoric-srd/ancestries/Drow|drow]] race, plus the following.
 
 **+4 Dexterity, +2 Intelligence, +2 Wisdom, +2 Charisma, –2 Constitution**: Noble drow are very agile, observant, and regal. These ability score modifiers replace the standard drow ability score modifiers.
 

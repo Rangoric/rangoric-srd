@@ -75,7 +75,7 @@ Elves are cautious warriors and take time to analyze their opponents and the loc
 
 They prefer longbows, shortbows, rapiers, and longswords. In melee, elves are graceful and deadly, using complex maneuvers that are beautiful to observe. Their wizards often use [[rangoric-srd/spells/Sleep|sleep]] spells during combat because these won’t affect other elves.
 
-**Elf Traits (Ex)**: Elves have the racial traits of the [[rangoric-srd/races/Elf|elf]] race.
+**Elf Traits (Ex)**: Elves have the racial traits of the [[rangoric-srd/ancestries/Elf|elf]] race.
 
 The elf warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
@@ -87,7 +87,7 @@ The above information describes the high elf, the most common variety. There are
 
 Half-elves are not truly an elf subrace, but they are often mistaken for elves. Half-elves usually inherit a good blend of their parents’ physical characteristics.
 
-Half-elf characters use the [[rangoric-srd/races/Half-Elf|half-elf]] race, which has their racial traits.
+Half-elf characters use the [[rangoric-srd/ancestries/Half-Elf|half-elf]] race, which has their racial traits.
 
 These half-elves with class levels are described on their own:
 
@@ -119,7 +119,7 @@ Also called sea elves, these creatures are waterbreathing cousins to land-dwelli
 
 Aquatic elves fight underwater with tridents, spears, and nets.
 
-Aquatic elves are a [[rangoric-srd/races/Elf#Subtypes|subtype of the elf race]], which has their traits.
+Aquatic elves are a [[rangoric-srd/ancestries/Elf#Subtypes|subtype of the elf race]], which has their traits.
 
 #### Drow
 
@@ -129,9 +129,9 @@ White is the most common hair color among drow, but almost any pale shade is pos
 
 Drow usually coat their arrows with a potent venom.
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Drow Poison|Drow Poison]]: Weapon—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] for 1 minute; _secondary effect_ unconscious for 2d4 hours; _cure_ 1 miss. A typical drow carries 1d4–1 doses of drow knockout poison. Drow typically coat arrows and crossbow bolts with this poison, but it can also be applied to a melee weapon. Drow have [[rangoric-srd/races/racial-traits/Poison Use|poison use]], so they never risk poisoning themselves when applying it. Since this poison is not a magical effect, drow and other elves are susceptible to it.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Drow Poison|Drow Poison]]: Weapon—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] for 1 minute; _secondary effect_ unconscious for 2d4 hours; _cure_ 1 miss. A typical drow carries 1d4–1 doses of drow knockout poison. Drow typically coat arrows and crossbow bolts with this poison, but it can also be applied to a melee weapon. Drow have [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]], so they never risk poisoning themselves when applying it. Since this poison is not a magical effect, drow and other elves are susceptible to it.
 
-Drow characters use the [[rangoric-srd/races/Drow|drow]] race, which has their racial traits, alternate racial traits, level adjustment and paragon class.
+Drow characters use the [[rangoric-srd/ancestries/Drow|drow]] race, which has their racial traits, alternate racial traits, level adjustment and paragon class.
 
 **Challenge Rating**: Drow with levels in NPC classes have a CR equal to their character level. Drow with levels in PC classes have a CR equal to their character level +1.
 
@@ -141,19 +141,19 @@ The [[rangoric-srd/monsters/drow/Drow, 1st-Level Warrior|drow, 1st-level warrior
 
 Taller and grander in physical appearance than others of their race, gray elves have a reputation for being aloof and arrogant (even by elven standards). They have either silver hair and amber eyes or pale golden hair and violet eyes. They prefer clothing of white, silver, yellow, or gold, with cloaks of deep blue or purple.
 
-Gray elves are a [[rangoric-srd/races/Elf#Subtypes|subtype of the elf race]], which has their traits.
+Gray elves are a [[rangoric-srd/ancestries/Elf#Subtypes|subtype of the elf race]], which has their traits.
 
 #### Wild Elf
 
 Wild elves are barbaric and tribal. Wild elves’ hair color ranges from black to light brown, lightening to silvery white with age. They dress in simple clothing of animal skins and basic plant weaves.
 
-Wild elves are a [[rangoric-srd/races/Elf#Subtypes|subtype of the elf race]], which has their traits.
+Wild elves are a [[rangoric-srd/ancestries/Elf#Subtypes|subtype of the elf race]], which has their traits.
 
 #### Wood Elf
 
 Their hair color ranges from yellow to a coppery red, and they are more muscular than other elves. Their clothing is in dark shades of green and earth tones to better blend in with their natural surroundings.
 
-Wood elves are a [[rangoric-srd/races/Elf#Subtypes|subtype of the elf race]], which has their traits.
+Wood elves are a [[rangoric-srd/ancestries/Elf#Subtypes|subtype of the elf race]], which has their traits.
 
 ### NPCs
 

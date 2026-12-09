@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Dwarf"
+class: ["Investigator"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Dwarf Investigator
+
+_A [[rangoric-srd/ancestries/Dwarf|dwarf]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Investigator#^investigator-class-bonuses|investigator]] level._
+
+Gain a +1/4 bonus on [[rangoric-srd/skills/Perception|Perception]] checks when underground and +1/2 bonus to the investigator's [[rangoric-srd/classes/Investigator#^investigator-trap-sense|trap sense]] ability regarding stone traps.

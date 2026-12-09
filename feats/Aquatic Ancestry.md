@@ -11,6 +11,6 @@ tags: [racial]
 
 You favor your outsider ancestry and are better adapted to life in the water.
 
-**Prerequisites**: [[rangoric-srd/races/Undine|Undine]].
+**Prerequisites**: [[rangoric-srd/ancestries/Undine|Undine]].
 
 **Benefit**: You gain the [[rangoric-srd/monsters/abilities/Amphibious|amphibious]] special quality. Your swim speed increases by +10 feet.

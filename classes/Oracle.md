@@ -132,6 +132,6 @@ Other curses, some open only to oracles of certain races, are in [[rangoric-srd/
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Oracle]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The oracle’s class bonuses, by race: ^oracle-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The oracle’s class bonuses, by race: ^oracle-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Oracle]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Oracle]]

@@ -9,7 +9,7 @@ tags: [fluff]
 
 # Tree of Knowledge
 
-The Tree of Knowledge is in reality an enormous [[rangoric-srd/monsters/Treant|treant]] by the name of Eberelgolan. He is the king of all treants in FaerieLand, as well as the boon companion to the Dryad Queen Verenestra. Due to his immense size and weight, Eberelgolan has become deeply rooted and cannot move from his current location. The Tree-speaker has been appointed to speak for the Faerie Wood Court when others cannot travel to them. One of the few [[rangoric-srd/races/Half-Fey|half-fey]] to hold a position of authority within FaerieLand, the Tree-speaker is the trusted and respected envoy of the Faerie Wood Court to other courts of FaerieLand.
+The Tree of Knowledge is in reality an enormous [[rangoric-srd/monsters/Treant|treant]] by the name of Eberelgolan. He is the king of all treants in FaerieLand, as well as the boon companion to the Dryad Queen Verenestra. Due to his immense size and weight, Eberelgolan has become deeply rooted and cannot move from his current location. The Tree-speaker has been appointed to speak for the Faerie Wood Court when others cannot travel to them. One of the few [[rangoric-srd/ancestries/Half-Fey|half-fey]] to hold a position of authority within FaerieLand, the Tree-speaker is the trusted and respected envoy of the Faerie Wood Court to other courts of FaerieLand.
 
 **Distance:** Distant (DC 20) / Nearby (DC 25)
 

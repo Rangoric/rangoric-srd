@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Alchemist"]
-race: "Svirfneblin"
+ancestry: "Svirfneblin"
 replaces:
   - "poison use (2nd)"
   - "swift alchemy (3rd)"
@@ -16,7 +16,7 @@ pi-review: 2026-11-17
 
 # Deep Bomber
 
-_An [[rangoric-srd/classes/Alchemist#^alchemist-archetypes|alchemist]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Svirfneblin|svirfneblin]]._
+_An [[rangoric-srd/classes/Alchemist#^alchemist-archetypes|alchemist]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]]._
 
 Consumed with keeping hidden from the horrors below the surface, svirfneblin use their proclivity for alchemy and talent for obfuscation to strike from the darkness and retreat unseen. A deep bomber has the following class features.
 

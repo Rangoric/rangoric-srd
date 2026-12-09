@@ -11,7 +11,7 @@ tags: [racial]
 
 Your draconic aspect manifests as magical might.
 
-**Prerequisites**: [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]], [[rangoric-srd/races/Kobold|kobold]].
+**Prerequisites**: [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]], [[rangoric-srd/ancestries/Kobold|kobold]].
 
 **Benefit**: You gain a group of spell-like abilities based on the color of your dragon aspect. Each spell-like ability can be used once per day, and the DC of any of these spell-like abilities is 10 + 1/2 your Hit Dice + your Charisma modifier.
 

@@ -56,7 +56,7 @@ pi-review: 2026-11-11
 - **Alignment**: Always good
 - **Advancement**: —
 
-The [[rangoric-srd/races/Feeorin|feeorin]] have spent millennia breeding horses for strength, speed, size, agility, longevity, and the fey steed is their crowning achievement. Among the fey courts, these horses consume much of the time and attention of the feeorin nobles, whether it is spent riding, feeding, grooming, or training the animals as hunting mounts.
+The [[rangoric-srd/ancestries/Feeorin|feeorin]] have spent millennia breeding horses for strength, speed, size, agility, longevity, and the fey steed is their crowning achievement. Among the fey courts, these horses consume much of the time and attention of the feeorin nobles, whether it is spent riding, feeding, grooming, or training the animals as hunting mounts.
 
 A fey steed resembles a light warhorse with rich russet-brown hair. Their eyes and hooves seem to have a bright yellow or orange fire burning within them. Their appearances show they contain the fiery spirits of the fey and burn with the magical energy of the fey realm in their hearts.
 

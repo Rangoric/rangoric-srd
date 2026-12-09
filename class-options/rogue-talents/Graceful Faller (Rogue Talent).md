@@ -6,7 +6,7 @@ class: ["Rogue"]
 advanced: false
 sneak-attack: false
 level: 2
-race: "Catfolk"
+ancestry: "Catfolk"
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
@@ -14,6 +14,6 @@ pi-review: 2026-11-24
 
 # Graceful Faller
 
-_A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/races/Catfolk|catfolk]] can take._
+_A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/ancestries/Catfolk|catfolk]] can take._
 
-A catfolk rogue with this talent lands on her feet even when she takes lethal damage from a fall. If the catfolk rogue also has the [[rangoric-srd/races/racial-traits/Nimble Faller|nimble faller]] racial trait, she takes damage from any fall as if it were 20 feet shorter than it actually is.
+A catfolk rogue with this talent lands on her feet even when she takes lethal damage from a fall. If the catfolk rogue also has the [[rangoric-srd/ancestries/ancestry-traits/Nimble Faller|nimble faller]] racial trait, she takes damage from any fall as if it were 20 feet shorter than it actually is.

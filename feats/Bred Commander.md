@@ -11,6 +11,6 @@ tags: [racial]
 
 You possess a long pedigree of ruthless generals and military tacticians, and an army under your command is more difficult to rout as a result.
 
-**Prerequisites**: [[rangoric-srd/races/Hobgoblin|Hobgoblin]].
+**Prerequisites**: [[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]].
 
 **Benefit**: When serving as a commander using the [[rangoric-srd/unearthed-arcana/Mass Combat/Mass Combat|mass combat rules]], you can add your class level to your army's Morale checks in place of your Charisma modifier.

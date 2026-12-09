@@ -104,9 +104,9 @@ A cleric who is neither good nor evil and whose deity is neither good nor evil c
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Cleric]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The cleric’s class bonuses, by race: ^cleric-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The cleric’s class bonuses, by race: ^cleric-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Cleric]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Cleric]]
 
 ###### Ex-Clerics
 

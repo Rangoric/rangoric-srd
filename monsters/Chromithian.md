@@ -83,7 +83,7 @@ Chromithians are well suited for player characters, most frequently as [[rangori
 Chromithian characters possess the following racial traits.
 
 - +2 Strength, +8 Dexterity, +2 Constitution, +2 Wisdom, +4 Charisma.
-- [[rangoric-srd/races/PC Races#Small Characters|Small]] size: +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, –1 penalty on combat maneuver checks and to CMD, lifting and carrying limits 3/4 those of Medium characters.
+- [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]] size: +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, –1 penalty on combat maneuver checks and to CMD, lifting and carrying limits 3/4 those of Medium characters.
 - A chromithian's base land speed is 20 feet. It also has a fly speed of 40 feet (average) when gliding.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
 - Racial Hit Dice: A chromithian begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +3, and base saving throw bonuses of Fort +1, Ref +3, and Will +3.
@@ -95,7 +95,7 @@ Chromithian characters possess the following racial traits.
 - Special Attacks (see above): Spell-like abilities.
 - Special Qualities (see above): Glide and resistance to electricity 5.
 - Automatic Languages: [[rangoric-srd/languages/Common|Common]] and Draconic. Bonus Languages: Asherake, Dover, [[rangoric-srd/languages/Goblin|Goblin]], and [[rangoric-srd/languages/Undercommon|Undercommon]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]).
+- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

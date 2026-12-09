@@ -236,11 +236,11 @@ _Traits_: A boggard has the following traits (unless otherwise noted in a creatu
 
 - Except where otherwise noted, boggards speak Boggard.
 
-**Catfolk Subtype**: A humanoid subtype for [[rangoric-srd/races/Catfolk|catfolk]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^catfolk
+**Catfolk Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Catfolk|catfolk]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^catfolk
 
 **Change Shape (Su)**: See [[rangoric-srd/monsters/abilities/Change Shape|change shape]]. ^change-shape
 
-**Changeling Subtype**: A humanoid subtype for [[rangoric-srd/races/Changeling|changelings]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^changeling
+**Changeling Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Changeling|changelings]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^changeling
 
 **Chaotic Subtype**: A subtype usually applied only to [[#^outsider|outsiders]] native to the chaotic-aligned Outer Planes. Most creatures that have this subtype also have chaotic alignments; however, if their alignments change they still retain the subtype. Any effect that depends on alignment affects a creature with this subtype as if the creature has a chaotic alignment, no matter what its alignment actually is. The creature also suffers effects according to its actual alignment. A creature with the chaotic subtype overcomes [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] as if its natural weapons and any weapons it wields were chaotic-aligned. ^chaotic
 
@@ -326,7 +326,7 @@ _Traits_: A dark folk creature has the following traits (unless otherwise noted 
 
 - [[rangoric-srd/monsters/abilities/Light Blindness|Light blindness]].
 
-- [[rangoric-srd/races/racial-traits/Poison Use|Poison use]]: dark folk never risk accidentally poisoning themselves, and favor [[rangoric-srd/rules/afflictions/Black Smear|black smear]].
+- [[rangoric-srd/ancestries/ancestry-traits/Poison Use|Poison use]]: dark folk never risk accidentally poisoning themselves, and favor [[rangoric-srd/rules/afflictions/Black Smear|black smear]].
 
 - _Death Throes (Su)_: When a dark folk creature is slain, its body combusts in a flash of light; what the flash does is in the creature's entry.
 
@@ -336,7 +336,7 @@ _Traits_: A dark folk creature has the following traits (unless otherwise noted 
 
 The [[rangoric-srd/monsters/dark-folk/Dark Creeper|dark creeper]] and [[rangoric-srd/monsters/dark-folk/Dark Stalker|dark stalker]] are dark folk.
 
-**Deep One Subtype**: This subtype is applied to [[rangoric-srd/monsters/mythos/Deep One|deep ones]] and creatures related to deep ones, such as [[rangoric-srd/races/Deep One Hybrid|deep one hybrids]]. Creatures with the deep one subtype have [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]. ^deep-one
+**Deep One Subtype**: This subtype is applied to [[rangoric-srd/monsters/mythos/Deep One|deep ones]] and creatures related to deep ones, such as [[rangoric-srd/ancestries/Deep One Hybrid|deep one hybrids]]. Creatures with the deep one subtype have [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]. ^deep-one
 
 **Demodand Subtype**: Demodands are chaotic evil [[#^outsider|outsiders]] who stalk the Abyss. ^demodand
 
@@ -390,7 +390,7 @@ _Traits_: A devil has the following traits (unless otherwise noted in a creature
 
 - Devils have the [[#^lawful|lawful]] and [[#^evil|evil]] subtypes, so their natural weapons and any weapons they wield count as lawful and evil for overcoming [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]].
 
-**Dhampir Subtype**: A humanoid subtype for [[rangoric-srd/races/Dhampir|dhampirs]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^dhampir
+**Dhampir Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Dhampir|dhampirs]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^dhampir
 
 **Dragon Type**: A dragon is a reptilelike creature, usually winged, with magical or unusual abilities. ^dragon
 
@@ -432,7 +432,7 @@ _Traits_: A div has the following traits (unless otherwise noted in a creature's
 
 - Except where otherwise noted, divs speak Abyssal, Celestial, and Infernal.
 
-**Dwarf Subtype**: A humanoid subtype for [[rangoric-srd/races/Dwarf|dwarves]] and their kin, such as [[rangoric-srd/races/Duergar|duergar]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^dwarf
+**Dwarf Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Dwarf|dwarves]] and their kin, such as [[rangoric-srd/ancestries/Duergar|duergar]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^dwarf
 
 **Earth Subtype**: This subtype usually is used for elementals and outsiders with a connection to the Elemental Plane of Earth. Earth creatures usually have burrow speeds, and most earth creatures can burrow through solid rock. Earth creatures with a burrow speed have [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]]. ^earth
 
@@ -448,7 +448,7 @@ _Traits_: A div has the following traits (unless otherwise noted in a creature's
 
 - Elementals do not breathe, eat, or sleep.
 
-**Elf Subtype**: A humanoid subtype for [[rangoric-srd/races/Elf|elves]] and their kin, such as [[rangoric-srd/races/Drow|drow]]; [[rangoric-srd/races/Half-Elf|half-elves]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^elf
+**Elf Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Elf|elves]] and their kin, such as [[rangoric-srd/ancestries/Drow|drow]]; [[rangoric-srd/ancestries/Half-Elf|half-elves]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^elf
 
 **Energy Drain (Su)**: See [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]. ^energy-drain
 
@@ -490,7 +490,7 @@ _Traits_: A fey possesses the following traits (unless otherwise noted in a crea
 
 **Gaze (Su)**: See [[rangoric-srd/monsters/abilities/Gaze|gaze]]. ^gaze
 
-**Giant Subtype**: A giant is a [[#^humanoid|humanoid]] creature of great strength, usually of at least Large size (see [[#^retyped|retyped creatures]]). Humanoids of giant blood played as a race, such as [[rangoric-srd/races/Ogre|ogres]], have it too. A giant has the following traits, besides those of a humanoid. ^giant
+**Giant Subtype**: A giant is a [[#^humanoid|humanoid]] creature of great strength, usually of at least Large size (see [[#^retyped|retyped creatures]]). Humanoids of giant blood played as a race, such as [[rangoric-srd/ancestries/Ogre|ogres]], have it too. A giant has the following traits, besides those of a humanoid. ^giant
 
 - Giants have racial Hit Dice and never trade them for class levels as some humanoids do.
 
@@ -502,9 +502,9 @@ _Traits_: A fey possesses the following traits (unless otherwise noted in a crea
 
 - Proficient with whatever type of armor (light, medium or heavy) it is described as wearing, as well as all lighter types. Giants not described as wearing armor are not proficient with armor. Giants are proficient with shields if they are proficient with any form of armor.
 
-**Gnoll Subtype**: A humanoid subtype for [[rangoric-srd/races/Gnoll|gnolls]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^gnoll
+**Gnoll Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Gnoll|gnolls]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^gnoll
 
-**Gnome Subtype**: A humanoid subtype for [[rangoric-srd/races/Gnome|gnomes]] and their kin, such as [[rangoric-srd/races/Svirfneblin|svirfneblin]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^gnome
+**Gnome Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Gnome|gnomes]] and their kin, such as [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^gnome
 
 **Goblinoid Subtype**: Goblinoids are stealthy humanoids who live by hunting and raiding and who all speak Goblin. [[rangoric-srd/skills/Stealth|Stealth]] is a class skill for goblinoids. ^goblinoid
 
@@ -530,11 +530,11 @@ _Traits_: A Great Old One has the following traits.
 
 - **Unspeakable Presence (Su)**: A Great Old One's aura inflicts intense mental anguish and torment upon all creatures within 300 feet who can see and hear the Great Old One. The exact effects caused by a Great Old One's unspeakable presence vary by type. It attacks Will (attack bonus 1/2 the Great Old One's Hit Dice + the Great Old One's Charisma modifier), and a miss reduces or negates the effect. This is a mind-affecting effect.
 
-**Grippli Subtype**: A humanoid subtype for [[rangoric-srd/races/Grippli|gripplis]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^grippli
+**Grippli Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Grippli|gripplis]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^grippli
 
-**Halfling Subtype**: A humanoid subtype for [[rangoric-srd/races/Halfling|halflings]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^halfling
+**Halfling Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Halfling|halflings]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^halfling
 
-**Human Subtype**: A humanoid subtype for [[rangoric-srd/races/Human|humans]]; [[rangoric-srd/races/Half-Elf|half-elves]] and [[rangoric-srd/races/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^human
+**Human Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Human|humans]]; [[rangoric-srd/ancestries/Half-Elf|half-elves]] and [[rangoric-srd/ancestries/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^human
 
 **Humanoid Type**: A humanoid usually has two arms, two legs, and one head, or a humanlike torso, arms, and a head. Humanoids have few or no supernatural or extraordinary abilities, but most can speak and usually have well-developed societies. They usually are Small or Medium. Every humanoid creature also has a subtype. ^humanoid
 
@@ -634,7 +634,7 @@ _Traits_: A kami has the following traits (unless otherwise noted in a creature'
 
 **Kasatha Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Kasatha|kasathas]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^kasatha
 
-**Kitsune Subtype**: A humanoid subtype for [[rangoric-srd/races/Kitsune|kitsune]], who also have the [[#^shapechanger|shapechanger subtype]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^kitsune
+**Kitsune Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Kitsune|kitsune]], who also have the [[#^shapechanger|shapechanger subtype]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^kitsune
 
 **Kyton Subtype**: Kytons are lawful evil [[#^outsider|outsiders]] native to the Plane of Shadows who feed on fear and pain. ^kyton
 
@@ -844,7 +844,7 @@ _Traits_: An oni has the following traits (unless otherwise noted in a specific 
 
 - _[[rangoric-srd/monsters/abilities/Regeneration|Regeneration]] (Ex)_: The rate of regeneration and damage type that suspends it depends on the type of oni, but is typically acid or fire.
 
-**Orc Subtype**: A humanoid subtype for [[rangoric-srd/races/Orc|orcs]]; [[rangoric-srd/races/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^orc
+**Orc Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Orc|orcs]]; [[rangoric-srd/ancestries/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^orc
 
 **Outsider Type**: An outsider is at least partially composed of the essence (but not necessarily the material) of some plane other than the Material Plane. Some creatures start out as some other type and become outsiders when they attain a higher (or lower) state of spiritual existence. ^outsider
 
@@ -978,7 +978,7 @@ _Traits_: A rakshasa has the following traits (unless otherwise noted in a creat
 
 - _Spellcasting_: All but the least of rakshasas have some level of spellcasting ability, and can cast spells as [[rangoric-srd/classes/Sorcerer|sorcerers]]. The rakshasa’s effective caster level as a sorcerer depends on its type, but is generally equal to its CR – 3.
 
-**Ratfolk Subtype**: A humanoid subtype for [[rangoric-srd/races/Ratfolk|ratfolk]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^ratfolk
+**Ratfolk Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Ratfolk|ratfolk]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^ratfolk
 
 **Ray (Su or Sp)**: See [[rangoric-srd/monsters/abilities/Ray|ray]]. ^ray
 
@@ -1030,7 +1030,7 @@ A spellcasting creature that lacks hands or arms can provide any somatic compone
 
 A spellcasting creature is not actually a member of a class unless its entry says so, and it does not gain any class abilities. A creature with access to cleric spells must prepare them in the normal manner and receives domain spells if noted, but it does not receive domain granted powers unless it has at least one level in the cleric class.
 
-**Strix Subtype**: A humanoid subtype for [[rangoric-srd/races/Strix|strix]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^strix
+**Strix Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Strix|strix]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^strix
 
 **Summon (Sp)**: See [[rangoric-srd/monsters/abilities/Summon|summon]]. ^summon
 
@@ -1064,7 +1064,7 @@ _Distraction (Ex)_: Any living creature vulnerable to a swarm’s damage that be
 
 **Telepathy (Su)**: See [[rangoric-srd/monsters/abilities/Telepathy|telepathy]]. ^telepathy
 
-**Tengu Subtype**: A humanoid subtype for [[rangoric-srd/races/Tengu|tengus]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^tengu
+**Tengu Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Tengu|tengus]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^tengu
 
 **Trample (Ex)**: See [[rangoric-srd/monsters/abilities/Trample|trample]]. ^trample
 
@@ -1136,7 +1136,7 @@ _Traits_: An undead creature possesses the following traits (unless otherwise no
 
 - Undead do not breathe, eat, or sleep.
 
-**Vanara Subtype**: A humanoid subtype for [[rangoric-srd/races/Vanara|vanaras]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^vanara
+**Vanara Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Vanara|vanaras]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^vanara
 
 **Vermin Type**: This type includes insects, arachnids, other arthropods, worms, and similar invertebrates. ^vermin
 
@@ -1162,7 +1162,7 @@ _Traits_: Vermin possess the following traits (unless otherwise noted in a creat
 
 - Vermin breathe, eat, and sleep.
 
-**Vishkanya Subtype**: A humanoid subtype for [[rangoric-srd/races/Vishkanya|vishkanyas]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^vishkanya
+**Vishkanya Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Vishkanya|vishkanyas]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^vishkanya
 
 **Vulnerability to Energy**: See [[rangoric-srd/monsters/abilities/Vulnerabilities|vulnerabilities]]. ^vulnerability-to-energy
 

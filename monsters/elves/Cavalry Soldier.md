@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Lance|lance]] +13/+8 melee (1d8+5/×3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Heavy Pick|heavy pick]] +13/+8 melee (1d6+3/×4); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Composite Shortbow|composite shortbow]] +10/+5 ranged (1d6+3/×3)
 - **Space/Reach**: 5 ft./5 ft. (10 ft. with lance)
 - **Special Attacks**: —
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Half-Elf#^half-elf-elven-blood|elf blood]]
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Half-Elf#^half-elf-elven-blood|elf blood]]
 - **Defenses**: Fort 17, Ref 13, Will 14 (+2 vs. enchantments)
 - **Abilities**: Str 16, Dex 10, Con 12, Int 11, Wis 8, Cha 10
 - **Skills**: [[rangoric-srd/skills/Animal Handling|Animal Handling]] +8, [[rangoric-srd/skills/Background|Background]] (soldier) +12, [[rangoric-srd/skills/Perception|Perception]] +8

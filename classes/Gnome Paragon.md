@@ -8,7 +8,7 @@ fort: good
 ref: poor
 will: good
 skill-points: "4 + Int modifier"
-race: "[[rangoric-srd/races/Gnome|gnomes]]"
+ancestry: "[[rangoric-srd/ancestries/Gnome|gnomes]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Gnome Paragon
 
-**Race**: only [[rangoric-srd/races/Gnome|gnomes]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Gnome|gnomes]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Curious, intelligent, and likable, gnomes move easily through the societies and communities of other races. They enjoy a strong sense of loyalty to clan as well as the pull of new experiences offered by adventure. While these sometimes opposing motivations get some adventuring gnomes into trouble with family and clan, gnome paragons successfully blend both aspects of their race's nature. They serve as an example to others of how to promote and protect their community and clan while at the same time constantly searching the world for new and interesting opportunities.
 
@@ -73,13 +73,13 @@ All of the following are class features of the gnome paragon class.
 
 If a gnome paragon has no levels in bard, this class feature has no effect.
 
-**Illusion Aptitude (Ex):** A gnome paragon may add his class level to his caster level to determine the effects of any illusion spells he casts from his classes. (The [[rangoric-srd/races/Gnome|gnome’s]] innate spell-like abilities already use his full level as their caster level.) This bonus stacks with the extra spellcasting levels gained from the gnome paragon's spells per day entry (see above). ^gnome-paragon-illusion-aptitude
+**Illusion Aptitude (Ex):** A gnome paragon may add his class level to his caster level to determine the effects of any illusion spells he casts from his classes. (The [[rangoric-srd/ancestries/Gnome|gnome’s]] innate spell-like abilities already use his full level as their caster level.) This bonus stacks with the extra spellcasting levels gained from the gnome paragon's spells per day entry (see above). ^gnome-paragon-illusion-aptitude
 
 For example, a 2nd-level wizard/3rd-level gnome paragon's caster level is 2nd for most wizard spells but 5th for wizard spells of the illusion school. A 3rd-level bard/2nd-level gnome paragon's caster level is 4th for most bard spells but 6th for bard spells of the illusion school.
 
 This increased caster level affects only spells that the character can cast; it does not give him access to higher-level spells or more spells per day.
 
-**Keen Senses (Ex):** A gnome paragon's racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks, and on the craft [[rangoric-srd/skills/Background#Making Things|Background]] he chose for [[rangoric-srd/races/Gnome|obsessive]], increases to +4. ^gnome-paragon-keen-senses
+**Keen Senses (Ex):** A gnome paragon's racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks, and on the craft [[rangoric-srd/skills/Background#Making Things|Background]] he chose for [[rangoric-srd/ancestries/Gnome|obsessive]], increases to +4. ^gnome-paragon-keen-senses
 
 **Mirror Image (Sp):** At 2nd level, a gnome paragon gains the ability to cast [[rangoric-srd/spells/Mirror Image|mirror image]] once per day as a spell-like ability with a caster level equal to his gnome paragon level. ^gnome-paragon-mirror-image
 

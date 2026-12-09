@@ -145,6 +145,6 @@ In addition, upon reaching 4th level and every 4 levels thereafter, a swashbuckl
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Swashbuckler]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The swashbuckler’s class bonuses, by race: ^swashbuckler-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The swashbuckler’s class bonuses, by race: ^swashbuckler-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Swashbuckler]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Swashbuckler]]

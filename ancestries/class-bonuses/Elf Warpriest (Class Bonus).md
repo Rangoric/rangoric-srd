@@ -1,0 +1,14 @@
+---
+srd-type: "class-bonus"
+section: "Ancestries"
+ancestry: "Elf"
+class: ["Warpriest"]
+status: draft
+pi-review: 2026-11-16
+---
+
+# Elf Warpriest
+
+_An [[rangoric-srd/ancestries/Elf|elf]] [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]], gained for each [[rangoric-srd/classes/Warpriest#^warpriest-class-bonuses|warpriest]] level._
+
+Add 1/2 to the number of times per day the warpriest can use [[rangoric-srd/classes/Warpriest#^warpriest-blessings|blessings]], but he can use these additional blessings on only those from the [[rangoric-srd/class-options/blessings/Air (Blessing)|Air]], [[rangoric-srd/class-options/blessings/Animal (Blessing)|Animal]], [[rangoric-srd/class-options/blessings/Charm (Blessing)|Charm]], [[rangoric-srd/class-options/blessings/Magic (Blessing)|Magic]], [[rangoric-srd/class-options/blessings/Plant (Blessing)|Plant]], or [[rangoric-srd/class-options/blessings/Sun (Blessing)|Sun]] domains.

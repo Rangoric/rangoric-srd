@@ -98,7 +98,7 @@ Although kobolds feel a particular kinship with chromatic dragons and have less 
 
 The few metallic-colored kobolds are an exception to this rule. Though no more good-inclined than their fellows, these metallic kobolds are seen as special or marked by some higher power, and often go on to become great chiefs or shamans. Of course, this marking is a double-edged sword, as not every chief wants a potential usurper hanging around, and even those tribes who seek honestly to make use of their “blessed” members may subject them to a battery of dangerous tests in order to ascertain what powers these individuals might possess.
 
-Kobolds are defined by their class levels—they do not possess racial Hit Dice. A kobold with NPC class levels takes a –3 penalty to its CR (rather than the normal –2 penalty). Their racial traits are the [[rangoric-srd/races/Kobold|kobold]] race’s.
+Kobolds are defined by their class levels—they do not possess racial Hit Dice. A kobold with NPC class levels takes a –3 penalty to its CR (rather than the normal –2 penalty). Their racial traits are the [[rangoric-srd/ancestries/Kobold|kobold]] race’s.
 
 A kobold has glowing red eyes. Its tail is nonprehensile. Kobolds wear ragged clothing, favoring red and orange.
 
@@ -126,4 +126,4 @@ Kobolds build these traps:
 
 ### Kobold Characters
 
-Kobold characters use the [[rangoric-srd/races/Kobold|kobold]] race, which has their racial traits, alternate racial traits and subtypes.
+Kobold characters use the [[rangoric-srd/ancestries/Kobold|kobold]] race, which has their racial traits, alternate racial traits and subtypes.

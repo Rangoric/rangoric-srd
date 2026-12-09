@@ -11,6 +11,6 @@ tags: [fighter-bonus, racial]
 
 Even if you suffer a grievous wound, you can shrug off the damage and continue your relentless assault.
 
-**Prerequisites**: Str 13, Con 15, orc or [[rangoric-srd/races/Half-Orc|half-orc]], [[rangoric-srd/feats/Deathless Initiate|Deathless Initiate]], [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Ironhide|Ironhide]], base attack bonus +9.
+**Prerequisites**: Str 13, Con 15, orc or [[rangoric-srd/ancestries/Half-Orc|half-orc]], [[rangoric-srd/feats/Deathless Initiate|Deathless Initiate]], [[rangoric-srd/feats/Diehard|Diehard]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Ironhide|Ironhide]], base attack bonus +9.
 
 **Benefit**: When you are at 0 or fewer hit points, you do not lose 1 hit point when you take an action.

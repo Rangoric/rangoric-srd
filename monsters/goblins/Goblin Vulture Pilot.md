@@ -60,7 +60,7 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A goblin vulture pilot is a [[rangoric-srd/monsters/goblins/Goblin|goblin]] with 4 levels of [[rangoric-srd/classes/Alchemist|alchemist]] (the [[rangoric-srd/class-options/archetypes/alchemist/Winged Marauder (Archetype)|winged marauder]] archetype). Its fire resistance is the [[rangoric-srd/races/class-bonuses/Goblin Alchemist (Class Bonus)|goblin alchemist class bonus]]. A goblin who controls the sky commands the respect of the tribe, due to her ability to drop beehives, bombs, and other unpleasant items onto enemies.
+A goblin vulture pilot is a [[rangoric-srd/monsters/goblins/Goblin|goblin]] with 4 levels of [[rangoric-srd/classes/Alchemist|alchemist]] (the [[rangoric-srd/class-options/archetypes/alchemist/Winged Marauder (Archetype)|winged marauder]] archetype). Its fire resistance is the [[rangoric-srd/ancestries/class-bonuses/Goblin Alchemist (Class Bonus)|goblin alchemist class bonus]]. A goblin who controls the sky commands the respect of the tribe, due to her ability to drop beehives, bombs, and other unpleasant items onto enemies.
 
 A goblin vulture pilot speaks Common, Giant, Gnoll, and Goblin.
 

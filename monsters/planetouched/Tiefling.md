@@ -46,7 +46,7 @@ pi-review: 2026-11-17
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Short Sword|Short sword]] +3 melee (1d6+1/19–20); or [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +3 ranged (1d8/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|Sneak attack]] +1d6, [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Tiefling|fiendish sorcery]], [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]], [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 5, electricity 5 and fire 5
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Tiefling|fiendish sorcery]], [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]], [[rangoric-srd/classes/Rogue#^rogue-finesse-training|finesse training]], [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 5, electricity 5 and fire 5
 - **Defenses**: Fort 12, Ref 15, Will 11
 - **Abilities**: Str 13, Dex 17, Con 14, Int 12, Wis 12, Cha 6
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Engineering|Engineering]] +6, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +2, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +5, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +8
@@ -62,7 +62,7 @@ pi-review: 2026-11-17
 
 Tieflings are humans with demonic, devilish, or other evil outsider blood in their ancestry. Often persecuted for their strange appearance and unnatural mannerisms, most tieflings disguise their nature or are forced to live on the fringes or underbelly of civilized society. Though they are not born evil, it is an easy path for them to find, especially as most suffer at the hands of “normal” folks while growing up. Tieflings look mostly human except for some physical traits that reveal their strange heritage.
 
-Tieflings are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/races/Tiefling|tiefling]] race’s. The tiefling presented here is a 1st-level [[rangoric-srd/classes/Rogue|rogue]].
+Tieflings are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/ancestries/Tiefling|tiefling]] race’s. The tiefling presented here is a 1st-level [[rangoric-srd/classes/Rogue|rogue]].
 
 Many tieflings are indistinguishable from humans. Others have small horns, pointed teeth, red eyes, a whiff of brimstone about them, or even cloven feet. No two tieflings are the same.
 
@@ -76,4 +76,4 @@ Tieflings are sneaky, subtle, and generally conniving. They prefer to strike fro
 
 ## Tieflings as Characters
 
-Tiefling characters use the [[rangoric-srd/races/Tiefling|tiefling]] race, which has their racial traits, alternate racial traits and level adjustment.
+Tiefling characters use the [[rangoric-srd/ancestries/Tiefling|tiefling]] race, which has their racial traits, alternate racial traits and level adjustment.

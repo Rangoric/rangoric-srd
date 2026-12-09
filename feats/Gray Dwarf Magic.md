@@ -11,7 +11,7 @@ tags: [racial]
 
 You gain a new spell-like ability from the list of duergar racial traits.
 
-**Prerequisites**: [[rangoric-srd/races/Duergar|Duergar]].
+**Prerequisites**: [[rangoric-srd/ancestries/Duergar|Duergar]].
 
 **Benefit**: Choose one spell-like ability that is usable once per day and is granted by a duergar racial trait you don't have. You can use that spell-like ability once per day, with a caster level equal to your character level.
 

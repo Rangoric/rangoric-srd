@@ -8,7 +8,7 @@ views:
       - file.name
       - note.srd-type
       - note.trait-type
-      - note.race
+      - note.ancestry
       - note.status
     sort:
       - property: file.name
@@ -70,22 +70,22 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: "Race traits"
+    name: "Ancestral traits"
     filters:
       and:
-        - file.inFolder("rangoric-srd/traits/racial-traits")
+        - file.inFolder("rangoric-srd/traits/ancestral-traits")
     groupBy:
-      property: note.race
+      property: note.ancestry
       direction: ASC
     order:
       - file.name
-      - note.race
+      - note.ancestry
       - note.status
     sort:
       - property: file.name
         direction: ASC
   - type: table
-    name: "Bloodline race traits"
+    name: "Bloodline ancestral traits"
     filters:
       and:
         - file.inFolder("rangoric-srd/traits/bloodline-traits")

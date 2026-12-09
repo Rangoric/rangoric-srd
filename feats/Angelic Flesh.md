@@ -11,7 +11,7 @@ tags: [racial]
 
 Your skin shines like burnished metal.
 
-**Prerequisites**: [[rangoric-srd/feats/Angelic Blood|Angelic Blood]], [[rangoric-srd/races/Aasimar|aasimar]].
+**Prerequisites**: [[rangoric-srd/feats/Angelic Blood|Angelic Blood]], [[rangoric-srd/ancestries/Aasimar|aasimar]].
 
 **Benefit**: You take a –2 penalty on [[rangoric-srd/skills/Imitation|Imitation]] and [[rangoric-srd/skills/Stealth|Stealth]] checks but gain one of the following benefits, depending on the metallic affinity of your flesh (choose one).
 

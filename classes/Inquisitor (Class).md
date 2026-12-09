@@ -170,8 +170,8 @@ As a standard action, the inquisitor can choose to learn a new bonus teamwork fe
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Inquisitor]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The inquisitor’s class bonuses, by race: ^inquisitor-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The inquisitor’s class bonuses, by race: ^inquisitor-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Inquisitor]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Inquisitor]]
 
 **Ex-Inquisitors**: An inquisitor who slips into corruption or changes to a prohibited alignment loses all spells and the judgment ability. She cannot thereafter gain levels as an inquisitor until she atones (see the _[[rangoric-srd/spells/Atonement|atonement]]_ spell description). ^inquisitor-ex-inquisitors

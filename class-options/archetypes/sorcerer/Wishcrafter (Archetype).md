@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Sorcerer"]
-race: "Ifrit"
+ancestry: "Ifrit"
 replaces:
   - "bloodline arcana (1st)"
   - "bloodline spells (3rd–19th)"
@@ -15,7 +15,7 @@ pi-review: 2026-11-15
 
 # Wishcrafter
 
-_A [[rangoric-srd/classes/Sorcerer#^sorcerer-archetypes|sorcerer]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Ifrit|ifrits]]._
+_A [[rangoric-srd/classes/Sorcerer#^sorcerer-archetypes|sorcerer]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Ifrit|ifrits]]._
 
 Wishcrafters are born with a talent for manipulating reality inherited from their [[rangoric-srd/monsters/genies/Efreeti|efreeti]] ancestors. However, like the genies they are descended from, wishcrafters can only draw upon this power to fulfill the desires of others. A wishcrafter has the following class features.
 

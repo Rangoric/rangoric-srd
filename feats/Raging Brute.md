@@ -11,7 +11,7 @@ tags: [racial]
 
 You are able to harness the rage that burns inside you and fuels your might.
 
-**Prerequisites**: Str 21, [[rangoric-srd/races/Ogre|ogre]].
+**Prerequisites**: Str 21, [[rangoric-srd/ancestries/Ogre|ogre]].
 
 **Benefit**: Select one [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]]. Once per day as a free action, you can enter a state of fury and gain the effects of this rage power for 1 minute. If the rage power normally ends a barbarian rage when used, the ability ends after it is used and you immediately become [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. You don't otherwise become fatigued at the end of this ability's duration.
 

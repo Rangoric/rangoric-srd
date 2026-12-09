@@ -11,6 +11,6 @@ tags: [fighter-bonus, racial]
 
 You are adept at hitting larger opponents where it hurts.
 
-**Prerequisites**: Base attack bonus +4, [[rangoric-srd/races/Halfling|halfling]], [[rangoric-srd/races/racial-traits/Low Blow|low blow]] racial trait.
+**Prerequisites**: Base attack bonus +4, [[rangoric-srd/ancestries/Halfling|halfling]], [[rangoric-srd/ancestries/ancestry-traits/Low Blow|low blow]] racial trait.
 
 **Benefit**: Your bonus to confirm critical hits against opponents larger than yourself improves to +2. Furthermore, once per day, after you fail to hit with a critical hit confirmation roll, you can reroll the confirmation roll, but must take the new result even if it is worse.

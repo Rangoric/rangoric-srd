@@ -130,7 +130,7 @@ If characters stray from the path, the region attacks each one’s Will, with an
 
 ## Travel Within the Fey Realm
 
-Moving from one point to another within the fey realm can be done magically on the _fey roads_ that spread across the land or physically by means such as horseback, wagon, or foot. While many choose the latter, emissaries of the fey courts, [[rangoric-srd/races/Feeorin|feeorin]], and anyone in a hurry prefer the _fey roads_ when they can.
+Moving from one point to another within the fey realm can be done magically on the _fey roads_ that spread across the land or physically by means such as horseback, wagon, or foot. While many choose the latter, emissaries of the fey courts, [[rangoric-srd/ancestries/Feeorin|feeorin]], and anyone in a hurry prefer the _fey roads_ when they can.
 
 Travel between locales by land is not entirely controlled by the traveler, as they may find themselves consistently no closer than a few miles away from the forest, or a bend or two of the stream away from the lake. This distortion of the land exhibits the inherent magic of the fey realm then further augmented by the whim of the region’s inhabitants through the use of the [[rangoric-srd/feats/Crossing Over|Crossing Over]] feat.
 

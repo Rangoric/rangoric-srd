@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +4 [[rangoric-srd/equipment/weapons/Short Sword|short sword]] +21/+16/+11 melee (1d6+5/17–20); or +4 seeking light crossbow +20/+15/+10 ranged (1d8+4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 2/day (+8 vs Will, 9d6), [[rangoric-srd/class-options/domains/Death Domain|death touch]] (18d6, 1/day)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/class-options/domains/Death Domain|death's embrace]], [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Cleric#^cleric-aura|aura]], [[rangoric-srd/class-options/domains/Death Domain|death's embrace]], [[rangoric-srd/ancestries/Elf|elven magic]], [[rangoric-srd/ancestries/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 27, Ref 23, Will 31 (+2 vs. enchantments)
 - **Abilities**: Str 12, Dex 16, Con 14, Int 12, Wis 22, Cha 8
 - **Skills**: [[rangoric-srd/skills/Deception|Deception]] +11, [[rangoric-srd/skills/Imitation|Imitation]] +11, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +18, [[rangoric-srd/skills/Stealth|Stealth]] +24, [[rangoric-srd/skills/Theology|Theology]] +13

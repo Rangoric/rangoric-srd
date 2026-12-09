@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You can do more with the weapons orcs favor the most.
 
-**Prerequisites**: Base attack bonus +1, [[rangoric-srd/races/Orc|orc]].
+**Prerequisites**: Base attack bonus +1, [[rangoric-srd/ancestries/Orc|orc]].
 
 **Benefit**: When you take this feat, choose one of the benefits below. Whenever you wield a weapon that has “orc” in its name, you gain the benefit you chose so long as you are actually proficient with that weapon.
 

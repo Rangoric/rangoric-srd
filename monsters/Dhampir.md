@@ -71,4 +71,4 @@ Dhampirs speak Common.
 
 ### Dhampir as Characters
 
-Dhampir characters use the [[rangoric-srd/races/Dhampir|dhampir]] race, which has their racial traits and level adjustment.
+Dhampir characters use the [[rangoric-srd/ancestries/Dhampir|dhampir]] race, which has their racial traits and level adjustment.

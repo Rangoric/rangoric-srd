@@ -1,0 +1,14 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
+replaces: "nothing; added in the aquatic gnome subtype"
+status: draft
+pi-review: 2026-11-08
+---
+
+# Well-Traveled
+
+**Race**: [[rangoric-srd/ancestries/Gnome|Gnome]]. **Replaces**: nothing; added in the aquatic gnome subtype.
+
+Aquatic gnomes receive a +2 racial bonus on [[rangoric-srd/skills/Sense Motive|Sense Motive]] and [[rangoric-srd/skills/Persuasion|Persuasion]] checks. They always know when their welcome is wearing out.

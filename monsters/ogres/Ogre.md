@@ -147,4 +147,4 @@ Ogres sometimes interbreed with other giants; the result is a [[rangoric-srd/mon
 
 ### Ogres as Characters
 
-Ogre characters use the [[rangoric-srd/races/Ogre|ogre]] race, which has their racial traits and level adjustment.
+Ogre characters use the [[rangoric-srd/ancestries/Ogre|ogre]] race, which has their racial traits and level adjustment.

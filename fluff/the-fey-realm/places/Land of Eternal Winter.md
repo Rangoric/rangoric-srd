@@ -8,7 +8,7 @@ tags: [fluff]
 
 # Land of Eternal Winter
 
-It is the 752<sup>nd</sup> year since the Great Calving of the Blue Glacier as residents of this land mark the passage of time, and over that time little has changed. Old Man Winter still reigns the region from his mountaintop Palace of Ice, the Holly King still spends most of the year making gifts with his faerie, [[rangoric-srd/races/Bogie|bogie]], and [[rangoric-srd/races/Sprite|sprite]] assistants, and the Blue Glacier has not shown any signs of again retreating or melting.
+It is the 752<sup>nd</sup> year since the Great Calving of the Blue Glacier as residents of this land mark the passage of time, and over that time little has changed. Old Man Winter still reigns the region from his mountaintop Palace of Ice, the Holly King still spends most of the year making gifts with his faerie, [[rangoric-srd/ancestries/Bogie|bogie]], and [[rangoric-srd/ancestries/Sprite|sprite]] assistants, and the Blue Glacier has not shown any signs of again retreating or melting.
 
 **Distance:** Remote (DC 35)
 

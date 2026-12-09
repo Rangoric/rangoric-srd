@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Monk"]
-race: "Vanara"
+ancestry: "Vanara"
 replaces:
   - "still mind (3rd)"
   - "purity of body (5th)"
@@ -15,7 +15,7 @@ pi-review: 2026-11-17
 
 # Treetop Monk
 
-_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Vanara|vanaras]]._
+_A [[rangoric-srd/classes/Monk#^monk-archetypes|monk]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Vanara|vanaras]]._
 
 While many vanaras follow traditional monastic training and traditions, others learn to blend exotic combat and the mysterious forces of _ki_ with the natural world, allowing them to move through trees and overgrowth to deliver devastating attacks. A treetop monk has the following class features.
 

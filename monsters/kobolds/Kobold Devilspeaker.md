@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Dagger|dagger]] +5/+0 melee (1d3–3/19–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +10 ranged (1d3–3/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Cleric#^cleric-channel-energy|Channel negative energy]] 5/day (+6 vs Will, 4d6, +8 against creatures denied their Dex bonus to AC), [[rangoric-srd/class-options/domains/Law Domain|staff of order]] (4 rounds, 1/day)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/races/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Kobold|crafty]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 16, Ref 15, Will 19
 - **Abilities**: Str 4, Dex 16, Con 10, Int 10, Wis 16, Cha 14
 - **Skills**: [[rangoric-srd/skills/Background|Background]] (trapmaking) +11, [[rangoric-srd/skills/Medicine|Medicine]] +14, [[rangoric-srd/skills/Mysticism|Mysticism]] +11, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Background|Background]] (miner) +7, [[rangoric-srd/skills/Stealth|Stealth]] +18
@@ -59,7 +59,7 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A kobold devilspeaker is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 8 levels of [[rangoric-srd/classes/Cleric|cleric]]. Its channel energy includes the [[rangoric-srd/races/class-bonuses/Kobold Cleric (Class Bonus)|kobold cleric class bonus]]. Kobold devilspeakers are highly respected; some advise tribal chieftains, while others lead tribes outright.
+A kobold devilspeaker is a [[rangoric-srd/monsters/kobolds/Kobold|kobold]] with 8 levels of [[rangoric-srd/classes/Cleric|cleric]]. Its channel energy includes the [[rangoric-srd/ancestries/class-bonuses/Kobold Cleric (Class Bonus)|kobold cleric class bonus]]. Kobold devilspeakers are highly respected; some advise tribal chieftains, while others lead tribes outright.
 
 Kobold priests are charged with ensuring both the spiritual and the physical welfare of a kobold tribe. These devilspeakers believe a tribe should work like a well-oiled machine, and while kobolds' natural cowardice sometimes gets in the way, devilspeakers keep their warriors fighting bravely—whether the troops like it or not. Devilspeakers keep spells like _[[rangoric-srd/spells/Animate Dead|animate dead]]_ handy, turning fallen kobold warriors into zombies. These kobold zombies effectively soften up invading adventurers, and dig tirelessly in the mines.
 

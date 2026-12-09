@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 You intimidate weaker allies into reckless ferocity.
 
-**Prerequisites**: [[rangoric-srd/feats/Demoralizing Lash|Demoralizing Lash]], [[rangoric-srd/skills/Intimidation|Intimidation]] 5 ranks, [[rangoric-srd/races/Hobgoblin|hobgoblin]].
+**Prerequisites**: [[rangoric-srd/feats/Demoralizing Lash|Demoralizing Lash]], [[rangoric-srd/skills/Intimidation|Intimidation]] 5 ranks, [[rangoric-srd/ancestries/Hobgoblin|hobgoblin]].
 
 **Benefit**: As a standard action, you spur an ally, who must have fewer Hit Dice than yourself, to reckless effort. For 1 minute, the ally gains a +1 morale bonus on attack rolls, weapon damage rolls, and Will Defense against mind-affecting effects. However, the ally also takes a –2 penalty to AC and on skill checks. To affect an unwilling ally, you must succeed at an [[rangoric-srd/skills/Intimidation|Intimidation]] check with the same DC used to demoralize your ally.
 

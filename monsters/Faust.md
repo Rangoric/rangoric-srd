@@ -96,7 +96,7 @@ The faust is easily adaptable for use as a PC race. Faust characters possess the
 - Special Attacks (see above): [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|Sneak attack]] +4d6.
 - Special Qualities: [[rangoric-srd/monsters/abilities/Scent|Scent]].
 - Automatic Languages: [[rangoric-srd/languages/Goblin|Goblin]]. Bonus Languages: [[rangoric-srd/languages/Common|Common]], Dover, Nightling, Picker, and [[rangoric-srd/languages/Undercommon|Undercommon]].
-- Level adjustment +1 (see [[rangoric-srd/monsters/Monsters as Races#^level-adjustment|level adjustment]]).
+- Level adjustment +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

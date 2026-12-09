@@ -77,4 +77,4 @@ Kitsunes speak Common, Elven and Sylvan.
 
 ### Kitsune as Characters
 
-Kitsune characters use the [[rangoric-srd/races/Kitsune|kitsune]] race, which has their racial traits and level adjustment.
+Kitsune characters use the [[rangoric-srd/ancestries/Kitsune|kitsune]] race, which has their racial traits and level adjustment.

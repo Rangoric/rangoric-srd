@@ -152,6 +152,6 @@ Greater bloodrage counts as the barbarian’s greater rage ability for the purpo
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Bloodrager]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The bloodrager’s class bonuses, by race: ^bloodrager-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The bloodrager’s class bonuses, by race: ^bloodrager-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Bloodrager]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Bloodrager]]

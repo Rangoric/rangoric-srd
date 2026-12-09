@@ -79,7 +79,7 @@ Knük speak their own language, Knük, which has a complex scripted alphabet of 
 
 ### Knük as Characters
 
-Knük characters use the [[rangoric-srd/races/Knük|knük]] race, which has their racial traits.
+Knük characters use the [[rangoric-srd/ancestries/Knük|knük]] race, which has their racial traits.
 
 ### Campaign
 

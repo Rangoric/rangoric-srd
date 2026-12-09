@@ -146,9 +146,9 @@ The summoner can use this ability for a number of rounds per day equal to his su
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Summoner]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The summoner’s class bonuses, by race: ^summoner-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The summoner’s class bonuses, by race: ^summoner-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Summoner]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Summoner]]
 
 ###### Eidolons
 

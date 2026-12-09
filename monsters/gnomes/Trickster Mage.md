@@ -45,8 +45,8 @@ pi-review: 2026-11-24
 - **Attack**: [[rangoric-srd/equipment/weapons/Sickle|Sickle]] +3 melee (1d4–2) or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d6/19–20)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Sickle|Sickle]] +3 melee (1d4–2); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] +8 ranged (1d6/19–20)
 - **Space/Reach**: 5 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/races/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]]
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/races/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/class-options/bloodlines/Fey Bloodline|bloodline arcana]] (+2 DC for compulsion spells), [[rangoric-srd/races/Gnome|gnome magic]], [[rangoric-srd/class-options/bloodlines/Fey Bloodline|woodland stride]]
+- **Special Attacks**: [[rangoric-srd/ancestries/Gnome|+1 on attack rolls against goblinoid and reptilian humanoids]]
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/ancestries/Gnome#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/class-options/bloodlines/Fey Bloodline|bloodline arcana]] (+2 DC for compulsion spells), [[rangoric-srd/ancestries/Gnome|gnome magic]], [[rangoric-srd/class-options/bloodlines/Fey Bloodline|woodland stride]]
 - **Defenses**: Fort 13, Ref 14, Will 20 (+2 vs. illusions)
 - **Abilities**: Str 6, Dex 14, Con 12, Int 12, Wis 14, Cha 18
 - **Skills**: [[rangoric-srd/skills/Arcana|Arcana]] +8, [[rangoric-srd/skills/Deception|Deception]] +12, [[rangoric-srd/skills/Emulation|Emulation]] +11, [[rangoric-srd/skills/Mysticism|Mysticism]] +8, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +10

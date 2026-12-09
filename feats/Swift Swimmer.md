@@ -11,6 +11,6 @@ tags: [racial]
 
 You are a faster swimmer than other members of your race.
 
-**Prerequisites**: [[rangoric-srd/races/Lizardfolk|Lizardfolk]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]].
+**Prerequisites**: [[rangoric-srd/ancestries/Lizardfolk|Lizardfolk]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]].
 
 **Benefit**: Your swim speed increases by 15 feet.

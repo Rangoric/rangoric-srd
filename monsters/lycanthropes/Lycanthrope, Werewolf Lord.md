@@ -67,7 +67,7 @@ pi-review: 2026-11-30
 
 Stronger, hardier, and more deadly than its lesser fellows, the werewolf lord is a murderous beast that delights in wreaking havoc.
 
-The werewolf lord presented here is a 10th-level human fighter and natural lycanthrope, using the following base ability scores: Str 16, Dex 14, Con 14, Int 10, Wis 10, Cha 12. Its CMD includes the [[rangoric-srd/races/class-bonuses/Human Fighter (Class Bonus)|human fighter class bonus]], taken against disarm and trip at each fighter level.
+The werewolf lord presented here is a 10th-level human fighter and natural lycanthrope, using the following base ability scores: Str 16, Dex 14, Con 14, Int 10, Wis 10, Cha 12. Its CMD includes the [[rangoric-srd/ancestries/class-bonuses/Human Fighter (Class Bonus)|human fighter class bonus]], taken against disarm and trip at each fighter level.
 
 ## Combat
 

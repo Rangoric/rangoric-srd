@@ -95,9 +95,9 @@ A witch must commune with her familiar each day to prepare her spells. Familiars
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Witch]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The witch’s class bonuses, by race: ^witch-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The witch’s class bonuses, by race: ^witch-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Witch]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Witch]]
 
 ##### Witch’s Familiar
 

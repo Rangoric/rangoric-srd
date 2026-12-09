@@ -1,0 +1,16 @@
+---
+srd-type: "racial-trait"
+section: "Ancestries"
+ancestry: "[[rangoric-srd/ancestries/Aasimar|Aasimar]]"
+replaces: "skilled and spell-like ability"
+race-points: 7
+status: draft
+pi-review: 2026-11-10
+tags: [racial-trait/magical, racial-trait/standard]
+---
+
+# Immortal Spark
+
+**Race**: [[rangoric-srd/ancestries/Aasimar|Aasimar]]. **Replaces**: skilled and spell-like ability.
+
+Aasimars with this racial trait defy the powers of death. They gain a +2 bonus on [[rangoric-srd/skills/Society|Society]] checks and defenses against death effects and can use _[[rangoric-srd/spells/Age Resistance, Lesser|lesser age resistance]]_ once per day as a spell-like ability.

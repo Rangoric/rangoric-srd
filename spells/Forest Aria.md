@@ -32,7 +32,7 @@ _Transmutation_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-This spell imparts upon the recipient the racial abilities of Gnomes (see the [[rangoric-srd/races/Gnome|gnome]] race) for the spell’s duration. They temporarily replace the character’s own racial traits. The spell does not change his appearance or size and does not modify ability scores. If he does not already have it, the character also gains a temporary fluency in the Gnomish language that lasts for one full day.
+This spell imparts upon the recipient the racial abilities of Gnomes (see the [[rangoric-srd/ancestries/Gnome|gnome]] race) for the spell’s duration. They temporarily replace the character’s own racial traits. The spell does not change his appearance or size and does not modify ability scores. If he does not already have it, the character also gains a temporary fluency in the Gnomish language that lasts for one full day.
 
 Gnomes who are on the receiving end of this spell are not affected by it in any way.
 

@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Bard"]
-race: "Undine"
+ancestry: "Undine"
 replaces:
   - "fascinate (1st)"
   - "inspire competence (3rd)"
@@ -17,7 +17,7 @@ pi-review: 2026-11-17
 
 # Watersinger
 
-_A [[rangoric-srd/classes/Bard#^bard-archetypes|bard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Undine|undines]]._
+_A [[rangoric-srd/classes/Bard#^bard-archetypes|bard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Undine|undines]]._
 
 The watersinger's song reaches from the depths of his soul into the elemental waters from which life first sprang. His voice commands water, bending and shaping it to his desire.
 

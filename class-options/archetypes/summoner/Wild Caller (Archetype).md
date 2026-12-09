@@ -3,7 +3,7 @@ srd-type: "class-option"
 section: "Class Options"
 option-type: "archetype"
 class: ["Summoner"]
-race: "Half-Elf"
+ancestry: "Half-Elf"
 replaces:
   - "spells"
   - "eidolon"
@@ -15,7 +15,7 @@ pi-review: 2026-11-16
 
 # Wild Caller
 
-_A [[rangoric-srd/classes/Summoner#^summoner-archetypes|summoner]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/races/Half-Elf|half-elves]]._
+_A [[rangoric-srd/classes/Summoner#^summoner-archetypes|summoner]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Half-Elf|half-elves]]._
 
 Often a half-elf's ties to nature and elven heritage are so strong that they can dramatically affect the nature of his summonings. The wild caller calls eidolons that take more natural and savage forms and summons from nature rather than the Outer Planes. A wild caller has the following class features.
 

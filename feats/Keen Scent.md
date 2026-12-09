@@ -11,6 +11,6 @@ tags: [racial]
 
 Your nose is as sensitive as that of a wild predator.
 
-**Prerequisites**: Wis 13, [[rangoric-srd/races/Half-Orc|half-orc]] or orc.
+**Prerequisites**: Wis 13, [[rangoric-srd/ancestries/Half-Orc|half-orc]] or orc.
 
 **Benefit**: You gain the [[rangoric-srd/rules/Special Abilities and Conditions#Scent|scent]] special ability.

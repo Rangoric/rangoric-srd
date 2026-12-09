@@ -60,7 +60,7 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-A hobgoblin lieutenant is a [[rangoric-srd/monsters/hobgoblins/Hobgoblin|hobgoblin]] with 5 levels of [[rangoric-srd/classes/Ranger|ranger]], one of the hobgoblin leaders. Its favored enemy bonus against humans includes the [[rangoric-srd/races/class-bonuses/Hobgoblin Ranger (Class Bonus)|hobgoblin ranger class bonus]]. Veteran soldiers become leaders of hobgoblin warbands. Some inspire their troops, but most lead by the lash.
+A hobgoblin lieutenant is a [[rangoric-srd/monsters/hobgoblins/Hobgoblin|hobgoblin]] with 5 levels of [[rangoric-srd/classes/Ranger|ranger]], one of the hobgoblin leaders. Its favored enemy bonus against humans includes the [[rangoric-srd/ancestries/class-bonuses/Hobgoblin Ranger (Class Bonus)|hobgoblin ranger class bonus]]. Veteran soldiers become leaders of hobgoblin warbands. Some inspire their troops, but most lead by the lash.
 
 In addition to leading squadrons, hobgoblin lieutenants are assigned elite missions that call for stealth—particularly scouting missions and sabotage.
 

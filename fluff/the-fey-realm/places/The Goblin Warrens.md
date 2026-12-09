@@ -9,7 +9,7 @@ tags: [fluff]
 
 # The Goblin Warrens
 
-Strangled by the iron fist of an ogrish [[rangoric-srd/races/Feeorin|feeorin]], fey and mortals following the [[rangoric-srd/races/prestige-races/Focus of the Hordes|focus of the hordes]]—as well as true goblins, hobgoblins, orcs, and ogres—fill this city to bursting. Somewhere deep in the heart of the warrens, a node of magical power allows anyone so prepared to undertake an [[rangoric-srd/races/prestige-races/Prestige Races|enchantment of the flesh]] and achieve a Focus of the Hordes; the node lies within the Goblin King’s caverns, and he knows far more than he tells about the power in this node. As the Goblin King controls access to the powerful changes over his people, those of the Goblin Warrens worship their King as their god.
+Strangled by the iron fist of an ogrish [[rangoric-srd/ancestries/Feeorin|feeorin]], fey and mortals following the [[rangoric-srd/ancestries/prestige-ancestries/Focus of the Hordes|focus of the hordes]]—as well as true goblins, hobgoblins, orcs, and ogres—fill this city to bursting. Somewhere deep in the heart of the warrens, a node of magical power allows anyone so prepared to undertake an [[rangoric-srd/ancestries/prestige-ancestries/Prestige Ancestries|enchantment of the flesh]] and achieve a Focus of the Hordes; the node lies within the Goblin King’s caverns, and he knows far more than he tells about the power in this node. As the Goblin King controls access to the powerful changes over his people, those of the Goblin Warrens worship their King as their god.
 
 **Distance:** Distant (DC 20) / Nearby (DC 15)
 

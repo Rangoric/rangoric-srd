@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Rapier|Rapier]] +4 melee (1d6/18–20); or [[rangoric-srd/equipment/weapons/Dagger|dagger]] +7 ranged (1d4/19–20)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/class-options/arcane-schools/Enchantment School|Aura of despair]] (8 rounds/day)
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (viper), [[rangoric-srd/races/Elf|elven magic]], [[rangoric-srd/class-options/arcane-schools/Enchantment School|enchanting smile]], [[rangoric-srd/races/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] (viper), [[rangoric-srd/ancestries/Elf|elven magic]], [[rangoric-srd/class-options/arcane-schools/Enchantment School|enchanting smile]], [[rangoric-srd/ancestries/Elf|weapon familiarity]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to sleep
 - **Defenses**: Fort 14, Ref 16, Will 18 (+2 vs. enchantments)
 - **Abilities**: Str 10, Dex 16, Con 12, Int 18, Wis 8, Cha 12
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +8, [[rangoric-srd/skills/Arcana|Arcana]] +15, [[rangoric-srd/skills/Deception|Deception]] +9, [[rangoric-srd/skills/Mysticism|Mysticism]] +15, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Performance|Performance]] (dance) +15, [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +3, [[rangoric-srd/skills/Society|Society]] +11

@@ -15,7 +15,7 @@ attack: "Masterwork scimitar +7 melee (1d4+1/18–20) or masterwork composite lo
 full-attack: "Masterwork scimitar +7 melee (1d4+1/18–20); or masterwork composite longbow +9 ranged (1d6+1/×3)"
 space-reach: "5 ft./5 ft."
 special-attacks: "Combat style (archery), favored enemy (magical beasts +2), swarming"
-special-qualities: "Low-light vision, favored terrain (desert +2), hunter's bond (animal companion, riding rat), [[rangoric-srd/races/racial-traits/Surface Sprinter|surface sprinter]], track +2, wild empathy +4"
+special-qualities: "Low-light vision, favored terrain (desert +2), hunter's bond (animal companion, riding rat), [[rangoric-srd/ancestries/ancestry-traits/Surface Sprinter|surface sprinter]], track +2, wild empathy +4"
 defenses: "Fort 15, Ref 17, Will 13"
 abilities: "Str 12, Dex 17, Con 12, Int 10, Wis 14, Cha 10"
 skills: "Alchemy +5, Animal Handling +10, Athletics +6, Dungeoneering +5, Emulation +2, Fieldcraft +9, Nature +5, Perception +11, Society +5, Stealth +14"
@@ -46,7 +46,7 @@ pi-review: 2026-11-23
 - **Full Attack**: [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|Masterwork]] [[rangoric-srd/equipment/weapons/Scimitar|scimitar]] +7 melee (1d4+1/18–20); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Composite Longbow|composite longbow]] +9 ranged (1d6+1/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Ranger#^ranger-combat-style|Combat style]] (archery), [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|favored enemy]] (magical beasts +2), [[rangoric-srd/monsters/abilities/Swarming|swarming]]
-- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (desert +2), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (animal companion, riding rat), [[rangoric-srd/races/racial-traits/Surface Sprinter|surface sprinter]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +2, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +4
+- **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (desert +2), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (animal companion, riding rat), [[rangoric-srd/ancestries/ancestry-traits/Surface Sprinter|surface sprinter]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +2, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +4
 - **Defenses**: Fort 15, Ref 17, Will 13
 - **Abilities**: Str 12, Dex 17, Con 12, Int 10, Wis 14, Cha 10
 - **Skills**: [[rangoric-srd/skills/Alchemy|Alchemy]] +5, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +6, [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +5, [[rangoric-srd/skills/Emulation|Emulation]] +2, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +9, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Society|Society]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +14

@@ -105,9 +105,9 @@ A wizard begins play with a spellbook containing all 0-level wizard spells plus 
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Wizard]]
 
-**Class Bonuses**: Members of some races gain a [[rangoric-srd/races/PC Races#^class-bonuses|class bonus]] for each level they have in this class. The wizard’s class bonuses, by race: ^wizard-class-bonuses
+**Class Bonuses**: Members of some races gain a [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonus]] for each level they have in this class. The wizard’s class bonuses, by race: ^wizard-class-bonuses
 
-![[rangoric-srd/races/class-bonuses/Class Bonuses.base#Wizard]]
+![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Wizard]]
 
 ##### Arcane School
 

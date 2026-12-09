@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-04
 used-as: [note tag]
 goes-on: [feats]
-home: ["[[rangoric-srd/races/PC Races|PC Races]]"]
+home: ["[[rangoric-srd/ancestries/PC Ancestries|PC Races]]"]
 ---
 
 # racial

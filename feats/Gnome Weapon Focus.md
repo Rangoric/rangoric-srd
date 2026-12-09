@@ -11,6 +11,6 @@ tags: [fighter-bonus, racial]
 
 Your extensive training with traditional gnome weapons gives you an advantage.
 
-**Prerequisites**: Base attack bonus +1, [[rangoric-srd/races/Gnome|gnome]], proficient with all martial weapons.
+**Prerequisites**: Base attack bonus +1, [[rangoric-srd/ancestries/Gnome|gnome]], proficient with all martial weapons.
 
 **Benefit**: You gain a +1 bonus on attack rolls with gnome weapons (weapons with “gnome” in the title).

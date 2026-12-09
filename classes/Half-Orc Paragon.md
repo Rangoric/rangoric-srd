@@ -8,7 +8,7 @@ fort: good
 ref: poor
 will: poor
 skill-points: "4 + Int modifier"
-race: "[[rangoric-srd/races/Half-Orc|half-orcs]]"
+ancestry: "[[rangoric-srd/ancestries/Half-Orc|half-orcs]]"
 status: draft
 pi-review: 2026-11-09
 ---
@@ -17,7 +17,7 @@ pi-review: 2026-11-09
 
 ### Half-Orc Paragon
 
-**Race**: only [[rangoric-srd/races/Half-Orc|half-orcs]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Racial Paragon|racial paragon]] class; the rules all paragon classes share are there.
+**Race**: only [[rangoric-srd/ancestries/Half-Orc|half-orcs]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|racial paragon]] class; the rules all paragon classes share are there.
 
 Half-orc paragons differ from other racial paragons in that they rarely have large populations of other half-orcs promoting and supporting their views of their race. Rather, most half-orc paragons find the strength to champion their heritage by overcoming the challenges of a unique and sometimes isolating background. Powerful warriors, half-orc paragons combine the innate ferocity of their orc heritage with the quick thinking and adaptability of humanity.
 
@@ -73,7 +73,7 @@ All of the following are class features of the half-orc paragon class.
 
 **Divided Ancestry (Ex):** Unlike other racial paragons, half-orcs can take levels in more than one racial paragon class. After gaining at least one level as a half-orc paragon, a character can take either [[rangoric-srd/classes/Orc Paragon|orc paragon]] levels or [[rangoric-srd/classes/Human Paragon|human paragon]] levels (but not both). ^half-orc-paragon-divided-ancestry
 
-**Monstrous Mien (Ex):** Half-orc paragons can channel their innate ferocity: the half-orc's [[rangoric-srd/races/Half-Orc|intimidating]] bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks increases to +4. ^half-orc-paragon-monstrous-mien
+**Monstrous Mien (Ex):** Half-orc paragons can channel their innate ferocity: the half-orc's [[rangoric-srd/ancestries/Half-Orc|intimidating]] bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks increases to +4. ^half-orc-paragon-monstrous-mien
 
 **Rage (Ex):** At 2nd level, a half-orc paragon comes to understand and draw upon the natural ferocity that courses through his blood. He gains the barbarian's [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]] ability and can rage for a number of rounds per day equal to 4 + his Constitution modifier, as a 1st-level barbarian; if he already has a rage ability, he instead gains 4 more rounds of rage per day. If a half-orc paragon has improved rage abilities (such as [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage powers]] or the barbarian class features [[rangoric-srd/classes/Barbarian#^barbarian-greater-rage|greater rage]], [[rangoric-srd/classes/Barbarian|indomitable will]], [[rangoric-srd/classes/Barbarian#^barbarian-tireless-rage|tireless rage]], or [[rangoric-srd/classes/Barbarian#^barbarian-mighty-rage|mighty rage]]), those improvements apply to the rage ability granted by the half-orc paragon class as well. ^half-orc-paragon-rage
 

@@ -25,4 +25,4 @@ _Uncommon:_ The two rocky cliffs of the sister islands actually move together in
 
 _Rare:_ Beneath the surface are the shipwrecks of scores of ships caught in the Maw.
 
-_Obscure:_ The sunken ships are often stripped of anything valuable or useful by [[rangoric-srd/monsters/Locathah|locathah]] and [[rangoric-srd/races/Merfolk|merfolk]], and taken back to their underwater caves beneath the islands.
+_Obscure:_ The sunken ships are often stripped of anything valuable or useful by [[rangoric-srd/monsters/Locathah|locathah]] and [[rangoric-srd/ancestries/Merfolk|merfolk]], and taken back to their underwater caves beneath the islands.

@@ -32,6 +32,6 @@ _Transmutation_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-This spell imparts upon the recipient the racial abilities of Halflings (see the [[rangoric-srd/races/Halfling|halfling]] race) for the spell’s duration. They temporarily replace the character’s own racial traits. The spell does not change his appearance or size and does not modify ability scores. If he does not already have it, the character also gains a temporary fluency in the Halfling language that lasts for one full day. Halflings not affected by this spell.
+This spell imparts upon the recipient the racial abilities of Halflings (see the [[rangoric-srd/ancestries/Halfling|halfling]] race) for the spell’s duration. They temporarily replace the character’s own racial traits. The spell does not change his appearance or size and does not modify ability scores. If he does not already have it, the character also gains a temporary fluency in the Halfling language that lasts for one full day. Halflings not affected by this spell.
 
 _Material Components:_ A strand of Halfling hair and a handful of hearth ash.

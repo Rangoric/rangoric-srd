@@ -46,7 +46,7 @@ pi-review: 2026-11-16
 - **Full Attack**: +1 [[rangoric-srd/equipment/weapons/Orc Double Axe|orc double axe]] +19/+14 melee (1d8+9/19–20/×3); or +1 [[rangoric-srd/equipment/weapons/Orc Double Axe|orc double axe]] +17/+12 melee (1d8+9/19–20/×3) and +1 [[rangoric-srd/equipment/weapons/Orc Double Axe|orc double axe]] +17 melee (1d8+5/19–20/×3); or [[rangoric-srd/equipment/Equipment Weapons#Masterwork Weapons|masterwork]] [[rangoric-srd/equipment/weapons/Composite Shortbow|composite shortbow]] +15/+10 ranged (1d6+5/×3)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/classes/Fighter#^fighter-weapon-training|Weapon training]] (axes +2, bows +1)
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +3, [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 2, [[rangoric-srd/races/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +3, [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 2, [[rangoric-srd/ancestries/Orc|weapon familiarity]], [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]
 - **Defenses**: Fort 19, Ref 16, Will 11 (+3 vs. fear)
 - **Abilities**: Str 18, Dex 16, Con 14, Int 8, Wis 6, Cha 10
 - **Skills**: [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Perception|Perception]] +3
@@ -60,6 +60,6 @@ pi-review: 2026-11-16
 - **Advancement**: By character class
 - **Level Adjustment**: —
 
-An orc chieftain is an [[rangoric-srd/monsters/orcs/Orc|orc]] with 10 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the orc rulers. It has the [[rangoric-srd/races/class-bonuses/Orc Fighter (Class Bonus)|orc fighter class bonus]]: its Constitution counts as 34 for when it dies, so it is dead at –34 hit points. Leadership of an orc tribe or horde falls not to the smartest or most canny, but to the strongest.
+An orc chieftain is an [[rangoric-srd/monsters/orcs/Orc|orc]] with 10 levels of [[rangoric-srd/classes/Fighter|fighter]], one of the orc rulers. It has the [[rangoric-srd/ancestries/class-bonuses/Orc Fighter (Class Bonus)|orc fighter class bonus]]: its Constitution counts as 34 for when it dies, so it is dead at –34 hit points. Leadership of an orc tribe or horde falls not to the smartest or most canny, but to the strongest.
 
 An orc chieftain speaks Common and Orc.
