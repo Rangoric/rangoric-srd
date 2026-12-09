@@ -30,6 +30,6 @@ The spirits of the jungle, both of natural guardians and lost civilizations, whi
 | 4th   | [[rangoric-srd/spells/Arboreal Hammer\|Arboreal Hammer]]                       | Tree branches attack opponents.                                                    |
 | 5th   | [[rangoric-srd/spells/Blessing of the Salamander\|Blessing of the Salamander]] | Subject gets fast healing 5, fire resistance 20, +2 CMD.                           |
 | 6th   | [[rangoric-srd/spells/Swarm Skin\|Swarm Skin]] (M)                             | Turns your body into a swarm of vermin.                                            |
-| 7th   | [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]                           | Swarms of centipedes attack at your command.                                       |
+| 7th   | [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]                           | Four insect swarms attack at your command.                                         |
 | 8th   | [[rangoric-srd/spells/Wall of Lava\|Wall of Lava]] (M)                         | Wall damages foes that try to enter, periodically launches lava at nearby targets. |
 | 9th   | [[rangoric-srd/spells/Shambler\|Shambler]]                                     | Summons 1d4+2 shambling mounds to fight for you.                                   |

@@ -39,7 +39,7 @@ _Necromancy \[Evil\]_
 - **Defense**: None
 - **Spell Resistance**: No
 
-A much more potent spell than animate dead, this evil spell allows you to create more powerful sorts of undead: ghouls, ghasts, mummies, and mohrgs. The type or types of undead you can create is based on your caster level, as shown on the table below.
+A much more potent spell than animate dead, this evil spell allows you to infuse a dead body with negative energy to create more powerful sorts of undead: ghouls, ghasts, mummies, and mohrgs. The type or types of undead you can create are based on your caster level, as shown on the table below.
 
 | Caster Level   | Undead Created                                |
 | -------------- | --------------------------------------------- |

@@ -284,6 +284,7 @@ The spells a [[rangoric-srd/classes/Medium (Class)#^medium-spells|medium]] can l
 | [[rangoric-srd/spells/Create Mindscape\|Create Mindscape]]:                           | Form an immersive mindscape.                                                                              |
 | [[rangoric-srd/spells/Darkvision, Greater\|Darkvision, Greater]] (M):                 | See 120 ft. in total darkness.                                                                            |
 | [[rangoric-srd/spells/Death Ward\|Death Ward]]:                                       | Grants immunity to death spells and negative energy effects.                                              |
+| [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]]:               | +4 on defenses against death effects; immunity to negative energy effects.                                |
 | [[rangoric-srd/spells/Deathless\|Deathless]]:                                         | Prevents target from dying due to hit point damage.                                                       |
 | [[rangoric-srd/spells/Dismissal\|Dismissal]]:                                         | Forces a creature to return to native plane.                                                              |
 | [[rangoric-srd/spells/Dream Council\|Dream Council]]:                                 | Communicate with multiple sleeping creatures.                                                             |

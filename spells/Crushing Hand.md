@@ -25,15 +25,7 @@ _Evocation \[Force\]_
 - **Level**: Psy 9, Sor/Wiz 9, Strength 9
 - **Components**: V, S, M, F
 
-This spell functions like [[rangoric-srd/spells/Interposing Hand|interposing hand]], except that the hand can interpose itself, push, or crush one opponent that you select.
-
-The crushing hand can [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] an opponent like grasping hand does. Its [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Bonus|CMB]] and [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] for grapple checks use your caster level in place of its base attack bonus, with a +12 bonus for its Strength score (35) and a +1 bonus for being Large (its Dexterity is 10, granting no bonus to the CMD). The hand deals 2d6+12 points of damage (lethal, not nonlethal) on each successful grapple check against an opponent.
-
-The crushing hand can also interpose itself as interposing hand does, or it can [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] an opponent as forceful hand does, using the same bonuses outlined above.
-
-Directing the spell to a new target is a move action.
-
-Clerics who cast this spell name it for their deities.
+This spell functions as [[rangoric-srd/spells/Interposing Hand|interposing hand]], except that it can also [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] one opponent as grasping hand. Its [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Bonus|CMB]] and [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] for grapple checks use your caster level in place of its base attack bonus, with a +12 bonus for its Strength score (35) and a +1 bonus for being Large (its Dexterity is 10, granting no bonus to the CMD). A crushing hand deals 2d6+12 points of damage on each successful grapple check against an opponent. The crushing hand can instead be directed to [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] a target (as forceful hand), using the same bonuses outlined above, or it can be directed to interpose itself, as interposing hand does.
 
 _Arcane Material Component_: The shell of an egg.
 
