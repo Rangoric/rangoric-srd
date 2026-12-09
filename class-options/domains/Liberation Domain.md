@@ -35,7 +35,7 @@ In place of the powers above, you can [[rangoric-srd/class-options/domains/Domai
 | 3rd   | [[rangoric-srd/spells/Remove Curse\|Remove Curse]]                  | Frees object or person from curse.                                                          |
 | 4th   | [[rangoric-srd/spells/Freedom of Movement\|Freedom of Movement]]    | Subject moves normally despite impediments.                                                 |
 | 5th   | [[rangoric-srd/spells/Break Enchantment\|Break Enchantment]]        | Frees subjects from enchantments, alterations, curses, and petrification.                   |
-| 6th   | [[rangoric-srd/spells/Dispel Magic, Greater\|Greater Dispel Magic]] | As dispel magic, but up to +20 on check.                                                    |
+| 6th   | [[rangoric-srd/spells/Dispel Magic, Greater\|Greater Dispel Magic]] | As dispel magic, but ends more spells and can dispel an area.                               |
 | 7th   | [[rangoric-srd/spells/Refuge\|Refuge]]                              | Alters item to transport its possessor to you.                                              |
 | 8th   | [[rangoric-srd/spells/Mind Blank\|Mind Blank]]                      | Subject is immune to mental/emotional magic and scrying.                                    |
 | 9th   | [[rangoric-srd/spells/Freedom\|Freedom]]                            | Releases creature from imprisonment.                                                        |

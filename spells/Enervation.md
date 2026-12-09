@@ -35,10 +35,8 @@ _Necromancy_
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-You point your finger and utter the incantation, releasing a black ray of crackling negative energy that suppresses the life force of any living creature it strikes. You must make a ranged touch attack to hit. If the attack succeeds, the subject gains 1d4 temporary [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative levels]].
+You point your finger and fire a black ray of negative energy that suppresses the life force of any living creature it strikes. You must make a ranged touch attack to hit. If you hit, the subject gains 1d4 temporary [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative levels]]. Negative levels stack.
 
-Negative levels stack.
-
-Assuming the subject survives, the negative levels go away after a number of hours equal to your caster level (maximum 15 hours). Usually, negative levels have a chance of becoming [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent]], but the negative levels from enervation don’t last long enough to do so.
+Assuming the subject survives, it regains lost levels after a number of hours equal to your caster level (maximum 15 hours). Usually, negative levels have a chance of becoming [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent]], but the negative levels from enervation don’t last long enough to do so.
 
 An undead creature struck by the ray gains 1d4x5 temporary hit points for 1 hour.

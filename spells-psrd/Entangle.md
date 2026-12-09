@@ -1,9 +1,0 @@
----
-rangoric: "[[rangoric-srd/spells/Entangle|Entangle]]"
----
-
-# Entangle
-
-~~Grasses, weeds, bushes, and even trees wrap, twist, and entwine about creatures in the area or those that enter the area, holding them fast and causing them to become [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]].~~ ~~The creature can break free and move half its normal speed by using a full action to make a DC 20 Strength check or a DC 20 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check.~~ ~~A creature the spell misses is not entangled but can still move at only half speed through the area.~~ ~~Each round on your turn, the plants once again attempt to entangle all creatures that have avoided or escaped entanglement.~~ This spell causes tall grass, weeds, and other plants to wrap around creatures in the area of effect or those that enter the area. Creatures that fail their save gain the entangled condition. Creatures that make their save can move as normal, but those that remain in the area must save again at the end of your turn. Creatures that move into the area must save immediately. Those that fail must end their movement and gain the entangled condition. Entangled creatures can attempt to break free as a move action, making a Strength or Escape Artist check. The DC for this check is equal to the DC of the spell. The entire area of effect is considered difficult terrain while the effect lasts.
-
-~~_Note_:~~ ~~The effects of the spell may be altered somewhat, based on the nature of the entangling plants.~~ If the plants in the area are covered in thorns, those in the area take 1 point of damage each time they fail a save against the _entangle_ or fail a check made to break free. Other effects, depending on the local plants, might be possible at GM discretion.

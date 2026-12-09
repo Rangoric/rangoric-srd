@@ -50,7 +50,7 @@ If you and the subject have a common language, you can generally force the subje
 
 Once you have given a dominated creature a command, it continues to attempt to carry out that command to the exclusion of all other activities except those necessary for day-to-day survival (such as sleeping, eating, and so forth). Because of this limited range of activity, a [[rangoric-srd/skills/Sense Motive|Sense Motive]] check against DC 15 (rather than DC 25) can determine that the subject’s behavior is being influenced by an enchantment effect (see the Sense Motive skill description).
 
-Changing your instructions or giving a dominated creature a new command is the equivalent of redirecting a spell, so it is a move action.
+Changing your orders or giving a dominated creature a new command is a move action.
 
 By concentrating fully on the spell (a standard action), you can receive full sensory input as interpreted by the mind of the subject, though it still can’t communicate with you. You can’t actually see through the subject’s eyes, so it’s not as good as being there yourself, but you still get a good idea of what’s going on.
 
@@ -58,4 +58,4 @@ Subjects resist this control, and the spell attacks the Will of any subject forc
 
 If you don’t spend at least 1 round concentrating on the spell each day, the spell attacks the subject’s Will again, and a miss throws off the domination.
 
-Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but such an effect neither prevents the establishment of domination nor dispels it.
+Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but such an effect does not automatically dispel it.

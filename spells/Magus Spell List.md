@@ -326,7 +326,7 @@ The spells a [[rangoric-srd/classes/Magus#^magus-spells|magus]] can learn.
 | [[rangoric-srd/spells/Chains of Fire\|Chains of Fire]] (F):                                 | This spell functions like chain lightning, except the spell deals fire damage instead of electricity damage.      |
 | [[rangoric-srd/spells/Contagious Flame\|Contagious Flame]]:                                 | Scorching rays cause 4d6 fire damage, then move on to new targets.                                                |
 | [[rangoric-srd/spells/Disintegrate\|Disintegrate]]:                                         | Makes one creature or object vanish.                                                                              |
-| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:                       | As dispel magic, but up to +20 on check.                                                                          |
+| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:                       | As dispel magic, but ends more spells and can dispel an area.                                                     |
 | [[rangoric-srd/spells/Elemental Body III\|Elemental Body III]] (M):                         | You become a Small, Medium or Large elemental.                                                                    |
 | [[rangoric-srd/spells/Explode Head\|Explode Head]]:                                         | Explode the head of a creature with 20 hp or fewer and deal damage in a 10-ft. radius around it.                  |
 | [[rangoric-srd/spells/Fey Form II\|Fey Form II]] (M):                                       | Assume the form of a Tiny or Large fey creature                                                                   |
