@@ -147,10 +147,40 @@ cards:
 - **What a deck takes** is said by its `capacity` rows ([[#Equipped and carried]]): a deck with rows takes only cards with one of its tags, and a tag at `value: unlimited` takes any number. A deck with no rows takes any card. The decks of the card a character is built from say, the same way, what each character deck takes.
 - **A character's card**: a character is built from one card, named when it is created: that card's decks, with their starting cards, and its scalars become the character's own. A card tagged `new-character` is the shell any character or monster is built on, and what an editor offers for a new character.
 - **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value; a row naming a query checks the tag only, see [[#Equipped and carried]]); both are `over_capacity`.
+- **`base`**: optional, one card id. The card is built on that card and writes only what it adds; the full card is built when the SRD loads, and a character only ever sees the built card. The base may sit in any note, and may have a `base` itself, up to 32 bases deep (`too_deep`). A `base` naming no card, or a card that was skipped, is `unknown_card`; a chain that leads back to itself, a card on itself included, is `card_cycle` for every card on it. Building only adds, never removes; a card that needs less builds on a smaller base. The built card keeps its own `id` and line, and takes:
+  - `name`, `applies-to-parent` and every single value (`magnitude`, `weight`, `uses`, `damage-types`, `for-tags`): the card's where it writes one, else the base's. An unwritten `name` is the base's, not the note's file name.
+  - `tags`: the base's, then the card's own not already there. A base's `new-character` tag is never carried over.
+  - `prerequisites`: the base's, then the card's, with their `query-params`.
+  - `scalars`: merged by id. A new id is added; for an id the base has, each key the card writes (`start`, `max`) replaces the base's.
+  - `steps` and `params`: the card's, when it writes any, replace the base's whole list; else the base's.
+  - effects: when neither writes `effects`, the top-level effect keys are single values like any other. When the card writes `effects`, the built list is the base's entries, then the card's, and a base's top-level effect becomes its first entry. Top-level effect keys on a card whose base lists `effects` are `bad_effects`.
+  - `decks`: the base's, then the card's own. A deck with the same id as one on the base is `bad_decks`, for now.
+
+  The checks on a whole card (`params`, `uses`, attacks, effects) run on the built card, and their messages say which base it was built on:
+
+  ```yaml
+  - id: bulls-armor-2
+    name: "Bull's Armor +2"
+    on: Strength
+    type: enhancement
+    magnitude: 2
+  - id: bulls-armor-4 # Strength +4
+    base: bulls-armor-2
+    name: "Bull's Armor +4"
+    magnitude: 4
+  - id: bulls-armor-str-con-2 # Strength +2 and Constitution +2
+    base: bulls-armor-2
+    name: "Bull's Armor (Str, Con +2)"
+    effects:
+      - on: Constitution
+        type: enhancement
+        magnitude: 2
+  ```
+
 - **Nesting limits**: inline cards can go 3 levels below the top card (a chain 4 cards tall), because each level adds four levels of YAML and the parser stops at 16; a deeper chain makes the whole note fail to load; `rangoric-cli cards` and `rangoric-cli srd` name it. Cards named by id can nest up to 16 deep, so use ids for anything deeper.
 - **Size limit**: a card and all its starting cards, at every depth, counted once for each place they appear, can be at most 1,024 cards (a card listed 4 times in a deck, 5 levels down, is already 1,365). A card over it is skipped with `too_many_cards`, since adding it makes the whole tree.
 - **Values are whole numbers or text.** Write numbers without quotes; a quoted number stays text. **No decimals**: use a whole number in the key's unit ([[#Keys and units]]).
-- **Hard to break**: a card with a problem is skipped and reported, together with the card that holds it as a starting card (so a belt never loads half built). The rest still load.
+- **Hard to break**: a card with a problem is skipped and reported, together with the card that holds it as a starting card (so a belt never loads half built) and every card built on it. The rest still load.
 
 ### Top-level decks
 
@@ -307,6 +337,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 | Key                                | Meaning                                                                                                                                                                                                                                                                                                                             |
 | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `base`                             | The card this card is built on; it writes only what it adds ([[#Rules]]).                                                                                                                                                                                                                                                           |
 | `weight`                           | Weight in **tenths of a pound** (`weight: 5` is 0.5 lb).                                                                                                                                                                                                                                                                            |
 | `cost`                             | Price in **copper pieces** (`cost: 100` is 1 gp).                                                                                                                                                                                                                                                                                   |
 | `on`, `of`                         | The value this card adds to (`Strength`). The two work the same.                                                                                                                                                                                                                                                                    |
