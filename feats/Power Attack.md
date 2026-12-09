@@ -14,11 +14,6 @@ cards:
         minimum: 13
       - query: query-base-attack-bonus
         minimum: 1
-  - id: query-has-power-attack
-    name: "Has Power Attack"
-    tags: [query]
-    steps:
-      - count-cards-by-template: power-attack
 ---
 
 # Power Attack

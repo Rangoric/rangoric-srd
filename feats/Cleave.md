@@ -16,7 +16,9 @@ cards:
         minimum: 13
       - query: query-base-attack-bonus
         minimum: 1
-      - query: query-has-power-attack
+      - query: query-card-by-id
+        query-params:
+          id: power-attack
         count: 1
 ---
 

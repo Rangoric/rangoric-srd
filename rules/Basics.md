@@ -48,6 +48,12 @@ cards:
     tags: [query]
     steps:
       - add-scalar: xp
+  - id: query-card-by-id
+    name: "Cards by Id"
+    tags: [query]
+    params: [id]
+    steps:
+      - count-cards-by-template: $id
 ---
 
 # Basics
