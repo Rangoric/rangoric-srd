@@ -44,7 +44,9 @@ _Abjuration_
 - **Defense**: See text
 - **Spell Resistance**: No
 
-This spell frees victims from enchantments, transmutations, and curses. Break enchantment can reverse even an instantaneous effect. For each such effect, you make a caster level check (1d20 + caster level, maximum +15) against a DC of 11 + caster level of the effect. Success means that the creature is free of the spell, curse, or effect. For a curse with a DC of its own, such as a cursed magic item or a [[rangoric-srd/rules/Afflictions#Curse|curse affliction]], the DC is equal to the DC of the curse.
+This spell frees victims from enchantments, transmutations, and curses. Break enchantment can reverse even an instantaneous effect. For each such effect, you make a caster level check (1d20 + caster level, maximum +15) against a DC of 11 + caster level of the effect. Success means that the creature is free of the spell, curse, or effect.
+
+For a curse with a DC of its own, such as a cursed magic item or a [[rangoric-srd/rules/Afflictions#Curse|curse affliction]], the DC is equal to the DC of the curse.
 
 If the spell is one that cannot be dispelled by _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_ or _[[rangoric-srd/spells/Stone to Flesh|stone to flesh]]_, _break enchantment_ works only if that spell is 5th level or lower.
 

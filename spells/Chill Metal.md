@@ -38,9 +38,9 @@ _Transmutation \[Cold\]_
 
 Chill metal makes metal extremely cold. The spell hits unattended, nonmagical metal automatically. It attacks the Will of magical metal. An item in a creature’s possession uses the creature’s Will Defense unless its own is higher.
 
-A creature takes cold damage if its equipment is chilled. It takes full damage if its armor is affected or if it is holding, touching, wearing, or carrying metal weighing one-fifth of its weight. The creature takes minimum damage (1 point or 2 points; see the table) if it’s not wearing metal armor and the metal that it’s carrying weighs less than one-fifth of its weight.
+A creature takes cold damage if its equipment is chilled. It takes full damage if its armor, shield, or weapon is affected. The creature takes minimum damage (1 point or 2 points; see the table) if it’s not wearing or wielding such an item.
 
-On the first round of the spell, the metal becomes chilly and uncomfortable to touch but deals no damage. The same effect also occurs on the last round of the spell’s duration. During the second (and also the next-to-last) round, icy coldness causes pain and damage. In the third, fourth, and fifth rounds, the metal is freezing cold, causing more damage, as shown on the table below.
+On the first round of the spell, the metal becomes chilly and uncomfortable to touch but deals no damage. The same effect also occurs on the last round of the spell’s duration. During the second (and also the next-to-last) round, icy coldness causes pain and damage. In the third, fourth, and fifth rounds, the metal is freezing cold, and causes more damage, as shown on the table below.
 
 | Round | Metal Temperature | Damage     |
 | ----- | ----------------- | ---------- |
@@ -50,6 +50,6 @@ On the first round of the spell, the metal becomes chilly and uncomfortable to t
 | 6     | Icy               | 1d4 points |
 | 7     | Cold              | None       |
 
-Any heat intense enough to damage the creature negates cold damage from the spell (and vice versa) on a point-for-point basis. Underwater, chill metal deals no damage, but ice immediately forms around the affected metal, making it more buoyant.
+Any heat intense enough to damage the creature negates cold damage from the spell (and vice versa) on a point-for-point basis. Underwater, chill metal deals no damage, but ice immediately forms around the affected metal, making it float if unattended.
 
 Chill metal counters and dispels heat metal.

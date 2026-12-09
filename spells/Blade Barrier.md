@@ -16,7 +16,7 @@ components:
   - "S"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
-effect: "Wall of whirling blades up to 20 ft. long/ level, or a ringed wall of whirling blades with a radius of up to 5 ft. per two levels; either form 20 ft. high"
+effect: "Wall of whirling blades up to 20 ft. long/level, or a ringed wall of whirling blades with a radius of up to 5 ft. per two levels; either form is 20 ft. high"
 duration: "1 min./level (D)"
 defense: "Reflex half or Reflex; see text"
 spell-resistance: "Yes"
@@ -33,7 +33,7 @@ _Evocation \[Force\]_
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
-- **Effect**: Wall of whirling blades up to 20 ft. long/ level, or a ringed wall of whirling blades with a radius of up to 5 ft. per two levels; either form 20 ft. high
+- **Effect**: Wall of whirling blades up to 20 ft. long/level, or a ringed wall of whirling blades with a radius of up to 5 ft. per two levels; either form is 20 ft. high
 - **Duration**: 1 min./level (D)
 - **Defense**: Reflex half or Reflex; see text
 - **Spell Resistance**: Yes

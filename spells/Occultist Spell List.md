@@ -786,7 +786,7 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 | Spell Name                                                  | Brief Description                                                             |
 | ----------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | [[rangoric-srd/spells/Blade Barrier\|Blade Barrier]]:       | Wall of blades deals 1d6/level damage.                                        |
-| [[rangoric-srd/spells/Chain Lightning\|Chain Lightning]]:   | 1d6/level damage; 1 secondary bolt/level each deals half damage.              |
+| [[rangoric-srd/spells/Chain Lightning\|Chain Lightning]]:   | 1d6/level damage; 1 secondary bolt/level, each at –2 to hit.                  |
 | [[rangoric-srd/spells/Cold Ice Strike\|Cold Ice Strike]]:   | Cone of ice slivers deals 1d6 cold/level.                                     |
 | [[rangoric-srd/spells/Contagious Flame\|Contagious Flame]]: | Scorching rays cause 4d6 fire damage, then move on to new targets.            |
 | [[rangoric-srd/spells/Contingency\|Contingency]] (F):       | Sets trigger condition for another spell.                                     |
