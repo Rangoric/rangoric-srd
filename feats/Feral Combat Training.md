@@ -9,7 +9,7 @@ tags: [fighter-bonus]
 
 # Feral Combat Training
 
-You were taught a style of martial arts that relies on the natural weapons from your racial ability or class feature.
+You were taught a style of martial arts that relies on the natural weapons from your ancestry ability or class feature.
 
 **Prerequisites**: [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] with the selected natural weapon.
 

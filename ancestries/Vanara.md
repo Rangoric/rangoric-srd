@@ -70,7 +70,7 @@ A vanara gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|clas
 
 ### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                             | Class                               |
 | ------------------------------------------------------------------------------------- | ----------------------------------- |

@@ -66,7 +66,7 @@ A tarn lindwurm is 120 feet long and weighs 24,000 pounds.
 
 ### Combat
 
-**All-Around Vision (Ex)**: A tarn lindwurm's two heads grant it a +8 racial bonus on Perception checks. It can't be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]].
+**All-Around Vision (Ex)**: A tarn lindwurm's two heads grant it a +8 ancestry bonus on Perception checks. It can't be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]].
 
 **Breath Weapon (Su)**: Once every 1d4 rounds as a standard action, a tarn lindwurm can expel a 120-foot line or a 60-foot cone of acid, dealing 22d8 points of acid damage to all creatures struck (+22 vs Reflex; a miss halves). This acid creates toxic fumes when it consumes organic material—on the round after a creature takes acid damage from this attack, the fumes attack it at +22 vs Fortitude, and on a hit it takes 2d6 points of Strength damage from the poisonous fumes (this secondary effect is a poison effect). As a full action, the lindwurm may breathe acid with one head and bite with the other (but not use its other weapons). Alternatively, as a full action, it can breathe acid from both heads to create two adjacent 60-foot-long cones or two separate 120-foot-long lines. In this case it cannot use its breath weapon again for 2d4 rounds. The attack bonus is Constitution-based.
 

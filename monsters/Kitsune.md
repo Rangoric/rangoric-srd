@@ -71,10 +71,10 @@ Kitsunes speak Common, Elven and Sylvan.
 
 **Sorcerer spells known** (CL 1st; concentration +4): 1st (4/day)—_[[rangoric-srd/spells/Charm Person|charm person]]_ (+5 vs Will), _[[rangoric-srd/spells/Sleep|sleep]]_(+7 vs Will); 0 (at will)—_[[rangoric-srd/spells/Daze|daze]]_, _[[rangoric-srd/spells/Detect Magic|detect magic]]_, _[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_, _[[rangoric-srd/spells/Read Magic|read magic]]_; **Bloodline**: [[rangoric-srd/class-options/bloodlines/Fey Bloodline|fey]].
 
-**[[rangoric-srd/monsters/abilities/Change Shape|Change Shape]] (Su)**: A kitsune can assume the appearance of a specific single human form of the same sex. The kitsune always takes this specific form when she uses this ability. A kitsune in human form cannot use her bite attack, but gains a +10 racial bonus on Imitation checks made to appear human. This ability otherwise functions as alter self, except that the kitsune does not adjust her ability scores.
+**[[rangoric-srd/monsters/abilities/Change Shape|Change Shape]] (Su)**: A kitsune can assume the appearance of a specific single human form of the same sex. The kitsune always takes this specific form when she uses this ability. A kitsune in human form cannot use her bite attack, but gains a +10 ancestry bonus on Imitation checks made to appear human. This ability otherwise functions as alter self, except that the kitsune does not adjust her ability scores.
 
 **Kitsune Magic (Ex/Sp)**: Kitsune add 1 to the attack bonus of enchantment spells they cast. Kitsune with a Charisma score of 11 or higher gain the following spell-like ability: 3/day—dancing lights.
 
 ### Kitsune as Characters
 
-Kitsune characters use the [[rangoric-srd/ancestries/Kitsune|kitsune]] race, which has their racial traits and level adjustment.
+Kitsune characters use the [[rangoric-srd/ancestries/Kitsune|kitsune]] ancestry, which has their ancestry traits and level adjustment.

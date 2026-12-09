@@ -72,7 +72,7 @@ A centaur employing a lance deals double damage when it charges, just as a rider
 
 ### Centaurs as Characters
 
-A centaur druid is usually a tribe’s designated leader and speaker. Centaur characters possess the following racial traits.
+A centaur druid is usually a tribe’s designated leader and speaker. Centaur characters possess the following ancestry traits.
 
 - \+8 Strength, +4 Dexterity, +4 Constitution, –2 Intelligence, +2 Wisdom.
 
@@ -84,11 +84,11 @@ A centaur druid is usually a tribe’s designated leader and speaker. Centaur ch
 
 - Darkvision out to 60 feet.
 
-- Racial Hit Dice: A centaur begins with four levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 4d10 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
+- Ancestry Hit Dice: A centaur begins with four levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 4d10 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
 
-- Racial Skills: A centaur’s monstrous humanoid levels give it skill points equal to 4 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
+- Ancestry Skills: A centaur’s monstrous humanoid levels give it skill points equal to 4 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
 
-- Racial Feats: A centaur’s monstrous humanoid levels give it two feats.
+- Ancestry Feats: A centaur’s monstrous humanoid levels give it two feats.
 
 - \+3 natural armor bonus.
 

@@ -75,7 +75,7 @@ Azers use broad-headed spears or well-crafted hammers in combat. When unarmed, t
 
 Although unfriendly and taciturn, azers rarely provoke a fight except to relieve a foe of gems, which they love. If threatened, they fight to the death, but they see the value of taking prisoners themselves.
 
-Azer characters possess the following racial traits.
+Azer characters possess the following ancestry traits.
 
 - \+2 Strength, +2 Dexterity, +2 Constitution, +2 Intelligence, +2 Wisdom, –2 Charisma.
 
@@ -85,11 +85,11 @@ Azer characters possess the following racial traits.
 
 - Darkvision: Azers can see in the dark up to 60 feet.
 
-- Racial Hit Dice: An azer begins with two levels of outsider, which provide 2d10 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +3, Ref +0, and Will +3.
+- Ancestry Hit Dice: An azer begins with two levels of outsider, which provide 2d10 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +3, Ref +0, and Will +3.
 
-- Racial Skills: An azer’s outsider levels give it skill points equal to 2 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
+- Ancestry Skills: An azer’s outsider levels give it skill points equal to 2 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
 
-- Racial Feats: An azer’s outsider levels give it one feat.
+- Ancestry Feats: An azer’s outsider levels give it one feat.
 
 - \+6 natural armor bonus.
 

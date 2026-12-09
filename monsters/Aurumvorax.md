@@ -70,4 +70,4 @@ An aurumvorax drags its prey back to its lair to consume at its leisure, and its
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: An aurumvorax can grab a foe of up to one size category larger than itself (Medium size for most aurumvoraxes). It gains a +8 racial bonus on grapple attempts rather than the normal +4 racial bonus afforded by the grab ability.
+**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: An aurumvorax can grab a foe of up to one size category larger than itself (Medium size for most aurumvoraxes). It gains a +8 ancestry bonus on grapple attempts rather than the normal +4 ancestry bonus afforded by the grab ability.

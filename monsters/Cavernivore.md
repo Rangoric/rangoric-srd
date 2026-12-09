@@ -74,7 +74,7 @@ A pursuing cavernivore is extremely terrifying. It moves at great speed through 
 
 The tendrils can be targeted with [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] attacks. Each has 8 hp (separate from the cavernivore's total hit points).
 
-**Skills**: The cavernivore has excellent hearing, giving it a +8 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing. It has a +10 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide, but cannot hide unless its light is concealed. Cavernivores have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. These bonuses are included in the stat block (marked \*).
+**Skills**: The cavernivore has excellent hearing, giving it a +8 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing. It has a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide, but cannot hide unless its light is concealed. Cavernivores have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. These bonuses are included in the stat block (marked \*).
 
 ### Campaign
 

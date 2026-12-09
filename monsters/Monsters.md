@@ -53,7 +53,7 @@ A creature’s armor proficiencies (if it has any) depend on its type, but in ge
 
 The first number on this line is the creature’s base attack bonus (before any modifiers are applied). This number won’t often be used, but it can be handy sometimes, especially if the creature has the Power Attack or Combat Expertise feats.
 
-CMB is the creature’s [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Bonus|combat maneuver bonus]], used when it attempts a combat maneuver such as a grapple or trip, and CMD is its [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|combat maneuver defense]], the DC for a combat maneuver against it. A bonus that applies only to some maneuvers follows in parentheses, such as “+15 grapple” for a creature with improved grab or a racial bonus on grapple checks, or “27 vs. trip” for a creature with more than two legs. A “—” means the creature can’t perform combat maneuvers, or for CMD, can’t be the target of one.
+CMB is the creature’s [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Bonus|combat maneuver bonus]], used when it attempts a combat maneuver such as a grapple or trip, and CMD is its [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|combat maneuver defense]], the DC for a combat maneuver against it. A bonus that applies only to some maneuvers follows in parentheses, such as “+15 grapple” for a creature with improved grab or an ancestry bonus on grapple checks, or “27 vs. trip” for a creature with more than two legs. A “—” means the creature can’t perform combat maneuvers, or for CMD, can’t be the target of one.
 
 ###### Attack
 
@@ -85,7 +85,7 @@ This line describes how much space the creature takes up on the battle grid and 
 
 Many creatures have unusual abilities. A monster entry breaks these abilities into special attacks and special qualities. The latter category includes defenses, vulnerabilities, and other special abilities that are not modes of attack. A special ability is either extraordinary (Ex), spell-like (Sp), or supernatural (Su). Additional information (when needed) is provided in the creature’s descriptive text.
 
-When a special ability attacks a defense, the defense and the attack bonus are noted in the descriptive text. Most special abilities have attack bonuses calculated as follows: 1/2 the attacker’s racial Hit Dice + the relevant ability modifier ([[rangoric-srd/rules/Saving Throws|Saving Throws]]). The attack bonus is given in the creature’s description along with the ability on which it is based.
+When a special ability attacks a defense, the defense and the attack bonus are noted in the descriptive text. Most special abilities have attack bonuses calculated as follows: 1/2 the attacker’s ancestry Hit Dice + the relevant ability modifier ([[rangoric-srd/rules/Saving Throws|Saving Throws]]). The attack bonus is given in the creature’s description along with the ability on which it is based.
 
 ###### Defenses
 
@@ -93,7 +93,7 @@ This line gives the creature’s Fortitude, Reflex, and Will Defenses, each 10 +
 
 ###### Abilities
 
-This line lists the creature’s ability scores, in the customary order: Str, Dex, Con, Int, Wis, Cha. Except where noted otherwise, each creature is assumed to have the standard array of ability scores before racial adjustments (all 11s and 10s). To determine any creature’s racial ability adjustments, subtract 10 from any even-numbered ability score and subtract 11 from any odd-numbered score. (Exceptions are noted in the Combat section of a creature’s descriptive text.)
+This line lists the creature’s ability scores, in the customary order: Str, Dex, Con, Int, Wis, Cha. Except where noted otherwise, each creature is assumed to have the standard array of ability scores before ancestry adjustments (all 11s and 10s). To determine any creature’s ancestry ability adjustments, subtract 10 from any even-numbered ability score and subtract 11 from any odd-numbered score. (Exceptions are noted in the Combat section of a creature’s descriptive text.)
 
 **Strength**: Quadrupeds can carry heavier loads than bipeds can. Any creature with four or more motive limbs can carry a load as a quadruped, even if it does not necessarily use all the limbs at once.
 
@@ -103,9 +103,9 @@ This line lists the creature’s ability scores, in the customary order: Str, De
 
 ###### Skills
 
-This line gives the creature’s skills, along with each skill’s modifier (including adjustments for ability scores, armor check penalties, and any bonuses from feats or racial traits). All listed skills are class skills, unless the creature has a character class (noted in the entry). A creature’s type and Intelligence score determine the number of skill points it has.
+This line gives the creature’s skills, along with each skill’s modifier (including adjustments for ability scores, armor check penalties, and any bonuses from feats or ancestry traits). All listed skills are class skills, unless the creature has a character class (noted in the entry). A creature’s type and Intelligence score determine the number of skill points it has.
 
-The Skills section of the creature’s description recaps racial bonuses and other adjustments to skill modifiers for the sake of clarity; these bonuses should not be added to the listed skill modifiers.
+The Skills section of the creature’s description recaps ancestry bonuses and other adjustments to skill modifiers for the sake of clarity; these bonuses should not be added to the listed skill modifiers.
 
 An asterisk (\*) beside the relevant score and in the Skills section of the descriptive text indicates a conditional adjustment, one that applies only in certain situations.
 

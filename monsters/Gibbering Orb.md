@@ -81,7 +81,7 @@ Spell-Like Abilities: Caster level 27th, attack bonus +6 + spell level.
 
 At will -Two stolen spells or spell-like abilities per round. 
 
-All-Around Vision (Ex): The gibbering orb’s many eyes give it a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
+All-Around Vision (Ex): The gibbering orb’s many eyes give it a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
 
 Flight (Ex): The gibbering orb’s body is naturally buoyant. This buoyancy allows it to fly as the spell, as a free action, at a speed of 20 feet. This buoyancy also grants it a permanent [[rangoric-srd/spells/Feather Fall|feather fall]] effect with personal range.
 

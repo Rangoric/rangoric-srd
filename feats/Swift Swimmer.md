@@ -9,7 +9,7 @@ tags: [racial]
 
 # Swift Swimmer
 
-You are a faster swimmer than other members of your race.
+You are a faster swimmer than other members of your ancestry.
 
 **Prerequisites**: [[rangoric-srd/ancestries/Lizardfolk|Lizardfolk]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]].
 

@@ -7,11 +7,11 @@ pi-review: 2026-11-24
 
 # Adding Ancestry Hit Dice
 
-Adding racial Hit Dice to a monster is a similar process to building a monster from scratch. As additional Hit Dice are added, other abilities increase in power as well. Additional Hit Dice usually results in better attack bonuses, defenses, hit points, and skills, as well as more feats. It can also include additional spellcasting capability and other powers.
+Adding ancestry Hit Dice to a monster is a similar process to building a monster from scratch. As additional Hit Dice are added, other abilities increase in power as well. Additional Hit Dice usually results in better attack bonuses, defenses, hit points, and skills, as well as more feats. It can also include additional spellcasting capability and other powers.
 
 ## Step 1: Plan the Monster
 
-When advancing a monster by adding racial HD, you should start by deciding what you want the monster to become. In most cases, this means merely a tougher, stronger version of an existing monster. Note the desired CR of the new monster. This is also the point at which you should decide whether the creature is going to increase in size. As a general rule, creatures whose Hit Dice increase by 50% or more should also increase in size, but GMs should feel free to ignore this rule if warranted by the individual creature or situation.
+When advancing a monster by adding ancestry HD, you should start by deciding what you want the monster to become. In most cases, this means merely a tougher, stronger version of an existing monster. Note the desired CR of the new monster. This is also the point at which you should decide whether the creature is going to increase in size. As a general rule, creatures whose Hit Dice increase by 50% or more should also increase in size, but GMs should feel free to ignore this rule if warranted by the individual creature or situation.
 
 **Table: Monster Advancement**
 

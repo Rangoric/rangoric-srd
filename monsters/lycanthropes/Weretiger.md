@@ -81,7 +81,7 @@ Weretigers can assume a hybrid form as well as an animal form. In tiger form, th
 
 **Rake (Ex)**: Attack bonus +9 melee, damage 1d8+3.
 
-**Tiger Empathy (Ex)**: Communicate with tigers and dire tigers, and +4 racial bonus on Charisma-based checks against tigers and dire tigers.
+**Tiger Empathy (Ex)**: Communicate with tigers and dire tigers, and +4 ancestry bonus on Charisma-based checks against tigers and dire tigers.
 
 **Skills**: In any form, weretigers have a +4 bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks. \*In areas of tall grass or heavy undergrowth, the bonus on Stealth checks is +4 higher in the tiger form.
 

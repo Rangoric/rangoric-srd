@@ -1,7 +1,7 @@
 ---
 srd-type: "overview"
 section: "Spells"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 ---
 
@@ -13,7 +13,7 @@ An M or F appearing at the end of a spell’s name in the spell lists denotes a 
 
 When a spell’s name begins with “lesser,” “greater,” or “mass,” the spell description is alphabetized under the second word of the spell name instead.
 
-**Hit Dice**: The term “Hit Dice” is used synonymously with “character levels” for effects that affect a number of Hit Dice of creatures. Creatures with Hit Dice only from their race, not from classes, have character levels equal to their Hit Dice.
+**Hit Dice**: The term “Hit Dice” is used synonymously with “character levels” for effects that affect a number of Hit Dice of creatures. Creatures with Hit Dice only from their ancestry, not from classes, have character levels equal to their Hit Dice.
 
 **Caster Level**: A spell’s power often depends on caster level, which is defined as the caster’s class level for the purpose of casting a particular spell. A creature with no classes has a caster level equal to its Hit Dice unless otherwise specified. The word “level” in the spell lists that follow always refers to caster level.
 

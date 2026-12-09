@@ -190,7 +190,7 @@ Bundles of alternate traits for dwarves of a particular background.
 - **Desert Dwarf**: Masters of finding water and digging wells, with the wealth and power that brings. +2 Constitution, +2 Wisdom, −2 Dexterity. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. No stonecunning and no craftsman. Hatred is against reptilian humanoids (such as kobolds and lizardfolk) and dragons (including half-dragons), in place of orcs and goblinoids. Defensive training is against dragons in place of giants. +2 ancestry bonus on [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] and [[rangoric-srd/skills/Background|Background]] (miner) checks.
 - **Jungle Dwarf**: Explorers, pathfinders and traveling merchants who live aboveground. Low-light vision in place of darkvision. No stonecunning and no craftsman. +2 bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] and [[rangoric-srd/skills/Nature|Nature]] checks, and +2 on [[rangoric-srd/skills/Perception|Perception]] checks.
 
-**Variant Ancestries from the monster entry.** The [[rangoric-srd/monsters/dwarves/Dwarf#Subraces|monster Dwarf]]'s variant ancestries; each has the dwarf's traits except as noted.
+**Variant Ancestries from the monster entry.** The [[rangoric-srd/monsters/dwarves/Dwarf#Variant Ancestries|monster Dwarf]]'s variant ancestries; each has the dwarf's traits except as noted.
 
 - **Deep Dwarf**: Leaner dwarves of the far underground, standoffish with non-dwarves, with a reddish tinge to their skin, large washed-out blue eyes, and hair from bright red to straw blond. Hardy gives +3 in place of +2. Darkvision out to 90 feet. [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|Light sensitivity]].
 
@@ -202,7 +202,7 @@ A dwarf gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class
 
 ### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                             | Class                                                   |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------- |

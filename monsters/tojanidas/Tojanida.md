@@ -23,6 +23,6 @@ Tojanidas speak Aquan and can be loquacious, but usually only on the subject of 
 
 **Ink Cloud (Ex)**: A tojanida can emit a spherical cloud of jet-black ink with a radius of 30 feet once per minute as a free action. The effect is otherwise similar to [[rangoric-srd/spells/Fog Cloud|fog cloud]] cast by an individual of a level equal to the tojanida’s Hit Dice. Out of water, the ink emerges in a stream up to 30 feet long, which a tojanida can squirt into an opponent’s eyes. The ink attacks the affected creature's Reflex, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1 round. The attack bonus is +3 for a juvenile, +5 for an adult, and +11 for an elder. The attack bonuses are Constitution based.
 
-**All-Around Vision (Ex)**: The multiple apertures in a tojanida’s shell allow it to look in any direction, bestowing a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. Opponents gain no flanking bonuses when attacking a tojanida.
+**All-Around Vision (Ex)**: The multiple apertures in a tojanida’s shell allow it to look in any direction, bestowing a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. Opponents gain no flanking bonuses when attacking a tojanida.
 
 **Skills**: Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a tojanida is better at swimming.

@@ -68,7 +68,7 @@ Mi-gos speak Aklo, Common and Mi-Go.
 
 ### Combat
 
-**Deceptive (Ex)**: A mi-go is a master of deception. It gains a +4 racial bonus on Deception and Imitation checks. Deception and Imitation are always class skills for a mi-go.
+**Deceptive (Ex)**: A mi-go is a master of deception. It gains a +4 ancestry bonus on Deception and Imitation checks. Deception and Imitation are always class skills for a mi-go.
 
 **Evisceration (Ex)**: A mi-go's claws are capable of swiftly and painfully performing surgical operations upon [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] creatures or those it has grappled. When a mi-go makes a successful grapple check, in addition to any other effects caused by a successful grapple, it deals sneak attack damage to the victim. A creature that takes this damage is attacked at +8 vs Fortitude, and on a hit takes 1d4 points of ability damage from the invasive surgery (the type of ability damage dealt is chosen by the mi-go at the time the evisceration occurs). The attack bonus is Dexterity-based.
 

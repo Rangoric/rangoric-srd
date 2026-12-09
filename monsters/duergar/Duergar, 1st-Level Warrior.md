@@ -98,7 +98,7 @@ The entire structure of duergar society is based on the sacrifice they made to t
 
 Like their hated kin, duergar divide themselves into large kinship clans, forming alliances through marriage. The priesthood stands apart, and arbitrates in legal and familial conflicts. Duergar who enter the clergy are bound to sever their ties with family and clan, but this is rarely the case in practice. Obligations to kin often outweigh priests' sense of duty, resulting in a system of law with very little semblance of justice. Slavish devotion to the faith of their liberator and a strict adherence to the common law are lauded in duergar society, so much so that duergar's word is only rarely broken. In truth, though, a canny gray dwarf uses her words very carefully in order to keep her options flexible. A common duergar expression is “Dealings done within sight are slaves to law; deeds done in secret are slaves only to purpose.”
 
-A duergar, 1st-level warrior is a duergar with one level of the [[rangoric-srd/classes/Warrior|warrior]] NPC class. Duergar characters use the [[rangoric-srd/ancestries/Duergar|duergar]] race, which has their racial traits.
+A duergar, 1st-level warrior is a duergar with one level of the [[rangoric-srd/classes/Warrior|warrior]] NPC class. Duergar characters use the [[rangoric-srd/ancestries/Duergar|duergar]] ancestry, which has their ancestry traits.
 
 Duergar speak Common, Dwarven, and Undercommon.
 

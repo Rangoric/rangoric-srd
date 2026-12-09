@@ -110,4 +110,4 @@ Gnolls like to attack when they have the advantage of numbers, using horde tacti
 
 ### Gnolls as Characters
 
-Gnoll characters use the [[rangoric-srd/ancestries/Gnoll|gnoll]] race, which has their racial traits and level adjustment.
+Gnoll characters use the [[rangoric-srd/ancestries/Gnoll|gnoll]] ancestry, which has their ancestry traits and level adjustment.

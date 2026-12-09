@@ -73,7 +73,7 @@ If a faust comes across a guarded camp that it wants to attack, it tries to draw
 
 **[[rangoric-srd/classes/Rogue#^rogue-sneak-attack|Sneak Attack]] (Ex)**: A faust can make a sneak attack like a rogue, dealing an extra 4d6 points of damage whenever a foe is denied his or her Dexterity bonus, or when the faust is flanking.
 
-**Skills**: A faust has a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks to hear due to its prominent ears (included in the stat block, marked \*).
+**Skills**: A faust has a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks to hear due to its prominent ears (included in the stat block, marked \*).
 
 ### Faust Society
 
@@ -81,15 +81,15 @@ Faust society is limited. Faust are very territorial, and are extremely sensitiv
 
 ### Faust as Characters
 
-The faust is easily adaptable for use as a PC race. Faust characters possess the following racial traits.
+The faust is easily adaptable for use as a PC ancestry. Faust characters possess the following ancestry traits.
 
 - +6 Strength, +12 Dexterity, +4 Constitution, +4 Wisdom, –2 Charisma.
 - Medium size.
 - A faust's base land speed is 40 feet.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
-- Racial Hit Dice: A faust begins with ten levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|humanoid]], which provide 10d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +3, Ref +7, and Will +3.
-- Racial Skills: A faust's humanoid levels give it skill points equal to 10 × (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. It has a +4 racial bonus on Perception checks to hear.
-- Racial Feats: A faust's humanoid levels give it four feats.
+- Ancestry Hit Dice: A faust begins with ten levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|humanoid]], which provide 10d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +3, Ref +7, and Will +3.
+- Ancestry Skills: A faust's humanoid levels give it skill points equal to 10 × (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. It has a +4 ancestry bonus on Perception checks to hear.
+- Ancestry Feats: A faust's humanoid levels give it four feats.
 - Weapon Proficiency: A faust is automatically proficient with all simple weapons.
 - +6 natural armor bonus.
 - Natural Weapons: 2 claws (1d8) and bite (2d4).

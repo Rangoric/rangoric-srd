@@ -115,7 +115,7 @@ _[[rangoric-srd/class-options/evolutions/Sting (Evolution)|Sting]]_ (Ex, 1 EP): 
 
 _[[rangoric-srd/class-options/evolutions/Swim (Evolution)|Swim]]_ (Ex, 1 EP): Gains a swim speed equal to its base speed. For each additional EP spent, this speed increases by 20 feet.
 
-_[[rangoric-srd/class-options/evolutions/Tail (Evolution)|Tail]]_ (Ex, 1 EP): Grows a long, powerful tail, gaining a +2 racial bonus on Acrobatics checks made to balance on a surface.
+_[[rangoric-srd/class-options/evolutions/Tail (Evolution)|Tail]]_ (Ex, 1 EP): Grows a long, powerful tail, gaining a +2 ancestry bonus on Acrobatics checks made to balance on a surface.
 
 _[[rangoric-srd/class-options/evolutions/Tail Slap (Evolution)|Tail Slap]]_ (Ex, 1 EP): Gains a tail slap attack (1d6 damage). The eidolon must have a tail to take this evolution.
 

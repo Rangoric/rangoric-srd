@@ -69,7 +69,7 @@ Ningyos speak Aquan.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Group Grappler|Group Grappler]] (Ex)**: A ningyo has a +2 racial bonus on combat maneuver checks. When two or more ningyos are grappling the same creature, each gains a +1 bonus on grapple combat maneuver checks and a +1 bonus on grapple damage rolls.
+**[[rangoric-srd/monsters/abilities/Group Grappler|Group Grappler]] (Ex)**: A ningyo has a +2 ancestry bonus on combat maneuver checks. When two or more ningyos are grappling the same creature, each gains a +1 bonus on grapple combat maneuver checks and a +1 bonus on grapple damage rolls.
 
 **[[rangoric-srd/monsters/abilities/Nocturnal Undeath|Nocturnal Undeath]] (Su)**: The body of a ningyo never rests peacefully. Every night, an hour after sundown, an intact ningyo corpse animates; its type changes to undead (aquatic), and it gains undead immunities, bonus hit points based on its Charisma instead of Constitution, and the startle ability. At dawn, the undead ningyo becomes a corpse again. An undead ningyo knows when the dawn is coming and attempts to find shelter so it is not discovered as a corpse. A ningyo missing a limb, head, or tail does not animate at night, but can do so if reunited with its missing body part. A ningyo corpse that is burned or torn apart and its pieces scattered does not rise as an undead.
 

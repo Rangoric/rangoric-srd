@@ -61,6 +61,6 @@ pi-review: scanned 2026-10-15
 - **Alignment**: Always neutral
 - **Advancement**: 22–42 HD (Colossal)
 
-Skills: \*A behemoth eagle receives a +8 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+Skills: \*A behemoth eagle receives a +8 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
 
 Carrying Capacity: A light load for a behemoth eagle is up to 2,400 pounds; a medium load, 2,401-4,800 pounds; and a heavy load, 4,801-7,200 pounds.

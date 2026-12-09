@@ -36,7 +36,7 @@ Ordinary creatures and monsters that have the dubious fortune of being born in t
 | 17–18 | _[[rangoric-srd/spells/Summon Fey IX\|summon fey IX]]_                             |
 | 19+   | _[[rangoric-srd/spells/Create Doorway and Sideroad\|create doorway and sideroad]]_ |
 
-**Special Qualities**: A shadow-born creature retains all of the base creature’s extraordinary, supernatural, and spell-like abilities, plus darkvision. Shadow-born creatures gain fey traits granting them resistance to illusion and enchantment spells. This imparts them with a +1 racial bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
+**Special Qualities**: A shadow-born creature retains all of the base creature’s extraordinary, supernatural, and spell-like abilities, plus darkvision. Shadow-born creatures gain fey traits granting them resistance to illusion and enchantment spells. This imparts them with a +1 ancestry bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
 
 **Defenses**: Each of the base creature’s defenses increases by +1 in addition to ability score bonus changes.
 
@@ -97,10 +97,10 @@ A shadow-born gnarl is a more fearsome opponent than its more mundane relatives.
 
 A shadow-born gnarl is quite familiar with the innate abilities it has gained from its birth in the shadowed reaches. As a result, it makes every effort to use these abilities to gain the advantage in a combat situation.
 
-**Fey Traits (Su)**: The corrupted magic of the shadowed reaches has granted the gnarl a resistance to illusion and enchantment spells. This imparts them with a +1 racial bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
+**Fey Traits (Su)**: The corrupted magic of the shadowed reaches has granted the gnarl a resistance to illusion and enchantment spells. This imparts them with a +1 ancestry bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
 
 **Improved Grab (Ex)**: To use this ability, a gnarl must hit a smaller opponent with a claw attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold, the gnarl typically lifts victims into the air.
 
-**Skills**: \*Gnarls have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. \*They have a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks while in mountainous or hilly terrain.
+**Skills**: \*Gnarls have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. \*They have a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks while in mountainous or hilly terrain.
 
 **Spell-Like Abilities (Sp)**: At will—_[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_; 1/day—_[[rangoric-srd/spells/Bad Luck|bad luck]]_, _[[rangoric-srd/spells/Disrobe|disrobe]]_, _[[rangoric-srd/spells/Fitful Sleep|fitful sleep]]_, _[[rangoric-srd/spells/Antilife Filter|anti-life filter]]_, _sleepless curse_. These abilities are as the spells cast by a 10th level sorcerer (attack bonus +0 + spell level).

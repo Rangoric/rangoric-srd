@@ -76,7 +76,7 @@ Formian workers fight only to defend their hive-cities, using their mandibled bi
 
 **Able Assistant (Ex)**: When a formian worker succeeds at an aid another check or attack roll that aids another hive mate within its telepathy range, it grants a +4 bonus on the skill check, on the attack roll, or to AC instead of the normal +2.
 
-**Peerless Bearer (Ex)**: Workers are able to bear remarkable burdens for their size. They have a +5 racial bonus to Strength when calculating the effects of encumbrance.
+**Peerless Bearer (Ex)**: Workers are able to bear remarkable burdens for their size. They have a +5 ancestry bonus to Strength when calculating the effects of encumbrance.
 
 **Cure Serious Wounds (Sp)**: Eight workers together can heal a creature’s wounds as though using the [[rangoric-srd/spells/Cure Serious Wounds|cure serious wounds]] spell (caster level 7th). This is a full action for all eight workers.
 

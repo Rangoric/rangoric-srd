@@ -73,7 +73,7 @@ In any form, wereboars are as ferocious as normal boars. When in hybrid form, th
 
 **Alternate Form (Su)**: A wereboar can assume the form of a [[rangoric-srd/monsters/Boar|boar]] or a boar-humanoid hybrid.
 
-**Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+**Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 ancestry bonus on Charisma-based checks against boars and dire boars.
 
 **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by the wereboar’s gore attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 

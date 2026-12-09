@@ -61,7 +61,7 @@ _Turn Resistance (Ex)_: A ghost has +4 turn resistance.
 
 **Abilities**: Same as the base creature, except that the ghost has no Constitution score, and its Charisma score increases by +4.
 
-**Skills**: Ghosts have a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Investigation|Investigation]] checks. Otherwise same as the base creature.
+**Skills**: Ghosts have a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Investigation|Investigation]] checks. Otherwise same as the base creature.
 
 **Environment**: Any, often as base creature.
 

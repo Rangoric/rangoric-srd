@@ -72,7 +72,7 @@ Dire wereboars anger quickly. They usually begin a battle in giant form, then sw
 
 **Alternate Form (Su)**: A dire wereboar can assume a bipedal hybrid form or the form of a [[rangoric-srd/monsters/dire-animals/Dire Boar|dire boar]].
 
-**Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+**Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 ancestry bonus on Charisma-based checks against boars and dire boars.
 
 **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a dire wereboar’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 

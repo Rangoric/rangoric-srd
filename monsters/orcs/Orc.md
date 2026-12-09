@@ -91,7 +91,7 @@ Because orcs hate sunlight, their communities are often found underground in spr
 
 Most orcs care little for the mysteries of magic or unworldly questions of religion, with the exception of orc mystics and witch doctors. Like orc warriors, orc mystics and witch doctors earn their places in orc society through brutality and intimidation, and warlords and chieftains are usually wise enough to value those who exhibit the rare skill and prowess to commune with supernatural forces—as long as it helps these leaders stay on top of the pack.
 
-Orcs are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/ancestries/Orc|orc]] race’s.
+Orcs are defined by their class levels—they do not possess ancestry Hit Dice. Their ancestry traits are the [[rangoric-srd/ancestries/Orc|orc]] ancestry’s.
 
 An orc’s hair usually is black. It has lupine ears and reddish eyes. Orcs prefer wearing vivid colors that many humans would consider unpleasant, such as blood red, mustard yellow, yellow-green, and deep purple. Their equipment is dirty and unkempt. Females are slightly smaller.
 
@@ -103,13 +103,13 @@ Orcs are proficient with all simple weapons, preferring those that cause the mos
 
 ### Orcs as Characters
 
-Orc characters use the [[rangoric-srd/ancestries/Orc|orc]] race, which has their racial traits, alternate racial traits, subtypes and paragon class.
+Orc characters use the [[rangoric-srd/ancestries/Orc|orc]] ancestry, which has their ancestry traits, alternate ancestry traits, subtypes and paragon class.
 
 ### Half-Orcs
 
 These orc–human crossbreeds can be found in either orc or human society (where their status varies according to local sentiments), or in communities of their own. Half-orcs usually inherit a good blend of the physical characteristics of their parents. They are as tall as humans and a little heavier, thanks to their muscle. They have greenish pigmentation, sloping foreheads, jutting jaws, prominent teeth, and coarse body hair. Half-orcs who have lived among or near orcs have scars, in keeping with orcish tradition.
 
-Half-orc characters use the [[rangoric-srd/ancestries/Half-Orc|half-orc]] race, which has their racial traits.
+Half-orc characters use the [[rangoric-srd/ancestries/Half-Orc|half-orc]] ancestry, which has their ancestry traits.
 
 These half-orcs with class levels are described on their own:
 

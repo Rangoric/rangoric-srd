@@ -64,7 +64,7 @@ Oreads are humans whose ancestry includes the touch of an elemental being of ear
 
 Oreads tend to be stoic and contemplative, slow to anger but terrible when roused. Outside of combat, they tend to be quiet, dependable, and protective of their friends.
 
-An oread, 1st-level fighter is an oread with one level of the [[rangoric-srd/classes/Fighter|fighter]] class. Oread characters use the [[rangoric-srd/ancestries/Oread|oread]] race, which has their racial traits.
+An oread, 1st-level fighter is an oread with one level of the [[rangoric-srd/classes/Fighter|fighter]] class. Oread characters use the [[rangoric-srd/ancestries/Oread|oread]] ancestry, which has their ancestry traits.
 
 Oreads speak Common and Terran.
 

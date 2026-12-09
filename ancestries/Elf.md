@@ -143,7 +143,7 @@ Bundles of alternate traits for elves of a particular background.
 - **Desert Elf**: Nomads who herd horses, cattle and goats across the sands, welcome everywhere for their news and trade goods. +2 Dexterity, +2 Intelligence, −2 Strength. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. Weapon familiarity: proficient with the scimitar, rapier and shortbow (including composite shortbow) in place of the elf's four weapons. +2 ancestry bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks. Keen senses has no Perception bonus.
 - **Jungle Elf**: More primal elves, the remnant of civilizations the jungle swallowed. Weapon familiarity: proficient with the handaxe, rapier, shortsword and shortbow (including composite shortbow) in place of the elf's four weapons. +2 ancestry bonus on [[rangoric-srd/skills/Society|Society]] checks. No secret-door sense.
 
-**Variant Ancestries from the monster entry.** The [[rangoric-srd/monsters/elves/Elf#Subraces|monster Elf]]'s variant ancestries; each has the elf's traits except as noted. As with the variants, a variant ancestry's ability scores take the place of the elf's, but keep the elf's +2 Intelligence. The monster's aquatic elf is the aquatic elf above.
+**Variant Ancestries from the monster entry.** The [[rangoric-srd/monsters/elves/Elf#Variant Ancestries|monster Elf]]'s variant ancestries; each has the elf's traits except as noted. As with the variants, a variant ancestry's ability scores take the place of the elf's, but keep the elf's +2 Intelligence. The monster's aquatic elf is the aquatic elf above.
 
 - **Gray Elf**: Taller and grander than other elves, with a reputation for being aloof and arrogant; silver hair and amber eyes, or pale golden hair and violet eyes. +2 Dexterity, +2 Intelligence, −2 Strength, −2 Constitution.
 - **Wild Elf**: Barbaric and tribal, dressed in animal skins and simple plant weaves, with hair from black to light brown that turns silvery white with age. +2 Dexterity.
@@ -157,7 +157,7 @@ An elf gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class 
 
 ### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                           | Class                                   |
 | --------------------------------------------------------------------------------------------------- | --------------------------------------- |

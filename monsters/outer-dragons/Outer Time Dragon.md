@@ -104,7 +104,7 @@ Time dragons speak Common, Draconic, and Elven; adult and older time dragons als
 
 **Immortal (Ex)**: Time dragons age, but don't die from old age.
 
-**Read the Threads (Su)**: A time dragon gains a racial bonus on initiative checks equal to its age category. In addition, a time dragon is immune to the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition.
+**Read the Threads (Su)**: A time dragon gains an ancestry bonus on initiative checks equal to its age category. In addition, a time dragon is immune to the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition.
 
 **Alien Presence (Su)**: A creature a time dragon's alien presence hits is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 5d6 rounds (or [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] if it has 4 Hit Dice or fewer).
 

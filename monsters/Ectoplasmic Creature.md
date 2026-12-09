@@ -99,9 +99,9 @@ Though these entities rarely coordinate complicated actions with others of their
 | Gargantuan      | +6                  |
 | Colossal        | +8                  |
 
-**Hit Dice**: Drop HD gained from class levels (to a minimum of 1 HD) and change racial Hit Dice to d8s. Ectoplasmic creatures use their Charisma modifiers to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Drop HD gained from class levels (to a minimum of 1 HD) and change ancestry Hit Dice to d8s. Ectoplasmic creatures use their Charisma modifiers to determine bonus hit points (instead of Constitution).
 
-**Defenses**: Base save bonuses for racial Hit Dice are Fort 11/3 HD, Ref 11/3 HD, and Will 11/2 HD + 2.
+**Defenses**: Base save bonuses for ancestry Hit Dice are Fort 11/3 HD, Ref 11/3 HD, and Will 11/2 HD + 2.
 
 **Defensive Abilities**: An ectoplasmic creature loses the base creature's defensive abilities, and gains DR 5/ slashing as well as all of the standard immunities and traits possessed by undead creatures.
 

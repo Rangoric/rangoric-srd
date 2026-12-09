@@ -435,7 +435,7 @@ More metamagic rods, each working as the metamagic rods above (lesser, normal, a
 
 ###### More Rods
 
-More rods, grouped by who can use them: rods any wielder can use, by price, then rods that work with a class feature or a race.
+More rods, grouped by who can use them: rods any wielder can use, by price, then rods that work with a class feature or an ancestry.
 
 **Any wielder**
 
@@ -468,7 +468,7 @@ More rods, grouped by who can use them: rods any wielder can use, by price, then
 | [[rangoric-srd/magic-items/rods/Scepter of Heaven\|Scepter of Heaven]]               | 74,000 gp  |
 | [[rangoric-srd/magic-items/rods/Caduceus Rod\|Caduceus Rod]]                         | 142,000 gp |
 
-**With a class feature or a race**
+**With a class feature or an ancestry**
 
 | For                   | Rod                                                                                    | Price      |
 | --------------------- | -------------------------------------------------------------------------------------- | ---------- |

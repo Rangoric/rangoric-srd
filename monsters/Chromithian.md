@@ -68,7 +68,7 @@ The chromithians typically attack in bands, gliding down from desert cliffs to s
 
 **Glide (Ex)**: Chromithian wings do not allow flight, but do permit gliding. This glide is voluntary, and can slow a chromithian's descent to 10 feet per round. While gliding, a chromithian can move 40 feet per round, as if flying with average maneuverability, but with no upward movement possible. Attacking chromithians often free-fall for a distance before beginning their glide in order to reach the ground quickly. Chromithians sometimes combine gliding with _[[rangoric-srd/spells/Levitate|levitate]]_ spells.
 
-**Skills**: A chromithian has a +4 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb, and a +10 racial bonus on Athletics checks to jump (due to its wings). The climbing bonus is included in the stat block (marked \*).
+**Skills**: A chromithian has a +4 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb, and a +10 ancestry bonus on Athletics checks to jump (due to its wings). The climbing bonus is included in the stat block (marked \*).
 
 ### Chromithian Society
 
@@ -80,15 +80,15 @@ Legend has it that long ago, the chromithians lived high in the sky in floating 
 
 Chromithians are well suited for player characters, most frequently as [[rangoric-srd/classes/Rogue|rogues]] and [[rangoric-srd/classes/Sorcerer|sorcerers]], although warrior classes and chromithian [[rangoric-srd/classes/Cleric|clerics]] are not unheard of.
 
-Chromithian characters possess the following racial traits.
+Chromithian characters possess the following ancestry traits.
 
 - +2 Strength, +8 Dexterity, +2 Constitution, +2 Wisdom, +4 Charisma.
 - [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]] size: +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, –1 penalty on combat maneuver checks and to CMD, lifting and carrying limits 3/4 those of Medium characters.
 - A chromithian's base land speed is 20 feet. It also has a fly speed of 40 feet (average) when gliding.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
-- Racial Hit Dice: A chromithian begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +3, and base saving throw bonuses of Fort +1, Ref +3, and Will +3.
-- Racial Skills: A chromithian's monstrous humanoid levels give it skill points equal to 3 × (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
-- Racial Feats: A chromithian's monstrous humanoid levels give it two feats.
+- Ancestry Hit Dice: A chromithian begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +3, and base saving throw bonuses of Fort +1, Ref +3, and Will +3.
+- Ancestry Skills: A chromithian's monstrous humanoid levels give it skill points equal to 3 × (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
+- Ancestry Feats: A chromithian's monstrous humanoid levels give it two feats.
 - Weapon Proficiency: A chromithian is automatically proficient with the [[rangoric-srd/equipment/weapons/Longsword|longsword]] and all simple weapons.
 - +4 natural armor bonus.
 - Natural Weapons: 2 claws (1d4), tail (1d6), and bite (1d4).
@@ -99,6 +99,6 @@ Chromithian characters possess the following racial traits.
 
 ### Campaign
 
-There are many options other than just using the chromithians for a desert ambush. A chromithian colony that is doing particularly well may try to claim their own territory, coming into conflict with other races or nations. They may hire out their army as mercenaries in a foreign struggle in exchange for land. They also make an exciting new PC race.
+There are many options other than just using the chromithians for a desert ambush. A chromithian colony that is doing particularly well may try to claim their own territory, coming into conflict with other races or nations. They may hire out their army as mercenaries in a foreign struggle in exchange for land. They also make an exciting new PC ancestry.
 
 Adventurers may become interested in locating and exploring the ruins of one of the chromithian cities. Perhaps they are hired by an ambitious chromithian who wants to discover the secrets of his heritage. The heroes may also be sent into the desert to retrieve an item or person stolen by chromithian bandits.

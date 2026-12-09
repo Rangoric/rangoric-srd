@@ -3,7 +3,7 @@ srd-type: "magic-item"
 section: "Magic Items"
 aura: "Faint transmutation"
 caster-level: 3
-prerequisites: "Forge Ring, creator must have the obsessive racial trait"
+prerequisites: "Forge Ring, creator must have the obsessive ancestry trait"
 price: "12,000 gp"
 cost: "6,000 gp"
 status: draft
@@ -15,4 +15,4 @@ tags: [item, ring]
 
 A ring of craft magic always bears some sort of tool-like design in its craftsmanship. The wearer of the ring sees spells as similar to crafts, and vice versa. The wearer of this ring may make a [[rangoric-srd/skills/Background#Making Things|Background]] check to make things in place of a [[rangoric-srd/skills/Mysticism|Mysticism]] check to identify an item that could be created with the craft Background. The wearer may also expend a spell slot or prepared spell to gain an enhancement bonus equal to the level of the expended spell on a single Background check with a craft or profession (regardless of the amount of time needed to make the check).
 
-Faint transmutation; CL 3rd; [[rangoric-srd/feats/Forge Ring|Forge Ring]], creator must have the obsessive racial trait; Price 12,000 gp; Cost 6,000 gp.
+Faint transmutation; CL 3rd; [[rangoric-srd/feats/Forge Ring|Forge Ring]], creator must have the obsessive ancestry trait; Price 12,000 gp; Cost 6,000 gp.

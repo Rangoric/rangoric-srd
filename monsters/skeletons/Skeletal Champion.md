@@ -75,7 +75,7 @@ Some skeletons retain their intelligence and cunning, making them formidable [[r
 
 **Armor Class**: Natural armor as per skeleton.
 
-**Hit Dice**: Change all of the creature's racial HD to d8s, then add 2 racial Hit Dice to this total (creatures without racial HD gain 2). HD from class levels are unchanged.
+**Hit Dice**: Change all of the creature's ancestry HD to d8s, then add 2 ancestry Hit Dice to this total (creatures without ancestry HD gain 2). HD from class levels are unchanged.
 
 **Defensive Abilities**: A skeletal champion gains DR 5/bludgeoning, channel resistance +4, and immunity to cold. It also gains all of the standard undead traits.
 
@@ -85,10 +85,10 @@ Some skeletons retain their intelligence and cunning, making them formidable [[r
 
 **Abilities**: Str +2, Dex +2. As undead, it has no Constitution score.
 
-**BAB**: Its BAB for racial HD equals 3/4 of its HD.
+**BAB**: Its BAB for ancestry HD equals 3/4 of its HD.
 
-**Skills**: Gains skill ranks per racial Hit Die equal to 4 + its Int modifier. Class skills for racial HD are Athletics, Imitation, Acrobatics, Intimidation, Arcana, Theology, Perception, Sense Motive, Mysticism, and Stealth. Skills gained from class levels remain unchanged.
+**Skills**: Gains skill ranks per ancestry Hit Die equal to 4 + its Int modifier. Class skills for ancestry HD are Athletics, Imitation, Acrobatics, Intimidation, Arcana, Theology, Perception, Sense Motive, Mysticism, and Stealth. Skills gained from class levels remain unchanged.
 
 **Feats**: A skeletal champion gains Improved Initiative as a bonus feat.
 
-**Defenses**: Base save bonuses for racial Hit Dice are Fort 11/3 HD, Ref 11/3 HD, and Will 11/2 HD + 2.
+**Defenses**: Base save bonuses for ancestry Hit Dice are Fort 11/3 HD, Ref 11/3 HD, and Will 11/2 HD + 2.

@@ -86,7 +86,7 @@ Nightlings employ mounts to get quickly and easily from caravan routes to their 
 
 Nightlings that leave their societies to try to make it on the outside are rare. Those that do usually either try to make their own way as a [[rangoric-srd/classes/Rogue|rogue]], or hire themselves out as mercenary [[rangoric-srd/classes/Barbarian|barbarians]] or [[rangoric-srd/classes/Fighter|fighters]]. The occasional nightling has a deeper than usual talent for magic, and progresses as a [[rangoric-srd/classes/Sorcerer|sorcerer]]. [[rangoric-srd/classes/Wizard|Wizards]] are unheard of, as the amount of labor involved in learning their magic is too much for a nightling. [[rangoric-srd/classes/Cleric|Clerics]] are also unlikely, as nightling priests have no affinity for combat or adventuring. Nightling characters are not likely to be treated well by other races.
 
-Nightling characters possess the following racial traits.
+Nightling characters possess the following ancestry traits.
 
 - \+8 Strength, +2 Dexterity, +6 Constitution, +2 Intelligence, +2 Charisma.
 
@@ -96,11 +96,11 @@ Nightling characters possess the following racial traits.
 
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
 
-- Racial Hit Dice: A nightling begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +3, Ref +1, and Will +1.
+- Ancestry Hit Dice: A nightling begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +3, Ref +1, and Will +1.
 
-- Racial Skills: Nightlings' humanoid levels give them skill points equal to 3 x (2 + Int modifier, minimum 1). Their class skills are [[rangoric-srd/skills/Athletics|Athletics]] and [[rangoric-srd/skills/Perception|Perception]].
+- Ancestry Skills: Nightlings' humanoid levels give them skill points equal to 3 x (2 + Int modifier, minimum 1). Their class skills are [[rangoric-srd/skills/Athletics|Athletics]] and [[rangoric-srd/skills/Perception|Perception]].
 
-- Racial Feats: Nightlings' humanoid levels give them two feats.
+- Ancestry Feats: Nightlings' humanoid levels give them two feats.
 
 - Weapon and Armor Proficiency: A nightling is automatically proficient with the greatsword, simple weapons, light armor, and shields.
 
@@ -116,7 +116,7 @@ Nightling characters possess the following racial traits.
 
 ### Campaign
 
-Nightlings are as intelligent and as clever as humans and other PC races. While they work well as single encounters and roadside ambushes, it is best to integrate them into the world. Find a place for their strongholds in dense forests or areas with natural shelter located along caravan routes and roads. Then figure out what else is around them, and how the nightling interacts with the other powers.
+Nightlings are as intelligent and as clever as humans and other PC ancestries. While they work well as single encounters and roadside ambushes, it is best to integrate them into the world. Find a place for their strongholds in dense forests or areas with natural shelter located along caravan routes and roads. Then figure out what else is around them, and how the nightling interacts with the other powers.
 
 The next step is to integrate the heroes into the mix. Perhaps the sacred day of Haruk is approaching and a particular town has discovered that they have been selected to be sacked. The party passes through, and is recruited to help defend the city against the onslaught. Or maybe the town and party are both caught unawares by the assault. Consider also having a merchant approach the party to seek their help in retrieving an item carried off by the nightling. The party must then track the nightlings deep into the forest to discover their stronghold, steal something back from a race of thieves, and then make it back out of the forest alive.
 

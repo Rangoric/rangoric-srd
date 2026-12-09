@@ -56,4 +56,4 @@ pi-review: scanned 2026-10-15
 
 Poison (Ex): Bite—injury; _attack_ +83 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d6 Dex; _cure_ 3 consecutive misses.
 
-Skills: Devastation centipedes receive a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Perception|Perception]] checks.
+Skills: Devastation centipedes receive a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Perception|Perception]] checks.

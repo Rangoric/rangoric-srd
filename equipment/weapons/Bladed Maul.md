@@ -46,4 +46,4 @@ _Martial two-handed melee weapon._ Cost 9 gp; Dmg 1d8 (S), 1d10 (M); Critical x2
 
 The bladed maul is actually a whole class of weapons that consist of a sword-shaped cudgel or maul set with blades made of natural materials, like pieces of obsidian or sharks’ teeth. Like most cudgels, the body of the weapon is some form of hardwood and the majority of this weapon’s damage comes from crashing blows.
 
-These weapons are favored by primitive cultures and by races to whom the use of metal is either undesirable or uncommon. It is particularly favored by water-dwelling races like merfolk and sahaugin.
+These weapons are favored by primitive cultures and by ancestries to whom the use of metal is either undesirable or uncommon. It is particularly favored by water-dwelling ancestries like merfolk and sahaugin.

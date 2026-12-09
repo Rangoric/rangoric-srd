@@ -143,7 +143,7 @@ Defenses: Same as the lich.
 
 Abilities: A demilich gains +10 to Intelligence, Wisdom, and Charisma.
 
-Skills: Demiliches receive a +20 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise same as the lich (this overlaps with the previous racial bonus gained by the lich; it does not stack).
+Skills: Demiliches receive a +20 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise same as the lich (this overlaps with the previous ancestry bonus gained by the lich; it does not stack).
 
 Feats: Same as the lich.
 

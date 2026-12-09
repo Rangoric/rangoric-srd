@@ -62,4 +62,4 @@ Polar bears fight just as brown bears do.
 
 **Improved Grab (Ex)**: To use this ability, a polar bear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
 
-**Skills**: Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a polar bear is better at swimming. \*A polar bear’s white coat bestows a +12 racial bonus on Stealth checks in snowy areas.
+**Skills**: Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a polar bear is better at swimming. \*A polar bear’s white coat bestows a +12 ancestry bonus on Stealth checks in snowy areas.

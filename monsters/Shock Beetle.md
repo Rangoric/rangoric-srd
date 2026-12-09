@@ -69,7 +69,7 @@ Once in normal combat, the beetle attacks with its bite. If its bite attack hits
 
 **Shock (Ex)**: Once per round, if the beetle comes into contact with conductive metal, it discharges a powerful electric shock, inflicting 1d8+4 points of electricity damage. The shock can be released when the beetle is struck by a metal weapon, or when the beetle attacks a creature wearing metal armor or a metal shield with its bite attack. Even if the beetle misses its opponent, it can still release the shock (but not deal bite damage) if the bite attack is sufficient to succeed as a touch attack. It takes the beetle 1 round to build up a new charge. Once it discharges, it is relatively safe to strike at until it recharges. The largest examples of these beetles (10–12 HD) do not take any time to recharge, and can shock creatures any number of times during a round. The damage inflicted increases by 1 for each additional Hit Die the beetle has (to a maximum of 1d8+12).
 
-**Skills**: \*The shock beetle has a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump due to the strength of its hind legs. It does not double its Athletics DC to jump if it does not get a running start.
+**Skills**: \*The shock beetle has a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump due to the strength of its hind legs. It does not double its Athletics DC to jump if it does not get a running start.
 
 ### Campaign
 

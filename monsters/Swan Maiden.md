@@ -69,4 +69,4 @@ Swan maidens speak Common and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Feather Cloak|Feather Cloak]] (Su)**: Without her feather cloak, a swan maiden can't use her change shape ability.
 
-**[[rangoric-srd/monsters/abilities/Transformation Ritual|Transformation Ritual]] (Su)**: A swan maiden can transform a willing good female humanoid into a swan maiden via a ritual that takes 24 hours. The humanoid loses her class and racial abilities.
+**[[rangoric-srd/monsters/abilities/Transformation Ritual|Transformation Ritual]] (Su)**: A swan maiden can transform a willing good female humanoid into a swan maiden via a ritual that takes 24 hours. The humanoid loses her class and ancestry abilities.

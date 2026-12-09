@@ -32,4 +32,4 @@ Your bloodline grants a number of resistances and changes your form to something
 
 **Angelic Protection (Su)**: At 16th level, you gain a +4 deflection bonus to AC and a +4 resistance bonus on defenses against attacks made or effects created by evil creatures. In addition, you are affected as if subject to a _[[rangoric-srd/spells/Protection from Evil|protection from evil]]_ spell. This effect cannot be dispelled.
 
-**Ascension (Su)**: At 20th level, you become infused with the power of the heavens. You gain immunity to acid, cold, and petrification. You also gain resistance 10 to electricity and fire, as well as a +4 racial bonus on defenses against poison. You have these benefits constantly, even while not bloodraging.
+**Ascension (Su)**: At 20th level, you become infused with the power of the heavens. You gain immunity to acid, cold, and petrification. You also gain resistance 10 to electricity and fire, as well as a +4 ancestry bonus on defenses against poison. You have these benefits constantly, even while not bloodraging.

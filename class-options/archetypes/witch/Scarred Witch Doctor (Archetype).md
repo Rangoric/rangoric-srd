@@ -15,7 +15,7 @@ pi-review: 2026-11-15
 
 # Scarred Witch Doctor
 
-_A [[rangoric-srd/classes/Witch#^witch-archetypes|witch]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Orc|orcs]]._
+_A [[rangoric-srd/classes/Witch#^witch-archetypes|witch]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Orc|orcs]]._
 
 The scarred witch doctor draws power from her ability to endure pain and suffering. She mutilates her own flesh, inflicting horrific scars, in order to attract the attention of her patron. Rather than call forth a familiar, she creates a repulsive fetish mask that she uses as a repository for her power. A scarred witch doctor has the following class features.
 

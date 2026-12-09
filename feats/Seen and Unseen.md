@@ -9,7 +9,7 @@ tags: [racial]
 
 # Seen and Unseen
 
-Your anonymity makes you difficult to find through magical or mundane means, and you have learned how to combat both of your progenitor races.
+Your anonymity makes you difficult to find through magical or mundane means, and you have learned how to combat both of your progenitor ancestries.
 
 **Prerequisites**: [[rangoric-srd/feats/Exile's Path|Exile's Path]], character level 5th, [[rangoric-srd/ancestries/Half-Elf|half-elf]].
 

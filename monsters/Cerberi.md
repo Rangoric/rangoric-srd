@@ -75,4 +75,4 @@ Cerberis understand Infernal but can't speak.
 
 **[[rangoric-srd/monsters/abilities/Cerberus's Jaws|Cerberus's Jaws]] (Su)**: Curse—bite; attack +8 vs Fortitude; effect dimensional anchoring. A creature affected by this curse cannot utilize extradimensional travel such as teleport, as if it were under the effect of a dimensional anchor spell. The attack bonus is Constitution-based.
 
-**[[rangoric-srd/monsters/abilities/Soul Scent|Soul Scent]] (Su)**: This ability functions as the scent ability, save that it also grants the cerberi a +4 racial bonus on Fieldcraft checks made to track undead. This ability even allows a cerberi to track the passage of an incorporeal creature.
+**[[rangoric-srd/monsters/abilities/Soul Scent|Soul Scent]] (Su)**: This ability functions as the scent ability, save that it also grants the cerberi a +4 ancestry bonus on Fieldcraft checks made to track undead. This ability even allows a cerberi to track the passage of an incorporeal creature.

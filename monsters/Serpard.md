@@ -72,7 +72,7 @@ A serpard generally avoids groups of humanoids, recognizing them as too dangerou
 
 **Mystic Sense (Su)**: Serpards continuously detect magic as an _[[rangoric-srd/spells/Arcane Sight|arcane sight]]_ spell (caster level 4th). In addition, serpards always recognize creatures of noble lineage (such as members of the [[rangoric-srd/classes/Aristocrat|aristocrat]] class) or divine blood (such as half-celestials, half-fiends, and some planetouched), and refuse to attack such creatures, even if magically compelled.
 
-**Skills**: Serpards have a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, and a +8 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks to balance. In areas of tall grass or heavy undergrowth, the Stealth bonus improves to +8 (marked \*).
+**Skills**: Serpards have a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, and a +8 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks to balance. In areas of tall grass or heavy undergrowth, the Stealth bonus improves to +8 (marked \*).
 
 ### Training a Serpard
 

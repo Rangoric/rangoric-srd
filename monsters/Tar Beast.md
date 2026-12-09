@@ -72,7 +72,7 @@ The acid does 40 points of damage per round to unattended wood or metal objects 
 
 **Malleability (Ex)**: Tar beasts have no bones, so they are able to flatten themselves out or squeeze themselves into tight spaces. The beast can flatten to as little as 2 inches high, or fit into a hole as little as 6 inches in diameter. A tar beast never has to make an [[rangoric-srd/skills/Escape Artist|Escape Artist]] check to squeeze into a space, and only takes a –2 penalty on attack rolls and AC when [[rangoric-srd/combat/Combat Movement|squeezing]].
 
-**Skills**: Tar beasts have a +16 racial bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks.
+**Skills**: Tar beasts have a +16 ancestry bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks.
 
 ### Campaign
 

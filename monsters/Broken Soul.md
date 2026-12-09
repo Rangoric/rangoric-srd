@@ -95,7 +95,7 @@ Broken souls speak Celestial, Draconic and Infernal.
 
 **Feats**: A broken soul gains Diehard, Endurance, Great Fortitude, and Toughness as bonus feats.
 
-**Skills**: A broken soul gains a +8 racial bonus on Intimidation checks, but takes a -10 racial penalty on Concentration checks because of its constant pain.
+**Skills**: A broken soul gains a +8 ancestry bonus on Intimidation checks, but takes a -10 ancestry penalty on Concentration checks because of its constant pain.
 
 **Organization**: Solitary.
 

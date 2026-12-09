@@ -62,7 +62,7 @@ pi-review: 2026-11-17
 
 Aasimars are humans with a significant amount of celestial or other good outsider blood in their ancestry. Aasimars are not always good, but it is a natural tendency for them, and they gravitate to good faiths or organizations associated with celestials. Aasimar heritage can hide for generations, only to appear suddenly in the child of two apparently human parents. Most societies interpret aasimar births as good omens. Aasimars look mostly human except for some minor physical trait that reveals their unusual heritage. Typical aasimar features are hair that shines like metal, unusual eye or skin color, or even glowing golden halos.
 
-Aasimars are defined by class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/ancestries/Aasimar|aasimar]] race’s. The aasimar presented here is a 1st-level [[rangoric-srd/classes/Cleric|cleric]] with the [[rangoric-srd/class-options/domains/Good Domain|Good]] and [[rangoric-srd/class-options/domains/Healing Domain|Healing]] domains.
+Aasimars are defined by class levels—they do not possess ancestry Hit Dice. Their ancestry traits are the [[rangoric-srd/ancestries/Aasimar|aasimar]] ancestry’s. The aasimar presented here is a 1st-level [[rangoric-srd/classes/Cleric|cleric]] with the [[rangoric-srd/class-options/domains/Good Domain|Good]] and [[rangoric-srd/class-options/domains/Healing Domain|Healing]] domains.
 
 Aasimars are usually tall, good-looking, and generally pleasant. Some have a minor physical trait suggesting their heritage, such as silver hair, golden eyes, or an unnaturally intense stare.
 
@@ -80,4 +80,4 @@ Aasimars usually like a fair, straightforward contest. Against a particularly ev
 
 ## Aasimar as Characters
 
-Aasimar characters use the [[rangoric-srd/ancestries/Aasimar|aasimar]] race, which has their racial traits, alternate racial traits and level adjustment.
+Aasimar characters use the [[rangoric-srd/ancestries/Aasimar|aasimar]] ancestry, which has their ancestry traits, alternate ancestry traits and level adjustment.

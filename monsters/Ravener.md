@@ -79,7 +79,7 @@ The ravener presented here is built from a [[rangoric-srd/monsters/chromatic-dra
 
 **Armor Class**: A ravener gains a deflection bonus to its AC equal to half its Charisma bonus (minimum +1).
 
-**Hit Dice**: Change all of the base creature's racial Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. As an undead, a ravener uses its Charisma to determine bonus hit points instead of its Constitution.
+**Hit Dice**: Change all of the base creature's ancestry Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. As an undead, a ravener uses its Charisma to determine bonus hit points instead of its Constitution.
 
 **Defenses**: As undead, a ravener uses its Charisma modifier for Fortitude Defense (instead of Constitution).
 
@@ -101,7 +101,7 @@ The ravener presented here is built from a [[rangoric-srd/monsters/chromatic-dra
 
 **Abilities**: Str +4, Int +4, Wis +4, Cha +6. Being undead, a ravener has no Constitution score.
 
-**Skills**: A ravener has a +8 racial bonus on Intimidation, Perception, and Stealth checks. The ravener's class skills are otherwise the same as those of the base creature.
+**Skills**: A ravener has a +8 ancestry bonus on Intimidation, Perception, and Stealth checks. The ravener's class skills are otherwise the same as those of the base creature.
 
 Raveners speak Abyssal, Aklo, Common, Draconic, Elven, Giant and Infernal.
 

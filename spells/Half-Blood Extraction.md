@@ -39,4 +39,4 @@ _Transmutation (Polymorph)_
 - **Defense**: None
 - **Spell Resistance**: No
 
-You transform the target half-orc into a full-blooded orc. The target loses all of its half-orc racial traits and gains the orc racial traits.
+You transform the target half-orc into a full-blooded orc. The target loses all of its half-orc ancestry traits and gains the orc ancestry traits.

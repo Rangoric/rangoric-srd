@@ -73,7 +73,7 @@ For a natural lycanthrope, changing to or from animal or hybrid form is a standa
 
 _Damage Reduction (Ex)_: An afflicted lycanthrope in animal or hybrid form has [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/silver. A natural lycanthrope in animal or hybrid form has damage reduction 10/silver.
 
-_Lycanthropic Empathy (Ex)_: In any form, lycanthropes can communicate and empathize with normal or dire animals of their animal form. This gives them a +4 racial bonus on checks when influencing the animal’s attitude and allows the communication of simple concepts and (if the animal is friendly) commands, such as “friend,” “foe,” “flee,” and “attack.”
+_Lycanthropic Empathy (Ex)_: In any form, lycanthropes can communicate and empathize with normal or dire animals of their animal form. This gives them a +4 ancestry bonus on checks when influencing the animal’s attitude and allows the communication of simple concepts and (if the animal is friendly) commands, such as “friend,” “foe,” “flee,” and “attack.”
 
 _Low-Light Vision (Ex)_: A lycanthrope has low-light vision in any form.
 
@@ -85,7 +85,7 @@ _Scent (Ex)_: A lycanthrope has the [[rangoric-srd/monsters/abilities/Scent|scen
 
 In addition, a lycanthrope may also gain an additional ability score increase by virtue of its extra Hit Dice.
 
-**Skills**: A lycanthrope gains skill points equal to (2 + Int modifier, minimum 1) per Hit Die of its animal form, as if it had multiclassed into the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|animal]] type. (Animal is never its first Hit Die.) Any skill given in the animal’s description is a class skill for the lycanthrope’s animal levels. In any form, a lycanthrope also has any racial skill bonuses of the base creature and of the base animal, although conditional skill bonuses only apply in the associated form.
+**Skills**: A lycanthrope gains skill points equal to (2 + Int modifier, minimum 1) per Hit Die of its animal form, as if it had multiclassed into the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|animal]] type. (Animal is never its first Hit Die.) Any skill given in the animal’s description is a class skill for the lycanthrope’s animal levels. In any form, a lycanthrope also has any ancestry skill bonuses of the base creature and of the base animal, although conditional skill bonuses only apply in the associated form.
 
 **Feats**: Add the base animal’s feats to the base creature’s. If this results in a lycanthrope having the same feat twice, the lycanthrope gains no additional benefit unless the feat normally can be taken more once, in which case the duplicated feat works as noted in the feat description. This process may give the lycanthrope more feats than a character of its total Hit Dice would normally be entitled to; if this occurs, any “extra” feats are denoted as bonus feats.
 
@@ -103,7 +103,7 @@ It’s possible that a lycanthrope cannot meet the prerequisites for all its fea
 
 **Advancement**: By character class.
 
-**Level Adjustment**: Same as the base creature +2 (afflicted) or +3 (natural). In addition, a lycanthrope’s character level is increased by the number of racial Hit Dice the base animal has.
+**Level Adjustment**: Same as the base creature +2 (afflicted) or +3 (natural). In addition, a lycanthrope’s character level is increased by the number of ancestry Hit Dice the base animal has.
 
 **Common Lycanthropes**
 
@@ -136,7 +136,7 @@ The cures are in [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]]: _re
 
 Becoming a lycanthrope usually changes a character’s alignment (see above). This alignment change may cause characters of certain classes to lose some of their class features.
 
-Lycanthrope characters possess the following racial traits.
+Lycanthrope characters possess the following ancestry traits.
 
 - \+2 Wisdom. Physical abilities are increased by the animal form’s ability modifiers when a lycanthrope changes to its hybrid or animal forms.
 
@@ -146,11 +146,11 @@ Lycanthrope characters possess the following racial traits.
 
 - [[rangoric-srd/monsters/abilities/Scent|Scent]] in any form.
 
-- Racial Hit Dice: A lycanthrope adds the Hit Dice of its animal form to its base Hit Dice for race, level, and class. These additional Hit Dice modify the lycanthrope’s base attack bonus and base saving throw bonuses accordingly.
+- Ancestry Hit Dice: A lycanthrope adds the Hit Dice of its animal form to its base Hit Dice for race, level, and class. These additional Hit Dice modify the lycanthrope’s base attack bonus and base saving throw bonuses accordingly.
 
-- Racial Skills: A lycanthrope adds skill points for its animal Hit Dice much as if it had multiclassed into the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|animal]] type. It gains skill points equal to (2 + Int modifier, minimum 1) per Hit Die of the animal form. Any skills that appear in the animal’s description are treated as class skills for the lycanthrope’s animal levels. The lycanthrope’s maximum skill ranks are equal to its animal form Hit Dice + its racial Hit Dice (if any) + its class levels. Any racial skill adjustments of the lycanthrope’s base race and its animal form (but not conditional adjustments) are added to its skill modifiers in any form.
+- Ancestry Skills: A lycanthrope adds skill points for its animal Hit Dice much as if it had multiclassed into the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^animal|animal]] type. It gains skill points equal to (2 + Int modifier, minimum 1) per Hit Die of the animal form. Any skills that appear in the animal’s description are treated as class skills for the lycanthrope’s animal levels. The lycanthrope’s maximum skill ranks are equal to its animal form Hit Dice + its ancestry Hit Dice (if any) + its class levels. Any ancestry skill adjustments of the lycanthrope’s base ancestry and its animal form (but not conditional adjustments) are added to its skill modifiers in any form.
 
-- Racial Feats: Add the animal’s Hit Dice to the base character’s own Hit Dice to determine how many feats the character has. All lycanthropes gain [[rangoric-srd/feats/Iron Will|Iron Will]] as a bonus feat.
+- Ancestry Feats: Add the animal’s Hit Dice to the base character’s own Hit Dice to determine how many feats the character has. All lycanthropes gain [[rangoric-srd/feats/Iron Will|Iron Will]] as a bonus feat.
 
 - \+2 natural armor bonus in any form.
 

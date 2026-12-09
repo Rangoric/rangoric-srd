@@ -79,6 +79,6 @@ Nymphs speak Sylvan and Common.
 
 **Stunning Glance (Su)**: As a standard action, a nymph can stun a creature within 30 feet with a look. It attacks the target at +11 vs Fortitude, and on a hit the target is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 2d4 rounds. The attack bonus is Charisma-based.
 
-**Unearthly Grace (Su)**: A nymph adds her Charisma modifier as a racial bonus to all her defenses, and as a deflection bonus to her Armor Class.
+**Unearthly Grace (Su)**: A nymph adds her Charisma modifier as an ancestry bonus to all her defenses, and as a deflection bonus to her Armor Class.
 
-**Wild Empathy (Su)**: This works like the druid's wild empathy class feature, except the nymph has a +6 racial bonus on the check. The nymph's effective druid level is equal to her HD for determining her total modifer to the check.
+**Wild Empathy (Su)**: This works like the druid's wild empathy class feature, except the nymph has a +6 ancestry bonus on the check. The nymph's effective druid level is equal to her HD for determining her total modifer to the check.

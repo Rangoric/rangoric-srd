@@ -9,7 +9,7 @@ tags: [core, knowledge]
 
 # Psionics
 
-Psionics covers ancient mysteries, psionic traditions, psychic symbols, cryptic phrases, astral constructs, and psionic races. It is a [[rangoric-srd/skills/Knowledge|Knowledge skill]], so its checks work as described there.
+Psionics covers ancient mysteries, psionic traditions, psychic symbols, cryptic phrases, astral constructs, and psionic ancestries. It is a [[rangoric-srd/skills/Knowledge|Knowledge skill]], so its checks work as described there.
 
 **Identifying Creatures**: Psionics identifies psionic monsters and their special powers or vulnerabilities; see [[rangoric-srd/skills/Identifying Creatures|Identifying Creatures]].
 

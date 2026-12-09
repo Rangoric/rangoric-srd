@@ -27,7 +27,7 @@ Mortal creatures that have visited the fey realm often find they have been deepl
 
 To qualify to become a fey-touched, a character must fulfill all the following criteria.
 
-**Race**: Any non-fey.
+**Ancestry**: Any non-fey.
 
 **Base Attack Bonus**: +4.
 
@@ -82,4 +82,4 @@ All of the following are class features of the fey-touched prestige class.
 
 **Destined (Ex)**: At 9th level, the fey-touched gains [[rangoric-srd/prestige-classes/Fey Class Features#^destined|destined]]. ^fey-touched-destined
 
-**Soul of Ages (Ex)**: At 10th level, the fey-touched no longer ages like other beings of his race and cannot be magically aged. His maximum age is twice the normal value. The fey-touched still dies of old age when his newly established time is up. ^fey-touched-soul-of-ages
+**Soul of Ages (Ex)**: At 10th level, the fey-touched no longer ages like other beings of his ancestry and cannot be magically aged. His maximum age is twice the normal value. The fey-touched still dies of old age when his newly established time is up. ^fey-touched-soul-of-ages

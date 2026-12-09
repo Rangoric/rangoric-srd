@@ -70,7 +70,7 @@ The ith'n ya'roo are ferocious warriors, and can generate an intense battle lust
 
 **Berserker Rage (Ex)**: Similar to a [[rangoric-srd/classes/Barbarian|barbarian]], an ith'n ya'roo can summon up an intense battle lust at will. When enraged, the ith'n ya'roo gains a +4 bonus to Strength, a +4 bonus to Constitution, and a +2 morale bonus to its Will Defense, but suffers a –2 penalty to AC due to carelessness. The effect lasts for the duration of the encounter. The effect is otherwise identical with a barbarian's [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]] except that the ith'n ya'roo isn't [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end. The effects of an ith'n ya'roo's berserker rage do not stack with a barbarian's rage ability.
 
-**Skills**: Ith'n ya'roo have a +6 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump due to their powerful legs (included in the stat block, marked \*).
+**Skills**: Ith'n ya'roo have a +6 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump due to their powerful legs (included in the stat block, marked \*).
 
 ### Ith'n Ya'roo Society
 
@@ -84,9 +84,9 @@ Ith'n ya'roo are excellent craftsmen of bone, and often create beautiful objects
 
 ### Ith'n Ya'roo as Characters
 
-The ith'n ya'roo make an interesting—but difficult—player character race. They are valiant and strong, although highly suspicious and untrusting of others. Ith'n ya'roo characters are almost always either [[rangoric-srd/classes/Barbarian|barbarians]] or [[rangoric-srd/classes/Druid|druids]]. They also should have a good explanation as to why they have left their tribe.
+The ith'n ya'roo make an interesting—but difficult—player character ancestry. They are valiant and strong, although highly suspicious and untrusting of others. Ith'n ya'roo characters are almost always either [[rangoric-srd/classes/Barbarian|barbarians]] or [[rangoric-srd/classes/Druid|druids]]. They also should have a good explanation as to why they have left their tribe.
 
-Ith'n ya'roo characters possess the following racial traits.
+Ith'n ya'roo characters possess the following ancestry traits.
 
 - \+12 Strength, +2 Dexterity, +8 Constitution, +2 Wisdom, +2 Charisma, –2 Intelligence.
 
@@ -98,11 +98,11 @@ Ith'n ya'roo characters possess the following racial traits.
 
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
 
-- Racial Hit Dice: An ith'n ya'roo begins with seven levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 7d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
+- Ancestry Hit Dice: An ith'n ya'roo begins with seven levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 7d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
 
-- Racial Skills: An ith'n ya'roo's monstrous humanoid levels give it skill points equal to 7 x (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Perception|Perception]]. It has a +6 racial bonus on Athletics checks to jump.
+- Ancestry Skills: An ith'n ya'roo's monstrous humanoid levels give it skill points equal to 7 x (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Perception|Perception]]. It has a +6 ancestry bonus on Athletics checks to jump.
 
-- Racial Feats: An ith'n ya'roo's monstrous humanoid levels give it three feats.
+- Ancestry Feats: An ith'n ya'roo's monstrous humanoid levels give it three feats.
 
 - Weapon and Armor Proficiency: An ith'n ya'roo is automatically proficient with the greataxe, simple weapons, light and medium armor, and shields.
 

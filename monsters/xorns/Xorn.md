@@ -21,6 +21,6 @@ Xorns do not attack fleshly beings except to defend themselves or their property
 
 A xorn’s favorite mode of attack is to wait just beneath a stone surface until a foe comes within reach, then emerge suddenly. Groups of xorns often send one of their number to the surface to negotiate for food while the remainder position themselves for a surprise attack.
 
-**All-Around Vision (Ex)**: A xorn’s symmetrically placed eyes allow it to look in any direction, providing a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. A xorn can’t be flanked.
+**All-Around Vision (Ex)**: A xorn’s symmetrically placed eyes allow it to look in any direction, providing a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. A xorn can’t be flanked.
 
 **Earth Glide (Ex)**: A xorn can glide through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A [[rangoric-srd/spells/Move Earth|move earth]] spell cast on an area containing a burrowing xorn flings the xorn back 30 feet, [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunning]] the creature for 1 round if the spell hits it at +5 vs Fortitude.

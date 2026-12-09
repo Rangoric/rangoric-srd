@@ -82,7 +82,7 @@ The victim remains under the control of the vapor bore until the vapor bore is k
 
 **Blindsight (Su)**: A vapor bore senses its surroundings through telepathy and smell with a range of 300 feet, even seeing through objects and walls. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. The vapor bore cannot determine color of any sort. A vapor bore is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
-**Skills**: Due to its camouflaged coat, a vapor bore has a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when hiding in its natural environment (marked \*). White vapor bores are designed to hide in snow, yellow in the desert, striped in foliage, black in shadows, and so on.
+**Skills**: Due to its camouflaged coat, a vapor bore has a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when hiding in its natural environment (marked \*). White vapor bores are designed to hide in snow, yellow in the desert, striped in foliage, black in shadows, and so on.
 
 ### Vapor Bore Society
 

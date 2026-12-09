@@ -69,7 +69,7 @@ The glacier beast prefers to meet its prey out on the open glacial plains. If it
 
 **Trample (Ex)**: The glacier beast attacks the Reflex of each trampled opponent at +23; a miss halves the damage. The attack bonus is Strength-based.
 
-**Skills**: \*Due to the color of their fur, glacier beasts hiding or stalking prey in snowy areas have a +8 racial bonus on their [[rangoric-srd/skills/Stealth|Stealth]] checks.
+**Skills**: \*Due to the color of their fur, glacier beasts hiding or stalking prey in snowy areas have a +8 ancestry bonus on their [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 ### Campaign
 

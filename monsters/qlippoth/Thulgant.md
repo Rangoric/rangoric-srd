@@ -71,7 +71,7 @@ Thulgants speak Abyssal.
 
 **Ability Drain (Su)**: A thulgant's stingers each drain a different ability score on a hit. One stinger drains 1d4 points of Strength, another drains 1d4 points of Dexterity, and the third drains 1d4 points of Charisma. Each sting's drain attacks at +19 vs Fortitude, and a miss negates it. The attack bonus is Constitution-based.
 
-**[[rangoric-srd/monsters/abilities/Demon Hunter (Thulgant)|Demon Hunter]] (Ex)**: A thulgant gains a +10 racial bonus on caster level checks to penetrate the spell resistance of any demon. Its attacks are treated as cold iron and good against demons.
+**[[rangoric-srd/monsters/abilities/Demon Hunter (Thulgant)|Demon Hunter]] (Ex)**: A thulgant gains a +10 ancestry bonus on caster level checks to penetrate the spell resistance of any demon. Its attacks are treated as cold iron and good against demons.
 
 **[[rangoric-srd/monsters/abilities/Horrific Appearance|Horrific Appearance]] (Su)**: Creatures that succumb to a thulgant's horrific appearance are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds and take 1d6 points of Wisdom damage.
 

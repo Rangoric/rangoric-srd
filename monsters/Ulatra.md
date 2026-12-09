@@ -76,7 +76,7 @@ The ulatra is an efficient killing machine. If attacking a single opponent, it g
 
 **Spines (Ex)**: An ulatra can fire two spines per round as a standard action. Treat spines as thrown weapons with a range increment of 40 feet. Once an ulatra fires all twenty of its spines, it grows a new set in 10 minutes.
 
-**Skills**: An ulatra has the camouflage abilities of a chameleon, bestowing a +16 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide. It has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard. It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. It has a +8 racial bonus on Athletics checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened (included in the stat block, marked \*).
+**Skills**: An ulatra has the camouflage abilities of a chameleon, bestowing a +16 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide. It has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard. It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. It has a +8 ancestry bonus on Athletics checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened (included in the stat block, marked \*).
 
 ### Campaign
 

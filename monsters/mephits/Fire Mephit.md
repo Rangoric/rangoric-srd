@@ -70,7 +70,7 @@ Fire mephits speak Common and Ignan.
 
 ## Combat
 
-**Breath Weapon (Su)**: 15-foot cone, damage 1d8 fire, +2 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 racial adjustment.
+**Breath Weapon (Su)**: 15-foot cone, damage 1d8 fire, +2 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 ancestry adjustment.
 
 **Spell-Like Abilities**: Caster level 6th. The attack bonus is Charisma-based.
 

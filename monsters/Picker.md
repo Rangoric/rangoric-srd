@@ -62,7 +62,7 @@ Pickers stand about 4 feet tall and are quite slender, with green scaly skin, an
 
 Pickers are roguish little reptiles, with a strong affinity for collecting and appraising interesting items. In theory, pickers are merchants, buying items at bargain prices and then reselling them to the right buyer for a sizable profit. However, in practice, pickers often slide deep into the shadow of kleptomania, lifting an item here and an item there. Most pickers are good-natured, and the guilt from their thieving often provokes them to give their items away to those in need. A picker almost always carries a wide variety of useful objects and objects d'arte with him at all times.
 
-The picker warrior presented here had the following ability scores before racial adjustments: Str 9, Dex 13, Con 11, Int 10, Wis 8, Cha 12.
+The picker warrior presented here had the following ability scores before ancestry adjustments: Str 9, Dex 13, Con 11, Int 10, Wis 8, Cha 12.
 
 ### Combat
 
@@ -72,7 +72,7 @@ A picker likes to avoid combat if possible. When in battle, a picker fights appr
 
 **Enhanced Memory (Ex)**: A picker can recall with great precision every detail that it knows about any object of interest that it has seen, heard of, or read about. This only applies to items; a picker's memory is normal in regards to everything else.
 
-**Skills**: Pickers have the racial skill bonuses of the [[rangoric-srd/ancestries/Picker|picker race]].
+**Skills**: Pickers have the ancestry skill bonuses of the [[rangoric-srd/ancestries/Picker|picker race]].
 
 ### Picker Society
 
@@ -82,7 +82,7 @@ Male and female roles are not much different in picker society. Picker camps are
 
 ### Pickers as Characters
 
-Picker characters use the [[rangoric-srd/ancestries/Picker|picker]] race, which has their racial traits.
+Picker characters use the [[rangoric-srd/ancestries/Picker|picker]] ancestry, which has their ancestry traits.
 
 ### Campaign
 

@@ -63,4 +63,4 @@ pi-review: 2026-11-14
 
 A centipede swarm seeks to surround and attack any living prey it encounters.
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Centipede Swarm Venom|Centipede Swarm Venom]]: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d4 Dex damage; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Centipede Swarm Venom|Centipede Swarm Venom]]: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d4 Dex damage; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 ancestry bonus.

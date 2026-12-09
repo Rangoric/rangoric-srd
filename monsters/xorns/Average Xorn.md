@@ -72,6 +72,6 @@ Xorns speak Common and Terran.
 
 ### Combat
 
-**All-Around Vision (Ex)**: A xorn sees in all directions at the same time, giving it a +4 racial bonus on Perception and Investigation checks. A xorn can't be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]].
+**All-Around Vision (Ex)**: A xorn sees in all directions at the same time, giving it a +4 ancestry bonus on Perception and Investigation checks. A xorn can't be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]].
 
 **Earth Glide (Ex)**: A xorn can glide through any sort of natural earth or stone as easily as a fish swims through water. Its burrowing leaves no sign of its passage nor hint at its presence to creatures that don't possess tremorsense. A _[[rangoric-srd/spells/Move Earth|move earth]]_ spell cast on an area containing a xorn moves the xorn back 30 feet, stunning the creature for 1 round if the spell hits it at +5 vs Fortitude.

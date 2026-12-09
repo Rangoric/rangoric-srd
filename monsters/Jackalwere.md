@@ -69,7 +69,7 @@ Jackalweres speak Common.
 
 **[[rangoric-srd/monsters/abilities/Change Shape|Change Shape]] (Su)**: A jackalwere has three forms. Its natural form is that of a jackal, but it can also take the form of a human or a human-jackal hybrid. A jackalwere's human form is fixed—it cannot assume different human forms. A jackalwere can use its sleep gaze in any of its forms. In jackal form, it functions as a dog. In its hybrid form, a jackalwere can make a bite attack as a secondary attack, while in human form it lacks its bite attack entirely. A jackalwere can shift into any of its three alternate forms as a move action. Equipment does not meld with the new form between human and hybrid forms but does between those forms and its jackal form.
 
-**[[rangoric-srd/monsters/abilities/Jackal Empathy|Jackal Empathy]] (Ex)**: A jackalwere can communicate and empathize with jackals (use stats for Small dog), and can use Deception as if it were Diplomacy to change a jackal's attitude, receiving a +4 racial bonus to do so.
+**[[rangoric-srd/monsters/abilities/Jackal Empathy|Jackal Empathy]] (Ex)**: A jackalwere can communicate and empathize with jackals (use stats for Small dog), and can use Deception as if it were Diplomacy to change a jackal's attitude, receiving a +4 ancestry bonus to do so.
 
 **Sleep (Su)**: Sleep for 3 minutes (a standard action rouses the creature, as does damage), 30 feet, +2 vs Will. A creature the gaze misses cannot be affected by the same jackalwere's sleep gaze for 24 hours. This is a sleep effect. The attack bonus is Charisma-based.
 

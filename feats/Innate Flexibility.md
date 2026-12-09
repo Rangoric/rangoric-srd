@@ -1,7 +1,7 @@
 ---
 srd-type: "feat"
 section: "Feats"
-prerequisites: "Duergar, two racial spell-like abilities usable once per day."
+prerequisites: "Duergar, two ancestry spell-like abilities usable once per day."
 status: draft
 pi-review: 2026-11-21
 tags: [racial]
@@ -11,9 +11,9 @@ tags: [racial]
 
 Your innate magic is flexible.
 
-**Prerequisites**: [[rangoric-srd/ancestries/Duergar|Duergar]], two racial spell-like abilities usable once per day.
+**Prerequisites**: [[rangoric-srd/ancestries/Duergar|Duergar]], two ancestry spell-like abilities usable once per day.
 
-**Benefit**: You gain a number of additional uses of your once per day racial spell-like abilities equal to the number of such abilities you have. You can expend these additional uses in any combination. Normal duergar spell-like abilities and those granted by duergar racial traits both count for the purpose of this feat.
+**Benefit**: You gain a number of additional uses of your once per day ancestry spell-like abilities equal to the number of such abilities you have. You can expend these additional uses in any combination. Normal duergar spell-like abilities and those granted by duergar ancestry traits both count for the purpose of this feat.
 
 For example, a normal duergar has two once per day spell-like abilities (_[[rangoric-srd/spells/Enlarge Person|enlarge person]]_ and _[[rangoric-srd/spells/Invisibility|invisibility]]_), so taking this feat would grant her two additional uses of her once per day spell-like abilities; each day she can use either two additional uses of _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_, two additional uses of _[[rangoric-srd/spells/Invisibility|invisibility]]_, or one additional use of each.
 

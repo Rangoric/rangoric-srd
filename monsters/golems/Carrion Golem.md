@@ -71,7 +71,7 @@ Carrion golems are made from the partially decayed parts of numerous dead creatu
 - Any magical attack that deals cold or fire damage slows a carrion golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 2d6 rounds (no attack against a defense).
 - Any magical attack that deals electricity damage hastes a carrion golem (as the _[[rangoric-srd/spells/Haste|haste]]_ spell) for 2d6 rounds.
 
-**[[rangoric-srd/monsters/abilities/Plague Carrier|Plague Carrier]] (Ex)**: When a carrion golem is created, its creator infects it with a specific disease. The carrion golem can then infect those it strikes with its slams with this disease—most carrion golems inflict [[rangoric-srd/rules/afflictions/Filth Fever|filth fever]]. The attack bonus is Constitution-based and includes a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Plague Carrier|Plague Carrier]] (Ex)**: When a carrion golem is created, its creator infects it with a specific disease. The carrion golem can then infect those it strikes with its slams with this disease—most carrion golems inflict [[rangoric-srd/rules/afflictions/Filth Fever|filth fever]]. The attack bonus is Constitution-based and includes a +2 ancestry bonus.
 
 **[[rangoric-srd/monsters/abilities/Disease|Disease]] (Ex)**: [[rangoric-srd/rules/afflictions/Filth Fever|Filth Fever]]: Slam—injury; _attack_ +4 vs Fortitude; _onset_ 1d3 days; _frequency_ 1/day; _effect_ 1d3 Dex damage and 1d3 Con damage; _cure_ 2 consecutive misses.
 

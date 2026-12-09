@@ -29,7 +29,7 @@ Its samples are the [[rangoric-srd/monsters/foo-creatures/Foo Dog|foo dog]] and 
 
 **AC**: A foo creature’s natural armor bonus increases by +2.
 
-**Hit Dice**: The base creature’s racial Hit Dice change to d10s.
+**Hit Dice**: The base creature’s ancestry Hit Dice change to d10s.
 
 **Defensive Abilities**: A foo creature retains all of the base creature’s defensive abilities and special qualities. It also gains the following.
 
@@ -65,4 +65,4 @@ To create an imperial foo creature, first generate the statistics for a regular 
 
 **Step Four—Spellcasting**: An imperial foo creature casts spells as a 10th-level [[rangoric-srd/classes/Sorcerer|sorcerer]], and can cast spells from the [[rangoric-srd/classes/Cleric|cleric]] list as well as those normally available to a sorcerer. Cleric spells are considered arcane spells for an imperial foo creature. The imperial foo creature gains [[rangoric-srd/feats/Eschew Materials|Eschew Materials]] as a bonus feat, but gains no other class ability normally granted by the sorcerer class.
 
-**Step Five—Determine CR**: Compare the foo creature’s statistics to those presented on [[rangoric-srd/design-notes/Monster Creation|Table: Monster Statistics by CR]] to determine the creature’s final CR. An imperial foo creature has a minimum CR score of 11. If your creation’s statistics aren’t good enough to qualify for this CR minimum, continue adding racial Hit Dice until the imperial’s statistics reach this minimum.
+**Step Five—Determine CR**: Compare the foo creature’s statistics to those presented on [[rangoric-srd/design-notes/Monster Creation|Table: Monster Statistics by CR]] to determine the creature’s final CR. An imperial foo creature has a minimum CR score of 11. If your creation’s statistics aren’t good enough to qualify for this CR minimum, continue adding ancestry Hit Dice until the imperial’s statistics reach this minimum.

@@ -80,7 +80,7 @@ A jiang-shi is created when a restless spirit does not leave its corpse at the t
 
 **Armor Class**: Natural armor improves by +2.
 
-**Hit Dice**: Change all racial Hit Dice to d8s. Class Hit Dice are unaffected. As undead, jiang-shis use their Charisma modifier to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Change all ancestry Hit Dice to d8s. Class Hit Dice are unaffected. As undead, jiang-shis use their Charisma modifier to determine bonus hit points (instead of Constitution).
 
 **Defensive Abilities (Su)**: A jiang-shi gains channel resistance +4, DR 10/magic and slashing, and resistance to cold 20, in addition to all of the defensive abilities granted by the undead type. A jiang-shi also gains fast healing 5. In addition, all jiang-shis gain the following defensive ability.
 
@@ -104,6 +104,6 @@ A jiang-shi is created when a restless spirit does not leave its corpse at the t
 
 **Feats**: Jiang-shis gain Skill Focus (Perception), Dodge, Mobility, Skill Focus (Acrobatics), and Spring Attack as bonus feats.
 
-**Skills**: Jiang-shis gain a +8 racial bonus on Acrobatics, Perception, and Stealth checks.
+**Skills**: Jiang-shis gain a +8 ancestry bonus on Acrobatics, Perception, and Stealth checks.
 
 Jiang-shis speak Common.

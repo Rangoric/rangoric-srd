@@ -21,7 +21,7 @@ pi-review: 2026-11-16
 
 _A [[rangoric-srd/classes/Druid#^druid-archetypes|druid]] [[rangoric-srd/class-options/archetypes/Archetypes|archetype]]._
 
-Ancient guardians revere nature and draw power from its divine energies, but also protect the customs, histories, and lore of their tribe and race. They act as ambassadors and protectors of the old ways, nurturing their tribe's growth and holding back civilization's corruptive influence.
+Ancient guardians revere nature and draw power from its divine energies, but also protect the customs, histories, and lore of their tribe and ancestry. They act as ambassadors and protectors of the old ways, nurturing their tribe's growth and holding back civilization's corruptive influence.
 
 **Ancient Arms**: An ancient guardian can't wield weapons made primarily of metal. She is proficient with only the club, dart, quarterstaff, shortspear, sling, and spear. She is also proficient with all natural attacks (claw, bite, and so forth) of any form she assumes with [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]]. Using a prohibited weapon renders her unable to cast druid spells or use any of her druid supernatural or spell-like class abilities while wielding the weapon and for 24 hours after ceasing to wield it. This alters the druid's normal [[rangoric-srd/classes/Druid|weapon proficiencies]].
 

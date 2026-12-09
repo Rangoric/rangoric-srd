@@ -62,13 +62,13 @@ Locklings are 5-inch-long creatures with red skin, translucent wings, and a shad
 
 A lockling almost always attacks its victim by surprise, emerging from a lock or small enclosure to attack its target.
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Sting—injury; _attack_ +8 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ 1 Str [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]]; _secondary effect_ 2d6 Str [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]]; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +6 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Sting—injury; _attack_ +8 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ 1 Str [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]]; _secondary effect_ 2d6 Str [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]]; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +6 ancestry bonus.
 
 **Spell-Like Abilities**: At will—_[[rangoric-srd/spells/True Strike|true strike]]_. Caster level 10th.
 
 **Displacement (Su)**: A lockling is protected by a permanent _[[rangoric-srd/spells/Displacement|displacement]]_ effect (caster level 10th), benefitting from a 50% miss chance.
 
-**Skills**: A lockling has a +20 racial bonus on [[rangoric-srd/skills/Background|Background]] (locksmithing) checks and on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks to [[rangoric-srd/actions/Pick a Lock|pick locks]].
+**Skills**: A lockling has a +20 ancestry bonus on [[rangoric-srd/skills/Background|Background]] (locksmithing) checks and on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks to [[rangoric-srd/actions/Pick a Lock|pick locks]].
 
 ### Campaign
 

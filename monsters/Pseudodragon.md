@@ -70,4 +70,4 @@ Pseudodragons speak Draconic.
 
 A pseudodragon can deliver a vicious bite, but its principal weapon is its sting-equipped tail.
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Pseudodragon Venom|Pseudodragon Venom]]: Sting—injury; _attack_ +4 vs Fortitude; _frequency_ 1/minute for 10 minutes; _effect_ sleep for 1 minute; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Pseudodragon Venom|Pseudodragon Venom]]: Sting—injury; _attack_ +4 vs Fortitude; _frequency_ 1/minute for 10 minutes; _effect_ sleep for 1 minute; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 ancestry bonus.

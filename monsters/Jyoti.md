@@ -71,7 +71,7 @@ Jyotis speak Aquan, Auran, Common, Ignan and Terran.
 
 **[[rangoric-srd/monsters/abilities/Breath Weapon|Breath Weapon]] (Su)**: A jyoti's breath weapon is a focused burst of searing fire infused with positive energy. Undead in the area take 11d8 damage rather than 11d6.
 
-**[[rangoric-srd/monsters/abilities/Divine Aversion|Divine Aversion]] (Su)**: Jyoti dislike deities and are never divine spellcasters. Jyoti gain a +2 racial bonus on defenses against divine magical effects.
+**[[rangoric-srd/monsters/abilities/Divine Aversion|Divine Aversion]] (Su)**: Jyoti dislike deities and are never divine spellcasters. Jyoti gain a +2 ancestry bonus on defenses against divine magical effects.
 
 **[[rangoric-srd/monsters/abilities/Positive Energy|Positive Energy]] (Su)**: A jyoti's natural weapons and any weapons it wields strike as if they were ghost touch weapons. In addition, any weapon (natural or manufactured) a jyoti uses deals +1d6 fire damage on a hit.
 

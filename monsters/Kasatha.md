@@ -63,7 +63,7 @@ Exiles from an arid world circling a red star, modern kasathas have no idea how 
 
 Upon reaching adulthood, many kasathas leave their clans to search the world for adventure, treasure, and ways to return to their homeworld.
 
-**Kasatha**: Kasathas are defined by their class levels—they do not possess racial Hit Dice. They have the following racial traits.
+**Kasatha**: Kasathas are defined by their class levels—they do not possess ancestry Hit Dice. They have the following ancestry traits.
 
 **+2 Dexterity, +2 Wisdom**: Kasathas are nimble and perceptive.
 
@@ -83,7 +83,7 @@ Upon reaching adulthood, many kasathas leave their clans to search the world for
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Desert Runner|Desert Runner]] (Ex)**: A kasatha has a +4 racial bonus on Constitution checks and to Fortitude Defense against fatigue, exhaustion, and other ill effects from running, forced marches, starvation, thirst, and hot or cold environments.
+**[[rangoric-srd/monsters/abilities/Desert Runner|Desert Runner]] (Ex)**: A kasatha has a +4 ancestry bonus on Constitution checks and to Fortitude Defense against fatigue, exhaustion, and other ill effects from running, forced marches, starvation, thirst, and hot or cold environments.
 
 **[[rangoric-srd/monsters/abilities/Desert Stride|Desert Stride]] (Ex)**: A kasatha moves through nonmagical difficult terrain in desert environments at normal speed.
 

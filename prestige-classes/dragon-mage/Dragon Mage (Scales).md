@@ -50,6 +50,6 @@ The skin of a dragon is covered in supple, interlocking scales that provide amaz
 
 **Improved Uncanny Dodge (Ex)** ([[rangoric-srd/prestige-classes/dragon-mage/Dragon Mage (Scales)|scales]], 10th level): The dragon mage can no longer be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]]. This works like the barbarian’s [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], with his dragon mage levels counting as barbarian levels (they stack with the levels of any other class that grants uncanny dodge). ^dragon-mage-improved-uncanny-dodge
 
-**Keen Senses (Ex)** ([[rangoric-srd/prestige-classes/dragon-mage/Dragon Mage (Scales)|scales]], 2nd level): The dragon mage gains a +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks. ^dragon-mage-keen-senses
+**Keen Senses (Ex)** ([[rangoric-srd/prestige-classes/dragon-mage/Dragon Mage (Scales)|scales]], 2nd level): The dragon mage gains a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks. ^dragon-mage-keen-senses
 
 **Uncanny Dodge (Ex)** ([[rangoric-srd/prestige-classes/dragon-mage/Dragon Mage (Scales)|scales]], 8th level): The dragon mage can’t be caught [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]]: he gains the barbarian’s [[rangoric-srd/classes/Barbarian#^barbarian-uncanny-dodge|uncanny dodge]]. If he already has uncanny dodge from another class, he gains improved uncanny dodge instead. ^dragon-mage-uncanny-dodge

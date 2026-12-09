@@ -13,7 +13,7 @@ tags: [item]
 
 # Riding Dire Bat (Mount)
 
-Considered to be the fastest nonmagical transport in cavernous underground realms, dire bats are domesticated in captivity to serve as riding animals. Stables that accommodate these massive creatures are only commonly found in cities built in larger underground caverns, owing to the greater space required for training and exercise, though the outriders of some subterranean races fly them almost to the surface. These creatures require [[rangoric-srd/equipment/gear/Saddle, Exotic Riding|exotic saddles]] to ride.
+Considered to be the fastest nonmagical transport in cavernous underground realms, dire bats are domesticated in captivity to serve as riding animals. Stables that accommodate these massive creatures are only commonly found in cities built in larger underground caverns, owing to the greater space required for training and exercise, though the outriders of some subterranean ancestries fly them almost to the surface. These creatures require [[rangoric-srd/equipment/gear/Saddle, Exotic Riding|exotic saddles]] to ride.
 
 The animal is described in [[rangoric-srd/monsters/dire-animals/Dire Bat|Dire Bat]].
 

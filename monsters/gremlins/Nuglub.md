@@ -75,4 +75,4 @@ Nuglubs speak Undercommon.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 3rd; concentration +4): At will—_[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_; 1/hour—_[[rangoric-srd/spells/Heat Metal|heat metal]]_ (+3 vs Will), _[[rangoric-srd/spells/Shocking Grasp|shocking grasp]], [[rangoric-srd/spells/Snare|snare]]_.
 
-**[[rangoric-srd/monsters/abilities/Kneecapper|Kneecapper]] (Ex)**: A nuglub has a +4 racial bonus on combat maneuver checks to trip an opponent.
+**[[rangoric-srd/monsters/abilities/Kneecapper|Kneecapper]] (Ex)**: A nuglub has a +4 ancestry bonus on combat maneuver checks to trip an opponent.

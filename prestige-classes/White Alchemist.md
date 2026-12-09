@@ -15,7 +15,7 @@ pi-review: 2026-11-10
 
 ### White Alchemist
 
-White Alchemists, like their Black counterparts, still seek purification and perfection of matter, but their focus is on living matter. To them, purity and perfection can only be achieved by a sentient race gifting itself with immortality and purifying one’s body of all imperfections. Appropriately, white alchemists have adopted the seal of the Phoenix to symbolize their quests and their belief in immortality.
+White Alchemists, like their Black counterparts, still seek purification and perfection of matter, but their focus is on living matter. To them, purity and perfection can only be achieved by a sentient ancestry gifting itself with immortality and purifying one’s body of all imperfections. Appropriately, white alchemists have adopted the seal of the Phoenix to symbolize their quests and their belief in immortality.
 
 The bulk of what a White Alchemist learns to create and affect ties to biology, either of sentient or nonsentient species. This knowledge eventually crosses from the animal world into plants, since they all constitute living matter. Potions, unguents, and creations that affect, change, and perfect living matter are the standard creations and foci of white alchemy. In contrast, they believe that the quest to turn base metals into gold is foolish and arbitrary and is less of a fully spiritual quest than their own.
 

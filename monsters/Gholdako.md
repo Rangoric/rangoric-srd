@@ -62,7 +62,7 @@ A gholdako is a dreadful undead cyclops created by the foul priests and necroman
 
 Gholdakos are nearly always guardians of some special relic or tomb, having been ordered to protect the object or location in life and remaining faithful to their duties even after dying. While they strive to keep their wards safe from depredations, gholdakos are nonetheless short-tempered and easy to lure away from their posts—though being caught by one of these undead giants almost always spells a gruesome and untimely end for most would-be thieves.
 
-**Dread Gholdako (+1 CR)**: Some gholdakos were created to guard the tombs of royalty. Such dread gholdakos possess a bluish-white halo of smoke around their perpetually peeling scalps. A dread gholdako generally possesses additional Hit Dice, and can inflict paralysis (1d4 rounds, DC 10 + 1/2 the dread gholdako's racial Hit Dice + the dread gholdako's Constitution modifier) on its foes with its bite attack.
+**Dread Gholdako (+1 CR)**: Some gholdakos were created to guard the tombs of royalty. Such dread gholdakos possess a bluish-white halo of smoke around their perpetually peeling scalps. A dread gholdako generally possesses additional Hit Dice, and can inflict paralysis (1d4 rounds, DC 10 + 1/2 the dread gholdako's ancestry Hit Dice + the dread gholdako's Constitution modifier) on its foes with its bite attack.
 
 Gholdakos speak Giant.
 

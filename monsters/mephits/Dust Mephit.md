@@ -70,7 +70,7 @@ Dust mephits speak Common and Auran.
 
 ## Combat
 
-**Breath Weapon (Su)**: 10-foot cone of irritating particles, damage 1d4, +2 vs Reflex; a miss halves. Living creatures the breath hits are tormented by itching skin and burning eyes. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 10-foot cone of irritating particles, damage 1d4, +2 vs Reflex; a miss halves. Living creatures the breath hits are tormented by itching skin and burning eyes. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 ancestry bonus.
 
 **Spell-Like Abilities**: Once per hour, a dust mephit can surround itself with a plume of dust, duplicating the effect of a [[rangoric-srd/spells/Blur|blur]] spell (caster level 3rd). Once per day it can create a mass of roiling dust that duplicates the effect of [[rangoric-srd/spells/Wind Wall|wind wall]] (+5, caster level 6th). The attack bonus is Charisma-based.
 

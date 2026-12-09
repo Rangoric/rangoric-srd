@@ -33,9 +33,9 @@ _Transmutation_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes
 
-Casting _enlightenment_ transforms the target familiar into a fully sentient member of its gender and the caster’s race. The bond between the caster and the familiar remains as strong as before, but there are some changes.
+Casting _enlightenment_ transforms the target familiar into a fully sentient member of its gender and the caster’s ancestry. The bond between the caster and the familiar remains as strong as before, but there are some changes.
 
-The familiar no longer retains previous racial bonuses, skills, feats, or special qualities, if any. Instead, the familiar gains the racial traits and adjustments of the new race. More importantly, the familiar gains levels in the same spellcasting class that granted the caster the ability to have it as a familiar. The number of levels gained is equal to half the casting level of _enlightenment_, rounded down.
+The familiar no longer retains previous ancestry bonuses, skills, feats, or special qualities, if any. Instead, the familiar gains the ancestry traits and adjustments of the new ancestry. More importantly, the familiar gains levels in the same spellcasting class that granted the caster the ability to have it as a familiar. The number of levels gained is equal to half the casting level of _enlightenment_, rounded down.
 
 The familiar gains feats, skill points, and hit points (though it does not have to use its own hit point total if half the caster’s hit points is a greater value) as per a character of its new level.
 

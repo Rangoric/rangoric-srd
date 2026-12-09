@@ -75,7 +75,7 @@ A Huge cuttershark's gullet can hold 2 Large, 8 Medium or Small, 32 Tiny, 128 Di
 
 **Keen Scent (Ex)**: A cuttershark can notice creatures by [[rangoric-srd/monsters/abilities/Scent|scent]] in a 180-foot radius and detect blood in the water at ranges of up to a mile.
 
-**Skills**: A cuttershark has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+**Skills**: A cuttershark has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ### Campaign
 

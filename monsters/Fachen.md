@@ -70,4 +70,4 @@ A typical fachen stands just short of 6 feet tall, and despite appearing to be h
 
 **[[rangoric-srd/monsters/abilities/Fear|Fear]] (Su)**: Each creature within a 30-foot radius that sees a fachen is attacked at +5 vs Will, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] by fear for 1d4 rounds. A creature the aura misses is not subject to the same fachen's fear aura for 24 hours. This is a paralysis effect and a mind-affecting fear effect. The attack bonus is Charisma-based.
 
-**[[rangoric-srd/monsters/abilities/Incredible Balance|Incredible Balance]] (Ex)**: Despite its strange anatomy, a fachen is adept at keeping itself upright and out of danger. A fachen gains a +3 dodge bonus to AC and a +4 racial bonus to its CMD against trip combat maneuvers.
+**[[rangoric-srd/monsters/abilities/Incredible Balance|Incredible Balance]] (Ex)**: Despite its strange anatomy, a fachen is adept at keeping itself upright and out of danger. A fachen gains a +3 dodge bonus to AC and a +4 ancestry bonus to its CMD against trip combat maneuvers.

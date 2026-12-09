@@ -20,13 +20,13 @@ Most dwarves encountered outside their home are warriors.
 
 Dwarves are experts in combat, effectively using their environment and executing well-planned group attacks. They rarely use magic in fights, since they have few wizards or sorcerers (but dwarven clerics throw themselves into battle as heartily as their fellow warriors). If they have time to prepare, they may build deadfalls or other traps involving stone. In addition to the dwarven waraxe and thrown hammer, dwarves also use warhammers, picks, shortbows, heavy crossbows, and maces.
 
-**Dwarf Traits (Ex)**: Dwarves have the racial traits of the [[rangoric-srd/ancestries/Dwarf|dwarf]] race.
+**Dwarf Traits (Ex)**: Dwarves have the ancestry traits of the [[rangoric-srd/ancestries/Dwarf|dwarf]] ancestry.
 
-The dwarf warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The dwarf warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
-### Subraces
+### Variant Ancestries
 
-The information above is for hill dwarves, the most common variety. There are three other major dwarven subraces, which differ from hill dwarves as follows.
+The information above is for hill dwarves, the most common variety. There are three other major dwarven variant ancestries, which differ from hill dwarves as follows.
 
 #### Deep Dwarf
 
@@ -46,9 +46,9 @@ Most duergar are bald (even the females), and they dress in drab clothing that i
 
 Duergar speak Dwarven and Undercommon.
 
-Duergar characters use the [[rangoric-srd/ancestries/Duergar|duergar]] race, which has their racial traits, alternate racial traits and level adjustment.
+Duergar characters use the [[rangoric-srd/ancestries/Duergar|duergar]] ancestry, which has their ancestry traits, alternate ancestry traits and level adjustment.
 
-The duergar warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The duergar warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 **Challenge Rating**: Duergar with levels in NPC classes have a CR equal to their character level. Duergar with levels in PC classes have a CR equal to their character level +1.
 

@@ -70,7 +70,7 @@ A d% determines the humanoid body part affected: 1–40 affects an arm, 41–80 
 
 **Blindsense (Ex)**: Like a dragon, the mangonnel can perceive its environment through nonvisual means to a range of 60 feet. Opponents the mangonnel can't actually see still have total concealment against the mangonnel.
 
-**Skills**: A mangonnel has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+**Skills**: A mangonnel has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ### Campaign
 

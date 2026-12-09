@@ -9,7 +9,7 @@ pi-review: scanned 2026-10-15
 
 Snakes usually are not aggressive and flee when confronted.
 
-**Skills**: Snakes have a +4 racial bonus on Stealth and Perception checks and a +8 racial bonus on Acrobatics checks. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], a snake is better at climbing. Snakes use either their Strength modifier or Dexterity modifier for Athletics checks to climb, whichever is higher. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a snake is better at swimming.
+**Skills**: Snakes have a +4 ancestry bonus on Stealth and Perception checks and a +8 ancestry bonus on Acrobatics checks. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], a snake is better at climbing. Snakes use either their Strength modifier or Dexterity modifier for Athletics checks to climb, whichever is higher. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a snake is better at swimming.
 
 - [[rangoric-srd/monsters/snakes/Constrictor Snake|Constrictor Snake]]
 

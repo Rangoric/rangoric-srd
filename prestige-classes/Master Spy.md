@@ -66,7 +66,7 @@ All of the following are class features of the master spy prestige class.
 
 **Art of Deception (Ex)**: A master spy adds her class level to all Deception, Imitation, and Sense Motive checks.
 
-**Master of Disguise (Ex)**: A master spy can create a disguise in half the time normally required. In addition, any penalties from assuming a disguise of a different gender, race, age, or size are reduced by 1.
+**Master of Disguise (Ex)**: A master spy can create a disguise in half the time normally required. In addition, any penalties from assuming a disguise of a different gender, ancestry, age, or size are reduced by 1.
 
 **Sneak Attack (Ex)**: This ability is exactly like the [[rangoric-srd/classes/Rogue|rogue]] ability of the same name. The extra damage dealt increases by +1d6 at every third level (1st, 4th, 7th, and 10th). If a master spy gets a sneak attack bonus from another source, the bonuses on damage stack.
 

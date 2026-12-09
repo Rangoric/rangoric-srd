@@ -11,9 +11,9 @@ pi-review: 2026-11-10
 
 # Kobold Bloodline
 
-While many kobold sorcerers tout their purely draconic bloodline, over generations of eldritch training, some such spellcasters have created a bloodline that, while tinged with some draconic magic, is the embodiment of the race's virtue distilled into arcane form. Many practitioners of this bloodline go on to lead powerful kobold tribes.
+While many kobold sorcerers tout their purely draconic bloodline, over generations of eldritch training, some such spellcasters have created a bloodline that, while tinged with some draconic magic, is the embodiment of the ancestry's virtue distilled into arcane form. Many practitioners of this bloodline go on to lead powerful kobold tribes.
 
-**Race**: a bloodline of [[rangoric-srd/ancestries/Kobold|kobold]] sorcerers, from the kobold's racial options.
+**Ancestry**: a bloodline of [[rangoric-srd/ancestries/Kobold|kobold]] sorcerers, from the kobold's ancestry options.
 
 **Class Skill**: [[rangoric-srd/skills/Engineering|Engineering]].
 
@@ -35,4 +35,4 @@ Like all kobolds, you have a natural talent for ambushing, creating traps, and m
 
 **Earth Glide (Su)**: At 15th level, you gain the earth glide ability (as an [[rangoric-srd/monsters/elementals/Earth Elemental|earth elemental]] has) with a speed equal to your base speed. This does not give you the ability to breathe while passing through earth, so you must hold your breath or use some alternate method to breathe while using this ability.
 
-**Nimble Walker (Su)**: At 20th level, you gain a +5 racial bonus on Reflex Defense and on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks made to move through a creature's threatened area or through its space. You also gain the ability to breathe while passing through earth using your earth glide ability.
+**Nimble Walker (Su)**: At 20th level, you gain a +5 ancestry bonus on Reflex Defense and on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks made to move through a creature's threatened area or through its space. You also gain the ability to breathe while passing through earth using your earth glide ability.

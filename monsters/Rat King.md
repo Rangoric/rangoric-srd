@@ -72,4 +72,4 @@ A rat king is approximately 3 feet across and weighs 15 pounds.
 
 **[[rangoric-srd/monsters/abilities/Plaguebringer|Plaguebringer]] (Ex)**: A rat king increases the disease DC of rats (including rat kings, rat swarms, and dire rats) within 100 feet by +2.
 
-**[[rangoric-srd/monsters/abilities/Speak with Rats|Speak with Rats]] (Ex)**: A rat king can communicate with normal rats (including rat swarms and dire rats) as if using speak with animals. It can use Persuasion to alter a rat's attitude, and when so doing gains a +4 racial bonus on the check. Any ability that allows a creature to communicate with rats (such as speak with animals or a wererat's rat empathy) allows for communication with a rat king.
+**[[rangoric-srd/monsters/abilities/Speak with Rats|Speak with Rats]] (Ex)**: A rat king can communicate with normal rats (including rat swarms and dire rats) as if using speak with animals. It can use Persuasion to alter a rat's attitude, and when so doing gains a +4 ancestry bonus on the check. Any ability that allows a creature to communicate with rats (such as speak with animals or a wererat's rat empathy) allows for communication with a rat king.

@@ -140,8 +140,8 @@ If the same power is rolled twice, roll again.
 | 31–40  | Defeat/slay divine spellcasters (including divine entities and servitors)                                 |
 | 41–50  | Defeat/slay nonspellcasters                                                                               |
 | 51–55  | Defeat/slay a particular creature type (see the bane special ability for choices)                         |
-| 56–60  | Defeat/slay a particular race or kind of creature                                                         |
-| 61–70  | Defend a particular race or kind of creature                                                              |
+| 56–60  | Defeat/slay a particular ancestry or kind of creature                                                     |
+| 61–70  | Defend a particular ancestry or kind of creature                                                          |
 | 71–80  | Defeat/slay the servants of a specific deity                                                              |
 | 81–90  | Defend the servants and interests of a specific deity                                                     |
 | 91–95  | Defeat/slay all (other than the item and the wielder)                                                     |
@@ -171,7 +171,7 @@ When generating a special purpose for an intelligent weapon, there is a 20% chan
 
 **Battle Seeker:** This type of weapon seeks to engage other creatures in combat for its own glorification. The wielder gains the benefits of an _[[rangoric-srd/spells/Iron Body|iron body]]_ spell whenever the weapon is drawn. Any other holder of a _battle seeker_ weapon within line of sight is automatically recognized and attacked. A battle seeker always engages first what appears to be the most powerful fighter in an opposing group during combat. Once engaged with an opponent, a _battle seeker_ does not allow its wielder to turn away until the opponent either falls or flees. Caster level 16th.
 
-**Defender:** These weapons are crafted to protect followers of a deity, a family, a race, or an organization. Whenever holding a _defending_ weapon the wielder is protected by _[[rangoric-srd/spells/Resist Energy|resist energy]]_. As a free action, each round the wielder may change which energy type he is protected from. Anyone struck by the weapon is affected as if by a _[[rangoric-srd/spells/Slow|slow]]_ spell (+6 vs Will). Additionally, once per day, the weapon can be used to cast _[[rangoric-srd/spells/Repulsion|repulsion]]_ (+9 vs Will).
+**Defender:** These weapons are crafted to protect followers of a deity, a family, an ancestry, or an organization. Whenever holding a _defending_ weapon the wielder is protected by _[[rangoric-srd/spells/Resist Energy|resist energy]]_. As a free action, each round the wielder may change which energy type he is protected from. Anyone struck by the weapon is affected as if by a _[[rangoric-srd/spells/Slow|slow]]_ spell (+6 vs Will). Additionally, once per day, the weapon can be used to cast _[[rangoric-srd/spells/Repulsion|repulsion]]_ (+9 vs Will).
 
 Additional spell-like abilities are granted, but only to protect members of the championed group. _[[rangoric-srd/spells/Shield Other|Shield other]]_ may be used at will (range 35 feet). _[[rangoric-srd/spells/Discern Location|Discern location]]_, and _[[rangoric-srd/spells/Sympathy|sympathy]]_ may be each cast once per day (+8 vs Will). The _sympathy_ effect is always centered on the weapon.
 
@@ -464,8 +464,8 @@ The table below has a number of sample purposes that a magic item might possess.
 | 31–40  | Defeat/slay divine spellcasters (including divine entities and servitors)                                         | +2           |
 | 41–50  | Defeat/slay nonspellcasters                                                                                       | +2           |
 | 51–55  | Defeat/slay a particular creature type (see the _[[rangoric-srd/spells/Bane\|bane]]_ special ability for choices) | +2           |
-| 56–60  | Defeat/slay a particular race or kind of creature                                                                 | +2           |
-| 61–70  | Defend a particular race or kind of creature                                                                      | +2           |
+| 56–60  | Defeat/slay a particular ancestry or kind of creature                                                             | +2           |
+| 61–70  | Defend a particular ancestry or kind of creature                                                                  | +2           |
 | 71–80  | Defeat/slay the servants of a specific deity                                                                      | +2           |
 | 81–90  | Defend the servants and interests of a specific deity                                                             | +2           |
 | 91–95  | Defeat/slay all (other than the item and the wielder)                                                             | +2           |
@@ -682,7 +682,7 @@ _Dependent_: The item only functions in certain situations. To determine what th
 | 38–45 | Underground                                              |
 | 46–55 | Aboveground                                              |
 | 56–60 | Within 10 feet of a random creature type                 |
-| 61–64 | Within 10 feet of a random race or kind of creature      |
+| 61–64 | Within 10 feet of a random ancestry or kind of creature  |
 | 65–72 | Within 10 feet of an arcane spellcaster                  |
 | 73–80 | Within 10 feet of a divine spellcaster                   |
 | 81–85 | In the hands of a nonspellcaster                         |
@@ -748,7 +748,7 @@ Roll on the table below to generate a drawback that (unless otherwise indicated)
 | 22–25 | Character’s skin color changes.                                                                                    |
 | 26–29 | Character now bears some identifying mark (tattoo, weird glow, or the like).                                       |
 | 30–32 | Character’s gender changes.                                                                                        |
-| 33–34 | Character’s race or kind changes.                                                                                  |
+| 33–34 | Character’s ancestry or kind changes.                                                                              |
 | 35    | Character is afflicted with a random disease that cannot be cured.                                                 |
 | 36–39 | Item continually emits a disturbing sound (moaning, weeping, screaming, cursing, insults).                         |
 | 40    | Item looks ridiculous (garishly colored, silly shape, glows bright pink, . . .).                                   |
@@ -952,28 +952,28 @@ The three varieties of intermittent functioning items all function perfectly as 
 
 **Table: Dependent Item Situation**
 
-| d%    | Situation                                             |
-| ----- | ----------------------------------------------------- |
-| 01–03 | Temperature below freezing                            |
-| 04–05 | Temperature above freezing                            |
-| 06–10 | During the day                                        |
-| 11–15 | During the night                                      |
-| 16–20 | In direct sunlight                                    |
-| 21–25 | Out of direct sunlight                                |
-| 26–34 | Underwater                                            |
-| 35–37 | Out of water                                          |
-| 38–45 | Underground                                           |
-| 46–55 | Aboveground                                           |
-| 56–60 | Within 10 feet of a random creature type              |
-| 61–64 | Within 10 feet of a random race or kind of creature   |
-| 65–72 | Within 10 feet of an arcane spellcaster               |
-| 73–80 | Within 10 feet of a divine spellcaster                |
-| 81–85 | In the hands of a nonspellcaster                      |
-| 86–90 | In the hands of a spellcaster                         |
-| 91–95 | In the hands of a creature of a particular alignment  |
-| 96    | In the hands of a creature of a particular gender     |
-| 97–99 | On holy days or during particular astrological events |
-| 100   | More than 100 miles from a particular site            |
+| d%    | Situation                                               |
+| ----- | ------------------------------------------------------- |
+| 01–03 | Temperature below freezing                              |
+| 04–05 | Temperature above freezing                              |
+| 06–10 | During the day                                          |
+| 11–15 | During the night                                        |
+| 16–20 | In direct sunlight                                      |
+| 21–25 | Out of direct sunlight                                  |
+| 26–34 | Underwater                                              |
+| 35–37 | Out of water                                            |
+| 38–45 | Underground                                             |
+| 46–55 | Aboveground                                             |
+| 56–60 | Within 10 feet of a random creature type                |
+| 61–64 | Within 10 feet of a random ancestry or kind of creature |
+| 65–72 | Within 10 feet of an arcane spellcaster                 |
+| 73–80 | Within 10 feet of a divine spellcaster                  |
+| 81–85 | In the hands of a nonspellcaster                        |
+| 86–90 | In the hands of a spellcaster                           |
+| 91–95 | In the hands of a creature of a particular alignment    |
+| 96    | In the hands of a creature of a particular gender       |
+| 97–99 | On holy days or during particular astrological events   |
+| 100   | More than 100 miles from a particular site              |
 
 > *Uncontrolled*An uncontrolled item occasionally activates at random times. Roll d% every day. On a result of 01–05, the item activates at some random point during that day.
 
@@ -1018,7 +1018,7 @@ Unless otherwise indicated, drawbacks remain in effect as long as the item is po
 | 22–25 | Character’s skin color changes.                                                                                        |
 | 26–29 | Character now bears some identifying mark (tattoo, weird glow, or the like).                                           |
 | 30–32 | Character’s gender changes.                                                                                            |
-| 33–34 | Character’s race or kind changes.                                                                                      |
+| 33–34 | Character’s ancestry or kind changes.                                                                                  |
 | 35    | Character is afflicted with a random disease that cannot be cured.                                                     |
 | 36–39 | Item continually emits a disturbing sound (moaning, weeping, screaming, cursing, insults).                             |
 | 40    | Item looks ridiculous (garishly colored, silly shape, glows bright pink).                                              |

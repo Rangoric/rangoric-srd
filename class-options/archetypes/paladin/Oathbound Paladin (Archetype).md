@@ -108,7 +108,7 @@ This ability functions only while the paladin is conscious, not if she is uncons
 
 ### Oath against the Wyrm
 
-Few dragons see the smaller races of the world as their equals—to most, humanoids are either food or an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic bloodline) in their oath and team up with inquisitors to root out those whose ancestry carries the taint of dragon magic. Many paladins with this oath are thrill-seekers for the cause of good, channeling their divine power in ways that allow them to take on their powerful foes head on.
+Few dragons see the smaller ancestries of the world as their equals—to most, humanoids are either food or an annoyance. Some paladins swear to protect others against the predation of dragonkind. Some include dragon-blooded creatures (such as half-dragons or even sorcerers with the draconic bloodline) in their oath and team up with inquisitors to root out those whose ancestry carries the taint of dragon magic. Many paladins with this oath are thrill-seekers for the cause of good, channeling their divine power in ways that allow them to take on their powerful foes head on.
 
 **Breath Evasion (Su)**: At 4th level, a paladin with this oath gains [[rangoric-srd/rules/Special Abilities and Conditions#Evasion and Improved Evasion|evasion]], but only against the [[rangoric-srd/rules/Special Abilities and Conditions#Breath Weapon|breath weapons]] of creatures with the dragon type. This ability replaces [[rangoric-srd/classes/Paladin#^paladin-channel-positive-energy|channel positive energy]].
 

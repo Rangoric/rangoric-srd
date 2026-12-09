@@ -84,7 +84,7 @@ Unicorns normally attack only when defending themselves or their forests. They e
 
 **Magical Strike (Ex)**: A unicorn's gore attack is treated as a magic good weapon for the purposes of damage reduction.
 
-**Wild Empathy (Su)**: This works like the druid's wild empathy class feature, except the unicorn has a +6 racial bonus on the check. Unicorns with druid levels add this racial modifier to their wild empathy checks.
+**Wild Empathy (Su)**: This works like the druid's wild empathy class feature, except the unicorn has a +6 ancestry bonus on the check. Unicorns with druid levels add this ancestry modifier to their wild empathy checks.
 
 ### Celestial Charger
 

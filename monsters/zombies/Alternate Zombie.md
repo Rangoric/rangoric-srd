@@ -53,7 +53,7 @@ This is the second version of the zombie template; the first is [[rangoric-srd/m
 | Gargantuan      | +7                  |
 | Colossal        | +11                 |
 
-**Hit Dice**: Drop HD gained from class levels (minimum of 1) and change racial HD to d8s. Zombies gain a number of additional HD as noted on the following table.
+**Hit Dice**: Drop HD gained from class levels (minimum of 1) and change ancestry HD to d8s. Zombies gain a number of additional HD as noted on the following table.
 
 | Zombie Size     | Bonus Hit Dice |
 | --------------- | -------------- |

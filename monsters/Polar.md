@@ -70,9 +70,9 @@ The mental field of the polar is functioning constantly. Once in combat, the pol
 
 Every 3 rounds, the field attacks everyone within it again, as the polarizing field switches polarity. This is not a conscious ability on the part of the polar. A character within the fields of multiple polars is not attacked more than once (although the attack bonus increases normally), but creatures emerging from one polarizing field may find themselves caught within another.
 
-**Mental Tenacity (Ex)**: A polar has a +8 racial bonus to its Defenses against mind-affecting effects.
+**Mental Tenacity (Ex)**: A polar has a +8 ancestry bonus to its Defenses against mind-affecting effects.
 
-**Skills**: Polars have a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, and a +8 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks. In areas of tall grass or heavy undergrowth, the Stealth bonus improves to +8 (marked \*).
+**Skills**: Polars have a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, and a +8 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks. In areas of tall grass or heavy undergrowth, the Stealth bonus improves to +8 (marked \*).
 
 ### Campaign
 

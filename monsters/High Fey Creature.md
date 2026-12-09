@@ -9,7 +9,7 @@ pi-review: 2026-11-11
 
 The magical nature of the fey realm has changed the physical makeup of some of its inhabitants to such a degree that one in ten thousand births result in a mystical high fey creature. Further evolved by the magic of the fey realm, high fey creatures are the epitome of all the characteristics that identify their race.
 
-High fey creatures are seldom mistaken for mundane versions of their racial type; they are stronger, faster, taller, and their coloration is more pure. On extremely rare occasions, depending on the race of the creature, they may be mistaken for one of the fey creature breeds found in the fey realm. Onlookers, to help explain the magnificent beauty and splendor of such creatures to others, often give these creatures labels such as noble, splendid, or gracious.
+High fey creatures are seldom mistaken for mundane versions of their ancestry type; they are stronger, faster, taller, and their coloration is more pure. On extremely rare occasions, depending on the race of the creature, they may be mistaken for one of the fey creature breeds found in the fey realm. Onlookers, to help explain the magnificent beauty and splendor of such creatures to others, often give these creatures labels such as noble, splendid, or gracious.
 
 ### Creating a High Fey Creature
 
@@ -123,4 +123,4 @@ A high fey pegasus may be the leader of a herd of normal pegasi and often is the
 
 **Spell-Like Abilities (Sp)**: High fey pegasi can _[[rangoric-srd/spells/Detect Good|detect good]]_ and _[[rangoric-srd/spells/Detect Evil|detect evil]]_ at will within a 60-yard radius, as if the spells were cast by a 5th level sorcerer.
 
-**Skills**: High fey pegasi receive a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+**Skills**: High fey pegasi receive a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.

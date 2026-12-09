@@ -62,4 +62,4 @@ Black bears can be pure black, blond, or cinnamon in color and are rarely more t
 
 Black bears rip prey with their claws and teeth.
 
-**Skills**: A black bear has a +4 racial bonus on Athletics checks.
+**Skills**: A black bear has a +4 ancestry bonus on Athletics checks.

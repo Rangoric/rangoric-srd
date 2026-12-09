@@ -78,7 +78,7 @@ Ogre mages speak Giant and Common.
 
 Ogre mages rely on their spell-like abilities, resorting to physical combat only when necessary. When faced with obviously superior forces, they prefer to retreat using [[rangoric-srd/spells/Gaseous Form|gaseous form]] rather than fight a losing battle.
 
-Ogre mage characters possess the following racial traits.
+Ogre mage characters possess the following ancestry traits.
 
 - \+14 Strength, +7 Dexterity, +13 Constitution, +4 Intelligence, +4 Wisdom, +7 Charisma.
 
@@ -90,11 +90,11 @@ Ogre mage characters possess the following racial traits.
 
 - Darkvision: Ogre mages can see in the dark up to 60 feet.
 
-- Racial Hit Dice: An ogre mage begins with eight levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|outsider]], which provide 8d10 Hit Dice, a base attack bonus of +8, and base saving throw bonuses of Fort +6, Ref +2, and Will +6.
+- Ancestry Hit Dice: An ogre mage begins with eight levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|outsider]], which provide 8d10 Hit Dice, a base attack bonus of +8, and base saving throw bonuses of Fort +6, Ref +2, and Will +6.
 
-- Racial Skills: An ogre mage’s outsider levels give it skill points equal to 8 x (6 + Int modifier \[minimum 1\]). Its class skills are [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Arcana|Arcana]], [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Emulation|Emulation]], [[rangoric-srd/skills/Imitation|Imitation]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Mysticism|Mysticism]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]].
+- Ancestry Skills: An ogre mage’s outsider levels give it skill points equal to 8 x (6 + Int modifier \[minimum 1\]). Its class skills are [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Arcana|Arcana]], [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Emulation|Emulation]], [[rangoric-srd/skills/Imitation|Imitation]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Mysticism|Mysticism]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]].
 
-- Racial Feats: An ogre mage’s outsider levels give it four feats.
+- Ancestry Feats: An ogre mage’s outsider levels give it four feats.
 
 - \+5 natural armor bonus.
 

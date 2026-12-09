@@ -46,7 +46,7 @@ This is the second version of the skeleton template; the first is [[rangoric-srd
 | Gargantuan      | +6                  |
 | Colossal        | +10                 |
 
-**Hit Dice**: A skeleton drops any HD gained from class levels and changes racial HD to d8s. Creatures without racial HD are treated as if they have 1 racial HD. If the creature has more than 20 Hit Dice, it can’t be made into a skeleton by the _[[rangoric-srd/spells/Animate Dead|animate dead]]_ spell. A skeleton uses its Cha modifier (instead of its Con modifier) to determine bonus hit points.
+**Hit Dice**: A skeleton drops any HD gained from class levels and changes ancestry HD to d8s. Creatures without ancestry HD are treated as if they have 1 ancestry HD. If the creature has more than 20 Hit Dice, it can’t be made into a skeleton by the _[[rangoric-srd/spells/Animate Dead|animate dead]]_ spell. A skeleton uses its Cha modifier (instead of its Con modifier) to determine bonus hit points.
 
 **Defenses**: Base save bonuses are Fort 11/3 HD, Ref 11/3 HD, and Will 11/2 HD + 2.
 

@@ -72,4 +72,4 @@ Nixies speak Aquan and Sylvan. Some also speak Common.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 6th; concentration +10): 3/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (+5 vs Will); 1/day—_[[rangoric-srd/spells/Water Breathing|water breathing]]_ (CL 12th).
 
-**Wild Empathy (Ex)**: This ability works like the druid ability of the same name. The nixie's total includes a +8 racial bonus on wild empathy checks.
+**Wild Empathy (Ex)**: This ability works like the druid ability of the same name. The nixie's total includes a +8 ancestry bonus on wild empathy checks.

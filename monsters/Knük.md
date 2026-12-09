@@ -63,7 +63,7 @@ Knük are tall four-armed humanoids, obviously of feline descent. Some scholars 
 
 The race of the knük is an ancient and distinguished one. In ages lost, the knük were as numerous as humans, and commanded vast empires. As the knük society evolved, they became more spiritual and introspective, and their territories were soon overrun by a variety of other races. Many assumed the knük to be extinct entirely, and they were soon forgotten. The knük, however, had retreated back deep into the forests to their sacred places, and far from being dead, were living in a sort of golden age. Separated from the rest of the world, the knük achieved peace, prosperity, self-sufficiency, and happiness. Their scholars thrived, and their culture achieved new heights of learning, beauty, and wisdom. Of course, as the knük did so well, their numbers increased, and soon they were unable to hide themselves away. The knük are now in a new stage of expansion, trying to carve a place for themselves in a crowded world.
 
-The knük warrior presented here had the following ability scores before racial adjustments: Str 11, Dex 12, Con 13, Int 10, Wis 9, Cha 8.
+The knük warrior presented here had the following ability scores before ancestry adjustments: Str 11, Dex 12, Con 13, Int 10, Wis 9, Cha 8.
 
 ### Combat
 
@@ -79,7 +79,7 @@ Knük speak their own language, Knük, which has a complex scripted alphabet of 
 
 ### Knük as Characters
 
-Knük characters use the [[rangoric-srd/ancestries/Knük|knük]] race, which has their racial traits.
+Knük characters use the [[rangoric-srd/ancestries/Knük|knük]] ancestry, which has their ancestry traits.
 
 ### Campaign
 

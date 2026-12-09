@@ -13,7 +13,7 @@ pi-review: 2026-11-17
 
 # Spellbinder
 
-_A [[rangoric-srd/classes/Wizard#^wizard-archetypes|wizard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Elf|elves]]._
+_A [[rangoric-srd/classes/Wizard#^wizard-archetypes|wizard]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Elf|elves]]._
 
 A spellbinder is an elven wizard who forges an [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]] between himself and one or more wizard spells. These spells become so well understood by the spellbinder that he can prepare them in spell slots that already have other spells prepared in them.
 

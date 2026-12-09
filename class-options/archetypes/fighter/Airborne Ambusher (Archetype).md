@@ -16,7 +16,7 @@ pi-review: 2026-11-18
 
 # Airborne Ambusher
 
-_A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Strix|strix]]._
+_A [[rangoric-srd/classes/Fighter#^fighter-archetypes|fighter]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Strix|strix]]._
 
 Driven by suspicion and hatred, strix doggedly guard their territories, making deadly use of their flight. Using swift strikes from above, strix plummet onto their foes with lethal force.
 
@@ -30,4 +30,4 @@ Driven by suspicion and hatred, strix doggedly guard their territories, making d
 
 **Flying Dodger (Ex)**: At 9th level, when an airborne ambusher flies at least half its fly speed on its turn, it gains a +1 dodge bonus to AC for 1 round. This bonus increases to +2 at 11th level and +4 at 17th level. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 2.
 
-**Plummeting Charge (Ex)**: At 13th level, if an airborne ambusher flies at least half its fly speed as part of a [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]], it gains a +2 racial bonus on the attack roll (in addition to the normal charge bonus) and a +4 bonus on its critical confirmation roll. These bonuses improve to +4 and +6 at 17th level. This replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 3 and 4.
+**Plummeting Charge (Ex)**: At 13th level, if an airborne ambusher flies at least half its fly speed as part of a [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]], it gains a +2 ancestry bonus on the attack roll (in addition to the normal charge bonus) and a +4 bonus on its critical confirmation roll. These bonuses improve to +4 and +6 at 17th level. This replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 3 and 4.

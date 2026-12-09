@@ -7,6 +7,6 @@ pi-review: 2026-11-06
 
 # Cosmopolitan
 
-Living in large, exotic cities has put you in touch with many diverse civilizations, cultures, and races.
+Living in large, exotic cities has put you in touch with many diverse civilizations, cultures, and ancestries.
 
 **Benefit**: You can speak and read two more languages of your choice. Also choose two Intelligence-, Wisdom- or Charisma-based skills. Those skills always count as class skills for you.

@@ -28,7 +28,7 @@ The crowd, however, has trouble carrying on multiple complex actions, such as co
 
 **Special Qualities**: A crowd member retains all the special qualities of the base creature, and gains [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] out to 60 feet and mental tenacity.
 
-**Mental Tenacity (Ex)**: A crowd member has a +12 racial bonus to its Defenses against mind-affecting effects.
+**Mental Tenacity (Ex)**: A crowd member has a +12 ancestry bonus to its Defenses against mind-affecting effects.
 
 **Defenses**: Fortitude and Reflex Defenses are unchanged from the base creature. The chart below reflects the creature's Will Defense (including its Wisdom bonus).
 
@@ -51,7 +51,7 @@ The crowd, however, has trouble carrying on multiple complex actions, such as co
 | 2,001–5,000  | 60      | +25   | 30  | 100          |
 | 5,001–10,000 | 70      | +30   | 35  | 110          |
 
-**Skills**: Crowd members have a +6 racial bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Imitation|Imitation]] checks, and a +3 racial bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise, same as the base creature.
+**Skills**: Crowd members have a +6 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Imitation|Imitation]] checks, and a +3 ancestry bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise, same as the base creature.
 
 **Feats**: Same as the base creature, but gains [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception) and [[rangoric-srd/feats/Endurance|Endurance]].
 

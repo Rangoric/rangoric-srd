@@ -18,7 +18,7 @@ pi-review: 2026-11-17
 
 # Wind Listener
 
-_A [[rangoric-srd/classes/Wizard#^wizard-archetypes|wizard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Sylph|sylphs]]._
+_A [[rangoric-srd/classes/Wizard#^wizard-archetypes|wizard]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Sylph|sylphs]]._
 
 The wind listener takes a sylph's natural curiosity to the extreme, enhancing his natural skill at subterfuge and eavesdropping with potent arcane magic. A wind listener has the following class features.
 

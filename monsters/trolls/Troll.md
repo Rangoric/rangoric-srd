@@ -127,7 +127,7 @@ Typical [[rangoric-srd/spells/Ranger Spell List|Ranger Spells]] Prepared (2; att
 
 ### Trolls as Characters
 
-Troll characters possess the following racial traits.
+Troll characters possess the following ancestry traits.
 
 - \+12 Strength, +4 Dexterity, +12 Constitution, –4 Intelligence (minimum 3), –2 Wisdom, –4 Charisma.
 
@@ -139,11 +139,11 @@ Troll characters possess the following racial traits.
 
 - Darkvision out to 60 feet and low-light vision.
 
-- Racial Hit Dice: A troll begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]], which provide 6d8 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +5, Ref +2, and Will +2.
+- Ancestry Hit Dice: A troll begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]], which provide 6d8 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +5, Ref +2, and Will +2.
 
-- Racial Skills: A troll’s giant levels give it skill points equal to 6 x (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Perception|Perception]].
+- Ancestry Skills: A troll’s giant levels give it skill points equal to 6 x (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Perception|Perception]].
 
-- Racial Feats: A troll’s giant levels give it three feats.
+- Ancestry Feats: A troll’s giant levels give it three feats.
 
 -  +5 natural armor bonus.
 

@@ -53,6 +53,10 @@
   note says "initial damage", "secondary damage" or "incubation period", or gives 3.5's pair of ability damages
   ("1d6 Con/1d6 Con"), in its text outside code and comments (OLD_AFFLICTION). A bomb's or a spell's "initial
   damage" (NOT_AFFLICTIONS) isn't an affliction.
+- Ancestry: the game term is ancestry, not race (Ancestry Rename, Wilson 2026-12-08), so no note but the root notes
+  and tags/ says racial bonus, penalty, trait, Hit Dice, HD or archetype, race trait(s), race points or subrace(s)
+  in its text or frontmatter values outside code and link targets (OLD_RACE_TERM). Plain English ("a race of
+  giants") is fine; card ids (srd-type, tags, decks, race-points) move in workshop #876.
 - Slips: a changed note's text, outside code and comments, has no doubled full stop that isn't part of an ellipsis or
   a ../ path ("60 ft..") and no ",," (Small Text Fixes, 2026-11-26; SLIPS). The Changelog is exempt. Doubled words and
   spaces before punctuation have right-as-written cases, so they stay in the workshop's scan.
@@ -704,6 +708,20 @@ KI_POOL_CLASS_LINK = re.compile(r'\[\[rangoric-srd/classes/(?:Monk#\^monk-ki-poo
 KI_POOL_ANY = ('feats/', 'magic-items/', 'epic/feats/', 'epic/magic-items/', 'equipment/', 'rules/', 'skills/', 'spells/')
 
 
+OLD_RACE_TERM = re.compile(r'\b(?:racial (?:bonus(?:es)?|penalt(?:y|ies)|traits?|hit dic?e|hd|archetypes?)'
+                           r'|race traits?|race points?|subraces?)\b', re.I)
+RACE_ID_KEYS = ('srd-type', 'tags', 'sum-of', 'trait-type', 'home', 'goes-on', 'cards')
+
+
+def old_race_term(rel, data, body):
+    """The game term is ancestry (Ancestry Rename, #855): OLD_RACE_TERM outside code and link targets."""
+    if exempt(rel) or rel.startswith('tags/'):
+        return []
+    values = ' '.join(str(v) for k, v in data.items() if k not in RACE_ID_KEYS)
+    text = WIKI.sub(lambda m: m.group(0)[:-2].split('|', 1)[1] if '|' in m.group(0) else ' ', strip_code(body) + ' ' + values)
+    return [f'says race, not ancestry: {m.group(0)}' for m in OLD_RACE_TERM.finditer(text)]
+
+
 def ki_pool(rel, body):
     """Ki pools share one note, Ki Pool (One Home for the Ki Pool, KP 1): no other note restates its refill or how
     pools combine, and a feat's Prerequisites or an item's construction line that needs a ki pool links it, not a class's
@@ -1171,6 +1189,7 @@ def rule_problems(rel, data, body):
     out += spell_list(rel, body)
     out += divine_focus(rel, data, body)
     out += race_perks(rel, data, body)
+    out += old_race_term(rel, data, body)
     out += rage_power_line(data, body)
     out += option_type_kebab(data)
     if 'all' in README_RULES:

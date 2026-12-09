@@ -19,7 +19,7 @@ To an outsider, characters who become faemancers may appear to be taking advanta
 
 Most faemancers say that this path was predestined and the fey chose them, not the other way around. The faemancer sees this mutual bond as a chance to be more than a normal arcane spellcaster. Some theorize that faemancers are all latent spellcasters who, if not gifted by fey companionship, would never have realized their potential.
 
-Faemancers often come from the ranks of druids and barbarians, since these classes enjoy and understand the natural spirits and the fey seem to prefer working with them. Fighters, rangers, bards, and rogues also make acceptable faemancers; monks and paladins are entirely too serious and orderly to be good faemancers, at least from a fey’s perspective. Clerics, sorcerers, and wizards, conversely, cannot understand why people would forgo reliable spellcasting methods for those dependent upon the whims, moods, and cooperation of such a fickle race. The fey simply respond, “Together, we can cast spells that are normally beyond our skills separately.”
+Faemancers often come from the ranks of druids and barbarians, since these classes enjoy and understand the natural spirits and the fey seem to prefer working with them. Fighters, rangers, bards, and rogues also make acceptable faemancers; monks and paladins are entirely too serious and orderly to be good faemancers, at least from a fey’s perspective. Clerics, sorcerers, and wizards, conversely, cannot understand why people would forgo reliable spellcasting methods for those dependent upon the whims, moods, and cooperation of such a fickle ancestry. The fey simply respond, “Together, we can cast spells that are normally beyond our skills separately.”
 
 **Hit Die**: d4.
 

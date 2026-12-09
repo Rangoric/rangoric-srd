@@ -29,4 +29,4 @@ Monstrous centipedes tend to attack anything that resembles food, biting with th
 
 **Poison (Ex)**: A monstrous centipede has a poisonous bite: Bite—injury; _frequency_ 1/round for 6 rounds. The details vary by the centipede’s size, as shown on the table above. The attack bonuses are Constitution-based.
 
-**Skills**: Monstrous centipedes have a +4 racial bonus on Perception checks, and a +4 racial bonus on Stealth checks. They can use either their Strength or Dexterity modifier for Athletics checks to climb, whichever is higher. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], monstrous centipedes are better at climbing.
+**Skills**: Monstrous centipedes have a +4 ancestry bonus on Perception checks, and a +4 ancestry bonus on Stealth checks. They can use either their Strength or Dexterity modifier for Athletics checks to climb, whichever is higher. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], monstrous centipedes are better at climbing.

@@ -73,13 +73,13 @@ Repletion (Su): By expending 1 power point, an elan does not need to eat or drin
 
 Resilience (Su): As an immediate action, an elan can reduce the damage he is about to take by 2 points for every 1 power point spent.
 
-Resistance (Su): As an immediate action, an elan can spend 1 power point to gain a +4 racial bonus on defenses until the beginning of his next turn.
+Resistance (Su): As an immediate action, an elan can spend 1 power point to gain a +4 ancestry bonus on defenses until the beginning of his next turn.
 
-The elan warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The elan warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 ### Elans as Characters
 
-Elan characters possess the following racial traits.
+Elan characters possess the following ancestry traits.
 
 - \-2 Charisma.
 

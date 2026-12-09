@@ -84,16 +84,16 @@ If engaged in close melee with an opponent, the boarclops must use its gore atta
 
 Most boarclops leaders are [[rangoric-srd/classes/Barbarian|barbarians]]. Boarclops spellcasters are usually [[rangoric-srd/classes/Adept|adepts]]. Boarclops [[rangoric-srd/classes/Ranger|rangers]] often have giants as their [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|favored enemy]] due to their hatred of ogres.
 
-Boarclops characters possess the following racial traits.
+Boarclops characters possess the following ancestry traits.
 
 - +12 Strength, +4 Constitution, –2 Dexterity, –2 Intelligence, –4 Charisma.
 - [[rangoric-srd/ancestries/PC Ancestries#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
 - Space/Reach: 10 feet/10 feet.
 - A boarclops's base land speed is 40 feet.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
-- Racial Hit Dice: A boarclops begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]], which provide 6d8 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +5, Ref +2, and Will +2.
-- Racial Skills: A boarclops's giant levels give it skill points equal to 6 × (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]].
-- Racial Feats: A boarclops's giant levels give it three feats.
+- Ancestry Hit Dice: A boarclops begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]], which provide 6d8 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +5, Ref +2, and Will +2.
+- Ancestry Skills: A boarclops's giant levels give it skill points equal to 6 × (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]].
+- Ancestry Feats: A boarclops's giant levels give it three feats.
 - Weapon and Armor Proficiency: A boarclops is automatically proficient with simple weapons, martial weapons, light and medium armor, and shields.
 - +6 natural armor bonus.
 - Natural Weapons: Gore (1d8).

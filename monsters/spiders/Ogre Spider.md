@@ -62,4 +62,4 @@ Ogre spiders are brutal, terrifying hunters that spin tangled webs capable of en
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Ogre Spider Venom|Ogre Spider Venom]]: Bite—injury; _attack_ +8 vs Fortitude (includes +2 racial bonus); _frequency_ 1/round for 6 rounds; _effect_ 1d4 Str and 1d4 Dex; _cure_ 1 miss.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Ogre Spider Venom|Ogre Spider Venom]]: Bite—injury; _attack_ +8 vs Fortitude (includes +2 ancestry bonus); _frequency_ 1/round for 6 rounds; _effect_ 1d4 Str and 1d4 Dex; _cure_ 1 miss.

@@ -71,6 +71,6 @@ Vouivres speak Common and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 13th; concentration +17): At will—_[[rangoric-srd/spells/Charm Person|charm person]]_ (+5 vs Will), _[[rangoric-srd/spells/Comprehend Languages|comprehend languages]]_, _[[rangoric-srd/spells/Ghost Sound|ghost sound]]_ (+4 vs Will), _[[rangoric-srd/spells/Speak with Animals|speak with animals]]_ (snakes only); 1/day—_[[rangoric-srd/spells/Charm Animal|charm animal]]_ (+5 vs Will, snakes only), _[[rangoric-srd/spells/Shout|shout]]_ (+8), _[[rangoric-srd/spells/Song of Discord|song of discord]]_ (+9 vs Will).
 
-**[[rangoric-srd/monsters/abilities/Snake Empathy|Snake Empathy]] (Ex)**: A vouivre can communicate and empathize with snakes. It can use Persuasion to alter such an animal's attitude, and when doing so gains a +4 racial bonus on the check.
+**[[rangoric-srd/monsters/abilities/Snake Empathy|Snake Empathy]] (Ex)**: A vouivre can communicate and empathize with snakes. It can use Persuasion to alter such an animal's attitude, and when doing so gains a +4 ancestry bonus on the check.
 
 **[[rangoric-srd/monsters/abilities/Unwavering Mind|Unwavering Mind]] (Ex)**: A vouivre gains a +4 bonus on defenses against mind-affecting effects.

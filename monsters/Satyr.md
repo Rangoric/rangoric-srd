@@ -86,7 +86,7 @@ Large populations of fey, such as greater satyrs, were actually once other morta
 
 ### Satyrs as Characters
 
-Satyr characters possess the following racial traits.
+Satyr characters possess the following ancestry traits.
 
 - \+2 Dexterity, +2 Constitution, +2 Intelligence, +2 Wisdom, +2 Charisma.
 
@@ -96,11 +96,11 @@ Satyr characters possess the following racial traits.
 
 - Low-light vision.
 
-- Racial Hit Dice: A satyr begins with eight levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey]], which provide 8d6 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +2, Ref +6, and Will +6.
+- Ancestry Hit Dice: A satyr begins with eight levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey]], which provide 8d6 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +2, Ref +6, and Will +6.
 
-- Racial Skills: A satyr’s fey levels give it skill points equal to 8 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Nature|Nature]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. Satyrs have a +4 racial bonus on Stealth, Perception, and Performance checks.
+- Ancestry Skills: A satyr’s fey levels give it skill points equal to 8 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Nature|Nature]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. Satyrs have a +4 ancestry bonus on Stealth, Perception, and Performance checks.
 
-- Racial Feats: A satyr’s fey levels give it four feats. A satyr receives [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception) as a bonus feat.
+- Ancestry Feats: A satyr’s fey levels give it four feats. A satyr receives [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception) as a bonus feat.
 
 - \+4 natural armor bonus.
 

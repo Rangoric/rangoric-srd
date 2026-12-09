@@ -100,7 +100,7 @@ Nightmare creatures speak Common.
 
 **Ability Scores**: Dex +4, Int +2, Cha +4.
 
-**Skills**: A nightmare creature gains a +4 racial bonus on Intimidation and Stealth checks.
+**Skills**: A nightmare creature gains a +4 ancestry bonus on Intimidation and Stealth checks.
 
 #### Nightmare Lords
 
@@ -122,6 +122,6 @@ Nightmare lords are especially powerful nightmare creatures who live in a plane 
 
 **Poison (Ex)**: Bite—injury; attack +5 vs Fortitude; frequency 1/round for 10 rounds; effect 1d2 Dex; cure 2 consecutive misses. The attack bonus is Constitution-based.
 
-**Spider Empathy (Ex)**: This ability functions as a druid's wild empathy, except that an ettercap can only use this ability on spiders. An ettercap gains a +4 racial bonus on this check. Spiders are mindless, but this empathic communication imparts to them a modicum of implanted intelligence, allowing ettercaps to train giant spiders and use them as guardians.
+**Spider Empathy (Ex)**: This ability functions as a druid's wild empathy, except that an ettercap can only use this ability on spiders. An ettercap gains a +4 ancestry bonus on this check. Spiders are mindless, but this empathic communication imparts to them a modicum of implanted intelligence, allowing ettercaps to train giant spiders and use them as guardians.
 
 **Traps (Ex)**: An ettercap is particularly skilled at crafting cunning traps with its webs. Deadfalls, nooses, and spear traps are the most common traps ettercaps build with their webs. An ettercap doesn't require gold to build its traps, merely time. Its traps are the [[rangoric-srd/rules/traps/Ettercap Deadfall|ettercap deadfall]], [[rangoric-srd/rules/traps/Ettercap Noose|ettercap noose]] and [[rangoric-srd/rules/traps/Ettercap Spear Trap|ettercap spear trap]].

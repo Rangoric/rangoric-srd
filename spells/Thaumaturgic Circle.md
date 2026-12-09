@@ -37,4 +37,4 @@ _Abjuration_
 - **Defense**: Will
 - **Spell Resistance**: No
 
-This spell functions as [[rangoric-srd/spells/Magic Circle against Evil|magic circle against chaos, evil, good, or law]], but rather than stipulating an alignment descriptor, you can designate any one non-alignment subtype of outsider, including air, earth, fire, and water, as well as outsider races such as angels and d*evil*s.
+This spell functions as [[rangoric-srd/spells/Magic Circle against Evil|magic circle against chaos, evil, good, or law]], but rather than stipulating an alignment descriptor, you can designate any one non-alignment subtype of outsider, including air, earth, fire, and water, as well as outsider ancestries such as angels and d*evil*s.

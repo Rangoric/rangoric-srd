@@ -51,7 +51,7 @@ Once melded with her familiar, the caster gains the following bonuses:
 
 - Competence bonus to attack rolls equal to the familiar’s base attack bonus, maximum of +5.
 
-- All special qualities and racial bonuses of the familiar.
+- All special qualities and ancestry bonuses of the familiar.
 
 - All spell effects current on familiar, though these do not stack with the caster’s own.
 

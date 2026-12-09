@@ -116,7 +116,7 @@ Defenses: Same as the character.
 
 Abilities: Same as the character.
 
-Skills: Same as the character, except that a worm that walks receives a +20 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] and [[rangoric-srd/skills/Perception|Perception]] checks.
+Skills: Same as the character, except that a worm that walks receives a +20 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] and [[rangoric-srd/skills/Perception|Perception]] checks.
 
 Feats: Same as the character.
 

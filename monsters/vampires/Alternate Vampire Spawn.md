@@ -78,7 +78,7 @@ This template makes unique vampire spawn with class levels; the vampire spawn a 
 
 **Armor Class**: Natural armor increases to +4, unless the base creature's natural armor is already +4 or higher.
 
-**Hit Dice**: Change all racial Hit Dice to d8s. Class Hit Dice are unaffected. As undead, vampire spawn use their Cha modifier to determine bonus hit points (instead of Con).
+**Hit Dice**: Change all ancestry Hit Dice to d8s. Class Hit Dice are unaffected. As undead, vampire spawn use their Cha modifier to determine bonus hit points (instead of Con).
 
 **Defensive Abilities**: A vampire spawn gains channel resistance +2, DR 5/silver, resistance 10 against cold and electricity, and fast healing 2.
 
@@ -96,7 +96,7 @@ This template makes unique vampire spawn with class levels; the vampire spawn a 
 
 **Ability Scores**: Cha +2.
 
-**Skills**: Spawn gain a +8 racial bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+**Skills**: Spawn gain a +8 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 **Feats**: Spawn gain Skill Focus (Perception) as a bonus feat.
 

@@ -67,7 +67,7 @@ Though it frequently raises its head out of the water, the serpentine is still a
 
 **Jet (Ex)**: If at the surface of a pool or lake, a serpentine can spit a strong and steady jet of water. For range, treat the jet as a thrown weapon with a range increment of 20 feet. If the serpentine hits its target with a ranged touch attack, consider the attack a [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] made at CMB +10 (including a +2 bonus for charging, which it always gets). The stream always pushes the target back the full distance allowed, and it has no speed limit. Creatures pushed past the edge of a bridge or ledge fall off, although railings higher than half a creature's height prevent this.
 
-**Skills**: A serpentine has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+**Skills**: A serpentine has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ### Campaign
 

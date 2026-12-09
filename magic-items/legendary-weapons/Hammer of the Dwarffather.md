@@ -13,7 +13,7 @@ tags: [item, legendary, weapon]
 
 _A sample [[rangoric-srd/unearthed-arcana/Legendary Weapons & Familiar Items#Legendary Weapons|legendary weapon]] for the [[rangoric-srd/prestige-classes/Faith Scion|faith scion]] prestige class, originally called_ Hammer of Dwarven Souls*.*
 
-The _Hammer of the Dwarffather_ is said to have been crafted by the dwarven gods and symbolizes the glory of the dwarven race.
+The _Hammer of the Dwarffather_ is said to have been crafted by the dwarven gods and symbolizes the glory of the dwarven ancestry.
 
 **Requirements:** Any character can wield the _Hammer of the Dwarffather_ as a +2 adamantine warhammer and also gain the benefit of the Craft bonus and lore of souls special ability described below. A faith scion who wields the _Hammer of the Dwarffather_ gains additional special abilities if the character fulfills the following criteria.
 

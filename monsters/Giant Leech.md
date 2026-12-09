@@ -62,7 +62,7 @@ These invertebrate parasitic relatives of the worm lurk in stagnant or slow-movi
 
 ### Combat
 
-**Attach (Ex)**: When a giant leech hits with a bite attack, it latches onto its target and automatically grapples. The giant leech loses its Dexterity bonus to AC and has an AC of 10, but holds on with great tenacity and automatically inflicts bite damage each round. A giant leech has a +8 racial bonus to maintain its grapple on a foe once it is attached. An attached giant leech can be struck with a weapon or grappled itself—if its prey manages to win a grapple check or Escape Artist check against it, the giant leech is removed.
+**Attach (Ex)**: When a giant leech hits with a bite attack, it latches onto its target and automatically grapples. The giant leech loses its Dexterity bonus to AC and has an AC of 10, but holds on with great tenacity and automatically inflicts bite damage each round. A giant leech has a +8 ancestry bonus to maintain its grapple on a foe once it is attached. An attached giant leech can be struck with a weapon or grappled itself—if its prey manages to win a grapple check or Escape Artist check against it, the giant leech is removed.
 
 **Blood Drain (Ex)**: A giant leech drains blood at the end of each turn it is attached, inflicting 1 point of Strength and Constitution damage.
 

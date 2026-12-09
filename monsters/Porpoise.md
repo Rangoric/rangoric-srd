@@ -62,4 +62,4 @@ Porpoises are mammals that tend to be playful, friendly, and helpful. A typical 
 
 **Hold Breath (Ex)**: A porpoise can hold its breath for a number of rounds equal to 6 x its Constitution score before it risks drowning.
 
-**Skills**: Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a porpoise is better at swimming. \*A porpoise has a +4 racial bonus on Perception checks. This bonus is lost if its blindsight is negated.
+**Skills**: Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a porpoise is better at swimming. \*A porpoise has a +4 ancestry bonus on Perception checks. This bonus is lost if its blindsight is negated.

@@ -16,11 +16,11 @@ pi-review: 2026-11-17
 
 # Immolator
 
-_An [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-archetypes|inquisitor]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Ifrit|ifrits]]._
+_An [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-archetypes|inquisitor]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Ifrit|ifrits]]._
 
 The immolator puts her pyromaniacal urges to work in the service of a deity. She brings burning retribution down upon the enemies of her faith, consigning their souls to the sacrificial flames. An immolator has the following class features.
 
-**Servant of the Flame**: An immolator must worship a deity whose portfolio includes the [[rangoric-srd/class-options/domains/Fire Domain|Fire]] domain. An immolator who selects the Fire domain (or one of its associated [[rangoric-srd/class-options/domains/Domains#^subdomains|subdomains]], if available) uses her [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-domain|domain]] powers at +1 caster level (this stacks with the ifrit's [[rangoric-srd/ancestries/Ifrit|fire affinity]] racial trait).
+**Servant of the Flame**: An immolator must worship a deity whose portfolio includes the [[rangoric-srd/class-options/domains/Fire Domain|Fire]] domain. An immolator who selects the Fire domain (or one of its associated [[rangoric-srd/class-options/domains/Domains#^subdomains|subdomains]], if available) uses her [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-domain|domain]] powers at +1 caster level (this stacks with the ifrit's [[rangoric-srd/ancestries/Ifrit|fire affinity]] ancestry trait).
 
 **Judgment (Su)**: An immolator gains the following [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-judgment|judgment]] instead of the [[rangoric-srd/class-options/judgments/Smiting (Judgment)|smiting]] judgment.
 

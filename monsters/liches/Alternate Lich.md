@@ -88,7 +88,7 @@ Other forms of phylacteries can exist, such as rings, amulets, or similar items.
 
 **Armor Class**: A lich has a +5 natural armor bonus or the base creature's natural armor bonus, whichever is better.
 
-**Hit Dice**: Change all of the creature's racial Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. As undead, liches use their Charisma modifiers to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Change all of the creature's ancestry Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. As undead, liches use their Charisma modifiers to determine bonus hit points (instead of Constitution).
 
 **Defensive Abilities**: A lich gains channel resistance +4, DR 15/bludgeoning and magic, and immunity to cold and electricity (in addition to those granted by its undead traits). The lich also gains the following defensive ability.
 
@@ -106,7 +106,7 @@ Other forms of phylacteries can exist, such as rings, amulets, or similar items.
 
 **Abilities**: Int +2, Wis +2, Cha +2. Being undead, a lich has no Constitution score.
 
-**Skills**: Liches have a +8 racial bonus on Perception, Sense Motive, and Stealth checks. A lich always treats Athletics, Imitation, Acrobatics, Intimidation, Arcana, Theology, Perception, Sense Motive, Mysticism, and Stealth as class skills. Otherwise, skills are the same as the base creature.
+**Skills**: Liches have a +8 ancestry bonus on Perception, Sense Motive, and Stealth checks. A lich always treats Athletics, Imitation, Acrobatics, Intimidation, Arcana, Theology, Perception, Sense Motive, Mysticism, and Stealth as class skills. Otherwise, skills are the same as the base creature.
 
 Liches speak Abyssal, Aklo, Aquan, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gnome, Goblin, Ignan, Infernal, Orc and Undercommon.
 

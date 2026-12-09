@@ -70,7 +70,7 @@ The rocanny rarely leaves its den during daylight hours, as it prefers the cooln
 
 **Rake (Ex)**: Attack bonus +8 melee, damage 1d8+2.
 
-**Skills**: Due to its black coat, a rocanny has a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks at night or in dark areas (marked \*).
+**Skills**: Due to its black coat, a rocanny has a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks at night or in dark areas (marked \*).
 
 ### Training a Rocanny
 

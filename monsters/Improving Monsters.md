@@ -17,27 +17,27 @@ Each of the monster entries describes a typical creature of its kind. However, t
 
 Each of these three methods for improving monsters is discussed in more detail below.
 
-A second version of the first two methods is in [[rangoric-srd/monsters/Adding Class Levels (Alternate)|Adding Class Levels (Alternate)]] (with [[rangoric-srd/monsters/Monster Roles|Monster Roles]]) and [[rangoric-srd/monsters/Adding Ancestry Hit Dice|Adding Racial Hit Dice]]. Simple templates, quick to add during play, are in [[rangoric-srd/monsters/simple-templates/Simple Templates|Simple Templates]], and simple class templates, which give a creature a class’s key features without class levels, in [[rangoric-srd/monsters/Modifying Monsters|Modifying Monsters]].
+A second version of the first two methods is in [[rangoric-srd/monsters/Adding Class Levels (Alternate)|Adding Class Levels (Alternate)]] (with [[rangoric-srd/monsters/Monster Roles|Monster Roles]]) and [[rangoric-srd/monsters/Adding Ancestry Hit Dice|Adding Ancestry Hit Dice]]. Simple templates, quick to add during play, are in [[rangoric-srd/monsters/simple-templates/Simple Templates|Simple Templates]], and simple class templates, which give a creature a class’s key features without class levels, in [[rangoric-srd/monsters/Modifying Monsters|Modifying Monsters]].
 
 ### Ability Score Arrays
 
-Monsters are assumed to have completely average (or standard) ability scores—a 10 or an 11 in each ability, as modified by their racial bonuses. However, improved monsters are individuals and often have better than normal ability scores, and usually make use of either the elite array or the nonelite array of ability scores. Monsters who improve by adding a template, and monsters who improve by increasing their Hit Dice, may use any of the three arrays (standard, nonelite, or elite). Any monster unique enough to be improved could easily be considered elite.
+Monsters are assumed to have completely average (or standard) ability scores—a 10 or an 11 in each ability, as modified by their ancestry bonuses. However, improved monsters are individuals and often have better than normal ability scores, and usually make use of either the elite array or the nonelite array of ability scores. Monsters who improve by adding a template, and monsters who improve by increasing their Hit Dice, may use any of the three arrays (standard, nonelite, or elite). Any monster unique enough to be improved could easily be considered elite.
 
 **Elite Array**: The elite array is 15, 14, 13, 12, 10, 8. While the monster has one weakness compared to a typical member of its race, it is significantly better overall. The elite array is most appropriate for monsters who add levels in a player character class.
 
 **Nonelite Array**: The nonelite array is 13, 12, 11, 10, 9, 8. The nonelite array does not necessarily make a monster better than normal, but it does customize the monster as an individual with strengths and weaknesses compared to a typical member of its race. The nonelite array is most appropriate for monsters who add class levels in a NPC class.
 
-**Ability Score Improvement**: Treat monster Hit Dice the same as character level for determining ability score increases. This only applies to Hit Dice increases, monsters do not gain ability score increases for levels they “already reached” with their racial Hit Dice, since these adjustments are included in their basic ability scores.
+**Ability Score Improvement**: Treat monster Hit Dice the same as character level for determining ability score increases. This only applies to Hit Dice increases, monsters do not gain ability score increases for levels they “already reached” with their ancestry Hit Dice, since these adjustments are included in their basic ability scores.
 
 ### Monsters and Class Levels
 
 If a creature acquires a character class, it follows the rules for multiclass characters.
 
-The creature’s Hit Dice equal the number of class levels it has plus its racial Hit Dice. Additional Hit Dice gained from taking levels in a character class never affect a creature’s size.
+The creature’s Hit Dice equal the number of class levels it has plus its ancestry Hit Dice. Additional Hit Dice gained from taking levels in a character class never affect a creature’s size.
 
 **Humanoids and Class Levels**: Creatures with 1 or less HD replace their monster levels with their character levels. The monster loses the attack bonus, save bonuses, skills, and feats granted by its 1 monster HD and gains the attack bonus, save bonuses, skills, feats, and other class abilities of a 1st-level character of the appropriate class.
 
-**Level Adjustment and Effective Character Level**: To determine the effective character level (ECL) of a monster character, add its level adjustment to its racial Hit Dice and character class levels. The monster is considered to have experience points equal to the minimum needed to be a character of its ECL.
+**Level Adjustment and Effective Character Level**: To determine the effective character level (ECL) of a monster character, add its level adjustment to its ancestry Hit Dice and character class levels. The monster is considered to have experience points equal to the minimum needed to be a character of its ECL.
 
 If you choose to equip a monster with gear, use its ECL as its character level for purposes of determining how much equipment it can purchase. Generally, only monsters with an Advancement entry of “By character class” receive NPC gear; other creatures adding character levels should be treated as monsters of the appropriate CR and assigned treasure, not equipment.
 
@@ -191,7 +191,7 @@ When adding class levels to a creature with 1 or less HD, you advance the creatu
 
 If you are advancing a monster by adding player character class levels, decide if the class levels directly improve the monster’s existing capabilities.
 
-When adding class levels to a creature, you should give it typical ability scores appropriate for that class. Most creatures are built using the standard array of ability scores: 11, 11, 11, 10, 10, 10, adjusted by racial modifiers. If you give a creature a PC class use the elite array of ability scores before racial adjustments: 15, 14, 13, 12, 10, 8. Creatures with NPC classes use the nonelite array of 13, 12, 11, 10, 9, 8. T
+When adding class levels to a creature, you should give it typical ability scores appropriate for that class. Most creatures are built using the standard array of ability scores: 11, 11, 11, 10, 10, 10, adjusted by ancestry modifiers. If you give a creature a PC class use the elite array of ability scores before ancestry adjustments: 15, 14, 13, 12, 10, 8. Creatures with NPC classes use the nonelite array of 13, 12, 11, 10, 9, 8. T
 
 ###### Associated Class Levels
 

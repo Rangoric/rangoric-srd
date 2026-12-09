@@ -72,7 +72,7 @@ The tarrasque’s natural weapons are treated as epic weapons for the purpose of
 
 **Carapace (Su)**: The tarrasque's scales deflect cones, lines, rays, and magic missile spells, rendering the tarrasque immune to such effects. There is a 30% chance a deflected effect reflects back in full force at the caster; otherwise it is simply negated.
 
-**Powerful Leaper (Ex)**: The tarrasque has a +24 racial bonus on Athletics checks made to jump.
+**Powerful Leaper (Ex)**: The tarrasque has a +24 ancestry bonus on Athletics checks made to jump.
 
 **Regeneration (Ex)**: No form of attack can suppress the tarrasque's regeneration—it regenerates even if disintegrated or slain by a death effect. If an effect that would kill it instantly hits the tarrasque, it rises from death 3 rounds later with 1 hit point if no further damage is inflicted upon its remains. A miracle or wish stops its regeneration; nothing else does.
 

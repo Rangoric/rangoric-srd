@@ -69,7 +69,7 @@ Fossil golems are often used to guard caverns and other natural fortifications. 
 - A *[[rangoric-srd/spells/Transmute Rock to Mud|transmute rock to mud]]*spell slows a fossil golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 2d6 rounds, with no attack against a defense.
 - A _[[rangoric-srd/spells/Stone to Flesh|stone to flesh]]_ spell negates its damage reduction and petrification ability for 1 round.
 
-**Petrification (Su)**: The attacks of a fossil golem gradually turn living flesh to stone. Each time the golem hits a target with one of its natural attacks, it attacks the target at +9 vs Fortitude, and on a hit the target takes 1d6 points of Dexterity drain. A creature that is reduced to 0 Dexterity by this attack turns completely to stone, as if by a _[[rangoric-srd/spells/Flesh to Stone|flesh to stone]]_ spell. Casting _[[rangoric-srd/spells/Stone to Flesh|stone to flesh]]_ on the creature removes all Dexterity drain caused by this attack. The attack bonus is Constitution-based and includes a +2 racial bonus.
+**Petrification (Su)**: The attacks of a fossil golem gradually turn living flesh to stone. Each time the golem hits a target with one of its natural attacks, it attacks the target at +9 vs Fortitude, and on a hit the target takes 1d6 points of Dexterity drain. A creature that is reduced to 0 Dexterity by this attack turns completely to stone, as if by a _[[rangoric-srd/spells/Flesh to Stone|flesh to stone]]_ spell. Casting _[[rangoric-srd/spells/Stone to Flesh|stone to flesh]]_ on the creature removes all Dexterity drain caused by this attack. The attack bonus is Constitution-based and includes a +2 ancestry bonus.
 
 ### Construction
 

@@ -1,7 +1,7 @@
 ---
 srd-type: "feat"
 section: "Feats"
-prerequisites: "Improved Stonecunning (the feat or the earth dwarf’s racial trait), Perception 10 ranks."
+prerequisites: "Improved Stonecunning (the feat or the earth dwarf’s ancestry trait), Perception 10 ranks."
 status: draft
 pi-review: 2026-11-10
 tags: [racial]
@@ -11,6 +11,6 @@ tags: [racial]
 
 You can feel movement in the very earth and stones around you.
 
-**Prerequisites**: [[rangoric-srd/feats/Improved Stonecunning (Feat)|Improved Stonecunning]] feat or the earth dwarf’s [[rangoric-srd/ancestries/ancestry-traits/Improved Stonecunning|Improved Stonecunning]] racial trait, [[rangoric-srd/skills/Perception|Perception]] 10 ranks.
+**Prerequisites**: [[rangoric-srd/feats/Improved Stonecunning (Feat)|Improved Stonecunning]] feat or the earth dwarf’s [[rangoric-srd/ancestries/ancestry-traits/Improved Stonecunning|Improved Stonecunning]] ancestry trait, [[rangoric-srd/skills/Perception|Perception]] 10 ranks.
 
 **Benefit**: You gain [[rangoric-srd/rules/Special Abilities and Conditions#Tremorsense|tremorsense]] to a range of 10 feet.

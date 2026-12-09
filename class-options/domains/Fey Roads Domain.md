@@ -10,7 +10,7 @@ pi-review: 2026-11-12
 
 # Fey Roads Domain
 
-_A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]. Deities: deities related to nature or travel, and chaotic deities not tied to mortal races._ Its spells find, open and make the fey realm’s [[rangoric-srd/rules/Fey Roads and Doorways#Doorways|doorways and roads]].
+_A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]. Deities: deities related to nature or travel, and chaotic deities not tied to mortal ancestries._ Its spells find, open and make the fey realm’s [[rangoric-srd/rules/Fey Roads and Doorways#Doorways|doorways and roads]].
 
 ## Granted Powers
 

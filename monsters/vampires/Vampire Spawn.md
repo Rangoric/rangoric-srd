@@ -81,7 +81,7 @@ Vampire spawn use their inhuman strength when engaging mortals, hammering their 
 
 **Spider Climb (Ex)**: A vampire spawn can climb sheer surfaces as though with a [[rangoric-srd/spells/Spider Climb|spider climb]] spell.
 
-**Skills**: Vampire spawn have a +4 racial bonus on [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks.
+**Skills**: Vampire spawn have a +4 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks.
 
 ### Vampire Spawn Weaknesses
 

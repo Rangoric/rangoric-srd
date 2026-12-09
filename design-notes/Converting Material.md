@@ -88,11 +88,11 @@ Old skill names become Rangoric's skills:
 - **One class using another's options**: a class whose text lets it take another class's options pays their cost with its own matching resource (its own spell known, talent, or pool's rounds or points) and counts its own class levels as that class's levels for them.
 - **Ki pools** share one note ([[rangoric-srd/rules/Ki Pool|Ki Pool]]): a class or option says only when it gains a ki pool, its size and its powers, and anything that needs a ki pool takes one from any source. Pools from several classes combine by adding each class's fraction of its level, rounded down only at the end, plus one ability modifier.
 
-## Races
+## Ancestries
 
-- **Favored class is gone**: a race's favored class options become its [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]], gained for every level in that class.
-- **Level adjustment is kept** for powerful races ([[rangoric-srd/ancestries/PC Ancestries#Level Adjustment|PC Races]]).
-- **A racial trait's morale bonus** becomes another bonus type where one fits, such as circumstance or competence.
+- **Favored class is gone**: an ancestry's favored class options become its [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]], gained for every level in that class.
+- **Level adjustment is kept** for powerful ancestries ([[rangoric-srd/ancestries/PC Ancestries#Level Adjustment|PC Ancestries]]).
+- **An ancestry trait's morale bonus** becomes another bonus type where one fits, such as circumstance or competence.
 
 ## Monsters and Effects
 

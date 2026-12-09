@@ -76,4 +76,4 @@ Hide Mind (Su): A brain mole cannot be identified as psionic by divination spell
 
 Power Conversion (Su): When a brain mole drains a power point by means of its power leech power, it immediately heals 1 hit point. If it is already at full normal hit points, it instead gains psionic sustenance sufficient to supply its need for nourishment for 24 hours.
 
-**Skills:** Brain moles have a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks and a -2 racial penalty on [[rangoric-srd/skills/Perception|Perception]] checks.
+**Skills:** Brain moles have a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks and a -2 ancestry penalty on [[rangoric-srd/skills/Perception|Perception]] checks.

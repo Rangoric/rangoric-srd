@@ -68,7 +68,7 @@ If it cannot pass by its victim without touching the ground, the vore hangs by i
 
 **Plantwalk (Ex)**: Due to its lifestyle, a vore can move across plant material as easily as it can walk across clear ground. This includes trees, bushes, undergrowth, and jungle. A vore can move at its base speed along tree limbs, and is never slowed by forest terrain features. The vore can also ignore magical plant growth, such as an _[[rangoric-srd/spells/Entangle|entangle]]_ spell or a _[[rangoric-srd/spells/Wall of Thorns|wall of thorns]]_.
 
-**Skills**: Vores have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. A vore uses its Dexterity modifier instead of its Strength modifier for Athletics checks to climb.
+**Skills**: Vores have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. A vore uses its Dexterity modifier instead of its Strength modifier for Athletics checks to climb.
 
 ### Campaign
 

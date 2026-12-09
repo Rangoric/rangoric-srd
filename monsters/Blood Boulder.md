@@ -74,7 +74,7 @@ When the blood boulders have all drunk their fill, they retreat back into hiding
 
 **Improved Grab (Ex)**: To use this ability, a blood boulder must hit a prone creature with its slam attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can drain blood in the following round.
 
-**Overrun (Ex)**: A typical blood boulder has CMB +10 to [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] opponents, including a +4 racial bonus. If a blood boulder fails to knock an opponent prone, the opponent may not react to knock down the blood boulder.
+**Overrun (Ex)**: A typical blood boulder has CMB +10 to [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] opponents, including a +4 ancestry bonus. If a blood boulder fails to knock an opponent prone, the opponent may not react to knock down the blood boulder.
 
 **Blindsight (Ex)**: Blood boulders have no eyes, but they are able to perceive their environment to a range of 50 feet due to a special layer of tissue and sensory organs beneath their tough outer skin. Beyond that range, they are considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. Blood boulders are invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 

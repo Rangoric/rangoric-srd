@@ -69,7 +69,7 @@ A hecatoncheires’ natural weapons are treated as epic, evil, and chaotic-align
 
 Superior Multiweapon Fighting (Ex): A hecatoncheires fights with a greatsword or a boulder in each hand. The hecatoncheires does not suffer an attack or damage penalty for attacking with one hundred weapons. However, the press of limbs prevents the creature from making iterative attacks with any of its arms, nor can it make more than ten attacks against a Small or smaller creature, fifteen attacks against a Medium-size creature, or twenty attacks against a Large creature in the same action (it can make all its attacks against a Huge or larger creature in one action).
 
-Skills: A hecatoncheires’ fifty heads give it a +50 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
+Skills: A hecatoncheires’ fifty heads give it a +50 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
 
 Spell-Like Abilities: Caster level 50th; attack bonus +7 + spell level. The attack bonus is Charisma-based.
 

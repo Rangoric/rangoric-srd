@@ -50,7 +50,7 @@ A settlement stat block is organized as follows.
 
 **Population**: This number represents the settlement's population. Note that the exact number is flexible; a settlement's actual population can swell on market days or dwindle during winter—this number lists the average population of the settlement. Note that this number is generally used for little more than flavor—since actual population totals fluctuate, it's pointless to tether rules to this number. After the settlement's total population, a breakdown of its racial mix is listed in parentheses.
 
-**Notable NPCs**: This section lists any notable NPCs who live in the city, sorted by their role in the community, followed by their name and then their alignment, gender, race, class, and level in parentheses.
+**Notable NPCs**: This section lists any notable NPCs who live in the city, sorted by their role in the community, followed by their name and then their alignment, gender, ancestry, class, and level in parentheses.
 
 **Base Value and Purchase Limit**: This section lists the community's base value for available magic items in gp. There is a 75% chance that any item of this value or lower can be found for sale in the community with little effort. If an item is not available, a new check to determine if the item has become available can be made in 1 week. A settlement's purchase limit is the most money a shop in the settlement can spend to purchase any single item from the PCs. If the PCs wish to sell an item worth more than a settlement's purchase limit, they'll either need to settle for a lower price, travel to a larger city, or (with the GM's permission) search for a specific buyer in the city with deeper pockets. A settlement's type sets its purchase limit.
 
@@ -139,7 +139,7 @@ Note that many of the following qualities adjust a town's base value or purchase
 
 **Prosperous**: The settlement is a popular hub for trade. Merchants are wealthy and the citizens live well. (_Economy +1; increase base value by 30%; increase purchase limit by 50%_)
 
-**Racially Intolerant**: The community is prejudiced against one or more races, which are listed in parentheses. (_Members of the unwelcome race or races must pay 150% of the normal price for goods and services and may face mockery, insult, or even violence_)
+**Racially Intolerant**: The community is prejudiced against one or more ancestries, which are listed in parentheses. (_Members of the unwelcome ancestry or ancestries must pay 150% of the normal price for goods and services and may face mockery, insult, or even violence_)
 
 **Rumormongering Citizens**: The settlement's citizens are nosy and gossipy to a fault—very little happens in the settlement that no one knows about. (_Lore +1; Society –1_)
 

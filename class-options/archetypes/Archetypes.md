@@ -7,7 +7,7 @@ pi-review: 2026-11-15
 
 # Archetypes
 
-An archetype trades some of a class’s features for others, built around a theme: a witch whose magic lives in a poppet instead of a familiar, or one devoted to healing. Each archetype has a note of its own in its class’s folder here, with a `replaces` property listing the class features it replaces or alters, a `class`, a `book` and, for a racial archetype, a `race`. Each class note shows its own archetypes; the list below has them all.
+An archetype trades some of a class’s features for others, built around a theme: a witch whose magic lives in a poppet instead of a familiar, or one devoted to healing. Each archetype has a note of its own in its class’s folder here, with a `replaces` property listing the class features it replaces or alters, a `class`, a `book` and, for an ancestry archetype, a `ancestry`. Each class note shows its own archetypes; the list below has them all.
 
 ## Alternate Class Features
 
@@ -19,9 +19,9 @@ A character can take more than one archetype and garner additional alternate cla
 
 If an archetype replaces a class ability that is part of a series of improvements or additions to a base ability (such as a fighter's weapon training or a ranger's favored enemy), the next time the character would gain that ability, it counts as the lower-level ability that was replaced by the archetype. In effect, all abilities in that series are delayed until the next time the class improves that ability. For example, if an archetype replaces a rogue's +2d6 sneak attack bonus at 3rd level, when she reaches 5th level and gains a sneak attack bonus, her sneak attack doesn't jump from +1d6 to +3d6—it improves to +2d6, just as if she had finally gained the increase at 3rd level. This adjustment continues for every level at which her sneak attack would improve, until at 19th level she has +9d6 instead of the +10d6 of a standard rogue.
 
-## Racial Archetypes
+## Ancestry Archetypes
 
-A racial archetype is one listed with a race. Typically, only members of that race can take it. An archetype usually features a thematic link to the race, granting it class features that complement the abilities and the background of the race. Because adventurers are often societal outliers, sometimes these archetypes feature a theme that is the exception to the norm for racial tendencies. At the GM's discretion, a member of another race can take most of these archetypes either because they fit a character concept or because the character was raised or trained by a member of the race that can typically select the archetype. Such exceptions should be rare. Each race’s note lists its racial archetypes.
+An ancestry archetype is one listed with an ancestry. Typically, only members of that ancestry can take it. An archetype usually features a thematic link to the ancestry, granting it class features that complement the abilities and the background of the ancestry. Because adventurers are often societal outliers, sometimes these archetypes feature a theme that is the exception to the norm for racial tendencies. At the GM's discretion, a member of another ancestry can take most of these archetypes either because they fit a character concept or because the character was raised or trained by a member of the ancestry that can typically select the archetype. Such exceptions should be rare. Each ancestry’s note lists its ancestry archetypes.
 
 ## Adapting Existing Characters
 
@@ -33,6 +33,6 @@ While GMs might want to make concessions for players who didn't have these alter
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#All archetypes]]
 
-### Racial Archetypes by Race
+### Ancestry Archetypes by Ancestry
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Ancestry archetypes]]

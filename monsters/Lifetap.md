@@ -71,7 +71,7 @@ Creatures affected by the lifetap suffer the [[rangoric-srd/rules/Alignment and 
 
 A _[[rangoric-srd/spells/Restoration|restoration]]_ spell heals a creature of the aging damage suffered from a single attack. Multiple spells reverse the aging damage from multiple attacks. A _[[rangoric-srd/spells/Restoration, Greater|greater restoration]]_ spell completely reverses the aging. In either case, the spells must be cast within the normal time limit for restoring [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels|negative levels]].
 
-**Skills**: A lifetap has a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when in misty conditions (marked \*).
+**Skills**: A lifetap has a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when in misty conditions (marked \*).
 
 ### Campaign
 

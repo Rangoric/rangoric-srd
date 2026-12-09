@@ -72,7 +72,7 @@ All the following are class features of the psion.
 
 Weapon and Armor Proficiency: Psions are proficient with the club, dagger, heavy crossbow, light crossbow, quarterstaff, and shortspear. They are not proficient with any type of armor or shield. Armor does not, however, interfere with the manifestation of powers.
 
-Power Points/Day: A psion’s ability to manifest powers is limited by the power points he has available. His base daily allotment of power points is given on Table: The Psion. In addition, he receives bonus power points per day if he has a high Intelligence score (see Table: Ability Modifiers and Bonus Power Points). His race may also provide bonus power points per day, as may certain feats and items.
+Power Points/Day: A psion’s ability to manifest powers is limited by the power points he has available. His base daily allotment of power points is given on Table: The Psion. In addition, he receives bonus power points per day if he has a high Intelligence score (see Table: Ability Modifiers and Bonus Power Points). His ancestry may also provide bonus power points per day, as may certain feats and items.
 
 Discipline: Every psion must decide at 1st level which psionic discipline he will specialize in. Choosing a discipline provides a psion with access to the class skills associated with that discipline (see above), as well as the [[rangoric-srd/psionics/Psion Discipline List|powers restricted to that discipline]]. However, choosing a discipline also means that the psion cannot learn powers that are restricted to other disciplines. He can’t even use such powers by employing psionic items. A psion also gains a +2 bonus on Psionics checks when dealing with a power or effect from his discipline.
 

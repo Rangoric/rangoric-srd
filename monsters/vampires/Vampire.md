@@ -75,7 +75,7 @@ _Turn Resistance (Ex)_: A vampire has +4 [[rangoric-srd/monsters/abilities/Chann
 
 **Abilities**: Increase from the base creature as follows: Str +6, Dex +4, Int +2, Wis +2, Cha +4. As an undead creature, a vampire has no Constitution score.
 
-**Skills**: Vampires have a +8 racial bonus on [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise same as the base creature.
+**Skills**: Vampires have a +8 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise same as the base creature.
 
 **Feats**: Vampires gain [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], and [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], assuming the base creature meets the prerequisites and doesn’t already have these feats.
 

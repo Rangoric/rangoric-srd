@@ -18,17 +18,17 @@ In appearance, a fallen remains mostly the same. Wings are generally either blac
 
 "Fallen" is an acquired template that can be added to any [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|outsider]] with the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^good|good]] or [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^evil|evil]] subtype (referred to hereafter as the "base creature"). It uses all the base creature's statistics and abilities except as noted here.
 
-**Size and Type**: Size is unchanged. Type is unchanged, but any subtype denoting race (such as "[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^angel|angel]]," or "[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^archon|archon]]") is lost, along with any traits granted.
+**Size and Type**: Size is unchanged. Type is unchanged, but any subtype denoting ancestry (such as "[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^angel|angel]]," or "[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^archon|archon]]") is lost, along with any traits granted.
 
 **Speed**: Usually same as the base creature. Remove fly speed if wings are cut off. Reduce speed by half and [[rangoric-srd/skills/Acrobatics#Flying|maneuverability]] by one category if wings are blackened.
 
 **AC**: Any natural armor bonus drops by half, as the creature is no longer protected by its faith.
 
-**Special Attacks**: Same as the base creature, but abilities gained from racial subtypes are lost. Summoning abilities are lost. Spell-like abilities with alignment descriptors are lost. The creature gains a mark of shame.
+**Special Attacks**: Same as the base creature, but abilities gained from ancestry subtypes are lost. Summoning abilities are lost. Spell-like abilities with alignment descriptors are lost. The creature gains a mark of shame.
 
 **Mark of Shame (Su)**: The fallen attacks the Will of any creature that sees its mark of shame (attack bonus 1/2 the fallen's HD + the fallen's Charisma modifier); on a hit, the creature averts its gaze from the fallen for 2d6 rounds, giving the fallen [[rangoric-srd/combat/Combat Modifiers#Concealment|concealment]] against that creature. Whether or not the attack hits, the creature is immune to further effects of the mark of shame for 24 hours.
 
-**Special Qualities**: Same as the base creature, but abilities gained from racial subtypes are lost. [[rangoric-srd/monsters/abilities/Spell Resistance|Spell resistance]] drops by 10. [[rangoric-srd/monsters/abilities/Damage Reduction|Damage reduction]] (if any) changes to 10/magic. A fallen's natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
+**Special Qualities**: Same as the base creature, but abilities gained from ancestry subtypes are lost. [[rangoric-srd/monsters/abilities/Spell Resistance|Spell resistance]] drops by 10. [[rangoric-srd/monsters/abilities/Damage Reduction|Damage reduction]] (if any) changes to 10/magic. A fallen's natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
 **Abilities**: Wisdom increases by 2 (as the creature has gone through life-changing experiences and deep introspection). Charisma drops by 3 (as the creature no longer has the power of its convictions behind it).
 
@@ -42,7 +42,7 @@ In appearance, a fallen remains mostly the same. Wings are generally either blac
 
 ### Fallen Characters
 
-Fallen typically advance along the path of the [[rangoric-srd/classes/Fighter|fighter]] or [[rangoric-srd/classes/Rogue|rogue]]. Some study arcane magic and advance as [[rangoric-srd/classes/Wizard|wizards]] or [[rangoric-srd/classes/Bard|bards]]. Fallen are unable to use divine magic, although a few are rumored to have successfully learned the ways of [[rangoric-srd/classes/Druid|druids]] and [[rangoric-srd/classes/Ranger|rangers]]. The fallen are not recommended as a PC race.
+Fallen typically advance along the path of the [[rangoric-srd/classes/Fighter|fighter]] or [[rangoric-srd/classes/Rogue|rogue]]. Some study arcane magic and advance as [[rangoric-srd/classes/Wizard|wizards]] or [[rangoric-srd/classes/Bard|bards]]. Fallen are unable to use divine magic, although a few are rumored to have successfully learned the ways of [[rangoric-srd/classes/Druid|druids]] and [[rangoric-srd/classes/Ranger|rangers]]. The fallen are not recommended as a PC ancestry.
 
 ### Campaign
 

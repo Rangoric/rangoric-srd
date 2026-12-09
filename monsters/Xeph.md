@@ -68,11 +68,11 @@ Xephs speak their own language and Common.
 
 Burst (Su): Three times per day, a xeph can increase his or her speed by 10 feet, plus 10 feet per four character levels beyond 1st, to a maximum increase of 30 feet at 9th character level and higher. These bursts of speed are considered a competence bonus to the xeph’s base speed. A burst of speed lasts 3 rounds.
 
-The xeph warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The xeph warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 ### Xephs as Characters
 
-Xeph characters possess the following racial traits.
+Xeph characters possess the following ancestry traits.
 
 - \-2 Strength, +2 Dexterity.
 
@@ -84,11 +84,11 @@ Xeph characters possess the following racial traits.
 
 - Naturally Psionic: Xephs gain 1 bonus power point at 1st level.
 
-- \+1 racial bonus on defenses against powers, spells, and spell-like effects.
+- \+1 ancestry bonus on defenses against powers, spells, and spell-like effects.
 
 - Special Qualities (see above): Burst.
 
-- Racial Feats: A xeph character gains feats according to his or her character class.
+- Ancestry Feats: A xeph character gains feats according to his or her character class.
 
 - Automatic Languages: Xeph, Common.
 

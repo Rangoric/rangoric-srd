@@ -68,7 +68,7 @@ Ettercaps speak Common.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Ettercap Venom|Ettercap Venom]]: Bite—injury; _attack_ +5 vs Fortitude; _frequency_ 1/round for 10 rounds; _effect_ 1d2 Dex; _cure_ 2 consecutive misses. The attack bonus is Constitution-based.
 
-**Spider Empathy (Ex)**: This ability functions as the druid's wild empathy, save that an ettercap can only use this ability on spiders. An ettercap gains a +4 racial bonus on this check. Spiders are mindless, but this empathic communication imparts on them a modicum of implanted intelligence, allowing ettercaps to train giant spiders and use them as guardians.
+**Spider Empathy (Ex)**: This ability functions as the druid's wild empathy, save that an ettercap can only use this ability on spiders. An ettercap gains a +4 ancestry bonus on this check. Spiders are mindless, but this empathic communication imparts on them a modicum of implanted intelligence, allowing ettercaps to train giant spiders and use them as guardians.
 
 **Traps (Ex)**: The ettercap is particularly skilled at crafting cunning traps with its webs. Deadfalls, nooses, and spear traps are the most common traps ettercaps build with their webs. An ettercap doesn't require gold to build its traps, merely time.
 

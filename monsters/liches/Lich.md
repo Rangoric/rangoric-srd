@@ -49,7 +49,7 @@ _Spells_: A lich can cast any spells it could cast while alive.
 
 **Abilities**: Increase from the base creature as follows: Int +2, Wis +2, Cha +2. Being undead, a lich has no Constitution score.
 
-**Skills**: Liches have a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise same as the base creature.
+**Skills**: Liches have a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Otherwise same as the base creature.
 
 **Organization**: Solitary or troupe (1 lich, plus 2–4 vampires and 5–8 vampire spawn).
 

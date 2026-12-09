@@ -77,7 +77,7 @@ When an anemone senses prey, it reaches out to grab it with its tentacle masses.
 
 **Blindsight (Ex)**: A giant sea anemone has no visual or auditory organs, but instead detects movements and vibrations in the water around it. This sense, coupled with the creature's sense of smell and sensitivity to temperature variation combine to allow the anemone to sense all creatures within 60 feet. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A sea anemone is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
-**Skills**: An anemone has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+**Skills**: An anemone has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ### Campaign
 

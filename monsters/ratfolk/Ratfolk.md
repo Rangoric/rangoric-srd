@@ -92,7 +92,7 @@ Despite their high population density, ratfolk settlements are kept remarkably c
 
 Ratfolk love to accumulate baubles, devices, and other small but exciting treasures. They place particularly high value on shiny objects—especially adornments like rings—and delicate mechanisms that can be disassembled, studied, and then pieced back together. Ratfolk practice a system of loose ownership in which one may borrow another's possession so long as it is returned when asked and taking it would not endanger its owner. This detachment makes ratfolk willing to trade away even prized possessions so long as doing so means gaining something even better. Ratfolk's love of shiny things illustrates another contradiction—while they delight in radiance, they favor living in dark places. A sparkling trinket is certain to fascinate ratfolk, but a bright flash of light or unexpected glow unsettles them.
 
-**Ratfolk**: Ratfolk are defined by their class levels—they do not possess racial Hit Dice. All ratfolk have the following racial traits.
+**Ratfolk**: Ratfolk are defined by their class levels—they do not possess ancestry Hit Dice. All ratfolk have the following ancestry traits.
 
 **-2 Strength, +2 Dexterity, +2 Intelligence**: Ratfolk are agile and clever, yet physically weak.
 

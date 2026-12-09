@@ -63,13 +63,13 @@ The valcos are an aggressive race of goatlike bandits. Valcos have a love for tr
 
 A valco stands about 5 feet tall, with short wiry fur and simple horns. Their hind legs end in plain hooves, although their forehooves have developed into functional hands. Most valcos wear armor of some sort, and all of them are able to employ standard humanoid weapons.
 
-The valco warrior presented here had the following ability scores before racial adjustments: Str 12, Dex 11, Con 13, Int 10, Wis 8, Cha 9.
+The valco warrior presented here had the following ability scores before ancestry adjustments: Str 12, Dex 11, Con 13, Int 10, Wis 8, Cha 9.
 
 ### Combat
 
 Valcos attack in carefully planned ambushes. Pit traps may be dug, or rocks may be placed on ridges to drop upon foes or seal off areas. Their first attacks are usually attempts to disable their opponents. Valcos make heavy use of nets, [[rangoric-srd/monsters/Chortler|chortler]] dander bombs, alchemist's fire, and other underhanded forms of attack. In melee, some valcos attack in close with the calkru, a weapon made from cast-off horns (equivalent to a [[rangoric-srd/equipment/weapons/Flail|flail]]), while others stand behind them stabbing and tripping their enemies with guisarmes. Those with calkru can use them to disarm their opponents, often grabbing and stealing weapons in the middle of a battle. Valcos attack to plunder, not necessarily to kill. If valcos can escape with some decent loot at any point in a fight, they probably do so.
 
-**Hardy (Ex)**: Valcos are able to eat and derive sustenance from nearly any organic substance. Valcos also have a +2 racial bonus to all their Defenses against poison or disease.
+**Hardy (Ex)**: Valcos are able to eat and derive sustenance from nearly any organic substance. Valcos also have a +2 ancestry bonus to all their Defenses against poison or disease.
 
 ### Valco Society
 
@@ -79,7 +79,7 @@ Scholars believe that the valcos are a fairly young race, and have yet to really
 
 ### Valcos as Characters
 
-Valco characters use the [[rangoric-srd/ancestries/Valco|valco]] race, which has their racial traits.
+Valco characters use the [[rangoric-srd/ancestries/Valco|valco]] ancestry, which has their ancestry traits.
 
 ### Campaign
 

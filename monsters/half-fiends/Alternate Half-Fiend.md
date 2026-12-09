@@ -109,7 +109,7 @@ This is the second version of the half-fiend template; the first is [[rangoric-s
 
 **Abilities**: A half-fiend gains a +4 bonus on three ability scores of its choice and a +2 bonus on the other three.
 
-**Skills**: A half-fiend with racial HD has skill points per racial HD equal to 6 + Int mod. Racial class skills are unchanged, and class level skill ranks are unaffected.
+**Skills**: A half-fiend with ancestry HD has skill points per ancestry HD equal to 6 + Int mod. Ancestry class skills are unchanged, and class level skill ranks are unaffected.
 
 ### Combat
 

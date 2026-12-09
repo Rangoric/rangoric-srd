@@ -28,7 +28,7 @@ Fieldcraft does not allow you to follow difficult tracks unless you are a ranger
 | 40            | Get along in the wild while moving at full speed. The character can provide food and water for one other person for every 2 points by which the check result exceeds 40.                                                                                                          |
 | 60            | Severe weather’s attacks against your Fortitude always miss. The character can extend this benefit to one other character for every 2 points by which the check result exceeds 60.                                                                                                |
 | 60            | Ignore overland movement penalties of terrain. The character and his or her mount can move at full overland speed regardless of terrain. The character can extend this benefit to one other character for every 5 points by which the check result exceeds 60.                    |
-| 60            | Identify race/kind of creature(s) by tracks (requires the Track feat).                                                                                                                                                                                                            |
+| 60            | Identify ancestry/kind of creature(s) by tracks (requires the Track feat).                                                                                                                                                                                                        |
 
 **Action**: Varies. A single Fieldcraft check may represent activity over the course of hours or a full day. A Fieldcraft check made to find tracks is at least a full action, and it may take even longer.
 
@@ -42,7 +42,7 @@ A [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|ranger]] gains a bonus on 
 
 ### Advanced Uses
 
-The character can ignore the effects of terrain on movement and withstand even the harshest weather. If the character is capable of tracking, he or she can identify the races of creatures being tracked.
+The character can ignore the effects of terrain on movement and withstand even the harshest weather. If the character is capable of tracking, he or she can identify the ancestries of creatures being tracked.
 
 Wherever the character is, he or she can determine the direction to a location on the same plane.
 

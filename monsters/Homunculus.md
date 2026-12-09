@@ -70,7 +70,7 @@ Homunculi understand Common but can't speak.
 
 Homunculi land on their victims and bite with their venomous fangs.
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 60 minutes; _effect_ sleep for 1 minute; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 60 minutes; _effect_ sleep for 1 minute; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 ancestry bonus.
 
 **Telepathic Link (Su)**: A homunculus cannot speak, but the process of creating one links it telepathically with its creator. A homunculus knows what its master knows and can convey to him or her everything it sees and hears, out to a distance of 1,500 feet.
 

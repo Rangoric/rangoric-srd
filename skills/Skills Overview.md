@@ -17,7 +17,7 @@ pi-review: scanned 2026-10-15
 
 **Core and Flavor Skills**: Every skill is either a Core skill or a Flavor skill; its [[rangoric-srd/Tag Register|tag]] says which. Core skills are the ones an adventurer uses most days, and they are often tested against other people’s skills. ^core-and-flavor
 
-**Flavor Skills**: Flavor skills are important for a character: they define things outside the skills someone would have and use most as an adventurer. Each character, regardless of class, gets 1 bonus Flavor skill point at each level, including 1st, to put into these, and can focus it on one or spread it over many. Class skill points can be spent on Flavor skills too. Flavor skills can be used untrained, and they are always class skills. A creature gets 1 Flavor skill point for each Hit Die, racial or class, as long as it has an Int score; Animals and Vermin take only lore subjects of [[rangoric-srd/skills/Background#Lore|Background]]. A monster’s stat block spends them only on Flavor skills it already has, and lists the rest as Unassigned Flavor Skill Points. The Flavor skills are [[rangoric-srd/skills/Animal Handling|Animal Handling]], [[rangoric-srd/skills/Appraise|Appraise]], [[rangoric-srd/skills/Background|Background]], [[rangoric-srd/skills/Linguistics|Linguistics]] and [[rangoric-srd/skills/Performance|Performance]]. A feature that grants a Flavor skill as a class skill gives a +2 bonus on that skill instead; these bonuses don't stack with each other. ^flavor-skills
+**Flavor Skills**: Flavor skills are important for a character: they define things outside the skills someone would have and use most as an adventurer. Each character, regardless of class, gets 1 bonus Flavor skill point at each level, including 1st, to put into these, and can focus it on one or spread it over many. Class skill points can be spent on Flavor skills too. Flavor skills can be used untrained, and they are always class skills. A creature gets 1 Flavor skill point for each Hit Die, ancestry or class, as long as it has an Int score; Animals and Vermin take only lore subjects of [[rangoric-srd/skills/Background#Lore|Background]]. A monster’s stat block spends them only on Flavor skills it already has, and lists the rest as Unassigned Flavor Skill Points. The Flavor skills are [[rangoric-srd/skills/Animal Handling|Animal Handling]], [[rangoric-srd/skills/Appraise|Appraise]], [[rangoric-srd/skills/Background|Background]], [[rangoric-srd/skills/Linguistics|Linguistics]] and [[rangoric-srd/skills/Performance|Performance]]. A feature that grants a Flavor skill as a class skill gives a +2 bonus on that skill instead; these bonuses don't stack with each other. ^flavor-skills
 
 **Skill Unlocks**: Reaching 5, 10, 15 and 20 ranks in a skill can unlock new abilities with it, listed in the Unlocks section of the skill’s note. The Knowledge skills share one set, in [[rangoric-srd/skills/Knowledge|Knowledge]]. You get a skill’s unlocks only through the [[rangoric-srd/feats/Signature Skill|Signature Skill]] feat or a class feature such as the [[rangoric-srd/classes/Rogue#^rogue-edge|rogue’s edge]]. Once you have them, you gain each tier’s unlock as soon as you have enough ranks. Something that lets you use another number in place of your ranks in a skill, such as your base attack bonus, changes only your skill modifier: it doesn’t count as ranks for unlocks or for rank prerequisites. ^skill-unlocks
 
@@ -31,7 +31,7 @@ This roll works just like an attack roll— the higher the roll, the better. Eit
 
 **Ability Modifier**: The ability modifier used in a skill check is the modifier for the skill’s key ability (the ability associated with the skill’s use). The key ability of each skill is noted in its description.
 
-**Miscellaneous Modifiers**: Miscellaneous modifiers include racial bonuses, armor check penalties, and bonuses provided by feats, among others.
+**Miscellaneous Modifiers**: Miscellaneous modifiers include ancestry bonuses, armor check penalties, and bonuses provided by feats, among others.
 
 ### Using Skills
 
@@ -43,9 +43,9 @@ Even near-magical uses of skills are exceptional abilities (unless noted otherwi
 
 ##### Skill Checks
 
-A skill check takes into account a character’s training (skill rank), natural talent (ability modifier), and luck (the die roll). It may also take into account his or her race’s knack for doing certain things (racial bonus) or what armor he or she is wearing (armor check penalty), or a certain feat the character possesses, among other things.
+A skill check takes into account a character’s training (skill rank), natural talent (ability modifier), and luck (the die roll). It may also take into account his or her ancestry’s knack for doing certain things (ancestry bonus) or what armor he or she is wearing (armor check penalty), or a certain feat the character possesses, among other things.
 
-To make a skill check, roll 1d20 and add your character’s skill modifier for that skill. The skill modifier incorporates the character’s ranks in that skill and the ability modifier for that skill’s key ability, plus any other miscellaneous modifiers that may apply, including racial bonuses and armor check penalties. The higher the result, the better. Unlike with attack rolls against Armor Class, a natural roll of 20 on the d20 is not an automatic success, and a natural roll of 1 is not an automatic failure.
+To make a skill check, roll 1d20 and add your character’s skill modifier for that skill. The skill modifier incorporates the character’s ranks in that skill and the ability modifier for that skill’s key ability, plus any other miscellaneous modifiers that may apply, including ancestry bonuses and armor check penalties. The higher the result, the better. Unlike with attack rolls against Armor Class, a natural roll of 20 on the d20 is not an automatic success, and a natural roll of 1 is not an automatic failure.
 
 ###### Difficulty Class
 
@@ -168,7 +168,7 @@ The skill name line is followed by a general description of what using the skill
 
 **Try Again**: Any conditions that apply to successive attempts to use the skill successfully. If the skill doesn’t allow you to attempt the same task more than once, or if failure carries an inherent penalty (such as with the [[rangoric-srd/skills/Athletics|Athletics]] skill), you can’t take 20. If this paragraph is omitted, the skill can be retried without any inherent penalty, other than the additional time required.
 
-**Special**: Any extra facts that apply to the skill, such as special effects deriving from its use or bonuses that certain characters receive because of class, feat choices, or race.
+**Special**: Any extra facts that apply to the skill, such as special effects deriving from its use or bonuses that certain characters receive because of class, feat choices, or ancestry.
 
 **Restriction**: The full utility of certain skills is restricted to characters of certain classes or characters who possess certain feats. This entry indicates whether any such restrictions exist for the skill.
 

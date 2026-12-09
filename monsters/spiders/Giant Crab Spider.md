@@ -62,4 +62,4 @@ Giant crab spiders are dangerous ambush predators that live in dense forest vege
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Crab Spider Venom|Giant Crab Spider Venom]]: Bite—injury; _attack_ +4 vs Fortitude (includes +2 racial bonus); _frequency_ 1/round for 4 rounds; _effect_ 1d2 Str; _cure_ 1 miss.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Crab Spider Venom|Giant Crab Spider Venom]]: Bite—injury; _attack_ +4 vs Fortitude (includes +2 ancestry bonus); _frequency_ 1/round for 4 rounds; _effect_ 1d2 Str; _cure_ 1 miss.

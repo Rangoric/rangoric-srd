@@ -18,7 +18,7 @@ This additional electricity damage increases to 1d3 at 8th level and 1d6 at 15th
 
 **Major Form**: Your shape changes to that of an electric eel. While in this form, you gain a swim speed of 30 feet, [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]], electricity resistance 5, a bite attack (1d6), and a tail attack (a secondary natural touch attack that deals 1d6 points of electricity damage).
 
-At 8th level, your electricity resistance increases to 10 and you gain a +4 racial bonus on Escape Artist checks.
+At 8th level, your electricity resistance increases to 10 and you gain a +4 ancestry bonus on Escape Artist checks.
 
 At 15th level, on a critical hit with your tail attack, the critical attacks the struck creature’s Fortitude at half your shifter level + your Constitution modifier, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds.
 

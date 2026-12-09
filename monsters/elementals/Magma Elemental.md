@@ -23,7 +23,7 @@ Magma elementals speak Ignan.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Burn|Burn]] (Ex)**: A magma elemental's burn DC includes a –2 racial penalty, as their fires don't burn quite as hot as true elemental flames.
+**[[rangoric-srd/monsters/abilities/Burn|Burn]] (Ex)**: A magma elemental's burn DC includes a –2 ancestry penalty, as their fires don't burn quite as hot as true elemental flames.
 
 **[[rangoric-srd/monsters/abilities/Earth Glide|Earth Glide]] (Ex)**: A burrowing magma elemental can pass through stone, dirt, lava, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple, though the area it passes through feels warm for 1 round afterward and often retains a strangely smooth texture, as if the stone had been polished. A _[[rangoric-srd/spells/Move Earth|move earth]]_ spell cast on an area containing a burrowing magma elemental flings the elemental back 30 feet, and the spell attacks its Fortitude at +5, stunning it for 1 round on a hit.
 

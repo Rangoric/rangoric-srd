@@ -71,6 +71,6 @@ Chardas speak Aklo and Undercommon.
 
 **[[rangoric-srd/monsters/abilities/Black Bile|Black Bile]] (Su)**: A charda's body seethes with freezing black bile. Its supernaturally cold, black bile is the source of the additional cold damage when a charda bites a creature. As a standard action, a charda can expel its full store of bile as a breath weapon that can take the form of a 60-foot line or a 30-foot cone. All creatures in this area take 8d6 points of cold damage (+8 vs Reflex; a miss halves). A charda can use this breath weapon once every 1d4 rounds—while its black bile is recharging, it does not deal additional cold damage with its bite. The attack bonus is Constitution-based.
 
-**[[rangoric-srd/monsters/abilities/Cold Vigor|Cold Vigor]] (Ex)**: When a charda is in a cold environment, it becomes more animated and gains a +1 racial bonus on attack rolls and weapon damage rolls.
+**[[rangoric-srd/monsters/abilities/Cold Vigor|Cold Vigor]] (Ex)**: When a charda is in a cold environment, it becomes more animated and gains a +1 ancestry bonus on attack rolls and weapon damage rolls.
 
-**[[rangoric-srd/monsters/abilities/Overwhelming|Overwhelming]] (Ex)**: A charda gains a +8 racial bonus on bull rush and trip attacks.
+**[[rangoric-srd/monsters/abilities/Overwhelming|Overwhelming]] (Ex)**: A charda gains a +8 ancestry bonus on bull rush and trip attacks.

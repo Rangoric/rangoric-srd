@@ -73,13 +73,13 @@ Most halflings encountered outside their home are warriors; the information in t
 
 Halflings prefer to fight defensively, usually hiding and launching ranged attacks as the foe approaches. Their tactics are very much like those of elves but place more emphasis on cover and concealment and less on mobility.
 
-**Halfling Traits (Ex)**: Halflings have the racial traits of the [[rangoric-srd/ancestries/Halfling|halfling]] race.
+**Halfling Traits (Ex)**: Halflings have the ancestry traits of the [[rangoric-srd/ancestries/Halfling|halfling]] ancestry.
 
-The halfling warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The halfling warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
-### Subraces
+### Variant Ancestries
 
-The information above is for the lightfoot halfling, the most common halfling variety. There are two other major halfling subraces, which differ from lightfoot halflings as follows.
+The information above is for the lightfoot halfling, the most common halfling variety. There are two other major halfling variant ancestries, which differ from lightfoot halflings as follows.
 
 #### Tallfellow
 

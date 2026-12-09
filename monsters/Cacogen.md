@@ -74,7 +74,7 @@ A cacogen remains in hiding until it can sneak attack a foe. It prefers to attac
 
 **Guardian (Ex)**: A cacogen gains a +2 bonus on attack and damage rolls when defending its master.
 
-**Skills**: A cacogen has a +4 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb (included in the stat block, marked \*).
+**Skills**: A cacogen has a +4 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb (included in the stat block, marked \*).
 
 ### Campaign
 

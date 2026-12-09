@@ -70,7 +70,7 @@ Salt mephits speak Common and Terran.
 
 ## Combat
 
-**Breath Weapon (Su)**: 10-foot cone of salt crystals, damage 1d4, +3 vs Reflex; a miss halves. Living creatures the breath hits are tormented by itching skin and burning eyes. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 10-foot cone of salt crystals, damage 1d4, +3 vs Reflex; a miss halves. Living creatures the breath hits are tormented by itching skin and burning eyes. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 ancestry bonus.
 
 **Spell-Like Abilities**: Once per hour a salt mephit can use [[rangoric-srd/spells/Glitterdust|glitterdust]] (+4 vs Will, caster level 3rd).
 

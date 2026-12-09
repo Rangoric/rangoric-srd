@@ -66,7 +66,7 @@ While not terribly good at hiding (its primary means of defense), the rhazling i
 
 **Heat (Ex)**: A rhazling can deal 10 points of fire damage per full round of contact to nonmagical metal. In addition, the rhazling attacks the Fortitude of any nonmagical metal weapon that strikes it at +1; on a hit, the weapon melts away into slag. The attack bonus is Constitution-based.
 
-**Skills**: Rhazlings have a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*). A rhazling can always choose to take 10 on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb, even if rushed or threatened. A rhazling uses its Dexterity modifier instead of its Strength modifier for Athletics checks to climb, and has a +8 racial bonus on them (included in the stat block, marked \*).
+**Skills**: Rhazlings have a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*). A rhazling can always choose to take 10 on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb, even if rushed or threatened. A rhazling uses its Dexterity modifier instead of its Strength modifier for Athletics checks to climb, and has a +8 ancestry bonus on them (included in the stat block, marked \*).
 
 ### As a Familiar
 

@@ -78,7 +78,7 @@ An ebant prefers to gain some advantage over its foes before entering combat wit
 
 **Profane Infusion (Su)**: The dark powers that give life to an ebant infuse it with profane energy, granting it a +6 profane bonus on its AC and Defenses.
 
-**Skills**: Ebants have a +12 racial bonus on all [[rangoric-srd/skills/Knowledge|Knowledge]] checks related to evil subjects (marked \*).
+**Skills**: Ebants have a +12 ancestry bonus on all [[rangoric-srd/skills/Knowledge|Knowledge]] checks related to evil subjects (marked \*).
 
 ### Campaign
 

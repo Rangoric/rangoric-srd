@@ -16,4 +16,4 @@ pi-review: 2026-11-24
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/ancestries/Catfolk|catfolk]] can take._
 
-A catfolk with this talent uses d8s to roll [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] damage instead of d6s, but only when she uses her claws to make the sneak attack. A catfolk rogue must have the [[rangoric-srd/ancestries/ancestry-traits/Cat's Claws|cat's claws]] racial trait before taking this talent.
+A catfolk with this talent uses d8s to roll [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] damage instead of d6s, but only when she uses her claws to make the sneak attack. A catfolk rogue must have the [[rangoric-srd/ancestries/ancestry-traits/Cat's Claws|cat's claws]] ancestry trait before taking this talent.

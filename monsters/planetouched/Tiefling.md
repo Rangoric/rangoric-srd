@@ -62,7 +62,7 @@ pi-review: 2026-11-17
 
 Tieflings are humans with demonic, devilish, or other evil outsider blood in their ancestry. Often persecuted for their strange appearance and unnatural mannerisms, most tieflings disguise their nature or are forced to live on the fringes or underbelly of civilized society. Though they are not born evil, it is an easy path for them to find, especially as most suffer at the hands of “normal” folks while growing up. Tieflings look mostly human except for some physical traits that reveal their strange heritage.
 
-Tieflings are defined by their class levels—they do not possess racial Hit Dice. Their racial traits are the [[rangoric-srd/ancestries/Tiefling|tiefling]] race’s. The tiefling presented here is a 1st-level [[rangoric-srd/classes/Rogue|rogue]].
+Tieflings are defined by their class levels—they do not possess ancestry Hit Dice. Their ancestry traits are the [[rangoric-srd/ancestries/Tiefling|tiefling]] ancestry’s. The tiefling presented here is a 1st-level [[rangoric-srd/classes/Rogue|rogue]].
 
 Many tieflings are indistinguishable from humans. Others have small horns, pointed teeth, red eyes, a whiff of brimstone about them, or even cloven feet. No two tieflings are the same.
 
@@ -76,4 +76,4 @@ Tieflings are sneaky, subtle, and generally conniving. They prefer to strike fro
 
 ## Tieflings as Characters
 
-Tiefling characters use the [[rangoric-srd/ancestries/Tiefling|tiefling]] race, which has their racial traits, alternate racial traits and level adjustment.
+Tiefling characters use the [[rangoric-srd/ancestries/Tiefling|tiefling]] ancestry, which has their ancestry traits, alternate ancestry traits and level adjustment.

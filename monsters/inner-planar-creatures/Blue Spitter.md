@@ -72,7 +72,7 @@ The blue spitter lacks a breath weapon, but makes up for it by spitting water an
 
 **Water Walk (Su)**: Blue spitters can tread on any liquid as if it were firm ground.
 
-**Skills**: A blue spitter has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+**Skills**: A blue spitter has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ### As a Familiar
 

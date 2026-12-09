@@ -76,7 +76,7 @@ A juju zombie is an animated corpse of a creature, created to serve as an undead
 
 **Armor Class**: A juju zombie gains a +3 bonus to its natural armor over the base creature's natural armor bonus.
 
-**Hit Dice**: Change all the creature's racial Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. As undead, juju zombies use their Charisma modifiers to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Change all the creature's ancestry Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. As undead, juju zombies use their Charisma modifiers to determine bonus hit points (instead of Constitution).
 
 **Defensive Abilities**: Juju zombies gain channel resistance +4, DR 5/magic and slashing (or DR 10/magic and slashing if it has 11 HD or more), and fire resistance 10. They are immune to cold, electricity, and _[[rangoric-srd/spells/Magic Missile|magic missile]]_.
 
@@ -88,6 +88,6 @@ A juju zombie is an animated corpse of a creature, created to serve as an undead
 
 **Feats**: A juju zombie gains Improved Initiative and Toughness as bonus feats.
 
-**Skills**: A juju zombie gains a +8 racial bonus on all Athletics checks.
+**Skills**: A juju zombie gains a +8 ancestry bonus on all Athletics checks.
 
 Juju zombies speak Common.

@@ -61,7 +61,7 @@ pi-review: 2026-12-05
 
 Vogels are a relatively peaceful race of tropical avian humanoids. Vogels typically live on lush islands scattered throughout tropical seas, although smaller colonies can be found all over. These birds stand roughly 4 feet tall and have delicate, lightweight bones and brightly colored plumage. Vogels survive mostly off of fish that they catch with their nets in the shallow waters near their homes. Vogels are exceptionally cheerful creatures, and enjoy spending their time in sunshine and the tranquility of nature.
 
-The vogel warrior presented here had the following ability scores before racial adjustments: Str 9, Dex 13, Con 10, Int 11, Wis 8, Cha 12.
+The vogel warrior presented here had the following ability scores before ancestry adjustments: Str 9, Dex 13, Con 10, Int 11, Wis 8, Cha 12.
 
 ### Combat
 
@@ -79,7 +79,7 @@ Vogels speak their own language, which involves many complex chirps and trills. 
 
 ### Vogels as Characters
 
-Vogel characters use the [[rangoric-srd/ancestries/Vogel|vogel]] race, which has their racial traits.
+Vogel characters use the [[rangoric-srd/ancestries/Vogel|vogel]] ancestry, which has their ancestry traits.
 
 ### Campaign
 

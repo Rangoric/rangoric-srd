@@ -67,7 +67,7 @@ A frostbiter typically hides in the snow near a road, waiting for prey to walk b
 
 **Cold (Su)**: In addition to inflicting cold damage on its victim, the bite of the frostbiter steals the body heat of its victim, possibly knocking it unconscious. The frostbiter attacks the Fortitude of any Large or smaller creature that suffers cold damage from the beast at +4; on a hit, the creature suffers nonlethal damage equal to its hit point total. The creature is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] until it heals all the nonlethal damage, as it suffers from the effects of frostbite. The attack bonus is Constitution-based.
 
-**Skills**: Due to its coloration, a frostbiter has a +10 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in snow or ice (marked \*).
+**Skills**: Due to its coloration, a frostbiter has a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in snow or ice (marked \*).
 
 ### Campaign
 

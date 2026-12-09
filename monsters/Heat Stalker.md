@@ -65,7 +65,7 @@ Heat stalkers follow blizzards around the blasted arctic landscape, hoping to pr
 
 **Blindsight (Ex)**: A heat stalker has no eyes; instead it has special sensory organs that allow it to sense creatures up to 200 feet away. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A heat stalker is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
-**Skills**: Due to their coloration, heat stalkers have a +10 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when hiding in snow or ice (marked \*).
+**Skills**: Due to their coloration, heat stalkers have a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when hiding in snow or ice (marked \*).
 
 ### Campaign
 

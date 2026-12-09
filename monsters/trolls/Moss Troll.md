@@ -76,4 +76,4 @@ Moss trolls speak Giant.
 
 **[[rangoric-srd/monsters/abilities/Fear of Fire|Fear of Fire]] (Ex)**: A moss troll is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] as long as it is within 30 feet of a visible fire or an open flame of at least torch size.
 
-**[[rangoric-srd/monsters/abilities/Tree Climber|Tree Climber]] (Ex)**: When climbing trees and other foliage, a moss troll's climb speed increases to 30 feet. If a moss troll falls while climbing in trees, it ignores the first 30 feet it falls for the purposes of calculating total damage from the fall. While climbing in trees, a moss troll gains a +4 racial bonus on initiative checks.
+**[[rangoric-srd/monsters/abilities/Tree Climber|Tree Climber]] (Ex)**: When climbing trees and other foliage, a moss troll's climb speed increases to 30 feet. If a moss troll falls while climbing in trees, it ignores the first 30 feet it falls for the purposes of calculating total damage from the fall. While climbing in trees, a moss troll gains a +4 ancestry bonus on initiative checks.

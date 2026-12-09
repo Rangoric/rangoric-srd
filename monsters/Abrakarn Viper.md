@@ -62,7 +62,7 @@ Demonic spirits imbue this serpentine construct with the unnatural power to prot
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Confusing Critical|Confusing Critical]] (Sp)**: If an abrakarn viper confirms a critical hit against an opponent with its bite attack, it attacks the opponent at +13 vs Will, and on a hit the opponent is [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round (as lesser confusion). The attack bonus is Charisma-based and includes a +9 racial bonus.
+**[[rangoric-srd/monsters/abilities/Confusing Critical|Confusing Critical]] (Sp)**: If an abrakarn viper confirms a critical hit against an opponent with its bite attack, it attacks the opponent at +13 vs Will, and on a hit the opponent is [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round (as lesser confusion). The attack bonus is Charisma-based and includes a +9 ancestry bonus.
 
 **[[rangoric-srd/monsters/abilities/Demon-Souled|Demon-Souled]] (Ex)**: Bound demonic life force animates the viper, giving it the chaotic and evil subtypes.
 

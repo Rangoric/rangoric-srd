@@ -64,7 +64,7 @@ The carvet is not well suited for combat, and avoids it if at all possible. If a
 
 **Pry (Ex)**: A carvet's beak is extremely sharp, enough to allow it to cut through cloth, leather, and plant material as easily as through paper. Carvets ignore the natural hardness of these materials (but not extra hardness gained through enhancement bonuses or other magic).
 
-**Skills**: A carvet has a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to move silently, on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks, and on [[rangoric-srd/skills/Perception|Perception]] checks that rely on sight (included in the stat block; the Stealth and Perception bonuses only apply to those checks, marked \*).
+**Skills**: A carvet has a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to move silently, on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks, and on [[rangoric-srd/skills/Perception|Perception]] checks that rely on sight (included in the stat block; the Stealth and Perception bonuses only apply to those checks, marked \*).
 
 ### Campaign
 

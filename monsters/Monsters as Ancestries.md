@@ -5,19 +5,19 @@ status: draft
 pi-review: scanned 2026-10-15
 ---
 
-## Monsters as Races
+## Monsters as Ancestries
 
 While every monster has the statistics that a player would need to play the creature as a character, most monsters are not suitable as PCs. Creatures who have an Intelligence score of 2 or lower, who have no way to communicate, or who are so different from other PCs that they disrupt the campaign should not be used. Some creatures have strange innate abilities or great physical power, and thus are questionable at best as characters (except in high-level campaigns).
 
-**Monsters with a race note**: Many creatures that make good player characters, such as the [[rangoric-srd/ancestries/Drow|drow]], [[rangoric-srd/ancestries/Goblin|goblin]] or [[rangoric-srd/ancestries/Merfolk|merfolk]], have a race note of their own, listed in [[rangoric-srd/ancestries/PC Ancestries|PC Races]]. A character of such a race uses its race note (racial traits, alternate racial traits and any level adjustment) rather than building from the monster entry; the monster entry points to it.
+**Monsters with an ancestry note**: Many creatures that make good player characters, such as the [[rangoric-srd/ancestries/Drow|drow]], [[rangoric-srd/ancestries/Goblin|goblin]] or [[rangoric-srd/ancestries/Merfolk|merfolk]], have an ancestry note of their own, listed in [[rangoric-srd/ancestries/PC Ancestries|PC Ancestries]]. A character of such an ancestry uses its ancestry note (ancestry traits, alternate ancestry traits and any level adjustment) rather than building from the monster entry; the monster entry points to it.
 
 **Starting Level of a Monster PC**: Monsters suitable for play have a level adjustment given in their statistics. Add a monster’s level adjustment to its Hit Dice and class levels to get the creature’s effective character level, or ECL. Effectively, monsters with a level adjustment become multiclass character when they take class levels.
 
 **Humanoids and Class Levels**: Creatures with 1 or less HD replace their monster levels with their character levels. The monster loses the attack bonus, saving throw bonuses, skills, and feats granted by its 1 monster HD and gains the attack bonus, save bonuses, skills, feats, and other class abilities of a 1st-level character of the appropriate class.
 
-Characters with more than 1 Hit Die because of their race do not get a feat for their first class level as members of the common races do. Instead, they have already received a feat for their first Hit Die because of race.
+Characters with more than 1 Hit Die because of their ancestry do not get a feat for their first class level as members of the common ancestries do. Instead, they have already received a feat for their first Hit Die because of ancestry.
 
-**Level Adjustment and Effective Character Level**: To determine the effective character level (ECL) of a monster character, add its level adjustment to its racial Hit Dice and character class levels. ^level-adjustment
+**Level Adjustment and Effective Character Level**: To determine the effective character level (ECL) of a monster character, add its level adjustment to its ancestry Hit Dice and character class levels. ^level-adjustment
 
 A character can lower its level adjustment as it gains class levels, paying experience points: see [[rangoric-srd/unearthed-arcana/Reducing Level Adjustments|Reducing Level Adjustments]].
 
@@ -29,13 +29,13 @@ If a monster has 1 Hit Die or less, or if it is a template creature, it must sta
 
 Even if the creature is of a kind that normally advances by Hit Dice rather than class levels a PC can gain class levels rather than Hit Dice.
 
-**Hit Dice**: The creature’s Hit Dice equal the number of class levels it has plus its racial Hit Dice. Additional Hit Dice gained from taking levels in a character class never affect a creature’s size like additional racial Hit Dice do.
+**Hit Dice**: The creature’s Hit Dice equal the number of class levels it has plus its ancestry Hit Dice. Additional Hit Dice gained from taking levels in a character class never affect a creature’s size like additional ancestry Hit Dice do.
 
 **Feat Acquisition and Ability Score Increases**: A monster’s total Hit Dice, not its ECL, govern its acquisition of feats and ability score increases.
 
-**Ability Scores for Monster PCs**: While a monsters statistics give the ability scores for a typical creature of a certain kind, any “monster” creature that becomes an adventurer is definitely not typical. Therefore, when creating a PC from a creature, check to see if the creature’s entry has any ability scores of 10 or higher. If so, for each score, subtract 10 (if the score is even) or 11 (if the score is odd) to get the creature’s modifier for that ability based on its race or kind. Generate the character’s ability scores as normal, then add the racial ability modifiers to get their ability scores.
+**Ability Scores for Monster PCs**: While a monsters statistics give the ability scores for a typical creature of a certain kind, any “monster” creature that becomes an adventurer is definitely not typical. Therefore, when creating a PC from a creature, check to see if the creature’s entry has any ability scores of 10 or higher. If so, for each score, subtract 10 (if the score is even) or 11 (if the score is odd) to get the creature’s modifier for that ability based on its ancestry or kind. Generate the character’s ability scores as normal, then add the ancestry ability modifiers to get their ability scores.
 
-_Note_: Some monsters have base ability scores other than 10 and 11. If alternate scores were used this will be indicated in the monster entry. Also, some monsters that make good PCs have their racial ability modifiers and other traits already listed in their monster entry.
+_Note_: Some monsters have base ability scores other than 10 and 11. If alternate scores were used this will be indicated in the monster entry. Also, some monsters that make good PCs have their ancestry ability modifiers and other traits already listed in their monster entry.
 
 For ability scores lower than 10, the procedure is different. First, determine the character’s ability scores, and compare that number to the monster’s average ability score, using either the table below that applies to Intelligence or the table that applies to the other five ability scores.
 
@@ -87,7 +87,7 @@ The separate table for Intelligence ensures that no PC ends up with an Intellige
 
 Those with 2 or more Hit Dice have statistics based on these Hit Dice plus Hit Dice for class levels (if any).
 
-**Experience for Monsters**: A monster with Hit Dice of 1 or less, no level adjustment, and class levels uses the same tables as standard PC races when determining experience needed.
+**Experience for Monsters**: A monster with Hit Dice of 1 or less, no level adjustment, and class levels uses the same tables as standard PC ancestries when determining experience needed.
 
 A monster with Hit Dice of 1 or less, a level adjustment, and class levels adds its class levels and level adjustment together when determining experience needed (class level + level adjustment).
 

@@ -11,6 +11,6 @@ tags: [item]
 
 # Rations, Trail
 
-The listed price is for a day's worth of food. This bland food is usually some kind of hard tack, jerky, and dried fruit, though the contents vary from region to region and the race of those creating it. As long as it stays dry, it can go for months without spoiling.
+The listed price is for a day's worth of food. This bland food is usually some kind of hard tack, jerky, and dried fruit, though the contents vary from region to region and the ancestry of those creating it. As long as it stays dry, it can go for months without spoiling.
 
 Price 5 sp per day; Weight 1 lb. ([[rangoric-srd/equipment/Equipment Goods and Services#Weights|less for Small characters]]).

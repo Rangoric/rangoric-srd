@@ -14,7 +14,7 @@ _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^special
 
 A breath weapon attack usually deals damage and is often based on some type of energy.
 
-Such breath weapons attack Reflex, a miss halving the damage (attack bonus 1/2 breathing creature’s racial HD + breathing creature’s Con modifier; the exact bonus is given in the creature’s descriptive text). A creature is immune to its own breath weapon unless otherwise noted. Some breath weapons attack Fortitude or Will instead of Reflex.
+Such breath weapons attack Reflex, a miss halving the damage (attack bonus 1/2 breathing creature’s ancestry HD + breathing creature’s Con modifier; the exact bonus is given in the creature’s descriptive text). A creature is immune to its own breath weapon unless otherwise noted. Some breath weapons attack Fortitude or Will instead of Reflex.
 
 Each breath weapon also says how often it can be used, even if that is limited to a number of times per day. If the breath is more complicated than damage, the creature’s entry also describes it under its special abilities.
 

@@ -16,4 +16,4 @@ pi-review: 2026-11-24
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/ancestries/Catfolk|catfolk]] can take._
 
-A catfolk rogue with this talent gains a +4 bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb. If she has the [[rangoric-srd/ancestries/ancestry-traits/Climber|climber]] racial trait, she can take 10 on her Athletics checks to climb even when in immediate danger or distracted.
+A catfolk rogue with this talent gains a +4 bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb. If she has the [[rangoric-srd/ancestries/ancestry-traits/Climber|climber]] ancestry trait, she can take 10 on her Athletics checks to climb even when in immediate danger or distracted.

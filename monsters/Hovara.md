@@ -72,7 +72,7 @@ Hovara use their spell-like abilities in combat. If attacking a small force, a h
 
 **Steal Breath (Ex)**: A hovara can steal the breath of a grappled opponent by making a successful grapple check as a free action. The opponent must make a DC 14 Constitution check. The check DC is Constitution-based. The check must be repeated each following round the hovara makes a successful grapple check, with the DC increasing by +1 for each immediately previous success the opponent has made. When the opponent fails one of these Constitution checks, it begins to suffocate, falling [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] (0 hp). If the hovara successfully grapples in the following round, the opponent drops to –1 hit points and is [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]]. After a third round, it suffocates.
 
-**Skills**: Hovaras have a +10 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to move silently while in flight (marked \*).
+**Skills**: Hovaras have a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to move silently while in flight (marked \*).
 
 ### Campaign
 

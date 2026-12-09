@@ -149,7 +149,7 @@ Bundles of alternate traits for gnomes of a particular background.
 - **Desert Gnome**: Traders who run fortified posts around wells and oases, and pay for the wells desert dwarves dig. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. +2 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Persuasion|Persuasion]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. No keen senses and no obsessive.
 - **Jungle Gnome**: River folk whose towns are boats tied together across a river, with a toll for passing vessels. Hatred is against goblinoids only. No defensive training. +2 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Background|Background]] (shipmaking), and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. No keen senses and no obsessive.
 
-**Variant Ancestries from the monster entry.** The [[rangoric-srd/monsters/gnomes/Gnome#Subraces|monster Gnome]]'s variant ancestries; each has the gnome's traits except as noted. The svirfneblin is a race of its own, the [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]].
+**Variant Ancestries from the monster entry.** The [[rangoric-srd/monsters/gnomes/Gnome#Variant Ancestries|monster Gnome]]'s variant ancestries; each has the gnome's traits except as noted. The svirfneblin is a race of its own, the [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]].
 
 - **Forest Gnome**: The smallest gnomes, 2 to 2½ feet tall, with bark-colored or gray-green skin and brown, green or blue eyes; very long-lived, about 500 years on average. Pass without Trace (Su): a forest gnome can use _[[rangoric-srd/spells/Pass without Trace|pass without trace]]_ on itself only, as a free action, with a caster level equal to its level. Hatred also covers orcs. +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, which improves to +8 in a wooded area. Languages: Common, Gnome, Elven and Sylvan, with Draconic, Dwarven, Giant, Goblin and Orc as bonus languages; a forest gnome can also speak with forest animals on a very basic level, in place of gnome magic's _speak with animals_.
 
@@ -161,7 +161,7 @@ A gnome gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class
 
 ### Ancestry Archetypes
 
-The [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|ancestry archetypes]] available to members of this ancestry.
+The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 
 | Archetype                                                                                                     | Class                                           |
 | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |

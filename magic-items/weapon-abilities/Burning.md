@@ -16,6 +16,6 @@ A _burning_ weapon causes an unattended flammable object to ignite when struck (
 
 Up to three times per day, the bearer of a _burning_ weapon can, on command, cause a single object that has been ignited by the weapon to burn even brighter, increasing the duration of its burning effect by 1d4+1 rounds and causing the fire to expand in a burst that extends 5 feet from the object. This burst of fire deals 1d6+1 points of fire damage to each creature in that area, and it can ignite unattended flammable objects within that area as if they had been hit with the weapon.
 
-Fire giants often make use of _burning_ weapons in their fervid crusades against other races.
+Fire giants often make use of _burning_ weapons in their fervid crusades against other ancestries.
 
 Strong evocation; CL 12th; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], _[[rangoric-srd/spells/Elemental Touch|elemental touch]]_; Price +2 bonus.

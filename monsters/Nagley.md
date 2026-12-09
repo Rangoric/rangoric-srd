@@ -73,7 +73,7 @@ A nagley rarely engages in combat, as its Fine short sword is nearly useless. It
 
 **Mislead (Su)**: A nagley is protected by a permanent _[[rangoric-srd/spells/Mislead|mislead]]_ effect (caster level 10th) with a range of 20 feet. When the nagley is not concentrating on its illusory double, the double mimics the nagley's actions perfectly. A creature that tries to disbelieve the illusion is attacked at +3 against its Will; on a miss, it disbelieves. The attack bonus is Charisma-based. This ability is not subject to the _[[rangoric-srd/spells/Invisibility Purge|invisibility purge]]_ spell. A nagley becomes visible and its double disappears whenever it is sleeping or unconscious.
 
-**Skills**: A nagley has a +10 racial bonus on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks to [[rangoric-srd/actions/Pick a Lock|pick locks]] due to its tiny arms and hands.
+**Skills**: A nagley has a +10 ancestry bonus on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks to [[rangoric-srd/actions/Pick a Lock|pick locks]] due to its tiny arms and hands.
 
 ### Campaign
 

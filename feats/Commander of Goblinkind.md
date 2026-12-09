@@ -9,7 +9,7 @@ tags: [racial]
 
 # Commander of Goblinkind
 
-You employ ruthlessness and malice to command other races of goblinoids to do your bidding.
+You employ ruthlessness and malice to command other ancestries of goblinoids to do your bidding.
 
 **Prerequisites**: Cha 13, [[rangoric-srd/ancestries/Hobgoblin|hobgoblin]].
 

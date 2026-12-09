@@ -18,7 +18,7 @@ These bonuses increase to +4 at 8th level and +6 at 15th level.
 
 **Major Form**: Your shape changes to that of an emperor cobra. While in this form, you gain a base speed of 30 feet, a climb speed of 30 feet, a swim speed of 30 feet, [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]], [[rangoric-srd/rules/Special Abilities and Conditions#Scent|scent]] (30 feet), a bite attack (2d6 damage), and the [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]] feat. If you already have Combat Reflexes or your Dexterity score is not high enough to gain more attacks of opportunity from Combat Reflexes, you can instead make one additional attack of opportunity each round.
 
-At 8th level, you gain a +4 racial bonus on Acrobatics and Stealth checks.
+At 8th level, you gain a +4 ancestry bonus on Acrobatics and Stealth checks.
 
 At 15th level, when you make an attack of opportunity with your bite attack, that attack also applies the following [[rangoric-srd/rules/Afflictions#Poison|poison]].
 

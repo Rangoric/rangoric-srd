@@ -37,7 +37,7 @@ _Traits_: An aberration possesses the following traits (unless otherwise noted i
 
 **Alternate Form (Su)**: See [[rangoric-srd/monsters/abilities/Alternate Form|alternate form]]. ^alternate-form
 
-**Adlet Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Adlet|adlets]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^adlet
+**Adlet Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Adlet|adlets]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^adlet
 
 **Aeon Subtype**: Aeons are a race of neutral [[#^outsider|outsiders]] who roam the planes maintaining the balance of reality. ^aeon
 
@@ -49,7 +49,7 @@ _Traits_: An aeon has the following traits (unless otherwise noted in a creature
 
 - _Envisaging (Su)_: Aeons communicate wordlessly, almost incomprehensibly. Caring little for the wants and desires of other creatures, they have no need to engage in exchanges of dialogue. Instead, aeons mentally scan beings for their thoughts and intentions, and then retaliate with flashes of psychic projections that emit a single concept in response to whatever the other being was thinking. The flash is usually a combination of a visual and aural stimulation, which displays how the aeon perceives future events might work out. For instance, an aeon seeking to raze a city communicates this concept to non-aeons by sending them a vivid image of the city crumbling to ash. An aeon's envisaging functions as a non-verbal form of telepathy. Aeons cannot read the thoughts of any creature immune to mind-affecting effects.
 
-- _Extension of All (Ex)_: Through an aeon's connection to the multiverse, it gains access to strange and abstruse knowledge that filters through all existence. Much of the knowledge is timeless, comprised of events long past, present, and potentially even those yet to come. Aeons gain a racial bonus equal to half their racial Hit Dice on all [[rangoric-srd/skills/Knowledge|Knowledge]] checks. This same connection also binds them to other aeons. As a result, they can communicate with each other freely, over great distances as if using telepathy. This ability also works across planes, albeit less effectively, allowing the communication of vague impressions or feelings, not specific details or sights. Due to the vast scope of the aeon race's multiplanar concerns, though, even the most dire reports of a single aeon rarely inspire dramatic or immediate action.
+- _Extension of All (Ex)_: Through an aeon's connection to the multiverse, it gains access to strange and abstruse knowledge that filters through all existence. Much of the knowledge is timeless, comprised of events long past, present, and potentially even those yet to come. Aeons gain an ancestry bonus equal to half their ancestry Hit Dice on all [[rangoric-srd/skills/Knowledge|Knowledge]] checks. This same connection also binds them to other aeons. As a result, they can communicate with each other freely, over great distances as if using telepathy. This ability also works across planes, albeit less effectively, allowing the communication of vague impressions or feelings, not specific details or sights. Due to the vast scope of the aeon race's multiplanar concerns, though, even the most dire reports of a single aeon rarely inspire dramatic or immediate action.
 
 - _Void Form (Su)_: Though aeons aren't incorporeal, their forms are only a semi-tangible manifestation of something greater. An aeon's void form grants it a deflection bonus equal to 1/4 its Hit Dice (rounded down).
 
@@ -65,7 +65,7 @@ _Traits_: An agathion has the following traits (unless otherwise noted in a crea
 
 - _Lay on Hands_: As a [[rangoric-srd/classes/Paladin|paladin]] whose level equals the agathion’s Hit Dice.
 
-- +4 racial bonus on defenses against poison.
+- +4 ancestry bonus on defenses against poison.
 
 - Except where otherwise noted, agathions speak Celestial, Infernal, and Draconic.
 
@@ -89,7 +89,7 @@ _Traits_: An angel possesses the following traits (unless otherwise noted in a c
 
 - [[rangoric-srd/monsters/abilities/Resistance|Resistance]] to electricity 10 and fire 10.
 
-- +4 racial bonus on defenses against poison.
+- +4 ancestry bonus on defenses against poison.
 
 - _Protective Aura (Su)_: Against attacks made or effects created by evil creatures, this ability provides a +4 deflection bonus to AC and a +4 resistance bonus on defenses to anyone within 20 feet of the angel. Otherwise, it functions as a _[[rangoric-srd/spells/Magic Circle against Evil|magic circle against evil]]_ effect and a _[[rangoric-srd/spells/Globe of Invulnerability, Lesser|lesser globe of invulnerability]]_, both with a radius of 20 feet (caster level equals angel’s HD). This aura can be dispelled, but the angel can create it again as a free action on its next turn. The defensive benefits from the circle are not included in an angel’s stat block.
 
@@ -135,11 +135,11 @@ _Traits_: An archon possesses the following traits (unless otherwise noted in a 
 
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 feet and [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]].
 
-- _Aura of Menace (Su)_: A righteous aura surrounds archons that fight or get angry. Any hostile creature within a 20-foot radius of an archon is attacked against Will, and a miss resists its effects. The attack bonus varies with the type of archon, is Charisma-based, and includes a +2 racial bonus. Those it hits take a –2 penalty on attack rolls, to defenses, and to AC for 24 hours or until they successfully hit the archon that generated the aura. A creature that has resisted or broken the effect cannot be affected again by the same archon’s aura for 24 hours.
+- _Aura of Menace (Su)_: A righteous aura surrounds archons that fight or get angry. Any hostile creature within a 20-foot radius of an archon is attacked against Will, and a miss resists its effects. The attack bonus varies with the type of archon, is Charisma-based, and includes a +2 ancestry bonus. Those it hits take a –2 penalty on attack rolls, to defenses, and to AC for 24 hours or until they successfully hit the archon that generated the aura. A creature that has resisted or broken the effect cannot be affected again by the same archon’s aura for 24 hours.
 
 - [[rangoric-srd/monsters/abilities/Immunity|Immunity]] to electricity and petrification.
 
-- +4 racial bonus on defenses against poison.
+- +4 ancestry bonus on defenses against poison.
 
 - _Teleport (Sp)_: Archons can use _[[rangoric-srd/spells/Teleport, Greater|greater teleport]]_ at will, as the spell (caster level 14th), except that the creature can transport only itself and up to 50 pounds of carried objects.
 
@@ -157,7 +157,7 @@ _Traits_: An asura has the following traits (unless otherwise noted in a creatur
 
 - [[rangoric-srd/monsters/abilities/Resistance|Resistance]] to acid 10 and electricity 10.
 
-- +2 racial bonus on defenses against enchantment spells.
+- +2 ancestry bonus on defenses against enchantment spells.
 
 - [[rangoric-srd/monsters/abilities/Telepathy|Telepathy]].
 
@@ -171,7 +171,7 @@ _Traits_: An asura has the following traits (unless otherwise noted in a creatur
 
 - An asura’s natural weapons, as well as any weapons it wields, are treated as lawful and evil for the purpose of overcoming [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]].
 
-- +6 racial bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks and a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- +6 ancestry bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks and a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
 
 **Augmented Subtype**: A creature receives this subtype whenever something happens to change its original type. Some creatures (those with an inherited template) are born with this subtype; others acquire it when they take on an acquired template. The augmented subtype is always paired with the creature’s original type. A creature with the augmented subtype usually has the traits of its current type, but the features of its original type.  
  ^augmented
@@ -236,11 +236,11 @@ _Traits_: A boggard has the following traits (unless otherwise noted in a creatu
 
 - Except where otherwise noted, boggards speak Boggard.
 
-**Catfolk Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Catfolk|catfolk]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^catfolk
+**Catfolk Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Catfolk|catfolk]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^catfolk
 
 **Change Shape (Su)**: See [[rangoric-srd/monsters/abilities/Change Shape|change shape]]. ^change-shape
 
-**Changeling Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Changeling|changelings]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^changeling
+**Changeling Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Changeling|changelings]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^changeling
 
 **Chaotic Subtype**: A subtype usually applied only to [[#^outsider|outsiders]] native to the chaotic-aligned Outer Planes. Most creatures that have this subtype also have chaotic alignments; however, if their alignments change they still retain the subtype. Any effect that depends on alignment affects a creature with this subtype as if the creature has a chaotic alignment, no matter what its alignment actually is. The creature also suffers effects according to its actual alignment. A creature with the chaotic subtype overcomes [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] as if its natural weapons and any weapons it wields were chaotic-aligned. ^chaotic
 
@@ -390,7 +390,7 @@ _Traits_: A devil has the following traits (unless otherwise noted in a creature
 
 - Devils have the [[#^lawful|lawful]] and [[#^evil|evil]] subtypes, so their natural weapons and any weapons they wield count as lawful and evil for overcoming [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]].
 
-**Dhampir Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Dhampir|dhampirs]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^dhampir
+**Dhampir Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Dhampir|dhampirs]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^dhampir
 
 **Dragon Type**: A dragon is a reptilelike creature, usually winged, with magical or unusual abilities. ^dragon
 
@@ -432,7 +432,7 @@ _Traits_: A div has the following traits (unless otherwise noted in a creature's
 
 - Except where otherwise noted, divs speak Abyssal, Celestial, and Infernal.
 
-**Dwarf Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Dwarf|dwarves]] and their kin, such as [[rangoric-srd/ancestries/Duergar|duergar]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^dwarf
+**Dwarf Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Dwarf|dwarves]] and their kin, such as [[rangoric-srd/ancestries/Duergar|duergar]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^dwarf
 
 **Earth Subtype**: This subtype usually is used for elementals and outsiders with a connection to the Elemental Plane of Earth. Earth creatures usually have burrow speeds, and most earth creatures can burrow through solid rock. Earth creatures with a burrow speed have [[rangoric-srd/monsters/abilities/Tremorsense|tremorsense]]. ^earth
 
@@ -448,7 +448,7 @@ _Traits_: A div has the following traits (unless otherwise noted in a creature's
 
 - Elementals do not breathe, eat, or sleep.
 
-**Elf Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Elf|elves]] and their kin, such as [[rangoric-srd/ancestries/Drow|drow]]; [[rangoric-srd/ancestries/Half-Elf|half-elves]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^elf
+**Elf Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Elf|elves]] and their kin, such as [[rangoric-srd/ancestries/Drow|drow]]; [[rangoric-srd/ancestries/Half-Elf|half-elves]] have it too. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^elf
 
 **Energy Drain (Su)**: See [[rangoric-srd/monsters/abilities/Energy Drain|energy drain]]. ^energy-drain
 
@@ -490,9 +490,9 @@ _Traits_: A fey possesses the following traits (unless otherwise noted in a crea
 
 **Gaze (Su)**: See [[rangoric-srd/monsters/abilities/Gaze|gaze]]. ^gaze
 
-**Giant Subtype**: A giant is a [[#^humanoid|humanoid]] creature of great strength, usually of at least Large size (see [[#^retyped|retyped creatures]]). Humanoids of giant blood played as a race, such as [[rangoric-srd/ancestries/Ogre|ogres]], have it too. A giant has the following traits, besides those of a humanoid. ^giant
+**Giant Subtype**: A giant is a [[#^humanoid|humanoid]] creature of great strength, usually of at least Large size (see [[#^retyped|retyped creatures]]). Humanoids of giant blood played as an ancestry, such as [[rangoric-srd/ancestries/Ogre|ogres]], have it too. A giant has the following traits, besides those of a humanoid. ^giant
 
-- Giants have racial Hit Dice and never trade them for class levels as some humanoids do.
+- Giants have ancestry Hit Dice and never trade them for class levels as some humanoids do.
 
 - Low-light vision.
 
@@ -502,9 +502,9 @@ _Traits_: A fey possesses the following traits (unless otherwise noted in a crea
 
 - Proficient with whatever type of armor (light, medium or heavy) it is described as wearing, as well as all lighter types. Giants not described as wearing armor are not proficient with armor. Giants are proficient with shields if they are proficient with any form of armor.
 
-**Gnoll Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Gnoll|gnolls]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^gnoll
+**Gnoll Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Gnoll|gnolls]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^gnoll
 
-**Gnome Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Gnome|gnomes]] and their kin, such as [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^gnome
+**Gnome Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Gnome|gnomes]] and their kin, such as [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^gnome
 
 **Goblinoid Subtype**: Goblinoids are stealthy humanoids who live by hunting and raiding and who all speak Goblin. [[rangoric-srd/skills/Stealth|Stealth]] is a class skill for goblinoids. ^goblinoid
 
@@ -530,11 +530,11 @@ _Traits_: A Great Old One has the following traits.
 
 - **Unspeakable Presence (Su)**: A Great Old One's aura inflicts intense mental anguish and torment upon all creatures within 300 feet who can see and hear the Great Old One. The exact effects caused by a Great Old One's unspeakable presence vary by type. It attacks Will (attack bonus 1/2 the Great Old One's Hit Dice + the Great Old One's Charisma modifier), and a miss reduces or negates the effect. This is a mind-affecting effect.
 
-**Grippli Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Grippli|gripplis]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^grippli
+**Grippli Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Grippli|gripplis]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^grippli
 
-**Halfling Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Halfling|halflings]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^halfling
+**Halfling Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Halfling|halflings]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^halfling
 
-**Human Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Human|humans]]; [[rangoric-srd/ancestries/Half-Elf|half-elves]] and [[rangoric-srd/ancestries/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^human
+**Human Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Human|humans]]; [[rangoric-srd/ancestries/Half-Elf|half-elves]] and [[rangoric-srd/ancestries/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^human
 
 **Humanoid Type**: A humanoid usually has two arms, two legs, and one head, or a humanlike torso, arms, and a head. Humanoids have few or no supernatural or extraordinary abilities, but most can speak and usually have well-developed societies. They usually are Small or Medium. Every humanoid creature also has a subtype. ^humanoid
 
@@ -550,7 +550,7 @@ _Features_: A humanoid has the following features (unless otherwise noted in a c
 
 - One good save, usually Reflex.
 
-- Skill points equal to 2 + Int modifier (minimum 1) per Hit Die, or by character class. Class skills for a humanoid without a character class: [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Medicine|Medicine]]. A humanoid with a character class uses its class’s list instead; one with both racial Hit Dice and a class adds these to its class’s list.
+- Skill points equal to 2 + Int modifier (minimum 1) per Hit Die, or by character class. Class skills for a humanoid without a character class: [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Medicine|Medicine]]. A humanoid with a character class uses its class’s list instead; one with both ancestry Hit Dice and a class adds these to its class’s list.
 
 _Traits_: A humanoid possesses the following traits (unless otherwise noted in a creature’s entry).
 
@@ -632,9 +632,9 @@ _Traits_: A kami has the following traits (unless otherwise noted in a creature'
 
 - _Ward (Su)_: A kami has a specific ward—a creature with a 2 or lower Intelligence (usually an animal or vermin), a plant (not a plant creature), an object, or a location. The type of ward is listed in parentheses in the kami’s stat block. Several of a kami’s abilities function only when it is either merged with its ward or within 120 feet of it. If a kami’s ward is portable and travels with the kami to another plane, the kami does not gain the extraplanar subtype on that other plane as long as its ward remains within 120 feet. If a ward is destroyed while a kami is merged with it, the kami dies (no attack against a defense). If a ward is destroyed while a kami is not merged with it, the kami loses its merge with ward ability and its fast healing, and becomes permanently sickened.
 
-**Kasatha Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Kasatha|kasathas]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^kasatha
+**Kasatha Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Kasatha|kasathas]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^kasatha
 
-**Kitsune Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Kitsune|kitsune]], who also have the [[#^shapechanger|shapechanger subtype]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^kitsune
+**Kitsune Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Kitsune|kitsune]], who also have the [[#^shapechanger|shapechanger subtype]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^kitsune
 
 **Kyton Subtype**: Kytons are lawful evil [[#^outsider|outsiders]] native to the Plane of Shadows who feed on fear and pain. ^kyton
 
@@ -704,7 +704,7 @@ _Traits_: A monstrous humanoid possesses the following traits (unless otherwise 
 
 _Burrow_: A creature with a burrow speed can tunnel through dirt, but not through rock unless the descriptive text says otherwise. Creatures cannot charge or run while burrowing. Most burrowing creatures do not leave behind tunnels other creatures can use (either because the material they tunnel through fills in behind them or because they do not actually dislocate any material when burrowing); see the individual creature descriptions for details.
 
-_Climb_: A creature with a climb speed has a +8 racial bonus on all [[rangoric-srd/skills/Athletics|Athletics]] checks to climb. The creature must make an Athletics check to climb any wall or slope with a DC of more than 0, but it always can choose to take 10 even if rushed or threatened while climbing. The creature climbs at the given speed while climbing. If it chooses an accelerated climb it moves at double the given climb speed (or its base land speed, whichever is lower) and makes a single Athletics check to climb at a –5 penalty. Creatures cannot run while climbing. A creature retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus on their attacks against a climbing creature.
+_Climb_: A creature with a climb speed has a +8 ancestry bonus on all [[rangoric-srd/skills/Athletics|Athletics]] checks to climb. The creature must make an Athletics check to climb any wall or slope with a DC of more than 0, but it always can choose to take 10 even if rushed or threatened while climbing. The creature climbs at the given speed while climbing. If it chooses an accelerated climb it moves at double the given climb speed (or its base land speed, whichever is lower) and makes a single Athletics check to climb at a –5 penalty. Creatures cannot run while climbing. A creature retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus on their attacks against a climbing creature.
 
 _Fly_: A creature with a fly speed can move through the air at the indicated speed if carrying no more than a light load. (Note that medium armor does not necessarily constitute a medium load.) All fly speeds include a parenthetical note indicating maneuverability, as follows:
 
@@ -722,7 +722,7 @@ Maneuverability and size change the Acrobatics checks a creature makes for hard 
 
 A creature that flies can make dive attacks. A dive attack works just like a charge, but the diving creature must move a minimum of 30 feet and descend at least 10 feet. It can make only claw or talon attacks, but these deal double damage. A creature can use the run action while flying, provided it flies in a straight line.
 
-_Swim_: A creature with a swim speed can move through water at its swim speed without making Athletics checks to swim. It has a +8 racial bonus on any Athletics check made while swimming to perform some special action or avoid a hazard. The creature can always can choose to take 10 on an Athletics check to swim, even if distracted or endangered. The creature can use the run action while swimming, provided it swims in a straight line.
+_Swim_: A creature with a swim speed can move through water at its swim speed without making Athletics checks to swim. It has a +8 ancestry bonus on any Athletics check made while swimming to perform some special action or avoid a hazard. The creature can always can choose to take 10 on an Athletics check to swim, even if distracted or endangered. The creature can use the run action while swimming, provided it swims in a straight line.
 
 **Native Subtype**: A subtype applied only to outsiders. These creatures have mortal ancestors or a strong connection to the Material Plane and can be raised, reincarnated, or resurrected just as other living creatures can be. Creatures with this subtype are native to the Material Plane (hence the subtype’s name). Unlike true outsiders, native outsiders need to eat and sleep. ^native
 
@@ -796,7 +796,7 @@ _Constitution_: Any living creature has at least 1 point of Constitution. A crea
 
 _Intelligence_: Any creature that can think, learn, or remember has at least 1 point of Intelligence. A creature with no Intelligence score is mindless, an automaton operating on simple instincts or programmed instructions. It has immunity to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects) and automatically fails Intelligence checks.
 
-Mindless creatures do not gain feats, although they may have bonus feats. They gain 1 skill point per Hit Die, all in one skill based on an ability score they have (usually [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Acrobatics|Acrobatics]], or [[rangoric-srd/skills/Stealth|Stealth]]), which counts as a class skill for them whatever their type. They may have racial skill bonuses as well, but a racial bonus on the skill they have ranks in (including the +8 from a climb or swim speed) is reduced by their ranks + 3, to no less than +4; a bonus of +4 or less isn't reduced. ^mindless
+Mindless creatures do not gain feats, although they may have bonus feats. They gain 1 skill point per Hit Die, all in one skill based on an ability score they have (usually [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Acrobatics|Acrobatics]], or [[rangoric-srd/skills/Stealth|Stealth]]), which counts as a class skill for them whatever their type. They may have ancestry skill bonuses as well, but an ancestry bonus on the skill they have ranks in (including the +8 from a climb or swim speed) is reduced by their ranks + 3, to no less than +4; a bonus of +4 or less isn't reduced. ^mindless
 
 _Wisdom_: Any creature that can perceive its environment in any fashion has at least 1 point of Wisdom. Anything with no Wisdom score is an object, not a creature. Anything without a Wisdom score also has no Charisma score.
 
@@ -844,7 +844,7 @@ _Traits_: An oni has the following traits (unless otherwise noted in a specific 
 
 - _[[rangoric-srd/monsters/abilities/Regeneration|Regeneration]] (Ex)_: The rate of regeneration and damage type that suspends it depends on the type of oni, but is typically acid or fire.
 
-**Orc Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Orc|orcs]]; [[rangoric-srd/ancestries/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^orc
+**Orc Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Orc|orcs]]; [[rangoric-srd/ancestries/Half-Orc|half-orcs]] have it too. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^orc
 
 **Outsider Type**: An outsider is at least partially composed of the essence (but not necessarily the material) of some plane other than the Material Plane. Some creatures start out as some other type and become outsiders when they attain a higher (or lower) state of spiritual existence. ^outsider
 
@@ -974,11 +974,11 @@ _Traits_: A rakshasa has the following traits (unless otherwise noted in a creat
 
 - _Enhanced Defenses (Ex)_: All rakshasas have [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] that can be penetrated by good and piercing weapons only. The amount of damage reduction varies according to the specific rakshasa. In addition, rakshasas are exceptionally resistant to magic, and possess [[rangoric-srd/monsters/abilities/Spell Resistance|SR]] equal to their CR + 15.
 
-- _Master of Deception (Ex)_: All rakshasas gain a +4 racial bonus on [[rangoric-srd/skills/Deception|Deception]] checks and a +8 racial bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks.
+- _Master of Deception (Ex)_: All rakshasas gain a +4 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] checks and a +8 ancestry bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks.
 
 - _Spellcasting_: All but the least of rakshasas have some level of spellcasting ability, and can cast spells as [[rangoric-srd/classes/Sorcerer|sorcerers]]. The rakshasa’s effective caster level as a sorcerer depends on its type, but is generally equal to its CR – 3.
 
-**Ratfolk Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Ratfolk|ratfolk]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^ratfolk
+**Ratfolk Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Ratfolk|ratfolk]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^ratfolk
 
 **Ray (Su or Sp)**: See [[rangoric-srd/monsters/abilities/Ray|ray]]. ^ray
 
@@ -996,7 +996,7 @@ _Traits_: A rakshasa has the following traits (unless otherwise noted in a creat
 
 A stat block worked out under the older type rules keeps the numbers it was worked out with (Hit Dice, base attack, defenses, feats and skill points).
 
-**Sasquatch Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Sasquatch|sasquatches]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^sasquatch
+**Sasquatch Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Sasquatch|sasquatches]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^sasquatch
 
 **Scent (Ex)**: See [[rangoric-srd/monsters/abilities/Scent|scent]]. ^scent
 
@@ -1008,7 +1008,7 @@ _Traits_: A shapechanger possesses the following traits (unless otherwise noted 
 
 - Proficient with any armor mentioned in the creature’s description, as well as all lighter forms. If no form of armor is mentioned, the shapechanger is not proficient with armor. A shapechanger is proficient with shields if it is proficient with any type of armor.
 
-**Skulk Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Skulk|skulks]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^skulk
+**Skulk Subtype**: A humanoid subtype for [[rangoric-srd/monsters/Skulk|skulks]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^skulk
 
 **Sonic Attacks (Su)**: See [[rangoric-srd/monsters/abilities/Sonic Attacks|sonic attacks]]. ^sonic-attacks
 
@@ -1030,7 +1030,7 @@ A spellcasting creature that lacks hands or arms can provide any somatic compone
 
 A spellcasting creature is not actually a member of a class unless its entry says so, and it does not gain any class abilities. A creature with access to cleric spells must prepare them in the normal manner and receives domain spells if noted, but it does not receive domain granted powers unless it has at least one level in the cleric class.
 
-**Strix Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Strix|strix]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^strix
+**Strix Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Strix|strix]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^strix
 
 **Summon (Sp)**: See [[rangoric-srd/monsters/abilities/Summon|summon]]. ^summon
 
@@ -1064,7 +1064,7 @@ _Distraction (Ex)_: Any living creature vulnerable to a swarm’s damage that be
 
 **Telepathy (Su)**: See [[rangoric-srd/monsters/abilities/Telepathy|telepathy]]. ^telepathy
 
-**Tengu Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Tengu|tengus]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^tengu
+**Tengu Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Tengu|tengus]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^tengu
 
 **Trample (Ex)**: See [[rangoric-srd/monsters/abilities/Trample|trample]]. ^trample
 
@@ -1136,7 +1136,7 @@ _Traits_: An undead creature possesses the following traits (unless otherwise no
 
 - Undead do not breathe, eat, or sleep.
 
-**Vanara Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Vanara|vanaras]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^vanara
+**Vanara Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Vanara|vanaras]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^vanara
 
 **Vermin Type**: This type includes insects, arachnids, other arthropods, worms, and similar invertebrates. ^vermin
 
@@ -1162,7 +1162,7 @@ _Traits_: Vermin possess the following traits (unless otherwise noted in a creat
 
 - Vermin breathe, eat, and sleep.
 
-**Vishkanya Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Vishkanya|vishkanyas]]. It has no rules of its own; rules that name it, such as a racial hatred, use it. ^vishkanya
+**Vishkanya Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Vishkanya|vishkanyas]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^vishkanya
 
 **Vulnerability to Energy**: See [[rangoric-srd/monsters/abilities/Vulnerabilities|vulnerabilities]]. ^vulnerability-to-energy
 

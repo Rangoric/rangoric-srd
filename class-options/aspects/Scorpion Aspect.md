@@ -18,7 +18,7 @@ This bonus increases to +4 at 8th level and +6 at 15th level.
 
 **Major Form**: Your shape changes to that of a giant scorpion. While in this form, you gain [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] with a range of 60 feet, [[rangoric-srd/rules/Special Abilities and Conditions#Tremorsense|tremorsense]] with a range of 10 feet, two primary claw attacks (1d6) with the grab ability, and a secondary sting attack (1d6).
 
-At 8th level, the range of your tremorsense increases to 20 feet, and you gain a +4 racial bonus on Athletics checks to climb and on Perception checks.
+At 8th level, the range of your tremorsense increases to 20 feet, and you gain a +4 ancestry bonus on Athletics checks to climb and on Perception checks.
 
 At 15th level, when you make an attack of opportunity with your sting attack or maintain a grapple and deal damage with your sting attack, that attack also applies the following [[rangoric-srd/rules/Afflictions#Poison|poison]].
 

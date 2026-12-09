@@ -83,7 +83,7 @@ The epic worm that walks is a different creature: [[rangoric-srd/monsters/Worm T
 
 **AC**: The worm that walks loses any natural armor bonus the base creature may have had, but gains an insight bonus to its AC equal to its Wisdom bonus (minimum of +2).
 
-**Hit Dice**: Change the base creature's racial HD to d8s. All HD derived from class levels remain unchanged.
+**Hit Dice**: Change the base creature's ancestry HD to d8s. All HD derived from class levels remain unchanged.
 
 **Defensive Abilities**: A worm that walks retains all of the base creature's defensive abilities and special qualities. It also gains the following additional defensive abilities.
 
@@ -113,11 +113,11 @@ The epic worm that walks is a different creature: [[rangoric-srd/monsters/Worm T
 
 A worm that walks can only have one embraced target at a time, but it does not have to continue grappling in order to maintain the embrace. If the worm that walks moves more than 5 feet from the swarm or dismisses the swarm (a free action), the swarm dies. Any area attack that damages the swarm or any severe or stronger wind effect that affects the swarm's target kills it.
 
-**Tenacious (Ex)**: A worm that walks gains a +8 racial bonus on CMB checks made to grapple and a +4 racial bonus to its CMD. ^tenacious
+**Tenacious (Ex)**: A worm that walks gains a +8 ancestry bonus on CMB checks made to grapple and a +4 ancestry bonus to its CMD. ^tenacious
 
 **Abilities**: Dex +4, Con +4.
 
-**Skills**: Worms that walk gain a +8 racial bonus on Perception, Sense Motive, and Stealth checks.
+**Skills**: Worms that walk gain a +8 ancestry bonus on Perception, Sense Motive, and Stealth checks.
 
 **Feats**: Worms that walk gain [[rangoric-srd/feats/Diehard|Diehard]] as a bonus feat.
 

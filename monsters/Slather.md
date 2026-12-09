@@ -72,7 +72,7 @@ A slather is lazy. It finds a good spot to lurk, then it camouflages itself and 
 
 A Huge slather's gullet can hold 2 Large, 8 Medium or Small, 32 Tiny, 128 Diminutive, or 512 Fine or smaller opponents.
 
-**Camouflage (Sp)**: A slather can cloak itself in an illusory glamer that deceives all senses, making it appear to be a natural part of its surroundings. Typically this ability is used to make the snake's head appear to be an open stone archway. A character who studies or interacts with the illusion is attacked at +11 against its Will; on a miss, it disbelieves the illusion. The attack bonus is Charisma-based and includes a +8 racial bonus. This ability is equivalent to a 5th-level spell (caster level 8th, or equal to the slather's Hit Dice).
+**Camouflage (Sp)**: A slather can cloak itself in an illusory glamer that deceives all senses, making it appear to be a natural part of its surroundings. Typically this ability is used to make the snake's head appear to be an open stone archway. A character who studies or interacts with the illusion is attacked at +11 against its Will; on a miss, it disbelieves the illusion. The attack bonus is Charisma-based and includes a +8 ancestry bonus. This ability is equivalent to a 5th-level spell (caster level 8th, or equal to the slather's Hit Dice).
 
 ### Campaign
 

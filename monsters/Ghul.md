@@ -75,4 +75,4 @@ Ghuls speak Common, one elemental language (Aquan, Auran, Ignan, or Terran), one
 
 **[[rangoric-srd/monsters/abilities/Cursed Claws|Cursed Claws]] (Ex)**: A ghul's claws count as both cold iron and magic for the purpose of bypassing damage reduction.
 
-**[[rangoric-srd/monsters/abilities/Genie-kin|Genie-kin]] (Ex)**: For all race-related effects (such as a ranger's favored enemy), a ghul is considered a genie even though its type is undead.
+**[[rangoric-srd/monsters/abilities/Genie-kin|Genie-kin]] (Ex)**: For all ancestry-related effects (such as a ranger's favored enemy), a ghul is considered a genie even though its type is undead.

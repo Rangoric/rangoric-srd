@@ -77,7 +77,7 @@ The dank can survive out of the water, although it doesn't like to leave the wat
 
 **Blindsight (Ex)**: The tentacles of the dank discern temperature variations, motion, and vibration. It can "see" perfectly from any point on any of its arms, giving it a large field of vision extending 60 feet beyond its body. It can even see around corners if it extends its arms far enough.
 
-**Skills**: A dank has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Danks also have a +8 racial bonus on Athletics checks to climb (included in the stat block) and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened.
+**Skills**: A dank has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (included in the stat block, marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Danks also have a +8 ancestry bonus on Athletics checks to climb (included in the stat block) and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened.
 
 ### Campaign
 

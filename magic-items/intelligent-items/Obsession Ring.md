@@ -22,7 +22,7 @@ tags: [item, intelligent]
 
 These _[[rangoric-srd/magic-items/rings/Ring of Protection +3|rings of protection +3]]_ are extremely varied in form. They can be of any alignment and each has its own unique personality and proclivities. Each ring has a specific obsession. To determine a particular _obsession ring_'s obsession, roll on the [[rangoric-srd/magic-items/Intelligent and Cursed Items and Artifact#Special Purpose Items|Intelligent Item Purpose]] table. When the ring is in pursuit of its purpose, its Ego is 10 points higher than normal.
 
-Gnomes with the [[rangoric-srd/ancestries/Gnome|obsessive]] racial trait have a unique understanding of the ring's mentality and gain a +5 bonus on Will Defense against the _obsession ring_'s attempts to dominate the wearer.
+Gnomes with the [[rangoric-srd/ancestries/Gnome|obsessive]] ancestry trait have a unique understanding of the ring's mentality and gain a +5 bonus on Will Defense against the _obsession ring_'s attempts to dominate the wearer.
 
 When an _obsession ring_ is engaged in action directly related to its obsession, it grants its wearer the following powers, but can choose to withhold such powers if it does not believe their uses would further its obsession.
 

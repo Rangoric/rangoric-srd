@@ -14,7 +14,7 @@ pi-review: 2026-11-24
 
 Humans are the most adaptable and widespread of the common races, found in every land and climate. Most humans encountered are ordinary folk with a few levels of an NPC class; those with levels in a character class are the soldiers, priests, mages and rogues described below. A human's statistics come from its class levels.
 
-Human characters use the [[rangoric-srd/ancestries/Human|human]] race, which has their racial traits.
+Human characters use the [[rangoric-srd/ancestries/Human|human]] ancestry, which has their ancestry traits.
 
 ### NPCs
 
