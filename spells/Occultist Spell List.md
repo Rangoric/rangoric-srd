@@ -646,7 +646,7 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 
 | Spell Name                                                                  | Brief Description                                                           |
 | --------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:       | As dispel magic, but +20 on check.                                          |
+| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:       | As dispel magic, but ends more spells and can dispel an area.               |
 | [[rangoric-srd/spells/Spell Immunity, Communal\|Spell Immunity, Communal]]: | As spell immunity, but you may divide the duration among creatures touched. |
 | [[rangoric-srd/spells/Spell Resistance\|Spell Resistance]]:                 | Subject gains SR 12 + level.                                                |
 | [[rangoric-srd/spells/Stoneskin, Communal\|Stoneskin, Communal]] (M):       | As stoneskin, but you may divide the duration among creatures touched.      |

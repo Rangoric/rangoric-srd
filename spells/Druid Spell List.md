@@ -458,7 +458,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Bull’s Strength, Mass\|Bull’s Strength, Mass]]:     | As bull’s strength, affects one subject/level.                                                                    |
 | [[rangoric-srd/spells/Cat’s Grace, Mass\|Cat’s Grace, Mass]]:             | As cat’s grace, affects one subject/level.                                                                        |
 | [[rangoric-srd/spells/Cure Light Wounds, Mass\|Cure Light Wounds, Mass]]: | Cures 1d8 damage +1/level for many creatures.                                                                     |
-| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:     | As dispel magic, but +20 on check.                                                                                |
+| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:     | As dispel magic, but ends more spells and can dispel an area.                                                     |
 | [[rangoric-srd/spells/Dust Form\|Dust Form]] (M):                         | You become an incorporeal creature of dust for a short period of time.                                            |
 | [[rangoric-srd/spells/Eagle Aerie\|Eagle Aerie]]:                         | Summon 1 giant eagle/3 levels.                                                                                    |
 | [[rangoric-srd/spells/Epidemic\|Epidemic]]:                               | Infect a subject with a highly contagious disease.                                                                |

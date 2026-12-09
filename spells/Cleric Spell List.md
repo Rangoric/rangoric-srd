@@ -346,7 +346,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Dismissal\|Dismissal]]:                                               | Forces a creature to return to native plane.                                                                         |
 | [[rangoric-srd/spells/Divination\|Divination]] (M):                                         | Provides useful advice for specific proposed actions.                                                                |
 | [[rangoric-srd/spells/Divine Eminence\|Divine Eminence]]:                                   | Raise one of the subject’s ability scores to 24 +1/3 levels.                                                         |
-| [[rangoric-srd/spells/Divine Power\|Divine Power]]:                                         | You gain attack bonus, +6 to Str, and 1 hp/level.                                                                    |
+| [[rangoric-srd/spells/Divine Power\|Divine Power]]:                                         | You gain +1 per three levels on attacks, damage, and Str checks, 1 hp/level, and an extra attack.                    |
 | [[rangoric-srd/spells/Enchantment Foil\|Enchantment Foil]]:                                 | Trick opponents who try to cast enchantments on you.                                                                 |
 | [[rangoric-srd/spells/Expunge\|Expunge]]:                                                   | Damage from channeled energy is increased.                                                                           |
 | [[rangoric-srd/spells/False Future\|False Future]] (M):                                     | Cause divinations of the future to reveal the result you choose.                                                     |
@@ -493,7 +493,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Create Undead\|Create Undead]]:                                           | Create ghouls, ghasts, mummies, or mohrgs.                                              |
 | [[rangoric-srd/spells/Cure Moderate Wounds, Mass\|Cure Moderate Wounds, Mass]]:                 | Cures 2d8 damage +1/level for many creatures.                                           |
 | [[rangoric-srd/spells/Curse of the Outcast\|Curse of the Outcast]] (M):                         | Curse someone to rub people the wrong way.                                              |
-| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:                           | As dispel magic, but up to +20 on check.                                                |
+| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:                           | As dispel magic, but ends more spells and can dispel an area.                           |
 | [[rangoric-srd/spells/Dust Form\|Dust Form]] (M):                                               | You become an incorporeal creature of dust for a short period of time.                  |
 | [[rangoric-srd/spells/Dust Ward\|Dust Ward]] (M):                                               | Ward an item so it will be destroyed if others try to learn its purpose or use it.      |
 | [[rangoric-srd/spells/Eagle’s Splendor, Mass\|Eagle’s Splendor, Mass]]:                         | As eagle’s splendor, affects one subject/level.                                         |

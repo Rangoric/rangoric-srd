@@ -33,7 +33,7 @@ In place of the powers above, you can [[rangoric-srd/class-options/domains/Domai
 | 1st   | [[rangoric-srd/spells/Magic Weapon\|Magic Weapon]]         | Weapon gains +1 bonus.                                                                                 |
 | 2nd   | [[rangoric-srd/spells/Spiritual Weapon\|Spiritual Weapon]] | Magical weapon attacks on its own.                                                                     |
 | 3rd   | [[rangoric-srd/spells/Magic Vestment\|Magic Vestment]]     | Armor or shield gains +1 enhancement per four levels.                                                  |
-| 4th   | [[rangoric-srd/spells/Divine Power\|Divine Power]]         | You gain attack bonus, +6 to Str, and 1 hp/level.                                                      |
+| 4th   | [[rangoric-srd/spells/Divine Power\|Divine Power]]         | You gain +1 per three levels on attacks, damage, and Str checks, 1 hp/level, and an extra attack.      |
 | 5th   | [[rangoric-srd/spells/Flame Strike\|Flame Strike]]         | Smite foes with divine fire (1d6/level damage).                                                        |
 | 6th   | [[rangoric-srd/spells/Blade Barrier\|Blade Barrier]]       | Wall of blades deals 1d6/level damage.                                                                 |
 | 7th   | [[rangoric-srd/spells/Power Word Blind\|Power Word Blind]] | [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|Blinds]] creature with 200 hp or less. |
