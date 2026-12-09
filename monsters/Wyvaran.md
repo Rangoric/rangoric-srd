@@ -62,9 +62,9 @@ These creatures are the result of magical draconic experiments at crossbreeding 
 
 Many civilized races dismiss wyvarans as fast, dumb, selfish brutes. However, a creature who respects the wyvarans' rules about their property finds that they make steadfast and loyal allies. Adventuring wyvarans often view their companions as clutchmates, and are willing to take great risks to protect them.
 
-### Wyvaran Racial Traits
+### Wyvaran Ancestry Traits
 
-Wyvarans are defined by their class levels—they don't have racial Hit Dice. All wyvarans have the following racial traits.
+Wyvarans are defined by their class levels—they don't have ancestry Hit Dice. All wyvarans have the following ancestry traits.
 
 **+2 Dexterity, –2 Intelligence, +2 Wisdom**: Wyvarans have a reptilian grace and a strong will, but they tend to be a little dimwitted.
 

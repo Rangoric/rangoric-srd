@@ -19,7 +19,7 @@ Add [[rangoric-srd/skills/Acrobatics|Acrobatics]] to your list of class skills. 
 
 This power replaces the [[rangoric-srd/class-options/domains/Animal Domain#Granted Powers|speak with animals]] power of the [[rangoric-srd/class-options/domains/Animal Domain|Animal]] domain.
 
-**Eyes of the Hawk (Ex)**: You gain a racial bonus on Perception checks equal to 1/2 your cleric level (minimum +1). In addition, if you can act during a surprise round, you receive a +2 racial bonus on your Initiative check.
+**Eyes of the Hawk (Ex)**: You gain an ancestry bonus on Perception checks equal to 1/2 your cleric level (minimum +1). In addition, if you can act during a surprise round, you receive a +2 ancestry bonus on your Initiative check.
 
 ## Replacement Domain Spells
 

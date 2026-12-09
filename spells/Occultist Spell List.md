@@ -366,22 +366,22 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 
 **Abjuration** ^occ3-abjuration
 
-| Spell Name                                                                      | Brief Description                                                          |
-| ------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Cloak of Winds\|Cloak of Winds]]:                         | Creates a screen of wind around you.                                       |
-| [[rangoric-srd/spells/Dispel Magic\|Dispel Magic]]:                             | Cancels magical spells and effects.                                        |
-| [[rangoric-srd/spells/Erase Impressions\|Erase Impressions]]:                   | Erase psychic impressions from an object.                                  |
-| [[rangoric-srd/spells/Explosive Runes\|Explosive Runes]]:                       | Deals 6d6 damage when read.                                                |
-| [[rangoric-srd/spells/Magic Circle against Chaos\|Magic Circle against Chaos]]: | As protection from chaos, but 10-ft. radius and 10 min./level.             |
-| [[rangoric-srd/spells/Magic Circle against Evil\|Magic Circle against Evil]]:   | As protection from evil, but 10-ft. radius and 10 min./level.              |
-| [[rangoric-srd/spells/Magic Circle against Good\|Magic Circle against Good]]:   | As protection spells, but 10-ft. radius and 10 min./level.                 |
-| [[rangoric-srd/spells/Magic Circle against Law\|Magic Circle against Law]]:     | As protection spells, but 10-ft. radius and 10 min./level.                 |
-| [[rangoric-srd/spells/Nondetection\|Nondetection]] (M):                         | Hides subject from divination, scrying.                                    |
-| [[rangoric-srd/spells/Protection from Energy\|Protection from Energy]]:         | Absorb 12 points/level of damage from one kind of energy.                  |
-| [[rangoric-srd/spells/Resist Energy, Communal\|Resist Energy, Communal]]:       | As resist energy, but you may divide the duration among creatures touched. |
-| [[rangoric-srd/spells/Selective Alarm\|Selective Alarm]] (F):                   | As alarm, but only against selected creatures.                             |
-| [[rangoric-srd/spells/Thaumaturgic Circle\|Thaumaturgic Circle]] (M):           | As magic circle, but affecting a non-alignment subtype or outsider race.   |
-| [[rangoric-srd/spells/Vigilant Rest\|Vigilant Rest]] (M):                       | Cause a sleeping creature to retain some perception of its surroundings    |
+| Spell Name                                                                      | Brief Description                                                            |
+| ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Cloak of Winds\|Cloak of Winds]]:                         | Creates a screen of wind around you.                                         |
+| [[rangoric-srd/spells/Dispel Magic\|Dispel Magic]]:                             | Cancels magical spells and effects.                                          |
+| [[rangoric-srd/spells/Erase Impressions\|Erase Impressions]]:                   | Erase psychic impressions from an object.                                    |
+| [[rangoric-srd/spells/Explosive Runes\|Explosive Runes]]:                       | Deals 6d6 damage when read.                                                  |
+| [[rangoric-srd/spells/Magic Circle against Chaos\|Magic Circle against Chaos]]: | As protection from chaos, but 10-ft. radius and 10 min./level.               |
+| [[rangoric-srd/spells/Magic Circle against Evil\|Magic Circle against Evil]]:   | As protection from evil, but 10-ft. radius and 10 min./level.                |
+| [[rangoric-srd/spells/Magic Circle against Good\|Magic Circle against Good]]:   | As protection spells, but 10-ft. radius and 10 min./level.                   |
+| [[rangoric-srd/spells/Magic Circle against Law\|Magic Circle against Law]]:     | As protection spells, but 10-ft. radius and 10 min./level.                   |
+| [[rangoric-srd/spells/Nondetection\|Nondetection]] (M):                         | Hides subject from divination, scrying.                                      |
+| [[rangoric-srd/spells/Protection from Energy\|Protection from Energy]]:         | Absorb 12 points/level of damage from one kind of energy.                    |
+| [[rangoric-srd/spells/Resist Energy, Communal\|Resist Energy, Communal]]:       | As resist energy, but you may divide the duration among creatures touched.   |
+| [[rangoric-srd/spells/Selective Alarm\|Selective Alarm]] (F):                   | As alarm, but only against selected creatures.                               |
+| [[rangoric-srd/spells/Thaumaturgic Circle\|Thaumaturgic Circle]] (M):           | As magic circle, but affecting a non-alignment subtype or outsider ancestry. |
+| [[rangoric-srd/spells/Vigilant Rest\|Vigilant Rest]] (M):                       | Cause a sleeping creature to retain some perception of its surroundings      |
 
 **Conjuration** ^occ3-conjuration
 

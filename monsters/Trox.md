@@ -60,7 +60,7 @@ pi-review: 2026-11-22
 
 Trox were once members of a much smaller and more docile race of subterranean burrowers, but were long ago enslaved by the duergar and bred into useful brutes. Eventually, several clans of trox were able to escape their slavers and reach the surface world, though they found the creatures above were just as eager to enslave them. Most trox still live a life of servitude. A free trox tends to be loyal to its true friends and inquisitive, though it can harbor deep grudges and resentments.
 
-Trox are defined by their class levels—they do not possess racial Hit Dice. Despite having no racial Hit Dice, trox are powerful creatures and their CR is 2 higher than a human of the same level. All trox have the following racial traits.
+Trox are defined by their class levels—they do not possess ancestry Hit Dice. Despite having no ancestry Hit Dice, trox are powerful creatures and their CR is 2 higher than a human of the same level. All trox have the following ancestry traits.
 
 **+6 Strength, –2 Intelligence, –2 Wisdom, –2 Charisma**: Trox are very strong, but they can be dim, unreceptive, and inhospitable.
 
@@ -82,6 +82,6 @@ Trox are defined by their class levels—they do not possess racial Hit Dice. De
 
 **Base Statistics**: When not raging, the trox's statistics are **AC** 12, touch 10, flat-footed 11; **hp** 15; **Fort** +4; **Will** +0; **Melee** warhammer +5 (2d6+5/×3); **Str** 21; **Con** 14; **CMB** +7; **CMD** 18; **Skills** Climb +9.
 
-**[[rangoric-srd/monsters/abilities/Frenzy|Frenzy]] (Ex)**: Once per day when a trox takes damage, it flies into a frenzy for 1 minute, gaining a +2 racial bonus to Constitution and Strength, but a -2 penalty to AC.
+**[[rangoric-srd/monsters/abilities/Frenzy|Frenzy]] (Ex)**: Once per day when a trox takes damage, it flies into a frenzy for 1 minute, gaining a +2 ancestry bonus to Constitution and Strength, but a -2 penalty to AC.
 
 **[[rangoric-srd/monsters/abilities/Grabbing Appendages|Grabbing Appendages]] (Ex)**: A trox's smaller arms are useful for little more than aiding grappling. Trox gain Improved Grapple as a bonus feat, and can maintain a grapple and still make attacks with their main arms.

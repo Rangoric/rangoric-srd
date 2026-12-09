@@ -17,7 +17,7 @@ pi-review: 2026-11-24
 
 # Skulking Slayer
 
-_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Half-Orc|half-orcs]]._
+_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Half-Orc|half-orcs]]._
 
 Pushed into a life of crime by the society around them, half-orcs gravitate toward criminal activities that suit them best. Half-orc rogues leave subtle tactics and finesse to halflings and elves, and rely on brute strength and thuggery when they go about making mischief. Skulking slayers have turned the use of raw strength and surprise into an art form. A skulking slayer has the following class features.
 
@@ -27,7 +27,7 @@ Pushed into a life of crime by the society around them, half-orcs gravitate towa
 
 **Skill Ranks per Level**: 6 + Int modifier.
 
-**Pass for Human (Ex)**: At 1st level, when trying to conceal her half-orc heritage, a skulking slayer gains a bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks equal to half her level. When using disguise to appear as a specific individual, skulking slayers ignore the normal –2 penalty to appear as another race.
+**Pass for Human (Ex)**: At 1st level, when trying to conceal her half-orc heritage, a skulking slayer gains a bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks equal to half her level. When using disguise to appear as a specific individual, skulking slayers ignore the normal –2 penalty to appear as another ancestry.
 
 **Underhanded Maneuvers (Ex)**: At 1st level, when she could normally make a [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]], a slayer may instead make a [[rangoric-srd/combat/Combat Maneuvers#Dirty Trick|dirty trick]] or [[rangoric-srd/combat/Combat Maneuvers#Steal|steal]] combat maneuver with a bonus on her roll. This bonus is equal to her number of sneak attack dice for a dirty trick combat maneuver, or 1-1/2 × her number of sneak attack dice for a steal combat maneuver. This ability replaces [[rangoric-srd/classes/Rogue#^rogue-trapfinding|trapfinding]].
 

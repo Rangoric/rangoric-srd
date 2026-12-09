@@ -16,7 +16,7 @@ A [[rangoric-srd/skills/Emulation|Emulation]] action: make a [[rangoric-srd/skil
 
 Use this skill to activate psionic devices, including power stones (chunks of crystal that store specific powers) and  dorjes (slender crystal wands charged with several uses of the same power), that otherwise you could not activate.
 
-Check: You can use this skill to address a power stone (to learn what powers are encoded on it) or to activate a psionic item. This skill lets you use a psionic item as if you had the manifesting ability or class features of another class, as if you were a different race, or as if you were a different alignment.
+Check: You can use this skill to address a power stone (to learn what powers are encoded on it) or to activate a psionic item. This skill lets you use a psionic item as if you had the manifesting ability or class features of another class, as if you were a different ancestry, or as if you were a different alignment.
 
 You make Emulation checks each time you activate a device such as a dorje. If you are using the check to emulate an alignment or some other quality in an ongoing manner, you need to make the relevant emulation checks once per hour.
 
@@ -29,7 +29,7 @@ You must consciously choose what to emulate. That is, you must know what you are
 | See text              | Emulate an ability score |
 | 30                    | Emulate an alignment     |
 | 20                    | Emulate a class feature  |
-| 25                    | Emulate a race           |
+| 25                    | Emulate an ancestry      |
 | 20                    | Use a dorje              |
 | 20 + manifester level | Use a power stone        |
 
@@ -45,7 +45,7 @@ Emulate an Alignment: Some psionic items have positive or negative effects based
 Emulate a Class Feature: Sometimes you need to use a class feature to activate a psionic item. Your effective level in the emulated class equals your check result minus 20. This skill does not let you use the class feature of another class. It just lets you activate items as if you had the class feature.  
 If the class whose feature you are emulating has an alignment requirement, you must meet it, either honestly or by emulating an appropriate alignment as a separate check (see above).
 
-Emulate a Race: Some psionic items work only for certain races, or work better for those of certain races. You can use such an item as if you were a race of your choice. You can emulate only one race at a time.
+Emulate an Ancestry: Some psionic items work only for certain ancestries, or work better for those of certain ancestries. You can use such an item as if you were an ancestry of your choice. You can emulate only one ancestry at a time.
 
 Use a Dorje: Normally, to use a dorje, you must have the dorje’s power on your class power list. This use of the skill allows you to use a dorje as if you had a particular power on your class power list. This use of the skill applies to other power trigger psionic items, if applicable.
 

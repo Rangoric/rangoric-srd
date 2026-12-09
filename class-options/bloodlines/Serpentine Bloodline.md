@@ -10,7 +10,7 @@ pi-review: 2026-11-02
 
 # Serpentine Bloodline
 
-Your bloodline carries the lingering stain of ancient serpent races that ruled when the world was young; your forebears were likely favored slaves anointed by their reptilian masters and gifted with their cold cunning and subtle manipulation. While deception and a mesmeric charm are your birthright, you may struggle for truth in spite of your heritage.
+Your bloodline carries the lingering stain of ancient serpent ancestries that ruled when the world was young; your forebears were likely favored slaves anointed by their reptilian masters and gifted with their cold cunning and subtle manipulation. While deception and a mesmeric charm are your birthright, you may struggle for truth in spite of your heritage.
 
 **Class Skill**: [[rangoric-srd/skills/Persuasion|Persuasion]].
 
@@ -30,7 +30,7 @@ The treacherous and yet hypnotic serpent's blood that flows through you taints y
 
 **Serpentfriend (Ex)**: At 3rd level, you can use _[[rangoric-srd/spells/Speak with Animals|speak with animals]]_ at will with reptilian animals (including various forms of dinosaurs, lizards, and other cold-blooded creatures), and you gain a viper familiar using your sorcerer level –2 as your effective wizard level.
 
-**Snakeskin (Ex)**: At 9th level, you gain a +1 bonus to natural armor, a +2 racial bonus on defenses against poison, and a +2 bonus on Escape Artist checks. At 13th level and 17th level, these bonuses increase by +1.
+**Snakeskin (Ex)**: At 9th level, you gain a +1 bonus to natural armor, a +2 ancestry bonus on defenses against poison, and a +2 bonus on Escape Artist checks. At 13th level and 17th level, these bonuses increase by +1.
 
 **Den of Vipers (Sp)**: At 15th level, you may summon a host of writhing serpents. This power acts as _[[rangoric-srd/spells/Creeping Doom|creeping doom]]_, but the swarms' poison inflicts Con damage and any creature other than you sharing a space with a swarm is entangled.
 

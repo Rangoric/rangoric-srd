@@ -22,7 +22,7 @@ pi-review: 2026-11-24
 
 # Feral Child
 
-_A [[rangoric-srd/classes/Druid#^druid-archetypes|druid]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Human|humans]]._
+_A [[rangoric-srd/classes/Druid#^druid-archetypes|druid]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Human|humans]]._
 
 Some youths, abandoned in the wilderness and then raised by animals, are so connected with their adoptive home and family that they become feral. Suspicious of civilized society, these foundlings often choose allegiance to the wild over their human forebears. A feral child has the following class features.
 

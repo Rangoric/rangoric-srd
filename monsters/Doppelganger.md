@@ -79,13 +79,13 @@ When in its natural form, a doppelganger strikes with its powerful fists. In the
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 18th): At will—_[[rangoric-srd/spells/Detect Thoughts|detect thoughts]]_ (+3 vs Will).
 
-**Mimicry (Ex)**: A doppelganger is proficient in all weapons, armor, and shields. In addition, a doppelganger can use any spell trigger or spell completion item as if the spells were on its spell list. Its caster level is equal to its racial Hit Dice.
+**Mimicry (Ex)**: A doppelganger is proficient in all weapons, armor, and shields. In addition, a doppelganger can use any spell trigger or spell completion item as if the spells were on its spell list. Its caster level is equal to its ancestry Hit Dice.
 
 **Perfect Copy (Su)**: When a doppelganger uses change shape, it can assume the appearance of specific individuals.
 
 ### Doppelgangers as Characters
 
-Doppelganger characters possess the following racial traits.
+Doppelganger characters possess the following ancestry traits.
 
 - \+2 Strength, +2, Dexterity, +2 Constitution, +2 Intelligence, +4 Wisdom, +2 Charisma.
 
@@ -95,15 +95,15 @@ Doppelganger characters possess the following racial traits.
 
 - Darkvision: Doppelgangers can see in the dark up to 60 feet.
 
-- Racial Hit Dice: A doppelganger begins with four levels of monstrous humanoid, which provide 4d10 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
+- Ancestry Hit Dice: A doppelganger begins with four levels of monstrous humanoid, which provide 4d10 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
 
-- Racial Skills: A doppelganger’s monstrous humanoid levels give it skill points equal to 4 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Imitation|Imitation]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Persuasion|Persuasion]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]].
+- Ancestry Skills: A doppelganger’s monstrous humanoid levels give it skill points equal to 4 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Imitation|Imitation]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Persuasion|Persuasion]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]].
 
-- Racial Feats: A doppelganger’s monstrous humanoid levels give it two feats.
+- Ancestry Feats: A doppelganger’s monstrous humanoid levels give it two feats.
 
 - \+4 natural armor bonus.
 
-- \+4 racial bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Imitation|Imitation]] checks. When using its change shape ability, a doppelganger gets an additional +10 circumstance bonus on Imitation checks. If it can read an opponent’s mind, it gets a further +4 circumstance bonus on Deception and Imitation checks.
+- \+4 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Imitation|Imitation]] checks. When using its change shape ability, a doppelganger gets an additional +10 circumstance bonus on Imitation checks. If it can read an opponent’s mind, it gets a further +4 circumstance bonus on Deception and Imitation checks.
 
 - Special Attacks (see above): [[rangoric-srd/spells/Detect Thoughts|Detect thoughts]].
 

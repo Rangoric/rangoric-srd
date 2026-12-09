@@ -17,7 +17,7 @@ pi-review: 2026-11-17
 
 # Cruoromancer
 
-_A [[rangoric-srd/classes/Wizard#^wizard-archetypes|wizard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Dhampir|dhampirs]]._
+_A [[rangoric-srd/classes/Wizard#^wizard-archetypes|wizard]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Dhampir|dhampirs]]._
 
 To those who know how to manipulate it, the blood of a dhampir can be a powerful component to magic. A cruoromancer infuses his necromantic magic with the power of his unique mixture of living blood and undead ichor. As his power increases in this strange arcane art, a cruoromancer finds potent ways to infuse his unique blood with necromancy spells. A cruoromancer has the following class features.
 

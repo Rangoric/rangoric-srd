@@ -82,7 +82,7 @@ Because nosferatu can't create spawn, any nosferatu in existence are very old—
 
 **Armor Class**: Natural armor improves by 8.
 
-**Hit Dice**: Change all racial Hit Dice to d8s. Class Hit Dice are unaffected. As an undead, a nosferatu uses its Charisma modifier to determine its bonus hit points (instead of Constitution).
+**Hit Dice**: Change all ancestry Hit Dice to d8s. Class Hit Dice are unaffected. As an undead, a nosferatu uses its Charisma modifier to determine its bonus hit points (instead of Constitution).
 
 **Defensive Abilities**: A nosferatu gains channel resistance +4 and DR 5/wood and piercing (this includes all wood-shafted weapons such as arrows, crossbow bolts, spears, and javelins, even if the weapon's actual head is made of another material). It also gains resistance 10 to cold, electricity, and sonic.
 
@@ -116,6 +116,6 @@ Reducing a nosferatu's hit points to 0 incapacitates it but doesn't always destr
 
 **Ability Scores**: Str +2, Dex +4, Int +2, Wis +6, Cha +4. As an undead creature, a nosferatu has no Constitution score.
 
-**Skills**: A nosferatu gains a +8 racial bonus on Perception, Sense Motive, and Stealth checks.
+**Skills**: A nosferatu gains a +8 ancestry bonus on Perception, Sense Motive, and Stealth checks.
 
 **Feats**: A nosferatu gains Skill Focus (Perception), Improved Initiative, Lightning Reflexes, and Skill Focus (in two different skills) as bonus feats.

@@ -64,7 +64,7 @@ The ghost above is a human ghost with 7 levels of [[rangoric-srd/classes/Aristoc
 
 When a soul is not allowed to rest due to some great injustice, either real or perceived, it sometimes comes back as a ghost. Such beings are in eternal anguish, lacking in substance and unable to set things right. Although ghosts can be any alignment, the majority cling to the living world out of a powerful sense of rage and hatred, and as a result are chaotic evil—even the ghost of a good or lawful creature can become hateful and cruel in its afterlife.
 
-More than most monsters, a ghost benefits from a strong and detailed backstory. Why did this character become a ghost? What are the legends surrounding the ghost? An encounter with a ghost should never happen completely out of the blue—there are plenty of other incorporeal undead like wraiths and spectres to fill that role. A proper encounter with a ghost should be a climactic scene after a lengthy period of tension building with lesser minions or manifestations of the undead spirit. The sample ghost above is that of a human princess who was murdered by an unfaithful lover—after she confronted him, he murdered her by wrapping her in chains and throwing her into the castle well, where she drowned. The ghost's abilities were selected to fit this backstory, and it shows how potent a villain you can create with a simple NPC class. Applying the template to creatures with class levels or creatures with significant racial abilities can create even more powerful ghosts.
+More than most monsters, a ghost benefits from a strong and detailed backstory. Why did this character become a ghost? What are the legends surrounding the ghost? An encounter with a ghost should never happen completely out of the blue—there are plenty of other incorporeal undead like wraiths and spectres to fill that role. A proper encounter with a ghost should be a climactic scene after a lengthy period of tension building with lesser minions or manifestations of the undead spirit. The sample ghost above is that of a human princess who was murdered by an unfaithful lover—after she confronted him, he murdered her by wrapping her in chains and throwing her into the castle well, where she drowned. The ghost's abilities were selected to fit this backstory, and it shows how potent a villain you can create with a simple NPC class. Applying the template to creatures with class levels or creatures with significant ancestry abilities can create even more powerful ghosts.
 
 When a ghost is created, it retains incorporeal “copies” of any items that it particularly valued in life (provided the originals are not in another creature's possession). The equipment works normally for the ghost but passes harmlessly through material objects or creatures. A weapon of +1 or better magical enhancement, however, can harm material creatures, but any such attack deals only half as much damage (50%) unless it is a _ghost touch weapon_. A ghost can use shields or armor only if they have the _ghost touch_ quality.
 
@@ -80,7 +80,7 @@ The original items remain behind, just as the ghost's physical remains do. If an
 
 **Armor Class**: A ghost gains a deflection bonus equal to its Charisma modifier. It loses the base creature's natural armor bonus, as well as all armor and shield bonuses not from force effects or _ghost touch_ items.
 
-**Hit Dice**: Change all of the creature's racial Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. Ghosts use their Charisma modifiers to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Change all of the creature's ancestry Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged. Ghosts use their Charisma modifiers to determine bonus hit points (instead of Constitution).
 
 **Defensive Abilities (Su)**: A ghost retains all of the defensive abilities of the base creature save those that rely on a corporeal form to function. Ghosts gain channel resistance +4, darkvision 60 ft., the incorporeal ability, and all of the immunities granted by its undead traits. Ghosts also gain the rejuvenation ability.
 
@@ -106,6 +106,6 @@ The original items remain behind, just as the ghost's physical remains do. If an
 
 **Abilities**: Cha +4; as an incorporeal undead creature, a ghost has no Strength or Constitution score.
 
-**Skills**: Ghosts have a +8 racial bonus on Perception and Stealth skill checks. A ghost always treats Athletics, Imitation, Acrobatics, Intimidation, Arcana, Theology, Perception, Sense Motive, Mysticism, and Stealth as class skills. Otherwise, skills are the same as the base creature.
+**Skills**: Ghosts have a +8 ancestry bonus on Perception and Stealth skill checks. A ghost always treats Athletics, Imitation, Acrobatics, Intimidation, Arcana, Theology, Perception, Sense Motive, Mysticism, and Stealth as class skills. Otherwise, skills are the same as the base creature.
 
 Ghosts speak Common.

@@ -13,7 +13,7 @@ The effects of having a supernatural being in one’s heritage last for many gen
 
 The two planetouched varieties described here are the most common. Aasimars are humans with some trace of celestial blood in their veins, and tieflings have some fiendishness in their family tree.
 
-The ifrit, oread, sylph and undine (touched by elemental fire, earth, air and water) and the fetchling (touched by the Plane of Shadows) are each described here as a 1st-level build whose race note holds the racial traits.
+The ifrit, oread, sylph and undine (touched by elemental fire, earth, air and water) and the fetchling (touched by the Plane of Shadows) are each described here as a 1st-level build whose ancestry note holds the ancestry traits.
 
 - [[rangoric-srd/monsters/planetouched/Aasimar|Aasimar]]
 - [[rangoric-srd/monsters/planetouched/Fetchling, 1st-Level Rogue|Fetchling, 1st-Level Rogue]]

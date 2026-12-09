@@ -17,7 +17,7 @@ A half-dragon uses all the base creature’s statistics and special abilities ex
 
 **Size and Type**: The creature’s type changes to [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dragon|dragon]]. Size is unchanged. Do not recalculate base attack bonus or defenses.
 
-**Hit Dice**: Increase base creature’s racial HD by one die size, to a maximum of d12. Do not increase class HD.
+**Hit Dice**: Increase base creature’s ancestry HD by one die size, to a maximum of d12. Do not increase class HD.
 
 **Speed**: A half-dragon that is Large or larger has wings and can fly at twice its base land speed (maximum 120 ft.) with average maneuverability. A half-dragon that is Medium or smaller does not have wings.
 
@@ -41,7 +41,7 @@ A half-dragon uses all the base creature’s statistics and special abilities ex
 | Gargantuan | 3d6         | 2d6         |
 | Colossal   | 4d6         | 3d6         |
 
-**Special Attacks**: A half-dragon retains all the special attacks of the base creature and gains a [[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]] based on the dragon variety (see the table below), usable once per day. A half-dragon’s breath weapon deals 6d8 points of damage. It attacks Reflex (attack bonus 1/2 the half-dragon’s racial HD + the half-dragon’s Con modifier), and a miss reduces damage by half.
+**Special Attacks**: A half-dragon retains all the special attacks of the base creature and gains a [[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]] based on the dragon variety (see the table below), usable once per day. A half-dragon’s breath weapon deals 6d8 points of damage. It attacks Reflex (attack bonus 1/2 the half-dragon’s ancestry HD + the half-dragon’s Con modifier), and a miss reduces damage by half.
 
 | Dragon Variety | Breath Weapon                        |
 | -------------- | ------------------------------------ |
@@ -68,7 +68,7 @@ A half-dragon uses all the base creature’s statistics and special abilities ex
 
 **Abilities**: Increase from the base creature as follows: Str +8, Con +2, Int +2, Cha +2.
 
-**Skills**: A half-dragon gains skill points as a dragon and has skill points equal to (6 + Int modifier) x Hit Dice. Do not include Hit Dice from class levels in this calculation - the half-dragon gains dragon skill points only for its racial Hit Dice, and gains the normal amount of skill points for its class levels. Treat skills from the base creature’s list as class skills, and other skills as cross-class.
+**Skills**: A half-dragon gains skill points as a dragon and has skill points equal to (6 + Int modifier) x Hit Dice. Do not include Hit Dice from class levels in this calculation - the half-dragon gains dragon skill points only for its ancestry Hit Dice, and gains the normal amount of skill points for its class levels. Treat skills from the base creature’s list as class skills, and other skills as cross-class.
 
 **Environment**: Same as either the base creature or the dragon variety.
 

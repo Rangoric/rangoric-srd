@@ -77,8 +77,8 @@ In wolf form, a werewolf can trip just as a normal wolf does. A werewolf in hybr
 
 **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
 
-**Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+**Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 ancestry bonus on Charisma-based checks against wolves and dire wolves.
 
-**Skills**: \*A werewolf in hybrid or wolf form gains a +4 racial bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks when tracking by scent.
+**Skills**: \*A werewolf in hybrid or wolf form gains a +4 ancestry bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks when tracking by scent.
 
 The werewolf presented here is based on a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.

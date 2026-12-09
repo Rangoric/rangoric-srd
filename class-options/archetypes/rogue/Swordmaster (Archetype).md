@@ -14,7 +14,7 @@ pi-review: 2026-11-24
 
 # Swordmaster
 
-_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Tengu|tengus]]._
+_A [[rangoric-srd/classes/Rogue#^rogue-archetypes|rogue]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Tengu|tengus]]._
 
 A swordmaster meditates to strengthen her spiritual connection to her blade. She strives to perfect her skills by mastering six deadly trances. A swordmaster has the following class features.
 

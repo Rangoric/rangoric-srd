@@ -75,7 +75,7 @@ Use activation doesn’t mean that if you use an item, you automatically know wh
 
 When an article of magic clothing or jewelry is discovered, most of the time size shouldn’t be an issue. Many magic garments are made to be easily adjustable, or they adjust themselves magically to the wearer. Size should not keep characters of various kinds from using magic items.
 
-There may be rare exceptions, especially with racial specific items.
+There may be rare exceptions, especially with ancestry specific items.
 
 **Armor and Weapon Sizes**: Armor and weapons that are found at random have a 30% chance of being Small (01–30), a 60% chance of being Medium (31–90), and a 10% chance of being any other size (91–100).
 
@@ -189,7 +189,7 @@ Items with full descriptions have their powers detailed, and each of the followi
 
 For potions, scrolls, and wands, the creator can set the caster level of an item at any number high enough to cast the stored spell and not higher than her own caster level. For other magic items, the caster level is determined by the creator. The minimum caster level is that which is needed to meet the prerequisites given.
 
-**Prerequisites**: Certain requirements must be met in order for a character to create a magic item. These include feats, spells, and miscellaneous requirements such as level, alignment, and race or kind. The prerequisites for creation of an item are given immediately following the item’s caster level.
+**Prerequisites**: Certain requirements must be met in order for a character to create a magic item. These include feats, spells, and miscellaneous requirements such as level, alignment, and ancestry or kind. The prerequisites for creation of an item are given immediately following the item’s caster level.
 
 A spell prerequisite may be provided by a character who has prepared the spell (or who knows the spell, in the case of a sorcerer or bard), or through the use of a spell completion or spell trigger magic item or a spell-like ability that produces the desired spell effect. For each day that passes in the creation process, the creator must expend one spell completion item or one charge from a spell trigger item if either of those objects is used to supply a prerequisite.
 

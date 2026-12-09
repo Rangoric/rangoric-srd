@@ -76,4 +76,4 @@ Imps are craven, but not so timid as to pass up an opportunity for a surprise at
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 6th): Constant—_[[rangoric-srd/spells/Detect Good|detect good]], [[rangoric-srd/spells/Detect Magic|detect magic]]_; At will—_[[rangoric-srd/spells/Invisibility|invisibility]]_ (self only); 1/day—_[[rangoric-srd/spells/Augury|augury]]_, _[[rangoric-srd/spells/Suggestion|suggestion]]_ (+5 vs Will); 1/week—_[[rangoric-srd/spells/Commune|commune]]_ (6 questions, CL 12th).
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Imp Venom|Imp Venom]]: Sting—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex; _cure_ 1 miss. The attack bonus is Constitution-based, and includes a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Imp Venom|Imp Venom]]: Sting—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex; _cure_ 1 miss. The attack bonus is Constitution-based, and includes a +2 ancestry bonus.

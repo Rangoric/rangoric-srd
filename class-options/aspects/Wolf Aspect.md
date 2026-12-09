@@ -18,7 +18,7 @@ The range of this scent or the increase to your scent increases to 20 feet at 8t
 
 **Major Form**: Your shape changes to that of a dire wolf. While in this form, you gain a base speed of 50 feet, [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]], scent (30 feet), a bite attack (1d8 damage), and you can make a [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] attempt with your bite attack.
 
-At 8th level, the range of your scent ability increases to 40 feet and you gain a +4 racial bonus on Fieldcraft checks when tracking with scent.
+At 8th level, the range of your scent ability increases to 40 feet and you gain a +4 ancestry bonus on Fieldcraft checks when tracking with scent.
 
 At 15th level, you gain [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]] (bite).
 

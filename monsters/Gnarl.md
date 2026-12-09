@@ -68,7 +68,7 @@ A gnarl's first attack is to strike with both claws as it grabs an opponent and 
 
 **Improved Grab (Ex)**: To use this ability, a gnarl must hit a smaller opponent with a claw attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold, the gnarl typically lifts victims into the air.
 
-**Skills**: \*Gnarls have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. \*They have a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks while in mountainous or hilly terrain.
+**Skills**: \*Gnarls have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened. \*They have a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks while in mountainous or hilly terrain.
 
 ### Gnarl Society
 

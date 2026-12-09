@@ -43,7 +43,7 @@ Every hydra has [[rangoric-srd/monsters/abilities/Hydra Traits|hydra traits]] an
 
 **[[rangoric-srd/monsters/abilities/Fast Healing|Fast Healing]] (Ex)**: A hydra’s fast healing ability is equal to its current number of heads (minimum fast healing 5). This fast healing applies only to damage inflicted on the hydra’s body.
 
-**Skills**: Hydras have a +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks, thanks to their multiple heads.
+**Skills**: Hydras have a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks, thanks to their multiple heads.
 
 Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|swim speed]], a hydra is better at swimming.
 

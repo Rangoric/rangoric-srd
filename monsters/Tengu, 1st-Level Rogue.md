@@ -63,12 +63,12 @@ Tengus are a race of avian humanoids that resemble crows or ravens, and often be
 
 Like the crows they share physical traits with, tengus are naturally covetous, especially of shiny or colorful items, and prone to bouts of good-natured kleptomania if they don't carefully keep themselves in check. Vain and prideful creatures, they are easily persuaded with flattery.
 
-A tengu, 1st-level rogue is a tengu with one level of [[rangoric-srd/classes/Rogue|rogue]]. Tengu characters use the [[rangoric-srd/ancestries/Tengu|tengu]] race, which has their racial traits.
+A tengu, 1st-level rogue is a tengu with one level of [[rangoric-srd/classes/Rogue|rogue]]. Tengu characters use the [[rangoric-srd/ancestries/Tengu|tengu]] ancestry, which has their ancestry traits.
 
 Tengus speak Common and Tengu.
 
 ### Combat
 
-**Gifted Linguist (Ex)**: Tengus gain a +4 racial bonus on Linguistics checks, and learn 2 languages each time they gain a rank in Linguistics rather than 1 language.
+**Gifted Linguist (Ex)**: Tengus gain a +4 ancestry bonus on Linguistics checks, and learn 2 languages each time they gain a rank in Linguistics rather than 1 language.
 
 **Swordtrained (Ex)**: Tengus are trained from birth in swordplay, and as a result are automatically proficient with sword-like weapons (including bastard swords, daggers, elven curve blades, falchions, greatswords, kukris, longswords, punching daggers, rapiers, scimitars, short swords, and two-bladed swords).

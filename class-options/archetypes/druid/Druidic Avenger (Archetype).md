@@ -25,7 +25,7 @@ A druid with this archetype has the following class features.
 
 **Animal Companion**: An avenger does not gain the service of an [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]]: her [[rangoric-srd/classes/Druid#^druid-nature-bond|nature bond]] must be a domain.
 
-**Fast Movement (Ex)**: A druidic avenger's base land speed is faster than the norm for her race by 10 feet. This ability is identical to the [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|barbarian]] ability of the same name.
+**Fast Movement (Ex)**: A druidic avenger's base land speed is faster than the norm for her ancestry by 10 feet. This ability is identical to the [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|barbarian]] ability of the same name.
 
 **Rage (Ex)**: An avenger can enter a furious rage, identical to that of a [[rangoric-srd/classes/Barbarian#^barbarian-rage|barbarian]]. An avenger can rage for a number of rounds per day equal to 4 + her Constitution modifier at 1st level, and 1 additional round per day for each druid level after 1st.
 

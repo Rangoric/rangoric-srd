@@ -71,7 +71,7 @@ If pursued or harassed, a phasm transforms into the most fearsome creature it kn
 
 **Amorphous (Ex)**: A phasm in its natural form has immunity to [[rangoric-srd/rules/Afflictions#Poison|poison]], sleep, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]], polymorph, and [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunning]] effects. It is not subject to critical hits and, having no clear front or back, cannot be flanked.
 
-**Resilient (Ex)**: A phasm has a +4 racial bonus to Fortitude and Reflex Defense (included in the statistics block).
+**Resilient (Ex)**: A phasm has a +4 ancestry bonus to Fortitude and Reflex Defense (included in the statistics block).
 
 **Alternate Form (Su)**: A phasm can assume any form of Large size or smaller as a standard action. This ability functions as a _[[rangoric-srd/spells/Polymorph, Greater|greater polymorph]]_ spell cast on itself (caster level 15th). A phasm can remain in its alternate form until it chooses to assume a new one or return to its natural form.
 

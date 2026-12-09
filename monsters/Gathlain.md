@@ -62,7 +62,7 @@ According to some fey ballads, gathlains were one of the first peoples awakened 
 
 Mischievous and capricious, these creatures have discordant temperaments. They act purely to entertain themselves and sate their immense curiosity about the world around them. That very curiosity has caused many to migrate to the Material Plane and adventure there. These gathlains seek out and attempt to mingle with gnomes. However, gnomes often find gathlains too undisciplined, random, and foolish for their tastes.
 
-Gathlains are defined by their class levels—they don't have racial Hit Dice. All gathlains have the following racial traits.
+Gathlains are defined by their class levels—they don't have ancestry Hit Dice. All gathlains have the following ancestry traits.
 
 **+2 Dexterity, –2 Constitution, +2 Charisma**: Gathlains are quick, with dynamic and engaging personalities, but are rather fragile.
 

@@ -70,7 +70,7 @@ Magma mephits speak Common and Ignan.
 
 ## Combat
 
-**Breath Weapon (Su)**: 10-foot cone of magma, damage 1d4 fire, +2 vs Reflex; a miss halves. Living creatures the breath hits are tormented by burned skin and seared eyes unless they have immunity to fire or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is onstitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 10-foot cone of magma, damage 1d4 fire, +2 vs Reflex; a miss halves. Living creatures the breath hits are tormented by burned skin and seared eyes unless they have immunity to fire or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is onstitution-based and includes a +1 ancestry bonus.
 
 **Change Shape (Su):** Once per hour, a magma mephit can assume the form of a pool of lava 3 feet in diameter and 6 inches deep. The mephit’s damage reduction improves to 20/magic when in this form. The mephit can’t attack while in lava form but can use other spelllike abilities. It can move at a speed of 10 feet, but it can’t run. In this form the mephit can pass through small holes or narrow openings, even mere cracks. The pool’s touch ignites flammable materials such as paper, straw, or dry wood.
 

@@ -82,7 +82,7 @@ This is the second version of the half-celestial template; the first is [[rangor
 
 **Armor Class**: Natural armor improves by +1.
 
-**Defenses/Qualities**: It gains darkvision 60 feet; immunity to disease; +4 racial bonus on defenses vs. poison; acid, cold, and electricity resist 10; DR 5/magic (if HD 11 or less) or 10/magic (if HD 12 or more); and SR equal to CR + 11 (maximum 35).
+**Defenses/Qualities**: It gains darkvision 60 feet; immunity to disease; +4 ancestry bonus on defenses vs. poison; acid, cold, and electricity resist 10; DR 5/magic (if HD 11 or less) or 10/magic (if HD 12 or more); and SR equal to CR + 11 (maximum 35).
 
 **Speed**: Unless the base creature flies better, the half-celestial flies at twice the base creature's land speed (good maneuverability).
 
@@ -107,7 +107,7 @@ This is the second version of the half-celestial template; the first is [[rangor
 
 **Abilities**: A half-celestial gains a +4 bonus on three ability scores of its choice and a +2 bonus on the other three.
 
-**Skills**: A half-celestial with racial Hit Dice has skill points per racial Hit Die equal to 6 + its Intelligence modifier. Racial class skills are unchanged from the base creature's. Skill ranks from class levels are unaffected.
+**Skills**: A half-celestial with ancestry Hit Dice has skill points per ancestry Hit Die equal to 6 + its Intelligence modifier. Ancestry class skills are unchanged from the base creature's. Skill ranks from class levels are unaffected.
 
 ### Combat
 

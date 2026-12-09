@@ -64,7 +64,7 @@ Wyrwoods are secretive and somewhat xenophobic, and can seem cold and calculatin
 
 Most wyrwoods are [[rangoric-srd/classes/Wizard|wizards]] or [[rangoric-srd/classes/Rogue|rogues]]. The few who are inclined to worship tend to revere lawful deities with strict codes of behavior, which they follow to the letter rather than the spirit.
 
-Wyrwood are defined by their class levels—they do not possess racial Hit Dice. All wyrwoods have the following racial traits.
+Wyrwood are defined by their class levels—they do not possess ancestry Hit Dice. All wyrwoods have the following ancestry traits.
 
 **+2 Dexterity, +2 Intelligence, –2 Charisma**: Wyrwoods are quick and calculating. As constructs, wyrwoods do not have a Constitution score.
 

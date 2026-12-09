@@ -81,7 +81,7 @@ Undying tyrants and eternal champions of the undead, graveknights arise from the
 
 **Armor Class**: Natural armor improves by +4.
 
-**Hit Dice**: Change all racial Hit Dice to d8s. Class Hit Dice are unaffected. As an undead, a graveknight uses its Charisma modifier to determine bonus hit points.
+**Hit Dice**: Change all ancestry Hit Dice to d8s. Class Hit Dice are unaffected. As an undead, a graveknight uses its Charisma modifier to determine bonus hit points.
 
 **Defensive Abilities (Su)**: A graveknight gains channel resistance +4; DR 10/magic; and immunity to cold, electricity, and any additional energy type noted by its ruinous revivification special quality. A graveknight also gains spell resistance equal to its augmented CR + 11.
 
@@ -109,7 +109,7 @@ A graveknight can control 5 Hit Dice of undead creatures for every Hit Die it ha
 
 **Ability Scores**: Str +6, Int +2, Wis +4, Cha +4. As an undead creature, a graveknight has no Constitution score.
 
-**Skills**: Graveknights gain a +8 racial bonus on Intimidation, Perception, and Animal Handling checks.
+**Skills**: Graveknights gain a +8 ancestry bonus on Intimidation, Perception, and Animal Handling checks.
 
 **Feats**: Graveknights gain Improved Initiative, Mounted Combat, Ride-By Attack, and Toughness as bonus feats.
 

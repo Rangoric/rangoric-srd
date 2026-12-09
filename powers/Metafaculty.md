@@ -30,7 +30,7 @@ You elevate your mind to a near-universal consciousness, cogitating countless im
 
 This process gives you an uncannily accurate vision of the creature’s nature, activities, and whereabouts. When you manifest the power, you learn the following facts about the creature.
 
-- Its name, race, alignment, and character class.
+- Its name, ancestry, alignment, and character class.
 
 - A general estimate of its level or Hit Dice: low (5 HD or lower), medium (6 to 11 HD), high (12 to 20 HD), very high (21 HD to 40 HD), or deific (41 HD or higher).
 
@@ -38,7 +38,7 @@ This process gives you an uncannily accurate vision of the creature’s nature, 
 
 - Significant items currently in its possession.
 
-- Any significant activities or actions the creature has undertaken in the previous 8 hours, including details such as locales traveled through, the names or races of those the creature fought, spells it cast, items it acquired, and items it left behind (including the location of those items).
+- Any significant activities or actions the creature has undertaken in the previous 8 hours, including details such as locales traveled through, the names or ancestries of those the creature fought, spells it cast, items it acquired, and items it left behind (including the location of those items).
 
 - A current mental view of the creature, as described in the remote viewing power, which you can maintain for up to 1 minute per level.
 

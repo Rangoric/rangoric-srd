@@ -70,4 +70,4 @@ Once a marauder locates prey, it shifts to the Material Plane to attack, attempt
 
 **Ethereal Jaunt (Su)**: An ethereal marauder can shift from the Ethereal Plane to the Material Plane as a free action, and shift back again as a move action. The ability is otherwise identical with the [[rangoric-srd/spells/Ethereal Jaunt|ethereal jaunt]] spell (caster level 15th).
 
-**Skills**: Ethereal marauders have a +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+**Skills**: Ethereal marauders have a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.

@@ -64,7 +64,7 @@ Ifrits are humans whose ancestry includes beings of elemental fire, such as efre
 
 All ifrits are at some level pyromaniacs. Adoring fire in all its forms, they tend to be passionate and quick to action, with a predilection for striking first in any conflict—a trait which keeps them alive but doesn't make them a lot of friends. Ifrits generally seek out the company of either less-powerful minions who can be browbeaten into following orders, or calm, cool individuals who can balance the ifrits out.
 
-An ifrit, 1st-level sorcerer is an ifrit with one level of the [[rangoric-srd/classes/Sorcerer|sorcerer]] class. Ifrit characters use the [[rangoric-srd/ancestries/Ifrit|ifrit]] race, which has their racial traits.
+An ifrit, 1st-level sorcerer is an ifrit with one level of the [[rangoric-srd/classes/Sorcerer|sorcerer]] class. Ifrit characters use the [[rangoric-srd/ancestries/Ifrit|ifrit]] ancestry, which has their ancestry traits.
 
 Ifrits speak Common and Ignan.
 

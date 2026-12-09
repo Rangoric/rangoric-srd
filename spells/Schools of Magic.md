@@ -57,7 +57,7 @@ To attempt any of these tasks, the [[rangoric-srd/spells/Scrying|scrying]] spell
 | Return scrying | 50                         |
 | Break scrying  | Opposed caster level check |
 
-_Learn Scryer_: If you determine that you’re being scried upon, you can learn the identity of the scryer with a DC 30 caster level check. If successful, you learn the name, race, and location of the scryer.
+_Learn Scryer_: If you determine that you’re being scried upon, you can learn the identity of the scryer with a DC 30 caster level check. If successful, you learn the name, ancestry, and location of the scryer.
 
 _Return Scrying_: If you determine that you’re being scried upon, you can look back through the sensor at the scryer with a DC 50 caster level check. This allows you to spy on the scrying being as if you had cast a scrying spell upon that person. This return scrying can be detected by your target as normal.
 

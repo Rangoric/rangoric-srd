@@ -15,6 +15,6 @@ tags: [item, wondrous-item, head]
 
 Gnomes design their masks more for protection during tinkering and crafting than during combat. These sturdy masks are airtight, and the air supply for the wearer is magically created, protecting him from poison gasses and other airborne hazards, as well as allowing him to breathe underwater. The wearer’s eyes are protected with sturdy lenses that automatically shut and darken when appropriate, preventing the wearer from being hampered or blinded by light effects, and offering a +4 circumstance bonus to defenses vs. gaze attacks.
 
-This is one of the [[rangoric-srd/magic-items/Ancestry Masks|racial masks]].
+This is one of the [[rangoric-srd/magic-items/Ancestry Masks|ancestry masks]].
 
 Faint evocation and transmutation; CL 5th; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], _[[rangoric-srd/spells/Darkness|darkness]]_, _[[rangoric-srd/spells/Water Breathing|water breathing]]_; Price 66,000 gp; Cost 33,000 gp + 2,400 XP.

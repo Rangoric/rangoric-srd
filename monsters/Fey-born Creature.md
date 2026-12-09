@@ -36,7 +36,7 @@ Normal creatures that have the fortune of being born in the fey realm are imbued
 | 17–18 | _[[rangoric-srd/spells/Summon Fey IX\|summon fey IX]]_                             |
 | 19+   | _[[rangoric-srd/spells/Create Doorway and Sideroad\|create doorway and sideroad]]_ |
 
-**Special Qualities**: A fey-born creature retains all of the base creature’s extraordinary, supernatural, and spell-like abilities, plus [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]. Fey-born creatures gain fey traits granting them resistance to illusion and enchantment spells. This imparts them with a +1 racial bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
+**Special Qualities**: A fey-born creature retains all of the base creature’s extraordinary, supernatural, and spell-like abilities, plus [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]. Fey-born creatures gain fey traits granting them resistance to illusion and enchantment spells. This imparts them with a +1 ancestry bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the creature attains.
 
 **Defenses**: Each of the base creature’s defenses increases by +1 in addition to ability score bonus changes.
 
@@ -92,7 +92,7 @@ This example uses a giant owl as the base creature.
 
 While the fey-born giant owl’s coloration is darkened from normal, the most feylike feature that betrays their different status is their bright orange eyes flickering with the fiery passions of the fey realm. In most other details, these creatures are identical to the mortal [[rangoric-srd/monsters/Owl, Giant|giant owls]] save as below.
 
-**Fey-born Traits (Ex)**: Like all fey-born, these giant owls gain a +2 racial bonus vs. illusion and enchantment spells (which increases to +3 at 8HD and +4 at 12HD).
+**Fey-born Traits (Ex)**: Like all fey-born, these giant owls gain a +2 ancestry bonus vs. illusion and enchantment spells (which increases to +3 at 8HD and +4 at 12HD).
 
 **Speech (Ex)**: Giant fey-born owls speak Sylvan, Fae, and Common.
 

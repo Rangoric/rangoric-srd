@@ -193,8 +193,8 @@ Table: Intelligent Item Purpose
 | 31–40  | Defeat/slay divine spellcasters (including divine entities and servitors)                                 |
 | 41–50  | Defeat/slay nonspellcasters                                                                               |
 | 51–55  | Defeat/slay a particular creature type (see the bane special ability for choices)                         |
-| 56–60  | Defeat/slay a particular race or kind of creature                                                         |
-| 61–70  | Defend a particular race or kind of creature                                                              |
+| 56–60  | Defeat/slay a particular ancestry or kind of creature                                                     |
+| 61–70  | Defend a particular ancestry or kind of creature                                                          |
 | 71–80  | Defeat/slay the servants of a specific deity                                                              |
 | 81–90  | Defend the servants and interests of a specific deity                                                     |
 | 91–95  | Defeat/slay all (other than the item and the wielder)                                                     |

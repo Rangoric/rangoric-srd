@@ -11,21 +11,21 @@ pi-review: 2026-11-10
 
 Sooner or later a campaign wants an ancestry that isn't here yet: elves who live on the ice, a people of living stone, a monster a player wants to play. The ancestry builder makes such ancestries out of the same pieces the existing ancestries are made of, and puts a price on each piece so a new ancestry can sit beside the ancestries in [[rangoric-srd/ancestries/PC Ancestries|PC Ancestries]] without outshining them. It can also build ancestries that are meant to be stronger than those, and say how much stronger.
 
-An ancestry is bought with **ancestry points (RP)**. Every ancestry has six **ancestry qualities**, which it must choose: type, subtypes (if any), size, base speed, ability score modifiers, and languages. On top of those it buys any number of **ancestry traits** (darkvision, a skill bonus, a breath weapon, the ability to fly), limited by its power level. Some qualities and traits cost 0 RP or less: a 0 RP choice still fills its slot, and a negative cost gives points back. Weaknesses are traits with a negative cost.
+An ancestry is bought with **ancestry points (AP)**. Every ancestry has six **ancestry qualities**, which it must choose: type, subtypes (if any), size, base speed, ability score modifiers, and languages. On top of those it buys any number of **ancestry traits** (darkvision, a skill bonus, a breath weapon, the ability to fly), limited by its power level. Some qualities and traits cost 0 AP or less: a 0 AP choice still fills its slot, and a negative cost gives points back. Weaknesses are traits with a negative cost.
 
 The builder makes ancestries with **no ancestry Hit Dice**: a member of the ancestry gets its Hit Dice, base attack bonus, saves, skill points, class skills and proficiencies from its class levels, like the ancestries in PC Ancestries. Creatures that have ancestry Hit Dice stay under [[rangoric-srd/monsters/Monsters as Ancestries|Monsters as Ancestries]].
 
 ### Power Levels
 
-Before buying anything, decide how strong the ancestry should be. The power level sets how many RP the ancestry has to spend, how many traits it can take from each category, and which traits it can take at all.
+Before buying anything, decide how strong the ancestry should be. The power level sets how many AP the ancestry has to spend, how many traits it can take from each category, and which traits it can take at all.
 
-| Power Level | RP        | Traits per Category | Traits Available                 |
+| Power Level | AP        | Traits per Category | Traits Available                 |
 | ----------- | --------- | ------------------- | -------------------------------- |
 | Standard    | 1–10      | 3                   | Standard                         |
 | Advanced    | 11–20     | 4                   | Standard and advanced            |
 | Monstrous   | 21 and up | 5                   | Standard, advanced and monstrous |
 
-The ancestries in PC Ancestries are standard ancestries, about 8 to 12 RP. Most planar-touched and unusual ancestries sit around 10 to 17. Ancestries with flight, Large size or many natural attacks are advanced or monstrous.
+The ancestries in PC Ancestries are standard ancestries, about 8 to 12 AP. Most planar-touched and unusual ancestries sit around 10 to 17. Ancestries with flight, Large size or many natural attacks are advanced or monstrous.
 
 **Ancestry points and level adjustment.** Rangoric keeps [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]] as the measure of how strong an ancestry is: ancestry points sit beside it, as a way to build ancestries and compare them, and don’t replace it. A character whose ancestry has a level adjustment can buy it down as it gains class levels ([[rangoric-srd/unearthed-arcana/Reducing Level Adjustments|Reducing Level Adjustments]]), so it costs less once the ancestry’s extras matter less.
 
@@ -43,7 +43,7 @@ Then pick the qualities and traits that follow from those answers. When a player
 
 ### Step 2: Ancestry Qualities
 
-Choose one option in each category. A 0 RP choice still counts as the choice for its category.
+Choose one option in each category. A 0 AP choice still counts as the choice for its category.
 
 #### Type
 
@@ -51,7 +51,7 @@ The ancestry's creature type works like the type in [[rangoric-srd/monsters/Mons
 
 Some types come with traits, such as darkvision. Those are already paid for, don't count toward the category limit, and still meet prerequisites.
 
-| Type               | RP  | Comes With                                                                                                                                                                                                                                                                                   |
+| Type               | AP  | Comes With                                                                                                                                                                                                                                                                                   |
 | ------------------ | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Humanoid           | 0   | Breathes, eats, sleeps. Must take at least one subtype naming its ancestry (such as goblinoid or reptilian, or a new one named for the ancestry); a half-breed takes both parents' subtypes. A humanoid with an ancestry's subtype counts as that ancestry for prerequisites.                |
 | Fey                | 2   | [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision\|Low-light vision]].                                                                                                                                                                                                  |
@@ -65,14 +65,14 @@ Some types come with traits, such as darkvision. Those are already paid for, don
 
 **Special subtypes.** For a standard ancestry with some of the flavor of a construct or undead, add one of these to any type but construct or undead:
 
-| Subtype        | RP  | Comes With                                                                                                                                                                                                                                                                                                |
+| Subtype        | AP  | Comes With                                                                                                                                                                                                                                                                                                |
 | -------------- | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Half-construct | 7   | +2 ancestry bonus on defenses against disease, mind-affecting effects, poison, and fatigue or exhaustion; can't be raised; doesn't need to breathe, eat or sleep.                                                                                                                                         |
 | Half-undead    | 5   | Darkvision 60 ft.; +2 ancestry bonus on defenses against disease and mind-affecting effects; no penalties from [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels\|negative levels]], which go away after 24 hours; harmed by positive and healed by negative energy. |
 
 #### Size
 
-| Size   | RP  | Prerequisite                                                   | Effect                                                                                                                                                                                                                                                                              |
+| Size   | AP  | Prerequisite                                                   | Effect                                                                                                                                                                                                                                                                              |
 | ------ | --- | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Medium | 0   | —                                                              | No modifiers. Space 5 ft., reach 5 ft.                                                                                                                                                                                                                                              |
 | Small  | 0   | —                                                              | As [[rangoric-srd/ancestries/PC Ancestries#Small Characters\|Small Characters]]: +1 size bonus to AC and on attack rolls, +4 on [[rangoric-srd/skills/Stealth\|Stealth]]; −1 on combat maneuver checks and to CMD. Space 5 ft., reach 5 ft.                                         |
@@ -81,7 +81,7 @@ Some types come with traits, such as darkvision. Those are already paid for, don
 
 #### Base Speed
 
-| Speed  | RP  | Effect                                                                                                                     |
+| Speed  | AP  | Effect                                                                                                                     |
 | ------ | --- | -------------------------------------------------------------------------------------------------------------------------- |
 | Normal | 0   | Base speed 30 ft. Many movement traits require it.                                                                         |
 | Slow   | −1  | Base speed 20 ft. A Medium ancestry with slow speed is never slowed by armor or encumbrance (the dwarf's Slow and Steady). |
@@ -90,7 +90,7 @@ Some types come with traits, such as darkvision. Those are already paid for, don
 
 Most arrays split the abilities into **physical** (Strength, Dexterity, Constitution) and **mental** (Intelligence, Wisdom, Charisma). Except for human heritage, the modifiers are fixed for every member of the ancestry, and the bonuses count as ancestry bonuses for trait prerequisites (Hardy needs a +2 ancestry bonus to Constitution, for instance).
 
-| Array            | RP  | Prerequisite          | Modifiers                                                                                               |
+| Array            | AP  | Prerequisite          | Modifiers                                                                                               |
 | ---------------- | --- | --------------------- | ------------------------------------------------------------------------------------------------------- |
 | Human heritage   | 0   | Human subtype         | +2 to any one ability, chosen by each character at creation.                                            |
 | Standard         | 0   | —                     | +2 to one physical and +2 to one mental ability, −2 to one other ability.                               |
@@ -109,7 +109,7 @@ More can be added with the advanced ability traits in [[rangoric-srd/ancestries/
 
 The ancestry's **ancestry language** is its own tongue (make one up if needed), Draconic for a reptilian humanoid, or the planar language of an outsider's plane (Abyssal, Aquan, Auran, Celestial, Ignan, Infernal or Terran). An ancestry native to the deep underground can replace Common with Undercommon. Constructs and undead usually speak their makers' language.
 
-| Option     | RP  | Languages                                                                                                    |
+| Option     | AP  | Languages                                                                                                    |
 | ---------- | --- | ------------------------------------------------------------------------------------------------------------ |
 | Standard   | 0   | Common and the ancestry language; choose up to seven bonus languages (no secret languages such as Druidic).  |
 | Xenophobic | 0   | The ancestry language only; choose up to four bonus languages, one of which must be Common (or Undercommon). |
@@ -119,11 +119,11 @@ Bonus languages are learned with a high Intelligence, as [[rangoric-srd/ancestri
 
 ### Step 3: Ancestry Traits
 
-Spend the remaining RP on ancestry traits. They come in categories: **ability score, defense, feat and skill, magical, movement, offense, senses, weakness, and other**. An ancestry can take no more traits from one category than its power level allows (3, 4 or 5), and within each category traits are standard, advanced or monstrous: a standard ancestry takes only standard traits, an advanced race standard and advanced, a monstrous race any. Traits that come with the type don't count toward the limit.
+Spend the remaining AP on ancestry traits. They come in categories: **ability score, defense, feat and skill, magical, movement, offense, senses, weakness, and other**. An ancestry can take no more traits from one category than its power level allows (3, 4 or 5), and within each category traits are standard, advanced or monstrous: a standard ancestry takes only standard traits, an advanced race standard and advanced, a monstrous race any. Traits that come with the type don't count toward the limit.
 
 Unless a trait says otherwise, it's an extraordinary ability and can be taken only once. A trait that can be taken more than once says what each extra purchase costs.
 
-Each trait gives its cost in RP, any prerequisites (a type, subtype, size, ability bonus or other trait the ancestry must already have), and its benefit. The full list is in [[rangoric-srd/ancestries/ancestry builder/Ancestry Builder Traits|Ancestry Builder Traits]].
+Each trait gives its cost in AP, any prerequisites (a type, subtype, size, ability bonus or other trait the ancestry must already have), and its benefit. The full list is in [[rangoric-srd/ancestries/ancestry builder/Ancestry Builder Traits|Ancestry Builder Traits]].
 
 **Humanoid subtypes as prerequisites.** Traits named for an ancestry (Elven Immunities, Gnome Magic, Orc Ferocity) need that ancestry's subtype. Treat that as a pointer to the kind of ancestry that would have it: the GM can rename the trait and drop the subtype for an ancestry that fits it.
 
@@ -139,9 +139,9 @@ Construct and undead ancestries have no Constitution score, so the ability score
 
 ### Playing Advanced and Monstrous Ancestries
 
-Advanced and monstrous ancestries are built to face harder fights, especially at low level. When the party uses them, the GM builds encounters for a higher average party level (APL) than the characters' real one, by the party's average RP (rounded to the nearest 10):
+Advanced and monstrous ancestries are built to face harder fights, especially at low level. When the party uses them, the GM builds encounters for a higher average party level (APL) than the characters' real one, by the party's average AP (rounded to the nearest 10):
 
-| Average RP | APL 1–5 | APL 6–10 | APL 11–15 | APL 16–20 |
+| Average AP | APL 1–5 | APL 6–10 | APL 11–15 | APL 16–20 |
 | ---------- | ------- | -------- | --------- | --------- |
 | 20         | +1      | +0       | +0        | +0        |
 | 30         | +2      | +1       | +0        | +0        |
@@ -172,17 +172,17 @@ Each Rangoric ancestry priced with the trait costs above. An ancestry note carri
 
 ### Breakdowns
 
-**Dwarf (12 RP).** Humanoid (dwarf) 0; Medium 0; slow speed −1 (Slow and Steady); standard array (+2 Con, +2 Wis, −2 Cha) 0; standard languages 0. _Defense_: Defensive Training (lesser, against giants) 1, Hardy 3, Stability 1. _Feat and skill_: Craftsman 1, Greed 1, Stonecunning 1. _Offense_: Hatred 1, Weapon Familiarity 2. _Senses_: darkvision 60 ft. 2.
+**Dwarf (12 AP).** Humanoid (dwarf) 0; Medium 0; slow speed −1 (Slow and Steady); standard array (+2 Con, +2 Wis, −2 Cha) 0; standard languages 0. _Defense_: Defensive Training (lesser, against giants) 1, Hardy 3, Stability 1. _Feat and skill_: Craftsman 1, Greed 1, Stonecunning 1. _Offense_: Hatred 1, Weapon Familiarity 2. _Senses_: darkvision 60 ft. 2.
 
-**Elf (12 RP).** Humanoid (elf) 0; Medium 0; normal speed 0; standard array (+2 Dex, +2 Int, −2 Con) 0; standard languages 0. _Defense_: Elven Immunities 2. _Feat and skill_: Keen Senses as two Skill Bonuses ([[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]]) 4. _Magical_: Elven Magic 3. _Offense_: Weapon Familiarity 2. _Senses_: low-light vision 1.
+**Elf (12 AP).** Humanoid (elf) 0; Medium 0; normal speed 0; standard array (+2 Dex, +2 Int, −2 Con) 0; standard languages 0. _Defense_: Elven Immunities 2. _Feat and skill_: Keen Senses as two Skill Bonuses ([[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Investigation|Investigation]]) 4. _Magical_: Elven Magic 3. _Offense_: Weapon Familiarity 2. _Senses_: low-light vision 1.
 
-**Human (9 RP).** Humanoid (human) 0; Medium 0; normal speed 0; human heritage 0; linguist 1. _Feat and skill_: flexible bonus feat 4, Skilled 4.
+**Human (9 AP).** Humanoid (human) 0; Medium 0; normal speed 0; human heritage 0; linguist 1. _Feat and skill_: flexible bonus feat 4, Skilled 4.
 
-**Hobgoblin (9 RP, level adjustment +1).** Humanoid (goblinoid) 0; Medium 0; normal speed 0; flexible (+2 Dex, +2 Con) 2; standard languages 0. _Feat and skill_: Sneaky (+4 [[rangoric-srd/skills/Stealth|Stealth]]) 5. _Senses_: darkvision 60 ft. 2.
+**Hobgoblin (9 AP, level adjustment +1).** Humanoid (goblinoid) 0; Medium 0; normal speed 0; flexible (+2 Dex, +2 Con) 2; standard languages 0. _Feat and skill_: Sneaky (+4 [[rangoric-srd/skills/Stealth|Stealth]]) 5. _Senses_: darkvision 60 ft. 2.
 
-**Aasimar (15 RP, level adjustment +1).** Outsider (native, tied to a good-aligned plane) 3, darkvision included; Medium 0; normal speed 0; flexible (+2 Wis, +2 Cha) 2; standard languages 0. _Defense_: Celestial Resistance 3. _Feat and skill_: Skill Bonus ([[rangoric-srd/skills/Persuasion|Persuasion]]) 2, Skill Bonus (Perception) 2. _Magical_: greater spell-like ability (_daylight_, 3rd level) 3.
+**Aasimar (15 AP, level adjustment +1).** Outsider (native, tied to a good-aligned plane) 3, darkvision included; Medium 0; normal speed 0; flexible (+2 Wis, +2 Cha) 2; standard languages 0. _Defense_: Celestial Resistance 3. _Feat and skill_: Skill Bonus ([[rangoric-srd/skills/Persuasion|Persuasion]]) 2, Skill Bonus (Perception) 2. _Magical_: greater spell-like ability (_daylight_, 3rd level) 3.
 
-**Svirfneblin (26 RP, level adjustment +1).** Humanoid (gnome) 0; Small 0; slow speed −1; mixed weakness (−2 Str, +2 Dex, +2 Wis, −4 Cha) −2; standard languages 0. _Defense_: greater Defensive Training 4, greater Lucky (Fortunate) 4, greater spell resistance 3. _Feat and skill_: Skill Bonus (Alchemy) 2, Skill Bonus (Perception) 2, Stonecunning 1, Underground Sneak 5. _Magical_: Svirfneblin Magic 2. _Offense_: Hatred 1, Weapon Familiarity 1. _Senses_: darkvision 120 ft. 3, low-light vision 1.
+**Svirfneblin (26 AP, level adjustment +1).** Humanoid (gnome) 0; Small 0; slow speed −1; mixed weakness (−2 Str, +2 Dex, +2 Wis, −4 Cha) −2; standard languages 0. _Defense_: greater Defensive Training 4, greater Lucky (Fortunate) 4, greater spell resistance 3. _Feat and skill_: Skill Bonus (Alchemy) 2, Skill Bonus (Perception) 2, Stonecunning 1, Underground Sneak 5. _Magical_: Svirfneblin Magic 2. _Offense_: Hatred 1, Weapon Familiarity 1. _Senses_: darkvision 120 ft. 3, low-light vision 1.
 
 ## Building a Faerie
 

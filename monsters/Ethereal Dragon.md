@@ -101,7 +101,7 @@ A crush attack affects as many creatures as can fit under the dragon's body. The
 
 **Keen Senses (Ex)**: An ethereal dragon sees four times as well as a human in dim light and twice as well in normal light. It also has [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] out to 120 feet.
 
-**Skills**: An ethereal dragon has a +8 racial bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+**Skills**: An ethereal dragon has a +8 ancestry bonus on any [[rangoric-srd/skills/Athletics|Athletics]] check to swim to perform some special action or avoid a hazard (marked \*). It can always choose to take 10 on an Athletics check to swim, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ### Campaign
 

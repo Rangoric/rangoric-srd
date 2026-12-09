@@ -70,7 +70,7 @@ Earth mephits speak Common and Terran.
 
 ## Combat
 
-**Breath Weapon (Su)**: 15-foot cone of rock shards and pebbles, damage 1d8, +3 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 15-foot cone of rock shards and pebbles, damage 1d8, +3 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 ancestry bonus.
 
 **Spell-Like Abilities**: Caster level 6th.
 

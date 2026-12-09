@@ -64,7 +64,7 @@ Sylphs are humans whose family trees include elemental beings of air, such as dj
 
 As people, sylphs tend to be shy and reclusive, blending into crowds or skillfully avoiding those they don't desire to meet. Yet while they often prefer to manipulate situations and avoid conflict themselves, most sylphs remain intensely curious about other people, and often go to great lengths to spy or eavesdrop on those who spark their interest (a hobby frequently referred to as “listening to the wind”). This combined love of subterfuge and ability to slip away from any compromising situation makes sylphs perfectly suited to lives as [[rangoric-srd/classes/Rogue|rogues]], thieves, and spies, and beneath the average sylph's veneer of shy waifishness lies a mind that's capable and calculating, constantly sizing up the competition and analyzing the most effective exits from any given room.
 
-A sylph, 1st-level rogue is a sylph with one level of the [[rangoric-srd/classes/Rogue|rogue]] class. Sylph characters use the [[rangoric-srd/ancestries/Sylph|sylph]] race, which has their racial traits.
+A sylph, 1st-level rogue is a sylph with one level of the [[rangoric-srd/classes/Rogue|rogue]] class. Sylph characters use the [[rangoric-srd/ancestries/Sylph|sylph]] ancestry, which has their ancestry traits.
 
 Sylphs speak Common and Auran.
 

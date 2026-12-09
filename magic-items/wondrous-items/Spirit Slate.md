@@ -17,7 +17,7 @@ tags: [item, wondrous-item, slotless]
 This book-sized wooden frame holds a thin slab of black slate. Placing a fragment of a dead creature's bone on the slate makes the fragment animate and scribble the answers to four questions on its surface:
 
 - Who were you? (The name the creature was most commonly known by.)
-- What were you? (Its gender, race and profession or role.)
+- What were you? (Its gender, ancestry and profession or role.)
 - How did you die? (A brief outline of the events that caused its death, to its best knowledge.)
 - When did you die? (As exactly as it can place its death.)
 

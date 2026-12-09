@@ -13,7 +13,7 @@ components:
   - "M"
 casting-time: "1 minute"
 range: "Medium (100 ft. + 10 ft./level)"
-target: "One creature of your same race"
+target: "One creature of your same ancestry"
 duration: "Instantaneous"
 defense: "Will"
 spell-resistance: "Yes"
@@ -30,7 +30,7 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Components**: V, S, M (diamonds worth 10,000 gp)
 - **Casting Time**: 1 minute
 - **Range**: Medium (100 ft. + 10 ft./level)
-- **Target**: One creature of your same race
+- **Target**: One creature of your same ancestry
 - **Duration**: Instantaneous
 - **Defense**: Will
 - **Spell Resistance**: Yes

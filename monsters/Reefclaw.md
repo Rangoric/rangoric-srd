@@ -73,6 +73,6 @@ Reefclaws understand Common but can't speak.
 
 **[[rangoric-srd/monsters/abilities/Death Frenzy|Death Frenzy]] (Su)**: When a reefclaw is killed, its body spasms horrifically. Immediately upon dying, the reefclaw makes a full attack against a creature it threatens. If more than one creature is within reach, roll randomly for each attack to determine the target (which may be another reefclaw).
 
-**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: A reefclaw can use its grab ability on a target of any size. Reefclaws have a +8 racial bonus on grapple checks; this bonus replaces the normal +4 bonus a creature with grab receives.
+**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: A reefclaw can use its grab ability on a target of any size. Reefclaws have a +8 ancestry bonus on grapple checks; this bonus replaces the normal +4 bonus a creature with grab receives.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Reefclaw Venom|Reefclaw Venom]]: Claw—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 4 rounds; _effect_ 1d2 Str; _cure_ 1 miss. The attack bonus is Constitution-based.

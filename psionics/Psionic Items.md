@@ -119,7 +119,7 @@ It also determines the level that must be contended with should the item come un
 
 For psionic tattoos, power stones, and dorjes, the creator can set the manifester level of an item at any number high enough to manifest the stored power and not higher than her own manifester level. For other psionic items,the manifester level is determined by the creator. The minimum manifester level is that which is needed to meet the prerequisites given.
 
-Prerequisites: Certain requirements must be met in order for a character to create a psionic item. These include feats, powers, and miscellaneous requirements such as level, alignment, and race or kind. The prerequisites for creation of an item are given in the summary immediately following the item’s manifester level.
+Prerequisites: Certain requirements must be met in order for a character to create a psionic item. These include feats, powers, and miscellaneous requirements such as level, alignment, and ancestry or kind. The prerequisites for creation of an item are given in the summary immediately following the item’s manifester level.
 
 A power prerequisite can be provided by a character who knows the power, or through the use of a power completion or power trigger psionic item or a psi-like ability that produces the desired power effect. For each day that passes during the creation process, the creator must expend one power completion item (such as a power stone) or 1 charge from a power trigger item (such as a dorje), if either of those objects is used to supply a prerequisite.
 

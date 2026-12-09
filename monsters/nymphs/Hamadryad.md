@@ -70,4 +70,4 @@ A hamadryad prefers to avoid direct confrontations, instead using her magic and 
 
 **[[rangoric-srd/monsters/abilities/Tree Meld|Tree Meld]] (Su)**: A hamadryad can meld with any tree (similar to meld into stone) and can remain melded with a tree as long as she wishes.
 
-**[[rangoric-srd/monsters/abilities/Woodcraft|Woodcraft]] (Ex)**: A hamadryad has a +8 racial bonus on Background checks to make things involving wood, and is always treated as if she had masterwork artisan's woodworking tools when attempting such checks.
+**[[rangoric-srd/monsters/abilities/Woodcraft|Woodcraft]] (Ex)**: A hamadryad has a +8 ancestry bonus on Background checks to make things involving wood, and is always treated as if she had masterwork artisan's woodworking tools when attempting such checks.

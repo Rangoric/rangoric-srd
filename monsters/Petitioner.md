@@ -81,9 +81,9 @@ Another version of the petitioner template, for the souls in a deity's service, 
 
 **Senses**: Petitioners lose any unusual senses they had, but gain darkvision 60 feet.
 
-**Armor Class**: The petitioner loses all racial bonuses to its Armor Class.
+**Armor Class**: The petitioner loses all ancestry bonuses to its Armor Class.
 
-**Hit Dice**: Petitioners lose all racial and class-based Hit Dice and gain 2d10 racial Hit Dice as outsiders.
+**Hit Dice**: Petitioners lose all ancestry and class-based Hit Dice and gain 2d10 ancestry Hit Dice as outsiders.
 
 **Defenses**: Petitioners have good Fortitude and Reflex saves; a petitioner's base defenses are Fort 13, Ref 13, Will 10.
 

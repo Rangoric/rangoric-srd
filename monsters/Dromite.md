@@ -71,11 +71,11 @@ Most dromites encountered outside their homes are warriors; the information in t
 
 Psi-Like **Abilities:**1/day: [[rangoric-srd/powers/Energy Ray|energy ray]] (fire, 1d6+1). Manifester level 1st. The attack bonus is Charisma-based. (Other dromites may manifest electricity, cold, or sonic energy rays instead; the energy ray always matches the type of energy the dromite is resistant to.)
 
-The dromite warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The dromite warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 ### Dromites as Characters
 
-Dromite characters possess the following racial traits.
+Dromite characters possess the following ancestry traits.
 
 - \+2 Charisma, -2 Strength, -2 Wisdom.
 
@@ -91,9 +91,9 @@ Dromite characters possess the following racial traits.
 
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Resistance|Resistance to fire]] 5 (other dromites may have resistance to cold, electricity, or sonics instead of fire), scent.
 
-- Racial Skills: Dromites have sa +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks due to their compound eyes.
+- Ancestry Skills: Dromites have sa +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks due to their compound eyes.
 
-- Racial Feats: Dromites gain [[rangoric-srd/feats/Blind-Fight|Blind-fight]] as a bonus feat.
+- Ancestry Feats: Dromites gain [[rangoric-srd/feats/Blind-Fight|Blind-fight]] as a bonus feat.
 
 - Automatic Languages: Common. Bonus Languages: Dwarven, Gnome, Goblin, Terran.
 

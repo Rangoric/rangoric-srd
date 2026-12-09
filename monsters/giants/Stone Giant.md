@@ -70,13 +70,13 @@ Stone giants prefer living in enormous caves in high-altitude, rocky peaks. They
 
 ### Combat
 
-**Improved Rock Catching (Ex)**: A stone giant gains a +4 racial bonus on its Reflex Defense against a thrown rock’s attack with rock catching. This ability otherwise works like the rock catching ability.
+**Improved Rock Catching (Ex)**: A stone giant gains a +4 ancestry bonus on its Reflex Defense against a thrown rock’s attack with rock catching. This ability otherwise works like the rock catching ability.
 
 ## Stone Giants as Characters
 
 Strong, silent loners, stone giant characters are a rare sight in human lands.
 
-Stone giant characters possess the following racial traits.
+Stone giant characters possess the following ancestry traits.
 
 - \+16 Strength, +4 Dexterity, +8 Constitution, +2 Wisdom.
 
@@ -88,11 +88,11 @@ Stone giant characters possess the following racial traits.
 
 - Darkvision out to 60 feet and low-light vision.
 
-- Racial Hit Dice: A stone giant begins with twelve levels of humanoid, which provide 12d8 Hit Dice, a base attack bonus of +9, and base saving throw bonuses of Fort +8, Ref +4, and Will +4.
+- Ancestry Hit Dice: A stone giant begins with twelve levels of humanoid, which provide 12d8 Hit Dice, a base attack bonus of +9, and base saving throw bonuses of Fort +8, Ref +4, and Will +4.
 
-- Racial Skills: A stone giant’s giant levels give it skill points equal to 14 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. A stone giant has a +8 racial bonus on Stealth checks in rocky terrain.
+- Ancestry Skills: A stone giant’s giant levels give it skill points equal to 14 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. A stone giant has a +8 ancestry bonus on Stealth checks in rocky terrain.
 
-- Racial Feats: A stone giant’s giant levels give it five feats.
+- Ancestry Feats: A stone giant’s giant levels give it five feats.
 
 - \+11 natural armor bonus.
 

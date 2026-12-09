@@ -15,7 +15,7 @@ Miniatures are on the 30mm scale—a miniature figure of a six-foot-tall human i
 
 ###### How Far Can Your Character Move?
 
-Your speed is determined by your race and your armor (see Table: Tactical Speed). Your speed while unarmored is your base land speed.
+Your speed is determined by your ancestry and your armor (see Table: Tactical Speed). Your speed while unarmored is your base land speed.
 
 **Encumbrance**: A character encumbered by carrying a large amount of gear, treasure, or fallen comrades may move slower than normal.
 
@@ -27,7 +27,7 @@ Your speed is determined by your race and your armor (see Table: Tactical Speed)
 
 **Table: Tactical Speed**
 
-| Race                           | No Armor or Light Armor | Medium or Heavy Armor |
+| Ancestry                       | No Armor or Light Armor | Medium or Heavy Armor |
 | ------------------------------ | ----------------------- | --------------------- |
 | Human, elf, half-elf, half-orc | 30 ft.(6 squares)       | 20 ft.(4 squares)     |
 | Dwarf                          | 20 ft.(4 squares)       | 20 ft.(4 squares)     |

@@ -74,7 +74,7 @@ The bandersnatch is a lurker in areas where predators are not expected, and its 
 
 **Photophobia (Ex)**: Bandersnatches hate all light, and are [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] when not in darkness or dim light. A bandersnatch exposed to sunlight or a _[[rangoric-srd/spells/Daylight|daylight]]_ spell immediately becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]].
 
-**Squeeze (Ex)**: A bandersnatch can squeeze into spaces smaller than itself as if it were a Medium creature. \*It also has a +16 racial bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks to squeeze through tight spaces (marked \*).
+**Squeeze (Ex)**: A bandersnatch can squeeze into spaces smaller than itself as if it were a Medium creature. \*It also has a +16 ancestry bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] checks to squeeze through tight spaces (marked \*).
 
 ### Campaign
 

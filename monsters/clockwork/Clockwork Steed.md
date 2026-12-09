@@ -63,7 +63,7 @@ These tireless constructs were designed by engineers as a replacement for normal
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Powerful Kick|Powerful Kick]] (Ex)**: As a standard action, the clockwork steed can make two hoof attacks with its rear hooves; if both hit, it can perform an awesome blow combat maneuver as the Awesome Blow feat. A clockwork steed gains a +4 racial bonus on this combat maneuver check.
+**[[rangoric-srd/monsters/abilities/Powerful Kick|Powerful Kick]] (Ex)**: As a standard action, the clockwork steed can make two hoof attacks with its rear hooves; if both hit, it can perform an awesome blow combat maneuver as the Awesome Blow feat. A clockwork steed gains a +4 ancestry bonus on this combat maneuver check.
 
 ### Construction
 

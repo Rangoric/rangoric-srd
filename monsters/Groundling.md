@@ -66,7 +66,7 @@ Groundlings are ferocious in combat, attacking any living creature they see and 
 
 **Undead Cloak (Ex)**: Groundlings are invisible to the senses of most undead creatures. Nonintelligent undead totally ignore a groundling under normal circumstances, though intelligent undead can see the groundling normally. If nonintelligent undead are ordered to attack a groundling, they treat the creature as [[rangoric-srd/combat/Combat Modifiers#Concealment|totally concealed]].
 
-**Skills**: A groundling has a +8 racial bonus on all [[rangoric-srd/skills/Athletics|Athletics]] checks to jump (included in the stat block, marked \*). It also has a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when underground (marked \*).
+**Skills**: A groundling has a +8 ancestry bonus on all [[rangoric-srd/skills/Athletics|Athletics]] checks to jump (included in the stat block, marked \*). It also has a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when underground (marked \*).
 
 ### Groundling Society
 
@@ -76,15 +76,15 @@ Groundlings choose to take up residence deep underground. Many times, they invad
 
 A groundling can make an interesting player character choice. The groundling was probably an outcast from his tribe, left to die as the result of some accident or failure on his part.
 
-Groundling characters possess the following racial traits.
+Groundling characters possess the following ancestry traits.
 
 - +6 Strength, +2 Dexterity, +4 Constitution.
 - [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]] size: +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, –1 penalty on combat maneuver checks and to CMD, lifting and carrying limits 3/4 those of Medium characters.
 - A groundling's base land speed is 30 feet. It also has a burrow speed of 15 feet.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet and low-light vision.
-- Racial Hit Dice: A groundling begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|magical beast]], which provide 3d10 Hit Dice, a base attack bonus of +3, and base saving throw bonuses of Fort +3, Ref +3, and Will +1.
-- Racial Skills: A groundling's magical beast levels give it skill points equal to 3 × (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. It has a +8 racial bonus on Athletics checks to jump, and a +4 racial bonus on Stealth checks when underground.
-- Racial Feats: A groundling's magical beast levels give it two feats.
+- Ancestry Hit Dice: A groundling begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^magical-beast|magical beast]], which provide 3d10 Hit Dice, a base attack bonus of +3, and base saving throw bonuses of Fort +3, Ref +3, and Will +1.
+- Ancestry Skills: A groundling's magical beast levels give it skill points equal to 3 × (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. It has a +8 ancestry bonus on Athletics checks to jump, and a +4 ancestry bonus on Stealth checks when underground.
+- Ancestry Feats: A groundling's magical beast levels give it two feats.
 - +4 natural armor bonus.
 - Natural Weapons: 2 claws (1d4) and bite (1d6).
 - Special Qualities (see above): Undead cloak.

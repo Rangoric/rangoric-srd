@@ -1,7 +1,7 @@
 ---
 srd-type: "feat"
 section: "Feats"
-prerequisites: "Dex 13, base attack bonus +1, catfolk, sprinter racial trait."
+prerequisites: "Dex 13, base attack bonus +1, catfolk, sprinter ancestry trait."
 status: draft
 pi-review: 2026-11-12
 tags: [fighter-bonus, racial]
@@ -11,6 +11,6 @@ tags: [fighter-bonus, racial]
 
 You were born to charge your enemies and nobody does it better.
 
-**Prerequisites**: Dex 13, base attack bonus +1, [[rangoric-srd/ancestries/Catfolk|catfolk]], [[rangoric-srd/ancestries/ancestry-traits/Sprinter|sprinter]] racial trait.
+**Prerequisites**: Dex 13, base attack bonus +1, [[rangoric-srd/ancestries/Catfolk|catfolk]], [[rangoric-srd/ancestries/ancestry-traits/Sprinter|sprinter]] ancestry trait.
 
 **Benefit**: You do not take a –2 penalty to AC when you use the [[rangoric-srd/feats/Cleave|Cleave]] feat, [[rangoric-srd/feats/Lunge|Lunge]] feat, or when you [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]].

@@ -28,7 +28,7 @@ This is the second version of the half-dragon template; the first is [[rangoric-
 
 **Melee**: A half-dragon has two claw attacks and a bite attack. If the base creature can use manufactured weapons, the half-dragon can as well. A new claw or bite attack deals damage as appropriate for the half-dragon’s size (see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural attacks]]).
 
-**Special Abilities**: A half-dragon retains all the special attacks of the base creature and gains a [[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]] usable once per day based on the dragon variety (see below). The breath weapon deals 1d6 hit points of damage per racial HD possessed by the half-dragon (vs Reflex, a miss halving it; attack bonus 1/2 the creature’s racial HD + the creature’s Con modifier).
+**Special Abilities**: A half-dragon retains all the special attacks of the base creature and gains a [[rangoric-srd/monsters/abilities/Breath Weapon|breath weapon]] usable once per day based on the dragon variety (see below). The breath weapon deals 1d6 hit points of damage per ancestry HD possessed by the half-dragon (vs Reflex, a miss halving it; attack bonus 1/2 the creature’s ancestry HD + the creature’s Con modifier).
 
 | Dragon Variety  | Breath Weapon               |
 | --------------- | --------------------------- |
@@ -41,4 +41,4 @@ This is the second version of the half-dragon template; the first is [[rangoric-
 
 **Abilities**: Increase from the base creature as follows: Str +8, Con +6, Int +2, Cha +2.
 
-**Skills**: A half-dragon with racial Hit Dice has skill points per racial Hit Die equal to 6 + its Intelligence modifier. Racial class skills are unchanged from the base creature’s.
+**Skills**: A half-dragon with ancestry Hit Dice has skill points per ancestry Hit Die equal to 6 + its Intelligence modifier. Ancestry class skills are unchanged from the base creature’s.

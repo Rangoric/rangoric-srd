@@ -91,19 +91,19 @@ Purecaste serpentfolk value sensual experiences and intellectual challenges. The
 
 **A Snake Reskinned**: At the height of their conflict with humanity, the serpentfolk developed an especially devious technique for cloaking their agents in impenetrable disguises to assist them in infiltrating the enemy. By enduring a bath of alchemical oils in specially prepared incubation tanks, serpentfolk volunteers would engage in a form of ritual suicide that sheds their skins and grants a form made of human flesh. This irreversible process only works on purecaste serpentfolk, and functions as _[[rangoric-srd/spells/Reincarnate|reincarnate]]_ with the shape of the new body specifically chosen to be human rather than determined randomly. These “reborn” serpentfolk then insinuate themselves into human society, acting as sleeper agents and spies to enable the growth and success of the serpentfolk empire.
 
-Survivors of this ritual always retain the serpentfolk intellect, including the serpentfolk's racial bonuses to Intelligence, Wisdom, and Charisma, as well as their spell-like abilities, telepathy, and immunity to mind-affecting effects. The recipient's Strength, Dexterity, and Constitution scores change according to its new race (human) as described in the _[[rangoric-srd/spells/Reincarnate|reincarnate]]_ spell. Although they resemble humans, these reborn serpentfolk are not fertile except with other serpentfolk, and a careful examination of internal organs of one of these creatures reveals its inhuman nature.
+Survivors of this ritual always retain the serpentfolk intellect, including the serpentfolk's ancestry bonuses to Intelligence, Wisdom, and Charisma, as well as their spell-like abilities, telepathy, and immunity to mind-affecting effects. The recipient's Strength, Dexterity, and Constitution scores change according to its new race (human) as described in the _[[rangoric-srd/spells/Reincarnate|reincarnate]]_ spell. Although they resemble humans, these reborn serpentfolk are not fertile except with other serpentfolk, and a careful examination of internal organs of one of these creatures reveals its inhuman nature.
 
 **Advanced Serpentfolk**: When a serpentfolk gains class levels, several of its abilities increase as well, as detailed below.
 
 - Spell Resistance equals total Hit Dice + 10.
 - Poison bite attack bonus equals Con modifier + 1/2 total Hit Dice.
 - When it is 4th level in any class combination, it gains two spell-like abilities usable once per day each: _[[rangoric-srd/spells/Dominate Person|dominate person]]_ and _[[rangoric-srd/spells/Major Image|major image]]_. When it reaches 9th level in any combination, it gains two more usable once per day each: _[[rangoric-srd/spells/Suggestion, Mass|mass suggestion]]_ and _[[rangoric-srd/spells/Teleport|teleport]]_.
-- A serpentfolk's racial ability score modifiers are as follows: Str –2, Dex +10, Con +6, Int +8, Wis +4, Cha +6.
+- A serpentfolk's ancestry ability score modifiers are as follows: Str –2, Dex +10, Con +6, Int +8, Wis +4, Cha +6.
 
 **Degenerate Serpentfolk**: Degenerate serpentfolk possess the same statistics as normal serpentfolk, save for the following adjustments.
 
 - They have no spell-like abilities.
-- They lose the +4 racial bonus on Emulation checks, but gain a +4 racial bonus on Perception and Investigation checks.
+- They lose the +4 ancestry bonus on Emulation checks, but gain a +4 ancestry bonus on Perception and Investigation checks.
 - Their natural armor bonus increases from +3 to +7.
 - They have the following ability score modifiers: Str +10, Dex +2, Con +8, Int –6 (minimum 3), Wis +2, Cha –4. A typical degenerate serpentfolk's ability scores are Str 20, Dex 13, Con 19, Int 4, Wis 13, Cha 6.
 

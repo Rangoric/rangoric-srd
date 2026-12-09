@@ -76,7 +76,7 @@ Outburst (Ex): Once per day for up to 4 rounds a maenad can subjugate his mental
 
 ### Maenads as Characters
 
-Maenad characters possess the following racial traits.
+Maenad characters possess the following ancestry traits.
 
 - Medium size.
 

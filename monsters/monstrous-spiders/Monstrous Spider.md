@@ -35,7 +35,7 @@ Monstrous spiders come in two general types: hunters and web-spinners. Hunters r
 
 Web-spinners can throw a web eight times per day. This is similar to an attack with a net but has a maximum range of 50 feet, with a range increment of 10 feet, and is effective against targets up to one size category larger than the spider.
 
-An entangled creature can escape with a successful Escape Artist check or burst it with a Strength check. Both are standard actions whose DCs are given in the table below. The check DCs are Constitution-based, and the Strength check DC includes a +4 racial bonus.
+An entangled creature can escape with a successful Escape Artist check or burst it with a Strength check. Both are standard actions whose DCs are given in the table below. The check DCs are Constitution-based, and the Strength check DC includes a +4 ancestry bonus.
 
 Web-spinners often create sheets of sticky webbing from 5 to 60 feet square, depending on the size of the spider. They usually position these sheets to snare flying creatures but can also try to trap prey on the ground. Approaching creatures must succeed on a DC 20 Perception check to notice a web; otherwise they stumble into it and become trapped as though by a successful web attack. Attempts to escape or burst the webbing gain a +5 bonus if the trapped creature has something to walk on or grab while pulling free. Each 5-foot section has the hit points given on the table, and sheet webs have damage reduction 5/—.
 
@@ -53,6 +53,6 @@ A monstrous spider can move across its own web at its climb speed and can pinpoi
 
 **Tremorsense (Ex)**: A monstrous spider can detect and pinpoint any creature or object within 60 feet in contact with the ground, or within any range in contact with the spider’s webs.
 
-**Skills**: Monstrous spiders have a +4 racial bonus on Stealth and Perception checks. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], a monstrous spider is better at climbing. Monstrous spiders use either their Strength or Dexterity modifier for Athletics checks to climb, whichever is higher.
+**Skills**: Monstrous spiders have a +4 ancestry bonus on Stealth and Perception checks. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], a monstrous spider is better at climbing. Monstrous spiders use either their Strength or Dexterity modifier for Athletics checks to climb, whichever is higher.
 
-\*Hunting spiders have a +10 racial bonus on Athletics checks, reduced as for any [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^mindless|mindless creature]], and a +8 racial bonus on Perception checks. Web-spinning spiders have a +8 racial bonus on Stealth checks when using their webs.
+\*Hunting spiders have a +10 ancestry bonus on Athletics checks, reduced as for any [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^mindless|mindless creature]], and a +8 ancestry bonus on Perception checks. Web-spinning spiders have a +8 ancestry bonus on Stealth checks when using their webs.

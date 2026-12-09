@@ -62,7 +62,7 @@ A glass golem is a sizable guardian constructed by a powerful caster, usually in
 
 A typical glass golem is 10 feet tall and weighs 2,500 pounds.
 
-**Stained Glass Golems (+0 CR)**: Divine casters sometimes build glass golems that resemble the windowpanes commonly found in temples. Thin and agile, these colorful beings often act as spies, wielding powers of stealth that their other counterparts do not possess. A stained glass golem has a +4 racial bonus on Stealth checks.
+**Stained Glass Golems (+0 CR)**: Divine casters sometimes build glass golems that resemble the windowpanes commonly found in temples. Thin and agile, these colorful beings often act as spies, wielding powers of stealth that their other counterparts do not possess. A stained glass golem has a +4 ancestry bonus on Stealth checks.
 
 ### Combat
 

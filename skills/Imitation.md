@@ -23,7 +23,7 @@ The effectiveness of your disguise depends in part on how much you’re attempti
 | ------------------------------------------ | ------------------------ |
 | Minor details only                         | +5                       |
 | Disguised as different gender (1)          | –2                       |
-| Disguised as different race (1)            | –2                       |
+| Disguised as different ancestry (1)        | –2                       |
 | Disguised as different age category (1)    | –2 (2)                   |
 | Change height and/or weight 11% to 25% (3) | –25                      |
 | Change height and/or weight 26% to 50% (3) | –50                      |
@@ -91,7 +91,7 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **5 Ranks**: You can create a disguise in 1d3 minutes.
 
-**10 Ranks**: You can create a disguise in 1d3 rounds. If you take the full normal amount of time to create your disguise, you take no penalty for disguising your gender, race, or age category.
+**10 Ranks**: You can create a disguise in 1d3 rounds. If you take the full normal amount of time to create your disguise, you take no penalty for disguising your gender, ancestry, or age category.
 
 **15 Ranks**: You can create a disguise as a full action.
 

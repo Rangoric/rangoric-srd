@@ -1,7 +1,7 @@
 ---
 srd-type: "feat"
 section: "Feats"
-prerequisites: "Ratfolk, swarming racial trait."
+prerequisites: "Ratfolk, swarming ancestry trait."
 status: draft
 pi-review: 2026-11-12
 tags: [racial]
@@ -11,6 +11,6 @@ tags: [racial]
 
 You are a master of fighting in confined spaces.
 
-**Prerequisites**: [[rangoric-srd/ancestries/Ratfolk|Ratfolk]], swarming racial trait.
+**Prerequisites**: [[rangoric-srd/ancestries/Ratfolk|Ratfolk]], swarming ancestry trait.
 
 **Benefit**: You count as one size smaller than normal for the purpose of [[rangoric-srd/combat/Combat Movement|squeezing]].

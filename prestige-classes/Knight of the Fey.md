@@ -29,7 +29,7 @@ To qualify to become a knight of the fey, a character must fulfill all the follo
 
 **Alignment**: Any nonevil and nonchaotic.
 
-**Race**: Any fey race (see [[rangoric-srd/ancestries/PC Ancestries#^fey-characters|fey characters]]).
+**Ancestry**: Any fey ancestry (see [[rangoric-srd/ancestries/PC Ancestries#^fey-characters|fey characters]]).
 
 **Base Attack Bonus**: +4.
 

@@ -32,7 +32,7 @@ _Transmutation_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-This spell imparts upon the recipient the racial abilities of Elves (see the [[rangoric-srd/ancestries/Elf|elf]] race) for the spell’s duration. They temporarily replace the character’s own racial traits, but the spell does not change the target’s appearance or size and does not modify ability scores. If the target does not already have it, the character also gains a temporary fluency in the Elvish language that lasts for one full day.
+This spell imparts upon the recipient the ancestry abilities of Elves (see the [[rangoric-srd/ancestries/Elf|elf]] ancestry) for the spell’s duration. They temporarily replace the character’s own ancestry traits, but the spell does not change the target’s appearance or size and does not modify ability scores. If the target does not already have it, the character also gains a temporary fluency in the Elvish language that lasts for one full day.
 
 Elves that are on the receiving end of this spell are not affected by it in any way.
 

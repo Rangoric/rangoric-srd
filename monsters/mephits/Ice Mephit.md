@@ -71,7 +71,7 @@ Ice mephits speak Common and Auran.
 
 ## Combat
 
-**Breath Weapon (Su)**: 10-foot cone of ice shards, damage 1d4 cold, +2 vs Reflex; a miss halves. Living creatures the breath hits are tormented by frostbitten skin and frozen eyes unless they have immunity to cold or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 10-foot cone of ice shards, damage 1d4 cold, +2 vs Reflex; a miss halves. Living creatures the breath hits are tormented by frostbitten skin and frozen eyes unless they have immunity to cold or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 ancestry bonus.
 
 **Spell-Like Abilities**: The attack bonus is Charisma-based.
 

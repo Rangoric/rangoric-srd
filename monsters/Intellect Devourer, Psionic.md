@@ -83,4 +83,4 @@ Blindsight (Ex): An intellect devourer can use nonvisual means to ascertain all 
 
 Vulnerability to Protection from Evil (Ex): An intellect devourer is treated as a summoned creature for the purpose of determining how it is affected by a [[rangoric-srd/spells/Protection from Evil|protection from evil]] spell.
 
-**Skills:** Intellect devourers have a +8 racial bonus on [[rangoric-srd/skills/Deception|Deception]] checks, useful for passing off the possessed body as the original. They also have a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks and [[rangoric-srd/skills/Perception|Perception]] checks.
+**Skills:** Intellect devourers have a +8 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] checks, useful for passing off the possessed body as the original. They also have a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks and [[rangoric-srd/skills/Perception|Perception]] checks.

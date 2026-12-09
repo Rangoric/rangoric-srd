@@ -223,11 +223,11 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **5 Ranks**: You are no longer denied your Dexterity bonus when climbing (this overlaps the [[rangoric-srd/feats/Monkey Moves|Monkey Moves]] feat).
 
-**10 Ranks**: You gain a natural climb speed (but not the +8 racial bonus on Athletics checks to climb) of 10 feet, but only on surfaces with a climbing DC of 20 or lower.
+**10 Ranks**: You gain a natural climb speed (but not the +8 ancestry bonus on Athletics checks to climb) of 10 feet, but only on surfaces with a climbing DC of 20 or lower.
 
-**15 Ranks**: You gain a natural climb speed (but not the +8 racial bonus on Athletics checks to climb) equal to your base speed on surfaces with a climbing DC of 20 or lower, and of 10 feet on all other surfaces.
+**15 Ranks**: You gain a natural climb speed (but not the +8 ancestry bonus on Athletics checks to climb) equal to your base speed on surfaces with a climbing DC of 20 or lower, and of 10 feet on all other surfaces.
 
-**20 Ranks**: You gain a natural climb speed equal to your base speed on all surfaces. If you have both hands free, you gain a +8 racial bonus on Athletics checks to climb.
+**20 Ranks**: You gain a natural climb speed equal to your base speed on all surfaces. If you have both hands free, you gain a +8 ancestry bonus on Athletics checks to climb.
 
 ### Jumping
 
@@ -237,8 +237,8 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **5 Ranks**: You gain a swim speed of 10 feet, but only in water with a swimming DC of 15 or lower.
 
-**10 Ranks**: You gain a swim speed (though you do not gain the +8 racial bonus on Athletics checks to swim) equal to your base speed in water with a swimming DC of 15 or lower, or 10 feet in all other water.
+**10 Ranks**: You gain a swim speed (though you do not gain the +8 ancestry bonus on Athletics checks to swim) equal to your base speed in water with a swimming DC of 15 or lower, or 10 feet in all other water.
 
 **15 Ranks**: You ignore the penalties for using slashing or bludgeoning weapons underwater, as _freedom of movement._
 
-**20 Ranks**: You gain a swim speed equal to your base speed in all water. If you have both hands free, you gain a +8 racial bonus on Athletics checks to swim.
+**20 Ranks**: You gain a swim speed equal to your base speed in all water. If you have both hands free, you gain a +8 ancestry bonus on Athletics checks to swim.

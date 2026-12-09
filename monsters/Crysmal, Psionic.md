@@ -75,4 +75,4 @@ Psi-Like **Abilities:** At will - [[rangoric-srd/powers/Control Object|control o
 
 \*Includes augmentation for the crysmal’s manifester level.
 
-**Skills:** Crysmals have a +8 racial bonus on [[rangoric-srd/skills/Appraise|Appraise]] checks and [[rangoric-srd/skills/Perception|Perception]] checks.
+**Skills:** Crysmals have a +8 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] checks and [[rangoric-srd/skills/Perception|Perception]] checks.

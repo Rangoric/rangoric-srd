@@ -62,7 +62,7 @@ Half-troll characters favor combative classes such as [[rangoric-srd/classes/Bar
 
 The half-troll is a simple way to increase the power of one of the world's humanoid races. Add this template onto the standard monster, and drop the result right into the campaign in place of a previously weaker creature, providing a more powerful creature with regenerative powers.
 
-The half-troll can also allow the players, especially those preferring to play barbarians, to gain some useful natural advantages in a higher level campaign. It also is a good race to play for a player who is particularly reckless, as they can "die" foolishly time and again and yet recover.
+The half-troll can also allow the players, especially those preferring to play barbarians, to gain some useful natural advantages in a higher level campaign. It also is a good ancestry to play for a player who is particularly reckless, as they can "die" foolishly time and again and yet recover.
 
 Additionally, it's possible to add a bit of intrigue to the race by keeping their origin somewhat mysterious. A particular enemy may be the only one to know the secret method of breeding a half-troll, and all his minions may be of the race. Another possibility is to make the half-troll a process, and not a crossbreed. Perhaps through some foul ritual, ordinary adult humanoids can be transformed into these monsters. This may happen to an unfortunate PC, and he may be forced to begin a quest to discover how to reverse this accursed process.
 

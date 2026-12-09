@@ -314,7 +314,7 @@ When your hit point total reaches 0, you’re disabled. When it falls below 0, y
 
 ##### Speed
 
-Your speed tells you how far you can move in a round and still do something, such as attack or cast a spell. Your speed depends mostly on your race and what armor you’re wearing.
+Your speed tells you how far you can move in a round and still do something, such as attack or cast a spell. Your speed depends mostly on your ancestry and what armor you’re wearing.
 
 Dwarves, gnomes, and halflings have a speed of 20 feet (4 squares), or 15 feet (3 squares) when wearing medium or heavy armor (except for dwarves, who move 20 feet in any armor).
 

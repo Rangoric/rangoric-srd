@@ -65,4 +65,4 @@ Improved Grab (Ex): To use this ability, the legendary tiger must hit with a bit
 
 Rake (Ex): A legendary tiger can make two attacks (+30 melee) against a held creature with its hind legs for 2d6+5 points of Damage each. If the legendary tiger pounces on an opponent, it can also rake.
 
-Skills: Legendary tigers receive a +8 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks. \*In areas of tall grasses or heavy undergrowth, the bonus on Stealth checks is +8 higher.
+Skills: Legendary tigers receive a +8 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks. \*In areas of tall grasses or heavy undergrowth, the bonus on Stealth checks is +8 higher.

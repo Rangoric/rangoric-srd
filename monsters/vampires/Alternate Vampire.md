@@ -78,7 +78,7 @@ Vampires are undead humanoid creatures that feed on the blood of the living. The
 
 **Armor Class**: Natural armor improves by +6.
 
-**Hit Dice**: Change all racial Hit Dice to d8s. Class Hit Dice are unaffected. As undead, vampires use their Charisma modifier to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Change all ancestry Hit Dice to d8s. Class Hit Dice are unaffected. As undead, vampires use their Charisma modifier to determine bonus hit points (instead of Constitution).
 
 **Defensive Abilities**: A vampire gains channel resistance +4, DR 10/magic and silver, and resistance to cold 10 and electricity 10, in addition to all of the defensive abilities granted by the undead type. A vampire also gains fast healing 5. If reduced to 0 hit points in combat, a vampire assumes gaseous form (see below) and attempts to escape. It must reach its coffin home within 2 hours or be utterly destroyed. (It can normally travel up to 9 miles in 2 hours.) Additional damage dealt to a vampire forced into gaseous form has no effect. Once at rest, the vampire is [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]]. It regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 5 hit points per round.
 
@@ -116,7 +116,7 @@ Reducing a vampire's hit points to 0 or lower incapacitates it but doesn't alway
 
 **Ability Scores**: Str +6, Dex +4, Int +2, Wis +2, Cha +4. As an undead creature, a vampire has no Constitution score.
 
-**Skills**: Vampires gain a +8 racial bonus on Deception, Perception, Sense Motive, and Stealth checks.
+**Skills**: Vampires gain a +8 ancestry bonus on Deception, Perception, Sense Motive, and Stealth checks.
 
 **Feats**: Vampires gain Skill Focus (Perception), Combat Reflexes, Dodge, Improved Initiative, Lightning Reflexes, and Toughness as bonus feats.
 

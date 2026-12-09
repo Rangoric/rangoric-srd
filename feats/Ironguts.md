@@ -13,4 +13,4 @@ You have an especially strong stomach.
 
 **Prerequisites**: Con 13; [[rangoric-srd/ancestries/Dwarf|dwarf]], [[rangoric-srd/ancestries/Half-Orc|half-orc]], or orc.
 
-**Benefit**: You gain a +2 racial bonus on defenses against any effect causing the [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] or [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] conditions and against all [[rangoric-srd/rules/Afflictions#^ingested-poison|ingested poisons]] (but not other poisons). In addition, you receive a +2 bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] skill checks to find food for yourself (and only yourself).
+**Benefit**: You gain a +2 ancestry bonus on defenses against any effect causing the [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] or [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] conditions and against all [[rangoric-srd/rules/Afflictions#^ingested-poison|ingested poisons]] (but not other poisons). In addition, you receive a +2 bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] skill checks to find food for yourself (and only yourself).

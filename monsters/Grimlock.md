@@ -68,11 +68,11 @@ Grimlocks are susceptible to sound- and scent-based attacks, however, and are af
 
 **Immunities**: Grimlocks are immune to [[rangoric-srd/monsters/abilities/Gaze|gaze]] attacks, visual effects, illusions, and other attack forms that rely on sight.
 
-**Skills**: \*A grimlock’s dull gray skin helps it hide in its native terrain, conferring a +10 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when in mountains or underground.
+**Skills**: \*A grimlock’s dull gray skin helps it hide in its native terrain, conferring a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when in mountains or underground.
 
 ### Grimlocks as Characters
 
-Grimlock characters possess the following racial traits.
+Grimlock characters possess the following ancestry traits.
 
 - \+4 Strength, +2 Dexterity, +2 Constitution, –2 Wisdom, –4 Charisma.
 
@@ -80,11 +80,11 @@ Grimlock characters possess the following racial traits.
 
 - A grimlock’s base land speed is 30 feet.
 
-- Racial Hit Dice: A grimlock begins with two levels of monstrous humanoid, which provide 2d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +0, Ref +3, and Will +3.
+- Ancestry Hit Dice: A grimlock begins with two levels of monstrous humanoid, which provide 2d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +0, Ref +3, and Will +3.
 
-- Racial Skills: A grimlock’s monstrous humanoid levels give it skill points equal to 2 x (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. Grimlocks gain a +10 racial bonus on Stealth checks in mountain or underground settings.
+- Ancestry Skills: A grimlock’s monstrous humanoid levels give it skill points equal to 2 x (2 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. Grimlocks gain a +10 ancestry bonus on Stealth checks in mountain or underground settings.
 
-- Racial Feats: A grimlock’s monstrous humanoid levels give it one feat.
+- Ancestry Feats: A grimlock’s monstrous humanoid levels give it one feat.
 
 - Weapon Proficiency: A grimlock is automatically proficient with the battleaxe.
 

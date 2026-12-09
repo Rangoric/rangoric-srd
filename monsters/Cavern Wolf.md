@@ -74,11 +74,11 @@ If the cavern wolves take heavy losses or the alpha male is killed, other pack m
 
 **Blindsight (Ex)**: Cavern wolves have poor eyesight, and have learned to sense their surroundings with sound. A cavern wolf emits short, high-pitched yelps, normally above the range of most humanoid hearing. Using this technique, cavern wolves detect creatures and objects within 60 feet.
 
-Due to their underdeveloped normal eyesight, cavern wolves have a +4 racial bonus to their Defenses against gaze attacks and other attacks requiring vision.
+Due to their underdeveloped normal eyesight, cavern wolves have a +4 ancestry bonus to their Defenses against gaze attacks and other attacks requiring vision.
 
 However, they suffer a –4 penalty to their Defenses against sonic attacks due to their sensitive hearing. Deafened or silenced cavern wolves must resort to their normal eyesight, and suffer the normal effects of concealment when fighting in darkness or dim light.
 
-**Skills**: Due to its specialized hearing, a cavern wolf has a +10 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*).
+**Skills**: Due to its specialized hearing, a cavern wolf has a +10 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*).
 
 ### Campaign
 

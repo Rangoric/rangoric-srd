@@ -23,7 +23,7 @@ The empyreal knight dedicates her life to serving the celestial beings that guid
 
 **Voices of the Spheres**: At 2nd level, an empyreal knight learns to speak and read Celestial, if she could not already. This ability replaces [[rangoric-srd/classes/Paladin#^paladin-divine-grace|divine grace]].
 
-**Celestial Heart (Su)**: As an empyreal knight advances, her ties with the celestial realms grant her a portion of the abilities and defenses of true angels. At 3rd level, she gains [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance]] 5 against acid, cold, and electricity. At 6th level, she gains a +4 racial bonus on defenses against poison. At 9th level, her defenses improve to resistance 10 against acid, cold, and electricity. At 12th level, she gains immunity to [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrification]].
+**Celestial Heart (Su)**: As an empyreal knight advances, her ties with the celestial realms grant her a portion of the abilities and defenses of true angels. At 3rd level, she gains [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance]] 5 against acid, cold, and electricity. At 6th level, she gains a +4 ancestry bonus on defenses against poison. At 9th level, her defenses improve to resistance 10 against acid, cold, and electricity. At 12th level, she gains immunity to [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrification]].
 
 At 15th level, she gains truespeech, the ability to speak with any creature that has a language as though using a _[[rangoric-srd/spells/Tongues|tongues]]_ spell. This ability functions with a caster level equal to her character level, and is always active.
 

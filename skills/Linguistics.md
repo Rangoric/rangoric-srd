@@ -35,7 +35,7 @@ The character can decipher magic scrolls.
 
 Languages work as follows.
 
-- You start at 1st level knowing one or two languages (based on your race), plus an additional number of languages equal to your starting Intelligence bonus.
+- You start at 1st level knowing one or two languages (based on your ancestry), plus an additional number of languages equal to your starting Intelligence bonus.
 - Every second rank you have in Linguistics (2nd, 4th, 6th, and so on) also gives you a new language that you can speak.
 - There are no checks to speak a language. You either know it or you don’t.
 - Every character can read and write any language they speak. Each language has an alphabet, though sometimes several spoken languages share a single alphabet.

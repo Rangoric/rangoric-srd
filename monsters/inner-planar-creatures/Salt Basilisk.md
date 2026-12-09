@@ -66,7 +66,7 @@ A startled salt basilisk uses its gaze instead of a physical attack. Rather than
 
 **Petrifying [[rangoric-srd/monsters/abilities/Gaze|Gaze]] (Su)**: Once per day, turn to salt statue for 1d6 hours, range 30 feet, +0 vs Fortitude. The attack bonus is Charisma-based. A _[[rangoric-srd/spells/Stone to Flesh|stone to flesh]]_ spell can revert a creature back to its normal state.
 
-**Skills**: The salt basilisk's dull coloration and its ability to remain motionless for long periods of time grant it a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in natural settings (marked \*).
+**Skills**: The salt basilisk's dull coloration and its ability to remain motionless for long periods of time grant it a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in natural settings (marked \*).
 
 ### As a Familiar
 

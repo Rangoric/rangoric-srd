@@ -66,7 +66,7 @@ The lassoo waits in caverns for tasty creatures to walk beneath it. When a Mediu
 
 **Pin (Ex)**: If a lassoo successfully [[rangoric-srd/rules/Special Abilities and Conditions#^pinned|pins]] a Small or larger opponent in a grapple, the opponent always provides soft [[rangoric-srd/combat/Combat Modifiers#Cover|cover]] (+4 bonus to AC) against attacks from below. This is in addition to the random chance to hit the wrong target when aiming at grappling creatures.
 
-**Skills**: Lassoos have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened (included in the stat block, marked \*). A lassoo can also change its color to match its surroundings, granting a +10 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks. If hiding among stalactites, this bonus improves to +20 (marked \*).
+**Skills**: Lassoos have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened (included in the stat block, marked \*). A lassoo can also change its color to match its surroundings, granting a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks. If hiding among stalactites, this bonus improves to +20 (marked \*).
 
 ### Campaign
 

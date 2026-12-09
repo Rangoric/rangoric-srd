@@ -72,7 +72,7 @@ A xoleroth's natural weapons, as well as any weapons it wields, are treated as e
 
 **Spell-Like Abilities**: At will—_[[rangoric-srd/spells/Teleport, Greater|greater teleport]]_ (on Material Plane only), _[[rangoric-srd/spells/Hold Person|hold person]]_ (+5 vs Will), _[[rangoric-srd/spells/Invisibility|invisibility]]_, _[[rangoric-srd/spells/Web|web]]_ (+4 vs Reflex); 2/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (+9 vs Will); 1/day—_[[rangoric-srd/spells/Gate|gate]]_ (to hive only). Caster level 13th. The attack bonuses are Charisma-based.
 
-**Skills**: Xoleroth have a +8 racial bonus on [[rangoric-srd/skills/Background|Background]] (architect) checks and on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*).
+**Skills**: Xoleroth have a +8 ancestry bonus on [[rangoric-srd/skills/Background|Background]] (architect) checks and on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*).
 
 ### Campaign
 

@@ -74,20 +74,20 @@ Urgoda charge into combat while using their reach to keep a distance from their 
 
 **Uncanny Dodge (Ex)**: An urgoda retains its Dexterity bonus to AC when [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]].
 
-**Skills**: Urgoda have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump (included in the stat block, marked \*). They have a +8 racial bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks to track creatures or avoid becoming lost while underground (marked \*).
+**Skills**: Urgoda have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump (included in the stat block, marked \*). They have a +8 ancestry bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks to track creatures or avoid becoming lost while underground (marked \*).
 
 ### Urgoda as Characters
 
-Urgoda favor the [[rangoric-srd/classes/Barbarian|barbarian]] class. However, those blessed with high Wisdom may choose to be [[rangoric-srd/classes/Ranger|rangers]] or [[rangoric-srd/classes/Cleric|clerics]]. Urgoda characters possess the following racial traits.
+Urgoda favor the [[rangoric-srd/classes/Barbarian|barbarian]] class. However, those blessed with high Wisdom may choose to be [[rangoric-srd/classes/Ranger|rangers]] or [[rangoric-srd/classes/Cleric|clerics]]. Urgoda characters possess the following ancestry traits.
 
 - +6 Strength, +6 Dexterity, +6 Constitution, –2 Charisma.
 - [[rangoric-srd/ancestries/PC Ancestries#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
 - Space/Reach: 10 feet/10 feet.
 - An urgoda's base land speed is 30 feet.
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
-- Racial Hit Dice: An urgoda begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
-- Racial Skills: An urgoda's monstrous humanoid levels give it skill points equal to 6 × (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. It has a +8 racial bonus on Athletics checks to jump, and a +8 racial bonus on Fieldcraft checks to track creatures or avoid becoming lost while underground.
-- Racial Feats: An urgoda's monstrous humanoid levels give it three feats.
+- Ancestry Hit Dice: An urgoda begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
+- Ancestry Skills: An urgoda's monstrous humanoid levels give it skill points equal to 6 × (4 + Int modifier, minimum 1). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]]. It has a +8 ancestry bonus on Athletics checks to jump, and a +8 ancestry bonus on Fieldcraft checks to track creatures or avoid becoming lost while underground.
+- Ancestry Feats: An urgoda's monstrous humanoid levels give it three feats.
 - Weapon Proficiency: An urgoda is automatically proficient with the [[rangoric-srd/equipment/weapons/Ranseur|ranseur]] and all simple weapons.
 - +5 natural armor bonus.
 - Natural Weapons: Bite (1d4).

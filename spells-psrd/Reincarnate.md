@@ -8,7 +8,7 @@ rangoric: "[[rangoric-srd/spells/Reincarnate|Reincarnate]]"
 
 … If the subject's soul is not willing to return, the spell does not work; therefore, ~~the spell hits~~ a subject that wants to return ~~automatically.~~ ==receives no defense.==
 
-… First eliminate the subject's racial adjustments (since it is no longer ==necessarily== of his previous race) and then apply the adjustments found below to its remaining ability scores. … A character who died with spells prepared has a 50% chance of losing any given spell upon being reincarnated. A spellcasting creature that doesn't prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell.
+… First eliminate the subject's ancestry adjustments (since it is no longer ==necessarily== of his previous ancestry) and then apply the adjustments found below to its remaining ability scores. … A character who died with spells prepared has a 50% chance of losing any given spell upon being reincarnated. A spellcasting creature that doesn't prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell.
 
 … If this is the case, the subject is ~~well~~ advised to become a multiclass character.
 

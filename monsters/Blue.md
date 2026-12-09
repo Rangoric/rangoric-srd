@@ -62,7 +62,7 @@ Treasure: Standard   
 **Advancement:** By character class (usually psion)     
 **Level Adjustment:** +1  
 
-Blues are a subrace of goblins with an innate knack for psionics. A blue is often smaller than an average goblin, standing just about 3 feet tall and weighing about 40 pounds. Blues have noticeably blue-tinged skin, and their eyes are less dull than those of a common goblin. Otherwise, they resemble their kin. They generally dress in short leather robes, dyed black.
+Blues are a variant ancestry of goblins with an innate knack for psionics. A blue is often smaller than an average goblin, standing just about 3 feet tall and weighing about 40 pounds. Blues have noticeably blue-tinged skin, and their eyes are less dull than those of a common goblin. Otherwise, they resemble their kin. They generally dress in short leather robes, dyed black.
 
 Blues speak Goblin and Common.
 
@@ -80,15 +80,15 @@ Manifester level 1st. The attack bonuses are Intelligence-based.
 
 \*The blue shown here has already manifested inertial armor; its reserve is normally 4 power points.
 
-**Skills:** Blues have a +4 racial bonus on Stealth checks and Animal Handling checks.
+**Skills:** Blues have a +4 ancestry bonus on Stealth checks and Animal Handling checks.
 
-The blue psion presented here had the following ability scores before racial adjustments: Str 8, Dex 13, Con 14, Int 15, Wis 12, Cha 10.
+The blue psion presented here had the following ability scores before ancestry adjustments: Str 8, Dex 13, Con 14, Int 15, Wis 12, Cha 10.
 
 ### Blues as Characters
 
 Blues tend to be psions, although blues raised in communities where their kind are rare may choose the path of the wilder.
 
-Blue characters possess the following racial traits.
+Blue characters possess the following ancestry traits.
 
 - \-2 Strength, +2 Intelligence, -2 Charisma.
 
@@ -100,7 +100,7 @@ Blue characters possess the following racial traits.
 
 - Naturally Psionic: Blues gain 1 bonus power point at 1st level.
 
-- Racial Skills: A blue character has a +4 racial bonus on Stealth checks and Animal Handling checks.
+- Ancestry Skills: A blue character has a +4 ancestry bonus on Stealth checks and Animal Handling checks.
 
 - Automatic Languages: Common, Goblin. Bonus Languages: Draconic, Elven, Giant, Gnoll, Orc.
 

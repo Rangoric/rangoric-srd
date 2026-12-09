@@ -108,7 +108,7 @@ Bugbears prefer to ambush opponents whenever possible. When hunting, they normal
 
 ### Bugbears as Characters
 
-Bugbear characters possess the following racial traits.
+Bugbear characters possess the following ancestry traits.
 
 - \+4 Strength, +2 Dexterity, +2 Constitution, –2 Charisma.
 
@@ -118,15 +118,15 @@ Bugbear characters possess the following racial traits.
 
 - Darkvision out to 60 feet.
 
-- Racial Hit Dice: A bugbear begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +1, Ref +3, and Will +1.
+- Ancestry Hit Dice: A bugbear begins with three levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|humanoid]], which provide 3d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +1, Ref +3, and Will +1.
 
-- Racial Skills: A bugbear’s humanoid levels give it skill points equal to 3 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
+- Ancestry Skills: A bugbear’s humanoid levels give it skill points equal to 3 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
 
-- Racial Feats: A bugbear’s humanoid levels give it two feats.
+- Ancestry Feats: A bugbear’s humanoid levels give it two feats.
 
 - \+3 natural armor bonus.
 
-- \+4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- \+4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 - Automatic Languages: Common, Goblin. Bonus Languages: Draconic, Elven, Giant, Gnoll, Orc.
 

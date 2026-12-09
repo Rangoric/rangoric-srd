@@ -43,7 +43,7 @@ _Enchantment (Charm) \[Language-Dependent, Mind-Affecting, Sonic\]_
 - **Defense**: Will; see text
 - **Spell Resistance**: Yes
 
-If you have the attention of a group of creatures, you can use this spell to hold them spellbound. To cast the spell, you must speak or sing without interruption for 1 full round. Thereafter, those affected give you their undivided attention, ignoring their surroundings. They are considered to have an attitude of friendly while under the effect of the spell. Any potentially affected creature of a race or religion unfriendly to yours gets a +4 bonus to its Will Defense against the spell.
+If you have the attention of a group of creatures, you can use this spell to hold them spellbound. To cast the spell, you must speak or sing without interruption for 1 full round. Thereafter, those affected give you their undivided attention, ignoring their surroundings. They are considered to have an attitude of friendly while under the effect of the spell. Any potentially affected creature of an ancestry or religion unfriendly to yours gets a +4 bonus to its Will Defense against the spell.
 
 A creature with 4 or more HD or with a Wisdom score of 16 or higher remains aware of its surroundings and has an attitude of indifferent. The spell attacks its Will again if it witnesses actions that it opposes, and a miss ends the effect.
 

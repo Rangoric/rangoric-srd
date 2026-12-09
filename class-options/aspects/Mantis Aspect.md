@@ -16,7 +16,7 @@ _A [[rangoric-srd/classes/Shifter#^shifter-aspect|shifter aspect]] (Su). The asp
 
 At 12th level, your reach increases by 5 feet.
 
-**Major Form**: Your shape changes to that of a giant mantis. While in this form, you gain [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] with a range of 60 feet, a +2 racial bonus on initiative checks, and two primary claw attacks (1d6) with the grab ability.
+**Major Form**: Your shape changes to that of a giant mantis. While in this form, you gain [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] with a range of 60 feet, a +2 ancestry bonus on initiative checks, and two primary claw attacks (1d6) with the grab ability.
 
 At 8th level, you can always act in the surprise round, but if you fail to notice your foes, you act last, regardless of your initiative result (you act in the normal order in subsequent rounds).
 

@@ -67,7 +67,7 @@ Shoggoths speak Aklo.
 
 ### Combat
 
-**All-Around Vision (Ex)**: A shoggoth's many sense organs grant a +4 racial bonus on Perception and immunity to flanking.
+**All-Around Vision (Ex)**: A shoggoth's many sense organs grant a +4 ancestry bonus on Perception and immunity to flanking.
 
 **Maddening Cacophony (Su)**: As a free action, a shoggoth can give voice to sounds and words sane life was not meant to hear. It attacks all creatures in a 60-foot radius at +12 vs Will, and those it hits are [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1d6 rounds. Each round a creature is affected it takes 1d6 points of Wisdom damage. A creature the cacophony misses cannot be affected by this shoggoth's maddening cacophony for 24 hours. This is a sonic mind-affecting effect. The attack bonus is Charisma-based.
 

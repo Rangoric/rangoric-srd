@@ -16,7 +16,7 @@ _A [[rangoric-srd/classes/Shifter#^shifter-aspect|shifter aspect]] (Su). The asp
 
 This bonus increases to +6 at 8th level and +8 at 15th level.
 
-**Major Form**: Your shape changes to that of a Medium owl. While in this form, you gain a base speed of 30 feet, a fly speed of 60 feet (average), two talon attacks (1d6 damage), [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] with a range of 60 feet, and a +2 racial bonus on Stealth checks.
+**Major Form**: Your shape changes to that of a Medium owl. While in this form, you gain a base speed of 30 feet, a fly speed of 60 feet (average), two talon attacks (1d6 damage), [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] with a range of 60 feet, and a +2 ancestry bonus on Stealth checks.
 
 At 8th level, you gain [[rangoric-srd/feats/Flyby Attack|Flyby Attack]] as a bonus feat, and the range of your darkvision increases to 120 feet.
 

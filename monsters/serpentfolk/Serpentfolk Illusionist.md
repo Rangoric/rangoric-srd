@@ -61,7 +61,7 @@ pi-review: 2026-11-22
 
 A serpentfolk illusionist is a [[rangoric-srd/monsters/serpentfolk/Serpentfolk|serpentfolk]] with 4 levels of [[rangoric-srd/classes/Wizard|wizard]]. Serpentfolk cherish knowledge—and hence know how valuable obscuring the truth can be.
 
-A serpentfolk illusionist has greatly enhanced its racial gifts for deception with decades of intensive arcane study. On the surface world, it is often the leader of a group of serpentfolk or a cult of lesser reptilian humanoids.
+A serpentfolk illusionist has greatly enhanced its ancestry gifts for deception with decades of intensive arcane study. On the surface world, it is often the leader of a group of serpentfolk or a cult of lesser reptilian humanoids.
 
 A serpentfolk illusionist speaks Abyssal, Aklo, Common, Draconic, Elven, and Undercommon.
 

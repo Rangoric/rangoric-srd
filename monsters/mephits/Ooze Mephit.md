@@ -70,7 +70,7 @@ Ooze mephits speak Common and Aquan.
 
 ## Combat
 
-**Breath Weapon (Su)**: 10-foot cone of caustic liquid, damage 1d4 acid, +3 vs Reflex; a miss halves. Living creatures the breath hits are tormented by itching skin and burning eyes unless they have immunity to acid or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 10-foot cone of caustic liquid, damage 1d4 acid, +3 vs Reflex; a miss halves. Living creatures the breath hits are tormented by itching skin and burning eyes unless they have immunity to acid or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The attack bonus is Constitution-based and includes a +1 ancestry bonus.
 
 **Spell-Like Abilities**: Once per hour an ooze mephit can hurl an acidic blob that functions like [[rangoric-srd/spells/Acid Arrow|acid arrow]] (caster level 3rd). Once per day it can create a mass of smelly fog that duplicates the effect of [[rangoric-srd/spells/Stinking Cloud|stinking cloud]] (+5 vs Fortitude, caster level 6th). The attack bonus is Charisma-based.
 

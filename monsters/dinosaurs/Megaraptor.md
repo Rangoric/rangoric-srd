@@ -63,4 +63,4 @@ This creature is a larger version of the deinonychus, standing about 12 feet tal
 
 **Pounce (Ex)**: If a megaraptor charges, it can make a full attack.
 
-**Skills**: A megaraptor has a +8 racial bonus on Stealth, Athletics, Perception, and Fieldcraft checks.
+**Skills**: A megaraptor has a +8 ancestry bonus on Stealth, Athletics, Perception, and Fieldcraft checks.

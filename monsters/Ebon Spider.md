@@ -72,7 +72,7 @@ Ebon spiders are prone to charge into combat, trying to kill as many creatures a
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Bite—injury; _attack_ +10 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ 1d6 Str damage; _secondary effect_ nightmare (see above); _cure_ 1 miss. The attack bonus is Constitution-based.
 
-**Web (Ex)**: Ebon spiders can throw a web eight times per day. This is similar to an attack with a [[rangoric-srd/equipment/weapons/Net|net]] but has a maximum range of 50 feet, with a range increment of 10 feet, and is effective against targets up to one size category larger than the spider. The web anchors the target in place, allowing no movement. An [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]] creature can escape with a successful DC 20 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check or burst the web with a DC 24 Strength check as a standard action. The check DCs are Constitution-based, and the Strength check DC includes a +4 racial bonus. The web has 12 hit points, hardness 0, and takes double damage from fire.
+**Web (Ex)**: Ebon spiders can throw a web eight times per day. This is similar to an attack with a [[rangoric-srd/equipment/weapons/Net|net]] but has a maximum range of 50 feet, with a range increment of 10 feet, and is effective against targets up to one size category larger than the spider. The web anchors the target in place, allowing no movement. An [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]] creature can escape with a successful DC 20 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check or burst the web with a DC 24 Strength check as a standard action. The check DCs are Constitution-based, and the Strength check DC includes a +4 ancestry bonus. The web has 12 hit points, hardness 0, and takes double damage from fire.
 
 Ebon spiders also create sheets of sticky webbing from 5 to 60 square feet. They usually position these sheets to snare flying creatures but can also try to trap prey on the ground. Approaching creatures must succeed on a DC 20 [[rangoric-srd/skills/Perception|Perception]] check to notice a web; otherwise they stumble into it and become trapped as though by a successful web attack. Attempts to escape or burst the webbing gain a +5 bonus if the trapped creature has something to walk on or grab while pulling free. Each 5-foot section has 12 hit points, hardness 0, and takes double damage from fire.
 
@@ -82,7 +82,7 @@ An ebon spider can move across its own web at its climb speed and can pinpoint t
 
 **Profane Infusion (Su)**: An ebon spider is infused with profane energy, granting it a +4 profane bonus on its AC and Defenses.
 
-**Skills**: Ebon spiders have a +8 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb (included in the stat block, marked \*) and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened.
+**Skills**: Ebon spiders have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb (included in the stat block, marked \*) and can always choose to take 10 on Athletics checks to climb, even if rushed or threatened.
 
 ### Campaign
 

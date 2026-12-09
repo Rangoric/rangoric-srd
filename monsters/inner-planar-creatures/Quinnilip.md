@@ -72,7 +72,7 @@ Quinnilips avoid battle whenever possible, fleeing or dimming their glow to esca
 
 **Glow (Ex)**: A quinnilip normally glows with the intensity of a torch, but can extinguish (or re-ignite) its light as a standard action. It normally fades when startled or frightened. A quinnilip that does not glow effectively becomes [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] (as a _[[rangoric-srd/spells/Invisibility, Greater|greater invisibility]]_ spell) due to its transparency. This ability is not subject to the _[[rangoric-srd/spells/Invisibility Purge|invisibility purge]]_ spell.
 
-**Skills**: A quinnilip has a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
+**Skills**: A quinnilip has a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 ### As a Familiar
 

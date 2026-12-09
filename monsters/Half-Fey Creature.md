@@ -34,7 +34,7 @@ When fey venture into the mortal worlds in search of adventure, they sometimes b
 | 17–18 | _[[rangoric-srd/spells/Summon Fey IX\|summon fey IX]]_                                                           |
 | 19+   | _[[rangoric-srd/spells/Create Doorway and Sideroad\|create doorway and sideroad]]_                               |
 
-**Special Qualities**: A half-fey creature retains all of the base creature’s extraordinary, supernatural, and spell-like abilities, plus [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]. Half-fey are resistant to illusion and enchantment spells. This imparts them with a +1 racial bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the half-fey attains.
+**Special Qualities**: A half-fey creature retains all of the base creature’s extraordinary, supernatural, and spell-like abilities, plus [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]. Half-fey are resistant to illusion and enchantment spells. This imparts them with a +1 ancestry bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the half-fey attains.
 
 **Defenses**: Same as the base creature.
 
@@ -60,7 +60,7 @@ When fey venture into the mortal worlds in search of adventure, they sometimes b
 
 Half-fey humanoids often have a character class, favoring bards, clerics, druids, and rangers. Nonhumanoids are also sometimes clerics or druids. Half-fey clerics serve nature deities.
 
-The half-fey also appear as a player race: see [[rangoric-srd/ancestries/Half-Fey|Half-Fey]].
+The half-fey also appear as a player ancestry: see [[rangoric-srd/ancestries/Half-Fey|Half-Fey]].
 
 ### Sample Half-Fey
 
@@ -94,7 +94,7 @@ One out of four half-fey/half-goblins has leathery, bat-like wings on his back. 
 
 #### Combat
 
-**Half-fey traits (Ex)**: Half-fey creatures are resistant to illusion and enchantment spells. This imparts them with a +1 racial bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the half-fey attains.
+**Half-fey traits (Ex)**: Half-fey creatures are resistant to illusion and enchantment spells. This imparts them with a +1 ancestry bonus to resist spells and spell-like abilities of this nature, increasing by +1 for every four levels the half-fey attains.
 
 **_Prestidigitation_ (Sp)**: At will, the half-fey/half-goblin can use the spell _[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_ as a 1st-level sorcerer.
 

@@ -70,7 +70,7 @@ A tanglefiend does not use its pincers in combat, as they are only used to manip
 
 **Improved Grab (Ex)**: To use this ability, a tanglefiend must hit a Large or smaller opponent with two or more tendril slap attacks. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If the tanglefiend chooses to use only its limbs to hold its opponent rather than conducting the grapple normally, both tendrils are considered occupied. A tanglefiend that has a hold on an opponent can constrict.
 
-**Skills**: Tanglefiends have a +10 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide when among other plants (marked \*).
+**Skills**: Tanglefiends have a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide when among other plants (marked \*).
 
 ### Campaign
 

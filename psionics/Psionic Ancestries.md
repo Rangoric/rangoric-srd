@@ -5,7 +5,7 @@ status: draft
 pi-review: scanned 2026-10-15
 ---
 
-## Psionics Races
+## Psionics Ancestries
 
 ### Dromites
 
@@ -29,7 +29,7 @@ pi-review: scanned 2026-10-15
 
 - Blind-Fight: Its antennae also give a dromite [[rangoric-srd/feats/Blind-Fight|Blind-Fight]] as a bonus feat.
 
-- Compound Eyes: This feature of its anatomy gives a dromite a +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- Compound Eyes: This feature of its anatomy gives a dromite a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
 
 ^dromite-compound-eyes
 
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 
 ### Duergar
 
-The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duergar|duergar]] race, which has the duergar's racial traits. It differs from the race in these ways: psi-like abilities and Naturally Psionic in place of the spell-like abilities; stonecunning, a dodge bonus against giants, and bonuses on Appraise and Background checks to make things related to stone or metal; a +1 racial bonus on Perception; no +2 Wisdom; and no Aklo among its bonus languages.
+The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duergar|duergar]] ancestry, which has the duergar's ancestry traits. It differs from the ancestry in these ways: psi-like abilities and Naturally Psionic in place of the spell-like abilities; stonecunning, a dodge bonus against giants, and bonuses on Appraise and Background checks to make things related to stone or metal; a +1 ancestry bonus on Perception; no +2 Wisdom; and no Aklo among its bonus languages.
 
 - \+2 Constitution, -4 Charisma
 
@@ -51,13 +51,13 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 
 - Immunity to paralysis, phantasms, and poison.
 
-- \+2 racial bonus on defenses against spells and spell-like effects.
+- \+2 ancestry bonus on defenses against spells and spell-like effects.
 
 - Stability: Duergar are exceptionally stable on their feet. A duergar receives a +4 bonus to its [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] against [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] and [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] when standing on the ground (but not when climbing, flying, riding or otherwise not standing firmly on the ground).
 
 ^duergar-stability
 
-- Stonecunning: This ability grants a duergar a +2 racial bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework, such as sliding walls, stonework, traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework.  
+- Stonecunning: This ability grants a duergar a +2 ancestry bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework, such as sliding walls, stonework, traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework.  
   A gray dwarf who merely comes within 10 feet of unusual stonework can make an Investigation check as if he were actively searching, and a duergar can use the Investigation skill to find stonework traps as a rogue can. A duergar can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. Duergar have a sixth sense about stonework, an innate ability that they get plenty of opportunity to practice and hone in their underground homes.
 
 ^duergar-stonecunning
@@ -72,7 +72,7 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 
 ^duergar-light-sensitivity
 
-- Duergar have a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks and a +1 racial bonus on [[rangoric-srd/skills/Perception|Perception]]checks. They have a +2 racial bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Background#Making Things|Background]] checks to make things that are related to stone or metal.
+- Duergar have a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks and a +1 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]]checks. They have a +2 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Background#Making Things|Background]] checks to make things that are related to stone or metal.
 
 - Automatic Languages: Common, Dwarven, Undercommon. Bonus Languages: Draconic, Giant, Goblin, Orc, Terran.
 
@@ -92,7 +92,7 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 
 - Naturally Psionic: Elans gain 2 bonus power points at 1st level. This benefit does not grant them the ability to manifest powers unless they gain that ability through another source, such as levels in a psionic class.
 
-- Resistance (Su): Elans can use psionic energy to increase their resistance to various forms of attack. As an immediate action, an elan can spend 1 power point to gain a +4 racial bonus on defenses until the beginning of her next action.
+- Resistance (Su): Elans can use psionic energy to increase their resistance to various forms of attack. As an immediate action, an elan can spend 1 power point to gain a +4 ancestry bonus on defenses until the beginning of her next action.
 
 ^elan-resistance
 
@@ -120,13 +120,13 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 
 - Low-Light Vision: A half-giant can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. He retains the ability to distinguish color and detail under these conditions.
 
-- Fire Acclimated: Half-giants have a +2 racial bonus on defenses against all fire spells and effects. Half-giants are accustomed to enduring high temperatures.
+- Fire Acclimated: Half-giants have a +2 ancestry bonus on defenses against all fire spells and effects. Half-giants are accustomed to enduring high temperatures.
 
 ^half-giant-fire-acclimated
 
 - Powerful Build: The physical stature of half-giants lets them function in many ways as if they were one size category larger.  
   Whenever a half-giant is subject to a size modifier or special size modifier for an opposed check or a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]] (such as its CMB and CMD for a grapple, bull rush or trip), the half-giant is treated as one size larger if doing so is advantageous to him.  
-  A half-giant is also considered to be one size larger when determining whether a creature’s special attacks based on size (such as improved grab or swallow whole) can affect him. A half-giant can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject’s size category.
+  A half-giant is also considered to be one size larger when determining whether a creature’s special attacks based on size (such as improved grab or swallow whole) can affect him. A half-giant can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this ancestry trait stack with the effects of powers, abilities, and spells that change the subject’s size category.
 
 ^half-giant-powerful-build
 
@@ -166,7 +166,7 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 
 - Darkvision out to 60 feet.
 
-- \+1 racial bonus on defenses against powers, spells, and spell-like effects. Xephs have an innate resistance to psionics and magic.
+- \+1 ancestry bonus on defenses against powers, spells, and spell-like effects. Xephs have an innate resistance to psionics and magic.
 
 - Naturally Psionic: Xephs gain 1 bonus power point at 1st level. This benefit does not grant them the ability to manifest powers unless they gain that ability through another source, such as levels in a psionic class.
 
@@ -180,7 +180,7 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 
 **Table: Random Starting Ages**
 
-| Race       | Adulthood | Barbarian Rogue Sorcerer Soulknife Wilder | Bard Fighter Paladin Ranger Psychic Warrior | Cleric Druid Monk Psion Wizard |
+| Ancestry   | Adulthood | Barbarian Rogue Sorcerer Soulknife Wilder | Bard Fighter Paladin Ranger Psychic Warrior | Cleric Druid Monk Psion Wizard |
 | ---------- | --------- | ----------------------------------------- | ------------------------------------------- | ------------------------------ |
 | Dromite    | 13 years  | +1d4                                      | +1d6                                        | +2d6                           |
 | Duergar    | 40 years  | +3d6                                      | +5d6                                        | +7d6                           |
@@ -191,7 +191,7 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 
 **Table: Aging Effects**
 
-| Race       | Middle Age (1) | Old (2)   | Venerable (3) | Maximum Age |
+| Ancestry   | Middle Age (1) | Old (2)   | Venerable (3) | Maximum Age |
 | ---------- | -------------- | --------- | ------------- | ----------- |
 | Dromite    | 30 years       | 55 years  | 75 years      | +2d20 years |
 | Duergar    | 125 years      | 188 years | 250 years     | +2d% years  |
@@ -209,7 +209,7 @@ The psionic duergar is the psionic version of the [[rangoric-srd/ancestries/Duer
 **Table: Random Height and Weight  
 **
 
-| Race               | Base Height | Height Modifier | Base Weight | Weight Modifier |
+| Ancestry           | Base Height | Height Modifier | Base Weight | Weight Modifier |
 | ------------------ | ----------- | --------------- | ----------- | --------------- |
 | Dromite            | 2'8''       | 2d4             | 30 lb.      | x1 lb.          |
 | Duergar, male      | 3'9''       | 2d4             | 110 lb.     | x(2d4) lb.      |

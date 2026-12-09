@@ -15,7 +15,7 @@ pi-review: 2026-11-16
 
 # Dragon Yapper
 
-_A [[rangoric-srd/classes/Bard#^bard-archetypes|bard]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Kobold|kobolds]]._
+_A [[rangoric-srd/classes/Bard#^bard-archetypes|bard]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Kobold|kobolds]]._
 
 Kobolds' yammering songs distract opponents in combat, hindering their ability to attack.
 

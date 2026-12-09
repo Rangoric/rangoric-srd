@@ -90,7 +90,7 @@ Fey creatures speak Sylvan.
 
 **Special Abilities (Ex)**: A fey creature gains one of the following abilities for every 4 HD or fraction thereof.
 
-**Camouflage (Ex)**: A fey creature can use Stealth to hide in any sort of natural terrain, even if the terrain does not grant cover or concealment. It gains a +4 racial bonus on Stealth checks. This bonus does not stack with any racial Stealth bonus possessed by the base creature. ^camouflage
+**Camouflage (Ex)**: A fey creature can use Stealth to hide in any sort of natural terrain, even if the terrain does not grant cover or concealment. It gains a +4 ancestry bonus on Stealth checks. This bonus does not stack with any ancestry Stealth bonus possessed by the base creature. ^camouflage
 
 **[[rangoric-srd/monsters/abilities/Change Shape|Change Shape]] (Su)**: A fey creature can change shape into a single form. Possible forms include a normal specimen of its base creature, a humanoid creature within one size category, or an animal within one size category. In all cases, the fey creature appears as the same individual of its alternate form each time it changes shape. The type of _[[rangoric-srd/spells/Polymorph|polymorph]]_ spell used should be chosen as appropriate based on the alternate form, such as _[[rangoric-srd/spells/Alter Self|alter self]]_ for taking humanoid form. This ability can be selected more than once, granting an additional form each time. ^change-shape
 
@@ -125,7 +125,7 @@ Fey creatures speak Sylvan.
 
 **Abilities**: A fey creature gains a +4 bonus to Dexterity and a +2 bonus to Intelligence and Charisma. A fey creature receives a –2 penalty to Strength. Fey creatures derived from creatures without an Intelligence score gain an Intelligence of 3.
 
-**Skills**: A fey creature with racial Hit Dice has skill points per racial Hit Die equal to 6 + its Intelligence modifier. It gains Acrobatics, Deception, and Stealth as class skills.
+**Skills**: A fey creature with ancestry Hit Dice has skill points per ancestry Hit Die equal to 6 + its Intelligence modifier. It gains Acrobatics, Deception, and Stealth as class skills.
 
 **Languages**: Fey creatures speak Sylvan as well as any languages spoken by the base creature.
 

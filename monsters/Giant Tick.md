@@ -61,6 +61,6 @@ In areas where large creatures like megafauna or dinosaurs dwell, the giant tick
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: A giant tick can grab targets of any size, and has a +8 racial bonus on grapple checks rather than the normal +4 bonus most creatures with grab possess.
+**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: A giant tick can grab targets of any size, and has a +8 ancestry bonus on grapple checks rather than the normal +4 bonus most creatures with grab possess.
 
 **[[rangoric-srd/monsters/abilities/Disease|Disease]] (Ex)**: [[rangoric-srd/rules/afflictions/Red Ache|Red Ache]]: Bite—injury; _attack_ +3 vs Fortitude; _onset_ 1d3 days; _frequency_ 1/day; _effect_ 1d6 Str damage; _cure_ 2 consecutive misses. The attack bonus is Constitution-based.

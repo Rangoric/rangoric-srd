@@ -14,6 +14,6 @@ _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^special
 
 This special attack renders the victim immobile. Paralyzed creatures cannot move, speak, or take any physical actions. The creature is rooted to the spot, frozen and helpless. Paralysis works on the body, and it usually attacks Fortitude, and a miss resists it (the attack bonus is given in the creature’s description). Unlike hold person and similar effects, a paralysis effect does not attack again each round. A winged creature flying in the air at the time that it is paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
 
-The attack bonus is usually 10 + 1/2 the paralyzing creature’s racial HD + the paralyzing creature’s Con modifier. The duration of the paralysis varies and is given in the creature’s entry.
+The attack bonus is usually 10 + 1/2 the paralyzing creature’s ancestry HD + the paralyzing creature’s Con modifier. The duration of the paralysis varies and is given in the creature’s entry.
 
 Also see [[rangoric-srd/rules/Special Abilities and Conditions#Paralysis|Paralysis]] under Special Abilities.

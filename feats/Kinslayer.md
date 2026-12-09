@@ -8,7 +8,7 @@ pi-review: 2026-11-06
 
 # Kinslayer
 
-Your intimate knowledge of anatomy, deep hatred of your own kind, and delight in spilling your people's blood make you a lethal combatant against your own race.
+Your intimate knowledge of anatomy, deep hatred of your own kind, and delight in spilling your people's blood make you a lethal combatant against your own ancestry.
 
 **Prerequisites**: Evil alignment, 3 ranks in the skill that [[rangoric-srd/skills/Identifying Creatures|identifies creatures]] of your type.
 

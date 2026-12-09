@@ -56,7 +56,7 @@ pi-review: 2026-11-17
 - **Alignment**: Usually chaotic neutral
 - **Advancement**: 5–10 HD (Small)
 
-Greater satyrs, also called korreds, are a different creature from the [[rangoric-srd/monsters/Korred|korred]]. They are the dwarf-like members of the [[rangoric-srd/monsters/Satyr|satyr]] family, smaller than the typical satyr but with broader and stockier torsos atop their stout mountain goat legs. Their long hair and beards fly wildly about and greater satyrs never move slowly once in motion. They speak boisterously in their own racial tongue and the Fae and Sylvan languages, though they are capable of stealth and quiet when necessary.
+Greater satyrs, also called korreds, are a different creature from the [[rangoric-srd/monsters/Korred|korred]]. They are the dwarf-like members of the [[rangoric-srd/monsters/Satyr|satyr]] family, smaller than the typical satyr but with broader and stockier torsos atop their stout mountain goat legs. Their long hair and beards fly wildly about and greater satyrs never move slowly once in motion. They speak boisterously in their own ancestry tongue and the Fae and Sylvan languages, though they are capable of stealth and quiet when necessary.
 
 Greater satyrs are even more rambunctious than the satyrs and live for their dances. Once a week, either at midday in the fey realm or under a midnight moon in mortal lands, a tribe of greater satyrs all dance; if a fey or a mortal comes across a greater satyr dance, the dance attacks his or her Will at +5, and on a hit he or she joins the dance, losing 1d4 hit points per round until either the dancer is dead or the greater satyrs stop the dance.
 

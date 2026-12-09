@@ -23,9 +23,9 @@ Creatures born of mortal flesh infused with the essence of the outer god Yog-Sot
 
 **Armor Class:** A child of Yog-Sothoth has either a +1 natural armor bonus for every 2 Hit Dice it has or the base creature’s natural armor bonus, whichever of the two leads to a higher result.
 
-**Hit Dice:** Change the creature’s racial Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged.
+**Hit Dice:** Change the creature’s ancestry Hit Dice to d8s. All Hit Dice derived from class levels remain unchanged.
 
-**Defensive Abilities:** A child of Yog-Sothoth gains cold resistance 10 and fire resistance 10. It has [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to its CR + 11, and has a +4 racial bonus on defenses against mind-affecting effects. A child of Yog-Sothoth is immune to disease and poison.
+**Defensive Abilities:** A child of Yog-Sothoth gains cold resistance 10 and fire resistance 10. It has [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to its CR + 11, and has a +4 ancestry bonus on defenses against mind-affecting effects. A child of Yog-Sothoth is immune to disease and poison.
 
 **Attacks:** While the abdominal tentacles of a child of Yog-Sothoth are merely unsightly sensory organs, the sucker-shaped mouth at the tip of its tail is a primary attack that the child can use as long as it is not concealing its features (see Special Qualities below). A hit with the tail deals bite damage as normal for a creature of the child’s size (1d6 points of damage for a Medium child).
 
@@ -39,9 +39,9 @@ _Stench (Su):_ A child of Yog-Sothoth always exudes an unpleasant scent. As a sw
 
 **Special Qualities:** A child of Yog-Sothoth gains the following special quality.
 
-_Conceal Features:_ A child of Yog-Sothoth gains a +8 racial bonus on checks to disguise itself as a typical member of the base creature’s species (although it always appears as a particularly sizable member of that race) if it takes the time to don clothing or armor to hide its monstrous qualities. When it does so, it loses access to all-around vision and can’t make its tail attack.
+_Conceal Features:_ A child of Yog-Sothoth gains a +8 ancestry bonus on checks to disguise itself as a typical member of the base creature’s species (although it always appears as a particularly sizable member of that race) if it takes the time to don clothing or armor to hide its monstrous qualities. When it does so, it loses access to all-around vision and can’t make its tail attack.
 
-_Magic Savant:_ A child of Yog-Sothoth’s intrinsic understanding of magic allows it to modify the concentration checks and attack bonuses of its racial spell-like abilities (whether from the base creature or from this template) that are normally affected by Charisma to be modified instead by the child’s Intelligence modifier. This doesn’t affect actual spellcasting ability, such as that granted by sorcerer levels.
+_Magic Savant:_ A child of Yog-Sothoth’s intrinsic understanding of magic allows it to modify the concentration checks and attack bonuses of its ancestry spell-like abilities (whether from the base creature or from this template) that are normally affected by Charisma to be modified instead by the child’s Intelligence modifier. This doesn’t affect actual spellcasting ability, such as that granted by sorcerer levels.
 
 **Weaknesses:** A child of Yog-Sothoth gains the following weakness.
 
@@ -51,4 +51,4 @@ _Loathed:_ Children of Yog-Sothoth are loathed by animals and [[rangoric-srd/mon
 
 **Feats:** A child of Yog-Sothoth gains [[rangoric-srd/feats/Toughness|Toughness]] as a bonus feat.
 
-**Skills:** A child of Yog-Sothoth gains a +8 racial bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks to appear as a typical specimen of the base creature when it is using its conceal features ability. [[rangoric-srd/skills/Arcana|Arcana]], [[rangoric-srd/skills/Dungeoneering|Dungeoneering]], [[rangoric-srd/skills/Engineering|Engineering]], [[rangoric-srd/skills/Mysticism|Mysticism]], [[rangoric-srd/skills/Nature|Nature]], [[rangoric-srd/skills/Society|Society]] and [[rangoric-srd/skills/Theology|Theology]] are class skills for a child of Yog-Sothoth; a child of Yog-Sothoth gains a +4 racial bonus on [[rangoric-srd/skills/Arcana|Arcana]] and [[rangoric-srd/skills/Mysticism|Mysticism]] checks.
+**Skills:** A child of Yog-Sothoth gains a +8 ancestry bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks to appear as a typical specimen of the base creature when it is using its conceal features ability. [[rangoric-srd/skills/Arcana|Arcana]], [[rangoric-srd/skills/Dungeoneering|Dungeoneering]], [[rangoric-srd/skills/Engineering|Engineering]], [[rangoric-srd/skills/Mysticism|Mysticism]], [[rangoric-srd/skills/Nature|Nature]], [[rangoric-srd/skills/Society|Society]] and [[rangoric-srd/skills/Theology|Theology]] are class skills for a child of Yog-Sothoth; a child of Yog-Sothoth gains a +4 ancestry bonus on [[rangoric-srd/skills/Arcana|Arcana]] and [[rangoric-srd/skills/Mysticism|Mysticism]] checks.

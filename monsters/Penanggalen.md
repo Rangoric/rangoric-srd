@@ -85,7 +85,7 @@ Penanggalens speak Common, Draconic, Gnoll and Infernal.
 
 **Armor Class**: Natural armor improves by +6.
 
-**Hit Dice**: Change the base creature’s racial HD to d8s. All HD derived from class levels remain unchanged. As undead, a penanggalen uses her Charisma modifier to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Change the base creature’s ancestry HD to d8s. All HD derived from class levels remain unchanged. As undead, a penanggalen uses her Charisma modifier to determine bonus hit points (instead of Constitution).
 
 **Defensive Abilities**: A penanggalen gains [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 5/silver and slashing, resistance to cold 10 and fire 10, and all of the defensive abilities granted by the undead type. A penanggalen also gains [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5.
 
@@ -107,7 +107,7 @@ Penanggalens speak Common, Draconic, Gnoll and Infernal.
 
 **Ability Scores**: Str +6, Dex +4, Int +2, Wis +2, Cha +4. As an undead creature, a penanggalen has no Constitution score.
 
-**Skills**: A penanggalen gains a +8 racial bonus on [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Acrobatics|Acrobatics]] (flying), [[rangoric-srd/skills/Arcana|Arcana]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+**Skills**: A penanggalen gains a +8 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Acrobatics|Acrobatics]] (flying), [[rangoric-srd/skills/Arcana|Arcana]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 **Special Qualities**: A penanggalen gains the following special quality.
 

@@ -10,7 +10,7 @@ pi-review: 2026-11-12
 
 # Fey Domain
 
-_A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]. Deities: deities related to nature, and chaotic deities not tied to mortal races._ The [[rangoric-srd/prestige-classes/Faemancer#^faemancer-domain|faemancer]] can also choose it.
+_A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]. Deities: deities related to nature, and chaotic deities not tied to mortal ancestries._ The [[rangoric-srd/prestige-classes/Faemancer#^faemancer-domain|faemancer]] can also choose it.
 
 ## Granted Powers
 

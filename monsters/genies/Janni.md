@@ -74,7 +74,7 @@ A small percentage of jann are noble. Noble jann, often called sheikhs or amirs,
 
 Jann are physically strong and courageous, and do not take kindly to insult or injury. If they meet a foe they cannot defeat in a standup fight, they use flight and [[rangoric-srd/spells/Invisibility|invisibility]] to regroup and maneuver to a more advantageous position.
 
-Janni characters possess the following racial traits.
+Janni characters possess the following ancestry traits.
 
 - \+6 Strength, +4 Dexterity, +2 Constitution, +4 Intelligence, +4 Wisdom, +2 Charisma.
 
@@ -84,11 +84,11 @@ Janni characters possess the following racial traits.
 
 - Darkvision out to 60 feet.
 
-- Racial Hit Dice: A janni begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|outsider]], which provide 6d10 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +5, Ref +5, and Will +2.
+- Ancestry Hit Dice: A janni begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|outsider]], which provide 6d10 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +5, Ref +5, and Will +2.
 
-- Racial Skills: A janni’s outsider levels give it skill points equal to 6 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], and [[rangoric-srd/skills/Stealth|Stealth]].
+- Ancestry Skills: A janni’s outsider levels give it skill points equal to 6 x (6 + Int modifier). Its class skills are [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], and [[rangoric-srd/skills/Stealth|Stealth]].
 
-- Racial Feats: A janni’s outsider levels give it three feats. A janni receives [[rangoric-srd/feats/Improved Initiative|Improved Initiative]] as a bonus feat.
+- Ancestry Feats: A janni’s outsider levels give it three feats. A janni receives [[rangoric-srd/feats/Improved Initiative|Improved Initiative]] as a bonus feat.
 
 - \+1 natural armor bonus.
 

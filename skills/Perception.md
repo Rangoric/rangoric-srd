@@ -91,7 +91,7 @@ Being [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinat
 
 A [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|ranger]] gains a bonus on Perception checks when using this skill against a favored enemy.
 
-Some races are better at noticing things; see the [[rangoric-srd/ancestries/PC Ancestries|race]] for its racial bonuses.
+Some ancestries are better at noticing things; see the [[rangoric-srd/ancestries/PC Ancestries|ancestry]] for its ancestry bonuses.
 
 The masters of some [[rangoric-srd/class-options/familiars/Familiars|familiars]] gain a bonus on Perception checks.
 

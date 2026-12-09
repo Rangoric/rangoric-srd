@@ -67,6 +67,6 @@ Sargassum fiends usually reach sizes up to 10 feet in diameter before splitting,
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: A sargassum fiend can grab Huge or smaller foes, and has a +8 racial bonus on grapple checks rather than the normal +4 bonus most creatures with grab possess.
+**[[rangoric-srd/monsters/abilities/Grab|Grab]] (Ex)**: A sargassum fiend can grab Huge or smaller foes, and has a +8 ancestry bonus on grapple checks rather than the normal +4 bonus most creatures with grab possess.
 
 **[[rangoric-srd/monsters/abilities/Mirage|Mirage]] (Su)**: A sargassum fiend emits a powerful scent that causes specific, miragelike hallucinations. All creatures within 300 feet of a sargassum fiend are attacked at +8 vs Will, and on a hit become enraptured by the scent. An enraptured creature sees the monster as whatever would most compel it to approach. This might be a lost loved one, a child in need of help, an enchanting mermaid, the promise of dry land, and so on. The extent of this illusion functions as mirage arcana (CL equals the sargassum's CR), but is a mind-affecting phantasm, not a glamer. This effect ends immediately if the plant makes an attack against any target. The attack bonus is Charisma-based.

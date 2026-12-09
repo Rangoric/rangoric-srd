@@ -84,11 +84,11 @@ The result of an unfortunate union between an ogre and a humanoid, the ogrekin (
 
 2: _Oversized Maw_: The ogrekin gains a bite attack (1d4).
 
-5: _Quick Metabolism_: The ogrekin gains a +2 racial bonus on Fortitude Defense.
+5: _Quick Metabolism_: The ogrekin gains a +2 ancestry bonus on Fortitude Defense.
 
 4: _Thick Skin_: Improve natural armor bonus by +2.
 
-5: _Vestigial Limb_: Vestigial third arm (can't be used to use items) grants a +4 racial bonus on grapple checks.
+5: _Vestigial Limb_: Vestigial third arm (can't be used to use items) grants a +4 ancestry bonus on grapple checks.
 
 6: _Vestigial Twin_: A malformed twin's head juts out from the ogrekin, providing the ogrekin with all-around vision.
 
@@ -96,7 +96,7 @@ The result of an unfortunate union between an ogre and a humanoid, the ogrekin (
 
 1: _Deformed Hand_: One hand can't wield weapons; –2 penalty on attack rolls with two-handed weapons.
 
-2: _Fragile_: The ogrekin is particularly frail and gaunt. It loses its +4 racial bonus to Con.
+2: _Fragile_: The ogrekin is particularly frail and gaunt. It loses its +4 ancestry bonus to Con.
 
 3: _Light Sensitive_: The ogrekin gains light sensitivity.
 

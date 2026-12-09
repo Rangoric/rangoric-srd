@@ -15,6 +15,6 @@ tags: [item, wondrous-item, head]
 
 Human craftsmen create their masks to impress both friend and foe alike. The Charisma score of anyone wearing one of these masks receives an enhancement bonus of +4. Additionally, the wearer receives a +4 morale bonus on all defenses against fear.
 
-This is one of the [[rangoric-srd/magic-items/Ancestry Masks|racial masks]].
+This is one of the [[rangoric-srd/magic-items/Ancestry Masks|ancestry masks]].
 
 Faint enchantment; CL 3rd; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], _[[rangoric-srd/spells/Bless|bless]]_; Price 32,000 gp; Cost 16,000 gp + 1,280 XP.

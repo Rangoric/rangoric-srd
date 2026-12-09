@@ -69,4 +69,4 @@ Grippli hatchlings develop into adults in less than a year. Unless they meet a s
 
 ### Grippli as Characters
 
-Grippli characters use the [[rangoric-srd/ancestries/Grippli|grippli]] race, which has their racial traits and level adjustment.
+Grippli characters use the [[rangoric-srd/ancestries/Grippli|grippli]] ancestry, which has their ancestry traits and level adjustment.

@@ -56,11 +56,11 @@ A half-celestial uses all the base creature’s statistics and special abilities
 
 - [[rangoric-srd/monsters/abilities/Spell Resistance|Spell resistance]] equal to creature’s HD + 10 (maximum 35).
 
-- \+4 racial bonus on Fortitude Defense against [[rangoric-srd/rules/Afflictions#Poison|poison]].
+- \+4 ancestry bonus on Fortitude Defense against [[rangoric-srd/rules/Afflictions#Poison|poison]].
 
 **Abilities: Increase from the base creature as follows**: Str +4, Dex +2, Con +4, Int +2, Wis +4, Cha +4.
 
-**Skills**: A half-celestial gains skill points as an outsider and has skill points equal to (8 + Int modifier) x Hit Dice. Do not include Hit Dice from class levels in this calculation - the half-celestial gains outsider skill points only for its racial Hit Dice, and gains the normal amount of skill points for its class levels. Treat skills from the base creature’s list as class skills, and other skills as cross-class.
+**Skills**: A half-celestial gains skill points as an outsider and has skill points equal to (8 + Int modifier) x Hit Dice. Do not include Hit Dice from class levels in this calculation - the half-celestial gains outsider skill points only for its ancestry Hit Dice, and gains the normal amount of skill points for its class levels. Treat skills from the base creature’s list as class skills, and other skills as cross-class.
 
 **Challenge Rating**: HD 5 or less, as base creature +1; HD 6 to 10, as base creature +2; HD 11 or more, as base creature +3.
 

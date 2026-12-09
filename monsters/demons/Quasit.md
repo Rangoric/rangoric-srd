@@ -76,4 +76,4 @@ Although quasits thirst for victory and power as other demons do, they are cowar
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 6th): At will—_[[rangoric-srd/spells/Detect Good|detect good]], [[rangoric-srd/spells/Detect Magic|detect magic]], [[rangoric-srd/spells/Invisibility|invisibility]]_ (self only); 1/day—_[[rangoric-srd/spells/Cause Fear|cause fear]]_ (30-foot radius, +1 vs Will); 1/week—_[[rangoric-srd/spells/Commune|commune]]_ (six questions).
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Quasit Poison|Quasit Poison]]: Claw—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex; _cure_ 2 consecutive misses. The attack bonus is Constitution-based and includes a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Quasit Poison|Quasit Poison]]: Claw—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex; _cure_ 2 consecutive misses. The attack bonus is Constitution-based and includes a +2 ancestry bonus.

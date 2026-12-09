@@ -70,7 +70,7 @@ The seeder never attacks to kill, and it only attacks men. It prefers to attack 
 
 **Seed (Ex)**: The seeder can seed a humanoid male that it has grappled with a successful grapple check, replacing its victim's reproductive cells. This effect is permanent, and is extremely unlikely to be noticed by the victim, at least for many months.
 
-**Skills**: Seeders have a +10 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump. They have a +4 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks at night (marked \*).
+**Skills**: Seeders have a +10 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump. They have a +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks at night (marked \*).
 
 ### Campaign
 

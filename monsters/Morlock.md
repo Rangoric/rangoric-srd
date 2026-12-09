@@ -68,7 +68,7 @@ Morlocks speak Undercommon.
 
 ### Combat
 
-**Expert Climber (Ex)**: A morlock can cling to cave walls and even ceilings as long as the surface has hand- and footholds. In effect, a morlock is treated as constantly being under a nonmagical version of the spell _[[rangoric-srd/spells/Spider Climb|spider climb]]_, save that it cannot cling to smooth surfaces. This ability doubles the normal +8 racial bonus to Athletics checks normally afforded creatures with a climb speed to a +16 racial bonus.
+**Expert Climber (Ex)**: A morlock can cling to cave walls and even ceilings as long as the surface has hand- and footholds. In effect, a morlock is treated as constantly being under a nonmagical version of the spell _[[rangoric-srd/spells/Spider Climb|spider climb]]_, save that it cannot cling to smooth surfaces. This ability doubles the normal +8 ancestry bonus to Athletics checks normally afforded creatures with a climb speed to a +16 ancestry bonus.
 
 **Leap Attack (Ex)**: As a standard action, a morlock may make a single attack during a jump. It can make this attack at any point along the course of the leap—the start, the end, or while in mid-air. While jumping, a morlock does not provoke attacks of opportunity for leaving a threatened square.
 

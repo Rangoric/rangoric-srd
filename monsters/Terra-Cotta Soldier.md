@@ -64,7 +64,7 @@ Unlike most constructs, a terra-cotta soldier carries within its form a spark of
 
 **Terra-Cotta Archer (+0 CR)**: Terra-cotta archers are simply terra-cotta soldiers outfitted with composite longbows. Terra-cotta archers have Improved Initiative, Point-Blank Shot, Precise Shot, and Weapon Focus (longbow) as feats.
 
-**Terra-Cotta Horseman (+1 CR)**: Some terra-cotta soldiers are crafted to resemble [[rangoric-srd/classes/Warrior|warriors]] mounted on terra-cotta horses, though rider and mount are one creature. Terra-cotta horsemen are Large terra-cotta soldiers with 10 racial Hit Dice and the trample and undersized weapons special abilities. Terra-cotta horsemen are usually outfitted with lances instead of swords, and have Improved Bull Rush, Improved Initiative, Improved Overrun, Power Attack, and Weapon Focus (lance) as feats.
+**Terra-Cotta Horseman (+1 CR)**: Some terra-cotta soldiers are crafted to resemble [[rangoric-srd/classes/Warrior|warriors]] mounted on terra-cotta horses, though rider and mount are one creature. Terra-cotta horsemen are Large terra-cotta soldiers with 10 ancestry Hit Dice and the trample and undersized weapons special abilities. Terra-cotta horsemen are usually outfitted with lances instead of swords, and have Improved Bull Rush, Improved Initiative, Improved Overrun, Power Attack, and Weapon Focus (lance) as feats.
 
 ### Combat
 

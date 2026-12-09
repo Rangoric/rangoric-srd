@@ -54,7 +54,7 @@ Table: The Psychic Warrior
 | 19th  | -          | 115              | 19           | 6th                       |
 | 20th  | Bonus feat | 127              | 20           | 6th                       |
 
-\*The psychic warrior gains no power points from his class at 1st level. However, he does add any bonus power points he gains from a high Wisdom score, his race, and feats or other sources to his reserve. He can use these points (if any) to manifest his power.
+\*The psychic warrior gains no power points from his class at 1st level. However, he does add any bonus power points he gains from a high Wisdom score, his ancestry, and feats or other sources to his reserve. He can use these points (if any) to manifest his power.
 
 ###### Class Features
 
@@ -62,7 +62,7 @@ All the following are class features of the psychic warrior.
 
 Weapon and Armor Proficiency: Psychic warriors are proficient with all simple and martial weapons, with all types of armor (heavy, medium, and light), and with shields (except tower shields).
 
-Power Points/Day: A psychic warrior’s ability to manifest powers is limited by the power points he has available. His base daily allotment of power points is given on Table: The Psychic Warrior. In addition, he receives bonus power points per day if he has a high Wisdom score (see Table: Ability Modifiers and Bonus Power Points). His race may also provide bonus power points per day, as may certain feats and items. A 1st-level psychic warrior gains no power points for his class level, but he gains bonus power points (if he is entitled to any), and can manifest the single power he knows with those power points.
+Power Points/Day: A psychic warrior’s ability to manifest powers is limited by the power points he has available. His base daily allotment of power points is given on Table: The Psychic Warrior. In addition, he receives bonus power points per day if he has a high Wisdom score (see Table: Ability Modifiers and Bonus Power Points). His ancestry may also provide bonus power points per day, as may certain feats and items. A 1st-level psychic warrior gains no power points for his class level, but he gains bonus power points (if he is entitled to any), and can manifest the single power he knows with those power points.
 
 Powers Known: A psychic warrior begins play knowing one psychic warrior power of your choice. Each time he achieves a new level, he unlocks the knowledge of a new power.  
 Choose the powers known from the [[rangoric-srd/psionics/Psychic Warrior Power List|psychic warrior power list]]. (Exception: The feats [[rangoric-srd/feats/Expanded Knowledge|Expanded Knowledge]] and [[rangoric-srd/epic/feats/Epic Expanded Knowledge|Epic Expanded Knowledge]] do allow a psychic warrior to learn powers from the lists of other classes.) A psychic warrior can manifest any power that has a power point cost equal to or lower than his manifester level.  

@@ -79,8 +79,8 @@ Curse of Lycanthropy (Su): Any humanoid or giant hit by a werewolf lord’s bite
 
 Trip (Ex): A werewolf lord in dire wolf form that hits with a bite attack can attempt to [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] the opponent (+15 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf lord.
 
-Wolf Empathy (Ex): Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+Wolf Empathy (Ex): Communicate with wolves and dire wolves, and +4 ancestry bonus on Charisma-based checks against wolves and dire wolves.
 
-Skills: \*A werewolf lord in hybrid or wolf form gains a +4 racial bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks when tracking by scent.
+Skills: \*A werewolf lord in hybrid or wolf form gains a +4 ancestry bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks when tracking by scent.
 
 Possessions: +2 mithral chain shirt, +3 heavy shield, +2 bastard sword, gauntlets of ogre power, cloak of resistance +2, masterwork composite longbow (+4 Str bonus).

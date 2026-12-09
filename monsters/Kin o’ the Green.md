@@ -8,7 +8,7 @@ pi-review: 2026-11-12
 
 # Kin o’ the Green
 
-They are a reflection of the highest form of the herbalists’ art, as well as a bridge between flora and fauna, a previously unknown mix of animal and plant life. “Kin o’ the green” (or “greenkin” for short) is just one of the many names by which these creatures are known. In other lands they have been called “greenmen,” “vinekind,” or even “swamp things.” There are no naturally occurring kin o’ the green, as even children born of a greenkin appear as normal denizens of the parent’s original base race. Kin o’ the green occur from _Greengifting_, rituals or processes either granted by sentient [[rangoric-srd/equipment/alchemical-items/Cocoon Swathe, Greengifting|cocoon swathes]] (or [[rangoric-srd/monsters/Erlmantle|erlmantles]] of sufficient age and ability) or by the use of the [[rangoric-srd/equipment/alchemical-items/Erlixir of Greengifting|erlixir of greengifting]]. Beings so gifted become crossbreeds between their original animal race and a new plant race, in effect a “half-plant.”
+They are a reflection of the highest form of the herbalists’ art, as well as a bridge between flora and fauna, a previously unknown mix of animal and plant life. “Kin o’ the green” (or “greenkin” for short) is just one of the many names by which these creatures are known. In other lands they have been called “greenmen,” “vinekind,” or even “swamp things.” There are no naturally occurring kin o’ the green, as even children born of a greenkin appear as normal denizens of the parent’s original base ancestry. Kin o’ the green occur from _Greengifting_, rituals or processes either granted by sentient [[rangoric-srd/equipment/alchemical-items/Cocoon Swathe, Greengifting|cocoon swathes]] (or [[rangoric-srd/monsters/Erlmantle|erlmantles]] of sufficient age and ability) or by the use of the [[rangoric-srd/equipment/alchemical-items/Erlixir of Greengifting|erlixir of greengifting]]. Beings so gifted become crossbreeds between their original animal race and a new plant race, in effect a “half-plant.”
 
 ### Stages of Development
 
@@ -47,7 +47,7 @@ Kin o’ the green is a template that can be applied to any humanoid or monstrou
 
 **Abilities**: Increase these as follows immediately upon gaining the 1st stage: Str -1, Dex +1, Con -1, Int -1, Wis +1, Cha +1.
 
-**Skills**: Same as base creature (1st stage); +4 racial bonuses on [[rangoric-srd/skills/Nature|Nature]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (2nd stage); +8 racial bonus (total) on skills mentioned above (3rd stage).
+**Skills**: Same as base creature (1st stage); +4 ancestry bonuses on [[rangoric-srd/skills/Nature|Nature]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (2nd stage); +8 ancestry bonus (total) on skills mentioned above (3rd stage).
 
 **Feats**: Greenkin gain two feats per stage, assuming the base creature meets the prerequisites and does not already have them:
 
@@ -76,7 +76,7 @@ Kin o’ the green is a template that can be applied to any humanoid or monstrou
 
 ### Greenkin Weaknesses and Restrictions
 
-Just as a vampire can no longer walk in sunlight, kin o’ the green cannot operate exactly as they did when they were their base races. These are some of the direct trade-offs and penalties for having taken on this template:
+Just as a vampire can no longer walk in sunlight, kin o’ the green cannot operate exactly as they did when they were their base ancestries. These are some of the direct trade-offs and penalties for having taken on this template:
 
 - A kin o’ the green cannot cast any spells from the following groups or types: Cleric Domain—Death, Cleric Domain—Fire, Necromancy.
 - A kin o’ the green cannot use any spells evoking fire as either a component or an effect (_burning hands, fireball_, etc.)

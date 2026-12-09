@@ -19,4 +19,4 @@ At 7th level, you can choose to actually transform, which works the same way but
 
 At 11th level, the ability lasts until you dismiss it or use it again, allowing you to even keep it active while you sleep.
 
-At 15th level, when you use this ability as a polymorph effect, you can gain the size bonus to your ability scores and additional racial abilities as if using _[[rangoric-srd/spells/Alter Self|alter self]]_.
+At 15th level, when you use this ability as a polymorph effect, you can gain the size bonus to your ability scores and additional ancestry abilities as if using _[[rangoric-srd/spells/Alter Self|alter self]]_.

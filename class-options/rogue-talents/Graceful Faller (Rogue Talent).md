@@ -16,4 +16,4 @@ pi-review: 2026-11-24
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/ancestries/Catfolk|catfolk]] can take._
 
-A catfolk rogue with this talent lands on her feet even when she takes lethal damage from a fall. If the catfolk rogue also has the [[rangoric-srd/ancestries/ancestry-traits/Nimble Faller|nimble faller]] racial trait, she takes damage from any fall as if it were 20 feet shorter than it actually is.
+A catfolk rogue with this talent lands on her feet even when she takes lethal damage from a fall. If the catfolk rogue also has the [[rangoric-srd/ancestries/ancestry-traits/Nimble Faller|nimble faller]] ancestry trait, she takes damage from any fall as if it were 20 feet shorter than it actually is.

@@ -18,6 +18,6 @@ _Fear Aura (Su)_: The use of this ability is a free action. The aura can freeze 
 
 _Fear Cones (Sp) and Rays (Su)_: These effects usually work like the fear spell.
 
-If a fear effect attacks a defense, it attacks Will (attack bonus 1/2 fearsome creature’s racial HD + creature’s Cha modifier; the exact bonus is given in the creature’s descriptive text). All fear attacks are mind-affecting fear effects.
+If a fear effect attacks a defense, it attacks Will (attack bonus 1/2 fearsome creature’s ancestry HD + creature’s Cha modifier; the exact bonus is given in the creature’s descriptive text). All fear attacks are mind-affecting fear effects.
 
 Also see [[rangoric-srd/rules/Special Abilities and Conditions#Fear|Fear]] under Special Abilities.

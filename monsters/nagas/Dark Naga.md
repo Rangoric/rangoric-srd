@@ -77,6 +77,6 @@ Dark nagas prefer to fight from an elevated position where they get a good view 
 
 **Detect Thoughts (Su)**: A dark naga can continuously use detect thoughts as per the spell (caster level 9th; +8 vs Will). The attack bonus is Charisma-based.
 
-**Guarded Thoughts (Ex)**: Dark nagas are immune to any form of mind reading, such as that granted by detect thoughts. This ability also grants a +2 racial bonus on all defenses against charm effects.
+**Guarded Thoughts (Ex)**: Dark nagas are immune to any form of mind reading, such as that granted by detect thoughts. This ability also grants a +2 ancestry bonus on all defenses against charm effects.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Dark Naga Venom|Dark Naga Venom]]: Sting—injury; _attack_ +9 vs Fortitude; _frequency_ 1 round; _effect_ sleep for 2d4 minutes; _cure_ 1 miss.

@@ -75,7 +75,7 @@ Grumpets do not like fighting. They prefer talking things over when they can, an
 
 **Stench (Ex)**: Grumpets depend on natural gas to fuel the biological processes that allow them to float, which has a side effect of surrounding them with an unpleasant odor. The gasbag seems unaffected by the smell, but the same can not be said for those around them. The grumpet attacks the Fortitude of any creature who comes within a 20-foot radius of the gasbag at +3; on a hit, the creature is [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] until leaving the area. The attack bonus is Constitution-based.
 
-**Skills**: A grumpet's stench precedes it, bestowing a –8 racial penalty on all [[rangoric-srd/skills/Imitation|Imitation]] checks to disguise itself (marked \*) and on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide (marked \*).
+**Skills**: A grumpet's stench precedes it, bestowing a –8 ancestry penalty on all [[rangoric-srd/skills/Imitation|Imitation]] checks to disguise itself (marked \*) and on [[rangoric-srd/skills/Stealth|Stealth]] checks to hide (marked \*).
 
 ### Grumpet Society
 

@@ -18,7 +18,7 @@ This bonus increases to +4 at 8th level and +6 at 15th level.
 
 **Major Form**: Your shape changes to that of a dire tiger. While in this form, you gain a base speed of 40 feet, [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]], [[rangoric-srd/rules/Special Abilities and Conditions#Scent|scent]] (30 feet), a bite attack (2d6 damage), two claw attacks (2d4 damage), the grab ability with both your bite and claw attacks, and pounce.
 
-At 8th level, you gain a +4 racial bonus on Stealth checks.
+At 8th level, you gain a +4 ancestry bonus on Stealth checks.
 
 At 15th level, you gain the rake attack with your back claw attacks (dealing additional damage equal to that of your claw attack).
 

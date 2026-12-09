@@ -72,7 +72,7 @@ Medusas speak Common.
 
 A medusa tries to disguise its true nature until the intended victim is within range of its petrifying [[rangoric-srd/monsters/abilities/Gaze|gaze]], using subterfuge and bluffing games to convince the target that there is no danger. It uses normal weapons to attack those who avert their eyes or survive its gaze, while its poisonous snakes strike at adjacent opponents.
 
-**All-Around Vision (Ex)**: A medusa's snake-hair allows her to see in all directions. Medusas gain a +4 racial bonus on Perception and Investigation checks and can't be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]].
+**All-Around Vision (Ex)**: A medusa's snake-hair allows her to see in all directions. Medusas gain a +4 ancestry bonus on Perception and Investigation checks and can't be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]].
 
 **Petrifying Gaze (Su)**: [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|Turn to stone]] permanently, 30 feet, +6 vs Fortitude. The attack bonus is Charisma-based.
 

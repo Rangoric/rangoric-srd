@@ -33,4 +33,4 @@ Monstrous scorpions are likely to attack any creature that approaches, and they 
 | Gargantuan | +13                                                                                | 1d3 Con | 2 consecutive misses |
 | Colossal   | +23                                                                                | 1d4 Con | 2 consecutive misses |
 
-**Skills**: A monstrous scorpion has a +4 racial bonus on Athletics, Stealth, and Perception checks.
+**Skills**: A monstrous scorpion has a +4 ancestry bonus on Athletics, Stealth, and Perception checks.

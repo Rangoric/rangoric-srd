@@ -63,7 +63,7 @@ Getting rid of the whistle mite once it is in place can prove to be difficult. P
 
 The whistle mite attacks by flying into the ear and using its whistle ability to drive its victim insane.
 
-**Whistle (Ex)**: If the whistle mite successfully manages to get into someone's ear (by making a melee touch attack or otherwise), it attaches itself to the eardrum and begins to emit a loud high-pitched shriek on its next turn. The whistle mite attacks the victim's Will at +4 immediately, and again after each minute; on a hit, the victim becomes permanently [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]]. The attack bonus is Constitution-based and includes a +4 racial bonus.
+**Whistle (Ex)**: If the whistle mite successfully manages to get into someone's ear (by making a melee touch attack or otherwise), it attaches itself to the eardrum and begins to emit a loud high-pitched shriek on its next turn. The whistle mite attacks the victim's Will at +4 immediately, and again after each minute; on a hit, the victim becomes permanently [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]]. The attack bonus is Constitution-based and includes a +4 ancestry bonus.
 
 The confusion ends within 1d4 rounds after the whistle mite is silenced or killed, or the victim otherwise ceases to hear the mite. If nothing else, immersing the victim's head in water generally drowns a whistle mite in 1 to 2 minutes, allowing it to be shaken out harmlessly.
 

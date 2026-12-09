@@ -59,7 +59,7 @@ pi-review: 2026-11-24
 - **Advancement**: —
 - **Level Adjustment**: —
 
-The statistics above are for a web-spinning spider. Hunting spiders lose the web ability but gain a +8 racial modifier on Acrobatics checks. All giant spiders have a +2 racial bonus on poison attack bonuses.
+The statistics above are for a web-spinning spider. Hunting spiders lose the web ability but gain a +8 ancestry modifier on Acrobatics checks. All giant spiders have a +2 ancestry bonus on poison attack bonuses.
 
 Other species of giant spider are listed under [[rangoric-srd/monsters/spiders/Spider|spiders]].
 

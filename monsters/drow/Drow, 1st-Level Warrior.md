@@ -96,7 +96,7 @@ The upper echelon of any drow settlement, underground village, or grand metropol
 
 Slaves constitute the lowest level of drow society. Drow covet these captives of other subterranean races, and collect them as spoils of battle. The drow put slaves to work mining ore, constructing elaborate subterranean structures, and toiling in the great fungus beds that feed the dark elves. Most lead short, terrible lives as the drow work them to death. Slaves with specialized training like spellcasters, linguists, or sages sometimes serve in non-noble drow households, where they perform roles that drow servants fill in the greater houses. While this existence is better than that of menial laborers, the drow's relentless pursuit of social status ensures that any house that uses “common” races as servants will one day rid themselves of these markers of lower-class living.
 
-A drow, 1st-level warrior is a drow with one level of the [[rangoric-srd/classes/Warrior|warrior]] NPC class. Drow characters use the [[rangoric-srd/ancestries/Drow|drow]] race, which has their racial traits.
+A drow, 1st-level warrior is a drow with one level of the [[rangoric-srd/classes/Warrior|warrior]] NPC class. Drow characters use the [[rangoric-srd/ancestries/Drow|drow]] ancestry, which has their ancestry traits.
 
 Drow speak Elven and Undercommon.
 

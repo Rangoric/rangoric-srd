@@ -60,4 +60,4 @@ Squeeze (Ex): A devastation scorpion that gets a hold on a Gargantuan or smaller
 
 Poison (Ex): Sting—injury; _attack_ +85 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d6 Str; _cure_ 3 consecutive misses.
 
-Skills: Devastation scorpions receive a +4 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Perception|Perception]] checks.
+Skills: Devastation scorpions receive a +4 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Perception|Perception]] checks.

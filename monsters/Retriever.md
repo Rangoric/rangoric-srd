@@ -75,7 +75,7 @@ Retrievers attack with four claws, but their eye rays are far more deadly.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 20th): At will—_[[rangoric-srd/spells/Discern Location|discern location]]_.
 
-**Eye Rays (Su)**: A retriever's eyes can produce four different magical rays, each with a range of 100 feet. Each round, it can fire one ray as a free action. A particular ray is usable only once every 4 rounds. A retriever can fire an eye ray in the same round that it makes physical attacks—firing an eye ray does not provoke attacks of opportunity. The attack bonus for eye rays is 19—the attack bonus is Constitution-based, and includes a +2 racial bonus. The eye ray effects are the following.
+**Eye Rays (Su)**: A retriever's eyes can produce four different magical rays, each with a range of 100 feet. Each round, it can fire one ray as a free action. A particular ray is usable only once every 4 rounds. A retriever can fire an eye ray in the same round that it makes physical attacks—firing an eye ray does not provoke attacks of opportunity. The attack bonus for eye rays is 19—the attack bonus is Constitution-based, and includes a +2 ancestry bonus. The eye ray effects are the following.
 
 _Fire_: Deals 12d6 fire damage (vs Reflex; a miss halves).
 

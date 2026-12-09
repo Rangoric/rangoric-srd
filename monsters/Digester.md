@@ -66,4 +66,4 @@ A digester is a hunting and eating machine. When it is not hungry (which is rare
 
 **Acid Spray (Ex)**: A digester can spray acid in a 20-foot cone, dealing 4d8 points of damage to everything in the area. Once a digester uses this ability, it can’t use it again until 1d4 rounds later. The creature can also produce a concentrated stream of acid that deals 8d8 points of damage to a single target within 5 feet. In either case, the acid attacks at +7 vs Reflex, and a miss halves the damage. The attack bonus is Constitution-based.
 
-**Skills**: A digester’s coloration gives it a +4 racial bonus on Stealth checks. It also has a +4 racial bonus on Athletics checks.
+**Skills**: A digester’s coloration gives it a +4 ancestry bonus on Stealth checks. It also has a +4 ancestry bonus on Athletics checks.

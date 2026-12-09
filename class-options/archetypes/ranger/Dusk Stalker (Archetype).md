@@ -16,7 +16,7 @@ pi-review: 2026-11-17
 
 # Dusk Stalker
 
-_A [[rangoric-srd/classes/Ranger#^ranger-archetypes|ranger]] [[rangoric-srd/class-options/archetypes/Archetypes#Racial Archetypes|racial archetype]] for [[rangoric-srd/ancestries/Fetchling|fetchlings]]._
+_A [[rangoric-srd/classes/Ranger#^ranger-archetypes|ranger]] [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetype]] for [[rangoric-srd/ancestries/Fetchling|fetchlings]]._
 
 Hunters and guides through the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]], dusk stalkers are rangers that thrive in shadow. Adept at hunting in dusk, darkness, and twilight, these rangers excel at manipulating shadows.
 

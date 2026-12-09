@@ -9,11 +9,11 @@ pi-review: 2026-12-04
 
 The world that the player characters inhabit should be full of rich and vibrant characters with whom they can interact. While most need little more than names and general descriptions, some require complete statistics, such as town guards, local clerics, and wizened sages. The PCs might find themselves in combat with these characters, either against them or as allies. Alternatively the PCs might find themselves relying on the skills and abilities of the NPCs. In either case, the process for creating these NPCs can be performed in seven simple steps.
 
-**Step 1: The Basics**: The first step in making an NPC is to determine its basic role in your campaign. This includes its race, class, and basic concept.
+**Step 1: The Basics**: The first step in making an NPC is to determine its basic role in your campaign. This includes its ancestry, class, and basic concept.
 
 ## Step 2: Determine Ability Scores
 
-Once the character's basic concept has been determined, its ability scores must be assigned. Apply the NPC's racial modifiers after the scores have been assigned. For every four levels the NPC has attained, increase one of its scores by 2, or three different scores by 1 each ([[rangoric-srd/classes/PC Classes#^ability-score-increases|ability score increases]]). If the NPC possesses levels in a PC class, it is considered a heroic NPC and receives better ability scores. These scores can be assigned in any order.
+Once the character's basic concept has been determined, its ability scores must be assigned. Apply the NPC's ancestry modifiers after the scores have been assigned. For every four levels the NPC has attained, increase one of its scores by 2, or three different scores by 1 each ([[rangoric-srd/classes/PC Classes#^ability-score-increases|ability score increases]]). If the NPC possesses levels in a PC class, it is considered a heroic NPC and receives better ability scores. These scores can be assigned in any order.
 
 **Basic NPCs**: A basic NPC uses the [[rangoric-srd/monsters/Improving Monsters#Ability Score Arrays|nonelite array]].
 

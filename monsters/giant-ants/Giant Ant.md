@@ -18,4 +18,4 @@ Giant ants are among the hardiest and most adaptable vermin. Soldiers and worker
 
 **Improved Grab (Ex)**: To use this ability, a giant ant must hit with its bite attack. A giant soldier ant that wins the ensuing grapple check establishes a hold and can sting.
 
-**Skills**: \*Giant ants have a +4 racial bonus on Fieldcraft checks when tracking by scent. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], a giant ant is better at climbing.
+**Skills**: \*Giant ants have a +4 ancestry bonus on Fieldcraft checks when tracking by scent. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], a giant ant is better at climbing.

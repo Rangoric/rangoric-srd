@@ -85,7 +85,7 @@ To create a mummified creature, a corpse must be prepared through embalming, wit
 
 **Armor Class**: Natural armor improves by +4.
 
-**Hit Dice**: Change all racial Hit Dice to d8s. Class Hit Dice are unaffected. As an undead, a mummified creature uses its Charisma modifier to determine bonus hit points (instead of Constitution).
+**Hit Dice**: Change all ancestry Hit Dice to d8s. Class Hit Dice are unaffected. As an undead, a mummified creature uses its Charisma modifier to determine bonus hit points (instead of Constitution).
 
 **Defensive Abilities**: A mummified creature gains DR 5/— and the defensive abilities granted by the undead type.
 
@@ -115,7 +115,7 @@ As a fail-safe in case of rebellion, a mummified creature is subtly marked durin
 
 **Feats**: A mummified creature gains Toughness as a bonus feat, and Improved Natural Attack as a bonus feat for each of the base creature's natural attacks.
 
-**Skills**: A mummified creature gains a +4 racial bonus on Stealth checks.
+**Skills**: A mummified creature gains a +4 ancestry bonus on Stealth checks.
 
 Mummified creatures speak Common, Draconic and Sphinx.
 

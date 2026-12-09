@@ -75,19 +75,19 @@ Elves are cautious warriors and take time to analyze their opponents and the loc
 
 They prefer longbows, shortbows, rapiers, and longswords. In melee, elves are graceful and deadly, using complex maneuvers that are beautiful to observe. Their wizards often use [[rangoric-srd/spells/Sleep|sleep]] spells during combat because these won’t affect other elves.
 
-**Elf Traits (Ex)**: Elves have the racial traits of the [[rangoric-srd/ancestries/Elf|elf]] race.
+**Elf Traits (Ex)**: Elves have the ancestry traits of the [[rangoric-srd/ancestries/Elf|elf]] ancestry.
 
-The elf warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The elf warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
-### Subraces
+### Variant Ancestries
 
-The above information describes the high elf, the most common variety. There are five other major subraces of elf, in addition to half-elves, who share enough elven characteristics to be included here.
+The above information describes the high elf, the most common variety. There are five other major variant ancestries of elf, in addition to half-elves, who share enough elven characteristics to be included here.
 
 #### Half-Elf
 
-Half-elves are not truly an elf subrace, but they are often mistaken for elves. Half-elves usually inherit a good blend of their parents’ physical characteristics.
+Half-elves are not truly an elf variant ancestry, but they are often mistaken for elves. Half-elves usually inherit a good blend of their parents’ physical characteristics.
 
-Half-elf characters use the [[rangoric-srd/ancestries/Half-Elf|half-elf]] race, which has their racial traits.
+Half-elf characters use the [[rangoric-srd/ancestries/Half-Elf|half-elf]] ancestry, which has their ancestry traits.
 
 These half-elves with class levels are described on their own:
 
@@ -131,7 +131,7 @@ Drow usually coat their arrows with a potent venom.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Drow Poison|Drow Poison]]: Weapon—injury; _attack_ +3 vs Fortitude; _frequency_ 1/minute for 2 minutes; _initial effect_ [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] for 1 minute; _secondary effect_ unconscious for 2d4 hours; _cure_ 1 miss. A typical drow carries 1d4–1 doses of drow knockout poison. Drow typically coat arrows and crossbow bolts with this poison, but it can also be applied to a melee weapon. Drow have [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]], so they never risk poisoning themselves when applying it. Since this poison is not a magical effect, drow and other elves are susceptible to it.
 
-Drow characters use the [[rangoric-srd/ancestries/Drow|drow]] race, which has their racial traits, alternate racial traits, level adjustment and paragon class.
+Drow characters use the [[rangoric-srd/ancestries/Drow|drow]] ancestry, which has their ancestry traits, alternate ancestry traits, level adjustment and paragon class.
 
 **Challenge Rating**: Drow with levels in NPC classes have a CR equal to their character level. Drow with levels in PC classes have a CR equal to their character level +1.
 

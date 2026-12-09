@@ -67,7 +67,7 @@ Vishkanyas speak Common and Vishkanya.
 
 ### Combat
 
-**Poison Resistance (Ex)**: A vishkanya has a racial bonus on defenses against [[rangoric-srd/rules/Afflictions#Poison|poison]] equal to its Hit Dice.
+**Poison Resistance (Ex)**: A vishkanya has an ancestry bonus on defenses against [[rangoric-srd/rules/Afflictions#Poison|poison]] equal to its Hit Dice.
 
 **Poison Use (Ex)**: Vishkanyas are skilled with poison and never accidentally poison themselves when using or applying poison.
 
@@ -77,4 +77,4 @@ _Vishkanya Venom_: A number of times per day equal to its Constitution modifier 
 
 ### Vishkanya as Characters
 
-Vishkanya characters use the [[rangoric-srd/ancestries/Vishkanya|vishkanya]] race, which has their racial traits and level adjustment.
+Vishkanya characters use the [[rangoric-srd/ancestries/Vishkanya|vishkanya]] ancestry, which has their ancestry traits and level adjustment.

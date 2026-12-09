@@ -73,7 +73,7 @@ Triple Damage against Objects (Ex): An elder treant that makes a full attack aga
 
 Plant Traits: Immune to [[rangoric-srd/rules/Afflictions#Poison|poison]], sleep, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]], [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunning]], and polymorphing; not subject to critical hits or mind-affecting effects.
 
-Skills: Elder treants receive skills as though they were [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey]]. \*They have a +24 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks made in forested areas.
+Skills: Elder treants receive skills as though they were [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey]]. \*They have a +24 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks made in forested areas.
 
 Spell-Like Abilities: Caster level 23rd; attack bonus +12 + spell level. The attack bonuses are Charisma-based.
 

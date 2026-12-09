@@ -71,4 +71,4 @@ Vanaras speak Common, Sylvan and Vanaran.
 
 ### Vanara as Characters
 
-Vanara characters use the [[rangoric-srd/ancestries/Vanara|vanara]] race, which has their racial traits and level adjustment.
+Vanara characters use the [[rangoric-srd/ancestries/Vanara|vanara]] ancestry, which has their ancestry traits and level adjustment.

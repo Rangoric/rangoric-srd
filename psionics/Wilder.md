@@ -61,7 +61,7 @@ All the following are class features of the wilder.
 
 Weapon and Armor Proficiency: Wilders are proficient with all simple weapons, with light armor, and with shields (except tower shields).
 
-Power Points/Day: A wilder’s ability to manifest powers is limited by the power points she has available. Her base daily allotment of power points is given on Table: The Wilder. In addition, she receives bonus power points per day if she has a high Charisma score (see Table: Ability Modifiers and Bonus Power Points). Her race may also provide bonus power points per day, as may certain feats and items.
+Power Points/Day: A wilder’s ability to manifest powers is limited by the power points she has available. Her base daily allotment of power points is given on Table: The Wilder. In addition, she receives bonus power points per day if she has a high Charisma score (see Table: Ability Modifiers and Bonus Power Points). Her ancestry may also provide bonus power points per day, as may certain feats and items.
 
 Powers Known: A wilder begins play knowing one wilder power of your choice. At every even-numbered class level after 1st, she unlocks the knowledge of new powers.  
 Choose the powers known from the [[rangoric-srd/psionics/Psion and Wilder Power List|wilder power list]]. (Exception: The feats [[rangoric-srd/feats/Expanded Knowledge|Expanded Knowledge]] and [[rangoric-srd/epic/feats/Epic Expanded Knowledge|Epic Expanded Knowledge]] do allow a wilder to learn powers from the lists of other classes.) A wilder can manifest any power that has a power point cost equal to or lower than her manifester level.  

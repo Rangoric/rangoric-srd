@@ -79,4 +79,4 @@ Summon Demon (Sp): Once per day a cerebrilith can attempt to summon 4d6 [[rangor
 
 Outsider Traits: A cerebrilith cannot be raised, reincarnated or resurrected (though a [[rangoric-srd/spells/Limited Wish|limited wish]], [[rangoric-srd/spells/Wish|wish]], [[rangoric-srd/spells/Miracle|miracle]], or [[rangoric-srd/spells/True Resurrection|true resurrection]] spell can restore life). It has darkvision out to 60 feet.
 
-**Skills:** Cerebriliths have a +8 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+**Skills:** Cerebriliths have a +8 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.

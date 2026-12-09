@@ -67,7 +67,7 @@ A vampire warrior speaks Common and Vishkanya.
 
 ### Combat
 
-**Before Combat**: The warrior vampire uses her oil of keen edge on her katana and applies a dose of her racial poison to it.
+**Before Combat**: The warrior vampire uses her oil of keen edge on her katana and applies a dose of her ancestry poison to it.
 
 **During Combat**: The warrior vampire uses her scabbard of vigor to grant her katana a +3 enhancement bonus for 3 rounds. Once that expires, or if her katana attacks are ineffective, she resorts to natural attacks, grappling, and her drain chi ability.
 

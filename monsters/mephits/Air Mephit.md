@@ -70,7 +70,7 @@ Air mephits speak Common and Auran.
 
 ## Combat
 
-**Breath Weapon (Su)**: 15-foot cone of dust and grit, damage 1d8, +2 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 15-foot cone of dust and grit, damage 1d8, +2 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 ancestry bonus.
 
 **Spell-Like Abilities**: Once per hour an air mephit can surround itself with vapor, duplicating the effect of a [[rangoric-srd/spells/Blur|blur]] spell (caster level 3rd). Once per day it can use [[rangoric-srd/spells/Gust of Wind|gust of wind]] (+4 vs Fortitude, caster level 6th) . The attack bonus is Charisma-based.
 

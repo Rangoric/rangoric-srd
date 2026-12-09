@@ -9,7 +9,7 @@ tags: [racial]
 
 # Ancestral Enmity
 
-You can counter the special defensive training the stouter races have against your kind.
+You can counter the special defensive training the stouter ancestries have against your kind.
 
 **Prerequisites**: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|Giant subtype]].
 

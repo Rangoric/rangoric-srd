@@ -65,4 +65,4 @@ Other species of giant centipede are listed under [[rangoric-srd/monsters/centip
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Centipede Venom|Giant Centipede Venom]]: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Dex damage; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Centipede Venom|Giant Centipede Venom]]: Bite—injury; _attack_ +3 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Dex damage; _cure_ 1 miss. The attack bonus is Constitution-based and includes a +2 ancestry bonus.

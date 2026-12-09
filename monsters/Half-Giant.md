@@ -71,15 +71,15 @@ Because of their giant ancestry, half-giants are able to use weapons sized for c
 
 Psi-Like Abilities: 1/day: [[rangoric-srd/powers/Stomp|stomp]] (+0 vs Reflex). Manifester level equal to 1/2 HD (minimum 1st). The attack bonus is Charisma-based.
 
-Fire Acclimated (Ex): Half-giants have a +2 racial bonus on defenses against all fire spells and effects.
+Fire Acclimated (Ex): Half-giants have a +2 ancestry bonus on defenses against all fire spells and effects.
 
-Powerful Build (Ex): The physical stature of half-giants lets them function in many ways as if they were one size category larger. Whenever a half-giant is subject to a size modifier or special size modifier for an opposed check or a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]] (such as its CMB and CMD for a grapple, bull rush or trip), the half-giant is treated as one size larger if doing so is advantageous to him. A half-giant is also considered to be one size larger when determining whether a creature’s special attacks based on size (such as [[rangoric-srd/monsters/abilities/Grab|improved grab]] or [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]]) can affect him. A half-giant can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject’s size category.
+Powerful Build (Ex): The physical stature of half-giants lets them function in many ways as if they were one size category larger. Whenever a half-giant is subject to a size modifier or special size modifier for an opposed check or a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]] (such as its CMB and CMD for a grapple, bull rush or trip), the half-giant is treated as one size larger if doing so is advantageous to him. A half-giant is also considered to be one size larger when determining whether a creature’s special attacks based on size (such as [[rangoric-srd/monsters/abilities/Grab|improved grab]] or [[rangoric-srd/monsters/abilities/Swallow Whole|swallow whole]]) can affect him. A half-giant can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this ancestry trait stack with the effects of powers, abilities, and spells that change the subject’s size category.
 
-The half-giant warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The half-giant warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 ### Half-Giants as Characters
 
-Half-Giant characters possess the following racial traits.
+Half-Giant characters possess the following ancestry traits.
 
 - \+2 Constitution, +2 Strength, -2 Dexterity.
 
@@ -91,7 +91,7 @@ Half-Giant characters possess the following racial traits.
 
 - Naturally Psionic: Half-Giants gain 2 bonus power points at 1st level, regardless of whether they choose a psionic class.
 
-- Fire Acclimated: Half-Giants have a +2 racial bonus on defenses against all fire spells and effects.
+- Fire Acclimated: Half-Giants have a +2 ancestry bonus on defenses against all fire spells and effects.
 
 - Powerful build (see above).
 

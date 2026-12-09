@@ -77,11 +77,11 @@ In animal form, wererats avoid combat, preferring to use their dire rat shape fo
 
 **[[rangoric-srd/monsters/abilities/Disease|Disease]] (Ex)**: [[rangoric-srd/rules/afflictions/Filth Fever|Filth Fever]]: Bite—injury; _attack_ +2 vs Fortitude; _onset_ 1d3 days; _frequency_ 1/day; _effect_ 1d3 Dex damage and 1d3 Con damage; _cure_ 2 consecutive misses. The attack bonus is Constitution-based.
 
-**Rat Empathy (Ex)**: Communicate with rats and dire rats, and +4 racial bonus on Charisma-based checks against rats and dire rats.
+**Rat Empathy (Ex)**: Communicate with rats and dire rats, and +4 ancestry bonus on Charisma-based checks against rats and dire rats.
 
 **Skills**: A wererat in rat or hybrid form uses its Dexterity modifier for [[rangoric-srd/skills/Athletics|Athletics]] checks to climb and swim. Like any creature with a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|climb speed]], it is better at climbing.
 
-Wererats have a +8 racial bonus on Athletics checks from their dire rat form.
+Wererats have a +8 ancestry bonus on Athletics checks from their dire rat form.
 
 **Feats**: Wererats gain [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]] as a bonus feat.
 

@@ -9,7 +9,7 @@ tags: [core]
 
 # Emulation
 
-Emulation is passing as the kind of user an item is made for: using scrolls, wands, power stones and dorjes you couldn't otherwise use, and fooling items keyed to a race, alignment or class. It joins Use Magic Device and Use Psionic Device; magic and psionic items work the same way.
+Emulation is passing as the kind of user an item is made for: using scrolls, wands, power stones and dorjes you couldn't otherwise use, and fooling items keyed to an ancestry, alignment or class. It joins Use Magic Device and Use Psionic Device; magic and psionic items work the same way.
 
 ## Magic Items
 
@@ -27,6 +27,6 @@ You gain these only through [[rangoric-srd/feats/Signature Skill|Signature Skill
 
 **10 Ranks**: If you roll a natural 1 when activating an item, you take a –10 penalty on Emulation checks with that item for 24 hours instead of being unable to activate it. This penalty stacks with itself.
 
-**15 Ranks**: You can use this skill to emulate two races or two alignments simultaneously.
+**15 Ranks**: You can use this skill to emulate two ancestries or two alignments simultaneously.
 
 **20 Ranks**: If you roll a natural 1 when activating an item, you can reroll the check at a –10 penalty to activate the item. You must take the result of the second check, even if it is worse, and you can't reroll it again.

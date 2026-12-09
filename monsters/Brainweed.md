@@ -66,7 +66,7 @@ Although blind, the brainweed has a delicate sense for sounds and ground vibrati
 
 **Blind (Ex)**: Brainweeds are considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] beyond the range of their tremorsense, but are invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
-**Skills**: A brainweed has a +10 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*).
+**Skills**: A brainweed has a +10 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks that rely on hearing (included in the stat block, marked \*).
 
 ### Campaign
 

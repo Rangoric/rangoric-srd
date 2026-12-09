@@ -73,12 +73,12 @@ Werebears fight just as brown bears do in animal form. In humanoid or hybrid for
 
 **Alternate Form (Su)**: A werebear can assume the form of a [[rangoric-srd/monsters/Bear, Brown|brown bear]] or a bear-humanoid hybrid.
 
-**Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+**Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 ancestry bonus on Charisma-based checks against bears and dire bears.
 
 **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 
 **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity.
 
-**Skills**: Werebears have a +4 racial bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks in any bear form.
+**Skills**: Werebears have a +4 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks in any bear form.
 
 The werebear presented here is a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.

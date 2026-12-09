@@ -62,7 +62,7 @@ pi-review: 2026-11-24
 
 Deep one hybrids are the spawn of humans and deep ones. They are most comfortable with others of their kind, and typically cluster in small, insular settlements where they can assume positions of authority. They keep any humans within their towns subservient and cowed, making sure those other residents know better than to act against local laws. Though deep ones are devoutly religious, they usually cloak their true beliefs under a facade of more conventional worship, believing that by doing so they can avoid suspicion from visitors and nearby societies.
 
-A deep one hybrid, 1st-level cleric is a deep one hybrid with one level of the [[rangoric-srd/classes/Cleric|cleric]] class. Deep one hybrid characters use the [[rangoric-srd/ancestries/Deep One Hybrid|deep one hybrid]] race, which has their racial traits.
+A deep one hybrid, 1st-level cleric is a deep one hybrid with one level of the [[rangoric-srd/classes/Cleric|cleric]] class. Deep one hybrid characters use the [[rangoric-srd/ancestries/Deep One Hybrid|deep one hybrid]] ancestry, which has their ancestry traits.
 
 Deep one hybrids speak Aklo and Common.
 

@@ -62,4 +62,4 @@ These long-eared, horselike creatures are surefooted and sturdy. The statistics 
 
 A donkey bites only when it has no way to escape.
 
-**Skills**: Donkeys have a +2 racial bonus on Acrobatics checks.
+**Skills**: Donkeys have a +2 ancestry bonus on Acrobatics checks.

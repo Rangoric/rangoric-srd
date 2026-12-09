@@ -74,7 +74,7 @@ Hill giants speak Giant.
 
 Reckless brutes of incredible strength but little wit, hill giant characters are never truly accepted into society. Yet they do well on its edges and frontiers, forging a strong and profitable existence. Despite their rugged appearance and great size, their basically humanoid shape makes it easy for them to relate with more civilized folk.
 
-Hill giant characters possess the following racial traits.
+Hill giant characters possess the following ancestry traits.
 
 - \+14 Strength, –2 Dexterity, +8 Constitution, –4 Intelligence, –4 Charisma.
 
@@ -86,11 +86,11 @@ Hill giant characters possess the following racial traits.
 
 - Low-light vision.
 
-- Racial Hit Dice: A hill giant begins with ten levels of humanoid, which provide 10d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +7, Ref +3, and Will +3.
+- Ancestry Hit Dice: A hill giant begins with ten levels of humanoid, which provide 10d8 Hit Dice, a base attack bonus of +7, and base saving throw bonuses of Fort +7, Ref +3, and Will +3.
 
-- Racial Skills: A hill giant’s giant levels give it skill points equal to 12 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]] and [[rangoric-srd/skills/Perception|Perception]].
+- Ancestry Skills: A hill giant’s giant levels give it skill points equal to 12 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Athletics|Athletics]] and [[rangoric-srd/skills/Perception|Perception]].
 
-- Racial Feats: A hill giant’s giant levels give it five feats.
+- Ancestry Feats: A hill giant’s giant levels give it five feats.
 
 - \+9 natural armor bonus.
 

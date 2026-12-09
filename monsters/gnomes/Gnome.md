@@ -20,15 +20,15 @@ Most gnomes encountered outside their home are warriors; the information in the 
 
 Gnomes prefer misdirection and deception over direct confrontation. They would rather befuddle or embarrass foes (other than [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoids]] or [[rangoric-srd/monsters/kobolds/Kobold|kobolds]]) than kill them. Gnomes make heavy use of illusion magic and carefully prepared ambushes and traps whenever they can.
 
-**Gnome Traits (Ex)**: Gnomes have the racial traits of the [[rangoric-srd/ancestries/Gnome|gnome]] race.
+**Gnome Traits (Ex)**: Gnomes have the ancestry traits of the [[rangoric-srd/ancestries/Gnome|gnome]] ancestry.
 
-The gnome warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The gnome warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
-### Subraces
+### Variant Ancestries
 
 The information above is for rock gnomes, the most common variety.
 
-There are two other major gnome subraces, which differ from rock gnomes as follows.
+There are two other major gnome variant ancestries, which differ from rock gnomes as follows.
 
 #### Svirfneblin
 
@@ -38,9 +38,9 @@ A svirfneblin has wiry, rock-colored skin usually medium brown to brownish gray.
 
 Svirfneblin speak Gnome, Common, and Undercommon.
 
-Svirfneblin characters use the [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]] race, which has their racial traits, alternate racial traits and level adjustment.
+Svirfneblin characters use the [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]] ancestry, which has their ancestry traits, alternate ancestry traits and level adjustment.
 
-The svirfneblin warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The svirfneblin warrior presented here had the following ability scores before ancestry adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 **Challenge Rating**: Svirfneblin with levels in NPC classes have a CR equal to their character level. Svirfneblin with levels in PC classes have a CR equal to their character level +1.
 

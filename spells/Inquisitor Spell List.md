@@ -350,7 +350,7 @@ The spells an [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-spells|inqui
 | [[rangoric-srd/spells/Sleepwalk\|Sleepwalk]] (M):                                           | Causes creature to move while asleep.                                                                                   |
 | [[rangoric-srd/spells/Spell Immunity\|Spell Immunity]]:                                     | Subject is immune to one spell per four levels.                                                                         |
 | [[rangoric-srd/spells/Stoneskin\|Stoneskin]] (M):                                           | Ignore 10 points of damage per attack.                                                                                  |
-| [[rangoric-srd/spells/Thaumaturgic Circle\|Thaumaturgic Circle]] (M):                       | As magic circle, but affecting a non-alignment subtype or outsider race.                                                |
+| [[rangoric-srd/spells/Thaumaturgic Circle\|Thaumaturgic Circle]] (M):                       | As magic circle, but affecting a non-alignment subtype or outsider ancestry.                                            |
 | [[rangoric-srd/spells/Tireless Pursuers\|Tireless Pursuers]] (M):                           | As tireless pursuit, but affects many targets rather than one.                                                          |
 | [[rangoric-srd/spells/Unholy Blight\|Unholy Blight]]:                                       | Harms and sickens good creatures (1d8 damage/2 levels).                                                                 |
 

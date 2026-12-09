@@ -71,7 +71,7 @@ Nightgaunts understand Aklo but can't speak.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Clutches|Clutches]] (Ex)**: A nightgaunt has a +4 racial bonus on grapple combat maneuver checks. If a nightgaunt uses its fly speed to move itself and a grappled target, it can fly at full speed.
+**[[rangoric-srd/monsters/abilities/Clutches|Clutches]] (Ex)**: A nightgaunt has a +4 ancestry bonus on grapple combat maneuver checks. If a nightgaunt uses its fly speed to move itself and a grappled target, it can fly at full speed.
 
 **[[rangoric-srd/monsters/abilities/Faceless|Faceless]] (Ex)**: A nightgaunt has no face, but can still see in all directions as if its entire body were an eye. It is immune to gaze attacks, but not to illusions that rely upon vision to function. It has no need to breathe, and is immune to all inhaled and scent-based effects.
 

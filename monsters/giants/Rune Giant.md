@@ -70,7 +70,7 @@ Rune giants speak Common, Giant and Terran.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 20th; concentration +24): Constant—_[[rangoric-srd/spells/Air Walk|air walk]]_; At will—_[[rangoric-srd/spells/Charm Person|charm person]]_ (+5 vs Will), _[[rangoric-srd/spells/Suggestion|suggestion]]_ (+7 vs Will); 3/day—_[[rangoric-srd/spells/Charm Monster, Mass|mass charm monster]]_ (+12 vs Will), _[[rangoric-srd/spells/Dominate Person|dominate person]]_ (+9 vs Will); 1/day—_[[rangoric-srd/spells/Demand|demand]]_ (+12 vs Will), _[[rangoric-srd/spells/True Seeing|true seeing]]_.
 
-**Command Giant (Su)**: A rune giant gains a +4 racial bonus on the attack bonus of charm or compulsion effects used against giants.
+**Command Giant (Su)**: A rune giant gains a +4 ancestry bonus on the attack bonus of charm or compulsion effects used against giants.
 
 **[[rangoric-srd/monsters/abilities/Runes|Runes]] (Ex)**: As a free action, whenever a rune giant uses its spark shower or spell-like abilities, it can cause the runes on its body to flash with light. All creatures within 10 feet of the giant is attacked at +14 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1 round. The attack bonus is Charisma-based.
 

@@ -64,7 +64,7 @@ Stranglebarks do not collect treasure. However, they tend to stay in one area, s
 
 The stranglebark remains still until opponents move within range of its spring attack, which it always uses to initiate combat, typically during the surprise round. If it misses with its spring, it makes slam attacks with its branches, attempting to grab hold of a victim and wrap around him. If spotted, or in dire straits, the stranglebark uses its spring ability to quickly bounce from tree to tree to escape.
 
-**Improved Grab (Ex)**: To use this ability, a stranglebark must hit an opponent with its slam attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold, it can wrap around its foe. Due to its ability to tightly grip its opponent, a stranglebark has a +4 racial bonus on grapple checks.
+**Improved Grab (Ex)**: To use this ability, a stranglebark must hit an opponent with its slam attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold, it can wrap around its foe. Due to its ability to tightly grip its opponent, a stranglebark has a +4 ancestry bonus on grapple checks.
 
 **Spring (Ex)**: If a stranglebark is wrapped around a tree, opponent, or similar object, it can unwind itself violently, launching itself through the air at a distance of up to 40 feet. This ability is otherwise identical to a [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]].
 
@@ -72,7 +72,7 @@ The stranglebark remains still until opponents move within range of its spring a
 
 **Blindsight (Ex)**: Stranglebarks see by nonvisual means with a range of 50 feet through the use of scent, taste, vibration, heat, and sound. If any one of these means is taken away, such as through a _[[rangoric-srd/spells/Silence|silence]]_ spell, this ability is reduced to [[rangoric-srd/monsters/abilities/Blindsense|blindsense]]. Beyond 50 feet, a stranglebark is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A stranglebark is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
-**Skills**: A stranglebark has a +12 racial bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks while wrapped around a tree (marked \*).
+**Skills**: A stranglebark has a +12 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks while wrapped around a tree (marked \*).
 
 ### Campaign
 

@@ -62,6 +62,6 @@ Females of this species are larger than males. Males are identical to a [[rangor
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Black Widow Venom|Giant Black Widow Venom]]: Bite—injury; _attack_ +7 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Con and staggered; _cure_ 2 misses. The attack bonus is Constitution-based with a +2 racial bonus.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Black Widow Venom|Giant Black Widow Venom]]: Bite—injury; _attack_ +7 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d3 Con and staggered; _cure_ 2 misses. The attack bonus is Constitution-based with a +2 ancestry bonus.
 
 **[[rangoric-srd/monsters/abilities/Strong Webs|Strong Webs]] (Ex)**: A black widow's webs gain a +4 bonus to the DC to break or escape.

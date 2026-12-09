@@ -88,16 +88,16 @@ Each flying ship is captained by a priest of Baraka who directs its course and a
 
 Asherake player characters are rare, but possible. Not all asherake are evil, and some may try to flee their lands or desert their crew in order to lead a different life. The few that survive are not easily trusted by other races. Most asherake characters are [[rangoric-srd/classes/Fighter|fighters]] or [[rangoric-srd/classes/Barbarian|barbarians]], although [[rangoric-srd/classes/Sorcerer|sorcerers]] are quite possible as well. Priests of Baraka are always evil, but escaped asherake almost always take on new religions. Asherake make terrifying [[rangoric-srd/classes/Monk|monks]], and seem to have an aptitude for this discipline. Asherake of other classes are unheard of, although not impossible.
 
-Asherake characters possess the following racial traits.
+Asherake characters possess the following ancestry traits.
 
 - +6 Strength, +8 Dexterity, +4 Constitution, +2 Intelligence, +2 Charisma.
 - [[rangoric-srd/ancestries/PC Ancestries#Large Characters|Large]] size: –1 penalty to Armor Class, –1 penalty on attack rolls, –4 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks, +1 bonus on combat maneuver checks and to CMD, lifting and carrying limits double those of Medium characters.
 - Space/Reach: 10 feet/5 feet.
 - An asherake's base land speed is 30 feet. An asherake also has a fly speed of 70 feet (average).
 - [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] out to 60 feet.
-- Racial Hit Dice: An asherake begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
-- Racial Skills: An asherake's monstrous humanoid levels give skill points equal to 6 × (4 + Int modifier, minimum 1). An asherake's class skills are [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
-- Racial Feats: An asherake's monstrous humanoid levels give three feats.
+- Ancestry Hit Dice: An asherake begins with six levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monstrous-humanoid|monstrous humanoid]], which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
+- Ancestry Skills: An asherake's monstrous humanoid levels give skill points equal to 6 × (4 + Int modifier, minimum 1). An asherake's class skills are [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Stealth|Stealth]].
+- Ancestry Feats: An asherake's monstrous humanoid levels give three feats.
 - Weapon and Armor Proficiency: An asherake is automatically proficient with the [[rangoric-srd/equipment/weapons/Bastard Sword|bastard sword]] (as a martial weapon), simple weapons, light armor, and shields.
 - +3 natural armor bonus.
 - Natural Weapons: 2 claws (1d6) and bite (1d8).

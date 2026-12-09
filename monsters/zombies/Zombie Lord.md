@@ -75,9 +75,9 @@ Zombie lords are the fleshy counterparts of skeletal champions—intelligent, cu
 
 **Armor Class**: Natural armor as per zombie.
 
-**Hit Dice**: Change all of the creature's racial Hit Dice to d8s, then add 2 racial Hit Dice to this total (creatures without racial HD gain 2 undead HD). Hit Dice from class levels are unchanged.
+**Hit Dice**: Change all of the creature's ancestry Hit Dice to d8s, then add 2 ancestry Hit Dice to this total (creatures without ancestry HD gain 2 undead HD). Hit Dice from class levels are unchanged.
 
-**Saving Throws**: Base save bonuses for racial Hit Dice are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2.
+**Saving Throws**: Base save bonuses for ancestry Hit Dice are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2.
 
 **Defensive Abilities**: A zombie lord gains DR 5/slashing and channel resistance +4, in addition to undead traits.
 
@@ -87,9 +87,9 @@ Zombie lords are the fleshy counterparts of skeletal champions—intelligent, cu
 
 **Abilities**: Str +2, Dex +2. As an undead, it has no Constitution score.
 
-**BAB**: A zombie lord's BAB for its racial HD is equal to 3/4 its HD.
+**BAB**: A zombie lord's BAB for its ancestry HD is equal to 3/4 its HD.
 
-**Skills**: A zombie lord gains skill ranks per racial Hit Die equal to 4 + its Int modifier (class skills as the undead type). Skills gained from class levels remain unchanged.
+**Skills**: A zombie lord gains skill ranks per ancestry Hit Die equal to 4 + its Int modifier (class skills as the undead type). Skills gained from class levels remain unchanged.
 
 **Feats**: A zombie lord gains Toughness as a bonus feat.
 

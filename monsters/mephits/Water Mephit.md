@@ -70,7 +70,7 @@ Water mephits speak Common and Aquan.
 
 ## Combat
 
-**Breath Weapon (Su)**: 15-foot cone of caustic liquid, damage 1d8 acid, +3 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 racial bonus.
+**Breath Weapon (Su)**: 15-foot cone of caustic liquid, damage 1d8 acid, +3 vs Reflex; a miss halves. The attack bonus is Constitution-based and includes a +1 ancestry bonus.
 
 **Spell-Like Abilities**: Once per hour a water mephit can hurl an acidic blob that functions like [[rangoric-srd/spells/Acid Arrow|acid arrow]] (caster level 3rd). Once per day it can create a mass of smelly fog that duplicates the effect of a [[rangoric-srd/spells/Stinking Cloud|stinking cloud]] spell (+5 vs Fortitude, caster level 6th). The attack bonus is Charisma-based.
 

@@ -71,7 +71,7 @@ Each graven guardian gains a special ability from two domains assigned during co
 
 **[[rangoric-srd/monsters/abilities/Magic Weapon|Magic Weapon]] (Su)**: A graven guardian that carries its deity's favored weapon treats that weapon as a +1 weapon as long as it is wielded by the guardian. If the weapon is a melee weapon, it gains the keen weapon special ability (even if the weapon is a bludgeoning weapon). If it is a thrown weapon, it gains the returning weapon special ability. If it is a ranged weapon, it gains the seeking weapon special ability, and generates new ammunition with each attack (this ammunition is destroyed whether or not it hits).
 
-**[[rangoric-srd/class-options/domains/Air Domain|Air]] (Su)**: _Flight_ —The graven guardian gains a fly speed equal to its base speed with average maneuverability and an Acrobatics skill of +6 (this includes a +4 racial bonus).
+**[[rangoric-srd/class-options/domains/Air Domain|Air]] (Su)**: _Flight_ —The graven guardian gains a fly speed equal to its base speed with average maneuverability and an Acrobatics skill of +6 (this includes a +4 ancestry bonus).
 
 **[[rangoric-srd/class-options/domains/Animal Domain|Animal]] (Su)**: _Beast Ward_ —The ward attacks an animal's Will before it can attack the graven guardian, and on a hit it can't. Any attack on an animal (but not its allies) by the graven guardian breaks this protection. Once the ward misses an animal, that particular graven guardian's ward doesn't attack it again on subsequent attacks.
 

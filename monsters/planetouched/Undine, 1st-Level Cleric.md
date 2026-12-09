@@ -62,7 +62,7 @@ pi-review: 2026-11-24
 
 Undines are humans whose ancestry includes elemental beings of water, such as marids. This connection with the Elemental Plane of Water is most noticeably manifested in their coloration, which tends to mimic that of lakes or oceans—all undines have limpid, blue eyes, and their skin and hair can range from pale blue-white to the deep blue or green of the sea.
 
-An undine, 1st-level cleric is an undine with one level of the [[rangoric-srd/classes/Cleric|cleric]] class. Undine characters use the [[rangoric-srd/ancestries/Undine|undine]] race, which has their racial traits.
+An undine, 1st-level cleric is an undine with one level of the [[rangoric-srd/classes/Cleric|cleric]] class. Undine characters use the [[rangoric-srd/ancestries/Undine|undine]] ancestry, which has their ancestry traits.
 
 Undines speak Common and Aquan.
 

@@ -18,7 +18,7 @@ This bonus increases to +4 at 8th level and +6 at 15th level.
 
 **Major Form**: Your shape changes to that of a deinonychus. While in this form, you gain a base speed of 60 feet, [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]], [[rangoric-srd/rules/Special Abilities and Conditions#Scent|scent]] (30 feet), a bite attack (1d8 damage), and two talon attacks (1d8 damage; your talon attacks can use your shifter claws damage), and pounce.
 
-At 8th level, you gain two foreclaw attacks (1d4 damage; these attacks cannot use your shifter claws damage) and a +4 racial bonus on Acrobatics checks.
+At 8th level, you gain two foreclaw attacks (1d4 damage; these attacks cannot use your shifter claws damage) and a +4 ancestry bonus on Acrobatics checks.
 
 At 15th level, you gain a +1 dodge bonus to AC and [[rangoric-srd/feats/Spring Attack|Spring Attack]] as a bonus feat.
 

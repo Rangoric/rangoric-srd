@@ -93,7 +93,7 @@ Animal lords speak Common and Sylvan.
 
 **Ability Scores**: Animal lords use the higher ability score between the base creature and the base animal as their base ability scores, then increase all of these ability scores by +4.
 
-**Skills**: An animal lord gains all of the base animal's racial modifiers to skill checks.
+**Skills**: An animal lord gains all of the base animal's ancestry modifiers to skill checks.
 
 **Special Qualities (Su)**: An animal lord gains the following special qualities.
 

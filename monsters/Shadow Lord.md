@@ -47,4 +47,4 @@ _Planar Thinning_: Once per day as a full action, a shadow lord can thin the bar
 
 **Ability Scores**: Dex +4, Cha +4.
 
-**Skills**: A shadow lord gains a +8 racial bonus on all [[rangoric-srd/skills/Stealth|Stealth]] checks.
+**Skills**: A shadow lord gains a +8 ancestry bonus on all [[rangoric-srd/skills/Stealth|Stealth]] checks.

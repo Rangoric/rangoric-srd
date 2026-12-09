@@ -65,7 +65,7 @@ _Jester_: This card is always discarded when drawn, unlike all others except the
 
 _Key_: The magic weapon granted must be one usable by the character. It suddenly appears out of nowhere in the character’s hand.
 
-_Knight_: The fighter appears out of nowhere and serves loyally until death. He or she is of the same race (or kind) and gender as the character.
+_Knight_: The fighter appears out of nowhere and serves loyally until death. He or she is of the same ancestry (or kind) and gender as the character.
 
 _Moon_: This card sometimes bears the image of a moonstone gem with the appropriate number of wishes shown as gleams therein; sometimes it depicts a moon with its phase indicating the number of wishes (full = four; gibbous = three; half = two; quarter = one). These wishes are the same as those granted by the 9th-level wizard spell and must be used within a number of minutes equal to the number received.
 

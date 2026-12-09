@@ -15,7 +15,7 @@ pi-review: 2026-11-10
 
 ### Mortal Slayer
 
-The mortal slayer’s focus in life is to remove faerie hunters from the face of existence and to drive out any mortal threats in the fey realm. A mortal slayer sees no problem in killing mortals if it is necessary—and has been known to hunt them to hone his skills—but he would normally rather force them out of the fey realm. He also seeks to eventually close the fey realm to mortal traffic. He sees the fey habit of taking mortal mates as an affront to the sanctity of fey blood, and instead promotes the intermarriage of bloodlines and fey races.
+The mortal slayer’s focus in life is to remove faerie hunters from the face of existence and to drive out any mortal threats in the fey realm. A mortal slayer sees no problem in killing mortals if it is necessary—and has been known to hunt them to hone his skills—but he would normally rather force them out of the fey realm. He also seeks to eventually close the fey realm to mortal traffic. He sees the fey habit of taking mortal mates as an affront to the sanctity of fey blood, and instead promotes the intermarriage of bloodlines and fey ancestries.
 
 Many mortal slayers are rangers and bards, but fighters, rogues, sorcerers and wizards are also common vocations found among their ranks. Clerics occasionally become mortal slayers, using their wide variety of spells to great effect for the cause, but paladins, finding the methods of the mortal slayer somewhat heavy-handed, rarely become one.
 
@@ -29,7 +29,7 @@ Many mortal slayers are rangers and bards, but fighters, rogues, sorcerers and w
 
 To qualify to become a mortal slayer (abbreviated Msl), a character must fulfill all the following criteria.
 
-**Race**: Any fey race (see [[rangoric-srd/ancestries/PC Ancestries#^fey-characters|fey characters]]).
+**Ancestry**: Any fey ancestry (see [[rangoric-srd/ancestries/PC Ancestries#^fey-characters|fey characters]]).
 
 **Base Attack Bonus**: +6.
 
@@ -64,7 +64,7 @@ All of the following are class features of the mortal slayer prestige class.
 
 **Weapon and Armor Proficiency**: Mortal slayers are proficient with all simple and martial weapons, all types of armor, and shields. ^mortal-slayer-weapon-and-armor-proficiency
 
-**Favored Enemy (Ex)**: A mortal slayer selects a [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|favored enemy]] from the non-fey player character races. This ability works the same as the ranger’s favored enemy class ability. If a mortal slayer chooses the same race he has previously chosen as a ranger, these abilities stack. Upon reaching 4th level, the bonus against the mortal slayer’s favored enemy increases to +2 and a new favored enemy may be selected. Additional bonuses and favored enemies are gained at 7th and 10th levels. ^mortal-slayer-favored-enemy
+**Favored Enemy (Ex)**: A mortal slayer selects a [[rangoric-srd/classes/Ranger#^ranger-favored-enemy|favored enemy]] from the non-fey player character ancestries. This ability works the same as the ranger’s favored enemy class ability. If a mortal slayer chooses the same ancestry he has previously chosen as a ranger, these abilities stack. Upon reaching 4th level, the bonus against the mortal slayer’s favored enemy increases to +2 and a new favored enemy may be selected. Additional bonuses and favored enemies are gained at 7th and 10th levels. ^mortal-slayer-favored-enemy
 
 **Sneak Attack (Ex)**: Any time a mortal slayer’s target would be denied its Dexterity bonus to AC (whether it actually has a Dexterity bonus or not), the mortal slayer’s attack deals an additional +1d6 points of damage. This extra damage starts at 3rd level and increases to +2d6 points at 6th level and +3d6 at 9th. Should the mortal slayer score a critical hit with a sneak attack, this extra damage is not multiplied. This works like the rogue’s [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]]. ^mortal-slayer-sneak-attack
 

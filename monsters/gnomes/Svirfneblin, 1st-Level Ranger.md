@@ -62,7 +62,7 @@ pi-review: 2026-11-21
 
 Svirfneblin, or “deep gnomes,” are a reclusive offshoot of the gnome race. They dwell underground in hidden cities, safe from dark elves and other subterranean races. They have skin the color of gray or brown stone. Males are bald, and females have stringy gray hair. A svirfneblin's ties to the eerie realm of the fey are much stronger than those of their surface-dwelling gnome kin, and this makes them either strangely detached from their emotions or violently random in their outbursts. Svirfneblin have long fought wars against the duergar, and have a difficult time seeing the difference between duergar and other dwarves.
 
-A svirfneblin, 1st-level ranger is a svirfneblin with one level of the [[rangoric-srd/classes/Ranger|ranger]] class. Svirfneblin characters use the [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]] race, which has their racial traits.
+A svirfneblin, 1st-level ranger is a svirfneblin with one level of the [[rangoric-srd/classes/Ranger|ranger]] class. Svirfneblin characters use the [[rangoric-srd/ancestries/Svirfneblin|svirfneblin]] ancestry, which has their ancestry traits.
 
 Svirfneblin speak Gnome and Undercommon.
 

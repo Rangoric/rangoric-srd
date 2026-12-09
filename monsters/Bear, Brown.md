@@ -62,4 +62,4 @@ A brown bear attacks mainly by tearing at opponents with its claws.
 
 **Improved Grab (Ex)**: To use this ability, a brown bear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
 
-**Skills**: A brown bear has a +4 racial bonus on Athletics checks.
+**Skills**: A brown bear has a +4 ancestry bonus on Athletics checks.

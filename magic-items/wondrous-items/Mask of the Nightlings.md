@@ -15,6 +15,6 @@ tags: [item, wondrous-item, head]
 
 [[rangoric-srd/monsters/Nightling|Nightlings]] rarely craft magical items, but when they do, the items are always intended to assist them in their lazy thieving lifestyle. These masks provide their wearers with magical sustenance, preventing them from ever having to eat or drink. These masks are highly prized by the nightlings, as possession of one means that a person need never do anything at all. Additionally, the masks bestow a +4 luck bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
-This is one of the [[rangoric-srd/magic-items/Ancestry Masks|racial masks]].
+This is one of the [[rangoric-srd/magic-items/Ancestry Masks|ancestry masks]].
 
 Moderate conjuration; CL 7th; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], _[[rangoric-srd/spells/Create Food and Water|create food and water]]_; Price 15,200 gp; Cost 7,600 gp + 608 XP.

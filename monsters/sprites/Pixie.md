@@ -87,7 +87,7 @@ _[[rangoric-srd/spells/Sleep|Sleep]]_: The arrow attacks the target at +5 vs Wil
 
 A pixie character begins with four levels of [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey]], which provide 4d6 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
 
-Pixie characters possess the following racial traits.
+Pixie characters possess the following ancestry traits.
 
 - –4 Strength, +8 Dexterity, +6 Intelligence, +4 Wisdom, +6 Charisma.
 
@@ -97,9 +97,9 @@ Pixie characters possess the following racial traits.
 
 - Low-light vision.
 
-- Skills: Pixies have a +2 racial bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
+- Skills: Pixies have a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
 
-- Racial Feats: A pixie receives [[rangoric-srd/feats/Dodge|Dodge]] as a bonus feat.
+- Ancestry Feats: A pixie receives [[rangoric-srd/feats/Dodge|Dodge]] as a bonus feat.
 
 - \+1 natural armor bonus.
 

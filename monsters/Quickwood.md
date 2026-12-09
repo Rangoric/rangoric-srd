@@ -64,7 +64,7 @@ Quickwoods speak Common and Sylvan.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Fear Aura (Quickwood)|Fear Aura]] (Su)**: A quickwood with stored magical energy can activate its fear aura as a standard action. The aura has a radius of 10 feet per spell level of the effect and lasts for 1 round (+10 vs Will). Creatures it hits become [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 1 minute. The attack bonus is Charisma-based and includes a +4 racial bonus.
+**[[rangoric-srd/monsters/abilities/Fear Aura (Quickwood)|Fear Aura]] (Su)**: A quickwood with stored magical energy can activate its fear aura as a standard action. The aura has a radius of 10 feet per spell level of the effect and lasts for 1 round (+10 vs Will). Creatures it hits become [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 1 minute. The attack bonus is Charisma-based and includes a +4 ancestry bonus.
 
 **[[rangoric-srd/monsters/abilities/Oaksight|Oaksight]] (Su)**: A quickwood may observe the area surrounding any oak tree within 360 feet as if using clairaudience/clairvoyance. It can use this ability on any number of oak trees in the area. Although the quickwood does not need line of sight to establish this link, if it does have line of sight to even a single oak tree, it can't be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanked]].
 

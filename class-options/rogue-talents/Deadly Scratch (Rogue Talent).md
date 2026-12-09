@@ -16,4 +16,4 @@ pi-review: 2026-11-24
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex) that only [[rangoric-srd/ancestries/Catfolk|catfolk]] can take._
 
-A catfolk rogue with this talent can [[rangoric-srd/rules/Afflictions#Applying Poison|apply poison]] to her claws without accidentally poisoning herself. A catfolk rogue must have the [[rangoric-srd/ancestries/ancestry-traits/Cat's Claws|cat's claws]] racial trait and the poison use class feature (from the [[rangoric-srd/class-options/archetypes/rogue/Poisoner (Archetype)|poisoner]] or [[rangoric-srd/class-options/archetypes/rogue/Spy (Archetype)|spy]]) before taking this talent.
+A catfolk rogue with this talent can [[rangoric-srd/rules/Afflictions#Applying Poison|apply poison]] to her claws without accidentally poisoning herself. A catfolk rogue must have the [[rangoric-srd/ancestries/ancestry-traits/Cat's Claws|cat's claws]] ancestry trait and the poison use class feature (from the [[rangoric-srd/class-options/archetypes/rogue/Poisoner (Archetype)|poisoner]] or [[rangoric-srd/class-options/archetypes/rogue/Spy (Archetype)|spy]]) before taking this talent.

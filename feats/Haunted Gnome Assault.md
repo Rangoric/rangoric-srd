@@ -1,7 +1,7 @@
 ---
 srd-type: "feat"
 section: "Feats"
-prerequisites: "Cha 13, gnome magic racial trait, Haunted Gnome, Arcana 3 ranks."
+prerequisites: "Cha 13, gnome magic ancestry trait, Haunted Gnome, Arcana 3 ranks."
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus, racial]
@@ -11,7 +11,7 @@ tags: [fighter-bonus, racial]
 
 Discharging your disturbing glamer as you strike a telling blow, you haunt a foe with lingering fear.
 
-**Prerequisites**: Cha 13, [[rangoric-srd/ancestries/Gnome|gnome magic]] racial trait, [[rangoric-srd/feats/Haunted Gnome|Haunted Gnome]], [[rangoric-srd/skills/Arcana|Arcana]] 3 ranks.
+**Prerequisites**: Cha 13, [[rangoric-srd/ancestries/Gnome|gnome magic]] ancestry trait, [[rangoric-srd/feats/Haunted Gnome|Haunted Gnome]], [[rangoric-srd/skills/Arcana|Arcana]] 3 ranks.
 
 **Benefit**: You gain one use of your [[rangoric-srd/ancestries/Gnome|gnome magic]] that is independent of your gnome magic spell-like abilities. When you wish to cast a gnome magic spell-like ability for which you have no daily uses remaining, you can expend this independent use to do so.
 

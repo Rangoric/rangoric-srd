@@ -72,4 +72,4 @@ Any number of simple ruses can blunt a filcher’s attack.
 
 **Ethereal Jaunt (Su)**: An ethereal filcher can shift from the Ethereal Plane to the Material Plane as part of any move action, and shift back again as a free action. It can remain on the Ethereal Plane for 1 round before returning to the Material Plane. The ability is otherwise identical with the [[rangoric-srd/spells/Ethereal Jaunt|ethereal jaunt]] spell (caster level 15th).
 
-**Skills**: Ethereal filchers have a +8 racial bonus on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks, and a +4 racial bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+**Skills**: Ethereal filchers have a +8 ancestry bonus on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks, and a +4 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.

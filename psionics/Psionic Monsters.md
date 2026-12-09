@@ -19,7 +19,7 @@ A creature meeting any one of the following criteria has the psionic subtype:
 
 - Creatures with a power point reserve, including characters who have levels in a character class that grants them a power point reserve or creatures who have the Wild Talent feat.
 
-- Creatures with psi-like abilities, including characters who have racial psi-like abilities.
+- Creatures with psi-like abilities, including characters who have ancestry psi-like abilities.
 
 - Creatures that have spell-like abilities described as “psionics.”
 
@@ -29,7 +29,7 @@ Traits: Other than the fact that all psionic creatures have psionic powers, powe
 
 The psionic subtype applies to creatures that can use psionic powers or abilities or that have the ability to manifest powers. (In other words, a creature with the psionic subtype either has a power point reserve or has psi-like abilities.) It also applies to creatures from other sources that have spell-like abilities labeled as “psionics.”
 
-Characters who have levels in any class that grants the use of psionics, or who have psi-like abilities as racial traits, gain the psionic subtype.
+Characters who have levels in any class that grants the use of psionics, or who have psi-like abilities as ancestry traits, gain the psionic subtype.
 
 Traits: Other than the fact that all psionic creatures have psionic powers or psi-like abilities, psionic creatures have no specific traits. The psionic subtype simply identifies creatures that may be vulnerable to powers, spells, and effects targeting psionic creatures.
 
@@ -42,7 +42,7 @@ Intelligent constructs and plants with psionic powers or psi-like abilities also
 
 ##### Psionic Powers
 
-Creatures with psionic powers are similar to creatures with racial spellcasting ability. They have the ability to manifest powers just as a member of a psionic character class can (and can activate psionic items accordingly).
+Creatures with psionic powers are similar to creatures with ancestry spellcasting ability. They have the ability to manifest powers just as a member of a psionic character class can (and can activate psionic items accordingly).
 
 Creatures with the ability to use powers are subject to the same rules for manifesting powers that characters are, but they are not actually members of a class and do not gain any class abilities unless otherwise specified.
 
@@ -56,7 +56,7 @@ Most psionic monsters have some number of psi-like abilities. These are very sim
 
 Psi-like abilities do not work in a null psionics field and are subject to power resistance if the power or spell the ability duplicates would be subject to power resistance. A psi-like ability usually has a limit on how often it can be used. A psi-like ability that can be used at will has no use limit. Using a psi-like ability is a standard action unless noted otherwise, and doing so while threatened provokes attacks of opportunity. It is possible to make a Concentration check to use a psi-like ability defensively and avoid provoking attacks of opportunity, just as when using a power or casting a spell. A psi-like ability can be interrupted just as a spell can be. Psi-like abilities cannot be used to counterspell, nor can they be counterspelled.
 
-All creatures with psi-like abilities are assigned a manifester level, which indicates how difficult it is to dispel their psi-like effects and determines all level-dependent variables (such as range or duration) the abilities might have. When a creature uses a psi-like ability, the power is manifested as if the creature had spent a number of power points equal to its manifester level, which may augment the power to improve its damage or attack bonus. However, the creature does not actually spend power points for its psi-like abilities, even if it has a power point reserve due to racial abilities, class levels, or some other psionic ability.
+All creatures with psi-like abilities are assigned a manifester level, which indicates how difficult it is to dispel their psi-like effects and determines all level-dependent variables (such as range or duration) the abilities might have. When a creature uses a psi-like ability, the power is manifested as if the creature had spent a number of power points equal to its manifester level, which may augment the power to improve its damage or attack bonus. However, the creature does not actually spend power points for its psi-like abilities, even if it has a power point reserve due to ancestry abilities, class levels, or some other psionic ability.
 
 The attack bonus (if applicable) of a creature’s psi-like ability is the level of the power or spell the ability duplicates + the creature’s Cha modifier. Remember to check the power’s Augment entry to see if the creature’s manifester level (and thus the effective power point expenditure) increases its attack bonus. Changes to the effect’s attack bonus, damage, and so on are noted in the psi-like ability entry.
 
