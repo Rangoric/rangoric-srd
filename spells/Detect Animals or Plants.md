@@ -41,7 +41,7 @@ _1st Round_: Presence or absence of that kind of animal or plant in the area.
 
 _2nd Round_: Number of individuals of the specified kind in the area, and the condition of the healthiest specimen.
 
-_3rd Round_: The condition (see below) and location of each individual present. If an animal or plant is outside your line of sight, then you discern its direction but not its exact location.
+_3rd Round_: The condition (see below) and location of each individual present. If an animal or a plant is outside your line of sight, then you discern its direction but not its exact location.
 
 _Conditions_: For purposes of this spell, the categories of condition are as follows:
 
@@ -51,7 +51,7 @@ _Fair_: 30% to 90% of full normal hit points remaining.
 
 _Poor_: Less than 30% of full normal hit points remaining, afflicted with a disease, or suffering from a debilitating injury.
 
-_Weak_: 0 or fewer hit points remaining, afflicted with a disease in the terminal stage, or crippled.
+_Weak_: 0 or fewer hit points remaining, afflicted with a disease that has reduced an ability score to 5 or less, or crippled.
 
 If a creature falls into more than one category, the spell indicates the weaker of the two.
 

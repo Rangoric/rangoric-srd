@@ -39,6 +39,6 @@ Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/d
 | 4th   | [[rangoric-srd/spells/Order’s Wrath\|Order’s Wrath]]                                       | Damages and dazes chaotic creatures.                                             |
 | 5th   | [[rangoric-srd/spells/Dispel Chaos\|Dispel Chaos]]                                         | +4 bonus against attacks by chaotic creatures.                                   |
 | 6th   | [[rangoric-srd/spells/Hold Monster\|Hold Monster]]                                         | As hold person, but any creature.                                                |
-| 7th   | [[rangoric-srd/spells/Dictum\|Dictum]]                                                     | Kills, paralyzes, slows, or deafens nonlawful subjects.                          |
+| 7th   | [[rangoric-srd/spells/Dictum\|Dictum]]                                                     | Kills, paralyzes, staggers, or deafens nonlawful subjects.                       |
 | 8th   | [[rangoric-srd/spells/Shield of Law\|Shield of Law]] (F)                                   | +4 to AC, +4 resistance, and SR 25 against chaotic spells.                       |
 | 9th   | [[rangoric-srd/spells/Summon Monster IX\|Summon Monster IX]] (cast as a lawful spell only) | Calls extraplanar creature to fight for you.                                     |
