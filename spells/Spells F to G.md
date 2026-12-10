@@ -108,6 +108,7 @@ pi-review: scanned 2026-10-15
 - [[rangoric-srd/spells/Force Hook Charge|Force Hook Charge]]
 - [[rangoric-srd/spells/Force Punch|Force Punch]]
 - [[rangoric-srd/spells/Forcecage|Forcecage]]
+- [[rangoric-srd/spells/Forcecage, Lesser|Forcecage, Lesser]]
 - [[rangoric-srd/spells/Forced Quiet|Forced Quiet]]
 - [[rangoric-srd/spells/Forced Repentance|Forced Repentance]]
 - [[rangoric-srd/spells/Forceful Antidivination|Forceful Antidivination]]

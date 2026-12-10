@@ -278,7 +278,7 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 | [[rangoric-srd/spells/Continual Flame\|Continual Flame]] (M):     | Makes a permanent, heatless torch.                             |
 | [[rangoric-srd/spells/Darkness\|Darkness]]:                       | 20-ft. radius of supernatural shadow.                          |
 | [[rangoric-srd/spells/Defensive Shock\|Defensive Shock]] (M):     | Electricity damages your attackers.                            |
-| [[rangoric-srd/spells/Flaming Sphere\|Flaming Sphere]]:           | Creates rolling ball of fire, 2d6 damage, lasts 1 round/level. |
+| [[rangoric-srd/spells/Flaming Sphere\|Flaming Sphere]]:           | Creates rolling ball of fire, 3d6 damage, lasts 1 round/level. |
 | [[rangoric-srd/spells/Frost Fall\|Frost Fall]]:                   | The area is covered in a chilling frost.                       |
 | [[rangoric-srd/spells/Ghost Whip\|Ghost Whip]]:                   | Create a ghost touch whip that passes through objects.         |
 | [[rangoric-srd/spells/Gust of Wind\|Gust of Wind]]:               | Blows away or knocks down smaller creatures.                   |

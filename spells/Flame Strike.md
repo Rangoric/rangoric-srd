@@ -17,7 +17,7 @@ components:
   - "S"
 casting-time: "1 standard action"
 range: "Medium (100 ft. + 10 ft./level)"
-area: "Cylinder (10-ft. radius, 40 ft. high)"
+area: "Cylinder (10-ft. radius, 40-ft. high)"
 duration: "Instantaneous"
 defense: "Reflex half"
 spell-resistance: "Yes"
@@ -34,9 +34,9 @@ _Evocation \[Fire\]_
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)
-- **Area**: Cylinder (10-ft. radius, 40 ft. high)
+- **Area**: Cylinder (10-ft. radius, 40-ft. high)
 - **Duration**: Instantaneous
 - **Defense**: Reflex half
 - **Spell Resistance**: Yes
 
-A flame strike produces a vertical column of divine fire roaring downward. The spell deals 1d6 points of damage per caster level (maximum 15d6). Half the damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks.
+A flame strike evokes a vertical column of divine fire. The spell deals 1d6 points of damage per caster level (maximum 15d6). Half the damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks.

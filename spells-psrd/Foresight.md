@@ -1,7 +1,0 @@
----
-rangoric: "[[rangoric-srd/spells/Foresight|Foresight]]"
----
-
-# Foresight
-
-… In addition, the spell gives you a general idea of what action you might take to best protect yourself and gives you a +2 insight bonus to AC and ==on== Reflex Defense. …

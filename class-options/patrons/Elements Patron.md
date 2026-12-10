@@ -15,7 +15,7 @@ _A [[rangoric-srd/classes/Witch#^witch-patron|witch’s patron]]. At each level 
 | Witch Level | Spell                                                    | Brief Description                                                                    |
 | ----------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | 2nd         | [[rangoric-srd/spells/Shocking Grasp\|Shocking Grasp]]   | Touch delivers 1d6/level electricity damage (max 5d6).                               |
-| 4th         | [[rangoric-srd/spells/Flaming Sphere\|Flaming Sphere]]   | Creates rolling ball of fire, 2d6 damage, lasts 1 round/level.                       |
+| 4th         | [[rangoric-srd/spells/Flaming Sphere\|Flaming Sphere]]   | Creates rolling ball of fire, 3d6 damage, lasts 1 round/level.                       |
 | 6th         | [[rangoric-srd/spells/Fireball\|Fireball]]               | 1d6 damage per level, 20-ft. radius.                                                 |
 | 8th         | [[rangoric-srd/spells/Wall of Ice\|Wall of Ice]]         | Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside. |
 | 10th        | [[rangoric-srd/spells/Flame Strike\|Flame Strike]]       | Smite foes with divine fire (1d6/level damage).                                      |

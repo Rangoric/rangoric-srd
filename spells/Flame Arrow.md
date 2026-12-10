@@ -15,7 +15,7 @@ components:
   - "M"
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
-target: "Fifty projectiles, all of which must be in contact with each other at the time of casting"
+target: "Fifty projectiles, all of which must be together at the time of casting"
 duration: "10 min./level"
 defense: "None"
 spell-resistance: "No"
@@ -32,11 +32,11 @@ _Transmutation \[Fire\]_
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target**: Fifty projectiles, all of which must be in contact with each other at the time of casting
+- **Target**: Fifty projectiles, all of which must be together at the time of casting
 - **Duration**: 10 min./level
 - **Defense**: None
 - **Spell Resistance**: No
 
-You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery projectiles. Each piece of ammunition deals an extra 1d6 points of fire damage to any target it hits. A flaming projectile can easily ignite a flammable object or structure, but it won’t ignite a creature it strikes.
+This spell allows you to turn ammunition (such as arrows, crossbow bolts, shuriken, and sling stones) into fiery projectiles. Each piece of ammunition deals an extra 1d6 points of fire damage to any target it hits. A flaming projectile can easily ignite a flammable object or structure, but it won’t ignite a creature it strikes.
 
 _Material Component_: A drop of oil and a small piece of flint.

@@ -38,6 +38,6 @@ _Transmutation_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes
 
-The transmuted creature becomes smarter. The spell grants a +4 enhancement bonus to Intelligence, adding the usual benefits to Intelligence-based skill checks and other uses of the Intelligence modifier. Wizards (and other spellcasters who rely on Intelligence) affected by this spell do not gain any additional bonus spells for the increased Intelligence, but the attack bonuses of spells they cast while under this spell’s effect do increase. This spell doesn’t grant extra skill points.
+The target becomes smarter. The spell grants a +4 enhancement bonus to Intelligence, adding the usual benefits to Intelligence-based skill checks and other uses of the Intelligence modifier. Wizards (and other spellcasters who rely on Intelligence) affected by this spell do not gain any additional bonus spells for the increased Intelligence, but the attack bonuses for spells they cast while under this spell’s effect do increase. This spell doesn’t grant extra skill ranks.
 
 _Arcane Material Component_: A few hairs, or a pinch of dung, from a fox.

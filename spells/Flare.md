@@ -41,4 +41,4 @@ _Evocation \[Light\]_
 - **Defense**: Fortitude
 - **Spell Resistance**: Yes
 
-This cantrip creates a burst of light. If you cause the light to burst directly in front of a single creature, that creature is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] for 1 minute if the spell hits its Fortitude. Sightless creatures, as well as creatures already dazzled, are not affected by flare.
+This cantrip creates a burst of light. If you cause the light to burst in front of a single creature, that creature is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] for 1 minute if the spell hits its Fortitude. Sightless creatures, as well as creatures already dazzled, are not affected by flare.
