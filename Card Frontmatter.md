@@ -98,6 +98,7 @@ cards:
   ```
 
 - **`unique`** (a tag): a character has at most one card made from the template among the cards queries see; a carried copy (in an inventory or a backpack, see `applies-to-parent`) doesn't count. Adding or moving a card that would make a second one count is refused, as a starting card too. Level cards are unique; a feat that can be taken again leaves the tag off. A card whose own starting cards would give two that count is `repeated_unique`.
+- **`abstract`** (a tag): the card can only be the `base` of another card, such as a class's level 0. It never loads as a card of its own: a character can't hold one, an editor never offers one, and a deck listing one, by id or inline, is `abstract_card`. A card built on it doesn't take the tag.
 
 - **`overrides`**: on a query card, the id of a shared query it stands in for. A card on a character switches it on with an effect `override: <its id>`, which counts like any effect (not while carried, and with `for` or `for-tags` only for the attacks it matches). The override's own `prerequisites` must also hold, checked each time the shared query is asked, not only when a card is added. Asking the shared query then gives the highest of its own answer and every override's that is switched on and met; a tie with the shared answer keeps the shared answer, so an override only ever raises a value; two tied overrides give the same answer, and the breakdown names the one whose card comes first on the character. `prerequisites` on a query card are read only on an override; on any other query card they are never checked. Build an override from the existing parts with `add-query` steps, never from the query it overrides: an override reading its own shared query, directly or through other queries or its prerequisites, is `query_cycle`. An override takes exactly the same `params` as the query it overrides and runs with the values that query was asked with; its prerequisites may pass them on with `$name`. An empty `overrides`, or one that isn't text, is `bad_override`; one naming no usable query card is `unknown_query`, and one naming another override or taking other `params` is `bad_override`; each skips the card. An `override` effect naming a card without `overrides`, or beside bonus or limit keys in the same effect, is `bad_override`; the card loads, and that effect does nothing:
 
@@ -149,7 +150,7 @@ cards:
 - **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value; a row naming a query checks the tag only, see [[#Equipped and carried]]); both are `over_capacity`.
 - **`base`**: optional, one card id. The card is built on that card and writes only what it adds; the full card is built when the SRD loads, and a character only ever sees the built card. The base may sit in any note, and may have a `base` itself, up to 32 bases deep (`too_deep`). A `base` naming no card, or a card that was skipped, is `unknown_card`; a chain that leads back to itself, a card on itself included, is `card_cycle` for every card on it. Building only adds, never removes; a card that needs less builds on a smaller base. The built card keeps its own `id` and line, and takes:
   - `name`, `applies-to-parent` and every single value (`magnitude`, `weight`, `uses`, `damage-types`, `for-tags`): the card's where it writes one, else the base's. An unwritten `name` is the base's, not the note's file name.
-  - `tags`: the base's, then the card's own not already there. A base's `new-character` tag is never carried over.
+  - `tags`: the base's, then the card's own not already there. A base's `new-character` and `abstract` tags are never carried over.
   - `prerequisites`: the base's, then the card's, with their `query-params`.
   - `scalars`: merged by id. A new id is added; for an id the base has, each key the card writes (`start`, `max`) replaces the base's.
   - `steps` and `params`: the card's, when it writes any, replace the base's whole list; else the base's.
@@ -177,6 +178,7 @@ cards:
         magnitude: 2
   - id: fighter-level-0
     name: Fighter
+    tags: [abstract] # a base only
     decks: [fighter-features, fighter-bonus-feat] # top-level decks
   - id: fighter-level-3
     base: fighter-level-0
@@ -386,7 +388,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 ## Checking edits
 
-`rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`, `bad_params`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+`rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`, `bad_params`, `abstract_card`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
 It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step (or a value passed to one) naming no card, `bad_override`, and for `query-params` `unknown_param`, `missing_param` and `bad_param`.
 
