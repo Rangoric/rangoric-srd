@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Iron Will, base Will save +4, human."
 status: draft
 pi-review: 2026-11-24
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Heroic Will

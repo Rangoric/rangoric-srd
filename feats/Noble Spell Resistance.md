@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Wis 13, Greater Drow Nobility, character level 13th, drow."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Noble Spell Resistance

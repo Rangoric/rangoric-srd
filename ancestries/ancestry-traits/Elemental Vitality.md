@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]], [[rangoric-srd/ancestries/Oread|Oread]], [[rangoric-srd/ancestries/Sylph|Sylph]]"
 replaces: "the ancestry's elemental affinity"

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 13; dwarf, half-orc, or orc."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Fight On

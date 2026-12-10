@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1, Intimidation 1 rank, hobgoblin."
 status: draft
 pi-review: 2026-11-12
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Demoralizing Lash

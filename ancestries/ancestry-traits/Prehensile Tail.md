@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Tiefling|Tiefling]], [[rangoric-srd/ancestries/Vanara|Vanara]]"
 replaces: "fiendish sorcery for the tiefling; nothing for the vanara (a base ancestry trait)"
-race-points: 2
+ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/other, racial-trait/standard]
+tags: [ancestry-trait/other, ancestry-trait/standard]
 ---
 
 # Prehensile Tail

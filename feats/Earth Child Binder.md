@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, dwarf or gnome, defensive training ancestry trait, Earth Child Style, Earth Child Topple, Greater Trip, Improved Trip, Improved Unarmed Strike, Stunning Fist, Acrobatics 9 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Earth Child Binder

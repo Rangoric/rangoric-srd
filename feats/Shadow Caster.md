@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Caster level 1st, drow."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Shadow Caster

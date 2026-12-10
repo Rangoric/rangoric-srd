@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Half-orc or orc, rage class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Gore Fiend

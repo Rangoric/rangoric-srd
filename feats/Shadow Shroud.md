@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Reflexes, darkness ancestry spell-like ability."
 status: draft
 pi-review: 2026-11-02
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Shadow Shroud

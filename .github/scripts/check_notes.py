@@ -56,7 +56,10 @@
 - Ancestry: the game term is ancestry, not race (Ancestry Rename, Wilson 2026-12-08), so no note but the root notes
   and tags/ says racial bonus, penalty, trait, Hit Dice, HD or archetype, race trait(s), race points or subrace(s)
   in its text or frontmatter values outside code and link targets (OLD_RACE_TERM). Plain English ("a race of
-  giants") is fine; card ids (srd-type, tags, decks, race-points) move in workshop #876.
+  giants") is fine.
+- Old ancestry ids: no frontmatter, cards included, uses the ids #876 renamed (OLD_RACE_IDS): a race-points key,
+  or race, racial, prestige-race, racial-trait(/...), trait-type/race or racial-ability as an srd-type, tag,
+  trait-type, bonus type, deck or card id (Ancestry ids, workshop #876).
 - Slips: a changed note's text, outside code and comments, has no doubled full stop that isn't part of an ellipsis or
   a ../ path ("60 ft..") and no ",," (Small Text Fixes, 2026-11-26; SLIPS). The Changelog is exempt. Doubled words and
   spaces before punctuation have right-as-written cases, so they stay in the workshop's scan.
@@ -722,6 +725,32 @@ def old_race_term(rel, data, body):
     return [f'says race, not ancestry: {m.group(0)}' for m in OLD_RACE_TERM.finditer(text)]
 
 
+OLD_RACE_IDS = {'race', 'racial', 'prestige-race', 'racial-trait', 'trait-type/race', 'racial-ability'}
+OLD_RACE_ID_KEYS = ('srd-type', 'tags', 'tag', 'trait-type', 'type', 'sum-of', 'deck', 'id')
+
+
+def old_race_id(data):
+    """The ids #876 renamed (Ancestry ids): race-points, and race, racial and the rest as an id value, anywhere in
+    the frontmatter, cards included."""
+    found = []
+
+    def walk(v, key=None):
+        if isinstance(v, dict):
+            for k, x in v.items():
+                if k == 'race-points':
+                    found.append('race-points (now ancestry-points)')
+                walk(x, k)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x, key)
+        elif isinstance(v, str) and key in OLD_RACE_ID_KEYS:
+            if v in OLD_RACE_IDS or v.startswith('racial-trait/'):
+                found.append(f'{key}: {v}')
+
+    walk(data)
+    return [f'old ancestry id: {f} (Ancestry ids, #876)' for f in found]
+
+
 def ki_pool(rel, body):
     """Ki pools share one note, Ki Pool (One Home for the Ki Pool, KP 1): no other note restates its refill or how
     pools combine, and a feat's Prerequisites or an item's construction line that needs a ki pool links it, not a class's
@@ -742,10 +771,10 @@ def ki_pool(rel, body):
 RACE_PERKS = re.compile(r'^Perks:\s*$', re.M)
 
 
-def race_perks(rel, data, body):
-    """A race note still listing "Perks:" (Racial Traits Grouped by Effect, Wilson 2026-11-28): its ability scores
+def ancestry_perks(rel, data, body):
+    """An ancestry note still listing "Perks:" (Racial Traits Grouped by Effect, Wilson 2026-11-28): its ability scores
     are one "Ability Scores:" line and its traits an "Ancestry Traits:" list (Ancestries Note Rules)."""
-    if not rel.startswith('ancestries/') or data.get('srd-type') != 'race':
+    if not rel.startswith('ancestries/') or data.get('srd-type') != 'ancestry':
         return []
     return ['"Perks:" list (use Ability Scores and Ancestry Traits: Ancestries Note Rules)'] if RACE_PERKS.search(body) else []
 
@@ -1188,8 +1217,9 @@ def rule_problems(rel, data, body):
     out += family_tags(data)
     out += spell_list(rel, body)
     out += divine_focus(rel, data, body)
-    out += race_perks(rel, data, body)
+    out += ancestry_perks(rel, data, body)
     out += old_race_term(rel, data, body)
+    out += old_race_id(data)
     out += rage_power_line(data, body)
     out += option_type_kebab(data)
     if 'all' in README_RULES:

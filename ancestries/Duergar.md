@@ -1,7 +1,7 @@
 ---
-srd-type: "race"
+srd-type: "ancestry"
 section: "Ancestries"
-race-points: 8
+ancestry-points: 8
 status: draft
 pi-review: 2026-11-10
 ---

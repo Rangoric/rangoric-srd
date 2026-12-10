@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "skilled"
-race-points: 3
+ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
-tags: [racial-trait/feat-skill, racial-trait/standard]
+tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
 ---
 
 # Silver Tongued

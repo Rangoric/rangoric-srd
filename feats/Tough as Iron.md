@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Toughness, duergar."
 status: draft
 pi-review: 2026-11-21
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Tough as Iron

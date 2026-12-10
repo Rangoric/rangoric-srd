@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Quick Draw, base attack bonus +1, Sleight of Hand 1 rank, swarming ancestry trait."
 status: draft
 pi-review: 2026-11-24
-tags: [teamwork, racial]
+tags: [teamwork, ancestry-feat]
 ---
 
 # Shared Stash

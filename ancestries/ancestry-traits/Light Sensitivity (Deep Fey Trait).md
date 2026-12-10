@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Deep Fey|Deep Fey]], [[rangoric-srd/ancestries/Scath|Scath]]"
 replaces: "nothing (a standard trait of these ancestries)"

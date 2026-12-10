@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Acrobatics 1 rank, vanara."
 status: draft
 pi-review: 2026-11-12
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Tree Hanger

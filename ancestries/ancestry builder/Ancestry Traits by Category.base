@@ -1,18 +1,18 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/ancestries/ancestry-traits")
-    - note["srd-type"] == "racial-trait"
+    - note["srd-type"] == "ancestry-trait"
 views:
   - type: table
     name: All builder traits
     filters:
       or:
-        - file.hasTag("racial-trait/standard")
-        - file.hasTag("racial-trait/advanced")
-        - file.hasTag("racial-trait/monstrous")
+        - file.hasTag("ancestry-trait/standard")
+        - file.hasTag("ancestry-trait/advanced")
+        - file.hasTag("ancestry-trait/monstrous")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -22,10 +22,10 @@ views:
     name: Ability Score Traits
     filters:
       and:
-        - file.hasTag("racial-trait/ability")
+        - file.hasTag("ancestry-trait/ability")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -35,10 +35,10 @@ views:
     name: Defense Traits
     filters:
       and:
-        - file.hasTag("racial-trait/defense")
+        - file.hasTag("ancestry-trait/defense")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -48,10 +48,10 @@ views:
     name: Feat and Skill Traits
     filters:
       and:
-        - file.hasTag("racial-trait/feat-skill")
+        - file.hasTag("ancestry-trait/feat-skill")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -61,10 +61,10 @@ views:
     name: Magical Traits
     filters:
       and:
-        - file.hasTag("racial-trait/magical")
+        - file.hasTag("ancestry-trait/magical")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -74,10 +74,10 @@ views:
     name: Movement Traits
     filters:
       and:
-        - file.hasTag("racial-trait/movement")
+        - file.hasTag("ancestry-trait/movement")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -87,10 +87,10 @@ views:
     name: Offense Traits
     filters:
       and:
-        - file.hasTag("racial-trait/offense")
+        - file.hasTag("ancestry-trait/offense")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -100,10 +100,10 @@ views:
     name: Senses Traits
     filters:
       and:
-        - file.hasTag("racial-trait/senses")
+        - file.hasTag("ancestry-trait/senses")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -113,10 +113,10 @@ views:
     name: Weakness Traits
     filters:
       and:
-        - file.hasTag("racial-trait/weakness")
+        - file.hasTag("ancestry-trait/weakness")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:
@@ -126,10 +126,10 @@ views:
     name: Other Traits
     filters:
       and:
-        - file.hasTag("racial-trait/other")
+        - file.hasTag("ancestry-trait/other")
     order:
       - file.name
-      - race-points
+      - ancestry-points
       - tags
       - ancestry
     sort:

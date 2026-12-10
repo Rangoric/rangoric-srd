@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Fighter level 11th, human."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Critical Versatility

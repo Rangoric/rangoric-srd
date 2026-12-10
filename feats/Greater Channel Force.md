@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Channel Force, Improved Channel Force, aasimar, channel energy 6d6."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Greater Channel Force

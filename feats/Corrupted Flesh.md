@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Con 15, 6 HD, ogre."
 status: draft
 pi-review: 2026-11-24
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Corrupted Flesh

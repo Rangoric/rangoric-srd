@@ -10,7 +10,7 @@ cards:
     decks:
       - id: character
         name: "Character"
-        cards: [row-class, row-race, row-experience]
+        cards: [row-class, row-ancestry, row-experience]
       - id: abilities
         name: "Abilities"
         cards: [row-strength, row-strength-modifier, row-dexterity, row-dexterity-modifier, row-constitution, row-constitution-modifier, row-intelligence, row-intelligence-modifier, row-wisdom, row-wisdom-modifier, row-charisma, row-charisma-modifier]
@@ -35,9 +35,9 @@ cards:
       - id: feats
         name: "Feats"
         cards: [row-feats]
-      - id: racial-abilities
-        name: "Racial Abilities"
-        cards: [row-racial-abilities]
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [row-ancestry-traits]
       - id: proficiencies
         name: "Proficiencies"
         cards: [row-proficiencies]
@@ -57,10 +57,10 @@ cards:
     name: "Class & Level"
     row: deck
     deck: classes
-  - id: row-race
-    name: "Race"
+  - id: row-ancestry
+    name: "Ancestry"
     row: deck
-    deck: race
+    deck: ancestry
   - id: row-experience
     name: "Experience"
     row: value
@@ -185,10 +185,10 @@ cards:
     name: "Feats"
     row: deck
     deck: feats
-  - id: row-racial-abilities
-    name: "Racial Abilities"
+  - id: row-ancestry-traits
+    name: "Ancestry Traits"
     row: deck
-    deck: racial
+    deck: ancestry-traits
   - id: row-proficiencies
     name: "Proficiencies"
     row: deck

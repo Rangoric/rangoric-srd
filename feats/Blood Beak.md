@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +5, natural weapon ancestry trait, tengu."
 status: draft
 pi-review: 2026-11-12
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Blood Beak

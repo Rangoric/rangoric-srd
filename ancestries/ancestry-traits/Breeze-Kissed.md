@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Sylph|Sylph]]"
 replaces: "air affinity"
-race-points: 4
+ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/defense, racial-trait/standard]
+tags: [ancestry-trait/defense, ancestry-trait/standard]
 ---
 
 # Breeze-Kissed

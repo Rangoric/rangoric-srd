@@ -149,7 +149,7 @@ Advanced and monstrous ancestries are built to face harder fights, especially at
 
 ## Rangoric Ancestries in Ancestry Points
 
-Each Rangoric ancestry priced with the trait costs above. An ancestry note carries its total in its `race-points` property. The original example ancestries sometimes charge a trait less or more than its heading; here the heading’s cost is used.
+Each Rangoric ancestry priced with the trait costs above. An ancestry note carries its total in its `ancestry-points` property. The original example ancestries sometimes charge a trait less or more than its heading; here the heading’s cost is used.
 
 | Ancestry                                             | Ancestry Points | Level Adjustment | Power Level |
 | ---------------------------------------------------- | --------------- | ---------------- | ----------- |

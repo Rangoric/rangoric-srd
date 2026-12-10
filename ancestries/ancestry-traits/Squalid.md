@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Orc|Orc]], [[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "ferocity (half-orc: orc ferocity)"

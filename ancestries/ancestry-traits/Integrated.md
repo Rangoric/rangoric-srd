@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Half-Elf|Half-Elf]]"
 replaces: "adaptability"
-race-points: 1
+ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
-tags: [racial-trait/feat-skill, racial-trait/standard]
+tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
 ---
 
 # Integrated

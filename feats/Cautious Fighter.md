@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Halfling."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Cautious Fighter

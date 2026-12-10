@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Elf|Elf]], [[rangoric-srd/ancestries/Gnome|Gnome]], [[rangoric-srd/ancestries/Half-Orc|Half-Orc]], [[rangoric-srd/ancestries/Merfolk|Merfolk]]"
 replaces: "low-light vision (half-orc: orc ferocity)"

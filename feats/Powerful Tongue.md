@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 17, sticky tongue."
 status: draft
 pi-review: 2026-11-24
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Powerful Tongue

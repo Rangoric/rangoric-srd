@@ -1,5 +1,5 @@
 ---
-srd-type: "prestige-race"
+srd-type: "prestige-ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10

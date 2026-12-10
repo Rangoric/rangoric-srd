@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]], [[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "stability"
-race-points: 1
+ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/offense, racial-trait/standard]
+tags: [ancestry-trait/offense, ancestry-trait/standard]
 ---
 
 # Relentless

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Improved Stonecunning (the feat or the earth dwarf’s ancestry trait), Perception 10 ranks."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Stone Sense

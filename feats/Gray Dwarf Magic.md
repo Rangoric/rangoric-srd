@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Duergar."
 status: draft
 pi-review: 2026-11-21
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Gray Dwarf Magic

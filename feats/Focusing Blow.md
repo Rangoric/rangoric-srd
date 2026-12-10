@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Hobgoblin Discipline, hobgoblin."
 status: draft
 pi-review: 2026-11-12
-tags: [teamwork, racial]
+tags: [teamwork, ancestry-feat]
 ---
 
 # Focusing Blow

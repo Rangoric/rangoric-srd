@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Ferocity ancestry trait, orc."
 status: draft
 pi-review: 2026-11-14
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Ferocious Action

@@ -108,7 +108,7 @@ While there are plenty of adventures to be found beneath the waves, water creatu
 
 #### General Aquatic Ancestry Traits
 
-These traits are now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Aquatic Ancestry Traits|Aquatic Ancestry Traits]].
+These traits are now an ancestry-trait note: [[rangoric-srd/ancestries/ancestry-traits/Aquatic Ancestry Traits|Aquatic Ancestry Traits]].
 
 #### Aquatic Ancestry Level Adjustments
 
@@ -198,7 +198,7 @@ Ice dwellers must exert themselves merely to survive in the bitter climate of th
 
 #### General Arctic Ancestry Trait
 
-This trait is now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Cold Endurance|Cold Endurance]].
+This trait is now an ancestry-trait note: [[rangoric-srd/ancestries/ancestry-traits/Cold Endurance|Cold Endurance]].
 
 ### Arctic Dwarves
 
@@ -280,7 +280,7 @@ Opportunity for adventure is common on the burning sands. Denizens of the desert
 
 #### General Desert Ancestry Trait
 
-This trait is now a racial-trait note: [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]].
+This trait is now an ancestry-trait note: [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]].
 
 ### Desert Dwarves
 

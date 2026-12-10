@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Acrobatic Steps, Nimble Moves, elf."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Light Step

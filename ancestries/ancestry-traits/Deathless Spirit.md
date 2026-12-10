@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Aasimar|Aasimar]]"
 replaces: "celestial resistance"
-race-points: 3
+ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/defense, racial-trait/standard]
+tags: [ancestry-trait/defense, ancestry-trait/standard]
 ---
 
 # Deathless Spirit

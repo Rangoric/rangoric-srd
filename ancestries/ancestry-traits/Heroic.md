@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "bonus feat"
-race-points: 4
+ancestry-points: 4
 status: draft
 pi-review: 2026-11-13
-tags: [racial-trait/other, racial-trait/standard]
+tags: [ancestry-trait/other, ancestry-trait/standard]
 ---
 
 # Heroic

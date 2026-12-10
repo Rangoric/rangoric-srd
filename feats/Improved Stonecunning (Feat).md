@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Wis 13, dwarf, stonecunning ancestry trait."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Improved Stonecunning (Feat)

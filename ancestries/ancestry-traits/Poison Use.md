@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Drow|Drow]], [[rangoric-srd/ancestries/Halfling|Halfling]], [[rangoric-srd/ancestries/Vishkanya|Vishkanya]]"
 replaces: "nothing (a base trait of the drow and the vishkanya; added in the jungle halfling subtype)"
-race-points: 1
+ancestry-points: 1
 status: draft
 pi-review: 2026-11-15
-tags: [racial-trait/offense, racial-trait/standard]
+tags: [ancestry-trait/offense, ancestry-trait/standard]
 ---
 
 # Poison Use

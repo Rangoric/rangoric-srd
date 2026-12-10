@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]], [[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "hardy for the dwarf; duergar immunities for the duergar"
-race-points: 2
+ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/defense, racial-trait/standard]
+tags: [ancestry-trait/defense, ancestry-trait/standard]
 ---
 
 # Stubborn

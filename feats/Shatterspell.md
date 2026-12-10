@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Disruptive, Spellbreaker, dwarf, 10th-level fighter."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Shatterspell

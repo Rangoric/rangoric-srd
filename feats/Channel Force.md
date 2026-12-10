@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Aasimar, channel energy 2d6."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Channel Force

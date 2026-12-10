@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Grippli, toxic skin alternate ancestry trait."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Toxic Secretions

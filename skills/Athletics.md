@@ -34,7 +34,7 @@ cards:
     steps:
       - add-value: Athletics
         best-of: [competence]
-        sum-of: [ranks, racial, circumstance, untyped, penalty]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-strength-modifier
       - add-query: query-skill-athletics-class-bonus
 ---

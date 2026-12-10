@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Oread Burrower, Stony Step, character level 13th, oread."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Oread Earth Glider

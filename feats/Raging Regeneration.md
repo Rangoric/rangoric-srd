@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Rage class ability, regeneration, troll."
 status: draft
 pi-review: 2026-11-15
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Raging Regeneration

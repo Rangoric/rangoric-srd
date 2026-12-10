@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Tiefling|Tiefling]]"
 replaces: "skilled"
-race-points: 2
+ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/feat-skill, racial-trait/standard]
+tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
 ---
 
 # Beguiling Liar

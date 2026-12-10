@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
 replaces: "keen senses and weapon familiarity"
-race-points: 3
+ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
-tags: [racial-trait/movement, racial-trait/standard]
+tags: [ancestry-trait/movement, ancestry-trait/standard]
 ---
 
 # Fleet-Footed

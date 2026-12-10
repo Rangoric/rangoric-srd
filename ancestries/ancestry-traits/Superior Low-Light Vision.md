@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "variant ancestries (see each ancestry's subtypes)"
 replaces: "low-light vision"

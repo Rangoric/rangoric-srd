@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Both Improved Unarmed Strike and Improved Grapple or the grab ability, ogre, size Large or larger."
 status: draft
 pi-review: 2026-11-15
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Gluttonous Gobbler

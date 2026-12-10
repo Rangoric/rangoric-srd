@@ -15,7 +15,7 @@ The ancestry traits for the [[rangoric-srd/ancestries/ancestry builder/Ancestry 
 
 **Planes in prerequisites** are named by alignment ("a good-aligned plane", "an evil-aligned plane") or as "the deep underground"; the elemental planes and the Plane of Shadows keep their names.
 
-The racial-trait notes that are builder traits carry their category and tier as tags (`racial-trait/defense`, `racial-trait/standard`) and their cost as `race-points`; [[rangoric-srd/ancestries/ancestry builder/Ancestry Traits by Category.base|Ancestry Traits by Category]] lists them.
+The ancestry-trait notes that are builder traits carry their category and tier as tags (`ancestry-trait/defense`, `ancestry-trait/standard`) and their cost as `ancestry-points`; [[rangoric-srd/ancestries/ancestry builder/Ancestry Traits by Category.base|Ancestry Traits by Category]] lists them.
 
 ## Ability Score Traits
 

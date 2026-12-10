@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Half-orc or orc, nonlawful."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Sympathetic Rage

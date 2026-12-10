@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, dwarf, mountaineer or stability ancestry trait."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Ledge Walker

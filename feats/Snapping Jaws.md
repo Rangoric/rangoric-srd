@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1, gnoll."
 status: draft
 pi-review: 2026-11-16
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Snapping Jaws

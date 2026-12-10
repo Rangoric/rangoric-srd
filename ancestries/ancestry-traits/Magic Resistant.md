@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]], [[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "hardy for the dwarf; duergar immunities for the duergar"

@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "the Faeries ancestries (see Used by)"
 replaces: "nothing (a base ancestry trait)"

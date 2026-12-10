@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Human."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Ancestral Heritage

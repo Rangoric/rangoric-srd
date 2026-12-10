@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 replaces: "gnome magic and illusion resistance"
-race-points: 3
+ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
-tags: [racial-trait/magical, racial-trait/standard]
+tags: [ancestry-trait/magical, ancestry-trait/standard]
 ---
 
 # Pyromaniac

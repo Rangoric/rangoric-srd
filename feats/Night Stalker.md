@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Skill Focus (Stealth), darkvision, half-ogre or ogre, size Large or larger."
 status: draft
 pi-review: 2026-11-15
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Night Stalker

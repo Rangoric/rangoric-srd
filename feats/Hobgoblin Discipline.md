@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1, hobgoblin."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Hobgoblin Discipline

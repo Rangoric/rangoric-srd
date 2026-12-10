@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Ratfolk|Ratfolk]]"
 replaces: "swarming"
-race-points: 4
+ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/defense, racial-trait/standard]
+tags: [ancestry-trait/defense, ancestry-trait/standard]
 ---
 
 # Cornered Fury

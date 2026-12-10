@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Engineering 1 rank, goblin."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Burn! Burn! Burn!

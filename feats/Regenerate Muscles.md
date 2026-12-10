@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Power Attack, regeneration, troll."
 status: draft
 pi-review: 2026-11-24
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Regenerate Muscles
