@@ -154,7 +154,7 @@ cards:
   - `scalars`: merged by id. A new id is added; for an id the base has, each key the card writes (`start`, `max`) replaces the base's.
   - `steps` and `params`: the card's, when it writes any, replace the base's whole list; else the base's.
   - effects: when neither writes `effects`, the top-level effect keys are single values like any other. When the card writes `effects`, the built list is the base's entries, then the card's, and a base's top-level effect becomes its first entry. Top-level effect keys on a card whose base lists `effects` are `bad_effects`.
-  - `decks`: the base's, then the card's own. A deck with the same id as one on the base is `bad_decks`, for now.
+  - `decks`: merged by id. A deck with a new id is added after the base's. A deck written out with the id of one on the base adds to it, in its place: its `cards` go after the base deck's (so the base's starting cards keep their ids on a character), and a `name` or `capacity` it writes replaces the base deck's, except that `capacity` rows merge by tag (a row for a tag the deck has replaces that row's `value`, a new tag adds a row, the rest stay). A number or `unlimited` replaces rows, and rows replace a number. This works on a deck the base got from a top-level deck too ([[#Top-level decks]]). Naming by id a top-level deck the base already has is `bad_decks`: write the deck out to add to it.
 
   The checks on a whole card (`params`, `uses`, attacks, effects) run on the built card, and their messages say which base it was built on:
 
@@ -175,6 +175,19 @@ cards:
       - on: Constitution
         type: enhancement
         magnitude: 2
+  - id: fighter-level-0
+    name: Fighter
+    decks: [fighter-features, fighter-bonus-feat] # top-level decks
+  - id: fighter-level-3
+    base: fighter-level-0
+    name: Fighter 3
+    decks:
+      - id: fighter-features # added to the base's deck
+        cards: [fighter-armor-training-1]
+      - id: fighter-bonus-feat # one more bonus feat
+        capacity:
+          - tag: fighter-bonus
+            value: 2
   ```
 
 - **Nesting limits**: inline cards can go 3 levels below the top card (a chain 4 cards tall), because each level adds four levels of YAML and the parser stops at 16; a deeper chain makes the whole note fail to load; `rangoric-cli cards` and `rangoric-cli srd` name it. Cards named by id can nest up to 16 deep, so use ids for anything deeper.
@@ -204,9 +217,9 @@ cards:
 ```
 
 - **Same keys**: a top-level deck takes exactly the keys a deck written in a card takes, and its inline cards need ids like any card.
-- **SRD-wide ids**: a top-level deck's id is unique across the SRD, like a card id, and a card in any note can name it. A second top-level deck with the same id is `duplicate_deck` (the first by note path wins). A deck written inside a card can't use a top-level deck's id either (`duplicate_deck`); other written decks keep their own ids, so two cards can both have a `contents` deck.
+- **SRD-wide ids**: a top-level deck's id is unique across the SRD, like a card id, and a card in any note can name it. A second top-level deck with the same id is `duplicate_deck` (the first by note path wins). A deck written inside a card can't use a top-level deck's id either (`duplicate_deck`), unless the card has a `base` that has that deck: then it adds to it ([[#Rules]], `base`). Other written decks keep their own ids, so two cards can both have a `contents` deck.
 - **Naming one**: a card that names a top-level deck gets that deck exactly as if it were written inside it, and each card made from it gets its own empty copy. A name no top-level deck has is `unknown_deck`, and the card is skipped.
-- **Checked once**: a top-level deck is checked on its own, even when no card names it yet. One with a problem (over capacity, an unknown card, a bad key) is reported once, with "deck `<id>`:" in front, and every card naming it is skipped with `unknown_deck`.
+- **Checked once**: a top-level deck is checked on its own, even when no card names it yet. One with a problem (over capacity, an unknown card, a bad key) is reported once, with "deck `<id>`:" in front, and every card naming it is skipped with `unknown_deck`. A deck a card on a `base` adds to is checked again on that card, and a problem there is reported on that card.
 - A note's top-level `decks` that isn't a list is `decks_not_list`. Because the games read it, no note uses `decks` for anything else (vehicles say `vehicle-decks`).
 
 ### Equipped and carried
