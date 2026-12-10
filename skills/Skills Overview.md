@@ -3,6 +3,22 @@ srd-type: "overview"
 section: "Skills"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: skill-points-2
+    name: "Skill Points (2 + Int)"
+    decks:
+      - id: skills
+        name: "Skill Ranks"
+        capacity:
+          - tag: skill-rank
+            value: query-skill-points-2
+  - id: query-skill-points-2
+    name: "Skill Points (2 + Int)"
+    tags: [query]
+    steps:
+      - add: 2
+      - add-query: query-intelligence-modifier
+      - at-least: 1
 ---
 
 ## Skills
