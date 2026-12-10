@@ -7,7 +7,7 @@ creature-type: "Elemental"
 subtypes:
   - "Water"
   - "Extraplanar"
-hit-dice: "64d8+640 (1,152 hp)"
+hit-dice: "64d8+640 (1,272 hp)"
 initiative: "+14 (Dex)"
 speed: "20 ft., swim 90 ft."
 armor-class: "64 (-8 size, +14 Dex, +48 natural)"
@@ -39,7 +39,7 @@ pi-review: scanned 2026-10-15
 # Water Elemental, Primal
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elemental|Elemental]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^water|Water]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]])
-- **Hit Dice**: 64d8+640 (1,152 hp)
+- **Hit Dice**: 64d8+640 (1,272 hp)
 - **Initiative**: +14 (Dex)
 - **Speed**: 20 ft., swim 90 ft.
 - **Armor Class**: 64 (-8 size, +14 Dex, +48 natural)

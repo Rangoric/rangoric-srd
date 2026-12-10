@@ -8,7 +8,7 @@ subtypes:
   - "Evil"
   - "Extraplanar"
   - "Incorporeal"
-hit-dice: "36d8+324 (612 hp)"
+hit-dice: "36d8+324 (652 hp)"
 initiative: "+11 (+7 Dex, +4 Improved Initiative)"
 speed: "80 ft., fly 120 ft. (perfect)"
 armor-class: "50 (-1 size, +7 Dex, +11 deflection, +23 insight)"
@@ -41,7 +41,7 @@ pi-review: scanned 2026-10-15
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^chaotic|Chaotic]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^evil|Evil]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^extraplanar|Extraplanar]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|Incorporeal]])    
 
-Hit Dice: 36d8+324 (612 hp)      
+Hit Dice: 36d8+324 (652 hp)      
 Initiative: +11 (+7 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 80 ft., fly 120 ft. (perfect)      
 AC: 50 (-1 size, +7 Dex, +11 deflection, +23 insight)      

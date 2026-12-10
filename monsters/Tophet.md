@@ -13,7 +13,7 @@ cmd: "32 (36 vs. trip)"
 attack: "Bite +21 melee (2d6+8 plus grab) or slam +21 melee (1d6+8)"
 full-attack: "Bite +21 melee (2d6+8 plus grab) and 2 slams +21 melee (1d6+8)"
 space-reach: "10 ft./5 ft."
-special-attacks: "Swallow whole (no damage [see below], AC 18, 40 hp), trample (2d6+12, +15 vs Reflex)"
+special-attacks: "Swallow whole (no damage [see below], AC 18, 47 hp), trample (2d6+12, +15 vs Reflex)"
 special-qualities: "Darkvision 60 ft., low-light vision, conductive, damage reduction 5/adamantine, immunity to fire, construct traits"
 defenses: "Fort 14, Ref 13, Will 15"
 abilities: "Str 26, Dex 8, Con —, Int —, Wis 12, Cha 1"
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +21 melee (2d6+8 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) or slam +21 melee (1d6+8)
 - **Full Attack**: Bite +21 melee (2d6+8 plus [[rangoric-srd/monsters/abilities/Grab|grab]]) and 2 slams +21 melee (1d6+8)
 - **Space/Reach**: 10 ft./5 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (no damage \[see below\], AC 18, 40 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (2d6+12, +15 vs Reflex)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (no damage \[see below\], AC 18, 47 hp), [[rangoric-srd/monsters/abilities/Trample|trample]] (2d6+12, +15 vs Reflex)
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Conductive|conductive]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/adamantine, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire, [[rangoric-srd/monsters/abilities/Construct Traits|construct traits]]
 - **Defenses**: Fort 14, Ref 13, Will 15
 - **Abilities**: Str 26, Dex 8, Con —, Int —, Wis 12, Cha 1
@@ -67,7 +67,7 @@ Tophets stand 10 feet tall and weigh 3,000 pounds.
 
 **[[rangoric-srd/monsters/abilities/Conductive|Conductive]] (Ex)**: Anytime a tophet is affected by an effect that deals fire damage, determine how much damage the construct would have taken if it were not immune to fire. Creatures currently swallowed whole by the construct take fire damage equal to half of this amount.
 
-**[[rangoric-srd/monsters/abilities/Swallow Whole|Swallow Whole]] (Ex)**: Once swallowed by a tophet, an opponent takes no damage, but is trapped inside the creature's hollow interior. The construct's maw locks down, preventing creatures from climbing back out. A creature can attempt to hack or smash its way out as normal, but a tophet's stomach has hit points equal to one-tenth its actual hit points plus its bonus hit points for being a construct (totalling 40 hit points for most tophets). Alternatively, a swallowed creature can attempt to pick the lock on the iron hatch in the tophet's stomach by making a DC 30 Engineering check. If a creature exits by picking the lock, the tophet closes its hatch and can swallow whole again. These locks can also be picked from the outside, but only after the tophet is slain. A Large tophet's belly can hold 1 Medium creature at a time.
+**[[rangoric-srd/monsters/abilities/Swallow Whole|Swallow Whole]] (Ex)**: Once swallowed by a tophet, an opponent takes no damage, but is trapped inside the creature's hollow interior. The construct's maw locks down, preventing creatures from climbing back out. A creature can attempt to hack or smash its way out as normal, but a tophet's stomach has hit points equal to one-tenth its actual hit points plus its bonus hit points for being a construct (totalling 47 hit points for most tophets). Alternatively, a swallowed creature can attempt to pick the lock on the iron hatch in the tophet's stomach by making a DC 30 Engineering check. If a creature exits by picking the lock, the tophet closes its hatch and can swallow whole again. These locks can also be picked from the outside, but only after the tophet is slain. A Large tophet's belly can hold 1 Medium creature at a time.
 
 ### Construction
 
