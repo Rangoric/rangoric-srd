@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Kobold."
 status: draft
 pi-review: 2026-11-16
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Slurk Rider

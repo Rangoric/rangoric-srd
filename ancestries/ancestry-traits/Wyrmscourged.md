@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "defensive training, hatred, and stonecunning"
-race-points: 3
+ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
-tags: [racial-trait/offense, racial-trait/standard]
+tags: [ancestry-trait/offense, ancestry-trait/standard]
 ---
 
 # Wyrmscourged

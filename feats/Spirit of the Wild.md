@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Attuned to the Wild, Guardian of the Wild, elf."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Spirit of the Wild

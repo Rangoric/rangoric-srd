@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 10; elf, half-elf, or gnome."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Arcane Talent

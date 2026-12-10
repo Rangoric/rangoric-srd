@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "slow speed and sure-footed (its Acrobatics and Athletics bonus; the Stealth bonus stays)"

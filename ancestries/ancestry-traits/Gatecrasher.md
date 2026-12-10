@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "orc ferocity"
-race-points: 2
+ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
-tags: [racial-trait/offense, racial-trait/standard]
+tags: [ancestry-trait/offense, ancestry-trait/standard]
 ---
 
 # Gatecrasher

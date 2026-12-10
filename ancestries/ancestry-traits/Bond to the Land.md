@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 replaces: "defensive training and hatred"
-race-points: 2
+ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
-tags: [racial-trait/defense, racial-trait/standard]
+tags: [ancestry-trait/defense, ancestry-trait/standard]
 ---
 
 # Bond to the Land

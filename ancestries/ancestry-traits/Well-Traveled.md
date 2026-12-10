@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 replaces: "nothing; added in the aquatic gnome subtype"

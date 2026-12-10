@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Drow|Drow]]"
 replaces: "darkvision and light blindness"

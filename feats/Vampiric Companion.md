@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dhampir or vampire, nongood alignment, 10th level in a class that grants a familiar or animal companion."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Vampiric Companion

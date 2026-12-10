@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1, elf."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Elven Battle Training

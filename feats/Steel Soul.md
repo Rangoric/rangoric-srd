@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dwarf, hardy ancestry trait."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Steel Soul

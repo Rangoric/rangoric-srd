@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "the enlarge person and invisibility spell-like abilities"
-race-points: 3
+ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/magical, racial-trait/standard]
+tags: [ancestry-trait/magical, ancestry-trait/standard]
 ---
 
 # Deep Magic

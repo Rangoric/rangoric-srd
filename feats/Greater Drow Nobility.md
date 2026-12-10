@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Drow Nobility, Improved Drow Nobility, able to use drow spell-like abilities, drow."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Greater Drow Nobility

@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Undine|Undine]]"
 replaces: "energy resistance"
-race-points: 1
+ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/senses, racial-trait/standard]
+tags: [ancestry-trait/senses, ancestry-trait/standard]
 ---
 
 # Water Sense

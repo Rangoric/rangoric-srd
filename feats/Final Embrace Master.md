@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 17, Int 3; naga, serpentfolk, or creature that has the constrict special attack as an ancestry ability; Final Embrace; Final Embrace Horror; base attack bonus +9."
 status: draft
 pi-review: 2026-12-03
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Final Embrace Master

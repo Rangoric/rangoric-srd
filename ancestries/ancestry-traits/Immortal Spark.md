@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Aasimar|Aasimar]]"
 replaces: "skilled and spell-like ability"
-race-points: 7
+ancestry-points: 7
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/magical, racial-trait/standard]
+tags: [ancestry-trait/magical, ancestry-trait/standard]
 ---
 
 # Immortal Spark

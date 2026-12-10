@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 25, Improved Grapple, Improved Unarmed Strike, ogre, size Large or larger."
 status: draft
 pi-review: 2026-11-24
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Ogre Crush

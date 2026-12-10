@@ -1,5 +1,5 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Gillman|Gillman]]"
 replaces: "aquatic, amphibious, the swim speed and water dependent"

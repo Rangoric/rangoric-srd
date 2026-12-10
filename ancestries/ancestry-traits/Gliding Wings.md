@@ -1,12 +1,12 @@
 ---
-srd-type: "racial-trait"
+srd-type: "ancestry-trait"
 section: "Ancestries"
 ancestry: "[[rangoric-srd/ancestries/Kobold|Kobold]], [[rangoric-srd/ancestries/Tengu|Tengu]]"
 replaces: "crafty for the kobold; gifted linguist for the tengu"
-race-points: 3
+ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
-tags: [racial-trait/movement, racial-trait/standard]
+tags: [ancestry-trait/movement, ancestry-trait/standard]
 ---
 
 # Gliding Wings

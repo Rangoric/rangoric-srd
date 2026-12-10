@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Draconic Aspect, either Draconic Breath or Draconic Glide, character level 10th, kobold."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Draconic Paragon

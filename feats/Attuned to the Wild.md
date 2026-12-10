@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Elf."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Attuned to the Wild

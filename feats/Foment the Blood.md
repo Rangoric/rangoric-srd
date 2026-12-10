@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Channel energy class feature, orc."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Foment the Blood

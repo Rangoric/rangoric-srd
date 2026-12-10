@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Sleeper, Warren Digger, creature has been a ghoul for at least 500 years."
 status: draft
 pi-review: 2026-11-21
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Old as Dust

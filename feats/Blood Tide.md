@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Combat Expertise, Greater Blood Frenzy, base attack bonus +6, blood frenzy ability, sahuagin."
 status: draft
 pi-review: 2026-11-15
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Blood Tide

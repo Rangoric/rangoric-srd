@@ -1,9 +1,9 @@
 ---
 srd-type: "trait"
 section: "Traits"
-trait-type: "race"
+trait-type: "ancestral"
 ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
-tags: [trait-type/race]
+tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
 ---

@@ -1,13 +1,13 @@
 ---
-srd-type: "race"
+srd-type: "ancestry"
 section: "Ancestries"
-race-points: 12
+ancestry-points: 12
 status: draft
 pi-review: 2026-11-15
 cards:
   - id: dwarf
     name: "Dwarf"
-    tags: [race]
+    tags: [ancestry]
     size: medium
     creature-type: humanoid
     creature-subtype: dwarf
@@ -15,8 +15,8 @@ cards:
     type: base
     magnitude: 20
     decks:
-      - id: racial
-        name: "Racial Traits"
+      - id: ancestry-traits
+        name: "Ancestry Traits"
         cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, hardy, stability, hatred, weapon-familiarity, slow-and-steady, craftsman, greed, stonecunning]
       - id: languages
         name: "Languages"
@@ -24,17 +24,17 @@ cards:
   - id: dwarf-constitution
     name: "Dwarf Constitution +2"
     on: Constitution
-    type: racial
+    type: ancestry
     magnitude: 2
   - id: dwarf-wisdom
     name: "Dwarf Wisdom +2"
     on: Wisdom
-    type: racial
+    type: ancestry
     magnitude: 2
   - id: dwarf-charisma
     name: "Dwarf Charisma -2"
     on: Charisma
-    type: racial
+    type: ancestry
     magnitude: -2
   - id: hardy
     name: "Hardy"

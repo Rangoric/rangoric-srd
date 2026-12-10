@@ -14,6 +14,7 @@ What kind of trait a note is; the tag always matches the note's `trait-type:`.
 
 Written `trait-type/<value>`. The values:
 
+- `trait-type/ancestral`
 - `trait-type/benefit-and-drawback`
 - `trait-type/bloodline`
 - `trait-type/campaign`
@@ -22,7 +23,6 @@ Written `trait-type/<value>`. The values:
 - `trait-type/faith`
 - `trait-type/flaw`
 - `trait-type/magic`
-- `trait-type/race`
 - `trait-type/regional`
 - `trait-type/religion`
 - `trait-type/social`

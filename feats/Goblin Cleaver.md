@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Cleave, Power Attack, dwarf."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Goblin Cleaver

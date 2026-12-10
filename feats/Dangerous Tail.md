@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +5, Lizardfolk."
 status: draft
 pi-review: 2026-11-16
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Dangerous Tail

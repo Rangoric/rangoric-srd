@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +6, bite attack, rend, troll."
 status: draft
 pi-review: 2026-11-15
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Mighty Bite

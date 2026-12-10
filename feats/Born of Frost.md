@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Frost giant."
 status: draft
 pi-review: 2026-11-15
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Born of Frost

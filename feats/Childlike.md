@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, halfling."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Childlike

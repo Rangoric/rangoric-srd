@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Animal companion class feature, ghoul."
 status: draft
 pi-review: 2026-11-21
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Corpse Companion

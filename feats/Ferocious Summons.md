@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Augment Summoning, Spell Focus (conjuration), half-orc or orc."
 status: draft
 pi-review: 2026-11-14
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Ferocious Summons

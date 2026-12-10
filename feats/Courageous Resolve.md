@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Craven ancestry trait or fearless ancestry trait, halfling."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Courageous Resolve

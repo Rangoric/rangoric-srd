@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1, serpentfolk."
 status: draft
 pi-review: 2026-11-24
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Tail Weapon

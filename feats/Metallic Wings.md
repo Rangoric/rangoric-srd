@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Angelic Blood, Angelic Flesh, Angel Wings, aasimar, character level 11th."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Metallic Wings

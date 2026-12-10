@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Intimidation 1 rank, orc."
 status: draft
 pi-review: 2026-11-12
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Bullying Blow

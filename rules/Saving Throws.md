@@ -18,7 +18,7 @@ cards:
       - divide: 6
       - add-value: Fortitude
         best-of: [good-save, resistance, luck, morale]
-        sum-of: [racial, untyped, penalty]
+        sum-of: [ancestry, untyped, penalty]
       - add-query: query-constitution-modifier
       - add: 10
   - id: query-reflex
@@ -30,7 +30,7 @@ cards:
       - divide: 6
       - add-value: Reflex
         best-of: [good-save, resistance, luck, morale]
-        sum-of: [racial, untyped, penalty]
+        sum-of: [ancestry, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add: 10
   - id: query-will
@@ -42,7 +42,7 @@ cards:
       - divide: 6
       - add-value: Will
         best-of: [good-save, resistance, luck, morale]
-        sum-of: [racial, untyped, penalty]
+        sum-of: [ancestry, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add: 10
 ---

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Improvisation, human."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Improved Improvisation

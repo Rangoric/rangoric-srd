@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Exile's Path, Seen and Unseen, character level 11th, half-elf."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Neither Elf nor Human

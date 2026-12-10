@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Character level 5th, tengu."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Tengu Wings

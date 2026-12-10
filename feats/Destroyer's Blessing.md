@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Half-orc or orc, rage class feature."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Destroyer's Blessing

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Grasping Tail, you must have a tail."
 status: draft
 pi-review: 2026-11-12
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Lashing Tail

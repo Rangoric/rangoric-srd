@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cautious Fighter, halfling."
 status: draft
 pi-review: 2026-11-10
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Blundering Defense

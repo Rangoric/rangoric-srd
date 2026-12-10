@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dex 13, base attack bonus +1, catfolk, sprinter ancestry trait."
 status: draft
 pi-review: 2026-11-12
-tags: [fighter-bonus, racial]
+tags: [fighter-bonus, ancestry-feat]
 ---
 
 # Nimble Striker

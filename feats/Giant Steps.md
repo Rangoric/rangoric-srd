@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Duergar, slow and steady ancestry trait."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Giant Steps

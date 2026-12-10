@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, Nature 3 ranks, gnome, gnome magic ancestry trait."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Enhanced Gnome Magic

@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Str 13, Skill Focus (Acrobatics), strix, wing-clipped ancestry trait."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Stretched Wings

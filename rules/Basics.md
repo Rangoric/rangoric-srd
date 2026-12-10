@@ -16,10 +16,10 @@ cards:
         capacity:
           - tag: class
             value: unlimited
-      - id: race
-        name: "Race"
+      - id: ancestry
+        name: "Ancestry"
         capacity:
-          - tag: race
+          - tag: ancestry
             value: 1
       - id: attributes
         name: "Attributes"

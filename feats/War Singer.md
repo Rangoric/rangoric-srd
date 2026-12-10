@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, bardic performance class feature, half-orc or orc."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # War Singer

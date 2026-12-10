@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Character level 15th, ifrit, oread, sylph, or undine."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Elemental Jaunt

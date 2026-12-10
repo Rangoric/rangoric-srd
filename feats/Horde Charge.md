@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +1, half-orc or orc."
 status: draft
 pi-review: 2026-11-10
-tags: [teamwork, racial]
+tags: [teamwork, ancestry-feat]
 ---
 
 # Horde Charge

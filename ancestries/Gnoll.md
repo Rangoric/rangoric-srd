@@ -1,5 +1,5 @@
 ---
-srd-type: "race"
+srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10

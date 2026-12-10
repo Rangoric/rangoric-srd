@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Dwarf, elf, or gnome; 100+ years old."
 status: draft
 pi-review: 2026-11-10
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Breadth of Experience

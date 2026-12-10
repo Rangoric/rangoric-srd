@@ -4,7 +4,7 @@ section: "Feats"
 prerequisites: "Angelic Blood, aasimar, character level 10th."
 status: draft
 pi-review: 2026-11-12
-tags: [racial]
+tags: [ancestry-feat]
 ---
 
 # Angel Wings
