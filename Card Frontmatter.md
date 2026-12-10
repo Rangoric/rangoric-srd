@@ -256,15 +256,21 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
   uses: 2
 ```
 
-A row's `value` may name a query card instead of a number, so the room grows with the character (a level's skills deck holds as many ranks as its skill points query answers):
+A row's `value` may name a query card instead of a number, so the room grows with the character (a class level's skill points card holds as many ranks as its query answers, 2 + Int modifier and at least 1):
 
 ```yaml
-- id: level-1
+- id: skill-points-2
   decks:
     - id: skills
       capacity:
         - tag: skill-rank
-          value: query-skill-points
+          value: query-skill-points-2
+- id: query-skill-points-2
+  tags: [query]
+  steps:
+    - add: 2
+    - add-query: query-intelligence-modifier
+    - at-least: 1
 ```
 
 - **Asked live**: the query is asked for the character each time a card is added, moved in or changed, so more room comes as soon as the answer rises. An answer of 0 or below holds none of that tag. A query card that takes `params` can't be used, since a row has nowhere to pass them (`missing_param`), and a `value` naming no usable query card is `unknown_query`; either way the deck takes none of that tag.

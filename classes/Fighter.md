@@ -17,7 +17,7 @@ cards:
     decks:
       - id: features
         name: "Class Features"
-        cards: [fighter-hit-die, fighter-bab, fighter-fortitude-good, fighter-fortitude, fighter-reflex, fighter-will, fighter-class-skill-athletics]
+        cards: [fighter-hit-die, fighter-bab, fighter-fortitude-good, fighter-fortitude, fighter-reflex, fighter-will, fighter-class-skill-athletics, skill-points-2]
       - id: proficiencies
         name: "Proficiencies"
         cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
