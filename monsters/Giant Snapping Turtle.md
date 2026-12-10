@@ -13,7 +13,7 @@ cmd: "31 (35 vs. trip)"
 attack: "Bite +16 melee (4d6+16 plus grab)"
 full-attack: "Bite +16 melee (4d6+16 plus grab)"
 space-reach: "20 ft./15 ft."
-special-attacks: "Swallow whole (2d8+16 bludgeoning, AC 23, 22 hp)"
+special-attacks: "Swallow whole (2d8+16 bludgeoning, AC 23, 30 hp)"
 special-qualities: "Low-light vision, scent, armored stomach, hold breath, shell"
 defenses: "Fort 22, Ref 15, Will 16"
 abilities: "Str 32, Dex 6, Con 21, Int 1, Wis 13, Cha 6"
@@ -43,7 +43,7 @@ pi-review: 2026-11-22
 - **Attack**: Bite +16 melee (4d6+16 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Full Attack**: Bite +16 melee (4d6+16 plus [[rangoric-srd/monsters/abilities/Grab|grab]])
 - **Space/Reach**: 20 ft./15 ft.
-- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+16 bludgeoning, AC 23, 22 hp)
+- **Special Attacks**: [[rangoric-srd/monsters/abilities/Swallow Whole|Swallow whole]] (2d8+16 bludgeoning, AC 23, 30 hp)
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Armored Stomach|armored stomach]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/abilities/Shell|shell]]
 - **Defenses**: Fort 22, Ref 15, Will 16
 - **Abilities**: Str 32, Dex 6, Con 21, Int 1, Wis 13, Cha 6

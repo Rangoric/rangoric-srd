@@ -4,7 +4,7 @@ section: "Monsters"
 group: "[[rangoric-srd/monsters/colossi/Colossus|Colossus]]"
 size: "Colossal"
 creature-type: "Construct"
-hit-dice: "100d10 (1,000 hp) or as controlling spirit"
+hit-dice: "100d10 (1,080 hp) or as controlling spirit"
 initiative: "+2 (-2 Dex, +4 Improved Initiative)"
 speed: "40 ft. (can’t run)"
 armor-class: "45 (-8 size, -2 Dex, +25 natural, +20 profane)"
@@ -34,7 +34,7 @@ pi-review: scanned 2026-10-15
 # Flesh Colossus
 
 - Colossal [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|Construct]]
-- **Hit Dice**: 100d10 (1,000 hp) or as controlling spirit
+- **Hit Dice**: 100d10 (1,080 hp) or as controlling spirit
 - **Initiative**: +2 (-2 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])
 - **Speed**: 40 ft. (can’t run)
 - **Armor Class**: 45 (-8 size, -2 Dex, +25 natural, +20 profane)

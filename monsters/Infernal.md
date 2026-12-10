@@ -3,7 +3,7 @@ srd-type: "monster"
 section: "Monsters"
 size: "Large"
 creature-type: "Outsider"
-hit-dice: "40d8+360 (680 hp)"
+hit-dice: "40d8+360 (700 hp)"
 initiative: "+11 (+7 Dex, +4 Improved Initiative)"
 speed: "80 ft., fly 240 ft. (perfect)"
 armor-class: "50 (+7 Dex, -1 size, +34 natural)"
@@ -36,7 +36,7 @@ pi-review: scanned 2026-10-15
 
 Large [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^evil|Evil]]) ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^chaotic|Chaotic]] or [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^lawful|Lawful]])    
 
-Hit Dice: 40d8+360 (680 hp)      
+Hit Dice: 40d8+360 (700 hp)      
 Initiative: +11 (+7 Dex, +4 [[rangoric-srd/feats/Improved Initiative|Improved Initiative]])      
 Speed: 80 ft., fly 240 ft. (perfect)      
 AC: 50 (+7 Dex, -1 size, +34 natural)      
