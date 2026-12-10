@@ -20,7 +20,7 @@ casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "Illusory sounds"
 duration: "1 round/level (D)"
-defense: "Will disbelief (if interacted with)"
+defense: "Will disbelief"
 spell-resistance: "No"
 tags: [school/illusion, subschool/figment]
 status: draft
@@ -37,12 +37,14 @@ _Illusion (Figment)_
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: Illusory sounds
 - **Duration**: 1 round/level (D)
-- **Defense**: Will disbelief (if interacted with)
+- **Defense**: Will disbelief
 - **Spell Resistance**: No
 
 Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound ghost sound creates when casting it and cannot thereafter change the sound’s basic character.
 
-The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum twenty humans). Thus, talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from sixteen humans, while a roaring dire tiger is equal to the noise from twenty humans.
+The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum 40 humans). Thus, talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from 16 humans, while a roaring dragon is equal to the noise from 32 humans.
+
+The spell attacks the Will of anyone who hears a ghost sound, and a creature it misses disbelieves it.
 
 Ghost sound can enhance the effectiveness of a silent image spell.
 

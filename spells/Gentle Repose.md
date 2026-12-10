@@ -38,7 +38,7 @@ _Necromancy_
 - **Defense**: Will (object)
 - **Spell Resistance**: Yes (object)
 
-You preserve the remains of a [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] creature so that they do not decay. Doing so effectively extends the time limit on raising that creature from the dead (see raise dead). Days spent under the influence of this spell don’t count against the time limit. Additionally, this spell makes transporting a fallen comrade more pleasant.
+You preserve the remains of a [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] creature so that they do not decay. Doing so effectively extends the time limit on raising that creature from the dead (see raise dead). Days spent under the influence of this spell don’t count against the time limit. Additionally, this spell makes transporting a slain (and thus decaying) comrade less unpleasant.
 
 The spell also works on severed body parts and the like.
 

@@ -41,7 +41,7 @@ _Conjuration (Creation)_
 - **Defense**: Will (blinding only)
 - **Spell Resistance**: No
 
-A cloud of golden particles covers everyone and everything in the area, causing creatures to become [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] and visibly outlining [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] things for the duration of the spell. All within the area are covered by the dust, which cannot be removed and continues to sparkle until it fades.
+A cloud of golden particles covers everyone and everything in the area, causing creatures to become [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] and visibly outlining [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] things for the duration of the spell. All within the area are covered by the dust, which cannot be removed and continues to sparkle until it fades. At the end of each of its turns, a blinded creature makes the spell attack its Will again, and a miss ends the blindness.
 
 Any creature covered by the dust takes a –40 penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
