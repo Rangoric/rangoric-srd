@@ -10,6 +10,11 @@ cards:
   - id: stealth-rank
     name: "Stealth Rank"
     tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: stealth-rank
+        minimum: 1
     on: Stealth
     type: ranks
     magnitude: 1

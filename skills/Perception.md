@@ -9,6 +9,11 @@ cards:
   - id: perception-rank
     name: "Perception Rank"
     tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: perception-rank
+        minimum: 1
     on: Perception
     type: ranks
     magnitude: 1

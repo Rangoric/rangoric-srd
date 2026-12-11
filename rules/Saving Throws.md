@@ -4,11 +4,6 @@ section: "Rules"
 status: draft
 pi-review: 2026-11-25
 cards:
-  - id: query-character-level
-    name: "Character Level"
-    tags: [query]
-    steps:
-      - count-cards-by-tags: class-level
   - id: query-fortitude
     name: "Fortitude Defense"
     tags: [query]

@@ -10,7 +10,7 @@ cards:
     decks:
       - id: character
         name: "Character"
-        cards: [row-class, row-ancestry, row-experience]
+        cards: [row-class, row-character-level, row-ancestry, row-experience]
       - id: abilities
         name: "Abilities"
         cards: [row-strength, row-strength-modifier, row-dexterity, row-dexterity-modifier, row-constitution, row-constitution-modifier, row-intelligence, row-intelligence-modifier, row-wisdom, row-wisdom-modifier, row-charisma, row-charisma-modifier]
@@ -57,6 +57,10 @@ cards:
     name: "Class & Level"
     row: deck
     deck: classes
+  - id: row-character-level
+    name: "Character Level"
+    row: value
+    query: query-character-level
   - id: row-ancestry
     name: "Ancestry"
     row: deck
