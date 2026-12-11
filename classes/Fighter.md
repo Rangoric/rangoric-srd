@@ -13,7 +13,7 @@ pi-review: 2026-11-02
 cards:
   - id: fighter-1
     name: "Fighter 1"
-    tags: [class, class-level]
+    tags: [class, class-level, level-slot]
     decks:
       - id: features
         name: "Class Features"

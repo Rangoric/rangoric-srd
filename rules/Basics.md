@@ -21,6 +21,11 @@ cards:
         capacity:
           - tag: ancestry
             value: 1
+      - id: levels
+        name: "Levels"
+        capacity:
+          - tag: character-level
+            value: unlimited
       - id: attributes
         name: "Attributes"
         capacity:

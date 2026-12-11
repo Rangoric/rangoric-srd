@@ -10,6 +10,11 @@ cards:
   - id: athletics-rank
     name: "Athletics Rank"
     tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: athletics-rank
+        minimum: 1
     on: Athletics
     type: ranks
     magnitude: 1

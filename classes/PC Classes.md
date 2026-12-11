@@ -3,6 +3,300 @@ srd-type: "overview"
 section: "Classes"
 status: draft
 pi-review: scanned 2026-10-15
+decks:
+  - id: character-level-slot
+    name: "Class Level"
+    capacity:
+      - tag: level-slot
+        value: 1
+  - id: character-level-flavor-skill
+    name: "Flavor Skill Point"
+    capacity:
+      - tag: flavor
+        value: 1
+  - id: character-level-feat
+    name: "Feat"
+    capacity:
+      - tag: feat
+        value: 1
+  - id: character-level-ability-increase
+    name: "Ability Score Increase"
+    capacity:
+      - tag: ability-increase
+        value: 3
+      - tag: ability-increase/strength
+        value: 1
+      - tag: ability-increase/dexterity
+        value: 1
+      - tag: ability-increase/constitution
+        value: 1
+      - tag: ability-increase/intelligence
+        value: 1
+      - tag: ability-increase/wisdom
+        value: 1
+      - tag: ability-increase/charisma
+        value: 1
+cards:
+  - id: character-level-0
+    name: "Character Level"
+    tags: [character-level, abstract, unique]
+    decks: [character-level-slot, character-level-flavor-skill]
+  - id: character-level-1
+    base: character-level-0
+    name: "Character Level 1"
+    prerequisites:
+      - query: query-character-level
+        maximum: 0
+    decks: [character-level-feat]
+  - id: character-level-2
+    base: character-level-0
+    name: "Character Level 2"
+    prerequisites:
+      - query: query-character-level
+        minimum: 1
+      - query: query-character-level
+        maximum: 1
+  - id: character-level-3
+    base: character-level-0
+    name: "Character Level 3"
+    prerequisites:
+      - query: query-character-level
+        minimum: 2
+      - query: query-character-level
+        maximum: 2
+    decks: [character-level-feat]
+  - id: character-level-4
+    base: character-level-0
+    name: "Character Level 4"
+    prerequisites:
+      - query: query-character-level
+        minimum: 3
+      - query: query-character-level
+        maximum: 3
+    decks: [character-level-ability-increase]
+  - id: character-level-5
+    base: character-level-0
+    name: "Character Level 5"
+    prerequisites:
+      - query: query-character-level
+        minimum: 4
+      - query: query-character-level
+        maximum: 4
+    decks: [character-level-feat]
+  - id: character-level-6
+    base: character-level-0
+    name: "Character Level 6"
+    prerequisites:
+      - query: query-character-level
+        minimum: 5
+      - query: query-character-level
+        maximum: 5
+  - id: character-level-7
+    base: character-level-0
+    name: "Character Level 7"
+    prerequisites:
+      - query: query-character-level
+        minimum: 6
+      - query: query-character-level
+        maximum: 6
+    decks: [character-level-feat]
+  - id: character-level-8
+    base: character-level-0
+    name: "Character Level 8"
+    prerequisites:
+      - query: query-character-level
+        minimum: 7
+      - query: query-character-level
+        maximum: 7
+    decks: [character-level-ability-increase]
+  - id: character-level-9
+    base: character-level-0
+    name: "Character Level 9"
+    prerequisites:
+      - query: query-character-level
+        minimum: 8
+      - query: query-character-level
+        maximum: 8
+    decks: [character-level-feat]
+  - id: character-level-10
+    base: character-level-0
+    name: "Character Level 10"
+    prerequisites:
+      - query: query-character-level
+        minimum: 9
+      - query: query-character-level
+        maximum: 9
+  - id: character-level-11
+    base: character-level-0
+    name: "Character Level 11"
+    prerequisites:
+      - query: query-character-level
+        minimum: 10
+      - query: query-character-level
+        maximum: 10
+    decks: [character-level-feat]
+  - id: character-level-12
+    base: character-level-0
+    name: "Character Level 12"
+    prerequisites:
+      - query: query-character-level
+        minimum: 11
+      - query: query-character-level
+        maximum: 11
+    decks: [character-level-ability-increase]
+  - id: character-level-13
+    base: character-level-0
+    name: "Character Level 13"
+    prerequisites:
+      - query: query-character-level
+        minimum: 12
+      - query: query-character-level
+        maximum: 12
+    decks: [character-level-feat]
+  - id: character-level-14
+    base: character-level-0
+    name: "Character Level 14"
+    prerequisites:
+      - query: query-character-level
+        minimum: 13
+      - query: query-character-level
+        maximum: 13
+  - id: character-level-15
+    base: character-level-0
+    name: "Character Level 15"
+    prerequisites:
+      - query: query-character-level
+        minimum: 14
+      - query: query-character-level
+        maximum: 14
+    decks: [character-level-feat]
+  - id: character-level-16
+    base: character-level-0
+    name: "Character Level 16"
+    prerequisites:
+      - query: query-character-level
+        minimum: 15
+      - query: query-character-level
+        maximum: 15
+    decks: [character-level-ability-increase]
+  - id: character-level-17
+    base: character-level-0
+    name: "Character Level 17"
+    prerequisites:
+      - query: query-character-level
+        minimum: 16
+      - query: query-character-level
+        maximum: 16
+    decks: [character-level-feat]
+  - id: character-level-18
+    base: character-level-0
+    name: "Character Level 18"
+    prerequisites:
+      - query: query-character-level
+        minimum: 17
+      - query: query-character-level
+        maximum: 17
+  - id: character-level-19
+    base: character-level-0
+    name: "Character Level 19"
+    prerequisites:
+      - query: query-character-level
+        minimum: 18
+      - query: query-character-level
+        maximum: 18
+    decks: [character-level-feat]
+  - id: character-level-20
+    base: character-level-0
+    name: "Character Level 20"
+    prerequisites:
+      - query: query-character-level
+        minimum: 19
+      - query: query-character-level
+        maximum: 19
+    decks: [character-level-ability-increase]
+  - id: ability-increase-strength
+    name: "Strength +1"
+    tags: [ability-increase, ability-increase/strength]
+    on: Strength
+    type: untyped
+    magnitude: 1
+  - id: ability-increase-strength-2
+    name: "Strength +2"
+    tags: [ability-increase]
+    uses: 3
+    on: Strength
+    type: untyped
+    magnitude: 2
+  - id: ability-increase-dexterity
+    name: "Dexterity +1"
+    tags: [ability-increase, ability-increase/dexterity]
+    on: Dexterity
+    type: untyped
+    magnitude: 1
+  - id: ability-increase-dexterity-2
+    name: "Dexterity +2"
+    tags: [ability-increase]
+    uses: 3
+    on: Dexterity
+    type: untyped
+    magnitude: 2
+  - id: ability-increase-constitution
+    name: "Constitution +1"
+    tags: [ability-increase, ability-increase/constitution]
+    on: Constitution
+    type: untyped
+    magnitude: 1
+  - id: ability-increase-constitution-2
+    name: "Constitution +2"
+    tags: [ability-increase]
+    uses: 3
+    on: Constitution
+    type: untyped
+    magnitude: 2
+  - id: ability-increase-intelligence
+    name: "Intelligence +1"
+    tags: [ability-increase, ability-increase/intelligence]
+    on: Intelligence
+    type: untyped
+    magnitude: 1
+  - id: ability-increase-intelligence-2
+    name: "Intelligence +2"
+    tags: [ability-increase]
+    uses: 3
+    on: Intelligence
+    type: untyped
+    magnitude: 2
+  - id: ability-increase-wisdom
+    name: "Wisdom +1"
+    tags: [ability-increase, ability-increase/wisdom]
+    on: Wisdom
+    type: untyped
+    magnitude: 1
+  - id: ability-increase-wisdom-2
+    name: "Wisdom +2"
+    tags: [ability-increase]
+    uses: 3
+    on: Wisdom
+    type: untyped
+    magnitude: 2
+  - id: ability-increase-charisma
+    name: "Charisma +1"
+    tags: [ability-increase, ability-increase/charisma]
+    on: Charisma
+    type: untyped
+    magnitude: 1
+  - id: ability-increase-charisma-2
+    name: "Charisma +2"
+    tags: [ability-increase]
+    uses: 3
+    on: Charisma
+    type: untyped
+    magnitude: 2
+  - id: query-character-level
+    name: "Character Level"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: character-level
 ---
 
 ## Character Classes

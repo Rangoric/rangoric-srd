@@ -19,6 +19,14 @@ cards:
       - add: 2
       - add-query: query-intelligence-modifier
       - at-least: 1
+  - id: query-skill-rank-room
+    name: "Skill Rank Room"
+    tags: [query]
+    params: [rank]
+    steps:
+      - count-cards-by-template: $rank
+      - multiply: -1
+      - add-query: query-character-level
 ---
 
 ## Skills
