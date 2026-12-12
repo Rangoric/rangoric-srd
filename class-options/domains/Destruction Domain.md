@@ -43,4 +43,4 @@ Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/d
 | 6th   | [[rangoric-srd/spells/Harm\|Harm]]                                             | Deals 10 points/level damage to target.                         |
 | 7th   | [[rangoric-srd/spells/Disintegrate\|Disintegrate]]                             | Makes one creature or object vanish.                            |
 | 8th   | [[rangoric-srd/spells/Earthquake\|Earthquake]]                                 | Intense tremor shakes 5-ft./level radius.                       |
-| 9th   | [[rangoric-srd/spells/Implosion\|Implosion]]                                   | Kills one creature/round.                                       |
+| 9th   | [[rangoric-srd/spells/Implosion\|Implosion]]                                   | Deals 10 damage/level to one creature/round.                    |

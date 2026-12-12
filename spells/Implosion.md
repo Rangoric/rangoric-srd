@@ -12,7 +12,7 @@ components:
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 targets: "One corporeal creature/round"
-duration: "Concentration (up to 4 rounds)"
+duration: "Concentration (up to 1 round per 2 levels)"
 defense: "Fortitude"
 spell-resistance: "Yes"
 tags: [school/evocation]
@@ -29,12 +29,8 @@ _Evocation_
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Targets**: One corporeal creature/round
-- **Duration**: Concentration (up to 4 rounds)
+- **Duration**: Concentration (up to 1 round per 2 levels)
 - **Defense**: Fortitude
 - **Spell Resistance**: Yes
 
-You create a destructive resonance in a corporeal creature’s body. For each round you concentrate, you cause one creature to collapse in on itself, killing it. (This effect, being instantaneous, cannot be dispelled.)
-
-You can target a particular creature only once with each casting of the spell.
-
-Implosion has no effect on creatures in gaseous form or on [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] creatures.
+This spell causes a destructive resonance in a corporeal creature’s body. Each round you concentrate (including the first), you can cause one creature to collapse in on itself, inflicting 10 points of damage per caster level. If you break concentration, the spell immediately ends, though any implosions that have already happened remain in effect. You can target a particular creature only once with each casting of the spell. Implosion has no effect on creatures in gaseous form or on [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] creatures.

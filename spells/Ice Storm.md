@@ -21,7 +21,7 @@ components:
 casting-time: "1 standard action"
 range: "Long (400 ft. + 40 ft./level)"
 area: "Cylinder (20-ft. radius, 40 ft. high)"
-duration: "1 full round"
+duration: "1 round/level (D)"
 defense: "None"
 spell-resistance: "Yes"
 tags: [school/evocation, cold]
@@ -38,10 +38,10 @@ _Evocation \[Cold\]_
 - **Casting Time**: 1 standard action
 - **Range**: Long (400 ft. + 40 ft./level)
 - **Area**: Cylinder (20-ft. radius, 40 ft. high)
-- **Duration**: 1 full round
+- **Duration**: 1 round/level (D)
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-Great magical hailstones pound down for 1 full round, dealing 3d6 points of bludgeoning damage and 2d6 points of cold damage to every creature in the area. A –4 penalty applies to each [[rangoric-srd/skills/Perception|Perception]] check made within the ice storm’s effect, and all land movement within its area is at half speed. At the end of the duration, the hail disappears, leaving no aftereffects (other than the damage dealt).
+Great magical hailstones pound down upon casting this spell, dealing 3d6 points of bludgeoning damage and 2d6 points of cold damage to every creature in the area. This damage only occurs once, when the spell is cast. For the remaining duration of the spell, heavy snow and sleet rains down in the area. Creatures inside this area take a –4 penalty on [[rangoric-srd/skills/Perception|Perception]] skill checks and the entire area is treated as difficult terrain. At the end of the duration, the snow and hail disappear, leaving no aftereffects (other than the damage dealt).
 
 _Arcane Material Component_: A pinch of dust and a few drops of water.

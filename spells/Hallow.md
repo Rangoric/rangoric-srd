@@ -40,13 +40,13 @@ _Evocation \[Good\]_
 
 Hallow makes a particular site, building, or structure a holy site. This has four major effects.
 
-First, the site or structure is guarded by a magic circle against evil effect.
+First, the site is warded by a magic circle against evil effect.
 
-Second, channel energy used to [[rangoric-srd/feats/Turn Undead|turn undead]] gains a +4 sacred bonus on its attack, and channel energy used to command undead takes a –4 penalty on its attack. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.)
+Second, positive [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channeled energy]] within this area gains a +4 sacred bonus on its attack, and negative channeled energy takes a –4 penalty on its attack. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.)
 
 Third, any [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] body interred in a hallowed site cannot be turned into an undead creature.
 
-Finally, you may choose to fix a single spell effect to the hallowed site. The spell effect lasts for one year and functions throughout the entire site, regardless of the normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures who share your faith or alignment, or creatures who adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting hallow again.
+Finally, you can fix a single spell effect to the hallowed site. The spell effect lasts for one year and functions throughout the entire site, regardless of the normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures who share your faith or alignment, or creatures who adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting hallow again.
 
 Spell effects that may be tied to a hallowed site include aid, bane, bless, cause fear, darkness, daylight, death ward, deeper darkness, detect evil, detect magic, dimensional anchor, discern lies, dispel magic, endure elements, freedom of movement, invisibility purge, protection from energy, remove fear, resist energy, silence, tongues, and zone of truth. Attacks against defenses and spell resistance might apply to these spells’ effects. (See the individual spell descriptions for details.)
 

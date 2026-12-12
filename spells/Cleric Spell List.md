@@ -625,7 +625,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/False Resurrection, Greater\|False Resurrection, Greater]] (M):       | Appear to use true resurrection on someone but instead allow a belier devil to possess the corpse.            |
 | [[rangoric-srd/spells/Gate\|Gate]] (X):                                                     | Connects two planes for travel or summoning.                                                                  |
 | [[rangoric-srd/spells/Heal, Mass\|Heal, Mass]]:                                             | As heal, but with several subjects.                                                                           |
-| [[rangoric-srd/spells/Implosion\|Implosion]]:                                               | Kills one creature/round.                                                                                     |
+| [[rangoric-srd/spells/Implosion\|Implosion]]:                                               | Deals 10 damage/level to one creature/round.                                                                  |
 | [[rangoric-srd/spells/Interplanetary Teleport\|Interplanetary Teleport]]:                   | Teleport to another planet.                                                                                   |
 | [[rangoric-srd/spells/Invulnerability III\|Invulnerability III]]:                           | The subject becomes resistant to harm.                                                                        |
 | [[rangoric-srd/spells/Judgment Undone\|Judgment Undone]] (M F):                             | Restores a petitioner to its mortal life                                                                      |

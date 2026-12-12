@@ -41,8 +41,8 @@ First, each warded creature gains a +4 deflection bonus to AC and a +4 resistanc
 
 Second, each warded creature gains spell resistance 25 against evil spells and spells cast by evil creatures.
 
-Third, the abjuration blocks possession and mental influence, just as protection from evil does.
+Third, the abjuration protects the recipient from possession and mental influence, just as protection from evil does.
 
-Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is blinded (vs Fortitude, as blindness/deafness, but with holy aura’s attack bonus).
+Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] (vs Fortitude, as blindness/deafness, but with holy aura’s attack bonus).
 
 _Focus_: A tiny reliquary containing some sacred relic. The reliquary costs at least 500 gp.

@@ -49,8 +49,6 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Defense**: Will; see text
 - **Spell Resistance**: Yes
 
-The subject becomes [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] and freezes in place. It is aware and breathes normally but cannot take any actions, even speech. Each round on its turn, the subject may make the spell attack its Will again, and a miss ends the effect. (This is a full action that does not provoke attacks of opportunity.)
-
-A winged creature who is paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
+The subject becomes [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] and freezes in place. It is aware and breathes normally but cannot take any actions, even speech. Each round on its turn, the subject may make the spell attack its Will again, and a miss ends the effect. (This is a full action that does not provoke attacks of opportunity.) A winged creature who is paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
 
 _Arcane Focus_: A small, straight piece of iron.

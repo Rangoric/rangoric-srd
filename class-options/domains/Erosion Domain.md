@@ -32,4 +32,4 @@ You command the crumbling of stone and revel in rust; the decay and destruction 
 | 6th   | [[rangoric-srd/spells/Sympathetic Vibration\|Sympathetic Vibration]] (F)   | Deals 2d10 damage/round to freestanding structure.         |
 | 7th   | [[rangoric-srd/spells/Disintegrate\|Disintegrate]]                         | Makes one creature or object vanish.                       |
 | 8th   | [[rangoric-srd/spells/Earthquake\|Earthquake]]                             | Intense tremor shakes 5-ft./level radius.                  |
-| 9th   | [[rangoric-srd/spells/Implosion\|Implosion]]                               | Kills one creature/round.                                  |
+| 9th   | [[rangoric-srd/spells/Implosion\|Implosion]]                               | Deals 10 damage/level to one creature/round.               |
