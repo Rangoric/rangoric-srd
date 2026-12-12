@@ -21,5 +21,5 @@ _A [[rangoric-srd/classes/Witch#^witch-patron|witch’s patron]]. At each level 
 | 10th        | [[rangoric-srd/spells/Symbol of Pain\|Symbol of Pain]]         | Triggered rune wracks nearby creatures with pain.     |
 | 12th        | [[rangoric-srd/spells/Pain Strike, Mass\|Mass Pain Strike]]    | As pain strike, but affects multiple creatures.       |
 | 14th        | [[rangoric-srd/spells/Phantasmal Revenge\|Phantasmal Revenge]] | Ghost from corpse hunts killer.                       |
-| 16th        | [[rangoric-srd/spells/Incendiary Cloud\|Incendiary Cloud]]     | Cloud deals 4d6 fire damage/round.                    |
+| 16th        | [[rangoric-srd/spells/Incendiary Cloud\|Incendiary Cloud]]     | Cloud deals 6d6 fire damage/round.                    |
 | 18th        | [[rangoric-srd/spells/Winds of Vengeance\|Winds of Vengeance]] | Gives you the ability to fly and attack with wind.    |

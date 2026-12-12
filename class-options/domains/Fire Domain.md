@@ -41,5 +41,5 @@ Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/d
 | 6th   | [[rangoric-srd/spells/Fire Seeds\|Fire Seeds]]                                       | Acorns and berries become grenades and bombs.                                                             |
 | 7th   | [[rangoric-srd/spells/Fire Storm\|Fire Storm]]                                       | Deals 1d6/level fire damage.                                                                              |
 | 7th   | [[rangoric-srd/spells/Elemental Body IV\|Elemental Body IV]] (M) (fire only)         | You become a Small to Huge elemental.                                                                     |
-| 8th   | [[rangoric-srd/spells/Incendiary Cloud\|Incendiary Cloud]]                           | Cloud deals 4d6 fire damage/round.                                                                        |
+| 8th   | [[rangoric-srd/spells/Incendiary Cloud\|Incendiary Cloud]]                           | Cloud deals 6d6 fire damage/round.                                                                        |
 | 9th   | [[rangoric-srd/spells/Elemental Swarm\|Elemental Swarm]] (cast as a fire spell only) | Summons multiple elementals.                                                                              |

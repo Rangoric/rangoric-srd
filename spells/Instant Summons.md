@@ -35,7 +35,7 @@ _Conjuration (Summoning)_
 - **Defense**: None
 - **Spell Resistance**: No
 
-You call some nonliving item from virtually any location directly to your hand.
+You call some nonliving item directly to your hand from virtually any location.
 
 First, you must place your arcane mark on the item. Then you cast this spell, which magically and invisibly inscribes the name of the item on a sapphire worth at least 1,000 gp. Thereafter, you can summon the item by speaking a special word (set by you when the spell is cast) and crushing the gem. The item appears instantly in your hand. Only you can use the gem in this way.
 
