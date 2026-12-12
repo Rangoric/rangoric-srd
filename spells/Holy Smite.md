@@ -38,4 +38,4 @@ You draw down holy power to smite your enemies. Only evil and neutral creatures 
 
 The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to each evil creature in the area (or 1d6 points of damage per caster level, maximum 10d6, to an evil outsider) and causes it to become [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1 round. The spell attacks Will, and a miss reduces damage to half and negates the blinded effect.
 
-The spell deals only half damage to creatures who are neither good nor evil, and they are not blinded. A miss against such a creature’s Will reduces that damage by half (down to one-quarter of the roll).
+The spell deals only half damage to creatures who are neither good nor evil, and they are not [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A miss against such a creature’s Will reduces that damage by half (down to one-quarter of the roll).

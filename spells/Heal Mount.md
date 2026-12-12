@@ -32,4 +32,4 @@ _Conjuration (Healing)_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-This spell functions like [[rangoric-srd/spells/Heal (Spell)|heal]], but it affects only the paladin’s special mount (typically a warhorse).
+This spell functions like [[rangoric-srd/spells/Heal (Spell)|heal]], but it affects only the paladin’s special mount (typically a horse).
