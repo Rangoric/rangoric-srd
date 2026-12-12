@@ -9,6 +9,260 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-01
+decks:
+  - id: aristocrat-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-poor, will-good, skill-points-4]
+cards:
+  - id: aristocrat-level-0
+    name: "Aristocrat"
+    tags: [class-level, class-level/aristocrat, level-slot, abstract, unique]
+    decks: [aristocrat-features]
+  - id: aristocrat-level-1
+    base: aristocrat-level-0
+    name: "Aristocrat 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 0
+    decks:
+      - id: aristocrat-features
+        cards: [will-good-bonus]
+      - id: aristocrat-class-skills
+        name: "Class Skills"
+        cards: [class-skill-knowledge-all, class-skill-athletics, class-skill-deception, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-tactics]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+  - id: aristocrat-level-2
+    base: aristocrat-level-0
+    name: "Aristocrat 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 1
+  - id: aristocrat-level-3
+    base: aristocrat-level-0
+    name: "Aristocrat 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 2
+  - id: aristocrat-level-4
+    base: aristocrat-level-0
+    name: "Aristocrat 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 3
+  - id: aristocrat-level-5
+    base: aristocrat-level-0
+    name: "Aristocrat 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 4
+  - id: aristocrat-level-6
+    base: aristocrat-level-0
+    name: "Aristocrat 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 5
+  - id: aristocrat-level-7
+    base: aristocrat-level-0
+    name: "Aristocrat 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 6
+  - id: aristocrat-level-8
+    base: aristocrat-level-0
+    name: "Aristocrat 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 7
+  - id: aristocrat-level-9
+    base: aristocrat-level-0
+    name: "Aristocrat 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 8
+  - id: aristocrat-level-10
+    base: aristocrat-level-0
+    name: "Aristocrat 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 9
+  - id: aristocrat-level-11
+    base: aristocrat-level-0
+    name: "Aristocrat 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 10
+  - id: aristocrat-level-12
+    base: aristocrat-level-0
+    name: "Aristocrat 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 11
+  - id: aristocrat-level-13
+    base: aristocrat-level-0
+    name: "Aristocrat 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 12
+  - id: aristocrat-level-14
+    base: aristocrat-level-0
+    name: "Aristocrat 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 13
+  - id: aristocrat-level-15
+    base: aristocrat-level-0
+    name: "Aristocrat 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 14
+  - id: aristocrat-level-16
+    base: aristocrat-level-0
+    name: "Aristocrat 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 15
+  - id: aristocrat-level-17
+    base: aristocrat-level-0
+    name: "Aristocrat 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 16
+  - id: aristocrat-level-18
+    base: aristocrat-level-0
+    name: "Aristocrat 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 17
+  - id: aristocrat-level-19
+    base: aristocrat-level-0
+    name: "Aristocrat 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 18
+  - id: aristocrat-level-20
+    base: aristocrat-level-0
+    name: "Aristocrat 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/aristocrat
+        maximum: 19
 ---
 
 # Aristocrat

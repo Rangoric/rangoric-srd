@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-31
 tags: [core]
+cards:
+  - id: class-skill-medicine
+    name: "Class Skill: Medicine"
+    tags: [class-skill]
+    on: Medicine Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Medicine

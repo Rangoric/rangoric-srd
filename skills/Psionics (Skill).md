@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
+cards:
+  - id: class-skill-psionics
+    name: "Class Skill: Psionics"
+    tags: [class-skill]
+    on: Psionics Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Psionics

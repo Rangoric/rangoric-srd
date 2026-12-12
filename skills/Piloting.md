@@ -5,6 +5,13 @@ key-ability: "Dex"
 status: draft
 pi-review: 2026-10-31
 tags: [core]
+cards:
+  - id: class-skill-piloting
+    name: "Class Skill: Piloting"
+    tags: [class-skill]
+    on: Piloting Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Piloting

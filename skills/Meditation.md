@@ -5,6 +5,13 @@ key-ability: "Wis"
 status: draft
 pi-review: 2026-11-15
 tags: [core]
+cards:
+  - id: class-skill-meditation
+    name: "Class Skill: Meditation"
+    tags: [class-skill]
+    on: Meditation Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Meditation

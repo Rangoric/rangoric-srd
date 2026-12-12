@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-31
 tags: [core]
+cards:
+  - id: class-skill-computers
+    name: "Class Skill: Computers"
+    tags: [class-skill]
+    on: Computers Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Computers

@@ -6,6 +6,13 @@ armor-check-penalty: true
 status: draft
 pi-review: 2026-10-22
 tags: [core]
+cards:
+  - id: class-skill-acrobatics
+    name: "Class Skill: Acrobatics"
+    tags: [class-skill]
+    on: Acrobatics Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Acrobatics

@@ -6,6 +6,13 @@ armor-check-penalty: true
 status: draft
 pi-review: scanned 2026-10-15
 tags: [core]
+cards:
+  - id: class-skill-sleight-of-hand
+    name: "Class Skill: Sleight of Hand"
+    tags: [class-skill]
+    on: Sleight of Hand Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Sleight of Hand

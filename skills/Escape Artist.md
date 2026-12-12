@@ -6,6 +6,13 @@ armor-check-penalty: true
 status: draft
 pi-review: scanned 2026-10-15
 tags: [core]
+cards:
+  - id: class-skill-escape-artist
+    name: "Class Skill: Escape Artist"
+    tags: [class-skill]
+    on: Escape Artist Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Escape Artist

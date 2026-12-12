@@ -42,6 +42,12 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-stealth-class-bonus
+  - id: class-skill-stealth
+    name: "Class Skill: Stealth"
+    tags: [class-skill]
+    on: Stealth Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Stealth

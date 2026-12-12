@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
+cards:
+  - id: class-skill-arcana
+    name: "Class Skill: Arcana"
+    tags: [class-skill]
+    on: Arcana Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Arcana

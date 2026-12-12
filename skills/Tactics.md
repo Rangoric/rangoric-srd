@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-31
 tags: [core, knowledge]
+cards:
+  - id: class-skill-tactics
+    name: "Class Skill: Tactics"
+    tags: [class-skill]
+    on: Tactics Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Tactics

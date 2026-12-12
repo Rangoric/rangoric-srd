@@ -5,6 +5,13 @@ key-ability: "Cha"
 status: draft
 pi-review: 2026-10-22
 tags: [core]
+cards:
+  - id: class-skill-intimidation
+    name: "Class Skill: Intimidation"
+    tags: [class-skill]
+    on: Intimidation Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Intimidation

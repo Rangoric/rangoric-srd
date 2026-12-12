@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-31
 tags: [core, knowledge]
+cards:
+  - id: class-skill-society
+    name: "Class Skill: Society"
+    tags: [class-skill]
+    on: Society Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Society
