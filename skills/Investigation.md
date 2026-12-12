@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-31
 tags: [core]
+cards:
+  - id: class-skill-investigation
+    name: "Class Skill: Investigation"
+    tags: [class-skill]
+    on: Investigation Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Investigation

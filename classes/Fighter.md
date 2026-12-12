@@ -13,7 +13,7 @@ pi-review: 2026-11-02
 decks:
   - id: fighter-features
     name: "Class Features"
-    cards: [fighter-hit-die, fighter-bab, fighter-fortitude, fighter-reflex, fighter-will, skill-points-2, fighter-level-point]
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-2, fighter-level-point]
   - id: fighter-bonus-feat
     name: "Fighter Bonus Feat"
     capacity:
@@ -35,7 +35,10 @@ cards:
     decks:
       - fighter-bonus-feat
       - id: fighter-features
-        cards: [fighter-fortitude-good, fighter-class-skill-athletics]
+        cards: [fortitude-good-bonus]
+      - id: fighter-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-dungeoneering, class-skill-engineering, class-skill-fieldcraft, class-skill-intimidation, class-skill-tactics]
       - id: proficiencies
         name: "Proficiencies"
         cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
@@ -326,41 +329,6 @@ cards:
       - fighter-bonus-feat
       - id: fighter-features
         cards: [fighter-weapon-mastery]
-  - id: fighter-hit-die
-    name: "Fighter Hit Die (d10)"
-    on: Hit Points
-    type: hit-dice
-    magnitude: 10
-  - id: fighter-bab
-    name: "Fighter Base Attack (full)"
-    on: Base Attack
-    type: quarters
-    magnitude: 4
-  - id: fighter-fortitude-good
-    name: "Fighter Good Fortitude"
-    on: Fortitude
-    type: good-save
-    magnitude: 2
-  - id: fighter-fortitude
-    name: "Fighter Fortitude (good)"
-    on: Fortitude Fraction
-    type: sixths
-    magnitude: 3
-  - id: fighter-reflex
-    name: "Fighter Reflex (poor)"
-    on: Reflex Fraction
-    type: sixths
-    magnitude: 2
-  - id: fighter-will
-    name: "Fighter Will (poor)"
-    on: Will Fraction
-    type: sixths
-    magnitude: 2
-  - id: fighter-class-skill-athletics
-    name: "Fighter Class Skill: Athletics"
-    on: Athletics Class Skill
-    type: base
-    magnitude: 1
   - id: fighter-level-point
     name: "Fighter Level +1"
     on: Fighter Level

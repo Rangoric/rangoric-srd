@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-22
 tags: [core]
+cards:
+  - id: class-skill-imitation
+    name: "Class Skill: Imitation"
+    tags: [class-skill]
+    on: Imitation Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Imitation

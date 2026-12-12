@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-11-28
 tags: [core]
+cards:
+  - id: class-skill-alchemy
+    name: "Class Skill: Alchemy"
+    tags: [class-skill]
+    on: Alchemy Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Alchemy

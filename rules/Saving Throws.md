@@ -40,6 +40,51 @@ cards:
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add: 10
+  - id: fortitude-good
+    name: "Fortitude (good)"
+    on: Fortitude Fraction
+    type: sixths
+    magnitude: 3
+  - id: fortitude-poor
+    name: "Fortitude (poor)"
+    on: Fortitude Fraction
+    type: sixths
+    magnitude: 2
+  - id: fortitude-good-bonus
+    name: "Good Fortitude +2"
+    on: Fortitude
+    type: good-save
+    magnitude: 2
+  - id: reflex-good
+    name: "Reflex (good)"
+    on: Reflex Fraction
+    type: sixths
+    magnitude: 3
+  - id: reflex-poor
+    name: "Reflex (poor)"
+    on: Reflex Fraction
+    type: sixths
+    magnitude: 2
+  - id: reflex-good-bonus
+    name: "Good Reflex +2"
+    on: Reflex
+    type: good-save
+    magnitude: 2
+  - id: will-good
+    name: "Will (good)"
+    on: Will Fraction
+    type: sixths
+    magnitude: 3
+  - id: will-poor
+    name: "Will (poor)"
+    on: Will Fraction
+    type: sixths
+    magnitude: 2
+  - id: will-good-bonus
+    name: "Good Will +2"
+    on: Will
+    type: good-save
+    magnitude: 2
 ---
 
 # Saving Throws

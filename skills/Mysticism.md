@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-11-25
 tags: [core, magic, psionic]
+cards:
+  - id: class-skill-mysticism
+    name: "Class Skill: Mysticism"
+    tags: [class-skill]
+    on: Mysticism Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Mysticism

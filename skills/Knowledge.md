@@ -4,6 +4,13 @@ section: "Skills"
 key-ability: "Int"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: class-skill-knowledge-all
+    name: "Class Skill: all Knowledge skills"
+    decks:
+      - id: knowledge-class-skills
+        name: "Knowledge Class Skills"
+        cards: [class-skill-arcana, class-skill-dungeoneering, class-skill-nature, class-skill-psionics, class-skill-psychic, class-skill-society, class-skill-tactics, class-skill-theology]
 ---
 
 # Knowledge

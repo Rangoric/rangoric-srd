@@ -11,6 +11,21 @@ cards:
       - add-value: Base Attack
         sum-of: [quarters]
       - divide: 4
+  - id: bab-full
+    name: "Base Attack (full)"
+    on: Base Attack
+    type: quarters
+    magnitude: 4
+  - id: bab-medium
+    name: "Base Attack (medium)"
+    on: Base Attack
+    type: quarters
+    magnitude: 3
+  - id: bab-weak
+    name: "Base Attack (weak)"
+    on: Base Attack
+    type: quarters
+    magnitude: 2
 ---
 
 # Base Attack Bonus

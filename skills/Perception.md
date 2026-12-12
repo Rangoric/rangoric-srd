@@ -41,6 +41,12 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-perception-class-bonus
+  - id: class-skill-perception
+    name: "Class Skill: Perception"
+    tags: [class-skill]
+    on: Perception Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Perception

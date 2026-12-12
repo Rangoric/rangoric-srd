@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-11-16
 tags: [core, knowledge]
+cards:
+  - id: class-skill-psychic
+    name: "Class Skill: Psychic"
+    tags: [class-skill]
+    on: Psychic Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Psychic

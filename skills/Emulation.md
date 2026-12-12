@@ -5,6 +5,13 @@ key-ability: "Cha"
 status: draft
 pi-review: 2026-10-22
 tags: [core]
+cards:
+  - id: class-skill-emulation
+    name: "Class Skill: Emulation"
+    tags: [class-skill]
+    on: Emulation Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Emulation

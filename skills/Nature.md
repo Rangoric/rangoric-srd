@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
+cards:
+  - id: class-skill-nature
+    name: "Class Skill: Nature"
+    tags: [class-skill]
+    on: Nature Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Nature

@@ -42,6 +42,12 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-strength-modifier
       - add-query: query-skill-athletics-class-bonus
+  - id: class-skill-athletics
+    name: "Class Skill: Athletics"
+    tags: [class-skill]
+    on: Athletics Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Athletics

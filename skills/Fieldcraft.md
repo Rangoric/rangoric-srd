@@ -5,6 +5,13 @@ key-ability: "Wis"
 status: draft
 pi-review: 2026-10-22
 tags: [core]
+cards:
+  - id: class-skill-fieldcraft
+    name: "Class Skill: Fieldcraft"
+    tags: [class-skill]
+    on: Fieldcraft Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Fieldcraft

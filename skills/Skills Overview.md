@@ -27,6 +27,51 @@ cards:
       - count-cards-by-template: $rank
       - multiply: -1
       - add-query: query-character-level
+  - id: skill-points-4
+    name: "Skill Points (4 + Int)"
+    decks:
+      - id: skills
+        name: "Skill Ranks"
+        capacity:
+          - tag: skill-rank
+            value: query-skill-points-4
+  - id: query-skill-points-4
+    name: "Skill Points (4 + Int)"
+    tags: [query]
+    steps:
+      - add: 4
+      - add-query: query-intelligence-modifier
+      - at-least: 1
+  - id: skill-points-6
+    name: "Skill Points (6 + Int)"
+    decks:
+      - id: skills
+        name: "Skill Ranks"
+        capacity:
+          - tag: skill-rank
+            value: query-skill-points-6
+  - id: query-skill-points-6
+    name: "Skill Points (6 + Int)"
+    tags: [query]
+    steps:
+      - add: 6
+      - add-query: query-intelligence-modifier
+      - at-least: 1
+  - id: skill-points-8
+    name: "Skill Points (8 + Int)"
+    decks:
+      - id: skills
+        name: "Skill Ranks"
+        capacity:
+          - tag: skill-rank
+            value: query-skill-points-8
+  - id: query-skill-points-8
+    name: "Skill Points (8 + Int)"
+    tags: [query]
+    steps:
+      - add: 8
+      - add-query: query-intelligence-modifier
+      - at-least: 1
 ---
 
 ## Skills

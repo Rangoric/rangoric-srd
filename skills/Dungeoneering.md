@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
+cards:
+  - id: class-skill-dungeoneering
+    name: "Class Skill: Dungeoneering"
+    tags: [class-skill]
+    on: Dungeoneering Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Dungeoneering

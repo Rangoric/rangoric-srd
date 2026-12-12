@@ -210,6 +210,26 @@ cards:
       - at-least: 2
       - add-value: Multiplier
         sum-of: [untyped]
+  - id: hit-die-d6
+    name: "Hit Die (d6)"
+    on: Hit Points
+    type: hit-dice
+    magnitude: 6
+  - id: hit-die-d8
+    name: "Hit Die (d8)"
+    on: Hit Points
+    type: hit-dice
+    magnitude: 8
+  - id: hit-die-d10
+    name: "Hit Die (d10)"
+    on: Hit Points
+    type: hit-dice
+    magnitude: 10
+  - id: hit-die-d12
+    name: "Hit Die (d12)"
+    on: Hit Points
+    type: hit-dice
+    magnitude: 12
 ---
 
 ## Combat

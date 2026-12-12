@@ -5,6 +5,13 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-22
 tags: [core]
+cards:
+  - id: class-skill-engineering
+    name: "Class Skill: Engineering"
+    tags: [class-skill]
+    on: Engineering Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Engineering

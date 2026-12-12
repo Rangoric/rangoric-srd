@@ -5,6 +5,13 @@ key-ability: "Wis"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [core]
+cards:
+  - id: class-skill-sense-motive
+    name: "Class Skill: Sense Motive"
+    tags: [class-skill]
+    on: Sense Motive Class Skill
+    type: base
+    magnitude: 1
 ---
 
 # Sense Motive
