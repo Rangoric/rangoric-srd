@@ -127,7 +127,7 @@
   (RAGE_POWER_LINE). Fails anywhere.
 - Tag names: every name a note uses has its note in tags/ (Tags Rework, TG 6, 2026-12-04; Tag Register): its
   `srd-type`, each of its `tags`, and in its `cards` and top-level `decks` every `tags`, capacity `tag`,
-  `for-tags`, `count-cards-by-tags` and `count-subject-tags` value (TAG_KEYS). A nested name is one its family's note
+  `for-tags`, `count-cards-by-tags` and `count-subject-tags` value (TAG_KEYS), except a `$param`. A nested name is one its family's note
   lists as a value (`weapon-group`'s note lists `weapon-group/axes`). Fails anywhere.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
@@ -1267,6 +1267,8 @@ def tag_names(data):
     out = []
     for k, x in used:
         x = str(x)
+        if x.startswith('$'):  # a query card's param (`count-cards-by-tags: $class`), filled in when it's asked
+            continue
         if '/' in x and x not in FAMILY_VALUES:
             out.append(f"{k} {x} is not a value its family's note in tags/ lists (Tag Register)")
         elif '/' not in x and x not in TAG_NOTES:
