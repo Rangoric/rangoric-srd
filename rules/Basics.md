@@ -11,11 +11,6 @@ cards:
       - id: damage
       - id: xp
     decks:
-      - id: classes
-        name: "Classes"
-        capacity:
-          - tag: class
-            value: unlimited
       - id: ancestry
         name: "Ancestry"
         capacity:

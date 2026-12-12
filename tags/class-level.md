@@ -11,3 +11,7 @@ home: ["[[rangoric-srd/classes/PC Classes|PC Classes]]"]
 # class-level
 
 One level in a class, which goes in a character level's slot. Character level counts character level cards instead (`character-level`).
+
+Written `class-level/<value>` for the class, on that class's level 0, so every level in the class carries it and `query-class-levels` (in [[rangoric-srd/classes/PC Classes|PC Classes]]) can count a class's levels. The values:
+
+- `class-level/fighter`

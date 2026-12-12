@@ -55,8 +55,8 @@ cards:
         cards: [row-buffs, row-penalties]
   - id: row-class
     name: "Class & Level"
-    row: deck
-    deck: classes
+    row: list
+    query: query-classes
   - id: row-character-level
     name: "Character Level"
     row: value
