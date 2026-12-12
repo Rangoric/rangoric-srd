@@ -10,17 +10,322 @@ will: poor
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+decks:
+  - id: fighter-features
+    name: "Class Features"
+    cards: [fighter-hit-die, fighter-bab, fighter-fortitude, fighter-reflex, fighter-will, skill-points-2, fighter-level-point]
+  - id: fighter-bonus-feat
+    name: "Fighter Bonus Feat"
+    capacity:
+      - tag: fighter-bonus
+        value: 1
 cards:
-  - id: fighter-1
+  - id: fighter-level-0
+    name: "Fighter"
+    tags: [class-level, class-level/fighter, level-slot, abstract, unique]
+    decks: [fighter-features]
+  - id: fighter-level-1
+    base: fighter-level-0
     name: "Fighter 1"
-    tags: [class, class-level, level-slot]
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 0
     decks:
-      - id: features
-        name: "Class Features"
-        cards: [fighter-hit-die, fighter-bab, fighter-fortitude-good, fighter-fortitude, fighter-reflex, fighter-will, fighter-class-skill-athletics, skill-points-2]
+      - fighter-bonus-feat
+      - id: fighter-features
+        cards: [fighter-fortitude-good, fighter-class-skill-athletics]
       - id: proficiencies
         name: "Proficiencies"
         cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+  - id: fighter-level-2
+    base: fighter-level-0
+    name: "Fighter 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 1
+    decks:
+      - fighter-bonus-feat
+      - id: fighter-features
+        cards: [fighter-bravery-1]
+  - id: fighter-level-3
+    base: fighter-level-0
+    name: "Fighter 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 2
+    decks:
+      - id: fighter-features
+        cards: [fighter-armor-training-1]
+  - id: fighter-level-4
+    base: fighter-level-0
+    name: "Fighter 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 3
+    decks:
+      - fighter-bonus-feat
+  - id: fighter-level-5
+    base: fighter-level-0
+    name: "Fighter 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 4
+    decks:
+      - id: fighter-features
+        cards: [fighter-weapon-training-1]
+  - id: fighter-level-6
+    base: fighter-level-0
+    name: "Fighter 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 5
+    decks:
+      - fighter-bonus-feat
+      - id: fighter-features
+        cards: [fighter-bravery-2]
+  - id: fighter-level-7
+    base: fighter-level-0
+    name: "Fighter 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 6
+    decks:
+      - id: fighter-features
+        cards: [fighter-armor-training-2]
+  - id: fighter-level-8
+    base: fighter-level-0
+    name: "Fighter 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 7
+    decks:
+      - fighter-bonus-feat
+  - id: fighter-level-9
+    base: fighter-level-0
+    name: "Fighter 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 8
+    decks:
+      - id: fighter-features
+        cards: [fighter-weapon-training-2]
+  - id: fighter-level-10
+    base: fighter-level-0
+    name: "Fighter 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 9
+    decks:
+      - fighter-bonus-feat
+      - id: fighter-features
+        cards: [fighter-bravery-3]
+  - id: fighter-level-11
+    base: fighter-level-0
+    name: "Fighter 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 10
+    decks:
+      - id: fighter-features
+        cards: [fighter-armor-training-3]
+  - id: fighter-level-12
+    base: fighter-level-0
+    name: "Fighter 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 11
+    decks:
+      - fighter-bonus-feat
+  - id: fighter-level-13
+    base: fighter-level-0
+    name: "Fighter 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 12
+    decks:
+      - id: fighter-features
+        cards: [fighter-weapon-training-3]
+  - id: fighter-level-14
+    base: fighter-level-0
+    name: "Fighter 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 13
+    decks:
+      - fighter-bonus-feat
+      - id: fighter-features
+        cards: [fighter-bravery-4]
+  - id: fighter-level-15
+    base: fighter-level-0
+    name: "Fighter 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 14
+    decks:
+      - id: fighter-features
+        cards: [fighter-armor-training-4]
+  - id: fighter-level-16
+    base: fighter-level-0
+    name: "Fighter 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 15
+    decks:
+      - fighter-bonus-feat
+  - id: fighter-level-17
+    base: fighter-level-0
+    name: "Fighter 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 16
+    decks:
+      - id: fighter-features
+        cards: [fighter-weapon-training-4]
+  - id: fighter-level-18
+    base: fighter-level-0
+    name: "Fighter 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 17
+    decks:
+      - fighter-bonus-feat
+      - id: fighter-features
+        cards: [fighter-bravery-5]
+  - id: fighter-level-19
+    base: fighter-level-0
+    name: "Fighter 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 18
+    decks:
+      - id: fighter-features
+        cards: [fighter-armor-mastery]
+  - id: fighter-level-20
+    base: fighter-level-0
+    name: "Fighter 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/fighter
+        maximum: 19
+    decks:
+      - fighter-bonus-feat
+      - id: fighter-features
+        cards: [fighter-weapon-mastery]
   - id: fighter-hit-die
     name: "Fighter Hit Die (d10)"
     on: Hit Points
@@ -56,6 +361,47 @@ cards:
     on: Athletics Class Skill
     type: base
     magnitude: 1
+  - id: fighter-level-point
+    name: "Fighter Level +1"
+    on: Fighter Level
+    type: levels
+    magnitude: 1
+  - id: query-fighter-level
+    name: "Fighter Level"
+    tags: [query]
+    steps:
+      - add-value: Fighter Level
+        sum-of: [levels]
+  - id: fighter-bravery-1
+    name: "Bravery +1"
+  - id: fighter-armor-training-1
+    name: "Armor Training 1"
+  - id: fighter-weapon-training-1
+    name: "Weapon Training 1"
+  - id: fighter-bravery-2
+    name: "Bravery +2"
+  - id: fighter-armor-training-2
+    name: "Armor Training 2"
+  - id: fighter-weapon-training-2
+    name: "Weapon Training 2"
+  - id: fighter-bravery-3
+    name: "Bravery +3"
+  - id: fighter-armor-training-3
+    name: "Armor Training 3"
+  - id: fighter-weapon-training-3
+    name: "Weapon Training 3"
+  - id: fighter-bravery-4
+    name: "Bravery +4"
+  - id: fighter-armor-training-4
+    name: "Armor Training 4"
+  - id: fighter-weapon-training-4
+    name: "Weapon Training 4"
+  - id: fighter-bravery-5
+    name: "Bravery +5"
+  - id: fighter-armor-mastery
+    name: "Armor Mastery"
+  - id: fighter-weapon-mastery
+    name: "Weapon Mastery"
 ---
 
 ## Character Classes

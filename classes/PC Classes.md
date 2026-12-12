@@ -297,6 +297,17 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: character-level
+  - id: query-class-levels
+    name: "Class Levels"
+    tags: [query]
+    params: [class]
+    steps:
+      - count-cards-by-tags: [$class]
+  - id: query-classes
+    name: "Classes"
+    tags: [query]
+    find:
+      - cards-by-tags: class-level
 ---
 
 ## Character Classes
