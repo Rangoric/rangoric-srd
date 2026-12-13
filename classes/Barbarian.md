@@ -430,6 +430,99 @@ cards:
     name: "Fast Movement"
   - id: barbarian-rage
     name: "Rage"
+    tags: [action]
+    scalars:
+      - id: rounds-spent
+        max: query-rage-rounds
+    recoil:
+      - add-card: barbarian-raging
+        deck: buffs
+      - spend: rounds-spent
+  - id: query-rage-rounds
+    name: "Rage Rounds per Day"
+    tags: [query]
+    steps:
+      - add-query: query-barbarian-level
+      - multiply: 2
+      - add: 2
+      - add-query: query-rage-constitution-modifier
+      - add-value: Rage Rounds
+        sum-of: [untyped]
+  - id: query-rage-constitution-modifier
+    name: "Constitution Modifier for Rage Rounds"
+    tags: [query]
+    steps:
+      - add-value: Constitution
+        best-of: [base, enhancement]
+        sum-of: [ancestry, untyped, penalty]
+      - divide: 2
+      - subtract: 5
+  - id: barbarian-raging
+    name: "Raging"
+    tags: [buff, raging, unique]
+    prerequisites:
+      - query: query-fatigued
+        maximum: 0
+      - query: query-exhausted
+        maximum: 0
+    scalars:
+      - id: rounds
+        start: 1
+    effects:
+      - on: Strength
+        type: morale
+        magnitude: 4
+      - on: Constitution
+        type: morale
+        magnitude: 4
+      - on: Will
+        type: morale
+        magnitude: 2
+      - on: AC
+        type: penalty
+        magnitude: -2
+    each-round:
+      - spend: rounds-spent
+        of: barbarian-rage
+      - count-up: rounds
+    ends-with: barbarian-end-rage
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [barbarian-end-rage]
+  - id: barbarian-end-rage
+    name: "End Rage"
+    tags: [action]
+    recoil:
+      - add-card: barbarian-rage-fatigue
+        deck: penalties
+        scalars:
+          duration-remaining: query-rage-fatigue-rounds
+        prerequisites:
+          - query: query-card-by-id
+            query-params:
+              id: barbarian-tireless-rage
+            maximum: 0
+      - remove-card: barbarian-raging
+  - id: barbarian-rage-fatigue
+    base: fatigued
+    name: "Fatigued (after rage)"
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+  - id: query-raging-cards
+    name: "Raging Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: raging
+  - id: query-rage-fatigue-rounds
+    name: "Rounds Fatigued after Rage"
+    tags: [query]
+    within: query-raging-cards
+    steps:
+      - add-scalar: rounds
+      - multiply: 2
   - id: barbarian-uncanny-dodge
     name: "Uncanny Dodge"
   - id: barbarian-improved-uncanny-dodge
@@ -446,12 +539,38 @@ cards:
     name: "Damage Reduction 5/—"
   - id: barbarian-greater-rage
     name: "Greater Rage"
+    effects:
+      - on: Strength
+        type: morale
+        magnitude: 6
+        conditional-when-tags: raging
+      - on: Constitution
+        type: morale
+        magnitude: 6
+        conditional-when-tags: raging
+      - on: Will
+        type: morale
+        magnitude: 3
+        conditional-when-tags: raging
   - id: barbarian-indomitable-will
     name: "Indomitable Will"
   - id: barbarian-tireless-rage
     name: "Tireless Rage"
   - id: barbarian-mighty-rage
     name: "Mighty Rage"
+    effects:
+      - on: Strength
+        type: morale
+        magnitude: 8
+        conditional-when-tags: raging
+      - on: Constitution
+        type: morale
+        magnitude: 8
+        conditional-when-tags: raging
+      - on: Will
+        type: morale
+        magnitude: 4
+        conditional-when-tags: raging
 ---
 
 ## Character Classes

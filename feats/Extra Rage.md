@@ -4,6 +4,18 @@ section: "Feats"
 prerequisites: "Rage class feature."
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: extra-rage
+    name: "Extra Rage"
+    tags: [feat]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: barbarian-rage
+        count: 1
+    on: Rage Rounds
+    type: untyped
+    magnitude: 6
 ---
 
 # Extra Rage

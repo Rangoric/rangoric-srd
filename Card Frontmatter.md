@@ -65,18 +65,18 @@ cards:
 
 ## Rules
 
-- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`); every other key holds one value, except `query-params`, a map on a prerequisite or a `-query` step (below). Only `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`, a deck's `cards`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, `count-cards-by-tags`, `cards-by-tags` and `count-subject-tags`, and `damage-types` and `for-tags` (on a card or an effect) may be lists. Items of `damage-types` and `for-tags` are words (text without spaces, not a number), and one word may be written without a list (`damage-types: fire`); anything else, such as `damage-types: bludgeoning or piercing`, is `unsupported_value` on a card and `bad_effects` on an effect.
+- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`); every other key holds one value, except `query-params`, a map on a prerequisite or a `-query` step (below), and an `add-card` step's `scalars`, a map ([[#Actions]]). Only `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`, a deck's `cards`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, `count-cards-by-tags`, `cards-by-tags` and `count-subject-tags`, and `damage-types` and `for-tags` (on a card or an effect) and `conditional-when-tags` (on an effect) may be lists. Items of `damage-types`, `for-tags` and `conditional-when-tags` are words (text without spaces, not a number), and one word may be written without a list (`damage-types: fire`); anything else, such as `damage-types: bludgeoning or piercing`, is `unsupported_value` on a card and `bad_effects` on an effect.
 - **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. Every card needs one, inline starting cards too, so a saved character's ids don't move when a deck's cards are added to or reordered; an inline card without one is `missing_id`, and the card holding it is skipped. By convention, an inline card's id starts with its top card's: `belt-of-physical-might-str-con-2-strength`.
 - **`name`**: optional; defaults to the note's file name.
 - **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags: a name means the same thing on a card as on a note (a `feat` card is a feat).
 - **Tags match exactly**, case and spelling: `held` and `Held` are different tags.
-- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`), a limit (`on`, `limit`, `to`) or an override (`override`, see `overrides` below). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `for`, `for-tags` or `override` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), and `for` or `for-tags` makes it count only for some attacks ([[#Weapons]]).
+- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`), a limit (`on`, `limit`, `to`) or an override (`override`, see `overrides` below). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `for`, `for-tags` or `override` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), and `for` or `for-tags` makes it count only for some attacks ([[#Weapons]]). `conditional-when-tags` (a tag or a list) makes an effect count only while the character holds a card, among those queries see, with all of those tags: Greater Rage's higher morale bonus counts only while a `raging` card is there ([[#States and rounds]]).
 - **`steps`**: a query card's list of steps, each a map with one key naming its action and where its number comes from:
   - `add`, `subtract`, `multiply` or `divide` a whole number (`add: 10`);
   - the same with `-query` and a query card's id (`add-query: query-dexterity`);
   - the same with `-value` and a target, plus `best-of` or `sum-of` lists of bonus types (`add-value: Strength`);
   - a clamp, `at-most` or `at-least` a whole number;
-  - the same four actions with `-scalar` and one of the character's scalars (`subtract-scalar: damage`); a step naming a scalar the character doesn't declare is skipped and says so;
+  - the same four actions with `-scalar` and one of the character's scalars (`subtract-scalar: damage`); inside `within`, the scalar of that id on the cards the list found, added together (the rounds on a Raging card); a step naming a scalar the character (or no found card) has is skipped and says so;
   - a count of cards on the character, which always adds: `count-cards-by-tags` (a tag or a list; a card counts when it has all of them) or `count-cards-by-template` (a card id);
   - in a query about an attack ([[#Weapons]]): the same six actions (the four, `at-most` and `at-least`) with `-subject` and a value key, reading the attack card's whole-number value, else its weapon's (`at-most-subject: strength-rating`); and `count-subject-tags` (a tag or a list), which adds 1 when the attack and its weapon have all of them between them. Without an attack, or when neither card has the value, the step is skipped and says so.
 
@@ -156,7 +156,7 @@ cards:
   - `tags`: the base's, then the card's own not already there. A base's `new-character` and `abstract` tags are never carried over.
   - `prerequisites`: the base's, then the card's, with their `query-params`.
   - `scalars`: merged by id. A new id is added; for an id the base has, each key the card writes (`start`, `max`) replaces the base's.
-  - `do`, `apply` and `recoil`: each the card's, when it writes it, replacing the base's whole list; else the base's ([[#Actions]]).
+  - `do`, `apply`, `recoil` and `each-round`: each the card's, when it writes it, replacing the base's whole list; else the base's ([[#Actions]], [[#States and rounds]]). `ends-with` is a single value like any other.
   - `steps`, `find` and `params`: the card's, when it writes any, replace the base's whole list; else the base's. A card writing `steps` or `find` replaces both, and drops the base's `include-carried` or `within` that its own kind can't take unless it writes it.
   - effects: when neither writes `effects`, the top-level effect keys are single values like any other. When the card writes `effects`, the built list is the base's entries, then the card's, and a base's top-level effect becomes its first entry. Top-level effect keys on a card whose base lists `effects` are `bad_effects`.
   - `decks`: merged by id. A deck with a new id is added after the base's. A deck written out with the id of one on the base adds to it, in its place: its `cards` go after the base deck's (so the base's starting cards keep their ids on a character), and a `name` or `capacity` it writes replaces the base deck's, except that `capacity` rows merge by tag (a row for a tag the deck has replaces that row's `value`, a new tag adds a row, the rest stay). A number or `unlimited` replaces rows, and rows replace a number. This works on a deck the base got from a top-level deck too ([[#Top-level decks]]). Naming by id a top-level deck the base already has is `bad_decks`: write the deck out to add to it.
@@ -350,11 +350,71 @@ Each step is a map with one key naming what it does, plus that step's own keys:
 
 - **`attack`** (do): the deck its weapons are in, by id. Whoever takes the action picks one attack of a weapon in that deck, found as a `row: attacks` row finds them (carried weapons skipped), and it is rolled once against each target as [[#Weapons]] says. Optional `threat-query` and `multiplier-query` work as on that row. Settles, per target, hit or miss and the damage.
 - **`damage`** (apply): the `id` of a Do `attack` step. Each target it hit for 1 or more lethal damage takes that damage on its `damage` scalar. A miss does nothing.
-- **`spend`** (recoil): one of the action card's own scalars, spent by `amount` (a whole number from 1, default 1), as a `spend` change: refused when there are no uses left ([[#Rules]], `scalars`).
+- **`spend`** (recoil): one of the action card's own scalars, spent by `amount` (a whole number from 1, default 1), as a `spend` change: refused when there are no uses left ([[#Rules]], `scalars`). With `of` (a card id), the scalar of the first card of that template on the character instead: Raging spends Rage's rounds.
+- **`add-card`** (recoil): a card id, added to the character's deck `deck` (an id). Optional `scalars`, a map from the new card's scalar ids to a whole number or a query card's id, starts them there; a query is asked of the character before the change lands. The new card's id comes from the game when the action is taken.
+- **`remove-card`** (recoil): a card id; the first card of that template on the character is removed, with everything inside it. Nothing happens when there is none.
+- **`count-up`**, **`count-down`** (recoil): one of the card's own scalars, up or down by 1. A count-down that would reach 0 removes the card instead.
+
+Any Recoil step may have `prerequisites`, written as on a card ([[#Rules]]), checked against the character before any of the action's changes land; a step whose prerequisites aren't met is skipped. End Rage leaves the fatigue card only for a character without Tireless Rage:
+
+```yaml
+- id: barbarian-end-rage
+  name: End Rage
+  tags: [action]
+  recoil:
+    - add-card: barbarian-rage-fatigue
+      deck: penalties
+      scalars:
+        duration-remaining: query-rage-fatigue-rounds
+      prerequisites:
+        - query: query-card-by-id
+          query-params:
+            id: barbarian-tireless-rage
+          maximum: 0
+    - remove-card: barbarian-raging
+```
 
 All of a character's actions are found by `query-actions` (Combat Actions). The ones everybody has are starting cards in the Actions deck of `new-character` ([[rangoric-srd/rules/Basics|Basics]]); one a class or feat gives sits wherever its card puts it. Taking an action ends as one set of changes, applied together: Apply's for each target in turn, then Recoil's.
 
-An action with no steps loads. `do`, `apply` or `recoil` on a card not tagged `action`, a list that isn't a list of maps, a step without exactly one key its list knows (`attack` in `do`, `damage` in `apply`, `spend` in `recoil`) or with a key that step doesn't take, a Do step without its own `id`, an `attack` deck or query that isn't an id, a `damage` naming no Do `attack` step of the card, and a `spend` naming a scalar the card doesn't declare or with an `amount` below 1 are all `bad_action`, which skips the card. A `threat-query` or `multiplier-query` naming no query card, or one that takes `params`, is reported (`unknown_query`, `missing_param`); the card stays, and each attack's own `threat` and `multiplier` are used.
+An action with no steps loads. `do`, `apply` or `recoil` on a card not tagged `action`, a list that isn't a list of maps, a step without exactly one key its list knows (`attack` in `do`, `damage` in `apply`, `spend`, `add-card`, `remove-card`, `count-up` or `count-down` in `recoil`) or with a key that step doesn't take (`prerequisites` and `scalars` on a Do or Apply step, `scalars` on anything but `add-card`), a Do step without its own `id`, an `attack` deck or query that isn't an id, a `damage` naming no Do `attack` step of the card, a `spend` naming a scalar the card doesn't declare (without `of`) or with an `amount` below 1, an `of`, `add-card`, `deck` or `remove-card` that isn't an id, an `add-card` without `deck`, `scalars` that aren't a map of ids to whole numbers or query card ids, and a `count-up` or `count-down` naming a scalar the card doesn't declare are all `bad_action`, which skips the card. A `threat-query` or `multiplier-query` naming no query card, or one that takes `params`, is reported (`unknown_query`, `missing_param`); the card stays, and each attack's own `threat` and `multiplier` are used. A step's prerequisite naming no usable query card, or with a `query-params` problem, is reported the same way and the step is always skipped; an `add-card` scalar naming no usable query card, or one that takes `params`, is reported and the scalar starts at its own `start`. The cards a step names are checked once every card has loaded, with the query card problems: an `add-card`, a `remove-card` or a `spend`'s `of` naming no card is `unknown_template`; an `add-card` scalar the added card doesn't declare, or a `spend` `of` a card that doesn't declare that scalar, is `bad_step`. The card stays; the step's change would be refused, or do nothing, when the action is taken.
+
+### States and rounds
+
+A state is a card an action adds and later takes away, which does something each round while it lasts: Raging, a fatigue card, later spells with durations. Any card can be one; it needn't be an action.
+
+- **`each-round`**: a list of steps, the kinds a Recoil takes ([[#Actions]]), run on the character holding the card once a round, with this card as the steps' own card (`count-up: rounds` counts up this card's scalar). When a `spend` among them can't be paid that round, none of them run and the card ends instead.
+- **`ends-with`**: the id of an action card among this card's own starting cards. When the card ends because a round couldn't be paid, that action's Recoil runs; without `ends-with`, the card is removed.
+
+The game decides when rounds come (turns and the heartbeat aren't built yet; a host or a test runs them). A round's changes land together, like an action's.
+
+```yaml
+- id: barbarian-raging
+  name: Raging
+  tags: [buff, raging, unique]
+  prerequisites:
+    - query: query-fatigued
+      maximum: 0
+  scalars:
+    - id: rounds
+      start: 1
+  each-round:
+    - spend: rounds-spent
+      of: barbarian-rage
+    - count-up: rounds
+  ends-with: barbarian-end-rage
+  decks:
+    - id: actions
+      name: Actions
+      cards: [barbarian-end-rage]
+- id: barbarian-rage-fatigue
+  base: fatigued
+  scalars:
+    - id: duration-remaining
+  each-round:
+    - count-down: duration-remaining
+```
+
+`each-round` steps that aren't a list of maps, or are badly shaped as a Recoil step would be, and an `ends-with` that isn't the id of one of the card's own starting cards, are `bad_action`, which skips the card. An `ends-with` naming a card that isn't tagged `action` is reported with the query card problems (`bad_step`). A card that ends is always removed, even when its ending doesn't remove it.
 
 ### Character sheets
 
@@ -429,7 +489,18 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 | `do`, `apply`, `recoil`            | On an action card: its step lists, run in that order ([[#Actions]]).                                                                                                                                                                                                                                                                     |
 | `attack`                           | In an action's `do` step: the id of the deck the picked weapon is in ([[#Actions]]).                                                                                                                                                                                                                                                     |
 | `damage`                           | In an action's `apply` step: the `id` of the Do `attack` step whose damage lands on each target it hit.                                                                                                                                                                                                                                  |
-| `spend`, `amount`                  | In an action's `recoil` step: one of the action card's own scalars, and how much is spent (default 1).                                                                                                                                                                                                                                   |
+| `spend`, `amount`                  | In an action's `recoil` step or an `each-round` step: the card's own scalar, and how much is spent (default 1).                                                                                                                                                                                                                          |
+| `of` (in a step)                   | On a `spend` step: the card id whose first card's scalar is spent instead of the step's own card's.                                                                                                                                                                                                                                      |
+| `add-card`, `deck`                 | In a `recoil` or `each-round` step: the card added, and the id of the character deck it goes in.                                                                                                                                                                                                                                         |
+| `scalars` (in a step)              | On an `add-card` step: the new card's starting scalars, each a whole number or a query card's id.                                                                                                                                                                                                                                        |
+| `remove-card`                      | In a `recoil` or `each-round` step: the card id whose first card on the character is removed.                                                                                                                                                                                                                                            |
+| `count-up`, `count-down`           | In a `recoil` or `each-round` step: one of the card's own scalars, counted by 1; at 0 a count-down removes the card.                                                                                                                                                                                                                     |
+| `prerequisites` (in a step)        | On a `recoil` or `each-round` step: what the character must meet for the step to run ([[#Actions]]).                                                                                                                                                                                                                                     |
+| `each-round`                       | The steps a state card runs on its holder each round ([[#States and rounds]]).                                                                                                                                                                                                                                                           |
+| `ends-with`                        | The id of an action among the card's starting cards whose Recoil runs when a round can't be paid.                                                                                                                                                                                                                                        |
+| `conditional-when-tags`            | On an effect: tags; the effect counts only while the character holds a card with all of them.                                                                                                                                                                                                                                            |
+| `duration-remaining`               | By convention, a state card's scalar of rounds left, counted down by its `each-round`.                                                                                                                                                                                                                                                   |
+| `rounds`                           | By convention, a state card's scalar of rounds it has lasted, counted up by its `each-round`.                                                                                                                                                                                                                                            |
 | `id` (in a step)                   | A Do step's own id, which Apply steps name. The same rule as card ids.                                                                                                                                                                                                                                                                   |
 | `size`                             | On an ancestry card: the size of its members. On a weapon: the size it was made for (default `medium`), which steps its damage dice. Lowercase: `fine`, `diminutive`, `tiny`, `small`, `medium`, `large`, `huge`, `gargantuan`, `colossal`; a weapon's or any other card's `size` that isn't one of these skips the card (`bad_attack`). |
 | `creature-type`                    | On an ancestry card: its creature type, lowercase (`humanoid`). Not `type`, which is the bonus type.                                                                                                                                                                                                                                     |
@@ -439,7 +510,7 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 `rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`, `bad_params`, `abstract_card`, `bad_action`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
-It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step or `cards-by-template` item (or a value passed to one) naming no card, `not_a_list`, a `within` naming a number query, `bad_override`, and for `query-params` `unknown_param`, `missing_param` and `bad_param`.
+It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step or `cards-by-template` item (or a value passed to one) naming no card, `not_a_list`, a `within` naming a number query, `bad_override`, and for `query-params` `unknown_param`, `missing_param` and `bad_param`. Steps on action and state cards are checked here too: `unknown_query` and the `query-params` codes for their prerequisites and `add-card` scalars, `unknown_template` for a card they name that doesn't exist, and `bad_step` for a scalar the named card doesn't declare or an `ends-with` that isn't an action.
 
 ## Later
 
