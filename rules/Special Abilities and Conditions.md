@@ -6,9 +6,24 @@ pi-review: scanned 2026-10-15
 cards:
   - id: darkvision
     name: "Darkvision"
+  - id: exhausted
+    name: "Exhausted"
+    tags: [penalty, exhausted]
+    effects:
+      - on: Strength
+        type: penalty
+        magnitude: -6
+      - on: Dexterity
+        type: penalty
+        magnitude: -6
+  - id: query-exhausted
+    name: "Exhausted Cards"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: exhausted
   - id: fatigued
     name: "Fatigued"
-    tags: [penalty]
+    tags: [penalty, fatigued]
     effects:
       - on: Strength
         type: penalty
@@ -16,6 +31,11 @@ cards:
       - on: Dexterity
         type: penalty
         magnitude: -2
+  - id: query-fatigued
+    name: "Fatigued Cards"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: fatigued
 ---
 
 # Special Abilities and Conditions

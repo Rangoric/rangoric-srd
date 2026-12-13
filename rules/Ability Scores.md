@@ -45,7 +45,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Strength
-        best-of: [base, enhancement]
+        best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
   - id: query-strength-modifier
     name: "Strength Modifier"
@@ -65,7 +65,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Dexterity
-        best-of: [base, enhancement]
+        best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
   - id: query-dexterity-modifier
     name: "Dexterity Modifier"
@@ -85,7 +85,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Constitution
-        best-of: [base, enhancement]
+        best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
   - id: query-constitution-modifier
     name: "Constitution Modifier"
@@ -105,7 +105,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Intelligence
-        best-of: [base, enhancement]
+        best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
   - id: query-intelligence-modifier
     name: "Intelligence Modifier"
@@ -125,7 +125,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Wisdom
-        best-of: [base, enhancement]
+        best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
   - id: query-wisdom-modifier
     name: "Wisdom Modifier"
@@ -145,7 +145,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Charisma
-        best-of: [base, enhancement]
+        best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
   - id: query-charisma-modifier
     name: "Charisma Modifier"
