@@ -9,6 +9,20 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-rogue-talent
+    name: "Rogue Talent"
+    tags: [option-type/ninja-trick]
+    decks:
+      - id: ninja-trick-rogue-talent-talent
+        name: "Rogue Talent"
+        capacity:
+          - tag: option-type/rogue-talent
+            value: 1
+          - tag: advanced-rogue-talent
+            value: 0
+          - tag: master-ninja-trick
+            value: 0
 ---
 
 # Rogue Talent

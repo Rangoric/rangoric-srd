@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-surprise-attack
     name: "Surprise Attack"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, unique]
 ---
 
 # Surprise Attack

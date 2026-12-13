@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-smoke-bomb
+    name: "Smoke Bomb"
+    tags: [option-type/ninja-trick, unique]
 ---
 
 # Smoke Bomb

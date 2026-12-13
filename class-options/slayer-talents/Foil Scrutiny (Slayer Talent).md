@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slayer-talent-foil-scrutiny
+    name: "Foil Scrutiny"
+    tags: [option-type/slayer-talent, unique]
 ---
 
 # Foil Scrutiny

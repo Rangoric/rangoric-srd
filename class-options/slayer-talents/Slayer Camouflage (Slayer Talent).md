@@ -9,6 +9,10 @@ level: 10
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slayer-talent-slayer-camouflage
+    name: "Slayer Camouflage"
+    tags: [option-type/slayer-talent, advanced-slayer-talent, unique]
 ---
 
 # Slayer Camouflage

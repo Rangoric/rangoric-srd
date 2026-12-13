@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: slayer-talent-poison-use
+    name: "Poison Use"
+    tags: [option-type/slayer-talent, unique]
 ---
 
 # Poison Use

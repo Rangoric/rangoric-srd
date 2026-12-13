@@ -12,7 +12,7 @@ pi-review: 2026-11-08
 cards:
   - id: rogue-talent-hard-to-fool
     name: "Hard to Fool"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, unique]
 ---
 
 # Hard to Fool

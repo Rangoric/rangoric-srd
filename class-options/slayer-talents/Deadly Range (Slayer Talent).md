@@ -9,6 +9,10 @@ level: 4
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slayer-talent-deadly-range
+    name: "Deadly Range"
+    tags: [option-type/slayer-talent, slayer-talent-level/4]
 ---
 
 # Deadly Range

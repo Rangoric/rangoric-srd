@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slayer-talent-ranger-combat-style
+    name: "Ranger Combat Style"
+    tags: [option-type/slayer-talent]
 ---
 
 # Ranger Combat Style

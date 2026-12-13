@@ -12,7 +12,7 @@ pi-review: 2026-11-08
 cards:
   - id: rogue-talent-feat
     name: "Feat"
-    tags: [option-type/rogue-talent]
+    tags: [option-type/rogue-talent, option-type/ninja-trick, master-ninja-trick]
     decks:
       - id: rogue-talent-feat-feat
         name: "Feat"
