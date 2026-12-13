@@ -22,4 +22,4 @@ _A [[rangoric-srd/classes/Witch#^witch-patron|witch’s patron]]. At each level 
 | 12th        | [[rangoric-srd/spells/Globe of Invulnerability\|Globe of Invulnerability]]                | As lesser globe of invulnerability, plus 4th-level spell effects. |
 | 14th        | [[rangoric-srd/spells/Spell Turning\|Spell Turning]]                                      | Reflect 1d4+6 spell levels back at caster.                        |
 | 16th        | [[rangoric-srd/spells/Protection from Spells\|Protection from Spells]]                    | Confers +8 resistance bonus.                                      |
-| 18th        | [[rangoric-srd/spells/Mage’s Disjunction\|Mage’s Disjunction]]                            | Dispels magic, disenchants magic items.                           |
+| 18th        | [[rangoric-srd/spells/Mage’s Disjunction\|Mage’s Disjunction]]                            | Dispels magic, suppresses magic items.                            |

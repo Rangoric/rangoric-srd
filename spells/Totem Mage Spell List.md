@@ -25,16 +25,16 @@ The spells every [[rangoric-srd/prestige-classes/Totem Mage#^totem-mage-spells-p
 
 ##### 1st-Level Totem Mage Spells
 
-| Spell Name                                                              | Brief Description                                                          |
-| ----------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Calm Animals\|Calm Animals]]:                     | Calms (2d4 + level) HD of animals.                                         |
-| [[rangoric-srd/spells/Charm Animal\|Charm Animal]]:                     | Makes one animal your friend.                                              |
-| [[rangoric-srd/spells/Cure Light Wounds\|Cure Light Wounds]]:           | Cures 1d8 damage +1/level (max +5).                                        |
-| [[rangoric-srd/spells/Endure Elements\|Endure Elements]]:               | Exist comfortably in hot or cold environments.                             |
-| [[rangoric-srd/spells/Hide from Animals\|Hide from Animals]]:           | Animals can’t perceive one subject/level.                                  |
-| [[rangoric-srd/spells/Magic Fang\|Magic Fang]]:                         | One natural weapon of subject creature gets +1 on attack and damage rolls. |
-| [[rangoric-srd/spells/Pass without Trace\|Pass without Trace]]:         | One subject/level leaves no tracks.                                        |
-| [[rangoric-srd/spells/Summon Nature’s Ally I\|Summon Nature’s Ally I]]: | Calls creature to fight.                                                   |
+| Spell Name                                                              | Brief Description                                                                            |
+| ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Calm Animals\|Calm Animals]]:                     | Calms (2d4 + level) HD of animals.                                                           |
+| [[rangoric-srd/spells/Charm Animal\|Charm Animal]]:                     | Makes one animal your friend.                                                                |
+| [[rangoric-srd/spells/Cure Light Wounds\|Cure Light Wounds]]:           | Cures 1d8 damage +1/level (max +5).                                                          |
+| [[rangoric-srd/spells/Endure Elements\|Endure Elements]]:               | Exist comfortably in hot or cold environments.                                               |
+| [[rangoric-srd/spells/Hide from Animals\|Hide from Animals]]:           | Animals can’t perceive one subject/level.                                                    |
+| [[rangoric-srd/spells/Magic Fang\|Magic Fang]]:                         | One natural weapon or unarmed strike of subject creature gets +1 on attack and damage rolls. |
+| [[rangoric-srd/spells/Pass without Trace\|Pass without Trace]]:         | One subject/level leaves no tracks.                                                          |
+| [[rangoric-srd/spells/Summon Nature’s Ally I\|Summon Nature’s Ally I]]: | Calls creature to fight.                                                                     |
 
 ##### 2nd-Level Totem Mage Spells
 
@@ -55,7 +55,7 @@ The spells every [[rangoric-srd/prestige-classes/Totem Mage#^totem-mage-spells-p
 | [[rangoric-srd/spells/Cure Moderate Wounds\|Cure Moderate Wounds]]:         | Cures 2d8 damage +1/level (max +10).                                                            |
 | [[rangoric-srd/spells/Dominate Animal\|Dominate Animal]]:                   | Subject animal obeys silent mental commands.                                                    |
 | [[rangoric-srd/spells/Magic Fang, Greater\|Magic Fang, Greater]]:           | One natural weapon of subject creature gets +1/four levels on attack and damage rolls (max +5). |
-| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:               | Immunizes subject against poison, detoxifies venom in or on subject.                            |
+| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:               | Detoxifies venom in or on subject.                                                              |
 | [[rangoric-srd/spells/Protection from Energy\|Protection from Energy]]:     | Absorb 12 points/level of damage from one kind of energy.                                       |
 | [[rangoric-srd/spells/Remove Disease\|Remove Disease]]:                     | Cures all diseases affecting subject.                                                           |
 | [[rangoric-srd/spells/Summon Nature’s Ally III\|Summon Nature’s Ally III]]: | Calls creature to fight.                                                                        |

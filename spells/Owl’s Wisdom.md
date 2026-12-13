@@ -42,6 +42,6 @@ _Transmutation_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes
 
-The transmuted creature becomes wiser. The spell grants a +4 enhancement bonus to Wisdom, adding the usual benefit to Wisdom-related skills. Clerics, druids, paladins, and rangers (and other Wisdom-based spellcasters) who receive owl’s wisdom do not gain any additional bonus spells for the increased Wisdom, but the attack bonuses of their spells increase.
+The transmuted creature becomes wiser. The spell grants a +4 enhancement bonus to Wisdom, adding the usual benefit to Wisdom-related skills. Clerics, druids, and rangers (and other Wisdom-based spellcasters) who receive owl’s wisdom do not gain any additional bonus spells for the increased Wisdom, but the attack bonuses for their spells increase.
 
 _Arcane Material Component_: A few feathers, or a pinch of droppings, from an owl.

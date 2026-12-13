@@ -31,6 +31,6 @@ _Transmutation_
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 
-This spell increases your base land speed by 10 feet. (This adjustment counts as an enhancement bonus.) It has no effect on other modes of movement, such as burrow, climb, fly, or swim.
+This spell gives you a +10 foot enhancement bonus to your base speed. It has no effect on other modes of movement, such as burrow, climb, fly, or swim.
 
 _Material Component_: A pinch of dirt.

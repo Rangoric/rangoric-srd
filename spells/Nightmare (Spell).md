@@ -57,7 +57,7 @@ The subject’s Will Defense modifier depends on how well you know the subject a
 | Firsthand (you have met the subject)       | +0                    |
 | Familiar (you know the subject well)       | –5                    |
 
-1 _You must have some sort of connection to a creature you have no knowledge of._
+1 _You must have some sort of connection to a creature of which you have no knowledge._
 
 | Connection                                 | Will Defense Modifier |
 | ------------------------------------------ | --------------------- |
@@ -71,6 +71,6 @@ If the recipient is awake when the spell begins, you can choose to cease casting
 
 If you choose to enter a trance, you are not aware of your surroundings or the activities around you while in the trance.
 
-You are defenseless, both physically and mentally, while in the trance. (Attacks against your defenses always hit, for example.)
+You are defenseless, both physically and mentally, while in the trance. (Attacks against your Reflex and Will Defenses always hit, for example.)
 
-Creatures who don’t sleep (such as elves, but not half-elves) or dream are immune to this spell.
+Creatures who don’t sleep (such as outsiders) or dream are immune to this spell.

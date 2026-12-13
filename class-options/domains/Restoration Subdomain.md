@@ -26,5 +26,5 @@ Each spell takes the place of the domain’s spells at its level (both, where it
 | Level | Spell                                                        | Brief Description                                                         |
 | ----- | ------------------------------------------------------------ | ------------------------------------------------------------------------- |
 | 2nd   | [[rangoric-srd/spells/Remove Disease\|Remove Disease]]       | Cures all diseases affecting subject.                                     |
-| 4th   | [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]] | Immunizes subject against poison, detoxifies venom in or on subject.      |
+| 4th   | [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]] | Detoxifies venom in or on subject.                                        |
 | 5th   | [[rangoric-srd/spells/Break Enchantment\|Break Enchantment]] | Frees subjects from enchantments, alterations, curses, and petrification. |

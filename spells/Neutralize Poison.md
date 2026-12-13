@@ -45,9 +45,7 @@ _Conjuration (Healing)_
 - **Defense**: Will (harmless, object)
 - **Spell Resistance**: Yes (harmless, object)
 
-You detoxify any sort of venom in the creature or object touched. If the target is a creature, you must make a caster level check (1d20 + caster level) against the [[rangoric-srd/rules/Afflictions#^affliction-save|DC]] of each [[rangoric-srd/rules/Afflictions#Poison|poison]] affecting the target. Success means that the poison is neutralized. A cured creature suffers no additional effects from the poison, and any temporary effects are ended, but the spell does not reverse instantaneous effects, such as hit point damage, temporary [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]], or effects that don’t go away on their own.
-
-The creature is immune to any poison it is exposed to for 10 minutes per level. Unlike with _[[rangoric-srd/spells/Delay Poison|delay poison]]_, such effects aren’t postponed until after the duration—poison effects applied to the creature during the length of the spell don’t attack its defenses.
+You detoxify any sort of venom in the creature or object touched. If the target is a creature, you must make a caster level check (1d20 + caster level) against the [[rangoric-srd/rules/Afflictions#^affliction-save|DC]] of each [[rangoric-srd/rules/Afflictions#Poison|poison]] affecting the target. Success means that the poison is neutralized. A cured creature suffers no additional effects from the poison, and any temporary effects are ended, but the spell does not reverse instantaneous effects, such as hit point damage, [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]], or effects that don’t go away on their own.
 
 This spell can instead neutralize the poison in a poisonous creature or object for 10 minutes per level, at the caster’s option. If cast on a creature, the spell attacks its Will, and a miss negates the effect.
 
