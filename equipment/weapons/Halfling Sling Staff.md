@@ -19,7 +19,7 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: halfling-sling-staff
     name: "Halfling Sling Staff"
-    tags: [item, weapon, held, weapon-group/thrown]
+    tags: [item, weapon, held, weapon-familiarity/halfling, weapon-group/thrown]
     uses: 2
     weight: 30
     cost: 2000

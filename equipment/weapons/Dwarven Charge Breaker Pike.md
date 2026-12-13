@@ -17,7 +17,7 @@ tags: [item, weapon-group/spears]
 cards:
   - id: dwarven-charge-breaker-pike
     name: "Dwarven Charge Breaker Pike"
-    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/spears]
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/spears]
     uses: 2
     weight: 10
     cost: 7000

@@ -16,7 +16,7 @@ tags: [item, weapon-group/heavy-blades]
 cards:
   - id: elven-curve-blade
     name: "Elven Curve Blade"
-    tags: [item, weapon, held, exotic, two-handed, melee, finesse, weapon-group/heavy-blades]
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, weapon-familiarity/elven, weapon-group/heavy-blades]
     uses: 2
     weight: 70
     cost: 8000

@@ -16,7 +16,7 @@ tags: [item, weapon-group/hammers]
 cards:
   - id: dwarven-battlehammer
     name: "Dwarven Battlehammer"
-    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
+    tags: [item, weapon, held, exotic, two-handed, melee, weapon-familiarity/dwarven, weapon-group/hammers]
     uses: 2
     weight: 200
     cost: 4000

@@ -16,7 +16,7 @@ tags: [item, weapon-group/axes]
 cards:
   - id: dwarven-waraxe
     name: "Dwarven Waraxe"
-    tags: [item, weapon, held, melee, weapon-group/axes]
+    tags: [item, weapon, held, melee, weapon-familiarity/dwarven, weapon-group/axes]
     weight: 80
     cost: 3000
     decks:

@@ -17,7 +17,7 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
-        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, hardy, stability, hatred, weapon-familiarity, slow-and-steady, craftsman, greed, stonecunning]
+        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, hardy, stability, hatred, dwarf-weapon-familiarity, slow-and-steady, craftsman, greed, stonecunning]
       - id: languages
         name: "Languages"
         cards: [common, dwarven]
@@ -42,8 +42,25 @@ cards:
     name: "Stability"
   - id: hatred
     name: "Hatred"
-  - id: weapon-familiarity
+  - id: dwarf-weapon-familiarity
     name: "Weapon Familiarity"
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for-tags: [weapon-familiarity/dwarven]
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: battleaxe
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: heavy-pick
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: warhammer
   - id: slow-and-steady
     name: "Slow and Steady"
   - id: craftsman
