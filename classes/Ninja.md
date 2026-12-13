@@ -10,6 +10,373 @@ will: poor
 skill-points: "8 + Int modifier"
 status: draft
 pi-review: 2026-11-15
+decks:
+  - id: ninja-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-poor, skill-points-8, ninja-level-point]
+  - id: ninja-trick
+    name: "Ninja Trick"
+    capacity:
+      - tag: option-type/ninja-trick
+        value: 1
+      - tag: master-ninja-trick
+        value: 0
+  - id: ninja-master-trick
+    name: "Ninja Trick"
+    capacity:
+      - tag: option-type/ninja-trick
+        value: 1
+cards:
+  - id: ninja-level-0
+    name: "Ninja"
+    tags: [class-level, class-level/ninja, level-slot, abstract, unique]
+    decks: [ninja-features]
+  - id: ninja-level-1
+    base: ninja-level-0
+    name: "Ninja 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 0
+    decks:
+      - id: ninja-features
+        cards: [reflex-good-bonus, ninja-poison-use, ninja-sneak-attack-die]
+      - id: ninja-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-athletics, class-skill-deception, class-skill-emulation, class-skill-engineering, class-skill-escape-artist, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-kama, weapon-proficiency-katana, weapon-proficiency-kusarigama, weapon-proficiency-nunchaku, weapon-proficiency-sai, weapon-proficiency-shortbow, weapon-proficiency-short-sword, weapon-proficiency-shuriken, weapon-proficiency-siangham, weapon-proficiency-wakizashi, armor-proficiency-light]
+  - id: ninja-level-2
+    base: ninja-level-0
+    name: "Ninja 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 1
+    decks:
+      - ninja-trick
+      - id: ninja-features
+        cards: [ninja-ki-pool]
+  - id: ninja-level-3
+    base: ninja-level-0
+    name: "Ninja 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 2
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die, ninja-no-trace-1]
+  - id: ninja-level-4
+    base: ninja-level-0
+    name: "Ninja 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 3
+    decks:
+      - ninja-trick
+      - id: ninja-features
+        cards: [ninja-uncanny-dodge]
+  - id: ninja-level-5
+    base: ninja-level-0
+    name: "Ninja 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 4
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die]
+  - id: ninja-level-6
+    base: ninja-level-0
+    name: "Ninja 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 5
+    decks:
+      - ninja-trick
+      - id: ninja-features
+        cards: [ninja-no-trace-2, ninja-light-steps]
+  - id: ninja-level-7
+    base: ninja-level-0
+    name: "Ninja 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 6
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die]
+  - id: ninja-level-8
+    base: ninja-level-0
+    name: "Ninja 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 7
+    decks:
+      - ninja-trick
+      - id: ninja-features
+        cards: [ninja-improved-uncanny-dodge]
+  - id: ninja-level-9
+    base: ninja-level-0
+    name: "Ninja 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 8
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die, ninja-no-trace-3]
+  - id: ninja-level-10
+    base: ninja-level-0
+    name: "Ninja 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 9
+    decks:
+      - ninja-master-trick
+  - id: ninja-level-11
+    base: ninja-level-0
+    name: "Ninja 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 10
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die]
+  - id: ninja-level-12
+    base: ninja-level-0
+    name: "Ninja 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 11
+    decks:
+      - ninja-master-trick
+      - id: ninja-features
+        cards: [ninja-no-trace-4]
+  - id: ninja-level-13
+    base: ninja-level-0
+    name: "Ninja 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 12
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die]
+  - id: ninja-level-14
+    base: ninja-level-0
+    name: "Ninja 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 13
+    decks:
+      - ninja-master-trick
+  - id: ninja-level-15
+    base: ninja-level-0
+    name: "Ninja 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 14
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die, ninja-no-trace-5]
+  - id: ninja-level-16
+    base: ninja-level-0
+    name: "Ninja 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 15
+    decks:
+      - ninja-master-trick
+  - id: ninja-level-17
+    base: ninja-level-0
+    name: "Ninja 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 16
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die]
+  - id: ninja-level-18
+    base: ninja-level-0
+    name: "Ninja 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 17
+    decks:
+      - ninja-master-trick
+      - id: ninja-features
+        cards: [ninja-no-trace-6]
+  - id: ninja-level-19
+    base: ninja-level-0
+    name: "Ninja 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 18
+    decks:
+      - id: ninja-features
+        cards: [ninja-sneak-attack-die]
+  - id: ninja-level-20
+    base: ninja-level-0
+    name: "Ninja 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/ninja
+        maximum: 19
+    decks:
+      - ninja-master-trick
+      - id: ninja-features
+        cards: [ninja-hidden-master]
+  - id: ninja-level-point
+    name: "Ninja Level +1"
+    on: Ninja Level
+    type: levels
+    magnitude: 1
+  - id: query-ninja-level
+    name: "Ninja Level"
+    tags: [query]
+    steps:
+      - add-value: Ninja Level
+        sum-of: [levels]
+  - id: ninja-sneak-attack-die
+    name: "Sneak Attack +1d6"
+    on: Sneak Attack Dice
+    type: levels
+    magnitude: 1
+  - id: ninja-poison-use
+    name: "Poison Use"
+  - id: ninja-ki-pool
+    name: "Ki Pool"
+  - id: ninja-no-trace-1
+    name: "No Trace +1"
+  - id: ninja-no-trace-2
+    name: "No Trace +2"
+  - id: ninja-no-trace-3
+    name: "No Trace +3"
+  - id: ninja-no-trace-4
+    name: "No Trace +4"
+  - id: ninja-no-trace-5
+    name: "No Trace +5"
+  - id: ninja-no-trace-6
+    name: "No Trace +6"
+  - id: ninja-uncanny-dodge
+    name: "Uncanny Dodge"
+  - id: ninja-light-steps
+    name: "Light Steps"
+  - id: ninja-improved-uncanny-dodge
+    name: "Improved Uncanny Dodge"
+  - id: ninja-hidden-master
+    name: "Hidden Master"
 ---
 
 ## Character Classes

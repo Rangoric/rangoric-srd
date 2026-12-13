@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-knock-out-blow
     name: "Knock-Out Blow"
-    tags: [option-type/rogue-talent, advanced-rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-advanced-rogue-talent, advanced-rogue-talent, unique]
 ---
 
 # Knock-Out Blow

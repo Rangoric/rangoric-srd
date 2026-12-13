@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-flurry-of-stars
+    name: "Flurry of Stars"
+    tags: [option-type/ninja-trick, unique]
 ---
 
 # Flurry of Stars

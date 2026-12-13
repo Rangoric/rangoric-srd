@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-snatch-arrows
+    name: "Snatch Arrows"
+    tags: [option-type/ninja-trick, unique]
 ---
 
 # Snatch Arrows

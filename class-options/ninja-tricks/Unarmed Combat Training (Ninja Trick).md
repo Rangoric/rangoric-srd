@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-unarmed-combat-training
+    name: "Unarmed Combat Training"
+    tags: [option-type/ninja-trick, unique]
 ---
 
 # Unarmed Combat Training

@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-lasting-poison
     name: "Lasting Poison"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, unique]
 ---
 
 # Lasting Poison

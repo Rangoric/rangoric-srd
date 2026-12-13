@@ -12,7 +12,7 @@ pi-review: 2026-11-08
 cards:
   - id: rogue-talent-weapon-training
     name: "Weapon Training"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, option-type/ninja-trick, unique]
 ---
 
 # Weapon Training

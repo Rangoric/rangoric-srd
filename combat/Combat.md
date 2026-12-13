@@ -10,7 +10,13 @@ cards:
     steps:
       - add-value: Hit Points
         sum-of: [hit-dice, untyped, penalty]
-      - add-query: query-constitution-modifier
+      - add-query: query-constitution-hit-points
+  - id: query-constitution-hit-points
+    name: "Hit Points from Constitution"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: hit-die
+      - multiply-query: query-constitution-modifier
   - id: query-current-hit-points
     name: "Current Hit Points"
     tags: [query]
@@ -212,21 +218,25 @@ cards:
         sum-of: [untyped]
   - id: hit-die-d6
     name: "Hit Die (d6)"
+    tags: [hit-die]
     on: Hit Points
     type: hit-dice
     magnitude: 6
   - id: hit-die-d8
     name: "Hit Die (d8)"
+    tags: [hit-die]
     on: Hit Points
     type: hit-dice
     magnitude: 8
   - id: hit-die-d10
     name: "Hit Die (d10)"
+    tags: [hit-die]
     on: Hit Points
     type: hit-dice
     magnitude: 10
   - id: hit-die-d12
     name: "Hit Die (d12)"
+    tags: [hit-die]
     on: Hit Points
     type: hit-dice
     magnitude: 12

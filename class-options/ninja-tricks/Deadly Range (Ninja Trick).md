@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-deadly-range
+    name: "Deadly Range"
+    tags: [option-type/ninja-trick]
 ---
 
 # Deadly Range

@@ -12,7 +12,7 @@ pi-review: 2026-11-08
 cards:
   - id: rogue-talent-combat-trick
     name: "Combat Trick"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, option-type/ninja-trick, unique]
 ---
 
 # Combat Trick
