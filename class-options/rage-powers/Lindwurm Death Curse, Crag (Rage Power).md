@@ -7,6 +7,10 @@ level: 4
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: rage-power-lindwurm-death-curse-crag
+    name: "Lindwurm Death Curse, Crag"
+    tags: [option-type/rage-power, rage-power-level/4, unique]
 ---
 
 # Lindwurm Death Curse, Crag

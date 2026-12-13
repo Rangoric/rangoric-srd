@@ -7,6 +7,10 @@ level: 2
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-raging-swimmer
+    name: "Raging Swimmer"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Raging Swimmer

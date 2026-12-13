@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: rage-power-infernal-blood
+    name: "Infernal Blood"
+    tags: [option-type/rage-power, rage-power-level/6, unique]
 ---
 
 # Infernal Blood

@@ -7,6 +7,10 @@ level: 2
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-energy-resistance
+    name: "Energy Resistance"
+    tags: [option-type/rage-power]
 ---
 
 # Energy Resistance

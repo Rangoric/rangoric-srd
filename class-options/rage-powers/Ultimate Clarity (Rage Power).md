@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: rage-power-ultimate-clarity
+    name: "Ultimate Clarity"
+    tags: [option-type/rage-power, rage-power-level/6, unique]
 ---
 
 # Ultimate Clarity

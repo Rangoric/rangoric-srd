@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rogue-talent-trap-spotter
+    name: "Trap Spotter"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Trap Spotter

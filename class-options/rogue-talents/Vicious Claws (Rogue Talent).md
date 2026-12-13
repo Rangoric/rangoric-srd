@@ -10,6 +10,10 @@ ancestry: "Catfolk"
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: rogue-talent-vicious-claws
+    name: "Vicious Claws"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Vicious Claws

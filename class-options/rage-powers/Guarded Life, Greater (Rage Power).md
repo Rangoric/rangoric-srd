@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-guarded-life-greater
+    name: "Guarded Life, Greater"
+    tags: [option-type/rage-power, rage-power-level/6, unique]
 ---
 
 # Guarded Life, Greater

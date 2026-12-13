@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: rogue-talent-obfuscate-story
+    name: "Obfuscate Story"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Obfuscate Story

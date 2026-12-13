@@ -8,6 +8,10 @@ stance: true
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-calm-stance
+    name: "Calm Stance"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Calm Stance

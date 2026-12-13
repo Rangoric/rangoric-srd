@@ -7,6 +7,10 @@ level: 10
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-28
+cards:
+  - id: rage-power-dragon-totem-wings
+    name: "Dragon Totem Wings"
+    tags: [option-type/rage-power, rage-power-level/10, unique]
 ---
 
 # Dragon Totem Wings

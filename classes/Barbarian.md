@@ -10,6 +10,448 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-06
+decks:
+  - id: barbarian-features
+    name: "Class Features"
+    cards: [hit-die-d12, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-4, barbarian-level-point]
+  - id: barbarian-rage-power-2
+    name: "Rage Power"
+    capacity:
+      - tag: option-type/rage-power
+        value: 1
+      - tag: rage-power-level/4
+        value: 0
+      - tag: rage-power-level/6
+        value: 0
+      - tag: rage-power-level/8
+        value: 0
+      - tag: rage-power-level/10
+        value: 0
+      - tag: rage-power-level/12
+        value: 0
+      - tag: rage-power-level/16
+        value: 0
+  - id: barbarian-rage-power-4
+    name: "Rage Power"
+    capacity:
+      - tag: option-type/rage-power
+        value: 1
+      - tag: rage-power-level/6
+        value: 0
+      - tag: rage-power-level/8
+        value: 0
+      - tag: rage-power-level/10
+        value: 0
+      - tag: rage-power-level/12
+        value: 0
+      - tag: rage-power-level/16
+        value: 0
+  - id: barbarian-rage-power-6
+    name: "Rage Power"
+    capacity:
+      - tag: option-type/rage-power
+        value: 1
+      - tag: rage-power-level/8
+        value: 0
+      - tag: rage-power-level/10
+        value: 0
+      - tag: rage-power-level/12
+        value: 0
+      - tag: rage-power-level/16
+        value: 0
+  - id: barbarian-rage-power-8
+    name: "Rage Power"
+    capacity:
+      - tag: option-type/rage-power
+        value: 1
+      - tag: rage-power-level/10
+        value: 0
+      - tag: rage-power-level/12
+        value: 0
+      - tag: rage-power-level/16
+        value: 0
+  - id: barbarian-rage-power-10
+    name: "Rage Power"
+    capacity:
+      - tag: option-type/rage-power
+        value: 1
+      - tag: rage-power-level/12
+        value: 0
+      - tag: rage-power-level/16
+        value: 0
+  - id: barbarian-rage-power-12
+    name: "Rage Power"
+    capacity:
+      - tag: option-type/rage-power
+        value: 1
+      - tag: rage-power-level/16
+        value: 0
+  - id: barbarian-rage-power-16
+    name: "Rage Power"
+    capacity:
+      - tag: option-type/rage-power
+        value: 1
+cards:
+  - id: barbarian-level-0
+    name: "Barbarian"
+    tags: [class-level, class-level/barbarian, level-slot, abstract, unique]
+    decks: [barbarian-features]
+  - id: barbarian-level-1
+    base: barbarian-level-0
+    name: "Barbarian 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 0
+    decks:
+      - id: barbarian-features
+        cards: [fortitude-good-bonus, barbarian-fast-movement, barbarian-rage]
+      - id: barbarian-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-fieldcraft, class-skill-intimidation, class-skill-investigation, class-skill-nature, class-skill-perception]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+  - id: barbarian-level-2
+    base: barbarian-level-0
+    name: "Barbarian 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 1
+    decks:
+      - barbarian-rage-power-2
+      - id: barbarian-features
+        cards: [barbarian-uncanny-dodge]
+  - id: barbarian-level-3
+    base: barbarian-level-0
+    name: "Barbarian 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 2
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-trap-sense-point]
+  - id: barbarian-level-4
+    base: barbarian-level-0
+    name: "Barbarian 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 3
+    decks:
+      - barbarian-rage-power-4
+  - id: barbarian-level-5
+    base: barbarian-level-0
+    name: "Barbarian 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 4
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-improved-uncanny-dodge]
+  - id: barbarian-level-6
+    base: barbarian-level-0
+    name: "Barbarian 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 5
+    decks:
+      - barbarian-rage-power-6
+      - id: barbarian-features
+        cards: [barbarian-trap-sense-point]
+  - id: barbarian-level-7
+    base: barbarian-level-0
+    name: "Barbarian 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 6
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-damage-reduction-1]
+  - id: barbarian-level-8
+    base: barbarian-level-0
+    name: "Barbarian 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 7
+    decks:
+      - barbarian-rage-power-8
+  - id: barbarian-level-9
+    base: barbarian-level-0
+    name: "Barbarian 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 8
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-trap-sense-point]
+  - id: barbarian-level-10
+    base: barbarian-level-0
+    name: "Barbarian 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 9
+    decks:
+      - barbarian-rage-power-10
+      - id: barbarian-features
+        cards: [barbarian-damage-reduction-2]
+  - id: barbarian-level-11
+    base: barbarian-level-0
+    name: "Barbarian 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 10
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-greater-rage]
+  - id: barbarian-level-12
+    base: barbarian-level-0
+    name: "Barbarian 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 11
+    decks:
+      - barbarian-rage-power-12
+      - id: barbarian-features
+        cards: [barbarian-trap-sense-point]
+  - id: barbarian-level-13
+    base: barbarian-level-0
+    name: "Barbarian 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 12
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-damage-reduction-3]
+  - id: barbarian-level-14
+    base: barbarian-level-0
+    name: "Barbarian 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 13
+    decks:
+      - barbarian-rage-power-12
+      - id: barbarian-features
+        cards: [barbarian-indomitable-will]
+  - id: barbarian-level-15
+    base: barbarian-level-0
+    name: "Barbarian 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 14
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-trap-sense-point]
+  - id: barbarian-level-16
+    base: barbarian-level-0
+    name: "Barbarian 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 15
+    decks:
+      - barbarian-rage-power-16
+      - id: barbarian-features
+        cards: [barbarian-damage-reduction-4]
+  - id: barbarian-level-17
+    base: barbarian-level-0
+    name: "Barbarian 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 16
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-tireless-rage]
+  - id: barbarian-level-18
+    base: barbarian-level-0
+    name: "Barbarian 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 17
+    decks:
+      - barbarian-rage-power-16
+      - id: barbarian-features
+        cards: [barbarian-trap-sense-point]
+  - id: barbarian-level-19
+    base: barbarian-level-0
+    name: "Barbarian 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 18
+    decks:
+      - id: barbarian-features
+        cards: [barbarian-damage-reduction-5]
+  - id: barbarian-level-20
+    base: barbarian-level-0
+    name: "Barbarian 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/barbarian
+        maximum: 19
+    decks:
+      - barbarian-rage-power-16
+      - id: barbarian-features
+        cards: [barbarian-mighty-rage]
+  - id: barbarian-level-point
+    name: "Barbarian Level +1"
+    on: Barbarian Level
+    type: levels
+    magnitude: 1
+  - id: query-barbarian-level
+    name: "Barbarian Level"
+    tags: [query]
+    steps:
+      - add-value: Barbarian Level
+        sum-of: [levels]
+  - id: barbarian-trap-sense-point
+    name: "Trap Sense +1"
+    on: Trap Sense
+    type: levels
+    magnitude: 1
+  - id: query-trap-sense
+    name: "Trap Sense"
+    tags: [query]
+    steps:
+      - add-value: Trap Sense
+        sum-of: [levels]
+  - id: barbarian-fast-movement
+    name: "Fast Movement"
+  - id: barbarian-rage
+    name: "Rage"
+  - id: barbarian-uncanny-dodge
+    name: "Uncanny Dodge"
+  - id: barbarian-improved-uncanny-dodge
+    name: "Improved Uncanny Dodge"
+  - id: barbarian-damage-reduction-1
+    name: "Damage Reduction 1/—"
+  - id: barbarian-damage-reduction-2
+    name: "Damage Reduction 2/—"
+  - id: barbarian-damage-reduction-3
+    name: "Damage Reduction 3/—"
+  - id: barbarian-damage-reduction-4
+    name: "Damage Reduction 4/—"
+  - id: barbarian-damage-reduction-5
+    name: "Damage Reduction 5/—"
+  - id: barbarian-greater-rage
+    name: "Greater Rage"
+  - id: barbarian-indomitable-will
+    name: "Indomitable Will"
+  - id: barbarian-tireless-rage
+    name: "Tireless Rage"
+  - id: barbarian-mighty-rage
+    name: "Mighty Rage"
 ---
 
 ## Character Classes

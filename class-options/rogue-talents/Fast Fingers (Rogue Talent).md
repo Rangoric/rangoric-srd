@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: rogue-talent-fast-fingers
+    name: "Fast Fingers"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Fast Fingers

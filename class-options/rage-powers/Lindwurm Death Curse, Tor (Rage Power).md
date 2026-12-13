@@ -7,6 +7,10 @@ level: 8
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: rage-power-lindwurm-death-curse-tor
+    name: "Lindwurm Death Curse, Tor"
+    tags: [option-type/rage-power, rage-power-level/8, unique]
 ---
 
 # Lindwurm Death Curse, Tor

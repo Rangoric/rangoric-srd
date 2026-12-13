@@ -7,6 +7,10 @@ level: 2
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-good-for-what-ails-you
+    name: "Good for what Ails you"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Good for what Ails you

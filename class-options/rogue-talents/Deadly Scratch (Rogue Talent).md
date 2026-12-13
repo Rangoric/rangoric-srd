@@ -10,6 +10,10 @@ ancestry: "Catfolk"
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: rogue-talent-deadly-scratch
+    name: "Deadly Scratch"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Deadly Scratch

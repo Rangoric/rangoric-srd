@@ -8,6 +8,10 @@ stance: true
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-powerful-stance
+    name: "Powerful Stance"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Powerful Stance

@@ -7,6 +7,10 @@ level: 2
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-quick-reflexes
+    name: "Quick Reflexes"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Quick Reflexes

@@ -7,6 +7,10 @@ level: 8
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-shove-aside-greater
+    name: "Shove Aside, Greater"
+    tags: [option-type/rage-power, rage-power-level/8, unique]
 ---
 
 # Shove Aside, Greater

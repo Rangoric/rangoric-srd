@@ -7,6 +7,10 @@ level: 10
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: rage-power-abyssal-blood-greater
+    name: "Abyssal Blood, Greater"
+    tags: [option-type/rage-power, rage-power-level/10, unique]
 ---
 
 # Abyssal Blood, Greater

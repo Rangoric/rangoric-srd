@@ -9,6 +9,16 @@ level: 10
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: rogue-talent-feat
+    name: "Feat"
+    tags: [option-type/rogue-talent]
+    decks:
+      - id: rogue-talent-feat-feat
+        name: "Feat"
+        capacity:
+          - tag: feat
+            value: 1
 ---
 
 # Feat

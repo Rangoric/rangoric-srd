@@ -7,6 +7,10 @@ level: 2
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: rage-power-fey-blood-lesser
+    name: "Fey Blood, Lesser"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Fey Blood, Lesser

@@ -7,6 +7,10 @@ level: 12
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-energy-absorption
+    name: "Energy Absorption"
+    tags: [option-type/rage-power, rage-power-level/12, unique]
 ---
 
 # Energy Absorption

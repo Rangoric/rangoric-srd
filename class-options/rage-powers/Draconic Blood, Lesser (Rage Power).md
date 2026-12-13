@@ -7,6 +7,10 @@ level: 2
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: rage-power-draconic-blood-lesser
+    name: "Draconic Blood, Lesser"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Draconic Blood, Lesser
