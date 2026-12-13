@@ -3,6 +3,22 @@ srd-type: "overview"
 section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-actions
+    name: "Actions"
+    tags: [query]
+    find:
+      - cards-by-tags: action
+  - id: action-attack
+    name: "Attack"
+    tags: [action]
+    do:
+      - id: hit
+        attack: equipped
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+    apply:
+      - damage: hit
 ---
 
 ## Combat

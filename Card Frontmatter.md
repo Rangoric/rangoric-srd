@@ -156,11 +156,12 @@ cards:
   - `tags`: the base's, then the card's own not already there. A base's `new-character` and `abstract` tags are never carried over.
   - `prerequisites`: the base's, then the card's, with their `query-params`.
   - `scalars`: merged by id. A new id is added; for an id the base has, each key the card writes (`start`, `max`) replaces the base's.
+  - `do`, `apply` and `recoil`: each the card's, when it writes it, replacing the base's whole list; else the base's ([[#Actions]]).
   - `steps`, `find` and `params`: the card's, when it writes any, replace the base's whole list; else the base's. A card writing `steps` or `find` replaces both, and drops the base's `include-carried` or `within` that its own kind can't take unless it writes it.
   - effects: when neither writes `effects`, the top-level effect keys are single values like any other. When the card writes `effects`, the built list is the base's entries, then the card's, and a base's top-level effect becomes its first entry. Top-level effect keys on a card whose base lists `effects` are `bad_effects`.
   - `decks`: merged by id. A deck with a new id is added after the base's. A deck written out with the id of one on the base adds to it, in its place: its `cards` go after the base deck's (so the base's starting cards keep their ids on a character), and a `name` or `capacity` it writes replaces the base deck's, except that `capacity` rows merge by tag (a row for a tag the deck has replaces that row's `value`, a new tag adds a row, the rest stay). A number or `unlimited` replaces rows, and rows replace a number. This works on a deck the base got from a top-level deck too ([[#Top-level decks]]). Naming by id a top-level deck the base already has is `bad_decks`: write the deck out to add to it.
 
-  The checks on a whole card (`params`, `uses`, attacks, effects) run on the built card, and their messages say which base it was built on:
+  The checks on a whole card (`params`, `uses`, attacks, actions, effects) run on the built card, and their messages say which base it was built on:
 
   ```yaml
   - id: bulls-armor-2
@@ -324,6 +325,37 @@ A weapon is an item card with one or more attacks. Each attack is a card in the 
 - **Damage on a critical**: the weapon's dice and its damage query's answer are multiplied; extra dice aren't.
 - A bad attack value is `bad_attack` and skips the card; a bad dice effect or `for` key is `bad_effects`.
 
+### Actions
+
+A card tagged `action` is something a character can do: the Attack standard action, and later a class feature, a feat or a spell. It lists up to three step lists, each optional, run in this order:
+
+- **`do`**: checks and rolls. Each step has an `id`, so the steps after it can read what it settled. Do changes nothing on either character.
+- **`apply`**: events on each target, reading Do's steps by `id`.
+- **`recoil`**: events back on the character taking the action (a use spent).
+
+```yaml
+- id: action-attack
+  name: "Attack"
+  tags: [action]
+  do:
+    - id: hit
+      attack: equipped
+      threat-query: query-weapon-threat
+      multiplier-query: query-weapon-multiplier
+  apply:
+    - damage: hit
+```
+
+Each step is a map with one key naming what it does, plus that step's own keys:
+
+- **`attack`** (do): the deck its weapons are in, by id. Whoever takes the action picks one attack of a weapon in that deck, found as a `row: attacks` row finds them (carried weapons skipped), and it is rolled once against each target as [[#Weapons]] says. Optional `threat-query` and `multiplier-query` work as on that row. Settles, per target, hit or miss and the damage.
+- **`damage`** (apply): the `id` of a Do `attack` step. Each target it hit for 1 or more lethal damage takes that damage on its `damage` scalar. A miss does nothing.
+- **`spend`** (recoil): one of the action card's own scalars, spent by `amount` (a whole number from 1, default 1), as a `spend` change: refused when there are no uses left ([[#Rules]], `scalars`).
+
+All of a character's actions are found by `query-actions` (Combat Actions). The ones everybody has are starting cards in the Actions deck of `new-character` ([[rangoric-srd/rules/Basics|Basics]]); one a class or feat gives sits wherever its card puts it. Taking an action ends as one set of changes, applied together: Apply's for each target in turn, then Recoil's.
+
+An action with no steps loads. `do`, `apply` or `recoil` on a card not tagged `action`, a list that isn't a list of maps, a step without exactly one key its list knows (`attack` in `do`, `damage` in `apply`, `spend` in `recoil`) or with a key that step doesn't take, a Do step without its own `id`, an `attack` deck or query that isn't an id, a `damage` naming no Do `attack` step of the card, and a `spend` naming a scalar the card doesn't declare or with an `amount` below 1 are all `bad_action`, which skips the card. A `threat-query` or `multiplier-query` naming no query card, or one that takes `params`, is reported (`unknown_query`, `missing_param`); the card stays, and each attack's own `threat` and `multiplier` are used.
+
 ### Character sheets
 
 A card tagged `sheet` says what a character sheet shows, in order: each of its decks is a section, and each starting card in a section is a row. A row card has `row: value`, which shows a query card's answer (`query`), `row: deck`, which lists the cards in one of the character's decks (`deck`, a deck id, found at any depth, so the Equipped deck inside a gear card counts; only the first deck with that id is listed, the character's own decks first, then depth first through their cards). A `row: list` row shows a list query's groups (`query`), as `Fighter: 5, Bard: 2`, each group opening to its cards. A `row: attacks` row lists every attack of the weapons in a deck (`deck`, found the same way), skipping carried ones, each as `Longsword  +5  1d8+3 slashing  19-20/x2`; optional `threat-query` and `multiplier-query` name the query cards shared by every weapon for faces that threaten and the critical multiplier (without them, each attack's own `threat` and `multiplier`). The row card's `name` is the row's label.
@@ -393,14 +425,19 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 | `counts-as`                        | A card id the weapon counts as for `for` (a composite longbow counts as a `longbow`).                                                                                                                                                                                                                                                    |
 | `for`                              | On an effect: `self` or a card id; the effect counts only for matching attacks ([[#Weapons]]).                                                                                                                                                                                                                                           |
 | `for-tags`                         | On an effect: a list of tags; the effect counts only for attacks with all of them between the attack and its weapon.                                                                                                                                                                                                                     |
-| `threat-query`, `multiplier-query` | On a `row: attacks` row: the query cards for faces that threaten and the critical multiplier, asked about each attack.                                                                                                                                                                                                                   |
+| `threat-query`, `multiplier-query` | On a `row: attacks` row, or an action's `attack` step: the query cards for faces that threaten and the critical multiplier, asked about each attack.                                                                                                                                                                                     |
+| `do`, `apply`, `recoil`            | On an action card: its step lists, run in that order ([[#Actions]]).                                                                                                                                                                                                                                                                     |
+| `attack`                           | In an action's `do` step: the id of the deck the picked weapon is in ([[#Actions]]).                                                                                                                                                                                                                                                     |
+| `damage`                           | In an action's `apply` step: the `id` of the Do `attack` step whose damage lands on each target it hit.                                                                                                                                                                                                                                  |
+| `spend`, `amount`                  | In an action's `recoil` step: one of the action card's own scalars, and how much is spent (default 1).                                                                                                                                                                                                                                   |
+| `id` (in a step)                   | A Do step's own id, which Apply steps name. The same rule as card ids.                                                                                                                                                                                                                                                                   |
 | `size`                             | On an ancestry card: the size of its members. On a weapon: the size it was made for (default `medium`), which steps its damage dice. Lowercase: `fine`, `diminutive`, `tiny`, `small`, `medium`, `large`, `huge`, `gargantuan`, `colossal`; a weapon's or any other card's `size` that isn't one of these skips the card (`bad_attack`). |
 | `creature-type`                    | On an ancestry card: its creature type, lowercase (`humanoid`). Not `type`, which is the bonus type.                                                                                                                                                                                                                                     |
 | `creature-subtype`                 | On an ancestry card: its creature subtype, lowercase (`dwarf`).                                                                                                                                                                                                                                                                          |
 
 ## Checking edits
 
-`rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`, `bad_params`, `abstract_card`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+`rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`, `bad_params`, `abstract_card`, `bad_action`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
 It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step or `cards-by-template` item (or a value passed to one) naming no card, `not_a_list`, a `within` naming a number query, `bad_override`, and for `query-params` `unknown_param`, `missing_param` and `bad_param`.
 
