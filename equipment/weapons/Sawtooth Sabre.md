@@ -16,15 +16,31 @@ tags: [item, weapon-group/heavy-blades]
 cards:
   - id: sawtooth-sabre
     name: "Sawtooth Sabre"
-    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, one-handed, melee, weapon-group/heavy-blades]
     weight: 20
     cost: 3500
-    die-count: 1
-    die-sides: 8
-    threat: 2
-    damage-types: [slashing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: sawtooth-sabre-exotic
+            name: "Exotic"
+            tags: [exotic]
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - id: sawtooth-sabre-martial
+            name: "Martial"
+            tags: [martial]
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sawtooth-sabre
     name: "Weapon Proficiency (Sawtooth Sabre)"
     tags: [proficiency, weapon-proficiency/exotic]

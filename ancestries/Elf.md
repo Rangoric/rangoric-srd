@@ -4,6 +4,38 @@ section: "Ancestries"
 ancestry-points: 12
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: elf-weapon-familiarity
+    name: "Weapon Familiarity"
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for-tags: [weapon-familiarity/elven]
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: longbow
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: composite-longbow
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: longsword
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: rapier
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: shortbow
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: composite-shortbow
 ---
 
 ## Elves

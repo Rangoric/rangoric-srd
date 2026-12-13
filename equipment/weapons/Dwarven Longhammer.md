@@ -19,7 +19,7 @@ tags: [item, weapon-group/hammers]
 cards:
   - id: dwarven-longhammer
     name: "Dwarven Longhammer"
-    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/hammers]
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/hammers]
     uses: 2
     weight: 200
     cost: 7000

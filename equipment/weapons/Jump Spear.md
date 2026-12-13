@@ -16,16 +16,31 @@ tags: [item, weapon-group/spears]
 cards:
   - id: jump-spear
     name: "Jump Spear"
-    tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/spears]
+    tags: [item, weapon, held, melee, weapon-group/spears]
     uses: 2
     weight: 70
     cost: 800
-    die-count: 1
-    die-sides: 8
-    multiplier: 3
-    damage-types: [piercing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: jump-spear-jump
+            name: "Jump"
+            tags: [exotic, two-handed]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
+          - id: jump-spear-shortspear
+            name: "Shortspear"
+            tags: [simple, one-handed]
+            die-count: 1
+            die-sides: 6
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-jump-spear
     name: "Weapon Proficiency (Jump Spear)"
     tags: [proficiency, weapon-proficiency/exotic]

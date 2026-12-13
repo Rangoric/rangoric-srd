@@ -4,6 +4,14 @@ section: "Ancestries"
 ancestry-points: 26
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: svirfneblin-weapon-familiarity
+    name: "Weapon Familiarity"
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for-tags: [weapon-familiarity/gnome]
 ---
 
 ## Svirfneblin

@@ -3,6 +3,22 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vishkanya-weapon-familiarity
+    name: "Weapon Familiarity"
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: blowgun
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: kukri
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: shuriken
 ---
 
 ## Vishkanyas

@@ -19,7 +19,7 @@ tags: [item, weapon-group/axes]
 cards:
   - id: dwarven-longaxe
     name: "Dwarven Longaxe"
-    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/axes]
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/axes]
     uses: 2
     weight: 140
     cost: 5000

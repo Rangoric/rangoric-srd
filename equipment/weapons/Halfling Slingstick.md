@@ -17,7 +17,7 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: halfling-slingstick
     name: "Halfling Slingstick"
-    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-familiarity/halfling, weapon-group/thrown]
     weight: 10
     cost: 1000
     die-count: 1

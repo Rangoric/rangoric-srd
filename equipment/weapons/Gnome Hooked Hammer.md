@@ -17,7 +17,7 @@ tags: [item, weapon-group/double]
 cards:
   - id: gnome-hooked-hammer
     name: "Gnome Hooked Hammer"
-    tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-group/double]
+    tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-familiarity/gnome, weapon-group/double]
     uses: 2
     weight: 60
     cost: 2000

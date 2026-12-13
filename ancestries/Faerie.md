@@ -3,6 +3,18 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: faerie-weapon-familiarity
+    name: "Weapon Familiarity"
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: short-sword
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: shortbow
 ---
 
 ## Faeries

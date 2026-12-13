@@ -25,7 +25,7 @@ tags: [item, weapon-group/close]
 cards:
   - id: dwarven-boulder-helmet
     name: "Dwarven Boulder Helmet"
-    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/close]
+    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-familiarity/dwarven, weapon-group/close]
     weight: 100
     cost: 2000
     die-count: 1

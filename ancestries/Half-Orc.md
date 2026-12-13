@@ -4,6 +4,22 @@ section: "Ancestries"
 ancestry-points: 8
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: half-orc-weapon-familiarity
+    name: "Weapon Familiarity"
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for-tags: [weapon-familiarity/orc]
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: greataxe
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: falchion
 ---
 
 ## Half-Orcs

@@ -17,7 +17,7 @@ tags: [item, weapon-group/double]
 cards:
   - id: dwarven-urgrosh
     name: "Dwarven Urgrosh"
-    tags: [item, weapon, held, exotic, two-handed, melee, double, brace, weapon-group/double]
+    tags: [item, weapon, held, exotic, two-handed, melee, double, brace, weapon-familiarity/dwarven, weapon-group/double]
     uses: 2
     weight: 120
     cost: 5000
