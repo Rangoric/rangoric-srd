@@ -41,6 +41,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-four-section-sickle
+    name: "Weapon Proficiency (Four-Section Sickle)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: four-section-sickle
 ---
 
 # Four-Section Sickle

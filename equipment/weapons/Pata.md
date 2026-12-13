@@ -26,6 +26,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-pata
+    name: "Weapon Proficiency (Pata)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: pata
 ---
 
 # Pata

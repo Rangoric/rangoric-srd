@@ -38,6 +38,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-bladed-maul
+    name: "Weapon Proficiency (Bladed Maul)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: bladed-maul
 ---
 
 # Bladed Maul

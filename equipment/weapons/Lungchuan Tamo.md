@@ -59,6 +59,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-lungchuan-tamo
+    name: "Weapon Proficiency (Lungchuan Tamo)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: lungchuan-tamo
 ---
 
 # Lungchuan Tamo

@@ -41,6 +41,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-double-hammer
+    name: "Weapon Proficiency (Double Hammer)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-hammer
 ---
 
 # Double Hammer

@@ -41,6 +41,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-heavy-pick
+    name: "Weapon Proficiency (Heavy Pick)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: heavy-pick
 ---
 
 # Heavy Pick

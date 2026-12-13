@@ -41,6 +41,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-judges-brush
+    name: "Weapon Proficiency (Judge's Brush)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: judges-brush
 ---
 
 # Judge's Brush

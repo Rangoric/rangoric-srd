@@ -26,6 +26,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-amentum
+    name: "Weapon Proficiency (Amentum)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: amentum
 ---
 
 # Amentum

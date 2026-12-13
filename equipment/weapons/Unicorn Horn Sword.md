@@ -25,6 +25,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-unicorn-horn-sword
+    name: "Weapon Proficiency (Unicorn Horn Sword)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: unicorn-horn-sword
 ---
 
 # Unicorn Horn Sword

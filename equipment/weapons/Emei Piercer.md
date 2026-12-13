@@ -26,6 +26,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-emei-piercer
+    name: "Weapon Proficiency (Emei Piercer)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: emei-piercer
 ---
 
 # Emei Piercer

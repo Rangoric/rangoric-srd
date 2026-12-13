@@ -27,6 +27,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+  - id: weapon-proficiency-tube-arrow-shooter
+    name: "Weapon Proficiency (Tube Arrow Shooter)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: tube-arrow-shooter
 ---
 
 # Tube Arrow Shooter

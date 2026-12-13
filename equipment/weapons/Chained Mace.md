@@ -25,6 +25,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-chained-mace
+    name: "Weapon Proficiency (Chained Mace)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: chained-mace
 ---
 
 # Chained Mace

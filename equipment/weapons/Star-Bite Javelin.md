@@ -28,6 +28,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-star-bite-javelin
+    name: "Weapon Proficiency (Star-Bite Javelin)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: star-bite-javelin
 ---
 
 # Star-Bite Javelin

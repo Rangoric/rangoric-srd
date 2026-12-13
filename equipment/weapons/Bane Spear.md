@@ -53,6 +53,13 @@ cards:
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-bane-spear
+    name: "Weapon Proficiency (Bane Spear)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: bane-spear
 ---
 
 # Bane Spear

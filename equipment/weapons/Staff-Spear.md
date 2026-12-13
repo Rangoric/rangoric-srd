@@ -39,6 +39,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-staff-spear
+    name: "Weapon Proficiency (Staff-Spear)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: staff-spear
 ---
 
 # Staff-Spear

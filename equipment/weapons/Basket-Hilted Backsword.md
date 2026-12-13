@@ -39,6 +39,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-basket-hilted-backsword
+    name: "Weapon Proficiency (Basket-Hilted Backsword)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: basket-hilted-backsword
 ---
 
 # Basket-Hilted Backsword

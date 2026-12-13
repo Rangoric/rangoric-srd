@@ -43,6 +43,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-double-walking-stick-katana
+    name: "Weapon Proficiency (Double Walking Stick Katana)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-walking-stick-katana
 ---
 
 # Double Walking Stick Katana

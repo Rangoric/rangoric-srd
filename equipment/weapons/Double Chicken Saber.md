@@ -26,6 +26,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-double-chicken-saber
+    name: "Weapon Proficiency (Double Chicken Saber)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-chicken-saber
 ---
 
 # Double Chicken Saber

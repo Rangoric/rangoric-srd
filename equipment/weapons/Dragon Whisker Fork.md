@@ -43,6 +43,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-dragon-whisker-fork
+    name: "Weapon Proficiency (Dragon Whisker Fork)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dragon-whisker-fork
 ---
 
 # Dragon Whisker Fork

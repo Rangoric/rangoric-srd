@@ -45,6 +45,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-spear
+    name: "Weapon Proficiency (Spear)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: spear
 ---
 
 # Spear

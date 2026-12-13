@@ -40,6 +40,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-gladius
+    name: "Weapon Proficiency (Gladius)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: gladius
 ---
 
 # Gladius

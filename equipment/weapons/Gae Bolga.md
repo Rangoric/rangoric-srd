@@ -44,6 +44,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-gae-bolga
+    name: "Weapon Proficiency (Gae Bolga)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: gae-bolga
 ---
 
 # Gae Bolga

@@ -22,6 +22,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-wire-garrote
+    name: "Weapon Proficiency (Wire Garrote)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: wire-garrote
 ---
 
 # Wire Garrote

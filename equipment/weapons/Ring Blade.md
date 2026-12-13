@@ -24,6 +24,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-ring-blade
+    name: "Weapon Proficiency (Ring Blade)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: ring-blade
 ---
 
 # Ring Blade

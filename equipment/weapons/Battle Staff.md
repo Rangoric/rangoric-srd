@@ -38,6 +38,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-battle-staff
+    name: "Weapon Proficiency (Battle Staff)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: battle-staff
 ---
 
 # Battle Staff

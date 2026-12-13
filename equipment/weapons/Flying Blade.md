@@ -28,6 +28,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-flying-blade
+    name: "Weapon Proficiency (Flying Blade)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: flying-blade
 ---
 
 # Flying Blade

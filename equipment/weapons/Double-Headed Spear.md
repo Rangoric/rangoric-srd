@@ -53,6 +53,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-double-headed-spear
+    name: "Weapon Proficiency (Double-Headed Spear)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-headed-spear
 ---
 
 # Double-Headed Spear

@@ -29,6 +29,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-bow-damage
+  - id: weapon-proficiency-light-war-bow
+    name: "Weapon Proficiency (Light War Bow)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: light-war-bow
 ---
 
 # Light War Bow

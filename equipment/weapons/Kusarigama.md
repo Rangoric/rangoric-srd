@@ -41,6 +41,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-kusarigama
+    name: "Weapon Proficiency (Kusarigama)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: kusarigama
 ---
 
 # Kusarigama

@@ -15,6 +15,13 @@ cards:
     tags: [item, weapon, held, simple, weapon-group/thrown]
     weight: 20
     cost: 200
+  - id: weapon-proficiency-javelin-thrower
+    name: "Weapon Proficiency (Javelin Thrower)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: javelin-thrower
 ---
 
 # Javelin Thrower

@@ -30,6 +30,13 @@ cards:
         type: untyped
         magnitude: 1
         for: self
+  - id: weapon-proficiency-fanged-blade
+    name: "Weapon Proficiency (Fanged Blade)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: fanged-blade
 ---
 
 # Fanged Blade

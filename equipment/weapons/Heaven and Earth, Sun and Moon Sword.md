@@ -41,6 +41,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-heaven-and-earth-sun-and-moon-sword
+    name: "Weapon Proficiency (Heaven and Earth, Sun and Moon Sword)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: heaven-and-earth-sun-and-moon-sword
 ---
 
 # Heaven and Earth, Sun and Moon Sword

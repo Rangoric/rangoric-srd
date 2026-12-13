@@ -42,6 +42,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-dan-bong
+    name: "Weapon Proficiency (Dan Bong)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dan-bong
 ---
 
 # Dan Bong

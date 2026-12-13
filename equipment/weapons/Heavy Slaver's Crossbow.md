@@ -29,6 +29,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+  - id: weapon-proficiency-heavy-slavers-crossbow
+    name: "Weapon Proficiency (Heavy Slaver's Crossbow)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: heavy-slavers-crossbow
 ---
 
 # Heavy Slaver's Crossbow

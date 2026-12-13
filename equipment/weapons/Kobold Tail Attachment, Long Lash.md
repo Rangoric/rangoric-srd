@@ -26,6 +26,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-kobold-tail-attachment-long-lash
+    name: "Weapon Proficiency (Kobold Tail Attachment, Long Lash)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: kobold-tail-attachment-long-lash
 ---
 
 # Kobold Tail Attachment, Long Lash

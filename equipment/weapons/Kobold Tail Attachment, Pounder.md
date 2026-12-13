@@ -24,6 +24,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-kobold-tail-attachment-pounder
+    name: "Weapon Proficiency (Kobold Tail Attachment, Pounder)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: kobold-tail-attachment-pounder
 ---
 
 # Kobold Tail Attachment, Pounder

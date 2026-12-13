@@ -42,6 +42,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-wahaika
+    name: "Weapon Proficiency (Wahaika)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: wahaika
 ---
 
 # Wahaika

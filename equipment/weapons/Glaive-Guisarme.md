@@ -28,6 +28,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-glaive-guisarme
+    name: "Weapon Proficiency (Glaive-Guisarme)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: glaive-guisarme
 ---
 
 # Glaive-Guisarme

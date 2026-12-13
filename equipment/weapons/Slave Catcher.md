@@ -51,6 +51,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-slave-catcher
+    name: "Weapon Proficiency (Slave Catcher)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: slave-catcher
 ---
 
 # Slave Catcher

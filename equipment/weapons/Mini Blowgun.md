@@ -18,6 +18,13 @@ cards:
     tags: [item, weapon, held, exotic, weapon-group/thrown]
     weight: 3
     cost: 50
+  - id: weapon-proficiency-mini-blowgun
+    name: "Weapon Proficiency (Mini Blowgun)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: mini-blowgun
 ---
 
 # Mini Blowgun

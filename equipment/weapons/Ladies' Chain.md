@@ -23,6 +23,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-ladies-chain
+    name: "Weapon Proficiency (Ladies' Chain)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: ladies-chain
 ---
 
 # Ladies' Chain

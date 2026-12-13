@@ -20,6 +20,13 @@ cards:
     range-max: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
+  - id: weapon-proficiency-dueling-cloak
+    name: "Weapon Proficiency (Dueling Cloak)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dueling-cloak
 ---
 
 # Dueling Cloak

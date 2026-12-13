@@ -24,6 +24,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-cat-glove
+    name: "Weapon Proficiency (Cat Glove)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: cat-glove
 ---
 
 # Cat Glove

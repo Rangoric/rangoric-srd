@@ -80,6 +80,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-kyoketsu-shoge
+    name: "Weapon Proficiency (Kyoketsu Shoge)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: kyoketsu-shoge
 ---
 
 # Kyoketsu Shoge

@@ -27,6 +27,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-kobold-tail-attachment-sweeper
+    name: "Weapon Proficiency (Kobold Tail Attachment, Sweeper)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: kobold-tail-attachment-sweeper
 ---
 
 # Kobold Tail Attachment, Sweeper
