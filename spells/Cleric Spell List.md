@@ -363,7 +363,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Magic Weapon, Greater\|Magic Weapon, Greater]]:                       | +1 bonus/four levels (max +5).                                                                                       |
 | [[rangoric-srd/spells/Majestic Image\|Majestic Image]] (M):                                 | As enter image, but also gain bonuses on social skills while in the image.                                           |
 | [[rangoric-srd/spells/Mark of the Reptile God\|Mark of the Reptile God]]:                   | Mark a creature with an acidic curse.                                                                                |
-| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:                               | Immunizes subject against poison, detoxifies venom in or on subject.                                                 |
+| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:                               | Detoxifies venom in or on subject.                                                                                   |
 | [[rangoric-srd/spells/Path of Glory, Greater\|Path of Glory, Greater]]:                     | Create an expanding glow that heals allies within it of 5 hp of damage.                                              |
 | [[rangoric-srd/spells/Persistent Vigor\|Persistent Vigor]] (M):                             | Gain fast healing 2, immunity to bleed, and faster recovery from diseases and poisons.                               |
 | [[rangoric-srd/spells/Plague Carrier\|Plague Carrier]]:                                     | Target's attacks carry filth fever.                                                                                  |

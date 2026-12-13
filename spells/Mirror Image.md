@@ -17,9 +17,9 @@ components:
   - "V"
   - "S"
 casting-time: "1 standard action"
-range: "Personal; see text"
+range: "Personal"
 target: "You"
-duration: "1 min./level (D)"
+duration: "1 min./level"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
@@ -32,16 +32,12 @@ _Illusion (Figment)_
 - **Level**: Blr 2, Brd 2, Mag 2, Med 2, Mes 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
-- **Range**: Personal; see text
+- **Range**: Personal
 - **Target**: You
-- **Duration**: 1 min./level (D)
+- **Duration**: 1 min./level
 
-Several illusory duplicates of you pop into being, making it difficult for enemies to know which target to attack. The figments stay near you and disappear when struck.
+This spell creates a number of illusory doubles of you that inhabit your square. These doubles make it difficult for enemies to precisely locate and attack you.
 
-Mirror image creates 1d4 images plus one image per three caster levels (maximum eight images total). These figments separate from you and remain in a cluster, each within 5 feet of at least one other figment or you. You can move into and through a mirror image. When you and the mirror image separate, observers can’t use vision or hearing to tell which one is you and which the image. The figments may also move through each other. The figments mimic your actions, pretending to cast spells when you cast a spell, drink potions when you drink a potion, levitate when you levitate, and so on.
+When mirror image is cast, 1d4 images plus one image per three caster levels (maximum eight images total) are created. These images remain in your space and move with you, mimicking your movements, sounds, and actions exactly. Whenever you are attacked or are the target of a spell that requires an attack roll, there is a possibility that the attack targets one of your images instead. If the attack is a hit, roll randomly to see whether the selected target is real or a figment. If it is a figment, the figment is destroyed. If the attack misses by 5 or less, one of your figments is destroyed by the near miss. Area spells affect you normally and do not destroy any of your figments. Spells and effects that do not require an attack roll affect you normally and do not destroy any of your figments. Spells that require a touch attack are harmlessly discharged if used to destroy a figment.
 
-Enemies attempting to attack you or cast spells at you must select from among indistinguishable targets. Generally, roll randomly to see whether the selected target is real or a figment. Any successful attack against an image destroys it. An image’s AC is 10 + your size modifier + your Dex modifier. Figments seem to react normally to area spells (such as looking like they’re burned or dead after being hit by a fireball).
-
-While moving, you can merge with and split off from figments so that enemies who have learned which image is real are again confounded.
-
-An attacker must be able to see the images to be fooled. If you are [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] or an attacker shuts his or her eyes, the spell has no effect. (Being unable to see carries the same penalties as being [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]].)
+An attacker must be able to see the figments to be fooled. If you are [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] or the attacker is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]], the spell has no effect (although the normal miss chances still apply).

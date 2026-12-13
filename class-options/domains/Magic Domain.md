@@ -41,4 +41,4 @@ Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/d
 | 6th   | [[rangoric-srd/spells/Antimagic Field\|Antimagic Field]]                   | Negates magic within 10 ft.                |
 | 7th   | [[rangoric-srd/spells/Spell Turning\|Spell Turning]]                       | Reflect 1d4+6 spell levels back at caster. |
 | 8th   | [[rangoric-srd/spells/Protection from Spells\|Protection from Spells]]     | Confers +8 resistance bonus.               |
-| 9th   | [[rangoric-srd/spells/Mage’s Disjunction\|Mage’s Disjunction]]             | Dispels magic, disenchants magic items.    |
+| 9th   | [[rangoric-srd/spells/Mage’s Disjunction\|Mage’s Disjunction]]             | Dispels magic, suppresses magic items.     |

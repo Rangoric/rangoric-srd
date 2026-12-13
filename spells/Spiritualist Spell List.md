@@ -62,7 +62,7 @@ The spells a [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-spells|sp
 | [[rangoric-srd/spells/Identify\|Identify]] (M):                                         | Determines properties of magic item.                                                             |
 | [[rangoric-srd/spells/Inflict Light Wounds\|Inflict Light Wounds]]:                     | Touch deals 1d8 damage +1/level (max +5).                                                        |
 | [[rangoric-srd/spells/Mage Armor\|Mage Armor]]:                                         | Gives subject +4 armor bonus.                                                                    |
-| [[rangoric-srd/spells/Magic Fang\|Magic Fang]]:                                         | One natural weapon of subject creature gets +1 on attack and damage rolls.                       |
+| [[rangoric-srd/spells/Magic Fang\|Magic Fang]]:                                         | One natural weapon or unarmed strike of subject creature gets +1 on attack and damage rolls.     |
 | [[rangoric-srd/spells/Mindlink (Spell)\|Mindlink (Spell)]]:                             | Communicate a great deal of information in an instant.                                           |
 | [[rangoric-srd/spells/Obscuring Mist\|Obscuring Mist]]:                                 | Fog surrounds you.                                                                               |
 | [[rangoric-srd/spells/Phantom Blood\|Phantom Blood]]:                                   | Gain temporary hp if Con loss would knock you out or kill you.                                   |
@@ -244,7 +244,7 @@ The spells a [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-spells|sp
 | [[rangoric-srd/spells/Mind Swap\|Mind Swap]]:                                         | Switch minds with another creature for 1 hour per level.                                                                |
 | [[rangoric-srd/spells/Mindwipe (Spell)\|Mindwipe (Spell)]]:                           | Erase a portion of the target’s mind and experiences, inflicting negative levels.                                       |
 | [[rangoric-srd/spells/Mirror Transport\|Mirror Transport]] (M):                       | Mirror becomes a multiple-use dimension door.                                                                           |
-| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:                         | Immunizes subject against poison, detoxifies venom in or on subject.                                                    |
+| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:                         | Detoxifies venom in or on subject.                                                                                      |
 | [[rangoric-srd/spells/Phantasmal Killer\|Phantasmal Killer]]:                         | Fearsome illusion kills subject or deals 3d6 damage.                                                                    |
 | [[rangoric-srd/spells/Phantom Chariot\|Phantom Chariot]]:                             | Conjures a quasi-real heavy chariot pulled by four horses.                                                              |
 | [[rangoric-srd/spells/Phantom Steed, Communal\|Phantom Steed, Communal]]:             | As phantom steed, but you may divide the duration among creatures touched.                                              |

@@ -36,4 +36,4 @@ _Transmutation_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-The subject or subjects can move through any type of terrain and leave neither footprints nor scent. [[rangoric-srd/feats/Track|Tracking]] the subjects is impossible by nonmagical means.
+The subject or subjects of this spell do not leave footprints or a scent trail while moving. [[rangoric-srd/feats/Track|Tracking]] the subjects is impossible by nonmagical means.

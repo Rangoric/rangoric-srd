@@ -449,7 +449,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Locate Creature\|Locate Creature]]:                       | Indicates direction to familiar creature.                                                                               |
 | [[rangoric-srd/spells/Majestic Image\|Majestic Image]] (M):                     | As enter image, but also gain bonuses on social skills while in the image.                                              |
 | [[rangoric-srd/spells/Modify Memory\|Modify Memory]]:                           | Changes 5 minutes of subject’s memories.                                                                                |
-| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:                   | Immunizes subject against poison, detoxifies venom in or on subject.                                                    |
+| [[rangoric-srd/spells/Neutralize Poison\|Neutralize Poison]]:                   | Detoxifies venom in or on subject.                                                                                      |
 | [[rangoric-srd/spells/Nixie’s Lure\|Nixie’s Lure]]:                             | This spell creates an unearthly and infectious song that seductively summons all who hear it.                           |
 | [[rangoric-srd/spells/Oneiric Horror, Greater\|Oneiric Horror, Greater]]:       | As oneiric horror, plus Str damage.                                                                                     |
 | [[rangoric-srd/spells/Passion Play\|Passion Play]] (M X):                       | Recreate events of the past.                                                                                            |
