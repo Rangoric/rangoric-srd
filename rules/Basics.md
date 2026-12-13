@@ -43,6 +43,12 @@ cards:
         capacity:
           - tag: skill-rank
             value: unlimited
+      - id: actions
+        name: "Actions"
+        capacity:
+          - tag: action
+            value: unlimited
+        cards: [action-attack]
   - id: query-experience
     name: "Experience"
     tags: [query]
