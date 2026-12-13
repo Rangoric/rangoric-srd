@@ -43,6 +43,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-rhomphaia
+    name: "Weapon Proficiency (Rhomphaia)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: rhomphaia
 ---
 
 # Rhomphaia

@@ -29,6 +29,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+  - id: weapon-proficiency-triple-threat-crossbow
+    name: "Weapon Proficiency (Triple-Threat Crossbow)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: triple-threat-crossbow
 ---
 
 # Triple-Threat Crossbow

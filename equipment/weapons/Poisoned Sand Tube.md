@@ -17,6 +17,13 @@ cards:
     tags: [item, weapon, held, martial, weapon-group/thrown]
     weight: 10
     cost: 100
+  - id: weapon-proficiency-poisoned-sand-tube
+    name: "Weapon Proficiency (Poisoned Sand Tube)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: poisoned-sand-tube
 ---
 
 # Poisoned Sand Tube

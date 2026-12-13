@@ -41,6 +41,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-nine-teeth-hook
+    name: "Weapon Proficiency (Nine Teeth Hook)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: nine-teeth-hook
 ---
 
 # Nine Teeth Hook

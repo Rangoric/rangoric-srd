@@ -26,6 +26,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-water-parting-blade
+    name: "Weapon Proficiency (Water Parting Blade)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: water-parting-blade
 ---
 
 # Water Parting Blade

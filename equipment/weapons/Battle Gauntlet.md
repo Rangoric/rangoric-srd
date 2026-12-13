@@ -24,6 +24,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-battle-gauntlet
+    name: "Weapon Proficiency (Battle Gauntlet)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: battle-gauntlet
 ---
 
 # Battle Gauntlet

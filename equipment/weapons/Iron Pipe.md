@@ -24,6 +24,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-iron-pipe
+    name: "Weapon Proficiency (Iron Pipe)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: iron-pipe
 ---
 
 # Iron Pipe

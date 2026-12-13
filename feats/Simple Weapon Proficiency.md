@@ -5,12 +5,18 @@ status: draft
 pi-review: scanned 2026-10-15
 cards:
   - id: simple-weapon-proficiency
-    name: "Simple Weapon Proficiency"
+    name: "All Simple Weapons"
     tags: [proficiency]
     on: Proficient
     type: base
     magnitude: 1
     for-tags: [simple]
+  - id: simple-weapon-proficiency-feat
+    name: "Simple Weapon Proficiency"
+    tags: [feat, unique]
+    decks:
+      - id: proficiency
+        cards: [simple-weapon-proficiency]
 ---
 
 # Simple Weapon Proficiency

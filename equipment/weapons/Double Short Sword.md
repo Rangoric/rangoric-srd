@@ -41,6 +41,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-double-short-sword
+    name: "Weapon Proficiency (Double Short Sword)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-short-sword
 ---
 
 # Double Short Sword

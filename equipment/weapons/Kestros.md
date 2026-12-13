@@ -28,6 +28,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-kestros
+    name: "Weapon Proficiency (Kestros)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: kestros
 ---
 
 # Kestros

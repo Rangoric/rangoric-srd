@@ -24,6 +24,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-fixed-razor
+    name: "Weapon Proficiency (Fixed Razor)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: fixed-razor
 ---
 
 # Fixed Razor

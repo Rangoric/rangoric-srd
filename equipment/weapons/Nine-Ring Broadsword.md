@@ -28,6 +28,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-nine-ring-broadsword
+    name: "Weapon Proficiency (Nine-Ring Broadsword)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: nine-ring-broadsword
 ---
 
 # Nine-Ring Broadsword

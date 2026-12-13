@@ -28,6 +28,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-manticore-tail-whip
+    name: "Weapon Proficiency (Manticore Tail Whip)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: manticore-tail-whip
 ---
 
 # Manticore Tail Whip

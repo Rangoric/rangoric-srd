@@ -39,6 +39,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-telescopic-staff
+    name: "Weapon Proficiency (Telescopic Staff)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: telescopic-staff
 ---
 
 # Telescopic Staff

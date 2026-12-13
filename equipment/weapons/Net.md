@@ -20,6 +20,13 @@ cards:
     range-max: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
+  - id: weapon-proficiency-net
+    name: "Weapon Proficiency (Net)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: net
 ---
 
 # Net

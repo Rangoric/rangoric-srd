@@ -38,6 +38,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-gold-coin-spade
+    name: "Weapon Proficiency (Gold Coin Spade)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: gold-coin-spade
 ---
 
 # Gold Coin Spade

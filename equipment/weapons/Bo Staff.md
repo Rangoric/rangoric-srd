@@ -39,6 +39,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-bo-staff
+    name: "Weapon Proficiency (Bo Staff)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: bo-staff
 ---
 
 # Bo Staff

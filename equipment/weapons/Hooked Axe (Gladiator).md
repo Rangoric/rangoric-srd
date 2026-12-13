@@ -26,6 +26,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-hooked-axe-gladiator
+    name: "Weapon Proficiency (Hooked Axe (Gladiator))"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: hooked-axe-gladiator
 ---
 
 # Hooked Axe (Gladiator)

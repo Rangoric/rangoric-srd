@@ -41,6 +41,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-cicada-wing-sword
+    name: "Weapon Proficiency (Cicada Wing Sword)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: cicada-wing-sword
 ---
 
 # Cicada Wing Sword

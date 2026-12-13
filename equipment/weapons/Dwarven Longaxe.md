@@ -30,6 +30,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-dwarven-longaxe
+    name: "Weapon Proficiency (Dwarven Longaxe)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dwarven-longaxe
 ---
 
 # Dwarven Longaxe

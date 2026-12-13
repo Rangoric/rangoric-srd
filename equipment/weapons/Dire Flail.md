@@ -39,6 +39,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-dire-flail
+    name: "Weapon Proficiency (Dire Flail)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dire-flail
 ---
 
 # Dire Flail

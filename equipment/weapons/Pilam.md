@@ -43,6 +43,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-pilam
+    name: "Weapon Proficiency (Pilam)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: pilam
 ---
 
 # Pilam

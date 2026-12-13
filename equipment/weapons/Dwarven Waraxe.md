@@ -41,6 +41,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-dwarven-waraxe
+    name: "Weapon Proficiency (Dwarven Waraxe)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dwarven-waraxe
 ---
 
 # Dwarven Waraxe

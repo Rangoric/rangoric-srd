@@ -25,6 +25,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-swordbreaker-dagger
+    name: "Weapon Proficiency (Swordbreaker Dagger)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: swordbreaker-dagger
 ---
 
 # Swordbreaker Dagger

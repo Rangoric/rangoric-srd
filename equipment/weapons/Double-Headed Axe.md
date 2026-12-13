@@ -26,6 +26,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-double-headed-axe
+    name: "Weapon Proficiency (Double-Headed Axe)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-headed-axe
 ---
 
 # Double-Headed Axe

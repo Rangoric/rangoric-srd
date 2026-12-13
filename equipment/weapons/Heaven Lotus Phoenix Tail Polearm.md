@@ -56,6 +56,13 @@ cards:
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-heaven-lotus-phoenix-tail-polearm
+    name: "Weapon Proficiency (Heaven Lotus Phoenix Tail Polearm)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: heaven-lotus-phoenix-tail-polearm
 ---
 
 # Heaven Lotus Phoenix Tail Polearm

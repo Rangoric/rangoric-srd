@@ -29,6 +29,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+  - id: weapon-proficiency-heavy-repeating-crossbow
+    name: "Weapon Proficiency (Heavy Repeating Crossbow)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: heavy-repeating-crossbow
 ---
 
 # Heavy Repeating Crossbow

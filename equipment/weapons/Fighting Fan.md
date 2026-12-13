@@ -38,6 +38,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-fighting-fan
+    name: "Weapon Proficiency (Fighting Fan)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: fighting-fan
 ---
 
 # Fighting Fan

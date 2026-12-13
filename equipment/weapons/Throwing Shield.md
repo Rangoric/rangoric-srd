@@ -24,6 +24,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-throwing-shield
+    name: "Weapon Proficiency (Throwing Shield)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: throwing-shield
 ---
 
 # Throwing Shield

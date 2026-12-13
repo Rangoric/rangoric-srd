@@ -28,6 +28,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-hooked-lance
+    name: "Weapon Proficiency (Hooked Lance)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: hooked-lance
 ---
 
 # Hooked Lance

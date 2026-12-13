@@ -26,6 +26,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-earth-breaker
+    name: "Weapon Proficiency (Earth Breaker)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: earth-breaker
 ---
 
 # Earth Breaker

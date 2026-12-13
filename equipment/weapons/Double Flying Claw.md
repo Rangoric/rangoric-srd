@@ -25,6 +25,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-double-flying-claw
+    name: "Weapon Proficiency (Double Flying Claw)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-flying-claw
 ---
 
 # Double Flying Claw

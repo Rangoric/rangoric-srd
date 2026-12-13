@@ -42,6 +42,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-ogre-maul
+    name: "Weapon Proficiency (Ogre Maul)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: ogre-maul
 ---
 
 # Ogre Maul

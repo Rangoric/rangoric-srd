@@ -28,6 +28,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+  - id: weapon-proficiency-razor-disk-launcher
+    name: "Weapon Proficiency (Razor Disk Launcher)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: razor-disk-launcher
 ---
 
 # Razor Disk Launcher

@@ -23,6 +23,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-kerambit
+    name: "Weapon Proficiency (Kerambit)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: kerambit
 ---
 
 # Kerambit

@@ -17,6 +17,13 @@ cards:
     cost: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
+  - id: weapon-proficiency-lasso
+    name: "Weapon Proficiency (Lasso)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: lasso
 ---
 
 # Lasso

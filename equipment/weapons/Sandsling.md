@@ -16,6 +16,13 @@ cards:
     tags: [item, weapon, held, simple, weapon-group/thrown]
     weight: 10
     cost: 200
+  - id: weapon-proficiency-sandsling
+    name: "Weapon Proficiency (Sandsling)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: sandsling
 ---
 
 # Sandsling

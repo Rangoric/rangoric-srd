@@ -27,6 +27,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-spiked-chain
+    name: "Weapon Proficiency (Spiked Chain)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: spiked-chain
 ---
 
 # Spiked Chain

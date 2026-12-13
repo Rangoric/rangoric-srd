@@ -26,6 +26,13 @@ cards:
     damage-types: [bludgeoning, piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-wolf-teeth-club
+    name: "Weapon Proficiency (Wolf Teeth Club)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: wolf-teeth-club
 ---
 
 # Wolf Teeth Club

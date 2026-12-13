@@ -28,6 +28,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+  - id: weapon-proficiency-underwater-light-crossbow
+    name: "Weapon Proficiency (Underwater Light Crossbow)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: underwater-light-crossbow
 ---
 
 # Underwater Light Crossbow

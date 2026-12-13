@@ -19,6 +19,13 @@ cards:
     uses: 2
     weight: 80
     cost: 5000
+  - id: weapon-proficiency-flask-launcher
+    name: "Weapon Proficiency (Flask Launcher)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: flask-launcher
 ---
 
 # Flask Launcher

@@ -3,6 +3,14 @@ srd-type: "rule"
 section: "Equipment"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: weapon-proficiency-firearms
+    name: "Weapon Proficiency (Firearms)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: [weapon-group/firearms]
 ---
 
 # Firearms

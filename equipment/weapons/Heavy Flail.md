@@ -27,6 +27,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-heavy-flail
+    name: "Weapon Proficiency (Heavy Flail)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: heavy-flail
 ---
 
 # Heavy Flail

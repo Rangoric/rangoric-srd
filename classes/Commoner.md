@@ -31,8 +31,10 @@ cards:
         name: "Class Skills"
         cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-investigation, class-skill-perception]
       - id: proficiencies
-        name: "Proficiencies"
-        cards: [commoner-one-simple-weapon]
+        name: "Proficiencies (one simple weapon)"
+        capacity:
+          - tag: weapon-proficiency/simple
+            value: 1
   - id: commoner-level-2
     base: commoner-level-0
     name: "Commoner 2"
@@ -261,8 +263,6 @@ cards:
         query-params:
           class: class-level/commoner
         maximum: 19
-  - id: commoner-one-simple-weapon
-    name: "One Simple Weapon"
 ---
 
 # Commoner

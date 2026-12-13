@@ -43,6 +43,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-bec-de-corbin
+    name: "Weapon Proficiency (Bec de Corbin)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: bec-de-corbin
 ---
 
 # Bec de Corbin

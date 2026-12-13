@@ -29,6 +29,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-bow-damage
+  - id: weapon-proficiency-greatbow
+    name: "Weapon Proficiency (Greatbow)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: greatbow
 ---
 
 # Greatbow

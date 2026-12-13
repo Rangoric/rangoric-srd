@@ -27,6 +27,13 @@ cards:
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
     defense: query-ac-touch
+  - id: weapon-proficiency-mancatcher
+    name: "Weapon Proficiency (Mancatcher)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: mancatcher
 ---
 
 # Mancatcher

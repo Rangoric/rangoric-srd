@@ -27,6 +27,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-angels-blade
+    name: "Weapon Proficiency (Angel's Blade)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: angels-blade
 ---
 
 # Angel's Blade

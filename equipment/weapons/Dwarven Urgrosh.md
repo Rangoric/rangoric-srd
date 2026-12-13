@@ -41,6 +41,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-dwarven-urgrosh
+    name: "Weapon Proficiency (Dwarven Urgrosh)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dwarven-urgrosh
 ---
 
 # Dwarven Urgrosh
