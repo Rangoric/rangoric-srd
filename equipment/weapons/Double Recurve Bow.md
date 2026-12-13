@@ -29,6 +29,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-bow-damage
+  - id: weapon-proficiency-double-recurve-bow
+    name: "Weapon Proficiency (Double Recurve Bow)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-recurve-bow
 ---
 
 # Double Recurve Bow

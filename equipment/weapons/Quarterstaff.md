@@ -37,6 +37,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-quarterstaff
+    name: "Weapon Proficiency (Quarterstaff)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: quarterstaff
 ---
 
 # Quarterstaff

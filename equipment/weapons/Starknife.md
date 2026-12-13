@@ -43,6 +43,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-starknife
+    name: "Weapon Proficiency (Starknife)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: starknife
 ---
 
 # Starknife

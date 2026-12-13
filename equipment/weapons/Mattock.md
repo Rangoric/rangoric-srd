@@ -26,6 +26,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-mattock
+    name: "Weapon Proficiency (Mattock)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: mattock
 ---
 
 # Mattock

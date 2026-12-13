@@ -24,6 +24,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-horse-halberd
+    name: "Weapon Proficiency (Horse Halberd)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: horse-halberd
 ---
 
 # Horse Halberd

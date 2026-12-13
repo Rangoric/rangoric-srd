@@ -25,6 +25,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-madu-steel
+    name: "Weapon Proficiency (Madu, Steel)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: madu-steel
 ---
 
 # Madu, Steel

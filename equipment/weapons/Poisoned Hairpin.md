@@ -24,6 +24,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-poisoned-hairpin
+    name: "Weapon Proficiency (Poisoned Hairpin)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: poisoned-hairpin
 ---
 
 # Poisoned Hairpin

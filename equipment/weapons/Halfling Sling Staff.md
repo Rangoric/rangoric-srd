@@ -30,6 +30,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-halfling-sling-staff
+    name: "Weapon Proficiency (Halfling Sling Staff)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: halfling-sling-staff
 ---
 
 # Halfling Sling Staff

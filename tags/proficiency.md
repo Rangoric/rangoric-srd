@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/feats/Feats Overview|Feats Overview]]"]
 
 # proficiency
 
-A weapon, armor or shield proficiency card, such as those a class grants.
+A weapon, armor or shield proficiency card, such as those a class grants: a whole group of weapons, or one weapon (`weapon-proficiency`).

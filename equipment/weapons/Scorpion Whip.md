@@ -25,6 +25,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-scorpion-whip
+    name: "Weapon Proficiency (Scorpion Whip)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: scorpion-whip
 ---
 
 # Scorpion Whip

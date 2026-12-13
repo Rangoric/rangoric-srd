@@ -21,6 +21,13 @@ cards:
     range: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
+  - id: weapon-proficiency-snag-net
+    name: "Weapon Proficiency (Snag Net)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: snag-net
 ---
 
 # Snag Net

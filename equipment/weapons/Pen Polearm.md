@@ -28,6 +28,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-pen-polearm
+    name: "Weapon Proficiency (Pen Polearm)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: pen-polearm
 ---
 
 # Pen Polearm

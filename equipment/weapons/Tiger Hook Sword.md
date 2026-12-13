@@ -40,6 +40,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-tiger-hook-sword
+    name: "Weapon Proficiency (Tiger Hook Sword)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: tiger-hook-sword
 ---
 
 # Tiger Hook Sword

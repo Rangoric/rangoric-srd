@@ -26,6 +26,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-ghost-head-sword
+    name: "Weapon Proficiency (Ghost Head Sword)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: ghost-head-sword
 ---
 
 # Ghost Head Sword

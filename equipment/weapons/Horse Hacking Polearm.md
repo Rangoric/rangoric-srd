@@ -39,6 +39,13 @@ cards:
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-horse-hacking-polearm
+    name: "Weapon Proficiency (Horse Hacking Polearm)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: horse-hacking-polearm
 ---
 
 # Horse Hacking Polearm

@@ -41,6 +41,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-throwing-axe
+    name: "Weapon Proficiency (Throwing Axe)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: throwing-axe
 ---
 
 # Throwing Axe

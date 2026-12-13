@@ -43,6 +43,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-double-chained-kama
+    name: "Weapon Proficiency (Double-Chained Kama)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: double-chained-kama
 ---
 
 # Double-Chained Kama

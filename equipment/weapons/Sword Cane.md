@@ -24,6 +24,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-sword-cane
+    name: "Weapon Proficiency (Sword Cane)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: sword-cane
 ---
 
 # Sword Cane

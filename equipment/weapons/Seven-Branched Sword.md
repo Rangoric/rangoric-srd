@@ -29,6 +29,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-seven-branched-sword
+    name: "Weapon Proficiency (Seven-Branched Sword)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: seven-branched-sword
 ---
 
 # Seven-Branched Sword

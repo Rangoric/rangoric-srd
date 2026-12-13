@@ -22,6 +22,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-tekko-kagi
+    name: "Weapon Proficiency (Tekko-Kagi)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: tekko-kagi
 ---
 
 # Tekko-Kagi

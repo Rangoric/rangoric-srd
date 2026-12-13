@@ -62,6 +62,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-elven-long-knife
+    name: "Weapon Proficiency (Elven Long Knife)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: elven-long-knife
 ---
 
 # Elven Long Knife

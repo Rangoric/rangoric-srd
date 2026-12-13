@@ -25,6 +25,13 @@ cards:
     damage-types: [bludgeoning, piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-flindbar
+    name: "Weapon Proficiency (Flindbar)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: flindbar
 ---
 
 # Flindbar

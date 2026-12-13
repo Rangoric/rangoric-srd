@@ -25,6 +25,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-claws-of-the-weasel
+    name: "Weapon Proficiency (Claws of the Weasel)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: claws-of-the-weasel
 ---
 
 # Claws of the Weasel

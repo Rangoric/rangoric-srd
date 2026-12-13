@@ -25,6 +25,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-fighting-claw
+    name: "Weapon Proficiency (Fighting Claw)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: fighting-claw
 ---
 
 # Fighting Claw

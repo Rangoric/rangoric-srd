@@ -39,6 +39,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-spike-staff
+    name: "Weapon Proficiency (Spike Staff)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: spike-staff
 ---
 
 # Spike Staff

@@ -25,6 +25,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-sword-gauntlet
+    name: "Weapon Proficiency (Sword Gauntlet)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: sword-gauntlet
 ---
 
 # Sword Gauntlet

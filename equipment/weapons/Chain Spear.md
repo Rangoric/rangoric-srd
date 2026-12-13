@@ -39,6 +39,13 @@ cards:
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-chain-spear
+    name: "Weapon Proficiency (Chain Spear)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: chain-spear
 ---
 
 # Chain Spear

@@ -45,6 +45,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-hooked-spear
+    name: "Weapon Proficiency (Hooked Spear)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: hooked-spear
 ---
 
 # Hooked Spear

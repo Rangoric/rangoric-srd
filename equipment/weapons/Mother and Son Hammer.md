@@ -43,6 +43,13 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-mother-and-son-hammer
+    name: "Weapon Proficiency (Mother and Son Hammer)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: mother-and-son-hammer
 ---
 
 # Mother and Son Hammer

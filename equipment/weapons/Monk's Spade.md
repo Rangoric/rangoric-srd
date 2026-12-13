@@ -67,6 +67,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-monks-spade
+    name: "Weapon Proficiency (Monk's Spade)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: monks-spade
 ---
 
 # Monk's Spade

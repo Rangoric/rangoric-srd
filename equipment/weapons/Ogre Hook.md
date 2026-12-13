@@ -27,6 +27,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-ogre-hook
+    name: "Weapon Proficiency (Ogre Hook)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: ogre-hook
 ---
 
 # Ogre Hook

@@ -27,6 +27,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-hooked-axe
+    name: "Weapon Proficiency (Hooked Axe)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: hooked-axe
 ---
 
 # Hooked Axe

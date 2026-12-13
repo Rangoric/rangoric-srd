@@ -33,6 +33,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-dwarven-boulder-helmet
+    name: "Weapon Proficiency (Dwarven Boulder Helmet)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dwarven-boulder-helmet
 ---
 
 # Dwarven Boulder Helmet

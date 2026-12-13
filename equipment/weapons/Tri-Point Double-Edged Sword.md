@@ -28,6 +28,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-tri-point-double-edged-sword
+    name: "Weapon Proficiency (Tri-Point Double-Edged Sword)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: tri-point-double-edged-sword
 ---
 
 # Tri-Point Double-Edged Sword

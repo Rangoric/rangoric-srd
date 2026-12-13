@@ -39,6 +39,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-wooden-stake
+    name: "Weapon Proficiency (Wooden Stake)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: wooden-stake
 ---
 
 # Wooden Stake

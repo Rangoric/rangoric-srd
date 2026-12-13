@@ -28,6 +28,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-dwarven-charge-breaker-pike
+    name: "Weapon Proficiency (Dwarven Charge Breaker Pike)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dwarven-charge-breaker-pike
 ---
 
 # Dwarven Charge Breaker Pike

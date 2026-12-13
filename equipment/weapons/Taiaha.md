@@ -39,6 +39,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-taiaha
+    name: "Weapon Proficiency (Taiaha)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: taiaha
 ---
 
 # Taiaha

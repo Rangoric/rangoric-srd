@@ -48,6 +48,13 @@ cards:
         type: untyped
         magnitude: 1
         for: self
+  - id: weapon-proficiency-beak-dagger
+    name: "Weapon Proficiency (Beak Dagger)"
+    tags: [proficiency, weapon-proficiency/simple]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: beak-dagger
 ---
 
 # Beak Dagger

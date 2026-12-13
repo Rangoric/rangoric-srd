@@ -25,6 +25,13 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-sawtooth-sabre
+    name: "Weapon Proficiency (Sawtooth Sabre)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: sawtooth-sabre
 ---
 
 # Sawtooth Sabre

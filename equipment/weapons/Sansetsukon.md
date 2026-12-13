@@ -27,6 +27,13 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-sansetsukon
+    name: "Weapon Proficiency (Sansetsukon)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: sansetsukon
 ---
 
 # Sansetsukon

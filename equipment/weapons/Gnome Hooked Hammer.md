@@ -41,6 +41,13 @@ cards:
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-gnome-hooked-hammer
+    name: "Weapon Proficiency (Gnome Hooked Hammer)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: gnome-hooked-hammer
 ---
 
 # Gnome Hooked Hammer

@@ -43,6 +43,13 @@ cards:
             damage-types: [slashing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-strength-damage
+  - id: weapon-proficiency-rang-blade
+    name: "Weapon Proficiency (Rang Blade)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: rang-blade
 ---
 
 # Rang Blade

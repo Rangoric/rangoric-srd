@@ -39,6 +39,13 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-dragon-head-chain
+    name: "Weapon Proficiency (Dragon Head Chain)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: dragon-head-chain
 ---
 
 # Dragon Head Chain

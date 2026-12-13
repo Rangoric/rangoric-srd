@@ -29,6 +29,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-bow-damage
+  - id: weapon-proficiency-horse-archers-shortbow
+    name: "Weapon Proficiency (Horse Archer's Shortbow)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: horse-archers-shortbow
 ---
 
 # Horse Archer's Shortbow

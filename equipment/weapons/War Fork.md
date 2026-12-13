@@ -26,6 +26,13 @@ cards:
     damage-types: [piercing, slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-war-fork
+    name: "Weapon Proficiency (War Fork)"
+    tags: [proficiency, weapon-proficiency/martial]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: war-fork
 ---
 
 # War Fork

@@ -40,6 +40,13 @@ cards:
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
+  - id: weapon-proficiency-axe-hammer
+    name: "Weapon Proficiency (Axe-Hammer)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: axe-hammer
 ---
 
 # Axe-Hammer

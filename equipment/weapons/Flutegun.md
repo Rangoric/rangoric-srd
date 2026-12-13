@@ -17,6 +17,13 @@ cards:
     tags: [item, weapon, held, exotic, weapon-group/thrown]
     weight: 30
     cost: 1500
+  - id: weapon-proficiency-flutegun
+    name: "Weapon Proficiency (Flutegun)"
+    tags: [proficiency, weapon-proficiency/exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: flutegun
 ---
 
 # Flutegun
