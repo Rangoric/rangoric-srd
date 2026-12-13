@@ -17,7 +17,7 @@ tags: [item, weapon-group/double, weapon-group/hammers]
 cards:
   - id: taiaha
     name: "Taiaha"
-    tags: [item, weapon, held, exotic, one-handed, melee, double, weapon-group/double, weapon-group/hammers]
+    tags: [item, weapon, held, one-handed, melee, weapon-group/double, weapon-group/hammers]
     weight: 80
     cost: 1000
     decks:
@@ -26,6 +26,7 @@ cards:
         cards:
           - id: taiaha-first-end
             name: "First end"
+            tags: [exotic, double]
             die-count: 1
             die-sides: 10
             damage-types: [bludgeoning]
@@ -33,10 +34,19 @@ cards:
             damage-query: query-weapon-strength-damage
           - id: taiaha-second-end
             name: "Second end"
+            tags: [exotic, double]
             die-count: 1
             die-sides: 6
             multiplier: 3
             damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - id: taiaha-martial
+            name: "Martial"
+            tags: [martial]
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-taiaha

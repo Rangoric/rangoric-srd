@@ -19,17 +19,32 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: halfling-sling-staff
     name: "Halfling Sling Staff"
-    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
+    tags: [item, weapon, held, weapon-group/thrown]
     uses: 2
     weight: 30
     cost: 2000
-    die-count: 1
-    die-sides: 8
-    multiplier: 3
-    range: 80
-    damage-types: [bludgeoning]
-    attack-query: query-weapon-ranged-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: halfling-sling-staff-sling
+            name: "Sling"
+            tags: [exotic, ranged, projectile]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            range: 80
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
+          - id: halfling-sling-staff-club
+            name: "Club"
+            tags: [simple, melee]
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-halfling-sling-staff
     name: "Weapon Proficiency (Halfling Sling Staff)"
     tags: [proficiency, weapon-proficiency/exotic]
