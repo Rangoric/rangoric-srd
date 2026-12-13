@@ -16,16 +16,32 @@ tags: [item, weapon-group/axes]
 cards:
   - id: double-headed-axe
     name: "Double-Headed Axe"
-    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
+    tags: [item, weapon, held, melee, weapon-group/axes]
     uses: 2
     weight: 150
     cost: 4000
-    die-count: 1
-    die-sides: 10
-    multiplier: 3
-    damage-types: [slashing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: double-headed-axe-one-handed
+            name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - id: double-headed-axe-two-handed
+            name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 1
+            die-sides: 10
+            multiplier: 3
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
   - id: weapon-proficiency-double-headed-axe
     name: "Weapon Proficiency (Double-Headed Axe)"
     tags: [proficiency, weapon-proficiency/exotic]

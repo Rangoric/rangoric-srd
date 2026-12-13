@@ -16,16 +16,32 @@ tags: [item, weapon-group/heavy-blades]
 cards:
   - id: double-bladed-sword
     name: "Double-Bladed Sword"
-    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
     uses: 2
     weight: 80
     cost: 6000
-    die-count: 1
-    die-sides: 10
-    threat: 2
-    damage-types: [slashing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: double-bladed-sword-one-handed
+            name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - id: double-bladed-sword-two-handed
+            name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 1
+            die-sides: 10
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
   - id: weapon-proficiency-double-bladed-sword
     name: "Weapon Proficiency (Double-Bladed Sword)"
     tags: [proficiency, weapon-proficiency/exotic]
