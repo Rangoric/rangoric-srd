@@ -16,16 +16,32 @@ tags: [item, weapon-group/heavy-blades]
 cards:
   - id: war-cleaver
     name: "War Cleaver"
-    tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
     uses: 2
     weight: 100
     cost: 5000
-    die-count: 2
-    die-sides: 4
-    threat: 2
-    damage-types: [slashing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: war-cleaver-one-handed
+            name: "One-handed"
+            tags: [exotic, one-handed]
+            die-count: 2
+            die-sides: 4
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+          - id: war-cleaver-two-handed
+            name: "Two-handed"
+            tags: [martial, two-handed]
+            die-count: 2
+            die-sides: 4
+            threat: 2
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-two-handed-damage
   - id: weapon-proficiency-war-cleaver
     name: "Weapon Proficiency (War Cleaver)"
     tags: [proficiency, weapon-proficiency/exotic]
