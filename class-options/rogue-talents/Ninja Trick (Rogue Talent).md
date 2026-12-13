@@ -13,6 +13,14 @@ cards:
   - id: rogue-talent-ninja-trick
     name: "Ninja Trick"
     tags: [option-type/rogue-talent]
+    decks:
+      - id: rogue-talent-ninja-trick-trick
+        name: "Ninja Trick"
+        capacity:
+          - tag: option-type/ninja-trick
+            value: 1
+          - tag: master-ninja-trick
+            value: 0
 ---
 
 # Ninja Trick

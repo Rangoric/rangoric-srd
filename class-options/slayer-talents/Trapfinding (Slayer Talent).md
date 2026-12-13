@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slayer-talent-trapfinding
+    name: "Trapfinding"
+    tags: [option-type/slayer-talent, unique]
 ---
 
 # Trapfinding

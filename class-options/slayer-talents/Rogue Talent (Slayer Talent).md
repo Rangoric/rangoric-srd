@@ -9,6 +9,16 @@ level: 2
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slayer-talent-rogue-talent
+    name: "Rogue Talent"
+    tags: [option-type/slayer-talent]
+    decks:
+      - id: slayer-talent-rogue-talent-talent
+        name: "Rogue Talent"
+        capacity:
+          - tag: slayer-rogue-talent
+            value: 1
 ---
 
 # Rogue Talent

@@ -9,6 +9,16 @@ level: 10
 tags: [option-type/slayer-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slayer-talent-rogue-and-ninja-advanced-talents
+    name: "Rogue and Ninja Advanced Talents"
+    tags: [option-type/slayer-talent, advanced-slayer-talent]
+    decks:
+      - id: slayer-talent-rogue-and-ninja-advanced-talents-talent
+        name: "Advanced Talent"
+        capacity:
+          - tag: slayer-advanced-rogue-talent
+            value: 1
 ---
 
 # Rogue and Ninja Advanced Talents

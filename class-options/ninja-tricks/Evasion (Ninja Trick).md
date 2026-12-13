@@ -9,6 +9,10 @@ level: 10
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-evasion
+    name: "Evasion"
+    tags: [option-type/ninja-trick, master-ninja-trick, slayer-advanced-rogue-talent, unique]
 ---
 
 # Evasion

@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-forgotten-trick
+    name: "Forgotten Trick"
+    tags: [option-type/ninja-trick, unique]
 ---
 
 # Forgotten Trick

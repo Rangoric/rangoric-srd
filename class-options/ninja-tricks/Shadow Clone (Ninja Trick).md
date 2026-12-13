@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-shadow-clone
+    name: "Shadow Clone"
+    tags: [option-type/ninja-trick, unique]
 ---
 
 # Shadow Clone

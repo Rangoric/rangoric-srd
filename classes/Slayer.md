@@ -10,6 +10,382 @@ will: poor
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+decks:
+  - id: slayer-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-good, will-poor, skill-points-6, slayer-level-point]
+  - id: slayer-talent-2
+    name: "Slayer Talent"
+    capacity:
+      - tag: option-type/slayer-talent
+        value: 1
+      - tag: slayer-talent-level/4
+        value: 0
+      - tag: advanced-slayer-talent
+        value: 0
+  - id: slayer-talent
+    name: "Slayer Talent"
+    capacity:
+      - tag: option-type/slayer-talent
+        value: 1
+      - tag: advanced-slayer-talent
+        value: 0
+  - id: slayer-advanced-talent
+    name: "Slayer Talent"
+    capacity:
+      - tag: option-type/slayer-talent
+        value: 1
+cards:
+  - id: slayer-level-0
+    name: "Slayer"
+    tags: [class-level, class-level/slayer, level-slot, abstract, unique]
+    decks: [slayer-features]
+  - id: slayer-level-1
+    base: slayer-level-0
+    name: "Slayer 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 0
+    decks:
+      - id: slayer-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, slayer-studied-target-1, slayer-track]
+      - id: slayer-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-dungeoneering, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-perception, class-skill-sense-motive, class-skill-society, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+  - id: slayer-level-2
+    base: slayer-level-0
+    name: "Slayer 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 1
+    decks:
+      - slayer-talent-2
+  - id: slayer-level-3
+    base: slayer-level-0
+    name: "Slayer 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 2
+    decks:
+      - id: slayer-features
+        cards: [slayer-sneak-attack-die]
+  - id: slayer-level-4
+    base: slayer-level-0
+    name: "Slayer 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 3
+    decks:
+      - slayer-talent
+  - id: slayer-level-5
+    base: slayer-level-0
+    name: "Slayer 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 4
+    decks:
+      - id: slayer-features
+        cards: [slayer-studied-target-2]
+  - id: slayer-level-6
+    base: slayer-level-0
+    name: "Slayer 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 5
+    decks:
+      - slayer-talent
+      - id: slayer-features
+        cards: [slayer-sneak-attack-die]
+  - id: slayer-level-7
+    base: slayer-level-0
+    name: "Slayer 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 6
+    decks:
+      - id: slayer-features
+        cards: [slayer-stalker]
+  - id: slayer-level-8
+    base: slayer-level-0
+    name: "Slayer 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 7
+    decks:
+      - slayer-talent
+  - id: slayer-level-9
+    base: slayer-level-0
+    name: "Slayer 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 8
+    decks:
+      - id: slayer-features
+        cards: [slayer-sneak-attack-die]
+  - id: slayer-level-10
+    base: slayer-level-0
+    name: "Slayer 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 9
+    decks:
+      - slayer-advanced-talent
+      - id: slayer-features
+        cards: [slayer-studied-target-3]
+  - id: slayer-level-11
+    base: slayer-level-0
+    name: "Slayer 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 10
+    decks:
+      - id: slayer-features
+        cards: [slayer-swift-tracker]
+  - id: slayer-level-12
+    base: slayer-level-0
+    name: "Slayer 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 11
+    decks:
+      - slayer-advanced-talent
+      - id: slayer-features
+        cards: [slayer-sneak-attack-die]
+  - id: slayer-level-13
+    base: slayer-level-0
+    name: "Slayer 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 12
+    decks:
+      - id: slayer-features
+        cards: [slayer-advance-1]
+  - id: slayer-level-14
+    base: slayer-level-0
+    name: "Slayer 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 13
+    decks:
+      - slayer-advanced-talent
+      - id: slayer-features
+        cards: [slayer-quarry]
+  - id: slayer-level-15
+    base: slayer-level-0
+    name: "Slayer 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 14
+    decks:
+      - id: slayer-features
+        cards: [slayer-sneak-attack-die, slayer-studied-target-4]
+  - id: slayer-level-16
+    base: slayer-level-0
+    name: "Slayer 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 15
+    decks:
+      - slayer-advanced-talent
+  - id: slayer-level-17
+    base: slayer-level-0
+    name: "Slayer 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 16
+    decks:
+      - id: slayer-features
+        cards: [slayer-advance-2]
+  - id: slayer-level-18
+    base: slayer-level-0
+    name: "Slayer 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 17
+    decks:
+      - slayer-advanced-talent
+      - id: slayer-features
+        cards: [slayer-sneak-attack-die]
+  - id: slayer-level-19
+    base: slayer-level-0
+    name: "Slayer 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 18
+    decks:
+      - id: slayer-features
+        cards: [slayer-improved-quarry]
+  - id: slayer-level-20
+    base: slayer-level-0
+    name: "Slayer 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/slayer
+        maximum: 19
+    decks:
+      - slayer-advanced-talent
+      - id: slayer-features
+        cards: [slayer-studied-target-5, slayer-master-slayer]
+  - id: slayer-level-point
+    name: "Slayer Level +1"
+    on: Slayer Level
+    type: levels
+    magnitude: 1
+  - id: query-slayer-level
+    name: "Slayer Level"
+    tags: [query]
+    steps:
+      - add-value: Slayer Level
+        sum-of: [levels]
+  - id: slayer-sneak-attack-die
+    name: "Sneak Attack +1d6"
+    on: Sneak Attack Dice
+    type: levels
+    magnitude: 1
+  - id: slayer-studied-target-1
+    name: "Studied Target +1"
+  - id: slayer-studied-target-2
+    name: "Studied Target +2"
+  - id: slayer-studied-target-3
+    name: "Studied Target +3"
+  - id: slayer-studied-target-4
+    name: "Studied Target +4"
+  - id: slayer-studied-target-5
+    name: "Studied Target +5"
+  - id: slayer-track
+    name: "Track"
+  - id: slayer-stalker
+    name: "Stalker"
+  - id: slayer-swift-tracker
+    name: "Swift Tracker"
+  - id: slayer-advance-1
+    name: "Slayer’s Advance 1/day"
+  - id: slayer-advance-2
+    name: "Slayer’s Advance 2/day"
+  - id: slayer-quarry
+    name: "Quarry"
+  - id: slayer-improved-quarry
+    name: "Improved Quarry"
+  - id: slayer-master-slayer
+    name: "Master Slayer"
 ---
 
 ## Character Classes

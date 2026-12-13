@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-unwitting-ally
     name: "Unwitting Ally"
-    tags: [option-type/rogue-talent, advanced-rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, advanced-rogue-talent, unique]
 ---
 
 # Unwitting Ally

@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-deflect-arrows
+    name: "Deflect Arrows"
+    tags: [option-type/ninja-trick, unique]
 ---
 
 # Deflect Arrows

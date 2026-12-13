@@ -9,6 +9,10 @@ level: 10
 tags: [option-type/ninja-trick]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ninja-trick-invisible-blade
+    name: "Invisible Blade"
+    tags: [option-type/ninja-trick, master-ninja-trick, unique]
 ---
 
 # Invisible Blade

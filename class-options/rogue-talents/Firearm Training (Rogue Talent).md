@@ -2,7 +2,7 @@
 srd-type: "class-option"
 section: "Class Options"
 option-type: "rogue-talent"
-class: ["Rogue"]
+class: ["Rogue", "Slayer"]
 advanced: false
 sneak-attack: false
 level: 2
@@ -12,7 +12,7 @@ pi-review: 2026-11-10
 cards:
   - id: rogue-talent-firearm-training
     name: "Firearm Training"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, unique]
 ---
 
 # Firearm Training
