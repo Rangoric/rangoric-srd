@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: rogue-talent-grit
+    name: "Grit"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Grit

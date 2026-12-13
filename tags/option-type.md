@@ -3,14 +3,14 @@ srd-type: "tag"
 section: "Tags"
 status: draft
 pi-review: 2026-12-05
-used-as: [note tag]
-goes-on: [class options]
+used-as: [note tag, card tag]
+goes-on: [class options, cards]
 home: ["[[rangoric-srd/class-options/Class Options Note Rules|Class Options Note Rules]]"]
 ---
 
 # option-type
 
-What kind of class option a note is (an archetype, a rage power, a hex); the tag always matches the note's `option-type:`.
+What kind of class option a note is (an archetype, a rage power, a hex); the tag always matches the note's `option-type:`. On a card, it is the card for that option, and a class's slot for it (a rogue talent, a rage power) takes cards by this tag.
 
 Written `option-type/<value>`. The values:
 

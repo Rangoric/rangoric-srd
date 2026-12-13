@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rogue-talent-powerful-sneak
+    name: "Powerful Sneak"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Powerful Sneak

@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: rogue-talent-steal-the-story
+    name: "Steal the Story"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Steal the Story

@@ -9,6 +9,10 @@ level: 10
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rogue-talent-cutting-edge
+    name: "Cutting Edge"
+    tags: [option-type/rogue-talent, advanced-rogue-talent]
 ---
 
 # Cutting Edge

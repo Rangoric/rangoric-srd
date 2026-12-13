@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-hive-totem-resilience
+    name: "Hive Totem Resilience"
+    tags: [option-type/rage-power, rage-power-level/6, unique]
 ---
 
 # Hive Totem Resilience

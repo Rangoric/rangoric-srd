@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: rogue-talent-ki-pool
+    name: "Ki Pool"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Ki Pool

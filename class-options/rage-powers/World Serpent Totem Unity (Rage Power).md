@@ -7,6 +7,10 @@ level: 10
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-world-serpent-totem-unity
+    name: "World Serpent Totem Unity"
+    tags: [option-type/rage-power, rage-power-level/10, unique]
 ---
 
 # World Serpent Totem Unity

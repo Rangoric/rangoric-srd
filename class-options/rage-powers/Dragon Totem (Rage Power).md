@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-dragon-totem
+    name: "Dragon Totem"
+    tags: [option-type/rage-power, rage-power-level/6, unique]
 ---
 
 # Dragon Totem

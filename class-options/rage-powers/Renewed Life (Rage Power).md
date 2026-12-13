@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-28
+cards:
+  - id: rage-power-renewed-life
+    name: "Renewed Life"
+    tags: [option-type/rage-power, rage-power-level/6, unique]
 ---
 
 # Renewed Life

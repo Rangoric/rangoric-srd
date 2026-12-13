@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: rogue-talent-false-friend
+    name: "False Friend"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # False Friend

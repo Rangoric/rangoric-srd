@@ -10,6 +10,395 @@ will: poor
 skill-points: "8 + Int modifier"
 status: draft
 pi-review: 2026-11-06
+decks:
+  - id: rogue-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-poor, skill-points-8, rogue-level-point]
+  - id: rogue-talent
+    name: "Rogue Talent"
+    capacity:
+      - tag: option-type/rogue-talent
+        value: 1
+      - tag: advanced-rogue-talent
+        value: 0
+  - id: rogue-advanced-talent
+    name: "Rogue Talent"
+    capacity:
+      - tag: option-type/rogue-talent
+        value: 1
+cards:
+  - id: rogue-level-0
+    name: "Rogue"
+    tags: [class-level, class-level/rogue, level-slot, abstract, unique]
+    decks: [rogue-features]
+  - id: rogue-level-1
+    base: rogue-level-0
+    name: "Rogue 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 0
+    decks:
+      - id: rogue-features
+        cards: [reflex-good-bonus, rogue-sneak-attack-die, rogue-finesse-training-weapon-finesse, rogue-trapfinding]
+      - id: rogue-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-dungeoneering, class-skill-emulation, class-skill-engineering, class-skill-escape-artist, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-hand-crossbow, weapon-proficiency-rapier, weapon-proficiency-sap, weapon-proficiency-shortbow, weapon-proficiency-short-sword, armor-proficiency-light]
+  - id: rogue-level-2
+    base: rogue-level-0
+    name: "Rogue 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 1
+    decks:
+      - rogue-talent
+      - id: rogue-features
+        cards: [rogue-evasion]
+  - id: rogue-level-3
+    base: rogue-level-0
+    name: "Rogue 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 2
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die, rogue-danger-sense-point, rogue-finesse-training-1]
+  - id: rogue-level-4
+    base: rogue-level-0
+    name: "Rogue 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 3
+    decks:
+      - rogue-talent
+      - id: rogue-features
+        cards: [rogue-debilitating-injury, rogue-uncanny-dodge]
+  - id: rogue-level-5
+    base: rogue-level-0
+    name: "Rogue 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 4
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die, rogue-edge-1]
+  - id: rogue-level-6
+    base: rogue-level-0
+    name: "Rogue 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 5
+    decks:
+      - rogue-talent
+      - id: rogue-features
+        cards: [rogue-danger-sense-point]
+  - id: rogue-level-7
+    base: rogue-level-0
+    name: "Rogue 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 6
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die]
+  - id: rogue-level-8
+    base: rogue-level-0
+    name: "Rogue 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 7
+    decks:
+      - rogue-talent
+      - id: rogue-features
+        cards: [rogue-improved-uncanny-dodge]
+  - id: rogue-level-9
+    base: rogue-level-0
+    name: "Rogue 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 8
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die, rogue-danger-sense-point]
+  - id: rogue-level-10
+    base: rogue-level-0
+    name: "Rogue 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 9
+    decks:
+      - rogue-advanced-talent
+      - id: rogue-features
+        cards: [rogue-edge-2]
+  - id: rogue-level-11
+    base: rogue-level-0
+    name: "Rogue 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 10
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die, rogue-finesse-training-2]
+  - id: rogue-level-12
+    base: rogue-level-0
+    name: "Rogue 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 11
+    decks:
+      - rogue-advanced-talent
+      - id: rogue-features
+        cards: [rogue-danger-sense-point]
+  - id: rogue-level-13
+    base: rogue-level-0
+    name: "Rogue 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 12
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die]
+  - id: rogue-level-14
+    base: rogue-level-0
+    name: "Rogue 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 13
+    decks:
+      - rogue-advanced-talent
+  - id: rogue-level-15
+    base: rogue-level-0
+    name: "Rogue 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 14
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die, rogue-danger-sense-point, rogue-edge-3]
+  - id: rogue-level-16
+    base: rogue-level-0
+    name: "Rogue 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 15
+    decks:
+      - rogue-advanced-talent
+  - id: rogue-level-17
+    base: rogue-level-0
+    name: "Rogue 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 16
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die]
+  - id: rogue-level-18
+    base: rogue-level-0
+    name: "Rogue 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 17
+    decks:
+      - rogue-advanced-talent
+      - id: rogue-features
+        cards: [rogue-danger-sense-point]
+  - id: rogue-level-19
+    base: rogue-level-0
+    name: "Rogue 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 18
+    decks:
+      - id: rogue-features
+        cards: [rogue-sneak-attack-die, rogue-finesse-training-3]
+  - id: rogue-level-20
+    base: rogue-level-0
+    name: "Rogue 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/rogue
+        maximum: 19
+    decks:
+      - rogue-advanced-talent
+      - id: rogue-features
+        cards: [rogue-master-strike, rogue-edge-4]
+  - id: rogue-level-point
+    name: "Rogue Level +1"
+    on: Rogue Level
+    type: levels
+    magnitude: 1
+  - id: query-rogue-level
+    name: "Rogue Level"
+    tags: [query]
+    steps:
+      - add-value: Rogue Level
+        sum-of: [levels]
+  - id: rogue-sneak-attack-die
+    name: "Sneak Attack +1d6"
+    on: Sneak Attack Dice
+    type: levels
+    magnitude: 1
+  - id: query-sneak-attack-dice
+    name: "Sneak Attack Dice"
+    tags: [query]
+    steps:
+      - add-value: Sneak Attack Dice
+        sum-of: [levels]
+  - id: rogue-danger-sense-point
+    name: "Danger Sense +1"
+    on: Trap Sense
+    type: levels
+    magnitude: 1
+  - id: rogue-finesse-training-weapon-finesse
+    name: "Weapon Finesse (Finesse Training)"
+    effects:
+      - override: query-weapon-melee-attack-finesse
+        for-tags: [light-weapon]
+      - override: query-weapon-melee-attack-finesse
+        for-tags: [finesse]
+  - id: rogue-trapfinding
+    name: "Trapfinding"
+  - id: rogue-finesse-training-1
+    name: "Finesse Training 1"
+  - id: rogue-finesse-training-2
+    name: "Finesse Training 2"
+  - id: rogue-finesse-training-3
+    name: "Finesse Training 3"
+  - id: rogue-evasion
+    name: "Evasion"
+  - id: rogue-debilitating-injury
+    name: "Debilitating Injury"
+  - id: rogue-uncanny-dodge
+    name: "Uncanny Dodge"
+  - id: rogue-improved-uncanny-dodge
+    name: "Improved Uncanny Dodge"
+  - id: rogue-edge-1
+    name: "Rogue’s Edge 1"
+  - id: rogue-edge-2
+    name: "Rogue’s Edge 2"
+  - id: rogue-edge-3
+    name: "Rogue’s Edge 3"
+  - id: rogue-edge-4
+    name: "Rogue’s Edge 4"
+  - id: rogue-master-strike
+    name: "Master Strike"
 ---
 
 ## Character Classes

@@ -8,6 +8,10 @@ stance: true
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-regenerative-stance
+    name: "Regenerative Stance"
+    tags: [option-type/rage-power, rage-power-level/4, unique]
 ---
 
 # Regenerative Stance

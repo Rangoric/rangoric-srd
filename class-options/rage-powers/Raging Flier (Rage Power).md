@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: rage-power-raging-flier
+    name: "Raging Flier"
+    tags: [option-type/rage-power, rage-power-level/6, unique]
 ---
 
 # Raging Flier

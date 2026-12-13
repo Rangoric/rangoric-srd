@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: rogue-talent-honeyed-words
+    name: "Honeyed Words"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Honeyed Words

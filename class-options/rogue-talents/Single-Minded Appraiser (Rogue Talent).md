@@ -10,6 +10,10 @@ ancestry: "Catfolk"
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: rogue-talent-single-minded-appraiser
+    name: "Single-Minded Appraiser"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Single-Minded Appraiser

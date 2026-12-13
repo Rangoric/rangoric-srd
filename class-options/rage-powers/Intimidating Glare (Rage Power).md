@@ -7,6 +7,10 @@ level: 2
 tags: [option-type/rage-power]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rage-power-intimidating-glare
+    name: "Intimidating Glare"
+    tags: [option-type/rage-power, unique]
 ---
 
 # Intimidating Glare

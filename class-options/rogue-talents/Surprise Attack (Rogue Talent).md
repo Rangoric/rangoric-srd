@@ -9,6 +9,10 @@ level: 2
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rogue-talent-surprise-attack
+    name: "Surprise Attack"
+    tags: [option-type/rogue-talent, unique]
 ---
 
 # Surprise Attack

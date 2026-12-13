@@ -9,6 +9,10 @@ level: 10
 tags: [option-type/rogue-talent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: rogue-talent-redirect-attack
+    name: "Redirect Attack"
+    tags: [option-type/rogue-talent, advanced-rogue-talent, unique]
 ---
 
 # Redirect Attack
