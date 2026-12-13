@@ -4,6 +4,22 @@ section: "Ancestries"
 ancestry-points: 14
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: drow-weapon-familiarity
+    name: "Weapon Familiarity"
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: hand-crossbow
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: rapier
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: short-sword
 ---
 
 ## Drow

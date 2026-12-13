@@ -3,6 +3,14 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grippli-weapon-familiarity
+    name: "Weapon Familiarity"
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: net
 ---
 
 ## Gripplis
