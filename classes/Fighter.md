@@ -344,24 +344,40 @@ cards:
     name: "Bravery +1"
   - id: fighter-armor-training-1
     name: "Armor Training 1"
+    on: AC
+    limit: query-dexterity-modifier
+    raise: 1
+    raise-tags: [armor]
   - id: fighter-weapon-training-1
     name: "Weapon Training 1"
   - id: fighter-bravery-2
     name: "Bravery +2"
   - id: fighter-armor-training-2
     name: "Armor Training 2"
+    on: AC
+    limit: query-dexterity-modifier
+    raise: 1
+    raise-tags: [armor]
   - id: fighter-weapon-training-2
     name: "Weapon Training 2"
   - id: fighter-bravery-3
     name: "Bravery +3"
   - id: fighter-armor-training-3
     name: "Armor Training 3"
+    on: AC
+    limit: query-dexterity-modifier
+    raise: 1
+    raise-tags: [armor]
   - id: fighter-weapon-training-3
     name: "Weapon Training 3"
   - id: fighter-bravery-4
     name: "Bravery +4"
   - id: fighter-armor-training-4
     name: "Armor Training 4"
+    on: AC
+    limit: query-dexterity-modifier
+    raise: 1
+    raise-tags: [armor]
   - id: fighter-weapon-training-4
     name: "Weapon Training 4"
   - id: fighter-bravery-5
