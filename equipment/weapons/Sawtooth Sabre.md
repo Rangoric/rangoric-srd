@@ -35,6 +35,7 @@ cards:
           - id: sawtooth-sabre-martial
             name: "Martial"
             tags: [martial]
+            counts-as: longsword
             die-count: 1
             die-sides: 8
             threat: 2
