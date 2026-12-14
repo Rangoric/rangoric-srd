@@ -7,6 +7,9 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/other, ancestry-trait/standard]
+cards:
+  - id: prehensile-tail
+    name: "Prehensile Tail"
 ---
 
 # Prehensile Tail

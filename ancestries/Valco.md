@@ -3,6 +3,50 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-12-05
+cards:
+  - id: valco
+    name: "Valco"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: caprine
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [valco-strength, valco-constitution, valco-dexterity, valco-charisma, low-light-vision, valco-natural-armor, valco-hardy]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-valco]
+  - id: valco-strength
+    name: "Valco Strength +2"
+    on: Strength
+    type: ancestry
+    magnitude: 2
+  - id: valco-constitution
+    name: "Valco Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: valco-dexterity
+    name: "Valco Dexterity -2"
+    on: Dexterity
+    type: ancestry
+    magnitude: -2
+  - id: valco-charisma
+    name: "Valco Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: valco-natural-armor
+    name: "Natural Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 1
+  - id: valco-hardy
+    name: "Hardy"
 ---
 
 ## Valcos

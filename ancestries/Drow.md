@@ -5,6 +5,41 @@ ancestry-points: 14
 status: draft
 pi-review: 2026-11-10
 cards:
+  - id: drow
+    name: "Drow"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: elf
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [drow-dexterity, drow-charisma, drow-constitution, darkvision, light-blindness, drow-drow-immunities, drow-spell-resistance, poison-use, drow-weapon-familiarity, drow-keen-senses, drow-spell-like-abilities]
+      - id: languages
+        name: "Languages"
+        cards: [language-elven, language-undercommon]
+  - id: drow-dexterity
+    name: "Drow Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: drow-charisma
+    name: "Drow Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: drow-constitution
+    name: "Drow Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: drow-drow-immunities
+    name: "Drow Immunities"
+  - id: drow-spell-resistance
+    name: "Spell Resistance"
   - id: drow-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -20,6 +55,13 @@ cards:
         type: base
         magnitude: 1
         for: short-sword
+  - id: drow-keen-senses
+    name: "Keen Senses"
+    on: Perception
+    type: ancestry
+    magnitude: 2
+  - id: drow-spell-like-abilities
+    name: "Spell-Like Abilities"
 ---
 
 ## Drow

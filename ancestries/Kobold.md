@@ -4,6 +4,52 @@ section: "Ancestries"
 ancestry-points: 5
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: kobold
+    name: "Kobold"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: reptilian
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [kobold-dexterity, kobold-strength, kobold-constitution, darkvision, light-sensitivity, kobold-armor, kobold-crafty]
+      - id: languages
+        name: "Languages"
+        cards: [language-draconic]
+  - id: kobold-dexterity
+    name: "Kobold Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: kobold-strength
+    name: "Kobold Strength -4"
+    on: Strength
+    type: ancestry
+    magnitude: -4
+  - id: kobold-constitution
+    name: "Kobold Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: kobold-armor
+    name: "Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 1
+  - id: kobold-crafty
+    name: "Crafty"
+    effects:
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+      - on: Perception
+        type: ancestry
+        magnitude: 2
 ---
 
 ## Kobolds

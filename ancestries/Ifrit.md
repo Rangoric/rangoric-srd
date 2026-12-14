@@ -3,6 +3,44 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ifrit
+    name: "Ifrit"
+    tags: [ancestry]
+    size: medium
+    creature-type: outsider
+    creature-subtype: native
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [ifrit-dexterity, ifrit-charisma, ifrit-wisdom, darkvision, ifrit-energy-resistance, ifrit-spell-like-ability, ifrit-fire-affinity]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-ignan]
+  - id: ifrit-dexterity
+    name: "Ifrit Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: ifrit-charisma
+    name: "Ifrit Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: ifrit-wisdom
+    name: "Ifrit Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: ifrit-energy-resistance
+    name: "Energy Resistance"
+  - id: ifrit-spell-like-ability
+    name: "Spell-Like Ability"
+  - id: ifrit-fire-affinity
+    name: "Fire Affinity"
 ---
 
 ## Ifrits

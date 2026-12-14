@@ -3,6 +3,27 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: half-fey
+    name: "Half-Fey"
+    tags: [ancestry]
+    size: medium
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [low-light-vision, half-fey-fey-blood, half-fey-spell-like-ability, half-fey-ageless]
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+  - id: half-fey-fey-blood
+    name: "Fey Blood"
+  - id: half-fey-spell-like-ability
+    name: "Spell-Like Ability"
+  - id: half-fey-ageless
+    name: "Ageless"
 ---
 
 ## Half-Fey

@@ -3,6 +3,42 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: lizardfolk
+    name: "Lizardfolk"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: reptilian
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [lizardfolk-strength, lizardfolk-constitution, lizardfolk-natural-armor, lizardfolk-natural-weapons, lizardfolk-swim-speed]
+      - id: languages
+        name: "Languages"
+        cards: [language-draconic]
+  - id: lizardfolk-strength
+    name: "Lizardfolk Strength +2"
+    on: Strength
+    type: ancestry
+    magnitude: 2
+  - id: lizardfolk-constitution
+    name: "Lizardfolk Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: lizardfolk-natural-armor
+    name: "Natural Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 1
+  - id: lizardfolk-natural-weapons
+    name: "Natural Weapons"
+  - id: lizardfolk-swim-speed
+    name: "Swim Speed"
 ---
 
 ## Lizardfolk

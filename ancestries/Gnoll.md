@@ -3,6 +3,38 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gnoll
+    name: "Gnoll"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: gnoll
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [gnoll-strength, gnoll-constitution, darkvision, gnoll-natural-armor]
+      - id: languages
+        name: "Languages"
+        cards: [language-gnoll]
+  - id: gnoll-strength
+    name: "Gnoll Strength +2"
+    on: Strength
+    type: ancestry
+    magnitude: 2
+  - id: gnoll-constitution
+    name: "Gnoll Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: gnoll-natural-armor
+    name: "Natural Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 1
 ---
 
 ## Gnolls

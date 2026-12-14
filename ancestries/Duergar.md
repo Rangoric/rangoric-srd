@@ -4,6 +4,49 @@ section: "Ancestries"
 ancestry-points: 8
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: duergar
+    name: "Duergar"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: dwarf
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, duergar-slow-and-steady, duergar-stealthy, duergar-spell-like-abilities]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-dwarven, language-undercommon]
+  - id: duergar-constitution
+    name: "Duergar Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: duergar-wisdom
+    name: "Duergar Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: duergar-charisma
+    name: "Duergar Charisma -4"
+    on: Charisma
+    type: ancestry
+    magnitude: -4
+  - id: duergar-duergar-immunities
+    name: "Duergar Immunities"
+  - id: duergar-slow-and-steady
+    name: "Slow and Steady"
+  - id: duergar-stealthy
+    name: "Stealthy"
+    on: Stealth
+    type: ancestry
+    magnitude: 4
+  - id: duergar-spell-like-abilities
+    name: "Spell-Like Abilities"
 ---
 
 ## Duergar

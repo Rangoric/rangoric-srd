@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Changeling|Changeling]]"
 replaces: "nothing (a hag ancestry trait)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: sea-lungs
+    name: "Sea Lungs"
+    tags: [ancestry-choice/changeling-hag]
 ---
 
 # Sea Lungs

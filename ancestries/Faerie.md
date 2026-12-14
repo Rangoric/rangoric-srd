@@ -4,6 +4,43 @@ section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
 cards:
+  - id: faerie
+    name: "Faerie"
+    tags: [ancestry]
+    size: medium
+    creature-type: fey
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [faerie-dexterity, faerie-charisma, faerie-wisdom, faerie-strength, low-light-vision, faerie-fey-blood, faerie-weapon-familiarity, faerie-ageless, faerie-faerie-traits]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-fae, language-sylvan]
+  - id: faerie-dexterity
+    name: "Faerie Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: faerie-charisma
+    name: "Faerie Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: faerie-wisdom
+    name: "Faerie Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: faerie-strength
+    name: "Faerie Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: faerie-fey-blood
+    name: "Fey Blood"
   - id: faerie-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -15,6 +52,10 @@ cards:
         type: base
         magnitude: 1
         for: shortbow
+  - id: faerie-ageless
+    name: "Ageless"
+  - id: faerie-faerie-traits
+    name: "Faerie Traits"
 ---
 
 ## Faeries

@@ -3,6 +3,44 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-12-05
+cards:
+  - id: dover
+    name: "Dover"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: canine
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [dover-dexterity, dover-wisdom, dover-intelligence, low-light-vision, scent, dover-natural-weapon, dover-two-weapon-fighting, dover-sensitive-ears]
+      - id: languages
+        name: "Languages"
+        cards: [language-dover]
+  - id: dover-dexterity
+    name: "Dover Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: dover-wisdom
+    name: "Dover Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: dover-intelligence
+    name: "Dover Intelligence -2"
+    on: Intelligence
+    type: ancestry
+    magnitude: -2
+  - id: dover-natural-weapon
+    name: "Natural Weapon"
+  - id: dover-two-weapon-fighting
+    name: "Two-Weapon Fighting"
+  - id: dover-sensitive-ears
+    name: "Sensitive Ears"
 ---
 
 ## Dover

@@ -3,6 +3,54 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ratfolk
+    name: "Ratfolk"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: ratfolk
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [ratfolk-dexterity, ratfolk-intelligence, ratfolk-strength, darkvision, ratfolk-swarming, ratfolk-tinker, ratfolk-rodent-empathy]
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+  - id: ratfolk-dexterity
+    name: "Ratfolk Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: ratfolk-intelligence
+    name: "Ratfolk Intelligence +2"
+    on: Intelligence
+    type: ancestry
+    magnitude: 2
+  - id: ratfolk-strength
+    name: "Ratfolk Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: ratfolk-swarming
+    name: "Swarming"
+  - id: ratfolk-tinker
+    name: "Tinker"
+    effects:
+      - on: Alchemy
+        type: ancestry
+        magnitude: 2
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Emulation
+        type: ancestry
+        magnitude: 2
+  - id: ratfolk-rodent-empathy
+    name: "Rodent Empathy"
 ---
 
 ## Ratfolk

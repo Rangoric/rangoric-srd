@@ -3,6 +3,56 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tengu
+    name: "Tengu"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: tengu
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [tengu-dexterity, tengu-wisdom, tengu-constitution, low-light-vision, tengu-swordtrained, tengu-natural-weapon, tengu-sneaky, tengu-gifted-linguist]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-tengu]
+  - id: tengu-dexterity
+    name: "Tengu Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: tengu-wisdom
+    name: "Tengu Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: tengu-constitution
+    name: "Tengu Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: tengu-swordtrained
+    name: "Swordtrained"
+  - id: tengu-natural-weapon
+    name: "Natural Weapon"
+  - id: tengu-sneaky
+    name: "Sneaky"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+  - id: tengu-gifted-linguist
+    name: "Gifted Linguist"
+    on: Linguistics
+    type: ancestry
+    magnitude: 4
 ---
 
 ## Tengus

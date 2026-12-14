@@ -5,6 +5,9 @@ ancestry: "[[rangoric-srd/ancestries/Svirfneblin|Svirfneblin]]"
 replaces: "nothing (a standard svirfneblin trait)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: svirfneblin-defensive-training
+    name: "Defensive Training"
 ---
 
 # Defensive Training

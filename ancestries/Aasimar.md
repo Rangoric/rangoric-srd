@@ -4,6 +4,46 @@ section: "Ancestries"
 ancestry-points: 15
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: aasimar
+    name: "Aasimar"
+    tags: [ancestry]
+    size: medium
+    creature-type: outsider
+    creature-subtype: native
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [aasimar-wisdom, aasimar-charisma, darkvision, aasimar-celestial-resistance, aasimar-skilled, aasimar-spell-like-ability]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-celestial]
+  - id: aasimar-wisdom
+    name: "Aasimar Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: aasimar-charisma
+    name: "Aasimar Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: aasimar-celestial-resistance
+    name: "Celestial Resistance"
+  - id: aasimar-skilled
+    name: "Skilled"
+    effects:
+      - on: Persuasion
+        type: ancestry
+        magnitude: 2
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+  - id: aasimar-spell-like-ability
+    name: "Spell-Like Ability"
 ---
 
 ## Aasimars

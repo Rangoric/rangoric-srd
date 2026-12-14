@@ -17,10 +17,10 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
-        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, hardy, stability, hatred, dwarf-weapon-familiarity, slow-and-steady, craftsman, greed, stonecunning]
+        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, dwarf-slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning]
       - id: languages
         name: "Languages"
-        cards: [common, dwarven]
+        cards: [language-common, language-dwarven]
   - id: dwarf-constitution
     name: "Dwarf Constitution +2"
     on: Constitution
@@ -36,11 +36,11 @@ cards:
     on: Charisma
     type: ancestry
     magnitude: -2
-  - id: hardy
+  - id: dwarf-hardy
     name: "Hardy"
-  - id: stability
+  - id: dwarf-stability
     name: "Stability"
-  - id: hatred
+  - id: dwarf-hatred
     name: "Hatred"
   - id: dwarf-weapon-familiarity
     name: "Weapon Familiarity"
@@ -61,13 +61,13 @@ cards:
         type: base
         magnitude: 1
         for: warhammer
-  - id: slow-and-steady
+  - id: dwarf-slow-and-steady
     name: "Slow and Steady"
-  - id: craftsman
+  - id: dwarf-craftsman
     name: "Craftsman"
-  - id: greed
+  - id: dwarf-greed
     name: "Greed"
-  - id: stonecunning
+  - id: dwarf-stonecunning
     name: "Stonecunning"
 ---
 

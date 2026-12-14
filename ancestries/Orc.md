@@ -5,6 +5,44 @@ ancestry-points: 8
 status: draft
 pi-review: 2026-11-14
 cards:
+  - id: orc
+    name: "Orc"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: orc
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [orc-strength, orc-intelligence, orc-wisdom, orc-charisma, darkvision, light-sensitivity, orc-ferocity, orc-weapon-familiarity]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-orc]
+  - id: orc-strength
+    name: "Orc Strength +4"
+    on: Strength
+    type: ancestry
+    magnitude: 4
+  - id: orc-intelligence
+    name: "Orc Intelligence -2"
+    on: Intelligence
+    type: ancestry
+    magnitude: -2
+  - id: orc-wisdom
+    name: "Orc Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: orc-charisma
+    name: "Orc Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: orc-ferocity
+    name: "Ferocity"
   - id: orc-weapon-familiarity
     name: "Weapon Familiarity"
     effects:

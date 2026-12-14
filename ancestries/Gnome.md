@@ -5,6 +5,41 @@ ancestry-points: 10
 status: draft
 pi-review: 2026-11-15
 cards:
+  - id: gnome
+    name: "Gnome"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: gnome
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [gnome-constitution, gnome-charisma, gnome-strength, low-light-vision, defensive-training, gnome-illusion-resistance, gnome-hatred, gnome-weapon-familiarity, gnome-keen-senses, gnome-obsessive, gnome-gnome-magic]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-gnome, language-sylvan]
+  - id: gnome-constitution
+    name: "Gnome Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: gnome-charisma
+    name: "Gnome Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: gnome-strength
+    name: "Gnome Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: gnome-illusion-resistance
+    name: "Illusion Resistance"
+  - id: gnome-hatred
+    name: "Hatred"
   - id: gnome-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -12,6 +47,15 @@ cards:
         type: base
         magnitude: 1
         for-tags: [weapon-familiarity/gnome]
+  - id: gnome-keen-senses
+    name: "Keen Senses"
+    on: Perception
+    type: ancestry
+    magnitude: 2
+  - id: gnome-obsessive
+    name: "Obsessive"
+  - id: gnome-gnome-magic
+    name: "Gnome Magic"
 ---
 
 ## Gnomes

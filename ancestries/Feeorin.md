@@ -3,6 +3,96 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: feeorin
+    name: "Feeorin"
+    tags: [ancestry]
+    size: medium
+    creature-type: fey
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [feeorin-intelligence, feeorin-charisma, feeorin-strength, low-light-vision, feeorin-fey-blood, feeorin-weapon-familiarity, feeorin-spell-like-abilities, feeorin-ageless, feeorin-faerie-traits]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-fae, language-sylvan]
+      - id: feeorin-weapon-familiarity
+        name: "Weapon Familiarity"
+        capacity:
+          - tag: ancestry-choice/feeorin-blade
+            value: 1
+          - tag: ancestry-choice/feeorin-bow
+            value: 1
+  - id: feeorin-intelligence
+    name: "Feeorin Intelligence +2"
+    on: Intelligence
+    type: ancestry
+    magnitude: 2
+  - id: feeorin-charisma
+    name: "Feeorin Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: feeorin-strength
+    name: "Feeorin Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: feeorin-fey-blood
+    name: "Fey Blood"
+  - id: feeorin-weapon-familiarity-longsword
+    name: "Weapon Familiarity: Longsword"
+    tags: [ancestry-choice/feeorin-blade]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: longsword
+  - id: feeorin-weapon-familiarity-rapier
+    name: "Weapon Familiarity: Rapier"
+    tags: [ancestry-choice/feeorin-blade]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: rapier
+  - id: feeorin-weapon-familiarity-shortbow
+    name: "Weapon Familiarity: Shortbow"
+    tags: [ancestry-choice/feeorin-bow]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: shortbow
+  - id: feeorin-weapon-familiarity-longbow
+    name: "Weapon Familiarity: Longbow"
+    tags: [ancestry-choice/feeorin-bow]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: longbow
+  - id: feeorin-weapon-familiarity-composite-shortbow
+    name: "Weapon Familiarity: Composite Shortbow"
+    tags: [ancestry-choice/feeorin-bow]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: composite-shortbow
+  - id: feeorin-weapon-familiarity-composite-longbow
+    name: "Weapon Familiarity: Composite Longbow"
+    tags: [ancestry-choice/feeorin-bow]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: composite-longbow
+  - id: feeorin-weapon-familiarity
+    name: "Weapon Familiarity"
+  - id: feeorin-spell-like-abilities
+    name: "Spell-Like Abilities"
+  - id: feeorin-ageless
+    name: "Ageless"
+  - id: feeorin-faerie-traits
+    name: "Faerie Traits"
 ---
 
 ## Feeorin

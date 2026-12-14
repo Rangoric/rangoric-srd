@@ -3,6 +3,56 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-12-04
+cards:
+  - id: picker
+    name: "Picker"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: reptilian
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [picker-dexterity, picker-intelligence, picker-constitution, picker-wisdom, low-light-vision, picker-skilled, picker-detect-magic, picker-enhanced-memory]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-draconic]
+  - id: picker-dexterity
+    name: "Picker Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: picker-intelligence
+    name: "Picker Intelligence +2"
+    on: Intelligence
+    type: ancestry
+    magnitude: 2
+  - id: picker-constitution
+    name: "Picker Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: picker-wisdom
+    name: "Picker Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: picker-skilled
+    name: "Skilled"
+    effects:
+      - on: Appraise
+        type: ancestry
+        magnitude: 2
+      - on: Sleight of Hand
+        type: ancestry
+        magnitude: 2
+  - id: picker-detect-magic
+    name: "Detect Magic"
+  - id: picker-enhanced-memory
+    name: "Enhanced Memory"
 ---
 
 ## Pickers

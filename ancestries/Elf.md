@@ -5,6 +5,39 @@ ancestry-points: 12
 status: draft
 pi-review: 2026-11-15
 cards:
+  - id: elf
+    name: "Elf"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: elf
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [elf-dexterity, elf-intelligence, elf-constitution, low-light-vision, elf-elven-immunities, elf-weapon-familiarity, elf-keen-senses, elf-elven-magic]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-elven]
+  - id: elf-dexterity
+    name: "Elf Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: elf-intelligence
+    name: "Elf Intelligence +2"
+    on: Intelligence
+    type: ancestry
+    magnitude: 2
+  - id: elf-constitution
+    name: "Elf Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: elf-elven-immunities
+    name: "Elven Immunities"
   - id: elf-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -36,6 +69,17 @@ cards:
         type: base
         magnitude: 1
         for: composite-shortbow
+  - id: elf-keen-senses
+    name: "Keen Senses"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+  - id: elf-elven-magic
+    name: "Elven Magic"
 ---
 
 ## Elves

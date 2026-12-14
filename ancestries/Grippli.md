@@ -4,6 +4,37 @@ section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
 cards:
+  - id: grippli
+    name: "Grippli"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: grippli
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [grippli-dexterity, grippli-wisdom, grippli-strength, darkvision, grippli-weapon-familiarity, grippli-climb-speed, grippli-swamp-stride, grippli-camouflage]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-grippli]
+  - id: grippli-dexterity
+    name: "Grippli Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: grippli-wisdom
+    name: "Grippli Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: grippli-strength
+    name: "Grippli Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
   - id: grippli-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -11,6 +42,12 @@ cards:
         type: base
         magnitude: 1
         for: net
+  - id: grippli-climb-speed
+    name: "Climb Speed"
+  - id: grippli-swamp-stride
+    name: "Swamp Stride"
+  - id: grippli-camouflage
+    name: "Camouflage"
 ---
 
 ## Gripplis

@@ -3,6 +3,50 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: deep-fey
+    name: "Deep Fey"
+    tags: [ancestry]
+    size: medium
+    creature-type: fey
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [deep-fey-dexterity, deep-fey-wisdom, deep-fey-constitution, deep-fey-charisma, deep-fey-darkvision, deep-fey-light-sensitivity, deep-fey-spell-resistance, deep-fey-fey-blood, deep-fey-spell-like-abilities]
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-sylvan, language-undercommon]
+  - id: deep-fey-dexterity
+    name: "Deep Fey Dexterity +1"
+    on: Dexterity
+    type: ancestry
+    magnitude: 1
+  - id: deep-fey-wisdom
+    name: "Deep Fey Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: deep-fey-constitution
+    name: "Deep Fey Constitution -1"
+    on: Constitution
+    type: ancestry
+    magnitude: -1
+  - id: deep-fey-charisma
+    name: "Deep Fey Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: deep-fey-darkvision
+    name: "Darkvision"
+  - id: deep-fey-spell-resistance
+    name: "Spell Resistance"
+  - id: deep-fey-fey-blood
+    name: "Fey Blood"
+  - id: deep-fey-spell-like-abilities
+    name: "Spell-Like Abilities"
 ---
 
 ## Deep Fey

@@ -4,7 +4,7 @@ section: "Languages"
 status: draft
 pi-review: 2026-11-30
 cards:
-  - id: common
+  - id: language-common
     name: "Common"
     tags: [language]
 ---

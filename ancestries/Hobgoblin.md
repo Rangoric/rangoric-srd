@@ -4,6 +4,38 @@ section: "Ancestries"
 ancestry-points: 9
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin
+    name: "Hobgoblin"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: goblinoid
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [hobgoblin-dexterity, hobgoblin-constitution, darkvision, hobgoblin-sneaky]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-goblin]
+  - id: hobgoblin-dexterity
+    name: "Hobgoblin Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: hobgoblin-constitution
+    name: "Hobgoblin Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: hobgoblin-sneaky
+    name: "Sneaky"
+    on: Stealth
+    type: ancestry
+    magnitude: 4
 ---
 
 ## Hobgoblins

@@ -5,6 +5,9 @@ ancestry: "[[rangoric-srd/ancestries/Deep Fey|Deep Fey]], [[rangoric-srd/ancestr
 replaces: "nothing (a standard trait of these ancestries)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: deep-fey-light-sensitivity
+    name: "Light Sensitivity"
 ---
 
 # Light Sensitivity

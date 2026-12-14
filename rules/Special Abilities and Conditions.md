@@ -36,6 +36,12 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: fatigued
+  - id: light-blindness
+    name: "Light Blindness"
+  - id: light-sensitivity
+    name: "Light Sensitivity"
+  - id: low-light-vision
+    name: "Low-Light Vision"
 ---
 
 # Special Abilities and Conditions

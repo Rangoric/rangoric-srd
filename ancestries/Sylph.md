@@ -3,6 +3,44 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: sylph
+    name: "Sylph"
+    tags: [ancestry]
+    size: medium
+    creature-type: outsider
+    creature-subtype: native
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [sylph-dexterity, sylph-intelligence, sylph-constitution, darkvision, sylph-energy-resistance, sylph-spell-like-ability, sylph-air-affinity]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-auran]
+  - id: sylph-dexterity
+    name: "Sylph Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: sylph-intelligence
+    name: "Sylph Intelligence +2"
+    on: Intelligence
+    type: ancestry
+    magnitude: 2
+  - id: sylph-constitution
+    name: "Sylph Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: sylph-energy-resistance
+    name: "Energy Resistance"
+  - id: sylph-spell-like-ability
+    name: "Spell-Like Ability"
+  - id: sylph-air-affinity
+    name: "Air Affinity"
 ---
 
 ## Sylphs

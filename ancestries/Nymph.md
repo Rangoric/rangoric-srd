@@ -3,6 +3,48 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: nymph
+    name: "Nymph"
+    tags: [ancestry]
+    size: medium
+    creature-type: fey
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [nymph-charisma, nymph-wisdom, nymph-strength, nymph-constitution, low-light-vision, nymph-fey-blood, nymph-spell-like-abilities, nymph-ageless]
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-sylvan]
+  - id: nymph-charisma
+    name: "Nymph Charisma +3"
+    on: Charisma
+    type: ancestry
+    magnitude: 3
+  - id: nymph-wisdom
+    name: "Nymph Wisdom +1"
+    on: Wisdom
+    type: ancestry
+    magnitude: 1
+  - id: nymph-strength
+    name: "Nymph Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: nymph-constitution
+    name: "Nymph Constitution -1"
+    on: Constitution
+    type: ancestry
+    magnitude: -1
+  - id: nymph-fey-blood
+    name: "Fey Blood"
+  - id: nymph-spell-like-abilities
+    name: "Spell-Like Abilities"
+  - id: nymph-ageless
+    name: "Ageless"
 ---
 
 ## Nymphs

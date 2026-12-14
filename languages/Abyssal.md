@@ -1,0 +1,18 @@
+---
+srd-type: "language"
+section: "Languages"
+status: draft
+pi-review: 2026-12-14
+cards:
+  - id: language-abyssal
+    name: "Abyssal"
+    tags: [language, ancestry-choice/tiefling-language]
+---
+
+# Abyssal
+
+Typical speakers: Demons, chaotic evil outsiders
+
+Alphabet: Infernal
+
+How languages are learned and used is in [[rangoric-srd/skills/Linguistics#Languages|Linguistics]].

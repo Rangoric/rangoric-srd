@@ -4,6 +4,49 @@ section: "Ancestries"
 ancestry-points: 10
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: goblin
+    name: "Goblin"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: goblinoid
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [goblin-dexterity, goblin-strength, goblin-charisma, darkvision, goblin-fast, goblin-skilled]
+      - id: languages
+        name: "Languages"
+        cards: [language-goblin]
+  - id: goblin-dexterity
+    name: "Goblin Dexterity +4"
+    on: Dexterity
+    type: ancestry
+    magnitude: 4
+  - id: goblin-strength
+    name: "Goblin Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: goblin-charisma
+    name: "Goblin Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: goblin-fast
+    name: "Fast"
+  - id: goblin-skilled
+    name: "Skilled"
+    effects:
+      - on: Animal Handling
+        type: ancestry
+        magnitude: 4
+      - on: Stealth
+        type: ancestry
+        magnitude: 4
 ---
 
 ## Goblins
