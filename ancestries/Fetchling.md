@@ -3,6 +3,53 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: fetchling
+    name: "Fetchling"
+    tags: [ancestry]
+    size: medium
+    creature-type: outsider
+    creature-subtype: native
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [fetchling-dexterity, fetchling-charisma, fetchling-wisdom, darkvision, low-light-vision, fetchling-shadow-blending, fetchling-shadowy-resistance, fetchling-skilled, fetchling-spell-like-abilities]
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+  - id: fetchling-dexterity
+    name: "Fetchling Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: fetchling-charisma
+    name: "Fetchling Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: fetchling-wisdom
+    name: "Fetchling Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: fetchling-shadow-blending
+    name: "Shadow Blending"
+  - id: fetchling-shadowy-resistance
+    name: "Shadowy Resistance"
+  - id: fetchling-skilled
+    name: "Skilled"
+    effects:
+      - on: Theology
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+  - id: fetchling-spell-like-abilities
+    name: "Spell-Like Abilities"
 ---
 
 ## Fetchlings

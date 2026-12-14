@@ -4,6 +4,58 @@ section: "Ancestries"
 ancestry-points: 13
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tiefling
+    name: "Tiefling"
+    tags: [ancestry]
+    size: medium
+    creature-type: outsider
+    creature-subtype: native
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [tiefling-dexterity, tiefling-intelligence, tiefling-charisma, darkvision, tiefling-fiendish-resistance, tiefling-skilled, tiefling-spell-like-ability, tiefling-fiendish-sorcery]
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+      - id: tiefling-language
+        name: "Abyssal or Infernal"
+        capacity:
+          - tag: ancestry-choice/tiefling-language
+            value: 1
+  - id: tiefling-dexterity
+    name: "Tiefling Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: tiefling-intelligence
+    name: "Tiefling Intelligence +2"
+    on: Intelligence
+    type: ancestry
+    magnitude: 2
+  - id: tiefling-charisma
+    name: "Tiefling Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: tiefling-fiendish-resistance
+    name: "Fiendish Resistance"
+  - id: tiefling-skilled
+    name: "Skilled"
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+  - id: tiefling-spell-like-ability
+    name: "Spell-Like Ability"
+  - id: tiefling-fiendish-sorcery
+    name: "Fiendish Sorcery"
 ---
 
 ## Tieflings

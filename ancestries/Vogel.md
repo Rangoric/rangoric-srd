@@ -3,6 +3,45 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-12-05
+cards:
+  - id: vogel
+    name: "Vogel"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: avian
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [vogel-dexterity, vogel-wisdom, vogel-constitution, vogel-natural-armor, vogel-fly-speed]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-vogel]
+  - id: vogel-dexterity
+    name: "Vogel Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: vogel-wisdom
+    name: "Vogel Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: vogel-constitution
+    name: "Vogel Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: vogel-natural-armor
+    name: "Natural Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 1
+  - id: vogel-fly-speed
+    name: "Fly Speed"
 ---
 
 ## Vogels

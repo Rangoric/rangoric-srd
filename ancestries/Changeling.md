@@ -3,6 +3,57 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: changeling
+    name: "Changeling"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: changeling
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [changeling-wisdom, changeling-charisma, changeling-constitution, darkvision, changeling-natural-armor, changeling-claws, changeling-hag-ancestry-trait]
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+      - id: changeling-hag-trait
+        name: "Hag Ancestry Trait"
+        capacity:
+          - tag: ancestry-choice/changeling-hag
+            value: 1
+      - id: changeling-language
+        name: "One Other Language"
+        capacity:
+          - tag: language
+            value: 1
+  - id: changeling-wisdom
+    name: "Changeling Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: changeling-charisma
+    name: "Changeling Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: changeling-constitution
+    name: "Changeling Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: changeling-natural-armor
+    name: "Natural Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 1
+  - id: changeling-claws
+    name: "Claws"
+  - id: changeling-hag-ancestry-trait
+    name: "Hag Ancestry Trait"
 ---
 
 ## Changelings

@@ -3,6 +3,49 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: scath
+    name: "Scath"
+    tags: [ancestry]
+    size: medium
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [scath-dexterity, scath-wisdom, scath-constitution, scath-charisma, scath-darkvision, deep-fey-light-sensitivity, scath-spell-resistance, scath-fey-blood, scath-spell-like-abilities]
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-sylvan, language-undercommon]
+  - id: scath-dexterity
+    name: "Scath Dexterity +1"
+    on: Dexterity
+    type: ancestry
+    magnitude: 1
+  - id: scath-wisdom
+    name: "Scath Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: scath-constitution
+    name: "Scath Constitution -1"
+    on: Constitution
+    type: ancestry
+    magnitude: -1
+  - id: scath-charisma
+    name: "Scath Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: scath-darkvision
+    name: "Darkvision"
+  - id: scath-spell-resistance
+    name: "Spell Resistance"
+  - id: scath-fey-blood
+    name: "Fey Blood"
+  - id: scath-spell-like-abilities
+    name: "Spell-Like Abilities"
 ---
 
 ## Scath

@@ -17,7 +17,9 @@ Each ancestry has its own note:
 - [[rangoric-srd/ancestries/Catfolk|Catfolk]]
 - [[rangoric-srd/ancestries/Changeling|Changeling]]
 - [[rangoric-srd/ancestries/Deep Fey|Deep Fey]]
+- [[rangoric-srd/ancestries/Deep One Hybrid|Deep One Hybrid]]
 - [[rangoric-srd/ancestries/Dhampir|Dhampir]]
+- [[rangoric-srd/ancestries/Dover|Dover]]
 - [[rangoric-srd/ancestries/Drow|Drow]]
 - [[rangoric-srd/ancestries/Duergar|Duergar]]
 - [[rangoric-srd/ancestries/Dwarf|Dwarf]]
@@ -38,6 +40,7 @@ Each ancestry has its own note:
 - [[rangoric-srd/ancestries/Human|Human]]
 - [[rangoric-srd/ancestries/Ifrit|Ifrit]]
 - [[rangoric-srd/ancestries/Kitsune|Kitsune]]
+- [[rangoric-srd/ancestries/Knük|Knük]]
 - [[rangoric-srd/ancestries/Kobold|Kobold]]
 - [[rangoric-srd/ancestries/Lizardfolk|Lizardfolk]]
 - [[rangoric-srd/ancestries/Merfolk|Merfolk]]
@@ -45,6 +48,7 @@ Each ancestry has its own note:
 - [[rangoric-srd/ancestries/Ogre|Ogre]]
 - [[rangoric-srd/ancestries/Orc|Orc]]
 - [[rangoric-srd/ancestries/Oread|Oread]]
+- [[rangoric-srd/ancestries/Picker|Picker]]
 - [[rangoric-srd/ancestries/Ratfolk|Ratfolk]]
 - [[rangoric-srd/ancestries/Scath|Scath]]
 - [[rangoric-srd/ancestries/Sprite|Sprite]]
@@ -54,8 +58,10 @@ Each ancestry has its own note:
 - [[rangoric-srd/ancestries/Tengu|Tengu]]
 - [[rangoric-srd/ancestries/Tiefling|Tiefling]]
 - [[rangoric-srd/ancestries/Undine|Undine]]
+- [[rangoric-srd/ancestries/Valco|Valco]]
 - [[rangoric-srd/ancestries/Vanara|Vanara]]
 - [[rangoric-srd/ancestries/Vishkanya|Vishkanya]]
+- [[rangoric-srd/ancestries/Vogel|Vogel]]
 
 ##### Ancestry and Languages
 

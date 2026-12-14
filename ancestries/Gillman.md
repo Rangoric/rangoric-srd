@@ -3,6 +3,44 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gillman
+    name: "Gillman"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: aquatic
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [gillman-constitution, gillman-charisma, gillman-wisdom, gillman-enchantment-resistance, gillman-swim-speed, amphibious, gillman-water-dependent]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aboleth]
+  - id: gillman-constitution
+    name: "Gillman Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: gillman-charisma
+    name: "Gillman Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: gillman-wisdom
+    name: "Gillman Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: gillman-enchantment-resistance
+    name: "Enchantment Resistance"
+  - id: gillman-swim-speed
+    name: "Swim Speed"
+  - id: gillman-water-dependent
+    name: "Water Dependent"
 ---
 
 ## Gillmen

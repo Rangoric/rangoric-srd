@@ -7,6 +7,9 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-15
 tags: [ancestry-trait/offense, ancestry-trait/standard]
+cards:
+  - id: poison-use
+    name: "Poison Use"
 ---
 
 # Poison Use

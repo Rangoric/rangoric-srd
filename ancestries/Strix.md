@@ -3,6 +3,41 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: strix
+    name: "Strix"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: strix
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [strix-dexterity, strix-charisma, low-light-vision, darkvision, strix-suspicious, strix-hatred, strix-fly-speed, strix-nocturnal]
+      - id: languages
+        name: "Languages"
+        cards: [language-strix]
+  - id: strix-dexterity
+    name: "Strix Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: strix-charisma
+    name: "Strix Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: strix-suspicious
+    name: "Suspicious"
+  - id: strix-hatred
+    name: "Hatred"
+  - id: strix-fly-speed
+    name: "Fly Speed"
+  - id: strix-nocturnal
+    name: "Nocturnal"
 ---
 
 ## Strix

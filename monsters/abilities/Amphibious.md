@@ -6,6 +6,9 @@ kind: ["quality"]
 tags: [ability-kind/quality, ability-type/ex]
 status: draft
 pi-review: 2026-11-13
+cards:
+  - id: amphibious
+    name: "Amphibious"
 ---
 
 # Amphibious

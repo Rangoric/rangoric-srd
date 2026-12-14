@@ -3,6 +3,46 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: undine
+    name: "Undine"
+    tags: [ancestry]
+    size: medium
+    creature-type: outsider
+    creature-subtype: native
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [undine-dexterity, undine-wisdom, undine-strength, darkvision, undine-energy-resistance, undine-swim-speed, undine-spell-like-ability, undine-water-affinity]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aquan]
+  - id: undine-dexterity
+    name: "Undine Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: undine-wisdom
+    name: "Undine Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: undine-strength
+    name: "Undine Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: undine-energy-resistance
+    name: "Energy Resistance"
+  - id: undine-swim-speed
+    name: "Swim Speed"
+  - id: undine-spell-like-ability
+    name: "Spell-Like Ability"
+  - id: undine-water-affinity
+    name: "Water Affinity"
 ---
 
 ## Undines

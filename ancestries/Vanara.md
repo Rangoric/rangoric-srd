@@ -3,6 +3,49 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vanara
+    name: "Vanara"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: vanara
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [vanara-dexterity, vanara-wisdom, vanara-charisma, low-light-vision, vanara-climb-speed, vanara-nimble, prehensile-tail]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-vanaran]
+  - id: vanara-dexterity
+    name: "Vanara Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: vanara-wisdom
+    name: "Vanara Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: vanara-charisma
+    name: "Vanara Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: vanara-climb-speed
+    name: "Climb Speed"
+  - id: vanara-nimble
+    name: "Nimble"
+    effects:
+      - on: Acrobatics
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
 ---
 
 ## Vanaras

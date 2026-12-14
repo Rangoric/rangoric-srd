@@ -5,6 +5,53 @@ ancestry-points: 12
 status: draft
 pi-review: 2026-11-15
 cards:
+  - id: halfling
+    name: "Halfling"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: halfling
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-halfling]
+  - id: halfling-dexterity
+    name: "Halfling Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: halfling-wisdom
+    name: "Halfling Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: halfling-strength
+    name: "Halfling Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: halfling-fearless
+    name: "Fearless"
+  - id: halfling-halfling-luck
+    name: "Halfling Luck"
+    effects:
+      - on: Fortitude
+        type: ancestry
+        magnitude: 1
+      - on: Reflex
+        type: ancestry
+        magnitude: 1
+      - on: Will
+        type: ancestry
+        magnitude: 1
+  - id: halfling-thrown-weapons-and-slings
+    name: "Thrown Weapons and Slings"
   - id: halfling-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -16,6 +63,23 @@ cards:
         type: base
         magnitude: 1
         for: sling
+  - id: halfling-keen-senses
+    name: "Keen Senses"
+    on: Perception
+    type: ancestry
+    magnitude: 2
+  - id: halfling-sure-footed
+    name: "Sure-Footed"
+    effects:
+      - on: Acrobatics
+        type: ancestry
+        magnitude: 2
+      - on: Athletics
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
 ---
 
 ## Halflings

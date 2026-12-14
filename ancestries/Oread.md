@@ -3,6 +3,44 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: oread
+    name: "Oread"
+    tags: [ancestry]
+    size: medium
+    creature-type: outsider
+    creature-subtype: native
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [oread-strength, oread-wisdom, oread-charisma, darkvision, oread-energy-resistance, oread-spell-like-ability, oread-earth-affinity]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-terran]
+  - id: oread-strength
+    name: "Oread Strength +2"
+    on: Strength
+    type: ancestry
+    magnitude: 2
+  - id: oread-wisdom
+    name: "Oread Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: oread-charisma
+    name: "Oread Charisma -2"
+    on: Charisma
+    type: ancestry
+    magnitude: -2
+  - id: oread-energy-resistance
+    name: "Energy Resistance"
+  - id: oread-spell-like-ability
+    name: "Spell-Like Ability"
+  - id: oread-earth-affinity
+    name: "Earth Affinity"
 ---
 
 ## Oreads

@@ -3,6 +3,54 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: sprite
+    name: "Sprite"
+    tags: [ancestry]
+    size: small
+    creature-type: fey
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [sprite-dexterity, sprite-charisma, sprite-strength, sprite-intelligence, sprite-fly-speed, low-light-vision, sprite-fey-blood, sprite-magic-item-affinity, sprite-spell-like-abilities, sprite-ageless, sprite-faerie-traits]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-fae, language-sylvan]
+  - id: sprite-dexterity
+    name: "Sprite Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: sprite-charisma
+    name: "Sprite Charisma +1"
+    on: Charisma
+    type: ancestry
+    magnitude: 1
+  - id: sprite-strength
+    name: "Sprite Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: sprite-intelligence
+    name: "Sprite Intelligence -1"
+    on: Intelligence
+    type: ancestry
+    magnitude: -1
+  - id: sprite-fly-speed
+    name: "Fly 40 ft."
+  - id: sprite-fey-blood
+    name: "Fey Blood"
+  - id: sprite-magic-item-affinity
+    name: "Magic Item Affinity"
+  - id: sprite-spell-like-abilities
+    name: "Spell-Like Abilities"
+  - id: sprite-ageless
+    name: "Ageless"
+  - id: sprite-faerie-traits
+    name: "Faerie Traits"
 ---
 
 ## Sprites

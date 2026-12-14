@@ -4,6 +4,37 @@ section: "Ancestries"
 ancestry-points: 10
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: half-elf
+    name: "Half-Elf"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: [elf, human]
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-elven]
+      - ancestry-ability-choice
+  - id: half-elf-adaptability
+    name: "Adaptability"
+  - id: half-elf-keen-senses
+    name: "Keen Senses"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+  - id: half-elf-elf-blood
+    name: "Elf Blood"
 ---
 
 ## Half-Elves

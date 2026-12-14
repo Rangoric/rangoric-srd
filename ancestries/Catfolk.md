@@ -3,6 +3,52 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: catfolk
+    name: "Catfolk"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: catfolk
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [catfolk-dexterity, catfolk-charisma, catfolk-wisdom, low-light-vision, catfolk-cats-luck, sprinter, catfolk-natural-hunter]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-catfolk]
+  - id: catfolk-dexterity
+    name: "Catfolk Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: catfolk-charisma
+    name: "Catfolk Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: catfolk-wisdom
+    name: "Catfolk Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: catfolk-cats-luck
+    name: "Cat's Luck"
+  - id: catfolk-natural-hunter
+    name: "Natural Hunter"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+      - on: Fieldcraft
+        type: ancestry
+        magnitude: 2
 ---
 
 ## Catfolk

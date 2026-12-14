@@ -16,7 +16,7 @@ What the notes in `languages` look like. The whole-SRD rules are in the [README]
 | `srd-type` | yes      | `language`  |
 | `section`  | yes      | `Languages` |
 
-One note per language. Its card's id is the language's name in lowercase and the `language` tag. Headings, in order:
+One note per language. Its card's id is `language-` and the language's name in lowercase (`language-common`), so it never takes an ancestry's id, and it has the `language` tag. Headings, in order:
 
 1. `# (name)`
 

@@ -3,6 +3,53 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: dhampir
+    name: "Dhampir"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: dhampir
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [dhampir-dexterity, dhampir-charisma, dhampir-constitution, low-light-vision, darkvision, light-sensitivity, dhampir-undead-resistance, negative-energy-affinity, dhampir-resist-level-drain, dhampir-manipulative, dhampir-spell-like-ability]
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+  - id: dhampir-dexterity
+    name: "Dhampir Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: dhampir-charisma
+    name: "Dhampir Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: dhampir-constitution
+    name: "Dhampir Constitution -2"
+    on: Constitution
+    type: ancestry
+    magnitude: -2
+  - id: dhampir-undead-resistance
+    name: "Undead Resistance"
+  - id: dhampir-resist-level-drain
+    name: "Resist Level Drain"
+  - id: dhampir-manipulative
+    name: "Manipulative"
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+  - id: dhampir-spell-like-ability
+    name: "Spell-Like Ability"
 ---
 
 ## Dhampirs

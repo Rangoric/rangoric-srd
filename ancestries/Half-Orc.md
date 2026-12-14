@@ -5,6 +5,25 @@ ancestry-points: 8
 status: draft
 pi-review: 2026-11-15
 cards:
+  - id: half-orc
+    name: "Half-Orc"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: [human, orc]
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [darkvision, half-orc-orc-ferocity, half-orc-weapon-familiarity, half-orc-intimidating, half-orc-orc-blood]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-orc]
+      - ancestry-ability-choice
+  - id: half-orc-orc-ferocity
+    name: "Orc Ferocity"
   - id: half-orc-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -20,6 +39,13 @@ cards:
         type: base
         magnitude: 1
         for: falchion
+  - id: half-orc-intimidating
+    name: "Intimidating"
+    on: Intimidation
+    type: ancestry
+    magnitude: 2
+  - id: half-orc-orc-blood
+    name: "Orc Blood"
 ---
 
 ## Half-Orcs

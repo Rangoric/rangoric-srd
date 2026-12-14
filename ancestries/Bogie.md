@@ -3,6 +3,50 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: bogie
+    name: "Bogie"
+    tags: [ancestry]
+    size: small
+    creature-type: fey
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [bogie-strength, bogie-intelligence, bogie-dexterity, bogie-charisma, darkvision, bogie-fey-blood, bogie-spell-like-abilities, bogie-ageless, bogie-faerie-traits]
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-shadow]
+  - id: bogie-strength
+    name: "Bogie Strength +2"
+    on: Strength
+    type: ancestry
+    magnitude: 2
+  - id: bogie-intelligence
+    name: "Bogie Intelligence +1"
+    on: Intelligence
+    type: ancestry
+    magnitude: 1
+  - id: bogie-dexterity
+    name: "Bogie Dexterity -2"
+    on: Dexterity
+    type: ancestry
+    magnitude: -2
+  - id: bogie-charisma
+    name: "Bogie Charisma -1"
+    on: Charisma
+    type: ancestry
+    magnitude: -1
+  - id: bogie-fey-blood
+    name: "Fey Blood"
+  - id: bogie-spell-like-abilities
+    name: "Spell-Like Abilities"
+  - id: bogie-ageless
+    name: "Ageless"
+  - id: bogie-faerie-traits
+    name: "Faerie Traits"
 ---
 
 ## Bogies

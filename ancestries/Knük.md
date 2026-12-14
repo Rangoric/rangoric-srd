@@ -3,6 +3,47 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-12-05
+cards:
+  - id: knuk
+    name: "Knük"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: feline
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [knuk-strength, knuk-dexterity, knuk-wisdom, low-light-vision, knuk-natural-armor, knuk-natural-weapons, knuk-multiweapon-fighting]
+      - id: languages
+        name: "Languages"
+        cards: [language-knuk]
+  - id: knuk-strength
+    name: "Knük Strength +2"
+    on: Strength
+    type: ancestry
+    magnitude: 2
+  - id: knuk-dexterity
+    name: "Knük Dexterity +4"
+    on: Dexterity
+    type: ancestry
+    magnitude: 4
+  - id: knuk-wisdom
+    name: "Knük Wisdom +4"
+    on: Wisdom
+    type: ancestry
+    magnitude: 4
+  - id: knuk-natural-armor
+    name: "Natural Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 2
+  - id: knuk-natural-weapons
+    name: "Natural Weapons"
+  - id: knuk-multiweapon-fighting
+    name: "Multiweapon Fighting"
 ---
 
 ## Knük

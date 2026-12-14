@@ -4,6 +4,80 @@ section: "Ancestries"
 ancestry-points: 9
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: human
+    name: "Human"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: human
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [human-bonus-feat, human-skilled]
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+      - ancestry-ability-choice
+      - id: bonus-feat
+        name: "Bonus Feat"
+        capacity:
+          - tag: feat
+            value: 1
+      - id: skilled
+        name: "Skilled"
+        capacity:
+          - tag: skill-rank
+            value: query-character-level
+  - id: human-bonus-feat
+    name: "Bonus Feat"
+  - id: human-skilled
+    name: "Skilled"
+  - id: ancestry-choice-strength
+    name: "Strength +2"
+    tags: [ancestry-choice/ability]
+    on: Strength
+    type: ancestry
+    magnitude: 2
+  - id: ancestry-choice-dexterity
+    name: "Dexterity +2"
+    tags: [ancestry-choice/ability]
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: ancestry-choice-constitution
+    name: "Constitution +2"
+    tags: [ancestry-choice/ability]
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: ancestry-choice-intelligence
+    name: "Intelligence +2"
+    tags: [ancestry-choice/ability]
+    on: Intelligence
+    type: ancestry
+    magnitude: 2
+  - id: ancestry-choice-wisdom
+    name: "Wisdom +2"
+    tags: [ancestry-choice/ability]
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: ancestry-choice-charisma
+    name: "Charisma +2"
+    tags: [ancestry-choice/ability]
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+decks:
+  - id: ancestry-ability-choice
+    name: "Ability Score +2"
+    capacity:
+      - tag: ancestry-choice/ability
+        value: 1
 ---
 
 ## Humans

@@ -4,7 +4,7 @@ section: "Languages"
 status: draft
 pi-review: 2026-11-30
 cards:
-  - id: orc
+  - id: language-orc
     name: "Orc"
     tags: [language]
 ---

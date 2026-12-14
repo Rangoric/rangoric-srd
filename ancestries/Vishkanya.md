@@ -4,6 +4,41 @@ section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
 cards:
+  - id: vishkanya
+    name: "Vishkanya"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: vishkanya
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [vishkanya-dexterity, vishkanya-charisma, vishkanya-wisdom, low-light-vision, vishkanya-poison-resistance, poison-use, vishkanya-toxic, vishkanya-weapon-familiarity, vishkanya-keen-senses, vishkanya-limber]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-vishkanya]
+  - id: vishkanya-dexterity
+    name: "Vishkanya Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: vishkanya-charisma
+    name: "Vishkanya Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: vishkanya-wisdom
+    name: "Vishkanya Wisdom -2"
+    on: Wisdom
+    type: ancestry
+    magnitude: -2
+  - id: vishkanya-poison-resistance
+    name: "Poison Resistance"
+  - id: vishkanya-toxic
+    name: "Toxic"
   - id: vishkanya-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -19,6 +54,20 @@ cards:
         type: base
         magnitude: 1
         for: shuriken
+  - id: vishkanya-keen-senses
+    name: "Keen Senses"
+    on: Perception
+    type: ancestry
+    magnitude: 2
+  - id: vishkanya-limber
+    name: "Limber"
+    effects:
+      - on: Escape Artist
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
 ---
 
 ## Vishkanyas

@@ -6,6 +6,9 @@ kind: ["sense"]
 tags: [ability-kind/sense, ability-type/ex]
 status: draft
 pi-review: 2026-11-14
+cards:
+  - id: scent
+    name: "Scent"
 ---
 
 # Scent

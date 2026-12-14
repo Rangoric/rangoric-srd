@@ -3,6 +3,49 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: merfolk
+    name: "Merfolk"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: aquatic
+    on: Speed
+    type: base
+    magnitude: 5
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [merfolk-dexterity, merfolk-constitution, merfolk-charisma, merfolk-swim-speed, low-light-vision, merfolk-armor, merfolk-legless, merfolk-slow-speed, amphibious]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aquan]
+  - id: merfolk-dexterity
+    name: "Merfolk Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: merfolk-constitution
+    name: "Merfolk Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: merfolk-charisma
+    name: "Merfolk Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: merfolk-swim-speed
+    name: "Swim 50 ft."
+  - id: merfolk-armor
+    name: "Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 2
+  - id: merfolk-legless
+    name: "Legless"
+  - id: merfolk-slow-speed
+    name: "Slow Speed"
 ---
 
 ## Merfolk

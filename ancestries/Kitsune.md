@@ -3,6 +3,49 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: kitsune
+    name: "Kitsune"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: [kitsune, shapechanger]
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [kitsune-dexterity, kitsune-charisma, kitsune-strength, low-light-vision, kitsune-natural-weapon, kitsune-agile, kitsune-change-shape-su, kitsune-kitsune-magic]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-sylvan]
+  - id: kitsune-dexterity
+    name: "Kitsune Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: kitsune-charisma
+    name: "Kitsune Charisma +2"
+    on: Charisma
+    type: ancestry
+    magnitude: 2
+  - id: kitsune-strength
+    name: "Kitsune Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: kitsune-natural-weapon
+    name: "Natural Weapon"
+  - id: kitsune-agile
+    name: "Agile"
+    on: Acrobatics
+    type: ancestry
+    magnitude: 2
+  - id: kitsune-change-shape-su
+    name: "Change Shape (Su)"
+  - id: kitsune-kitsune-magic
+    name: "Kitsune Magic"
 ---
 
 ## Kitsune

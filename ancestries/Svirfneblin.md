@@ -5,6 +5,58 @@ ancestry-points: 26
 status: draft
 pi-review: 2026-11-10
 cards:
+  - id: svirfneblin
+    name: "Svirfneblin"
+    tags: [ancestry]
+    size: small
+    creature-type: humanoid
+    creature-subtype: gnome
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [svirfneblin-dexterity, svirfneblin-wisdom, svirfneblin-strength, svirfneblin-charisma, darkvision, low-light-vision, svirfneblin-defensive-training, svirfneblin-fortunate, svirfneblin-spell-resistance, svirfneblin-hatred, svirfneblin-weapon-familiarity, svirfneblin-skilled, dwarf-stonecunning, svirfneblin-svirfneblin-magic]
+      - id: languages
+        name: "Languages"
+        cards: [language-gnome, language-undercommon]
+  - id: svirfneblin-dexterity
+    name: "Svirfneblin Dexterity +2"
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: svirfneblin-wisdom
+    name: "Svirfneblin Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: svirfneblin-strength
+    name: "Svirfneblin Strength -2"
+    on: Strength
+    type: ancestry
+    magnitude: -2
+  - id: svirfneblin-charisma
+    name: "Svirfneblin Charisma -4"
+    on: Charisma
+    type: ancestry
+    magnitude: -4
+  - id: svirfneblin-fortunate
+    name: "Fortunate"
+    effects:
+      - on: Fortitude
+        type: ancestry
+        magnitude: 2
+      - on: Reflex
+        type: ancestry
+        magnitude: 2
+      - on: Will
+        type: ancestry
+        magnitude: 2
+  - id: svirfneblin-spell-resistance
+    name: "Spell Resistance"
+  - id: svirfneblin-hatred
+    name: "Hatred"
   - id: svirfneblin-weapon-familiarity
     name: "Weapon Familiarity"
     effects:
@@ -12,6 +64,20 @@ cards:
         type: base
         magnitude: 1
         for-tags: [weapon-familiarity/gnome]
+  - id: svirfneblin-skilled
+    name: "Skilled"
+    effects:
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+      - on: Alchemy
+        type: ancestry
+        magnitude: 2
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+  - id: svirfneblin-svirfneblin-magic
+    name: "Svirfneblin Magic"
 ---
 
 ## Svirfneblin

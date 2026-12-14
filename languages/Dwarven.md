@@ -4,7 +4,7 @@ section: "Languages"
 status: draft
 pi-review: 2026-11-30
 cards:
-  - id: dwarven
+  - id: language-dwarven
     name: "Dwarven"
     tags: [language]
 ---

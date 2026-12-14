@@ -3,6 +3,53 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: deep-one-hybrid
+    name: "Deep One Hybrid"
+    tags: [ancestry]
+    size: medium
+    creature-type: humanoid
+    creature-subtype: [human, deep-one]
+    on: Speed
+    type: base
+    magnitude: 20
+    decks:
+      - id: ancestry-traits
+        name: "Ancestry Traits"
+        cards: [deep-one-hybrid-constitution, deep-one-hybrid-wisdom, deep-one-hybrid-dexterity, deep-one-hybrid-swim-speed, low-light-vision, deep-one-hybrid-natural-armor, deep-one-hybrid-slow, deep-one-hybrid-take-to-the-water-ex, deep-one-hybrid-final-change-su, deep-one-hybrid-sea-longing-ex]
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aklo]
+  - id: deep-one-hybrid-constitution
+    name: "Deep One Hybrid Constitution +2"
+    on: Constitution
+    type: ancestry
+    magnitude: 2
+  - id: deep-one-hybrid-wisdom
+    name: "Deep One Hybrid Wisdom +2"
+    on: Wisdom
+    type: ancestry
+    magnitude: 2
+  - id: deep-one-hybrid-dexterity
+    name: "Deep One Hybrid Dexterity -2"
+    on: Dexterity
+    type: ancestry
+    magnitude: -2
+  - id: deep-one-hybrid-swim-speed
+    name: "Swim 30 ft."
+  - id: deep-one-hybrid-natural-armor
+    name: "Natural Armor"
+    on: AC
+    type: natural-armor
+    magnitude: 1
+  - id: deep-one-hybrid-slow
+    name: "Slow"
+  - id: deep-one-hybrid-take-to-the-water-ex
+    name: "Take to the Water (Ex)"
+  - id: deep-one-hybrid-final-change-su
+    name: "Final Change (Su)"
+  - id: deep-one-hybrid-sea-longing-ex
+    name: "Sea Longing (Ex)"
 ---
 
 ## Deep One Hybrids
