@@ -496,6 +496,15 @@ cards:
     decks:
       - id: proficiency
         cards: [weapon-proficiency-emei-piercer]
+  - id: exotic-weapon-proficiency-executioners-sword
+    name: "Exotic Weapon Proficiency (Executioner's Sword)"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+    decks:
+      - id: proficiency
+        cards: [weapon-proficiency-executioners-sword]
   - id: exotic-weapon-proficiency-falcata
     name: "Exotic Weapon Proficiency (Falcata)"
     tags: [feat, fighter-bonus, unique]
