@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-tome
+    name: "Order of the Tome"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-tome-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-theology]
+      - id: order-of-the-tome-features
+        name: "Order Features"
+        cards: [order-of-the-tome-challenge]
+  - id: order-of-the-tome-challenge
+    name: "Order of the Tome Challenge"
+  - id: order-of-the-tome-specialized-knowledge
+    name: "Specialized Knowledge"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-tome
+        count: 1
+  - id: order-of-the-tome-powerful-knowledge
+    name: "Powerful Knowledge"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-tome
+        count: 1
+  - id: order-of-the-tome-defensive-knowledge
+    name: "Defensive Knowledge"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-tome
+        count: 1
 ---
 
 # Order of the Tome

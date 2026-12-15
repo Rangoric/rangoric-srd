@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: order-of-the-shroud
+    name: "Order of the Shroud"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-shroud-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society, class-skill-theology]
+      - id: order-of-the-shroud-features
+        name: "Order Features"
+        cards: [order-of-the-shroud-challenge]
+  - id: order-of-the-shroud-challenge
+    name: "Order of the Shroud Challenge"
+  - id: order-of-the-shroud-spiritual-shield
+    name: "Spiritual Shield"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-shroud
+        count: 1
+  - id: order-of-the-shroud-destroyer-of-the-undead
+    name: "Destroyer of the Undead"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-shroud
+        count: 1
+  - id: order-of-the-shroud-stand-against-darkness
+    name: "Stand Against Darkness"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-shroud
+        count: 1
 ---
 
 # Order of the Shroud

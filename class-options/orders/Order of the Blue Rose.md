@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-blue-rose
+    name: "Order of the Blue Rose"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-blue-rose-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society]
+      - id: order-of-the-blue-rose-features
+        name: "Order Features"
+        cards: [order-of-the-blue-rose-challenge]
+  - id: order-of-the-blue-rose-challenge
+    name: "Order of the Blue Rose Challenge"
+  - id: order-of-the-blue-rose-flat-of-the-blade
+    name: "Flat of the Blade"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-blue-rose
+        count: 1
+  - id: order-of-the-blue-rose-inner-peace
+    name: "Inner Peace"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-blue-rose
+        count: 1
+  - id: order-of-the-blue-rose-shield-of-blades
+    name: "Shield of Blades"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-blue-rose
+        count: 1
 ---
 
 # Order of the Blue Rose

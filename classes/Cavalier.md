@@ -10,6 +10,374 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+decks:
+  - id: cavalier-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-4, cavalier-level-point]
+  - id: cavalier-bonus-feat
+    name: "Cavalier Bonus Feat"
+    capacity:
+      - tag: fighter-bonus
+        value: 1
+  - id: cavalier-tactician-feat
+    name: "Tactician Feat"
+    capacity:
+      - tag: teamwork
+        value: 1
+cards:
+  - id: cavalier-level-0
+    name: "Cavalier"
+    tags: [class-level, class-level/cavalier, level-slot, abstract, unique]
+    decks: [cavalier-features]
+  - id: cavalier-level-1
+    base: cavalier-level-0
+    name: "Cavalier 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 0
+    decks:
+      - id: cavalier-features
+        cards: [fortitude-good-bonus, cavalier-challenge-1, cavalier-mount, cavalier-tactician]
+      - id: cavalier-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-deception, class-skill-intimidation, class-skill-persuasion, class-skill-sense-motive]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+      - order
+      - cavalier-tactician-feat
+  - id: cavalier-level-2
+    base: cavalier-level-0
+    name: "Cavalier 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 1
+    decks:
+      - order-ability-2
+  - id: cavalier-level-3
+    base: cavalier-level-0
+    name: "Cavalier 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 2
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-cavaliers-charge]
+  - id: cavalier-level-4
+    base: cavalier-level-0
+    name: "Cavalier 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 3
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-challenge-2, cavalier-expert-trainer]
+  - id: cavalier-level-5
+    base: cavalier-level-0
+    name: "Cavalier 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 4
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-banner]
+  - id: cavalier-level-6
+    base: cavalier-level-0
+    name: "Cavalier 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 5
+    decks:
+      - cavalier-bonus-feat
+  - id: cavalier-level-7
+    base: cavalier-level-0
+    name: "Cavalier 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 6
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-challenge-3]
+  - id: cavalier-level-8
+    base: cavalier-level-0
+    name: "Cavalier 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 7
+    decks:
+      - order-ability-8
+  - id: cavalier-level-9
+    base: cavalier-level-0
+    name: "Cavalier 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 8
+    decks:
+      - cavalier-tactician-feat
+      - id: cavalier-features
+        cards: [cavalier-greater-tactician]
+  - id: cavalier-level-10
+    base: cavalier-level-0
+    name: "Cavalier 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 9
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-challenge-4]
+  - id: cavalier-level-11
+    base: cavalier-level-0
+    name: "Cavalier 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 10
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-mighty-charge]
+  - id: cavalier-level-12
+    base: cavalier-level-0
+    name: "Cavalier 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 11
+    decks:
+      - cavalier-bonus-feat
+      - id: cavalier-features
+        cards: [cavalier-demanding-challenge]
+  - id: cavalier-level-13
+    base: cavalier-level-0
+    name: "Cavalier 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 12
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-challenge-5]
+  - id: cavalier-level-14
+    base: cavalier-level-0
+    name: "Cavalier 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 13
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-greater-banner]
+  - id: cavalier-level-15
+    base: cavalier-level-0
+    name: "Cavalier 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 14
+    decks:
+      - order-ability-15
+  - id: cavalier-level-16
+    base: cavalier-level-0
+    name: "Cavalier 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 15
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-challenge-6]
+  - id: cavalier-level-17
+    base: cavalier-level-0
+    name: "Cavalier 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 16
+    decks:
+      - cavalier-tactician-feat
+      - id: cavalier-features
+        cards: [cavalier-master-tactician]
+  - id: cavalier-level-18
+    base: cavalier-level-0
+    name: "Cavalier 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 17
+    decks:
+      - cavalier-bonus-feat
+  - id: cavalier-level-19
+    base: cavalier-level-0
+    name: "Cavalier 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 18
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-challenge-7]
+  - id: cavalier-level-20
+    base: cavalier-level-0
+    name: "Cavalier 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/cavalier
+        maximum: 19
+    decks:
+      - id: cavalier-features
+        cards: [cavalier-supreme-charge]
+  - id: cavalier-level-point
+    name: "Cavalier Level +1"
+    on: Cavalier Level
+    type: levels
+    magnitude: 1
+  - id: query-cavalier-level
+    name: "Cavalier Level"
+    tags: [query]
+    steps:
+      - add-value: Cavalier Level
+        sum-of: [levels]
+  - id: cavalier-challenge-1
+    name: "Challenge 1/day"
+  - id: cavalier-challenge-2
+    name: "Challenge 2/day"
+  - id: cavalier-challenge-3
+    name: "Challenge 3/day"
+  - id: cavalier-challenge-4
+    name: "Challenge 4/day"
+  - id: cavalier-challenge-5
+    name: "Challenge 5/day"
+  - id: cavalier-challenge-6
+    name: "Challenge 6/day"
+  - id: cavalier-challenge-7
+    name: "Challenge 7/day"
+  - id: cavalier-mount
+    name: "Mount"
+  - id: cavalier-tactician
+    name: "Tactician"
+  - id: cavalier-cavaliers-charge
+    name: "Cavalier's Charge"
+  - id: cavalier-expert-trainer
+    name: "Expert Trainer"
+  - id: cavalier-banner
+    name: "Banner"
+  - id: cavalier-greater-tactician
+    name: "Greater Tactician"
+  - id: cavalier-mighty-charge
+    name: "Mighty Charge"
+  - id: cavalier-demanding-challenge
+    name: "Demanding Challenge"
+  - id: cavalier-greater-banner
+    name: "Greater Banner"
+  - id: cavalier-master-tactician
+    name: "Master Tactician"
+  - id: cavalier-supreme-charge
+    name: "Supreme Charge"
 ---
 
 ## Character Classes

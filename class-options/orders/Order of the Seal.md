@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-seal
+    name: "Order of the Seal"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-seal-class-skills
+        name: "Class Skills"
+        cards: [class-skill-engineering, class-skill-sleight-of-hand]
+      - id: order-of-the-seal-features
+        name: "Order Features"
+        cards: [order-of-the-seal-challenge]
+  - id: order-of-the-seal-challenge
+    name: "Order of the Seal Challenge"
+  - id: order-of-the-seal-keeper
+    name: "Keeper"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-seal
+        count: 1
+  - id: order-of-the-seal-i-shall-not-be-moved
+    name: "I Shall Not Be Moved"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-seal
+        count: 1
+  - id: order-of-the-seal-staggering-assault
+    name: "Staggering Assault"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-seal
+        count: 1
 ---
 
 # Order of the Seal

@@ -7,6 +7,43 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|halflings]]"
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-paw
+    name: "Order of the Paw"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-paw-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature, class-skill-fieldcraft]
+      - id: order-of-the-paw-features
+        name: "Order Features"
+        cards: [order-of-the-paw-challenge]
+  - id: order-of-the-paw-challenge
+    name: "Order of the Paw Challenge"
+  - id: order-of-the-paw-danger-ward
+    name: "Danger Ward"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-paw
+        count: 1
+  - id: order-of-the-paw-canine-ferocity
+    name: "Canine Ferocity"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-paw
+        count: 1
+  - id: order-of-the-paw-giant-slayer
+    name: "Giant Slayer"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-paw
+        count: 1
 ---
 
 # Order of the Paw
