@@ -5,6 +5,26 @@ prerequisites: "Shield Focus, base attack bonus +6 or fighter level 4th, profici
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: unhindering-shield
+    name: "Unhindering Shield"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-attack-bonus-or-fighter-level
+        query-params:
+          attack: 6
+          fighter: 4
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: shield-proficiency
+        count: 1
+    on: Monk Ignores Shield
+    type: base
+    magnitude: 1
+    conditional-when-tags: buckler
 ---
 
 # Unhindering Shield

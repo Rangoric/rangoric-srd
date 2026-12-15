@@ -360,6 +360,9 @@ cards:
     name: "Maneuver Training 1"
   - id: brawler-ac-bonus-1
     name: "AC Bonus +1"
+    on: AC In Light Or No Armor Without Shield
+    type: dodge
+    magnitude: 1
   - id: brawler-knockout-1
     name: "Knockout 1/day"
   - id: brawler-unarmed-damage-1d8
@@ -378,6 +381,9 @@ cards:
     name: "Unarmed Damage 1d10"
   - id: brawler-ac-bonus-2
     name: "AC Bonus +2"
+    on: AC In Light Or No Armor Without Shield
+    type: dodge
+    magnitude: 1
   - id: brawler-strike-cold-iron-and-silver
     name: "Brawler's Strike (Cold Iron and Silver)"
   - id: brawler-martial-flexibility-free
@@ -394,6 +400,9 @@ cards:
     name: "Unarmed Damage 2d6"
   - id: brawler-ac-bonus-3
     name: "AC Bonus +3"
+    on: AC In Light Or No Armor Without Shield
+    type: dodge
+    magnitude: 1
   - id: brawler-flurry-3
     name: "Brawler's Flurry (Greater Two-Weapon Fighting)"
   - id: brawler-maneuver-training-4
@@ -408,6 +417,9 @@ cards:
     name: "Brawler's Strike (Adamantine)"
   - id: brawler-ac-bonus-4
     name: "AC Bonus +4"
+    on: AC In Light Or No Armor Without Shield
+    type: dodge
+    magnitude: 1
   - id: brawler-maneuver-training-5
     name: "Maneuver Training 5"
   - id: brawler-improved-awesome-blow

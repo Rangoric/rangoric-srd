@@ -53,6 +53,7 @@ cards:
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-dodge-in-light-or-no-armor
+      - add-query: query-monk-ac-bonus
   - id: query-ac-touch
     name: "Touch AC"
     tags: [query]
@@ -62,6 +63,7 @@ cards:
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-dodge-in-light-or-no-armor
+      - add-query: query-monk-ac-bonus
   - id: query-ac-flat-footed
     name: "Flat-footed AC"
     tags: [query]
@@ -72,10 +74,14 @@ cards:
         best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
         sum-of: [circumstance, untyped, penalty]
       - add-query: query-dexterity-penalty
+      - add-query: query-monk-ac-bonus
   - id: query-dodge-in-light-or-no-armor
     name: "Dodge in Light or No Armor"
     tags: [query]
     steps:
+      - add-value: AC In Light Or No Armor Without Shield
+        sum-of: [dodge]
+      - multiply-query: query-no-shield
       - add-value: AC In Light Or No Armor
         sum-of: [dodge]
       - multiply-query: query-light-or-no-armor

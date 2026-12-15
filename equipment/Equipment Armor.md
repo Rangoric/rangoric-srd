@@ -112,6 +112,14 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
+  - id: query-no-shield
+    name: "No Shield"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: shield
+      - at-most: 1
+      - multiply: -1
+      - add: 1
 ---
 
 ## Equipment

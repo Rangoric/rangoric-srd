@@ -35,6 +35,7 @@ cards:
       - add-value: Speed
         best-of: [base, enhancement]
         sum-of: [untyped, penalty]
+      - add-query: query-monk-fast-movement
   - id: query-armor-speed-first-step
     name: "Armor Speed First Step"
     tags: [query]
