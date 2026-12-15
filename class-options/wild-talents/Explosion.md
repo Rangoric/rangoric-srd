@@ -10,6 +10,19 @@ burn: "4"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-explosion
+    name: "Explosion"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/7, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/fire
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-extended-range
+        count: 1
 ---
 
 # Explosion

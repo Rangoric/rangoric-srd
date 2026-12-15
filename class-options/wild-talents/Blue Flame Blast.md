@@ -10,6 +10,17 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-blue-flame-blast
+    name: "Blue Flame Blast"
+    tags: [option-type/wild-talent, wild-talent-type/composite-blast, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fire-element
+        count: 1
+      - query: query-expanded-element-primary
+        minimum: 1
 ---
 
 # Blue Flame Blast

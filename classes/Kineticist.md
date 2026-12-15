@@ -10,6 +10,660 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-16
+decks:
+  - id: kineticist-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-good, will-poor, skill-points-4, kineticist-level-point]
+  - id: kineticist-elemental-focus
+    name: "Elemental Focus"
+    capacity:
+      - tag: option-type/element
+        value: 1
+  - id: kineticist-infusion-1
+    name: "Infusion"
+    capacity:
+      - tag: wild-talent-type/infusion
+        value: 1
+      - tag: wild-talent-level/2
+        value: 0
+      - tag: wild-talent-level/3
+        value: 0
+      - tag: wild-talent-level/4
+        value: 0
+      - tag: wild-talent-level/5
+        value: 0
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+  - id: kineticist-infusion-5
+    name: "Infusion"
+    capacity:
+      - tag: wild-talent-type/infusion
+        value: 1
+      - tag: wild-talent-level/3
+        value: 0
+      - tag: wild-talent-level/4
+        value: 0
+      - tag: wild-talent-level/5
+        value: 0
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+  - id: kineticist-infusion-9
+    name: "Infusion"
+    capacity:
+      - tag: wild-talent-type/infusion
+        value: 1
+      - tag: wild-talent-level/5
+        value: 0
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+  - id: kineticist-infusion-11
+    name: "Infusion"
+    capacity:
+      - tag: wild-talent-type/infusion
+        value: 1
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+  - id: kineticist-infusion-13
+    name: "Infusion"
+    capacity:
+      - tag: wild-talent-type/infusion
+        value: 1
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+  - id: kineticist-infusion-17
+    name: "Infusion"
+    capacity:
+      - tag: wild-talent-type/infusion
+        value: 1
+  - id: kineticist-elemental-defense
+    name: "Elemental Defense"
+    capacity:
+      - tag: wild-talent-type/defense
+        value: 1
+  - id: kineticist-utility-wild-talent-2
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/2
+        value: 0
+      - tag: wild-talent-level/3
+        value: 0
+      - tag: wild-talent-level/4
+        value: 0
+      - tag: wild-talent-level/5
+        value: 0
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-4
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/3
+        value: 0
+      - tag: wild-talent-level/4
+        value: 0
+      - tag: wild-talent-level/5
+        value: 0
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-6
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/4
+        value: 0
+      - tag: wild-talent-level/5
+        value: 0
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-8
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/5
+        value: 0
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-10
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/6
+        value: 0
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-12
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/7
+        value: 0
+      - tag: wild-talent-level/8
+        value: 0
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-14
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/8
+        value: 0
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-16
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+      - tag: wild-talent-level/9
+        value: 0
+  - id: kineticist-utility-wild-talent-18
+    name: "Utility Wild Talent"
+    capacity:
+      - tag: wild-talent-type/utility
+        value: 1
+  - id: kineticist-expanded-element-7
+    name: "Expanded Element"
+    capacity:
+      - tag: expanded-element
+        value: 1
+      - tag: expanded-element-primary/15
+        value: 0
+  - id: kineticist-expanded-element-15
+    name: "Expanded Element"
+    capacity:
+      - tag: expanded-element
+        value: 1
+      - tag: expanded-element-primary/7
+        value: 0
+cards:
+  - id: kineticist-level-0
+    name: "Kineticist"
+    tags: [class-level, class-level/kineticist, level-slot, abstract, unique]
+    decks: [kineticist-features]
+  - id: kineticist-level-1
+    base: kineticist-level-0
+    name: "Kineticist 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 0
+    decks:
+      - id: kineticist-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, kineticist-burn, kineticist-gather-power, kineticist-kinetic-blast]
+      - id: kineticist-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-emulation, class-skill-fieldcraft, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-perception, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+      - kineticist-elemental-focus
+      - kineticist-infusion-1
+  - id: kineticist-level-2
+    base: kineticist-level-0
+    name: "Kineticist 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 1
+    decks:
+      - kineticist-elemental-defense
+      - kineticist-utility-wild-talent-2
+  - id: kineticist-level-3
+    base: kineticist-level-0
+    name: "Kineticist 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 2
+    decks:
+      - kineticist-infusion-1
+      - id: kineticist-features
+        cards: [kineticist-elemental-overflow-1]
+  - id: kineticist-level-4
+    base: kineticist-level-0
+    name: "Kineticist 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 3
+    decks:
+      - kineticist-utility-wild-talent-4
+  - id: kineticist-level-5
+    base: kineticist-level-0
+    name: "Kineticist 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 4
+    decks:
+      - kineticist-infusion-5
+      - id: kineticist-features
+        cards: [kineticist-infusion-specialization-1, kineticist-metakinesis-empower]
+  - id: kineticist-level-6
+    base: kineticist-level-0
+    name: "Kineticist 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 5
+    decks:
+      - kineticist-utility-wild-talent-6
+      - id: kineticist-features
+        cards: [kineticist-elemental-overflow-2, kineticist-internal-buffer-1]
+  - id: kineticist-level-7
+    base: kineticist-level-0
+    name: "Kineticist 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 6
+    decks:
+      - kineticist-expanded-element-7
+  - id: kineticist-level-8
+    base: kineticist-level-0
+    name: "Kineticist 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 7
+    decks:
+      - kineticist-utility-wild-talent-8
+      - id: kineticist-features
+        cards: [kineticist-infusion-specialization-2]
+  - id: kineticist-level-9
+    base: kineticist-level-0
+    name: "Kineticist 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 8
+    decks:
+      - kineticist-infusion-9
+      - id: kineticist-features
+        cards: [kineticist-elemental-overflow-3, kineticist-metakinesis-maximize]
+  - id: kineticist-level-10
+    base: kineticist-level-0
+    name: "Kineticist 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 9
+    decks:
+      - kineticist-utility-wild-talent-10
+  - id: kineticist-level-11
+    base: kineticist-level-0
+    name: "Kineticist 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 10
+    decks:
+      - kineticist-infusion-11
+      - id: kineticist-features
+        cards: [kineticist-infusion-specialization-3, kineticist-internal-buffer-2, kineticist-supercharge]
+  - id: kineticist-level-12
+    base: kineticist-level-0
+    name: "Kineticist 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 11
+    decks:
+      - kineticist-utility-wild-talent-12
+      - id: kineticist-features
+        cards: [kineticist-elemental-overflow-4]
+  - id: kineticist-level-13
+    base: kineticist-level-0
+    name: "Kineticist 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 12
+    decks:
+      - kineticist-infusion-13
+      - id: kineticist-features
+        cards: [kineticist-metakinesis-quicken]
+  - id: kineticist-level-14
+    base: kineticist-level-0
+    name: "Kineticist 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 13
+    decks:
+      - kineticist-utility-wild-talent-14
+      - id: kineticist-features
+        cards: [kineticist-infusion-specialization-4]
+  - id: kineticist-level-15
+    base: kineticist-level-0
+    name: "Kineticist 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 14
+    decks:
+      - kineticist-expanded-element-15
+      - id: kineticist-features
+        cards: [kineticist-elemental-overflow-5]
+  - id: kineticist-level-16
+    base: kineticist-level-0
+    name: "Kineticist 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 15
+    decks:
+      - kineticist-utility-wild-talent-16
+      - id: kineticist-features
+        cards: [kineticist-composite-specialization, kineticist-internal-buffer-3]
+  - id: kineticist-level-17
+    base: kineticist-level-0
+    name: "Kineticist 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 16
+    decks:
+      - kineticist-infusion-17
+      - id: kineticist-features
+        cards: [kineticist-infusion-specialization-5, kineticist-metakinesis-twice]
+  - id: kineticist-level-18
+    base: kineticist-level-0
+    name: "Kineticist 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 17
+    decks:
+      - kineticist-utility-wild-talent-18
+      - id: kineticist-features
+        cards: [kineticist-elemental-overflow-6]
+  - id: kineticist-level-19
+    base: kineticist-level-0
+    name: "Kineticist 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 18
+    decks:
+      - kineticist-infusion-17
+      - id: kineticist-features
+        cards: [kineticist-metakinetic-master]
+  - id: kineticist-level-20
+    base: kineticist-level-0
+    name: "Kineticist 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/kineticist
+        maximum: 19
+    decks:
+      - kineticist-utility-wild-talent-18
+      - id: kineticist-features
+        cards: [kineticist-infusion-specialization-6, kineticist-omnikinesis]
+  - id: kineticist-level-point
+    name: "Kineticist Level +1"
+    on: Kineticist Level
+    type: levels
+    magnitude: 1
+  - id: query-kineticist-level
+    name: "Kineticist Level"
+    tags: [query]
+    steps:
+      - add-value: Kineticist Level
+        sum-of: [levels]
+  - id: kineticist-burn
+    name: "Burn"
+  - id: kineticist-gather-power
+    name: "Gather Power"
+  - id: kineticist-kinetic-blast
+    name: "Kinetic Blast"
+  - id: kineticist-supercharge
+    name: "Supercharge"
+  - id: kineticist-composite-specialization
+    name: "Composite Specialization"
+  - id: kineticist-metakinetic-master
+    name: "Metakinetic Master"
+  - id: kineticist-omnikinesis
+    name: "Omnikinesis"
+  - id: kineticist-elemental-overflow-1
+    name: "Elemental Overflow +1"
+  - id: kineticist-elemental-overflow-2
+    name: "Elemental Overflow +2"
+  - id: kineticist-elemental-overflow-3
+    name: "Elemental Overflow +3"
+  - id: kineticist-elemental-overflow-4
+    name: "Elemental Overflow +4"
+  - id: kineticist-elemental-overflow-5
+    name: "Elemental Overflow +5"
+  - id: kineticist-elemental-overflow-6
+    name: "Elemental Overflow +6"
+  - id: kineticist-infusion-specialization-1
+    name: "Infusion Specialization 1"
+  - id: kineticist-infusion-specialization-2
+    name: "Infusion Specialization 2"
+  - id: kineticist-infusion-specialization-3
+    name: "Infusion Specialization 3"
+  - id: kineticist-infusion-specialization-4
+    name: "Infusion Specialization 4"
+  - id: kineticist-infusion-specialization-5
+    name: "Infusion Specialization 5"
+  - id: kineticist-infusion-specialization-6
+    name: "Infusion Specialization 6"
+  - id: kineticist-metakinesis-empower
+    name: "Metakinesis (Empower)"
+  - id: kineticist-metakinesis-maximize
+    name: "Metakinesis (Maximize)"
+  - id: kineticist-metakinesis-quicken
+    name: "Metakinesis (Quicken)"
+  - id: kineticist-metakinesis-twice
+    name: "Metakinesis (Twice)"
+  - id: kineticist-internal-buffer-1
+    name: "Internal Buffer 1"
+  - id: kineticist-internal-buffer-2
+    name: "Internal Buffer 2"
+  - id: kineticist-internal-buffer-3
+    name: "Internal Buffer 3"
+  - id: query-kinetic-elements-1
+    name: "Kinetic Elements"
+    tags: [query]
+    params: [first]
+    steps:
+      - count-cards-by-tags: [$first]
+  - id: query-kinetic-elements-2
+    name: "Kinetic Elements"
+    tags: [query]
+    params: [first, second]
+    steps:
+      - count-cards-by-tags: [$first]
+      - count-cards-by-tags: [$second]
+  - id: query-kinetic-elements-3
+    name: "Kinetic Elements"
+    tags: [query]
+    params: [first, second, third]
+    steps:
+      - count-cards-by-tags: [$first]
+      - count-cards-by-tags: [$second]
+      - count-cards-by-tags: [$third]
+  - id: query-kinetic-elements-4
+    name: "Kinetic Elements"
+    tags: [query]
+    params: [first, second, third, fourth]
+    steps:
+      - count-cards-by-tags: [$first]
+      - count-cards-by-tags: [$second]
+      - count-cards-by-tags: [$third]
+      - count-cards-by-tags: [$fourth]
+  - id: query-kinetic-elements-6
+    name: "Kinetic Elements"
+    tags: [query]
+    params: [first, second, third, fourth, fifth, sixth]
+    steps:
+      - count-cards-by-tags: [$first]
+      - count-cards-by-tags: [$second]
+      - count-cards-by-tags: [$third]
+      - count-cards-by-tags: [$fourth]
+      - count-cards-by-tags: [$fifth]
+      - count-cards-by-tags: [$sixth]
+  - id: query-expanded-elements
+    name: "Expanded Elements"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: expanded-element
+  - id: query-expanded-element-primary
+    name: "Expanded Element (Primary)"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: expanded-element-primary
 ---
 
 ## Character Classes

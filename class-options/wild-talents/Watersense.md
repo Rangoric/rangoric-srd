@@ -10,6 +10,15 @@ burn: "—"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-watersense
+    name: "Watersense"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/4, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/water
+        minimum: 1
 ---
 
 # Watersense

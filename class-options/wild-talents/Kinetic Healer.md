@@ -10,6 +10,16 @@ burn: "1; see text"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-kinetic-healer
+    name: "Kinetic Healer"
+    tags: [option-type/wild-talent, wild-talent-type/utility, unique]
+    prerequisites:
+      - query: query-kinetic-elements-2
+        query-params:
+          first: kinetic-element/aether
+          second: kinetic-element/water
+        minimum: 1
 ---
 
 # Kinetic Healer

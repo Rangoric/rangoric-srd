@@ -10,6 +10,23 @@ burn: "1"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-healing-burst
+    name: "Healing Burst"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/4, unique]
+    prerequisites:
+      - query: query-kinetic-elements-4
+        query-params:
+          first: kinetic-element/aether
+          second: kinetic-element/void
+          third: kinetic-element/water
+          fourth: kinetic-element/wood
+        minimum: 1
+      - query: query-either-card-by-id
+        query-params:
+          first: wild-talent-kinetic-healer
+          second: wild-talent-void-healer
+        minimum: 1
 ---
 
 # Healing Burst

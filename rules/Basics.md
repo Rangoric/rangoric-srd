@@ -60,6 +60,13 @@ cards:
     params: [id]
     steps:
       - count-cards-by-template: $id
+  - id: query-either-card-by-id
+    name: "Either Card by Id"
+    tags: [query]
+    params: [first, second]
+    steps:
+      - count-cards-by-template: $first
+      - count-cards-by-template: $second
 ---
 
 # Basics

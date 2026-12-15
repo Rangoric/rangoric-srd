@@ -10,6 +10,10 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-reverse-shift
+    name: "Reverse Shift"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/8, unique]
 ---
 
 # Reverse Shift

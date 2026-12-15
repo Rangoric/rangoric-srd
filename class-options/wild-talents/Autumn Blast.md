@@ -10,6 +10,19 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-autumn-blast
+    name: "Autumn Blast"
+    tags: [option-type/wild-talent, wild-talent-type/composite-blast, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-earth-blast
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-wood-blast
+        count: 1
 ---
 
 # Autumn Blast

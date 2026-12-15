@@ -10,6 +10,15 @@ burn: "—"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-skilled-kineticist-greater
+    name: "Skilled Kineticist, Greater"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/2, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-skilled-kineticist
+        count: 1
 ---
 
 # Skilled Kineticist, Greater

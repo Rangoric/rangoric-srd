@@ -10,6 +10,15 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-voice-of-the-wind
+    name: "Voice of the Wind"
+    tags: [option-type/wild-talent, wild-talent-type/utility, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/air
+        minimum: 1
 ---
 
 # Voice of the Wind
