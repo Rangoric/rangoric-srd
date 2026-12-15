@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 cards:
   - id: dare-frantically-nimble
     name: "Frantically Nimble"
-    tags: [option-type/dare, bonus-feat-or-dare, unique]
+    tags: [option-type/dare, bonus-feat-or-dare, gunslinger-bonus, unique]
 ---
 
 # Frantically Nimble

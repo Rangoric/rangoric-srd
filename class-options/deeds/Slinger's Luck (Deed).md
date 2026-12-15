@@ -8,6 +8,10 @@ grit-cost: "1 or 2"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-slingers-luck
+    name: "Slinger's Luck"
+    tags: [option-type/deed]
 ---
 
 # Slinger's Luck

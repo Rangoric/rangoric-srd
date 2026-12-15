@@ -8,6 +8,10 @@ grit-cost: "1 or 2"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-bleeding-wound
+    name: "Bleeding Wound"
+    tags: [option-type/deed]
 ---
 
 # Bleeding Wound

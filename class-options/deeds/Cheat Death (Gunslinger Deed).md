@@ -8,6 +8,10 @@ grit-cost: "all"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-cheat-death
+    name: "Cheat Death"
+    tags: [option-type/deed]
 ---
 
 # Cheat Death
