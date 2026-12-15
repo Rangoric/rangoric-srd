@@ -10,6 +10,17 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-gravitic-boost
+    name: "Gravitic Boost"
+    tags: [option-type/wild-talent, wild-talent-type/composite-blast, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-gravity-blast
+        count: 1
+      - query: query-physical-simple-blasts
+        minimum: 2
 ---
 
 # Gravitic Boost

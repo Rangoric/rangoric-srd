@@ -10,6 +10,15 @@ burn: "4"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-pure-flame-infusion
+    name: "Pure-Flame Infusion"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/7, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/fire
+        minimum: 1
 ---
 
 # Pure-Flame Infusion

@@ -10,6 +10,15 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-basic-pyrokinesis
+    name: "Basic Pyrokinesis"
+    tags: [option-type/wild-talent, wild-talent-type/utility, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/fire
+        minimum: 1
 ---
 
 # Basic Pyrokinesis

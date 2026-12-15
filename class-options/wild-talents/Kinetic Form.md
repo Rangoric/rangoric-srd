@@ -10,6 +10,10 @@ burn: "1"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-kinetic-form
+    name: "Kinetic Form"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/5, unique]
 ---
 
 # Kinetic Form

@@ -10,6 +10,19 @@ burn: "4"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-brilliant-infusion
+    name: "Brilliant Infusion"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/6, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/fire
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-flash-infusion
+        count: 1
 ---
 
 # Brilliant Infusion

@@ -10,6 +10,15 @@ burn: "3"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-chain
+    name: "Chain"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/5, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/air
+        minimum: 1
 ---
 
 # Chain

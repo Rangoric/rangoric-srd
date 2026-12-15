@@ -6,6 +6,163 @@ class: ["Kineticist"]
 tags: [option-type/element]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: aether-element
+    name: "Aether Element"
+    tags: [option-type/element, kinetic-element/aether]
+    decks:
+      - id: aether-element-class-skills
+        name: "Class Skills"
+        cards: [class-skill-engineering, class-skill-sleight-of-hand]
+      - id: aether-element-features
+        name: "Element Features"
+        cards: [wild-talent-basic-telekinesis]
+      - id: aether-element-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/aether
+            value: 1
+  - id: expanded-element-aether
+    name: "Expanded Element (Aether)"
+    tags: [expanded-element, kinetic-element/aether, unique]
+    decks:
+      - id: expanded-element-aether-features
+        name: "Element Features"
+        cards: [wild-talent-basic-telekinesis]
+      - id: expanded-element-aether-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/aether
+            value: 1
+      - id: expanded-element-aether-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-aether-primary-utility-7
+    name: "Expanded Element (Aether, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aether-element
+        count: 1
+    decks:
+      - id: expanded-element-aether-primary-utility-7-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-aether-primary-utility-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/aether
+            value: 1
+      - id: expanded-element-aether-primary-utility-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-aether-primary-infusion-7
+    name: "Expanded Element (Aether, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aether-element
+        count: 1
+    decks:
+      - id: expanded-element-aether-primary-infusion-7-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-aether-primary-infusion-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/aether
+            value: 1
+      - id: expanded-element-aether-primary-infusion-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-aether-primary-utility-15
+    name: "Expanded Element (Aether, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aether-element
+        count: 1
+    decks:
+      - id: expanded-element-aether-primary-utility-15-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-aether-primary-utility-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/aether
+            value: 1
+      - id: expanded-element-aether-primary-utility-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-aether-primary-infusion-15
+    name: "Expanded Element (Aether, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aether-element
+        count: 1
+    decks:
+      - id: expanded-element-aether-primary-infusion-15-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-aether-primary-infusion-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/aether
+            value: 1
+      - id: expanded-element-aether-primary-infusion-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
 ---
 
 # Aether Element

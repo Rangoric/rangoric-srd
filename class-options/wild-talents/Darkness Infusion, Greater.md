@@ -10,6 +10,19 @@ burn: "4"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-darkness-infusion-greater
+    name: "Darkness Infusion, Greater"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/6, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/void
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-darkness-infusion
+        count: 1
 ---
 
 # Darkness Infusion, Greater
