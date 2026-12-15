@@ -19,6 +19,9 @@ cards:
     magnitude: 1
     weight: 50
     cost: 500
+  - id: shield-proficiency-buckler
+    name: "Shield Proficiency (Buckler)"
+    tags: [proficiency]
 ---
 
 # Buckler
