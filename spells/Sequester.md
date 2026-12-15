@@ -34,7 +34,7 @@ _Abjuration_
 - **Defense**: None or Will (object)
 - **Spell Resistance**: No or Yes (object)
 
-When cast, this spell not only prevents divination spells from working to detect or locate the creature or object affected by sequester, it also renders the affected creature or object [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] to any form of sight or seeing (as the invisibility spell). The spell does not prevent the subject from being discovered through tactile means or through the use of devices. Creatures affected by sequester become comatose and are effectively in a state of suspended animation until the spell wears off or is dispelled.
+When cast, this spell prevents divination spells from detecting or locating the target and also renders the affected target [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] (as the invisibility spell). The spell does not prevent the subject from being discovered through tactile means or through the use of devices. Creatures affected by sequester become comatose and are effectively in a state of suspended animation until the spell ends.
 
 _Note_: A miss against Will prevents an attended or magical object from being sequestered. Nothing attacks the defenses of those trying to see the sequestered creature or object or to detect it with a divination spell; they simply can’t.
 

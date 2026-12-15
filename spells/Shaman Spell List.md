@@ -275,7 +275,7 @@ The spells a [[rangoric-srd/classes/Shaman#^shaman-spells|shaman]] can prepare. 
 | [[rangoric-srd/spells/Owl’s Wisdom, Mass\|Owl’s Wisdom, Mass]]:                       | As owl’s wisdom, affects one subject/level.                                                      |
 | [[rangoric-srd/spells/Planar Ally\|Planar Ally]]:                                     | As lesser planar ally, but up to 12 HD.                                                          |
 | [[rangoric-srd/spells/Raise Dead\|Raise Dead]] (M):                                   | Restores life to subject who died as long as one day/level ago.                                  |
-| [[rangoric-srd/spells/Slay Living\|Slay Living]]:                                     | Touch attack kills subject.                                                                      |
+| [[rangoric-srd/spells/Slay Living\|Slay Living]]:                                     | Touch attack deals 12d6 damage + 1/level.                                                        |
 | [[rangoric-srd/spells/Snake Staff\|Snake Staff]] (M):                                 | Transforms wood into snakes to fight for you.                                                    |
 | [[rangoric-srd/spells/Stone to Flesh\|Stone to Flesh]]:                               | Restores [[rangoric-srd/rules/Special Abilities and Conditions#^petrified\|petrified]] creature. |
 | [[rangoric-srd/spells/Wall of Stone\|Wall of Stone]]:                                 | Creates a stone wall that can be shaped.                                                         |

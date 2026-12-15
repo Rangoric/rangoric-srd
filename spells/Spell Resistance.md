@@ -38,4 +38,4 @@ _Abjuration_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-The creature gains spell resistance equal to 12 + your caster level.
+The target gains spell resistance equal to 12 + your caster level.

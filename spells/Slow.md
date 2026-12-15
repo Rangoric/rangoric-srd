@@ -41,7 +41,7 @@ _Transmutation_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-An affected creature moves and attacks at a drastically slowed rate. A slowed creature can take only a single move action or standard action each turn, but not both (nor may it take full actions). Additionally, it takes a –1 penalty on attack rolls and to AC and Reflex Defense. A slowed creature moves at half its normal speed (round down to the next 5-foot increment), which affects the creature’s jumping distance as normal for decreased speed.
+An affected creature moves and attacks at a drastically slowed rate. Creatures affected by this spell are [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] and can take only a single move action or standard action each turn, but not both (nor may it take full actions). Additionally, it takes a –1 penalty on attack rolls and to AC and Reflex Defense. A slowed creature moves at half its normal speed (round down to the next 5-foot increment), which affects the creature’s jumping distance as normal for decreased speed.
 
 Multiple slow effects don’t stack. Slow counters and dispels haste.
 

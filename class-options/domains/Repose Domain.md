@@ -38,7 +38,7 @@ Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/d
 | 2nd   | [[rangoric-srd/spells/Gentle Repose\|Gentle Repose]]             | Preserves one corpse.                                         |
 | 3rd   | [[rangoric-srd/spells/Speak with Dead\|Speak with Dead]]         | Corpse answers one question/two levels.                       |
 | 4th   | [[rangoric-srd/spells/Death Ward\|Death Ward]]                   | Grants immunity to death spells and negative energy effects.  |
-| 5th   | [[rangoric-srd/spells/Slay Living\|Slay Living]]                 | Touch attack kills subject.                                   |
+| 5th   | [[rangoric-srd/spells/Slay Living\|Slay Living]]                 | Touch attack deals 12d6 damage + 1/level.                     |
 | 6th   | [[rangoric-srd/spells/Undeath to Death\|Undeath to Death]]       | Slays 1d4 HD of undead creatures per caster level (max 20d4). |
 | 7th   | [[rangoric-srd/spells/Destruction\|Destruction]]                 | Kills subject and destroys remains.                           |
 | 8th   | [[rangoric-srd/spells/Surelife\|Surelife]]                       | Protects caster from specified natural death.                 |

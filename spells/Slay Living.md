@@ -38,4 +38,4 @@ _Necromancy \[Death\]_
 - **Defense**: Fortitude partial
 - **Spell Resistance**: Yes
 
-You can slay any one living creature. You must succeed on a melee touch attack to touch the subject, and the spell then attacks its Fortitude; on a miss it avoids death. If it succeeds, it instead takes 3d6 points of damage +1 point per caster level.
+You can attempt to slay any one living creature. When you cast this spell, your hand seethes with eerie dark fire. You must succeed on a melee touch attack to touch the target, and the spell then attacks its Fortitude. On a hit, the target takes 12d6 points of damage + 1 point per caster level; on a miss, it instead takes 3d6 points of damage + 1 point per caster level. The subject might die from damage even on a miss.

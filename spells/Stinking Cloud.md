@@ -38,7 +38,7 @@ _Conjuration (Creation)_
 - **Defense**: Fortitude; see text
 - **Spell Resistance**: No
 
-Stinking cloud creates a bank of fog like that created by fog cloud, except that the vapors are nauseating. Living creatures in the cloud become [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]]. This condition lasts as long as the creature is in the cloud and for 1d4+1 rounds after it leaves. (Roll separately for each nauseated character.) The cloud attacks any creature it missed that remains in it again each round on your turn.
+Stinking cloud creates a bank of fog like that created by fog cloud, except that the vapors are nauseating. Living creatures in the cloud become [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]]. This condition lasts as long as the creature is in the cloud and for 1d4+1 rounds after it leaves. (Roll separately for each nauseated character.) The cloud attacks any creature it missed that remains in it again each round on your turn. This is a poison effect.
 
 Stinking cloud can be made permanent with a permanency spell. A permanent stinking cloud dispersed by wind reforms in 10 minutes.
 
