@@ -13,6 +13,13 @@ cards:
       - add-value: CMB
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
+  - id: query-cmd-bonuses # CMD's typed bonuses and penalties, with AC's that CMD adds: one "to AC and CMD" goes on AC only
+    name: "CMD Bonuses"
+    tags: [query]
+    steps:
+      - add-value: [CMD, AC]
+        best-of: [deflection, insight, luck, morale, profane, sacred]
+        sum-of: [circumstance, dodge, penalty]
   - id: query-cmd
     name: "CMD"
     tags: [query]
@@ -22,8 +29,8 @@ cards:
       - add-query: query-strength-modifier
       - add-query: query-dexterity-modifier
       - add-value: CMD
-        best-of: [deflection, luck, morale]
-        sum-of: [dodge, untyped, penalty]
+        sum-of: [untyped]
+      - add-query: query-cmd-bonuses
       - add-query: query-dodge-in-light-or-no-armor
 ---
 
