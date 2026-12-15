@@ -7,6 +7,10 @@ cards:
   - id: language-strix
     name: "Strix"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-strix
 ---
 
 # Strix

@@ -7,6 +7,10 @@ cards:
   - id: language-gnome
     name: "Gnome"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-gnome
 ---
 
 # Gnome

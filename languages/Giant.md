@@ -7,6 +7,10 @@ cards:
   - id: language-giant
     name: "Giant"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-giant
 ---
 
 # Giant

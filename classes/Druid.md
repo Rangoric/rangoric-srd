@@ -10,6 +10,14 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: druid-bonus-languages
+    name: "Bonus Languages"
+    effects:
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-sylvan
 ---
 
 ## Character Classes

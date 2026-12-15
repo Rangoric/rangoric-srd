@@ -7,6 +7,10 @@ cards:
   - id: language-celestial
     name: "Celestial"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-celestial
 ---
 
 # Celestial

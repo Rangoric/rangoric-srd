@@ -7,6 +7,10 @@ cards:
   - id: language-knuk
     name: "Knük"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-knuk
 ---
 
 # Knük

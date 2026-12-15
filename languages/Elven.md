@@ -7,6 +7,10 @@ cards:
   - id: language-elven
     name: "Elven"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-elven
 ---
 
 # Elven

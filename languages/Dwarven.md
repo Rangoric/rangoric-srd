@@ -7,6 +7,10 @@ cards:
   - id: language-dwarven
     name: "Dwarven"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-dwarven
 ---
 
 # Dwarven

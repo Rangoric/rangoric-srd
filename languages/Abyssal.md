@@ -7,6 +7,10 @@ cards:
   - id: language-abyssal
     name: "Abyssal"
     tags: [language, ancestry-choice/tiefling-language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-abyssal
 ---
 
 # Abyssal
