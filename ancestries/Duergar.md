@@ -17,7 +17,7 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
-        cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, duergar-slow-and-steady, duergar-stealthy, duergar-spell-like-abilities]
+        cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-spell-like-abilities]
       - id: languages
         name: "Languages"
         cards: [language-common, language-dwarven, language-undercommon]
@@ -38,11 +38,6 @@ cards:
     magnitude: -4
   - id: duergar-duergar-immunities
     name: "Duergar Immunities"
-  - id: duergar-slow-and-steady
-    name: "Slow and Steady"
-    on: Normal Speed In Armor
-    type: base
-    magnitude: 2
   - id: duergar-stealthy
     name: "Stealthy"
     on: Stealth
