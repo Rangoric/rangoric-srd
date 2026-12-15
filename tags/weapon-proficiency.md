@@ -10,7 +10,7 @@ home: ["[[rangoric-srd/equipment/Equipment Weapons|Equipment Weapons]]"]
 
 # weapon-proficiency
 
-A card that makes a character proficient with one weapon, by the weapon's group. Each weapon's note holds its card (all firearms share one, in Firearms); a class lists the cards for the weapons it grants, a proficiency feat holds one, and a deck that lets a character choose a weapon counts them by this tag.
+A card that makes a character proficient with one weapon, by the weapon's group. Each weapon's note holds its card (all firearms share one, in Firearms), except a weapon that counts as another, which has none since the other weapon's card covers it; a class lists the cards for the weapons it grants, a proficiency feat holds one, and a deck that lets a character choose a weapon counts them by this tag.
 
 Written `weapon-proficiency/<value>`. The values:
 

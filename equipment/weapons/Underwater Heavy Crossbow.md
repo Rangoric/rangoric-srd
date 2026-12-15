@@ -19,6 +19,7 @@ cards:
     name: "Underwater Heavy Crossbow"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    counts-as: heavy-crossbow
     weight: 80
     cost: 10000
     die-count: 1
@@ -28,13 +29,6 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
-  - id: weapon-proficiency-underwater-heavy-crossbow
-    name: "Weapon Proficiency (Underwater Heavy Crossbow)"
-    tags: [proficiency, weapon-proficiency/simple]
-    on: Proficient
-    type: base
-    magnitude: 1
-    for: underwater-heavy-crossbow
 ---
 
 # Underwater Heavy Crossbow
