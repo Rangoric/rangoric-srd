@@ -7,6 +7,10 @@ level: 10
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-ki-blocker
+    name: "Ki Blocker"
+    tags: [option-type/ki-power, ki-power-level/10, unique]
 ---
 
 # Ki Blocker

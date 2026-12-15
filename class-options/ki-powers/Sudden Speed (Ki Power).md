@@ -7,6 +7,10 @@ level: 4
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-sudden-speed
+    name: "Sudden Speed"
+    tags: [option-type/ki-power, unique]
 ---
 
 # Sudden Speed

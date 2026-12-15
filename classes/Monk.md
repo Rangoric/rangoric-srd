@@ -10,6 +10,545 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+decks:
+  - id: monk-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-good, will-poor, skill-points-4, monk-level-point]
+  - id: monk-bonus-feat-1
+    name: "Monk Bonus Feat"
+    capacity:
+      - tag: monk-bonus
+        value: 1
+      - tag: monk-bonus-level/6
+        value: 0
+      - tag: monk-bonus-level/10
+        value: 0
+  - id: monk-bonus-feat-6
+    name: "Monk Bonus Feat"
+    capacity:
+      - tag: monk-bonus
+        value: 1
+      - tag: monk-bonus-level/10
+        value: 0
+  - id: monk-bonus-feat-10
+    name: "Monk Bonus Feat"
+    capacity:
+      - tag: monk-bonus
+        value: 1
+  - id: monk-ki-power-4
+    name: "Ki Power"
+    capacity:
+      - tag: option-type/ki-power
+        value: 1
+      - tag: ki-power-level/6
+        value: 0
+      - tag: ki-power-level/7
+        value: 0
+      - tag: ki-power-level/8
+        value: 0
+      - tag: ki-power-level/10
+        value: 0
+      - tag: ki-power-level/12
+        value: 0
+      - tag: ki-power-level/16
+        value: 0
+      - tag: ki-power-level/18
+        value: 0
+  - id: monk-ki-power-6
+    name: "Ki Power"
+    capacity:
+      - tag: option-type/ki-power
+        value: 1
+      - tag: ki-power-level/7
+        value: 0
+      - tag: ki-power-level/8
+        value: 0
+      - tag: ki-power-level/10
+        value: 0
+      - tag: ki-power-level/12
+        value: 0
+      - tag: ki-power-level/16
+        value: 0
+      - tag: ki-power-level/18
+        value: 0
+  - id: monk-ki-power-8
+    name: "Ki Power"
+    capacity:
+      - tag: option-type/ki-power
+        value: 1
+      - tag: ki-power-level/10
+        value: 0
+      - tag: ki-power-level/12
+        value: 0
+      - tag: ki-power-level/16
+        value: 0
+      - tag: ki-power-level/18
+        value: 0
+  - id: monk-ki-power-10
+    name: "Ki Power"
+    capacity:
+      - tag: option-type/ki-power
+        value: 1
+      - tag: ki-power-level/12
+        value: 0
+      - tag: ki-power-level/16
+        value: 0
+      - tag: ki-power-level/18
+        value: 0
+  - id: monk-ki-power-12
+    name: "Ki Power"
+    capacity:
+      - tag: option-type/ki-power
+        value: 1
+      - tag: ki-power-level/16
+        value: 0
+      - tag: ki-power-level/18
+        value: 0
+  - id: monk-ki-power-16
+    name: "Ki Power"
+    capacity:
+      - tag: option-type/ki-power
+        value: 1
+      - tag: ki-power-level/18
+        value: 0
+  - id: monk-ki-power-18
+    name: "Ki Power"
+    capacity:
+      - tag: option-type/ki-power
+        value: 1
+  - id: monk-style-strike
+    name: "Style Strike"
+    capacity:
+      - tag: option-type/style-strike
+        value: 1
+cards:
+  - id: monk-level-0
+    name: "Monk"
+    tags: [class-level, class-level/monk, level-slot, abstract, unique]
+    decks: [monk-features]
+  - id: monk-level-1
+    base: monk-level-0
+    name: "Monk 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 0
+    decks:
+      - id: monk-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, monk-ac-bonus, monk-flurry-of-blows-1, monk-stunning-fist, monk-unarmed-strike, monk-unarmed-strike-improved-unarmed-strike, monk-unarmed-damage-1d6]
+      - id: monk-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-escape-artist, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-sense-motive, class-skill-society, class-skill-stealth, class-skill-meditation, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [weapon-proficiency-club, weapon-proficiency-light-crossbow, weapon-proficiency-heavy-crossbow, weapon-proficiency-dagger, weapon-proficiency-handaxe, weapon-proficiency-javelin, weapon-proficiency-kama, weapon-proficiency-nunchaku, weapon-proficiency-quarterstaff, weapon-proficiency-sai, weapon-proficiency-short-sword, weapon-proficiency-shortspear, weapon-proficiency-shuriken, weapon-proficiency-siangham, weapon-proficiency-sling, weapon-proficiency-spear, weapon-proficiency-monk, weapon-proficiency-monks-cudgel, weapon-proficiency-iron-pipe, weapon-proficiency-rake]
+      - monk-bonus-feat-1
+  - id: monk-level-2
+    base: monk-level-0
+    name: "Monk 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 1
+    decks:
+      - monk-bonus-feat-1
+      - id: monk-features
+        cards: [monk-evasion]
+  - id: monk-level-3
+    base: monk-level-0
+    name: "Monk 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 2
+    decks:
+      - id: monk-features
+        cards: [monk-fast-movement-10, monk-ki-pool, monk-ki-strike-magic]
+  - id: monk-level-4
+    base: monk-level-0
+    name: "Monk 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 3
+    decks:
+      - monk-ki-power-4
+      - id: monk-features
+        cards: [monk-ac-bonus-1, monk-unarmed-damage-1d8, monk-stunning-fist-fatigued, monk-still-mind]
+  - id: monk-level-5
+    base: monk-level-0
+    name: "Monk 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 4
+    decks:
+      - monk-style-strike
+      - id: monk-features
+        cards: [monk-purity-of-body, monk-style-strike-1]
+  - id: monk-level-6
+    base: monk-level-0
+    name: "Monk 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 5
+    decks:
+      - monk-bonus-feat-6
+      - monk-ki-power-6
+      - id: monk-features
+        cards: [monk-fast-movement-20]
+  - id: monk-level-7
+    base: monk-level-0
+    name: "Monk 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 6
+    decks:
+      - id: monk-features
+        cards: [monk-ki-strike-cold-iron-and-silver]
+  - id: monk-level-8
+    base: monk-level-0
+    name: "Monk 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 7
+    decks:
+      - monk-ki-power-8
+      - id: monk-features
+        cards: [monk-ac-bonus-2, monk-unarmed-damage-1d10, monk-stunning-fist-sickened]
+  - id: monk-level-9
+    base: monk-level-0
+    name: "Monk 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 8
+    decks:
+      - monk-style-strike
+      - id: monk-features
+        cards: [monk-improved-evasion, monk-fast-movement-30]
+  - id: monk-level-10
+    base: monk-level-0
+    name: "Monk 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 9
+    decks:
+      - monk-bonus-feat-10
+      - monk-ki-power-10
+      - id: monk-features
+        cards: [monk-ki-strike-lawful]
+  - id: monk-level-11
+    base: monk-level-0
+    name: "Monk 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 10
+    decks:
+      - id: monk-features
+        cards: [monk-flurry-of-blows-2]
+  - id: monk-level-12
+    base: monk-level-0
+    name: "Monk 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 11
+    decks:
+      - monk-ki-power-12
+      - id: monk-features
+        cards: [monk-ac-bonus-3, monk-unarmed-damage-2d6, monk-stunning-fist-staggered, monk-fast-movement-40]
+  - id: monk-level-13
+    base: monk-level-0
+    name: "Monk 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 12
+    decks:
+      - monk-style-strike
+      - id: monk-features
+        cards: [monk-tongue-of-the-sun-and-moon]
+  - id: monk-level-14
+    base: monk-level-0
+    name: "Monk 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 13
+    decks:
+      - monk-bonus-feat-10
+      - monk-ki-power-12
+  - id: monk-level-15
+    base: monk-level-0
+    name: "Monk 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 14
+    decks:
+      - id: monk-features
+        cards: [monk-style-strike-2, monk-fast-movement-50]
+  - id: monk-level-16
+    base: monk-level-0
+    name: "Monk 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 15
+    decks:
+      - monk-ki-power-16
+      - id: monk-features
+        cards: [monk-ac-bonus-4, monk-unarmed-damage-2d8, monk-stunning-fist-blinded-or-deafened, monk-ki-strike-adamantine]
+  - id: monk-level-17
+    base: monk-level-0
+    name: "Monk 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 16
+    decks:
+      - monk-style-strike
+      - id: monk-features
+        cards: [monk-timeless-body]
+  - id: monk-level-18
+    base: monk-level-0
+    name: "Monk 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 17
+    decks:
+      - monk-bonus-feat-10
+      - monk-ki-power-18
+      - id: monk-features
+        cards: [monk-fast-movement-60]
+  - id: monk-level-19
+    base: monk-level-0
+    name: "Monk 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 18
+    decks:
+      - id: monk-features
+        cards: [monk-flawless-mind]
+  - id: monk-level-20
+    base: monk-level-0
+    name: "Monk 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/monk
+        maximum: 19
+    decks:
+      - monk-ki-power-18
+      - id: monk-features
+        cards: [monk-ac-bonus-5, monk-unarmed-damage-2d10, monk-stunning-fist-paralyzed, monk-perfect-self]
+  - id: monk-level-point
+    name: "Monk Level +1"
+    on: Monk Level
+    type: levels
+    magnitude: 1
+  - id: query-monk-level
+    name: "Monk Level"
+    tags: [query]
+    steps:
+      - add-value: Monk Level
+        sum-of: [levels]
+  - id: monk-ac-bonus
+    name: "AC Bonus (Wisdom)"
+  - id: monk-flurry-of-blows-1
+    name: "Flurry of Blows (1 Bonus Attack)"
+  - id: monk-stunning-fist
+    name: "Stunning Fist (Monk)"
+  - id: monk-unarmed-strike
+    name: "Unarmed Strike"
+  - id: monk-unarmed-strike-improved-unarmed-strike
+    name: "Improved Unarmed Strike (Unarmed Strike)"
+  - id: monk-unarmed-damage-1d6
+    name: "Unarmed Damage 1d6"
+  - id: monk-evasion
+    name: "Evasion"
+  - id: monk-fast-movement-10
+    name: "Fast Movement +10 ft."
+  - id: monk-ki-pool
+    name: "Ki Pool"
+  - id: monk-ki-strike-magic
+    name: "Ki Strike (Magic)"
+  - id: monk-ac-bonus-1
+    name: "AC Bonus +1"
+  - id: monk-unarmed-damage-1d8
+    name: "Unarmed Damage 1d8"
+  - id: monk-stunning-fist-fatigued
+    name: "Stunning Fist (Fatigued)"
+  - id: monk-still-mind
+    name: "Still Mind"
+  - id: monk-purity-of-body
+    name: "Purity of Body"
+  - id: monk-style-strike-1
+    name: "Style Strike 1/round"
+  - id: monk-fast-movement-20
+    name: "Fast Movement +20 ft."
+  - id: monk-ki-strike-cold-iron-and-silver
+    name: "Ki Strike (Cold Iron and Silver)"
+  - id: monk-ac-bonus-2
+    name: "AC Bonus +2"
+  - id: monk-unarmed-damage-1d10
+    name: "Unarmed Damage 1d10"
+  - id: monk-stunning-fist-sickened
+    name: "Stunning Fist (Sickened)"
+  - id: monk-improved-evasion
+    name: "Improved Evasion"
+  - id: monk-fast-movement-30
+    name: "Fast Movement +30 ft."
+  - id: monk-ki-strike-lawful
+    name: "Ki Strike (Lawful)"
+  - id: monk-flurry-of-blows-2
+    name: "Flurry of Blows (2 Bonus Attacks)"
+  - id: monk-ac-bonus-3
+    name: "AC Bonus +3"
+  - id: monk-unarmed-damage-2d6
+    name: "Unarmed Damage 2d6"
+  - id: monk-stunning-fist-staggered
+    name: "Stunning Fist (Staggered)"
+  - id: monk-fast-movement-40
+    name: "Fast Movement +40 ft."
+  - id: monk-tongue-of-the-sun-and-moon
+    name: "Tongue of the Sun and Moon"
+  - id: monk-style-strike-2
+    name: "Style Strike 2/round"
+  - id: monk-fast-movement-50
+    name: "Fast Movement +50 ft."
+  - id: monk-ac-bonus-4
+    name: "AC Bonus +4"
+  - id: monk-unarmed-damage-2d8
+    name: "Unarmed Damage 2d8"
+  - id: monk-stunning-fist-blinded-or-deafened
+    name: "Stunning Fist (Blinded or Deafened)"
+  - id: monk-ki-strike-adamantine
+    name: "Ki Strike (Adamantine)"
+  - id: monk-timeless-body
+    name: "Timeless Body"
+  - id: monk-fast-movement-60
+    name: "Fast Movement +60 ft."
+  - id: monk-flawless-mind
+    name: "Flawless Mind"
+  - id: monk-ac-bonus-5
+    name: "AC Bonus +5"
+  - id: monk-unarmed-damage-2d10
+    name: "Unarmed Damage 2d10"
+  - id: monk-stunning-fist-paralyzed
+    name: "Stunning Fist (Paralyzed)"
+  - id: monk-perfect-self
+    name: "Perfect Self"
+  - id: weapon-proficiency-monk
+    name: "Weapon Proficiency (Monk Weapons)"
+    tags: [proficiency]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: [monk]
 ---
 
 ## Character Classes

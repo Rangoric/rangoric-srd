@@ -7,6 +7,10 @@ level: 8
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-insightful-wisdom
+    name: "Insightful Wisdom"
+    tags: [option-type/ki-power, ki-power-level/8, unique]
 ---
 
 # Insightful Wisdom

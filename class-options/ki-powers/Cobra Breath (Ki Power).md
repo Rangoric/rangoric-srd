@@ -7,6 +7,15 @@ level: 12
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-cobra-breath
+    name: "Cobra Breath"
+    tags: [option-type/ki-power, ki-power-level/12, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ki-power-diamond-body
+        count: 1
 ---
 
 # Cobra Breath
