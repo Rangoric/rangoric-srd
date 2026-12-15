@@ -24,7 +24,7 @@ cards:
         type: shield
         magnitude: -1
   - id: shield-proficiency-buckler
-    name: "Shield Proficiency (Buckler)"
+    name: "Bucklers"
     tags: [proficiency]
     on: Shield Proficiency
     type: base

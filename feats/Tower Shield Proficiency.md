@@ -6,11 +6,22 @@ status: draft
 pi-review: scanned 2026-10-15
 cards:
   - id: tower-shield-proficiency
-    name: "Tower Shield Proficiency"
+    name: "Tower Shields"
     tags: [proficiency]
     on: Shield Proficiency
     type: base
     magnitude: 2
+  - id: tower-shield-proficiency-feat
+    name: "Tower Shield Proficiency"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shield-proficiency
+        count: 1
+    decks:
+      - id: proficiency
+        cards: [tower-shield-proficiency]
 ---
 
 # Tower Shield Proficiency
