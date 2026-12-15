@@ -350,14 +350,29 @@ cards:
     name: "Charmed Life 7/day"
   - id: swashbuckler-nimble-1
     name: "Nimble +1"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: swashbuckler-nimble-2
     name: "Nimble +2"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: swashbuckler-nimble-3
     name: "Nimble +3"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: swashbuckler-nimble-4
     name: "Nimble +4"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: swashbuckler-nimble-5
     name: "Nimble +5"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: swashbuckler-weapon-training-1
     name: "Swashbuckler Weapon Training +1"
   - id: swashbuckler-weapon-training-2
