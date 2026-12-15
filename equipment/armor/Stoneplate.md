@@ -14,6 +14,18 @@ weight-lb: 75
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: stoneplate
+    tags: [item, armor, heavy-armor]
+    weight: 750
+    cost: 180000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 9
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 1
 ---
 
 # Stoneplate

@@ -16,6 +16,18 @@ weight-lb: 15
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: quilted-cloth-armor
+    tags: [item, armor, light-armor]
+    weight: 150
+    cost: 10000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 1
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 8
 ---
 
 # Quilted Cloth Armor

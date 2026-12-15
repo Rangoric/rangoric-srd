@@ -16,6 +16,18 @@ weight-lb: 40
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: mountain-pattern-armor
+    tags: [item, armor, medium-armor]
+    weight: 400
+    cost: 25000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Mountain Pattern Armor

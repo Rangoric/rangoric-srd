@@ -14,6 +14,18 @@ weight-lb: 30
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: scale-mail
+    tags: [item, armor, medium-armor]
+    weight: 300
+    cost: 5000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Scale Mail

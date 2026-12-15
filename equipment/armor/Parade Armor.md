@@ -16,6 +16,18 @@ weight-lb: 20
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: parade-armor
+    tags: [item, armor, light-armor]
+    weight: 200
+    cost: 2500
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 5
 ---
 
 # Parade Armor

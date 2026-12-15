@@ -15,6 +15,14 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: silken-web
+    tags: [item, armor, light-armor]
+    on: AC
+    limit: query-dexterity-modifier
+    to: 12
+    weight: 100
+    cost: 10000
 ---
 
 # Silken Web

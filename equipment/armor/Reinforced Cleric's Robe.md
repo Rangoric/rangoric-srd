@@ -16,6 +16,18 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: reinforced-clerics-robe
+    tags: [item, armor, light-armor]
+    weight: 50
+    cost: 3000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 2
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 6
 ---
 
 # Reinforced Cleric's Robe

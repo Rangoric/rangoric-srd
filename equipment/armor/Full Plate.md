@@ -11,9 +11,21 @@ spell-failure: 35
 speed-30: 20
 speed-20: 15
 weight-lb: 50
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: full-plate
+    tags: [item, armor, heavy-armor]
+    weight: 500
+    cost: 150000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 8
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 1
 ---
 
 # Full Plate

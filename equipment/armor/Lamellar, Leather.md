@@ -16,6 +16,18 @@ weight-lb: 25
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: lamellar-leather
+    tags: [item, armor, light-armor]
+    weight: 250
+    cost: 6000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Lamellar, Leather

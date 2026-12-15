@@ -16,6 +16,18 @@ weight-lb: 45
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: lamellar-stone
+    tags: [item, armor, heavy-armor]
+    weight: 450
+    cost: 50000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 8
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Lamellar, Stone

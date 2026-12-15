@@ -15,6 +15,8 @@ cards:
             value: 2
           - tag: armor
             value: 1
+          - tag: arms
+            value: 1
           - tag: body
             value: 1
           - tag: waist

@@ -11,6 +11,14 @@ weight-lb: 7
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: light-steel-quickdraw-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 1
+    weight: 70
+    cost: 5900
 ---
 
 # Light Steel Quickdraw Shield

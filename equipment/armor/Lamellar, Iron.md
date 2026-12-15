@@ -16,6 +16,18 @@ weight-lb: 50
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: lamellar-iron
+    tags: [item, armor, heavy-armor]
+    weight: 500
+    cost: 20000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 7
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Lamellar, Iron

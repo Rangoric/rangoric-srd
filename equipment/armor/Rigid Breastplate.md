@@ -16,6 +16,18 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: rigid-breastplate
+    tags: [item, armor, medium-armor]
+    weight: 350
+    cost: 35000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Rigid Breastplate

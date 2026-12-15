@@ -15,6 +15,14 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: fetish-armor
+    tags: [item, armor, light-armor]
+    on: AC
+    limit: query-dexterity-modifier
+    to: 8
+    weight: 50
+    cost: 2500
 ---
 
 # Fetish Armor

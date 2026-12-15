@@ -11,6 +11,14 @@ weight-lb: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: targe
+    tags: [item, shield, arms]
+    on: Shield
+    type: base
+    magnitude: 1
+    weight: 50
+    cost: 2000
 ---
 
 # Targe

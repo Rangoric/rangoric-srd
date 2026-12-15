@@ -16,6 +16,18 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: glacier-beast-hide
+    tags: [item, armor, medium-armor]
+    weight: 250
+    cost: 50000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 6
 ---
 
 # Glacier Beast Hide

@@ -14,6 +14,18 @@ weight-lb: 45
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: splint-mail
+    tags: [item, armor, heavy-armor]
+    weight: 450
+    cost: 20000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Splint Mail

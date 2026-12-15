@@ -16,6 +16,18 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: taskmaster-armor
+    tags: [item, armor, heavy-armor]
+    weight: 400
+    cost: 40000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 1
 ---
 
 # Taskmaster Armor

@@ -16,6 +16,18 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: lancers-half-plate
+    tags: [item, armor, heavy-armor]
+    weight: 500
+    cost: 200000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 7
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 1
 ---
 
 # Lancer's Half-Plate

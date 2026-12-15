@@ -16,6 +16,18 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: gemstone-mail
+    tags: [item, armor, heavy-armor]
+    weight: 450
+    cost: 70000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Gemstone Mail

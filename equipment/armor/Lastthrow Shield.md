@@ -11,6 +11,14 @@ weight-lb: 4
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: lastthrow-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 1
+    weight: 40
+    cost: 9500
 ---
 
 # Lastthrow Shield

@@ -11,9 +11,21 @@ spell-failure: 10
 speed-30: 30
 speed-20: 20
 weight-lb: 15
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: leather-armor
+    tags: [item, armor, light-armor]
+    weight: 150
+    cost: 1000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 2
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 6
 ---
 
 # Leather Armor

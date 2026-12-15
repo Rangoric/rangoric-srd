@@ -16,6 +16,18 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: bone-exoskeleton
+    tags: [item, armor, light-armor]
+    weight: 150
+    cost: 130000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 6
 ---
 
 # Bone Exoskeleton

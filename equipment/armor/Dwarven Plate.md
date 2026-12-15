@@ -16,6 +16,18 @@ damage-reduction: "5/–"
 status: draft
 pi-review: 2026-12-01
 tags: [item]
+cards:
+  - id: dwarven-plate
+    tags: [item, armor, heavy-armor]
+    weight: 550
+    cost: 250000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 10
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 2
 ---
 
 # Dwarven Plate

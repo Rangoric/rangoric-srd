@@ -11,6 +11,14 @@ weight-lb: 15
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: contoured-shield
+    tags: [item, shield, arms]
+    on: Shield
+    type: base
+    magnitude: 2
+    weight: 150
+    cost: 7500
 ---
 
 # Contoured Shield

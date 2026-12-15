@@ -14,6 +14,18 @@ weight-lb: 25
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: agile-breastplate
+    tags: [item, armor, medium-armor]
+    weight: 250
+    cost: 40000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Agile Breastplate

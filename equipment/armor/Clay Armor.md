@@ -16,6 +16,18 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: clay-armor
+    tags: [item, armor, medium-armor]
+    weight: 300
+    cost: 2500
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Clay Armor

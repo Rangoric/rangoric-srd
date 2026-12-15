@@ -11,6 +11,14 @@ weight-lb: 5
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: buckler
+    tags: [item, shield, arms]
+    on: Shield
+    type: base
+    magnitude: 1
+    weight: 50
+    cost: 500
 ---
 
 # Buckler

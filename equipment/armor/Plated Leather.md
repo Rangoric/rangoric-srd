@@ -16,6 +16,18 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: plated-leather
+    tags: [item, armor, light-armor]
+    weight: 250
+    cost: 20000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 5
 ---
 
 # Plated Leather

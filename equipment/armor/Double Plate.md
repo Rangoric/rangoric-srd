@@ -16,6 +16,18 @@ damage-reduction: "6/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: double-plate
+    tags: [item, armor, heavy-armor]
+    weight: 1000
+    cost: 350000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 12
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Double Plate

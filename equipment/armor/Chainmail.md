@@ -14,6 +14,18 @@ weight-lb: 40
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: chainmail
+    tags: [item, armor, medium-armor]
+    weight: 400
+    cost: 15000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 5
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 2
 ---
 
 # Chainmail

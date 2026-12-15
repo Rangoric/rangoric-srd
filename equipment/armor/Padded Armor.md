@@ -11,9 +11,21 @@ spell-failure: 5
 speed-30: 30
 speed-20: 20
 weight-lb: 10
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: padded-armor
+    tags: [item, armor, light-armor]
+    weight: 100
+    cost: 500
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 1
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 8
 ---
 
 # Padded Armor

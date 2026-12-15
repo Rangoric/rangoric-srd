@@ -16,6 +16,18 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: sap-hide
+    tags: [item, armor, light-armor]
+    weight: 150
+    cost: 45000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 6
 ---
 
 # Sap Hide
