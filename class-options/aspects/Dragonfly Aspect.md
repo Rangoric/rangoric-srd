@@ -6,6 +6,10 @@ class: ["Shifter"]
 tags: [option-type/aspect]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: dragonfly-aspect
+    name: "Dragonfly Aspect"
+    tags: [option-type/aspect, unique]
 ---
 
 # Dragonfly Aspect

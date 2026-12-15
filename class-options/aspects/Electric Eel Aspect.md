@@ -6,6 +6,10 @@ class: ["Shifter"]
 tags: [option-type/aspect]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: electric-eel-aspect
+    name: "Electric Eel Aspect"
+    tags: [option-type/aspect, unique]
 ---
 
 # Electric Eel Aspect
