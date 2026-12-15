@@ -3,6 +3,27 @@ srd-type: "overview"
 section: "Class Options"
 status: draft
 pi-review: 2026-11-08
+decks:
+  - id: order
+    name: "Order"
+    capacity:
+      - tag: option-type/order
+        value: 1
+  - id: order-ability-2
+    name: "Order Ability"
+    capacity:
+      - tag: order-ability/2
+        value: 1
+  - id: order-ability-8
+    name: "Order Ability"
+    capacity:
+      - tag: order-ability/8
+        value: 1
+  - id: order-ability-15
+    name: "Order Ability"
+    capacity:
+      - tag: order-ability/15
+        value: 1
 ---
 
 # Orders

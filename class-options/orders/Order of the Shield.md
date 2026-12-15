@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-shield
+    name: "Order of the Shield"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-shield-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft, class-skill-medicine, class-skill-society]
+      - id: order-of-the-shield-features
+        name: "Order Features"
+        cards: [order-of-the-shield-challenge]
+  - id: order-of-the-shield-challenge
+    name: "Order of the Shield Challenge"
+  - id: order-of-the-shield-resolute
+    name: "Resolute"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-shield
+        count: 1
+  - id: order-of-the-shield-stem-the-tide
+    name: "Stem the Tide"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-shield
+        count: 1
+  - id: order-of-the-shield-protect-the-meek
+    name: "Protect the Meek"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-shield
+        count: 1
 ---
 
 # Order of the Shield

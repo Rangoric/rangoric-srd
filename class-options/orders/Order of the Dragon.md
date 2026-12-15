@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-dragon
+    name: "Order of the Dragon"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-dragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-perception, class-skill-investigation, class-skill-fieldcraft]
+      - id: order-of-the-dragon-features
+        name: "Order Features"
+        cards: [order-of-the-dragon-challenge]
+  - id: order-of-the-dragon-challenge
+    name: "Order of the Dragon Challenge"
+  - id: order-of-the-dragon-aid-allies
+    name: "Aid Allies"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-dragon
+        count: 1
+  - id: order-of-the-dragon-strategy
+    name: "Strategy"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-dragon
+        count: 1
+  - id: order-of-the-dragon-act-as-one
+    name: "Act as One"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-dragon
+        count: 1
 ---
 
 # Order of the Dragon

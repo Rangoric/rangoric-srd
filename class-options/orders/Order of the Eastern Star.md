@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: order-of-the-eastern-star
+    name: "Order of the Eastern Star"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-eastern-star-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-theology]
+      - id: order-of-the-eastern-star-features
+        name: "Order Features"
+        cards: [order-of-the-eastern-star-challenge]
+  - id: order-of-the-eastern-star-challenge
+    name: "Order of the Eastern Star Challenge"
+  - id: order-of-the-eastern-star-guarded
+    name: "Guarded"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-eastern-star
+        count: 1
+  - id: order-of-the-eastern-star-pierce-the-guard
+    name: "Pierce the Guard"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-eastern-star
+        count: 1
+  - id: order-of-the-eastern-star-one-purpose
+    name: "One Purpose"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-eastern-star
+        count: 1
 ---
 
 # Order of the Eastern Star
