@@ -29,6 +29,7 @@ cards:
       - add-value: Attack
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
 ---
 
 # Weapon Finesse

@@ -340,6 +340,18 @@ cards:
     steps:
       - add-value: Fighter Level
         sum-of: [levels]
+  - id: query-weapon-training
+    name: "Weapon Training"
+    tags: [query]
+    steps:
+      - add-value: Weapon Training
+        best-of: [weapon-training]
+  - id: query-fighter-weapon-groups
+    name: "Fighter Weapon Groups"
+    tags: [query]
+    params: [group]
+    steps:
+      - count-cards-by-tags: [$group]
   - id: fighter-bravery-1
     name: "Bravery +1"
   - id: fighter-armor-training-1
@@ -357,6 +369,13 @@ cards:
         magnitude: 1
   - id: fighter-weapon-training-1
     name: "Weapon Training 1"
+    tags: [fighter-weapon-training/1]
+    decks:
+      - id: weapon-training-group
+        name: "Weapon Group"
+        capacity:
+          - tag: fighter-weapon-training/1
+            value: 1
   - id: fighter-bravery-2
     name: "Bravery +2"
   - id: fighter-armor-training-2
@@ -374,6 +393,13 @@ cards:
         magnitude: 2
   - id: fighter-weapon-training-2
     name: "Weapon Training 2"
+    tags: [fighter-weapon-training/2]
+    decks:
+      - id: weapon-training-group
+        name: "Weapon Group"
+        capacity:
+          - tag: fighter-weapon-training/2
+            value: 1
   - id: fighter-bravery-3
     name: "Bravery +3"
   - id: fighter-armor-training-3
@@ -388,6 +414,13 @@ cards:
         magnitude: 1
   - id: fighter-weapon-training-3
     name: "Weapon Training 3"
+    tags: [fighter-weapon-training/3]
+    decks:
+      - id: weapon-training-group
+        name: "Weapon Group"
+        capacity:
+          - tag: fighter-weapon-training/3
+            value: 1
   - id: fighter-bravery-4
     name: "Bravery +4"
   - id: fighter-armor-training-4
@@ -402,12 +435,1005 @@ cards:
         magnitude: 1
   - id: fighter-weapon-training-4
     name: "Weapon Training 4"
+    tags: [fighter-weapon-training/4]
+    decks:
+      - id: weapon-training-group
+        name: "Weapon Group"
+        capacity:
+          - tag: fighter-weapon-training/4
+            value: 1
   - id: fighter-bravery-5
     name: "Bravery +5"
   - id: fighter-armor-mastery
     name: "Armor Mastery"
   - id: fighter-weapon-mastery
     name: "Weapon Mastery"
+  - id: fighter-weapon-group-axes
+    name: "Weapon Training: Axes"
+    tags: [abstract, fighter-weapon-group/axes]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/axes
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/axes
+  - id: fighter-weapon-group-bows
+    name: "Weapon Training: Bows"
+    tags: [abstract, fighter-weapon-group/bows]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/bows
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/bows
+  - id: fighter-weapon-group-close
+    name: "Weapon Training: Close"
+    tags: [abstract, fighter-weapon-group/close]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/close
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/close
+  - id: fighter-weapon-group-crossbows
+    name: "Weapon Training: Crossbows"
+    tags: [abstract, fighter-weapon-group/crossbows]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/crossbows
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/crossbows
+  - id: fighter-weapon-group-double
+    name: "Weapon Training: Double"
+    tags: [abstract, fighter-weapon-group/double]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/double
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/double
+  - id: fighter-weapon-group-firearms
+    name: "Weapon Training: Firearms"
+    tags: [abstract, fighter-weapon-group/firearms]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/firearms
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/firearms
+  - id: fighter-weapon-group-flails
+    name: "Weapon Training: Flails"
+    tags: [abstract, fighter-weapon-group/flails]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/flails
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/flails
+  - id: fighter-weapon-group-hammers
+    name: "Weapon Training: Hammers"
+    tags: [abstract, fighter-weapon-group/hammers]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/hammers
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/hammers
+  - id: fighter-weapon-group-heavy-blades
+    name: "Weapon Training: Blades, Heavy"
+    tags: [abstract, fighter-weapon-group/heavy-blades]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/heavy-blades
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/heavy-blades
+  - id: fighter-weapon-group-kobold-tail-attachments
+    name: "Weapon Training: Kobold Tail Attachments"
+    tags: [abstract, fighter-weapon-group/kobold-tail-attachments]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/kobold-tail-attachments
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/kobold-tail-attachments
+  - id: fighter-weapon-group-light-blades
+    name: "Weapon Training: Blades, Light"
+    tags: [abstract, fighter-weapon-group/light-blades]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/light-blades
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/light-blades
+  - id: fighter-weapon-group-monk
+    name: "Weapon Training: Monk"
+    tags: [abstract, fighter-weapon-group/monk]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/monk
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/monk
+  - id: fighter-weapon-group-natural
+    name: "Weapon Training: Natural"
+    tags: [abstract, fighter-weapon-group/natural]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/natural
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/natural
+  - id: fighter-weapon-group-pole-arms
+    name: "Weapon Training: Pole Arms"
+    tags: [abstract, fighter-weapon-group/pole-arms]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/pole-arms
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/pole-arms
+  - id: fighter-weapon-group-siege-engines
+    name: "Weapon Training: Siege Engines"
+    tags: [abstract, fighter-weapon-group/siege-engines]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/siege-engines
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/siege-engines
+  - id: fighter-weapon-group-spears
+    name: "Weapon Training: Spears"
+    tags: [abstract, fighter-weapon-group/spears]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/spears
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/spears
+  - id: fighter-weapon-group-thrown
+    name: "Weapon Training: Thrown"
+    tags: [abstract, fighter-weapon-group/thrown]
+    prerequisites:
+      - query: query-fighter-weapon-groups
+        query-params:
+          group: fighter-weapon-group/thrown
+        maximum: 0
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 1
+        for-tags: weapon-group/thrown
+  - id: fighter-weapon-training-1-axes
+    base: fighter-weapon-group-axes
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/axes
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/axes
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/axes
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-bows
+    base: fighter-weapon-group-bows
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/bows
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/bows
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/bows
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-close
+    base: fighter-weapon-group-close
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/close
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/close
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/close
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-crossbows
+    base: fighter-weapon-group-crossbows
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/crossbows
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/crossbows
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/crossbows
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-double
+    base: fighter-weapon-group-double
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/double
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/double
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/double
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-firearms
+    base: fighter-weapon-group-firearms
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/firearms
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/firearms
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/firearms
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-flails
+    base: fighter-weapon-group-flails
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/flails
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/flails
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/flails
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-hammers
+    base: fighter-weapon-group-hammers
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/hammers
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/hammers
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/hammers
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-heavy-blades
+    base: fighter-weapon-group-heavy-blades
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/heavy-blades
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/heavy-blades
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/heavy-blades
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-kobold-tail-attachments
+    base: fighter-weapon-group-kobold-tail-attachments
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/kobold-tail-attachments
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/kobold-tail-attachments
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/kobold-tail-attachments
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-light-blades
+    base: fighter-weapon-group-light-blades
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/light-blades
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/light-blades
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/light-blades
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-monk
+    base: fighter-weapon-group-monk
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/monk
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/monk
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/monk
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-natural
+    base: fighter-weapon-group-natural
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/natural
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/natural
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/natural
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-pole-arms
+    base: fighter-weapon-group-pole-arms
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/pole-arms
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/pole-arms
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/pole-arms
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-siege-engines
+    base: fighter-weapon-group-siege-engines
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/siege-engines
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/siege-engines
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/siege-engines
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-spears
+    base: fighter-weapon-group-spears
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/spears
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/spears
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/spears
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-1-thrown
+    base: fighter-weapon-group-thrown
+    tags: [fighter-weapon-training/1]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/thrown
+        conditional-when-tags: fighter-weapon-training/2
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/thrown
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 4
+        for-tags: weapon-group/thrown
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-axes
+    base: fighter-weapon-group-axes
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/axes
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/axes
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-bows
+    base: fighter-weapon-group-bows
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/bows
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/bows
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-close
+    base: fighter-weapon-group-close
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/close
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/close
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-crossbows
+    base: fighter-weapon-group-crossbows
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/crossbows
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/crossbows
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-double
+    base: fighter-weapon-group-double
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/double
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/double
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-firearms
+    base: fighter-weapon-group-firearms
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/firearms
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/firearms
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-flails
+    base: fighter-weapon-group-flails
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/flails
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/flails
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-hammers
+    base: fighter-weapon-group-hammers
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/hammers
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/hammers
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-heavy-blades
+    base: fighter-weapon-group-heavy-blades
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/heavy-blades
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/heavy-blades
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-kobold-tail-attachments
+    base: fighter-weapon-group-kobold-tail-attachments
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/kobold-tail-attachments
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/kobold-tail-attachments
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-light-blades
+    base: fighter-weapon-group-light-blades
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/light-blades
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/light-blades
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-monk
+    base: fighter-weapon-group-monk
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/monk
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/monk
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-natural
+    base: fighter-weapon-group-natural
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/natural
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/natural
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-pole-arms
+    base: fighter-weapon-group-pole-arms
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/pole-arms
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/pole-arms
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-siege-engines
+    base: fighter-weapon-group-siege-engines
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/siege-engines
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/siege-engines
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-spears
+    base: fighter-weapon-group-spears
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/spears
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/spears
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-2-thrown
+    base: fighter-weapon-group-thrown
+    tags: [fighter-weapon-training/2]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/thrown
+        conditional-when-tags: fighter-weapon-training/3
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 3
+        for-tags: weapon-group/thrown
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-axes
+    base: fighter-weapon-group-axes
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/axes
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-bows
+    base: fighter-weapon-group-bows
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/bows
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-close
+    base: fighter-weapon-group-close
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/close
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-crossbows
+    base: fighter-weapon-group-crossbows
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/crossbows
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-double
+    base: fighter-weapon-group-double
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/double
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-firearms
+    base: fighter-weapon-group-firearms
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/firearms
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-flails
+    base: fighter-weapon-group-flails
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/flails
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-hammers
+    base: fighter-weapon-group-hammers
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/hammers
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-heavy-blades
+    base: fighter-weapon-group-heavy-blades
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/heavy-blades
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-kobold-tail-attachments
+    base: fighter-weapon-group-kobold-tail-attachments
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/kobold-tail-attachments
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-light-blades
+    base: fighter-weapon-group-light-blades
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/light-blades
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-monk
+    base: fighter-weapon-group-monk
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/monk
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-natural
+    base: fighter-weapon-group-natural
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/natural
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-pole-arms
+    base: fighter-weapon-group-pole-arms
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/pole-arms
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-siege-engines
+    base: fighter-weapon-group-siege-engines
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/siege-engines
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-spears
+    base: fighter-weapon-group-spears
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/spears
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-3-thrown
+    base: fighter-weapon-group-thrown
+    tags: [fighter-weapon-training/3]
+    effects:
+      - on: Weapon Training
+        type: weapon-training
+        magnitude: 2
+        for-tags: weapon-group/thrown
+        conditional-when-tags: fighter-weapon-training/4
+  - id: fighter-weapon-training-4-axes
+    base: fighter-weapon-group-axes
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-bows
+    base: fighter-weapon-group-bows
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-close
+    base: fighter-weapon-group-close
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-crossbows
+    base: fighter-weapon-group-crossbows
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-double
+    base: fighter-weapon-group-double
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-firearms
+    base: fighter-weapon-group-firearms
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-flails
+    base: fighter-weapon-group-flails
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-hammers
+    base: fighter-weapon-group-hammers
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-heavy-blades
+    base: fighter-weapon-group-heavy-blades
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-kobold-tail-attachments
+    base: fighter-weapon-group-kobold-tail-attachments
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-light-blades
+    base: fighter-weapon-group-light-blades
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-monk
+    base: fighter-weapon-group-monk
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-natural
+    base: fighter-weapon-group-natural
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-pole-arms
+    base: fighter-weapon-group-pole-arms
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-siege-engines
+    base: fighter-weapon-group-siege-engines
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-spears
+    base: fighter-weapon-group-spears
+    tags: [fighter-weapon-training/4]
+  - id: fighter-weapon-training-4-thrown
+    base: fighter-weapon-group-thrown
+    tags: [fighter-weapon-training/4]
 ---
 
 ## Character Classes
