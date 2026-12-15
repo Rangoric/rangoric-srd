@@ -3,6 +3,14 @@ srd-type: "overview"
 section: "Equipment"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: weapon-proficiency-close
+    name: "Weapon Proficiency (Close)"
+    tags: [proficiency]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: [weapon-group/close]
 ---
 
 ## Equipment
