@@ -24,6 +24,7 @@ cards:
       - add-value: CMD
         best-of: [deflection, luck, morale]
         sum-of: [dodge, untyped, penalty]
+      - add-query: query-dodge-in-light-or-no-armor
 ---
 
 # Combat Maneuvers
