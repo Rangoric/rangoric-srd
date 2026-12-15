@@ -30,6 +30,13 @@ cards:
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+  - id: query-weapon-finesse-usable
+    name: "Usable with Weapon Finesse"
+    tags: [query]
+    steps:
+      - count-subject-tags: light-weapon
+      - count-subject-tags: finesse
+      - at-most: 1
 ---
 
 # Weapon Finesse
