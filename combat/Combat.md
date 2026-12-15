@@ -232,6 +232,15 @@ cards:
       - at-least: 2
       - add-value: Multiplier
         sum-of: [untyped]
+      - add-query: query-weapon-mastery
+  - id: query-weapon-automatic-confirmation
+    name: "Automatic Confirmation"
+    tags: [query]
+    steps:
+      - add-value: Automatic Confirmation
+        sum-of: [untyped]
+      - add-query: query-weapon-mastery
+      - at-most: 1
   - id: hit-die-d6
     name: "Hit Die (d6)"
     tags: [hit-die]
