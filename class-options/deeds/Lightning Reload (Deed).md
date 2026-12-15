@@ -8,6 +8,10 @@ grit-cost: "0"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-lightning-reload
+    name: "Lightning Reload"
+    tags: [option-type/deed]
 ---
 
 # Lightning Reload

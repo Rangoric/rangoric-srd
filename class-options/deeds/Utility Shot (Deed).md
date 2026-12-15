@@ -8,6 +8,10 @@ grit-cost: "0"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-utility-shot
+    name: "Utility Shot"
+    tags: [option-type/deed]
 ---
 
 # Utility Shot

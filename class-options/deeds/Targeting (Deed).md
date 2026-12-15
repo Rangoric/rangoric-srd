@@ -8,6 +8,10 @@ grit-cost: "1"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-targeting
+    name: "Targeting"
+    tags: [option-type/deed]
 ---
 
 # Targeting
