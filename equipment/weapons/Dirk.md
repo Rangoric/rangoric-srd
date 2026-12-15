@@ -17,6 +17,7 @@ cards:
   - id: dirk
     name: "Dirk"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
+    counts-as: dagger
     weight: 10
     cost: 200
     die-count: 1
@@ -25,13 +26,6 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
-  - id: weapon-proficiency-dirk
-    name: "Weapon Proficiency (Dirk)"
-    tags: [proficiency, weapon-proficiency/simple]
-    on: Proficient
-    type: base
-    magnitude: 1
-    for: dirk
 ---
 
 # Dirk
