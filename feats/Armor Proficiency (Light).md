@@ -8,6 +8,9 @@ cards:
   - id: armor-proficiency-light
     name: "Armor Proficiency (Light)"
     tags: [proficiency]
+    on: Armor Proficiency
+    type: base
+    magnitude: 1
 ---
 
 # Armor Proficiency (Light)

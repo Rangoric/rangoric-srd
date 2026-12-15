@@ -4,6 +4,13 @@ section: "Feats"
 prerequisites: "Shield Proficiency."
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: tower-shield-proficiency
+    name: "Tower Shield Proficiency"
+    tags: [proficiency]
+    on: Shield Proficiency
+    type: base
+    magnitude: 2
 ---
 
 # Tower Shield Proficiency

@@ -7,6 +7,9 @@ cards:
   - id: shield-proficiency
     name: "Shield Proficiency"
     tags: [proficiency]
+    on: Shield Proficiency
+    type: base
+    magnitude: 1
 ---
 
 # Shield Proficiency

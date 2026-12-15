@@ -13,6 +13,7 @@ cards:
       - add-value: CMB
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
+      - add-query: query-nonproficiency-penalty
   - id: query-cmd-bonuses # CMD's typed bonuses and penalties, with AC's that CMD adds: one "to AC and CMD" goes on AC only
     name: "CMD Bonuses"
     tags: [query]

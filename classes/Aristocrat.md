@@ -34,7 +34,7 @@ cards:
         cards: [class-skill-knowledge-all, class-skill-athletics, class-skill-deception, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-tactics]
       - id: proficiencies
         name: "Proficiencies"
-        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency, tower-shield-proficiency]
   - id: aristocrat-level-2
     base: aristocrat-level-0
     name: "Aristocrat 2"
