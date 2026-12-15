@@ -4,6 +4,15 @@ section: "Skills"
 status: draft
 pi-review: scanned 2026-10-15
 cards:
+  - id: query-skill-point-intelligence-modifier
+    name: "Intelligence Modifier (Skill Points)"
+    tags: [query]
+    steps:
+      - add-value: Intelligence
+        best-of: [base]
+        sum-of: [ancestry, untyped]
+      - divide: 2
+      - subtract: 5
   - id: skill-points-2
     name: "Skill Points (2 + Int)"
     decks:
@@ -12,12 +21,13 @@ cards:
         capacity:
           - tag: skill-rank
             value: query-skill-points-2
+            as-of: levels
   - id: query-skill-points-2
     name: "Skill Points (2 + Int)"
     tags: [query]
     steps:
       - add: 2
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-point-intelligence-modifier
       - at-least: 1
   - id: query-skill-rank-room
     name: "Skill Rank Room"
@@ -35,12 +45,13 @@ cards:
         capacity:
           - tag: skill-rank
             value: query-skill-points-4
+            as-of: levels
   - id: query-skill-points-4
     name: "Skill Points (4 + Int)"
     tags: [query]
     steps:
       - add: 4
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-point-intelligence-modifier
       - at-least: 1
   - id: skill-points-6
     name: "Skill Points (6 + Int)"
@@ -50,12 +61,13 @@ cards:
         capacity:
           - tag: skill-rank
             value: query-skill-points-6
+            as-of: levels
   - id: query-skill-points-6
     name: "Skill Points (6 + Int)"
     tags: [query]
     steps:
       - add: 6
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-point-intelligence-modifier
       - at-least: 1
   - id: skill-points-8
     name: "Skill Points (8 + Int)"
@@ -65,12 +77,13 @@ cards:
         capacity:
           - tag: skill-rank
             value: query-skill-points-8
+            as-of: levels
   - id: query-skill-points-8
     name: "Skill Points (8 + Int)"
     tags: [query]
     steps:
       - add: 8
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-point-intelligence-modifier
       - at-least: 1
 ---
 
