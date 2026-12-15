@@ -29,9 +29,12 @@ cards:
       - id: initiative
         name: "Initiative"
         cards: [row-initiative]
+      - id: movement
+        name: "Movement"
+        cards: [row-speed]
       - id: skills
         name: "Skills"
-        cards: [row-skill-athletics, row-skill-perception, row-skill-stealth]
+        cards: [row-armor-check-penalty, row-skill-athletics, row-skill-perception, row-skill-stealth]
       - id: feats
         name: "Feats"
         cards: [row-feats]
@@ -173,6 +176,14 @@ cards:
     name: "Initiative"
     row: value
     query: query-initiative
+  - id: row-speed
+    name: "Speed"
+    row: value
+    query: query-speed
+  - id: row-armor-check-penalty
+    name: "Armor Check Penalty"
+    row: value
+    query: query-armor-check-penalty
   - id: row-skill-athletics
     name: "Athletics"
     row: value

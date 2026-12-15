@@ -428,6 +428,9 @@ cards:
         sum-of: [levels]
   - id: barbarian-fast-movement
     name: "Fast Movement"
+    on: Speed Without Heavy Armor
+    type: untyped
+    magnitude: 10
   - id: barbarian-rage
     name: "Rage"
     tags: [action]

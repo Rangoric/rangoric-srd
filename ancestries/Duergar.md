@@ -40,6 +40,9 @@ cards:
     name: "Duergar Immunities"
   - id: duergar-slow-and-steady
     name: "Slow and Steady"
+    on: Normal Speed In Armor
+    type: base
+    magnitude: 2
   - id: duergar-stealthy
     name: "Stealthy"
     on: Stealth

@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: contoured-shield
     tags: [item, shield, arms]
-    on: Shield
-    type: base
-    magnitude: 2
     weight: 150
     cost: 7500
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 2
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -2
 ---
 
 # Contoured Shield

@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: heavy-wooden-shield
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 2
     weight: 100
     cost: 700
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 2
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -2
 ---
 
 # Heavy Wooden Shield

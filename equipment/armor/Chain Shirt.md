@@ -26,6 +26,9 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 4
+      - on: Armor Check Penalty
+        type: armor
+        magnitude: -2
 ---
 
 # Chain Shirt

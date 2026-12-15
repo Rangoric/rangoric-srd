@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: lastthrow-shield
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 1
     weight: 40
     cost: 9500
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
 ---
 
 # Lastthrow Shield

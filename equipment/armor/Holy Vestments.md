@@ -28,6 +28,9 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 8
+      - on: Armor Check Penalty
+        type: armor
+        magnitude: -1
 ---
 
 # Holy Vestments

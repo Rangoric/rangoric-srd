@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: klar
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 1
     weight: 60
     cost: 1200
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
 ---
 
 # Klar

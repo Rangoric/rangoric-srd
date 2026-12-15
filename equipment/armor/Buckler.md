@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: buckler
     tags: [item, shield, arms]
-    on: Shield
-    type: base
-    magnitude: 1
     weight: 50
     cost: 500
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
 ---
 
 # Buckler
