@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
 cards:
+  - id: psionics-rank
+    name: "Psionics Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: psionics-rank
+        minimum: 1
+    on: Psionics
+    type: ranks
+    magnitude: 1
+  - id: query-skill-psionics-trained
+    name: "Psionics Trained"
+    tags: [query]
+    steps:
+      - add-value: Psionics
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-psionics-class-bonus
+    name: "Psionics Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-psionics-trained
+      - multiply-value: Psionics Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-psionics
+    name: "Psionics"
+    tags: [query]
+    steps:
+      - add-value: Psionics
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-psionics-class-bonus
   - id: class-skill-psionics
     name: "Class Skill: Psionics"
     tags: [class-skill]

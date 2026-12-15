@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-31
 tags: [core]
 cards:
+  - id: computers-rank
+    name: "Computers Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: computers-rank
+        minimum: 1
+    on: Computers
+    type: ranks
+    magnitude: 1
+  - id: query-skill-computers-trained
+    name: "Computers Trained"
+    tags: [query]
+    steps:
+      - add-value: Computers
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-computers-class-bonus
+    name: "Computers Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-computers-trained
+      - multiply-value: Computers Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-computers
+    name: "Computers"
+    tags: [query]
+    steps:
+      - add-value: Computers
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-computers-class-bonus
   - id: class-skill-computers
     name: "Class Skill: Computers"
     tags: [class-skill]

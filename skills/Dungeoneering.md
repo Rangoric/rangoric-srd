@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
 cards:
+  - id: dungeoneering-rank
+    name: "Dungeoneering Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: dungeoneering-rank
+        minimum: 1
+    on: Dungeoneering
+    type: ranks
+    magnitude: 1
+  - id: query-skill-dungeoneering-trained
+    name: "Dungeoneering Trained"
+    tags: [query]
+    steps:
+      - add-value: Dungeoneering
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-dungeoneering-class-bonus
+    name: "Dungeoneering Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-dungeoneering-trained
+      - multiply-value: Dungeoneering Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-dungeoneering
+    name: "Dungeoneering"
+    tags: [query]
+    steps:
+      - add-value: Dungeoneering
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-dungeoneering-class-bonus
   - id: class-skill-dungeoneering
     name: "Class Skill: Dungeoneering"
     tags: [class-skill]

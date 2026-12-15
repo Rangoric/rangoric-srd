@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-31
 tags: [core]
 cards:
+  - id: investigation-rank
+    name: "Investigation Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: investigation-rank
+        minimum: 1
+    on: Investigation
+    type: ranks
+    magnitude: 1
+  - id: query-skill-investigation-trained
+    name: "Investigation Trained"
+    tags: [query]
+    steps:
+      - add-value: Investigation
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-investigation-class-bonus
+    name: "Investigation Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-investigation-trained
+      - multiply-value: Investigation Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-investigation
+    name: "Investigation"
+    tags: [query]
+    steps:
+      - add-value: Investigation
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-investigation-class-bonus
   - id: class-skill-investigation
     name: "Class Skill: Investigation"
     tags: [class-skill]

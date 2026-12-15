@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
 cards:
+  - id: nature-rank
+    name: "Nature Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: nature-rank
+        minimum: 1
+    on: Nature
+    type: ranks
+    magnitude: 1
+  - id: query-skill-nature-trained
+    name: "Nature Trained"
+    tags: [query]
+    steps:
+      - add-value: Nature
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-nature-class-bonus
+    name: "Nature Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-nature-trained
+      - multiply-value: Nature Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-nature
+    name: "Nature"
+    tags: [query]
+    steps:
+      - add-value: Nature
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-nature-class-bonus
   - id: class-skill-nature
     name: "Class Skill: Nature"
     tags: [class-skill]

@@ -7,6 +7,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: acrobatics-rank
+    name: "Acrobatics Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: acrobatics-rank
+        minimum: 1
+    on: Acrobatics
+    type: ranks
+    magnitude: 1
+  - id: query-skill-acrobatics-trained
+    name: "Acrobatics Trained"
+    tags: [query]
+    steps:
+      - add-value: Acrobatics
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-acrobatics-class-bonus
+    name: "Acrobatics Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-acrobatics-trained
+      - multiply-value: Acrobatics Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-acrobatics
+    name: "Acrobatics"
+    tags: [query]
+    steps:
+      - add-value: Acrobatics
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-acrobatics-class-bonus
   - id: class-skill-acrobatics
     name: "Class Skill: Acrobatics"
     tags: [class-skill]

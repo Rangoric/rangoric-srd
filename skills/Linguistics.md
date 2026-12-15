@@ -5,6 +5,40 @@ key-ability: "Int"
 status: draft
 pi-review: 2026-10-22
 tags: [flavor]
+cards:
+  - id: linguistics-rank
+    name: "Linguistics Rank"
+    tags: [skill-rank, flavor]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: linguistics-rank
+        minimum: 1
+    on: Linguistics
+    type: ranks
+    magnitude: 1
+  - id: query-skill-linguistics-trained
+    name: "Linguistics Trained"
+    tags: [query]
+    steps:
+      - add-value: Linguistics
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-linguistics-class-bonus
+    name: "Linguistics Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-linguistics-trained
+      - multiply: 3
+  - id: query-skill-linguistics
+    name: "Linguistics"
+    tags: [query]
+    steps:
+      - add-value: Linguistics
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-linguistics-class-bonus
 ---
 
 # Linguistics

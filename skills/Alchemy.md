@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-11-28
 tags: [core]
 cards:
+  - id: alchemy-rank
+    name: "Alchemy Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: alchemy-rank
+        minimum: 1
+    on: Alchemy
+    type: ranks
+    magnitude: 1
+  - id: query-skill-alchemy-trained
+    name: "Alchemy Trained"
+    tags: [query]
+    steps:
+      - add-value: Alchemy
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-alchemy-class-bonus
+    name: "Alchemy Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-alchemy-trained
+      - multiply-value: Alchemy Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-alchemy
+    name: "Alchemy"
+    tags: [query]
+    steps:
+      - add-value: Alchemy
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-alchemy-class-bonus
   - id: class-skill-alchemy
     name: "Class Skill: Alchemy"
     tags: [class-skill]

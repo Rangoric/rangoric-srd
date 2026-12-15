@@ -6,6 +6,41 @@ status: draft
 pi-review: scanned 2026-10-15
 tags: [core]
 cards:
+  - id: sense-motive-rank
+    name: "Sense Motive Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: sense-motive-rank
+        minimum: 1
+    on: Sense Motive
+    type: ranks
+    magnitude: 1
+  - id: query-skill-sense-motive-trained
+    name: "Sense Motive Trained"
+    tags: [query]
+    steps:
+      - add-value: Sense Motive
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-sense-motive-class-bonus
+    name: "Sense Motive Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-sense-motive-trained
+      - multiply-value: Sense Motive Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-sense-motive
+    name: "Sense Motive"
+    tags: [query]
+    steps:
+      - add-value: Sense Motive
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-sense-motive-class-bonus
   - id: class-skill-sense-motive
     name: "Class Skill: Sense Motive"
     tags: [class-skill]

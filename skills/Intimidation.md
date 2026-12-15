@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: intimidation-rank
+    name: "Intimidation Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: intimidation-rank
+        minimum: 1
+    on: Intimidation
+    type: ranks
+    magnitude: 1
+  - id: query-skill-intimidation-trained
+    name: "Intimidation Trained"
+    tags: [query]
+    steps:
+      - add-value: Intimidation
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-intimidation-class-bonus
+    name: "Intimidation Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-intimidation-trained
+      - multiply-value: Intimidation Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-intimidation
+    name: "Intimidation"
+    tags: [query]
+    steps:
+      - add-value: Intimidation
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-charisma-modifier
+      - add-query: query-skill-intimidation-class-bonus
   - id: class-skill-intimidation
     name: "Class Skill: Intimidation"
     tags: [class-skill]

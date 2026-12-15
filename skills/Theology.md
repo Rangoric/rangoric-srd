@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-30
 tags: [core, knowledge]
 cards:
+  - id: theology-rank
+    name: "Theology Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: theology-rank
+        minimum: 1
+    on: Theology
+    type: ranks
+    magnitude: 1
+  - id: query-skill-theology-trained
+    name: "Theology Trained"
+    tags: [query]
+    steps:
+      - add-value: Theology
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-theology-class-bonus
+    name: "Theology Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-theology-trained
+      - multiply-value: Theology Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-theology
+    name: "Theology"
+    tags: [query]
+    steps:
+      - add-value: Theology
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-theology-class-bonus
   - id: class-skill-theology
     name: "Class Skill: Theology"
     tags: [class-skill]

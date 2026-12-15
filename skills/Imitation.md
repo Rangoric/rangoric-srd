@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: imitation-rank
+    name: "Imitation Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: imitation-rank
+        minimum: 1
+    on: Imitation
+    type: ranks
+    magnitude: 1
+  - id: query-skill-imitation-trained
+    name: "Imitation Trained"
+    tags: [query]
+    steps:
+      - add-value: Imitation
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-imitation-class-bonus
+    name: "Imitation Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-imitation-trained
+      - multiply-value: Imitation Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-imitation
+    name: "Imitation"
+    tags: [query]
+    steps:
+      - add-value: Imitation
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-imitation-class-bonus
   - id: class-skill-imitation
     name: "Class Skill: Imitation"
     tags: [class-skill]

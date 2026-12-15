@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: engineering-rank
+    name: "Engineering Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: engineering-rank
+        minimum: 1
+    on: Engineering
+    type: ranks
+    magnitude: 1
+  - id: query-skill-engineering-trained
+    name: "Engineering Trained"
+    tags: [query]
+    steps:
+      - add-value: Engineering
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-engineering-class-bonus
+    name: "Engineering Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-engineering-trained
+      - multiply-value: Engineering Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-engineering
+    name: "Engineering"
+    tags: [query]
+    steps:
+      - add-value: Engineering
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-engineering-class-bonus
   - id: class-skill-engineering
     name: "Class Skill: Engineering"
     tags: [class-skill]

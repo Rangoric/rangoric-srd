@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-11-15
 tags: [core]
 cards:
+  - id: meditation-rank
+    name: "Meditation Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: meditation-rank
+        minimum: 1
+    on: Meditation
+    type: ranks
+    magnitude: 1
+  - id: query-skill-meditation-trained
+    name: "Meditation Trained"
+    tags: [query]
+    steps:
+      - add-value: Meditation
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-meditation-class-bonus
+    name: "Meditation Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-meditation-trained
+      - multiply-value: Meditation Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-meditation
+    name: "Meditation"
+    tags: [query]
+    steps:
+      - add-value: Meditation
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-meditation-class-bonus
   - id: class-skill-meditation
     name: "Class Skill: Meditation"
     tags: [class-skill]

@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-31
 tags: [core, knowledge]
 cards:
+  - id: society-rank
+    name: "Society Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: society-rank
+        minimum: 1
+    on: Society
+    type: ranks
+    magnitude: 1
+  - id: query-skill-society-trained
+    name: "Society Trained"
+    tags: [query]
+    steps:
+      - add-value: Society
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-society-class-bonus
+    name: "Society Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-society-trained
+      - multiply-value: Society Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-society
+    name: "Society"
+    tags: [query]
+    steps:
+      - add-value: Society
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-society-class-bonus
   - id: class-skill-society
     name: "Class Skill: Society"
     tags: [class-skill]

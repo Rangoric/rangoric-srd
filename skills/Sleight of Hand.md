@@ -7,6 +7,41 @@ status: draft
 pi-review: scanned 2026-10-15
 tags: [core]
 cards:
+  - id: sleight-of-hand-rank
+    name: "Sleight of Hand Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: sleight-of-hand-rank
+        minimum: 1
+    on: Sleight of Hand
+    type: ranks
+    magnitude: 1
+  - id: query-skill-sleight-of-hand-trained
+    name: "Sleight of Hand Trained"
+    tags: [query]
+    steps:
+      - add-value: Sleight of Hand
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-sleight-of-hand-class-bonus
+    name: "Sleight of Hand Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-sleight-of-hand-trained
+      - multiply-value: Sleight of Hand Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-sleight-of-hand
+    name: "Sleight of Hand"
+    tags: [query]
+    steps:
+      - add-value: Sleight of Hand
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-sleight-of-hand-class-bonus
   - id: class-skill-sleight-of-hand
     name: "Class Skill: Sleight of Hand"
     tags: [class-skill]
