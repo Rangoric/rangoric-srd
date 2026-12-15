@@ -11,6 +11,20 @@ cards:
       - add-query: query-armor-speed-second-step
       - multiply: -5
       - add-query: query-speed-after-first-armor-step
+  - id: query-run-multiplier
+    name: "Run Multiplier"
+    tags: [query]
+    steps:
+      - add: 4
+      - subtract-query: query-armor-limits-run
+      - add-value: Run Multiplier
+        sum-of: [untyped]
+  - id: query-running-speed
+    name: "Running Speed"
+    tags: [query]
+    steps:
+      - add-query: query-speed
+      - multiply-query: query-run-multiplier
   - id: query-speed-before-armor
     name: "Speed Before Armor"
     tags: [query]

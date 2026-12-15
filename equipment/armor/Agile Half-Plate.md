@@ -30,6 +30,9 @@ cards:
       - on: Armor Check Penalty
         type: armor
         magnitude: -7
+      - on: Full Run In Heavy Armor
+        type: base
+        magnitude: 1
 ---
 
 # Agile Half-Plate
