@@ -7,6 +7,15 @@ level: 18
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-elemental-burst
+    name: "Elemental Burst"
+    tags: [option-type/ki-power, ki-power-level/18, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ki-power-elemental-fury
+        count: 1
 ---
 
 # Elemental Burst

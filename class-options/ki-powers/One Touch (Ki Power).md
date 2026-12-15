@@ -7,6 +7,10 @@ level: 12
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-one-touch
+    name: "One Touch"
+    tags: [option-type/ki-power, ki-power-level/12, unique]
 ---
 
 # One Touch

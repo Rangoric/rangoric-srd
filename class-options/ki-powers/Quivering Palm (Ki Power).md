@@ -7,6 +7,10 @@ level: 16
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-quivering-palm
+    name: "Quivering Palm"
+    tags: [option-type/ki-power, ki-power-level/16, unique]
 ---
 
 # Quivering Palm

@@ -7,6 +7,10 @@ level: 4
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: ki-power-qinggong-power
+    name: "Qinggong Power"
+    tags: [option-type/ki-power]
 ---
 
 # Qinggong Power

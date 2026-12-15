@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/classes/Monk|Monk]]"]
 
 # monk
 
-A special monk weapon.
+A special monk weapon. [[rangoric-srd/classes/Monk#^monk-weapon-and-armor-proficiency|Weapon Proficiency (Monk Weapons)]], in Monk, is proficiency with every weapon carrying it.

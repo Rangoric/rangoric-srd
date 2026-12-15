@@ -7,6 +7,15 @@ level: 16
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-ki-volley
+    name: "Ki Volley"
+    tags: [option-type/ki-power, ki-power-level/16, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ki-power-diamond-soul
+        count: 1
 ---
 
 # Ki Volley

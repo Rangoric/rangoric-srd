@@ -7,6 +7,15 @@ level: 10
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-ki-hurricane
+    name: "Ki Hurricane"
+    tags: [option-type/ki-power, ki-power-level/10, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ki-power-sudden-speed
+        count: 1
 ---
 
 # Ki Hurricane
