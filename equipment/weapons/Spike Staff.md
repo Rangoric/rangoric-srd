@@ -19,6 +19,7 @@ cards:
     name: "Spike Staff"
     tags: [item, weapon, held, simple, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
     uses: 2
+    counts-as: quarterstaff
     weight: 60
     cost: 2000
     decks:
@@ -39,13 +40,11 @@ cards:
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
-  - id: weapon-proficiency-spike-staff
-    name: "Weapon Proficiency (Spike Staff)"
-    tags: [proficiency, weapon-proficiency/simple]
-    on: Proficient
-    type: base
-    magnitude: 1
-    for: spike-staff
+    effects:
+      - on: Attack
+        type: enhancement
+        magnitude: 1
+        for: self
 ---
 
 # Spike Staff

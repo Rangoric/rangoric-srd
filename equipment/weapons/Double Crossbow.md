@@ -29,6 +29,11 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -4
+        for: self
   - id: weapon-proficiency-double-crossbow
     name: "Weapon Proficiency (Double Crossbow)"
     tags: [proficiency, weapon-proficiency/exotic]

@@ -36,6 +36,7 @@ cards:
           - id: jump-spear-shortspear
             name: "Shortspear"
             tags: [simple, one-handed]
+            counts-as: shortspear
             die-count: 1
             die-sides: 6
             damage-types: [piercing]
