@@ -36,6 +36,6 @@ _Illusion (Glamer)_
 - **Defense**: Will; see text
 - **Spell Resistance**: Yes; see text
 
-You instantly change the appearance of the subjects and then maintain that appearance for the spell’s duration. You can make the subjects appear to be anything you wish. The subjects look, feel, and smell just like the creatures the spell makes them resemble. Affected creatures resume their normal appearances if slain. You must succeed on an [[rangoric-srd/skills/Imitation|Imitation]] check to duplicate the appearance of a specific individual. This spell gives you a +10 bonus on the check.
+You instantly change the appearance of the subjects and then maintain that appearance for the spell’s duration. You can make the subjects appear to be anything you wish. The subjects look, feel, and smell just like the creatures the spell makes them resemble. Affected creatures resume their normal appearances if slain. You must succeed on a [[rangoric-srd/skills/Imitation|Imitation]] check to duplicate the appearance of a specific individual. This spell gives you a +10 bonus on the check.
 
 The spell attacks the Will of unwilling targets, and a miss or spell resistance negates its effect on them. The glamer attacks the Will of those who interact with the subjects, and they see through it on a miss, but spell resistance doesn’t help.

@@ -35,7 +35,7 @@ _Evocation \[Sonic\]_
 - **Defense**: None; see text
 - **Spell Resistance**: Yes
 
-By attuning yourself to a freestanding structure such you can create a damaging vibration within it. Once it begins, the vibration deals 2d10 points of damage per round to the target structure. (Hardness has no effect on the spell’s damage.) You can choose at the time of casting to limit the duration of the spell; otherwise it lasts for 1 round/ level. If the spell is cast upon a target that is not freestanding the surrounding stone dissipates the effect and no damage occurs.
+By attuning yourself to a freestanding structure, you can create a damaging vibration within it. Once it begins, the vibration deals 2d10 points of damage per round to the target structure, bypassing hardness. You can choose at the time of casting to limit the duration of the spell; otherwise it lasts for 1 round per level. If the spell is cast upon a target that is not freestanding the surrounding stone dissipates the effect and no damage occurs.
 
 Sympathetic vibration cannot affect creatures (including constructs). Since a structure is an unattended object, the effect hits it automatically.
 

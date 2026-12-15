@@ -40,7 +40,7 @@ Trap the soul forces a creature’s life force (and its material body) into a ge
 
 Depending on the version selected, the spell can be triggered in one of two ways.
 
-_Spell Completion_: First, the spell can be completed by speaking its final word as a standard action as if you were casting a regular spell at the subject. Spell resistance (if any) applies, and the spell attacks Will; a miss avoids the effect. If the creature’s name is spoken as well, any spell resistance is ignored and the attack bonus increases by 2. If the attack misses or spell resistance succeeds, the gem shatters.
+_Spell Completion_: First, the spell can be completed by speaking its final word as a standard action as if you were casting a regular spell at the subject. Spell resistance (if any) applies, and the spell attacks Will; a miss avoids the effect. If the creature’s name is spoken as well, any spell resistance is ignored and the spell’s attack bonus increases by 2. If the attack misses or spell resistance succeeds, the gem shatters.
 
 _Trigger Object_: The second method is far more insidious, for it tricks the subject into accepting a trigger object inscribed with the final spell word, automatically placing the creature’s soul in the trap. To use this method, both the creature’s name and the trigger word must be inscribed on the trigger object when the gem is enspelled. A sympathy spell can also be placed on the trigger object. As soon as the subject picks up or accepts the trigger object, its life force is automatically transferred to the gem without the benefit of spell resistance or a defense.
 

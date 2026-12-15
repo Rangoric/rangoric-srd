@@ -693,7 +693,7 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 | [[rangoric-srd/spells/Cone of Cold\|Cone of Cold]]:                 | 1d6/level cold damage.                                                               |
 | [[rangoric-srd/spells/Fire Snake\|Fire Snake]] (M):                 | Creates a serpentine path of fire 5 ft. long/level that deals 1d6 fire damage/level. |
 | [[rangoric-srd/spells/Interposing Hand\|Interposing Hand]]:         | Hand provides cover against one opponent.                                            |
-| [[rangoric-srd/spells/Wall of Force\|Wall of Force]]:               | Wall is immune to damage.                                                            |
+| [[rangoric-srd/spells/Wall of Force\|Wall of Force]]:               | Wall has hardness 30 and 20 hp/level.                                                |
 
 **Illusion** ^occ5-illusion
 

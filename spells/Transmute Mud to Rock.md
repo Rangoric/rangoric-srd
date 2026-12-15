@@ -37,7 +37,7 @@ _Transmutation \[Earth\]_
 - **Defense**: See text
 - **Spell Resistance**: No
 
-This spell transforms normal mud or quicksand of any depth into soft stone (sandstone or a similar mineral) permanently.
+This spell permanently transforms normal mud or quicksand of any depth into soft stone (sandstone or a similar mineral).
 
 The spell attacks the Reflex of any creature in the mud, and on a miss it escapes before the area is hardened to stone.
 
