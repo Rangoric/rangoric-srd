@@ -11,7 +11,7 @@ components:
   - "S"
   - "F"
 casting-time: "1 standard action"
-range: "Close (25 ft. + 5 ft./2 levels)"
+range: "Medium (100 ft. + 10 ft./level)"
 effect: "Ray"
 duration: "Instantaneous"
 defense: "None"
@@ -28,12 +28,12 @@ _Evocation \[Cold\]_
 - **Level**: Sor/Wiz 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action
-- **Range**: Close (25 ft. + 5 ft./2 levels)
+- **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Ray
 - **Duration**: Instantaneous
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-A blue-white ray of freezing air and ice springs from your hand. You must succeed on a ranged touch attack with the ray to deal damage to a target. The ray deals 1d6 points of cold damage per caster level (maximum 25d6).
+A blue-white ray of freezing air and ice springs from your hand. You must succeed on a ranged touch attack with the ray to deal damage to a target. The ray deals 1d6 points of cold damage per caster level (maximum 25d6) and 1d4 points of Dexterity drain.
 
 _Focus_: A small, white ceramic cone or prism.

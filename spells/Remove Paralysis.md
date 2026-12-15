@@ -36,6 +36,6 @@ _Conjuration (Healing)_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-You can free one or more creatures from the effects of any temporary paralysis or related magic, including a ghoul’s touch or a slow spell. If the spell is cast on one creature, the paralysis is negated. If cast on two creatures, the effect that afflicts each attacks it again, with a +4 resistance bonus to its defense, and a miss ends it. If cast on three or four creatures, the effect that afflicts each attacks it again, with a +2 resistance bonus to its defense.
+You can free one or more creatures from the effects of temporary paralysis or related magic, including spells and effects that cause a creature to gain the staggered condition. If the spell is cast on one creature, the paralysis is negated. If cast on two creatures, the effect that afflicts each attacks it again, with a +4 resistance bonus to its defense, and a miss ends it. If cast on three or four creatures, the effect that afflicts each attacks it again, with a +2 resistance bonus to its defense.
 
 The spell does not restore ability scores reduced by penalties, [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]], or [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]].

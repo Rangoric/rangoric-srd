@@ -20,7 +20,7 @@ components:
   - "S"
 casting-time: "1 standard action"
 range: "Touch"
-target: "Creature or item touched"
+target: "Creature or object touched"
 duration: "Instantaneous"
 defense: "Will (harmless)"
 spell-resistance: "Yes (harmless)"
@@ -37,11 +37,11 @@ _Abjuration_
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
-- **Target**: Creature or item touched
+- **Target**: Creature or object touched
 - **Duration**: Instantaneous
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-_Remove curse_ can remove all curses on an object or a creature. If the target is a creature, you must make a caster level check (1d20 + caster level) against the [[rangoric-srd/rules/Afflictions#^affliction-save|DC]] of each [[rangoric-srd/rules/Afflictions#Curse|curse]] affecting the target. Success means that the curse is removed. _Remove curse_ does not remove the curse from a cursed shield, weapon, or suit of armor, although a successful caster level check enables the creature afflicted with any such cursed item to remove and get rid of it. Certain special curses may not be countered by this spell or may be countered only by a caster of a certain level or higher.
+Remove curse can remove all curses on an object or a creature. If the target is a creature, you must make a caster level check (1d20 + caster level) against the [[rangoric-srd/rules/Afflictions#^affliction-save|DC]] of each [[rangoric-srd/rules/Afflictions#Curse|curse]] affecting the target. Success means that the curse is removed. Remove curse does not remove the curse from a cursed shield, weapon, or suit of armor, although a successful caster level check enables the creature afflicted with any such cursed item to remove and get rid of it.
 
-_Remove curse_ counters and dispels _[[rangoric-srd/spells/Bestow Curse|bestow curse]]_.
+Remove curse counters and dispels _[[rangoric-srd/spells/Bestow Curse|bestow curse]]_.

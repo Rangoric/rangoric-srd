@@ -41,7 +41,7 @@ A black ray projects from your pointing finger. You must succeed on a ranged tou
 
 The subject is immediately [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] for the spell’s duration. A miss against Fortitude means the creature is only [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]].
 
-A character that is already fatigued instead becomes exhausted.
+A character that is already fatigued instead becomes [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
 
 This spell has no effect on a creature that is already exhausted. Unlike normal exhaustion or fatigue, the effect ends as soon as the spell’s duration expires.
 

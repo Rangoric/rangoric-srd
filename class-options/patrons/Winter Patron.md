@@ -21,5 +21,5 @@ _A [[rangoric-srd/classes/Witch#^witch-patron|witch’s patron]]. At each level 
 | 10th        | [[rangoric-srd/spells/Cone of Cold\|Cone of Cold]]               | 1d6/level cold damage.                                                               |
 | 12th        | [[rangoric-srd/spells/Freezing Sphere\|Freezing Sphere]]         | Freezes water or deals cold damage.                                                  |
 | 14th        | [[rangoric-srd/spells/Control Weather\|Control Weather]]         | Changes weather in local area.                                                       |
-| 16th        | [[rangoric-srd/spells/Polar Ray\|Polar Ray]]                     | Ranged touch attack deals 1d6/level cold damage.                                     |
+| 16th        | [[rangoric-srd/spells/Polar Ray\|Polar Ray]]                     | Ranged touch attack deals 1d6/level cold damage and 1d4 Dex drain.                   |
 | 18th        | [[rangoric-srd/spells/Polar Midnight\|Polar Midnight]]           | Cold darkness paralyzes and deals damage.                                            |

@@ -26,4 +26,4 @@ _Abjuration \[Lawful\]_
 
 - **Level**: Blr 1, Clr 1, Inq 1, Law 1, Med 1, Pal 1, Sha 1, Sor/Wiz 1, Spi 1, Sum 1
 
-This spell functions like [[rangoric-srd/spells/Protection from Evil|protection from evil]], except that the deflection and resistance bonuses apply to attacks from chaotic creatures, and chaotic summoned creatures cannot touch the subject.
+This spell functions like [[rangoric-srd/spells/Protection from Evil|protection from evil]], except that the deflection and resistance bonuses apply to attacks made by chaotic creatures, control effects from chaotic creatures attack the target again, and chaotic summoned creatures cannot touch the target.

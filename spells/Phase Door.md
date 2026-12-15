@@ -11,7 +11,7 @@ level:
 components:
   - "V"
 casting-time: "1 standard action"
-range: "0 ft."
+range: "Touch"
 effect: "Ethereal 5 ft. by 8 ft. opening, 10 ft. deep + 5 ft. deep per three levels"
 duration: "One usage per two levels"
 defense: "None"
@@ -28,7 +28,7 @@ _Conjuration (Creation)_
 - **Level**: Psy 7, Sor/Wiz 7, Travel 8, Wit 7
 - **Components**: V
 - **Casting Time**: 1 standard action
-- **Range**: 0 ft.
+- **Range**: Touch
 - **Effect**: Ethereal 5 ft. by 8 ft. opening, 10 ft. deep + 5 ft. deep per three levels
 - **Duration**: One usage per two levels
 - **Defense**: None

@@ -44,8 +44,6 @@ You can see through its eyes and hear through its ears as if you were standing w
 
 If you desire, any spell you cast whose range is touch or greater can originate from the projected image instead of from you. The projected image can’t cast any spells on itself except for illusion spells. The spells affect other targets normally, despite originating from the projected image.
 
-Objects are affected by the projected image as if it had missed their Will.
-
-You must maintain line of effect to the projected image at all times. If your line of effect is obstructed, the spell ends. If you use dimension door, teleport, plane shift, or a similar spell that breaks your line of effect, even momentarily, the spell ends.
+Objects are affected by the projected image as if it had missed their Will. You must maintain line of effect to the projected image at all times. If your line of effect is obstructed, the spell ends. If you use dimension door, teleport, plane shift, or a similar spell that breaks your line of effect, even momentarily, the spell ends.
 
 _Material Component_: A small replica of you (a doll), which costs 5 gp to create.
