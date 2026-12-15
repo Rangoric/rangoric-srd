@@ -17,7 +17,7 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
-        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, dwarf-slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning]
+        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning]
       - id: languages
         name: "Languages"
         cards: [language-common, language-dwarven]
@@ -61,11 +61,6 @@ cards:
         type: base
         magnitude: 1
         for: warhammer
-  - id: dwarf-slow-and-steady
-    name: "Slow and Steady"
-    on: Normal Speed In Armor
-    type: base
-    magnitude: 2
   - id: dwarf-craftsman
     name: "Craftsman"
   - id: dwarf-greed
