@@ -6,6 +6,40 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-cockatrice
+    name: "Order of the Cockatrice"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-cockatrice-features
+        name: "Order Features"
+        cards: [order-of-the-cockatrice-challenge]
+  - id: order-of-the-cockatrice-challenge
+    name: "Order of the Cockatrice Challenge"
+  - id: order-of-the-cockatrice-braggart
+    name: "Braggart"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-cockatrice
+        count: 1
+  - id: order-of-the-cockatrice-steal-glory
+    name: "Steal Glory"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-cockatrice
+        count: 1
+  - id: order-of-the-cockatrice-moment-of-triumph
+    name: "Moment of Triumph"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-cockatrice
+        count: 1
 ---
 
 # Order of the Cockatrice

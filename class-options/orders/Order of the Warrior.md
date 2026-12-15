@@ -6,6 +6,43 @@ class: ["Samurai", "Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-warrior
+    name: "Order of the Warrior"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-warrior-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society]
+      - id: order-of-the-warrior-features
+        name: "Order Features"
+        cards: [order-of-the-warrior-challenge]
+  - id: order-of-the-warrior-challenge
+    name: "Order of the Warrior Challenge"
+  - id: order-of-the-warrior-honor-in-all-things
+    name: "Honor in All Things"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-warrior
+        count: 1
+  - id: order-of-the-warrior-way-of-the-samurai
+    name: "Way of the Samurai"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-warrior
+        count: 1
+  - id: order-of-the-warrior-strike-true
+    name: "Strike True"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-warrior
+        count: 1
 ---
 
 # Order of the Warrior

@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-beast
+    name: "Order of the Beast"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-beast-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature, class-skill-fieldcraft]
+      - id: order-of-the-beast-features
+        name: "Order Features"
+        cards: [order-of-the-beast-challenge]
+  - id: order-of-the-beast-challenge
+    name: "Order of the Beast Challenge"
+  - id: order-of-the-beast-wild-empathy
+    name: "Wild Empathy"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-beast
+        count: 1
+  - id: order-of-the-beast-wild-mount-shape
+    name: "Wild Mount Shape"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-beast
+        count: 1
+  - id: order-of-the-beast-ferocious-charge
+    name: "Ferocious Charge"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-beast
+        count: 1
 ---
 
 # Order of the Beast
