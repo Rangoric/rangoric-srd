@@ -21,6 +21,21 @@ duration: "1 minute/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: effortless-armor
+    name: "Effortless Armor"
+    tags: [buff, unique]
+    on: Armor Check Penalty
+    type: armor-reduction
+    magnitude: 1
+    decks:
+      - id: bonuses
+        cards:
+          - id: effortless-armor-speed
+            name: "Effortless Armor: Speed"
+            on: Normal Speed In Armor
+            type: base
+            magnitude: 2
 ---
 
 # Effortless Armor

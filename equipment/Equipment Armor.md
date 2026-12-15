@@ -11,8 +11,14 @@ cards:
       - add-value: Armor Check Penalty
         sum-of: [armor, armor-reduction]
       - at-most: 0
+      - add-query: query-shield-check-penalty
+  - id: query-shield-check-penalty
+    name: "Shield Check Penalty"
+    tags: [query]
+    steps:
       - add-value: Armor Check Penalty
-        sum-of: [shield]
+        sum-of: [shield, shield-reduction]
+      - at-most: 0
   - id: query-armor-slows
     name: "Slowed by Armor"
     tags: [query]

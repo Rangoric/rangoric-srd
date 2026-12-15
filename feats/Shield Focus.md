@@ -5,6 +5,21 @@ prerequisites: "Shield Proficiency, base attack bonus +1."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+cards:
+  - id: shield-focus
+    name: "Shield Focus"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shield-proficiency
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 1
+    on: Shield
+    type: untyped
+    magnitude: 1
+    conditional-when-tags: shield
 ---
 
 # Shield Focus
