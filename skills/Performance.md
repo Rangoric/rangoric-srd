@@ -5,6 +5,174 @@ key-ability: "Cha"
 status: draft
 pi-review: 2026-10-22
 tags: [flavor]
+cards:
+  - id: query-skill-performance-trained
+    name: "Performance Trained"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-value: $skill
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-performance-class-bonus
+    name: "Performance Class Skill Bonus"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-query: query-skill-performance-trained
+        query-params:
+          skill: $skill
+      - multiply: 3
+  - id: query-skill-performance
+    name: "Performance"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-value: $skill
+        best-of: [competence, flavor-class-skill]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-value: Performance
+        best-of: [competence]
+        sum-of: [ancestry, circumstance, untyped, penalty]
+      - add-query: query-charisma-modifier
+      - add-query: query-skill-performance-class-bonus
+        query-params:
+          skill: $skill
+  - id: query-skill-performance-subjects
+    name: "Performance Subjects"
+    tags: [query]
+    find:
+      - cards-by-tags: skill-subject/performance
+  - id: class-skill-performance
+    name: "Class Skill: Performance"
+    tags: [flavor-class-skill]
+    effects:
+      - on: Performance (act)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (comedy)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (dance)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (keyboard instruments)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (oratory)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (percussion instruments)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (string instruments)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (wind instruments)
+        type: flavor-class-skill
+        magnitude: 2
+      - on: Performance (sing)
+        type: flavor-class-skill
+        magnitude: 2
+  - id: performance-act-rank
+    name: "Performance (act) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-act-rank
+        minimum: 1
+    on: Performance (act)
+    type: ranks
+    magnitude: 1
+  - id: performance-comedy-rank
+    name: "Performance (comedy) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-comedy-rank
+        minimum: 1
+    on: Performance (comedy)
+    type: ranks
+    magnitude: 1
+  - id: performance-dance-rank
+    name: "Performance (dance) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-dance-rank
+        minimum: 1
+    on: Performance (dance)
+    type: ranks
+    magnitude: 1
+  - id: performance-keyboard-instruments-rank
+    name: "Performance (keyboard instruments) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-keyboard-instruments-rank
+        minimum: 1
+    on: Performance (keyboard instruments)
+    type: ranks
+    magnitude: 1
+  - id: performance-oratory-rank
+    name: "Performance (oratory) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-oratory-rank
+        minimum: 1
+    on: Performance (oratory)
+    type: ranks
+    magnitude: 1
+  - id: performance-percussion-instruments-rank
+    name: "Performance (percussion instruments) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-percussion-instruments-rank
+        minimum: 1
+    on: Performance (percussion instruments)
+    type: ranks
+    magnitude: 1
+  - id: performance-string-instruments-rank
+    name: "Performance (string instruments) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-string-instruments-rank
+        minimum: 1
+    on: Performance (string instruments)
+    type: ranks
+    magnitude: 1
+  - id: performance-wind-instruments-rank
+    name: "Performance (wind instruments) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-wind-instruments-rank
+        minimum: 1
+    on: Performance (wind instruments)
+    type: ranks
+    magnitude: 1
+  - id: performance-sing-rank
+    name: "Performance (sing) Rank"
+    tags: [skill-rank, flavor, skill-subject/performance]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: performance-sing-rank
+        minimum: 1
+    on: Performance (sing)
+    type: ranks
+    magnitude: 1
 ---
 
 # Performance
