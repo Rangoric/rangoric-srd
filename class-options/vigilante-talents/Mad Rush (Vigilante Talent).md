@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-mad-rush
+    name: "Mad Rush"
+    tags: [option-type/vigilante-talent, vigilante-talent-level/12, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-avenger
+        count: 1
 ---
 
 # Mad Rush

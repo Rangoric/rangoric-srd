@@ -6,6 +6,25 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-rogue-talent
+    name: "Rogue Talent"
+    tags: [option-type/vigilante-talent, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-stalker
+        count: 1
+    decks:
+      - id: vigilante-talent-rogue-talent-talent
+        name: "Rogue Talent"
+        capacity:
+          - tag: option-type/rogue-talent
+            value: 1
+          - tag: advanced-rogue-talent
+            value: 0
+          - tag: master-ninja-trick
+            value: 0
 ---
 
 # Rogue Talent

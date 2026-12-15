@@ -6,6 +6,10 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-rooftop-infiltrator
+    name: "Rooftop Infiltrator"
+    tags: [option-type/vigilante-talent, unique]
 ---
 
 # Rooftop Infiltrator
