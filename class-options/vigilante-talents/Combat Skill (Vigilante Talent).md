@@ -6,6 +6,21 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-combat-skill
+    name: "Combat Skill"
+    tags: [option-type/vigilante-talent]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-avenger
+        count: 1
+    decks:
+      - id: vigilante-talent-combat-skill-feat
+        name: "Combat Feat"
+        capacity:
+          - tag: fighter-bonus
+            value: 1
 ---
 
 # Combat Skill

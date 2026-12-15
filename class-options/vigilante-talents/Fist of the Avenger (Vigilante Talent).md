@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-fist-of-the-avenger
+    name: "Fist of the Avenger"
+    tags: [option-type/vigilante-talent, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-avenger
+        count: 1
 ---
 
 # Fist of the Avenger

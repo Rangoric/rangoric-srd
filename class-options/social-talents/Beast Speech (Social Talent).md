@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-beast-speech
+    name: "Beast Speech"
+    tags: [option-type/social-talent, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-songbird
+        count: 1
 ---
 
 # Beast Speech

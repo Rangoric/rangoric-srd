@@ -6,6 +6,10 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-case-the-joint
+    name: "Case the Joint"
+    tags: [option-type/social-talent, unique]
 ---
 
 # Case the Joint
