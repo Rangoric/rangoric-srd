@@ -8,6 +8,10 @@ panache-cost: "0"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-swashbucklers-grace
+    name: "Swashbuckler's Grace"
+    tags: [option-type/deed]
 ---
 
 # Swashbuckler's Grace

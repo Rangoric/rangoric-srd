@@ -8,6 +8,10 @@ panache-cost: "all"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-cheat-death
+    name: "Cheat Death"
+    tags: [option-type/deed]
 ---
 
 # Cheat Death

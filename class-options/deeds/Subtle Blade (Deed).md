@@ -8,6 +8,10 @@ panache-cost: "0"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-subtle-blade
+    name: "Subtle Blade"
+    tags: [option-type/deed]
 ---
 
 # Subtle Blade

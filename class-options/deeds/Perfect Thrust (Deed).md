@@ -8,6 +8,10 @@ panache-cost: "0"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-perfect-thrust
+    name: "Perfect Thrust"
+    tags: [option-type/deed]
 ---
 
 # Perfect Thrust

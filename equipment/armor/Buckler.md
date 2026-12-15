@@ -23,6 +23,9 @@ cards:
       - on: Armor Check Penalty
         type: shield
         magnitude: -1
+  - id: shield-proficiency-buckler
+    name: "Shield Proficiency (Buckler)"
+    tags: [proficiency]
 ---
 
 # Buckler
