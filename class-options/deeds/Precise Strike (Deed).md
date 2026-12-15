@@ -8,6 +8,10 @@ panache-cost: "0 or 1"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-precise-strike
+    name: "Precise Strike"
+    tags: [option-type/deed]
 ---
 
 # Precise Strike

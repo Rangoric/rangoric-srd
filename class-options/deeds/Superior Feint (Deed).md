@@ -8,6 +8,10 @@ panache-cost: "0"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-superior-feint
+    name: "Superior Feint"
+    tags: [option-type/deed]
 ---
 
 # Superior Feint

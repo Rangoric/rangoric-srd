@@ -8,6 +8,10 @@ panache-cost: "2"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-stunning-stab
+    name: "Stunning Stab"
+    tags: [option-type/deed]
 ---
 
 # Stunning Stab

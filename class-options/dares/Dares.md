@@ -3,6 +3,16 @@ srd-type: "overview"
 section: "Class Options"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: bonus-combat-feat
+    name: "Combat Feat"
+    tags: [bonus-feat-or-dare]
+    decks:
+      - id: bonus-combat-feat-feat
+        name: "Combat Feat"
+        capacity:
+          - tag: fighter-bonus
+            value: 1
 ---
 
 # Dares

@@ -8,6 +8,10 @@ panache-cost: "1"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-opportune-parry-and-riposte
+    name: "Opportune Parry and Riposte"
+    tags: [option-type/deed]
 ---
 
 # Opportune Parry and Riposte
