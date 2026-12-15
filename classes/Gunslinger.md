@@ -342,14 +342,29 @@ cards:
     name: "Gunsmithing (Gunsmith)"
   - id: gunslinger-nimble-1
     name: "Nimble +1"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: gunslinger-nimble-2
     name: "Nimble +2"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: gunslinger-nimble-3
     name: "Nimble +3"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: gunslinger-nimble-4
     name: "Nimble +4"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: gunslinger-nimble-5
     name: "Nimble +5"
+    on: AC In Light Or No Armor
+    type: dodge
+    magnitude: 1
   - id: gunslinger-gun-training-1
     name: "Gun Training 1"
   - id: gunslinger-gun-training-2

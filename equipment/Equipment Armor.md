@@ -40,6 +40,15 @@ cards:
       - count-cards-by-tags: heavy-armor
       - multiply: -1
       - add: 1
+  - id: query-light-or-no-armor
+    name: "In Light or No Armor"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: medium-armor
+      - count-cards-by-tags: heavy-armor
+      - at-most: 1
+      - multiply: -1
+      - add: 1
 ---
 
 ## Equipment
