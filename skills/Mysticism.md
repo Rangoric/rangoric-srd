@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-11-25
 tags: [core, magic, psionic]
 cards:
+  - id: mysticism-rank
+    name: "Mysticism Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: mysticism-rank
+        minimum: 1
+    on: Mysticism
+    type: ranks
+    magnitude: 1
+  - id: query-skill-mysticism-trained
+    name: "Mysticism Trained"
+    tags: [query]
+    steps:
+      - add-value: Mysticism
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-mysticism-class-bonus
+    name: "Mysticism Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-mysticism-trained
+      - multiply-value: Mysticism Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-mysticism
+    name: "Mysticism"
+    tags: [query]
+    steps:
+      - add-value: Mysticism
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-mysticism-class-bonus
   - id: class-skill-mysticism
     name: "Class Skill: Mysticism"
     tags: [class-skill]

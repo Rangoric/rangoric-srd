@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: persuasion-rank
+    name: "Persuasion Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: persuasion-rank
+        minimum: 1
+    on: Persuasion
+    type: ranks
+    magnitude: 1
+  - id: query-skill-persuasion-trained
+    name: "Persuasion Trained"
+    tags: [query]
+    steps:
+      - add-value: Persuasion
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-persuasion-class-bonus
+    name: "Persuasion Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-persuasion-trained
+      - multiply-value: Persuasion Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-persuasion
+    name: "Persuasion"
+    tags: [query]
+    steps:
+      - add-value: Persuasion
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-charisma-modifier
+      - add-query: query-skill-persuasion-class-bonus
   - id: class-skill-persuasion
     name: "Class Skill: Persuasion"
     tags: [class-skill]

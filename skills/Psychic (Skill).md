@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-11-16
 tags: [core, knowledge]
 cards:
+  - id: psychic-rank
+    name: "Psychic Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: psychic-rank
+        minimum: 1
+    on: Psychic
+    type: ranks
+    magnitude: 1
+  - id: query-skill-psychic-trained
+    name: "Psychic Trained"
+    tags: [query]
+    steps:
+      - add-value: Psychic
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-psychic-class-bonus
+    name: "Psychic Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-psychic-trained
+      - multiply-value: Psychic Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-psychic
+    name: "Psychic"
+    tags: [query]
+    steps:
+      - add-value: Psychic
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-psychic-class-bonus
   - id: class-skill-psychic
     name: "Class Skill: Psychic"
     tags: [class-skill]

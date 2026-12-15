@@ -5,6 +5,40 @@ key-ability: "Cha"
 status: draft
 pi-review: 2026-10-22
 tags: [flavor]
+cards:
+  - id: animal-handling-rank
+    name: "Animal Handling Rank"
+    tags: [skill-rank, flavor]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: animal-handling-rank
+        minimum: 1
+    on: Animal Handling
+    type: ranks
+    magnitude: 1
+  - id: query-skill-animal-handling-trained
+    name: "Animal Handling Trained"
+    tags: [query]
+    steps:
+      - add-value: Animal Handling
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-animal-handling-class-bonus
+    name: "Animal Handling Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-animal-handling-trained
+      - multiply: 3
+  - id: query-skill-animal-handling
+    name: "Animal Handling"
+    tags: [query]
+    steps:
+      - add-value: Animal Handling
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-charisma-modifier
+      - add-query: query-skill-animal-handling-class-bonus
 ---
 
 # Animal Handling

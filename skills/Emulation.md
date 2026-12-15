@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: emulation-rank
+    name: "Emulation Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: emulation-rank
+        minimum: 1
+    on: Emulation
+    type: ranks
+    magnitude: 1
+  - id: query-skill-emulation-trained
+    name: "Emulation Trained"
+    tags: [query]
+    steps:
+      - add-value: Emulation
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-emulation-class-bonus
+    name: "Emulation Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-emulation-trained
+      - multiply-value: Emulation Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-emulation
+    name: "Emulation"
+    tags: [query]
+    steps:
+      - add-value: Emulation
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-charisma-modifier
+      - add-query: query-skill-emulation-class-bonus
   - id: class-skill-emulation
     name: "Class Skill: Emulation"
     tags: [class-skill]

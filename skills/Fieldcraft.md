@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: fieldcraft-rank
+    name: "Fieldcraft Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: fieldcraft-rank
+        minimum: 1
+    on: Fieldcraft
+    type: ranks
+    magnitude: 1
+  - id: query-skill-fieldcraft-trained
+    name: "Fieldcraft Trained"
+    tags: [query]
+    steps:
+      - add-value: Fieldcraft
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-fieldcraft-class-bonus
+    name: "Fieldcraft Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-fieldcraft-trained
+      - multiply-value: Fieldcraft Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-fieldcraft
+    name: "Fieldcraft"
+    tags: [query]
+    steps:
+      - add-value: Fieldcraft
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-fieldcraft-class-bonus
   - id: class-skill-fieldcraft
     name: "Class Skill: Fieldcraft"
     tags: [class-skill]

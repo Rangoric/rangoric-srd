@@ -5,6 +5,40 @@ key-ability: "Int"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [flavor]
+cards:
+  - id: appraise-rank
+    name: "Appraise Rank"
+    tags: [skill-rank, flavor]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: appraise-rank
+        minimum: 1
+    on: Appraise
+    type: ranks
+    magnitude: 1
+  - id: query-skill-appraise-trained
+    name: "Appraise Trained"
+    tags: [query]
+    steps:
+      - add-value: Appraise
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-appraise-class-bonus
+    name: "Appraise Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-appraise-trained
+      - multiply: 3
+  - id: query-skill-appraise
+    name: "Appraise"
+    tags: [query]
+    steps:
+      - add-value: Appraise
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-appraise-class-bonus
 ---
 
 # Appraise

@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-31
 tags: [core, knowledge]
 cards:
+  - id: tactics-rank
+    name: "Tactics Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: tactics-rank
+        minimum: 1
+    on: Tactics
+    type: ranks
+    magnitude: 1
+  - id: query-skill-tactics-trained
+    name: "Tactics Trained"
+    tags: [query]
+    steps:
+      - add-value: Tactics
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-tactics-class-bonus
+    name: "Tactics Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-tactics-trained
+      - multiply-value: Tactics Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-tactics
+    name: "Tactics"
+    tags: [query]
+    steps:
+      - add-value: Tactics
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-tactics-class-bonus
   - id: class-skill-tactics
     name: "Class Skill: Tactics"
     tags: [class-skill]

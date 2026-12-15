@@ -7,6 +7,41 @@ status: draft
 pi-review: scanned 2026-10-15
 tags: [core]
 cards:
+  - id: escape-artist-rank
+    name: "Escape Artist Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: escape-artist-rank
+        minimum: 1
+    on: Escape Artist
+    type: ranks
+    magnitude: 1
+  - id: query-skill-escape-artist-trained
+    name: "Escape Artist Trained"
+    tags: [query]
+    steps:
+      - add-value: Escape Artist
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-escape-artist-class-bonus
+    name: "Escape Artist Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-escape-artist-trained
+      - multiply-value: Escape Artist Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-escape-artist
+    name: "Escape Artist"
+    tags: [query]
+    steps:
+      - add-value: Escape Artist
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-escape-artist-class-bonus
   - id: class-skill-escape-artist
     name: "Class Skill: Escape Artist"
     tags: [class-skill]

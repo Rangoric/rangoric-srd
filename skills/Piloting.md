@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-31
 tags: [core]
 cards:
+  - id: piloting-rank
+    name: "Piloting Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: piloting-rank
+        minimum: 1
+    on: Piloting
+    type: ranks
+    magnitude: 1
+  - id: query-skill-piloting-trained
+    name: "Piloting Trained"
+    tags: [query]
+    steps:
+      - add-value: Piloting
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-piloting-class-bonus
+    name: "Piloting Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-piloting-trained
+      - multiply-value: Piloting Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-piloting
+    name: "Piloting"
+    tags: [query]
+    steps:
+      - add-value: Piloting
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-piloting-class-bonus
   - id: class-skill-piloting
     name: "Class Skill: Piloting"
     tags: [class-skill]

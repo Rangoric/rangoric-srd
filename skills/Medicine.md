@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-31
 tags: [core]
 cards:
+  - id: medicine-rank
+    name: "Medicine Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: medicine-rank
+        minimum: 1
+    on: Medicine
+    type: ranks
+    magnitude: 1
+  - id: query-skill-medicine-trained
+    name: "Medicine Trained"
+    tags: [query]
+    steps:
+      - add-value: Medicine
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-medicine-class-bonus
+    name: "Medicine Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-medicine-trained
+      - multiply-value: Medicine Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-medicine
+    name: "Medicine"
+    tags: [query]
+    steps:
+      - add-value: Medicine
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-medicine-class-bonus
   - id: class-skill-medicine
     name: "Class Skill: Medicine"
     tags: [class-skill]

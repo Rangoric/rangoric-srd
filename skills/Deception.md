@@ -6,6 +6,41 @@ status: draft
 pi-review: 2026-10-22
 tags: [core]
 cards:
+  - id: deception-rank
+    name: "Deception Rank"
+    tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-rank-room
+        query-params:
+          rank: deception-rank
+        minimum: 1
+    on: Deception
+    type: ranks
+    magnitude: 1
+  - id: query-skill-deception-trained
+    name: "Deception Trained"
+    tags: [query]
+    steps:
+      - add-value: Deception
+        sum-of: [ranks]
+      - at-most: 1
+  - id: query-skill-deception-class-bonus
+    name: "Deception Class Skill Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-skill-deception-trained
+      - multiply-value: Deception Class Skill
+        best-of: [base]
+      - multiply: 3
+  - id: query-skill-deception
+    name: "Deception"
+    tags: [query]
+    steps:
+      - add-value: Deception
+        best-of: [competence]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-charisma-modifier
+      - add-query: query-skill-deception-class-bonus
   - id: class-skill-deception
     name: "Class Skill: Deception"
     tags: [class-skill]
