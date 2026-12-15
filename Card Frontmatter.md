@@ -163,7 +163,7 @@ cards:
       - id: pp
   ```
 
-- **`decks`**: optional list; each entry is a deck written out or the id of a top-level deck ([[#Top-level decks]]). A deck written out has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, `unlimited`, or a list of `tag` and `value` rows; see [[#Equipped and carried]]) and `cards`. Nothing else. A card can't have two decks with the same id, written or named (`bad_decks`).
+- **`decks`**: optional list; each entry is a deck written out or the id of a top-level deck ([[#Top-level decks]]). A deck written out has `id` (required, the same rule as card ids), `name` (defaults to the id), `capacity` (a whole number from 0, `unlimited`, or a list of `tag` and `value` rows, each with an optional `as-of`; see [[#Equipped and carried]]) and `cards`. Nothing else. A card can't have two decks with the same id, written or named (`bad_decks`).
 - **What a deck takes** is said by its `capacity` rows ([[#Equipped and carried]]): a deck with rows takes only cards with one of its tags, and a tag at `value: unlimited` takes any number. A deck with no rows takes any card. The decks of the card a character is built from say, the same way, what each character deck takes.
 - **A character's card**: a character is built from one card, named when it is created: that card's decks, with their starting cards, and its scalars become the character's own. A card tagged `new-character` is the shell any character or monster is built on, and what an editor offers for a new character.
 - **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value; a row naming a query checks the tag only, see [[#Equipped and carried]]); both are `over_capacity`.
@@ -276,7 +276,7 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
   uses: 2
 ```
 
-A row's `value` may name a query card instead of a number, so the room grows with the character (a class level's skill points card holds as many ranks as its query answers, 2 + Int modifier and at least 1):
+A row's `value` may name a query card instead of a number, so the room grows with the character (a class level's skill points card holds as many ranks as its query answers, 2 + Int modifier and at least 1, as of the level it was taken):
 
 ```yaml
 - id: skill-points-2
@@ -285,15 +285,17 @@ A row's `value` may name a query card instead of a number, so the room grows wit
       capacity:
         - tag: skill-rank
           value: query-skill-points-2
+          as-of: levels
 - id: query-skill-points-2
   tags: [query]
   steps:
     - add: 2
-    - add-query: query-intelligence-modifier
+    - add-query: query-skill-point-intelligence-modifier
     - at-least: 1
 ```
 
 - **Asked live**: the query is asked for the character each time a card is added, moved in or changed, so more room comes as soon as the answer rises. An answer of 0 or below holds none of that tag. A query card that takes `params` can't be used, since a row has nowhere to pass them (`missing_param`), and a `value` naming no usable query card is `unknown_query`; either way the deck takes none of that tag.
+- **As of its place** (`as-of`, a deck id): the query is asked of the character as she was when the deck's holder joined that deck. Going up from the card holding the deck, the first card that sits in a deck with that id is the anchor (for `as-of: levels`, the Character Level the class level sits in); the cards after it in that deck, and everything in them, are left out, so a later level's ability score increase doesn't reach back. A deck under no such card (a skill points card carried loose, or on a monster) is asked live. `as-of` goes only on a row whose `value` is a query card, never naming the row's own deck (`bad_capacity`); one naming a deck no card has is `unknown_deck`, and the row is asked live. A card on a `base` that writes a row for the same tag replaces the whole row, `as-of` included.
 - **Over is reported, not refused**: a deck left over its room when the answer falls (a buff ends) keeps its cards, and the sheet shows the row as over. A change that raises a card's `uses` there is refused; one that lowers it is allowed.
 - **Starting cards**: a deck's starting `cards` on a queried row are checked for the tag only, since there is no character to ask yet.
 
