@@ -8,6 +8,10 @@ grit-cost: "0 or 1"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-quick-clear
+    name: "Quick Clear"
+    tags: [option-type/deed]
 ---
 
 # Quick Clear

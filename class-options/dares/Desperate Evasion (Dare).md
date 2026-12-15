@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 cards:
   - id: dare-desperate-evasion
     name: "Desperate Evasion"
-    tags: [option-type/dare, bonus-feat-or-dare, unique]
+    tags: [option-type/dare, bonus-feat-or-dare, gunslinger-bonus, unique]
 ---
 
 # Desperate Evasion

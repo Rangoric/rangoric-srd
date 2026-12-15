@@ -8,6 +8,10 @@ grit-cost: "1 per range increment beyond the first"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-deadeye
+    name: "Deadeye"
+    tags: [option-type/deed]
 ---
 
 # Deadeye

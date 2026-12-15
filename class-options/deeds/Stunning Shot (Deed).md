@@ -8,6 +8,10 @@ grit-cost: "2"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunslinger-deed-stunning-shot
+    name: "Stunning Shot"
+    tags: [option-type/deed]
 ---
 
 # Stunning Shot
