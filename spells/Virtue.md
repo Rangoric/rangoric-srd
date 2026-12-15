@@ -21,7 +21,7 @@ casting-time: "1 standard action"
 range: "Touch"
 target: "Creature touched"
 duration: "1 min."
-defense: "Fortitude (harmless)"
+defense: "None"
 spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
@@ -38,7 +38,7 @@ _Transmutation_
 - **Range**: Touch
 - **Target**: Creature touched
 - **Duration**: 1 min.
-- **Defense**: Fortitude (harmless)
+- **Defense**: None
 - **Spell Resistance**: Yes (harmless)
 
-The subject gains 1 temporary hit point.
+With a touch, you infuse a creature with a tiny surge of life, granting the subject 1 temporary hit point.

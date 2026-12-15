@@ -308,7 +308,7 @@ The spells a [[rangoric-srd/classes/Magus#^magus-spells|magus]] can learn.
 | [[rangoric-srd/spells/Vampiric Shadow Shield\|Vampiric Shadow Shield]]:     | As fire shield, except attackers take negative energy damage and attacks heal you.                                     |
 | [[rangoric-srd/spells/Vermin Shape II\|Vermin Shape II]] (M):               | As vermin shape, but Tiny or Large.                                                                                    |
 | [[rangoric-srd/spells/Waft\|Waft]] (M):                                     | Alter the targets so they are light enough to be carried by the wind.                                                  |
-| [[rangoric-srd/spells/Wall of Force\|Wall of Force]]:                       | Wall is immune to damage.                                                                                              |
+| [[rangoric-srd/spells/Wall of Force\|Wall of Force]]:                       | Wall has hardness 30 and 20 hp/level.                                                                                  |
 | [[rangoric-srd/spells/Wall of Stone\|Wall of Stone]]:                       | Creates a stone wall that can be shaped.                                                                               |
 | [[rangoric-srd/spells/Wind Blades\|Wind Blades]]:                           | You harden the air around the target into jagged invisible blades that deal damage based on how fast the target moves. |
 | [[rangoric-srd/spells/Wooden Wing Shield\|Wooden Wing Shield]]:             | Transmute your wings into a wooden shield-like barrier.                                                                |
