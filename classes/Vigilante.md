@@ -10,6 +10,524 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: vigilante-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-good, skill-points-6, vigilante-level-point, vigilante-avenger-base-attack]
+  - id: vigilante-specialization
+    name: "Vigilante Specialization"
+    capacity:
+      - tag: vigilante-specialization
+        value: 1
+  - id: vigilante-social-talent-1
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+      - tag: social-talent-level/3
+        value: 0
+      - tag: social-talent-level/5
+        value: 0
+      - tag: social-talent-level/7
+        value: 0
+      - tag: social-talent-level/9
+        value: 0
+      - tag: social-talent-level/11
+        value: 0
+      - tag: social-talent-level/13
+        value: 0
+      - tag: social-talent-level/17
+        value: 0
+  - id: vigilante-social-talent-3
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+      - tag: social-talent-level/5
+        value: 0
+      - tag: social-talent-level/7
+        value: 0
+      - tag: social-talent-level/9
+        value: 0
+      - tag: social-talent-level/11
+        value: 0
+      - tag: social-talent-level/13
+        value: 0
+      - tag: social-talent-level/17
+        value: 0
+  - id: vigilante-social-talent-5
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+      - tag: social-talent-level/7
+        value: 0
+      - tag: social-talent-level/9
+        value: 0
+      - tag: social-talent-level/11
+        value: 0
+      - tag: social-talent-level/13
+        value: 0
+      - tag: social-talent-level/17
+        value: 0
+  - id: vigilante-social-talent-7
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+      - tag: social-talent-level/9
+        value: 0
+      - tag: social-talent-level/11
+        value: 0
+      - tag: social-talent-level/13
+        value: 0
+      - tag: social-talent-level/17
+        value: 0
+  - id: vigilante-social-talent-9
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+      - tag: social-talent-level/11
+        value: 0
+      - tag: social-talent-level/13
+        value: 0
+      - tag: social-talent-level/17
+        value: 0
+  - id: vigilante-social-talent-11
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+      - tag: social-talent-level/13
+        value: 0
+      - tag: social-talent-level/17
+        value: 0
+  - id: vigilante-social-talent-13
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+      - tag: social-talent-level/17
+        value: 0
+  - id: vigilante-social-talent-17
+    name: "Social Talent"
+    capacity:
+      - tag: option-type/social-talent
+        value: 1
+  - id: vigilante-talent-2
+    name: "Vigilante Talent"
+    capacity:
+      - tag: option-type/vigilante-talent
+        value: 1
+      - tag: vigilante-talent-level/4
+        value: 0
+      - tag: vigilante-talent-level/6
+        value: 0
+      - tag: vigilante-talent-level/8
+        value: 0
+      - tag: vigilante-talent-level/10
+        value: 0
+      - tag: vigilante-talent-level/12
+        value: 0
+  - id: vigilante-talent-4
+    name: "Vigilante Talent"
+    capacity:
+      - tag: option-type/vigilante-talent
+        value: 1
+      - tag: vigilante-talent-level/6
+        value: 0
+      - tag: vigilante-talent-level/8
+        value: 0
+      - tag: vigilante-talent-level/10
+        value: 0
+      - tag: vigilante-talent-level/12
+        value: 0
+  - id: vigilante-talent-6
+    name: "Vigilante Talent"
+    capacity:
+      - tag: option-type/vigilante-talent
+        value: 1
+      - tag: vigilante-talent-level/8
+        value: 0
+      - tag: vigilante-talent-level/10
+        value: 0
+      - tag: vigilante-talent-level/12
+        value: 0
+  - id: vigilante-talent-8
+    name: "Vigilante Talent"
+    capacity:
+      - tag: option-type/vigilante-talent
+        value: 1
+      - tag: vigilante-talent-level/10
+        value: 0
+      - tag: vigilante-talent-level/12
+        value: 0
+  - id: vigilante-talent-10
+    name: "Vigilante Talent"
+    capacity:
+      - tag: option-type/vigilante-talent
+        value: 1
+      - tag: vigilante-talent-level/12
+        value: 0
+  - id: vigilante-talent-12
+    name: "Vigilante Talent"
+    capacity:
+      - tag: option-type/vigilante-talent
+        value: 1
+cards:
+  - id: vigilante-level-0
+    name: "Vigilante"
+    tags: [class-level, class-level/vigilante, level-slot, abstract, unique]
+    decks: [vigilante-features]
+  - id: vigilante-level-1
+    base: vigilante-level-0
+    name: "Vigilante 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 0
+    decks:
+      - id: vigilante-features
+        cards: [reflex-good-bonus, will-good-bonus, vigilante-dual-identity, vigilante-seamless-guise, vigilante-hidden-strike-die]
+      - id: vigilante-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-dungeoneering, class-skill-emulation, class-skill-engineering, class-skill-escape-artist, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - vigilante-specialization
+      - vigilante-social-talent-1
+  - id: vigilante-level-2
+    base: vigilante-level-0
+    name: "Vigilante 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 1
+    decks:
+      - vigilante-talent-2
+  - id: vigilante-level-3
+    base: vigilante-level-0
+    name: "Vigilante 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 2
+    decks:
+      - vigilante-social-talent-3
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die, vigilante-unshakable]
+  - id: vigilante-level-4
+    base: vigilante-level-0
+    name: "Vigilante 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 3
+    decks:
+      - vigilante-talent-4
+  - id: vigilante-level-5
+    base: vigilante-level-0
+    name: "Vigilante 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 4
+    decks:
+      - vigilante-social-talent-5
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die, vigilante-startling-appearance]
+  - id: vigilante-level-6
+    base: vigilante-level-0
+    name: "Vigilante 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 5
+    decks:
+      - vigilante-talent-6
+  - id: vigilante-level-7
+    base: vigilante-level-0
+    name: "Vigilante 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 6
+    decks:
+      - vigilante-social-talent-7
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die]
+  - id: vigilante-level-8
+    base: vigilante-level-0
+    name: "Vigilante 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 7
+    decks:
+      - vigilante-talent-8
+  - id: vigilante-level-9
+    base: vigilante-level-0
+    name: "Vigilante 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 8
+    decks:
+      - vigilante-social-talent-9
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die]
+  - id: vigilante-level-10
+    base: vigilante-level-0
+    name: "Vigilante 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 9
+    decks:
+      - vigilante-talent-10
+  - id: vigilante-level-11
+    base: vigilante-level-0
+    name: "Vigilante 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 10
+    decks:
+      - vigilante-social-talent-11
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die, vigilante-frightening-appearance]
+  - id: vigilante-level-12
+    base: vigilante-level-0
+    name: "Vigilante 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 11
+    decks:
+      - vigilante-talent-12
+  - id: vigilante-level-13
+    base: vigilante-level-0
+    name: "Vigilante 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 12
+    decks:
+      - vigilante-social-talent-13
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die]
+  - id: vigilante-level-14
+    base: vigilante-level-0
+    name: "Vigilante 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 13
+    decks:
+      - vigilante-talent-12
+  - id: vigilante-level-15
+    base: vigilante-level-0
+    name: "Vigilante 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 14
+    decks:
+      - vigilante-social-talent-13
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die]
+  - id: vigilante-level-16
+    base: vigilante-level-0
+    name: "Vigilante 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 15
+    decks:
+      - vigilante-talent-12
+  - id: vigilante-level-17
+    base: vigilante-level-0
+    name: "Vigilante 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 16
+    decks:
+      - vigilante-social-talent-17
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die, vigilante-stunning-appearance]
+  - id: vigilante-level-18
+    base: vigilante-level-0
+    name: "Vigilante 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 17
+    decks:
+      - vigilante-talent-12
+  - id: vigilante-level-19
+    base: vigilante-level-0
+    name: "Vigilante 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 18
+    decks:
+      - vigilante-social-talent-17
+      - id: vigilante-features
+        cards: [vigilante-hidden-strike-die]
+  - id: vigilante-level-20
+    base: vigilante-level-0
+    name: "Vigilante 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/vigilante
+        maximum: 19
+    decks:
+      - vigilante-talent-12
+      - id: vigilante-features
+        cards: [vigilante-vengeance-strike]
+  - id: vigilante-level-point
+    name: "Vigilante Level +1"
+    on: Vigilante Level
+    type: levels
+    magnitude: 1
+  - id: query-vigilante-level
+    name: "Vigilante Level"
+    tags: [query]
+    steps:
+      - add-value: Vigilante Level
+        sum-of: [levels]
+  - id: vigilante-avenger-base-attack
+    name: "Base Attack (avenger)"
+    on: Base Attack
+    type: quarters
+    magnitude: 1
+    conditional-when-tags: vigilante-specialization/avenger
+  - id: vigilante-hidden-strike-die
+    name: "Hidden Strike +1d8"
+    on: Sneak Attack Dice
+    type: levels
+    magnitude: 1
+    conditional-when-tags: vigilante-specialization/stalker
+  - id: vigilante-avenger
+    name: "Avenger"
+    tags: [vigilante-specialization, vigilante-specialization/avenger]
+  - id: vigilante-stalker
+    name: "Stalker"
+    tags: [vigilante-specialization, vigilante-specialization/stalker]
+  - id: vigilante-dual-identity
+    name: "Dual Identity"
+  - id: vigilante-seamless-guise
+    name: "Seamless Guise"
+  - id: vigilante-unshakable
+    name: "Unshakable"
+  - id: vigilante-startling-appearance
+    name: "Startling Appearance"
+  - id: vigilante-frightening-appearance
+    name: "Frightening Appearance"
+  - id: vigilante-stunning-appearance
+    name: "Stunning Appearance"
+  - id: vigilante-vengeance-strike
+    name: "Vengeance Strike"
 ---
 
 ## Character Classes

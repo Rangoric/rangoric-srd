@@ -6,6 +6,19 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-in-vogue
+    name: "In Vogue"
+    tags: [option-type/social-talent, social-talent-level/5, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-double-time
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-social-grace
+        count: 1
 ---
 
 # In Vogue

@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-immediate-change
+    name: "Immediate Change"
+    tags: [option-type/social-talent, social-talent-level/13, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-quick-change
+        count: 1
 ---
 
 # Immediate Change

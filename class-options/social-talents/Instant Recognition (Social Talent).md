@@ -6,6 +6,19 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-instant-recognition
+    name: "Instant Recognition"
+    tags: [option-type/social-talent, social-talent-level/13, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-incredible-renown
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-triumphant-return
+        count: 1
 ---
 
 # Instant Recognition

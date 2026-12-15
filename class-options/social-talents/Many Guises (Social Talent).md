@@ -6,6 +6,10 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-many-guises
+    name: "Many Guises"
+    tags: [option-type/social-talent, social-talent-level/5, unique]
 ---
 
 # Many Guises

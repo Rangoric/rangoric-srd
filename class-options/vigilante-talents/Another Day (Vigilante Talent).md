@@ -6,6 +6,10 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-another-day
+    name: "Another Day"
+    tags: [option-type/vigilante-talent, unique]
 ---
 
 # Another Day

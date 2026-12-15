@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-twisting-fear
+    name: "Twisting Fear"
+    tags: [option-type/vigilante-talent, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-stalker
+        count: 1
 ---
 
 # Twisting Fear

@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-hide-in-plain-sight
+    name: "Hide in Plain Sight"
+    tags: [option-type/vigilante-talent, vigilante-talent-level/8, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-stalker
+        count: 1
 ---
 
 # Hide in Plain Sight

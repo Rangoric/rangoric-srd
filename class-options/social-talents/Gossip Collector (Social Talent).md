@@ -6,6 +6,10 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-gossip-collector
+    name: "Gossip Collector"
+    tags: [option-type/social-talent, unique]
 ---
 
 # Gossip Collector
