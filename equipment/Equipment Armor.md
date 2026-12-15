@@ -94,6 +94,15 @@ cards:
       - count-cards-by-tags: heavy-armor
       - multiply: -1
       - add: 1
+  - id: query-armor-limits-run
+    name: "Run Limited by Armor"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: heavy-armor
+      - subtract-value: Full Run In Heavy Armor
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
   - id: query-light-or-no-armor
     name: "In Light or No Armor"
     tags: [query]

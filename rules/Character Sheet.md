@@ -31,7 +31,7 @@ cards:
         cards: [row-initiative]
       - id: movement
         name: "Movement"
-        cards: [row-speed]
+        cards: [row-speed, row-running-speed]
       - id: skills
         name: "Skills"
         cards: [row-armor-check-penalty, row-skill-athletics, row-skill-perception, row-skill-stealth]
@@ -180,6 +180,10 @@ cards:
     name: "Speed"
     row: value
     query: query-speed
+  - id: row-running-speed
+    name: "Running Speed"
+    row: value
+    query: query-running-speed
   - id: row-armor-check-penalty
     name: "Armor Check Penalty"
     row: value

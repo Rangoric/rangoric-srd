@@ -32,6 +32,9 @@ cards:
       - on: Armor Check Penalty
         type: armor
         magnitude: -6
+      - on: Full Run In Heavy Armor
+        type: base
+        magnitude: 1
 ---
 
 # Articulated Half-Plate

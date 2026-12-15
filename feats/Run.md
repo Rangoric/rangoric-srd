@@ -3,6 +3,13 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: run
+    name: "Run"
+    tags: [feat, unique]
+    on: Run Multiplier
+    type: untyped
+    magnitude: 1
 ---
 
 # Run
