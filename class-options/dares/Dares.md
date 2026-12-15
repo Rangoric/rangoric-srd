@@ -6,7 +6,7 @@ pi-review: 2026-11-10
 cards:
   - id: bonus-combat-feat
     name: "Combat Feat"
-    tags: [bonus-feat-or-dare]
+    tags: [bonus-feat-or-dare, gunslinger-bonus]
     decks:
       - id: bonus-combat-feat-feat
         name: "Combat Feat"

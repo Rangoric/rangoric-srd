@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/class-options/dares/Dares|Dares]]"]
 
 # bonus-feat-or-dare
 
-What a gunslinger's or a swashbuckler's bonus feat slot takes: a [[rangoric-srd/class-options/dares/Dares|dare]], or the Combat Feat card, which holds one combat feat. One slot takes one of them, never both (see [[rangoric-srd/classes/Swashbuckler#^swashbuckler-bonus-feats|Bonus Feats]]).
+What a swashbuckler's bonus feat slot takes: a [[rangoric-srd/class-options/dares/Dares|dare]], or the Combat Feat card, which holds one combat feat. One slot takes one of them, never both (see [[rangoric-srd/classes/Swashbuckler#^swashbuckler-bonus-feats|Bonus Feats]]). A gunslinger's slot takes `gunslinger-bonus`, which the same cards and the Grit Feat card carry.
