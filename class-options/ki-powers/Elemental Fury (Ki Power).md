@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-elemental-fury
+    name: "Elemental Fury"
+    tags: [option-type/ki-power, ki-power-level/6, unique]
 ---
 
 # Elemental Fury

@@ -7,6 +7,15 @@ level: 8
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-wind-jump
+    name: "Wind Jump"
+    tags: [option-type/ki-power, ki-power-level/8, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ki-power-high-jump
+        count: 1
 ---
 
 # Wind Jump

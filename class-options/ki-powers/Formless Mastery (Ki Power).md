@@ -7,6 +7,10 @@ level: 7
 tags: [option-type/ki-power]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ki-power-formless-mastery
+    name: "Formless Mastery"
+    tags: [option-type/ki-power, ki-power-level/7, unique]
 ---
 
 # Formless Mastery
