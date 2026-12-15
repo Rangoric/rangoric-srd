@@ -31,5 +31,5 @@ You master the might of the endless, snow-covered wastes beneath the midnight su
 | 5th   | [[rangoric-srd/spells/Aspect of the Wolf\|Aspect of the Wolf]] | Subject gains +4 Str and Dex, and +2 bonus on trip attacks.                          |
 | 6th   | [[rangoric-srd/spells/Freezing Sphere\|Freezing Sphere]] (F)   | Freezes water or deals cold damage.                                                  |
 | 7th   | [[rangoric-srd/spells/Wind Walk\|Wind Walk]]                   | You and your allies turn vaporous and travel fast.                                   |
-| 8th   | [[rangoric-srd/spells/Polar Ray\|Polar Ray]] (F)               | Ranged touch attack deals 1d6/level cold damage.                                     |
+| 8th   | [[rangoric-srd/spells/Polar Ray\|Polar Ray]] (F)               | Ranged touch attack deals 1d6/level cold damage and 1d4 Dex drain.                   |
 | 9th   | [[rangoric-srd/spells/Polar Midnight\|Polar Midnight]]         | Cold darkness paralyzes and deals damage.                                            |

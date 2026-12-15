@@ -36,11 +36,11 @@ _Illusion (Pattern) \[Mind-Affecting\]_
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-A twisting pattern of discordant, coruscating colors weaves through the air, affecting creatures within it. The spell affects a total number of Hit Dice of creatures equal to your caster level (maximum 20). Creatures with the fewest HD are affected first; and, among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. The spell affects each subject according to its Hit Dice.
+A twisting pattern of coruscating colors weaves through the air, affecting creatures within. The spell affects a total number of Hit Dice of creatures equal to your caster level (maximum 20). Creatures with the fewest HD are affected first, and among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. The spell affects each subject according to its Hit Dice.
 
 _6 or less_: [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|Unconscious]] for 1d4 rounds, then [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds, and then [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1d4 rounds. (Treat an unconscious result as stunned for nonliving creatures.)
 
-_7 to 12_: Stunned for 1d4 rounds, then confused for 1d4 rounds.
+_7 to 12_: Stunned for 1d4 rounds, then confused for an additional 1d4 rounds.
 
 _13 or more_: Confused for 1d4 rounds.
 

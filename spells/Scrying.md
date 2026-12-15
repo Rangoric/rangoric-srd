@@ -41,13 +41,12 @@ _Divination (Scrying)_
 - **Components**: V, S, M, F
 - **Casting Time**: 1 hour
 - **Range**: See text
+- **Effect**: Magical sensor
+- **Duration**: 1 min./level
+- **Defense**: Will
+- **Spell Resistance**: Yes
 
-Effect: Magical sensor  
-Duration: 1 min./level  
-Defense: Will  
-Spell Resistance: Yes
-
-You can see and hear some creature, which may be at any distance. The spell attacks the subject’s Will, and on a miss the scrying attempt simply fails. The subject’s Will Defense modifier depends on how well you know the subject and what sort of physical connection (if any) you have to that creature. Furthermore, if the subject is on another plane, it gets a +5 bonus to its Will Defense.
+You can observe a creature at any distance. The spell attacks the subject’s Will, and on a miss the scrying attempt simply fails. The subject’s Will Defense modifier depends on how well you know the subject and what sort of physical connection (if any) you have to that creature. Furthermore, if the subject is on another plane, it gets a +5 bonus to its Will Defense.
 
 | Knowledge                                  | Will Defense Modifier |
 | ------------------------------------------ | --------------------- |
@@ -56,7 +55,7 @@ You can see and hear some creature, which may be at any distance. The spell atta
 | Firsthand (you have met the subject)       | +0                    |
 | Familiar (you know the subject well)       | –5                    |
 
-1 _You must have some sort of connection to a creature you have no knowledge of._
+1 _You must have some sort of connection to a creature of which you have no knowledge._
 
 | Connection                                 | Will Defense Modifier |
 | ------------------------------------------ | --------------------- |

@@ -14,8 +14,8 @@ components:
 casting-time: "1 standard action"
 range: "Close (25 ft. + 5 ft./2 levels)"
 effect: "Ray"
-duration: "1 min./level"
-defense: "None"
+duration: "1 round/level"
+defense: "Fortitude half"
 spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
@@ -31,8 +31,8 @@ _Necromancy_
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Effect**: Ray
-- **Duration**: 1 min./level
-- **Defense**: None
+- **Duration**: 1 round/level
+- **Defense**: Fortitude half
 - **Spell Resistance**: Yes
 
-A coruscating ray springs from your hand. You must succeed on a ranged touch attack to strike a target. The subject takes a penalty to Strength equal to 1d6+1 per two caster levels (maximum 1d6+5). The subject’s Strength score cannot drop below 1.
+A coruscating ray springs from your hand. You must succeed on a ranged touch attack to strike a target. The subject takes a penalty to Strength equal to 1d6+1 per two caster levels (maximum 1d6+5). The spell then attacks the subject’s Fortitude, and a miss halves the penalty. The subject’s Strength score cannot drop below 1. This penalty does not stack with itself. Apply the highest penalty instead.
