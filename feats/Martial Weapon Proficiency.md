@@ -149,12 +149,6 @@ cards:
     decks:
       - id: proficiency
         cards: [weapon-proficiency-earth-breaker]
-  - id: martial-weapon-proficiency-executioners-sword
-    name: "Martial Weapon Proficiency (Executioner's Sword)"
-    tags: [feat, unique]
-    decks:
-      - id: proficiency
-        cards: [weapon-proficiency-executioners-sword]
   - id: martial-weapon-proficiency-extended-rafters-pick
     name: "Martial Weapon Proficiency (Extended Rafter's Pick)"
     tags: [feat, unique]
