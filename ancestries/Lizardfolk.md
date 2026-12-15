@@ -10,15 +10,39 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: reptilian
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aquan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-common
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnoll
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [lizardfolk-strength, lizardfolk-constitution, lizardfolk-natural-armor, lizardfolk-natural-weapons, lizardfolk-swim-speed]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-draconic]
   - id: lizardfolk-strength
     name: "Lizardfolk Strength +2"

@@ -7,6 +7,10 @@ cards:
   - id: language-goblin
     name: "Goblin"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-goblin
 ---
 
 # Goblin

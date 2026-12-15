@@ -10,15 +10,47 @@ cards:
     size: medium
     creature-type: outsider
     creature-subtype: native
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-auran
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dwarven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-halfling
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-ignan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-terran
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [undine-dexterity, undine-wisdom, undine-strength, darkvision, undine-energy-resistance, undine-swim-speed, undine-spell-like-ability, undine-water-affinity]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-aquan]
   - id: undine-dexterity
     name: "Undine Dexterity +2"

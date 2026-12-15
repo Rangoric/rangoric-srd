@@ -7,6 +7,10 @@ cards:
   - id: language-shadow
     name: "Shadow"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-shadow
 ---
 
 # Shadow

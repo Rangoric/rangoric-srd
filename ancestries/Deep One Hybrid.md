@@ -10,15 +10,59 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: [human, deep-one]
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-abyssal
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aquan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dwarven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-giant
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-halfling
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-undercommon
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [deep-one-hybrid-constitution, deep-one-hybrid-wisdom, deep-one-hybrid-dexterity, deep-one-hybrid-swim-speed, low-light-vision, deep-one-hybrid-natural-armor, deep-one-hybrid-slow, deep-one-hybrid-take-to-the-water-ex, deep-one-hybrid-final-change-su, deep-one-hybrid-sea-longing-ex]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-aklo]
   - id: deep-one-hybrid-constitution
     name: "Deep One Hybrid Constitution +2"

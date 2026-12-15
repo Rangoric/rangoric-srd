@@ -7,6 +7,10 @@ cards:
   - id: language-orc
     name: "Orc"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-orc
 ---
 
 # Orc

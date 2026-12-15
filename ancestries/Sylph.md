@@ -10,15 +10,47 @@ cards:
     size: medium
     creature-type: outsider
     creature-subtype: native
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aquan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dwarven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-halfling
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-ignan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-terran
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [sylph-dexterity, sylph-intelligence, sylph-constitution, darkvision, sylph-energy-resistance, sylph-spell-like-ability, sylph-air-affinity]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-auran]
   - id: sylph-dexterity
     name: "Sylph Dexterity +2"

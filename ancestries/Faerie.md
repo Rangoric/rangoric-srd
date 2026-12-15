@@ -9,15 +9,31 @@ cards:
     tags: [ancestry]
     size: medium
     creature-type: fey
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aquan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-auran
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-terran
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [faerie-dexterity, faerie-charisma, faerie-wisdom, faerie-strength, low-light-vision, faerie-fey-blood, faerie-weapon-familiarity, faerie-ageless, faerie-faerie-traits]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-fae, language-sylvan]
   - id: faerie-dexterity
     name: "Faerie Dexterity +2"

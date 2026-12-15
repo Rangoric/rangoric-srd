@@ -7,6 +7,10 @@ cards:
   - id: language-valco
     name: "Valco"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-valco
 ---
 
 # Valco

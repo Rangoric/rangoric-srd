@@ -7,6 +7,10 @@ cards:
   - id: language-aquan
     name: "Aquan"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-aquan
 ---
 
 # Aquan

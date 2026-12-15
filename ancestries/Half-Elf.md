@@ -11,15 +11,23 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: [elf, human]
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for-tags: [language]
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-elven]
       - ancestry-ability-choice
   - id: half-elf-adaptability

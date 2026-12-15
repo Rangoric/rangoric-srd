@@ -7,6 +7,10 @@ cards:
   - id: language-vishkanya
     name: "Vishkanya"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-vishkanya
 ---
 
 # Vishkanya
