@@ -11,6 +11,7 @@ cards:
       - add-query: query-dexterity-modifier
       - add-value: Initiative
         sum-of: [untyped, penalty]
+      - add-query: query-nonproficiency-penalty
 ---
 
 ## Combat

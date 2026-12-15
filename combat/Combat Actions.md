@@ -17,6 +17,7 @@ cards:
         attack: equipped
         threat-query: query-weapon-threat
         multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
     apply:
       - damage: hit
 ---
