@@ -6,6 +6,43 @@ class: ["Samurai", "Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ronin
+    name: "Ronin"
+    tags: [option-type/order]
+    decks:
+      - id: ronin-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society, class-skill-fieldcraft]
+      - id: ronin-features
+        name: "Order Features"
+        cards: [ronin-challenge]
+  - id: ronin-challenge
+    name: "Ronin Challenge"
+  - id: ronin-self-reliant
+    name: "Self Reliant"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ronin
+        count: 1
+  - id: ronin-without-master
+    name: "Without Master"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ronin
+        count: 1
+  - id: ronin-chosen-destiny
+    name: "Chosen Destiny"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ronin
+        count: 1
 ---
 
 # Ronin

@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-sword
+    name: "Order of the Sword"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-sword-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society, class-skill-theology]
+      - id: order-of-the-sword-features
+        name: "Order Features"
+        cards: [order-of-the-sword-challenge]
+  - id: order-of-the-sword-challenge
+    name: "Order of the Sword Challenge"
+  - id: order-of-the-sword-by-my-honor
+    name: "By My Honor"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-sword
+        count: 1
+  - id: order-of-the-sword-mounted-mastery
+    name: "Mounted Mastery"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-sword
+        count: 1
+  - id: order-of-the-sword-knights-challenge
+    name: "Knight's Challenge"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-sword
+        count: 1
 ---
 
 # Order of the Sword

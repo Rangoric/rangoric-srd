@@ -16,6 +16,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 
 - `class-level/aristocrat`
 - `class-level/barbarian`
+- `class-level/cavalier`
 - `class-level/commoner`
 - `class-level/expert`
 - `class-level/fighter`
