@@ -6,6 +6,12 @@ kind: ["quality"]
 tags: [ability-kind/quality, ability-type/ex]
 status: draft
 pi-review: 2026-11-22
+cards:
+  - id: slow-and-steady
+    name: "Slow and Steady"
+    on: Normal Speed In Armor
+    type: base
+    magnitude: 2
 ---
 
 # Slow and Steady
