@@ -36,6 +36,7 @@ cards:
           - id: hooked-axe-gladiator-martial
             name: "Martial"
             tags: [martial]
+            counts-as: battleaxe
             die-count: 1
             die-sides: 8
             multiplier: 3
