@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-subjective-truth
+    name: "Subjective Truth"
+    tags: [option-type/social-talent, social-talent-level/9, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-feign-innocence
+        count: 1
 ---
 
 # Subjective Truth

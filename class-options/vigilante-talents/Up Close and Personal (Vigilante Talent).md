@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-up-close-and-personal
+    name: "Up Close and Personal"
+    tags: [option-type/vigilante-talent, vigilante-talent-level/4, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-stalker
+        count: 1
 ---
 
 # Up Close and Personal

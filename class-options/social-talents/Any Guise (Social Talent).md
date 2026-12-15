@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-any-guise
+    name: "Any Guise"
+    tags: [option-type/social-talent, social-talent-level/17, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-everyman
+        count: 1
 ---
 
 # Any Guise

@@ -6,6 +6,19 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-heavy-training
+    name: "Heavy Training"
+    tags: [option-type/vigilante-talent, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vigilante-avenger
+        count: 1
+    decks:
+      - id: vigilante-talent-heavy-training-proficiencies
+        name: "Proficiencies"
+        cards: [armor-proficiency-heavy]
 ---
 
 # Heavy Training

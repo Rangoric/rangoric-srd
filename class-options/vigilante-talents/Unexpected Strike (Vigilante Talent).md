@@ -6,6 +6,10 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-unexpected-strike
+    name: "Unexpected Strike"
+    tags: [option-type/vigilante-talent, unique]
 ---
 
 # Unexpected Strike

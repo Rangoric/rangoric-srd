@@ -6,6 +6,15 @@ class: ["Vigilante"]
 tags: [option-type/social-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: social-talent-celebrity-discount
+    name: "Celebrity Discount"
+    tags: [option-type/social-talent, social-talent-level/3, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: social-talent-renown
+        count: 1
 ---
 
 # Celebrity Discount

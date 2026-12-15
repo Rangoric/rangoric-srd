@@ -6,6 +6,10 @@ class: ["Vigilante"]
 tags: [option-type/vigilante-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vigilante-talent-silent-dispatch
+    name: "Silent Dispatch"
+    tags: [option-type/vigilante-talent, unique]
 ---
 
 # Silent Dispatch
