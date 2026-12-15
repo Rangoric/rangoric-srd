@@ -27,7 +27,7 @@ cards:
     tags: [buff, unique]
     on: Armor Check Penalty
     type: armor-reduction
-    magnitude: 1
+    magnitude: 1 # set when added: 1 per 4 caster levels, at most 5, until caster levels are cards
     decks:
       - id: bonuses
         cards:
