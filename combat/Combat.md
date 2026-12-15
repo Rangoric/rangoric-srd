@@ -106,6 +106,7 @@ cards:
       - add-value: Attack
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: query-weapon-ranged-attack
     name: "Ranged Attack"
     tags: [query]
@@ -115,6 +116,7 @@ cards:
       - add-value: Attack
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: query-weapon-composite-attack
     name: "Composite Bow Attack"
     tags: [query]
@@ -161,6 +163,7 @@ cards:
       - add-value: Damage
         best-of: [enhancement]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: query-weapon-two-handed-damage
     name: "Two-Handed Damage"
     tags: [query]
@@ -170,6 +173,7 @@ cards:
       - add-value: Damage
         best-of: [enhancement]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: query-strength-bonus-and-a-half
     name: "Strength Bonus x1.5"
     tags: [query]
@@ -187,6 +191,7 @@ cards:
       - add-value: Damage
         best-of: [enhancement]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: query-weapon-bow-damage
     name: "Bow Damage"
     tags: [query]
@@ -195,6 +200,7 @@ cards:
       - add-value: Damage
         best-of: [enhancement]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: query-weapon-no-strength-damage
     name: "Damage (no Strength)"
     tags: [query]
@@ -202,6 +208,7 @@ cards:
       - add-value: Damage
         best-of: [enhancement]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: query-weapon-threat
     name: "Threat"
     tags: [query]
