@@ -7,11 +7,22 @@ pi-review: 2026-11-15
 tags: [fighter-bonus]
 cards:
   - id: armor-proficiency-medium
-    name: "Armor Proficiency (Medium)"
+    name: "Medium Armor"
     tags: [proficiency]
     on: Armor Proficiency
     type: base
     magnitude: 2
+  - id: armor-proficiency-medium-feat
+    name: "Armor Proficiency (Medium)"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-light
+        count: 1
+    decks:
+      - id: proficiency
+        cards: [armor-proficiency-medium]
 ---
 
 # Armor Proficiency (Medium)

@@ -5,11 +5,17 @@ status: draft
 pi-review: scanned 2026-10-15
 cards:
   - id: shield-proficiency
-    name: "Shield Proficiency"
+    name: "Shields"
     tags: [proficiency]
     on: Shield Proficiency
     type: base
     magnitude: 1
+  - id: shield-proficiency-feat
+    name: "Shield Proficiency"
+    tags: [feat, unique]
+    decks:
+      - id: proficiency
+        cards: [shield-proficiency]
 ---
 
 # Shield Proficiency
