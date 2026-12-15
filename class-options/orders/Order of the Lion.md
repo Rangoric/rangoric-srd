@@ -6,6 +6,43 @@ class: ["Cavalier"]
 tags: [option-type/order]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: order-of-the-lion
+    name: "Order of the Lion"
+    tags: [option-type/order]
+    decks:
+      - id: order-of-the-lion-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society]
+      - id: order-of-the-lion-features
+        name: "Order Features"
+        cards: [order-of-the-lion-challenge]
+  - id: order-of-the-lion-challenge
+    name: "Order of the Lion Challenge"
+  - id: order-of-the-lion-lions-call
+    name: "Lion's Call"
+    tags: [order-ability/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-lion
+        count: 1
+  - id: order-of-the-lion-for-the-king
+    name: "For the King"
+    tags: [order-ability/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-lion
+        count: 1
+  - id: order-of-the-lion-shield-of-the-liege
+    name: "Shield of the Liege"
+    tags: [order-ability/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: order-of-the-lion
+        count: 1
 ---
 
 # Order of the Lion
