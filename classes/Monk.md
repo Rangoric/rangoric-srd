@@ -468,6 +468,15 @@ cards:
     name: "Improved Unarmed Strike (Unarmed Strike)"
   - id: monk-unarmed-damage-1d6
     name: "Unarmed Damage 1d6"
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for: unarmed-strike
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for: brass-knuckles
   - id: monk-evasion
     name: "Evasion"
   - id: monk-fast-movement-10
@@ -480,6 +489,15 @@ cards:
     name: "AC Bonus +1"
   - id: monk-unarmed-damage-1d8
     name: "Unarmed Damage 1d8"
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for: unarmed-strike
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for: brass-knuckles
   - id: monk-stunning-fist-fatigued
     name: "Stunning Fist (Fatigued)"
   - id: monk-still-mind
@@ -496,6 +514,15 @@ cards:
     name: "AC Bonus +2"
   - id: monk-unarmed-damage-1d10
     name: "Unarmed Damage 1d10"
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for: unarmed-strike
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for: brass-knuckles
   - id: monk-stunning-fist-sickened
     name: "Stunning Fist (Sickened)"
   - id: monk-improved-evasion
@@ -510,6 +537,15 @@ cards:
     name: "AC Bonus +3"
   - id: monk-unarmed-damage-2d6
     name: "Unarmed Damage 2d6"
+    effects:
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for: unarmed-strike
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for: brass-knuckles
   - id: monk-stunning-fist-staggered
     name: "Stunning Fist (Staggered)"
   - id: monk-fast-movement-40
@@ -524,6 +560,15 @@ cards:
     name: "AC Bonus +4"
   - id: monk-unarmed-damage-2d8
     name: "Unarmed Damage 2d8"
+    effects:
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for: unarmed-strike
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for: brass-knuckles
   - id: monk-stunning-fist-blinded-or-deafened
     name: "Stunning Fist (Blinded or Deafened)"
   - id: monk-ki-strike-adamantine
@@ -538,6 +583,15 @@ cards:
     name: "AC Bonus +5"
   - id: monk-unarmed-damage-2d10
     name: "Unarmed Damage 2d10"
+    effects:
+      - on: Base Damage
+        die-count: 2
+        die-sides: 10
+        for: unarmed-strike
+      - on: Base Damage
+        die-count: 2
+        die-sides: 10
+        for: brass-knuckles
   - id: monk-stunning-fist-paralyzed
     name: "Stunning Fist (Paralyzed)"
   - id: monk-perfect-self
