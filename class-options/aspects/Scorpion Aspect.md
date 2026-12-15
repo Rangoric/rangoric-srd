@@ -6,6 +6,10 @@ class: ["Shifter"]
 tags: [option-type/aspect]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: scorpion-aspect
+    name: "Scorpion Aspect"
+    tags: [option-type/aspect, unique]
 ---
 
 # Scorpion Aspect

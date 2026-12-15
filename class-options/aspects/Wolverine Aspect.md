@@ -6,6 +6,10 @@ class: ["Shifter"]
 tags: [option-type/aspect]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: wolverine-aspect
+    name: "Wolverine Aspect"
+    tags: [option-type/aspect, unique]
 ---
 
 # Wolverine Aspect

@@ -6,6 +6,10 @@ class: ["Shifter"]
 tags: [option-type/aspect]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: frog-aspect
+    name: "Frog Aspect"
+    tags: [option-type/aspect, unique]
 ---
 
 # Frog Aspect
