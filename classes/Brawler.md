@@ -354,6 +354,12 @@ cards:
     name: "Improved Unarmed Strike (Unarmed Strike)"
   - id: brawler-unarmed-damage-1d6
     name: "Unarmed Damage 1d6"
+    tags: [brawler-unarmed-damage/1d6]
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for: unarmed-strike
   - id: brawler-flurry-1
     name: "Brawler's Flurry (Two-Weapon Fighting)"
   - id: brawler-maneuver-training-1
@@ -364,10 +370,41 @@ cards:
     name: "Knockout 1/day"
   - id: brawler-unarmed-damage-1d8
     name: "Unarmed Damage 1d8"
+    tags: [brawler-unarmed-damage/1d8]
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for: unarmed-strike
   - id: brawler-strike-magic
     name: "Brawler's Strike (Magic)"
   - id: brawler-close-weapon-mastery
     name: "Close Weapon Mastery"
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for-tags: weapon-group/close
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for-tags: weapon-group/close
+        conditional-when-tags: brawler-unarmed-damage/1d10
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for-tags: weapon-group/close
+        conditional-when-tags: brawler-unarmed-damage/2d6
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for-tags: weapon-group/close
+        conditional-when-tags: brawler-unarmed-damage/2d8
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for-tags: weapon-group/close
+        conditional-when-tags: brawler-unarmed-damage/2d10
   - id: brawler-martial-flexibility-swift
     name: "Martial Flexibility (Swift Action)"
   - id: brawler-maneuver-training-2
@@ -376,6 +413,12 @@ cards:
     name: "Brawler's Flurry (Improved Two-Weapon Fighting)"
   - id: brawler-unarmed-damage-1d10
     name: "Unarmed Damage 1d10"
+    tags: [brawler-unarmed-damage/1d10]
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for: unarmed-strike
   - id: brawler-ac-bonus-2
     name: "AC Bonus +2"
   - id: brawler-strike-cold-iron-and-silver
@@ -392,6 +435,12 @@ cards:
     name: "Martial Flexibility (Immediate Action)"
   - id: brawler-unarmed-damage-2d6
     name: "Unarmed Damage 2d6"
+    tags: [brawler-unarmed-damage/2d6]
+    effects:
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for: unarmed-strike
   - id: brawler-ac-bonus-3
     name: "AC Bonus +3"
   - id: brawler-flurry-3
@@ -404,6 +453,12 @@ cards:
     name: "Knockout 3/day"
   - id: brawler-unarmed-damage-2d8
     name: "Unarmed Damage 2d8"
+    tags: [brawler-unarmed-damage/2d8]
+    effects:
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for: unarmed-strike
   - id: brawler-strike-adamantine
     name: "Brawler's Strike (Adamantine)"
   - id: brawler-ac-bonus-4
@@ -416,6 +471,12 @@ cards:
     name: "Martial Flexibility (Any Number)"
   - id: brawler-unarmed-damage-2d10
     name: "Unarmed Damage 2d10"
+    tags: [brawler-unarmed-damage/2d10]
+    effects:
+      - on: Base Damage
+        die-count: 2
+        die-sides: 10
+        for: unarmed-strike
 ---
 
 ## Character Classes
