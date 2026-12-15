@@ -35,10 +35,16 @@ cards:
     tags: [query]
     steps:
       - add-value: Linguistics
-        best-of: [competence]
+        best-of: [competence, flavor-class-skill]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-linguistics-class-bonus
+  - id: class-skill-linguistics
+    name: "Class Skill: Linguistics"
+    tags: [flavor-class-skill]
+    on: Linguistics
+    type: flavor-class-skill
+    magnitude: 2
 ---
 
 # Linguistics
