@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: light-wooden-quickdraw-shield
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 1
     weight: 60
     cost: 5300
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -2
 ---
 
 # Light Wooden Quickdraw Shield

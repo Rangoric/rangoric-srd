@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: light-steel-shield
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 1
     weight: 60
     cost: 900
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
 ---
 
 # Light Steel Shield

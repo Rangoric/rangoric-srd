@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: mountain-kite-shield
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 3
     weight: 200
     cost: 10000
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 3
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -3
 ---
 
 # Mountain Kite Shield

@@ -28,6 +28,9 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 6
+      - on: Armor Check Penalty
+        type: armor
+        magnitude: -3
 ---
 
 # Glacier Beast Hide

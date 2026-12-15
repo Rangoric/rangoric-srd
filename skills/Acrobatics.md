@@ -42,6 +42,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-acrobatics-class-bonus
+      - add-query: query-armor-check-penalty
   - id: class-skill-acrobatics
     name: "Class Skill: Acrobatics"
     tags: [class-skill]

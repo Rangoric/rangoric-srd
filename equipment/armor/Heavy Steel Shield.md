@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: heavy-steel-shield
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 2
     weight: 150
     cost: 2000
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 2
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -2
 ---
 
 # Heavy Steel Shield

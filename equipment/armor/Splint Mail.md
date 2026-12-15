@@ -26,6 +26,9 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 0
+      - on: Armor Check Penalty
+        type: armor
+        magnitude: -7
 ---
 
 # Splint Mail

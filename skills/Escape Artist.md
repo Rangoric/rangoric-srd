@@ -42,6 +42,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-escape-artist-class-bonus
+      - add-query: query-armor-check-penalty
   - id: class-skill-escape-artist
     name: "Class Skill: Escape Artist"
     tags: [class-skill]

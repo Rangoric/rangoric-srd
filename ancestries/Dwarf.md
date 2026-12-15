@@ -63,6 +63,9 @@ cards:
         for: warhammer
   - id: dwarf-slow-and-steady
     name: "Slow and Steady"
+    on: Normal Speed In Armor
+    type: base
+    magnitude: 2
   - id: dwarf-craftsman
     name: "Craftsman"
   - id: dwarf-greed
