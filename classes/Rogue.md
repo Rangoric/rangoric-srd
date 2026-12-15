@@ -78,7 +78,7 @@ cards:
         maximum: 2
     decks:
       - id: rogue-features
-        cards: [rogue-sneak-attack-die, rogue-danger-sense-point, rogue-finesse-training-1]
+        cards: [rogue-sneak-attack-die, rogue-danger-sense-point, rogue-finesse-training]
   - id: rogue-level-4
     base: rogue-level-0
     name: "Rogue 4"
@@ -202,7 +202,7 @@ cards:
         maximum: 10
     decks:
       - id: rogue-features
-        cards: [rogue-sneak-attack-die, rogue-finesse-training-2]
+        cards: [rogue-sneak-attack-die, rogue-finesse-training]
   - id: rogue-level-12
     base: rogue-level-0
     name: "Rogue 12"
@@ -322,7 +322,7 @@ cards:
         maximum: 18
     decks:
       - id: rogue-features
-        cards: [rogue-sneak-attack-die, rogue-finesse-training-3]
+        cards: [rogue-sneak-attack-die, rogue-finesse-training]
   - id: rogue-level-20
     base: rogue-level-0
     name: "Rogue 20"
@@ -375,12 +375,21 @@ cards:
         for-tags: [finesse]
   - id: rogue-trapfinding
     name: "Trapfinding"
-  - id: rogue-finesse-training-1
-    name: "Finesse Training 1"
-  - id: rogue-finesse-training-2
-    name: "Finesse Training 2"
-  - id: rogue-finesse-training-3
-    name: "Finesse Training 3"
+  - id: rogue-finesse-training
+    name: "Finesse Training"
+    tags: [unique]
+    pick-tags: [weapon]
+    prerequisites:
+      - query: query-weapon-finesse-usable
+        about: pick
+        minimum: 1
+    effects:
+      - override: query-weapon-dexterity-damage
+        for: pick
+        for-tags: [melee]
+      - override: query-weapon-two-handed-dexterity-damage
+        for: pick
+        for-tags: [melee]
   - id: rogue-evasion
     name: "Evasion"
   - id: rogue-debilitating-injury

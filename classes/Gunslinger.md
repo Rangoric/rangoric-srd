@@ -99,7 +99,7 @@ cards:
         maximum: 4
     decks:
       - id: gunslinger-features
-        cards: [gunslinger-gun-training-1]
+        cards: [gunslinger-gun-training]
   - id: gunslinger-level-6
     base: gunslinger-level-0
     name: "Gunslinger 6"
@@ -158,7 +158,7 @@ cards:
         maximum: 8
     decks:
       - id: gunslinger-features
-        cards: [gunslinger-gun-training-2]
+        cards: [gunslinger-gun-training]
   - id: gunslinger-level-10
     base: gunslinger-level-0
     name: "Gunslinger 10"
@@ -217,7 +217,7 @@ cards:
         maximum: 12
     decks:
       - id: gunslinger-features
-        cards: [gunslinger-gun-training-3]
+        cards: [gunslinger-gun-training]
   - id: gunslinger-level-14
     base: gunslinger-level-0
     name: "Gunslinger 14"
@@ -276,7 +276,7 @@ cards:
         maximum: 16
     decks:
       - id: gunslinger-features
-        cards: [gunslinger-gun-training-4]
+        cards: [gunslinger-gun-training]
   - id: gunslinger-level-18
     base: gunslinger-level-0
     name: "Gunslinger 18"
@@ -365,14 +365,12 @@ cards:
     on: AC In Light Or No Armor
     type: dodge
     magnitude: 1
-  - id: gunslinger-gun-training-1
-    name: "Gun Training 1"
-  - id: gunslinger-gun-training-2
-    name: "Gun Training 2"
-  - id: gunslinger-gun-training-3
-    name: "Gun Training 3"
-  - id: gunslinger-gun-training-4
-    name: "Gun Training 4"
+  - id: gunslinger-gun-training
+    name: "Gun Training"
+    tags: [unique]
+    pick-tags: [weapon, weapon-group/firearms]
+    override: query-weapon-no-strength-dexterity-damage
+    for: pick
   - id: gunslinger-true-grit
     name: "True Grit"
   - id: bonus-grit-feat
