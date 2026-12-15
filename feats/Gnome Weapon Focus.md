@@ -5,6 +5,23 @@ prerequisites: "Base attack bonus +1, gnome, proficient with all martial weapons
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus, ancestry-feat]
+cards:
+  - id: gnome-weapon-focus
+    name: "Gnome Weapon Focus"
+    tags: [feat, fighter-bonus, ancestry-feat, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        count: 1
+      - query: query-has-martial-proficiency
+        minimum: 1
+    on: Attack
+    type: untyped
+    magnitude: 1
+    for-tags: [weapon-familiarity/gnome]
 ---
 
 # Gnome Weapon Focus

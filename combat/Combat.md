@@ -106,7 +106,7 @@ cards:
       - add-query: query-melee
       - add-query: query-weapon-nonproficient
       - add-value: Attack
-        best-of: [enhancement, luck, morale]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-ranged-attack
@@ -116,7 +116,7 @@ cards:
       - add-query: query-ranged
       - add-query: query-weapon-nonproficient
       - add-value: Attack
-        best-of: [enhancement, luck, morale]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-composite-attack
@@ -163,7 +163,7 @@ cards:
     steps:
       - add-query: query-strength-modifier
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-two-handed-damage
@@ -173,7 +173,7 @@ cards:
       - add-query: query-strength-bonus-and-a-half
       - add-query: query-strength-penalty
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-strength-bonus-and-a-half
@@ -191,7 +191,7 @@ cards:
       - add-query: query-strength-modifier
       - at-most-subject: strength-rating
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-bow-damage
@@ -200,7 +200,7 @@ cards:
     steps:
       - add-query: query-strength-penalty
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-no-strength-damage
@@ -208,7 +208,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-threat
