@@ -33,6 +33,6 @@ _Abjuration_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-This spell creates a shimmering, magical field around the touched creature that averts attacks. The spell grants the subject a +2 deflection bonus to AC, with an additional +1 to the bonus for every six levels you have (maximum +5 deflection bonus at 18th level).
+This spell creates a shimmering, magical field around the target that averts and deflects attacks. The spell grants the subject a +2 deflection bonus to AC, with an additional +1 to the bonus for every six levels you have (maximum +5 deflection bonus at 18th level).
 
 _Material Component_: A small parchment with a bit of holy text written upon it.

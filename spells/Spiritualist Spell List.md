@@ -313,7 +313,7 @@ The spells a [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-spells|sp
 | [[rangoric-srd/spells/Sending\|Sending]]:                                         | Delivers short message anywhere, instantly.                                                         |
 | [[rangoric-srd/spells/Shadow Body (Spell)\|Shadow Body (Spell)]]:                 | Turn your body into a living shadow.                                                                |
 | [[rangoric-srd/spells/Shadow Evocation\|Shadow Evocation]]:                       | Mimics evocation below 5th level, but only 20% real.                                                |
-| [[rangoric-srd/spells/Slay Living\|Slay Living]]:                                 | Touch attack kills subject.                                                                         |
+| [[rangoric-srd/spells/Slay Living\|Slay Living]]:                                 | Touch attack deals 12d6 damage + 1/level.                                                           |
 | [[rangoric-srd/spells/Spell Resistance\|Spell Resistance]]:                       | Subject gains SR 12 + level.                                                                        |
 | [[rangoric-srd/spells/Suffocation\|Suffocation]] (M):                             | Target quickly suffocates to death.                                                                 |
 | [[rangoric-srd/spells/Summon Monster V\|Summon Monster V]]:                       | Calls extraplanar creature to fight for you.                                                        |

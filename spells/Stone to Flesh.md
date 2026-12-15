@@ -35,8 +35,6 @@ _Transmutation_
 - **Defense**: Fortitude (object); see text
 - **Spell Resistance**: Yes
 
-This spell restores a [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrified]] creature to its normal state, restoring life and goods. The process attacks the creature’s Fortitude at +5, and the creature survives only on a miss. Any petrified creature, regardless of size, can be restored.
-
-The spell also can convert a mass of stone into a fleshy substance. Such flesh is inert and lacking a vital life force unless a life force or magical energy is available. (For example, this spell would turn a stone golem into a flesh golem, but an ordinary statue would become a corpse.) You can affect an object that fits within a cylinder from 1 foot to 3 feet in diameter and up to 10 feet long or a cylinder of up to those dimensions in a larger mass of stone.
+This spell restores a [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrified]] creature to its normal state, restoring life and goods. The process attacks the creature’s Fortitude at +5, and the creature survives only on a miss. Any petrified creature, regardless of size, can be restored. The spell also can convert a mass of stone into a fleshy substance. Such flesh is inert and lacking a vital life force unless a life force or magical energy is available. For example, this spell would turn an animated stone statue into an animated flesh statue, but an ordinary statue would become a mass of inert flesh in the shape of the statue. You can affect an object that fits within a cylinder from 1 foot to 3 feet in diameter and up to 10 feet long or a cylinder of up to those dimensions in a larger mass of stone.
 
 _Material Component_: A pinch of earth and a drop of blood.
