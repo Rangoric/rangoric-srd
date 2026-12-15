@@ -5,6 +5,20 @@ prerequisites: "Shield Focus, base attack bonus +6."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus]
+cards:
+  - id: improved-shield-focus
+    name: "Improved Shield Focus"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shield-focus
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 6
+    on: Armor Check Penalty
+    type: shield-reduction
+    magnitude: 1
 ---
 
 # Improved Shield Focus

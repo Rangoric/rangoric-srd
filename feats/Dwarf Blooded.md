@@ -5,6 +5,19 @@ prerequisites: "Oread."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+cards:
+  - id: dwarf-blooded
+    name: "Dwarf Blooded"
+    tags: [feat, ancestry-feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: oread
+        count: 1
+    decks:
+      - id: traits
+        name: "Ancestry Traits"
+        cards: [slow-and-steady, dwarf-stonecunning]
 ---
 
 # Dwarf Blooded
