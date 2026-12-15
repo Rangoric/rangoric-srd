@@ -8,9 +8,40 @@ cards:
     name: "Speed"
     tags: [query]
     steps:
+      - add-query: query-armor-speed-second-step
+      - multiply: -5
+      - add-query: query-speed-after-first-armor-step
+  - id: query-speed-before-armor
+    name: "Speed Before Armor"
+    tags: [query]
+    steps:
+      - add-value: Speed Without Heavy Armor
+        sum-of: [untyped]
+      - multiply-query: query-no-heavy-armor
       - add-value: Speed
         best-of: [base, enhancement]
         sum-of: [untyped, penalty]
+  - id: query-armor-speed-first-step
+    name: "Armor Speed First Step"
+    tags: [query]
+    steps:
+      - add-query: query-speed-before-armor
+      - divide: 15
+      - multiply-query: query-armor-slows
+  - id: query-speed-after-first-armor-step
+    name: "Speed After First Armor Step"
+    tags: [query]
+    steps:
+      - add-query: query-armor-speed-first-step
+      - multiply: -5
+      - add-query: query-speed-before-armor
+  - id: query-armor-speed-second-step
+    name: "Armor Speed Second Step"
+    tags: [query]
+    steps:
+      - add-query: query-speed-after-first-armor-step
+      - divide: 15
+      - multiply-query: query-armor-slows-twice
 ---
 
 # Carrying, Movement, and Exploration

@@ -26,6 +26,9 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 1
+      - on: Armor Check Penalty
+        type: armor
+        magnitude: -6
 ---
 
 # Full Plate

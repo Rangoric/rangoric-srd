@@ -25,6 +25,9 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 2
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -10
 ---
 
 # Tower Shield

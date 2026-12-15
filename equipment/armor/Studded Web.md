@@ -28,6 +28,9 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 7
+      - on: Armor Check Penalty
+        type: armor
+        magnitude: -1
 ---
 
 # Studded Web

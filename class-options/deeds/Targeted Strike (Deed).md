@@ -8,6 +8,10 @@ panache-cost: "1"
 tags: [option-type/deed]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: swashbuckler-deed-targeted-strike
+    name: "Targeted Strike"
+    tags: [option-type/deed]
 ---
 
 # Targeted Strike

@@ -3,6 +3,43 @@ srd-type: "overview"
 section: "Equipment"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-armor-check-penalty
+    name: "Armor Check Penalty"
+    tags: [query]
+    steps:
+      - add-value: Armor Check Penalty
+        sum-of: [armor, armor-reduction]
+      - at-most: 0
+      - add-value: Armor Check Penalty
+        sum-of: [shield]
+  - id: query-armor-slows
+    name: "Slowed by Armor"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: medium-armor
+      - count-cards-by-tags: heavy-armor
+      - count-cards-by-tags: heavy-armor
+      - subtract-value: Normal Speed In Armor
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+  - id: query-armor-slows-twice
+    name: "Slowed Twice by Armor"
+    tags: [query]
+    steps:
+      - add-value: Armor Speed Reductions
+        best-of: [base]
+      - subtract: 1
+      - at-least: 0
+      - multiply-query: query-armor-slows
+  - id: query-no-heavy-armor
+    name: "Not in Heavy Armor"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: heavy-armor
+      - multiply: -1
+      - add: 1
 ---
 
 ## Equipment

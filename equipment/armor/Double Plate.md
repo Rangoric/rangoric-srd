@@ -28,6 +28,12 @@ cards:
       - on: AC
         limit: query-dexterity-modifier
         to: 0
+      - on: Armor Check Penalty
+        type: armor
+        magnitude: -8
+      - on: Armor Speed Reductions
+        type: base
+        magnitude: 2
 ---
 
 # Double Plate

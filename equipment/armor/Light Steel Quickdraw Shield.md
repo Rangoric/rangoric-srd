@@ -14,11 +14,15 @@ tags: [item]
 cards:
   - id: light-steel-quickdraw-shield
     tags: [item, shield, held]
-    on: Shield
-    type: base
-    magnitude: 1
     weight: 70
     cost: 5900
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -2
 ---
 
 # Light Steel Quickdraw Shield

@@ -6,6 +6,10 @@ class: ["Gunslinger", "Swashbuckler"]
 tags: [option-type/dare]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: dare-out-for-blood
+    name: "Out for Blood"
+    tags: [option-type/dare, bonus-feat-or-dare, unique]
 ---
 
 # Out for Blood
