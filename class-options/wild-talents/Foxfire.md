@@ -10,6 +10,21 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-foxfire
+    name: "Foxfire"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/2, unique]
+    prerequisites:
+      - query: query-kinetic-elements-2
+        query-params:
+          first: kinetic-element/fire
+          second: kinetic-element/wood
+        minimum: 1
+      - query: query-either-card-by-id
+        query-params:
+          first: wild-talent-fire-blast
+          second: wild-talent-positive-blast
+        minimum: 1
 ---
 
 # Foxfire

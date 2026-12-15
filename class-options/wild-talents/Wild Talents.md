@@ -3,6 +3,17 @@ srd-type: "overview"
 section: "Class Options"
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: query-physical-simple-blasts
+    name: "Physical Simple Blasts"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [wild-talent-type/simple-blast, blast-type/physical]
+  - id: query-energy-simple-blasts
+    name: "Energy Simple Blasts"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [wild-talent-type/simple-blast, blast-type/energy]
 ---
 
 # Wild Talents

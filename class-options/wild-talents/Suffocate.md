@@ -10,6 +10,18 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-suffocate
+    name: "Suffocate"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/6, unique]
+    prerequisites:
+      - query: query-kinetic-elements-4
+        query-params:
+          first: kinetic-element/aether
+          second: kinetic-element/air
+          third: kinetic-element/void
+          fourth: kinetic-element/water
+        minimum: 1
 ---
 
 # Suffocate

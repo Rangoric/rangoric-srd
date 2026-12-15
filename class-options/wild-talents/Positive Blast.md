@@ -10,6 +10,10 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-positive-blast
+    name: "Positive Blast"
+    tags: [option-type/wild-talent, wild-talent-type/simple-blast, simple-blast/wood, blast-type/energy, unique]
 ---
 
 # Positive Blast

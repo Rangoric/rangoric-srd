@@ -10,6 +10,18 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-kinetic-cover
+    name: "Kinetic Cover"
+    tags: [option-type/wild-talent, wild-talent-type/utility, unique]
+    prerequisites:
+      - query: query-kinetic-elements-4
+        query-params:
+          first: kinetic-element/aether
+          second: kinetic-element/earth
+          third: kinetic-element/water
+          fourth: kinetic-element/wood
+        minimum: 1
 ---
 
 # Kinetic Cover

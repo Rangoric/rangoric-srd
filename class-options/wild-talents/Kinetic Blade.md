@@ -10,6 +10,10 @@ burn: "1"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-kinetic-blade
+    name: "Kinetic Blade"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, unique]
 ---
 
 # Kinetic Blade

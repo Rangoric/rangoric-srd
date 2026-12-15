@@ -10,6 +10,15 @@ burn: "1"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-fan-of-flames
+    name: "Fan of Flames"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/fire
+        minimum: 1
 ---
 
 # Fan of Flames

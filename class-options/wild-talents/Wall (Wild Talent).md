@@ -10,6 +10,10 @@ burn: "3"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-wall
+    name: "Wall"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/5, unique]
 ---
 
 # Wall

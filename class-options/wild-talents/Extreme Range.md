@@ -10,6 +10,15 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-extreme-range
+    name: "Extreme Range"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/3, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-extended-range
+        count: 1
 ---
 
 # Extreme Range

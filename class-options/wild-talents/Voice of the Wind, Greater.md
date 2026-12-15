@@ -10,6 +10,19 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-voice-of-the-wind-greater
+    name: "Voice of the Wind, Greater"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/2, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/air
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-voice-of-the-wind
+        count: 1
 ---
 
 # Voice of the Wind, Greater

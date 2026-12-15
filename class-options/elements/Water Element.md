@@ -6,6 +6,163 @@ class: ["Kineticist"]
 tags: [option-type/element]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: water-element
+    name: "Water Element"
+    tags: [option-type/element, kinetic-element/water]
+    decks:
+      - id: water-element-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature, class-skill-athletics]
+      - id: water-element-features
+        name: "Element Features"
+        cards: [wild-talent-basic-hydrokinesis]
+      - id: water-element-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/water
+            value: 1
+  - id: expanded-element-water
+    name: "Expanded Element (Water)"
+    tags: [expanded-element, kinetic-element/water, unique]
+    decks:
+      - id: expanded-element-water-features
+        name: "Element Features"
+        cards: [wild-talent-basic-hydrokinesis]
+      - id: expanded-element-water-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/water
+            value: 1
+      - id: expanded-element-water-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-water-primary-utility-7
+    name: "Expanded Element (Water, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: water-element
+        count: 1
+    decks:
+      - id: expanded-element-water-primary-utility-7-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-water-primary-utility-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/water
+            value: 1
+      - id: expanded-element-water-primary-utility-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-water-primary-infusion-7
+    name: "Expanded Element (Water, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: water-element
+        count: 1
+    decks:
+      - id: expanded-element-water-primary-infusion-7-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-water-primary-infusion-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/water
+            value: 1
+      - id: expanded-element-water-primary-infusion-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-water-primary-utility-15
+    name: "Expanded Element (Water, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: water-element
+        count: 1
+    decks:
+      - id: expanded-element-water-primary-utility-15-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-water-primary-utility-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/water
+            value: 1
+      - id: expanded-element-water-primary-utility-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-water-primary-infusion-15
+    name: "Expanded Element (Water, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: water-element
+        count: 1
+    decks:
+      - id: expanded-element-water-primary-infusion-15-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-water-primary-infusion-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/water
+            value: 1
+      - id: expanded-element-water-primary-infusion-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
 ---
 
 # Water Element

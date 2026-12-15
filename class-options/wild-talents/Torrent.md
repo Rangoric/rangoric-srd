@@ -10,6 +10,17 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-torrent
+    name: "Torrent"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/3, unique]
+    prerequisites:
+      - query: query-kinetic-elements-3
+        query-params:
+          first: kinetic-element/air
+          second: kinetic-element/fire
+          third: kinetic-element/water
+        minimum: 1
 ---
 
 # Torrent

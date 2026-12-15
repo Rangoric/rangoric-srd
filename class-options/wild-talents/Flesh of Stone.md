@@ -10,6 +10,15 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-flesh-of-stone
+    name: "Flesh of Stone"
+    tags: [option-type/wild-talent, wild-talent-type/defense, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/earth
+        minimum: 1
 ---
 
 # Flesh of Stone

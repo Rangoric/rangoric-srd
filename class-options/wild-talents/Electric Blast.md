@@ -10,6 +10,10 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-electric-blast
+    name: "Electric Blast"
+    tags: [option-type/wild-talent, wild-talent-type/simple-blast, simple-blast/air, blast-type/energy, unique]
 ---
 
 # Electric Blast

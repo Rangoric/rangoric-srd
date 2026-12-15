@@ -10,6 +10,19 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-touchsight-reactive
+    name: "Touchsight, Reactive"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/5, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/aether
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-touchsight
+        count: 1
 ---
 
 # Touchsight, Reactive

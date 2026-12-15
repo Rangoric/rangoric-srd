@@ -10,6 +10,23 @@ burn: "1"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-tree-step
+    name: "Tree Step"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/7, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/wood
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-woodland-step-greater
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-woodland-step
+        count: 1
 ---
 
 # Tree Step
