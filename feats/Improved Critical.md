@@ -5,6 +5,21 @@ prerequisites: "Proficient with weapon, base attack bonus +8."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: improved-critical
+    name: "Improved Critical"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [weapon]
+    prerequisites:
+      - query: query-weapon-proficient
+        about: pick
+        minimum: 1
+      - query: query-base-attack-bonus
+        minimum: 8
+    on: Threat
+    type: doubling
+    magnitude: 1
+    for: pick
 ---
 
 # Improved Critical

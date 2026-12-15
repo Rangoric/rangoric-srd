@@ -27,7 +27,7 @@ cards:
       - add-query: query-dexterity-modifier
       - add-query: query-weapon-nonproficient
       - add-value: Attack
-        best-of: [enhancement, luck, morale]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
 ---
