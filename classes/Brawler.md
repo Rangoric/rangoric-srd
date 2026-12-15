@@ -10,6 +10,412 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: brawler-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-good, will-poor, skill-points-4, brawler-level-point]
+  - id: brawler-bonus-feat
+    name: "Brawler Bonus Feat"
+    capacity:
+      - tag: fighter-bonus
+        value: 1
+cards:
+  - id: brawler-level-0
+    name: "Brawler"
+    tags: [class-level, class-level/brawler, level-slot, abstract, unique]
+    decks: [brawler-features]
+  - id: brawler-level-1
+    base: brawler-level-0
+    name: "Brawler 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 0
+    decks:
+      - id: brawler-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, brawler-cunning, brawler-martial-flexibility, brawler-martial-training, brawler-unarmed-strike, brawler-unarmed-strike-improved-unarmed-strike, brawler-unarmed-damage-1d6]
+      - id: brawler-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-dungeoneering, class-skill-escape-artist, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-sense-motive, class-skill-society]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-handaxe, weapon-proficiency-short-sword, weapon-proficiency-close, armor-proficiency-light]
+  - id: brawler-level-2
+    base: brawler-level-0
+    name: "Brawler 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 1
+    decks:
+      - brawler-bonus-feat
+      - id: brawler-features
+        cards: [brawler-flurry-1]
+  - id: brawler-level-3
+    base: brawler-level-0
+    name: "Brawler 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 2
+    decks:
+      - id: brawler-features
+        cards: [brawler-maneuver-training-1]
+  - id: brawler-level-4
+    base: brawler-level-0
+    name: "Brawler 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 3
+    decks:
+      - id: brawler-features
+        cards: [brawler-ac-bonus-1, brawler-knockout-1, brawler-unarmed-damage-1d8]
+  - id: brawler-level-5
+    base: brawler-level-0
+    name: "Brawler 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 4
+    decks:
+      - brawler-bonus-feat
+      - id: brawler-features
+        cards: [brawler-strike-magic, brawler-close-weapon-mastery]
+  - id: brawler-level-6
+    base: brawler-level-0
+    name: "Brawler 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 5
+    decks:
+      - id: brawler-features
+        cards: [brawler-martial-flexibility-swift]
+  - id: brawler-level-7
+    base: brawler-level-0
+    name: "Brawler 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 6
+    decks:
+      - id: brawler-features
+        cards: [brawler-maneuver-training-2]
+  - id: brawler-level-8
+    base: brawler-level-0
+    name: "Brawler 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 7
+    decks:
+      - brawler-bonus-feat
+      - id: brawler-features
+        cards: [brawler-flurry-2, brawler-unarmed-damage-1d10]
+  - id: brawler-level-9
+    base: brawler-level-0
+    name: "Brawler 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 8
+    decks:
+      - id: brawler-features
+        cards: [brawler-ac-bonus-2, brawler-strike-cold-iron-and-silver]
+  - id: brawler-level-10
+    base: brawler-level-0
+    name: "Brawler 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 9
+    decks:
+      - id: brawler-features
+        cards: [brawler-martial-flexibility-free, brawler-knockout-2]
+  - id: brawler-level-11
+    base: brawler-level-0
+    name: "Brawler 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 10
+    decks:
+      - brawler-bonus-feat
+      - id: brawler-features
+        cards: [brawler-maneuver-training-3]
+  - id: brawler-level-12
+    base: brawler-level-0
+    name: "Brawler 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 11
+    decks:
+      - id: brawler-features
+        cards: [brawler-strike-alignment, brawler-martial-flexibility-immediate, brawler-unarmed-damage-2d6]
+  - id: brawler-level-13
+    base: brawler-level-0
+    name: "Brawler 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 12
+    decks:
+      - id: brawler-features
+        cards: [brawler-ac-bonus-3]
+  - id: brawler-level-14
+    base: brawler-level-0
+    name: "Brawler 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 13
+    decks:
+      - brawler-bonus-feat
+  - id: brawler-level-15
+    base: brawler-level-0
+    name: "Brawler 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 14
+    decks:
+      - id: brawler-features
+        cards: [brawler-flurry-3, brawler-maneuver-training-4]
+  - id: brawler-level-16
+    base: brawler-level-0
+    name: "Brawler 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 15
+    decks:
+      - id: brawler-features
+        cards: [brawler-awesome-blow, brawler-knockout-3, brawler-unarmed-damage-2d8]
+  - id: brawler-level-17
+    base: brawler-level-0
+    name: "Brawler 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 16
+    decks:
+      - brawler-bonus-feat
+      - id: brawler-features
+        cards: [brawler-strike-adamantine]
+  - id: brawler-level-18
+    base: brawler-level-0
+    name: "Brawler 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 17
+    decks:
+      - id: brawler-features
+        cards: [brawler-ac-bonus-4]
+  - id: brawler-level-19
+    base: brawler-level-0
+    name: "Brawler 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 18
+    decks:
+      - id: brawler-features
+        cards: [brawler-maneuver-training-5]
+  - id: brawler-level-20
+    base: brawler-level-0
+    name: "Brawler 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/brawler
+        maximum: 19
+    decks:
+      - brawler-bonus-feat
+      - id: brawler-features
+        cards: [brawler-improved-awesome-blow, brawler-martial-flexibility-any-number, brawler-unarmed-damage-2d10]
+  - id: brawler-level-point
+    name: "Brawler Level +1"
+    on: Brawler Level
+    type: levels
+    magnitude: 1
+  - id: query-brawler-level
+    name: "Brawler Level"
+    tags: [query]
+    steps:
+      - add-value: Brawler Level
+        sum-of: [levels]
+  - id: brawler-cunning
+    name: "Brawler's Cunning"
+  - id: brawler-martial-flexibility
+    name: "Martial Flexibility"
+  - id: brawler-martial-training
+    name: "Martial Training"
+  - id: brawler-unarmed-strike
+    name: "Unarmed Strike"
+  - id: brawler-unarmed-strike-improved-unarmed-strike
+    name: "Improved Unarmed Strike (Unarmed Strike)"
+  - id: brawler-unarmed-damage-1d6
+    name: "Unarmed Damage 1d6"
+  - id: brawler-flurry-1
+    name: "Brawler's Flurry (Two-Weapon Fighting)"
+  - id: brawler-maneuver-training-1
+    name: "Maneuver Training 1"
+  - id: brawler-ac-bonus-1
+    name: "AC Bonus +1"
+  - id: brawler-knockout-1
+    name: "Knockout 1/day"
+  - id: brawler-unarmed-damage-1d8
+    name: "Unarmed Damage 1d8"
+  - id: brawler-strike-magic
+    name: "Brawler's Strike (Magic)"
+  - id: brawler-close-weapon-mastery
+    name: "Close Weapon Mastery"
+  - id: brawler-martial-flexibility-swift
+    name: "Martial Flexibility (Swift Action)"
+  - id: brawler-maneuver-training-2
+    name: "Maneuver Training 2"
+  - id: brawler-flurry-2
+    name: "Brawler's Flurry (Improved Two-Weapon Fighting)"
+  - id: brawler-unarmed-damage-1d10
+    name: "Unarmed Damage 1d10"
+  - id: brawler-ac-bonus-2
+    name: "AC Bonus +2"
+  - id: brawler-strike-cold-iron-and-silver
+    name: "Brawler's Strike (Cold Iron and Silver)"
+  - id: brawler-martial-flexibility-free
+    name: "Martial Flexibility (Free Action)"
+  - id: brawler-knockout-2
+    name: "Knockout 2/day"
+  - id: brawler-maneuver-training-3
+    name: "Maneuver Training 3"
+  - id: brawler-strike-alignment
+    name: "Brawler's Strike (Alignment)"
+  - id: brawler-martial-flexibility-immediate
+    name: "Martial Flexibility (Immediate Action)"
+  - id: brawler-unarmed-damage-2d6
+    name: "Unarmed Damage 2d6"
+  - id: brawler-ac-bonus-3
+    name: "AC Bonus +3"
+  - id: brawler-flurry-3
+    name: "Brawler's Flurry (Greater Two-Weapon Fighting)"
+  - id: brawler-maneuver-training-4
+    name: "Maneuver Training 4"
+  - id: brawler-awesome-blow
+    name: "Awesome Blow"
+  - id: brawler-knockout-3
+    name: "Knockout 3/day"
+  - id: brawler-unarmed-damage-2d8
+    name: "Unarmed Damage 2d8"
+  - id: brawler-strike-adamantine
+    name: "Brawler's Strike (Adamantine)"
+  - id: brawler-ac-bonus-4
+    name: "AC Bonus +4"
+  - id: brawler-maneuver-training-5
+    name: "Maneuver Training 5"
+  - id: brawler-improved-awesome-blow
+    name: "Improved Awesome Blow"
+  - id: brawler-martial-flexibility-any-number
+    name: "Martial Flexibility (Any Number)"
+  - id: brawler-unarmed-damage-2d10
+    name: "Unarmed Damage 2d10"
 ---
 
 ## Character Classes
