@@ -48,6 +48,9 @@ cards:
         cards: [catfolk-dexterity, catfolk-charisma, catfolk-wisdom, low-light-vision, catfolk-cats-luck, sprinter, catfolk-natural-hunter]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-catfolk]
   - id: catfolk-dexterity
     name: "Catfolk Dexterity +2"

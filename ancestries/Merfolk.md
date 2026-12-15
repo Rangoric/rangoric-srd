@@ -40,6 +40,9 @@ cards:
         cards: [merfolk-dexterity, merfolk-constitution, merfolk-charisma, merfolk-swim-speed, low-light-vision, merfolk-armor, merfolk-legless, merfolk-slow-speed, amphibious]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-aquan]
   - id: merfolk-dexterity
     name: "Merfolk Dexterity +2"

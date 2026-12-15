@@ -48,6 +48,9 @@ cards:
         cards: [ifrit-dexterity, ifrit-charisma, ifrit-wisdom, darkvision, ifrit-energy-resistance, ifrit-spell-like-ability, ifrit-fire-affinity]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-ignan]
   - id: ifrit-dexterity
     name: "Ifrit Dexterity +2"

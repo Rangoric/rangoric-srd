@@ -44,6 +44,9 @@ cards:
         cards: [vanara-dexterity, vanara-wisdom, vanara-charisma, low-light-vision, vanara-climb-speed, vanara-nimble, prehensile-tail]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-vanaran]
   - id: vanara-dexterity
     name: "Vanara Dexterity +2"

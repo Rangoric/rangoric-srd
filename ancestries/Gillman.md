@@ -36,6 +36,9 @@ cards:
         cards: [gillman-constitution, gillman-charisma, gillman-wisdom, gillman-enchantment-resistance, gillman-swim-speed, amphibious, gillman-water-dependent]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-aboleth]
   - id: gillman-constitution
     name: "Gillman Constitution +2"

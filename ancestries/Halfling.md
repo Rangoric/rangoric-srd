@@ -41,6 +41,9 @@ cards:
         cards: [halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-halfling]
   - id: halfling-dexterity
     name: "Halfling Dexterity +2"

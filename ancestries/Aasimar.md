@@ -45,6 +45,9 @@ cards:
         cards: [aasimar-wisdom, aasimar-charisma, darkvision, aasimar-celestial-resistance, aasimar-skilled, aasimar-spell-like-ability]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-celestial]
   - id: aasimar-wisdom
     name: "Aasimar Wisdom +2"

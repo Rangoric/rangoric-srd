@@ -57,6 +57,9 @@ cards:
         cards: [goblin-dexterity, goblin-strength, goblin-charisma, darkvision, goblin-fast, goblin-skilled]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-goblin]
   - id: goblin-dexterity
     name: "Goblin Dexterity +4"

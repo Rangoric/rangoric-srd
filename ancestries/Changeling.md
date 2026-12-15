@@ -52,6 +52,9 @@ cards:
         cards: [changeling-wisdom, changeling-charisma, changeling-constitution, darkvision, changeling-natural-armor, changeling-claws, changeling-hag-ancestry-trait]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common]
       - id: changeling-hag-trait
         name: "Hag Ancestry Trait"

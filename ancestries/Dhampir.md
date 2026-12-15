@@ -24,6 +24,9 @@ cards:
         cards: [dhampir-dexterity, dhampir-charisma, dhampir-constitution, low-light-vision, darkvision, light-sensitivity, dhampir-undead-resistance, negative-energy-affinity, dhampir-resist-level-drain, dhampir-manipulative, dhampir-spell-like-ability]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common]
   - id: dhampir-dexterity
     name: "Dhampir Dexterity +2"

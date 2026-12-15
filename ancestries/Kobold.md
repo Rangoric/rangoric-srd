@@ -37,6 +37,9 @@ cards:
         cards: [kobold-dexterity, kobold-strength, kobold-constitution, darkvision, light-sensitivity, kobold-armor, kobold-crafty]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-draconic]
   - id: kobold-dexterity
     name: "Kobold Dexterity +2"

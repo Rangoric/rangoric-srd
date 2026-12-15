@@ -48,6 +48,9 @@ cards:
         cards: [undine-dexterity, undine-wisdom, undine-strength, darkvision, undine-energy-resistance, undine-swim-speed, undine-spell-like-ability, undine-water-affinity]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-aquan]
   - id: undine-dexterity
     name: "Undine Dexterity +2"

@@ -36,6 +36,9 @@ cards:
         cards: [knuk-strength, knuk-dexterity, knuk-wisdom, low-light-vision, knuk-natural-armor, knuk-natural-weapons, knuk-multiweapon-fighting]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-knuk]
   - id: knuk-strength
     name: "Knük Strength +2"

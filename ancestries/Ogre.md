@@ -40,6 +40,9 @@ cards:
         cards: [ogre-strength, ogre-constitution, ogre-intelligence, ogre-charisma, darkvision, low-light-vision, ogre-natural-armor, ogre-reach]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-giant]
   - id: ogre-strength
     name: "Ogre Strength +4"

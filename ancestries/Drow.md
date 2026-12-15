@@ -53,6 +53,9 @@ cards:
         cards: [drow-dexterity, drow-charisma, drow-constitution, darkvision, light-blindness, drow-drow-immunities, drow-spell-resistance, poison-use, drow-weapon-familiarity, drow-keen-senses, drow-spell-like-abilities]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-elven, language-undercommon]
   - id: drow-dexterity
     name: "Drow Dexterity +2"

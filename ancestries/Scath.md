@@ -30,6 +30,9 @@ cards:
         cards: [scath-dexterity, scath-wisdom, scath-constitution, scath-charisma, scath-darkvision, deep-fey-light-sensitivity, scath-spell-resistance, scath-fey-blood, scath-spell-like-abilities]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-fae, language-sylvan, language-undercommon]
   - id: scath-dexterity
     name: "Scath Dexterity +1"

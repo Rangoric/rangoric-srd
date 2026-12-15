@@ -41,6 +41,9 @@ cards:
         cards: [hobgoblin-dexterity, hobgoblin-constitution, darkvision, hobgoblin-sneaky]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-goblin]
   - id: hobgoblin-dexterity
     name: "Hobgoblin Dexterity +2"

@@ -41,6 +41,9 @@ cards:
         cards: [orc-strength, orc-intelligence, orc-wisdom, orc-charisma, darkvision, light-sensitivity, orc-ferocity, orc-weapon-familiarity]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-orc]
   - id: orc-strength
     name: "Orc Strength +4"

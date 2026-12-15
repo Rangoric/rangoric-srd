@@ -31,6 +31,9 @@ cards:
         cards: [feeorin-intelligence, feeorin-charisma, feeorin-strength, low-light-vision, feeorin-fey-blood, feeorin-weapon-familiarity, feeorin-spell-like-abilities, feeorin-ageless, feeorin-faerie-traits]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-fae, language-sylvan]
       - id: feeorin-weapon-familiarity
         name: "Weapon Familiarity"

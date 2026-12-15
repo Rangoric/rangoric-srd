@@ -31,6 +31,9 @@ cards:
         cards: [deep-fey-dexterity, deep-fey-wisdom, deep-fey-constitution, deep-fey-charisma, deep-fey-darkvision, deep-fey-light-sensitivity, deep-fey-spell-resistance, deep-fey-fey-blood, deep-fey-spell-like-abilities]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-fae, language-sylvan, language-undercommon]
   - id: deep-fey-dexterity
     name: "Deep Fey Dexterity +1"

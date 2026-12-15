@@ -49,6 +49,9 @@ cards:
         cards: [elf-dexterity, elf-intelligence, elf-constitution, low-light-vision, elf-elven-immunities, elf-weapon-familiarity, elf-keen-senses, elf-elven-magic]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-elven]
   - id: elf-dexterity
     name: "Elf Dexterity +2"

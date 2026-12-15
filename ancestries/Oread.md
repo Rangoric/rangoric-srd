@@ -52,6 +52,9 @@ cards:
         cards: [oread-strength, oread-wisdom, oread-charisma, darkvision, oread-energy-resistance, oread-spell-like-ability, oread-earth-affinity]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-terran]
   - id: oread-strength
     name: "Oread Strength +2"

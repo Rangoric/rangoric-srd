@@ -40,6 +40,9 @@ cards:
         cards: [lizardfolk-strength, lizardfolk-constitution, lizardfolk-natural-armor, lizardfolk-natural-weapons, lizardfolk-swim-speed]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-draconic]
   - id: lizardfolk-strength
     name: "Lizardfolk Strength +2"

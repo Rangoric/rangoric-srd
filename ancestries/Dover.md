@@ -48,6 +48,9 @@ cards:
         cards: [dover-dexterity, dover-wisdom, dover-intelligence, low-light-vision, scent, dover-natural-weapon, dover-two-weapon-fighting, dover-sensitive-ears]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-dover]
   - id: dover-dexterity
     name: "Dover Dexterity +2"

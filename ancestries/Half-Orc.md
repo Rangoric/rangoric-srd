@@ -41,6 +41,9 @@ cards:
         cards: [darkvision, half-orc-orc-ferocity, half-orc-weapon-familiarity, half-orc-intimidating, half-orc-orc-blood]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-orc]
       - ancestry-ability-choice
   - id: half-orc-orc-ferocity

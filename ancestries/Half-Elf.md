@@ -25,6 +25,9 @@ cards:
         cards: [low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-elven]
       - ancestry-ability-choice
   - id: half-elf-adaptability
