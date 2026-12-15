@@ -22,6 +22,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/expert`
 - `class-level/fighter`
 - `class-level/gunslinger`
+- `class-level/monk`
 - `class-level/ninja`
 - `class-level/rogue`
 - `class-level/slayer`

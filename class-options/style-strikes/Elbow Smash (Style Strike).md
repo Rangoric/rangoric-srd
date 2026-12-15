@@ -6,6 +6,10 @@ class: ["Monk"]
 tags: [option-type/style-strike]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: style-strike-elbow-smash
+    name: "Elbow Smash"
+    tags: [option-type/style-strike, unique]
 ---
 
 # Elbow Smash
