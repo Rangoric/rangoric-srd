@@ -9,6 +9,9 @@ cards:
   - id: armor-proficiency-heavy
     name: "Armor Proficiency (Heavy)"
     tags: [proficiency]
+    on: Armor Proficiency
+    type: base
+    magnitude: 3
 ---
 
 # Armor Proficiency (Heavy)

@@ -34,7 +34,7 @@ cards:
         cards: [class-skill-athletics, class-skill-intimidation, class-skill-tactics]
       - id: proficiencies
         name: "Proficiencies"
-        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency, tower-shield-proficiency]
   - id: warrior-level-2
     base: warrior-level-0
     name: "Warrior 2"

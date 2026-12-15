@@ -9,6 +9,9 @@ cards:
   - id: armor-proficiency-medium
     name: "Armor Proficiency (Medium)"
     tags: [proficiency]
+    on: Armor Proficiency
+    type: base
+    magnitude: 2
 ---
 
 # Armor Proficiency (Medium)

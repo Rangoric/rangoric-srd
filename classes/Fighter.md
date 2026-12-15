@@ -41,7 +41,7 @@ cards:
         cards: [class-skill-athletics, class-skill-dungeoneering, class-skill-engineering, class-skill-fieldcraft, class-skill-intimidation, class-skill-tactics]
       - id: proficiencies
         name: "Proficiencies"
-        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency, tower-shield-proficiency]
   - id: fighter-level-2
     base: fighter-level-0
     name: "Fighter 2"

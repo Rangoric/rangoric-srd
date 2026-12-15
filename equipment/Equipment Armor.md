@@ -8,10 +8,15 @@ cards:
     name: "Armor Check Penalty"
     tags: [query]
     steps:
+      - add-query: query-body-armor-check-penalty
+      - add-query: query-shield-check-penalty
+  - id: query-body-armor-check-penalty
+    name: "Body Armor Check Penalty"
+    tags: [query]
+    steps:
       - add-value: Armor Check Penalty
         sum-of: [armor, armor-reduction]
       - at-most: 0
-      - add-query: query-shield-check-penalty
   - id: query-shield-check-penalty
     name: "Shield Check Penalty"
     tags: [query]
@@ -19,6 +24,49 @@ cards:
       - add-value: Armor Check Penalty
         sum-of: [shield, shield-reduction]
       - at-most: 0
+  - id: query-armor-nonproficient
+    name: "Nonproficient with Armor"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: light-armor
+      - count-cards-by-tags: medium-armor
+      - count-cards-by-tags: medium-armor
+      - count-cards-by-tags: heavy-armor
+      - count-cards-by-tags: heavy-armor
+      - count-cards-by-tags: heavy-armor
+      - subtract-value: Armor Proficiency
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+  - id: query-shield-nonproficient
+    name: "Nonproficient with Shield"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: shield
+      - at-most: 1
+      - count-cards-by-tags: tower-shield
+      - subtract-value: Shield Proficiency
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+  - id: query-armor-nonproficiency-penalty
+    name: "Armor Nonproficiency Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-body-armor-check-penalty
+      - multiply-query: query-armor-nonproficient
+  - id: query-shield-nonproficiency-penalty
+    name: "Shield Nonproficiency Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-shield-check-penalty
+      - multiply-query: query-shield-nonproficient
+  - id: query-nonproficiency-penalty
+    name: "Nonproficiency Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-armor-nonproficiency-penalty
+      - add-query: query-shield-nonproficiency-penalty
   - id: query-armor-slows
     name: "Slowed by Armor"
     tags: [query]

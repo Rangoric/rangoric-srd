@@ -13,7 +13,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: buckler
-    tags: [item, shield, arms]
+    tags: [item, shield, arms, buckler]
     weight: 50
     cost: 500
     effects:
@@ -26,6 +26,10 @@ cards:
   - id: shield-proficiency-buckler
     name: "Shield Proficiency (Buckler)"
     tags: [proficiency]
+    on: Shield Proficiency
+    type: base
+    magnitude: 1
+    conditional-when-tags: buckler
 ---
 
 # Buckler
