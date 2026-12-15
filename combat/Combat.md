@@ -52,6 +52,7 @@ cards:
         best-of: [base, natural-armor, deflection]
         sum-of: [dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
+      - add-query: query-dodge-in-light-or-no-armor
   - id: query-ac-touch
     name: "Touch AC"
     tags: [query]
@@ -60,6 +61,7 @@ cards:
         best-of: [base, deflection]
         sum-of: [dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
+      - add-query: query-dodge-in-light-or-no-armor
   - id: query-ac-flat-footed
     name: "Flat-footed AC"
     tags: [query]
@@ -70,6 +72,13 @@ cards:
         best-of: [base, natural-armor, deflection]
         sum-of: [untyped, penalty]
       - add-query: query-dexterity-penalty
+  - id: query-dodge-in-light-or-no-armor
+    name: "Dodge in Light or No Armor"
+    tags: [query]
+    steps:
+      - add-value: AC In Light Or No Armor
+        sum-of: [dodge]
+      - multiply-query: query-light-or-no-armor
   - id: query-melee
     name: "Melee"
     tags: [query]

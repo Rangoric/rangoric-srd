@@ -121,6 +121,7 @@ cards:
         sum-of: [dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-wisdom-bonus
+      - add-query: query-dodge-in-light-or-no-armor
   ```
 
 - **`scalars`**: optional list of maps, the numbers every card made from the template keeps track of in play (charges, uses spent, coins). They change in play on their own, not through the card's values. Each has `id` (the same rule as card ids, unique in the list), optional `start` (a whole number, default 0) and optional `max` (a query card's id: spending counts up toward its answer instead of down to 0). A bad entry is `bad_scalars` and skips the card; a `max` naming no usable query card is reported with the query card problems (`unknown_query`). Adding a card may start a declared scalar at another value (a wand found with 37 charges). A character's own scalars are those of the card it is built from (see A character's card below), `max` included, each at its `start` unless the character's creation sets another:
