@@ -10,15 +10,35 @@ cards:
     size: small
     creature-type: humanoid
     creature-subtype: avian
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dover
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-sylvan
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [vogel-dexterity, vogel-wisdom, vogel-constitution, vogel-natural-armor, vogel-fly-speed]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-vogel]
   - id: vogel-dexterity
     name: "Vogel Dexterity +2"

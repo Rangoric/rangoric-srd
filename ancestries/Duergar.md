@@ -11,15 +11,43 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: dwarf
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aklo
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-giant
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-terran
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-spell-like-abilities]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-dwarven, language-undercommon]
   - id: duergar-constitution
     name: "Duergar Constitution +2"

@@ -10,15 +10,39 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: gnoll
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-common
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [gnoll-strength, gnoll-constitution, darkvision, gnoll-natural-armor]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-gnoll]
   - id: gnoll-strength
     name: "Gnoll Strength +2"

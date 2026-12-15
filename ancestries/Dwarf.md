@@ -11,15 +11,43 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: dwarf
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-giant
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-terran
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-undercommon
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-dwarven]
   - id: dwarf-constitution
     name: "Dwarf Constitution +2"

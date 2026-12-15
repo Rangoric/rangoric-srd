@@ -10,15 +10,43 @@ cards:
     size: medium
     creature-type: outsider
     creature-subtype: native
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aklo
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aquan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-auran
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-ignan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-terran
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [fetchling-dexterity, fetchling-charisma, fetchling-wisdom, darkvision, low-light-vision, fetchling-shadow-blending, fetchling-shadowy-resistance, fetchling-skilled, fetchling-spell-like-abilities]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common]
   - id: fetchling-dexterity
     name: "Fetchling Dexterity +2"

@@ -11,15 +11,39 @@ cards:
     size: small
     creature-type: humanoid
     creature-subtype: halfling
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dwarven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-halfling]
   - id: halfling-dexterity
     name: "Halfling Dexterity +2"

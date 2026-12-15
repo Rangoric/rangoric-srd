@@ -7,6 +7,10 @@ cards:
   - id: language-undercommon
     name: "Undercommon"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-undercommon
 ---
 
 # Undercommon

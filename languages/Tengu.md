@@ -7,6 +7,10 @@ cards:
   - id: language-tengu
     name: "Tengu"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-tengu
 ---
 
 # Tengu

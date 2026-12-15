@@ -11,15 +11,55 @@ cards:
     size: medium
     creature-type: outsider
     creature-subtype: native
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-abyssal
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dwarven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-halfling
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-infernal
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [tiefling-dexterity, tiefling-intelligence, tiefling-charisma, darkvision, tiefling-fiendish-resistance, tiefling-skilled, tiefling-spell-like-ability, tiefling-fiendish-sorcery]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common]
       - id: tiefling-language
         name: "Abyssal or Infernal"

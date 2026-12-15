@@ -34,7 +34,7 @@ cards:
         maximum: 0
     decks:
       - id: shifter-features
-        cards: [fortitude-good-bonus, reflex-good-bonus, shifter-aspect, shifter-claws, shifter-claw-damage-1d4, shifter-wild-empathy]
+        cards: [fortitude-good-bonus, reflex-good-bonus, shifter-aspect, shifter-claws, shifter-claw-damage-1d4, shifter-wild-empathy, shifter-bonus-languages]
       - id: shifter-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-fieldcraft, class-skill-investigation, class-skill-nature, class-skill-perception, class-skill-stealth]
@@ -346,6 +346,17 @@ cards:
     name: "Claw Damage 1d4"
   - id: shifter-wild-empathy
     name: "Wild Empathy"
+  - id: shifter-bonus-languages
+    name: "Bonus Languages"
+    effects:
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-sylvan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aklo
   - id: shifter-defensive-instinct
     name: "Defensive Instinct (Wisdom)"
   - id: shifter-track

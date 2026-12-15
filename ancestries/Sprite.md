@@ -9,15 +9,31 @@ cards:
     tags: [ancestry]
     size: small
     creature-type: fey
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-auran
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-celestial
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [sprite-dexterity, sprite-charisma, sprite-strength, sprite-intelligence, sprite-fly-speed, low-light-vision, sprite-fey-blood, sprite-magic-item-affinity, sprite-spell-like-abilities, sprite-ageless, sprite-faerie-traits]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-fae, language-sylvan]
   - id: sprite-dexterity
     name: "Sprite Dexterity +2"

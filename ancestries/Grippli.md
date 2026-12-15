@@ -10,15 +10,43 @@ cards:
     size: small
     creature-type: humanoid
     creature-subtype: grippli
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-boggard
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-sylvan
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [grippli-dexterity, grippli-wisdom, grippli-strength, darkvision, grippli-weapon-familiarity, grippli-climb-speed, grippli-swamp-stride, grippli-camouflage]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-common, language-grippli]
   - id: grippli-dexterity
     name: "Grippli Dexterity +2"

@@ -10,6 +10,22 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: cleric-bonus-languages
+    name: "Bonus Languages"
+    effects:
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-celestial
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-abyssal
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-infernal
 ---
 
 ## Character Classes

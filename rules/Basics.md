@@ -49,6 +49,13 @@ cards:
           - tag: action
             value: unlimited
         cards: [action-attack]
+      - id: languages
+        name: "Languages"
+        capacity:
+          - tag: bonus-language
+            value: query-bonus-languages
+          - tag: linguistics-language
+            value: query-linguistics-languages
   - id: query-experience
     name: "Experience"
     tags: [query]

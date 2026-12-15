@@ -7,6 +7,10 @@ cards:
   - id: language-halfling
     name: "Halfling"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-halfling
 ---
 
 # Halfling

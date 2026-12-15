@@ -10,15 +10,47 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: canine
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-asherake
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-common
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-nightling
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-picker
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-valco
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-vogel
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [dover-dexterity, dover-wisdom, dover-intelligence, low-light-vision, scent, dover-natural-weapon, dover-two-weapon-fighting, dover-sensitive-ears]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-dover]
   - id: dover-dexterity
     name: "Dover Dexterity +2"

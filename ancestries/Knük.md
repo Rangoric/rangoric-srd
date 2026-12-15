@@ -10,15 +10,35 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: feline
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-asherake
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-common
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dover
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [knuk-strength, knuk-dexterity, knuk-wisdom, low-light-vision, knuk-natural-armor, knuk-natural-weapons, knuk-multiweapon-fighting]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-knuk]
   - id: knuk-strength
     name: "Knük Strength +2"

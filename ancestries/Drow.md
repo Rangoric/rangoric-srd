@@ -11,15 +11,51 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: elf
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-abyssal
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aklo
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aquan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-common
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-drow-sign-language
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [drow-dexterity, drow-charisma, drow-constitution, darkvision, light-blindness, drow-drow-immunities, drow-spell-resistance, poison-use, drow-weapon-familiarity, drow-keen-senses, drow-spell-like-abilities]
       - id: languages
         name: "Languages"
+        capacity:
+          - tag: language
+            value: unlimited
         cards: [language-elven, language-undercommon]
   - id: drow-dexterity
     name: "Drow Dexterity +2"
