@@ -65,7 +65,7 @@ cards:
 
 ## Rules
 
-- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`); every other key holds one value, except `query-params`, a map on a prerequisite or a `-query` step (below), and an `add-card` step's `scalars`, a map ([[#Actions]]). Only `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`, a deck's `cards`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, `count-cards-by-tags`, `cards-by-tags` and `count-subject-tags`, and `damage-types` and `for-tags` (on a card or an effect), `conditional-when-tags` (on an effect) and `creature-subtype` (on an ancestry card) may be lists. Items of `damage-types`, `for-tags`, `conditional-when-tags` and `creature-subtype` are words (text without spaces, not a number), and one word may be written without a list (`damage-types: fire`); anything else, such as `damage-types: bludgeoning or piercing`, is `unsupported_value` on a card and `bad_effects` on an effect.
+- **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`); every other key holds one value, except `query-params`, a map on a prerequisite or a `-query` step (below), and an `add-card` step's `scalars`, a map ([[#Actions]]). Only `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `scalars`, `params`, a deck's `cards`, a deck's `capacity` rows, a step's `best-of` and `sum-of`, a `-value` step's target, `count-cards-by-tags`, `cards-by-tags` and `count-subject-tags`, and `damage-types` and `for-tags` (on a card or an effect), `conditional-when-tags` (on an effect) and `creature-subtype` (on an ancestry card) may be lists. Items of `damage-types`, `for-tags`, `conditional-when-tags` and `creature-subtype` are words (text without spaces, not a number), and one word may be written without a list (`damage-types: fire`); anything else, such as `damage-types: bludgeoning or piercing`, is `unsupported_value` on a card and `bad_effects` on an effect.
 - **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. Every card needs one, inline starting cards too, so a saved character's ids don't move when a deck's cards are added to or reordered; an inline card without one is `missing_id`, and the card holding it is skipped. By convention, an inline card's id starts with its top card's: `belt-of-physical-might-str-con-2-strength`.
 - **`name`**: optional; defaults to the note's file name.
 - **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags: a name means the same thing on a card as on a note (a `feat` card is a feat).
@@ -74,7 +74,7 @@ cards:
 - **`steps`**: a query card's list of steps, each a map with one key naming its action and where its number comes from:
   - `add`, `subtract`, `multiply` or `divide` a whole number (`add: 10`);
   - the same with `-query` and a query card's id (`add-query: query-dexterity`);
-  - the same with `-value` and a target, plus `best-of` or `sum-of` lists of bonus types (`add-value: Strength`);
+  - the same with `-value` and a target, plus `best-of` or `sum-of` lists of bonus types (`add-value: Strength`). The target may be a list, read as one pool: a `best-of` type counts once across all of them and every `sum-of` bonus on any of them adds, so `query-cmd-bonuses` (`add-value: [CMD, AC]`, with `deflection` in its `best-of`) counts the better of a deflection bonus to CMD and one to AC. Its items are target names, each listed once, never a `$` param or a number; an empty list, or one that breaks this, is `bad_step`. Because CMD reads AC's listed bonuses and penalties this way, a rule giving one "to AC and CMD" writes it on `AC` only, or it counts twice;
   - a clamp, `at-most` or `at-least` a whole number;
   - the same four actions with `-scalar` and one of the character's scalars (`subtract-scalar: damage`); inside `within`, the scalar of that id on the cards the list found, added together (the rounds on a Raging card); a step naming a scalar the character (or no found card) has is skipped and says so;
   - a count of cards on the character, which always adds: `count-cards-by-tags` (a tag or a list; a card counts when it has all of them) or `count-cards-by-template` (a card id);
@@ -117,8 +117,8 @@ cards:
         maximum: 0
     steps:
       - add-value: AC
-        best-of: [base, natural-armor, deflection]
-        sum-of: [dodge, untyped, penalty]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
+        sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-wisdom-bonus
       - add-query: query-dodge-in-light-or-no-armor

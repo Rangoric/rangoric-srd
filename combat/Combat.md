@@ -49,8 +49,8 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection]
-        sum-of: [dodge, untyped, penalty]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
+        sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-dodge-in-light-or-no-armor
   - id: query-ac-touch
@@ -58,8 +58,8 @@ cards:
     tags: [query]
     steps:
       - add-value: AC
-        best-of: [base, deflection]
-        sum-of: [dodge, untyped, penalty]
+        best-of: [base, deflection, insight, luck, morale, profane, sacred]
+        sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-dodge-in-light-or-no-armor
   - id: query-ac-flat-footed
@@ -69,8 +69,8 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection]
-        sum-of: [untyped, penalty]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
+        sum-of: [circumstance, untyped, penalty]
       - add-query: query-dexterity-penalty
   - id: query-dodge-in-light-or-no-armor
     name: "Dodge in Light or No Armor"
