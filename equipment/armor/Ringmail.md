@@ -16,6 +16,18 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: ringmail
+    tags: [item, armor, medium-armor]
+    weight: 300
+    cost: 10000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 5
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Ringmail

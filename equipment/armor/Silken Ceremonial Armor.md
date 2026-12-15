@@ -15,6 +15,14 @@ weight-lb: 4
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: silken-ceremonial-armor
+    tags: [item, armor, light-armor]
+    on: Armor
+    type: base
+    magnitude: 1
+    weight: 40
+    cost: 3000
 ---
 
 # Silken Ceremonial Armor

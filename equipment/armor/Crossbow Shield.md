@@ -11,6 +11,14 @@ weight-lb: 6
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: crossbow-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 2
+    weight: 60
+    cost: 8500
 ---
 
 # Crossbow Shield

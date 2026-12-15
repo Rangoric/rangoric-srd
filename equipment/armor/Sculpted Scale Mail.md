@@ -16,6 +16,18 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: sculpted-scale-mail
+    tags: [item, armor, medium-armor]
+    weight: 300
+    cost: 15000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Sculpted Scale Mail

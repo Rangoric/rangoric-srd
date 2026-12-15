@@ -11,6 +11,14 @@ weight-lb: 15
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: dust-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 2
+    weight: 150
+    cost: 2500
 ---
 
 # Dust Shield

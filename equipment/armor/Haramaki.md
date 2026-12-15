@@ -13,6 +13,14 @@ weight-lb: 1
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: haramaki
+    tags: [item, armor, light-armor]
+    on: Armor
+    type: base
+    magnitude: 1
+    weight: 10
+    cost: 300
 ---
 
 # Haramaki

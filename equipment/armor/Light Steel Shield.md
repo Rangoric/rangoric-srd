@@ -11,6 +11,14 @@ weight-lb: 6
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: light-steel-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 1
+    weight: 60
+    cost: 900
 ---
 
 # Light Steel Shield

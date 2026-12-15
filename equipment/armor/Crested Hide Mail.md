@@ -16,6 +16,18 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: crested-hide-mail
+    tags: [item, armor, medium-armor]
+    weight: 250
+    cost: 5000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 5
 ---
 
 # Crested Hide Mail

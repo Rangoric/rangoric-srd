@@ -16,6 +16,18 @@ weight-lb: 30
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: lamellar-horn
+    tags: [item, armor, medium-armor]
+    weight: 300
+    cost: 10000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 5
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Lamellar, Horn

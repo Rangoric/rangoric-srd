@@ -16,6 +16,18 @@ weight-lb: 35
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: lamellar-steel
+    tags: [item, armor, medium-armor]
+    weight: 350
+    cost: 15000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Lamellar, Steel

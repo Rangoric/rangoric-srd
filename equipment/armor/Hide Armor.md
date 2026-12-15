@@ -11,9 +11,21 @@ spell-failure: 20
 speed-30: 20
 speed-20: 15
 weight-lb: 25
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: hide-armor
+    tags: [item, armor, medium-armor]
+    weight: 250
+    cost: 1500
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Hide Armor

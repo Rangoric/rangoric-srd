@@ -16,6 +16,18 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: clerics-vest
+    tags: [item, armor, light-armor]
+    weight: 100
+    cost: 1000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 1
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 8
 ---
 
 # Cleric's Vest

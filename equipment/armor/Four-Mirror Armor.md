@@ -16,6 +16,18 @@ weight-lb: 45
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: four-mirror-armor
+    tags: [item, armor, medium-armor]
+    weight: 450
+    cost: 12500
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 2
 ---
 
 # Four-Mirror Armor

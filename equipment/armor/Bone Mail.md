@@ -16,6 +16,18 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: bone-mail
+    tags: [item, armor, medium-armor]
+    weight: 350
+    cost: 10000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 5
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 2
 ---
 
 # Bone Mail

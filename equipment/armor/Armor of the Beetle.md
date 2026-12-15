@@ -16,6 +16,18 @@ damage-reduction: "4/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: armor-of-the-beetle
+    tags: [item, armor, heavy-armor]
+    weight: 600
+    cost: 200000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 9
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Armor of the Beetle

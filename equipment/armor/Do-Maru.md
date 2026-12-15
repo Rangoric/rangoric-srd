@@ -14,6 +14,18 @@ weight-lb: 30
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: do-maru
+    tags: [item, armor, medium-armor]
+    weight: 300
+    cost: 20000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 5
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Do-Maru

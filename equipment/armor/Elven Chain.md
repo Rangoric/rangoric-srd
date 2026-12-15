@@ -16,6 +16,18 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-12-01
 tags: [item]
+cards:
+  - id: elven-chain
+    tags: [item, armor, light-armor]
+    weight: 200
+    cost: 415000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Elven Chain

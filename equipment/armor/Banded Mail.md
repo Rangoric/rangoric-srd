@@ -14,6 +14,18 @@ weight-lb: 35
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: banded-mail
+    tags: [item, armor, heavy-armor]
+    weight: 350
+    cost: 25000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 1
 ---
 
 # Banded Mail

@@ -16,6 +16,18 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: daggered-plate
+    tags: [item, armor, heavy-armor]
+    weight: 500
+    cost: 80000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 7
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Daggered Plate

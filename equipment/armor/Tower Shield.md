@@ -10,9 +10,21 @@ check-penalty: -10
 spell-failure: 50
 weight-lb: 45
 special: ["cover"]
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: tower-shield
+    tags: [item, shield, held]
+    weight: 450
+    cost: 3000
+    effects:
+      - on: Shield
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 2
 ---
 
 # Tower Shield

@@ -16,8 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: chain-shirt
-    name: "Chain Shirt"
-    tags: [item, armor]
+    tags: [item, armor, light-armor]
     weight: 250
     cost: 10000
     effects:

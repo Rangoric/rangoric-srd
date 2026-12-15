@@ -11,6 +11,14 @@ weight-lb: 5
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: light-wooden-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 1
+    weight: 50
+    cost: 300
 ---
 
 # Light Wooden Shield

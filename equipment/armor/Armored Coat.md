@@ -14,6 +14,18 @@ weight-lb: 20
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: armored-coat
+    tags: [item, armor, medium-armor]
+    weight: 200
+    cost: 5000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Armored Coat

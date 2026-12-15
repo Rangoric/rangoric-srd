@@ -16,6 +16,18 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: shalik-plate
+    tags: [item, armor, medium-armor]
+    weight: 300
+    cost: 400000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 7
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Shalik Plate

@@ -14,6 +14,18 @@ weight-lb: 8
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: lamellar-cuirass
+    tags: [item, armor, light-armor]
+    weight: 80
+    cost: 1500
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 2
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 4
 ---
 
 # Lamellar Cuirass

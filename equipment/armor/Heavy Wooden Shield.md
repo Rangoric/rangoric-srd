@@ -11,6 +11,14 @@ weight-lb: 10
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: heavy-wooden-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 2
+    weight: 100
+    cost: 700
 ---
 
 # Heavy Wooden Shield

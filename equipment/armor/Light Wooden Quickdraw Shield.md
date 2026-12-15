@@ -11,6 +11,14 @@ weight-lb: 6
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: light-wooden-quickdraw-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 1
+    weight: 60
+    cost: 5300
 ---
 
 # Light Wooden Quickdraw Shield

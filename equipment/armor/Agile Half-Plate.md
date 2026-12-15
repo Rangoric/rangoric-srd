@@ -15,6 +15,18 @@ special: ["no-run-limit"]
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: agile-half-plate
+    tags: [item, armor, heavy-armor]
+    weight: 550
+    cost: 85000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 8
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
 ---
 
 # Agile Half-Plate

@@ -14,6 +14,18 @@ weight-lb: 45
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: tatami-do
+    tags: [item, armor, heavy-armor]
+    weight: 450
+    cost: 100000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 7
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
 ---
 
 # Tatami-Do

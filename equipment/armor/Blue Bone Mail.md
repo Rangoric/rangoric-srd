@@ -16,6 +16,18 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: blue-bone-mail
+    tags: [item, armor, heavy-armor]
+    weight: 350
+    cost: 150000
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 7
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 2
 ---
 
 # Blue Bone Mail

@@ -14,6 +14,18 @@ weight-lb: 20
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+cards:
+  - id: studded-leather
+    tags: [item, armor, light-armor]
+    weight: 200
+    cost: 2500
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 5
 ---
 
 # Studded Leather

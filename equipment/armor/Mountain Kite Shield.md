@@ -11,6 +11,14 @@ weight-lb: 20
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+cards:
+  - id: mountain-kite-shield
+    tags: [item, shield, held]
+    on: Shield
+    type: base
+    magnitude: 3
+    weight: 200
+    cost: 10000
 ---
 
 # Mountain Kite Shield
