@@ -11,6 +11,8 @@ cards:
       - id: damage
       - id: nonlethal # nonlethal damage taken (combat/Injury and Death); past its max it lands as lethal
         max: query-hit-points
+        immune-query: query-nonlethal-immune
+        uncapped-query: query-nonlethal-uncapped
       - id: xp
     decks:
       - id: ancestry
@@ -41,7 +43,7 @@ cards:
         capacity:
           - tag: action
             value: unlimited
-        cards: [action-attack, action-drop-prone]
+        cards: [action-attack, action-attack-nonlethal, action-attack-lethal, action-drop-prone]
       - id: languages
         name: "Languages"
         capacity:
