@@ -5,6 +5,10 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-worldly
+    name: "Worldly"
+    tags: [trait, trait-type/social]
 ---
 
 # Worldly

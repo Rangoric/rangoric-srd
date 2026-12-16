@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-never-stop-shooting
+    name: "Never Stop Shooting"
+    tags: [trait, trait-type/combat]
 ---
 
 # Never Stop Shooting

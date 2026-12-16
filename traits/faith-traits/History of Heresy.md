@@ -5,6 +5,10 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-history-of-heresy
+    name: "History of Heresy"
+    tags: [trait, trait-type/faith]
 ---
 
 # History of Heresy

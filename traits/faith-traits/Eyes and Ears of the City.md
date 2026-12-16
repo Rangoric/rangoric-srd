@@ -5,6 +5,17 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-eyes-and-ears-of-the-city
+    name: "Eyes and Ears of the City"
+    tags: [trait, trait-type/religion]
+    on: Perception
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-eyes-and-ears-of-the-city-class-skills
+        name: "Class Skills"
+        cards: [class-skill-perception]
 ---
 
 # Eyes and Ears of the City

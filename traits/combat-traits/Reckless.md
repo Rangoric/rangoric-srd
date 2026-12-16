@@ -5,6 +5,17 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-reckless
+    name: "Reckless"
+    tags: [trait, trait-type/combat]
+    on: Acrobatics
+    type: untyped
+    magnitude: 1
+    decks:
+      - id: trait-reckless-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics]
 ---
 
 # Reckless

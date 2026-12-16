@@ -6,6 +6,20 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-brute
+    name: "Brute"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-half-orc
+        count: 1
+    on: Intimidation
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-brute-class-skills
+        name: "Class Skills"
+        cards: [class-skill-intimidation]
 ---
 
 # Brute

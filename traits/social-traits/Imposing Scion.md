@@ -5,6 +5,13 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-imposing-scion
+    name: "Imposing Scion"
+    tags: [trait, trait-type/social]
+    on: Intimidation
+    type: trait
+    magnitude: 1
 ---
 
 # Imposing Scion

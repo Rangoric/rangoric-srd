@@ -5,6 +5,13 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-merchant
+    name: "Merchant"
+    tags: [trait, trait-type/social]
+    on: Appraise
+    type: untyped
+    magnitude: 2
 ---
 
 # Merchant

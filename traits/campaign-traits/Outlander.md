@@ -5,6 +5,33 @@ trait-type: "campaign"
 tags: [trait-type/campaign]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-outlander-lore-seeker
+    name: "Outlander (Lore Seeker)"
+    tags: [trait, trait-type/campaign]
+    on: Arcana
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-outlander-lore-seeker-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana]
+  - id: trait-outlander-exile
+    name: "Outlander (Exile)"
+    tags: [trait, trait-type/campaign]
+    on: Initiative
+    type: trait
+    magnitude: 2
+  - id: trait-outlander-missionary
+    name: "Outlander (Missionary)"
+    tags: [trait, trait-type/campaign]
+    on: Theology
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-outlander-missionary-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
 ---
 
 # Outlander

@@ -5,6 +5,17 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-outcasts-intuition
+    name: "Outcast's Intuition"
+    tags: [trait, trait-type/magic]
+    on: Sense Motive
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-outcasts-intuition-class-skills
+        name: "Class Skills"
+        cards: [class-skill-sense-motive]
 ---
 
 # Outcast's Intuition

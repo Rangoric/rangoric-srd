@@ -5,6 +5,13 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-shadow-whispers
+    name: "Shadow Whispers"
+    tags: [trait, trait-type/religion]
+    on: Society
+    type: trait
+    magnitude: 1
 ---
 
 # Shadow Whispers

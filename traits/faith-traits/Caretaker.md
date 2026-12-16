@@ -5,6 +5,17 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-caretaker
+    name: "Caretaker"
+    tags: [trait, trait-type/faith]
+    effects:
+      - on: Fieldcraft
+        type: trait
+        magnitude: 1
+      - on: Medicine
+        type: trait
+        magnitude: 1
 ---
 
 # Caretaker

@@ -5,6 +5,13 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-log-roller
+    name: "Log Roller"
+    tags: [trait, trait-type/regional]
+    on: Acrobatics
+    type: trait
+    magnitude: 1
 ---
 
 # Log Roller

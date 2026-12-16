@@ -5,6 +5,17 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-mathematical-prodigy
+    name: "Mathematical Prodigy"
+    tags: [trait, trait-type/magic]
+    effects:
+      - on: Arcana
+        type: untyped
+        magnitude: 1
+      - on: Engineering
+        type: untyped
+        magnitude: 1
 ---
 
 # Mathematical Prodigy

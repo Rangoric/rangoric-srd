@@ -5,6 +5,10 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-unseen-but-not-undone
+    name: "Unseen but Not Undone"
+    tags: [trait, trait-type/magic]
 ---
 
 # Unseen but Not Undone

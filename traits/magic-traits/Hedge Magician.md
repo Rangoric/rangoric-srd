@@ -5,6 +5,10 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-hedge-magician
+    name: "Hedge Magician"
+    tags: [trait, trait-type/magic]
 ---
 
 # Hedge Magician

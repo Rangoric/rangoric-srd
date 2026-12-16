@@ -5,6 +5,13 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-arcane-temper
+    name: "Arcane Temper"
+    tags: [trait, trait-type/magic]
+    on: Initiative
+    type: trait
+    magnitude: 1
 ---
 
 # Arcane Temper

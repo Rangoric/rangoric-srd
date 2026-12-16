@@ -6,6 +6,17 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-almost-human
+    name: "Almost Human"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-half-orc
+        count: 1
+    decks:
+      - id: trait-almost-human-class-skills
+        name: "Class Skills"
+        cards: [class-skill-imitation]
 ---
 
 # Almost Human

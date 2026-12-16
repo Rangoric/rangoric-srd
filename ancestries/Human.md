@@ -79,6 +79,13 @@ cards:
     on: Charisma
     type: ancestry
     magnitude: 2
+  - id: query-ancestry-human
+    name: "Human Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: human
+      - cards-by-template: half-elf
+      - cards-by-template: half-orc
 decks:
   - id: ancestry-ability-choice
     name: "Ability Score +2"

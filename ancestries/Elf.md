@@ -109,6 +109,12 @@ cards:
         magnitude: 2
   - id: elf-elven-magic
     name: "Elven Magic"
+  - id: query-ancestry-elf
+    name: "Elf Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: elf
+      - cards-by-template: half-elf
 ---
 
 ## Elves

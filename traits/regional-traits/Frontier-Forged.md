@@ -5,6 +5,13 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-frontier-forged
+    name: "Frontier-Forged"
+    tags: [trait, trait-type/regional]
+    on: Perception
+    type: trait
+    magnitude: 1
 ---
 
 # Frontier-Forged

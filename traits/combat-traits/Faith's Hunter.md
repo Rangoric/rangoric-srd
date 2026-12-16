@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-faiths-hunter
+    name: "Faith's Hunter"
+    tags: [trait, trait-type/combat]
 ---
 
 # Faith's Hunter

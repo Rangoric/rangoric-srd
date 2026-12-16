@@ -5,6 +5,13 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-resilient
+    name: "Resilient"
+    tags: [trait, trait-type/combat]
+    on: Fortitude
+    type: trait
+    magnitude: 1
 ---
 
 # Resilient

@@ -41,6 +41,9 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         cards: [row-ancestry-traits]
+      - id: traits
+        name: "Traits"
+        cards: [row-traits]
       - id: proficiencies
         name: "Proficiencies"
         cards: [row-proficiencies]
@@ -213,6 +216,10 @@ cards:
     name: "Ancestry Traits"
     row: deck
     deck: ancestry-traits
+  - id: row-traits
+    name: "Traits"
+    row: deck
+    deck: character-traits
   - id: row-proficiencies
     name: "Proficiencies"
     row: deck

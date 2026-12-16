@@ -5,6 +5,13 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-self-taught-scholar
+    name: "Self-Taught Scholar"
+    tags: [trait, trait-type/magic]
+    on: Linguistics
+    type: untyped
+    magnitude: 2
 ---
 
 # Self-Taught Scholar

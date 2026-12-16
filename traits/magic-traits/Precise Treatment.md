@@ -5,6 +5,17 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-precise-treatment
+    name: "Precise Treatment"
+    tags: [trait, trait-type/magic]
+    effects:
+      - on: Fieldcraft
+        type: trait
+        magnitude: 1
+      - on: Medicine
+        type: trait
+        magnitude: 1
 ---
 
 # Precise Treatment

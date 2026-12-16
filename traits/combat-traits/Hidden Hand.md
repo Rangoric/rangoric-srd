@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-hidden-hand
+    name: "Hidden Hand"
+    tags: [trait, trait-type/combat]
 ---
 
 # Hidden Hand

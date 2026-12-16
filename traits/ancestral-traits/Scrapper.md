@@ -6,6 +6,13 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-scrapper
+    name: "Scrapper"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-half-orc
+        count: 1
 ---
 
 # Scrapper

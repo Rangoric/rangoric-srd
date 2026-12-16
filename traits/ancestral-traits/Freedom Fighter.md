@@ -6,6 +6,17 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-freedom-fighter
+    name: "Freedom Fighter"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-halfling
+        count: 1
+    decks:
+      - id: trait-freedom-fighter-class-skills
+        name: "Class Skills"
+        cards: [class-skill-escape-artist]
 ---
 
 # Freedom Fighter

@@ -6,6 +6,20 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-scholar-of-ruins
+    name: "Scholar of Ruins"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-human
+        count: 1
+    effects:
+      - on: Society
+        type: trait
+        magnitude: 1
+      - on: Dungeoneering
+        type: trait
+        magnitude: 1
 ---
 
 # Scholar of Ruins

@@ -5,6 +5,10 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-tenacious-shifting
+    name: "Tenacious Shifting"
+    tags: [trait, trait-type/magic]
 ---
 
 # Tenacious Shifting

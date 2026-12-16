@@ -5,6 +5,17 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-classically-schooled
+    name: "Classically Schooled"
+    tags: [trait, trait-type/magic]
+    on: Mysticism
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-classically-schooled-class-skills
+        name: "Class Skills"
+        cards: [class-skill-mysticism]
 ---
 
 # Classically Schooled

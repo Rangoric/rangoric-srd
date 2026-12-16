@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-easy-way-or-the-hard-way
+    name: "Easy Way or the Hard Way"
+    tags: [trait, trait-type/combat]
 ---
 
 # Easy Way or the Hard Way

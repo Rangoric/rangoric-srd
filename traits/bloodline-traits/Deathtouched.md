@@ -5,6 +5,10 @@ trait-type: "bloodline"
 tags: [trait-type/bloodline]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-deathtouched
+    name: "Deathtouched"
+    tags: [trait, trait-type/bloodline, trait-type/ancestral]
 ---
 
 # Deathtouched

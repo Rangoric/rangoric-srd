@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Sense Motive
-        best-of: [competence, insight]
+        best-of: [competence, insight, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-sense-motive-class-bonus

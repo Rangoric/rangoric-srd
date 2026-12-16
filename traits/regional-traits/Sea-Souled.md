@@ -5,6 +5,10 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-sea-souled
+    name: "Sea-Souled"
+    tags: [trait, trait-type/regional]
 ---
 
 # Sea-Souled

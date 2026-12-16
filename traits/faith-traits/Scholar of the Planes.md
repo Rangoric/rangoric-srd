@@ -5,6 +5,17 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-scholar-of-the-planes
+    name: "Scholar of the Planes"
+    tags: [trait, trait-type/faith]
+    effects:
+      - on: Society
+        type: trait
+        magnitude: 1
+      - on: Theology
+        type: trait
+        magnitude: 1
 ---
 
 # Scholar of the Planes

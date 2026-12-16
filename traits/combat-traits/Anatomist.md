@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-anatomist
+    name: "Anatomist"
+    tags: [trait, trait-type/combat]
 ---
 
 # Anatomist

@@ -5,6 +5,10 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-volatile-conduit
+    name: "Volatile Conduit"
+    tags: [trait, trait-type/magic]
 ---
 
 # Volatile Conduit

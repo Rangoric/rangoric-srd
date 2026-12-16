@@ -5,6 +5,17 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-dangerously-curious
+    name: "Dangerously Curious"
+    tags: [trait, trait-type/magic]
+    on: Emulation
+    type: untyped
+    magnitude: 1
+    decks:
+      - id: trait-dangerously-curious-class-skills
+        name: "Class Skills"
+        cards: [class-skill-emulation]
 ---
 
 # Dangerously Curious

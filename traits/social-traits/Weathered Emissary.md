@@ -5,6 +5,20 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-weathered-emissary
+    name: "Weathered Emissary"
+    tags: [trait, trait-type/social]
+    effects:
+      - on: Linguistics
+        type: trait
+        magnitude: 1
+      - on: Fieldcraft
+        type: trait
+        magnitude: 1
+      - on: Linguistics
+        type: untyped
+        magnitude: 2
 ---
 
 # Weathered Emissary

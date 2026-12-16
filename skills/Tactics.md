@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Tactics
-        best-of: [competence, insight]
+        best-of: [competence, insight, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-tactics-class-bonus
