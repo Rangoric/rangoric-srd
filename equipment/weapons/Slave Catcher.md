@@ -23,6 +23,17 @@ cards:
     settable-values: [size, uses]
     weight: 80
     cost: 2500
+    effects:
+      - on: Nonlethal Choice Allowed # a proficient wielder may deal nonlethal damage with each hit, the lash included
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-proficient
+      - on: Nonlethal Without Penalty
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-proficient
     decks:
       - id: attacks
         name: Attacks

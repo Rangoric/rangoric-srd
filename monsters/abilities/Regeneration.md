@@ -6,6 +6,9 @@ kind: ["defense"]
 tags: [ability-kind/defense, ability-type/ex]
 status: draft
 pi-review: 2026-11-13
+cards:
+  - id: regeneration # nonlethal damage accrues past maximum hit points (query-nonlethal-uncapped)
+    name: "Regeneration"
 ---
 
 # Regeneration
