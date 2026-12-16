@@ -14,6 +14,9 @@ cards:
   - id: rogue-talent-nimble-climber-catfolk
     name: "Nimble Climber (Catfolk)"
     tags: [option-type/rogue-talent, unique]
+    on: Athletics to climb
+    type: untyped
+    magnitude: 4
 ---
 
 # Nimble Climber

@@ -9,6 +9,9 @@ cards:
   - id: trait-river-rat
     name: "River Rat"
     tags: [trait, trait-type/regional]
+    on: Athletics to swim
+    type: trait
+    magnitude: 1
     decks:
       - id: trait-river-rat-class-skills
         name: "Class Skills"
