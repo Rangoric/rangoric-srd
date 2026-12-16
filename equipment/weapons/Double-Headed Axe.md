@@ -27,6 +27,7 @@ cards:
           - id: double-headed-axe-one-handed
             name: "One-handed"
             tags: [exotic, one-handed]
+            uses: 1
             die-count: 1
             die-sides: 10
             multiplier: 3
@@ -36,6 +37,7 @@ cards:
           - id: double-headed-axe-two-handed
             name: "Two-handed"
             tags: [martial, two-handed]
+            uses: 2
             die-count: 1
             die-sides: 10
             multiplier: 3

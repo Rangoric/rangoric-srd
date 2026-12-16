@@ -26,6 +26,7 @@ cards:
           - id: heavy-pick-one-handed
             name: "One-handed"
             tags: [one-handed]
+            uses: 1
             die-count: 1
             die-sides: 6
             multiplier: 4
@@ -35,6 +36,7 @@ cards:
           - id: heavy-pick-two-handed
             name: "Two-handed"
             tags: [two-handed]
+            uses: 2
             die-count: 1
             die-sides: 6
             multiplier: 4
