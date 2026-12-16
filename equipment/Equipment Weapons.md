@@ -87,6 +87,7 @@ cards:
       - add-query: query-weapon-effort
       - at-least: 1
       - at-most: 2
+      - subtract-query: query-weapon-shield-brace # Shield Brace: a two-handed pole arm or spear in one hand
       - multiply-query: query-weapon-not-too-light
       - multiply-query: query-weapon-not-too-heavy
   - id: query-weapon-hands-unshifted
@@ -113,6 +114,14 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
+  - id: query-weapon-held-two-handed # 1 while the attack's weapon is held in two hands
+    name: "Held in Two Hands"
+    tags: [query]
+    steps:
+      - add-subject: uses
+      - subtract: 1
+      - at-least: 0
+      - at-most: 1
   - id: query-weapon-light-or-one-handed
     name: "Light or One-Handed for the Wielder"
     tags: [query]
