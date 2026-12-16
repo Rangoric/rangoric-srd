@@ -7,6 +7,10 @@ level: 3
 tags: [option-type/mercy]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: mercy-sickened
+    name: "Sickened"
+    tags: [option-type/mercy, unique]
 ---
 
 # Sickened

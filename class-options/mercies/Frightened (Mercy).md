@@ -7,6 +7,15 @@ level: 9
 tags: [option-type/mercy]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: mercy-frightened
+    name: "Frightened"
+    tags: [option-type/mercy, mercy-level/9, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mercy-shaken
+        count: 1
 ---
 
 # Frightened
