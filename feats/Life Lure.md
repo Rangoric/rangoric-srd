@@ -4,6 +4,13 @@ section: "Feats"
 prerequisites: "Channel positive energy class feature."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: life-lure
+    name: "Life Lure"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-channel-positive-energy
+        minimum: 1
 ---
 
 # Life Lure
