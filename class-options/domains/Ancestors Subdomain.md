@@ -7,6 +7,22 @@ domain: ["Repose"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: ancestors-subdomain
+    name: "Ancestors Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/repose]
+    decks:
+      - id: ancestors-subdomain-powers
+        name: "Granted Powers"
+        cards: [repose-domain-gentle-rest]
+      - id: ancestors-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/speak-with-dead
+            value: query-domain-power-8
+  - id: ancestors-subdomain-speak-with-dead
+    name: "Speak With Dead"
+    tags: [domain-power, domain-power/speak-with-dead]
 ---
 
 # Ancestors Subdomain

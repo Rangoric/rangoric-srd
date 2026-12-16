@@ -6,6 +6,28 @@ class: ["Cleric", "Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: fire-domain
+    name: "Fire Domain"
+    tags: [option-type/domain, cleric-domain, domain/fire]
+    decks:
+      - id: fire-domain-powers
+        name: "Granted Powers"
+        cards: [fire-domain-fire-bolt]
+      - id: fire-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/fire-resistance
+            value: query-domain-power-6
+  - id: fire-domain-granted-power
+    name: "Fire Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/fire]
+  - id: fire-domain-fire-bolt
+    name: "Fire Bolt"
+    tags: [domain-power]
+  - id: fire-domain-fire-resistance
+    name: "Fire Resistance"
+    tags: [domain-power, domain-power/fire-resistance]
 ---
 
 # Fire Domain

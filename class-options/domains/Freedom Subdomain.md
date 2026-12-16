@@ -7,6 +7,22 @@ domain: ["Liberation"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: freedom-subdomain
+    name: "Freedom Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/liberation]
+    decks:
+      - id: freedom-subdomain-powers
+        name: "Granted Powers"
+        cards: [freedom-subdomain-libertys-blessing]
+      - id: freedom-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/freedoms-call
+            value: query-domain-power-8
+  - id: freedom-subdomain-libertys-blessing
+    name: "Liberty's Blessing"
+    tags: [domain-power]
 ---
 
 # Freedom Subdomain

@@ -7,6 +7,22 @@ domain: ["Healing"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: restoration-subdomain
+    name: "Restoration Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/healing]
+    decks:
+      - id: restoration-subdomain-powers
+        name: "Granted Powers"
+        cards: [restoration-subdomain-restorative-touch]
+      - id: restoration-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/healers-blessing
+            value: query-domain-power-6
+  - id: restoration-subdomain-restorative-touch
+    name: "Restorative Touch"
+    tags: [domain-power]
 ---
 
 # Restoration Subdomain

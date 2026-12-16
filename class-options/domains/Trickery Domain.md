@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: trickery-domain
+    name: "Trickery Domain"
+    tags: [option-type/domain, cleric-domain, domain/trickery]
+    decks:
+      - id: trickery-domain-powers
+        name: "Granted Powers"
+        cards: [trickery-domain-copycat]
+      - id: trickery-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/masters-illusion
+            value: query-domain-power-8
+  - id: trickery-domain-granted-power
+    name: "Trickery Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/trickery]
+  - id: trickery-domain-copycat
+    name: "Copycat"
+    tags: [domain-power]
+  - id: trickery-domain-masters-illusion
+    name: "Master's Illusion"
+    tags: [domain-power, domain-power/masters-illusion]
 ---
 
 # Trickery Domain

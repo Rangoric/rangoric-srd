@@ -7,6 +7,22 @@ domain: ["Nobility"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: leadership-subdomain
+    name: "Leadership Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/nobility]
+    decks:
+      - id: leadership-subdomain-powers
+        name: "Granted Powers"
+        cards: [leadership-subdomain-inspiring-command]
+      - id: leadership-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/leadership
+            value: query-domain-power-8
+  - id: leadership-subdomain-inspiring-command
+    name: "Inspiring Command"
+    tags: [domain-power]
 ---
 
 # Leadership Subdomain

@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: artifice-domain
+    name: "Artifice Domain"
+    tags: [option-type/domain, cleric-domain, domain/artifice]
+    decks:
+      - id: artifice-domain-powers
+        name: "Granted Powers"
+        cards: [artifice-domain-artificers-touch]
+      - id: artifice-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/dancing-weapons
+            value: query-domain-power-8
+  - id: artifice-domain-granted-power
+    name: "Artifice Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/artifice]
+  - id: artifice-domain-artificers-touch
+    name: "Artificer's Touch"
+    tags: [domain-power]
+  - id: artifice-domain-dancing-weapons
+    name: "Dancing Weapons"
+    tags: [domain-power, domain-power/dancing-weapons]
 ---
 
 # Artifice Domain

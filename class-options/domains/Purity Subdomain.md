@@ -7,6 +7,22 @@ domain: ["Protection"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: purity-subdomain
+    name: "Purity Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/protection]
+    decks:
+      - id: purity-subdomain-powers
+        name: "Granted Powers"
+        cards: [protection-domain-resistant-touch]
+      - id: purity-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/purifying-touch
+            value: query-domain-power-8
+  - id: purity-subdomain-purifying-touch
+    name: "Purifying Touch"
+    tags: [domain-power, domain-power/purifying-touch]
 ---
 
 # Purity Subdomain

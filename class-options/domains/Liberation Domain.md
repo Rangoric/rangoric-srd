@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: liberation-domain
+    name: "Liberation Domain"
+    tags: [option-type/domain, cleric-domain, domain/liberation]
+    decks:
+      - id: liberation-domain-powers
+        name: "Granted Powers"
+        cards: [liberation-domain-liberation]
+      - id: liberation-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/freedoms-call
+            value: query-domain-power-8
+  - id: liberation-domain-granted-power
+    name: "Liberation Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/liberation]
+  - id: liberation-domain-liberation
+    name: "Liberation"
+    tags: [domain-power]
+  - id: liberation-domain-freedoms-call
+    name: "Freedom's Call"
+    tags: [domain-power, domain-power/freedoms-call]
 ---
 
 # Liberation Domain

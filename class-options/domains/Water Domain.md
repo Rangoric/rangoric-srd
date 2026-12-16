@@ -6,6 +6,28 @@ class: ["Cleric", "Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: water-domain
+    name: "Water Domain"
+    tags: [option-type/domain, cleric-domain, domain/water]
+    decks:
+      - id: water-domain-powers
+        name: "Granted Powers"
+        cards: [water-domain-icicle]
+      - id: water-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/cold-resistance
+            value: query-domain-power-6
+  - id: water-domain-granted-power
+    name: "Water Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/water]
+  - id: water-domain-icicle
+    name: "Icicle"
+    tags: [domain-power]
+  - id: water-domain-cold-resistance
+    name: "Cold Resistance"
+    tags: [domain-power, domain-power/cold-resistance]
 ---
 
 # Water Domain

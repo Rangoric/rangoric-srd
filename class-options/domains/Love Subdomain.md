@@ -7,6 +7,22 @@ domain: ["Charm"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: love-subdomain
+    name: "Love Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/charm]
+    decks:
+      - id: love-subdomain-powers
+        name: "Granted Powers"
+        cards: [love-subdomain-adoration]
+      - id: love-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/charming-smile
+            value: query-domain-power-8
+  - id: love-subdomain-adoration
+    name: "Adoration"
+    tags: [domain-power]
 ---
 
 # Love Subdomain

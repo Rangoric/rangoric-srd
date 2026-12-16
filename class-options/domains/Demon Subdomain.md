@@ -7,6 +7,44 @@ domain: ["Chaos", "Evil"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: demon-subdomain-chaos
+    name: "Demon Subdomain (Chaos)"
+    tags: [option-type/subdomain, cleric-domain, domain/chaos]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: demon-subdomain-evil
+        maximum: 0
+    decks:
+      - id: demon-subdomain-chaos-powers
+        name: "Granted Powers"
+        cards: [demon-subdomain-fury-of-the-abyss]
+      - id: demon-subdomain-chaos-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/chaos-blade
+            value: query-domain-power-8
+  - id: demon-subdomain-evil
+    name: "Demon Subdomain (Evil)"
+    tags: [option-type/subdomain, cleric-domain, domain/evil]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: demon-subdomain-chaos
+        maximum: 0
+    decks:
+      - id: demon-subdomain-evil-powers
+        name: "Granted Powers"
+        cards: [demon-subdomain-fury-of-the-abyss]
+      - id: demon-subdomain-evil-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/scythe-of-evil
+            value: query-domain-power-8
+  - id: demon-subdomain-fury-of-the-abyss
+    name: "Fury of the Abyss"
+    tags: [domain-power]
 ---
 
 # Demon Subdomain

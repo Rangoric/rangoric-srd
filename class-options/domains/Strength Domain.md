@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: strength-domain
+    name: "Strength Domain"
+    tags: [option-type/domain, cleric-domain, domain/strength]
+    decks:
+      - id: strength-domain-powers
+        name: "Granted Powers"
+        cards: [strength-domain-strength-surge]
+      - id: strength-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/might-of-the-gods
+            value: query-domain-power-8
+  - id: strength-domain-granted-power
+    name: "Strength Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/strength]
+  - id: strength-domain-strength-surge
+    name: "Strength Surge"
+    tags: [domain-power]
+  - id: strength-domain-might-of-the-gods
+    name: "Might of the Gods"
+    tags: [domain-power, domain-power/might-of-the-gods]
 ---
 
 # Strength Domain

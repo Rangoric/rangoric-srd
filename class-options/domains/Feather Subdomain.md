@@ -7,6 +7,22 @@ domain: ["Animal"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: feather-subdomain
+    name: "Feather Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/animal]
+    decks:
+      - id: feather-subdomain-powers
+        name: "Granted Powers"
+        cards: [feather-subdomain-eyes-of-the-hawk]
+      - id: feather-subdomain-power-4
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/animal-companion
+            value: query-domain-power-4
+  - id: feather-subdomain-eyes-of-the-hawk
+    name: "Eyes of the Hawk"
+    tags: [domain-power]
 ---
 
 # Feather Subdomain

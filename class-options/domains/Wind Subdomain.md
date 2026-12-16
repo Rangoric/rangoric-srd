@@ -7,6 +7,22 @@ domain: ["Air"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: wind-subdomain
+    name: "Wind Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/air]
+    decks:
+      - id: wind-subdomain-powers
+        name: "Granted Powers"
+        cards: [wind-subdomain-wind-blast]
+      - id: wind-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/electricity-resistance
+            value: query-domain-power-6
+  - id: wind-subdomain-wind-blast
+    name: "Wind Blast"
+    tags: [domain-power]
 ---
 
 # Wind Subdomain

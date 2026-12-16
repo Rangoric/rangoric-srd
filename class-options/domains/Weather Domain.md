@@ -6,6 +6,28 @@ class: ["Cleric", "Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: weather-domain
+    name: "Weather Domain"
+    tags: [option-type/domain, cleric-domain, domain/weather]
+    decks:
+      - id: weather-domain-powers
+        name: "Granted Powers"
+        cards: [weather-domain-storm-burst]
+      - id: weather-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/lightning-lord
+            value: query-domain-power-8
+  - id: weather-domain-granted-power
+    name: "Weather Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/weather]
+  - id: weather-domain-storm-burst
+    name: "Storm Burst"
+    tags: [domain-power]
+  - id: weather-domain-lightning-lord
+    name: "Lightning Lord"
+    tags: [domain-power, domain-power/lightning-lord]
 ---
 
 # Weather Domain

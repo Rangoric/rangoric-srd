@@ -7,6 +7,22 @@ domain: ["Repose"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: souls-subdomain
+    name: "Souls Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/repose]
+    decks:
+      - id: souls-subdomain-powers
+        name: "Granted Powers"
+        cards: [souls-subdomain-touch-the-spirit-world]
+      - id: souls-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/ward-against-death
+            value: query-domain-power-8
+  - id: souls-subdomain-touch-the-spirit-world
+    name: "Touch the Spirit World"
+    tags: [domain-power]
 ---
 
 # Souls Subdomain

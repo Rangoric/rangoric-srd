@@ -6,6 +6,28 @@ class: ["Cleric", "Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: animal-domain
+    name: "Animal Domain"
+    tags: [option-type/domain, cleric-domain, domain/animal]
+    decks:
+      - id: animal-domain-powers
+        name: "Granted Powers"
+        cards: [animal-domain-speak-with-animals]
+      - id: animal-domain-power-4
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/animal-companion
+            value: query-domain-power-4
+  - id: animal-domain-granted-power
+    name: "Animal Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/animal]
+  - id: animal-domain-speak-with-animals
+    name: "Speak with Animals"
+    tags: [domain-power]
+  - id: animal-domain-animal-companion
+    name: "Animal Companion"
+    tags: [domain-power, domain-power/animal-companion]
 ---
 
 # Animal Domain

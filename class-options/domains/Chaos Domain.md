@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: chaos-domain
+    name: "Chaos Domain"
+    tags: [option-type/domain, cleric-domain, domain/chaos]
+    decks:
+      - id: chaos-domain-powers
+        name: "Granted Powers"
+        cards: [chaos-domain-touch-of-chaos]
+      - id: chaos-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/chaos-blade
+            value: query-domain-power-8
+  - id: chaos-domain-granted-power
+    name: "Chaos Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/chaos]
+  - id: chaos-domain-touch-of-chaos
+    name: "Touch of Chaos"
+    tags: [domain-power]
+  - id: chaos-domain-chaos-blade
+    name: "Chaos Blade"
+    tags: [domain-power, domain-power/chaos-blade]
 ---
 
 # Chaos Domain

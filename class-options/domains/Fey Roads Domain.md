@@ -6,6 +6,10 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: fey-roads-domain
+    name: "Fey Roads Domain"
+    tags: [option-type/domain, cleric-domain, domain/fey-roads]
 ---
 
 # Fey Roads Domain

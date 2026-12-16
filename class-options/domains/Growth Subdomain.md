@@ -7,6 +7,22 @@ domain: ["Plant"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: growth-subdomain
+    name: "Growth Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/plant]
+    decks:
+      - id: growth-subdomain-powers
+        name: "Granted Powers"
+        cards: [growth-subdomain-enlarge]
+      - id: growth-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/bramble-armor
+            value: query-domain-power-6
+  - id: growth-subdomain-enlarge
+    name: "Enlarge"
+    tags: [domain-power]
 ---
 
 # Growth Subdomain

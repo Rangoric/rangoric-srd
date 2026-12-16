@@ -7,6 +7,22 @@ domain: ["Trickery"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: thievery-subdomain
+    name: "Thievery Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/trickery]
+    decks:
+      - id: thievery-subdomain-powers
+        name: "Granted Powers"
+        cards: [trickery-domain-copycat]
+      - id: thievery-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/thief-of-the-gods
+            value: query-domain-power-8
+  - id: thievery-subdomain-thief-of-the-gods
+    name: "Thief of the Gods"
+    tags: [domain-power, domain-power/thief-of-the-gods]
 ---
 
 # Thievery Subdomain

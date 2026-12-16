@@ -7,6 +7,22 @@ domain: ["War"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: blood-subdomain
+    name: "Blood Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/war]
+    decks:
+      - id: blood-subdomain-powers
+        name: "Granted Powers"
+        cards: [war-domain-battle-rage]
+      - id: blood-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/wounding-blade
+            value: query-domain-power-8
+  - id: blood-subdomain-wounding-blade
+    name: "Wounding Blade"
+    tags: [domain-power, domain-power/wounding-blade]
 ---
 
 # Blood Subdomain

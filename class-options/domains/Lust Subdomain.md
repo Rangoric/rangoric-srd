@@ -7,6 +7,22 @@ domain: ["Charm"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: lust-subdomain
+    name: "Lust Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/charm]
+    decks:
+      - id: lust-subdomain-powers
+        name: "Granted Powers"
+        cards: [charm-domain-dazing-touch]
+      - id: lust-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/anything-to-please
+            value: query-domain-power-8
+  - id: lust-subdomain-anything-to-please
+    name: "Anything to Please"
+    tags: [domain-power, domain-power/anything-to-please]
 ---
 
 # Lust Subdomain

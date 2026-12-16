@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: law-domain
+    name: "Law Domain"
+    tags: [option-type/domain, cleric-domain, domain/law]
+    decks:
+      - id: law-domain-powers
+        name: "Granted Powers"
+        cards: [law-domain-touch-of-law]
+      - id: law-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/staff-of-order
+            value: query-domain-power-8
+  - id: law-domain-granted-power
+    name: "Law Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/law]
+  - id: law-domain-touch-of-law
+    name: "Touch of Law"
+    tags: [domain-power]
+  - id: law-domain-staff-of-order
+    name: "Staff of Order"
+    tags: [domain-power, domain-power/staff-of-order]
 ---
 
 # Law Domain

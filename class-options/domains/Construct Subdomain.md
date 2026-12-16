@@ -7,6 +7,22 @@ domain: ["Artifice"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: construct-subdomain
+    name: "Construct Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/artifice]
+    decks:
+      - id: construct-subdomain-powers
+        name: "Granted Powers"
+        cards: [artifice-domain-artificers-touch]
+      - id: construct-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/animate-servant
+            value: query-domain-power-8
+  - id: construct-subdomain-animate-servant
+    name: "Animate Servant"
+    tags: [domain-power, domain-power/animate-servant]
 ---
 
 # Construct Subdomain

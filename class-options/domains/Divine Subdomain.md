@@ -7,6 +7,22 @@ domain: ["Magic"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: divine-subdomain
+    name: "Divine Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/magic]
+    decks:
+      - id: divine-subdomain-powers
+        name: "Granted Powers"
+        cards: [divine-subdomain-divine-vessel]
+      - id: divine-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/dispelling-touch
+            value: query-domain-power-8
+  - id: divine-subdomain-divine-vessel
+    name: "Divine Vessel"
+    tags: [domain-power]
 ---
 
 # Divine Subdomain
