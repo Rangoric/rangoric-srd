@@ -48,9 +48,6 @@ cards:
         cards: [sylph-dexterity, sylph-intelligence, sylph-constitution, darkvision, sylph-energy-resistance, sylph-spell-like-ability, sylph-air-affinity]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-auran]
   - id: sylph-dexterity
     name: "Sylph Dexterity +2"

@@ -32,6 +32,9 @@ cards:
     decks:
       - id: carried
         name: "Carried"
+        capacity:
+          - tag: item
+            value: unlimited
   - id: query-items-in-hands
     name: "Items in Hands"
     tags: [query]

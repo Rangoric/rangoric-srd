@@ -35,9 +35,6 @@ cards:
         cards: [nymph-charisma, nymph-wisdom, nymph-strength, nymph-constitution, low-light-vision, nymph-fey-blood, nymph-spell-like-abilities, nymph-ageless]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-fae, language-sylvan]
   - id: nymph-charisma
     name: "Nymph Charisma +3"

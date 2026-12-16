@@ -44,9 +44,6 @@ cards:
         cards: [vishkanya-dexterity, vishkanya-charisma, vishkanya-wisdom, low-light-vision, vishkanya-poison-resistance, poison-use, vishkanya-toxic, vishkanya-weapon-familiarity, vishkanya-keen-senses, vishkanya-limber]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-vishkanya]
   - id: vishkanya-dexterity
     name: "Vishkanya Dexterity +2"

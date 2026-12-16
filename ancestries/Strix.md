@@ -48,9 +48,6 @@ cards:
         cards: [strix-dexterity, strix-charisma, low-light-vision, darkvision, strix-suspicious, strix-hatred, strix-fly-speed, strix-nocturnal]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-strix]
   - id: strix-dexterity
     name: "Strix Dexterity +2"

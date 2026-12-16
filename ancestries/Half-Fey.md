@@ -17,9 +17,6 @@ cards:
         cards: [low-light-vision, half-fey-fey-blood, half-fey-spell-like-ability, half-fey-ageless]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common]
   - id: half-fey-fey-blood
     name: "Fey Blood"

@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/equipment/Equipment General|Equipment General]]"]
 
 # item
 
-Something a character can equip or carry: every item note and item card has it, whatever its kind.
+Something a character can equip or carry: every item note and item card has it, whatever its kind. Inventory's Carried deck and a Backpack take only cards tagged `item`.

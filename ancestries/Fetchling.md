@@ -44,9 +44,6 @@ cards:
         cards: [fetchling-dexterity, fetchling-charisma, fetchling-wisdom, darkvision, low-light-vision, fetchling-shadow-blending, fetchling-shadowy-resistance, fetchling-skilled, fetchling-spell-like-abilities]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common]
   - id: fetchling-dexterity
     name: "Fetchling Dexterity +2"

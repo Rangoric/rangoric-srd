@@ -31,9 +31,6 @@ cards:
         cards: [bogie-strength, bogie-intelligence, bogie-dexterity, bogie-charisma, darkvision, bogie-fey-blood, bogie-spell-like-abilities, bogie-ageless, bogie-faerie-traits]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-fae, language-shadow]
   - id: bogie-strength
     name: "Bogie Strength +2"
