@@ -20,6 +20,12 @@ tags: [item]
 cards:
   - id: articulated-half-plate
     tags: [item, armor, heavy-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 450
     cost: 80000
     effects:

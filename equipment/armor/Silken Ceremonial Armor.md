@@ -18,6 +18,12 @@ tags: [item]
 cards:
   - id: silken-ceremonial-armor
     tags: [item, armor, light-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     on: Armor
     type: base
     magnitude: 1

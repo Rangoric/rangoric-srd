@@ -17,6 +17,12 @@ tags: [item]
 cards:
   - id: armored-coat
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 200
     cost: 5000
     effects:

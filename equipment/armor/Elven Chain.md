@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: elven-chain
     tags: [item, armor, light-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 200
     cost: 415000
     effects:

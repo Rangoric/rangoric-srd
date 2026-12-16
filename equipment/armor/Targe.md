@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: targe
     tags: [item, shield, arms]
+    settable-values: [size]
+    spiked: 1
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - light-spiked-shield-bash
     weight: 50
     cost: 2000
     effects:

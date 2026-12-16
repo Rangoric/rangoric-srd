@@ -17,6 +17,12 @@ tags: [item]
 cards:
   - id: stoneplate
     tags: [item, armor, heavy-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 750
     cost: 180000
     effects:

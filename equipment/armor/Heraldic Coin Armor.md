@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: heraldic-coin-armor
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 300
     cost: 150000
     effects:

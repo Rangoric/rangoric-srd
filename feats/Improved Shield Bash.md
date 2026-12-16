@@ -14,6 +14,15 @@ cards:
         query-params:
           id: shield-proficiency
         count: 1
+  - id: query-weapon-shield-bash-loses-ac # 1 for a bash with a shield: its AC is gone until the next action
+    name: "Shield Bash Loses AC"
+    tags: [query]
+    steps:
+      - count-subject-tags: shield
+      - subtract-query: query-card-by-id
+        query-params:
+          id: improved-shield-bash
+      - at-least: 0
 ---
 
 # Improved Shield Bash

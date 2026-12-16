@@ -23,7 +23,7 @@ cards:
     apply:
       - damage: hit
     recoil:
-      - add-card: shield-hand-used # a buckler's or contoured shield's hand helped: its AC is gone for the round
+      - add-card: shield-hand-used # a buckler's or contoured shield's hand helped, or a shield bashed: its AC is gone for the round
         deck: penalties
         prerequisites:
           - query: query-weapon-shield-hand-loses-ac
