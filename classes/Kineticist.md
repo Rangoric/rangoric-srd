@@ -242,6 +242,7 @@ cards:
         query-params:
           class: class-level/kineticist
         maximum: 0
+        as-of: levels
     decks:
       - id: kineticist-features
         cards: [fortitude-good-bonus, reflex-good-bonus, kineticist-burn, kineticist-gather-power, kineticist-kinetic-blast]
@@ -261,10 +262,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 1
+        as-of: levels
     decks:
       - kineticist-elemental-defense
       - kineticist-utility-wild-talent-2
@@ -276,10 +279,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 2
+        as-of: levels
     decks:
       - kineticist-infusion-1
       - id: kineticist-features
@@ -292,10 +297,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 3
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-4
   - id: kineticist-level-5
@@ -306,10 +313,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 4
+        as-of: levels
     decks:
       - kineticist-infusion-5
       - id: kineticist-features
@@ -322,10 +331,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 5
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-6
       - id: kineticist-features
@@ -338,10 +349,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 6
+        as-of: levels
     decks:
       - kineticist-expanded-element-7
   - id: kineticist-level-8
@@ -352,10 +365,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 7
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-8
       - id: kineticist-features
@@ -368,10 +383,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 8
+        as-of: levels
     decks:
       - kineticist-infusion-9
       - id: kineticist-features
@@ -384,10 +401,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 9
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-10
   - id: kineticist-level-11
@@ -398,10 +417,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 10
+        as-of: levels
     decks:
       - kineticist-infusion-11
       - id: kineticist-features
@@ -414,10 +435,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 11
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-12
       - id: kineticist-features
@@ -430,10 +453,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 12
+        as-of: levels
     decks:
       - kineticist-infusion-13
       - id: kineticist-features
@@ -446,10 +471,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 13
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-14
       - id: kineticist-features
@@ -462,10 +489,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 14
+        as-of: levels
     decks:
       - kineticist-expanded-element-15
       - id: kineticist-features
@@ -478,10 +507,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 15
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-16
       - id: kineticist-features
@@ -494,10 +525,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 16
+        as-of: levels
     decks:
       - kineticist-infusion-17
       - id: kineticist-features
@@ -510,10 +543,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 17
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-18
       - id: kineticist-features
@@ -526,10 +561,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 18
+        as-of: levels
     decks:
       - kineticist-infusion-17
       - id: kineticist-features
@@ -542,10 +579,12 @@ cards:
         query-params:
           class: class-level/kineticist
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/kineticist
         maximum: 19
+        as-of: levels
     decks:
       - kineticist-utility-wild-talent-18
       - id: kineticist-features

@@ -32,6 +32,7 @@ cards:
         query-params:
           class: class-level/swashbuckler
         maximum: 0
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [reflex-good-bonus, swashbuckler-deed-derring-do, swashbuckler-deed-dodging-panache, swashbuckler-deed-opportune-parry-and-riposte, swashbuckler-panache, swashbuckler-finesse]
@@ -49,10 +50,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 1
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-charmed-life-3]
@@ -64,10 +67,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 2
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-deed-kip-up, swashbuckler-deed-menacing-swordplay, swashbuckler-deed-precise-strike, swashbuckler-deed-swashbuckler-initiative, swashbuckler-nimble-1]
@@ -79,10 +84,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 3
+        as-of: levels
     decks:
       - swashbuckler-bonus-feat
   - id: swashbuckler-level-5
@@ -93,10 +100,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 4
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-weapon-training-1]
@@ -108,10 +117,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 5
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-charmed-life-4]
@@ -123,10 +134,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 6
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-deed-superior-feint, swashbuckler-deed-swashbucklers-grace, swashbuckler-deed-targeted-strike, swashbuckler-nimble-2]
@@ -138,10 +151,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 7
+        as-of: levels
     decks:
       - swashbuckler-bonus-feat
   - id: swashbuckler-level-9
@@ -152,10 +167,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 8
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-weapon-training-2]
@@ -167,10 +184,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 9
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-charmed-life-5]
@@ -182,10 +201,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 10
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-deed-bleeding-wound, swashbuckler-deed-evasive, swashbuckler-deed-subtle-blade, swashbuckler-nimble-3]
@@ -197,10 +218,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 11
+        as-of: levels
     decks:
       - swashbuckler-bonus-feat
   - id: swashbuckler-level-13
@@ -211,10 +234,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 12
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-weapon-training-3]
@@ -226,10 +251,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 13
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-charmed-life-6]
@@ -241,10 +268,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 14
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-deed-dizzying-defense, swashbuckler-deed-perfect-thrust, swashbuckler-deed-swashbucklers-edge, swashbuckler-nimble-4]
@@ -256,10 +285,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 15
+        as-of: levels
     decks:
       - swashbuckler-bonus-feat
   - id: swashbuckler-level-17
@@ -270,10 +301,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 16
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-weapon-training-4]
@@ -285,10 +318,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 17
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-charmed-life-7]
@@ -300,10 +335,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 18
+        as-of: levels
     decks:
       - id: swashbuckler-features
         cards: [swashbuckler-deed-cheat-death, swashbuckler-deed-deadly-stab, swashbuckler-deed-stunning-stab, swashbuckler-nimble-5]
@@ -315,10 +352,12 @@ cards:
         query-params:
           class: class-level/swashbuckler
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/swashbuckler
         maximum: 19
+        as-of: levels
     decks:
       - swashbuckler-bonus-feat
       - id: swashbuckler-features

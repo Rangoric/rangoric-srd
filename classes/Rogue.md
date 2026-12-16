@@ -39,6 +39,7 @@ cards:
         query-params:
           class: class-level/rogue
         maximum: 0
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [reflex-good-bonus, rogue-sneak-attack-die, rogue-finesse-training-weapon-finesse, rogue-trapfinding]
@@ -56,10 +57,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 1
+        as-of: levels
     decks:
       - rogue-talent
       - id: rogue-features
@@ -72,10 +75,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 2
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die, rogue-danger-sense-point, rogue-finesse-training]
@@ -87,10 +92,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 3
+        as-of: levels
     decks:
       - rogue-talent
       - id: rogue-features
@@ -103,10 +110,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 4
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die, rogue-edge-1]
@@ -118,10 +127,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 5
+        as-of: levels
     decks:
       - rogue-talent
       - id: rogue-features
@@ -134,10 +145,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 6
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die]
@@ -149,10 +162,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 7
+        as-of: levels
     decks:
       - rogue-talent
       - id: rogue-features
@@ -165,10 +180,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 8
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die, rogue-danger-sense-point]
@@ -180,10 +197,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 9
+        as-of: levels
     decks:
       - rogue-advanced-talent
       - id: rogue-features
@@ -196,10 +215,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 10
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die, rogue-finesse-training]
@@ -211,10 +232,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 11
+        as-of: levels
     decks:
       - rogue-advanced-talent
       - id: rogue-features
@@ -227,10 +250,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 12
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die]
@@ -242,10 +267,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 13
+        as-of: levels
     decks:
       - rogue-advanced-talent
   - id: rogue-level-15
@@ -256,10 +283,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 14
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die, rogue-danger-sense-point, rogue-edge-3]
@@ -271,10 +300,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 15
+        as-of: levels
     decks:
       - rogue-advanced-talent
   - id: rogue-level-17
@@ -285,10 +316,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 16
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die]
@@ -300,10 +333,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 17
+        as-of: levels
     decks:
       - rogue-advanced-talent
       - id: rogue-features
@@ -316,10 +351,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 18
+        as-of: levels
     decks:
       - id: rogue-features
         cards: [rogue-sneak-attack-die, rogue-finesse-training]
@@ -331,10 +368,12 @@ cards:
         query-params:
           class: class-level/rogue
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/rogue
         maximum: 19
+        as-of: levels
     decks:
       - rogue-advanced-talent
       - id: rogue-features

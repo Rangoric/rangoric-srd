@@ -39,6 +39,7 @@ cards:
         query-params:
           class: class-level/ninja
         maximum: 0
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [reflex-good-bonus, ninja-poison-use, ninja-sneak-attack-die]
@@ -56,10 +57,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 1
+        as-of: levels
     decks:
       - ninja-trick
       - id: ninja-features
@@ -72,10 +75,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 2
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die, ninja-no-trace-1]
@@ -87,10 +92,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 3
+        as-of: levels
     decks:
       - ninja-trick
       - id: ninja-features
@@ -103,10 +110,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 4
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die]
@@ -118,10 +127,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 5
+        as-of: levels
     decks:
       - ninja-trick
       - id: ninja-features
@@ -134,10 +145,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 6
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die]
@@ -149,10 +162,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 7
+        as-of: levels
     decks:
       - ninja-trick
       - id: ninja-features
@@ -165,10 +180,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 8
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die, ninja-no-trace-3]
@@ -180,10 +197,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 9
+        as-of: levels
     decks:
       - ninja-master-trick
   - id: ninja-level-11
@@ -194,10 +213,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 10
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die]
@@ -209,10 +230,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 11
+        as-of: levels
     decks:
       - ninja-master-trick
       - id: ninja-features
@@ -225,10 +248,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 12
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die]
@@ -240,10 +265,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 13
+        as-of: levels
     decks:
       - ninja-master-trick
   - id: ninja-level-15
@@ -254,10 +281,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 14
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die, ninja-no-trace-5]
@@ -269,10 +298,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 15
+        as-of: levels
     decks:
       - ninja-master-trick
   - id: ninja-level-17
@@ -283,10 +314,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 16
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die]
@@ -298,10 +331,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 17
+        as-of: levels
     decks:
       - ninja-master-trick
       - id: ninja-features
@@ -314,10 +349,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 18
+        as-of: levels
     decks:
       - id: ninja-features
         cards: [ninja-sneak-attack-die]
@@ -329,10 +366,12 @@ cards:
         query-params:
           class: class-level/ninja
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/ninja
         maximum: 19
+        as-of: levels
     decks:
       - ninja-master-trick
       - id: ninja-features

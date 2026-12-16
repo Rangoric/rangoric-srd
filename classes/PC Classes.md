@@ -47,6 +47,7 @@ cards:
     prerequisites:
       - query: query-character-level
         maximum: 0
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-2
     base: character-level-0
@@ -54,16 +55,20 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 1
+        as-of: levels
       - query: query-character-level
         maximum: 1
+        as-of: levels
   - id: character-level-3
     base: character-level-0
     name: "Character Level 3"
     prerequisites:
       - query: query-character-level
         minimum: 2
+        as-of: levels
       - query: query-character-level
         maximum: 2
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-4
     base: character-level-0
@@ -71,8 +76,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 3
+        as-of: levels
       - query: query-character-level
         maximum: 3
+        as-of: levels
     decks: [character-level-ability-increase]
   - id: character-level-5
     base: character-level-0
@@ -80,8 +87,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 4
+        as-of: levels
       - query: query-character-level
         maximum: 4
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-6
     base: character-level-0
@@ -89,16 +98,20 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 5
+        as-of: levels
       - query: query-character-level
         maximum: 5
+        as-of: levels
   - id: character-level-7
     base: character-level-0
     name: "Character Level 7"
     prerequisites:
       - query: query-character-level
         minimum: 6
+        as-of: levels
       - query: query-character-level
         maximum: 6
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-8
     base: character-level-0
@@ -106,8 +119,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 7
+        as-of: levels
       - query: query-character-level
         maximum: 7
+        as-of: levels
     decks: [character-level-ability-increase]
   - id: character-level-9
     base: character-level-0
@@ -115,8 +130,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 8
+        as-of: levels
       - query: query-character-level
         maximum: 8
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-10
     base: character-level-0
@@ -124,16 +141,20 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 9
+        as-of: levels
       - query: query-character-level
         maximum: 9
+        as-of: levels
   - id: character-level-11
     base: character-level-0
     name: "Character Level 11"
     prerequisites:
       - query: query-character-level
         minimum: 10
+        as-of: levels
       - query: query-character-level
         maximum: 10
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-12
     base: character-level-0
@@ -141,8 +162,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 11
+        as-of: levels
       - query: query-character-level
         maximum: 11
+        as-of: levels
     decks: [character-level-ability-increase]
   - id: character-level-13
     base: character-level-0
@@ -150,8 +173,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 12
+        as-of: levels
       - query: query-character-level
         maximum: 12
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-14
     base: character-level-0
@@ -159,16 +184,20 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 13
+        as-of: levels
       - query: query-character-level
         maximum: 13
+        as-of: levels
   - id: character-level-15
     base: character-level-0
     name: "Character Level 15"
     prerequisites:
       - query: query-character-level
         minimum: 14
+        as-of: levels
       - query: query-character-level
         maximum: 14
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-16
     base: character-level-0
@@ -176,8 +205,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 15
+        as-of: levels
       - query: query-character-level
         maximum: 15
+        as-of: levels
     decks: [character-level-ability-increase]
   - id: character-level-17
     base: character-level-0
@@ -185,8 +216,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 16
+        as-of: levels
       - query: query-character-level
         maximum: 16
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-18
     base: character-level-0
@@ -194,16 +227,20 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 17
+        as-of: levels
       - query: query-character-level
         maximum: 17
+        as-of: levels
   - id: character-level-19
     base: character-level-0
     name: "Character Level 19"
     prerequisites:
       - query: query-character-level
         minimum: 18
+        as-of: levels
       - query: query-character-level
         maximum: 18
+        as-of: levels
     decks: [character-level-feat]
   - id: character-level-20
     base: character-level-0
@@ -211,8 +248,10 @@ cards:
     prerequisites:
       - query: query-character-level
         minimum: 19
+        as-of: levels
       - query: query-character-level
         maximum: 19
+        as-of: levels
     decks: [character-level-ability-increase]
   - id: ability-increase-strength
     name: "Strength +1"
