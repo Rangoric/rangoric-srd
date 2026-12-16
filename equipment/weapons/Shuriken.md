@@ -20,6 +20,7 @@ cards:
   - id: shuriken
     name: "Shuriken"
     tags: [item, weapon, held, exotic, ranged, thrown, monk, weapon-group/monk, weapon-group/thrown]
+    settable-values: [size]
     weight: 5
     cost: 100
     die-count: 1

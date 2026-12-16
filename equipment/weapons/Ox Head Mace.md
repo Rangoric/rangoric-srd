@@ -17,6 +17,7 @@ cards:
   - id: ox-head-mace
     name: "Ox Head Mace"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/hammers]
+    settable-values: [size]
     weight: 120
     cost: 1500
     die-count: 1

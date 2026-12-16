@@ -20,6 +20,7 @@ cards:
     name: "Triple-Threat Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 8000
     die-count: 1

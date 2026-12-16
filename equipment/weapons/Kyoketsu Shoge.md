@@ -20,6 +20,7 @@ cards:
     name: "Kyoketsu Shoge"
     tags: [item, weapon, held, exotic, two-handed, disarm, grapple, monk, reach, weapon-group/flails, weapon-group/monk]
     uses: 2
+    settable-values: [size]
     weight: 10
     cost: 600
     decks:

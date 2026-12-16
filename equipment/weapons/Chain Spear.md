@@ -19,6 +19,7 @@ cards:
     name: "Chain Spear"
     tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-group/double, weapon-group/flails, weapon-group/spears]
     uses: 2
+    settable-values: [size]
     weight: 130
     cost: 1500
     decks:

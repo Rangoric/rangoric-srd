@@ -18,6 +18,7 @@ cards:
     name: "Double-Bladed Sword"
     tags: [item, weapon, held, melee, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size, uses]
     weight: 80
     cost: 6000
     decks:

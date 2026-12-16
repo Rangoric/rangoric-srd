@@ -17,6 +17,7 @@ cards:
   - id: stiletto
     name: "Stiletto"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 10
     cost: 400
     die-count: 1

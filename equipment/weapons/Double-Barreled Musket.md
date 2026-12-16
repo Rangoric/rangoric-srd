@@ -23,6 +23,7 @@ cards:
     name: "Double-Barreled Musket"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 110
     cost: 250000
     decks:

@@ -20,6 +20,7 @@ cards:
     name: "Horse Archer's Composite Shortbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size, strength-rating, cost]
     counts-as: horse-archers-shortbow
     strength-rating: 0
     weight: 20

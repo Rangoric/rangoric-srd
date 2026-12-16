@@ -17,6 +17,7 @@ cards:
   - id: fighting-fan
     name: "Fighting Fan"
     tags: [item, weapon, held, exotic, light-weapon, melee, distracting, monk, weapon-group/close, weapon-group/monk]
+    settable-values: [size]
     cost: 500
     decks:
       - id: attacks

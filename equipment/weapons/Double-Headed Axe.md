@@ -18,6 +18,7 @@ cards:
     name: "Double-Headed Axe"
     tags: [item, weapon, held, melee, weapon-group/axes]
     uses: 2
+    settable-values: [size, uses]
     weight: 150
     cost: 4000
     decks:

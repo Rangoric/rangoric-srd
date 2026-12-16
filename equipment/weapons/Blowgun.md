@@ -19,6 +19,7 @@ cards:
   - id: blowgun
     name: "Blowgun"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/thrown]
+    settable-values: [size]
     weight: 10
     cost: 200
     die-count: 1

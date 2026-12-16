@@ -17,6 +17,7 @@ cards:
   - id: unicorn-horn-sword
     name: "Unicorn Horn Sword"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
+    settable-values: [size]
     weight: 20
     cost: 1500
     die-count: 1

@@ -18,6 +18,7 @@ cards:
     name: "Bloodaxe"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes]
     uses: 2
+    settable-values: [size]
     weight: 200
     cost: 5000
     die-count: 2

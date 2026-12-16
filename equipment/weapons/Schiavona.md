@@ -17,6 +17,7 @@ cards:
   - id: schiavona
     name: "Schiavona"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    settable-values: [size]
     weight: 30
     cost: 2500
     decks:

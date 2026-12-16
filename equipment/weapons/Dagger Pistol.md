@@ -22,6 +22,7 @@ cards:
   - id: dagger-pistol
     name: "Dagger Pistol"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    settable-values: [size]
     weight: 10
     cost: 74000
     decks:

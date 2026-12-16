@@ -17,6 +17,7 @@ cards:
   - id: terbutje-great
     name: "Terbutje, Great"
     tags: [item, weapon, held, melee, weapon-group/heavy-blades]
+    settable-values: [size, uses]
     weight: 40
     cost: 1200
     decks:

@@ -20,6 +20,7 @@ cards:
     name: "Composite Shortbow"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size, strength-rating, cost]
     counts-as: shortbow
     strength-rating: 0
     weight: 20

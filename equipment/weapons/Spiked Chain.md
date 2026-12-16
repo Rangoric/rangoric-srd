@@ -19,6 +19,7 @@ cards:
     name: "Spiked Chain"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, disarm, trip, weapon-group/flails]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 2500
     die-count: 2

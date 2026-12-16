@@ -17,6 +17,7 @@ cards:
   - id: mere-club
     name: "Mere Club"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/close, weapon-group/hammers]
+    settable-values: [size]
     weight: 20
     cost: 200
     decks:

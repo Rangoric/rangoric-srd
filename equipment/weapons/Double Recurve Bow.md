@@ -20,6 +20,7 @@ cards:
     name: "Double Recurve Bow"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 12000
     die-count: 1

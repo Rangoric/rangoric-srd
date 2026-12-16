@@ -19,6 +19,7 @@ cards:
     name: "Great Poleaxe"
     tags: [item, weapon, held, martial, two-handed, melee, reach, double, weapon-group/axes, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 250
     cost: 5000
     decks:

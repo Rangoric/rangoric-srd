@@ -19,6 +19,7 @@ cards:
     name: "Bill"
     tags: [item, weapon, held, martial, two-handed, melee, blocking, brace, disarm, reach, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 110
     cost: 1100
     die-count: 1

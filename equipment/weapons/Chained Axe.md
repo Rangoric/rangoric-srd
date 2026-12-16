@@ -19,6 +19,7 @@ cards:
     name: "Chained Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/axes, weapon-group/flails]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 1500
     die-count: 1

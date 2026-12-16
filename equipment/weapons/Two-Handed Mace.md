@@ -18,6 +18,7 @@ cards:
     name: "Two-Handed Mace"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 2000
     die-count: 1

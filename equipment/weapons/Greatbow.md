@@ -20,6 +20,7 @@ cards:
     name: "Greatbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size]
     weight: 50
     cost: 25000
     die-count: 1

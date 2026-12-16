@@ -18,6 +18,7 @@ cards:
   - id: double-chicken-saber
     name: "Double Chicken Saber"
     tags: [item, weapon, held, martial, one-handed, melee, disarm, monk, weapon-group/heavy-blades, weapon-group/monk]
+    settable-values: [size]
     weight: 30
     cost: 1200
     die-count: 1

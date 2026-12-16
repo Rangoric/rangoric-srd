@@ -17,6 +17,7 @@ cards:
   - id: rapier
     name: "Rapier"
     tags: [item, weapon, held, martial, one-handed, melee, finesse, weapon-group/light-blades]
+    settable-values: [size]
     weight: 20
     cost: 2000
     die-count: 1

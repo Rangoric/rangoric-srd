@@ -18,6 +18,7 @@ cards:
   - id: halfling-slingstick
     name: "Halfling Slingstick"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-familiarity/halfling, weapon-group/thrown]
+    settable-values: [size]
     weight: 10
     cost: 1000
     die-count: 1

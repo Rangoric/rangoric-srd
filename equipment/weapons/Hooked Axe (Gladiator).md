@@ -18,6 +18,7 @@ cards:
   - id: hooked-axe-gladiator
     name: "Hooked Axe (Gladiator)"
     tags: [item, weapon, held, one-handed, melee, performance-weapon, weapon-group/axes]
+    settable-values: [size]
     weight: 70
     cost: 2000
     decks:

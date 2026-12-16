@@ -18,6 +18,7 @@ cards:
   - id: scizore
     name: "Scizore"
     tags: [item, weapon, held, martial, one-handed, melee, performance-weapon, weapon-group/close]
+    settable-values: [size]
     weight: 30
     cost: 2000
     die-count: 1

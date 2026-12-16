@@ -18,6 +18,7 @@ cards:
     name: "Greatsword"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size]
     weight: 80
     cost: 5000
     die-count: 2

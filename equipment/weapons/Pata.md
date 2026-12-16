@@ -18,6 +18,7 @@ cards:
   - id: pata
     name: "Pata"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/axes, weapon-group/light-blades]
+    settable-values: [size]
     weight: 30
     cost: 1400
     die-count: 1

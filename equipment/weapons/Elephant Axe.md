@@ -18,6 +18,7 @@ cards:
     name: "Elephant Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/axes]
     uses: 2
+    settable-values: [size]
     weight: 250
     cost: 4000
     die-count: 1

@@ -17,6 +17,7 @@ cards:
   - id: dirk
     name: "Dirk"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     counts-as: dagger
     weight: 10
     cost: 200

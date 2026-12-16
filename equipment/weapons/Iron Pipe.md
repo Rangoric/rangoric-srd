@@ -17,6 +17,7 @@ cards:
   - id: iron-pipe
     name: "Iron Pipe"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers, weapon-group/monk]
+    settable-values: [size]
     weight: 20
     cost: 500
     die-count: 1

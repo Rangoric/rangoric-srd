@@ -19,6 +19,7 @@ cards:
   - id: wushu-dart
     name: "Wushu Dart"
     tags: [item, weapon, held, martial, light-weapon, monk, weapon-group/close, weapon-group/monk, weapon-group/thrown]
+    settable-values: [size]
     cost: 100
     decks:
       - id: attacks

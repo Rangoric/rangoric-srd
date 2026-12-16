@@ -19,6 +19,7 @@ cards:
   - id: atlatl
     name: "Atlatl"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 200
     die-count: 1

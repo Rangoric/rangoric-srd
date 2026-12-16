@@ -22,6 +22,7 @@ cards:
   - id: revolver
     name: "Revolver"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    settable-values: [size]
     weight: 40
     cost: 400000
     decks:

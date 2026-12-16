@@ -20,6 +20,7 @@ cards:
     name: "Horse Archer's Longbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 13500
     die-count: 1

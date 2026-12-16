@@ -17,6 +17,7 @@ cards:
   - id: light-spiked-shield-bash
     name: "Light Spiked Shield"
     tags: [weapon, martial, light-weapon, melee, weapon-group/close]
+    settable-values: [size]
     die-count: 1
     die-sides: 4
     damage-types: [piercing]

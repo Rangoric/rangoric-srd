@@ -18,6 +18,7 @@ cards:
   - id: starknife
     name: "Starknife"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/light-blades, weapon-group/thrown]
+    settable-values: [size]
     weight: 30
     cost: 2400
     decks:

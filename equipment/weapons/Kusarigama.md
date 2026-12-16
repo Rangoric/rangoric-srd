@@ -19,6 +19,7 @@ cards:
     name: "Kusarigama"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, double, trip, monk, grapple, weapon-group/flails, weapon-group/monk]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 1200
     decks:

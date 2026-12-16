@@ -19,6 +19,7 @@ cards:
     name: "Flying Blade"
     tags: [item, weapon, held, exotic, two-handed, melee, performance-weapon, reach, weapon-group/flails]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 4000
     die-count: 1

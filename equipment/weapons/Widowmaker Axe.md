@@ -18,6 +18,7 @@ cards:
     name: "Widowmaker Axe"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2
+    settable-values: [size]
     weight: 250
     cost: 3500
     die-count: 1

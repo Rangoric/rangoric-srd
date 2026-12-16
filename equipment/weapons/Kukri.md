@@ -17,6 +17,7 @@ cards:
   - id: kukri
     name: "Kukri"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 20
     cost: 800
     die-count: 1

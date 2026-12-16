@@ -16,6 +16,7 @@ cards:
   - id: wire-garrote
     name: "Wire Garrote"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    settable-values: [size]
     cost: 20
     die-count: 1
     die-sides: 2

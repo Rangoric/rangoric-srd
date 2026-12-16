@@ -18,6 +18,7 @@ cards:
     name: "War Fork"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 2000
     die-count: 1

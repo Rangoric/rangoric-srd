@@ -18,6 +18,7 @@ cards:
     name: "War Cleaver"
     tags: [item, weapon, held, melee, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size, uses]
     weight: 100
     cost: 5000
     decks:

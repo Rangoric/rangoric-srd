@@ -17,6 +17,7 @@ cards:
   - id: club
     name: "Club"
     tags: [item, weapon, held, simple, one-handed, weapon-group/hammers, weapon-group/thrown]
+    settable-values: [size]
     weight: 30
     decks:
       - id: attacks

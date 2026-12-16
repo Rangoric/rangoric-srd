@@ -23,6 +23,7 @@ cards:
     name: "Musket"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 90
     cost: 150000
     decks:

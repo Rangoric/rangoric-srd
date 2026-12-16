@@ -17,6 +17,7 @@ cards:
   - id: sword-gauntlet
     name: "Sword Gauntlet"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades, weapon-group/close]
+    settable-values: [size]
     weight: 30
     cost: 5500
     die-count: 1

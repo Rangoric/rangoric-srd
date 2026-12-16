@@ -19,6 +19,7 @@ cards:
     name: "Dragon Head Chain"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, trip, disarm, double, weapon-group/flails]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 1000
     decks:

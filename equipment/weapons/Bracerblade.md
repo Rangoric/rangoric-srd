@@ -17,6 +17,7 @@ cards:
   - id: bracerblade
     name: "Bracerblade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades, weapon-group/close]
+    settable-values: [size]
     weight: 40
     cost: 2000
     die-count: 1

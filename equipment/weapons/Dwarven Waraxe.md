@@ -17,6 +17,7 @@ cards:
   - id: dwarven-waraxe
     name: "Dwarven Waraxe"
     tags: [item, weapon, held, melee, exotic-strength-13, weapon-familiarity/dwarven, weapon-group/axes]
+    settable-values: [size, uses]
     weight: 80
     cost: 3000
     decks:

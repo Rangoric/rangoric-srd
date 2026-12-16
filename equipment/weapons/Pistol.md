@@ -22,6 +22,7 @@ cards:
   - id: pistol
     name: "Pistol"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    settable-values: [size]
     weight: 40
     cost: 100000
     decks:

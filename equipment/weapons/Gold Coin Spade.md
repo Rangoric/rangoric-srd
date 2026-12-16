@@ -18,6 +18,7 @@ cards:
     name: "Gold Coin Spade"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 70
     cost: 2000
     decks:

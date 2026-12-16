@@ -17,6 +17,7 @@ cards:
   - id: tailblade
     name: "Tailblade"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 5
     cost: 1100
     die-count: 1
