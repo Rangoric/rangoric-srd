@@ -16,10 +16,15 @@ cards:
         minimum: 1
       - query: query-base-attack-bonus
         minimum: 1
-    on: Armor
-    type: untyped
-    magnitude: 1
-    conditional-when-card: pick
+    effects:
+      - on: Armor # "The AC bonus granted by the selected armor increases by 1"
+        type: untyped
+        magnitude: 1
+        conditional-when-card: pick
+      - on: Armor Mastery Armor # its suit can be used with armor mastery feats
+        type: base
+        magnitude: 1
+        conditional-when-card: pick
 ---
 
 # Armor Focus

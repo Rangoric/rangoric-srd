@@ -5,6 +5,22 @@ prerequisites: "Improved Shield Bash, Shield Focus, base attack bonus +6 or figh
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: stumbling-bash
+    name: "Stumbling Bash"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: improved-shield-bash
+        count: 1
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-shield-mastery-attack-or-fighter-level
+        query-params:
+          attack: 6
+          fighter: 4
+        minimum: 1
 ---
 
 # Stumbling Bash

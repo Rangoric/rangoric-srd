@@ -5,6 +5,22 @@ prerequisites: "Shield Focus, Shield Material Expertise, base attack bonus +11 o
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: shield-material-mastery
+    name: "Shield Material Mastery"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: shield-material-expertise
+        count: 1
+      - query: query-shield-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
 ---
 
 # Shield Material Mastery

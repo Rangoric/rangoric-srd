@@ -5,6 +5,26 @@ prerequisites: "Improved Shield Bash, Shield Focus, Stumbling Bash, base attack 
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: toppling-bash
+    name: "Toppling Bash"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: improved-shield-bash
+        count: 1
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: stumbling-bash
+        count: 1
+      - query: query-shield-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
 ---
 
 # Toppling Bash

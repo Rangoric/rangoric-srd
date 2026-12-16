@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: combat-reflexes
+    name: "Combat Reflexes"
+    tags: [feat, fighter-bonus, monk-bonus, sorcerer-bonus/serpentine, unique]
 ---
 
 # Combat Reflexes

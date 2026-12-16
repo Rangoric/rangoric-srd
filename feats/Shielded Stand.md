@@ -5,6 +5,18 @@ prerequisites: "Shield Focus, base attack bonus +3 or fighter level 1st."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: shielded-stand
+    name: "Shielded Stand"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-shield-mastery-attack-or-fighter-level
+        query-params:
+          attack: 3
+          fighter: 1
+        minimum: 1
 ---
 
 # Shielded Stand
