@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: natural-weapon-combat-style
+    name: "Natural Weapon Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: natural-weapon-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/natural-weapon
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/natural-weapon-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/natural-weapon-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Natural Weapon Combat Style

@@ -16,6 +16,41 @@ decks:
     capacity:
       - tag: spellcasting/paladin
         value: 1
+  - id: paladin-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-good, skill-points-2, paladin-level-point]
+  - id: paladin-mercy-3
+    name: "Mercy"
+    capacity:
+      - tag: option-type/mercy
+        value: 1
+      - tag: mercy-level/6
+        value: 0
+      - tag: mercy-level/9
+        value: 0
+      - tag: mercy-level/12
+        value: 0
+  - id: paladin-mercy-6
+    name: "Mercy"
+    capacity:
+      - tag: option-type/mercy
+        value: 1
+      - tag: mercy-level/9
+        value: 0
+      - tag: mercy-level/12
+        value: 0
+  - id: paladin-mercy-9
+    name: "Mercy"
+    capacity:
+      - tag: option-type/mercy
+        value: 1
+      - tag: mercy-level/12
+        value: 0
+  - id: paladin-mercy
+    name: "Mercy"
+    capacity:
+      - tag: option-type/mercy
+        value: 1
 cards:
   - id: paladin-spellcasting
     name: "Paladin Spellcasting"
@@ -238,6 +273,566 @@ cards:
       - on: Paladin Spells per Day (4th)
         type: base
         magnitude: 3
+  - id: paladin-level-0
+    name: "Paladin"
+    tags: [class-level, class-level/paladin, level-slot, abstract, unique]
+    decks: [paladin-features]
+  - id: paladin-level-1
+    base: paladin-level-0
+    name: "Paladin 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: paladin-features
+        cards: [fortitude-good-bonus, will-good-bonus, paladin-aura-of-good, paladin-detect-evil, paladin-smite-evil]
+      - id: paladin-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-fieldcraft, class-skill-medicine, class-skill-mysticism, class-skill-persuasion, class-skill-sense-motive, class-skill-society, class-skill-tactics, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+  - id: paladin-level-2
+    base: paladin-level-0
+    name: "Paladin 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: paladin-features
+        cards: [paladin-divine-grace, paladin-lay-on-hands]
+  - id: paladin-level-3
+    base: paladin-level-0
+    name: "Paladin 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 2
+        as-of: levels
+    decks:
+      - paladin-mercy-3
+      - id: paladin-features
+        cards: [paladin-aura-of-courage, paladin-divine-health]
+  - id: paladin-level-4
+    base: paladin-level-0
+    name: "Paladin 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 3
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - id: paladin-features
+        cards: [paladin-channel-positive-energy]
+  - id: paladin-level-5
+    base: paladin-level-0
+    name: "Paladin 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 4
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - id: paladin-features
+        cards: [paladin-divine-bond]
+  - id: paladin-level-6
+    base: paladin-level-0
+    name: "Paladin 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 5
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - paladin-mercy-6
+  - id: paladin-level-7
+    base: paladin-level-0
+    name: "Paladin 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 6
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+  - id: paladin-level-8
+    base: paladin-level-0
+    name: "Paladin 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 7
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - id: paladin-features
+        cards: [paladin-aura-of-resolve]
+  - id: paladin-level-9
+    base: paladin-level-0
+    name: "Paladin 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 8
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - paladin-mercy-9
+  - id: paladin-level-10
+    base: paladin-level-0
+    name: "Paladin 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 9
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+  - id: paladin-level-11
+    base: paladin-level-0
+    name: "Paladin 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 10
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - id: paladin-features
+        cards: [paladin-aura-of-justice]
+  - id: paladin-level-12
+    base: paladin-level-0
+    name: "Paladin 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 11
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - paladin-mercy
+  - id: paladin-level-13
+    base: paladin-level-0
+    name: "Paladin 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 12
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+  - id: paladin-level-14
+    base: paladin-level-0
+    name: "Paladin 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 13
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - id: paladin-features
+        cards: [paladin-aura-of-faith]
+  - id: paladin-level-15
+    base: paladin-level-0
+    name: "Paladin 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 14
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - paladin-mercy
+  - id: paladin-level-16
+    base: paladin-level-0
+    name: "Paladin 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 15
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+  - id: paladin-level-17
+    base: paladin-level-0
+    name: "Paladin 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 16
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - id: paladin-features
+        cards: [paladin-aura-of-righteousness]
+  - id: paladin-level-18
+    base: paladin-level-0
+    name: "Paladin 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 17
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - paladin-mercy
+  - id: paladin-level-19
+    base: paladin-level-0
+    name: "Paladin 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 18
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+  - id: paladin-level-20
+    base: paladin-level-0
+    name: "Paladin 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        maximum: 19
+        as-of: levels
+    decks:
+      - paladin-spellcasting-level
+      - id: paladin-features
+        cards: [paladin-holy-champion]
+  - id: paladin-level-point
+    name: "Paladin Level +1"
+    on: Paladin Level
+    type: levels
+    magnitude: 1
+  - id: query-paladin-level
+    name: "Paladin Level"
+    tags: [query]
+    steps:
+      - add-value: Paladin Level
+        sum-of: [levels]
+  - id: paladin-aura-of-good
+    name: "Aura of Good"
+  - id: paladin-detect-evil
+    name: "Detect Evil"
+  - id: paladin-smite-evil
+    name: "Smite Evil"
+    scalars:
+      - id: uses-spent
+        max: query-paladin-smite-evil-uses
+  - id: query-paladin-smite-evil-uses
+    name: "Smite Evil Uses"
+    tags: [query]
+    steps:
+      - add-query: query-paladin-level
+      - add: 2
+      - divide: 3
+  - id: paladin-divine-grace
+    name: "Divine Grace"
+    on: Charisma To Defenses
+    type: base
+    magnitude: 1
+  - id: query-charisma-to-defenses
+    name: "Charisma Bonus to Defenses"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
+      - at-least: 0
+      - multiply-value: Charisma To Defenses
+        best-of: [base]
+  - id: paladin-lay-on-hands
+    name: "Lay on Hands"
+    scalars:
+      - id: uses-spent
+        max: query-paladin-lay-on-hands-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [paladin-lay-on-hands-heal]
+  - id: paladin-lay-on-hands-heal
+    name: "Lay on Hands: Heal"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-paladin-lay-on-hands-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: paladin-lay-on-hands
+  - id: query-paladin-lay-on-hands-uses
+    name: "Lay on Hands Uses"
+    tags: [query]
+    steps:
+      - add-query: query-paladin-level
+      - divide: 2
+      - add-query: query-charisma-modifier
+      - at-least: 0
+  - id: query-paladin-lay-on-hands-dice
+    name: "Lay on Hands Dice"
+    tags: [query]
+    steps:
+      - add-query: query-paladin-level
+      - divide: 2
+  - id: paladin-aura-of-courage
+    name: "Aura of Courage"
+  - id: paladin-divine-health
+    name: "Divine Health"
+  - id: paladin-channel-positive-energy
+    base: channel-positive-energy
+    name: "Channel Positive Energy"
+    tags: [channel-energy-kind/paladin]
+    scalars:
+      - id: uses-spent
+        max: query-paladin-channel-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [paladin-channel-positive-energy-heal, paladin-channel-positive-energy-harm, paladin-channel-positive-energy-heal-lay-on-hands, paladin-channel-positive-energy-harm-lay-on-hands]
+  - id: paladin-channel-positive-energy-heal
+    name: "Channel Positive Energy: Heal the Living"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-paladin-channel-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: paladin-channel-positive-energy
+  - id: paladin-channel-positive-energy-harm
+    name: "Channel Positive Energy: Harm Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-paladin-channel-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-paladin-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: paladin-channel-positive-energy
+  - id: paladin-channel-positive-energy-heal-lay-on-hands
+    name: "Channel Positive Energy: Heal the Living (Lay on Hands)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-paladin-channel-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: paladin-lay-on-hands
+        amount: 2
+  - id: paladin-channel-positive-energy-harm-lay-on-hands
+    name: "Channel Positive Energy: Harm Undead (Lay on Hands)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-paladin-channel-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-paladin-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: paladin-lay-on-hands
+        amount: 2
+  - id: query-paladin-channel-uses
+    name: "Paladin Channel Energy Uses"
+    tags: [query]
+    steps:
+      - add: 3
+      - add-query: query-charisma-modifier
+      - add-value: Channel Energy Uses
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-paladin-channel-dice
+    name: "Paladin Channel Energy Dice"
+    tags: [query]
+    steps:
+      - add-query: query-paladin-level
+      - add: 1
+      - divide: 2
+  - id: query-paladin-channel-attack
+    name: "Paladin Channel Energy Attack"
+    tags: [query]
+    steps:
+      - add-query: query-paladin-level
+      - divide: 2
+      - add-query: query-charisma-modifier
+      - add-value: Channel Energy Attack
+        sum-of: [untyped]
+  - id: paladin-divine-bond
+    name: "Divine Bond"
+    decks:
+      - id: paladin-divine-bond-form
+        name: "Bond"
+        capacity:
+          - tag: paladin-choice/divine-bond
+            value: 1
+  - id: paladin-divine-bond-weapon
+    name: "Celestial Spirit"
+    tags: [paladin-choice/divine-bond]
+  - id: paladin-divine-bond-mount
+    name: "Mount"
+    tags: [paladin-choice/divine-bond]
+  - id: paladin-aura-of-resolve
+    name: "Aura of Resolve"
+  - id: paladin-aura-of-justice
+    name: "Aura of Justice"
+  - id: paladin-aura-of-faith
+    name: "Aura of Faith"
+  - id: paladin-aura-of-righteousness
+    name: "Aura of Righteousness"
+  - id: paladin-holy-champion
+    name: "Holy Champion"
 ---
 
 ## Character Classes

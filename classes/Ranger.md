@@ -16,6 +16,29 @@ decks:
     capacity:
       - tag: spellcasting/ranger
         value: 1
+  - id: ranger-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-good, will-poor, skill-points-6, ranger-level-point]
+  - id: ranger-favored-enemy
+    name: "Favored Enemy"
+    capacity:
+      - tag: ranger-choice/favored-enemy
+        value: 1
+  - id: ranger-favored-enemy-bonus
+    name: "Favored Enemy Bonus"
+    capacity:
+      - tag: ranger-choice/favored-enemy-bonus
+        value: 1
+  - id: ranger-favored-terrain
+    name: "Favored Terrain"
+    capacity:
+      - tag: ranger-choice/favored-terrain
+        value: 1
+  - id: ranger-favored-terrain-bonus
+    name: "Favored Terrain Bonus"
+    capacity:
+      - tag: ranger-choice/favored-terrain-bonus
+        value: 1
 cards:
   - id: ranger-spellcasting
     name: "Ranger Spellcasting"
@@ -238,6 +261,764 @@ cards:
       - on: Ranger Spells per Day (4th)
         type: base
         magnitude: 3
+  - id: ranger-level-0
+    name: "Ranger"
+    tags: [class-level, class-level/ranger, level-slot, abstract, unique]
+    decks: [ranger-features]
+  - id: ranger-level-1
+    base: ranger-level-0
+    name: "Ranger 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: ranger-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, ranger-track, ranger-wild-empathy]
+      - id: ranger-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-athletics, class-skill-dungeoneering, class-skill-fieldcraft, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-society, class-skill-stealth, class-skill-tactics]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - ranger-favored-enemy
+  - id: ranger-level-2
+    base: ranger-level-0
+    name: "Ranger 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: ranger-features
+        cards: [ranger-combat-style]
+  - id: ranger-level-3
+    base: ranger-level-0
+    name: "Ranger 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 2
+        as-of: levels
+    decks:
+      - ranger-favored-terrain
+      - id: ranger-features
+        cards: [ranger-endurance]
+  - id: ranger-level-4
+    base: ranger-level-0
+    name: "Ranger 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 3
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-hunters-bond]
+  - id: ranger-level-5
+    base: ranger-level-0
+    name: "Ranger 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 4
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - ranger-favored-enemy
+      - ranger-favored-enemy-bonus
+  - id: ranger-level-6
+    base: ranger-level-0
+    name: "Ranger 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 5
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+  - id: ranger-level-7
+    base: ranger-level-0
+    name: "Ranger 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 6
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-woodland-stride]
+  - id: ranger-level-8
+    base: ranger-level-0
+    name: "Ranger 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 7
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - ranger-favored-terrain
+      - ranger-favored-terrain-bonus
+      - id: ranger-features
+        cards: [ranger-swift-tracker]
+  - id: ranger-level-9
+    base: ranger-level-0
+    name: "Ranger 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 8
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-evasion]
+  - id: ranger-level-10
+    base: ranger-level-0
+    name: "Ranger 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 9
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - ranger-favored-enemy
+      - ranger-favored-enemy-bonus
+  - id: ranger-level-11
+    base: ranger-level-0
+    name: "Ranger 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 10
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-quarry]
+  - id: ranger-level-12
+    base: ranger-level-0
+    name: "Ranger 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 11
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-camouflage]
+  - id: ranger-level-13
+    base: ranger-level-0
+    name: "Ranger 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 12
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - ranger-favored-terrain
+      - ranger-favored-terrain-bonus
+  - id: ranger-level-14
+    base: ranger-level-0
+    name: "Ranger 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 13
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+  - id: ranger-level-15
+    base: ranger-level-0
+    name: "Ranger 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 14
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - ranger-favored-enemy
+      - ranger-favored-enemy-bonus
+  - id: ranger-level-16
+    base: ranger-level-0
+    name: "Ranger 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 15
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-improved-evasion]
+  - id: ranger-level-17
+    base: ranger-level-0
+    name: "Ranger 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 16
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-hide-in-plain-sight]
+  - id: ranger-level-18
+    base: ranger-level-0
+    name: "Ranger 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 17
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - ranger-favored-terrain
+      - ranger-favored-terrain-bonus
+  - id: ranger-level-19
+    base: ranger-level-0
+    name: "Ranger 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 18
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - id: ranger-features
+        cards: [ranger-improved-quarry]
+  - id: ranger-level-20
+    base: ranger-level-0
+    name: "Ranger 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        maximum: 19
+        as-of: levels
+    decks:
+      - ranger-spellcasting-level
+      - ranger-favored-enemy
+      - ranger-favored-enemy-bonus
+      - id: ranger-features
+        cards: [ranger-master-hunter]
+  - id: ranger-level-point
+    name: "Ranger Level +1"
+    on: Ranger Level
+    type: levels
+    magnitude: 1
+  - id: query-ranger-level
+    name: "Ranger Level"
+    tags: [query]
+    steps:
+      - add-value: Ranger Level
+        sum-of: [levels]
+  - id: ranger-track
+    name: "Track (Ranger)"
+    effects:
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 1
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 4
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 6
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 8
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 10
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 12
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 14
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 16
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 18
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-ranger-level
+        conditional-minimum: 20
+  - id: ranger-wild-empathy
+    name: "Wild Empathy"
+  - id: ranger-combat-style
+    name: "Combat Style"
+    decks:
+      - id: ranger-combat-style-choice
+        name: "Combat Style"
+        capacity:
+          - tag: option-type/combat-style
+            value: 1
+  - id: query-ranger-combat-style-feats
+    name: "Ranger Combat Style Feats"
+    tags: [query]
+    steps:
+      - add-query: query-ranger-level
+      - add: 2
+      - divide: 4
+  - id: query-ranger-combat-style-feats-from-6
+    name: "Ranger Combat Style Feats from 6th Level"
+    tags: [query]
+    steps:
+      - add-query: query-ranger-combat-style-feats
+      - subtract: 1
+      - at-least: 0
+  - id: query-ranger-combat-style-feats-from-10
+    name: "Ranger Combat Style Feats from 10th Level"
+    tags: [query]
+    steps:
+      - add-query: query-ranger-combat-style-feats
+      - subtract: 2
+      - at-least: 0
+  - id: ranger-endurance
+    name: "Endurance (Ranger)"
+  - id: ranger-hunters-bond
+    name: "Hunter’s Bond"
+    decks:
+      - id: ranger-hunters-bond-form
+        name: "Bond"
+        capacity:
+          - tag: ranger-choice/hunters-bond
+            value: 1
+  - id: ranger-hunters-bond-companions
+    name: "Bond to Companions"
+    tags: [ranger-choice/hunters-bond]
+  - id: ranger-hunters-bond-animal-companion
+    name: "Animal Companion"
+    tags: [ranger-choice/hunters-bond]
+  - id: ranger-woodland-stride
+    name: "Woodland Stride"
+  - id: ranger-swift-tracker
+    name: "Swift Tracker"
+  - id: ranger-evasion
+    name: "Evasion"
+    on: Evasion
+    type: base
+    magnitude: 1
+    conditional-when-query: query-no-heavy-armor
+  - id: ranger-improved-evasion
+    name: "Improved Evasion"
+    on: Improved Evasion
+    type: base
+    magnitude: 1
+    conditional-when-query: query-no-heavy-armor
+  - id: ranger-quarry
+    name: "Quarry"
+  - id: ranger-camouflage
+    name: "Camouflage"
+  - id: ranger-hide-in-plain-sight
+    name: "Hide in Plain Sight"
+  - id: ranger-improved-quarry
+    name: "Improved Quarry"
+  - id: ranger-master-hunter
+    name: "Master Hunter"
+  - id: ranger-favored-enemy-aberration
+    name: "Favored Enemy: Aberration"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-animal
+    name: "Favored Enemy: Animal"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-construct
+    name: "Favored Enemy: Construct"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-dragon
+    name: "Favored Enemy: Dragon"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-elemental
+    name: "Favored Enemy: Elemental"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-fey
+    name: "Favored Enemy: Fey"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-giant
+    name: "Favored Enemy: Giant"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-aquatic
+    name: "Favored Enemy: Humanoid (aquatic)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-dwarf
+    name: "Favored Enemy: Humanoid (dwarf)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-elf
+    name: "Favored Enemy: Humanoid (elf)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-goblinoid
+    name: "Favored Enemy: Humanoid (goblinoid)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-gnoll
+    name: "Favored Enemy: Humanoid (gnoll)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-gnome
+    name: "Favored Enemy: Humanoid (gnome)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-halfling
+    name: "Favored Enemy: Humanoid (halfling)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-human
+    name: "Favored Enemy: Humanoid (human)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-orc
+    name: "Favored Enemy: Humanoid (orc)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-reptilian
+    name: "Favored Enemy: Humanoid (reptilian)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-adlet
+    name: "Favored Enemy: Humanoid (adlet)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-avian
+    name: "Favored Enemy: Humanoid (avian)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-boggard
+    name: "Favored Enemy: Humanoid (boggard)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-canine
+    name: "Favored Enemy: Humanoid (canine)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-caprine
+    name: "Favored Enemy: Humanoid (caprine)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-catfolk
+    name: "Favored Enemy: Humanoid (catfolk)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-changeling
+    name: "Favored Enemy: Humanoid (changeling)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-dark-folk
+    name: "Favored Enemy: Humanoid (dark folk)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-deep-one
+    name: "Favored Enemy: Humanoid (deep one)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-derro
+    name: "Favored Enemy: Humanoid (derro)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-dhampir
+    name: "Favored Enemy: Humanoid (dhampir)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-feline
+    name: "Favored Enemy: Humanoid (feline)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-grippli
+    name: "Favored Enemy: Humanoid (grippli)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-kasatha
+    name: "Favored Enemy: Humanoid (kasatha)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-kitsune
+    name: "Favored Enemy: Humanoid (kitsune)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-nightling
+    name: "Favored Enemy: Humanoid (nightling)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-ratfolk
+    name: "Favored Enemy: Humanoid (ratfolk)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-sasquatch
+    name: "Favored Enemy: Humanoid (sasquatch)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-skulk
+    name: "Favored Enemy: Humanoid (skulk)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-strix
+    name: "Favored Enemy: Humanoid (strix)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-tengu
+    name: "Favored Enemy: Humanoid (tengu)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-vanara
+    name: "Favored Enemy: Humanoid (vanara)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-humanoid-vishkanya
+    name: "Favored Enemy: Humanoid (vishkanya)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-magical-beast
+    name: "Favored Enemy: Magical beast"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-monstrous-humanoid
+    name: "Favored Enemy: Monstrous humanoid"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-ooze
+    name: "Favored Enemy: Ooze"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-air
+    name: "Favored Enemy: Outsider (air)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-chaotic
+    name: "Favored Enemy: Outsider (chaotic)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-earth
+    name: "Favored Enemy: Outsider (earth)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-evil
+    name: "Favored Enemy: Outsider (evil)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-fire
+    name: "Favored Enemy: Outsider (fire)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-good
+    name: "Favored Enemy: Outsider (good)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-lawful
+    name: "Favored Enemy: Outsider (lawful)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-native
+    name: "Favored Enemy: Outsider (native)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-outsider-water
+    name: "Favored Enemy: Outsider (water)"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-plant
+    name: "Favored Enemy: Plant"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-undead
+    name: "Favored Enemy: Undead"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-enemy-vermin
+    name: "Favored Enemy: Vermin"
+    tags: [ranger-choice/favored-enemy, unique]
+  - id: ranger-favored-terrain-cold
+    name: "Favored Terrain: Cold"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-desert
+    name: "Favored Terrain: Desert"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-forest
+    name: "Favored Terrain: Forest"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-jungle
+    name: "Favored Terrain: Jungle"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-mountain
+    name: "Favored Terrain: Mountain"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plains
+    name: "Favored Terrain: Plains"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-abaddon
+    name: "Favored Terrain: Planes (Abaddon)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-astral-plane
+    name: "Favored Terrain: Planes (Astral Plane)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-elysium
+    name: "Favored Terrain: Planes (Elysium)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-ethereal-plane
+    name: "Favored Terrain: Planes (Ethereal Plane)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-heaven
+    name: "Favored Terrain: Planes (Heaven)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-hell
+    name: "Favored Terrain: Planes (Hell)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-limbo
+    name: "Favored Terrain: Planes (Limbo)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-negative-energy-plane
+    name: "Favored Terrain: Planes (Negative Energy Plane)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-nirvana
+    name: "Favored Terrain: Planes (Nirvana)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-plane-of-air
+    name: "Favored Terrain: Planes (Plane of Air)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-plane-of-earth
+    name: "Favored Terrain: Planes (Plane of Earth)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-plane-of-fire
+    name: "Favored Terrain: Planes (Plane of Fire)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-plane-of-shadows
+    name: "Favored Terrain: Planes (Plane of Shadows)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-plane-of-water
+    name: "Favored Terrain: Planes (Plane of Water)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-positive-energy-plane
+    name: "Favored Terrain: Planes (Positive Energy Plane)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-purgatory
+    name: "Favored Terrain: Planes (Purgatory)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-the-abyss
+    name: "Favored Terrain: Planes (The Abyss)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-plane-utopia
+    name: "Favored Terrain: Planes (Utopia)"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-swamp
+    name: "Favored Terrain: Swamp"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-underground
+    name: "Favored Terrain: Underground"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-urban
+    name: "Favored Terrain: Urban"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-terrain-water
+    name: "Favored Terrain: Water"
+    tags: [ranger-choice/favored-terrain, unique]
+  - id: ranger-favored-enemy-bonus
+    name: "Favored Enemy +2"
+    pick-tags: ranger-choice/favored-enemy
+    tags: [ranger-choice/favored-enemy-bonus]
+  - id: ranger-favored-terrain-bonus
+    name: "Favored Terrain +2"
+    pick-tags: ranger-choice/favored-terrain
+    tags: [ranger-choice/favored-terrain-bonus]
 ---
 
 ## Character Classes

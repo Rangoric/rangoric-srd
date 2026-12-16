@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/mercy]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: mercy-staggered
+    name: "Staggered"
+    tags: [option-type/mercy, mercy-level/6, unique]
 ---
 
 # Staggered

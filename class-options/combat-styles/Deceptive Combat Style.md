@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: deceptive-combat-style
+    name: "Deceptive Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: deceptive-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/deceptive
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/deceptive-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/deceptive-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Deceptive Combat Style

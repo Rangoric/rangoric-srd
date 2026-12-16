@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: improved-critical
     name: "Improved Critical"
-    tags: [feat, fighter-bonus, unique]
+    tags: [combat-style-level/menacing-10, combat-style-level/menacing-6, combat-style/menacing, feat, fighter-bonus, unique]
     pick-tags: [weapon]
     prerequisites:
       - query: query-weapon-proficient
