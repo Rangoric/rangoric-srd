@@ -13,6 +13,10 @@ cards:
   - id: ninja-trick-evasion
     name: "Evasion"
     tags: [option-type/ninja-trick, master-ninja-trick, slayer-advanced-rogue-talent, unique]
+    on: Evasion
+    type: base
+    magnitude: 1
+    conditional-when-query: query-light-or-no-armor
 ---
 
 # Evasion

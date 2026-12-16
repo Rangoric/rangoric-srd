@@ -19,6 +19,8 @@ cards:
   - id: query-reflex
     name: "Reflex Defense"
     tags: [query]
+    evasion-query: query-evasion # 1 or more: a half-on-miss attack that misses deals nothing
+    improved-evasion-query: query-improved-evasion # 1 or more: also only half when it hits
     steps:
       - add-value: Reflex Fraction
         sum-of: [sixths]
