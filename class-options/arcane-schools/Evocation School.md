@@ -7,6 +7,39 @@ school-type: "core"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: evocation-school
+    name: "Evocation School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: evocation-school-powers
+        name: "School Powers"
+        cards: [evocation-intense-spells, evocation-force-missile]
+      - id: evocation-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: evocation-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/elemental-wall
+            value: query-wizard-school-power-8
+  - id: evocation-intense-spells
+    name: "Intense Spells"
+    tags: [arcane-school-power]
+  - id: evocation-force-missile
+    name: "Force Missile"
+    tags: [arcane-school-power]
+  - id: evocation-elemental-wall
+    name: "Elemental Wall"
+    tags: [arcane-school-power, arcane-school-power/elemental-wall]
 ---
 
 # Evocation School

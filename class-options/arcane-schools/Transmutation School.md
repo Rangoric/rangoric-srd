@@ -7,6 +7,39 @@ school-type: "core"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: transmutation-school
+    name: "Transmutation School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: transmutation-school-powers
+        name: "School Powers"
+        cards: [transmutation-physical-enhancement, transmutation-telekinetic-fist]
+      - id: transmutation-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: transmutation-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/change-shape
+            value: query-wizard-school-power-8
+  - id: transmutation-physical-enhancement
+    name: "Physical Enhancement"
+    tags: [arcane-school-power]
+  - id: transmutation-telekinetic-fist
+    name: "Telekinetic Fist"
+    tags: [arcane-school-power]
+  - id: transmutation-change-shape
+    name: "Change Shape"
+    tags: [arcane-school-power, arcane-school-power/change-shape]
 ---
 
 # Transmutation School

@@ -7,6 +7,13 @@ level: 11
 tags: [option-type/arcane-discovery]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arcane-discovery-staff-like-wand
+    name: "Staff-Like Wand"
+    tags: [option-type/arcane-discovery, wizard-bonus, feat, unique]
+    prerequisites:
+      - query: query-wizard-level
+        minimum: 11
 ---
 
 # Staff-Like Wand

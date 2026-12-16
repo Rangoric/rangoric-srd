@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: generation-focused-school
+    name: "Generation (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: generation-focused-school-powers
+        name: "School Powers"
+        cards: [generation-lingering-evocations, generation-wind-servant]
+      - id: generation-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: generation-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/elemental-wall
+            value: query-wizard-school-power-8
+  - id: generation-lingering-evocations
+    name: "Lingering Evocations"
+    tags: [arcane-school-power]
+  - id: generation-wind-servant
+    name: "Wind Servant"
+    tags: [arcane-school-power]
 ---
 
 # Generation (Focused School)

@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: phantasm-focused-school
+    name: "Phantasm (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: phantasm-focused-school-powers
+        name: "School Powers"
+        cards: [illusion-extended-illusions, phantasm-terror]
+      - id: phantasm-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: phantasm-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/bedeviling-aura
+            value: query-wizard-school-power-8
+  - id: phantasm-terror
+    name: "Terror"
+    tags: [arcane-school-power]
+  - id: phantasm-bedeviling-aura
+    name: "Bedeviling Aura"
+    tags: [arcane-school-power, arcane-school-power/bedeviling-aura]
 ---
 
 # Phantasm (Focused School)

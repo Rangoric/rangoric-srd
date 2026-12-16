@@ -7,6 +7,35 @@ school-type: "elemental"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: earth-elemental-school
+    name: "Earth Elemental School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: earth-elemental-school-powers
+        name: "School Powers"
+        cards: [earth-earth-supremacy, earth-acid-cloud]
+      - id: earth-elemental-school-opposition
+        name: "Opposition School"
+        cards: [opposition-school-air]
+      - id: earth-elemental-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/earth-glide
+            value: query-wizard-school-power-8
+  - id: earth-earth-supremacy
+    name: "Earth Supremacy"
+    tags: [arcane-school-power]
+  - id: earth-acid-cloud
+    name: "Acid Cloud"
+    tags: [arcane-school-power]
+  - id: earth-earth-glide
+    name: "Earth Glide"
+    tags: [arcane-school-power, arcane-school-power/earth-glide]
 ---
 
 # Earth Elemental School

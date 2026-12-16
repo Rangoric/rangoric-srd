@@ -7,6 +7,13 @@ level: 20
 tags: [option-type/arcane-discovery]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arcane-discovery-immortality
+    name: "Immortality"
+    tags: [option-type/arcane-discovery, wizard-bonus, feat, unique]
+    prerequisites:
+      - query: query-wizard-level
+        minimum: 20
 ---
 
 # Immortality

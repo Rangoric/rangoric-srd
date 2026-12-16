@@ -7,6 +7,33 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: scryer-focused-school
+    name: "Scryer (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: scryer-focused-school-powers
+        name: "School Powers"
+        cards: [divination-forewarned, scryer-send-senses]
+      - id: scryer-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: scryer-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/scrying-adept
+            value: query-wizard-school-power-8
+  - id: scryer-send-senses
+    name: "Send Senses"
+    tags: [arcane-school-power]
 ---
 
 # Scryer (Focused School)

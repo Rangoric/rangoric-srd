@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: counterspell-focused-school
+    name: "Counterspell (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: counterspell-focused-school-powers
+        name: "School Powers"
+        cards: [abjuration-resistance, counterspell-disruption]
+      - id: counterspell-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: counterspell-focused-school-power-6
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/counterspell-mastery
+            value: query-wizard-school-power-6
+  - id: counterspell-disruption
+    name: "Disruption"
+    tags: [arcane-school-power]
+  - id: counterspell-counterspell-mastery
+    name: "Counterspell Mastery"
+    tags: [arcane-school-power, arcane-school-power/counterspell-mastery]
 ---
 
 # Counterspell (Focused School)

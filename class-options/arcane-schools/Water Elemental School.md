@@ -7,6 +7,35 @@ school-type: "elemental"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: water-elemental-school
+    name: "Water Elemental School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: water-elemental-school-powers
+        name: "School Powers"
+        cards: [water-water-supremacy, water-cold-blast]
+      - id: water-elemental-school-opposition
+        name: "Opposition School"
+        cards: [opposition-school-fire]
+      - id: water-elemental-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/wave
+            value: query-wizard-school-power-8
+  - id: water-water-supremacy
+    name: "Water Supremacy"
+    tags: [arcane-school-power]
+  - id: water-cold-blast
+    name: "Cold Blast"
+    tags: [arcane-school-power]
+  - id: water-wave
+    name: "Wave"
+    tags: [arcane-school-power, arcane-school-power/wave]
 ---
 
 # Water Elemental School

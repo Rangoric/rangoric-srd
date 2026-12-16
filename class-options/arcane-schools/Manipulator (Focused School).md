@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: manipulator-focused-school
+    name: "Manipulator (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: manipulator-focused-school-powers
+        name: "School Powers"
+        cards: [enchantment-enchanting-smile, manipulator-beguiling-touch]
+      - id: manipulator-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: manipulator-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/shape-emotions
+            value: query-wizard-school-power-8
+  - id: manipulator-beguiling-touch
+    name: "Beguiling Touch"
+    tags: [arcane-school-power]
+  - id: manipulator-shape-emotions
+    name: "Shape Emotions"
+    tags: [arcane-school-power, arcane-school-power/shape-emotions]
 ---
 
 # Manipulator (Focused School)

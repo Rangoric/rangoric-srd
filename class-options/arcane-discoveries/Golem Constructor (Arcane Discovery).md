@@ -7,6 +7,13 @@ level: 9
 tags: [option-type/arcane-discovery]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arcane-discovery-golem-constructor
+    name: "Golem Constructor"
+    tags: [option-type/arcane-discovery, wizard-bonus, feat]
+    prerequisites:
+      - query: query-wizard-level
+        minimum: 9
 ---
 
 # Golem Constructor

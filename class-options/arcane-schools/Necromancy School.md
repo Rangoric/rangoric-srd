@@ -7,6 +7,39 @@ school-type: "core"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: necromancy-school
+    name: "Necromancy School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: necromancy-school-powers
+        name: "School Powers"
+        cards: [necromancy-power-over-undead, necromancy-grave-touch]
+      - id: necromancy-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: necromancy-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/life-sight
+            value: query-wizard-school-power-8
+  - id: necromancy-power-over-undead
+    name: "Power over Undead"
+    tags: [arcane-school-power]
+  - id: necromancy-grave-touch
+    name: "Grave Touch"
+    tags: [arcane-school-power]
+  - id: necromancy-life-sight
+    name: "Life Sight"
+    tags: [arcane-school-power, arcane-school-power/life-sight]
 ---
 
 # Necromancy School

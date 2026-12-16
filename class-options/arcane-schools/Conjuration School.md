@@ -7,6 +7,39 @@ school-type: "core"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: conjuration-school
+    name: "Conjuration School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: conjuration-school-powers
+        name: "School Powers"
+        cards: [conjuration-summoners-charm, conjuration-acid-dart]
+      - id: conjuration-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: conjuration-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/dimensional-steps
+            value: query-wizard-school-power-8
+  - id: conjuration-summoners-charm
+    name: "Summoner's Charm"
+    tags: [arcane-school-power]
+  - id: conjuration-acid-dart
+    name: "Acid Dart"
+    tags: [arcane-school-power]
+  - id: conjuration-dimensional-steps
+    name: "Dimensional Steps"
+    tags: [arcane-school-power, arcane-school-power/dimensional-steps]
 ---
 
 # Conjuration School
