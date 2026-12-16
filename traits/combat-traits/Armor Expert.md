@@ -5,6 +5,13 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-armor-expert
+    name: "Armor Expert"
+    tags: [trait, trait-type/combat]
+    on: Armor Check Penalty
+    type: armor-reduction
+    magnitude: 1
 ---
 
 # Armor Expert

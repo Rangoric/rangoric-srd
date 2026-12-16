@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-axe-to-grind
+    name: "Axe to Grind"
+    tags: [trait, trait-type/combat]
 ---
 
 # Axe to Grind

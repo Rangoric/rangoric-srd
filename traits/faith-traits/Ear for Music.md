@@ -5,6 +5,10 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-ear-for-music
+    name: "Ear for Music"
+    tags: [trait, trait-type/religion]
 ---
 
 # Ear for Music

@@ -6,6 +6,13 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-world-traveler
+    name: "World Traveler"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-human
+        count: 1
 ---
 
 # World Traveler

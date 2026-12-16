@@ -29,10 +29,10 @@ cards:
     params: [skill]
     steps:
       - add-value: $skill
-        best-of: [competence, flavor-class-skill, insight]
+        best-of: [competence, flavor-class-skill, insight, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-value: Performance
-        best-of: [competence, insight]
+        best-of: [competence, insight, trait]
         sum-of: [ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
       - add-query: query-skill-performance-class-bonus

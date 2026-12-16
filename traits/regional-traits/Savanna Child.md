@@ -5,6 +5,10 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-savanna-child
+    name: "Savanna Child"
+    tags: [trait, trait-type/regional]
 ---
 
 # Savanna Child

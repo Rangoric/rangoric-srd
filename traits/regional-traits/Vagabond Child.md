@@ -5,6 +5,10 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-vagabond-child
+    name: "Vagabond Child"
+    tags: [trait, trait-type/regional]
 ---
 
 # Vagabond Child

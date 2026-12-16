@@ -12,7 +12,7 @@ cards:
         sum-of: [sixths]
       - divide: 6
       - add-value: Fortitude
-        best-of: [good-save, resistance, luck, morale]
+        best-of: [good-save, resistance, luck, morale, trait]
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-constitution-modifier
       - add: 10
@@ -24,7 +24,7 @@ cards:
         sum-of: [sixths]
       - divide: 6
       - add-value: Reflex
-        best-of: [good-save, resistance, luck, morale]
+        best-of: [good-save, resistance, luck, morale, trait]
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add: 10
@@ -36,7 +36,7 @@ cards:
         sum-of: [sixths]
       - divide: 6
       - add-value: Will
-        best-of: [good-save, resistance, luck, morale]
+        best-of: [good-save, resistance, luck, morale, trait]
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add: 10

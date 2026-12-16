@@ -6,6 +6,16 @@ ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-animal-friend
+    name: "Animal Friend"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-gnome
+        count: 1
+    on: Animal Handling
+    type: untyped
+    magnitude: 2
 ---
 
 # Animal Friend

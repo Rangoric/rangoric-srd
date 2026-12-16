@@ -6,6 +6,16 @@ ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-forlorn
+    name: "Forlorn"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-elf
+        count: 1
+    on: Fortitude
+    type: trait
+    magnitude: 1
 ---
 
 # Forlorn

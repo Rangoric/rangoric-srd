@@ -6,6 +6,16 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-well-informed
+    name: "Well-Informed"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-halfling
+        count: 1
+    on: Society
+    type: trait
+    magnitude: 1
 ---
 
 # Well-Informed

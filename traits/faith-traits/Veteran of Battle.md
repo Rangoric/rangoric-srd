@@ -5,6 +5,13 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-veteran-of-battle
+    name: "Veteran of Battle"
+    tags: [trait, trait-type/religion]
+    on: Initiative
+    type: trait
+    magnitude: 1
 ---
 
 # Veteran of Battle

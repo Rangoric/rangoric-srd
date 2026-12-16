@@ -5,6 +5,14 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-river-rat
+    name: "River Rat"
+    tags: [trait, trait-type/regional]
+    decks:
+      - id: trait-river-rat-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics]
 ---
 
 # River Rat

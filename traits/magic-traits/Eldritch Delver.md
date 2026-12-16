@@ -5,6 +5,17 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-eldritch-delver
+    name: "Eldritch Delver"
+    tags: [trait, trait-type/magic]
+    effects:
+      - on: Dungeoneering
+        type: trait
+        magnitude: 1
+      - on: Society
+        type: trait
+        magnitude: 1
 ---
 
 # Eldritch Delver

@@ -5,6 +5,17 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-omen
+    name: "Omen"
+    tags: [trait, trait-type/faith]
+    on: Intimidation
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-omen-class-skills
+        name: "Class Skills"
+        cards: [class-skill-intimidation]
 ---
 
 # Omen

@@ -6,6 +6,20 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-outcast
+    name: "Outcast"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-half-orc
+        count: 1
+    on: Fieldcraft
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-outcast-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft]
 ---
 
 # Outcast

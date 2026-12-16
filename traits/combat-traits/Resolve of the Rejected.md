@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-resolve-of-the-rejected
+    name: "Resolve of the Rejected"
+    tags: [trait, trait-type/combat]
 ---
 
 # Resolve of the Rejected

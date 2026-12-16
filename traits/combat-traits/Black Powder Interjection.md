@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-black-powder-interjection
+    name: "Black Powder Interjection"
+    tags: [trait, trait-type/combat]
 ---
 
 # Black Powder Interjection

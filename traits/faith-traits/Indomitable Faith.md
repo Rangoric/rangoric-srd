@@ -5,6 +5,13 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-indomitable-faith
+    name: "Indomitable Faith"
+    tags: [trait, trait-type/faith]
+    on: Will
+    type: trait
+    magnitude: 1
 ---
 
 # Indomitable Faith

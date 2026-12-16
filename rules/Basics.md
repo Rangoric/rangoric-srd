@@ -47,6 +47,7 @@ cards:
             value: query-bonus-languages
           - tag: linguistics-language
             value: query-linguistics-languages
+      - character-traits
   - id: query-experience
     name: "Experience"
     tags: [query]

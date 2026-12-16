@@ -5,6 +5,10 @@ trait-type: "drawback"
 tags: [trait-type/drawback]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-headstrong
+    name: "Headstrong"
+    tags: [trait-type/drawback]
 ---
 
 # Headstrong

@@ -6,6 +6,20 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-brewmaster
+    name: "Brewmaster"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-dwarf
+        count: 1
+    effects:
+      - on: Background (brewer)
+        type: trait
+        magnitude: 1
+      - on: Alchemy
+        type: trait
+        magnitude: 1
 ---
 
 # Brewmaster

@@ -5,6 +5,13 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-talented
+    name: "Talented"
+    tags: [trait, trait-type/social]
+    on: Performance
+    type: untyped
+    magnitude: 2
 ---
 
 # Talented

@@ -5,6 +5,10 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-surface-stranger
+    name: "Surface Stranger"
+    tags: [trait, trait-type/regional]
 ---
 
 # Surface Stranger

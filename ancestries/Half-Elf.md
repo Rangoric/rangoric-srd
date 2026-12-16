@@ -40,6 +40,11 @@ cards:
         magnitude: 2
   - id: half-elf-elf-blood
     name: "Elf Blood"
+  - id: query-ancestry-half-elf
+    name: "Half-Elf Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: half-elf
 ---
 
 ## Half-Elves

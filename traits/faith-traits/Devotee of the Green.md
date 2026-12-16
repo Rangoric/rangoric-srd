@@ -5,6 +5,17 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-devotee-of-the-green
+    name: "Devotee of the Green"
+    tags: [trait, trait-type/faith]
+    on: Nature
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-devotee-of-the-green-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature]
 ---
 
 # Devotee of the Green

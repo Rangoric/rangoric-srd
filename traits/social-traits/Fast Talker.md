@@ -7,6 +7,17 @@ aliases:
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-fast-talker
+    name: "Fast Talker"
+    tags: [trait, trait-type/social]
+    on: Deception
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-fast-talker-class-skills
+        name: "Class Skills"
+        cards: [class-skill-deception]
 ---
 
 # Fast Talker

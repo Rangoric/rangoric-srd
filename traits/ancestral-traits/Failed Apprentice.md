@@ -6,6 +6,13 @@ ancestry: "[[rangoric-srd/ancestries/Half-Elf|Half-Elf]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-failed-apprentice
+    name: "Failed Apprentice"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-half-elf
+        count: 1
 ---
 
 # Failed Apprentice

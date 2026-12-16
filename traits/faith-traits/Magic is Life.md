@@ -5,6 +5,10 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-magic-is-life
+    name: "Magic is Life"
+    tags: [trait, trait-type/religion]
 ---
 
 # Magic is Life

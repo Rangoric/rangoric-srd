@@ -5,6 +5,10 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-27
+cards:
+  - id: trait-wrecking-wrath
+    name: "Wrecking Wrath"
+    tags: [trait, trait-type/religion]
 ---
 
 # Wrecking Wrath

@@ -5,6 +5,13 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-deft-dodger
+    name: "Deft Dodger"
+    tags: [trait, trait-type/combat]
+    on: Reflex
+    type: trait
+    magnitude: 1
 ---
 
 # Deft Dodger

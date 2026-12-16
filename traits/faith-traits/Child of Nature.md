@@ -5,6 +5,13 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-child-of-nature
+    name: "Child of Nature"
+    tags: [trait, trait-type/religion]
+    on: Nature
+    type: trait
+    magnitude: 1
 ---
 
 # Child of Nature

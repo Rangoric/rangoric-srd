@@ -5,6 +5,13 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-tactician
+    name: "Tactician"
+    tags: [trait, trait-type/combat]
+    on: Initiative
+    type: trait
+    magnitude: 1
 ---
 
 # Tactician

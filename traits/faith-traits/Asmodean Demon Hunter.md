@@ -7,6 +7,10 @@ aliases:
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-asmodean-demon-hunter
+    name: "Asmodean Demon Hunter"
+    tags: [trait, trait-type/religion]
 ---
 
 # Asmodean Demon Hunter

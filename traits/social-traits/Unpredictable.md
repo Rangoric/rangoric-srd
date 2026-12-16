@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-unpredictable
+    name: "Unpredictable"
+    tags: [trait, trait-type/social]
+    on: Deception
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-unpredictable-class-skills
+        name: "Class Skills"
+        cards: [class-skill-deception]
 ---
 
 # Unpredictable

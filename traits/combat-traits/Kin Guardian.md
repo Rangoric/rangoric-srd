@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-kin-guardian
+    name: "Kin Guardian"
+    tags: [trait, trait-type/combat]
 ---
 
 # Kin Guardian

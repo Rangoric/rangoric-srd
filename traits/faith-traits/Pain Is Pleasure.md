@@ -5,6 +5,10 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-pain-is-pleasure
+    name: "Pain Is Pleasure"
+    tags: [trait, trait-type/religion]
 ---
 
 # Pain Is Pleasure

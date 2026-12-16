@@ -5,6 +5,10 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-storm-touched
+    name: "Storm-Touched"
+    tags: [trait, trait-type/magic]
 ---
 
 # Storm-Touched

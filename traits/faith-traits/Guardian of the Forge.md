@@ -5,6 +5,17 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-guardian-of-the-forge
+    name: "Guardian of the Forge"
+    tags: [trait, trait-type/religion]
+    effects:
+      - on: Engineering
+        type: trait
+        magnitude: 1
+      - on: Society
+        type: trait
+        magnitude: 1
 ---
 
 # Guardian of the Forge

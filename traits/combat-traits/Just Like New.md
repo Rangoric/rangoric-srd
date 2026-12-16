@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-just-like-new
+    name: "Just Like New"
+    tags: [trait, trait-type/combat]
 ---
 
 # Just Like New
