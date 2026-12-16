@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Fieldcraft
-        best-of: [competence, insight, trait]
+        best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-fieldcraft-class-bonus
@@ -46,7 +46,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Fieldcraft, Fieldcraft to follow tracks]
-        best-of: [competence, insight, trait]
+        best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-fieldcraft-class-bonus

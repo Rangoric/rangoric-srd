@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Computers
-        best-of: [competence, insight, trait]
+        best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-computers-class-bonus
